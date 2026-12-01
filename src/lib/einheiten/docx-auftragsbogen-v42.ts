@@ -13,7 +13,8 @@ import {
 } from 'docx'
 import type { AuftragProdukt, GemeinsamerAuftrag, SetJson } from './types'
 import { istEba, worte } from './v42-profil'
-import { BBW_GRUEN, COLOR, STILE_V42, kaestchen, kaestchenStil, p, schreibfeld, sectionHead, sectionProps, skizzeBox, tcell } from './docx-primitives'
+import { BBW_GRUEN, COLOR, STILE_EINHEIT, kaestchen, kaestchenStil, p, sectionHead, sectionProps, tcell, zweiHaelften } from './docx-primitives'
+import { karoFeld } from './docx-raster'
 import {
   SPRECHSPUR_STATIONEN, SPRECHSPUR_ZEILEN, auftragProdukt, glossarVerweis, kriteriumFuerBogen, produktSchritt, produktStationen,
   planTitel, schrittTeile, sozialformZeile, spurZeilen, sprechDauer,
@@ -101,10 +102,12 @@ function seiteA1(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   // Wie im Leseblatt: die schwierigen Wörter vor dem Text.
   const woerter = (ga.woerter || []).filter((g) => g && g.begriff)
   if (woerter.length) {
-    out.push(kasten('Wichtige Wörter', woerter.map((g) => p([
+    const spalte = (teil: typeof woerter) => teil.map((g) => p([
       new TextRun({ text: `${g.begriff} `, bold: true, size: pt(gr, 20, 21) }),
       new TextRun({ text: g.definition, size: pt(gr, 20, 21) }),
-    ], { spacing: { before: 0, after: 20, line: 260, lineRule: LineRuleType.AUTO } }))), luecke(120))
+    ], { spacing: { before: 0, after: 20, line: 260, lineRule: LineRuleType.AUTO } }))
+    const [wl, wr] = zweiHaelften(woerter, (g) => g.begriff.length + g.definition.length + 12)
+    out.push(kasten('Wichtige Wörter', [zweiSpalten(spalte(wl), spalte(wr)), luecke(20)]), luecke(120))
   }
   if (ga.situation_text) {
     out.push(p(ga.situation_text, { run: { size: pt(gr, 20, 23) }, spacing: { before: 0, after: 120, line: 276, lineRule: LineRuleType.AUTO } }))
@@ -228,21 +231,19 @@ function seiteA2(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
     ...sectionHead('A2', label, AKZENT),
     ...(s?.hint ? [p([new TextRun({ text: `Schritt ${nr}: `, bold: true, size: 18 }), new TextRun({ text: s.hint, size: 18 })], { spacing: { before: 0, after: 100 } })] : []),
     // Höhe wie die HTML-Fläche bis zum Seitenende; ein Abschnitt je Seite, ein Zuviel würde eine fünfte Seite öffnen.
-    skizzeBox(226, `SCHRITT ${nr} · ${label.toUpperCase()} · SCHRIFTLICH UND BILDLICH`, AKZENT),
+    ...karoFlaeche(226, `SCHRITT ${nr} · ${label} · SCHRIFTLICH UND BILDLICH`),
   ]
 }
 
 // ---------------- A3 — Sprechspur, am Fuss der Verweis aufs Glossar der Hefte ----------------
 
-/** Eine Schreiblinie im Raster der HTML-Zeilen (8.5 mm, .feld) — schreibfeld() setzt sie weiter. */
-function schreibzeile(): Paragraph {
-  return new Paragraph({
-    children: [new TextRun({ text: '' })],
-    spacing: { before: 0, after: 0, line: Math.round(8.5 * 56.6929), lineRule: LineRuleType.EXACT },
-    // `between` auch setzen: Word fasst gleich umrandete Folgeabsätze zusammen und
-    // zöge sonst nur unter dem letzten eine Linie.
-    border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: COLOR.line }, between: { style: BorderStyle.SINGLE, size: 4, color: COLOR.line } },
-  })
+/** Höhe einer Schreibzeile (2 Kästchen, wie `.feld` im HTML) und Breite der Spur in mm. */
+const ZEILE_MM = 8.5
+const SPUR_MM = 164
+
+/** Karierte Zeichenfläche mit Beschriftung darüber — Gegenstück zu `.skizze` im HTML. */
+function karoFlaeche(hoeheMm: number, beschriftung: string): (Paragraph | Table)[] {
+  return [mikro(beschriftung, 40), karoFeld(170, hoeheMm - 5, AKZENT)]
 }
 
 /** Schluss der Spur: Zieldauer und Probelauf zum Ankreuzen. */
@@ -287,7 +288,7 @@ function produktSeite(ga: GemeinsamerAuftrag, set: SetJson, nr: 2 | 3, produkt: 
       ...hint(100),
       // Wie A2 bisher (226 mm); auf A3 nimmt der Glossar-Verweis am Fuss seinen Platz weg.
       // EBA: ohne Sprachmodus (Fachsprache für die LP) — wie im HTML.
-      skizzeBox((verweis ? 212 : 226) - (bezugA2 ? 42 : 0), istEba(set) ? `SCHRITT ${s.nr} · ${s.label.toUpperCase()}` : `SCHRITT ${s.nr} · ${s.label.toUpperCase()} · ${(produkt.modus || '').toUpperCase()}`, AKZENT),
+      ...karoFlaeche((verweis ? 212 : 226) - (bezugA2 ? 42 : 0), istEba(set) ? `SCHRITT ${s.nr} · ${s.label}` : `SCHRITT ${s.nr} · ${s.label} · ${produkt.modus || ''}`),
       ...(verweis ? [verweisAbsatz(verweis, istEba(set))] : []),
     ]
   }
@@ -299,7 +300,7 @@ function produktSeite(ga: GemeinsamerAuftrag, set: SetJson, nr: 2 | 3, produkt: 
   const stationen = produktStationen(produkt)
   // EBA: auf A2 steht zusätzlich der Heft-Bezug — dafür je Station eine Zeile weniger (wie im HTML).
   const zeilen = spurZeilen(stationen.length).map((z) => (mitBezug ? Math.max(2, z - 1) : z))
-  const spur: Paragraph[] = []
+  const spur: (Paragraph | Table)[] = []
   stationen.forEach((station, i) => {
     spur.push(new Paragraph({
       children: [
@@ -309,11 +310,13 @@ function produktSeite(ga: GemeinsamerAuftrag, set: SetJson, nr: 2 | 3, produkt: 
       spacing: { before: i ? 160 : 0, after: 0 },
       keepNext: true,
     }))
-    for (let z = 0; z < zeilen[i]; z++) spur.push(schreibzeile())
+    spur.push(karoFeld(SPUR_MM, zeilen[i] * ZEILE_MM, AKZENT))
   })
   if (produkt.dauer) {
     spur.push(probelaufAbsatz(produkt.dauer, istEba(set)))
   }
+  // Eine Zelle muss mit einem Absatz enden.
+  if (spur.length && !produkt.dauer) spur.push(luecke(40))
   if (spur.length) {
     out.push(new Table({
       width: { size: 100, type: WidthType.PERCENTAGE },
@@ -339,7 +342,7 @@ function seiteA3(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   out.push(absatz('Notieren Sie Stichworte, keinen ganzen Text. Sprechen Sie frei und stoppen Sie die Zeit. Ihre Sprachnachricht geben Sie der Lehrperson direkt ab: live oder als Aufnahme.', 18, { after: 80 }))
 
   // Die Spur: Linie links, Stationen mit gleich vielen Schreiblinien — wie .v42-auftrag-spur.
-  const spur: Paragraph[] = []
+  const spur: (Paragraph | Table)[] = []
   SPRECHSPUR_STATIONEN.forEach((station, i) => {
     spur.push(new Paragraph({
       children: [
@@ -349,7 +352,7 @@ function seiteA3(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
       spacing: { before: i ? 160 : 0, after: 0 },
       keepNext: true,
     }))
-    for (let z = 0; z < SPRECHSPUR_ZEILEN; z++) spur.push(schreibzeile())
+    spur.push(karoFeld(SPUR_MM, SPRECHSPUR_ZEILEN * ZEILE_MM, AKZENT))
   })
   spur.push(probelaufAbsatz(sprechDauer(s?.hint), istEba(set)))
   out.push(new Table({
@@ -438,9 +441,9 @@ function seiteA4(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   out.push(new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, rows }))
 
   out.push(p('DAS VERBESSERE ICH …', { run: { color: AKZENT, bold: true, size: 14, font: 'Consolas' }, spacing: { before: 160, after: 0 }, keepNext: true }))
-  out.push(...schreibfeld(17))
+  out.push(karoFeld(170, 17, AKZENT))
   out.push(p('RÜCKMELDUNG, DIE ICH ERHALTEN HABE', { run: { color: AKZENT, bold: true, size: 14, font: 'Consolas' }, spacing: { before: 120, after: 0 }, keepNext: true }))
-  out.push(...schreibfeld(0).slice(0, 1))
+  out.push(karoFeld(170, ZEILE_MM, AKZENT))
   return out
 }
 
@@ -454,7 +457,7 @@ export function buildAuftragsbogen({ set, abteilung, logoPng = null }: BuildAuft
     creator: 'HKO Renderer',
     title: docTitel,
     description: DOC_CODE,
-    styles: STILE_V42,
-    sections: seiten.map((children) => ({ ...sectionProps(DOC_CODE, docTitel, abteilung, logoPng, { logo: [96, 37], randOben: 24 }), children })),
+    styles: STILE_EINHEIT,
+    sections: seiten.map((children) => ({ ...sectionProps(DOC_CODE, docTitel, abteilung, logoPng, { logo: [96, 37], randOben: 24, balken: AKZENT }), children })),
   })
 }

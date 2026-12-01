@@ -20,8 +20,12 @@ import { RUBRIK_PUNKTE_LABELS, RUBRIK_ANKREUZ_HINWEIS } from './rubrik-skala'
 import {
   A4_W, A4_H, MM, COLOR, BBW_GRUEN, BBW_GRUEN_TINT,
   p, h, sectionHead, badgeRun, spacer, pageBreak, sourceRefRun,
-  tcell, dataTable, schreibfeld, skizzeBox, callout, sectionProps,
+  tcell, dataTable, schreibfeld, skizzeBox, callout, sectionProps, STILE_EINHEIT,
 } from './docx-primitives'
+import type { SeitenOpts } from './docx-primitives'
+
+/** Kleines Logo (rund 25 mm, wie im HTML) und knappere Ränder — geben der Grundschrift Arial Platz. */
+const BOGEN_KOPF: SeitenOpts = { logo: [96, 37], randOben: 24, randSeite: 18 }
 import { isV42 } from './spuren'
 import { worte } from './v42-profil'
 import { knPersonaFelder, knTexte, werkschauTexte } from './kn-lernende'
@@ -688,29 +692,24 @@ export function buildDocS(opts: BuildDocSOpts): Document {
   const children: any[] = []
   children.push(...cockpitBlock(sit, akzent, light))
   if (mode === 'fill') {
-    children.push(pageBreak())
-    children.push(...sectionHead('02 · Wissensecke', 'Leitfragen', akzent))
+    children.push(...sectionHead('02 · Wissensecke', 'Leitfragen', akzent, true))
     children.push(...leitfragenIntroBlock(sit, akzent, 18))
     // v3: eine Schreiblinie weniger — Spiegel zu lfFieldMm in DocS.tsx (Rail-Umbruch).
     children.push(...leitfrageItems(sit, akzent, true, isV3(sit) ? 51 : 55))
-    children.push(pageBreak())
-    children.push(...sectionHead('03 · Mindmap', sit.mindmap_zentrum || '', akzent))
+    children.push(...sectionHead('03 · Mindmap', sit.mindmap_zentrum || '', akzent, true))
     children.push(...mindmapSkelettBlock(sit, akzent))
-    children.push(pageBreak())
-    children.push(...sectionHead('04 · Handlungsprodukt', sit.handlungsprodukt?.titel || '', akzent))
+    children.push(...sectionHead('04 · Handlungsprodukt', sit.handlungsprodukt?.titel || '', akzent, true))
     children.push(...handlungsproduktBlock(sit, akzent))
     // Werkzeugseite nur bei vorhandenen Methoden-Daten — sonst bleibt der Bogen wie bisher.
     const hatMethoden = (sit.methoden?.length ?? 0) > 0
     if (hatMethoden) {
-      children.push(pageBreak())
-      children.push(...sectionHead('05 · Methoden', 'Womit Sie das herstellen', akzent))
+      children.push(...sectionHead('05 · Methoden', 'Womit Sie das herstellen', akzent, true))
       children.push(...methodenBlock(sit, akzent))
     }
     children.push(pageBreak())
     // 6b — full-page writing surface: no "Arbeitsfläche" heading, box fills the page
     children.push(skizzeBox(235, sit.handlungsprodukt?.schreib_label || 'HIER ERARBEITEN', akzent))
-    children.push(pageBreak())
-    children.push(...sectionHead(hatMethoden ? '06 · Selbstcheck' : '05 · Selbstcheck', 'Reflexion', akzent))
+    children.push(...sectionHead(hatMethoden ? '06 · Selbstcheck' : '05 · Selbstcheck', 'Reflexion', akzent, true))
     // v3: erst Vollständigkeit prüfen, dann reflektieren.
     if (isV3(sit)) children.push(...checklisteBlock(sit, akzent))
     // Antwortfläche = schreibfeld(): lines = max(3, ceil(mm/8.5) + 1). 35 mm → 6 Linien (v2),
@@ -718,18 +717,15 @@ export function buildDocS(opts: BuildDocSOpts): Document {
     // Zahlenwert wie im HTML-Bogen, obwohl die Formel dort +2 statt +1 rechnet.
     children.push(...reflexionItems(sit, akzent, true, isV3(sit) ? 8 : 35))
   } else {
-    children.push(pageBreak())
-    children.push(...sectionHead('02 · Wissensecke', 'Leitfragen', akzent))
+    children.push(...sectionHead('02 · Wissensecke', 'Leitfragen', akzent, true))
     children.push(...leitfragenIntroBlock(sit, akzent, 16))
     children.push(...leitfrageItems(sit, akzent, false))
     // Mindmap hint shares the Leitfragen page (Dossier saves a page) — no diagram, drawn off-sheet.
     children.push(...sectionHead('03 · Mindmap', sit.mindmap_zentrum || '', akzent))
     children.push(...mindmapHinweisBlock(sit, akzent))
-    children.push(pageBreak())
-    children.push(...sectionHead('04 · Handlungsprodukt', sit.handlungsprodukt?.titel || '', akzent))
+    children.push(...sectionHead('04 · Handlungsprodukt', sit.handlungsprodukt?.titel || '', akzent, true))
     children.push(...handlungsproduktBlock(sit, akzent))
-    children.push(pageBreak())
-    children.push(...sectionHead('05 · Selbstcheck', 'Reflexion', akzent))
+    children.push(...sectionHead('05 · Selbstcheck', 'Reflexion', akzent, true))
     // v3: erst Vollständigkeit prüfen, dann reflektieren.
     if (isV3(sit)) children.push(...checklisteBlock(sit, akzent))
     children.push(...reflexionItems(sit, akzent, false))
@@ -737,9 +733,10 @@ export function buildDocS(opts: BuildDocSOpts): Document {
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -846,8 +843,7 @@ export function buildAustausch({ set, sits = [], abteilung, logoPng = null }: Bu
   }
 
   // ---------------- Page 2 — Transfer ----------------
-  children.push(pageBreak())
-  children.push(...sectionHead('02 · Transfer', 'Transfer (Einzelarbeit)', akzent))
+  children.push(...sectionHead('02 · Transfer', 'Transfer (Einzelarbeit)', akzent, true))
   if (da) {
     children.push(p(da.auftrag || '', { run: { bold: true, size: 20 }, spacing: { after: 60 } }))
     const metaParts = [da.format ? 'Format: ' + da.format : '', da.abgabe ? 'Abgabe: ' + da.abgabe : ''].filter(Boolean)
@@ -889,9 +885,10 @@ export function buildAustausch({ set, sits = [], abteilung, logoPng = null }: Bu
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -1087,8 +1084,7 @@ export function buildDossier({ dossier, abteilung, kompetenzNr, logoPng = null }
 
   // ---------------- Grundprinzip ----------------
   if (tw) {
-    children.push(pageBreak())
-    children.push(...sectionHead('D2', 'Das Grundprinzip', akzent))
+    children.push(...sectionHead('D2', 'Das Grundprinzip', akzent, true))
     if (tw.prinzip_in_einfach) children.push(p(tw.prinzip_in_einfach, { run: { bold: true, size: 22 }, spacing: { after: 120, line: 340, lineRule: LineRuleType.AUTO } }))
     if (tw.fachsystematik) children.push(p(tw.fachsystematik, { run: { size: 20 }, spacing: { after: 120, line: 340, lineRule: LineRuleType.AUTO } }))
     const aS = (tw.austausch_scaffolds?.satzanfaenge || []).filter(Boolean)
@@ -1100,8 +1096,7 @@ export function buildDossier({ dossier, abteilung, kompetenzNr, logoPng = null }
 
   // ---------------- Glossar (zweispaltig) ----------------
   if (glossar.length) {
-    children.push(pageBreak())
-    children.push(...sectionHead('D3', 'Glossar — schwierige Wörter einfach erklärt', akzent))
+    children.push(...sectionHead('D3', 'Glossar — schwierige Wörter einfach erklärt', akzent, true))
     const glossEntry = (g: typeof glossar[number]): Paragraph => new Paragraph({
       children: [
         new TextRun({ text: g.begriff || '', bold: true, size: 18 }),
@@ -1131,16 +1126,16 @@ export function buildDossier({ dossier, abteilung, kompetenzNr, logoPng = null }
   }
 
   // ---------------- Notizen ----------------
-  children.push(pageBreak())
-  children.push(...sectionHead('N', 'Meine Notizen', akzent))
+  children.push(...sectionHead('N', 'Meine Notizen', akzent, true))
   children.push(p('Hier können Sie schreiben: Antworten, Fragen oder wichtige Wörter.', { run: { color: COLOR.inkSoft, size: 18 }, spacing: { after: 120 } }))
   children.push(...schreibfeld(200))
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -1203,8 +1198,7 @@ export function buildLeseblatt({ dossier, abteilung, kompetenzNr, logoPng = null
   const rf: any[] = lese.richtig_falsch || []
   const wf: string[] = lese.w_fragen || []
   if (rf.length || wf.length) {
-    children.push(pageBreak())
-    children.push(...sectionHead(vok.length ? 'L3' : 'L2', 'Aufgaben zum Text', akzent))
+    children.push(...sectionHead(vok.length ? 'L3' : 'L2', 'Aufgaben zum Text', akzent, true))
     if (rf.length) {
       children.push(p('1. Richtig oder falsch? Kreuzen Sie an.', { run: { bold: true, size: 20 }, spacing: { before: 60, after: 60 } }))
       rf.forEach((r) => {
@@ -1229,9 +1223,10 @@ export function buildLeseblatt({ dossier, abteilung, kompetenzNr, logoPng = null
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: titel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, titel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, titel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -1286,8 +1281,7 @@ export function buildInfokartenTemplate({ abteilung, logoPng = null }: BuildInfo
   ))
 
   // ---------------- Seite 2 — leere Karte (zum Ausfüllen & Duplizieren) ----------------
-  children.push(pageBreak())
-  children.push(...sectionHead('VORLAGE', 'Info-Karte', akzent))
+  children.push(...sectionHead('VORLAGE', 'Info-Karte', akzent, true))
   children.push(p('Kopieren Sie diese Seite für jede weitere Karte (Strg+C / Strg+V in Word).', { run: { italics: true, color: COLOR.inkMute, size: 16 }, spacing: { after: 140 } }))
 
   children.push(new Paragraph({
@@ -1312,9 +1306,10 @@ export function buildInfokartenTemplate({ abteilung, logoPng = null }: BuildInfo
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -1443,8 +1438,7 @@ export function buildInfokartenTemplatePrefilled({ abteilung, logoPng = null }: 
   children.push(promptLinesBox(INFOKARTE_AI_PROMPT_LINES))
 
   // ---------------- Seite 2 — Karte mit denselben Feldern wie ein echtes Nugget ----------------
-  children.push(pageBreak())
-  children.push(...sectionHead('VORLAGE', 'Info-Karte', akzent))
+  children.push(...sectionHead('VORLAGE', 'Info-Karte', akzent, true))
   children.push(p('Kopieren Sie diese Seite für jede weitere Karte. Felder können gelöscht oder ergänzt werden.', { run: { italics: true, color: COLOR.inkMute, size: 16 }, spacing: { after: 140 } }))
 
   children.push(new Paragraph({
@@ -1459,9 +1453,10 @@ export function buildInfokartenTemplatePrefilled({ abteilung, logoPng = null }: 
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -1604,8 +1599,7 @@ export function buildKnS({ kn, knTyp, abteilung, logoPng = null }: BuildKnSOpts)
     })
   }
 
-  children.push(pageBreak())
-  children.push(...sectionHead('05 · Bewertungskriterien', 'Worauf geachtet wird', akzent))
+  children.push(...sectionHead('05 · Bewertungskriterien', 'Worauf geachtet wird', akzent, true))
   children.push(p(tx.eba ? tx.rubrikIntro : 'Vier Kriterien, zwei Dimensionen: Sprache und Kommunikation (SuK) und gesellschaftliche Werthaltung (Ges). Beide werden separat benotet.', { run: { color: COLOR.inkSoft, size: 18 + gr } }))
   if (tx.stufenZeigen && kn.rubrik_shared?.kriterien) {
     // EBA: wie Heft S. 7 — je Kriterium Name, Bereich und die vier Stufen für Lernende.
@@ -1658,9 +1652,10 @@ export function buildKnS({ kn, knTyp, abteilung, logoPng = null }: BuildKnSOpts)
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -1792,8 +1787,7 @@ export function buildKnLp({ kn, prinzip, set, abteilung, logoPng = null, sits = 
     ))
   }
 
-  children.push(pageBreak())
-  children.push(...sectionHead('04 · Hybrid-Herausforderung', hs.titel || '', akzent))
+  children.push(...sectionHead('04 · Hybrid-Herausforderung', hs.titel || '', akzent, true))
   children.push(p(hs.definition_lang
     || 'Die Hybrid-Herausforderung ist die Prüfungssituation des Kompetenznachweises: Sie führt die drei vorangehenden Herausforderungen (A, B, C) und die darin geübten Kompetenzen in einer neuen, zusammengesetzten Aufgabe zusammen und prüft so den Transfer.',
     { run: { italics: true, color: COLOR.inkSoft, size: 18 }, spacing: { after: 100 } }))
@@ -1827,8 +1821,7 @@ export function buildKnLp({ kn, prinzip, set, abteilung, logoPng = null, sits = 
   }
 
   ;(kn.kn_typen || []).forEach((kt, idx) => {
-    children.push(pageBreak())
-    children.push(...sectionHead(`06.${idx + 1} · Durchführung`, kt.label, akzent))
+    children.push(...sectionHead(`06.${idx + 1} · Durchführung`, kt.label, akzent, true))
     children.push(new Paragraph({
       children: [
         new TextRun({ text: 'Format: ', color: akzent, bold: true, size: 18 }),
@@ -1875,8 +1868,7 @@ export function buildKnLp({ kn, prinzip, set, abteilung, logoPng = null, sits = 
     }
   })
 
-  children.push(pageBreak())
-  children.push(...sectionHead('07 · Bewertung', 'Bi-dimensionaler Rubrik-Grid', akzent))
+  children.push(...sectionHead('07 · Bewertung', 'Bi-dimensionaler Rubrik-Grid', akzent, true))
   children.push(p(RUBRIK_ANKREUZ_HINWEIS, { run: { color: COLOR.inkSoft, size: 16 } }))
   const rs = kn.rubrik_shared
   if (rs?.kriterien) {
@@ -1963,9 +1955,10 @@ export function buildKnLp({ kn, prinzip, set, abteilung, logoPng = null, sits = 
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -2067,8 +2060,7 @@ export function buildKi({ ki, which, abteilung, logoPng = null }: BuildKiOpts): 
     children.push(...schreibfeld(17))
   }
   if (a.prompt_strategie?.length) {
-    if (!basis) children.push(pageBreak())
-    children.push(...sectionHead('02 · Prompts', 'So sprechen Sie mit der KI', akzent))
+    children.push(...sectionHead('02 · Prompts', 'So sprechen Sie mit der KI', akzent, !basis))
     a.prompt_strategie.forEach((s) => {
       const z = istNeueFassung(ki) ? promptZeile(s) : null
       if (z) {
@@ -2093,8 +2085,7 @@ export function buildKi({ ki, which, abteilung, logoPng = null }: BuildKiOpts): 
     })
   }
   if (a.guetekriterien?.length) {
-    if (basis) children.push(pageBreak())
-    children.push(...sectionHead('04 · Kontrolle', 'Daran erkennen Sie gute Arbeit', akzent))
+    children.push(...sectionHead('04 · Kontrolle', 'Daran erkennen Sie gute Arbeit', akzent, basis))
     a.guetekriterien.forEach((g) => {
       children.push(new Paragraph({
         children: [
@@ -2111,8 +2102,7 @@ export function buildKi({ ki, which, abteilung, logoPng = null }: BuildKiOpts): 
     children.push(...schreibfeld(31))
   }
   if (a.reflexion?.length) {
-    if (!basis) children.push(pageBreak())
-    children.push(...sectionHead('05 · Reflexion', 'Denken Sie darüber nach', akzent))
+    children.push(...sectionHead('05 · Reflexion', 'Denken Sie darüber nach', akzent, !basis))
     a.reflexion.forEach((r, i) => {
       children.push(new Paragraph({
         children: [
@@ -2128,9 +2118,10 @@ export function buildKi({ ki, which, abteilung, logoPng = null }: BuildKiOpts): 
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -2225,9 +2216,10 @@ export function buildLernprompt({ lernprompt, abteilung, logoPng = null }: Build
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 
@@ -2298,8 +2290,7 @@ export function buildLernbegleiter({ lernbegleiter, abteilung, logoPng = null }:
   }
 
   if (lb.kn_typ_tracks?.length) {
-    children.push(pageBreak())
-    children.push(...sectionHead('Kompetenznachweis', 'Üben für Ihren Kompetenznachweis', akzent))
+    children.push(...sectionHead('Kompetenznachweis', 'Üben für Ihren Kompetenznachweis', akzent, true))
     lb.kn_typ_tracks.forEach((t) => {
       children.push(p(knTypFuerLernende(t.typ, t.label, lernbegleiter.lehrgang), { run: { bold: true, color: KI_AKZENT, size: 19 }, spacing: { before: 100, after: 20 }, keepNext: true }))
       if (t.uebungsfokus) children.push(p(t.uebungsfokus, { run: { size: 18, color: COLOR.inkSoft } }))
@@ -2342,16 +2333,16 @@ export function buildLernbegleiter({ lernbegleiter, abteilung, logoPng = null }:
   if (basisForm) {
     children.push(...sectionHead('Nach dem Üben', 'Das halte ich fest', akzent))
     notizreihe(['Mein Übungsfall', 'Das konnte ich', 'Das übe ich noch'])
-    children.push(pageBreak())
-    children.push(...sectionHead('Plus', 'Weitere Strategien', akzent))
+    children.push(...sectionHead('Plus', 'Weitere Strategien', akzent, true))
     alleKarten.slice(2).forEach((s) => karte(s))
   }
 
   return new Document({
     creator: 'HKO Renderer',
+    styles: STILE_EINHEIT,
     title: docTitel,
     description: docCode,
-    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, abteilung, logoPng, BOGEN_KOPF), children }],
   })
 }
 

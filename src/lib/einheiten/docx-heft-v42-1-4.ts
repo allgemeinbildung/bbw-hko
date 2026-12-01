@@ -14,7 +14,8 @@ import {
   AlignmentType, BorderStyle, ShadingType, WidthType, HeightRule, LineRuleType,
 } from 'docx'
 import type { KastenS4, Leitfrage, Quelle, SituationJson } from './types'
-import { COLOR, MM, p, h, spacer, tcell } from './docx-primitives'
+import { COLOR, MM, p, h, spacer, tcell, zweiHaelften } from './docx-primitives'
+import { karoFeld } from './docx-raster'
 import { seitenKopfDocx, kastenDocx, gross, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
 import { landingUrl, qrPng } from './qr'
 import { ankerZu, beurteilenLeitfrage, istEba, kernLeitfragen, rasterLeitfrage, worte } from './v42-profil'
@@ -153,21 +154,8 @@ function qrBild(url: string, mm: number): ImageRun {
   return new ImageRun({ data: qrPng(url), transformation: { width: px, height: px }, type: 'png' } as any)
 }
 
-/**
- * Schreibfläche mit genauer Höhe: Linien im festen Abstand von 10 mm, mindestens drei.
- * schreibfeld() aus docx-primitives rechnet in 8.5-mm-Schritten plus eine Zeile und landet
- * in Word bei rund 10 mm je Linie — also deutlich höher als verlangt; hier zählt die Höhe.
- */
-const LINIE_MM = 10
-function schreiblinien(hoeheMm: number): Paragraph[] {
-  const n = Math.max(3, Math.round(hoeheMm / LINIE_MM))
-  return Array.from({ length: n }, () => new Paragraph({
-    children: [new TextRun({ text: '' })],
-    spacing: { before: 0, after: 0, line: Math.round(LINIE_MM * MM), lineRule: LineRuleType.EXACT },
-    // `between` dazu: sonst fasst Word gleich umrandete Absätze zusammen und zieht nur die unterste Linie.
-    border: { between: { style: BorderStyle.SINGLE, size: 4, color: COLOR.line }, bottom: { style: BorderStyle.SINGLE, size: 4, color: COLOR.line } },
-  }))
-}
+/** Satzbreite der Heftseite in mm (A4 minus 2 × 20 mm Rand). */
+const SATZ_MM = 170
 
 function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breite = 28) {
   const strategien = sc?.strategien?.filter(Boolean) ?? []
@@ -220,9 +208,11 @@ function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: 
     new Paragraph({ children: meta, spacing: { after: 60 }, keepNext: true }),
     ...vorFeld,
     ...(feldLabel ? [mini(feldLabel, ctx)] : []),
-    ...schreiblinien(hoeheMm),
   ]
   const rechts = scaffoldZelle(lf.scaffolding, ctx, scaffoldBreite)
+  // Karofeld so breit wie die linke Zelle (abzüglich ihres Innenabstands rechts).
+  const anteil = rechts ? (100 - scaffoldBreite) / 100 : 1
+  haupt.push(karoFeld(SATZ_MM * anteil - 3, hoeheMm, ctx.akzent), schluss())
   return [
     new Table({
       width: { size: 100, type: WidthType.PERCENTAGE },
@@ -521,15 +511,19 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
 function wichtigeWoerterDocx(ctx: HeftDocxKontext): Block[] {
   const glossar = (ctx.sit.glossar ?? []).filter((g) => g && g.begriff)
   if (!glossar.length) return []
+  const spalte = (teil: typeof glossar): Paragraph[] => teil.length
+    ? teil.map((g) => new Paragraph({
+        children: [
+          new TextRun({ text: `${g.begriff}  `, bold: true, size: 22 }),
+          new TextRun({ text: g.definition || '', size: 22 }),
+        ],
+        spacing: { after: 60 },
+      }))
+    : [p('', { spacing: { after: 0 } })]
+  const [links, rechts] = zweiHaelften(glossar, (g) => g.begriff.length + (g.definition || '').length + 12)
   return [
     spacer(60),
-    kasten('Wichtige Wörter', glossar.map((g, i) => new Paragraph({
-      children: [
-        new TextRun({ text: `${g.begriff}  `, bold: true, size: 22 }),
-        new TextRun({ text: g.definition || '', size: 22 }),
-      ],
-      spacing: { after: i === glossar.length - 1 ? 0 : 50 },
-    })), ctx),
+    kasten('Wichtige Wörter', [zweiSpalten(spalte(links), spalte(rechts), 50)], ctx),
   ]
 }
 
@@ -652,7 +646,7 @@ function vertiefungDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
   const rand = linie(COLOR.inkSoft, 6)
   const breite = quellen.length > 1 ? 48 : 100
   const luecke = () => tcell([p('', { spacing: { after: 0 } })], { width: { size: 4, type: WidthType.PERCENTAGE }, borders: OHNE_RAND, margins: { top: 0, bottom: 0, left: 0, right: 0 } })
-  const zeile = (inhalt: (q: Quelle) => Paragraph[], oben: boolean) => new TableRow({
+  const zeile = (inhalt: (q: Quelle) => Block[], oben: boolean) => new TableRow({
     cantSplit: true,
     children: quellen.flatMap((q, i) => [
       ...(i > 0 ? [luecke()] : []),
@@ -668,7 +662,7 @@ function vertiefungDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: [
       zeile((q) => vertiefungKarte(q), true),
-      zeile(() => [mini('Meine Antwort', ctx, 20), ...schreiblinien(30)], false),
+      zeile(() => [mini('Meine Antwort', ctx, 20), karoFeld(quellen.length > 1 ? 73 : 155, 30, ctx.akzent), schluss()], false),
     ],
   })
   return [kasten(k.titel, [

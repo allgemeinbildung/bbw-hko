@@ -10,6 +10,7 @@ import {
   PageBreak, PageNumber, LineRuleType,
   TabStopType, TabStopPosition, ImageRun, CheckBox,
 } from 'docx'
+import { farbBalken } from './docx-raster'
 
 export const A4_W = 11906
 export const A4_H = 16838
@@ -34,12 +35,12 @@ export const COLOR = {
 export type KaestchenGroesse = 20 | 22 | 24 | 28
 
 /**
- * Formatvorlagen der v4.2-Dokumente (Heft, Auftragsbogen, Lösungen).
+ * Formatvorlagen aller Einheiten-Dokumente.
  * Ohne Grundschrift setzt Word alles in Times New Roman (Meldung #3, 25.11.2026);
  * Arial ist auf Windows und Mac vorhanden und liegt dem HTML (IBM Plex Sans) nahe.
  * Die `Kaestchen…`-Vorlagen tragen die Grösse der Ankreuzkästchen.
  */
-export const STILE_V42 = {
+export const STILE_EINHEIT = {
   default: { document: { run: { font: 'Arial' } } },
   paragraphStyles: [20, 22, 24, 28].map((size) => ({
     id: `Kaestchen${size}`, name: `Kaestchen ${size / 2} pt`, basedOn: 'Normal', run: { size },
@@ -68,6 +69,21 @@ export interface POpts {
   pageBreakBefore?: boolean
   keepNext?: boolean
   keepLines?: boolean
+}
+
+/** Teilt Einträge in zwei Spalten mit möglichst gleich viel Text — wie `column-count: 2` im HTML. */
+export function zweiHaelften<T>(eintraege: T[], laenge: (e: T) => number): [T[], T[]] {
+  const gewichte = eintraege.map(laenge)
+  const summe = gewichte.reduce((a, b) => a + b, 0)
+  let k = eintraege.length
+  let beste = Infinity
+  let links = 0
+  for (let i = 0; i < eintraege.length; i++) {
+    links += gewichte[i]
+    const hoeher = Math.max(links, summe - links)
+    if (hoeher < beste) { beste = hoeher; k = i + 1 }
+  }
+  return [eintraege.slice(0, k), eintraege.slice(k)]
 }
 
 export function p(text: any, opts: POpts = {}): Paragraph {
@@ -104,12 +120,18 @@ export function h(text: string, level: 'title' | 'section' | 'sub' | 'meta', col
   })
 }
 
-export function sectionHead(num: string, title: string, akzent: string): Paragraph[] {
+/**
+ * `neueSeite` setzt den Kopf an den Anfang einer neuen Seite (pageBreakBefore). Das ist
+ * einem Umbruch-Absatz davor vorzuziehen: der rutscht bei voller Seite selbst weiter und
+ * hinterlässt eine leere Seite.
+ */
+export function sectionHead(num: string, title: string, akzent: string, neueSeite = false): Paragraph[] {
   return [
     new Paragraph({
       children: [new TextRun({ text: num.toUpperCase(), color: akzent, size: 16, bold: true, font: 'Consolas' })],
       spacing: { before: 180, after: 30 },
       keepNext: true,
+      pageBreakBefore: neueSeite || undefined,
       border: { top: { style: BorderStyle.SINGLE, size: 4, color: COLOR.rule, space: 3 } },
     }),
     h(title, 'section', COLOR.ink),
@@ -127,8 +149,12 @@ export function spacer(twips = 200): Paragraph {
   return new Paragraph({ children: [new TextRun({ text: '' })], spacing: { before: twips, after: twips } })
 }
 
+/** Flacher Absatz: passt auch auf eine volle Seite — sonst entsteht dahinter eine leere. */
 export function pageBreak(): Paragraph {
-  return new Paragraph({ children: [new PageBreak()] })
+  return new Paragraph({
+    children: [new PageBreak()],
+    spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT },
+  })
 }
 
 export function sourceRefRun(text: string, akzent: string): TextRun {
@@ -256,18 +282,23 @@ export function callout(label: string, text: string, akzent: string, light: stri
   })
 }
 
-/** `logo` in Pixel [Breite, Höhe], `randOben` in mm — ohne Angabe wie bisher. */
+/** `logo` in Pixel [Breite, Höhe], `randOben` / `randSeite` in mm, `balken` = Farbe des Streifens am Seitenrand — ohne Angabe wie bisher. */
 export interface SeitenOpts {
   logo?: [number, number]
   randOben?: number
+  /** linker und rechter Rand in mm */
+  randSeite?: number
+  balken?: string
 }
 
 export function sectionProps(docCode: string, docTitel: string, abteilung: string | undefined, logoPng: ArrayBuffer | Uint8Array | null, opts: SeitenOpts = {}) {
   const [logoB, logoH] = opts.logo ?? [180, 70]
   const headerChildren: Paragraph[] = []
+  const balken = opts.balken ? [farbBalken(opts.balken)] : []
   if (logoPng) {
     headerChildren.push(new Paragraph({
       children: [
+        ...balken,
         new ImageRun({
           data: logoPng,
           transformation: { width: logoB, height: logoH },
@@ -276,6 +307,8 @@ export function sectionProps(docCode: string, docTitel: string, abteilung: strin
       ],
       spacing: { after: 40 },
     }))
+  } else if (balken.length) {
+    headerChildren.push(new Paragraph({ children: balken, spacing: { after: 0 } }))
   }
   headerChildren.push(new Paragraph({
     tabStops: [{ type: TabStopType.RIGHT, position: TabStopPosition.MAX }],
@@ -294,8 +327,8 @@ export function sectionProps(docCode: string, docTitel: string, abteilung: strin
         margin: {
           top: Math.round((opts.randOben ?? 28) * MM),
           bottom: Math.round(16 * MM),
-          left: Math.round(20 * MM),
-          right: Math.round(20 * MM),
+          left: Math.round((opts.randSeite ?? 20) * MM),
+          right: Math.round((opts.randSeite ?? 20) * MM),
           header: Math.round(8 * MM),
           footer: Math.round(8 * MM),
         },

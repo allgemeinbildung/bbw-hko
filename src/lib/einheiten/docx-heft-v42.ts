@@ -8,7 +8,7 @@
 
 import { Document } from 'docx'
 import type { BuildDocSOpts } from './docx-builder'
-import { STILE_V42, sectionProps } from './docx-primitives'
+import { STILE_EINHEIT, sectionProps } from './docx-primitives'
 import { heftPalette, type HeftDocxKontext, type HeftSeiteDocx } from './docx-heft-v42-gemeinsam'
 import { seite1Docx, seite2Docx, seite3Docx, seite4Docx } from './docx-heft-v42-1-4'
 import { seite5Docx, seite6Docx, seite7Docx, seite8Docx } from './docx-heft-v42-5-8'
@@ -25,10 +25,13 @@ export function buildHeftV42({ sit, set, abteilung, mode, logoPng = null }: Buil
     creator: 'HKO Renderer',
     title: docTitel,
     description: docCode,
-    styles: STILE_V42,
+    styles: STILE_EINHEIT,
     // Ein Abschnitt je Seite statt Seitenumbrüchen: eine Seite, die überläuft, schiebt
     // so nie die Folgeseite mit — und die Seitenfolge bleibt im Paket abzählbar.
-    sections: SEITEN.map((seite) => ({ // Logo und Kopfrand wie im HTML (rund 25 mm breit) — der Platz geht an die Schrift.
-      ...sectionProps(docCode, docTitel, abteilung, logoPng, { logo: [96, 37], randOben: 24 }), children: seite(ctx) })),
+    // Farbbalken, Logo (rund 25 mm breit) und Kopfrand wie im HTML — der Platz geht an die Schrift.
+    sections: SEITEN.map((seite) => ({
+      ...sectionProps(docCode, docTitel, abteilung, logoPng, { logo: [96, 37], randOben: 24, balken: ctx.akzent }),
+      children: seite(ctx),
+    })),
   })
 }

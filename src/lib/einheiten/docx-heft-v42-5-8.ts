@@ -11,7 +11,8 @@ import {
   Paragraph, TextRun, Table, TableRow, TableCell,
   AlignmentType, BorderStyle, HeightRule, LineRuleType, VerticalAlign, WidthType,
 } from 'docx'
-import { COLOR, kaestchen, kaestchenStil, p, skizzeBox, tcell } from './docx-primitives'
+import { COLOR, kaestchen, kaestchenStil, p, tcell } from './docx-primitives'
+import { karoFeld } from './docx-raster'
 import { gross, kastenDocx, seitenKopfDocx, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
 import { methodenBlock } from './docx-builder'
 import { istEba, worte } from './v42-profil'
@@ -236,8 +237,8 @@ export function seite6Docx(ctx: HeftDocxKontext): Block[] {
 // ---------------------------------------------------------------------------
 
 export function seite7Docx(ctx: HeftDocxKontext): Block[] {
-  // Wie der Bestand (skizzeBox), um die Hinweiszeile gekürzt (235 → 223 mm), damit
-  // Kopf, Hinweis und Fläche auf einer Seite bleiben. Beschriftung = Produkttitel
+  // Karofläche wie im HTML, so hoch, dass Kopf, Hinweis und Fläche auf einer Seite
+  // bleiben. Beschriftung = Produkttitel
   // (im HTML per CSS in Versalien, hier ausgeschrieben). Wortlaut des Hinweises wie
   // im HTML (`worte().arbeitsflaeche`, v42-profil.ts).
   // EBA: keine Arbeitsfläche (Besprechung 23.10.2026) — die Seite zum Prüfen vor der Abgabe.
@@ -246,7 +247,8 @@ export function seite7Docx(ctx: HeftDocxKontext): Block[] {
   return [
     ...seitenKopfDocx(7, 'Arbeitsfläche', ctx),
     p(worte(ctx.sit).arbeitsflaeche, { run: { size: gross(ctx, 18, 22), color: COLOR.inkSoft } }),
-    skizzeBox(223, titel.toUpperCase(), ctx.akzent),
+    label(titel, ctx),
+    karoFeld(170, 214, ctx.akzent),
   ]
 }
 
