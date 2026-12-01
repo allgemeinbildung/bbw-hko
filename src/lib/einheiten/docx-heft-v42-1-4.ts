@@ -15,7 +15,7 @@ import {
 } from 'docx'
 import type { KastenS4, Leitfrage, Quelle, SituationJson } from './types'
 import { COLOR, MM, p, h, spacer, tcell } from './docx-primitives'
-import { seitenKopfDocx, kastenDocx, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
+import { seitenKopfDocx, kastenDocx, gross, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
 import { landingUrl, qrPng } from './qr'
 import { ankerZu, beurteilenLeitfrage, istEba, kernLeitfragen, rasterLeitfrage, worte } from './v42-profil'
 
@@ -140,7 +140,7 @@ const linie = (color: string, size = 4, style: any = BorderStyle.SINGLE) => ({ s
 
 /** Beschriftung in Versalien — Gegenstück zu `.v42-mini`. */
 function mini(text: string, ctx: HeftDocxKontext, after = 30): Paragraph {
-  return p(text.toUpperCase(), { run: { color: ctx.akzent, bold: true, size: 14, font: 'Consolas' }, spacing: { before: 0, after }, keepNext: true })
+  return p(text.toUpperCase(), { run: { color: ctx.akzent, bold: true, size: gross(ctx, 14, 17), font: 'Consolas' }, spacing: { before: 0, after }, keepNext: true })
 }
 
 /** Leerer Schlussabsatz: Word verlangt, dass eine Tabellenzelle mit einem Absatz endet. */
@@ -175,7 +175,7 @@ function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breit
   const produkt = sc?.produkt?.trim() ?? ''
   if (!strategien.length && !satzanfaenge.length && !produkt) return null
   const els: Paragraph[] = []
-  const lauf = { size: 18, color: COLOR.inkSoft }
+  const lauf = { size: gross(ctx, 18, 22), color: COLOR.inkSoft }
   if (strategien.length) {
     els.push(mini('So gehen Sie vor', ctx))
     strategien.forEach((s) => els.push(new Paragraph({ children: [new TextRun({ text: s, ...lauf })], bullet: { level: 0 }, spacing: { after: 30 } })))
@@ -199,19 +199,19 @@ function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breit
 }
 
 /** Leitfrage: Frage, Meta-Zeile, optional Blöcke vor dem Feld, Schreibfeld; rechts die Scaffold-Spalte. */
-function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: Block[] = [], scaffoldBreite = 28): Block[] {
+function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: Block[] = [], scaffoldBreite = istEba(ctx.sit) ? 34 : 28): Block[] {
   const w = worte(ctx.sit)
   const meta: TextRun[] = []
   if (lf.bloom && w.bloomZeigen) meta.push(new TextRun({ text: `[${lf.bloom}]`, color: ctx.akzent, bold: true, size: 14 }))
-  if (lf.knoten_ref) meta.push(new TextRun({ text: `${w.bloomZeigen ? '  ' : ''}${w.fundstelle(lf.knoten_ref)}`, color: COLOR.inkMute, size: 15, font: 'Consolas' }))
-  if (lf.liefert) meta.push(new TextRun({ text: `   ${w.liefert} ${lf.liefert}`, color: COLOR.inkSoft, size: 18, italics: true }))
+  if (lf.knoten_ref) meta.push(new TextRun({ text: `${w.bloomZeigen ? '  ' : ''}${w.fundstelle(lf.knoten_ref)}`, color: COLOR.inkMute, size: gross(ctx, 15, 19), font: 'Consolas' }))
+  if (lf.liefert) meta.push(new TextRun({ text: `   ${w.liefert} ${lf.liefert}`, color: COLOR.inkSoft, size: gross(ctx, 18, 21), italics: true }))
   const feldLabel = w.schreibfeld(lf.nr)
   const haupt: Block[] = [
     new Paragraph({
       children: [
         // EBA: «Leitfrage 1» ausgeschrieben, auf eigener Zeile (Besprechung 23.10.2026).
         ...(istEba(ctx.sit)
-          ? [new TextRun({ text: `Leitfrage ${lf.nr}`, bold: true, color: ctx.akzent, size: 20, font: 'Consolas' }), new TextRun({ text: lf.text, size: 20, bold: true, break: 1 })]
+          ? [new TextRun({ text: `Leitfrage ${lf.nr}`, bold: true, color: ctx.akzent, size: 20, font: 'Consolas' }), new TextRun({ text: lf.text, size: 24, bold: true, break: 1 })]
           : [new TextRun({ text: `LF${lf.nr}  `, bold: true, color: ctx.akzent, size: 20, font: 'Consolas' }), new TextRun({ text: lf.text, size: 20, bold: true })]),
       ],
       spacing: { before: 0, after: 40, line: 300, lineRule: LineRuleType.AUTO },
@@ -268,7 +268,7 @@ function ausfuellTabelle(spalten: string[], leer: number, zeileMm: number, ctx: 
       cantSplit: true,
       children: spalten.map((_, c) => tcell([
         ...(c === 0 ? [p('BEISPIEL', { run: { color: ctx.akzent, bold: true, size: 13, font: 'Consolas' }, spacing: { after: 0 } })] : []),
-        p(beispiel[c] ?? '', { run: { italics: true, size: 18, color: COLOR.inkSoft }, spacing: { after: 0 } }),
+        p(beispiel[c] ?? '', { run: { italics: true, size: gross(ctx, 18, 22), color: COLOR.inkSoft }, spacing: { after: 0 } }),
       ], {
         width: { size: breiten?.[c] ?? gleich, type: WidthType.PERCENTAGE },
         borders: { top: strich, bottom: strich, left: strich, right: strich },
@@ -279,7 +279,7 @@ function ausfuellTabelle(spalten: string[], leer: number, zeileMm: number, ctx: 
     zeilen.push(new TableRow({
       height: hoehe,
       cantSplit: true,
-      children: spalten.map((_, c) => tcell(p(vorgabe?.[r]?.[c] ?? '', vorgabe?.[r]?.[c] ? { run: { italics: true, size: 18, color: COLOR.inkSoft }, spacing: { after: 0 } } : undefined), {
+      children: spalten.map((_, c) => tcell(p(vorgabe?.[r]?.[c] ?? '', vorgabe?.[r]?.[c] ? { run: { italics: true, size: gross(ctx, 18, 22), color: COLOR.inkSoft }, spacing: { after: 0 } } : undefined), {
         width: { size: breiten?.[c] ?? gleich, type: WidthType.PERCENTAGE },
         borders: { top: rand, bottom: rand, left: rand, right: rand },
       })),
@@ -388,8 +388,8 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
   const rahmen = { style: BorderStyle.SINGLE, size: 12, color: ctx.akzent, space: 4 }
   const soStarten = (oben: boolean) => new Paragraph({
     children: [
-      new TextRun({ text: 'So starten Sie: ', bold: true, size: 19 }),
-      new TextRun({ text: worte(sit).soStarten, size: 19 }),
+      new TextRun({ text: 'So starten Sie: ', bold: true, size: gross(ctx, 19, 21) }),
+      new TextRun({ text: worte(sit).soStarten, size: gross(ctx, 19, 21) }),
     ],
     border: oben
       ? { top: rahmen, bottom: rahmen, left: rahmen, right: rahmen }
@@ -399,7 +399,7 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
   if (istEba(sit)) els.push(soStarten(true))
 
   // Situation + Zahlen (zwei Paare pro Zeile, wie im HTML)
-  els.push(p(sit.situation_text || '', { run: { size: 20 }, spacing: { after: 100, line: 330, lineRule: LineRuleType.AUTO } }))
+  els.push(p(sit.situation_text || '', { run: { size: gross(ctx, 20, 24) }, spacing: { after: 100, line: istEba(sit) ? 300 : 330, lineRule: LineRuleType.AUTO } }))
   const zahlen = sit.zahlen_tabelle ?? []
   if (zahlen.length) {
     const zRand = (i: number) => ({ ...OHNE_RAND, bottom: linie(COLOR.rule), ...(i === 0 ? { top: linie(COLOR.rule) } : {}) })
@@ -410,13 +410,13 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
         children: [0, 1].flatMap((j) => {
           const z = paar[j]
           return [
-            tcell(p(z?.label ?? '', { run: { size: 18 }, spacing: { after: 0 } }), {
-              width: { size: 37, type: WidthType.PERCENTAGE },
+            tcell(p(z?.label ?? '', { run: { size: gross(ctx, 18, 22) }, spacing: { after: 0 } }), {
+              width: { size: istEba(sit) ? 34 : 37, type: WidthType.PERCENTAGE },
               margins: { top: 30, bottom: 30, left: 0, right: 80 },
               borders: z ? zRand(i) : OHNE_RAND,
             }),
-            tcell(p(z?.wert ?? '', { run: { size: 18, font: 'Consolas' }, alignment: AlignmentType.RIGHT, spacing: { after: 0 } }), {
-              width: { size: 13, type: WidthType.PERCENTAGE },
+            tcell(p(z?.wert ?? '', { run: { size: gross(ctx, 18, 22), font: 'Consolas' }, alignment: AlignmentType.RIGHT, spacing: { after: 0 } }), {
+              width: { size: istEba(sit) ? 16 : 13, type: WidthType.PERCENTAGE },
               margins: { top: 30, bottom: 30, left: 80, right: j === 0 ? 240 : 0 },
               borders: z ? zRand(i) : OHNE_RAND,
             }),
@@ -437,7 +437,7 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
       children: [
         tcell([
           mini('Leitfrage', ctx),
-          p(sit.leitfrage || '', { run: { size: 21, bold: true }, spacing: { after: 0 } }),
+          p(sit.leitfrage || '', { run: { size: gross(ctx, 21, 24), bold: true }, spacing: { after: 0 } }),
         ], {
           width: { size: 50, type: WidthType.PERCENTAGE },
           shading: { type: ShadingType.SOLID, color: ctx.light },
@@ -446,8 +446,8 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
         }),
         tcell(md?.trade_off ? [
           mini(worte(sit).spannungsfeld, ctx),
-          p(md.trade_off, { run: { size: 20, bold: true }, spacing: { after: 40 } }),
-          ...(md.hint ? [p(md.hint, { run: { size: 18, color: COLOR.inkSoft }, spacing: { after: 0 } })] : []),
+          p(md.trade_off, { run: { size: gross(ctx, 20, 21), bold: true }, spacing: { after: 40 } }),
+          ...(md.hint ? [p(md.hint, { run: { size: gross(ctx, 18, 20), color: COLOR.inkSoft }, spacing: { after: 0 } })] : []),
         ] : [p('')], {
           width: { size: 50, type: WidthType.PERCENTAGE },
           margins: { top: 100, bottom: 100, left: 160, right: 160 },
@@ -465,8 +465,8 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
     els.push(mini(worte(sit).imLehrmittel, ctx))
     sit.quellen_anker.forEach((a) => els.push(new Paragraph({
       children: [
-        new TextRun({ text: a.titel || '', bold: true, size: 18 }),
-        new TextRun({ text: [a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t) => ` · ${t}`).join(''), size: 18, color: COLOR.inkSoft }),
+        new TextRun({ text: a.titel || '', bold: true, size: gross(ctx, 18, 20) }),
+        new TextRun({ text: [a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t) => ` · ${t}`).join(''), size: gross(ctx, 18, 20), color: COLOR.inkSoft }),
       ],
       bullet: { level: 0 },
       spacing: { after: 20 },
@@ -499,7 +499,7 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
             margins: { top: 100, bottom: 100, left: 0, right: 100 },
             borders: { ...OHNE_RAND, bottom: linie(COLOR.rule), ...(i === 0 ? { top: linie(COLOR.rule) } : {}) },
           }),
-          tcell(p(w.text, { run: { size: 19 }, spacing: { after: 0 } }), {
+          tcell(p(w.text, { run: { size: gross(ctx, 19, 21) }, spacing: { after: 0 } }), {
             width: { size: 88, type: WidthType.PERCENTAGE },
             margins: { top: 100, bottom: 100, left: 0, right: 0 },
             borders: { ...OHNE_RAND, bottom: linie(COLOR.rule), ...(i === 0 ? { top: linie(COLOR.rule) } : {}) },
@@ -525,8 +525,8 @@ function wichtigeWoerterDocx(ctx: HeftDocxKontext): Block[] {
     spacer(60),
     kasten('Wichtige Wörter', glossar.map((g, i) => new Paragraph({
       children: [
-        new TextRun({ text: `${g.begriff}  `, bold: true, size: 20 }),
-        new TextRun({ text: g.definition || '', size: 20 }),
+        new TextRun({ text: `${g.begriff}  `, bold: true, size: 22 }),
+        new TextRun({ text: g.definition || '', size: 22 }),
       ],
       spacing: { after: i === glossar.length - 1 ? 0 : 50 },
     })), ctx),
@@ -538,7 +538,7 @@ export function seite2Docx(ctx: HeftDocxKontext): Block[] {
   const els: Block[] = [...seitenKopfDocx(2, 'Wissensecke I', ctx)]
   if (sit.leitfragen_intro) {
     els.push(mini('Ihr Weg durch die Leitfragen', ctx))
-    els.push(p(sit.leitfragen_intro, { run: { size: 19, color: COLOR.inkSoft }, spacing: { after: 160 } }))
+    els.push(p(sit.leitfragen_intro, { run: { size: gross(ctx, 19, 22), color: COLOR.inkSoft }, spacing: { after: 160 } }))
   }
   const eba = istEba(sit)
   for (const lf of kernLeitfragen(sit)) {
@@ -589,8 +589,8 @@ export function seite3Docx(ctx: HeftDocxKontext): Block[] {
   } else if (raster?.knoten_ref) {
     const anker = ankerZu(sit, raster.knoten_ref)
     els.push(kasten(worte(sit).abschnitt, [
-      p(raster.knoten_ref.replace(/\s*\|\s*/g, ' · '), { run: { bold: true, size: 21 }, spacing: { after: anker ? 20 : 0 } }),
-      ...(anker ? [p([anker.titel, anker.unterueberschrift].filter(Boolean).join(' · '), { run: { size: 18, color: COLOR.inkSoft }, spacing: { after: 0 } })] : []),
+      p(raster.knoten_ref.replace(/\s*\|\s*/g, ' · '), { run: { bold: true, size: gross(ctx, 21, 22) }, spacing: { after: anker ? 20 : 0 } }),
+      ...(anker ? [p([anker.titel, anker.unterueberschrift].filter(Boolean).join(' · '), { run: { size: gross(ctx, 18, 20), color: COLOR.inkSoft }, spacing: { after: 0 } })] : []),
     ], ctx))
     els.push(spacer(60))
   }
@@ -598,9 +598,9 @@ export function seite3Docx(ctx: HeftDocxKontext): Block[] {
   const spalten = raster?.spalten ?? []
   if (auftrag) {
     els.push(mini('Auftrag', ctx))
-    els.push(p(auftrag, { run: { size: 20 }, spacing: { after: spalten.length ? 40 : 120 } }))
+    els.push(p(auftrag, { run: { size: gross(ctx, 20, 24) }, spacing: { after: spalten.length ? 40 : 120 } }))
     // Verweis auf die Methodenkarte (S. 6) — Rahmenschrift wie der Verweis auf S. 5.
-    if (spalten.length) els.push(p('→ Hilfe: Methodenkarte zum Raster auf S. 6', { run: { italics: true, size: 18, color: COLOR.inkSoft }, spacing: { after: 120 } }))
+    if (spalten.length) els.push(p('→ Hilfe: Methodenkarte zum Raster auf S. 6', { run: { italics: true, size: gross(ctx, 18, 20), color: COLOR.inkSoft }, spacing: { after: 120 } }))
   }
 
   if (spalten.length) {
@@ -621,7 +621,7 @@ function denkhilfeDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
   return [
     kasten(k.titel, [
       ...(spalten.length ? [ausfuellTabelle(spalten, 3, DENKHILFE_ZEILE_MM, ctx)] : []),
-      ...(k.hinweis ? [p(k.hinweis, { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 60, after: 0 } })] : []),
+      ...(k.hinweis ? [p(k.hinweis, { run: { size: gross(ctx, 18, 20), color: COLOR.inkSoft }, spacing: { before: 60, after: 0 } })] : []),
     ], ctx, istEba(ctx.sit) ? 19 : undefined),
     spacer(40),
   ]

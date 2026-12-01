@@ -1,9 +1,9 @@
 // docx-heft-v42-5-8.ts — Heft v4.2 (Word), Seiten 5–8: Auftrag · Methoden ·
 // Arbeitsfläche · Abschluss. Spiegel von heft-v42/seiten-5-8.tsx — gleiche Folge,
 // gleicher Inhalt, gleiche Texte. Kriterien, Quer-Check, Mitnahme und Checkliste
-// sind echte Tabellen bzw. Absätze mit Kästchen-Zeichen (☐).
+// sind echte Tabellen bzw. Absätze mit anklickbaren Word-Kästchen.
 //
-// methodenBlock und checklisteBlock kommen aus docx-builder.ts. Der Import ist
+// methodenBlock kommt aus docx-builder.ts. Der Import ist
 // zirkulär (der Builder ruft buildHeftV42 auf) und darum nur in Funktionskörpern
 // benutzt — beim Aufruf ist das Modul längst ausgewertet. Nichts auf Modulebene.
 
@@ -11,9 +11,9 @@ import {
   Paragraph, TextRun, Table, TableRow, TableCell,
   AlignmentType, BorderStyle, HeightRule, LineRuleType, VerticalAlign, WidthType,
 } from 'docx'
-import { COLOR, p, skizzeBox, tcell } from './docx-primitives'
-import { kastenDocx, seitenKopfDocx, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
-import { checklisteBlock, methodenBlock } from './docx-builder'
+import { COLOR, kaestchen, kaestchenStil, p, skizzeBox, tcell } from './docx-primitives'
+import { gross, kastenDocx, seitenKopfDocx, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
+import { methodenBlock } from './docx-builder'
 import { istEba, worte } from './v42-profil'
 import { RUBRIK_PUNKTE_LABELS } from './rubrik-skala'
 import { begriffsnetzTabelle, checklisteZweispaltigDocx, glossarBlock } from './docx-begriffsnetz-v42'
@@ -25,6 +25,8 @@ type Block = Paragraph | Table
 const KEIN = { style: BorderStyle.NIL, size: 0, color: 'FFFFFF' }
 const LINIE = { style: BorderStyle.SINGLE, size: 4, color: COLOR.rule }
 const pct = (n: number) => ({ size: n, type: WidthType.PERCENTAGE })
+/** Methodenkarten im EBA-Heft (halbe Punkt) — wie eba.css (.methode-txt 10.5 pt). */
+const METHODEN_EBA = { intro: 20, nr: 16, name: 22, herkunft: 14, fuer: 17, label: 14, text: 21, beispiel: 17 }
 
 /** Kleiner, fester Abstand zwischen Blöcken (spacer() wäre doppelt so hoch). */
 function abstand(after = 100): Paragraph {
@@ -36,12 +38,12 @@ function abstand(after = 100): Paragraph {
 
 /** Beschriftung über einem Block — Gegenstück zu `.v42-kasten-label`. */
 function label(text: string, ctx: HeftDocxKontext, farbe = ctx.akzent): Paragraph {
-  return p(text.toUpperCase(), { run: { color: farbe, bold: true, size: 14 }, spacing: { after: 40 }, keepNext: true })
+  return p(text.toUpperCase(), { run: { color: farbe, bold: true, size: gross(ctx, 14, 17) }, spacing: { after: 40 }, keepNext: true })
 }
 
 /** Arbeitsanweisung — Gegenstück zu `.v42-anweisung`. */
-function anweisung(text: string): Paragraph {
-  return p(text, { run: { color: COLOR.inkSoft, size: 18 }, spacing: { after: 60 }, keepNext: true })
+function anweisung(text: string, ctx: HeftDocxKontext, eba = 20): Paragraph {
+  return p(text, { run: { color: COLOR.inkSoft, size: gross(ctx, 18, eba) }, spacing: { after: 60 }, keepNext: true })
 }
 
 /** «01 Karte einteilen» → Nummer und Text; Spiegel von schrittTeile() im HTML. */
@@ -67,8 +69,8 @@ function schritteTabelle(sit: SituationJson, ctx: HeftDocxKontext): Table | null
         cantSplit: true,
         children: [
           tcell(p(nr, { run: { bold: true, color: ctx.akzent, font: 'Consolas', size: 20 }, spacing: { after: 0 } }), { width: pct(6), borders: rand, margins: m }),
-          tcell(p(text, { run: { bold: true, size: 20 }, spacing: { after: 0 } }), { width: pct(25), borders: rand, margins: m }),
-          tcell(p(s.hint || '', { run: { color: COLOR.inkSoft, size: 19 }, spacing: { after: 0 } }), { width: pct(69), borders: rand, margins: m }),
+          tcell(p(text, { run: { bold: true, size: gross(ctx, 20, 24) }, spacing: { after: 0 } }), { width: pct(25), borders: rand, margins: m }),
+          tcell(p(s.hint || '', { run: { color: COLOR.inkSoft, size: gross(ctx, 19, 24) }, spacing: { after: 0 } }), { width: pct(69), borders: rand, margins: m }),
         ],
       })
     }),
@@ -88,14 +90,14 @@ function kriterienBlock(sit: SituationJson, ctx: HeftDocxKontext): Block[] {
   const eba = istEba(sit)
   // EBA auf der eigenen Seite «Prüfen» (S. 7): grössere Schrift, wie im HTML (eba.css).
   const gr = w.pruefSeite
-    ? { name: 24, dim: 16, ind: 21, stufe: 24, nr: 16, box: 28, luft: 70 }
-    : { name: 21, dim: 14, ind: 18, stufe: 18, nr: 14, box: 24, luft: 30 }
+    ? { name: 24, dim: 16, ind: 21, stufe: 24, nr: 17, box: 28 as const, kopf: 17, luft: 70 }
+    : { name: 21, dim: 14, ind: 18, stufe: 18, nr: 14, box: 24 as const, kopf: 13, luft: 30 }
   const breite = w.pruefSeite ? [12, 70, 18] : eba ? [12, 74, 14] : [12, 80, 8]
   const kopfRand = { top: KEIN, left: KEIN, right: KEIN, bottom: { style: BorderStyle.SINGLE, size: 12, color: ctx.akzent } }
   const kopf = new TableRow({
     tableHeader: true,
     children: ['Punkte', w.kriterienBeschreibung, w.selbst].map((t, i) => tcell(
-      p(t.toUpperCase(), { run: { bold: true, size: 13, color: ctx.akzent }, spacing: { after: 0 }, alignment: i === 2 ? AlignmentType.CENTER : undefined }),
+      p(t.toUpperCase(), { run: { bold: true, size: gr.kopf, color: ctx.akzent }, spacing: { after: 0 }, alignment: i === 2 ? AlignmentType.CENTER : undefined }),
       { width: pct(breite[i]), borders: kopfRand, margins: { top: 20, bottom: 40, left: 0, right: 80 } },
     )),
   })
@@ -132,27 +134,27 @@ function kriterienBlock(sit: SituationJson, ctx: HeftDocxKontext): Block[] {
         children: [
           tcell(p(RUBRIK_PUNKTE_LABELS[si] ?? `${si} Punkte`, { run: { font: 'Consolas', size: gr.nr, color: COLOR.inkSoft }, spacing: { after: 0 } }), { width: pct(breite[0]), borders: rand, margins: m }),
           tcell(p(s, { run: { size: gr.stufe }, spacing: { after: 0 } }), { width: pct(breite[1]), borders: rand, margins: m }),
-          tcell(p('☐', { run: { size: gr.box }, alignment: AlignmentType.CENTER, spacing: { after: 0 } }), { width: pct(breite[2]), borders: rand, margins: { ...m, right: 0 }, verticalAlign: VerticalAlign.CENTER }),
+          tcell(new Paragraph({ children: [kaestchen()], style: kaestchenStil(gr.box), alignment: AlignmentType.CENTER, spacing: { after: 0 } }), { width: pct(breite[2]), borders: rand, margins: { ...m, right: 0 }, verticalAlign: VerticalAlign.CENTER }),
         ],
       }))
     })
   }
   return [
     label('Feedback-Kriterien', ctx),
-    anweisung(w.selbstAnweisung),
+    anweisung(w.selbstAnweisung, ctx, 22),
     new Table({ width: pct(100), rows: zeilen }),
   ]
 }
 
 /** Plus — freiwillig, darum gestrichelt umrandet (Gegenstück zu `.v42-plus`). */
-function plusKasten(text: string, etikett = 'Plus', groesse = 19): Table {
+function plusKasten(text: string, ctx: HeftDocxKontext, etikett = 'Plus', groesse = 19): Table {
   const strich = { style: BorderStyle.DASHED, size: 4, color: COLOR.inkMute }
   return new Table({
     width: pct(100),
     rows: [new TableRow({
       cantSplit: true,
       children: [tcell([
-        p(etikett.toUpperCase(), { run: { color: COLOR.inkSoft, bold: true, size: 14 }, spacing: { after: 30 } }),
+        p(etikett.toUpperCase(), { run: { color: COLOR.inkSoft, bold: true, size: gross(ctx, 14, 17) }, spacing: { after: 30 } }),
         p(text, { run: { size: groesse }, spacing: { after: 0 } }),
       ], { borders: { top: strich, bottom: strich, right: strich, left: { style: BorderStyle.DASHED, size: 24, color: COLOR.inkMute } } })],
     })],
@@ -164,17 +166,16 @@ export function seite5Docx(ctx: HeftDocxKontext): Block[] {
   const hp = sit.handlungsprodukt
   const w = worte(sit)
   const els: Block[] = [...seitenKopfDocx(5, 'Auftrag', ctx)]
-  const gross = w.pruefSeite // EBA: Lauftext grösser, wie im HTML (eba.css)
 
   const produkt: Paragraph[] = []
-  if (hp?.titel) produkt.push(p(hp.titel, { run: { bold: true, size: gross ? 27 : 25 }, spacing: { after: 30 } }))
-  if (hp?.beschreibung) produkt.push(p(hp.beschreibung, { run: { size: gross ? 23 : 20 }, spacing: { after: 0 } }))
+  if (hp?.titel) produkt.push(p(hp.titel, { run: { bold: true, size: gross(ctx, 25, 28) }, spacing: { after: 30 } }))
+  if (hp?.beschreibung) produkt.push(p(hp.beschreibung, { run: { size: gross(ctx, 20, 24) }, spacing: { after: 0 } }))
   if (produkt.length) els.push(kastenDocx('Ihr Produkt', produkt, ctx), abstand())
 
   if (w.medium) {
     const rand = { style: BorderStyle.SINGLE, size: 8, color: ctx.akzent, space: 4 }
     els.push(new Paragraph({
-      children: [new TextRun({ text: `${w.medium[0]} `, bold: true, size: 23 }), new TextRun({ text: w.medium[1], size: 23 })],
+      children: [new TextRun({ text: `${w.medium[0]} `, bold: true, size: 24 }), new TextRun({ text: w.medium[1], size: 24 })],
       border: { top: rand, bottom: rand, left: rand, right: rand },
       indent: { left: 80, right: 80 },
       spacing: { before: 0, after: 160 },
@@ -183,12 +184,12 @@ export function seite5Docx(ctx: HeftDocxKontext): Block[] {
 
   const schritte = schritteTabelle(sit, ctx)
   if (schritte) els.push(schritte, abstand(60))
-  if (hp?.hilfe_verweis) els.push(p(`→ ${hp.hilfe_verweis}`, { run: { italics: true, size: 18, color: COLOR.inkSoft }, spacing: { after: 100 } }))
+  if (hp?.hilfe_verweis) els.push(p(`→ ${hp.hilfe_verweis}`, { run: { italics: true, size: gross(ctx, 18, 22), color: COLOR.inkSoft }, spacing: { after: 100 } }))
 
   const abgaben = (hp?.abgaben || []).filter(Boolean)
   if (abgaben.length) {
     els.push(kastenDocx('Das geben Sie ab', abgaben.map((a) => new Paragraph({
-      children: [new TextRun({ text: '•  ', bold: true, color: ctx.akzent, size: 20 }), new TextRun({ text: a, size: 20 })],
+      children: [new TextRun({ text: '•  ', bold: true, color: ctx.akzent, size: gross(ctx, 20, 24) }), new TextRun({ text: a, size: gross(ctx, 20, 24) })],
       spacing: { after: 20 },
       indent: { left: 120 },
     })), ctx), abstand())
@@ -211,7 +212,7 @@ function kriterienUndPlus(ctx: HeftDocxKontext): Block[] {
   const kriterien = kriterienBlock(sit, ctx)
   if (kriterien.length) els.push(...kriterien, abstand(w.pruefSeite ? 240 : 100))
   const plus = sit.lernfortschritt?.scaffold_100
-  if (plus) els.push(plusKasten(plus, w.plus, w.pruefSeite ? 23 : 19))
+  if (plus) els.push(plusKasten(plus, ctx, w.plus, w.pruefSeite ? 24 : 19))
   return els
 }
 
@@ -225,7 +226,7 @@ export function seite6Docx(ctx: HeftDocxKontext): Block[] {
   const bild = worte(ctx.sit).pruefSeite ? undefined : ctx.sit.handlungsprodukt?.beispielbild
   return [
     ...seitenKopfDocx(6, 'Methoden', ctx),
-    ...methodenBlock(ctx.sit, ctx.akzent),
+    ...methodenBlock(ctx.sit, ctx.akzent, istEba(ctx.sit) ? METHODEN_EBA : undefined),
     ...(bild ? beispielBandDocx(bild, ctx.akzent) : []),
   ]
 }
@@ -244,7 +245,7 @@ export function seite7Docx(ctx: HeftDocxKontext): Block[] {
   const titel = ctx.sit.handlungsprodukt?.titel || 'Hier erarbeiten'
   return [
     ...seitenKopfDocx(7, 'Arbeitsfläche', ctx),
-    p(worte(ctx.sit).arbeitsflaeche, { run: { size: 18, color: COLOR.inkSoft } }),
+    p(worte(ctx.sit).arbeitsflaeche, { run: { size: gross(ctx, 18, 22), color: COLOR.inkSoft } }),
     skizzeBox(223, titel.toUpperCase(), ctx.akzent),
   ]
 }
@@ -310,6 +311,42 @@ function mindmapTabelle(sit: SituationJson, ctx: HeftDocxKontext): Table {
   })
 }
 
+/**
+ * Checkliste Vollständigkeit wie im HTML: Produkt · ✔ Kriterium · Kästchen in eigener
+ * Spalte rechts. Eine Zeile je Kriterium, damit Kästchen und Text auf gleicher Höhe bleiben.
+ */
+function checklisteDocx(ctx: HeftDocxKontext): Block[] {
+  const raster = ctx.sit.bewertungsraster
+  if (!raster?.length) return []
+  const groesse = gross(ctx, 16, 21)
+  const breite = [24, 68, 8]
+  const kopfRand = { top: KEIN, left: KEIN, right: KEIN, bottom: { style: BorderStyle.SINGLE, size: 8, color: ctx.akzent } }
+  const rows: TableRow[] = [new TableRow({
+    tableHeader: true,
+    children: ['Produkt', 'Kriterien', ''].map((t, i) => tcell(
+      p(t.toUpperCase(), { run: { bold: true, size: gross(ctx, 14, 16), color: ctx.akzent }, spacing: { after: 0 } }),
+      { width: pct(breite[i]), borders: kopfRand, margins: { top: 20, bottom: 40, left: 0, right: 80 } },
+    )),
+  })]
+  for (const b of raster) {
+    const punkte = b.vollstaendig_wenn?.filter(Boolean) || []
+    const zeilen = punkte.length ? punkte : (b.kriterium ? [b.kriterium] : [''])
+    zeilen.forEach((v, i) => {
+      const rand = { top: KEIN, left: KEIN, right: KEIN, bottom: i === zeilen.length - 1 ? LINIE : KEIN }
+      const m = { top: i === 0 ? 50 : 0, bottom: i === zeilen.length - 1 ? 50 : 0, left: 0, right: 80 }
+      rows.push(new TableRow({
+        cantSplit: true,
+        children: [
+          tcell(p(i === 0 ? b.produkt : '', { run: { bold: true, size: gross(ctx, 18, 21) }, spacing: { after: 0 } }), { width: pct(breite[0]), borders: rand, margins: m }),
+          tcell(p(v ? `✔ ${v}` : '', { run: { size: groesse }, spacing: { after: 0 } }), { width: pct(breite[1]), borders: rand, margins: m }),
+          tcell(new Paragraph({ children: [kaestchen()], style: kaestchenStil(22), alignment: AlignmentType.RIGHT, spacing: { after: 0 } }), { width: pct(breite[2]), borders: rand, margins: { ...m, right: 0 } }),
+        ],
+      }))
+    })
+  }
+  return [label('Checkliste Vollständigkeit', ctx), new Table({ width: pct(100), rows })]
+}
+
 export function seite8Docx(ctx: HeftDocxKontext): Block[] {
   const { sit } = ctx
   const els: Block[] = [...seitenKopfDocx(8, 'Abschluss', ctx)]
@@ -320,12 +357,13 @@ export function seite8Docx(ctx: HeftDocxKontext): Block[] {
 
   if (netz) {
     const transferTitel = sit.mindmap_aeste?.find((a) => a.transfer)?.titel || 'gilt auch bei …'
-    els.push(anweisung(worte(sit).netzAnweisung(transferTitel)))
+    els.push(anweisung(worte(sit).netzAnweisung(transferTitel), ctx))
     els.push(begriffsnetzTabelle(sit, ctx), abstand(60), ...glossarBlock(sit, ctx), abstand(60))
   } else if (!ohneNetz && (sit.mindmap_aeste?.length ?? 0) > 0) {
     const transferTitel = sit.mindmap_aeste?.find((a) => a.transfer)?.titel || 'gilt auch bei …'
     els.push(anweisung(
       `Verbinden Sie die Begriffe mit Linien und schreiben Sie an jede Linie, wie die zwei Begriffe zusammenhängen — mindestens fünf Verbindungen. Ergänzen Sie mindestens zwei Begriffe aus Ihrem Raster (S. 3). Tragen Sie im Feld «${transferTitel}» ein, wo dasselbe sonst noch gilt, und führen Sie eine Verbindung dorthin.`,
+      ctx,
     ))
     els.push(mindmapTabelle(sit, ctx), abstand(60))
   }
@@ -335,7 +373,8 @@ export function seite8Docx(ctx: HeftDocxKontext): Block[] {
     els.push(label(worte(sit).quercheck, ctx))
     quercheck.forEach((q) => {
       els.push(new Paragraph({
-        children: [new TextRun({ text: '☐   ', size: 22 }), new TextRun({ text: q, size: ohneNetz ? 21 : 19 })],
+        children: [kaestchen(), new TextRun({ text: `   ${q}`, size: ohneNetz ? gross(ctx, 21, 22) : 19 })],
+        style: kaestchenStil(22),
         spacing: { before: 20, after: 40 },
         border: ohneNetz ? undefined : { bottom: { style: BorderStyle.SINGLE, size: 4, color: COLOR.rule, space: 2 } },
       }))
@@ -349,7 +388,7 @@ export function seite8Docx(ctx: HeftDocxKontext): Block[] {
   if (mitnahme.length) {
     els.push(label('Das nehme ich mit', ctx))
     // Mit Begriffsnetz fehlt der Platz für die Anweisung — wie im HTML.
-    if (!netz) els.push(anweisung(worte(sit).mitnahme))
+    if (!netz) els.push(anweisung(worte(sit).mitnahme, ctx))
     // Beschriftung unten in der Zelle, ohne Innenabstand unten: die Grundlinie sitzt
     // bündig auf der eigenen Schreiblinie (Unterkante der rechten Zelle), nicht mittig
     // zwischen zwei Linien — wie .v42-mitnahme-zeile im HTML.
@@ -360,7 +399,7 @@ export function seite8Docx(ctx: HeftDocxKontext): Block[] {
         cantSplit: true,
         height: { value: Math.round((netz ? 7.5 : 9) * 56.6929), rule: HeightRule.ATLEAST },
         children: [
-          tcell(p(m, { run: { bold: true, size: 19 }, spacing: { before: 0, after: 0 } }), { width: pct(30), verticalAlign: VerticalAlign.BOTTOM, margins: unten, borders: { top: KEIN, left: KEIN, right: KEIN, bottom: KEIN } }),
+          tcell(p(m, { run: { bold: true, size: gross(ctx, 19, 22) }, spacing: { before: 0, after: 0 } }), { width: pct(30), verticalAlign: VerticalAlign.BOTTOM, margins: unten, borders: { top: KEIN, left: KEIN, right: KEIN, bottom: KEIN } }),
           tcell(p('', { spacing: { before: 0, after: 0 } }), { width: pct(70), verticalAlign: VerticalAlign.BOTTOM, margins: { ...unten, right: 0 }, borders: { top: KEIN, left: KEIN, right: KEIN, bottom: { style: BorderStyle.SINGLE, size: 6, color: COLOR.inkSoft } } }),
         ],
       })),
@@ -368,6 +407,6 @@ export function seite8Docx(ctx: HeftDocxKontext): Block[] {
   }
 
   // Checkliste Vollständigkeit (✔ … ☐): mit Begriffsnetz im 2×2-Raster, sonst der Bestand.
-  els.push(...(netz ? checklisteZweispaltigDocx(sit, ctx) : checklisteBlock(sit, ctx.akzent)))
+  els.push(...(netz ? checklisteZweispaltigDocx(sit, ctx) : checklisteDocx(ctx)))
   return els
 }

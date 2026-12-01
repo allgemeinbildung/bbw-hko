@@ -12,7 +12,7 @@
 import {
   Document, Paragraph, TextRun, Table, TableRow, BorderStyle, LineRuleType, WidthType,
 } from 'docx'
-import { BBW_GRUEN, COLOR, h, sectionProps, tcell } from './docx-primitives'
+import { BBW_GRUEN, COLOR, STILE_V42, h, sectionProps, tcell } from './docx-primitives'
 import { heftPalette } from './docx-heft-v42-gemeinsam'
 import { produktBildDocx } from './docx-produkt-bild-v42'
 import {
@@ -257,8 +257,9 @@ export function buildLoesungen({ sit, abteilung, logoPng = null }: BuildLoesunge
     creator: 'HKO Renderer',
     title: m.titel,
     description: m.docCode,
+    styles: STILE_V42,
     sections: [{
-      ...sectionProps(m.docCode, m.titel, abteilung, logoPng),
+      ...sectionProps(m.docCode, m.titel, abteilung, logoPng, { logo: [96, 37], randOben: 24 }),
       children: [...kopfDocx(m), ...teile.flatMap((t, i) => t(i > 0))],
     }],
   })

@@ -13,7 +13,7 @@ import {
 } from 'docx'
 import type { AuftragProdukt, GemeinsamerAuftrag, SetJson } from './types'
 import { istEba, worte } from './v42-profil'
-import { BBW_GRUEN, COLOR, p, schreibfeld, sectionHead, sectionProps, skizzeBox, tcell } from './docx-primitives'
+import { BBW_GRUEN, COLOR, STILE_V42, kaestchen, kaestchenStil, p, schreibfeld, sectionHead, sectionProps, skizzeBox, tcell } from './docx-primitives'
 import {
   SPRECHSPUR_STATIONEN, SPRECHSPUR_ZEILEN, auftragProdukt, glossarVerweis, kriteriumFuerBogen, produktSchritt, produktStationen,
   planTitel, schrittTeile, sozialformZeile, spurZeilen, sprechDauer,
@@ -32,6 +32,9 @@ const DOC_CODE = 'AUFTRAG · GEMEINSAM'
 const KEIN_RAND = { style: BorderStyle.NIL, size: 0 }
 const OHNE_RAENDER = { top: KEIN_RAND, bottom: KEIN_RAND, left: KEIN_RAND, right: KEIN_RAND }
 const RAND = (size = 4, color = COLOR.rule) => ({ style: BorderStyle.SINGLE, size, color })
+
+/** Schriftgrösse in halben Punkt: EBA nach src/styles/v42/eba.css (Auftragsbogen), sonst EFZ. */
+const pt = (eba: boolean, efz: number, ebaGroesse: number) => (eba ? ebaGroesse : efz)
 
 /** Kleine Grossbuchstaben-Beschriftung — Gegenstück zu .v42-auftrag-mikro. */
 function mikro(text: string, after = 30): Paragraph {
@@ -99,12 +102,12 @@ function seiteA1(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   const woerter = (ga.woerter || []).filter((g) => g && g.begriff)
   if (woerter.length) {
     out.push(kasten('Wichtige Wörter', woerter.map((g) => p([
-      new TextRun({ text: `${g.begriff} `, bold: true, size: 20 }),
-      new TextRun({ text: g.definition, size: 20 }),
+      new TextRun({ text: `${g.begriff} `, bold: true, size: pt(gr, 20, 21) }),
+      new TextRun({ text: g.definition, size: pt(gr, 20, 21) }),
     ], { spacing: { before: 0, after: 20, line: 260, lineRule: LineRuleType.AUTO } }))), luecke(120))
   }
   if (ga.situation_text) {
-    out.push(p(ga.situation_text, { run: { size: gr ? 22 : 20 }, spacing: { before: 0, after: 120, line: 276, lineRule: LineRuleType.AUTO } }))
+    out.push(p(ga.situation_text, { run: { size: pt(gr, 20, 23) }, spacing: { before: 0, after: 120, line: 276, lineRule: LineRuleType.AUTO } }))
   }
 
   const zahlen = ga.zahlen_tabelle || []
@@ -116,25 +119,25 @@ function seiteA1(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
             tableHeader: true,
             children: w.auftrag.zahlenKopf.map((t, i) => tcell(
               p(t.toUpperCase(), { run: { size: 14, bold: true, color: AKZENT }, alignment: i ? AlignmentType.RIGHT : undefined, spacing: { after: 0 } }),
-              { width: { size: i ? 28 : 72, type: WidthType.PERCENTAGE }, borders: { ...OHNE_RAENDER, bottom: RAND(12, AKZENT) }, margins: { top: 20, bottom: 30, left: 0, right: 60 } },
+              { width: { size: i ? pt(gr, 28, 40) : pt(gr, 72, 60), type: WidthType.PERCENTAGE }, borders: { ...OHNE_RAENDER, bottom: RAND(12, AKZENT) }, margins: { top: 20, bottom: 30, left: 0, right: 60 } },
             )),
           }),
           ...zahlen.map((z) => new TableRow({
             children: [
-              tcell(p(z.label, { run: { size: 18 }, spacing: { after: 0 } }), { borders: { ...OHNE_RAENDER, bottom: RAND(2, COLOR.ruleSoft) }, margins: { top: 30, bottom: 30, left: 0, right: 60 } }),
-              tcell(p(z.wert, { run: { size: 18, font: 'Consolas' }, alignment: AlignmentType.RIGHT, spacing: { after: 0 } }), { borders: { ...OHNE_RAENDER, bottom: RAND(2, COLOR.ruleSoft) }, margins: { top: 30, bottom: 30, left: 0, right: 60 } }),
+              tcell(p(z.label, { run: { size: pt(gr, 18, 21) }, spacing: { after: 0 } }), { borders: { ...OHNE_RAENDER, bottom: RAND(2, COLOR.ruleSoft) }, margins: { top: 30, bottom: 30, left: 0, right: 60 } }),
+              tcell(p(z.wert, { run: { size: pt(gr, 18, 21), font: 'Consolas' }, alignment: AlignmentType.RIGHT, spacing: { after: 0 } }), { borders: { ...OHNE_RAENDER, bottom: RAND(2, COLOR.ruleSoft) }, margins: { top: 30, bottom: 30, left: 0, right: 60 } }),
             ],
           })),
         ],
       })]
     : []
   const rechts: (Paragraph | Table)[] = []
-  if (ga.leitfrage) rechts.push(kasten('Leitfrage', [absatz(ga.leitfrage, 20, { bold: true, after: 0 })]))
+  if (ga.leitfrage) rechts.push(kasten('Leitfrage', [absatz(ga.leitfrage, pt(gr, 20, 22), { bold: true, after: 0 })]))
   if (ga.mehrdeutigkeit?.trade_off) {
     if (rechts.length) rechts.push(luecke(100))
     rechts.push(kasten(w.spannungsfeld, [
-      absatz(ga.mehrdeutigkeit.trade_off, 19, { bold: true, after: ga.mehrdeutigkeit.hint ? 20 : 0 }),
-      ...(ga.mehrdeutigkeit.hint ? [absatz(ga.mehrdeutigkeit.hint, 18, { color: COLOR.inkSoft, after: 0 })] : []),
+      absatz(ga.mehrdeutigkeit.trade_off, pt(gr, 19, 22), { bold: true, after: ga.mehrdeutigkeit.hint ? 20 : 0 }),
+      ...(ga.mehrdeutigkeit.hint ? [absatz(ga.mehrdeutigkeit.hint, pt(gr, 18, 21), { color: COLOR.inkSoft, after: 0 })] : []),
     ], 'gestrichelt'))
   }
   if (links.length || rechts.length) out.push(zweiSpalten(links, rechts), luecke(140))
@@ -142,14 +145,14 @@ function seiteA1(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   const schritte = ga.schritte || []
   if (ga.auftrag || schritte.length) {
     out.push(kasten('Ihr Auftrag', [
-      ...(ga.auftrag ? [absatz(ga.auftrag, 20, { bold: true, after: 60 })] : []),
+      ...(ga.auftrag ? [absatz(ga.auftrag, pt(gr, 20, 24), { bold: true, after: 60 })] : []),
       ...schritte.map((s, i) => {
         const [nr, label] = schrittTeile(s.label, i)
         return new Paragraph({
           children: [
             new TextRun({ text: `${nr}\t`, color: AKZENT, bold: true, size: 18, font: 'Consolas' }),
-            new TextRun({ text: label, bold: true, size: 19 }),
-            new TextRun({ text: ` — ${s.hint}`, size: 19 }),
+            new TextRun({ text: label, bold: true, size: pt(gr, 19, 21) }),
+            new TextRun({ text: ` — ${s.hint}`, size: pt(gr, 19, 21) }),
           ],
           tabStops: [{ type: TabStopType.LEFT, position: 450 }],
           indent: { left: 450, hanging: 450 },
@@ -160,7 +163,9 @@ function seiteA1(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   }
 
   const abgaben = (ga.abgaben || []).map((a) => new Paragraph({
-    children: [new TextRun({ text: '☐  ', bold: true, color: AKZENT, size: 18 }), new TextRun({ text: a, size: 18 })],
+    children: [kaestchen(), new TextRun({ text: `\t${a}`, size: pt(gr, 18, 22) })],
+    style: kaestchenStil(20),
+    tabStops: [{ type: TabStopType.LEFT, position: 300 }],
     indent: { left: 300, hanging: 300 },
     spacing: { before: 0, after: 30, line: 260, lineRule: LineRuleType.AUTO },
   }))
@@ -169,7 +174,7 @@ function seiteA1(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   if (moeglich) sozial.push(p([new TextRun({ text: 'Möglich: ', bold: true, size: 18 }), new TextRun({ text: moeglich, size: 18 })], { spacing: { before: 0, after: 40, line: 260, lineRule: LineRuleType.AUTO } }))
   if (ga.sozialform?.empfehlung) {
     sozial.push(p(w.auftrag.sozialformNurEmpfehlung
-      ? [new TextRun({ text: ga.sozialform.empfehlung, size: 20 })]
+      ? [new TextRun({ text: ga.sozialform.empfehlung, size: pt(gr, 20, 22) })]
       : [new TextRun({ text: 'Empfehlung: ', bold: true, size: 18 }), new TextRun({ text: ga.sozialform.empfehlung, size: 18 })],
     { spacing: { before: 0, after: 0, line: 260, lineRule: LineRuleType.AUTO } }))
   }
@@ -181,18 +186,18 @@ function seiteA1(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   }
   // Bezug auf die Hefte: der Auftrag sagt, was er braucht — das Heft nennt keine Woche.
   // EBA: auf A2 (heftBezugAufA2), A1 ist mit der grösseren Schrift voll.
-  if (!w.auftrag.heftBezugAufA2) out.push(...heftBezugDocx(ga))
+  if (!w.auftrag.heftBezugAufA2) out.push(...heftBezugDocx(ga, gr))
   return out
 }
 
-function heftBezugDocx(ga: GemeinsamerAuftrag): (Paragraph | Table)[] {
+function heftBezugDocx(ga: GemeinsamerAuftrag, gr: boolean): (Paragraph | Table)[] {
   const out: (Paragraph | Table)[] = []
   const bezug = (ga.heft_bezug || []).filter((h) => h && h.inhalte?.length)
   if (bezug.length) {
     const spalte = (h: (typeof bezug)[number]): Paragraph[] => [
-      p([new TextRun({ text: `Heft ${h.heft}`, bold: true, size: 18 }), new TextRun({ text: h.titel ? ` · ${h.titel}` : '', size: 18 })], { spacing: { before: 0, after: 30 } }),
+      p([new TextRun({ text: `Heft ${h.heft}`, bold: true, size: pt(gr, 18, 21) }), new TextRun({ text: h.titel ? ` · ${h.titel}` : '', size: pt(gr, 18, 21) })], { spacing: { before: 0, after: 30 } }),
       ...h.inhalte.map((t) => new Paragraph({
-        children: [new TextRun({ text: '•  ', size: 18 }), new TextRun({ text: t, size: 18 })],
+        children: [new TextRun({ text: '•  ', size: pt(gr, 18, 21) }), new TextRun({ text: t, size: pt(gr, 18, 21) })],
         indent: { left: 240, hanging: 240 },
         spacing: { before: 0, after: 20, line: 260, lineRule: LineRuleType.AUTO },
       })),
@@ -205,7 +210,7 @@ function heftBezugDocx(ga: GemeinsamerAuftrag): (Paragraph | Table)[] {
     ]))
   } else {
     out.push(p('Ihre Hefte A und B dürfen Sie benutzen.', {
-      run: { size: 19, bold: true },
+      run: { size: pt(gr, 19, 22), bold: true },
       spacing: { before: 120, after: 0 },
       border: { top: { style: BorderStyle.SINGLE, size: 4, color: COLOR.rule, space: 3 } },
     }))
@@ -240,10 +245,24 @@ function schreibzeile(): Paragraph {
   })
 }
 
+/** Schluss der Spur: Zieldauer und Probelauf zum Ankreuzen. */
+function probelaufAbsatz(dauer: string, gr: boolean): Paragraph {
+  const wahl = (text: string) => [kaestchen(), new TextRun({ text: ` ${text}   `, size: pt(gr, 18, 22) })]
+  return new Paragraph({
+    children: [
+      new TextRun({ text: 'ENDE   ', color: AKZENT, bold: true, size: 16, font: 'Consolas' }),
+      new TextRun({ text: `Ziel ${dauer} · Probelauf:  `, size: pt(gr, 18, 22) }),
+      ...wahl('zu kurz'), ...wahl('passt'), ...wahl('zu lang'),
+    ],
+    style: kaestchenStil(gr ? 22 : 20),
+    spacing: { before: 160, after: 0 },
+  })
+}
+
 /** Fusszeile von A3: Verweis aufs Glossar der Hefte, unter einer feinen Linie. */
-function verweisAbsatz(verweis: string): Paragraph {
+function verweisAbsatz(verweis: string, gr: boolean): Paragraph {
   return p(verweis, {
-    run: { size: 18, color: COLOR.inkSoft },
+    run: { size: pt(gr, 18, 21), color: COLOR.inkSoft },
     spacing: { before: 280, after: 0 },
     border: { top: { style: BorderStyle.SINGLE, size: 4, color: COLOR.rule, space: 4 } },
   })
@@ -257,26 +276,26 @@ function produktSeite(ga: GemeinsamerAuftrag, set: SetJson, nr: 2 | 3, produkt: 
   const s = produktSchritt(ga, produkt)
   const verweis = nr === 3 ? glossarVerweis(set.glossar, set) : null
   const hint = (after: number) => s.hint
-    ? [p([new TextRun({ text: `Schritt ${s.nr}: `, bold: true, size: 18 }), new TextRun({ text: s.hint, size: 18 })], { spacing: { before: 0, after } })]
+    ? [p([new TextRun({ text: `Schritt ${s.nr}: `, bold: true, size: pt(istEba(set), 18, 22) }), new TextRun({ text: s.hint, size: pt(istEba(set), 18, 22) })], { spacing: { before: 0, after } })]
     : []
   if (produkt.form === 'flaeche') {
     // EBA: Heft-Bezug auf A2 auch bei einer Fläche (wie im HTML); die Fläche wird um seine Höhe kürzer.
     const bezugA2 = nr === 2 && worte(set).auftrag.heftBezugAufA2
     return [
       ...sectionHead(`A${nr}`, s.label, AKZENT),
-      ...(bezugA2 ? [...heftBezugDocx(ga), luecke(120)] : []),
+      ...(bezugA2 ? [...heftBezugDocx(ga, true), luecke(120)] : []),
       ...hint(100),
       // Wie A2 bisher (226 mm); auf A3 nimmt der Glossar-Verweis am Fuss seinen Platz weg.
       // EBA: ohne Sprachmodus (Fachsprache für die LP) — wie im HTML.
       skizzeBox((verweis ? 212 : 226) - (bezugA2 ? 42 : 0), istEba(set) ? `SCHRITT ${s.nr} · ${s.label.toUpperCase()}` : `SCHRITT ${s.nr} · ${s.label.toUpperCase()} · ${(produkt.modus || '').toUpperCase()}`, AKZENT),
-      ...(verweis ? [verweisAbsatz(verweis)] : []),
+      ...(verweis ? [verweisAbsatz(verweis, istEba(set))] : []),
     ]
   }
   const mitBezug = nr === 2 && worte(set).auftrag.heftBezugAufA2
   const out: (Paragraph | Table)[] = [...sectionHead(`A${nr}`, planTitel(s.label), AKZENT)]
-  if (mitBezug) out.push(...heftBezugDocx(ga), luecke(120))
+  if (mitBezug) out.push(...heftBezugDocx(ga, true), luecke(120))
   out.push(...hint(40))
-  if (produkt.hinweis) out.push(absatz(produkt.hinweis, 18, { after: 80 }))
+  if (produkt.hinweis) out.push(absatz(produkt.hinweis, pt(istEba(set), 18, 21), { after: 80 }))
   const stationen = produktStationen(produkt)
   // EBA: auf A2 steht zusätzlich der Heft-Bezug — dafür je Station eine Zeile weniger (wie im HTML).
   const zeilen = spurZeilen(stationen.length).map((z) => (mitBezug ? Math.max(2, z - 1) : z))
@@ -285,7 +304,7 @@ function produktSeite(ga: GemeinsamerAuftrag, set: SetJson, nr: 2 | 3, produkt: 
     spur.push(new Paragraph({
       children: [
         new TextRun({ text: `${i + 1}   `, color: AKZENT, bold: true, size: 18, font: 'Consolas' }),
-        new TextRun({ text: station, bold: true, size: 20 }),
+        new TextRun({ text: station, bold: true, size: pt(istEba(set), 20, 24) }),
       ],
       spacing: { before: i ? 160 : 0, after: 0 },
       keepNext: true,
@@ -293,13 +312,7 @@ function produktSeite(ga: GemeinsamerAuftrag, set: SetJson, nr: 2 | 3, produkt: 
     for (let z = 0; z < zeilen[i]; z++) spur.push(schreibzeile())
   })
   if (produkt.dauer) {
-    spur.push(new Paragraph({
-      children: [
-        new TextRun({ text: 'ENDE   ', color: AKZENT, bold: true, size: 16, font: 'Consolas' }),
-        new TextRun({ text: `Ziel ${produkt.dauer} · Probelauf:  ☐ zu kurz   ☐ passt   ☐ zu lang`, size: 18 }),
-      ],
-      spacing: { before: 160, after: 0 },
-    }))
+    spur.push(probelaufAbsatz(produkt.dauer, istEba(set)))
   }
   if (spur.length) {
     out.push(new Table({
@@ -312,7 +325,7 @@ function produktSeite(ga: GemeinsamerAuftrag, set: SetJson, nr: 2 | 3, produkt: 
       })],
     }))
   }
-  if (verweis) out.push(verweisAbsatz(verweis))
+  if (verweis) out.push(verweisAbsatz(verweis, istEba(set)))
   return out
 }
 
@@ -338,13 +351,7 @@ function seiteA3(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
     }))
     for (let z = 0; z < SPRECHSPUR_ZEILEN; z++) spur.push(schreibzeile())
   })
-  spur.push(new Paragraph({
-    children: [
-      new TextRun({ text: 'ENDE   ', color: AKZENT, bold: true, size: 16, font: 'Consolas' }),
-      new TextRun({ text: `Ziel ${sprechDauer(s?.hint)} · Probelauf:  ☐ zu kurz   ☐ passt   ☐ zu lang`, size: 18 }),
-    ],
-    spacing: { before: 160, after: 0 },
-  }))
+  spur.push(probelaufAbsatz(sprechDauer(s?.hint), istEba(set)))
   out.push(new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: [new TableRow({
@@ -372,7 +379,7 @@ function seiteA4(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   const w = worte(set)
   const eba = istEba(set)
   const out: (Paragraph | Table)[] = [...sectionHead('A4', 'Selbsteinschätzung', AKZENT)]
-  out.push(absatz(w.auftrag.selbstAnweisung, eba ? 20 : 18, { after: 80 }))
+  out.push(absatz(w.auftrag.selbstAnweisung, pt(eba, 18, 22), { after: 80 }))
 
   const BREITEN = eba ? [9, 65, 10, 16] : [7, 73, 10, 10]
   const linie = { ...OHNE_RAENDER, bottom: RAND(2, COLOR.rule) }
@@ -385,6 +392,8 @@ function seiteA4(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
   })
   const mitte = (text: string, size: number, opts: any = {}) =>
     p(text, { run: { size, ...opts }, alignment: AlignmentType.CENTER, spacing: { before: 0, after: 0 } })
+
+  const kaestchenMitte = () => new Paragraph({ children: [kaestchen()], style: kaestchenStil(22), alignment: AlignmentType.CENTER, spacing: { before: 0, after: 0 } })
 
   const rows: TableRow[] = [new TableRow({
     tableHeader: true,
@@ -404,14 +413,14 @@ function seiteA4(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
         children: [
           new Paragraph({
             children: [
-              new TextRun({ text: name, bold: true, size: eba ? 21 : 19 }),
+              new TextRun({ text: name, bold: true, size: pt(eba, 19, 23) }),
               new TextRun({ text: `   ${w.dimension(k.dimension)}`, bold: true, size: 14, color: AKZENT, font: 'Consolas' }),
             ],
             spacing: { before: 0, after: 0 },
             keepNext: true,
           }),
           ...(k.indikator_produkt
-            ? [p(`Woran ich es sehe: ${k.indikator_produkt}`, { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 0, after: 0 }, keepNext: true })]
+            ? [p(`Woran ich es sehe: ${k.indikator_produkt}`, { run: { size: pt(eba, 18, 21), color: COLOR.inkSoft }, spacing: { before: 0, after: 0 }, keepNext: true })]
             : []),
         ],
       })],
@@ -420,9 +429,9 @@ function seiteA4(ga: GemeinsamerAuftrag, set: SetJson): (Paragraph | Table)[] {
       cantSplit: true,
       children: [
         zelle([mitte(String(si), 17, { bold: true, font: 'Consolas' })], 0),
-        zelle([p(st, { run: { size: eba ? 20 : 18 }, spacing: { before: 0, after: 0, line: 252, lineRule: LineRuleType.AUTO } })], 1),
-        zelle([mitte('☐', 22)], 2),
-        zelle([mitte('☐', 22)], 3),
+        zelle([p(st, { run: { size: pt(eba, 18, 21) }, spacing: { before: 0, after: 0, line: eba ? 240 : 252, lineRule: LineRuleType.AUTO } })], 1),
+        zelle([kaestchenMitte()], 2),
+        zelle([kaestchenMitte()], 3),
       ],
     })))
   }
@@ -445,6 +454,7 @@ export function buildAuftragsbogen({ set, abteilung, logoPng = null }: BuildAuft
     creator: 'HKO Renderer',
     title: docTitel,
     description: DOC_CODE,
-    sections: seiten.map((children) => ({ ...sectionProps(DOC_CODE, docTitel, abteilung, logoPng), children })),
+    styles: STILE_V42,
+    sections: seiten.map((children) => ({ ...sectionProps(DOC_CODE, docTitel, abteilung, logoPng, { logo: [96, 37], randOben: 24 }), children })),
   })
 }

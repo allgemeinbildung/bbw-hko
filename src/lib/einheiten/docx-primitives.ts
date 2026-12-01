@@ -8,7 +8,7 @@ import {
   AlignmentType, BorderStyle, ShadingType,
   Table, TableRow, TableCell, WidthType,
   PageBreak, PageNumber, LineRuleType,
-  TabStopType, TabStopPosition, ImageRun,
+  TabStopType, TabStopPosition, ImageRun, CheckBox,
 } from 'docx'
 
 export const A4_W = 11906
@@ -30,7 +30,35 @@ export const COLOR = {
   neutralMid: '7F8C8D',
 }
 
+/** Grössen (halbe Punkt), in denen ein Ankreuzkästchen gesetzt werden kann. */
+export type KaestchenGroesse = 20 | 22 | 24 | 28
+
+/**
+ * Formatvorlagen der v4.2-Dokumente (Heft, Auftragsbogen, Lösungen).
+ * Ohne Grundschrift setzt Word alles in Times New Roman (Meldung #3, 25.11.2026);
+ * Arial ist auf Windows und Mac vorhanden und liegt dem HTML (IBM Plex Sans) nahe.
+ * Die `Kaestchen…`-Vorlagen tragen die Grösse der Ankreuzkästchen.
+ */
+export const STILE_V42 = {
+  default: { document: { run: { font: 'Arial' } } },
+  paragraphStyles: [20, 22, 24, 28].map((size) => ({
+    id: `Kaestchen${size}`, name: `Kaestchen ${size / 2} pt`, basedOn: 'Normal', run: { size },
+  })),
+}
+
+export const kaestchenStil = (size: KaestchenGroesse) => `Kaestchen${size}`
+
+/**
+ * Echtes Word-Ankreuzkästchen (Inhaltssteuerelement): anklickbar und beim Bearbeiten
+ * oder Kopieren stabil — anders als das blosse Zeichen «☐», das je nach Schrift ersetzt wird.
+ * Die Grösse kommt aus der Absatzvorlage (`style: kaestchenStil(…)`).
+ */
+export function kaestchen(): any {
+  return new CheckBox({ checked: false })
+}
+
 export interface POpts {
+  style?: string
   run?: any
   spacing?: any
   alignment?: any
@@ -56,6 +84,7 @@ export function p(text: any, opts: POpts = {}): Paragraph {
     pageBreakBefore: opts.pageBreakBefore,
     keepNext: opts.keepNext,
     keepLines: opts.keepLines,
+    style: opts.style,
   })
 }
 
@@ -227,14 +256,21 @@ export function callout(label: string, text: string, akzent: string, light: stri
   })
 }
 
-export function sectionProps(docCode: string, docTitel: string, abteilung: string | undefined, logoPng: ArrayBuffer | Uint8Array | null) {
+/** `logo` in Pixel [Breite, Höhe], `randOben` in mm — ohne Angabe wie bisher. */
+export interface SeitenOpts {
+  logo?: [number, number]
+  randOben?: number
+}
+
+export function sectionProps(docCode: string, docTitel: string, abteilung: string | undefined, logoPng: ArrayBuffer | Uint8Array | null, opts: SeitenOpts = {}) {
+  const [logoB, logoH] = opts.logo ?? [180, 70]
   const headerChildren: Paragraph[] = []
   if (logoPng) {
     headerChildren.push(new Paragraph({
       children: [
         new ImageRun({
           data: logoPng,
-          transformation: { width: 180, height: 70 },
+          transformation: { width: logoB, height: logoH },
           type: 'png',
         } as any),
       ],
@@ -256,7 +292,7 @@ export function sectionProps(docCode: string, docTitel: string, abteilung: strin
       page: {
         size: { width: A4_W, height: A4_H },
         margin: {
-          top: Math.round(28 * MM),
+          top: Math.round((opts.randOben ?? 28) * MM),
           bottom: Math.round(16 * MM),
           left: Math.round(20 * MM),
           right: Math.round(20 * MM),

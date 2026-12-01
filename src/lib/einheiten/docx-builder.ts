@@ -482,12 +482,16 @@ export function mindmapHinweisBlock(sit: SituationJson, akzent: string): any[] {
 
 // 05 · Methoden — Werkzeugseite als 2×2-Tabelle, damit sie wie im HTML auf eine Seite passt.
 // Spiegelt MethodenGrid aus DocS.tsx. Wird nur aufgerufen, wenn `sit.methoden` Daten hat.
-export function methodeZelle(m: NonNullable<SituationJson['methoden']>[number], nr: number, akzent: string, hkoZeile = 'Methodenkarte · nicht im Lehrmittel'): any {
+/** Schriftgrössen der Methodenkarten (halbe Punkt) — Standard = Bestand. */
+const METHODEN_GROESSEN = { intro: 18, nr: 14, name: 19, herkunft: 13, fuer: 14, label: 12, text: 16, beispiel: 15 }
+export type MethodenGroessen = typeof METHODEN_GROESSEN
+
+export function methodeZelle(m: NonNullable<SituationJson['methoden']>[number], nr: number, akzent: string, hkoZeile = 'Methodenkarte · nicht im Lehrmittel', gr: MethodenGroessen = METHODEN_GROESSEN): any {
   const els: any[] = []
   els.push(new Paragraph({
     children: [
-      new TextRun({ text: `${nr}  `, bold: true, color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, font: 'Consolas', size: 14 }),
-      new TextRun({ text: m.name, bold: true, size: 19 }),
+      new TextRun({ text: `${nr}  `, bold: true, color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, font: 'Consolas', size: gr.nr }),
+      new TextRun({ text: m.name, bold: true, size: gr.name }),
     ],
     spacing: { after: 20 },
   }))
@@ -495,13 +499,13 @@ export function methodeZelle(m: NonNullable<SituationJson['methoden']>[number], 
     m.quelle === 'lehrmittel'
       ? `Lehrmittel Kap. ${m.kap ?? ''}${m.seiten ? ` · ${m.seiten}` : ''}`
       : hkoZeile,
-    { run: { color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, bold: true, size: 13 }, spacing: { after: 30 } },
+    { run: { color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, bold: true, size: gr.herkunft }, spacing: { after: 30 } },
   ))
-  if (m.fuer) els.push(p(m.fuer, { run: { color: COLOR.inkMute, italics: true, size: 14 }, spacing: { after: 60 } }))
+  if (m.fuer) els.push(p(m.fuer, { run: { color: COLOR.inkMute, italics: true, size: gr.fuer }, spacing: { after: 60 } }))
 
   const block = (label: string, text: string) => {
-    els.push(p(label.toUpperCase(), { run: { color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, bold: true, size: 12 }, spacing: { after: 20 } }))
-    els.push(p(text, { run: { size: 16 }, spacing: { after: 70 } }))
+    els.push(p(label.toUpperCase(), { run: { color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, bold: true, size: gr.label }, spacing: { after: 20 } }))
+    els.push(p(text, { run: { size: gr.text }, spacing: { after: 70 } }))
   }
   if (m.quelle === 'lehrmittel') {
     if (m.lesen) block('Lesen', m.lesen)
@@ -511,14 +515,14 @@ export function methodeZelle(m: NonNullable<SituationJson['methoden']>[number], 
     if (m.ankommt) block('Worauf es ankommt', m.ankommt)
   }
   if (m.beispiel?.length) {
-    els.push(p('SO SIEHT DAS AUS', { run: { color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, bold: true, size: 12 }, spacing: { after: 20 } }))
+    els.push(p('SO SIEHT DAS AUS', { run: { color: m.quelle === 'hko' ? COLOR.inkSoft : akzent, bold: true, size: gr.label }, spacing: { after: 20 } }))
     m.beispiel.filter(Boolean).forEach((z) => {
-      els.push(p(z, { run: { color: COLOR.inkSoft, size: 15 }, indent: { left: 160 }, spacing: { after: 10 } }))
+      els.push(p(z, { run: { color: COLOR.inkSoft, size: gr.beispiel }, indent: { left: 160 }, spacing: { after: 10 } }))
     })
     els.push(spacer(50))
   }
   if (m.fehler) block('Typischer Fehler', m.fehler)
-  if (m.merk) els.push(p(m.merk, { run: { color: COLOR.inkSoft, size: 15 }, spacing: { before: 40 } }))
+  if (m.merk) els.push(p(m.merk, { run: { color: COLOR.inkSoft, size: gr.beispiel }, spacing: { before: 40 } }))
 
   const kante = m.quelle === 'hko'
     ? { style: BorderStyle.DOTTED, size: 8, color: COLOR.inkSoft }
@@ -532,7 +536,7 @@ export function methodeZelle(m: NonNullable<SituationJson['methoden']>[number], 
   })
 }
 
-export function methodenBlock(sit: SituationJson, akzent: string): any[] {
+export function methodenBlock(sit: SituationJson, akzent: string, gr: MethodenGroessen = METHODEN_GROESSEN): any[] {
   // Gleiche Gewichtssortierung wie im HTML (MethodenGrid): leichte Karten zuerst.
   const angereichert = (m: NonNullable<SituationJson['methoden']>[number]) => !!(m.beispiel?.length || m.fehler)
   const items = (sit.methoden || []).filter(Boolean)
@@ -544,12 +548,12 @@ export function methodenBlock(sit: SituationJson, akzent: string): any[] {
   const w = isV42(sit) ? worte(sit) : null
   els.push(p(
     w?.methodenIntro ?? 'Vier Werkzeuge, vier Felder. Wo ein Kapitel steht, schlagen Sie im Lehrmittel nach — hier steht, was Sie damit für diese Abgabe machen. Die übrigen Felder stehen für sich.',
-    { run: { color: COLOR.inkSoft, size: 18 }, spacing: { after: 140 } },
+    { run: { color: COLOR.inkSoft, size: gr.intro }, spacing: { after: 140 } },
   ))
   const rows: any[] = []
   for (let i = 0; i < items.length; i += 2) {
     const paar = items.slice(i, i + 2)
-    const zellen = paar.map((m, j) => methodeZelle(m, i + j + 1, akzent, w?.methodenkarteHko))
+    const zellen = paar.map((m, j) => methodeZelle(m, i + j + 1, akzent, w?.methodenkarteHko, gr))
     // Ungerade Restzelle auffüllen, damit die Tabelle rechteckig bleibt.
     if (zellen.length === 1) zellen.push(tcell([p('')], { width: { size: 50, type: WidthType.PERCENTAGE } }))
     rows.push(new TableRow({ children: zellen }))

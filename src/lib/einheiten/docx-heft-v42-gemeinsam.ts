@@ -4,9 +4,10 @@
 // Importiert bewusst nur aus docx-primitives.ts, nie aus docx-builder.ts: der
 // Builder ruft buildHeftV42 auf, ein Rückimport wäre zirkulär.
 
-import { Table, TableRow, Paragraph, BorderStyle, WidthType } from 'docx'
+import { Table, TableRow, Paragraph, TextRun, BorderStyle, WidthType } from 'docx'
 import type { SetJson, SituationJson } from './types'
-import { COLOR, p, sectionHead, tcell } from './docx-primitives'
+import { COLOR, p, tcell } from './docx-primitives'
+import { istEba } from './v42-profil'
 
 /** Was jede Word-Seite des Hefts bekommt. `sit` ist bereits in genau einer Spur aufgelöst. */
 export interface HeftDocxKontext {
@@ -37,12 +38,29 @@ export function heftPalette(sit: SituationJson): Pick<HeftDocxKontext, 'akzent' 
 
 /** Kopf jeder Heftseite: Seitennummer und Seitentitel — Gegenstück zu <SeitenKopf>. */
 export function seitenKopfDocx(nr: number, titel: string, ctx: HeftDocxKontext): Paragraph[] {
-  return sectionHead(String(nr).padStart(2, '0'), titel, ctx.akzent)
+  // Nummer und Titel auf einer Zeile, wie im HTML.
+  return [new Paragraph({
+    children: [
+      new TextRun({ text: `${String(nr).padStart(2, '0')}   `, color: ctx.akzent, size: 18, bold: true, font: 'Consolas' }),
+      new TextRun({ text: titel, color: COLOR.ink, size: 32, bold: true }),
+    ],
+    spacing: { before: 0, after: 120 },
+    keepNext: true,
+    keepLines: true,
+  })]
+}
+
+/**
+ * Schriftgrösse je Lehrgang in halben Punkt. EBA-Werte folgen src/styles/v42/eba.css
+ * (Besprechung 23.10.2026) — wer dort etwas ändert, ändert hier mit.
+ */
+export function gross(ctx: HeftDocxKontext, efz: number, eba: number): number {
+  return istEba(ctx.sit) ? eba : efz
 }
 
 /** Umrandeter Kasten mit optionaler Beschriftung — Gegenstück zu <Kasten>. */
-/** `labelGroesse` in halben Punkt (Standard 14 = 7pt); EBA-Denkhilfe nutzt 19 (Besprechung 23.10.2026). */
-export function kastenDocx(label: string | null, inhalt: (Paragraph | Table)[], ctx: HeftDocxKontext, labelGroesse = 14): Table {
+/** `labelGroesse` in halben Punkt (Standard EFZ 7 pt, EBA 8.5 pt); EBA-Denkhilfe nutzt 19 (Besprechung 23.10.2026). */
+export function kastenDocx(label: string | null, inhalt: (Paragraph | Table)[], ctx: HeftDocxKontext, labelGroesse = gross(ctx, 14, 17)): Table {
   const kopf = label ? [p(label.toUpperCase(), { run: { color: ctx.akzent, bold: true, size: labelGroesse } })] : []
   return new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },

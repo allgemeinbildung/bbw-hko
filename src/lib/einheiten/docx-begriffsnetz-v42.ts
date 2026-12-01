@@ -13,7 +13,7 @@ import {
   Paragraph, TextRun, Table, TableRow, TableCell,
   AlignmentType, BorderStyle, HeightRule, LineRuleType, TabStopType, VerticalAlign, WidthType,
 } from 'docx'
-import { COLOR, MM, p } from './docx-primitives'
+import { COLOR, MM, kaestchen, kaestchenStil, p } from './docx-primitives'
 import type { HeftDocxKontext } from './docx-heft-v42-gemeinsam'
 import { checklistenZeilen, knotenSpur, netzAeste } from '../../components/einheiten/docs/heft-v42/begriffsnetz'
 import type { SituationJson } from './types'
@@ -241,7 +241,7 @@ export function glossarBlock(sit: SituationJson, ctx: HeftDocxKontext): Block[] 
 }
 
 // ---------------------------------------------------------------------------
-// Checkliste Vollständigkeit, 2 × 2 — dieselben Texte wie checklisteBlock (✔ … ☐)
+// Checkliste Vollständigkeit, 2 × 2 — dieselben Texte wie checklisteBlock (✔ … Kästchen)
 // ---------------------------------------------------------------------------
 
 export function checklisteZweispaltigDocx(sit: SituationJson, ctx: HeftDocxKontext): Block[] {
@@ -255,8 +255,10 @@ export function checklisteZweispaltigDocx(sit: SituationJson, ctx: HeftDocxKonte
           children: [
             new TextRun({ text: '✔ ', bold: true, size: 16 }),
             new TextRun({ text: v, size: 16 }),
-            new TextRun({ text: '\t☐', size: 19 }),
+            new TextRun({ text: '\t', size: 19 }),
+            kaestchen(),
           ],
+          style: kaestchenStil(20),
           tabStops: [{ type: TabStopType.RIGHT, position: spalte }],
           spacing: { before: 0, after: 0, line: 228, lineRule: LineRuleType.AUTO },
           border: { bottom: { style: BorderStyle.SINGLE, size: 2, color: COLOR.rule, space: 1 } },
