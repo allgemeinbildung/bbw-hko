@@ -6,19 +6,21 @@
 // Lehrperson im Formatvorlagen-Katalog von Word «Überschrift 1» anklicken kann
 // und BBW-Grün bekommt, statt Grösse und Farbe von Hand nachzustellen.
 //
-// Zwei Stufen, damit das Nachrüsten die bestehenden Dokumente nicht anfasst:
+// Alle Vorlagen tragen die Grundschrift der Einheiten-Dokumente (Arial) und deren
+// Kästchen-Vorlagen — ohne Grundschrift setzt Word Times New Roman.
 //
-//   `vorlagenStyles(false)` — nur die Vorlagen-Definitionen. Die drei
-//   ausfüllbaren Vorlagen bekommen das: sie benutzen Titel/Überschrift nirgends
-//   (sie formatieren direkt), also ändert sich ihr Aussehen um kein Haar — die
-//   Lehrperson hat den Katalog aber trotzdem, sobald sie selbst weiterschreibt.
+// Zwei Stufen darüber hinaus:
 //
-//   `vorlagenStyles(true)` — zusätzlich die Dokument-Grundschrift. Nur das
-//   Blanko-Dokument bekommt das, weil dort jeder Absatz über eine Formatvorlage
-//   läuft und es sonst keine Basis gäbe.
+//   `vorlagenStyles(false)` — die drei ausfüllbaren Vorlagen. Sie formatieren
+//   Titel und Überschriften direkt, haben den Katalog aber trotzdem, sobald die
+//   Lehrperson selbst weiterschreibt.
+//
+//   `vorlagenStyles(true)` — zusätzlich Grundgrösse, -farbe und Absatzabstand.
+//   Nur das Blanko-Dokument bekommt das, weil dort jeder Absatz über eine
+//   Formatvorlage läuft und es sonst keine Basis gäbe.
 
 import type { IStylesOptions } from 'docx'
-import { COLOR, BBW_GRUEN } from '../einheiten/docx-primitives'
+import { COLOR, BBW_GRUEN, STILE_EINHEIT } from '../einheiten/docx-primitives'
 
 /** Nur diese Vorlagen tauchen im Katalog auf — mehr verwirrt mehr als es hilft. */
 export const STIL_LEGENDE = 'Titel · Überschrift 1–3 · Standard · BBW Hinweis · BBW Feldbeschriftung'
@@ -26,14 +28,10 @@ export const STIL_LEGENDE = 'Titel · Überschrift 1–3 · Standard · BBW Hinw
 export function vorlagenStyles(mitDokumentBasis: boolean): IStylesOptions {
   return {
     default: {
-      ...(mitDokumentBasis
-        ? {
-            document: {
-              run: { size: 20, color: COLOR.ink },
-              paragraph: { spacing: { after: 120, line: 300 } },
-            },
-          }
-        : {}),
+      document: {
+        run: { ...STILE_EINHEIT.default.document.run, ...(mitDokumentBasis ? { size: 20, color: COLOR.ink } : {}) },
+        ...(mitDokumentBasis ? { paragraph: { spacing: { after: 120, line: 300 } } } : {}),
+      },
       title: {
         run: { size: 36, bold: true, color: COLOR.ink },
         paragraph: { spacing: { after: 120, line: 300 } },
@@ -52,6 +50,7 @@ export function vorlagenStyles(mitDokumentBasis: boolean): IStylesOptions {
       },
     },
     paragraphStyles: [
+      ...STILE_EINHEIT.paragraphStyles,
       {
         id: 'BBWHinweis',
         name: 'BBW Hinweis',

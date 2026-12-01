@@ -11,8 +11,9 @@ import { Document, Paragraph, TextRun, BorderStyle, ShadingType, Table, TableRow
 import {
   COLOR, BBW_GRUEN, BBW_GRUEN_TINT,
   p, h, sectionHead, spacer, pageBreak, tcell,
-  schreibfeld, skizzeBox, callout, sectionProps,
+  schreibfeld, callout, sectionProps, BOGEN_KOPF, kaestchen, kaestchenStil,
 } from '../einheiten/docx-primitives'
+import { karoFeld } from '../einheiten/docx-raster'
 import { RUBRIK_PUNKTE_LABELS } from '../einheiten/rubrik-skala'
 import type { VorlagenKontext } from './kontext'
 import { LEERER_KONTEXT } from './kontext'
@@ -36,10 +37,11 @@ const LIGHT = BBW_GRUEN_TINT
 /** Zeile mit Kästchen zum Ankreuzen. */
 function ankreuz(optionen: string[]): Paragraph {
   return new Paragraph({
-    children: [new TextRun({
-      text: optionen.map((o) => `☐  ${o}`).join('      '),
-      size: 18, font: 'Consolas', color: COLOR.ink,
-    })],
+    children: optionen.flatMap((o, i) => [
+      kaestchen(),
+      new TextRun({ text: `  ${o}${i < optionen.length - 1 ? '      ' : ''}`, size: 18, color: COLOR.ink }),
+    ]),
+    style: kaestchenStil(20),
     spacing: { after: 120 },
   })
 }
@@ -47,7 +49,8 @@ function ankreuz(optionen: string[]): Paragraph {
 /** Leere Ankreuz-Zeile mit Schreiblinie dahinter. */
 function ankreuzLinie(): Paragraph {
   return new Paragraph({
-    children: [new TextRun({ text: '☐  ', size: 18, font: 'Consolas', color: AKZENT })],
+    children: [kaestchen(), new TextRun({ text: '  ', size: 18 })],
+    style: kaestchenStil(20),
     spacing: { after: 175, line: 360, lineRule: LineRuleType.AUTO },
     border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: COLOR.line } },
   })
@@ -63,6 +66,15 @@ function feldLabel(text: string, hint?: string): Paragraph[] {
 /** Beschriftetes Schreibfeld in einem Zug. */
 function feld(label: string, mm: number, hint?: string): Paragraph[] {
   return [...feldLabel(label, hint), ...schreibfeld(mm)]
+}
+
+/**
+ * Kariertes Feld für alles, was auf dem gedruckten Blatt von Hand beschrieben wird.
+ * Was die Lehrperson am Bildschirm ausfüllt, bleibt freier Schreibraum (`feld`).
+ */
+function karo(hoeheMm: number): any[] {
+  // Der flache Absatz trennt von der nächsten Tabelle und passt auch auf eine volle Seite.
+  return [karoFeld(170, hoeheMm, AKZENT), new Paragraph({ spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } })]
 }
 
 /** Grauer Hinweis für die Lehrperson. */
@@ -163,15 +175,15 @@ function taxonomieSeite(k: VorlagenKontext, w: Wortschatz): any[] {
   if (!w.mitTaxonomie) return []
   if (!k.aspekte.length && !k.sprachmodi.length && !k.schluesselkompetenzen.length) return []
   const out: any[] = []
-  out.push(pageBreak())
-  out.push(...sectionHead('Anhang', 'Was der Lehrplan hier vorschlägt', AKZENT))
+  out.push(...sectionHead('Anhang', 'Was der Lehrplan hier vorschlägt', AKZENT, true))
   out.push(lpHinweis('Aus dem nRLP für die gewählte(n) Kompetenz(en) übernommen. Kreuzen Sie an, was Ihr Material tatsächlich bedient — die übrigen Zeilen können Sie löschen.'))
 
   if (k.schluesselkompetenzen.length) {
     out.push(p('SCHLÜSSELKOMPETENZEN (THEMA-EBENE)', { run: { color: AKZENT, bold: true, size: 14 }, spacing: { before: 140, after: 50 } }))
     k.schluesselkompetenzen.forEach((s) => {
       out.push(new Paragraph({
-        children: [new TextRun({ text: '☐  ', size: 18, font: 'Consolas' }), new TextRun({ text: s, size: 17 })],
+        children: [kaestchen(), new TextRun({ text: `  ${s}`, size: 17 })],
+        style: kaestchenStil(20),
         spacing: { after: 60 },
       }))
     })
@@ -197,7 +209,7 @@ function doc(docCode: string, docTitel: string, o: BuildVorlageOpts, children: a
     // formatieren direkt), geben der Lehrperson aber den Katalog fuer alles,
     // was sie selbst dazuschreibt. Siehe ./styles.ts.
     styles: vorlagenStyles(mitDokumentBasis),
-    sections: [{ ...sectionProps(docCode, docTitel, o.abteilung, o.logoPng ?? null), children }],
+    sections: [{ ...sectionProps(docCode, docTitel, o.abteilung, o.logoPng ?? null, BOGEN_KOPF), children }],
   })
 }
 
@@ -237,17 +249,15 @@ export function buildHerausforderungVorlage(o: BuildVorlageOpts = {}): Document 
   children.push(...feld(w.auftrag, 25))
 
   // Seite 3 — Leitfragen
-  children.push(pageBreak())
-  children.push(...sectionHead('01', w.leitfragen, AKZENT))
+  children.push(...sectionHead('01', w.leitfragen, AKZENT, true))
   children.push(lpHinweis(w.leitfragenHint))
   for (let i = 1; i <= 4; i++) {
     children.push(p(`${i}.`, { run: { color: AKZENT, bold: true, size: 18, font: 'Consolas' }, spacing: { before: 140, after: 30 } }))
-    children.push(...schreibfeld(22))
+    children.push(...karo(42.5))
   }
 
   // Seite 4 — Handlungsprodukt
-  children.push(pageBreak())
-  children.push(...sectionHead('02', w.produkt, AKZENT))
+  children.push(...sectionHead('02', w.produkt, AKZENT, true))
   children.push(lpHinweis(w.produktHint))
   children.push(...feld('Das entsteht', 18))
   children.push(...feldLabel('Damit ist es gelungen', 'Drei bis fünf beobachtbare Merkmale — dieselben, die später bewertet werden.'))
@@ -257,16 +267,16 @@ export function buildHerausforderungVorlage(o: BuildVorlageOpts = {}): Document 
 
   // Seite 5 — Arbeitsfläche
   children.push(pageBreak())
-  children.push(skizzeBox(235, w.arbeitsflaeche.toUpperCase(), AKZENT))
+  children.push(...feldLabel(w.arbeitsflaeche))
+  children.push(...karo(225))
 
   // Seite 6 — Selbstcheck
-  children.push(pageBreak())
-  children.push(...sectionHead('03', w.selbstcheck, AKZENT))
+  children.push(...sectionHead('03', w.selbstcheck, AKZENT, true))
   children.push(lpHinweis('Erst prüfen, ob alles da ist — dann darüber nachdenken, wie es gelaufen ist.'))
   children.push(p('VOLLSTÄNDIGKEIT', { run: { color: AKZENT, bold: true, size: 14 }, spacing: { before: 100, after: 50 } }))
   for (let i = 0; i < 4; i++) children.push(ankreuzLinie())
-  children.push(...feld('Das ist mir gelungen', 14))
-  children.push(...feld('Das würde ich beim nächsten Mal anders machen', 14))
+  children.push(...feldLabel('Das ist mir gelungen'), ...karo(34))
+  children.push(...feldLabel('Das würde ich beim nächsten Mal anders machen'), ...karo(34))
 
   children.push(...taxonomieSeite(k, w))
 
@@ -281,7 +291,7 @@ function rasterZeile(): TableRow {
     children: [
       tcell([...schreibfeld(9)], { width: { size: 40, type: WidthType.PERCENTAGE } }),
       ...RUBRIK_PUNKTE_LABELS.map(() => tcell(
-        p('☐', { run: { size: 22, font: 'Consolas' }, alignment: 'center' as any }),
+        p([kaestchen()], { style: kaestchenStil(22), alignment: 'center' as any }),
         { width: { size: 15, type: WidthType.PERCENTAGE } },
       )),
     ],
@@ -343,24 +353,22 @@ export function buildKompetenznachweisVorlage(o: BuildVorlageOpts = {}): Documen
   children.push(...feld('Rahmen (Zeit · Hilfsmittel · Sozialform)', 12))
 
   // Seite 3 — Raster
-  children.push(pageBreak())
-  children.push(...sectionHead('02', w.knRaster, AKZENT))
+  children.push(...sectionHead('02', w.knRaster, AKZENT, true))
   children.push(lpHinweis(w.knRasterHinweis))
   children.push(...rasterBlock(w.knSuk, 3))
   children.push(...rasterBlock(w.knGes, 3))
 
   // Seite 4 — Rückmeldung
-  children.push(pageBreak())
-  children.push(...sectionHead('03', 'Rückmeldung', AKZENT))
-  children.push(...feld('Das ist gelungen', 30))
-  children.push(...feld('Daran weiterarbeiten', 30))
+  children.push(...sectionHead('03', 'Rückmeldung', AKZENT, true))
+  children.push(...feldLabel('Das ist gelungen'), ...karo(59.5))
+  children.push(...feldLabel('Daran weiterarbeiten'), ...karo(59.5))
   children.push(spacer(120))
   children.push(new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: [new TableRow({
       children: [
-        tcell(p(`Note ${w.knSuk}: ________`, { run: { size: 20, bold: true } }), { width: { size: 50, type: WidthType.PERCENTAGE }, shading: { type: ShadingType.SOLID, color: LIGHT } }),
-        tcell(p(`Note ${w.knGes}: ________`, { run: { size: 20, bold: true } }), { width: { size: 50, type: WidthType.PERCENTAGE }, shading: { type: ShadingType.SOLID, color: LIGHT } }),
+        tcell(p(`Note ${w.knSuk}: ______`, { run: { size: 18, bold: true } }), { width: { size: 50, type: WidthType.PERCENTAGE }, shading: { type: ShadingType.SOLID, color: LIGHT } }),
+        tcell(p(`Note ${w.knGes}: ______`, { run: { size: 18, bold: true } }), { width: { size: 50, type: WidthType.PERCENTAGE }, shading: { type: ShadingType.SOLID, color: LIGHT } }),
       ],
     })],
   }))
@@ -427,21 +435,18 @@ export function buildBegleiterVorlage(o: BuildVorlageOpts = {}): Document {
   children.push(...feld('Material, das bereitliegen muss', 16))
 
   // Seite 3 — Ablauf
-  children.push(pageBreak())
-  children.push(...sectionHead('02', 'Ablauf', AKZENT))
+  children.push(...sectionHead('02', 'Ablauf', AKZENT, true))
   children.push(lpHinweis('Zeilen ergänzen oder löschen: in Word mit Tab am Zeilenende eine neue Zeile anfügen.'))
   children.push(ablaufTabelle(9))
 
   // Seite 4 — Stolpersteine & Differenzierung
-  children.push(pageBreak())
-  children.push(...sectionHead('03', 'Stolpersteine & Differenzierung', AKZENT))
+  children.push(...sectionHead('03', 'Stolpersteine & Differenzierung', AKZENT, true))
   children.push(...feld('Wo es erfahrungsgemäss hakt — und was dann hilft', 50))
   children.push(...feld('Für Lernende, die mehr Unterstützung brauchen', 30))
   children.push(...feld('Für Lernende, die schneller fertig sind', 30))
 
   // Seite 5 — nach dem Unterricht
-  children.push(pageBreak())
-  children.push(...sectionHead('04', 'Nach dem Unterricht', AKZENT))
+  children.push(...sectionHead('04', 'Nach dem Unterricht', AKZENT, true))
   children.push(...feld('Das hat funktioniert', 35))
   children.push(...feld('Das würde ich ändern', 35))
   children.push(...feld('Zeitbedarf tatsächlich', 10))

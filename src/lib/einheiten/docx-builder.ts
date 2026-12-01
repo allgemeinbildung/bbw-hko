@@ -20,12 +20,8 @@ import { RUBRIK_PUNKTE_LABELS, RUBRIK_ANKREUZ_HINWEIS } from './rubrik-skala'
 import {
   A4_W, A4_H, MM, COLOR, BBW_GRUEN, BBW_GRUEN_TINT,
   p, h, sectionHead, badgeRun, spacer, pageBreak, sourceRefRun,
-  tcell, dataTable, schreibfeld, skizzeBox, callout, sectionProps, STILE_EINHEIT,
+  tcell, dataTable, schreibfeld, skizzeBox, callout, sectionProps, STILE_EINHEIT, BOGEN_KOPF,
 } from './docx-primitives'
-import type { SeitenOpts } from './docx-primitives'
-
-/** Kleines Logo (rund 25 mm, wie im HTML) und knappere Ränder — geben der Grundschrift Arial Platz. */
-const BOGEN_KOPF: SeitenOpts = { logo: [96, 37], randOben: 24, randSeite: 18 }
 import { isV42 } from './spuren'
 import { worte } from './v42-profil'
 import { knPersonaFelder, knTexte, werkschauTexte } from './kn-lernende'

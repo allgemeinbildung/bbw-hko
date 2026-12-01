@@ -291,6 +291,9 @@ export interface SeitenOpts {
   balken?: string
 }
 
+/** Kompakter Kopf der Bögen und der Vorlagen: kleineres Logo, schmalere Ränder (Platz für Arial). */
+export const BOGEN_KOPF: SeitenOpts = { logo: [96, 37], randOben: 24, randSeite: 18 }
+
 export function sectionProps(docCode: string, docTitel: string, abteilung: string | undefined, logoPng: ArrayBuffer | Uint8Array | null, opts: SeitenOpts = {}) {
   const [logoB, logoH] = opts.logo ?? [180, 70]
   const headerChildren: Paragraph[] = []

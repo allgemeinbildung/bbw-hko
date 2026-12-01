@@ -9,7 +9,7 @@ import {
   HeadingLevel, AlignmentType, BorderStyle, ShadingType,
   Table, TableRow, TableCell, WidthType, PageNumber,
   ImageRun, LevelFormat, ExternalHyperlink, UnderlineType,
-  Bookmark, InternalHyperlink,
+  Bookmark, InternalHyperlink, CheckBox, LineRuleType,
 } from 'docx'
 
 import type { BegleiterMeta } from './types'
@@ -49,6 +49,11 @@ export const CALLOUT_COLORS: Record<string, { bg: string; bd: string }> = {
   // C10 — teilt den Ton des Erwartungshorizonts: beide sagen, was zählt.
   loesung:            { bg: 'FBE7F1', bd: 'A12061' },
 }
+
+// Nur Schriften, die Windows und Mac mitbringen: eine Webschrift ersetzt Word still
+// durch eine Serifenschrift (Meldung #3, 25.11.2026).
+const SCHRIFT = 'Arial'
+const MONO = 'Consolas'
 
 const POINT = (pt: number) => pt * 2
 const TWIP = (pt: number) => Math.round(pt * 20)
@@ -125,6 +130,22 @@ function decodeEntities(s: string): string {
 }
 function stripTags(s: string): string { return String(s).replace(/<[^>]+>/g, '') }
 
+/** Echtes Word-Ankreuzkästchen — anklickbar, anders als das Zeichen «☐». */
+const kasten = (an = false): any => new CheckBox({ checked: an })
+
+/** Text als Runs; jedes «☐ ☑ ☒» darin wird zum Ankreuzkästchen, am Zeilenanfang auf eigener Zeile. */
+function textRuns(text: string, style: any): any[] {
+  const out: any[] = []
+  const teile = text.split(/([☐☑☒])/)
+  teile.forEach((teil, i) => {
+    if (!teil) return
+    if (!/^[☐☑☒]$/.test(teil)) { out.push(new TextRun({ text: teil, ...style })); return }
+    if (i > 0 && /\n[ \t]*$/.test(teile[i - 1])) out.push(new TextRun({ break: 1 }))
+    out.push(kasten(teil !== '☐'))
+  })
+  return out
+}
+
 function inlineRuns(tokens: any[] | undefined, style: any = {}): (TextRun | ExternalHyperlink)[] {
   const out: (TextRun | ExternalHyperlink)[] = []
   if (!tokens) return out
@@ -132,7 +153,7 @@ function inlineRuns(tokens: any[] | undefined, style: any = {}): (TextRun | Exte
     switch (t.type) {
       case 'text':
         if (t.tokens && t.tokens.length) out.push(...inlineRuns(t.tokens, style))
-        else out.push(new TextRun({ text: decodeEntities(t.text), ...style }))
+        else out.push(...textRuns(decodeEntities(t.text), style))
         break
       case 'escape':
         out.push(new TextRun({ text: t.text, ...style }))
@@ -149,7 +170,7 @@ function inlineRuns(tokens: any[] | undefined, style: any = {}): (TextRun | Exte
       case 'codespan':
         out.push(new TextRun({
           text: decodeEntities(t.text),
-          font: 'JetBrains Mono',
+          font: MONO,
           color: '6A3E00',
           shading: { type: ShadingType.CLEAR, fill: 'F0EEE8', color: 'auto' },
           ...style,
@@ -175,7 +196,7 @@ function inlineRuns(tokens: any[] | undefined, style: any = {}): (TextRun | Exte
         break
       default:
         if (t.tokens) out.push(...inlineRuns(t.tokens, style))
-        else if (t.text) out.push(new TextRun({ text: decodeEntities(t.text), ...style }))
+        else if (t.text) out.push(...textRuns(decodeEntities(t.text), style))
     }
   }
   return out
@@ -186,18 +207,26 @@ function noBorders(overrides: any = {}) {
   return { top: none, bottom: none, left: none, right: none, insideHorizontal: none, insideVertical: none, ...overrides }
 }
 
+/** Abstands- und Trennabsätze: vor einem Seitenumbruch überflüssig (sie erzeugen sonst leere Seiten). */
+const NUR_ABSTAND = new WeakSet<object>()
+function nurAbstand<T extends object>(absatz: T): T { NUR_ABSTAND.add(absatz); return absatz }
+
 function spacer(): Paragraph {
-  return new Paragraph({ spacing: { before: 0, after: 0 }, children: [new TextRun({ text: '', size: POINT(4) })] })
+  return nurAbstand(new Paragraph({ spacing: { before: 0, after: 0 }, children: [new TextRun({ text: '', size: POINT(4) })] }))
+}
+
+function ohneAbstandAmEnde(children: any[]) {
+  while (children.length && NUR_ABSTAND.has(children[children.length - 1])) children.pop()
 }
 
 function headingParagraph(t: any, bookmarkId?: string): Paragraph {
   const level = t.depth as 1 | 2 | 3 | 4
   const map: Record<number, any> = {
-    1: { size: POINT(22), color: C.ink, bold: true, font: 'Source Serif 4', spacing: { before: 0, after: 120 } },
-    2: { size: POINT(18), color: C.ink, bold: true, font: 'Source Serif 4', spacing: { before: 0, after: 160 },
+    1: { size: POINT(22), color: C.ink, bold: true, font: SCHRIFT, spacing: { before: 0, after: 120 } },
+    2: { size: POINT(18), color: C.ink, bold: true, font: SCHRIFT, spacing: { before: 0, after: 160 },
          border: { bottom: { style: BorderStyle.SINGLE, size: 18, color: C.brand, space: 6 } } },
-    3: { size: POINT(13), color: C.ink, bold: true, font: 'Source Serif 4', spacing: { before: 280, after: 80 } },
-    4: { size: POINT(10), color: C.ink2, bold: true, font: 'Source Sans 3', caps: true, spacing: { before: 200, after: 60 } },
+    3: { size: POINT(13), color: C.ink, bold: true, font: SCHRIFT, spacing: { before: 280, after: 80 } },
+    4: { size: POINT(10), color: C.ink2, bold: true, font: SCHRIFT, caps: true, spacing: { before: 200, after: 60 } },
   }
   const cfg = map[level] || map[4]
   const runs = inlineRuns(t.tokens, { bold: cfg.bold, color: cfg.color, font: cfg.font, size: cfg.size, allCaps: cfg.caps })
@@ -230,7 +259,7 @@ function tocBlock(entries: { text: string; id: string }[]): Paragraph[] {
     spacing: { before: 0, after: 120 },
     children: [new TextRun({
       text: 'INHALT', bold: true, color: C.brandDeep, size: POINT(9.5),
-      characterSpacing: 24, font: 'Source Sans 3',
+      characterSpacing: 24, font: SCHRIFT,
     })],
   }))
   entries.forEach((e, i) => {
@@ -240,9 +269,9 @@ function tocBlock(entries: { text: string; id: string }[]): Paragraph[] {
       children: [new InternalHyperlink({
         anchor: e.id,
         children: [
-          new TextRun({ text: `${i + 1}.  `, bold: true, color: C.brandDeep, size: POINT(10.5), font: 'Source Sans 3' }),
+          new TextRun({ text: `${i + 1}.  `, bold: true, color: C.brandDeep, size: POINT(10.5), font: SCHRIFT }),
           new TextRun({
-            text: e.text, color: C.ink, size: POINT(10.5), font: 'Source Sans 3',
+            text: e.text, color: C.ink, size: POINT(10.5), font: SCHRIFT,
             underline: { type: UnderlineType.SINGLE, color: C.line },
           }),
         ],
@@ -314,7 +343,7 @@ function calloutTable(t: any): any[] {
                 spacing: { before: 0, after: 0 },
                 children: [new TextRun({
                   text: labelText.toUpperCase(),
-                  bold: true, size: POINT(10.5), color: 'FFFFFF', font: 'Source Sans 3',
+                  bold: true, size: POINT(10.5), color: 'FFFFFF', font: SCHRIFT,
                   characterSpacing: 16,
                 })],
               })],
@@ -338,7 +367,7 @@ function calloutTable(t: any): any[] {
       spacing: { before: 0, after: 80 },
       children: [new TextRun({
         text: labelText.toUpperCase(),
-        bold: true, size: POINT(9), color: colors.bd, font: 'Source Sans 3',
+        bold: true, size: POINT(9), color: colors.bd, font: SCHRIFT,
         characterSpacing: 12,
       })],
     }),
@@ -376,7 +405,7 @@ function listParagraphs(t: any, depth = 0): any[] {
     }
     let firstLine = inlineRuns(mainTextTokens) as TextRun[]
     if (item.task) {
-      firstLine = [new TextRun({ text: item.checked ? '☒  ' : '☐  ', size: POINT(11) }), ...firstLine]
+      firstLine = [kasten(item.checked), new TextRun({ text: '  ' }), ...firstLine]
     }
     out.push(new Paragraph({
       spacing: { before: 30, after: 30, line: 300 },
@@ -396,7 +425,7 @@ function codeParagraphs(t: any): any[] {
   const lines = String(t.text || '').split(/\r?\n/)
   const innerParas = lines.map((line) => new Paragraph({
     spacing: { before: 0, after: 0, line: 260 },
-    children: [new TextRun({ text: line || ' ', font: 'JetBrains Mono', size: POINT(9.5), color: '2A2A2A' })],
+    children: [new TextRun({ text: line || ' ', font: MONO, size: POINT(9.5), color: '2A2A2A' })],
   }))
   return [
     new Table({
@@ -488,15 +517,18 @@ function blockToParagraphs(token: any): any[] {
     case 'list': return listParagraphs(token)
     case 'code': return codeParagraphs(token)
     case 'hr':
-      return [new Paragraph({
+      return [nurAbstand(new Paragraph({
         spacing: { before: 60, after: 120 },
         border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: C.line, space: 1 } },
         children: [new TextRun({ text: '' })],
-      })]
+      }))]
     case 'table': return tableBlock(token)
     case 'space': return []
-    case 'html':
-      return [new Paragraph({ children: [new TextRun({ text: stripTags(token.text), color: C.muted, size: POINT(10) })] })]
+    case 'html': {
+      // Reine Kommentare (Feldmarken) ergeben keinen Text — und sollen keine Leerzeile setzen.
+      const text = stripTags(token.text).trim()
+      return text ? [new Paragraph({ children: [new TextRun({ text, color: C.muted, size: POINT(10) })] })] : []
+    }
     default:
       if (token.tokens) {
         const out: any[] = []
@@ -514,18 +546,18 @@ function titleBlock(meta: BegleiterMeta): Paragraph[] {
     border: { bottom: { style: BorderStyle.SINGLE, size: 22, color: C.brand, space: 2 } },
     children: [new TextRun({
       text: (meta.kompetenz ? 'KOMPETENZ ' + meta.kompetenz : 'BEGLEITDOKUMENT').toUpperCase(),
-      bold: true, color: C.brandDeep, size: POINT(9.5), characterSpacing: 30, font: 'Source Sans 3',
+      bold: true, color: C.brandDeep, size: POINT(9.5), characterSpacing: 30, font: SCHRIFT,
     })],
   }))
   out.push(new Paragraph({
     heading: HeadingLevel.HEADING_1,
     spacing: { before: 120, after: 80 },
-    children: [new TextRun({ text: meta.titel || 'Begleit-Dokument', bold: true, color: C.ink, size: POINT(22), font: 'Source Serif 4' })],
+    children: [new TextRun({ text: meta.titel || 'Begleit-Dokument', bold: true, color: C.ink, size: POINT(22), font: SCHRIFT })],
   }))
   if (meta.untertitel) {
     out.push(new Paragraph({
       spacing: { before: 0, after: 140 },
-      children: [new TextRun({ text: meta.untertitel, italics: true, color: C.ink2, size: POINT(12), font: 'Source Serif 4' })],
+      children: [new TextRun({ text: meta.untertitel, italics: true, color: C.ink2, size: POINT(12), font: SCHRIFT })],
     }))
   }
   const bits: Array<[string, string]> = []
@@ -557,12 +589,12 @@ function buildHeader(_meta: BegleiterMeta, logoBuffer: ArrayBuffer | Uint8Array 
     ? new Paragraph({
         alignment: AlignmentType.LEFT,
         spacing: { before: 0, after: 0 },
-        children: [new ImageRun({ data: logoBuffer, transformation: { width: 150, height: 57 }, type: 'png' } as any)],
+        children: [new ImageRun({ data: logoBuffer, transformation: { width: 96, height: 37 }, type: 'png' } as any)],
       })
     : new Paragraph({
         alignment: AlignmentType.LEFT,
         spacing: { before: 0, after: 0 },
-        children: [new TextRun({ text: 'BBW · Berufsbildungsschule Winterthur', bold: true, color: C.brandDeep, size: POINT(10), font: 'Source Sans 3' })],
+        children: [new TextRun({ text: 'BBW · Berufsbildungsschule Winterthur', bold: true, color: C.brandDeep, size: POINT(10), font: SCHRIFT })],
       })
   return new Header({
     children: [
@@ -587,7 +619,7 @@ function buildFooter(meta: BegleiterMeta): Footer {
               children: [new Paragraph({
                 alignment: AlignmentType.LEFT,
                 spacing: { before: 0, after: 0 },
-                children: [new TextRun({ text: meta.titel || '', italics: true, color: C.ink2, size: POINT(8.5), font: 'Source Serif 4' })],
+                children: [new TextRun({ text: meta.titel || '', italics: true, color: C.ink2, size: POINT(8.5), font: SCHRIFT })],
               })],
             }),
             new TableCell({
@@ -598,10 +630,10 @@ function buildFooter(meta: BegleiterMeta): Footer {
                 alignment: AlignmentType.RIGHT,
                 spacing: { before: 0, after: 0 },
                 children: [
-                  new TextRun({ text: 'Seite ', color: C.muted, size: POINT(8.5), font: 'Source Sans 3' }),
-                  new TextRun({ children: [PageNumber.CURRENT] as any, color: C.ink2, size: POINT(8.5), font: 'Source Sans 3' }),
-                  new TextRun({ text: ' / ', color: C.muted, size: POINT(8.5), font: 'Source Sans 3' }),
-                  new TextRun({ children: [PageNumber.TOTAL_PAGES] as any, color: C.ink2, size: POINT(8.5), font: 'Source Sans 3' }),
+                  new TextRun({ text: 'Seite ', color: C.muted, size: POINT(8.5), font: SCHRIFT }),
+                  new TextRun({ children: [PageNumber.CURRENT] as any, color: C.ink2, size: POINT(8.5), font: SCHRIFT }),
+                  new TextRun({ text: ' / ', color: C.muted, size: POINT(8.5), font: SCHRIFT }),
+                  new TextRun({ children: [PageNumber.TOTAL_PAGES] as any, color: C.ink2, size: POINT(8.5), font: SCHRIFT }),
                 ],
               })],
             }),
@@ -656,10 +688,16 @@ function buildDocument(raw: string, logoBuffer: ArrayBuffer | Uint8Array | null 
   let chapIdx = 0
   for (const t of tokens) {
     if (t.type === 'heading' && t.depth === 2) {
+      ohneAbstandAmEnde(children)
       children.push(headingParagraph(t, `chap-${chapIdx++}`))
     } else {
       for (const b of blockToParagraphs(t)) children.push(b)
     }
+  }
+  ohneAbstandAmEnde(children)
+  // Word verlangt nach einer Tabelle einen Absatz; flach gehalten, damit er keine leere Seite anhängt.
+  if (children[children.length - 1] instanceof Table) {
+    children.push(new Paragraph({ spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT }, children: [] }))
   }
 
   return new Document({
@@ -668,7 +706,7 @@ function buildDocument(raw: string, logoBuffer: ArrayBuffer | Uint8Array | null 
     description: meta.untertitel || '',
     styles: {
       default: {
-        document: { run: { font: 'Source Sans 3', size: POINT(11), color: C.ink } } as any,
+        document: { run: { font: SCHRIFT, size: POINT(10.5), color: C.ink } } as any,
       },
     },
     numbering: numberingConfig as any,
@@ -676,7 +714,7 @@ function buildDocument(raw: string, logoBuffer: ArrayBuffer | Uint8Array | null 
       properties: {
         page: {
           size: { width: 11906, height: 16838 },
-          margin: { top: 1900, right: 1500, bottom: 1500, left: 1500, header: 720, footer: 720 },
+          margin: { top: 1500, right: 1300, bottom: 1300, left: 1300, header: 567, footer: 567 },
         },
       },
       headers: { default: buildHeader(meta, logoBuffer) },
