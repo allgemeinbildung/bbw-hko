@@ -64,7 +64,7 @@ Bezeichnungen wörtlich wie in `references/sprachmodus-ids.md` (SM1–SM9).
 
 **`modi_pro_heft.A` / `.B`** — die Modi, die das Heft **führt** (E27): die Sprachmodi seiner Kompetenz(en) auf Kompetenz-Ebene (`kompetenzen[].sprachmodi[].modus`), nichts von der Themen-Ebene. Der Wert steht im Bauplan §4 und wird übernommen.
 
-- Ein geführter Rezeptionsmodus hat seine Stelle auf S. 3 an der Quelle des passenden Typs: Text und Grafik → «Rezeption schriftlich und bildlich», Audio → «Rezeption mündlich», Video → «Rezeption audiovisuell». Nennt eine Kompetenz zwei Rezeptionsmodi, werden beide geführt (die Quelle trägt den zuerst genannten, eine Vertiefung den anderen).
+- Ein geführter Rezeptionsmodus hat seine Stelle bei LF3 an der Quelle (Heft 12: S. 5; 8-Seiten-Bestand: S. 3) des passenden Typs: Text und Grafik → «Rezeption schriftlich und bildlich», Audio → «Rezeption mündlich», Video → «Rezeption audiovisuell». Nennt eine Kompetenz zwei Rezeptionsmodi, werden beide geführt (die Quelle trägt den zuerst genannten, eine Vertiefung den anderen).
 - Ein geführter Produktions- oder Interaktionsmodus hat seine Stelle am Handlungsprodukt: Brief, Plakat, Tabelle → «Produktion schriftlich und bildlich»; Statement, Vortrag → «Produktion mündlich»; Gespräch, Diskussion → «Interaktion und Kollaboration mündlich»; analog schriftlich, digital, multimedial.
 - **Geübt, nicht geführt:** Seite 3 übt in jedem Heft Rezeption. Nennt die Kompetenz keinen Rezeptionsmodus, steht der Modus der Quelle **nicht** in `modi_pro_heft` (und nicht in `nrlp.sprachmodi`) und geht nicht in die Formel von `modi_auftrag`. Ein Modus, der nicht in der Kompetenz steht, wird nie geführt.
 - Einen Modus der Kompetenz streicht nur der Bauplan (§4 «gestrichen», §8 Lücke, §9 Ausnahme) — nie diese Phase.
@@ -209,6 +209,18 @@ Jeder Eintrag: `typ`, `label`, `format`, `ablauf`, der Fragenblock, `sk`, `aspek
 
 Werkschau, `ablauf`: «eines ihrer beiden Handlungsprodukte (…)» — in der Klammer die zwei Produkte der Hefte mit den Namen aus dem Bauplan §4, nie aus dem Skelett.
 
+**Nur mit Gegenstück im Heft (R-KN1, R-KN2).** Jede Frage und jede Aufgabe
+der drei Typen verlangt nur, was eine Leitfrage oder ein Schritt in Heft A
+oder B geübt hat: dieselbe Rechnung, dieselbe Form (Brief, Tabelle,
+Statement), dieselben Begriffe. Massstab ist die Tabelle «KN-Anforderung →
+Ort in A/B» des Bauplans (`references/phase-1-bauplan.md` §3.15). Verlangt
+eine Aufgabe etwas ohne Zeile dort, wird die Aufgabe geändert — oder der
+Bauplan bekommt die Zeile und das Heft den Ort, vor Phase 4. Bietet der KN
+ein Fachgespräch an (`fachgespraech` oder Rückfragen), übt mindestens ein
+Heft das Antworten auf Rückfragen (R-KN2; Phase 4 §6). Ein Stufenbegriff der
+Rubrik, den kein Heft übt, wird im Heft als Vorgriff gekennzeichnet (R-KN3,
+`ERR_KOH_KN3`; Phase 4 §7).
+
 `sk` — je Typ höchstens drei, alle aus `sk_pro_situation.A` ∪ `.B`. Fachgespräch und Mini Case: die drei aus `primary`. Werkschau: [5, 6, 10] geschnitten mit A ∪ B, aufgefüllt aus `primary` bis drei. `aspekte` — je Typ die Schlüssel von `aspekte` im Prinzip.
 
 ### 3.4 `sprachmodi` je KN-Typ — aus der Form
@@ -240,7 +252,7 @@ Name von Kriterium 3, Muster «<Adjektiv zum Aspekt>es Prinzip»: Wirtschaft →
 - einen Begriff aus `fall_ausschluss_hefte_und_auftrag` (2.9),
 - ein Fachwort, das nur in einem der zwei Hefte vorkommt.
 
-Die Stufen beschreiben die Leistung, nicht den Stoff: «Fachbegriffe der Einheit korrekt und zur Situation passend verwendet», nicht eine Liste von Begriffen in Klammern. Den Stoff trägt im Heft `indikator_produkt`. Stufe 3 von Kriterium 3 darf «übertragen» heissen: Die Übertragung ist in jedem Heft über den Transfer-Ast des Begriffsnetzes gedeckt (S. 8, Ast «gilt auch bei …», `mindmap_aeste[3]` und `abschluss.loesung.transfer`) — diese Stelle nennt der Bericht als Beleg. Die Ausnahme des Skripts für `stufen` (E8) ist ein Notbehelf der Gold-Einheit, keine Erlaubnis.
+Die Stufen beschreiben die Leistung, nicht den Stoff: «Fachbegriffe der Einheit korrekt und zur Situation passend verwendet», nicht eine Liste von Begriffen in Klammern. Den Stoff trägt im Heft `indikator_produkt`. Stufe 3 von Kriterium 3 darf «übertragen» heissen: Die Übertragung ist in jedem Heft über den Transfer-Ast des Begriffsnetzes gedeckt (Heft 12: S. 11; 8-Seiten-Bestand: S. 8; Ast «gilt auch bei …», `mindmap_aeste[3]` und `abschluss.loesung.transfer`) — diese Stelle nennt der Bericht als Beleg. Die Ausnahme des Skripts für `stufen` (E8) ist ein Notbehelf der Gold-Einheit, keine Erlaubnis.
 
 **Anderes SuK-Kriterium.** Nur wenn der Bauplan es nennt — mit dem neuen Namen **und** dem der beiden festen SuK-Namen, den es ersetzt — und wenn alle drei Bedingungen gelten: (1) es bleibt bei 2 SuK + 2 Ges; (2) das Kriterium ist in jedem der drei KN-Typen beobachtbar, auch im schriftlichen (also «Adressatenbezug» oder «Verständlichkeit», nicht «Gesprächsführung»); (3) es ist im Produkt des Hefts beobachtbar, dem `kn_kriterien_verteilung` es zuteilt. Fehlt eine Bedingung oder die Angabe, was ersetzt wird: feste Namen, Meldung im Bericht. «Position / Werthaltung» und Kriterium 3 werden nie ersetzt.
 
@@ -263,7 +275,7 @@ Bauplan» vermerkt. Ohne Eintrag in §9 schlägt die Zeile fehl.
 3. **Fall-Ausschluss tragfähig:** jeder Begriff ≥ 5 Zeichen, in keinem `konzepte`-Eintrag, in keiner Karte der gewählten Quellen, in keinem Stufentext.
 4. **`modi_kn`** = Vereinigung der `sprachmodi` der drei `kn_typen`, als Menge.
 5. **Abdeckung Modi:** `modi_kn` ist der Gerüst-Wert (2.4). Jeder Modus aus `modi_kn` steht in `modi_pro_heft.A`, `modi_pro_heft.B` oder `modi_auftrag`. Ausnahme nur der Sonderfall «mehr als zwei», und dann steht die Lücke in `modi_auftrag_herleitung` und im Bericht.
-6. **Modi der Hefte:** jedes Element von `modi_pro_heft[L]` steht in den `sprachmodi` einer Kompetenz dieses Hefts (geführt); ein Rezeptionsmodus, den das Heft auf S. 3 nur übt, steht nicht darin; kein Rezeptionsmodus mündlich oder audiovisuell bei einem Heft mit Spur `ohne_medien`.
+6. **Modi der Hefte:** jedes Element von `modi_pro_heft[L]` steht in den `sprachmodi` einer Kompetenz dieses Hefts (geführt); ein Rezeptionsmodus, den das Heft bei LF3 nur übt, steht nicht darin; kein Rezeptionsmodus mündlich oder audiovisuell bei einem Heft mit Spur `ohne_medien`.
 7. **Abdeckung SK:** Jede SK aus `primary` steht im `sk` mindestens eines KN-Typs; jedes `sk` eines Typs ⊆ A ∪ B; jede Nummer in `sk_pro_situation` gehört zu den SK des Themas (oder ist in Bauplan §9 als Ausnahme genannt); A und B haben mindestens eine SK gemeinsam.
 8. **Spannungen:** `aktivierte_trade_offs` ≥ 2, jeder Eintrag zeichengleich in `trade_off_raum`; `mehrdeutigkeits_pflicht` = `verbindlich`.
 9. **Rubrik:** vier Kriterien, 2 + 2, je vier Stufen ≤ 120 Zeichen; die Namen sind genau die vier aus `kn_kriterien_verteilung`; je Heft 1 SuK + 1 Ges.
@@ -271,5 +283,6 @@ Bauplan» vermerkt. Ohne Eintrag in §9 schlägt die Zeile fehl.
 11. **Wortzahl** der Szene ≤ 120, letzter Satz = `leitfrage`, Ich-Form, kein «du», kein Eszett, echte Umlaute.
 12. **Gold-Probe:** Kein Satz, kein Beispiel, keine Zahl, kein Produktname der Gold-Einheit steht in einer der zwei Dateien; gleich sein dürfen nur Schlüssel und Konstanten der Skelette.
 13. **Schlüsselmenge:** beide Dateien haben genau die Schlüssel ihres Skeletts.
+14. **Gegenstück im Heft (R-KN1, R-KN2):** jede Frage und Aufgabe der drei `kn_typen` hat eine Zeile «geübt» in der Tabelle «KN-Anforderung → Ort in A/B» des Bauplans; bietet ein Typ ein Fachgespräch an, steht dort eine Zeile «Antworten auf Rückfragen» mit Ort. Jeder Stufenbegriff ohne Ort ist als «Vorgriff» geführt.
 
 Schlägt eine Zeile fehl, wird die Datei korrigiert und die ganze Liste erneut durchlaufen. Erst danach beginnt Phase 4.

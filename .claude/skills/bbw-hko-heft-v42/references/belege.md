@@ -100,14 +100,14 @@ mit Pfad, Heft, Spur, Art, Text und Hash; die Zahl je Einheit zeigt
 
 | Wo | Felder | Körnung |
 |---|---|---|
-| `leitfragen[LF1]`, `[LF2]` (Kern) und `spuren.<spur>.leitfragen[LF3]`, `[LF4]` | `loesung.kern` · `loesung.zeilen[i]` · `loesung.raster_zeilen[i]` · `loesung.befund` · `loesung.erwartungshorizont.gut_wenn` · `.beispiel_pol_1` · `.beispiel_pol_2` · `.nicht_tragfaehig` | jede Lösungszeile und jede Rasterzeile ein Feld; `gut_wenn` als Ganzes |
+| `leitfragen[LF1]`, `[LF2]` (Kern) und `spuren.<spur>.leitfragen[LF3]`, `[LF4]` | `loesung.kern` · `loesung.zeilen[i]` · `loesung.raster_zeilen[i]` und `loesung.befund` (nur 8-Seiten-Bestand; im Heft 12 entfallen sie, LF3 hat die Zeilen `a)`, `b)`, `c) Beispiel`, `Gut, wenn`) · `loesung.erwartungshorizont.gut_wenn` · `.beispiel_pol_1` · `.beispiel_pol_2` · `.nicht_tragfaehig` | jede Lösungszeile und jede Rasterzeile ein Feld; `gut_wenn` als Ganzes |
 | `spuren.<spur>.kasten_s4` | `loesung_zeilen[i]` (Denkhilfe) | jede Zeile |
 | `spuren.<spur>.quellen[i]` | `erwartung` (Vertiefung) | je Vertiefung |
 | `handlungsprodukt.loesungsbild` | `hinweis` · `bloecke[i]` | je Block (Titel und alle Einträge) |
 | `abschluss.loesung` | `verbindungen[i]` · `transfer` · `eigene_knoten.<spur>` · `quercheck[i]` · `mitnahme` | jede Verbindung, jede Quer-Check-Antwort; Listen als Ganzes |
 | `set.json › gemeinsamer_auftrag.erwartungshorizont` | `gut_wenn` · `tragfaehig` · `nicht_tragfaehig` | Auftragsbogen |
 
-Kein Lösungsfeld: Fragen, Rasterspalten, Beispielbild (neutraler Fall, im
+Kein Lösungsfeld: Fragen (auch `anlass`, `fragen`, `bruecke`, `woerter_lf1`, `woerter_quelle`, `karten`), Rasterspalten (Bestand), Beispielbild (neutraler Fall, im
 Heft), Methodenkarten, Glossar, `kn.json` (führt keine Lösung), `begleiter.md`
 (seine Lösungsstellen füllt das Marker-Skript aus diesen Feldern), Titel und
 Legende des Lösungsbilds, `quelle_ref`, `quelle_stand`.
@@ -299,7 +299,7 @@ Audit»; E38.)
   (wie der Wert im Text steht, wenn es abweicht) und `abgeleitet_aus` (die
   Rechnung, wenn der Wert aus anderen Fallzahlen folgt).
 - `ausgeschlossen[]`: `was` · `werte[]` · wahlweise `grund` — was die Situation
-  ausschliesst (ein Wochentag, ein Datum). Das Beispiel auf S. 6, das
+  ausschliesst (ein Wochentag, ein Datum). Das Beispielbild (Heft 12: S. 8; Bestand: S. 6), das
   Lösungsbild und die Lösungen dürfen es nicht als möglich zeigen.
 - je Fall `geschrieben_am` und `von`.
 
@@ -478,10 +478,12 @@ Schlusszeile lautet dann nicht «GRUEN», und unter `--cloud` ist es ein Fehler.
   Einsatz der nächsten Zeile, ± 3 s); bei einer Spanne muss ein Anker in ihr
   beginnen. Jede genannte Marke braucht einen Beleg — die Hauptzeile oder
   `weitere_belege`.
-- *Seite.* Nennt die Lösung «Kap. x.y, S. n» oder «S. n» über 8, muss ein
-  Beleg mit `herkunft: lehrmittel` auf dieser Seite (im Bereich) stehen, und
-  kein Beleg ausserhalb der genannten Seiten. «S. 1» bis «S. 8» ohne Kapitel
-  sind Heftseiten.
+- *Seite.* Nennt die Lösung «Kap. x.y, S. n» oder «S. n» über der Heftlänge
+  (Heft 12: 12; Bestand und EBA: 8), muss ein Beleg mit `herkunft: lehrmittel`
+  auf dieser Seite (im Bereich) stehen, und kein Beleg ausserhalb der genannten
+  Seiten. «S. 1» bis «S. 12» (Bestand: «S. 8») ohne Kapitel sind Heftseiten.
+  In der Spur ohne Medien von Heft 12 ist die Fundstelle jeder LF3-Lösungszeile
+  eine Lehrmittelseite (O7) — sie wird wie jede Lehrmittelseite belegt.
 - *Absatz.* «Abs. n» meint den Absatz der Quelle. «S. 62, Absatz 2» meint
   einen Absatz der Lehrmittelseite; geprüft wird dort nur die Seite.
   «Art. … Abs. …» ist Gesetz und kein Zeiger.
@@ -501,12 +503,18 @@ Schlusszeile lautet dann nicht «GRUEN», und unter `--cloud` ist es ein Fehler.
   Lösungsbild und Lösungen nicht als möglich (ein Satz mit «nicht», «kein»,
   «ausser» zählt nicht).
 - *Seitenzeiger.* Welches Feld auf welcher Heftseite steht, ist am Renderer
-  abgelesen (feste Folge Seite 1 bis 8; `ELEMENT_SEITEN` in
-  `scripts/lib/pruefung.mjs`): Situation 1 · LF1, LF2 2 · LF3, Raster 3 · LF4,
+  abgelesen. Heft 12 (`ELEMENT_SEITEN_12`, `seiteVonFeld12` in
+  `scripts/lib/pruefung.mjs`): Situation 1 · Mein Ziel 2 · LF1 3 · LF2 4 ·
+  LF3, Quelle bzw. Lehrmittel-Abschnitt 5–6 · LF4, Denkhilfe, Vertiefung 7 ·
+  «Das geben Sie ab», Beispiel 8 · Arbeitsfläche 9 · Kriterien, Checkliste 10
+  (und 12) · Begriffsnetz, Glossar 11 · Quer-Check, Rückblick 12; Karten unter
+  LF1–LF4 und der Arbeitsfläche. Die Schritte tragen ihre Fundstelle
+  (`schritte[].fundstelle`, Spur: `fundstellen`). 8-Seiten-Bestand
+  (`ELEMENT_SEITEN`): Situation 1 · LF1, LF2 2 · LF3, Raster 3 · LF4,
   Denkhilfe, Vertiefung 4 · «Das geben Sie ab», Kriterien 5 · Methoden,
   Beispiel 6 · Arbeitsfläche 7 · Checkliste, Begriffsnetz, Glossar,
   Quer-Check 8. Geprüft wird ein Verweis, der das Element unmittelbar vor der
-  Seite nennt («Checkliste (S. 8)», «Raster auf S. 3»).
+  Seite nennt («Checkliste (S. 10)», «Glossar auf S. 11»).
 
 Die Bibliotheken dazu: `scripts/lib/pruefung.mjs` (Aufruf, Einheit laden,
 Schwere, Bericht, Textfelder, Seiten, Marken), `scripts/lib/aussagen.mjs`

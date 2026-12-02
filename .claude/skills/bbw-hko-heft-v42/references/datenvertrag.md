@@ -11,7 +11,7 @@ muss. Grundlage sind die Gold-Einheit
 Prüfskripte. **Der Vertrag ist eingefroren: Es gibt genau die Felder, die hier
 stehen. Kein neues Feld, kein umbenanntes, keine andere Form.**
 
-Die Abschnitte 2–8 führen jedes Feld der Gold-Dateien und kein anderes. Was
+Die Abschnitte 2–8 führen jedes Feld der Gold-Dateien in der **8-Seiten-Form** (Bestand ohne `heft_form`, und EBA immer) und kein anderes. **Neue EFZ-Hefte entstehen in der 12-Seiten-Form** (`heft_form: "12"`, Seitenplan Fassung 4): Sie steht in Abschnitt 13 und geht den Abschnitten 2–4 vor, wo diese etwas anderes sagen. Was dort zu `raster`, Beispielzeile, `raster_zeilen` und `befund` steht, ist Abgrenzung zum 8-Seiten-Bestand und gilt für Heft 12 in keiner Spur. Was
 nach der Gold-Einheit durch einen Entscheid dazugekommen ist und in Gold nicht
 vorkommt (E25, E26), steht in Abschnitt 12.
 
@@ -170,10 +170,10 @@ unter `spuren` (Abschnitte 3 und 4).
 | `abschluss.loesung` | object | Mögliche Lösung der Seite 8, nur LP. | GENERIERT Phase 6 | `ERR_V42_LOESUNG`: muss vorhanden sein |
 | `abschluss.loesung.verbindungen` · `abschluss.loesung.verbindungen[].von` · `abschluss.loesung.verbindungen[].nach` · `abschluss.loesung.verbindungen[].text` | object[≥ 5] · string × 3 | Beschriftete Verbindungen. `von` und `nach` sind je ein Knoten aus `mindmap_aeste[].punkte` oder der Titel des Transfer-Asts; mindestens eine Verbindung führt zum Transfer-Ast. Begriffe aus `eigene_knoten` sind keine zulässigen Enden. | GENERIERT Phase 6 | `ERR_V42_LOESUNG` |
 | `abschluss.loesung.transfer` | string | Eintrag für das Feld «gilt auch bei …». | GENERIERT Phase 6 | `ERR_V42_LOESUNG`: nicht leer |
-| `abschluss.loesung.eigene_knoten` · `abschluss.loesung.eigene_knoten.ohne_medien` · `abschluss.loesung.eigene_knoten.mit_medien` | object · string[2] · string[2] | Begriffe für die zwei leeren Knoten «aus meinem Raster», je Spur. Je vorhandene Spur ein Schlüssel mit genau zwei Begriffen. | GENERIERT Phase 6 ← Raster der Spur | `ERR_V42_LOESUNG`: genau 2 je vorhandene Spur |
+| `abschluss.loesung.eigene_knoten` · `abschluss.loesung.eigene_knoten.ohne_medien` · `abschluss.loesung.eigene_knoten.mit_medien` | object · string[2] · string[2] | Begriffe für die zwei leeren Knoten «aus LF3» (Bestand: «aus meinem Raster»), je Spur. Je vorhandene Spur ein Schlüssel mit genau zwei Begriffen. | GENERIERT Phase 6 ← LF3-Lösung der Spur | `ERR_V42_LOESUNG`: genau 2 je vorhandene Spur |
 | `abschluss.loesung.quercheck` | string[2] | Antworten auf die Quer-Check-Fragen, gleiche Reihenfolge. | GENERIERT Phase 6 | `ERR_V42_LOESUNG`: so viele wie Fragen |
 | `abschluss.loesung.mitnahme` | string[3] | Mögliche Einträge zu den drei Zeilen. | GENERIERT Phase 6 | `ERR_V42_LOESUNG`: so viele wie Zeilen |
-| `bewertungsraster` · `bewertungsraster[].produkt` · `bewertungsraster[].vollstaendig_wenn` | object[4] · string · string[0–3] | Checkliste «vollständig, wenn …». Vier Zeilen: Leitfragen, Quelle, das Produkt, Abschluss. Jeder Punkt in beiden Spuren wahr. Kein Gewicht, keine Note. | KONSTANT `produkt`: `Leitfragen`, `Quelle`, (Produktname GENERIERT), `Abschluss`; KONSTANT die drei Punkte von «Abschluss» und die Punkte 2 und 3 von «Quelle» (Skelett) · Rest GENERIERT Phase 6 | `ERR_V42_BUDGET` genau 4 Zeilen · ≤ 3 Punkte · je ≤ 70 · `ERR_QUERVERWEIS_ALS_BEDINGUNG` |
+| `bewertungsraster` · `bewertungsraster[].produkt` · `bewertungsraster[].vollstaendig_wenn` | object[4] · string · string[0–3] | Checkliste «vollständig, wenn …». Vier Zeilen: Leitfragen, Quelle, das Produkt, Abschluss. Jeder Punkt in beiden Spuren wahr. Kein Gewicht, keine Note. | KONSTANT `produkt`: `Leitfragen`, `Quelle`, (Produktname GENERIERT), `Abschluss`; KONSTANT die drei Punkte von «Abschluss» und die Punkte 1 und 3 von «Quelle» (Skelett; Heft 12: «LF3: Fragen a) bis c) beantwortet», «LF3 c): in ganzen Sätzen»; Bestand: Punkte 2 und 3 mit Rasterbezug) · Rest GENERIERT Phase 6 | `ERR_V42_BUDGET` genau 4 Zeilen · ≤ 3 Punkte · je ≤ 70 · `ERR_QUERVERWEIS_ALS_BEDINGUNG` |
 
 ### 2.7 Lösungsbild und die zwei Formen des Produktbilds
 
@@ -213,6 +213,13 @@ Kürze:
 | Tabelle | `kopf`, `zeilen` | mehrere gleichartige Zeilen mit Werten in festen Spalten |
 | Fliesstext (E26) | `text` | Brief, Statement, Kommentar, Leserbrief |
 | Wechselrede (E26) | `wechsel` | Gespräch, Diskussion, Interview |
+| Landkarte (02.12.2026) | `netz` | Bedürfnis-, Akteur-, Begriffslandkarte: Zentrum, Knoten links/rechts, beschriftete Linien |
+| Balken (02.12.2026) | `balken` | Budget, Vergleich von Beträgen: Posten mit Betrag, Gruppen, gerechneter Saldo |
+| Waage (02.12.2026) | `waage` | Abwägung, Entscheid: zwei Seiten mit Gewichten 1–3, Entscheid |
+| Ablauf (02.12.2026) | `ablauf` | Plan, Zeitstrahl, Vorgehen: Schritte mit Zeit und Marke |
+
+Die vier grafischen Arten zeichnet der Renderer (HTML als SVG, Word als Tabelle);
+Datenformat, Grenzen und Regeln stehen in `references/produktbild.md`.
 
 Das Skelett führt nur die Listenform; wer eine andere Art braucht, ersetzt in
 dem einen Block `eintraege`. Beispielbild und Lösungsbild eines Hefts haben
@@ -229,6 +236,8 @@ denselben Aufbau: gleiche Blocktitel, gleiche Legende, je Block dieselbe Art.
 | `spuren` | object | Die Spuren des Hefts: `ohne_medien` und/oder `mit_medien`. Eine Spur fehlt, wenn sie nicht zulässig ist oder ihre Voraussetzung fehlt. | — | `ERR_V42_R4`: mindestens eine Spur |
 
 ## 3. spuren.ohne_medien
+
+> **8-Seiten-Bestand und EBA.** Für Heft 12 gilt Abschnitt 13.2 und 13.4: kein Raster, keine Beispielzeile.
 
 Lehrmittel-Abschnitt statt Medium, dafür mehr Gerüst: Beispielzeile im Raster,
 Denkhilfe zu LF4. Die Spur gibt es nicht, wenn das Heft Rezeption mündlich
@@ -271,7 +280,9 @@ oder audiovisuell verlangt (`ERR_V42_R4`). Sie hat keine `quellen`
 
 ## 4. spuren.mit_medien
 
-Eine Quelle mit Raster, bis zu zwei Vertiefungen. Die Spur gibt es nur, wenn
+> **8-Seiten-Bestand.** Für Heft 12 gilt Abschnitt 13.2 und 13.3: LF3 in Fragenform, kein Raster, auch nicht in `quellen[0]`.
+
+Eine Quelle (`rolle: "pflicht"`), bis zu zwei Vertiefungen. Die Spur gibt es nur, wenn
 für die Quelle Karte **und** Volltext im Archiv vorliegen. Im Heft heisst die
 Quelle «Quelle»; `rolle: "pflicht"` ist nur der interne Wert (E16).
 
@@ -324,14 +335,14 @@ Quelle «Quelle»; `rolle: "pflicht"` ist nur der interne Wert (E16).
 | `status` | string | Sichtbarkeit: nur KT1. Der Index-Builder kennt `entwurf`, `publiziert` und `archiviert` (abgelöste Einheit, E37) und bricht bei jedem anderen Wert ab. | KONSTANT `entwurf` | `ERR_V42_STATUS` · `ERR_STATUS_UNBEKANNT` · `ERR_STATUS_NICHT_ENTWURF` |
 | `prinzip_ref` · `kn_ref` | string `<ordner>_prinzip` · `<ordner>_kn` | Verweise. | ABGELEITET ← Ordner | — |
 | `herausforderungen` | string[2] | IDs der zwei Hefte. | ABGELEITET ← Ordner | — |
-| `wochenplan` · `wochenplan[].woche` · `wochenplan[].lektionen` · `wochenplan[].inhalt` | object[4] · number · number · string | Vorschlag für die Lehrperson: zwölf Lektionen über vier Wochen. Erscheint nie im Heft. | KONSTANT (Skelett): 1 · 3 · `Heft A` / 2 · 3 · `Heft B` / 3 · 3 · `Gemeinsamer Auftrag (2) + Rückmeldung (1)` / 4 · 3 · `KN (2) + Puffer (1)` | — |
+| `wochenplan` · `wochenplan[].woche` · `wochenplan[].lektionen` · `wochenplan[].inhalt` | object[4] · number · number · string | Vorschlag für die Lehrperson: zwölf Lektionen über vier Wochen — im Heft 12 der untere Wert (drei Lektionen je Heft; bis fünf möglich, Entscheid Pietro 02.12.2026, phase-8-begleiter.md §2.0). Erscheint nie im Heft. | KONSTANT (Skelett): 1 · 3 · `Heft A` / 2 · 3 · `Heft B` / 3 · 3 · `Gemeinsamer Auftrag (2) + Rückmeldung (1)` / 4 · 3 · `KN (2) + Puffer (1)` | — |
 | `konzept_progression` · `konzept_progression[].position` · `konzept_progression[].herausforderung` · `konzept_progression[].konzept` | object[2] · number · string · string | Kernkonzept je Heft, in der Reihenfolge A, B. `konzept` = `prinzip_handoff.kernkonzept` des Hefts. | KONSTANT `position` 1, 2 · ID ABGELEITET · Konzept GENERIERT Phase 7 | — |
 | `glossar` | object[] | Glossar der Einheit, je Heft. Speist das Glossar auf Seite 8 des Hefts. | GENERIERT Phase 7 | `ERR_V42_GLOSSAR`: je Heft mindestens ein Eintrag · `ERR_V42_R9_FALL` |
 | `glossar[].begriff` | string | Der Begriff. Einträge ohne `spur` sind genau die Knoten in `mindmap_aeste[].punkte` des Hefts, gleiche Schreibweise. | GENERIERT Phase 7 ← Phase 6 | `ERR_V42_BUDGET` ≤ 25 · `ERR_V42_GLOSSAR` |
 | `glossar[].definition` | string | Erklärung in eigenen Worten; nichts, was nicht im Lehrmittel oder in der Quelle steht. | GENERIERT Phase 7 | `ERR_V42_BUDGET` ≤ 90 |
 | `glossar[].herkunft` | string `lehrmittel` · `heft` · `quelle` | Woher der Begriff stammt. `lehrmittel` gilt auch, wenn der Begriff in einem Lehrmittelkapitel ausserhalb der Heft-Kapitel belegt ist (Kapitel und Seite in den Bericht). | GENERIERT Phase 7 | — |
 | `glossar[].heft` | string `A` oder `B` | Zu welchem Heft der Eintrag gehört. | GENERIERT Phase 7 | `ERR_V42_GLOSSAR` |
-| `glossar[].spur` | string `ohne_medien` oder `mit_medien` | Nur bei Begriffen, die allein aus dem Raster einer Spur stammen. Fehlt der Schlüssel, gilt der Eintrag in beiden Spuren. | GENERIERT Phase 7 | `ERR_V42_BUDGET`: je Heft und Spur ≤ 2 |
+| `glossar[].spur` | string `ohne_medien` oder `mit_medien` | Nur bei Begriffen, die allein aus LF3 einer Spur stammen (Bestand: aus ihrem Raster). Fehlt der Schlüssel, gilt der Eintrag in beiden Spuren. | GENERIERT Phase 7 | `ERR_V42_BUDGET`: je Heft und Spur ≤ 2 |
 | `spur` | string | Welche Spur die Einheit zeigt; `wahl` = beide werden exportiert, die Lehrperson schaltet um. | KONSTANT `wahl` | — |
 | `gemeinsamer_auftrag` | object | Auftragsbogen (vier Seiten), in beiden Spuren identisch, braucht kein Medium. | GENERIERT Phase 7 | `ERR_V42_R8`: muss vorhanden sein |
 | `gemeinsamer_auftrag.titel` | string | Titel. | GENERIERT Phase 7 | `ERR_V42_R9` · `ERR_V42_R9_FALL` |
@@ -508,8 +519,8 @@ tragen `verortung.von`, `verortung.bis` und `dauer_sek`, SRF-Beiträge dazu
 | Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
 |---|---|---|---|---|
 | `id` | string | Gleich wie der Dateiname ohne `.json`. | ABGELEITET ← `references/ableitungsregeln.md` | `ERR_V42_KARTE_PFLICHTFELD` |
-| `typ` | string | Für die Quelle mit Raster (und ihre Ersatzquelle): `artikel`, `grafik`, `datensatz`, `video`, `audio` oder `rechtstext`. `webseite` nur für eine Vertiefung. | GENERIERT Phase Q | `ERR_V42_KARTE_PFLICHTFELD` · `ERR_V42_R2_LAENGE`, wenn eine Karte mit anderem Typ als Quelle mit Raster eingesetzt ist |
-| `titel` | string | Titel, wie er im Heft gedruckt wird. | GENERIERT Phase Q | `ERR_V42_BUDGET` ≤ 80, als Vertiefung ≤ 70 · Kurzeintrag «Titel · Herausgeber, Datum» ≤ 100 (Quelle mit Raster) |
+| `typ` | string | Für die Quelle (`rolle: "pflicht"`) (und ihre Ersatzquelle): `artikel`, `grafik`, `datensatz`, `video`, `audio` oder `rechtstext`. `webseite` nur für eine Vertiefung. | GENERIERT Phase Q | `ERR_V42_KARTE_PFLICHTFELD` · `ERR_V42_R2_LAENGE`, wenn eine Karte mit anderem Typ als Quelle (`rolle: "pflicht"`) eingesetzt ist |
+| `titel` | string | Titel, wie er im Heft gedruckt wird. | GENERIERT Phase Q | `ERR_V42_BUDGET` ≤ 80, als Vertiefung ≤ 70 · Kurzeintrag «Titel · Herausgeber, Datum» ≤ 100 (Quelle (`rolle: "pflicht"`)) |
 | `titel_original` | string | Wörtlicher Titel der Quelle; nur wenn `titel` für den Druck gekürzt ist. | GENERIERT Phase Q | `ERR_V42_R10_VOLLTEXT` ≤ 400 |
 | `herausgeber` | string | Wer publiziert hat. | GENERIERT Phase Q | `ERR_V42_BUDGET`: mit `datum` zusammen ≤ 40 |
 | `datum` | string | Publikationsdatum `JJJJ-MM-TT`; `JJJJ-MM` oder `JJJJ`, wenn die Quelle nicht mehr nennt; `o. D.`, wenn sie keines trägt. | GENERIERT Phase Q | `ERR_V42_KARTE_PFLICHTFELD`: nicht leer |
@@ -517,12 +528,12 @@ tragen `verortung.von`, `verortung.bis` und `dauer_sek`, SRF-Beiträge dazu
 | `urn` | string | SRF: URN des Beitrags. | GENERIERT Phase Q | — |
 | `sprachmodus` | string | Rezeptionsmodus der Quelle, wörtlich wie im Datensatz. | GENERIERT Phase Q | `ERR_V42_ERSATZ` (siehe `ersatz_ref`) |
 | `verortung` · `verortung.absaetze` · `verortung.von` · `verortung.bis` | object · string · string `mm:ss` × 2 | Welcher Ausschnitt gilt. Massgebend für den Fall-Ausschluss ist dieser Ausschnitt (E11). | GENERIERT Phase Q | `ERR_V42_BUDGET`: gedruckt (`absaetze` bzw. «von–bis») ≤ 40 |
-| `dauer_sek` | number | Länge des Ausschnitts, gemessen. Audio und Video. | GENERIERT Phase Q | `ERR_V42_R2_LAENGE`: Quelle mit Raster ≤ 240, Vertiefung ≤ 360; muss eine Zahl sein |
-| `woerter` | number | Wörter des Ausschnitts, gezählt. Text und Grafik. | GENERIERT Phase Q | `ERR_V42_R2_LAENGE`: Artikel ≤ 450, Grafik und Datensatz ≤ 250 (Quelle mit Raster); muss eine Zahl sein |
+| `dauer_sek` | number | Länge des Ausschnitts, gemessen. Audio und Video. | GENERIERT Phase Q | `ERR_V42_R2_LAENGE`: Quelle (`rolle: "pflicht"`) ≤ 240, Vertiefung ≤ 360; muss eine Zahl sein |
+| `woerter` | number | Wörter des Ausschnitts, gezählt. Text und Grafik. | GENERIERT Phase Q | `ERR_V42_R2_LAENGE`: Artikel ≤ 450, Grafik und Datensatz ≤ 250 (Quelle (`rolle: "pflicht"`)); muss eine Zahl sein |
 | `kurzbeschrieb` | string | Was die Quelle zeigt, in eigenen Worten. | GENERIERT Phase Q | `ERR_V42_BUDGET` ≤ 180 · `ERR_V42_KARTE_PFLICHTFELD` |
 | `sachlage_geprueft` | string `JJJJ-MM-TT` | Tag, an dem Abruf, Titel, Datum und Sachlage geprüft wurden. | GENERIERT Phase Q | `ERR_V42_KARTE_PFLICHTFELD` |
 | `archiv_ref` | string `<id>/gewaehlt` | Ordner im privaten Archiv. Nie ein Volltext. | ABGELEITET ← `references/ableitungsregeln.md` | — |
-| `ersatz_ref` | string oder `null` | ID der Ersatzquelle. Nur gültig mit gleichem Auftrag und gleichem Raster; die Ersatzkarte erbt Rolle und Längengrenzen. `null`, wenn es keine gibt. | ABGELEITET | `ERR_V42_ERSATZ`: Karte vorhanden, kein Kreis, gleicher `typ` oder gleicher `sprachmodus` |
+| `ersatz_ref` | string oder `null` | ID der Ersatzquelle. Nur gültig mit gleichem Auftrag und gleichen Fragen (Bestand: gleichem Raster); die Ersatzkarte erbt Rolle und Längengrenzen. `null`, wenn es keine gibt. | ABGELEITET | `ERR_V42_ERSATZ`: Karte vorhanden, kein Kreis, gleicher `typ` oder gleicher `sprachmodus` |
 | `lizenz_hinweis` | string | Was aus der Quelle im Repo steht (nur der Link) und was sonst zu Rechten oder Prüfung gilt. | GENERIERT Phase Q | — |
 | `konstruiert` | boolean | Fallmaterial wäre `true`; in der Kartei immer `false`. | KONSTANT `false` | `ERR_V42_KARTE_PFLICHTFELD` |
 
@@ -543,11 +554,11 @@ Stellen ist er überholt:
 | §3, §8: «Ihre Woche», Lektionen und Minuten im Heft | «Übersicht» in drei Teilen; `wochen_plan[].label` = «Teil 1–3»; im Heft keine Woche, keine Lektion, keine Minute. Der Zeitplan steht nur als Vorschlag im Begleiter und in `set.wochenplan`. | E17 |
 | §6.3: «Mitnahme in den gemeinsamen Auftrag» | Seite 8 heisst «Das nehme ich mit»; das Heft verweist nicht auf den Auftrag. Dafür nennt der Auftragsbogen in `gemeinsamer_auftrag.heft_bezug`, was er aus den Heften braucht. | E17 |
 | — (neu) | `handlungsprodukt.beispielbild` (im Heft, Seite 6) und `handlungsprodukt.loesungsbild` (nur LP). | E17 |
-| §6.2, §3.1: Mindmap mit 3 Punkten je Ast | Begriffsnetz: bis 5 Punkte je Ast, höchstens 10 im Heft; jeder Punkt ist ein Glossarbegriff des Hefts; zwei leere Knoten «aus meinem Raster». | E17 |
+| §6.2, §3.1: Mindmap mit 3 Punkten je Ast | Begriffsnetz: bis 5 Punkte je Ast, höchstens 10 im Heft; jeder Punkt ist ein Glossarbegriff des Hefts; zwei leere Knoten «aus LF3» (Bestand: «aus meinem Raster»). | E17 |
 | §7.5, §11.2: Glossar der Einheit auf Seite A3 des Auftragsbogens | Kein Glossar auf dem Bogen. `set.glossar` trägt `heft` und neu `spur` und speist Seite 8 des Hefts. | E17 |
 | §2: «Stufe» 1–4 | «Punkte» 0–3 in Heft, Auftragsbogen, KN und Begleiter. Das Feld heisst weiter `stufen`. | E17 |
 | §7.5: Seite A4 «Rückmeldung», Spalten «Selbst» und «LP», «Bis zum KN verbessere ich …» | Seite A4 «Selbsteinschätzung», Spalten «Selbst» und «Fremd»; der Bogen schreibt der Lehrperson nichts vor und nennt weder KN noch Note. | E18 |
-| §11.1: Lösung = `kern`, `zeilen`, `erwartungshorizont` | Dazu `raster_zeilen` und `befund` (LF3), `kasten_s4.loesung_zeilen`, `quellen[].erwartung`, `abschluss.loesung`. Ohne sie ist das Tor rot (`ERR_V42_LOESUNG`). | E19 |
+| §11.1: Lösung = `kern`, `zeilen`, `erwartungshorizont` | Dazu `raster_zeilen` und `befund` (LF3, nur Bestand; Heft 12: Zeilen a) bis «Gut, wenn», §13), `kasten_s4.loesung_zeilen`, `quellen[].erwartung`, `abschluss.loesung`. Ohne sie ist das Tor rot (`ERR_V42_LOESUNG`). | E19 |
 | §9.1 mit `check-einheiten`: Schritt 05 als Kontrollschritt | Schritt 05 darf ein Produktschritt sein; die Kontrolle leisten die Feedback-Kriterien. | E12 |
 | §4.4: Wort «Spur» | Gehört der Lehrperson. In keinem Text für Lernende. | E15 |
 
@@ -752,3 +763,89 @@ keine Zahl aus dem Gedächtnis. Gemischte Blätter (Fliesstext oder Wechselrede
 neben Tabelle oder Liste) sind nicht abgetastet — dort entscheidet
 `messen-v42.mjs` (`references/phase-9-tor.md`).
 
+
+## 13. Heft 12 (`heft_form: "12"`) — Seitenplan Fassung 4
+
+Plan und Gründe: `docs/heft-12/PROJEKT.md` (§1 Seitenplan, §2 Spur ohne Medien
+O1–O10). Alles hier ist **additiv**: Ein Heft ohne `heft_form` bleibt beim
+8-Seiten-Plan der Abschnitte 2–4, EBA bleibt immer dort. Mit `heft_form: "12"`
+gelten die Abschnitte 2–4 weiter, mit den Abweichungen unten; wo eine Zeile
+dort `raster`, `beispielzeile`, `raster_zeilen`, `befund` oder
+`hko-quelle-raster` verlangt, gilt sie für Heft 12 **nicht**.
+Die Codes stehen in `scripts/check-v42.mjs` (Budgets über `ERR_V42_BUDGET`), `scripts/check-zeiger.mjs` und `scripts/check-kohaerenz.mjs`; Seitenzahl und Überlauf misst `scripts/messen-v42.mjs` (12 Seiten je Heft und Spur).
+
+### 13.1 Kern (`herausforderung_A/B.json`)
+
+| Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
+|---|---|---|---|---|
+| `heft_form` | `"12"` | Schaltet den Seitenplan Fassung 4. Steht direkt nach `template`. In A und B gleich. | KONSTANT | `ERR_V42_HEFTFORM`: in A und B gleich |
+| `woerter_lf1` · `woerter_lf1[].wort` · `woerter_lf1[].erklaerung` | object[3–4] · string × 2 | «Wörter für diese Seite» bei LF1 (S. 3): Wörter aus der Situation oder der Frage, die Lernende stolpern lassen. **Nie** ein Begriff, den LF1 erklären lässt. | GENERIERT Phase 4 | `ERR_V42_BUDGET`: 3–4 Einträge · `ERR_V42_WOERTER_LF1`: `wort` und `erklaerung` gesetzt, kein Wort steht im Text von LF1 |
+| `karten` · `karten.lf1` · `karten.lf2` · `karten.produkt` | object · MethodeRef × 3 | Karte unter LF1 (S. 3), unter LF2 (S. 4) und unter der Arbeitsfläche (S. 9). `ref` aus der Kartei, `fuer` einheitenspezifisch; optional `kurz_beispiel` statt des Karten-Beispiels. Die Karte braucht `kurz` in der Kartei. | GENERIERT Phase 4 | `ERR_V42_KARTE`: `lf1`, `lf2`, `produkt` im Kern gesetzt · `ERR_V42_KARTE_KURZ`: Karte trägt `kurz`, Schritte und Beispiel (bzw. `kurz_beispiel`) zusammen ≤ 50 Wörter |
+| `handlungsprodukt.schritte[].fundstelle` | string `S. n` | Fundstelle am Schritt («→ S. n», S. 8): wo im Heft der Baustein steht. Heftseiten nach Fassung 4. | GENERIERT Phase 4 | `check-zeiger`: Seite 1–12 und dort steht der Baustein; Schritte 01–04 tragen eine, der Prüfschritt mit «Kriterien» steht selbst auf S. 10 und braucht keine |
+| `methoden` | MethodeRef[] | Bleibt lesbar; im Heft 12 tragen die `karten` die Werkzeuge. | — | — |
+
+### 13.2 Beide Spuren
+
+LF3 hat `antwortform: "fragen"` (O1): Anlass-Satz, a) Quelle, b) mein Fall,
+c) = `text` (Baustein für Schritt 03). **Kein** `raster`-Feld, auch kein leerer
+Rest (O10).
+
+| Feldpfad (unter `spuren.<spur>`) | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
+|---|---|---|---|---|
+| `leitfragen[nr=3].antwortform` | `"fragen"` | Fragenform statt Raster. | KONSTANT | `ERR_V42_R1` |
+| `leitfragen[nr=3].anlass` | string | Ein Satz der Situation (Ich-Form, in Guillemets), an den die Fragen anschliessen. | GENERIERT Phase 5 | `ERR_V42_R1`: gesetzt |
+| `leitfragen[nr=3].fragen` | string[2] | a) aus der Quelle beantwortbar (ohne Medien: aus den genannten Lehrmittelseiten, O3), b) am eigenen Fall; b) darf bei «nicht in der Quelle» enden und sagt es. | GENERIERT Phase 5 ← Quelle | `ERR_V42_R1`: genau 2 · `ERR_V42_BUDGET`: je ≤ 220 |
+| `leitfragen[nr=3].raster` | — | entfällt, auch leer (O10) | — | `ERR_V42_RASTERREST` |
+| `leitfragen[nr=3].loesung.zeilen[].label` | `a)` · `b)` · `c) Beispiel` · `Gut, wenn` (+ Medien: `Mit Ersatzquelle`, `Hinweis`) | Lösung je Frage, jede Zeile mit Fundstelle (Absatz/Zeitmarke bzw. Seite). `raster_zeilen` und `befund` entfallen (O7). | GENERIERT Phase 5 | `ERR_V42_LOESUNG`: die vier Labels vorhanden, jede Zeile mit Text · `raster_zeilen`, `befund` → `ERR_V42_RASTERREST` |
+| `karten` · `karten.lf3` · `karten.lf4` | object · MethodeRef × 2 | Karte auf S. 5 (Rezeption) und S. 7 (LF4). Legt sich über die Kern-Zuteilung. | GENERIERT Phase 5 | `ERR_V42_KARTE` je Spur, `ERR_V42_KARTE_KURZ` |
+| `bruecke` | string[2–3] | Satzanfänge «Von der Quelle zu mir» bei c) auf S. 6: Quelle → eigener Fall → Baustein. | GENERIERT Phase 5 | `ERR_V42_BUDGET`: 2–3 Einträge |
+| `fundstellen` | (string \| null)[] | Optional, parallel zu `handlungsprodukt.schritte`: Fundstelle dieser Spur, wo sie vom Kern abweicht (ohne Medien: Lehrmittelseite). `null` = Kern gilt. | GENERIERT Phase 5 | `check-zeiger` |
+| `methoden_ref_rezeption` | MethodeRef | Bleibt für den Platzhalter `__spur__` in `methoden`; **nie** `hko-quelle-raster` (O8). | GENERIERT Phase 5 | `ERR_V42_RASTERREST` bei `hko-quelle-raster` in `methoden` oder `karten` |
+
+### 13.3 Nur Spur mit Medien
+
+| Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
+|---|---|---|---|---|
+| `spuren.mit_medien.woerter_quelle` · `[].wort` · `[].erklaerung` | object[3–4] · string × 2 | Box «Wörter zur Quelle» auf S. 5: schwere Wörter der Pflichtquelle. | GENERIERT Phase 5 ← Quelle | `ERR_V42_BUDGET`: 3–4 Einträge |
+| `spuren.mit_medien.quellen[pflicht].auftrag` | string | Wie Abschnitt 4, aber ohne Spalten und Zeilenzahl: nennt die QR-Seite und verlangt a) und b). | GENERIERT Phase 5 | `ERR_V42_BUDGET` ≤ 220 · `ERR_V42_RASTERREST` bei «Raster»/«Beispielzeile» |
+| `spuren.mit_medien.quellen[pflicht].raster` | — | entfällt | — | `ERR_V42_RASTERREST` |
+
+### 13.4 Nur Spur ohne Medien (O2–O9)
+
+| Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
+|---|---|---|---|---|
+| `spuren.ohne_medien.leitfragen[nr=3].knoten_ref` | string `Kap. X.Y \| S. aa-bb` | Der Lehrmittel-Abschnitt, am Kapiteltext geprüft (die Quelle dieser Spur). | GENERIERT Phase 5 | `ERR_V42_R3`: gesetzt |
+| `spuren.ohne_medien.leitfragen[nr=3].abschnitt` · `.kap` · `.seiten` · `.thema` | object · string × 3 | Kasten «Lehrmittel-Abschnitt» auf S. 5 statt Quellenkarte: Kapitel, Seiten (wie `knoten_ref`), Thema als Satzteil. | ABGELEITET ← `knoten_ref` · `thema` GENERIERT | `ERR_V42_R3`: `kap`, `seiten`, `thema` gesetzt; Gleichheit mit `knoten_ref` prüft der Gegenleser |
+| `spuren.ohne_medien.leitfragen[nr=3].auftrag` | string | Leseauftrag: nennt die Seiten, verlangt a) und b). Wortwahl «Lehrmittel», nie «Buch» (O4). | GENERIERT Phase 5 | `ERR_V42_R3`: gesetzt · `ERR_V42_BUDGET` ≤ 220 · `ERR_V42_RASTERREST` bei «Raster»/«Beispielzeile» |
+| `spuren.ohne_medien.leitfragen[nr=3].loesung.quelle_ref` | string | Kapitel und Seiten. | ABGELEITET | — |
+| `spuren.ohne_medien.woerter_quelle` | — | entfällt (O5, Pietro 02.12.) | — | `ERR_V42_R3` |
+| `spuren.ohne_medien.karten.lf3` | MethodeRef | Rezeptionskarte **je Einheit gewählt** und im Bericht begründet (O8); Kandidat `lm-17-1-sq3r`. | GENERIERT Phase 5 | nie `hko-quelle-raster` |
+| `spuren.ohne_medien.scaffold_90` | string | Ohne Beispielzeile und ohne Raster (O9). | GENERIERT Phase 5 | `ERR_V42_RASTERREST` |
+
+### 13.5 Kartei: Kurzform `kurz`
+
+`src/data/methoden/<id>.json` → `kurz.schritte` (string[3–5]) und
+`kurz.beispiel` (string): die Karte im 12-Seiten-Heft, zusammen **≤ 50 Wörter**.
+Nur der Orchestrator schreibt die Kartei; Worker schlagen neue Karten im
+Bericht vor.
+
+### 13.6 Beim Laden
+
+`resolveSpur` legt `spuren.<spur>.karten` über `karten`, setzt `woerter_quelle`
+und `bruecke` auf das Heft und überschreibt `schritte[].fundstelle` mit
+`fundstellen`, wo gesetzt. `loadEinheit` löst `karten` wie `methoden` gegen
+die Kartei auf. Diese Felder gehören wie in Abschnitt 11.1 nicht auf die Platte
+des Kerns.
+
+### 13.7 Was Heft 12 ausserdem prüft
+
+| Regel | Was | Code |
+|---|---|---|
+| Rasterrest (O10) | jedes `raster`-Feld (auch leer), `raster_zeilen`, `befund`, «Raster»/«Beispielzeile» im LF3-Auftrag, im Quellen-Auftrag und in `scaffold_90`, `hko-quelle-raster` in `methoden` oder `karten` | `ERR_V42_RASTERREST` |
+| R-KN3 | ein Stufenbegriff aus `feedback_kriterien[].stufen`, der im Heft sonst nicht vorkommt, ist in `indikator_produkt` als Vorgriff gekennzeichnet («Vorgriff», «im KN» oder «Kompetenznachweis») | `ERR_KOH_KN3` (`check-kohaerenz`) |
+| R-SPF | `mehrdeutigkeit.trade_off` oder `.hint` teilt mindestens ein Wort mit `prinzip.mindmap_zentrum_kurz` | `ERR_KOH_SPF` (`check-kohaerenz`) |
+| Seiten | 12 Seiten je Heft und Spur, kein Überlauf | `messen-v42.mjs` |
+| Fundstellen | «→ S. n» zeigt auf die Seite, auf der der Baustein steht | `check-zeiger` |
+
+**Beispiel beider Spuren:** die Gold-Einheit `1.3.1_konsum_verantworten_v42`,
+Heft A und B, je `ohne_medien` und `mit_medien`. Form übernehmen, Inhalt nie.

@@ -3,7 +3,8 @@
 **EBA_2J:** Zuerst [eba-profil.md](eba-profil.md) lesen; dessen Abweichungen ersetzen die entsprechenden EFZ-Regeln dieser Reference.
 
 
-Der Kern ist alles, was in beiden Spuren gleich ist: Seite 1, Seite 2, Seite 5, drei der vier
+Der Kern ist alles, was in beiden Spuren gleich ist: im Heft 12 die Seiten 1–4 und 8–12 (§0) mit
+den Karten zu LF1, LF2 und Produkt; im 8-Seiten-Bestand Seite 1, Seite 2, Seite 5, drei der vier
 Methodenkarten und die Felder, die nur die Lehrperson sieht. **Nicht in dieser Phase:** `spuren`
 (Phase 5), `mindmap_aeste`, `abschluss`, `bewertungsraster`, `wochen_plan`,
 `handlungsprodukt.beispielbild` und `handlungsprodukt.loesungsbild` (Phase 6). Skelett:
@@ -13,9 +14,49 @@ Methodenkarten und die Felder, die nur die Lehrperson sieht. **Nicht in dieser P
 Kapitel aus `prinzip.quellen_anker.chapters` sind **gelesen** (`material/_lehrmittel/`). Heft A
 wird fertig geschrieben und geprüft, dann B.
 
+## 0. Heft 12 — Seiten und Felder des Kerns
+
+Neue EFZ-Hefte sind **Heft 12** (`heft_form: "12"` direkt nach `template`, in
+A und B gleich — `ERR_V42_HEFTFORM`; `references/datenvertrag.md` §13). EBA
+und der 8-Seiten-Bestand bleiben bei acht Seiten; dort gelten die alten
+Seitenzahlen in Klammern. Seitenplan Fassung 4:
+
+| S. | Titel | Aus dem Kern (diese Phase) |
+|---|---|---|
+| 1 | Situation | `situation_text`, `zahlen_tabelle`, `leitfrage`, `mehrdeutigkeit` (Spannungsfeld), Meine erste Antwort |
+| 2 | Mein Ziel | Produkt, Weg durch die LF (`leitfragen_intro`), `wochen_plan` (Teile), `quellen_anker`, Kompetenz, Sprachmodus |
+| 3 | Verstehen | LF1, **`woerter_lf1`**, **`karten.lf1`** |
+| 4 | Anwenden | LF2, **`karten.lf2`** |
+| 5–6 | Analysieren I/II | LF3 je Spur (Phase 5) |
+| 7 | Beurteilen | LF4 je Spur (Phase 5) |
+| 8 | Auftrag | `handlungsprodukt.schritte` mit **`fundstelle`**, `abgaben`, «Woran sehe ich das?» (`feedback_kriterien[].indikator_produkt`), Beispielbild |
+| 9 | Arbeitsfläche | `handlungsprodukt.titel`, **`karten.produkt`** darunter |
+| 10 | Prüfen und überarbeiten | Schritt 05, Punkteskala (`feedback_kriterien`), Checkliste, Plus |
+| 11 | Begriffe vernetzen | Begriffsnetz, Glossar (Phase 6, 7) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, Das nehme ich mit (Phase 6) |
+
+Neue Kernfelder (alle in dieser Phase):
+
+- **`woerter_lf1`** — 3–4 Einträge `{ wort, erklaerung }` (`ERR_V42_BUDGET`):
+  Wörter aus der Situation oder der LF1-Frage, über die Lernende stolpern.
+  **Nie** ein Begriff, den LF1 erklären lässt (`ERR_V42_WOERTER_LF1` prüft,
+  dass kein Wort im Text von LF1 steht).
+- **`karten`** — `lf1`, `lf2`, `produkt`, je `{ ref, fuer }`, nur Karten mit
+  Kurzform `kurz` (`ERR_V42_KARTE`, `ERR_V42_KARTE_KURZ`; `references/karten.md`
+  §7). **Je Leitfrage und für das Produkt eine Karte**; `lf3` und `lf4` setzt
+  die Spur (Phase 5).
+- **`handlungsprodukt.schritte[].fundstelle`** — «S. n», wo der Baustein im
+  Heft steht: Schritt 01 «S. 3», 02 «S. 4», 03 «S. 6» (c) von LF3), 04 «S. 7».
+  Schritt 05, der die Kriterien nennt, steht selbst auf S. 10 und braucht
+  keine (`check-zeiger`).
+- `methoden` bleibt lesbar (§8); im Heft 12 tragen die `karten` die Werkzeuge.
+
+Texte für Lernende nennen Heftseiten nur nach diesem Plan; Lehrmittel- und
+Quellenseiten werden nie umgeschrieben.
+
 ## 1. Was fest ist, was hergeleitet wird
 
-Gold 1.3.1 ist Referenz für das Gerüst, nie für den Inhalt. **Fest in jedem Heft:** acht Seiten, Kern und Spuren, vier Leitfragen mit fester Funktion (LF1
+Gold 1.3.1 ist Referenz für das Gerüst, nie für den Inhalt. **Fest in jedem Heft:** zwölf Seiten nach Fassung 4 (EBA und Bestand: acht), Kern und Spuren, vier Leitfragen mit fester Funktion (LF1
 verstehen, LF2 anwenden, LF3 analysieren, LF4 beurteilen), fünf Schritte, Feedback-Kriterien im
 Wortlaut des KN, Persona, Farben, `template`.
 
@@ -83,7 +124,7 @@ sonst auf `kompetenz_text` zurück. Eine Kopie auf der Platte wird beim Laden ü
 kein Skript gleicht sie ab (`sync-einheiten-nrlp.mjs` fasst sie nicht an). Gold B trägt eine
 solche Kopie, Gold A nicht; es gilt die Form von A. `nr_primary` genügt, damit Seite 1 alle druckt.
 
-## 4. Seite 1
+## 4. Seite 1 — Situation
 
 **`persona`** — Konstante: `beruf` `"Lernende/r EFZ, N. Lehrjahr"`, `betrieb`
 `"eigener Lehrbetrieb"`, `ort` `"eigener Wohnort"`. `N` ist `themen[].lehrjahr` des Themas im Datensatz
@@ -116,6 +157,13 @@ die das Produkt beantwortet. **`mehrdeutigkeit`** — `explizit` ist `true`; `tr
 `prinzip.mehrdeutigkeits_architektur.trade_off_raum` (welcher: Bauplan), ≤ 70; `hint` in
 Sie-Form, ≤ 160, nennt beide Pole konkret und gibt keine Antwort.
 
+**Spannungsfeld mit Bezug zum Zentrum (R-SPF).** Das Spannungsfeld muss auf
+`prinzip.mindmap_zentrum_kurz` zurückführbar und im Heft sichtbar damit verbunden sein:
+`trade_off` oder `hint` teilt mindestens ein Inhaltswort mit dem Zentrum (`ERR_KOH_SPF`,
+`check-kohaerenz`). Ob der Bezug auch Sinn ergibt — und ob LF4 genau dieses Spannungsfeld
+entscheidet —, fragt der Gegenleser (`references/gegenleser.md` §4.5). Die Stufen der
+Feedback-Kriterien bewerten nur, was das Produkt des Hefts verlangt.
+
 **`quellen_anker`** — höchstens 3 Einträge aus `prinzip.quellen_anker.chapters`, je `ref` («Kap.
 X.Y»), `titel`, `unterueberschrift` (was auf den Seiten steht, eigene Worte), `seiten` («Seite
 73-77», Bindestrich), `fuer_leitfrage` (Zahlen 1–4; nie gedruckt). Gedruckt und gemessen wird
@@ -124,7 +172,7 @@ Kapiteltext geprüft sind**; das Prinzip nennt das ganze Kapitel, der Anker den 
 das Heft braucht. `ref` muss so geschrieben sein, wie die `knoten_ref` der Leitfragen beginnen
 (der Renderer sucht den Anker darüber).
 
-## 5. Seite 2: `leitfragen_intro`, LF1, LF2 — mit Lösung
+## 5. `leitfragen_intro`, LF1, LF2 (Heft 12: S. 2–4; Bestand: S. 2) — mit Lösung
 
 **`leitfragen_intro`** — ≤ 300, Sie-Form: ein Satz, was entsteht, dann je Leitfrage ihr Baustein
 («LF1 liefert …, LF2 …, LF3 …, LF4 …»). Keine Woche, keine Lektion, keine Minuten. Die Bausteine
@@ -157,25 +205,25 @@ von LF3 und LF4 stehen hier so, dass sie in **beiden** Spuren stimmen; Phase 5 �
 - LF2: Die Antwort ist persönlich — die Zeilen beschreiben, was eine vollständige Antwort enthält,
   ein gutes Zeichen und den häufigen Fehler; `quelle` nur dort, wo eine Fundstelle gilt.
 - Keine Lösung mit Fundstelle möglich: Frage umformulieren, nie die Lösung weglassen.
-- **LF2 steht vor der Quelle** (S. 2 vor S. 3) und gehört zum Kern (§10). Sie verlangt darum
-  nichts über Personen oder Stimmen, die die Lernenden erst auf S. 3 kennenlernen. Stützt sie sich
+- **LF2 steht vor der Quelle** (S. 4 vor S. 5; Bestand: S. 2 vor S. 3) und gehört zum Kern (§10). Sie verlangt darum
+  nichts über Personen oder Stimmen, die die Lernenden erst bei LF3 kennenlernen. Stützt sie sich
   auf einen Satz der Situation über solche Stimmen, dann als **Vermutung** («Welche Grundhaltung
   vermuten Sie dahinter?»), und ein Satzanfang von LF3 nimmt die Vermutung in **jeder** Spur wieder
   auf («Meine Vermutung aus LF2 trifft (nicht) zu, denn …»). Eine Zuordnung, die die Quelle später
   widerlegt, ist nur als Vermutung fair (Fall 2.1.1 A: beide Politikerinnen nennen sich «liberal»).
 
-## 6. Seite 5: Produkt, Schritte, Abgaben
+## 6. Auftrag (Heft 12: S. 8; Bestand: S. 5): Produkt, Schritte, Abgaben
 
 Felder von `handlungsprodukt`:
 
 | Feld | Regel |
 |---|---|
 | `format` | eine Zeile: Produkttyp und Form, = `prinzip.herausforderungen.<L>.handlungsprodukt_typ` oder dessen Kurzform. Nicht im Heft gedruckt. |
-| `titel` | ≤ 60. Steht auf Seite 5 **und** als Beschriftung der Arbeitsfläche auf Seite 7. |
+| `titel` | ≤ 60. Steht auf dem Auftrag **und** als Beschriftung der Arbeitsfläche (Heft 12: S. 8 und S. 9; Bestand: S. 5 und S. 7). |
 | `format_detail` | Sie-Form: woraus das Produkt besteht, Umfang, bei mündlichen Produkten Dauer und Gegenüber. Nicht im Heft gedruckt, kein Budget. |
 | `beschreibung` | Ich-Form, ≤ 200: was ich mit dem Produkt tue |
-| `schritte` | genau 5, `label` «01 …» bis «05 …» (ganz ≤ 30), `hint` ≤ 140, Sie-Form |
-| `hilfe_verweis` | `"Hilfe: Methoden auf der nächsten Seite"` (≤ 70) |
+| `schritte` | genau 5, `label` «01 …» bis «05 …» (ganz ≤ 30), `hint` ≤ 140, Sie-Form; Heft 12: 01–04 mit `fundstelle` (§0) |
+| `hilfe_verweis` | `"Hilfe: Methoden auf der nächsten Seite"` (≤ 70; Wert wie im Skelett, auch im Heft 12) |
 | `abgaben` | höchstens 3, je ≤ 80 — gedruckt unter «Das geben Sie ab» |
 
 **Kopplung Leitfrage ↔ Schritt** (`scripts/check-einheiten.mjs`, geprüft am Heft Kern + Spur,
@@ -190,30 +238,40 @@ einmal je Spur; Warnungen zählen wie Fehler):
 | `abgaben` | unter v4.2 keine Kopplungsregel, nur das Budget aus `check-v42` |
 
 **Verweis, der in beiden Spuren stimmt:** LF3 und LF4 entstehen erst in Phase 5, zweimal.
-Schritt 03 und 04 nennen darum «LF3» und «LF4» und den **Baustein** (Raster, Befund, Entscheid),
-nie das, was nur eine Spur hat: nicht «Artikel», «Video», «Absatz», «Lehrmittel-Abschnitt»,
-«Denkhilfe», «Vertiefung». «Raster aus LF3» und «Quelle» gibt es in beiden Spuren.
+Schritt 03 und 04 nennen darum «LF3» und «LF4» und den **Baustein** (im Heft 12: die Antworten
+a) bis c) bzw. den Entscheid), nie das, was nur eine Spur hat: nicht «Artikel», «Video», «Absatz»,
+«Lehrmittel-Abschnitt», «Denkhilfe», «Vertiefung». Im Heft 12 nennt Schritt 03 kein Raster und
+keine Beispielzeile (O9, `ERR_V42_RASTERREST`). «Quelle» gibt es in beiden Spuren.
 
 **Mündliche und interaktive Produkte sind gleichwertig.** Das Heft bleibt Papier, das Produkt nicht:
 
 - *Schritte:* 01–04 bauen auf Papier, was das Sprechen trägt (Begriffe, eigene Lage, Belege,
   Position oder Ziel); Schritt 05 ist die Durchführung («Gespräch führen», «Statement halten»,
   «Diskussion führen») mit Gegenüber, Dauer und dem, was mindestens vorkommen muss.
-- *Arbeitsfläche Seite 7:* eine freie Fläche ohne Linien, beschriftet mit
+- *Arbeitsfläche (Heft 12: S. 9; Bestand: S. 7):* eine freie Fläche ohne Linien, beschriftet mit
   `handlungsprodukt.titel`. Bei mündlichen und interaktiven Produkten ist sie der Ort für
   **Planung und Notizen**: Stichwortkarte, Gesprächsleitfaden, Ablauf mit Einstieg und Schluss,
   erwartete Einwände. Weil die Fläche keine Struktur vorgibt, geben sie die Schritte und die
-  Methodenkarte gegenüber (Seite 6) — der Hint sagt, was auf Seite 7 stehen soll.
+  Karte darunter (Heft 12: `karten.produkt`; Bestand: Methodenseite 6) — der Hint sagt, was auf der
+  Arbeitsfläche stehen soll.
 - *`abgaben`:* nur, was sich abgeben lässt. Das Gespräch selbst ist keine Abgabe; seine Spur ist
-  es: der Leitfaden von Seite 7, eine Notiz nach dem Gespräch (was gesagt, was gefragt, was
+  es: der Leitfaden der Arbeitsfläche, eine Notiz nach dem Gespräch (was gesagt, was gefragt, was
   vereinbart wurde), eine Rückmeldung des Gegenübers in einem Satz.
+- *Beide Gesprächsrollen (R-INT).* Jede Interaktion mündlich — Partnergespräch, Rollenspiel,
+  Diskussion — gibt **beiden Rollen** einen Auftrag: wer fragt oder einwendet, wer antwortet,
+  worauf die zuhörende Rolle achtet und was sie notiert (Vorbild 3.3.1 B). Ein Schritt «Gespräch
+  führen» ohne Auftrag für das Gegenüber ist ein Befund des Gegenlesers.
+- *Antworten auf Rückfragen (R-KN2).* Bietet der KN ein Fachgespräch an, übt mindestens ein Heft
+  das Antworten auf Rückfragen — als Schritt mit Gegenüber, als LF4 im Gespräch oder als Abgabe
+  «eine Rückfrage und meine Antwort». Der Ort steht in der Tabelle «KN-Anforderung → Ort in A/B»
+  des Bauplans (`references/phase-1-bauplan.md` §3.15).
 
 Erfundene Beispiele (Form, nicht Inhalt — keines davon in eine Einheit kopieren):
 
-| Produkttyp · Modus | Fall | Schritte 01–05 | `abgaben` | Seite 7 trägt |
+| Produkttyp · Modus | Fall | Schritte 01–05 | `abgaben` | Arbeitsfläche trägt |
 |---|---|---|---|---|
 | Statement · Produktion mündlich | Vereinsversammlung: Trainingsabend verlegen? | Begriffe klären (LF1) · eigene Lage notieren (LF2) · Belege wählen (LF3) · Position festlegen (LF4) · Statement halten, 60 Sekunden | Stichwortkarte · Position in einem Satz · Rückmeldung einer Zuhörerin | Stichwortkarte in drei Teilen |
-| Gespräch · Interaktion mündlich | Ferientausch mit der Berufsbildnerin aushandeln | Regeln klären (LF1) · eigene Lage ordnen (LF2) · Sicht des Gegenübers belegen (LF3) · Ziel und Spielraum festlegen (LF4) · Gespräch zu zweit führen | Gesprächsleitfaden · Notiz: Ergebnis, offene Punkte · eine Rückfrage des Gegenübers | Leitfaden: Einstieg, Anliegen, Angebot, Abschluss |
+| Gespräch · Interaktion mündlich | Ferientausch mit der Berufsbildnerin aushandeln | Regeln klären (LF1) · eigene Lage ordnen (LF2) · Sicht des Gegenübers belegen (LF3) · Ziel und Spielraum festlegen (LF4) · Gespräch zu zweit führen: eine Person vertritt das Anliegen, die andere spielt die Berufsbildnerin mit zwei Einwänden, dann Rollentausch | Gesprächsleitfaden · Notiz: Ergebnis, offene Punkte · eine Rückfrage des Gegenübers | Leitfaden: Einstieg, Anliegen, Angebot, Abschluss |
 | Brief · Produktion schriftlich | Anfrage an die Gemeinde für einen Proberaum | Aufbau klären (LF1) · Anliegen sammeln (LF2) · Gründe belegen (LF3) · Forderung entscheiden (LF4) · mit den Kriterien prüfen | Brief, eine Seite · markierte Begründung | der Brief selbst |
 | Vergleichstabelle · Produktion schriftlich und bildlich | zwei Weiterbildungsangebote nach der Lehre | Kriterien festlegen (LF1) · eigene Ziele eintragen (LF2) · Angaben belegen (LF3) · gewichten und entscheiden (LF4) · mit den Kriterien prüfen | Tabelle mit Gewichtung · Entscheid in zwei Sätzen | die Tabelle selbst |
 
@@ -225,15 +283,26 @@ vier `stufen` **zeichengenau** aus `kn.rubrik_shared.kriterien` — kopieren, ni
 kürzen, auch wenn eine Stufe etwas nennt, das im Heft nicht vorkommt (E8, E15). A und B zusammen
 decken alle Kriterien des KN. Eigener Text ist nur `indikator_produkt` (≤ 90): woran man das
 Kriterium **an diesem Produkt** sieht oder hört — bei einem Gespräch ein beobachtbares Verhalten
-(«Der Einwand wird beantwortet, nicht übergangen»), kein Wort aus dem Kriteriennamen.
+(«Der Einwand wird beantwortet, nicht übergangen»), kein Wort aus dem Kriteriennamen. Im Heft 12
+steht es als «Woran sehe ich das?» auf S. 8.
+
+**Stufenbegriff ohne Ort im Heft (R-KN3).** Nennt eine Stufe einen Begriff (gross geschriebenes
+Inhaltswort), der im Text des Hefts sonst nicht vorkommt, kennzeichnet `indikator_produkt` ihn
+als Vorgriff auf den KN — mit «Vorgriff», «im KN» oder «Kompetenznachweis» («Gegenargument:
+Vorgriff auf den KN, hier genügt ein Einwand»). Besser ist, das Heft übt den Begriff. Das Tor
+prüft es (`ERR_KOH_KN3`).
 
 **`lernfortschritt`**, `scaffold_90` — nennt nur Stützen, die es im Heft wirklich gibt (E17):
-das Beispielbild auf Seite 6, die Satzanfänge, die Methodenkarten. Im Kern nur, was beide Spuren
+das Beispielbild (Heft 12: S. 8; Bestand: S. 6), die Satzanfänge, die Karten. Im Kern nur, was beide Spuren
 haben; jede Spur überschreibt den Wert in Phase 5. **`scaffold_100`** — gedruckt als «Plus», ≤
 150, Sie-Form: eine Erweiterung am selben Produkt, die in beiden Spuren möglich ist, ohne das
 Wort «Spur» und ohne den Fall des gemeinsamen Auftrags oder des KN (E15).
 
 ## 8. `methoden`
+
+> Im Heft 12 druckt der Renderer statt der Methodenseite je Leitfrage eine Karte (`karten`, §0;
+> `references/karten.md` §7). `methoden` bleibt Pflicht und lesbar (`ERR_V42_METHODEN`); die
+> Regeln zu Seite 6 unten betreffen den 8-Seiten-Bestand.
 
 Genau 4 Einträge; **an zweiter Stelle** genau einer mit `ref` `"__spur__"` und
 `fuer` `"Rezeptionswerkzeug der gewählten Spur"` (ohne `tun`) — ihn ersetzt die Spur durch ihre
@@ -328,10 +397,12 @@ mehr; gesucht wird nur diese Liste.
 
 | Code | Skript | Verlangt |
 |---|---|---|
-| `ERR_V42_TEMPLATE` | check-v42 | `template` = `heft_8page_v42` |
+| `ERR_V42_TEMPLATE` | check-v42 | `template` = `heft_8page_v42` (auch im Heft 12; die Form schaltet `heft_form`) |
+| `ERR_V42_HEFTFORM` · `ERR_V42_KARTE` · `ERR_V42_KARTE_KURZ` · `ERR_V42_WOERTER_LF1` | check-v42 | Heft 12, §0 |
+| `ERR_KOH_SPF` · `ERR_KOH_KN3` | check-kohaerenz | Heft 12, §4 (R-SPF) und §7 (R-KN3) |
 | `ERR_V42_BUDGET` | check-v42 `budgetKern`, `budgetLeitfrage` | alle Budgets aus §3–§9 |
 | `ERR_V42_R1` | check-v42 `regel1` | Kern: genau LF1 und LF2 |
-| `ERR_V42_R4` | check-v42 `regel4` | Nennt `nrlp.sprachmodi` oder `prinzip.modi_pro_heft.<L>` «Rezeption mündlich» oder «Rezeption audiovisuell», gibt es keine Spur `ohne_medien` — der Kern muss dann ohne Lehrmittel-Raster tragen |
+| `ERR_V42_R4` | check-v42 `regel4` | Nennt `nrlp.sprachmodi` oder `prinzip.modi_pro_heft.<L>` «Rezeption mündlich» oder «Rezeption audiovisuell», gibt es keine Spur `ohne_medien` — der Kern muss dann ohne Lehrmittel-Abschnitt tragen |
 | `ERR_V42_R6` | check-v42 `regel6` | 2 Kriterien (1 SuK + 1 Ges), Name, Dimension, 4 Stufen zeichengenau; A ∪ B = alle KN-Kriterien |
 | `ERR_V42_METHODEN` · `ERR_V42_KARTE_FEHLT_METHODE` | check-v42 | genau 4 Einträge, genau ein `__spur__`, jede andere `ref` existiert als Karte |
 | `ERR_V42_R7` | check-v42 | `mindmap_zentrum` in A und B identisch |
@@ -352,8 +423,8 @@ Produkttyp je Heft (Modus, Verben), gewählte und neue Methodenkarten, jede umfo
 Leitfrage, jede entfallene Aussage, jede Korrektur an `prinzip.json`.
 
 1. **Sprachmodi.** Für jeden Eintrag in `nrlp.sprachmodi`: die Stelle, an der er geübt wird.
-   Rezeption → Seite 3 (LF3 mit Raster, Phase 5; im Kern stehen dafür der Platz `__spur__` und
-   Schritt 03). Produktion → das Produkt und der Schritt, der es herstellt. Interaktion → ein
+   Rezeption → LF3 (Heft 12: S. 5–6, Fragen a) bis c); Phase 5; im Kern stehen dafür der Platz
+   `__spur__` und Schritt 03). Produktion → das Produkt und der Schritt, der es herstellt. Interaktion → ein
    Schritt mit Gegenüber und eine Abgabe, die das Ergebnis festhält.
 2. **Schlüsselkompetenzen.** Für jede Zahl in `nrlp.sk` genau ein `sk_anker`; gleiche Länge,
    gleiche Zahlen. Die genannte Stelle verlangt die SK tatsächlich (wer SK «in Teams arbeiten»
@@ -363,6 +434,10 @@ Leitfrage, jede entfallene Aussage, jede Korrektur an `prinzip.json`.
    `beschreibung`, Schritt 05 und `abgaben` nennen dasselbe Produkt; jede Abgabe entsteht in
    einem Schritt; jedes Verb der Kompetenzen in `nr_primary` hat eine Leitfrage oder einen
    Schritt.
+4. **KN-Anforderungen (R-KN1, R-KN2).** Jede Zeile der Tabelle «KN-Anforderung → Ort in A/B»
+   des Bauplans, die diesem Heft zugeteilt ist, hat ihre Leitfrage oder ihren Schritt wirklich im
+   Heft; `prinzip_handoff.kn_aktivierung` behauptet keine Übung, die fehlt.
+5. **Karten (Heft 12).** `karten.lf1`, `karten.lf2`, `karten.produkt` gesetzt, jede mit `kurz`.
 
 Dazu zwischen A und B: verschiedene Fälle und Lebensbereiche, verschiedene Produkte, zusammen
 alle KN-Kriterien, gleiches `mindmap_zentrum`, gleiche `persona`, gleicher `lehrgang`.
@@ -400,11 +475,11 @@ node -e "const h=require('./src/data/einheiten/<ordner>/herausforderung_A.json')
 ```
 
 **Zeichenbudget ist nicht Seitenhöhe.** Der Executor eines Hefts misst sein
-Heft selbst, bevor er es abgibt — nach Phase 6, weil S. 6 erst mit dem
-Beispielbild voll ist (`references/phase-6-abschluss.md` §6,
+Heft selbst, bevor er es abgibt — nach Phase 6, weil die Auftragsseite (Heft 12: S. 8; Bestand:
+S. 6) erst mit dem Beispielbild voll ist (`references/phase-6-abschluss.md` §6,
 `references/lauf.md` §6). Schon beim Schreiben des Kerns gilt: Zwei
 angereicherte Methodenkarten mit langem `beispiel` in der unteren Reihe lassen
-dem Beispielbild auf S. 6 kaum Platz, und Stufentexte, die im Budget liegen,
-können S. 5 trotzdem füllen — beides sieht nur die Messung. (Herkunft:
+dem Beispielbild im Bestand auf S. 6 kaum Platz, und Stufentexte, die im Budget liegen,
+können die Seite mit der Punkteskala (Heft 12: S. 10) trotzdem füllen — beides sieht nur die Messung. (Herkunft:
 Berichte `2026-10-04-111` §9 Nr. 1, `2026-10-04-421` §10, `2026-10-03-121`
 §11 Nr. 3; Rückblick §4.)

@@ -89,7 +89,7 @@ dort vorhanden, Text der Hauptkompetenz und des Lebensbezugs gleich — sonst
 ## 3. `glossar`
 
 Eine Liste für beide Hefte; `loadEinheit` setzt je Heft und Spur die passenden
-Einträge ein (Begriffsnetz und Glossar auf S. 8). Reihenfolge wie in Gold: Kern
+Einträge ein (Begriffsnetz und Glossar: Heft 12 S. 11; 8-Seiten-Bestand S. 8). Reihenfolge wie in Gold: Kern
 Heft A in der Reihenfolge der Äste, Spur-Einträge Heft A, dann dasselbe für B.
 
 | Feld | Regel |
@@ -234,8 +234,12 @@ Aushandlung zu dritt in Schritt 05. Zwei mündliche Modi, keine Fläche.
 | `erwartungshorizont` | nur Lehrperson: `gut_wenn` (drei Merkmale einer guten Lösung, bezogen auf beide Produkte), `tragfaehig` (ein Beispiel einer vertretbaren Lösung), `nicht_tragfaehig` (was nicht genügt). Mehrere Lösungen bleiben vertretbar |
 | `bogen` | Konstante wie Gold, informativ: `["situation_auftrag", "arbeitsflaeche", "sprechspur", "selbsteinschaetzung"]` — auch wenn `produkte` die Seiten anders belegt |
 
-**Seiten für `heft_bezug`** (fester Seitenplan): LF1 und LF2 S. 2 · LF3 mit
-Raster S. 3 · LF4 S. 4 · Produkt S. 7 · Begriffe und «Das nehme ich mit» S. 8.
+**Seiten für `heft_bezug`** — Heft 12 (Seitenplan Fassung 4): LF1 S. 3 · LF2
+S. 4 · LF3 S. 5–6 (Antwort c) auf S. 6) · LF4 S. 7 · Produkt S. 9 · Begriffsnetz
+und Glossar S. 11 · «Das nehme ich mit» S. 12. Im 8-Seiten-Bestand (Abgrenzung):
+LF1 und LF2 S. 2 · LF3 S. 3 · LF4 S. 4 · Produkt S. 7 · Netz und Mitnahme S. 8.
+Der Auftrag nennt die Seiten des Hefts, das die Lernenden in der Hand haben;
+A und B haben dieselbe Heftform (`ERR_V42_HEFTFORM`).
 Genannt wird, was der Auftrag wirklich braucht — das Werkzeug, das die Schritte
 anwenden, nicht eine Inhaltsangabe des Hefts.
 

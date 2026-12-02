@@ -1,5 +1,6 @@
 import { Fragment, type CSSProperties } from 'react'
 import type { ProduktBild, ProduktBildBlock } from '../../../../lib/einheiten/types'
+import { GrafikBlock, grafikArt } from './produkt-grafik'
 
 /**
  * Heft v4.2 — das Handlungsprodukt als «Bild»: ein von Hand ausgefülltes Blatt, aus den
@@ -44,9 +45,14 @@ function blockZeichen(b: ProduktBildBlock): number {
   return liste + tabelle + text + wechsel + (b.titel || '').length
 }
 
-/** Die vier Blockarten (E26). Tabelle vor Wechselrede vor Fliesstext; sonst Liste — wie bisher. */
-export type BlockArt = 'tabelle' | 'wechsel' | 'text' | 'liste'
+/**
+ * Die Blockarten: vier Textarten (E26) — Tabelle vor Wechselrede vor Fliesstext, sonst Liste,
+ * wie bisher — und vier grafische (02.12.2026, produkt-grafik.tsx), die vor allen anderen gelten.
+ */
+export type BlockArt = 'tabelle' | 'wechsel' | 'text' | 'liste' | 'netz' | 'balken' | 'waage' | 'ablauf'
 export function blockArt(b: ProduktBildBlock): BlockArt {
+  const g = grafikArt(b)
+  if (g) return g
   if (b.kopf?.length || b.zeilen?.length) return 'tabelle'
   if (b.wechsel?.length) return 'wechsel'
   if (b.text?.length) return 'text'
@@ -196,7 +202,8 @@ function Tabelle({ bild, block }: { bild: ProduktBild; block: ProduktBildBlock }
  * Einträge (Text, Notizen, Zellen, Markierungen) in Lösungsgrün — Titel, Legende und
  * Spaltenköpfe bleiben, wie sie sind. Das Beispielblatt im Heft (S. 6) setzt es nie.
  */
-export function ProduktBildBlatt({ bild, groesse, loesung = false }: { bild: ProduktBild; groesse: 'klein' | 'gross'; loesung?: boolean }) {
+export function ProduktBildBlatt({ bild, groesse, loesung = false, fuellen = false }: { bild: ProduktBild; groesse: 'klein' | 'gross'; loesung?: boolean; /** Grafische Blöcke wachsen in den Platz des Elternteils (Heft 12, S. 8). */ fuellen?: boolean }) {
+  if (hatGrafik(bild)) return <BlattMitGrafik bild={bild} groesse={groesse} loesung={loesung} fuellen={fuellen} />
   const bloecke = (bild.bloecke || []).filter(Boolean)
   const legende = (bild.legende || []).slice(0, FORMEN.length)
   const gewichte = blockGewichte(bloecke, tabellenBonus(groesse))
@@ -235,15 +242,85 @@ export function ProduktBildBlatt({ bild, groesse, loesung = false }: { bild: Pro
   )
 }
 
-/** Heft S. 6: Band unter den Methodenkarten mit dem Beispielblatt (`klein`). */
-export function BeispielBand({ bild, unterzeile = 'Beispiel an einem anderen Fall — bei Ihnen zählt die Form, nicht der Inhalt.', marke }: { bild: ProduktBild; unterzeile?: string; /** Fork-Pilot: data-feld-Marke (VERTRAG §10). */ marke?: { 'data-feld'?: string } }) {
+function BlockInhalt({ bild, b, groesse }: { bild: ProduktBild; b: ProduktBildBlock; groesse: 'klein' | 'gross' }) {
+  const art = blockArt(b)
+  if (art === 'tabelle') return <Tabelle bild={bild} block={b} />
+  if (art === 'wechsel') return <Wechsel bild={bild} block={b} groesse={groesse} />
+  if (art === 'text') return <Fliesstext block={b} groesse={groesse} />
+  return <Liste bild={bild} block={b} />
+}
+
+/**
+ * Blatt mit grafischen Blöcken (02.12.2026): jede Grafik über die ganze Breite, die übrigen
+ * Blöcke nebeneinander darunter (oder darüber, wenn sie in den Daten zuerst stehen). Alle
+ * Abstände inline — produkt-bild.css bleibt, wie es ist (vgl. E26).
+ */
+function BlattMitGrafik({ bild, groesse, loesung, fuellen }: { bild: ProduktBild; groesse: 'klein' | 'gross'; loesung: boolean; fuellen: boolean }) {
+  const alle = (bild.bloecke || []).filter(Boolean)
+  const grafik = alle.filter((b) => grafikArt(b))
+  const rest = alle.filter((b) => !grafikArt(b))
+  const legende = (bild.legende || []).slice(0, FORMEN.length)
+  const gewichte = blockGewichte(rest, tabellenBonus(groesse))
+  const spalten = rest.length > 3 ? '1fr 1fr 1fr' : gewichte.map((g) => `${g}fr`).join(' ')
+  const marke = (key: string | undefined) => {
+    const form = markeForm(bild, key)
+    return form ? { form, text: markeText(bild, key) } : null
+  }
+  const voll = fuellen ? { flex: '1 1 0', minHeight: 0, display: 'flex', flexDirection: 'column' as const } : {}
+  const grafikTeil = grafik.map((b, i) => (
+    <section className="v42-pb-block" key={`g${i}`} style={voll}>
+      <div className="v42-pb-blocktitel">{b.titel}</div>
+      <GrafikBlock bild={bild} block={b} marke={marke} fuellen={fuellen} />
+    </section>
+  ))
+  const restTeil = rest.length ? (
+    <div className="v42-pb-bloecke" key="rest" style={{ gridTemplateColumns: spalten, flex: '0 0 auto' }}>
+      {rest.map((b, i) => (
+        <section className="v42-pb-block" key={i}>
+          <div className="v42-pb-blocktitel">{b.titel}</div>
+          <BlockInhalt bild={bild} b={b} groesse={groesse} />
+        </section>
+      ))}
+    </div>
+  ) : null
+  const grafikZuerst = !!grafikArt(alle[0])
   return (
-    <section className="v42-pb-band" {...marke}>
+    <div className={`v42-pb-blatt v42-pb-${groesse}${loesung ? ' v42-pb-loesung' : ''}`} style={fuellen ? { flex: '1 1 0', minHeight: 0 } : undefined}>
+      <div className="v42-pb-kopf">
+        <div className="v42-pb-titel">{bild.titel}</div>
+        {legende.length > 0 && (
+          <ul className="v42-pb-legende" aria-label="Legende">
+            {legende.map((l, i) => (
+              <li key={l.key}>
+                <MarkeSvg form={FORMEN[i]} />
+                <span>{l.text}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: groesse === 'klein' ? '2mm' : '4mm', ...(fuellen ? { flex: '1 1 0', minHeight: 0 } : {}) }}>
+        {grafikZuerst ? <>{grafikTeil}{restTeil}</> : <>{restTeil}{grafikTeil}</>}
+      </div>
+    </div>
+  )
+}
+
+/** Hat das Blatt einen grafischen Block? Dann darf das Band auf Heft-12-S. 8 wachsen. */
+export function hatGrafik(bild: ProduktBild | undefined): boolean {
+  return !!(bild?.bloecke || []).some((b) => b && grafikArt(b))
+}
+
+/** Heft S. 6: Band unter den Methodenkarten mit dem Beispielblatt (`klein`). */
+export function BeispielBand({ bild, unterzeile = 'Beispiel an einem anderen Fall — bei Ihnen zählt die Form, nicht der Inhalt.', marke, fuellen = false }: { bild: ProduktBild; unterzeile?: string; /** Fork-Pilot: data-feld-Marke (VERTRAG §10). */ marke?: { 'data-feld'?: string }; /** Heft 12, S. 8: mit grafischem Block füllt das Band den Rest der Seite. */ fuellen?: boolean }) {
+  const wachsen = fuellen && hatGrafik(bild)
+  return (
+    <section className="v42-pb-band" {...marke} {...(wachsen ? { style: { flex: '1 1 0', minHeight: 0, display: 'flex', flexDirection: 'column', gap: '0.5mm' } } : {})}>
       <div className="v42-pb-bandkopf">
         <span className="v42-kasten-label v42-pb-label">So kann Ihr Produkt aussehen</span>
         <span className="v42-pb-unterzeile">{unterzeile}</span>
       </div>
-      <ProduktBildBlatt bild={bild} groesse="klein" />
+      <ProduktBildBlatt bild={bild} groesse="klein" fuellen={wachsen} />
     </section>
   )
 }

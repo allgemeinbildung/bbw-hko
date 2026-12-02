@@ -220,6 +220,9 @@ function feldHoehe(datei, pfad, ist, soll) {
  * dasselbe, weil Regel 1 dort nr 3 = Raster und nr 4 = Pol-Typ erzwingt.
  */
 const istEba = (sit) => sit?.lehrgang === 'EBA_2J'
+/** Heft 12 (`heft_form: "12"`, Datenvertrag §13): LF3 in Fragenform, kein Raster. EBA bleibt bei 8 Seiten. */
+const istZwoelf = (sit) => sit?.heft_form === '12' && !istEba(sit)
+const H12 = 'Heft 12 (Datenvertrag §13)'
 const rasterLf = (lfs) => (lfs ?? []).find((l) => l?.antwortform === 'raster') ?? (lfs ?? []).find((l) => l?.nr === 3)
 const polLf = (lfs) => (lfs ?? []).find((l) => istText(l?.pol_typ)) ?? (lfs ?? []).find((l) => l?.nr === 4)
 
@@ -544,8 +547,13 @@ function regel1(datei, sit) {
       add('regel', 'ERR_V42_R1', datei, p, R(1), `${lfs.length} Leitfragen (nr ${snrs.join(', ') || '—'})`, 'genau LF3 und LF4')
     }
     lfs.forEach((lf, i) => {
-      if (lf.nr === 3 && lf.antwortform !== 'raster') {
-        add('regel', 'ERR_V42_R1', datei, `${p}[${i}].antwortform`, R(1), zeige(lf.antwortform), '"raster"')
+      const form3 = istZwoelf(sit) ? 'fragen' : 'raster'
+      if (lf.nr === 3 && lf.antwortform !== form3) {
+        add('regel', 'ERR_V42_R1', datei, `${p}[${i}].antwortform`, R(1), zeige(lf.antwortform), `"${form3}"`)
+      }
+      if (lf.nr === 3 && istZwoelf(sit)) {
+        if (!istText(lf.anlass)) add('regel', 'ERR_V42_R1', datei, `${p}[${i}].anlass`, H12, zeige(lf.anlass), 'ein Satz der Situation')
+        if (!Array.isArray(lf.fragen) || lf.fragen.length !== 2 || !lf.fragen.every(istText)) add('regel', 'ERR_V42_R1', datei, `${p}[${i}].fragen`, H12, zeige(lf.fragen), 'genau 2 Fragen: a) Quelle, b) eigener Fall')
       }
       if (lf.nr === 4 && !istText(lf.pol_typ)) {
         add('regel', 'ERR_V42_R1', datei, `${p}[${i}].pol_typ`, R(1), zeige(lf.pol_typ), 'gesetzt')
@@ -609,6 +617,7 @@ function pflichtfelderKarte(id, k) {
 function regel3(datei, sit) {
   const spur = sit.spuren?.ohne_medien
   if (!spur) return
+  if (istZwoelf(sit)) return regel3Zwoelf(datei, sit, spur)
   const i = (spur.leitfragen ?? []).indexOf(rasterLf(spur.leitfragen))
   const p = `spuren.ohne_medien.leitfragen[${i < 0 ? '?' : i}].raster`
   const r = i < 0 ? null : spur.leitfragen[i].raster
@@ -621,6 +630,110 @@ function regel3(datei, sit) {
   }
   if (Array.isArray(spur.quellen) ? spur.quellen.length : spur.quellen != null) {
     add('regel', 'ERR_V42_R3', datei, 'spuren.ohne_medien.quellen', R(3), 'quellen vorhanden', 'keine quellen')
+  }
+}
+
+/** Nr. 3 im Heft 12 (§13.4): Lehrmittel-Abschnitt statt Raster, kein Wörterkasten zur Quelle, keine Quellen. */
+function regel3Zwoelf(datei, sit, spur) {
+  const i = (spur.leitfragen ?? []).findIndex((l) => l?.nr === 3)
+  const p = `spuren.ohne_medien.leitfragen[${i < 0 ? '?' : i}]`
+  const lf = i < 0 ? null : spur.leitfragen[i]
+  if (!istText(lf?.knoten_ref)) add('regel', 'ERR_V42_R3', datei, `${p}.knoten_ref`, H12, zeige(lf?.knoten_ref), 'Kap. X.Y | S. aa-bb')
+  for (const f of ['kap', 'seiten', 'thema']) {
+    if (!istText(lf?.abschnitt?.[f])) add('regel', 'ERR_V42_R3', datei, `${p}.abschnitt.${f}`, H12, zeige(lf?.abschnitt?.[f]), 'gesetzt')
+  }
+  if (!istText(lf?.auftrag)) add('regel', 'ERR_V42_R3', datei, `${p}.auftrag`, H12, zeige(lf?.auftrag), 'Leseauftrag mit Seiten, a) und b)')
+  if (spur.woerter_quelle !== undefined) add('regel', 'ERR_V42_R3', datei, 'spuren.ohne_medien.woerter_quelle', `${H12} O5`, 'vorhanden', 'entfällt')
+  if (Array.isArray(spur.quellen) ? spur.quellen.length : spur.quellen != null) {
+    add('regel', 'ERR_V42_R3', datei, 'spuren.ohne_medien.quellen', R(3), 'quellen vorhanden', 'keine quellen')
+  }
+}
+
+/** Erwähnt ein Text für Lernende das Raster (O9, O10)? */
+const nenntRaster = (t) => typeof t === 'string' && /\bRaster|Beispielzeile/.test(t)
+
+/** O10: Im Heft 12 bleibt kein Rest des Rasters stehen — auch kein leeres Feld. */
+function regelRasterrest(datei, sit) {
+  if (!istZwoelf(sit)) return
+  const O10 = `${H12} O10`
+  const rest = (pfad, ist) => add('regel', 'ERR_V42_RASTERREST', datei, pfad, O10, ist, 'entfällt')
+  ;(sit.leitfragen ?? []).forEach((lf, i) => { if (lf?.raster !== undefined) rest(`leitfragen[${i}].raster`, 'raster vorhanden') })
+  ;(sit.methoden ?? []).forEach((m, i) => { if (m?.ref === 'hko-quelle-raster') rest(`methoden[${i}].ref`, '"hko-quelle-raster"') })
+  for (const [key, spur] of Object.entries(sit.spuren ?? {})) {
+    const b = `spuren.${key}`
+    ;(spur?.leitfragen ?? []).forEach((lf, i) => {
+      if (lf?.raster !== undefined) rest(`${b}.leitfragen[${i}].raster`, 'raster vorhanden')
+      if (lf?.antwortform === 'raster') rest(`${b}.leitfragen[${i}].antwortform`, '"raster"')
+      if (lf?.loesung?.raster_zeilen !== undefined) rest(`${b}.leitfragen[${i}].loesung.raster_zeilen`, 'vorhanden')
+      if (lf?.loesung?.befund !== undefined) rest(`${b}.leitfragen[${i}].loesung.befund`, 'vorhanden')
+      if (lf?.nr === 3 && nenntRaster(lf.auftrag)) rest(`${b}.leitfragen[${i}].auftrag`, `«${kurz(lf.auftrag)}»`)
+    })
+    ;(spur?.quellen ?? []).forEach((q, i) => {
+      if (q?.raster !== undefined) rest(`${b}.quellen[${i}].raster`, 'raster vorhanden')
+      if (q?.rolle === 'pflicht' && nenntRaster(q.auftrag)) rest(`${b}.quellen[${i}].auftrag`, `«${kurz(q.auftrag)}»`)
+    })
+    if (nenntRaster(spur?.scaffold_90)) rest(`${b}.scaffold_90`, `«${kurz(spur.scaffold_90)}»`)
+    if (spur?.methoden_ref_rezeption?.ref === 'hko-quelle-raster') rest(`${b}.methoden_ref_rezeption.ref`, '"hko-quelle-raster"')
+    if (spur?.karten?.lf3?.ref === 'hko-quelle-raster') rest(`${b}.karten.lf3.ref`, '"hko-quelle-raster"')
+  }
+}
+
+/** Wörter einer Kurzform (§13.5): Schritte + Beispiel; das Beispiel der Einheit schlägt das der Karte. */
+const kurzWoerter = (k, ref) => [...(k?.kurz?.schritte ?? []), ref?.kurz_beispiel ?? k?.kurz?.beispiel ?? '']
+  .join(' ').trim().split(/\s+/).filter(Boolean).length
+
+/**
+ * Steht ein Wort in LF1 — auch als Teil einer Ergänzung wie «Existenz- und Wahlbedürfnis»
+ * (dann ist «Existenzbedürfnis» gefragt): Kopf mit Bindestrich und Schwanz eines LF1-Worts.
+ */
+function inLf1(lf1, wort) {
+  if (lf1.includes(wort)) return true
+  const woerter = lf1.split(/[^\p{L}]+/u)
+  for (let k = 4; k <= wort.length - 4; k++) {
+    if (lf1.includes(`${wort.slice(0, k)}-`) && woerter.some((w) => w.length > wort.length - k && w.endsWith(wort.slice(k)))) return true
+  }
+  return false
+}
+
+/** Heft 12 (§13.1–13.5): gleiche Form in A und B, Karten mit Kurzform ≤ 50 Wörter, Wörter bei LF1, Brücke. */
+function regelHeft12(hefte) {
+  const formen = new Set(Object.values(hefte).map((s) => s?.heft_form ?? '8'))
+  if (formen.size > 1) {
+    for (const [L, sit] of Object.entries(hefte)) add('regel', 'ERR_V42_HEFTFORM', `herausforderung_${L}.json`, 'heft_form', H12, zeige(sit.heft_form), 'in A und B gleich')
+  }
+  for (const [L, sit] of Object.entries(hefte)) {
+    if (!istZwoelf(sit)) continue
+    const datei = `herausforderung_${L}.json`
+    const karteRef = (pfad, ref) => {
+      if (!ref) return add('regel', 'ERR_V42_KARTE', datei, pfad, `${H12} §13.1`, 'fehlt', 'MethodeRef mit ref und fuer')
+      const k = pruefeRef('methode', ref.ref, datei, `${pfad}.ref`)
+      if (!k) return
+      if (!Array.isArray(k?.kurz?.schritte) || !k.kurz.schritte.length) {
+        add('regel', 'ERR_V42_KARTE_KURZ', `methoden/${ref.ref}.json`, 'kurz', `${H12} §13.5`, 'keine Kurzform', 'kurz.schritte (3–5) und kurz.beispiel')
+        return
+      }
+      const w = kurzWoerter(k, ref)
+      if (w > 50) add('regel', 'ERR_V42_KARTE_KURZ', ref.kurz_beispiel ? datei : `methoden/${ref.ref}.json`, ref.kurz_beispiel ? `${pfad}.kurz_beispiel` : 'kurz', `${H12} §13.5`, `${w} Wörter`, '≤ 50 Wörter')
+    }
+    for (const f of ['lf1', 'lf2', 'produkt']) karteRef(`karten.${f}`, sit.karten?.[f])
+    for (const [key, spur] of Object.entries(sit.spuren ?? {})) {
+      for (const f of ['lf3', 'lf4']) karteRef(`spuren.${key}.karten.${f}`, spur?.karten?.[f] ?? sit.karten?.[f])
+      anzahl(datei, `spuren.${key}.bruecke`, spur?.bruecke, 2, 3)
+      if (key === 'mit_medien') anzahl(datei, 'spuren.mit_medien.woerter_quelle', spur?.woerter_quelle, 3, 4)
+      const lf3 = (spur?.leitfragen ?? []).find((l) => l?.nr === 3)
+      if (lf3) {
+        max(datei, `spuren.${key}.leitfragen[LF3].auftrag`, lf3.auftrag, 220)
+        ;(lf3.fragen ?? []).forEach((f, i) => max(datei, `spuren.${key}.leitfragen[LF3].fragen[${i}]`, f, 220))
+      }
+    }
+    // «Wörter für diese Seite» sind Stolperwörter — nie ein Begriff, den LF1 erklären lässt.
+    anzahl(datei, 'woerter_lf1', sit.woerter_lf1, 3, 4)
+    const lf1 = String((sit.leitfragen ?? []).find((l) => l?.nr === 1)?.text ?? '').toLowerCase()
+    ;(sit.woerter_lf1 ?? []).forEach((w, i) => {
+      const wort = String(w?.wort ?? '').toLowerCase().trim()
+      if (!wort || !istText(w?.erklaerung)) add('regel', 'ERR_V42_WOERTER_LF1', datei, `woerter_lf1[${i}]`, `${H12} §13.1`, zeige(w), 'wort und erklaerung gesetzt')
+      else if (inLf1(lf1, wort)) add('regel', 'ERR_V42_WOERTER_LF1', datei, `woerter_lf1[${i}].wort`, `${H12} §13.1`, `«${w.wort}» steht in LF1`, 'kein Begriff, den LF1 erklären lässt')
+    })
   }
 }
 
@@ -743,6 +856,69 @@ const PB_E26 = {
 /** Sprecher der Wechselrede: die Spalte ist so breit wie der laengste Name. */
 const PB_WER = 12
 
+/**
+ * Grafische Blockarten (02.12.2026): Form minimal pruefen. Grenzen aus dem Heft-12-S.-8-Mass
+ * (eine Grafik ueber die ganze Breite): Netz ≤ 10 Knoten, Balken ≤ 12 Posten, Waage ≤ 4 Punkte
+ * je Seite, Ablauf ≤ 6 Schritte. Marken muessen ein key aus legende sein.
+ */
+function grafikBlock(datei, pfad, b, keys) {
+  const marken = []
+  const istZahl = (n) => typeof n === 'number' && Number.isFinite(n)
+  if (b?.netz !== undefined) {
+    const n = b.netz
+    if (!n || !istText(n.zentrum) || !Array.isArray(n.knoten)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.netz`, 'Produktbild', kurz(zeige(n), 80), 'zentrum (Text) und knoten[] mit text')
+    else {
+      max(datei, `${pfad}.netz.zentrum`, n.zentrum, 40)
+      anzahl(datei, `${pfad}.netz.knoten`, n.knoten, 3, 10, 'Knoten')
+      anzahl(datei, `${pfad}.netz.gruppen`, n.gruppen, 0, 2)
+      const gk = new Set((n.gruppen ?? []).map((g) => g?.key))
+      n.knoten.forEach((k, j) => {
+        if (!istText(k?.text)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.netz.knoten[${j}].text`, 'Produktbild', zeige(k?.text), 'Text')
+        max(datei, `${pfad}.netz.knoten[${j}].text`, k?.text, 60)
+        max(datei, `${pfad}.netz.knoten[${j}].kante`, k?.kante, 32)
+        if (k?.gruppe !== undefined && gk.size && !gk.has(k.gruppe)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.netz.knoten[${j}].gruppe`, 'Produktbild', zeige(k.gruppe), 'ein key aus netz.gruppen')
+        marken.push([`netz.knoten[${j}]`, k?.marke])
+      })
+    }
+  }
+  if (b?.balken !== undefined) {
+    const x = b.balken
+    if (!x || !Array.isArray(x.posten) || !x.posten.every((p) => istText(p?.text) && istZahl(p?.betrag) && (p.vorher === undefined || istZahl(p.vorher)))) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.balken.posten`, 'Produktbild', kurz(zeige(x?.posten), 80), 'posten[] mit text und betrag (Zahl; Einnahmen positiv, Ausgaben negativ), vorher optional Zahl')
+    else {
+      anzahl(datei, `${pfad}.balken.posten`, x.posten, 2, 12, 'Posten')
+      const gk = new Set((x.gruppen ?? []).map((g) => g?.key))
+      x.posten.forEach((p, j) => {
+        max(datei, `${pfad}.balken.posten[${j}].text`, p.text, 30)
+        if (p.gruppe !== undefined && !gk.has(p.gruppe)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.balken.posten[${j}].gruppe`, 'Produktbild', zeige(p.gruppe), 'ein key aus balken.gruppen')
+        marken.push([`balken.posten[${j}]`, p.marke])
+      })
+    }
+  }
+  if (b?.waage !== undefined) {
+    const w = b.waage
+    const seite = (s) => s && istText(s.titel) && Array.isArray(s.punkte) && s.punkte.every((p) => istText(p?.text) && (p.gewicht === undefined || [1, 2, 3].includes(p.gewicht)))
+    if (!w || !seite(w.links) || !seite(w.rechts) || !istText(w.entscheid)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.waage`, 'Produktbild', kurz(zeige(w), 80), 'links/rechts mit titel und punkte[] (gewicht 1–3), entscheid')
+    else {
+      for (const k of ['links', 'rechts']) {
+        anzahl(datei, `${pfad}.waage.${k}.punkte`, w[k].punkte, 1, 4, 'Punkte')
+        w[k].punkte.forEach((p, j) => { max(datei, `${pfad}.waage.${k}.punkte[${j}].text`, p.text, 70); marken.push([`waage.${k}.punkte[${j}]`, p.marke]) })
+      }
+      max(datei, `${pfad}.waage.entscheid`, w.entscheid, 160)
+    }
+  }
+  if (b?.ablauf !== undefined) {
+    const a = b.ablauf
+    if (!Array.isArray(a) || !a.every((s) => istText(s?.text))) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.ablauf`, 'Produktbild', kurz(zeige(a), 80), 'Liste von Schritten mit text')
+    else {
+      anzahl(datei, `${pfad}.ablauf`, a, 2, 6, 'Schritte')
+      a.forEach((s, j) => { max(datei, `${pfad}.ablauf[${j}].text`, s.text, 70); max(datei, `${pfad}.ablauf[${j}].zeit`, s.zeit, 14); marken.push([`ablauf[${j}]`, s.marke]) })
+    }
+  }
+  for (const [wo, m] of marken) {
+    if (m && !keys.has(m)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.${wo}.marke`, 'Entscheid E17', zeige(m), 'ein key aus legende')
+  }
+}
+
 function budgetProduktBild(datei, basis, bild, grenze) {
   if (!bild) {
     add('regel', 'ERR_V42_PRODUKTBILD', datei, basis, 'Entscheid E17', 'fehlt', 'vorhanden (Beispiel im Heft und Blatt im Dokument «Lösungen»)')
@@ -753,7 +929,9 @@ function budgetProduktBild(datei, basis, bild, grenze) {
   ;(bild.legende ?? []).forEach((l, i) => max(datei, `${basis}.legende[${i}].text`, l?.text, 28))
   const keys = new Set((bild.legende ?? []).map((l) => l?.key))
   anzahl(datei, `${basis}.bloecke`, bild.bloecke, 2, 3, 'Bloecke')
-  const e26 = grenze.e26[(bild.bloecke ?? []).length === 2 ? 2 : 3]
+  // Grafische Bloecke stehen ueber die ganze Breite; nebeneinander stehen nur die Textbloecke.
+  const textBloecke = (bild.bloecke ?? []).filter((b) => !['netz', 'balken', 'waage', 'ablauf'].some((k) => b?.[k] !== undefined)).length
+  const e26 = grenze.e26[textBloecke <= 2 ? 2 : 3]
   ;(bild.bloecke ?? []).forEach((b, i) => {
     max(datei, `${basis}.bloecke[${i}].titel`, b?.titel, 32)
     anzahl(datei, `${basis}.bloecke[${i}].eintraege`, b?.eintraege, 0, grenze.eintraege)
@@ -768,10 +946,14 @@ function budgetProduktBild(datei, basis, bild, grenze) {
     const arten = [
       voll(b?.eintraege) && 'eintraege', (voll(b?.kopf) || voll(b?.zeilen)) && 'kopf/zeilen',
       b?.text !== undefined && 'text', b?.wechsel !== undefined && 'wechsel',
+      // Grafische Blockarten (02.12.2026, references/produktbild.md der Skill)
+      b?.netz !== undefined && 'netz', b?.balken !== undefined && 'balken',
+      b?.waage !== undefined && 'waage', b?.ablauf !== undefined && 'ablauf',
     ].filter(Boolean)
     if (arten.length !== 1) {
-      add('regel', 'ERR_V42_PRODUKTBILD', datei, `${basis}.bloecke[${i}]`, 'Entscheid E26', arten.length ? `${arten.length} Blockarten (${arten.join(' + ')})` : 'keine Blockart', 'genau eine von eintraege · kopf/zeilen · text · wechsel')
+      add('regel', 'ERR_V42_PRODUKTBILD', datei, `${basis}.bloecke[${i}]`, 'Entscheid E26', arten.length ? `${arten.length} Blockarten (${arten.join(' + ')})` : 'keine Blockart', 'genau eine von eintraege · kopf/zeilen · text · wechsel · netz · balken · waage · ablauf')
     }
+    grafikBlock(datei, `${basis}.bloecke[${i}]`, b, keys)
     if (b?.text !== undefined) {
       const pfad = `${basis}.bloecke[${i}].text`
       if (!Array.isArray(b.text) || !b.text.every(istText)) add('regel', 'ERR_V42_PRODUKTBILD', datei, pfad, 'Entscheid E26', zeige(b.text), 'Liste nicht-leerer Absaetze')
@@ -838,6 +1020,8 @@ function regelLoesungen(hefte) {
     const datei = `herausforderung_${L}.json`
     for (const [key, spur] of Object.entries(sit.spuren ?? {})) {
       const basis = `spuren.${key}`
+      if (istZwoelf(sit)) loesungFragen(datei, basis, spur)
+      else {
       const lf3 = (spur?.leitfragen ?? []).find((l) => l?.antwortform === 'raster')
       const r = lf3?.raster ?? {}
       const zeilen = lf3?.loesung?.raster_zeilen
@@ -849,6 +1033,7 @@ function regelLoesungen(hefte) {
         add('regel', 'ERR_V42_LOESUNG', datei, `${basis}.leitfragen[LF3].loesung.raster_zeilen[0]`, E, zeige(zeilen[0].join(' | ')), 'gleich wie raster.beispielzeile')
       }
       if (!istText(lf3?.loesung?.befund)) add('regel', 'ERR_V42_LOESUNG', datei, `${basis}.leitfragen[LF3].loesung.befund`, E, 'fehlt', 'ein möglicher Befund')
+      }
       const k = spur?.kasten_s4
       if (k?.typ === 'denkhilfe') {
         const n = (k.spalten ?? []).length
@@ -879,6 +1064,20 @@ function regelLoesungen(hefte) {
     if ((lo.quercheck ?? []).length !== (sit.abschluss?.quercheck ?? []).length) add('regel', 'ERR_V42_LOESUNG', datei, 'abschluss.loesung.quercheck', E, `${(lo.quercheck ?? []).length} Antworten`, 'eine je Quer-Check-Frage')
     if ((lo.mitnahme ?? []).length !== (sit.abschluss?.mitnahme ?? []).length) add('regel', 'ERR_V42_LOESUNG', datei, 'abschluss.loesung.mitnahme', E, `${(lo.mitnahme ?? []).length} Einträge`, 'einer je Zeile')
   }
+}
+
+/** Heft 12 (§13.2, O7): Lösung zu LF3 je Frage statt Raster und Befund. */
+function loesungFragen(datei, basis, spur) {
+  const lf3 = (spur?.leitfragen ?? []).find((l) => l?.nr === 3)
+  const zeilen = lf3?.loesung?.zeilen ?? []
+  const labels = zeilen.map((z) => String(z?.label ?? '').trim())
+  const soll = ['a)', 'b)', 'c) Beispiel', 'Gut, wenn']
+  for (const l of soll) {
+    if (!labels.includes(l)) add('regel', 'ERR_V42_LOESUNG', datei, `${basis}.leitfragen[LF3].loesung.zeilen`, `${H12} O7`, `keine Zeile «${l}»`, `Zeilen ${soll.join(' · ')}`)
+  }
+  zeilen.forEach((z, i) => {
+    if (!istText(z?.text)) add('regel', 'ERR_V42_LOESUNG', datei, `${basis}.leitfragen[LF3].loesung.zeilen[${i}].text`, `${H12} O7`, 'leer', 'Lösungstext')
+  })
 }
 
 /** Nr. 7: Mindmap-Zentrum gleich in A und B; genau ein Transfer-Ast je Heft. */
@@ -1037,6 +1236,7 @@ for (const [L, sit] of Object.entries(hefte)) {
   regel2(datei, sit)
   regel3(datei, sit)
   regel4(datei, sit, L, prinzip)
+  regelRasterrest(datei, sit)
 
   // Methoden-Anker: genau 4 Eintraege, genau einer «__spur__», alle Refs als Karte.
   const methoden = Array.isArray(sit.methoden) ? sit.methoden : []
@@ -1103,6 +1303,7 @@ regel6(hefte, set, kn)
 regel7(hefte)
 regelGlossar(set, hefte)
 regelLoesungen(hefte)
+regelHeft12(hefte)
 regel8(set, prinzip)
 regel9Kontext(set, FALL_BEGRIFFE)
 

@@ -7,6 +7,8 @@ Produktionsablauf, Entwurf und Freigabeschritt bleiben. Grundlagen: E46/E47,
 `src/lib/einheiten/v42-profil.ts`. Historische Zwischenstände der Punkte-Liste
 nicht als aktuelle Regel lesen; Seitenfolge folgt `worte().pruefSeite`.
 
+**Heft 12 gilt nicht für EBA.** EBA bleibt beim achtseitigen Heft ohne `heft_form`; alles, was die Skill zu Heft 12 sagt (`datenvertrag.md` §13, `umbau.md`, R-KN3/R-SPF im Tor), betrifft nur EFZ.
+
 ## 1. Start und Bauplan (Phasen 0–3)
 
 - Überall `EBA_2J`; nur `public/nrlp_2j.json` für Kompetenz, Lebensbezug,

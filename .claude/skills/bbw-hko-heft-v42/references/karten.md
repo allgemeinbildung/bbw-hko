@@ -155,3 +155,39 @@ Nr. 2; ENTSCHEIDE E38, Stufe D.)
   heisst nicht «geprüft»;
 - Karten, die nur ein Bauplan nennt: Sie erscheinen bei `verbraucher` als «nur
   im Bauplan genannt», binden aber nicht.
+
+## 7. Heft 12: Kurzform `kurz` und Karte je Leitfrage
+
+Im 12-Seiten-Heft (`heft_form: "12"`, `references/datenvertrag.md` §13) steht
+unter jeder Leitfrage und unter der Arbeitsfläche **eine** Karte in Kurzform —
+statt der Methodenseite des 8-Seiten-Hefts:
+
+| Feld der Einheit | Seite | Wo zugeteilt |
+|---|---|---|
+| `karten.lf1` | S. 3 (Verstehen) | Kern, Phase 4 |
+| `karten.lf2` | S. 4 (Anwenden) | Kern, Phase 4 |
+| `spuren.<spur>.karten.lf3` | S. 5 (Rezeption) | Spur, Phase 5 — ohne Medien je Einheit gewählt und im Bericht begründet (O8), nie `hko-quelle-raster` |
+| `spuren.<spur>.karten.lf4` | S. 7 (Beurteilen) | Spur, Phase 5 |
+| `karten.produkt` | S. 9 unter der Arbeitsfläche | Kern, Phase 4 |
+
+**Kurzform in der Kartei.** `src/data/methoden/<id>.json` trägt
+`kurz.schritte` (3–5 Einträge) und `kurz.beispiel`; zusammen **≤ 50 Wörter**
+(`ERR_V42_KARTE_KURZ`). Die Einheit kann das Kurzbeispiel mit
+`kurz_beispiel` in ihrer Referenz überschreiben — das ist Fall c (Passung),
+nicht eine Kartenänderung. `ERR_V42_KARTE` meldet eine fehlende Zuteilung
+(`lf1`, `lf2`, `produkt` im Kern, `lf3`, `lf4` je Spur).
+
+**`kurz` anfügen bindet nicht.** Eine Kurzform, die an einer Karte **neu**
+angefügt wird, liest nur das 12-Seiten-Heft; 8-Seiten-Hefte drucken die Karte
+unverändert. `karten.mjs geaendert` meldet sie darum als «nur Kurzform `kurz`
+angefügt (Heft 12) — bindet nicht», ohne Vermerk. Wer eine **bestehende**
+`kurz` ändert, ändert gedruckte 12-Seiten-Hefte: Regel und Vermerk wie in den
+Abschnitten 2 und 3.
+
+**Wer schreibt.** Die Kartei (auch `kurz`) schreibt nur der Orchestrator. Ein
+Worker, der eine Karte ohne Kurzform braucht oder eine neue Karte vorschlägt
+(etwa eine Hör- oder Sehkarte für Audio und Video), schreibt den Vorschlag in
+den Bericht («Offen», Kürzel S) und teilt bis dahin eine vorhandene Karte mit
+Kurzform zu. Die Rasterkarte `hko-quelle-raster` bleibt für den 8-Seiten-Bestand
+unverändert in der Kartei und wird im Heft 12 nie zugeteilt
+(`ERR_V42_RASTERREST`).

@@ -21,8 +21,9 @@ und ein Blick aufs Papier; Zeiten sind Schätzungen. Der Bericht sagt das.
 | Gegenleser | Anzahl | Bekommt | Fängt |
 |---|---|---|---|
 | **Lernende/r, Profil a** (stark, schnell, liest genau) | je Heft und vorhandener Spur | Seitentext des Hefts; Spur mit Medien: QR-Seite und Quelle; die genannten Lehrmittelseiten | Widersprüche zwischen Seiten, Aufträge, die das Material nicht trägt, vorweggenommene Entscheide |
-| **Lernende/r am Auftragsbogen**, Profil a | 1 je Einheit | Seitentext des Auftragsbogens, dazu S. 4 und 8 beider Hefte | Schritte ohne Abgabe, Kriterien ohne Auftrag, Fall passt nicht zu den Heften |
-| **Sweep** | 1 je Einheit | alle Dateien der Einheit | «ß», Platzhalter, Fall-Begriffe, Anrede |
+| **Lernende/r am Auftragsbogen**, Profil a | 1 je Einheit | Seitentext des Auftragsbogens, dazu die Seiten beider Hefte, die `heft_bezug` nennt (Heft 12 meist S. 7, 9, 11–12; Bestand: S. 4 und 8) | Schritte ohne Abgabe, Kriterien ohne Auftrag, Fall passt nicht zu den Heften |
+| **Sweep** | 1 je Einheit | alle Dateien der Einheit | «ß», Platzhalter, Fall-Begriffe, Anrede; im Heft 12 Rasterbegriffe in Folgetexten (O9) |
+| **Kohärenz-Leser** (Heft 12) | 1 je Einheit | `herausforderung_A/B.json`, `prinzip.json`, `kn.json`, Bauplan-Tabelle «KN-Anforderung → Ort in A/B» | die festen Fragen R-KN1, R-KN2, R-INT, R-SPF (Abschnitt 4.5) |
 
 Modell: Sonnet. Jede/r Lernende — auch am Auftragsbogen — gibt neben dem
 Lesebericht **das eigene Produkt als Datei** ab (Abschnitt 4.1); daran hängt
@@ -43,8 +44,8 @@ Wahrheit; die Audits geben je eine Datei ab, die ein Skript prüft:
 | **Lösbarkeitsprobe** | Sonnet | je Produkt eines Lernenden-Gegenlesers | ob ein sorgfältiges Produkt die höchste Stufe erreichen kann, der Form des Lösungsbilds entspricht und LF4 eine echte Wahl lässt | `probe.json` |
 
 **Zahl der Agenten je Lauf**, bei zwei Heften mit je zwei Spuren: vier Lernende,
-ein Bogen-Leser, ein Sweep (sechs, Sonnet) · fünf Lösungs-Audits (Opus) · ein
-Fakten-Audit (Opus) · fünf Lösbarkeitsproben (Sonnet) — **siebzehn**. Bis
+ein Bogen-Leser, ein Sweep, im Heft 12 ein Kohärenz-Leser (sieben, Sonnet) · fünf Lösungs-Audits (Opus) · ein
+Fakten-Audit (Opus) · fünf Lösbarkeitsproben (Sonnet) — **achtzehn** (ohne Kohärenz-Leser siebzehn). Bis
 07.10.2026 waren es elf: Das Lösungs-Audit lief mit vier Agenten auf Sonnet,
 las die Lösung zuerst und gab Prosa ab; die Lösbarkeitsprobe gab es nicht. Wer
 wann läuft und was gleichzeitig laufen darf: `references/lauf.md` §4–§5.
@@ -121,9 +122,10 @@ nie aus einem früheren Lauf übernimmt:
 | `<alter>` | 15 + Lehrjahr (16 im ersten, je Lehrjahr ein Jahr mehr) |
 | `<profil>` | das Profil aus Abschnitt 1, ausgeschrieben («stark, schnell, liest genau») |
 
-Die Seitenzahlen im Auftrag unten (Seite 3, 4, 6) sind keine Angaben einer
-Einheit: Die Seitenfolge des Hefts ist im Renderer fest (`HEFT_SEITEN` und
-`seiteVonFeld` in `scripts/lib/pruefung.mjs`); ebenso die Punkte 0 bis 3 (vier
+Der Auftrag unten nennt Leitfragen statt Seitenzahlen, weil Heft 12 und der
+8-Seiten-Bestand verschiedene Seiten haben; die Seitenfolge des Hefts ist im
+Renderer fest (`HEFT_SEITEN` und `seiteVonFeld` in `scripts/lib/pruefung.mjs`,
+Heft 12: `S12` in `src/lib/einheiten/v42-profil.ts`); ebenso die Punkte 0 bis 3 (vier
 Stufen je Kriterium, `datenvertrag.md`). `check-skelette.mjs` prüft die
 wörtlichen Auftragszeilen dieser Datei auf ein festes Lehrjahr, einen
 Lehrgang, ein Alter, ein Modell mit Version und einen absoluten Pfad.
@@ -137,9 +139,10 @@ Auftrag 10, Stufe D Nr. 3; ENTSCHEIDE E38, Stufe D.) Dann wörtlich:
 > schreiben würde; (3) wo ich hängen bleibe: Wort, Satz, Auftrag, fehlende
 > Angabe, Widerspruch zu einer anderen Seite — mit Seite und exaktem Wortlaut in
 > «…»; (4) geschätzte Zeit. Dann kritisch, aus meiner Sicht: Trägt die Quelle
-> die Frage von Seite 3? Weiss ich bei jedem Schritt, was ich abgebe?
+> bzw. der Lehrmittel-Abschnitt die Fragen von LF3? Weiss ich bei jedem
+> Schritt, was ich abgebe, und finde ich die Seite, auf die er verweist?
 > Kann ich das Produkt mit dem, was auf den Seiten steht, wirklich herstellen?
-> Hilft mir das Beispiel auf Seite 6 oder führt es mich in die Irre? Verstehe
+> Hilft mir das Beispielbild beim Auftrag oder führt es mich in die Irre? Verstehe
 > ich die Kriterien und kann ich mich einschätzen? Was würde ich überspringen?
 > Beim Auftragsbogen zusätzlich: Brauche ich die Hefte wirklich? Weiss ich, was
 > auf welche Seite gehört? Nenne am Schluss die drei Stellen, die mich am
@@ -150,7 +153,7 @@ Auftrag 10, Stufe D Nr. 3; ENTSCHEIDE E38, Stufe D.) Dann wörtlich:
 > starke Lernende abgeben würdest — ohne Kommentar, ohne Kritik: (1) alles, was
 > «Das geben Sie ab» verlangt, vollständig und in der verlangten Form (Tabelle
 > als Tabelle, jede Zeile, jeder Satz); (2) deine Antwort auf die Frage der
-> Seite 4 (LF4) im Wortlaut, und darunter eine Zeile «Ebenso vertretbar wäre:
+> LF4 im Wortlaut, und darunter eine Zeile «Ebenso vertretbar wäre:
 > …» — oder «Eine zweite vertretbare Antwort sehe ich nicht, weil …»; (3) deine
 > Selbsteinschätzung: je Kriterium die Punkte 0 bis 3 und die Stelle im Produkt,
 > auf die du dich stützt. Beim Auftragsbogen: beide Produkte, und statt LF4 die
@@ -210,6 +213,39 @@ Modell: ein anderes als das erzeugende. Auftrag wörtlich:
 
 Die Regeln, gegen die das Lektorat liest, stehen in `eba-profil.md` §6; was davon
 zählbar ist, hat `check-eba` vorher schon gefunden.
+
+### 4.5 Kohärenz-Leser: feste Fragen R-KN1, R-KN2, R-INT, R-SPF (Heft 12)
+
+Die Kohärenzprüfung vom 02.12.2026 (`docs/heft-12/PROJEKT.md` §7; Vorlage des
+Laufs: `.agents/pruef-kohaerenz/brief.md`, falls vorhanden) fand die Lücke
+zwischen Heften und KN. Was davon zählbar ist, prüft das Tor (R-KN3
+`ERR_KOH_KN3`, R-SPF-Bezug `ERR_KOH_SPF`, `references/phase-9-tor.md` §0). Den
+Sinn prüft dieser Gegenleser, nur lesend, in jedem Lauf mit Heft 12. Auftrag
+wörtlich:
+
+> Du prüfst die Einheit `<ordner>`, nur lesend. Lies beide Hefte (Kern und
+> jede Spur), `prinzip.json`, `kn.json` und im Bauplan die Tabelle
+> «KN-Anforderung → Ort in A/B». Beantworte je Heft A und B diese vier Fragen,
+> jede mit «ok» oder mit Feldpfad und Wortlaut in «…» (höchstens zwölf Wörter):
+> (R-KN1 Abdeckung) Hat jeder Inhalt, jede Rechnung und jede Form, die der KN
+> verlangt (Fall, Fragen, Aufgaben, Stufentexte), eine Leitfrage oder einen
+> Schritt in A oder B, der genau das übt? Behauptet `kn_aktivierung` eine
+> Übung, die im Heft fehlt? (R-KN2 Fachgespräch) Bietet der KN ein
+> Fachgespräch oder Rückfragen an: Übt mindestens ein Heft das Antworten auf
+> Rückfragen — wo? (R-INT Rollen) Verlangt ein Heft eine Interaktion mündlich
+> (Gespräch, Rollenspiel, Runde): Hat jede Rolle — sprechende Person und
+> Gegenüber oder Zuhörende — einen eigenen Auftrag? (R-SPF Spannungsfeld) Führt
+> das Spannungsfeld von Seite 1 auf das Zentrum des Prinzips zurück, ist die
+> Verbindung im Heft sichtbar, entscheidet LF4 genau diese Spannung, und
+> bewerten die Stufen nur, was das Produkt verlangt? Zum Schluss: Was deckt der
+> KN ab, das keines der Hefte vorbereitet? Kein Befund ohne Feldpfad; was du
+> nicht sicher prüfen konntest, heisst «(unsicher)». Nichts ändern, keine
+> Subagenten.
+
+Rückgabe: eine Tabelle «Frage · A · B» mit Schwere (hoch, mittel, gering) je
+Befund. Jeder Befund geht durch die Nachprüfung (Abschnitt 5); ein bestätigter
+Befund zu R-KN1 oder R-KN2 ist Kürzel E und wird im Heft (Leitfrage, Schritt)
+oder im KN behoben, nie durch eine Behauptung in `kn_aktivierung`.
 
 ## 5. Nachprüfung — jeder Befund, bevor er zum Auftrag wird
 

@@ -62,7 +62,7 @@ import { join, dirname, resolve, relative, isAbsolute, basename } from 'node:pat
 import { fileURLToPath } from 'node:url'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { REPO, SPUREN, ladeEinheit, textfelder, seiteVonFeld, lehrmittelVerweise, absaetzeIn } from './lib/pruefung.mjs'
+import { REPO, SPUREN, ladeEinheit, textfelder, seiteVonFeld, lehrmittelVerweise, absaetzeIn, istZwoelf } from './lib/pruefung.mjs'
 import { loesungsfelder } from './lib/loesungsfelder.mjs'
 import { archivWurzel, lehrmittelWurzel, pruefOrdner, ladeArchivtext, ausschnittDerKarte, kapitelDateien, ladeKapitel } from './lib/archiv.mjs'
 import { ladeSchema, validiere } from './lib/schema.mjs'
@@ -185,6 +185,12 @@ function wasVon(aufgabe, fs) {
     if (nr === '2') return 'Fülle das Raster mit drei Zeilen inklusive Beispielzeile aus, belege es an der Info-Karte und schreibe den Befund.'
     if (nr === '3') return 'Nenne Merkmale einer guten Antwort, je eine vertretbare Antwort für beide Wege und was nicht genügt.'
   }
+  // Heft 12 (Datenvertrag §13): LF3 in Fragenform, Denkhilfe auf S. 7, Begriffsnetz auf S. 11.
+  if (istZwoelf(json)) {
+    if (/leitfragen\[LF3\]$/.test(aufgabe)) return 'Beantworte a) aus der Quelle bzw. dem Lehrmittel-Abschnitt und b) am Fall der Situation (Fragen bei den Lernenden, Seiten 5–6), je mit Fundstelle und Anker, und skizziere c) als Beispiel und woran eine gute Antwort zu erkennen ist.'
+    if (/kasten_s4$/.test(aufgabe)) return 'Fülle die Denkhilfe aus (Spalten bei den Lernenden, Seite 7).'
+    if (/abschluss\.loesung$/.test(aufgabe)) return `Abschluss: ${Object.entries(ABSCHLUSS).filter(([art]) => fs.some((f) => f.art === art)).map(([, x]) => x.replace('(Seite 8)', '(Seite 11)')).join('; ')}.`
+  }
   if (/abschluss\.loesung$/.test(aufgabe)) return `Abschluss: ${Object.entries(ABSCHLUSS).filter(([art]) => fs.some((f) => f.art === art)).map(([, x]) => x).join('; ')}.`
   return WAS.find(([re]) => re.test(aufgabe))?.[1] ?? 'Löse die Aufgabe, mit Fundstelle und Anker.'
 }
@@ -219,7 +225,7 @@ function sichtbar(heft, spur) {
   for (const f of textfelder(E, { karten: false, begleiter: false, kn: false })) {
     if (json.lehrgang === 'EBA_2J' && (/^mindmap|^feedback_kriterien.*(?:kn_kriterium|(?<!lernende)stufen\[)/.test(f.pfad))) continue
     if (f.traeger !== heft || f.loesung || (f.spur && f.spur !== spur) || NICHT_GEDRUCKT.test(f.pfad)) continue
-    out.push({ seite: seiteVonFeld(f.pfad, json.lehrgang), pfad: f.pfad, text: f.text })
+    out.push({ seite: seiteVonFeld(f.pfad, json.lehrgang, json.heft_form), pfad: f.pfad, text: f.text })
   }
   const lfs = [...(json.leitfragen ?? []).map((lf) => ['', lf]), ...((json.spuren?.[spur]?.leitfragen ?? []).map((lf) => [`spuren.${spur}.`, lf]))]
   for (const [vor, lf] of lfs) {
@@ -228,16 +234,16 @@ function sichtbar(heft, spur) {
     if (lf.pol_typ) teile.push(`Abwägung ${lf.pol_typ}`)
     if (Number.isFinite(lf.raster?.zeilen)) teile.push(`Raster mit ${lf.raster.zeilen} Zeilen${lf.raster.beispielzeile ? ", erste Zeile als ausgefülltes Beispiel" : ", alle leer"}`)
     if (lf.raster?.quelle_ref) teile.push(`Raster zur Quelle ${lf.raster.quelle_ref}`)
-    out.push({ seite: seiteVonFeld(p, json.lehrgang), pfad: `${p} (Form)`, text: teile.join(' · ') })
+    out.push({ seite: seiteVonFeld(p, json.lehrgang, json.heft_form), pfad: `${p} (Form)`, text: teile.join(' · ') })
   }
-  ;(json.spuren?.[spur]?.quellen ?? []).forEach((q, i) => out.push({ seite: i ? 4 : 3, pfad: `spuren.${spur}.quellen[${i}] (Form)`, text: `Quelle ${q.ref} · Rolle ${q.rolle}${Number.isFinite(q.raster?.zeilen) ? ` · Raster mit ${q.raster.zeilen} leeren Zeilen` : ''}` }))
-  for (const g of E.json['set.json']?.glossar ?? []) if (g?.heft === heft && (!g.spur || g.spur === spur)) out.push({ seite: json.lehrgang === 'EBA_2J' ? 2 : 8, pfad: 'set.json › glossar', text: `${g.begriff}: ${g.definition}` })
-  for (const [id, { karte, heft: h }] of E.methoden) if (h === heft) out.push({ seite: 6, pfad: `methoden/${id}.json`, text: [karte.name, karte.kap ? `Kap. ${karte.kap}, ${karte.seiten ?? ''}` : '', karte.lesen, ...(karte.schritte ?? []), karte.merk].filter((x) => typeof x === 'string' && x.trim()).join(' — ') })
+  ;(json.spuren?.[spur]?.quellen ?? []).forEach((q, i) => out.push({ seite: istZwoelf(json) ? (i ? 7 : 5) : i ? 4 : 3, pfad: `spuren.${spur}.quellen[${i}] (Form)`, text: `Quelle ${q.ref} · Rolle ${q.rolle}${Number.isFinite(q.raster?.zeilen) ? ` · Raster mit ${q.raster.zeilen} leeren Zeilen` : ''}` }))
+  for (const g of E.json['set.json']?.glossar ?? []) if (g?.heft === heft && (!g.spur || g.spur === spur)) out.push({ seite: json.lehrgang === 'EBA_2J' ? 2 : istZwoelf(json) ? 11 : 8, pfad: 'set.json › glossar', text: `${g.begriff}: ${g.definition}` })
+  for (const [id, { karte, heft: h }] of E.methoden) if (h === heft) out.push({ seite: istZwoelf(json) ? null : 6, pfad: `methoden/${id}.json`, text: [karte.name, karte.kap ? `Kap. ${karte.kap}, ${karte.seiten ?? ''}` : '', karte.lesen, ...(karte.schritte ?? []), karte.merk].filter((x) => typeof x === 'string' && x.trim()).join(' — ') })
   return out
 }
 function druckeSichtbar(felder) {
   const z = []
-  for (const s of [1, 2, 3, 4, 5, 6, 7, 8, null]) {
+  for (const s of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, null]) {
     const da = felder.filter((f) => f.seite === s)
     if (!da.length) continue
     z.push('', `### ${s ? `Seite ${s}` : 'ohne feste Seite'}`, '')

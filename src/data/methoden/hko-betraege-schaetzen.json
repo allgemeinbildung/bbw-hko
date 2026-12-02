@@ -1,0 +1,25 @@
+{
+  "id": "hko-betraege-schaetzen",
+  "name": "Beträge schätzen und umrechnen",
+  "quelle": "hko",
+  "fuer": "für eigene Zahlen, die man nicht genau kennt",
+  "schritte": [
+    "Bekannte Beträge suchen: Lohnabrechnung, Konto, Verträge.",
+    "Jahres- oder Quartalsbeträge auf einen Monat umrechnen.",
+    "Jede Schätzung mit «ca.» kennzeichnen."
+  ],
+  "ankommt": "Eine ehrliche Schätzung ist brauchbarer als eine erfundene genaue Zahl.",
+  "beispiel": [
+    "Zahnarzt, einmal im Jahr CHF 240 → 240 : 12 = CHF 20 im Monat → Rückstellung"
+  ],
+  "fehler": "Seltene Ausgaben fehlen ganz, weil sie diesen Monat nicht anfallen. Abhilfe: die letzten zwölf Monate durchgehen.",
+  "merk": "Was einmal im Jahr kommt, kostet jeden Monat einen Zwölftel.",
+  "kurz": {
+    "schritte": [
+      "Bekannte Beträge suchen: Lohnabrechnung, Konto, Verträge",
+      "Jahresbetrag durch 12 teilen",
+      "Schätzung mit «ca.» kennzeichnen"
+    ],
+    "beispiel": "Zahnarzt, einmal im Jahr CHF 240 → 240 : 12 = CHF 20 im Monat → Rückstellung"
+  }
+}

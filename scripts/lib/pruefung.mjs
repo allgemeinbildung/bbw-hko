@@ -284,7 +284,19 @@ export const ERFUNDEN = /(^|\.)beispielbild(\.|$)|(^|\.)beispiel(\[|$)|(^|\.)bei
  */
 export const HEFT_SEITEN = 8
 export const BOGEN_SEITEN = 4
-export function seiteVonFeld(pfad, lehrgang) {
+/** Heft 12 (`heft_form: "12"`, docs/heft-12/PROJEKT.md §1): nur EFZ — EBA bleibt bei 8 Seiten. */
+export const HEFT_SEITEN_12 = 12
+export const istZwoelf = (json) => json?.heft_form === '12' && json?.lehrgang !== 'EBA_2J'
+/** Seitenzahl des Hefts: 12 für Heft 12, sonst 8. */
+export const heftSeitenVon = (json) => (istZwoelf(json) ? HEFT_SEITEN_12 : HEFT_SEITEN)
+/**
+ * Seite eines Felds. `heftForm` = '12': Seitenplan Fassung 4 — S. 1 Situation · S. 2 Mein Ziel ·
+ * S. 3 LF1 · S. 4 LF2 · S. 5–6 LF3 (Quelle bzw. Lehrmittel-Abschnitt, Fragen) · S. 7 LF4 ·
+ * S. 8 Auftrag mit Beispiel · S. 9 Arbeitsfläche · S. 10 Prüfen (Kriterien, Plus, Checkliste) ·
+ * S. 11 Begriffsnetz und Glossar · S. 12 Rückblick (Quer-Check, Mitnahme, Abschluss-Checkliste).
+ */
+export function seiteVonFeld(pfad, lehrgang, heftForm) {
+  if (heftForm === '12' && lehrgang !== 'EBA_2J') return seiteVonFeld12(pfad)
   if (lehrgang === 'EBA_2J') {
     if (/leitfragen\[LF2\]/.test(pfad)) return 3
     if (/leitfragen\[LF3\]|kasten_s4/.test(pfad)) return 4
@@ -300,6 +312,22 @@ export function seiteVonFeld(pfad, lehrgang) {
   if (/^handlungsprodukt\.(titel|beschreibung|schritte|hilfe_verweis|abgaben|format)|^feedback_kriterien|^lernfortschritt/.test(p)) return 5
   if (/^methoden|^handlungsprodukt\.beispielbild/.test(p)) return 6
   if (/^mindmap|^abschluss\.(quercheck|mitnahme)|^bewertungsraster|^glossar/.test(p)) return 8
+  return null
+}
+
+function seiteVonFeld12(pfad) {
+  const p = pfad.replace(/^spuren\.(ohne_medien|mit_medien)\./, '')
+  if (/^(titel|persona|situation_text|zahlen_tabelle|leitfrage$|mehrdeutigkeit)/.test(p)) return 1
+  if (/^(quellen_anker|wochen_plan)/.test(p)) return 2
+  if (/^leitfragen_intro|^leitfragen\[LF1\]|^woerter_lf1|^karten\.lf1/.test(p)) return 3
+  if (/^leitfragen\[LF2\]|^karten\.lf2/.test(p)) return 4
+  if (/^leitfragen\[LF3\]|^quellen\[0\]|^woerter_quelle|^karten\.lf3|^bruecke/.test(p)) return 5
+  if (/^quellen\[|^leitfragen\[LF4\]|^kasten_s4|^karten\.lf4/.test(p)) return 7
+  if (/^handlungsprodukt\.(titel|beschreibung|schritte|hilfe_verweis|abgaben|format|beispielbild)/.test(p)) return 8
+  if (/^karten\.produkt|^methoden/.test(p)) return 9
+  if (/^feedback_kriterien|^lernfortschritt|^bewertungsraster|^scaffold_/.test(p)) return 10
+  if (/^mindmap|^glossar/.test(p)) return 11
+  if (/^abschluss\.(quercheck|mitnahme)/.test(p)) return 12
   return null
 }
 
@@ -336,7 +364,26 @@ export const ELEMENT_SEITEN_EBA = Object.freeze([
   { wort: /Wichtige Wörter/i, seiten: [2], name: 'Wichtige Wörter' },
   { wort: /\bCheckliste\b|\bQuer-Check\b|«Das nehme ich mit»/, seiten: [8], name: 'Checkliste/Quer-Check' },
 ])
-export const elementSeiten = (lehrgang) => (lehrgang === 'EBA_2J' ? ELEMENT_SEITEN_EBA : ELEMENT_SEITEN)
+/**
+ * Heft 12 (Seitenplan Fassung 4, am Renderer seiten-12.tsx abgelesen). Methodenkarten stehen unter
+ * LF1, LF2, LF3, LF4 und der Arbeitsfläche; das Beispiel beim Auftrag (S. 8). Ein Raster gibt es nicht —
+ * «Raster» nennt hier nichts mit festem Ort (check-v42 meldet den Rest als ERR_V42_RASTERREST).
+ */
+export const ELEMENT_SEITEN_12 = Object.freeze([
+  ELEMENT_SEITEN[0],
+  { wort: /\bMein Ziel\b/, seiten: [2], name: 'Mein Ziel' },
+  { wort: /\bLF\s?1\b/, seiten: [3], name: 'LF1' },
+  { wort: /\bLF\s?2\b/, seiten: [4], name: 'LF2' },
+  { wort: /\bLF\s?3\b|\bQuellenkarte\b|Lehrmittel-Abschnitt/, seiten: [5, 6], name: 'LF3/Quelle' },
+  { wort: /\bLF\s?4\b|\bDenkhilfe\b|\bVertiefung(?:en)?\b/, seiten: [7], name: 'LF4/Denkhilfe/Vertiefung' },
+  { wort: /«Das geben Sie ab»|\bBeispiel(?:bild|blatt)?\b/, seiten: [8], name: 'Abgaben/Beispiel' },
+  { wort: /\bMethoden(?:karten?)?\b/, seiten: [3, 4, 5, 7, 9], name: 'Methodenkarten' },
+  { wort: /\bArbeitsfläche\b/, seiten: [9], name: 'Arbeitsfläche' },
+  { wort: /\bKriterien\b|\bSelbsteinschätzung\b|\bCheckliste\b/, seiten: [10, 12], name: 'Kriterien/Checkliste' },
+  { wort: /\bBegriffsnetz(?:es)?\b|\bGlossar\b/, seiten: [11], name: 'Begriffsnetz/Glossar' },
+  { wort: /\bQuer-Check\b|«Das nehme ich mit»|\bRückblick\b/, seiten: [12], name: 'Quer-Check/Rückblick' },
+])
+export const elementSeiten = (lehrgang, heftForm) => (lehrgang === 'EBA_2J' ? ELEMENT_SEITEN_EBA : heftForm === '12' ? ELEMENT_SEITEN_12 : ELEMENT_SEITEN)
 
 // ================================================================== MARKEN
 

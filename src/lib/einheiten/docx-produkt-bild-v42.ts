@@ -15,6 +15,8 @@ import {
 import { COLOR, p, tcell } from './docx-primitives'
 import { blockArt, blockGewichte, istZahl, markeForm, tabellenBonus, type MarkeForm } from '../../components/einheiten/docs/heft-v42/produkt-bild'
 import type { ProduktBild, ProduktBildBlock } from './types'
+import { grafikDocx } from './docx-produkt-grafik-v42'
+import { grafikArt } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
 
 type Block = Paragraph | Table
 type Groesse = 'klein' | 'gross'
@@ -198,7 +200,9 @@ function blockZelle(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, akzent: 
     keepNext: true,
   })
   const art = blockArt(b)
-  const inhalt: Block[] = art === 'tabelle' ? [tabelleDocx(bild, b, g, tinte), p('', { spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } })]
+  const grafik = grafikArt(b) ? grafikDocx(bild, b, g, markeForm, tinte) : null
+  const inhalt: Block[] = grafik ? [grafik]
+    : art === 'tabelle' ? [tabelleDocx(bild, b, g, tinte), p('', { spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } })]
     : art === 'wechsel' ? wechselDocx(bild, b, g, tinte)
     : art === 'text' ? textDocx(b, g, tinte)
     : listeDocx(bild, b, g, tinte)
@@ -213,6 +217,7 @@ function blockZelle(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, akzent: 
 function bloeckeDocx(bild: ProduktBild, g: Groesse, akzent: string, tinte: string): Table | null {
   const bloecke = (bild.bloecke || []).filter(Boolean)
   if (!bloecke.length) return null
+  if (bloecke.some((b) => grafikArt(b))) return bloeckeMitGrafikDocx(bild, bloecke, g, akzent, tinte)
   const rows: TableRow[] = []
   for (let i = 0; i < bloecke.length; i += 3) {
     const teil = bloecke.slice(i, i + 3)
@@ -221,6 +226,27 @@ function bloeckeDocx(bild: ProduktBild, g: Groesse, akzent: string, tinte: strin
     const zellen = teil.map((b, j) => blockZelle(bild, b, g, akzent, tinte, Math.round((gew[j] / summe) * 100), j === teil.length - 1))
     rows.push(new TableRow({ children: zellen }))
   }
+  return new Table({ width: pct(100), rows })
+}
+
+/**
+ * Blatt mit grafischen Blöcken (02.12.2026): jede Grafik in einer eigenen Zeile über die
+ * ganze Breite, die übrigen Blöcke nebeneinander in einer Zeile davor oder danach — wie im
+ * HTML (BlattMitGrafik). Eine Tabelle mit einer Spalte, die Textblöcke als innere Tabelle.
+ */
+function bloeckeMitGrafikDocx(bild: ProduktBild, bloecke: ProduktBildBlock[], g: Groesse, akzent: string, tinte: string): Table {
+  const grafik = bloecke.filter((b) => grafikArt(b))
+  const rest = bloecke.filter((b) => !grafikArt(b))
+  const luft = g === 'klein' ? 80 : 200
+  const grafikZeilen = grafik.map((b) => new TableRow({ children: [tcell([new Table({ width: pct(100), rows: [new TableRow({ children: [blockZelle(bild, b, g, akzent, tinte, 100, true)] })] })], { borders: OHNE, margins: { top: 0, bottom: luft, left: 0, right: 0 } })] }))
+  const restZeilen: TableRow[] = []
+  if (rest.length) {
+    const gew = rest.length > 3 ? rest.map(() => 1) : blockGewichte(rest, tabellenBonus(g))
+    const summe = gew.reduce((a, b) => a + b, 0)
+    const innen = new Table({ width: pct(100), rows: [new TableRow({ children: rest.slice(0, 3).map((b, j) => blockZelle(bild, b, g, akzent, tinte, Math.round((gew[j] / summe) * 100), j === Math.min(rest.length, 3) - 1)) })] })
+    restZeilen.push(new TableRow({ children: [tcell([innen, p('', { spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } })], { borders: OHNE, margins: { top: 0, bottom: luft, left: 0, right: 0 } })] }))
+  }
+  const rows = grafikArt(bloecke[0]) ? [...grafikZeilen, ...restZeilen] : [...restZeilen, ...grafikZeilen]
   return new Table({ width: pct(100), rows })
 }
 

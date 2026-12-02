@@ -17,5 +17,14 @@
     "Zielkonflikt: Die Sanierung erhöht den Wert und verdrängt die bisherige Mieterschaft."
   ],
   "fehler": "Nur die zwei offensichtlichen Akteure. Wer am Ende zahlt, steht meistens nicht in der Zeitung — den suchen Sie zuletzt.",
-  "merk": "Vier bis fünf Akteure. Einer davon sitzt nicht am Tisch."
+  "merk": "Vier bis fünf Akteure. Einer davon sitzt nicht am Tisch.",
+  "kurz": {
+    "schritte": [
+      "Beteiligte bestimmen: wer entscheidet, wer trägt die Folgen?",
+      "Je Beteiligte: Interesse und Wert",
+      "Zielkonflikt markieren",
+      "Prüfen: Wer ist betroffen, spricht aber nicht?"
+    ],
+    "beispiel": "Mieter — Interesse: bezahlbare Wohnung · Wert: Sicherheit. Zielkonflikt: Sanierung gegen tiefe Miete."
+  }
 }

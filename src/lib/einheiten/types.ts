@@ -60,6 +60,12 @@ export interface MethodeKarte {
   /** Beobachtbares Symptom plus Abhilfe — anders als `ankommt`, das die Entscheidung nennt. */
   fehler?: string
   merk?: string
+  /**
+   * Heft 12 (`heft_form: '12'`): Kurzform für die Karte unter einer Leitfrage bzw. unter
+   * der Arbeitsfläche — drei bis fünf Schritte und ein Beispielsatz, zusammen höchstens
+   * 50 Wörter. Fehlt sie, kann die Karte im 12-Seiten-Heft nicht stehen (Prüfung A4).
+   */
+  kurz?: { schritte: string[]; beispiel: string }
 }
 
 /** Was in herausforderung_*.json steht: Kürzel plus die einheitenspezifische Übertragung. */
@@ -71,6 +77,8 @@ export interface MethodeRef {
   tun?: string
   /** Ausnahme: eigenes Musterbeispiel statt des Karten-Beispiels. */
   beispiel?: string[]
+  /** Heft 12: eigener Beispielsatz der Kurzform statt `kurz.beispiel` der Karte. */
+  kurz_beispiel?: string
 }
 
 /** Karte + Übertragung, wie sie die Renderer sehen (Ergebnis von resolveMethoden). */
@@ -171,10 +179,28 @@ export interface Leitfrage {
    * `kern` ist die kurze Zeile auf dem Aufklapp-Titel, `zeilen` der Massstab selbst.
    */
   loesung?: LeitfrageLoesung
-  /** v4.2: `raster` nur bei LF3. Fehlend = `schreibfeld`. */
-  antwortform?: 'schreibfeld' | 'raster'
-  /** v4.2: nur bei `antwortform: 'raster'`. */
+  /**
+   * v4.2: `raster` nur bei LF3 (8-Seiten-Heft, Bestand). Fehlend = `schreibfeld`.
+   * `fragen` (Heft 12, beide Spuren): Anlass-Satz, a) zur Quelle, b) mein Fall, c) = `text`
+   * als Baustein für Schritt 03. Kein Raster, keine Beispielzeile, kein «→ Begriff».
+   */
+  antwortform?: 'schreibfeld' | 'raster' | 'fragen'
+  /** v4.2: nur bei `antwortform: 'raster'`. Bei `fragen` fehlt das Feld ganz (kein Rest). */
   raster?: RasterSpec
+  /** Nur `antwortform: 'fragen'`: ein Satz der Situation, an den die Fragen anschliessen. */
+  anlass?: string
+  /** Nur `antwortform: 'fragen'`: genau zwei Fragen, a) zur Quelle und b) mein Fall. `text` ist c). */
+  fragen?: string[]
+  /**
+   * Nur `antwortform: 'fragen'` in der Spur ohne Medien: Leseauftrag, nennt die Seiten.
+   * (Mit Medien steht der Auftrag auf der Pflichtquelle.)
+   */
+  auftrag?: string
+  /**
+   * Nur `antwortform: 'fragen'` in der Spur ohne Medien: der Kasten «Lehrmittel-Abschnitt»
+   * auf S. 5 statt der Quellenkarte. `kap`/`seiten` am Lehrmittel geprüft, `thema` ein Satzteil.
+   */
+  abschnitt?: { kap: string; seiten: string; thema: string }
   /** v4.2: nur LF4. */
   pol_typ?: PolTyp
 }
@@ -253,9 +279,39 @@ export interface KastenS4 {
  * Der Kern (Situation, LF1, LF2, Produkt, Kriterien, Mindmap, Abschluss) steht
  * genau einmal auf der Herausforderung selbst und wird hier nie wiederholt.
  */
+/** Heft 12: ein Wort mit Erklärung («Wörter für diese Seite», «Wörter zur Quelle»). */
+export interface WortErklaerung {
+  wort: string
+  erklaerung: string
+}
+
+/**
+ * Heft 12: welche Karte unter welcher Seite steht. Auf der Platte {@link MethodeRef},
+ * nach `loadEinheit` {@link Methode} (wie `methoden`). `lf3`/`lf4` hängen an der Spur
+ * und stehen in `spuren.*.karten`; `resolveSpur` legt sie über die Kern-Zuteilung.
+ */
+export interface KartenZuteilung<T = Methode> {
+  lf1?: T
+  lf2?: T
+  lf3?: T
+  lf4?: T
+  produkt?: T
+}
+
 export interface Spur {
-  /** Genau LF3 (`antwortform: 'raster'`) und LF4 (`pol_typ` gesetzt). */
+  /** Genau LF3 (`antwortform: 'raster'` bzw. Heft 12 `'fragen'`) und LF4 (`pol_typ` gesetzt). */
   leitfragen: Leitfrage[]
+  /** Heft 12: Karten dieser Spur (typisch `lf3` = Rezeptionskarte, `lf4`). */
+  karten?: KartenZuteilung<MethodeRef>
+  /** Heft 12, nur Medien-Spur: Box «Wörter zur Quelle» auf S. 5 (ohne Medien entfällt sie, O5). */
+  woerter_quelle?: WortErklaerung[]
+  /** Heft 12: Satzanfänge der Brücke «Von der Quelle zu mir» bei c) auf S. 6. */
+  bruecke?: string[]
+  /**
+   * Heft 12: Fundstellen dieser Spur, parallel zu `handlungsprodukt.schritte` — überschreibt
+   * dort `fundstelle`, wo die Spur abweicht (ohne Medien: Seite im Lehrmittel). `null` = Kern gilt.
+   */
+  fundstellen?: (string | null)[]
   /**
    * Nur Medien-Spur. Zwei Stadien wie bei `methoden`: auf der Platte {@link QuelleRef},
    * nach `loadEinheit` {@link Quelle}. Der Typ beschreibt das aufgelöste Stadium.
@@ -407,6 +463,46 @@ export interface ProduktBildBlock {
   text?: string[]
   /** E26: Wechselrede — Gespräch, Diskussion, Interview; Sprecher links, Beitrag rechts. `marke` wie bei Listen. */
   wechsel?: { wer: string; text: string; marke?: string }[]
+  /**
+   * Grafische Blockarten (Entscheid 02.12.2026, `references/produktbild.md` der Skill): der
+   * Renderer zeichnet sie selbst, HTML als SVG, Word als Tabelle. Je Block höchstens eine Art.
+   * Landkarte/Netz — ein Zentrum, Knoten in bis zu zwei Gruppen (links/rechts), jede Linie
+   * zum Zentrum beschriftet (`knoten[].kante`).
+   */
+  netz?: ProduktBildNetz
+  /** Balken — Posten mit Betrag (Einnahmen positiv, Ausgaben negativ), Saldo wird gerechnet. */
+  balken?: ProduktBildBalken
+  /** Waage — zwei Seiten mit Gewichten 1–3, die schwerere Seite sinkt; Entscheid darunter. */
+  waage?: ProduktBildWaage
+  /** Zeitstrahl/Ablauf — Schritte von links nach rechts, optional Zeitangabe und Marke. */
+  ablauf?: { zeit?: string; text: string; marke?: string }[]
+}
+
+export interface ProduktBildNetz {
+  /** Das Zentrum der Landkarte (Fall, Person, Frage). */
+  zentrum: string
+  /** Höchstens zwei Gruppen: die erste links, die zweite rechts vom Zentrum. Ohne Gruppen wechseln die Knoten die Seite. */
+  gruppen?: { key: string; text: string }[]
+  knoten: { text: string; marke?: string; gruppe?: string; /** Beschriftung der Linie zum Zentrum. */ kante?: string }[]
+}
+
+export interface ProduktBildBalken {
+  /** Währung/Einheit über der Skala, z. B. «CHF pro Monat». */
+  einheit?: string
+  /** Gruppen in Reihenfolge (z. B. Einnahmen, fix, variabel, Rückstellungen). */
+  /** Ohne usblenden erscheint die Gruppe; im Saldo zählt sie immer. */
+  gruppen?: { key: string; text: string; ausblenden?: boolean }[]
+  /** gruppen: je Gruppe ein Balken mit der Summe (Ausschnitt, grössere Schrift). Standard: je Posten. */
+  ansicht?: 'posten' | 'gruppen'
+  posten: { text: string; betrag: number; /** Optional: Wert vorher, gestrichelt dahinter. */ vorher?: number; gruppe?: string; marke?: string }[]
+  /** Beschriftung der Ergebniszeile; ohne Feld «Saldo». Der Wert ist die Summe der Beträge. */
+  saldo?: string
+}
+
+export interface ProduktBildWaage {
+  links: { titel: string; punkte: { text: string; gewicht?: 1 | 2 | 3; marke?: string }[] }
+  rechts: { titel: string; punkte: { text: string; gewicht?: 1 | 2 | 3; marke?: string }[] }
+  entscheid: string
 }
 
 export interface SituationJson {
@@ -422,6 +518,22 @@ export interface SituationJson {
    * gemäss Leitfaden v4.2 §3. Einziger Schalter für allen v4.2-Renderer-Code.
    */
   template?: string
+  /**
+   * Heft 12 (nur mit `template: "heft_8page_v42"`): `'12'` schaltet Seitenplan Fassung 4
+   * (PROJEKT.md §1). Fehlt das Feld, bleibt das Heft beim 8-Seiten-Plan — Bestand und EBA.
+   */
+  heft_form?: '8' | '12'
+  /** Heft 12: «Wörter für diese Seite» bei LF1 (S. 3), drei bis vier Einträge, nie die gefragten Begriffe. */
+  woerter_lf1?: WortErklaerung[]
+  /**
+   * Heft 12: Karten je Seite. Auf der Platte Kern-Zuteilung (`lf1`, `lf2`, `produkt`) als
+   * {@link MethodeRef}; nach `loadEinheit` inklusive der Spur-Karten aufgelöst.
+   */
+  karten?: KartenZuteilung
+  /** Heft 12, nur nach der Auflösung: `woerter_quelle` der eingesetzten Spur. */
+  woerter_quelle?: WortErklaerung[]
+  /** Heft 12, nur nach der Auflösung: `bruecke` der eingesetzten Spur. */
+  bruecke?: string[]
   modul?: string
   modul_titel?: string
   lehrgang?: string
@@ -498,7 +610,8 @@ export interface SituationJson {
     titel?: string
     abgaben?: string[]          // Cluster 6 — konkrete Abgabe(n) fuer den "Das liefern Sie ab"-Block (additiv)
     beschreibung?: string
-    schritte?: { label: string; hint: string }[]
+    /** Heft 12: `fundstelle` = Verweis «→ S. n» am Schritt (Heftseite bzw. Lehrmittel). */
+    schritte?: { label: string; hint: string; fundstelle?: string }[]
     schreib_label?: string
     schreib_note?: string
     /** v4.2: Verweis auf die Methodenseite, unter den Schritten (Seite 5). */
@@ -553,6 +666,11 @@ export interface SituationJson {
 
 export interface SetJson {
   id?: string
+  /**
+   * Heft 12: nicht auf der Platte — `loadEinheit` übernimmt es aus Herausforderung A, damit
+   * Auftragsbogen und andere Set-Leser Seitenverweise schalten können (v42-profil `heftSeite`).
+   */
+  heft_form?: '8' | '12'
   prinzip_ref?: string
   kn_ref?: string
   herausforderungen?: string[]

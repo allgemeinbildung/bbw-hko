@@ -6,5 +6,13 @@
   "seiten": "S. 368",
   "fuer": "für kurze mündliche Stellungnahmen",
   "lesen": "Die drei Züge eines Statements. Einleitung — Aufmerksamkeit wecken. Hauptteil — Sachverhalt und Begründung. Schluss — Appell oder Wunsch.",
-  "merk": "Ein Satz Ausgangslage, zwei Sätze Begründung, ein Satz Entscheid — mehr passt in eine Minute nicht."
+  "merk": "Ein Satz Ausgangslage, zwei Sätze Begründung, ein Satz Entscheid — mehr passt in eine Minute nicht.",
+  "kurz": {
+    "schritte": [
+      "Einleitung: Aufmerksamkeit wecken",
+      "Hauptteil: Sachverhalt und Begründung",
+      "Schluss: Appell oder Wunsch"
+    ],
+    "beispiel": "«Wer kennt den Stau nicht? Der Zug ist pünktlicher. Fahrt doch morgen mit!»"
+  }
 }

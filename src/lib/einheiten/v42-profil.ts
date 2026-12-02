@@ -280,7 +280,44 @@ const EBA_MEDIEN: V42Worte = {
   fundstelle: (ref) => (/^\s*Quelle\b/.test(ref) ? 'Schauen Sie: Video auf S. 3 (QR-Code)' : EBA.fundstelle(ref)),
 }
 
-export function worte(sit: { lehrgang?: string | null; spur?: string | null } | null | undefined): V42Worte {
+// ── Heft 12 (docs/heft-12/PROJEKT.md §1, §3 A3) ─────────────────────────────────────────
+
+type MitHeftForm = { lehrgang?: string | null; heft_form?: string | null } | null | undefined
+
+/** Heft 12 gilt nur im EFZ; EBA rendert immer acht Seiten, auch mit dem Feld. */
+export function istHeft12(sit: MitHeftForm): boolean {
+  return sit?.heft_form === '12' && !istEba(sit)
+}
+
+/** Feste Seiten des 12-Seiten-Hefts — die eine Stelle für alle Verweise (Renderer HTML und Word, Deck, Werkstatt). */
+export const S12 = {
+  situation: 1, ziel: 2, lf1: 3, lf2: 4, quelle: 5, lf3b: 6, lf4: 7, auftrag: 8, flaeche: 9, pruefen: 10, netz: 11, rueckblick: 12,
+} as const
+
+/** Seite eines 8-Seiten-Hefts → Seite(n) im 12-Seiten-Heft. 2 (LF1/LF2) → 3–4, 3 (LF3) → 5–6. */
+const ALT_NACH_12: Record<number, string> = { 1: '1', 2: '3–4', 3: '5–6', 4: '7', 5: '8', 6: '8', 7: '9', 8: '12' }
+
+/**
+ * Heftseite für einen Verweis, der im 8-Seiten-Heft Seite `alt` hiesse. Im 8-Seiten-Heft
+ * (und im EBA) unverändert `alt`. Nur für Heftseiten — Lehrmittel- und Quellenseiten nie.
+ * Sonderorte im Heft 12 (Kriterien S. 10, Begriffsnetz und Glossar S. 11, Raster S. 5) über {@link S12}.
+ */
+export function heftSeite(alt: number, sit: MitHeftForm): string {
+  return istHeft12(sit) ? ALT_NACH_12[alt] ?? String(alt) : String(alt)
+}
+
+/** EFZ im Heft 12: dieselben Worte, nur die Seitenverweise nach dem Seitenplan Fassung 4. */
+const EFZ_12: V42Worte = {
+  ...EFZ,
+  soStarten: `Lesen Sie die Situation genau. Markieren Sie, was Sie noch nicht wissen oder können — am Ende des Hefts prüfen Sie es im Quer-Check (S. ${S12.rueckblick}).`,
+  arbeitsflaeche: `Schritte, Abgabe und Beispiel stehen auf S. ${S12.auftrag}.`,
+  netzAnweisung: (t) =>
+    `Verbinden Sie Begriffe mit Linien und schreiben Sie an jede Linie, wie die zwei Begriffe zusammenhängen — mindestens fünf Verbindungen, eine davon zum Feld «${t}»: eine andere Lage, in der dasselbe gilt. Schreiben Sie in die zwei leeren Knoten je einen Begriff aus LF3 (S. ${S12.quelle}–${S12.lf3b}).`,
+  auftrag: { ...EFZ.auftrag, woerterVerweis: (hefte) => `Begriffe nachschlagen: Glossar in ${hefte}, je Seite ${S12.netz}.` },
+}
+
+export function worte(sit: { lehrgang?: string | null; spur?: string | null; heft_form?: string | null } | null | undefined): V42Worte {
+  if (istHeft12(sit)) return EFZ_12
   if (!istEba(sit)) return EFZ
   return sit?.spur === 'mit_medien' ? EBA_MEDIEN : EBA
 }

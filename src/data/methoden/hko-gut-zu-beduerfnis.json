@@ -1,0 +1,26 @@
+{
+  "id": "hko-gut-zu-beduerfnis",
+  "name": "Vom Gut zum Bedürfnis",
+  "quelle": "hko",
+  "fuer": "für das Zuordnen eigener Käufe und Wünsche zu Bedürfnissen",
+  "schritte": [
+    "Das Gut nennen: Was habe oder will ich?",
+    "Fragen: Wozu brauche ich es?",
+    "Die Art bestimmen: Ginge es auch ohne?"
+  ],
+  "ankommt": "Nicht das Gut ist das Bedürfnis, sondern das, wozu man es braucht.",
+  "beispiel": [
+    "Winterschuhe → warme, trockene Füsse → Existenzbedürfnis",
+    "Konzertticket → Erlebnis mit Freunden → Wahlbedürfnis"
+  ],
+  "fehler": "Das Gut wird als Bedürfnis eingetragen («Bedürfnis: Handy»). Abhilfe: immer die Frage «wozu?» dazwischen schreiben.",
+  "merk": "Gut → wozu? → Bedürfnis.",
+  "kurz": {
+    "schritte": [
+      "Gut nennen: Was habe oder will ich?",
+      "Fragen: Wozu brauche ich es?",
+      "Art bestimmen: Ginge es ohne?"
+    ],
+    "beispiel": "Winterschuhe → warme, trockene Füsse → Existenzbedürfnis"
+  }
+}

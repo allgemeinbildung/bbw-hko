@@ -1,5 +1,6 @@
 <!-- EBA-Ausnahme: eba-begleiter-template.md verwenden. A4 Ich/Partner/in,
 Lernendenfassung bei gleichem Massstab; Heft-Bezug A2, Wichtige Wörter S. 2.
+EBA bleibt beim 8-Seiten-Heft; der Seitenplan unten ist das EFZ-Heft 12 (Fassung 4).
 Die EFZ-Angaben Selbst/Fremd, A1 und gleicher Wortlaut gelten nicht für EBA. -->
 ---
 titel: "Begleit-Dokument — {{= set.einheit_titel}} ({{X.Y — Lebensbezug}})"
@@ -38,8 +39,8 @@ quellen_json:
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->{{= hf_A.titel}}<!--/hko-->» | 1 | 3 | 8 Seiten | {{TÄTIGKEIT in Verben, aus den Schritten von Heft A}} |
-| Heft B «<!--hko:hf_B.titel-->{{= hf_B.titel}}<!--/hko-->» | 2 | 3 | 8 Seiten | {{TÄTIGKEIT in Verben, aus den Schritten von Heft B}} |
+| Heft A «<!--hko:hf_A.titel-->{{= hf_A.titel}}<!--/hko-->» | 1 | 3–5 | 12 Seiten | {{TÄTIGKEIT in Verben, aus den Schritten von Heft A}} |
+| Heft B «<!--hko:hf_B.titel-->{{= hf_B.titel}}<!--/hko-->» | 2 | 3–5 | 12 Seiten | {{TÄTIGKEIT in Verben, aus den Schritten von Heft B}} |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->{{= set.gemeinsamer_auftrag.titel}}<!--/hko-->» | 3 | 3 | 4 Seiten | {{NEUER FALL, die zwei Produkte des Auftrags, Rückmeldung}} |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | {{NACHWEIS in einer von drei Formen (Kap. 7)}} |
 
@@ -70,7 +71,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 
 ### Bewertung: Note nur im KN
 
-{{EIN SATZ: das KN-Raster als Ausgangspunkt — Hefte je zwei Kriterien, Auftrag alle vier, KN weist nach}}
+{{EIN SATZ: die KN-Rubrik als Ausgangspunkt — Hefte je zwei Kriterien, Auftrag alle vier, KN weist nach}}
 
 | Baustein | Funktion | Kriterien | Note |
 |---|---|---|---|
@@ -79,7 +80,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-{{EIN SATZ: wo die Indikatoren im Heft stehen (S. 5)}}
+{{EIN SATZ: wo die Indikatoren im Heft stehen («Woran sehe ich das?» auf S. 8, Punkteskala auf S. 10)}}
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -110,9 +111,11 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 > [!mehrdeutigkeit] {{TITEL: Der Grundsatz}}
 > {{2–4 Sätze, auf das Prinzip DIESER Einheit bezogen: warum beide Seiten begründbar bleiben und woran du erkennst, dass ein Spannungsfeld aufgelöst statt gehalten wurde}}
 
-## 1. Zeitplan: ein Vorschlag für zwölf Lektionen
+## 1. Zeitplan: ein Vorschlag für zwölf bis sechzehn Lektionen
 
-{{ABSATZ, 2 Sätze: Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorschlag, die Lehrperson teilt selbst ein}}
+<!-- Entscheid Pietro 02.12.2026: keine Minuten je Einzelseite. Jedes Heft 12 braucht 3–5 Lektionen (135–225 Min.); der Seitenplan nennt Blöcke mit Spannen. set.wochenplan bildet den unteren Wert ab (3 Lektionen je Heft). -->
+
+{{ABSATZ, 2–3 Sätze: Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorschlag, die Lehrperson teilt selbst ein; jedes Heft braucht drei bis fünf Lektionen, Auftrag drei, KN zwei plus Puffer}}
 
 | Woche | Lektionen | Inhalt |
 |---|---|---|
@@ -136,31 +139,37 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 | 4 | 1–2 | {{KN in der gewählten Form}} | KN-Blatt |
 | 4 | 3 | Puffer | — |
 
+{{TABELLE «Mit fünf Lektionen je Heft»: Lektion 1–5 mit Seiten, für A und B gleich — L1 S. 1–4 beginnen, L2 LF1/LF2 fertig und LF3 a), L3 LF3 b) c) und LF4 beginnen, L4 LF4 fertig und S. 8–9, L5 S. 9–12; dazu ein Satz zu vier Lektionen}}
+
 > [!hinweis] {{TITEL: Wozu der Puffer da ist}}
 > {{2–3 Sätze: was ohne Puffer als Erstes wegfällt und warum er nicht mit Stoff verplant wird}}
 
 > [!warnung] {{TITEL: welche KN-Form oder welches Produkt mehr Zeit braucht}}
 > {{3–4 Sätze, hergeleitet aus kn.kn_typen[].format und aus den Produkten: welche Form nicht in die zwei KN-Lektionen passt und wie sie gestaffelt wird. Bei einem mündlichen oder interaktiven Heftprodukt zusätzlich: Zeitbedarf je Paar oder Gruppe mal Anzahl — siehe phase-8-begleiter.md §7}}
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (135–225 Minuten, beide Spuren)
 
-{{ABSATZ, 2 Sätze: zwei Bogen A3, acht Seiten A4, Doppelseite 6–7; Seitenfolge in beiden Heften und in allen Spuren gleich. Hat ein Heft nur eine Spur, hier sagen}}
+{{ABSATZ, 2 Sätze: drei Bogen A3, zwölf Seiten A4 (Seitenplan Fassung 4); Seitenfolge in beiden Heften und in allen Spuren gleich. Hat ein Heft nur eine Spur, hier sagen}}
 
-| S. | Titel | Lernende tun | Spur-abhängig | Min. |
+| S. | Titel | Lernende tun | Spur-abhängig | Block, Min. |
 |---|---|---|---|---|
-| 1 | Herausforderung | {{TÄTIGKEIT}} | {{WAS in der Medien-Spur dazukommt — oder «—»}} | 8 |
-| 2 | Wissensecke I | {{TÄTIGKEIT: LF1 und LF2}} | — | 27 |
-| 3 | Quelle | {{TÄTIGKEIT je nach Typ der Quelle: lesen, hören, sehen; Raster; Befund}} | {{LF3: Quelle bzw. Lehrmittel-Abschnitt mit Beispielzeile}} | 25 |
-| 4 | Wissensecke II | {{TÄTIGKEIT: LF4}} | {{KASTEN: Vertiefung bzw. Denkhilfe}} | 15 |
-| 5 | Auftrag | {{TÄTIGKEIT}} | — | 5 |
-| 6 | Methoden und Beispiel | {{TÄTIGKEIT}} | {{KARTE 2: Rezeptionswerkzeug der Spur}} | — |
-| 7 | Arbeitsfläche | {{TÄTIGKEIT: was hier entsteht — bei mündlichem oder interaktivem Produkt Planung und Notiz}} | — | 40 |
-| 8 | Abschluss | {{TÄTIGKEIT}} | {{GLOSSAR: Begriffe der Quelle}} | 15 |
+| 1 | Situation | {{TÄTIGKEIT: lesen, Meine erste Antwort}} | {{WAS in der Medien-Spur dazukommt — oder «—»}} | S. 1–2: 15–20 |
+| 2 | Mein Ziel | {{TÄTIGKEIT: Produkt und Weg durch die Leitfragen ansehen}} | — |  |
+| 3 | Verstehen | {{TÄTIGKEIT: LF1 mit Wörtern für diese Seite und Karte}} | — | S. 3–4: 30–50 |
+| 4 | Anwenden | {{TÄTIGKEIT: LF2 mit Karte}} | — |  |
+| 5 | Analysieren I | {{TÄTIGKEIT je nach Typ der Quelle: lesen, hören, sehen; Frage a)}} | {{LF3: Quelle mit QR und Wörtern zur Quelle bzw. Kasten «Lehrmittel-Abschnitt»}} | S. 5–6: 30–50 |
+| 6 | Analysieren II | {{TÄTIGKEIT: b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir»}} | — |  |
+| 7 | Beurteilen | {{TÄTIGKEIT: LF4}} | {{ohne: Denkhilfe vor dem Schreibfeld — oder «—»}} | S. 7: 15–25 |
+| 8 | Auftrag | {{TÄTIGKEIT: Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild}} | — | S. 8–9: 30–50 |
+| 9 | Arbeitsfläche | {{TÄTIGKEIT: was hier entsteht — bei mündlichem oder interaktivem Produkt Planung und Notiz}} | — |  |
+| 10 | Prüfen und überarbeiten | {{TÄTIGKEIT: Punkteskala, eine Überarbeitung, Rückmeldung}} | — | S. 10: 5–10 |
+| 11 | Begriffe vernetzen | {{TÄTIGKEIT: Begriffsnetz und Glossar}} | {{GLOSSAR: Begriffe der Quelle}} | S. 11: 5–10 |
+| 12 | Rückblick | {{TÄTIGKEIT: Quer-Check, erste Antwort im Vergleich, Das nehme ich mit}} | {{mit: Kasten «Vertiefung» (freiwillig) — oder «—»}} | S. 12: 5–10 |
 
-{{ABSATZ, 2–3 Sätze: wie knapp S. 3 gerechnet ist; Minuten gelten pro Seite, nicht pro Lektion; im Heft steht auf S. 1 nur die Übersicht in drei Teilen}}
+Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo gekürzt wird, entscheidest du. {{1–2 Sätze: welcher Block in DIESER Einheit am knappsten ist; im Heft steht auf S. 2 nur die Übersicht in Teilen}}
 
 > [!hinweis] {{TITEL: welche Lektion überläuft}}
-> {{2–3 Sätze, an den Seitenminuten DIESER Einheit nachgerechnet: welche Lektion mehr als 45 Minuten trägt und wie der Vorschlag das auffängt}}
+> {{2–3 Sätze, an den Block-Spannen nachgerechnet: mit dem unteren Wert gehen drei Lektionen genau auf (S. 1–4, 5–7, 8–12 je 45 Min.) — wo es in DIESER Einheit eng wird und wie der Vorschlag das auffängt}}
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -178,28 +187,28 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | {{KAPITEL und SEITEN; Raster mit Beispielzeile — oder «entfällt», mit Grund}} | {{…}} |
-| LF3, Spur mit Medien | {{TYP und HERAUSGEBER der Quelle, Ausschnitt; Raster ohne Beispielzeile — oder «entfällt»}} | {{…}} |
+| LF3, Spur ohne Medien | {{KAPITEL und SEITEN des Lehrmittel-Abschnitts; Fragen a) und b) — oder «entfällt», mit Grund}} | {{…}} |
+| LF3, Spur mit Medien | {{TYP und HERAUSGEBER der Quelle, Ausschnitt; Fragen a) und b) — oder «entfällt»}} | {{…}} |
 | LF4, Pol-Typ ohne Medien | {{= prinzip.pol_typ_verteilung.A.ohne_medien, in Worten}} | {{…}} |
 | LF4, Pol-Typ mit Medien | {{= prinzip.pol_typ_verteilung.A.mit_medien, in Worten}} | {{…}} |
-| Kasten S. 4 | {{ohne: Denkhilfe · mit: Vertiefung (Anzahl Karten)}} | {{…}} |
-| Methodenkarte 2 | {{TITEL der Rezeptionskarte je Spur}} | {{…}} |
+| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | {{ohne: Denkhilfe · mit: Vertiefung (Anzahl Karten)}} | {{…}} |
+| Karte zu LF3 | {{TITEL der Rezeptionskarte je Spur (S. 5), mit Grund der Wahl}} | {{…}} |
 
 {{ABSATZ, falls nötig: Besonderheit eines Hefts — etwa LF4 in beiden Spuren wortgleich}}
 
 ### Spur ohne Medien
 
-- {{LF3: Lehrmittel-Abschnitt, Raster mit vorausgefüllter erster Zeile, gesucht sind weitere Aussagen}}
-- {{LF4: zwei Pole ohne Medium; Denkhilfe auf S. 4}}
+- {{LF3: Kasten «Lehrmittel-Abschnitt» auf S. 5 (Kapitel, Seiten, Thema), a) aus diesen Seiten, b) am eigenen Fall, c) mit der Brücke auf S. 6}}
+- {{LF4: zwei Pole ohne Medium; Denkhilfe auf S. 7}}
 - {{WARUM: Differenzierung, nicht Notbehelf}}
 
 {{HAT KEIN HEFT DIESE SPUR: statt der Liste ein Absatz, warum sie fehlt (Prüfregel, Kompetenz verlangt Rezeption mündlich oder audiovisuell)}}
 
 ### Spur mit Medien
 
-- {{LF3: Quelle — Kurzeintrag S. 1, Karte mit QR-Code, Auftrag und Raster S. 3, ohne Beispielzeile}}
+- {{LF3: Quelle — Karte mit QR-Code, Auftrag, Wörter zur Quelle und a) auf S. 5, b) und c) auf S. 6}}
 - {{LF4: ob und wie die Quelle einbezogen wird}}
-- {{S. 4: Kasten «Vertiefung» — was jede Karte enthält; freiwillig}}
+- {{S. 12: Kasten «Vertiefung» unter dem Rückblick — was jede Karte enthält; freiwillig}}
 
 {{HAT KEIN HEFT DIESE SPUR: statt der Liste ein Absatz, warum sie fehlt (keine Quellenkarte oder kein Archivtext)}}
 
@@ -220,7 +229,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 - **Links:** {{VOR dem Einsatz die Links in Kap. 5 prüfen (Spalte «Geprüft am»)}}
 
 > [!warnung] {{TITEL: Wenn ein Link nicht geht}}
-> {{4–6 Sätze: Quelle fällt aus → Ersatzquelle, gleicher Auftrag, gleiches Raster; was die Ersatzquelle NICHT zeigt (Zugeständnis aus der Karte); Vertiefung fällt aus → entfällt; geht gar nichts → Spur ohne Medien, sofern das Heft sie hat}}
+> {{4–6 Sätze: Quelle fällt aus → Ersatzquelle, gleicher Auftrag, gleiche Fragen; was die Ersatzquelle NICHT zeigt (Zugeständnis aus der Karte); Vertiefung fällt aus → entfällt; geht gar nichts → Spur ohne Medien, sofern das Heft sie hat}}
 
 {{HAT DIE EINHEIT KEINE MEDIEN-SPUR: unter dieser Überschrift ein einziger Satz, dass keine Vorbereitung nötig ist; Liste und Callout entfallen}}
 
@@ -263,7 +272,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->{{= hf_A.handlungsprodukt.format_detail}}<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->{{= …schritte[0].label}}<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->{{= …schritte[0].hint}}<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->{{= …schritte[1].label}}<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->{{= …schritte[1].hint}}<!--/hko-->
@@ -279,19 +288,23 @@ Die fünf Schritte auf S. 5:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** {{2–3 Sätze: was die Lernenden beim Lesen tun; was an der Situation nachrechenbar oder zu klären ist; was die Medien-Spur hier zeigt}}
+**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** {{2–3 Sätze: was die Lernenden beim Lesen tun; was an der Situation nachrechenbar oder zu klären ist; wozu «Meine erste Antwort» dient (S. 12 greift sie auf)}}
 
-**S. 2 — Wissensecke I (27 Min.).** {{2–3 Sätze: was LF1 klärt und was LF2 verlangt — mit Kapitel und Seite als Verweis, in eigenen Worten}}
+**S. 2 — Mein Ziel (Block S. 1–2).** {{1–2 Sätze: Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle in der Übersicht}}
+
+**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** {{2–3 Sätze: was LF1 klärt — mit Kapitel und Seite als Verweis, in eigenen Worten; welche Wörter die Box erklärt; welche Karte hilft}}
+
+**S. 4 — Anwenden (Block S. 3–4).** {{2–3 Sätze: was LF2 verlangt; welche Karte hilft}}
 
 > [!coaching] {{TITEL: LF1 und LF2}}
 > {{2–4 Sätze: ein Coaching-Zug zum Fach DIESES Hefts — worauf du bestehst, welche Rückfrage hilft}}
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — Analysieren (Block: 30–50 Min.).**
 
-- *Spur ohne Medien:* {{KAPITEL, SEITEN; was die Beispielzeile belegt; wo die weiteren Fundstellen liegen; was im Lehrmittel NICHT steht}}
-- *Spur mit Medien:* {{TYP der Quelle, Länge, Ausschnitt; wonach das Raster fragt; welches Rezeptionswerkzeug gilt}}
+- *Spur ohne Medien:* {{KAPITEL, SEITEN; was a) aus den Seiten verlangt und was b) am eigenen Fall; was im Lehrmittel NICHT steht; welche Rezeptionskarte und warum}}
+- *Spur mit Medien:* {{TYP der Quelle, Länge, Ausschnitt; was a) und b) fragen; welche Wörter die Box zur Quelle erklärt; welche Rezeptionskarte gilt}}
 
-**S. 4 — Wissensecke II (15 Min.).** {{1–2 Sätze: was LF4 verlangt}}
+**S. 7 — Beurteilen (Block: 15–25 Min.).** {{1–2 Sätze: was LF4 verlangt}}
 
 - *Spur ohne Medien:* {{POL-TYP in Worten; die Denkhilfe und ihre Spalten}}
 - *Spur mit Medien:* {{POL-TYP in Worten; was der Kasten «Vertiefung» bietet — freiwillig}}
@@ -303,19 +316,19 @@ Die fünf Schritte auf S. 5:
 {{WIEDERHOLEN: ein Erwartungshorizont je Vertiefungskarte dieses Hefts. Ohne Medien-Spur: Callouts und die Zeilen «Spur mit Medien» weglassen}}
 
 > [!coaching] {{TITEL zu LF4 oder zum Kern des Produkts}}
-> {{3–4 Sätze: woran eine gute Antwort zu erkennen ist; welche Methodenkarte hilft; ein Gegenbeispiel und ein gelungenes Beispiel in je einem Satz}}
+> {{3–4 Sätze: woran eine gute Antwort zu erkennen ist; welche Karte hilft; ein Gegenbeispiel und ein gelungenes Beispiel in je einem Satz}}
 
-**S. 5 — Auftrag (5 Min.).** {{2–3 Sätze: was die Lernenden lesen; Spalte «Selbst»; was Schritt 05 in DIESEM Heft ist}}
+**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** {{2–3 Sätze: Schritte mit Fundstelle, «Woran sehe ich das?»; an welchem anderen Fall das Beispielbild steht und was es zeigt (Form, nicht Lösung); wo die mögliche Lösung liegt (Dokument «Lösungen»)}}
 
-**S. 6 — Methoden.** {{2–4 Sätze: die vier Karten und wofür jede dient; welche zwei ein Beispiel tragen}}
+**S. 9 — Arbeitsfläche (Block S. 8–9).** {{2–4 Sätze: was hier entsteht; welche Karte darunter steht. Bei mündlichem oder interaktivem Produkt: Paare oder Gruppen, Auftrag für beide Rollen, Rollentausch, Dauer je Durchgang, was als Notiz abgegeben wird}}
 
-**S. 6 unten — «So kann Ihr Produkt aussehen».** {{2–3 Sätze: an welchem anderen Fall das Beispiel steht und was es zeigt (Form, nicht Lösung); wo die mögliche Lösung liegt (Dokument «Lösungen»)}}
+{{NUR BEI mündlichem oder interaktivem Produkt: Callout [!coaching] mit Titel zum Produkt — Struktur vorgeben, Auftrag des Gegenübers, was zuhören heisst}}
 
-**S. 7 — Arbeitsfläche ({{40 Min.}}).** {{2–4 Sätze: was hier entsteht. Bei mündlichem oder interaktivem Produkt: Paare oder Gruppen, Rollen, Rollentausch, Dauer je Durchgang, was als Notiz abgegeben wird}}
+**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** {{2–3 Sätze: Punkteskala mit den zwei Kriterien, eine Überarbeitung, Rückmeldung, Checkliste, Plus; was Schritt 05 in DIESEM Heft ist}}
 
-{{NUR BEI mündlichem oder interaktivem Produkt: Callout [!coaching] mit Titel zum Produkt — Struktur vorgeben, Rolle des Gegenübers, was zuhören heisst}}
+**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** {{2–3 Sätze: Begriffsnetz (Linien, Beschriftung, leere Knoten, «gilt auch bei …»), Glossar des Hefts}}
 
-**S. 8 — Abschluss (15 Min.).** {{3–5 Sätze: Begriffsnetz (Linien, Beschriftung, leere Knoten, «gilt auch bei …»), Glossar des Hefts, die drei Zeilen «Das nehme ich mit» mit ihren Titeln aus abschluss; dass der Auftragsbogen darauf zurückgreift}}
+**S. 12 — Rückblick (Block: 5–10 Min.).** {{2–3 Sätze: Quer-Check, erste Antwort von S. 1 im Vergleich, die Zeilen «Das nehme ich mit» mit ihren Titeln aus abschluss; dass der Auftragsbogen darauf zurückgreift}}
 
 ### Typische Stolpersteine
 
@@ -377,7 +390,7 @@ Die fünf Schritte auf S. 5:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> {{**80 % (alle):** das vollständige Produkt in einem Satz; als Stütze NUR, was es im Heft gibt (Beispiel auf S. 6, Beispielzeile im Raster). **100 % (Vertiefung):** die Plus-Aufgabe in eigenen Worten}}
+> {{**80 % (alle):** das vollständige Produkt in einem Satz; als Stütze NUR, was es im Heft gibt (Beispielbild auf S. 8, Satzanfänge zu LF3 auf S. 5–6). **100 % (Vertiefung):** die Plus-Aufgabe in eigenen Worten}}
 
 ## 4. Herausforderung B — {{= hf_B.herausforderung.label, als Text ohne Marker}}
 
@@ -418,7 +431,7 @@ Die fünf Schritte auf S. 5:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->{{= hf_B.handlungsprodukt.format_detail}}<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->{{= …schritte[0].label}}<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->{{= …schritte[0].hint}}<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->{{= …schritte[1].label}}<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->{{= …schritte[1].hint}}<!--/hko-->
@@ -434,19 +447,23 @@ Die fünf Schritte auf S. 5:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** {{2–3 Sätze}}
+**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** {{2–3 Sätze}}
 
-**S. 2 — Wissensecke I (27 Min.).** {{2–3 Sätze}}
+**S. 2 — Mein Ziel (Block S. 1–2).** {{1–2 Sätze}}
+
+**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** {{2–3 Sätze}}
+
+**S. 4 — Anwenden (Block S. 3–4).** {{2–3 Sätze}}
 
 > [!coaching] {{TITEL: LF1 und LF2}}
 > {{2–4 Sätze}}
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — Analysieren (Block: 30–50 Min.).**
 
 - *Spur ohne Medien:* {{…}}
 - *Spur mit Medien:* {{…}}
 
-**S. 4 — Wissensecke II (15 Min.).** {{1–2 Sätze}}
+**S. 7 — Beurteilen (Block: 15–25 Min.).** {{1–2 Sätze}}
 
 - *Spur ohne Medien:* {{…}}
 - *Spur mit Medien:* {{…}}
@@ -457,18 +474,18 @@ Die fünf Schritte auf S. 5:
 
 {{WIEDERHOLEN: ein Erwartungshorizont je Vertiefungskarte dieses Hefts}}
 
-**S. 5 — Auftrag (5 Min.).** {{2–3 Sätze}}
+**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** {{2–3 Sätze}}
 
-**S. 6 — Methoden.** {{2–4 Sätze}}
-
-**S. 6 unten — «So kann Ihr Produkt aussehen».** {{2–3 Sätze}}
-
-**S. 7 — Arbeitsfläche ({{40 Min.}}).** {{2–4 Sätze; bei mündlichem oder interaktivem Produkt mit Organisation im Zimmer}}
+**S. 9 — Arbeitsfläche (Block S. 8–9).** {{2–4 Sätze; bei mündlichem oder interaktivem Produkt mit Organisation im Zimmer und Auftrag für beide Rollen}}
 
 > [!coaching] {{TITEL zum Produkt von Heft B}}
 > {{3–4 Sätze: der Coaching-Zug, der zu DIESEM Produkt passt}}
 
-**S. 8 — Abschluss (15 Min.).** {{3–5 Sätze}}
+**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** {{2–3 Sätze}}
+
+**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** {{2–3 Sätze}}
+
+**S. 12 — Rückblick (Block: 5–10 Min.).** {{2–3 Sätze}}
 
 ### Typische Stolpersteine
 

@@ -1,0 +1,110 @@
+/* Heft 12 (`heft_form: "12"`) — Seitenplan Fassung 4, docs/heft-12/PROJEKT.md §1.
+   Alles unter `.v42-h12`: das 8-Seiten-Heft und EBA sehen keine dieser Regeln.
+   Kein `zoom` (Prototyp): echte Schriftgrössen. Seiten erben den Stil der 8-Seiten-Klasse
+   (KLASSEN_12 in seiten-12.tsx) und werden hier nur nachgestellt. */
+
+.v42-h12 .v42-seite { gap: 5mm; justify-content: flex-start; }
+.v42-h12 .v42-seite > * { flex-shrink: 0; }
+.v42-h12 .v42-seite::after { display: none; }
+.v42-h12 .v42-seite p { margin: 0; }
+
+/* Textgrössen: eine Stufe über dem 8-Seiten-Heft, weil jede Seite weniger trägt. */
+.v42-h12 .v42-lf-text { font-size: 12pt; line-height: 1.4; }
+.v42-h12 .v42-scaffold { font-size: 10pt; line-height: 1.4; }
+.v42-h12 .v42-scaffold .v42-satz { font-size: 10pt; }
+.v42-h12 .v42-mini { font-size: 8pt; }
+.v42-h12 .v42-auftrag p, .v42-h12 .v42-intro p { font-size: 11pt; line-height: 1.45; }
+
+/* S. 1 Situation */
+.v42-h12 .v42-h12-s1 { gap: 7mm; }
+.v42-h12 .v42-h12-s1 .v42-titel { font-size: 22pt; margin: 1mm 0 -2mm; }
+.v42-h12 .v42-h12-s1 .v42-situation-text { font-size: 12.5pt; line-height: 1.6; }
+.v42-h12 .v42-h12-s1 .v42-leitfrage { font-size: 13pt; }
+.v42-h12 .v42-h12-s1 .v42-anweisung { margin-top: auto; font-size: 10.5pt; }
+
+/* S. 2 Mein Ziel */
+.v42-h12 .v42-h12-s2 { gap: 8mm; }
+.v42-h12 .v42-h12-s2 .v42-produkt-titel { font-size: 17pt; }
+.v42-h12 .v42-h12-s2 .v42-produkt-text { font-size: 12pt; line-height: 1.5; }
+.v42-h12 .v42-h12-s2 .v42-woche td { font-size: 11pt; padding-top: 1.5mm; padding-bottom: 1.5mm; }
+.v42-h12 .v42-h12-s2 .v42-s1-ressourcen ul { font-size: 11pt; }
+.v42-h12 .v42-h12-s2 .v42-s1-meta { border: 0; }
+.v42-h12 .v42-h12-s2 .v42-kompetenz { font-size: 11pt; }
+
+/* S. 3, 4, 6, 7: die Leitfrage füllt die Seite, die Karte steht unten. */
+.v42-h12 :is(.v42-h12-s3, .v42-h12-s4, .v42-h12-s6, .v42-h12-s7) > .v42-lf { margin: 0; flex-grow: 1; }
+.v42-h12 .v42-h12-woerter { margin: 0; font-size: 10pt; line-height: 1.35; }
+.v42-h12 .v42-h12-woerter dt { display: inline; font-weight: 700; }
+.v42-h12 .v42-h12-woerter dd { display: inline; margin: 0; }
+.v42-h12 .v42-h12-woerter > div { margin-bottom: 1mm; }
+
+/* S. 5, 6: LF3 in Fragenform */
+.v42-h12 .v42-h12-s5 { gap: 4mm; }
+.v42-h12 .v42-lf3-anlass { display: flex; gap: 3mm; align-items: baseline; }
+.v42-h12 .v42-lf3-anlass p { flex: 1; font-size: 11.5pt; line-height: 1.4; font-style: italic; }
+.v42-h12 .v42-lf3-frage { display: flex; flex-grow: 1; }
+.v42-h12 .v42-lf3-frage .v42-lf-haupt { flex: 1 1 auto; display: flex; flex-direction: column; }
+.v42-h12 .v42-lf3-frage .feld { flex-grow: 1; }
+
+/* Kästen der 12-Seiten-Form (erste Antwort, Überarbeitung, Rückmeldung, Wörter zur Quelle, Woran) */
+.v42-h12 .v42-h12-kasten { padding: 2.5mm 4mm; }
+.v42-h12 .v42-h12-kasten > p { font-size: 10.5pt; line-height: 1.4; }
+.v42-h12 .v42-h12-kasten > .feld { margin-top: 2mm; }
+.v42-h12 .v42-h12-zeile { display: flex; gap: 2mm; align-items: flex-end; border-bottom: .5pt solid #777; min-height: 9mm; font-size: 10.5pt; }
+.v42-h12 .v42-h12-zeile-label { flex: 0 0 auto; padding-bottom: 1mm; }
+.v42-h12 .v42-h12-zeile .feld.v42-zeile { flex: 1; border: 0; background: none; min-height: 8mm; }
+.v42-h12 .v42-h12-woran p { font-size: 11pt; line-height: 1.4; margin: 1mm 0; }
+.v42-h12 .v42-h12-fund { display: block; font: 600 8.5pt 'IBM Plex Mono', monospace; color: var(--sit-akzent); }
+
+/* S. 8 Auftrag */
+.v42-h12 .v42-h12-s8 { gap: 4mm; }
+.v42-h12 .v42-h12-s8 .v42-schritte li { padding: 2mm 0; }
+.v42-h12 .v42-h12-s8 :is(.v42-schritt-label, .v42-schritt-hint) { font-size: 11pt; }
+.v42-h12 .v42-h12-s8 .v42-abgaben ul { font-size: 11pt; }
+.v42-h12 .v42-h12-s8 .v42-pb-band { flex: 0 0 auto; margin-top: auto; }
+
+/* S. 9 Arbeitsfläche */
+.v42-h12 .v42-h12-s9 .hp-flaeche-wrap { flex: 1 1 auto; min-height: 150mm; }
+
+/* S. 10 Prüfen und überarbeiten */
+.v42-h12 .v42-h12-s10 { gap: 3.5mm; }
+.v42-h12 .v42-h12-s10 .v42-schritte li { padding: 1.5mm 0; }
+.v42-h12 .v42-h12-s10 .v42-krit-stufe td { padding-top: .6mm; padding-bottom: .6mm; }
+.v42-h12 .v42-h12-s10 .v42-krit-text { font-size: 10pt; }
+
+/* S. 11 Begriffe vernetzen */
+.v42-h12 .v42-h12-s11 .v42-bn { height: 160mm; }
+.v42-h12 .v42-h12-s11 .v42-bn-knoten { font-size: 10pt; padding: 1mm 2mm; }
+.v42-h12 .v42-h12-s11 .v42-bn-glossar-liste { font-size: 9pt; line-height: 1.3; }
+.v42-h12 .v42-h12-s11 .v42-arbeitsanweisung { font-size: 11pt; line-height: 1.45; }
+
+/* S. 12 Rückblick */
+.v42-h12 .v42-h12-s12 { gap: 4.5mm; }
+.v42-h12 .v42-h12-s12 .v42-quercheck li { font-size: 11pt; padding: 1.5mm 0; }
+.v42-h12 .v42-h12-s12 .v42-mitnahme-zeile { border-bottom: .75pt solid #555; }
+.v42-h12 .v42-h12-s12 .v42-mitnahme-zeile .feld.v42-zeile { background: none; min-height: 9mm; }
+.v42-h12 .v42-h12-s12 .v42-bn-check-raster { grid-template-columns: 1fr; }
+.v42-h12 .v42-h12-s12 .v42-vertiefung .feld.v42-feld { min-height: 22mm; }
+
+/* Kurzkarte unter einer Leitfrage / der Arbeitsfläche (Kartei `kurz`) */
+.v42-h12 .v42-k12 { margin-top: auto; border: .75pt solid #777; border-top: 2pt solid var(--sit-akzent); padding: 2.5mm 4mm; font-size: 10.5pt; line-height: 1.4; }
+.v42-h12 .v42-k12-kopf { display: flex; gap: 3mm; align-items: baseline; }
+.v42-h12 .v42-k12-kopf b { font-size: 12pt; }
+.v42-h12 .v42-k12-kopf i { color: var(--ink-soft); flex: 1; }
+.v42-h12 .v42-k12-kopf span { font: 8pt 'IBM Plex Mono', monospace; color: var(--sit-akzent); }
+.v42-h12 .v42-k12 ol { list-style: none; margin: 1.5mm 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 4mm; }
+.v42-h12 .v42-k12-viele ol { grid-template-columns: repeat(5, auto); }
+.v42-h12 .v42-k12 li b { color: var(--sit-akzent); }
+.v42-h12 .v42-k12-bsp { font-style: italic; color: var(--ink-soft); border-top: .5pt dotted #777; padding-top: 1mm; }
+.v42-h12 .v42-h12-s9 > .v42-k12 { margin-top: 0; }
+
+/* Nachstellung nach der ersten Messung (1.3.1, vier Hefte) */
+.v42-h12 .v42-h12-s2 { justify-content: space-between; gap: 6mm; }
+.v42-h12 .v42-h12-s2 .v42-produkt-text { font-size: 12.5pt; }
+.v42-h12 .v42-h12-s2 .v42-intro p { font-size: 12pt; }
+.v42-h12 .v42-h12-s11 .v42-bn { height: 146mm; }
+.v42-h12 .v42-h12-s12:has(.v42-vertiefung) { gap: 3mm; }
+.v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-vertiefung .feld.v42-feld { min-height: 16mm; }
+.v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-h12-kasten > .feld { height: 18mm !important; }
+.v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-h12-kasten > .feld { height: 100mm !important; }
+.v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-mitnahme-zeile .feld.v42-zeile { min-height: 16mm; }

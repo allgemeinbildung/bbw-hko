@@ -18,5 +18,13 @@
     "Markierung: Doppelsymbol, Einfluss: Video"
   ],
   "fehler": "Alles wird «echt», weil man den Wunsch behalten möchte. Gegenprobe: Den Einfluss konkret benennen können — wer keinen findet, hat nicht gesucht.",
-  "merk": "Die Herkunft entscheidet, nicht die Stärke des Wunsches."
+  "merk": "Die Herkunft entscheidet, nicht die Stärke des Wunsches.",
+  "kurz": {
+    "schritte": [
+      "Wo habe ich es zuerst gesehen oder gehört?",
+      "Wegdenk-Test: Wäre der Wunsch ohne das noch da?",
+      "Markieren und Einfluss notieren"
+    ],
+    "beispiel": "Hund, seit einem Video. Ohne Video kein Wunsch: geweckt. Ich habe Zeit dafür: berechtigt."
+  }
 }

@@ -3,7 +3,7 @@ import { Badge } from '../chrome'
 import { QrCode } from '../QrCode'
 import { landingUrl } from '../../../../lib/einheiten/qr'
 import type { KastenS4, Leitfrage, Quelle, SituationJson } from '../../../../lib/einheiten/types'
-import { ankerZu, beurteilenLeitfrage, istEba, kernLeitfragen, rasterLeitfrage, worte } from '../../../../lib/einheiten/v42-profil'
+import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istEba, istHeft12, kernLeitfragen, rasterLeitfrage, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
 import { fm, fmLf, fmSpur } from '../../../../lib/fork/feld'
 
@@ -41,7 +41,7 @@ const TYP_ETIKETT: Record<string, string> = {
   artikel: 'Artikel', grafik: 'Grafik', video: 'Video', audio: 'Audio', rechtstext: 'Rechtstext', webseite: 'Webseite', datensatz: 'Datensatz',
 }
 
-function typEtikett(q: Quelle): string {
+export function typEtikett(q: Quelle): string {
   return TYP_ETIKETT[q.typ] || q.typ
 }
 
@@ -102,7 +102,7 @@ function vertiefungHinweis(q: Quelle): string {
   return ganz ? `${verb} den ganzen Beitrag` : `${verb} ${v.von}–${v.bis}`
 }
 
-function herausgeberDatum(q: Quelle): string {
+export function herausgeberDatum(q: Quelle): string {
   return [q.herausgeber, datumCh(q.datum)].filter(Boolean).join(', ')
 }
 
@@ -118,19 +118,19 @@ function rasterBreiten(spalten: string[]): number[] | undefined {
   return spalten.map((_, i) => (i === a ? 38 : i === 3 ? 22 : rest.shift()!))
 }
 
-function pflichtQuelle(sit: SituationJson): Quelle | undefined {
+export function pflichtQuelle(sit: SituationJson): Quelle | undefined {
   return sit.spur === 'mit_medien' ? sit.quellen?.find((q) => q.rolle === 'pflicht') : undefined
 }
 
 /** Kompetenz-Sätze: aufgelöstes `nrlp.kompetenzen`, sonst der primäre `kompetenz_text` (wie DocS). */
-function kompetenzen(sit: SituationJson): { nr: string; text: string }[] {
+export function kompetenzen(sit: SituationJson): { nr: string; text: string }[] {
   const resolved = sit.nrlp?.kompetenzen?.filter((k) => k && k.text)
   if (resolved && resolved.length) return resolved
   return sit.nrlp?.kompetenz_text ? [{ nr: sit.nrlp?.nr || '', text: sit.nrlp.kompetenz_text }] : []
 }
 
 /** Guillemets nur setzen, wenn die Daten sie nicht schon mitbringen (wie DocS). */
-function inGuillemets(s: string): string {
+export function inGuillemets(s: string): string {
   return /^«.*»$/.test(s.trim()) ? s.trim() : `«${s.trim()}»`
 }
 
@@ -141,7 +141,7 @@ const DENKHILFE_ZEILE_MM = 17
 
 // ── Bausteine ──────────────────────────────────────────────────────────────
 
-function Mini({ children }: { children: ReactNode }) {
+export function Mini({ children }: { children: ReactNode }) {
   return <div className="v42-mini">{children}</div>
 }
 
@@ -151,7 +151,7 @@ function Mini({ children }: { children: ReactNode }) {
  * zählt die Sollhöhe. Klasse `feld` bleibt, damit Speichern und Schreibprotokoll der
  * Standalone-Datei das Feld finden. Nur im Modus `fill` editierbar.
  */
-function Feld({ hoeheMm, minMm, wert, onChange, editierbar, className }: {
+export function Feld({ hoeheMm, minMm, wert, onChange, editierbar, className }: {
   hoeheMm?: number
   /** Mindesthöhe; das Feld wächst in den freien Platz seines Blocks (`.v42-feld-waechst`). */
   minMm?: number
@@ -183,7 +183,7 @@ function Feld({ hoeheMm, minMm, wert, onChange, editierbar, className }: {
 }
 
 /** Scaffold-Spalte rechts neben der Leitfrage: So gehen Sie vor · Satzanfänge · Ins Produkt. */
-function ScaffoldSpalte({ sc, insProdukt, marke }: { sc?: Leitfrage['scaffolding']; insProdukt: string; marke?: { 'data-feld'?: string } }) {
+export function ScaffoldSpalte({ sc, insProdukt, marke }: { sc?: Leitfrage['scaffolding']; insProdukt: string; marke?: { 'data-feld'?: string } }) {
   const strategien = sc?.strategien?.filter(Boolean) ?? []
   const satzanfaenge = sc?.satzanfaenge?.filter(Boolean) ?? []
   const produkt = sc?.produkt?.trim() ?? ''
@@ -323,7 +323,7 @@ function AusfuellTabelle({ spalten, leer, zeileMm, beispiel, vorgabe, keyPrefix,
  * Quellenkarte der Medien-Spur (S. 3): Etikett, Titel, Herausgeber + Datum, Kurzbeschrieb,
  * Verortung, Länge — und der einzige QR-Code des Hefts (25 mm) mit der Adresse darunter.
  */
-function Quellenkarte({ q, sit }: { q: Quelle; sit: SituationJson }) {
+export function Quellenkarte({ q, sit }: { q: Quelle; sit: SituationJson }) {
   const ort = verortung(q)
   const { etikett, wert: lang } = laengeZeile(q)
   const url = qrInhalt(sit)
@@ -483,10 +483,10 @@ export function Seite1({ sit }: HeftSeiteProps) {
       {pflicht && (
         // Flacher Kurzeintrag ohne QR: Titel, Herausgeber, Datum und der Verweis auf S. 3.
         <Kasten className="v42-s1-quelle">
-          <Mini>{`Quelle für Seite 3 · ${typEtikett(pflicht)}`}</Mini>
+          <Mini>{`Quelle für Seite ${heftSeite(3, sit)} · ${typEtikett(pflicht)}`}</Mini>
           <div className="v42-s1-quelle-zeile">
             <p><strong>{pflicht.titel}</strong> · {herausgeberDatum(pflicht)}</p>
-            <p className="v42-s1-quelle-verweis">→ QR-Code auf Seite 3</p>
+            <p className="v42-s1-quelle-verweis">→ QR-Code auf Seite {heftSeite(3, sit)}</p>
           </div>
         </Kasten>
       )}
@@ -584,7 +584,7 @@ export function Seite3(props: HeftSeiteProps) {
         <section className="v42-auftrag">
           <Mini>Auftrag</Mini>
           <p {...(pflicht ? {} : fmLf(sit, lf, 'raster.auftrag'))}>{auftrag}</p>
-          {spalten.length > 0 && <p className="v42-s3-hilfe">→ Hilfe: Methodenkarte zum Raster auf S. 6</p>}
+          {spalten.length > 0 && <p className="v42-s3-hilfe">→ Hilfe: Methodenkarte zum Raster auf S. {heftSeite(6, sit)}</p>}
         </section>
       )}
 
@@ -615,7 +615,7 @@ export function Seite3(props: HeftSeiteProps) {
 
 // ── Seite 4 · Wissensecke II ──────────────────────────────────────────────
 
-function Denkhilfe({ k, props }: { k: KastenS4; props: HeftSeiteProps }) {
+export function Denkhilfe({ k, props }: { k: KastenS4; props: HeftSeiteProps }) {
   const marke = props.sit.spur === 'ohne_medien' ? fmSpur(props.sit, 'kasten_s4') : {}
   const spalten = k.spalten?.filter(Boolean) ?? []
   return (
@@ -636,7 +636,7 @@ function Denkhilfe({ k, props }: { k: KastenS4; props: HeftSeiteProps }) {
   )
 }
 
-function Vertiefung({ k, props }: { k: KastenS4; props: HeftSeiteProps }) {
+export function Vertiefung({ k, props }: { k: KastenS4; props: HeftSeiteProps }) {
   const quellen = props.sit.quellen?.filter((q) => q.rolle === 'vertiefung').slice(0, 2) ?? []
   if (!quellen.length) return null
   return (
@@ -645,7 +645,7 @@ function Vertiefung({ k, props }: { k: KastenS4; props: HeftSeiteProps }) {
         {quellen.map((q, i) => <VertiefungKarte key={q.id} q={q} feldKey={`${props.ns}vertiefung_${i}`} props={props} />)}
       </div>
       <p className="v42-hinweis">
-        {k.hinweis || 'Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite 3).'}
+        {k.hinweis || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(props.sit) ? S12.quelle : 3}).`}
       </p>
     </Kasten>
   )

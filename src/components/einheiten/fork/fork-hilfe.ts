@@ -53,7 +53,7 @@ const NAMEN: Record<string, string> = {
   mehrdeutigkeit: 'Spannungsfeld', hint: 'Hinweis', wochen_plan: 'Übersicht', quellen_anker: 'Im Lehrmittel',
   leitfragen_intro: 'Einleitung Leitfragen', text: 'Frage', liefert: 'liefert', knoten_ref: 'Begriff im Netz',
   scaffolding: 'Hilfe', loesung: 'Lösung', raster: 'Raster', auftrag: 'Auftrag', spalten: 'Spalten',
-  beispielzeile: 'Beispielzeile', kasten_s4: 'Kasten Seite 4', scaffold_90: 'Plus 90', scaffold_100: 'Plus 100',
+  beispielzeile: 'Beispielzeile', kasten_s4: 'Kasten zu LF4', scaffold_90: 'Plus 90', scaffold_100: 'Plus 100',
   lernfortschritt: 'Lernfortschritt', handlungsprodukt: 'Handlungsprodukt', format: 'Format', format_detail: 'Format (Detail)',
   beschreibung: 'Beschreibung', schritte: 'Schritt', abgaben: 'Abgaben', beispielbild: 'Beispiel', loesungsbild: 'Lösungsbild',
   feedback_kriterien: 'Kriterium', indikator_produkt: 'Indikator', stufen: 'Stufen', name_lernende: 'Name (Lernende)',

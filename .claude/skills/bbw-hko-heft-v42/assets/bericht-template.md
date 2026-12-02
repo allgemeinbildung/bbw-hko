@@ -49,6 +49,8 @@ des Bauplans ist geändert — oder welcher, mit wessen Freigabe.>
 | KN | «<Titel des Falls>» · Lebensbereich … |
 | Neue Methodenkarten | keine / … |
 | Quellenkarten | `q-…` (Anzahl je Heft); in diesem Lauf geändert: … |
+| Heftform | `heft_form: "12"` (12 Seiten, Fassung 4) / 8 Seiten (Bestand, EBA) · in A und B gleich |
+| Karten Heft 12 | je Heft: lf1 · lf2 · produkt · je Spur lf3 · lf4; Rezeptionskarte ohne Medien: <Karte> — Grund: … (O8) · Vorschläge für neue Karten: keine / … |
 
 ## 2. Tor und Messung (letzte Ausgaben, nach der letzten Änderung)
 
@@ -77,6 +79,8 @@ einem Satz: letzte Zeile «VOR AUDIT — keine Fehler …», in Runde n.>
   | Zeiger (`check-zeiger`, mit `--export`) | | Datei `zeiger-check.txt` |
   | Zahlen (`check-zahlen`) | | Datei `zahlen-check.txt` |
   | Kohaerenz (`check-kohaerenz`, mit `--export`) | | Datei `kohaerenz-check.txt` |
+  | davon R-KN3 / R-SPF (`ERR_KOH_KN3`, `ERR_KOH_SPF`) | ok / FEHLER | |
+  | Heft 12: `ERR_V42_RASTERREST`, `ERR_V42_HEFTFORM`, `ERR_V42_KARTE`, `ERR_V42_KARTE_KURZ`, `ERR_V42_WOERTER_LF1` | ok / FEHLER / entfällt (8 Seiten) | |
 
   «nicht geprüft» (Archiv oder Lehrmittel fehlte lokal) ist nie grün: Die
   Zeile steht dann auch unter «Offen».

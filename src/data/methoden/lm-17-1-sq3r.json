@@ -6,5 +6,15 @@
   "seiten": "S. 380",
   "fuer": "für Texte, aus denen etwas bleiben soll",
   "lesen": "Fünf Schritte: Überblick verschaffen, Fragen an den Text stellen, abschnittweise lesen und markieren, das Wichtigste wiederholen, später in Erinnerung rufen.",
-  "merk": "Erst fragen, dann lesen – wer ohne Frage liest, markiert alles."
+  "merk": "Erst fragen, dann lesen – wer ohne Frage liest, markiert alles.",
+  "kurz": {
+    "schritte": [
+      "Überblick verschaffen",
+      "Fragen stellen",
+      "Abschnittweise lesen, markieren",
+      "Wichtigstes wiederholen",
+      "Später erinnern"
+    ],
+    "beispiel": "Frage: Warum ist Vereinssport beliebt? Markiert: «Freunde treffen»."
+  }
 }

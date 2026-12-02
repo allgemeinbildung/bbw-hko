@@ -613,6 +613,12 @@ for (const art of ['methode', 'quelle']) {
     if (entwurf.length) zeilen.push(`            Entwürfe, neu zu messen: ${entwurf.join(', ')}`)
 
     const inhalt = art === 'quelle' ? felder.filter((k) => Q_INHALT.includes(k)) : []
+    // Heft 12 (Datenvertrag §13.5): Eine NEU angefügte Kurzform `kurz` liest nur das 12-Seiten-Heft —
+    // 8-Seiten-Hefte drucken die Karte unverändert. Sie bindet darum nicht; eine geänderte bestehende schon.
+    if (art === 'methode' && felder.every((k) => k === 'kurz') && vorher.kurz === undefined) {
+      zeilen.push('            nur Kurzform `kurz` angefügt (Heft 12) — bindet nicht')
+      continue
+    }
     if (!gebunden.length) {
       // Fall a. Bei Quellenkarten bleibt Regel d als Warnung stehen.
       if (inhalt.length && (stellen.length || bauplaeneZu(id).some((b) => b.freigegeben))) melde(WARN, 'KARTE_INHALT_GETAUSCHT', wo(id), `${inhalt.join(', ')} geändert — nach der Freigabe des Bauplans ist eine andere Quelle eine neue Karte (Regel d)`)

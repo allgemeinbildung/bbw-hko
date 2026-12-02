@@ -7,6 +7,13 @@
 `docs/cloud-run/bauplaene/_VORLAGE.md` — jeder Entscheid, den früher ein Mensch
 im Dialog traf, mit einer Empfehlung, höchstens zwei Alternativen, Herleitung.
 
+**Heftform.** Neue EFZ-Einheiten werden als **Heft 12** geplant
+(`heft_form: "12"`, Seitenplan Fassung 4: S. 1 Situation · 2 Mein Ziel ·
+3 LF1 · 4 LF2 · 5–6 LF3 · 7 LF4 · 8 Auftrag mit Beispiel · 9 Arbeitsfläche ·
+10 Prüfen · 11 Begriffsnetz/Glossar · 12 Rückblick; `references/datenvertrag.md`
+§13). EBA bleibt beim 8-Seiten-Heft (`eba-profil.md`). Jeder Bauplan trägt
+die Pflichttabelle «KN-Anforderung → Ort in A/B» (Abschnitt 3.15).
+
 **Leitprinzip.** Der Bauplan ist die Stelle, an der sich entscheidet, ob eine
 Einheit hergeleitet oder kopiert ist. Fest ist das Gerüst
 (`references/kohaerenz.md`, Teil 1). Sprachmodi, Schlüsselkompetenzen,
@@ -22,7 +29,7 @@ obwohl Thema und Kompetenz andere sind, ist die Herleitung nachzuprüfen.
    Unterabschnitt «Suchaufträge», was die Quelle zeigen muss.
 2. **Phase Q** (nur lokal, nur für Hefte mit `mit_medien`):
    `references/phase-q-quellen.md`. Danach ist §7 gefüllt. Passt eine geprüfte
-   Quelle nicht zum Entwurf, wird der **Entwurf** angepasst (Pol-Typ, Raster,
+   Quelle nicht zum Entwurf, wird der **Entwurf** angepasst (Pol-Typ, Fragen a) und b),
    Zugeständnis), nicht die Quelle zurechtgebogen.
 3. **Bauplan vollständig**, Abdeckungsprüfung (Abschnitt 4) gelaufen.
 4. **Ein Stopp** (Abschnitt 5). Davor und danach keine Rückfrage.
@@ -90,7 +97,7 @@ trägt Phase Q nach, bevor der Bauplan vorgelegt wird (E27).
 ### 3.5 Sprachmodi je Heft — geführt und geübt (§4, E27)
 Das Heft **führt** die Sprachmodi seiner Kompetenz(en) von der Kompetenz-Ebene
 des Datensatzes (Phase 0) — nichts von der Themen-Ebene. Einen
-Rezeptionsmodus übt es auf S. 3 an der Quelle des passenden Typs, einen
+Rezeptionsmodus übt es auf S. 5 (Heft 12; im 8-Seiten-Bestand S. 3) an der Quelle des passenden Typs, einen
 Produktions- oder Interaktionsmodus am Handlungsprodukt. **Default: alle
 Kompetenz-Modi.** Gestrichen wird ein Modus nur, wenn das Produkt ihn nicht
 tragen kann; er steht dann in §8 als Lücke und in §9 als Ausnahme. Rezeption
@@ -98,7 +105,7 @@ mündlich und audiovisuell werden nicht gestrichen (Phase 0, Abschnitt 4). Was
 das Heft führt, bestimmt die Spuren (`regel4`); nach diesem Entscheid die
 Spuren neu ablesen.
 
-- **Kein Rezeptionsmodus in der Kompetenz:** Die Rezeption auf S. 3 ist
+- **Kein Rezeptionsmodus in der Kompetenz:** Die Rezeption auf S. 5 (Heft 12) ist
   «geübt, nicht geführt». Sie steht nicht unter den Modi des Hefts; §4 nennt
   sie in derselben Zeile als «geübt», §8 in Zeile A3.
 - **Zwei Rezeptionsmodi in einer Kompetenz** (mündlich und audiovisuell):
@@ -182,7 +189,7 @@ stehen.
 
 ### 3.10 `modi_auftrag`, Produkte, Sozialform (§6, Leitfaden §7.2–§7.3, E25)
 **Formel:** `modi_auftrag = modi_kn − (modi_heft_A ∪ modi_heft_B)` — mit den
-**geführten** Modi der Hefte (3.5). Was ein Heft auf S. 3 nur übt, zählt nicht.
+**geführten** Modi der Hefte (3.5). Was ein Heft bei LF3 nur übt, zählt nicht.
 
 - **Sonderfall leer:** Der Auftrag trägt den einen KN-Modus mit dem geringsten
   Gewicht in den Heften — der in weniger Heften steht; bei Gleichstand der,
@@ -262,9 +269,10 @@ der Quellenkarten. Darum:
 | Entscheid | Regel und Default |
 |---|---|
 | **Lebensbereiche** (§4–§6) | Vier, **paarweise verschieden**: Heft A, Heft B, Auftrag, KN. Herleitung: `leitidee` und `lebensbezuege[].text` nennen die Bereiche, in denen die Kompetenz gebraucht wird. Default: A und B in den zwei Bereichen, die den Kompetenztexten am nächsten sind; KN dort, wo beide Konfliktarten in eine Szene passen; Auftrag im verbleibenden — er muss ohne Medium spielbar sein. |
-| **Methodenkarten** (§4; `docs/methodenkartei.md`, E13) | Je Heft vier Einträge: drei feste Karten und der Platz der Rezeptionskarte, die je Spur gesetzt wird. Nur **vorhandene** Refs aus `src/data/methoden/`: zuerst `lm-…`-Karten der Methodenkapitel 16–20, die zu Modus und Produkttyp passen — auch wenn die Crosswalk-Zeile des Lebensbezugs das Kapitel nicht nennt (E27: die Karte ist die Fundstelle) —, dann `hko-…`-Karten. Rezeptionskarte nach Quellentyp der Spur. **Genau zwei angereicherte Karten** (mit `beispiel` oder `fehler`) — die Rezeptionskarte zählt mit. Passt keine vorhandene Karte: §9 «neue Karte nötig» mit Grund. |
+| **Karten je Leitfrage und Produkt** (§4, Heft 12; `references/karten.md` §7) | Je Heft `lf1`, `lf2`, `produkt` (Kern) und je Spur `lf3`, `lf4` — nur Karten mit Kurzform `kurz`. Ohne Medien: Rezeptionskarte je Einheit wählen und begründen (O8), nie `hko-quelle-raster`; Kandidat SQ3R (`lm-17-1-sq3r`). Fehlt eine passende Karte mit Kurzform: §9 «Kartenvorschlag» mit Grund — geschrieben wird die Kartei nur vom Orchestrator. |
+| **Methodenkarten** (`methoden`; `docs/methodenkartei.md`, E13) | Bleibt im Heft 12 lesbar; im 8-Seiten-Bestand die Methodenseite. Je Heft vier Einträge: drei feste Karten und der Platz der Rezeptionskarte, die je Spur gesetzt wird. Nur **vorhandene** Refs aus `src/data/methoden/`: zuerst `lm-…`-Karten der Methodenkapitel 16–20, die zu Modus und Produkttyp passen — auch wenn die Crosswalk-Zeile des Lebensbezugs das Kapitel nicht nennt (E27: die Karte ist die Fundstelle) —, dann `hko-…`-Karten. Rezeptionskarte nach Quellentyp der Spur. **Genau zwei angereicherte Karten** (mit `beispiel` oder `fehler`) — die Rezeptionskarte zählt mit. Passt keine vorhandene Karte: §9 «neue Karte nötig» mit Grund. |
 | **«Das nehme ich mit»** (§4) | Drei Zeilen je Heft, je ≤ 50 Zeichen: zwei benennen, was das Produkt des Hefts dem gemeinsamen Auftrag als Werkzeug mitgibt; die dritte lautet immer «Mir noch unklar». |
-| **Quellen-Slots** (§7) | Je Heft mit `mit_medien`: Quelle, Ersatz, Vertiefung 1, Vertiefung 2; IDs nach `references/ableitungsregeln.md`. **Typ** = Rezeptionsmodus der Heft-Kompetenz; nennt sie keinen, der Modus des Themas (Leitfaden §5) mit der Ausweichfolge Audio → Video mit Untertiteln → Artikel (`references/phase-q-quellen.md` §3); A und B möglichst verschieden. Im Entwurf: Spalte «Typ (gesucht)», Stand «offen», und im Unterabschnitt «Suchaufträge», was die Quelle zeigen muss — die Fragen entstehen erst nach der Wahl. Nach Phase Q je Slot: Titel, Herausgeber, Datum, Ausschnitt, Länge, Karte, Archivtext, Zugeständnis, Stand. Dazu die Zeile **«Rasterspalten je Heft und Spur»** (`references/phase-5-spuren.md` §4). **Heft mit nur der Medien-Spur:** Die Ersatzquelle ist Pflicht, mit demselben Typ oder Sprachmodus. |
+| **Quellen-Slots** (§7) | Je Heft mit `mit_medien`: Quelle, Ersatz, Vertiefung 1, Vertiefung 2; IDs nach `references/ableitungsregeln.md`. **Typ** = Rezeptionsmodus der Heft-Kompetenz; nennt sie keinen, der Modus des Themas (Leitfaden §5) mit der Ausweichfolge Audio → Video mit Untertiteln → Artikel (`references/phase-q-quellen.md` §3); A und B möglichst verschieden. Im Entwurf: Spalte «Typ (gesucht)», Stand «offen», und im Unterabschnitt «Suchaufträge», was die Quelle zeigen muss — die Fragen entstehen erst nach der Wahl. Nach Phase Q je Slot: Titel, Herausgeber, Datum, Ausschnitt, Länge, Karte, Archivtext, Zugeständnis, Stand. Dazu je Heft und Spur die Zeile **«LF3: was a) aus der Quelle bzw. den Lehrmittelseiten fragt»** (`references/phase-5-spuren.md` §5; im 8-Seiten-Bestand stattdessen die Rasterspalten, §16). **Heft mit nur der Medien-Spur:** Die Ersatzquelle ist Pflicht, mit demselben Typ oder Sprachmodus. |
 
 ### 3.14 Fakten (§10)
 
@@ -276,7 +284,7 @@ Je Zeile:
 | Spalte | Inhalt |
 |---|---|
 | Aussage | in eigenen Worten — kein Satz aus Gesetz, Lehrmittel oder Quelle |
-| Wo gebraucht | Heft und Stelle (LF, Raster, Lösung, Beispiel), Auftrag, KN, Begleiter |
+| Wo gebraucht | Heft und Stelle (LF, Frage a) oder b), Lösung, Beispiel), Auftrag, KN, Begleiter |
 | Fundstelle im Lehrmittel | Kapitel und Seite, oder «—» |
 | Primärquelle | Gesetz oder Amt mit Artikel bzw. Titel der Seite |
 | URL | die Adresse, an der es heute steht |
@@ -298,7 +306,7 @@ Regeln:
 - **Nicht belegbar** → die Aussage entfällt, oder der Bauplan sagt, dass das
   Heft sie als Fallüberlegung bzw. als Aussage der Quelle wiedergibt, nicht
   als Tatsache. Sie steht zusätzlich in §9.
-- **Sachaussagen einer Medienquelle**, auf denen eine Rasterzeile oder eine
+- **Sachaussagen einer Medienquelle**, auf denen eine Antwort zu a) oder eine
   Lösung aufbaut (Zahl einer Studie, Ausgang einer Abstimmung, Dauer einer
   Regelung), gehören auch hierher, nach Phase Q.
 - **Nicht hierher** gehören die erfundenen Fallzahlen einer Situation; sie
@@ -315,6 +323,50 @@ neun Einheiten, gefunden erst an Primärquellen), §5.2 («Fakten im Bauplan
 **und** Fakten-Audit nach dem Schreiben»), §5.4 («Bauplan → Einheit»);
 ENTSCHEIDE E34.
 
+### 3.15 KN-Anforderung → Ort in A/B (Pflichttabelle, R-KN1 und R-KN2)
+
+Die Kohärenzprüfung vom 02.12.2026 (`docs/heft-12/PROJEKT.md` §7) fand die
+Lücke nicht zwischen den Heften, sondern zwischen Heften und KN: Der KN
+verlangte Rechnungen, Formen und Begriffe, die kein Heft übte. Darum plant
+der Bauplan **rückwärts vom KN**: Jede Anforderung des KN bekommt einen Ort
+in Heft A oder B, bevor ein Heft geschrieben wird.
+
+Tabelle im Bauplan, direkt nach §5 (KN). Steht sie in `_VORLAGE.md` noch
+nicht, fügt der Bauplan sie selbst als eigenen Unterabschnitt «KN-Anforderung
+→ Ort in A/B» an:
+
+| KN-Anforderung | Art | KN-Form(en) | Ort in A/B | Fundstelle im Heft | Stand |
+|---|---|---|---|---|---|
+| <Inhalt, Rechnung, Form oder Begriff, den der KN verlangt> | Inhalt · Rechnung · Form · Begriff · Fachgespräch | Mini Case · Werkschau · Transfer-Reflexion | A · B · A und B | LF1–LF4, Schritt 01–05 oder Seite (Heft 12) | geübt · Vorgriff (nur Begriff, R-KN3) · Lücke |
+
+Regeln:
+
+- **R-KN1 Abdeckung.** Jede Zeile hat einen Ort: eine Leitfrage oder einen
+  Schritt in A oder B, der genau das übt — dieselbe Rechnung, dieselbe Form,
+  denselben Begriff. «Lücke» ist eine harte Zeile: Vor dem Stopp wird der KN
+  (Phase 3) oder das Heft (Leitfrage, Schritt) geändert. `prinzip_handoff.kn_aktivierung`
+  (Phase 4) nennt später nur, was in dieser Tabelle als «geübt» steht.
+- **R-KN2 Fachgespräch.** Bietet ein KN-Typ ein Fachgespräch an (oder
+  Rückfragen der Lehrperson), steht eine Zeile «Antworten auf Rückfragen» mit
+  einem Ort: Mindestens ein Heft übt, auf eine Rückfrage zu antworten (etwa
+  LF4 als Gespräch mit Auftrag für beide Rollen, R-INT; Phase 4 §6).
+- **R-KN3 Begriffe.** Ein Stufenbegriff der KN-Rubrik, den kein Heft
+  verwendet, steht als «Vorgriff»: Er wird im Heft in «Woran sehe ich das?»
+  (`feedback_kriterien[].indikator_produkt`) als Vorgriff auf den KN
+  gekennzeichnet («Vorgriff», «im KN» oder «Kompetenznachweis»). Das Tor
+  prüft es (`ERR_KOH_KN3`).
+- Die Tabelle ist eine Planung; nach Phase 6 prüft der Gegenleser sie am
+  fertigen Heft (`references/gegenleser.md`, feste Fragen).
+
+### 3.16 Spannungsfeld mit Bezug zum Zentrum (R-SPF)
+
+Das Spannungsfeld je Heft (Abschnitt 3.3, `mehrdeutigkeit.trade_off`) wird
+aus dem Trade-off-Raum gewählt **und** auf `mindmap_zentrum_kurz` (Abschnitt
+3.2) zurückgeführt: Der Bauplan nennt je Heft in einem Satz, wie das
+Spannungsfeld das Zentrum berührt, und das Spannungsfeld oder sein Hinweis
+teilt mindestens ein Inhaltswort mit dem Zentrum (`ERR_KOH_SPF`). Die Stufen
+der Feedback-Kriterien bewerten nur, was das Produkt des Hefts verlangt.
+
 ## 4. Abdeckungsprüfung vor dem Stopp
 
 Tabelle im Bauplan §8. Die Zeilen A1–A14 und ihr Soll stehen **nur** in
@@ -324,15 +376,17 @@ verschwiegene nicht.
 
 Scheitert eine harte Zeile (A8–A13: Produkttyp, Lebensbereich, Kriterien,
 Pol-Typ, Spuren, Fall-Begriffe), wird der Entscheid geändert, bevor gestoppt
-wird.
+wird. Dasselbe gilt für jede «Lücke» der Tabelle «KN-Anforderung → Ort in
+A/B» (Abschnitt 3.15) und für ein Spannungsfeld ohne Bezug zum Zentrum
+(Abschnitt 3.16).
 
 ## 5. Der Stopp
 
 **Was Pietro sieht** — eine Nachricht, kein JSON: (1) Pfad des Bauplans und
 der Zuschnitt (Lehrgang, Hefte, Spuren mit Grund); (2) die Entscheide als
 Liste, je mit Empfehlung und den Alternativen «(1)», «(2)»; (3) die Quellen
-mit ihrem Zugeständnis und offene Slots; (4) die Abdeckungstabelle, Lücken
-zuoberst; (5) Ausnahmen (§9) und alles, was nicht belegt ist — darunter jede
+mit ihrem Zugeständnis und offene Slots; (4) die Abdeckungstabelle und die Tabelle «KN-Anforderung → Ort in A/B»,
+Lücken zuoberst; (5) Ausnahmen (§9) und alles, was nicht belegt ist — darunter jede
 Zeile aus §10 mit Urteil «nicht belegbar»; (6) ein Satz:
 «ok» startet die Erzeugung ohne weitere Rückfrage.
 

@@ -1,6 +1,6 @@
 ---
 name: bbw-hko-heft-v42
-description: "Standard-Generator für neue ABU-Einheiten in bbw-hko im Format v4.2: zwei achtseitige Hefte A/B, gemeinsamer Auftrag, Kompetenznachweis und Begleiter. Für EFZ 3J/4J mit Medien-Spuren; für EBA 2J mit A2-Profil, drei Leitfragen und Dossier. Verwenden für neue Einheiten, Baupläne, Produktionsläufe und den Abschluss vorhandener v4.2-Entwürfe. Nicht für ausdrücklich bestellte alte 3er-Sets oder die separate KI-Toolbox."
+description: "Standard-Generator für neue ABU-Einheiten in bbw-hko im Format v4.2: zwei Hefte A/B (EFZ: zwölf Seiten, Heft 12 nach Seitenplan Fassung 4; EBA: acht Seiten), gemeinsamer Auftrag, Kompetenznachweis und Begleiter. Für EFZ 3J/4J mit Medien-Spuren; für EBA 2J mit A2-Profil, drei Leitfragen und Dossier. Verwenden für neue Einheiten, Baupläne, Produktionsläufe, den Abschluss vorhandener v4.2-Entwürfe und den Umbau bestehender EFZ-Einheiten auf Heft 12. Nicht für ausdrücklich bestellte alte 3er-Sets oder die separate KI-Toolbox."
 ---
 
 # bbw-hko Heft v4.2 — Generator
@@ -11,9 +11,41 @@ Daten für einen fertigen Renderer. Sie ändert weder Format noch Layout, noch e
 Skript, noch eine bestehende Einheit.
 
 Referenz für die Form ist die Gold-Einheit
-`src/data/einheiten/1.3.1_konsum_verantworten_v42/`. **Form übernehmen, Inhalt
-nie.** Kein Satz, kein Beispiel, keine Zahl der Gold-Einheit wandert in eine
+`src/data/einheiten/1.3.1_konsum_verantworten_v42/` — Heft A und B, je mit
+beiden Spuren (`ohne_medien`, `mit_medien`), im Heft 12. **Form übernehmen,
+Inhalt nie.** Kein Satz, kein Beispiel, keine Zahl der Gold-Einheit wandert in eine
 andere Einheit.
+
+## Heft 12 — der Standard für EFZ
+
+Neue EFZ-Hefte haben **zwölf Seiten** (`heft_form: "12"` in A und B,
+Seitenplan Fassung 4, `docs/heft-12/PROJEKT.md` §1):
+
+| S. | 1 | 2 | 3 | 4 | 5–6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| | Situation | Mein Ziel | LF1 Verstehen | LF2 Anwenden | LF3 Analysieren | LF4 Beurteilen | Auftrag mit Beispiel | Arbeitsfläche | Prüfen und überarbeiten | Begriffsnetz, Glossar | Rückblick |
+
+Was neu ist: LF3 in Fragenform (Anlass, a) Quelle, b) mein Fall, c) Baustein)
+**in beiden Spuren, ohne Raster**; je Leitfrage und für das Produkt eine
+Karte in Kurzform; Wörter für LF1, Wörter zur Quelle (nur mit Medien), Brücke
+«Von der Quelle zu mir», Fundstellen an den Schritten. Die Spur ohne Medien
+folgt den Vorgaben O1–O10 (`references/phase-5-spuren.md` §13). Felder und
+Codes: `references/datenvertrag.md` §13. Bestehende Einheiten umbauen:
+[references/umbau.md](references/umbau.md) (8→12 und Altbestand→12).
+
+Das **8-Seiten-Heft** bleibt beschrieben — für den Bestand ohne `heft_form`
+und als Abgrenzung — und ist für **EBA immer** die Form. Wo die References
+Seiten nennen, steht der Plan von Heft 12 vorn und der Bestand in Klammern.
+
+**Fünf Regeln aus der Kohärenzprüfung** (PROJEKT.md §7), Teil jedes Laufs:
+
+| Regel | Inhalt | Wo |
+|---|---|---|
+| R-KN1 Abdeckung | Jeder Inhalt, jede Rechnung und Form, die der KN verlangt, hat eine Leitfrage oder einen Schritt in A oder B; `kn_aktivierung` behauptet keine Übung, die fehlt | Bauplan-Tabelle «KN-Anforderung → Ort in A/B» (`phase-1-bauplan.md` §3.15), `phase-2-3-prinzip-kn.md`, Gegenleser §4.5 |
+| R-KN2 Fachgespräch | Bietet der KN ein Fachgespräch an, übt mindestens ein Heft das Antworten auf Rückfragen | `phase-4-heft-kern.md` §6, Gegenleser §4.5 |
+| R-KN3 Begriffe | Ein Stufenbegriff ohne Vorkommen im Heft ist in «Woran sehe ich das?» als Vorgriff auf den KN gekennzeichnet | `phase-4-heft-kern.md` §7, Tor: `ERR_KOH_KN3` |
+| R-INT Rollen | Jede Interaktion mündlich gibt beiden Rollen einen Auftrag | `phase-4-heft-kern.md` §6, `phase-5-spuren.md` §14, Gegenleser §4.5 |
+| R-SPF Spannungsfeld | Spannungsfeld auf `prinzip.mindmap_zentrum_kurz` zurückführbar und im Heft sichtbar verbunden; Stufen bewerten nur, was das Produkt verlangt | `phase-1-bauplan.md` §3.16, `phase-4-heft-kern.md` §4, Tor: `ERR_KOH_SPF`, Gegenleser §4.5 (Sinn) |
 
 ## EBA-Profil — vor Phase 0 lesen
 
@@ -22,18 +54,18 @@ alle Phasen, Datenvertrag, Audits und Vorlagen. Es ersetzt die dort benannten
 EFZ-Regeln zu vier Leitfragen, zwei Spuren, Lehrmittel, Netz und Arbeitsfläche.
 EBA nutzt `assets/eba-*-template.*` und erzeugt zusätzlich `dossier.json`.
 Formreferenz: `src/data/einheiten/1.1.1_lehrvertrag_orientieren_v42/`.
-Inhalte nie kopieren. Die alte EBA-Skill ist veraltet und wird nicht ausgeführt.
+Inhalte nie kopieren. EBA bleibt beim 8-Seiten-Heft; Heft 12 gilt nicht. Die alte EBA-Skill ist veraltet und wird nicht ausgeführt.
 
 ## 0. Leitprinzip — einheitlich im Gerüst, frei in Modus, Kompetenz und Produkt
 
-Jede Einheit hat **dasselbe Gerüst** (zwei Hefte mit acht Seiten, Kern und
-Spuren, vier Leitfragen mit fester Funktion, Kriterien im Wortlaut des KN,
+Jede Einheit hat **dasselbe Gerüst** (zwei Hefte mit zwölf Seiten — EBA und
+Bestand: acht —, Kern und Spuren, vier Leitfragen mit fester Funktion, Kriterien im Wortlaut des KN,
 Begriffsnetz aus dem Glossar, gemeinsamer Auftrag, KN, Begleiter, Lösungen,
 Benennung, Sprache). **Hergeleitet** wird je Einheit aus Lehrplan und Prinzip:
 die **Sprachmodi** je Heft und des Auftrags (auch Interaktion, mündlich,
 audiovisuell), die **Schlüsselkompetenzen** und ihre Verteilung, **Typ und
-Format der Handlungsprodukte** — dazu Quellentyp, Rasterspalten, Pol-Typ,
-Lebensbereiche, Sozialform.
+Format der Handlungsprodukte** — dazu Quellentyp, Fragen a) und b) von LF3,
+Karten je Leitfrage, Pol-Typ, Lebensbereiche, Sozialform.
 
 Was fest ist und was woraus hergeleitet wird, steht Zeile für Zeile in
 `references/kohaerenz.md`. Kein hergeleiteter Wert kommt aus der Gold-Einheit
@@ -103,6 +135,7 @@ Sonst wird nichts geschrieben. `src/data/einheiten.index.json` schreibt
 | **Einzelstart** | ein Satz im Gespräch: «Erzeuge mit der Skill die Einheit aus Bauplan `<ordner>`» — oder Lehrgang und Kompetenz, wenn es noch keinen Bauplan gibt | am Schluss Dev-Server und Stopp vor der Freigabe |
 | **Schleife** | `docs/cloud-run/prompts/alle-bauplaene-seriell.md` — wählt den nächsten freigegebenen Bauplan | eine Einheit je Durchgang; kein Dev-Server, kein Warten |
 | **Abschluss** | der Aufruf nennt einen vorhandenen Ordner mit `"entwurf"`, der bis zur Freigabe gebracht werden soll | beginnt beim Bestand, dann ab dem Tor |
+| **Umbau auf Heft 12** | der Aufruf nennt einen vorhandenen EFZ-Ordner, der auf zwölf Seiten umgestellt wird | `references/umbau.md`: Weg 1 (8→12) baut die genannten Felder um, Weg 2 (Altbestand→12) ist ein Neubau über den normalen Lauf |
 
 Jeder Start führt **denselben Ablauf mit denselben Rollen** aus:
 `references/lauf.md`. Lies sie, sobald ein freigegebener Bauplan vorliegt —
@@ -142,13 +175,13 @@ Reihenfolge ist eine Abhängigkeitsfolge und wird nicht umgestellt.
 | # | Phase | Ergebnis | Reference | Skelett |
 |---|---|---|---|---|
 | 0 | **Verortung** | Kompetenz, Lebensbezug, Kapitel am Text geprüft, zulässige Spuren je Heft, Ordnername und IDs | `references/phase-0-verortung.md` | — |
-| 1 | **Bauplan** | `docs/cloud-run/bauplaene/<ordner>.md`, alle Entscheide mit Empfehlung; §10 «Fakten»: jede Rechts- und Sachaussage mit Primärquelle | `references/phase-1-bauplan.md` | `docs/cloud-run/bauplaene/_VORLAGE.md` |
+| 1 | **Bauplan** | `docs/cloud-run/bauplaene/<ordner>.md`, alle Entscheide mit Empfehlung; Pflichttabelle «KN-Anforderung → Ort in A/B» (R-KN1, R-KN2); §10 «Fakten»: jede Rechts- und Sachaussage mit Primärquelle | `references/phase-1-bauplan.md` | `docs/cloud-run/bauplaene/_VORLAGE.md` |
 | Q | **Quellen** (nur lokal, nur für Hefte mit Medien-Spur) | Karten in `src/data/quellen/`, Volltexte im Archiv, Bauplan §7 gefüllt | `references/phase-q-quellen.md` | `assets/quelle-template.json` |
 | — | **STOPP: Freigabe des Bauplans** (entfällt im Auto-Modus) | | | |
 | 2 | **Prinzip** | `prinzip.json` | `references/phase-2-3-prinzip-kn.md` | `assets/prinzip-template.json` |
-| 3 | **KN** | `kn.json` — vor den Heften, weil `rubrik_shared` die Feedback-Kriterien liefert | `references/phase-2-3-prinzip-kn.md` | `assets/kn-template.json` |
-| 4 | **Heft-Kern** je Heft | Situation, LF1, LF2 mit Lösung, Produkt, Schritte, Kriterien, Methoden | `references/phase-4-heft-kern.md` | `assets/herausforderung-template.json` |
-| 5 | **Spuren** je Heft | LF3 und LF4 je Spur **mit** Lösung an der Quelle, Kasten S. 4, Quellenbindung | `references/phase-5-spuren.md` | (im Heft-Skelett) |
+| 3 | **KN** | `kn.json` — vor den Heften, weil `rubrik_shared` die Feedback-Kriterien liefert; jede Aufgabe nur mit Gegenstück im Heft | `references/phase-2-3-prinzip-kn.md` | `assets/kn-template.json` |
+| 4 | **Heft-Kern** je Heft | `heft_form`, Situation, Spannungsfeld mit Bezug zum Zentrum, LF1 mit Wörtern, LF2 mit Lösung, Produkt, Schritte mit Fundstelle, Kriterien, Karten zu LF1, LF2 und Produkt, `methoden` | `references/phase-4-heft-kern.md` | `assets/herausforderung-template.json` |
+| 5 | **Spuren** je Heft | LF3 (Fragen a)–c), kein Raster) und LF4 je Spur **mit** Lösung an der Quelle, Kasten S. 7, Quellenbindung bzw. Lehrmittel-Abschnitt, Wörter zur Quelle (mit Medien), Brücke, Karten zu LF3 und LF4 | `references/phase-5-spuren.md` | (im Heft-Skelett) |
 | 6 | **Abschluss und Bilder** je Heft | Begriffsnetz, Abschluss mit Lösung, Checkliste, Übersicht, Beispielbild, Lösungsbild | `references/phase-6-abschluss.md` | (im Heft-Skelett) |
 | 7 | **Set** | `set.json`: Glossar, gemeinsamer Auftrag mit `heft_bezug`, Wochenplan, `status: "entwurf"` | `references/phase-7-set.md` | `assets/set-template.json` |
 | 8 | **Begleiter** | `begleiter.md`; die Marker füllt `scripts/begleiter-marker.mjs` der Skill, nie die Hand | `references/phase-8-begleiter.md` | `assets/begleiter-template.md` |
@@ -164,7 +197,9 @@ Feld, Budget, Regel), `references/sprache.md` (Anrede, Umlaute, Fall-Begriffe),
 fehlender Voraussetzung — E23), `references/lauf.md` (Start, Rollen und
 Modelle, Vorprüfung, Reihenfolge, Messung, Abbruch, Commit — E34),
 `references/karten.md` (Methoden- und Quellenkarten: ändern oder neu anlegen,
-`scripts/karten.mjs`, Vermerk — E36), `references/belege.md` (Beleg-Dateien
+`scripts/karten.mjs`, Vermerk — E36; Karte je Leitfrage und Kurzform `kurz`
+im Heft 12 — §7), `references/umbau.md` (bestehende EFZ-Einheiten auf Heft 12
+umstellen: 8→12 und Altbestand→12), `references/belege.md` (Beleg-Dateien
 ausserhalb des Repos: Ort, Form, Lösungsfelder und Hash, die Skripte, die sie
 prüfen — E38), `references/audits.md` (Lösungs-Audit, Fakten-Audit,
 Lösbarkeitsprobe als Auftragsvorlagen; `scripts/audit-paket.mjs`; Karten-Audit
@@ -253,8 +288,9 @@ Einzelheiten und der Weg, wenn der Export nicht läuft:
    solche erlaubt; Zahlen über die Welt nicht.
 4. **Keine erfundene Quelle.** Medien-Spur nur mit Karte **und** Volltext im
    Archiv. Fehlt eines: nur `ohne_medien` für dieses Heft, Meldung im Bericht.
-5. **Lösung mit der Frage.** Jede Leitfrage, jede Rasterzeile, jeder Befund und
-   jede Vertiefung bekommt ihre Lösung in derselben Phase, mit Fundstelle
+5. **Lösung mit der Frage.** Jede Leitfrage, jede Frage a) und b) von LF3
+   (Bestand: jede Rasterzeile und jeder Befund) und jede Vertiefung bekommt
+   ihre Lösung in derselben Phase, mit Fundstelle
    (Seite, Absatz, Zeitmarke). Lässt sich kein Erwartungshorizont mit
    Fundstelle schreiben, ist die Frage falsch gestellt und wird umformuliert.
    Was eine Lösung selbst folgert — was weder in der Quelle noch im Lehrmittel
@@ -266,14 +302,19 @@ Einzelheiten und der Weg, wenn der Export nicht läuft:
    Medien erst, wenn am Kapiteltext geprüft ist, was auf den Seiten steht.
 7. **Kern einmal, Spuren nur das Abweichende.** Situation, LF1, LF2, Produkt,
    Kriterien, Begriffsnetz und Abschluss stehen genau einmal. `spuren.*` trägt
-   LF3, LF4, `quellen`, `kasten_s4`, `methoden_ref_rezeption`, `scaffold_90`.
+   LF3, LF4, `quellen`, `kasten_s4`, `methoden_ref_rezeption`, `scaffold_90`,
+   im Heft 12 dazu `karten` (`lf3`, `lf4`), `bruecke`, `fundstellen` und (nur
+   mit Medien) `woerter_quelle`.
    Der Kern darf nichts voraussetzen, was nur eine Spur liefert.
 7a. **Herleiten und Abdeckung prüfen.** Jede Phase, die Sprachmodi, SK oder ein
    Produkt festlegt, nennt die Herleitung und füllt ihre Zeile der
    Abdeckungstabelle (`references/kohaerenz.md` §3). Der gemeinsame Auftrag
    trägt immer `produkte` (zwei Einträge, Form `flaeche` oder `spur` —
    ENTSCHEIDE E25); das Produktbild nimmt die Blockart, die zum Produkttyp
-   passt: Liste, Tabelle, Fliesstext oder Wechselrede (E26).
+   passt: Liste, Tabelle, Fliesstext oder Wechselrede (E26) — oder eine der
+   grafischen Arten Landkarte (`netz`), Balken (`balken`), Waage (`waage`),
+   Ablauf (`ablauf`), die der Renderer selbst zeichnet. Welche Art zu welchem
+   Produkt passt, Datenformat und Regeln: `references/produktbild.md`.
 8. **KN-Wortlaut.** `feedback_kriterien` (Hefte: je 2 = 1 SuK + 1 Ges; Auftrag:
    alle 4) tragen Name, Dimension und die vier Stufen zeichengenau aus
    `kn.rubrik_shared`. Eigener Text ist nur `indikator_produkt`.
@@ -290,7 +331,8 @@ Einzelheiten und der Weg, wenn der Export nicht läuft:
     Persona (wörtlich wie im Skelett). Im Heft keine Woche, keine Lektion,
     keine Unterrichtszeit in Minuten (die Dauer eines Produkts — «Statement
     von zwei Minuten» — ist erlaubt), kein Wort «Spur», «Pflichtquelle»
-    heisst «Quelle»; auf dem
+    heisst «Quelle»; im Heft 12 kein «Raster», keine «Beispielzeile», ohne
+    Medien «Lehrmittel» statt «Buch»; auf dem
     Auftragsbogen keine Vorgabe an die Lehrperson. Einzelheiten:
     `references/sprache.md`.
 12. **Scope.** Nicht anfassen: `src/lib/`, `src/components/`, `src/styles/`,
@@ -319,7 +361,8 @@ Kurzfassung; vollständig in `references/auto-modus.md`.
 | Kapiteldatei unter `material/_lehrmittel/` | schreibt nichts, meldet «nicht erzeugbar» |
 | Karte oder Archivtext für die Quelle eines Hefts | nur `ohne_medien` für dieses Heft |
 | `ohne_medien` ist unzulässig (Kompetenz des Hefts verlangt Rezeption mündlich oder audiovisuell) **und** die Quelle fehlt | lokal: Phase Q zuerst; Auto: «nicht erzeugbar» |
-| Transkript eines Audio- oder Videobeitrags | nicht als Quelle mit Raster verwendbar |
+| Transkript eines Audio- oder Videobeitrags | nicht als Quelle von LF3 verwendbar (Bestand: nicht als Quelle mit Raster) |
+| Karte mit Kurzform `kurz` für eine Leitfrage (Heft 12) | eine vorhandene Karte mit `kurz` zuteilen; Vorschlag für Kurzform oder neue Karte in den Bericht («Offen», Kürzel S) — die Kartei schreibt nur der Orchestrator |
 | Tor nach drei Reparaturrunden rot | Ordner und neue Karten nach `docs/cloud-run/laeufe/…/abgebrochen/` verschieben, nicht löschen (`references/lauf.md` §7); Grund in den Bericht |
 
 ## 7. Fertig ist die Einheit, wenn
@@ -328,7 +371,10 @@ Kurzfassung; vollständig in `references/auto-modus.md`.
    Durchgang GRUEN — darin `check-belege` (jedes Lösungsfeld mit gültiger
    Belegzeile, kein offener Befund der Lösbarkeitsprobe) und `check-fakten`
    (jede Aussage über die Welt belegt) —, Export und
-   Messung ohne Überlauf (bis 2 px auf Seite 6 hingenommen und gemeldet — E28),
+   Messung ohne Überlauf und mit der richtigen Seitenzahl (Heft 12: 12 je Heft
+   und Spur; bis 2 px auf der Seite mit Beispielbild hingenommen und gemeldet — E28),
+   im Heft 12 dazu R-KN3 und R-SPF im Tor und der Kohärenz-Leser ohne offenen
+   Befund (`references/phase-9-tor.md` §0),
    Bestand unverändert, Build Exit 0, Gegenleser nach der
    letzten Änderung. Bleibt nach drei Reparaturrunden nur ein Überlauf über
    2 px, ist das kein Abbruch: Die Einheit bleibt `"entwurf"`, der Punkt steht

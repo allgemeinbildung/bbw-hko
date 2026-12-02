@@ -94,7 +94,7 @@ function astTitel(text: string, ctx: HeftDocxKontext, rechts: boolean, vorher = 
 }
 
 /** Leerer Knoten «aus meinem Raster»: gestrichelt, Beschriftung blass oben. */
-function leerKnoten(): Table {
+function leerKnoten(text = 'aus meinem Raster'): Table {
   return new Table({
     width: { size: Math.round(32 * MM), type: WidthType.DXA },
     alignment: AlignmentType.CENTER,
@@ -106,7 +106,7 @@ function leerKnoten(): Table {
         verticalAlign: VerticalAlign.TOP,
         margins: { top: 20, bottom: 0, left: 60, right: 60 },
         borders: rundum({ style: BorderStyle.DASHED, size: 6, color: COLOR.inkMute }),
-        children: [p('aus meinem Raster', { run: { size: 14, color: COLOR.inkMute }, alignment: AlignmentType.CENTER, spacing: { before: 0, after: 0 } })],
+        children: [p(text, { run: { size: 14, color: COLOR.inkMute }, alignment: AlignmentType.CENTER, spacing: { before: 0, after: 0 } })],
       })],
     })],
   })
@@ -187,9 +187,9 @@ export function begriffsnetzTabelle(sit: SituationJson, ctx: HeftDocxKontext): T
         cantSplit: true,
         height: mitteHoehe,
         children: [
-          zelle([leerKnoten(), schluss()], 1, S[0], true),
+          zelle([leerKnoten(sit.heft_form === '12' ? 'aus LF3' : undefined), schluss()], 1, S[0], true),
           zelle([zentrum(sit.mindmap_zentrum || '', ctx), schluss()], 3, S[1] + S[2] + S[3], true),
-          zelle([leerKnoten(), schluss()], 1, S[4], true),
+          zelle([leerKnoten(sit.heft_form === '12' ? 'aus LF3' : undefined), schluss()], 1, S[4], true),
         ],
       }),
       new TableRow({

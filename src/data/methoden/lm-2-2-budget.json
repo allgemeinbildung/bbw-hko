@@ -15,5 +15,13 @@
     "Saldo: 1 200 − 1 180 = 20.— → kleiner Puffer"
   ],
   "fehler": "Saldo genau null, weil die Zahlen passend gemacht wurden. Ein Budget, das auf den Rappen aufgeht, ist verdächtig: Kontoauszug des letzten Monats danebenlegen und Schätzungen durch echte Beträge ersetzen.",
-  "merk": "Geld muss zuerst eingenommen werden, bevor es ausgegeben werden kann."
+  "merk": "Geld muss zuerst eingenommen werden, bevor es ausgegeben werden kann.",
+  "kurz": {
+    "schritte": [
+      "Alle Einnahmen eintragen",
+      "Fixe, dann variable Kosten, dann Rückstellungen",
+      "Saldo rechnen, mit echten Ausgaben vergleichen"
+    ],
+    "beispiel": "Sommerlager: Einnahmen 1200 − fix 680 − variabel 450 − Rückstellung 50 = Saldo 20"
+  }
 }

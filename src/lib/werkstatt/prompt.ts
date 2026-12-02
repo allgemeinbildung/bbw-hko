@@ -22,6 +22,7 @@
 
 import type { WerkstattKontext, WerkstattHf } from './kontext'
 import { POL_TYP_LABEL, SPUR_LABEL } from './kontext'
+import { heftSeite } from '../einheiten/v42-profil'
 import type { WerkstattWahl } from './auftraege'
 import { auftragDef, auftragAnzeige, NIVEAU_LABEL } from './auftraege'
 
@@ -239,6 +240,8 @@ function konsistenzVertragV42(k: WerkstattKontext): string[] {
   }
 
   // EBA: eine Fassung, kein Lehrmittel — Nummern der Leitfragen aus dem ersten Heft.
+  // Seite des Kastens zu LF4: 8-Seiten-Heft 4, Heft 12 7 (aus dem ersten v4.2-Heft).
+  const s4 = heftSeite(4, k.hfs.find((h) => h.v42)?.v42?.heft)
   const ebaHeft = k.istEba ? k.hfs.find((h) => h.v42)?.v42 : undefined
   if (ebaHeft) {
     const rasterNr = ebaHeft.raster?.lfNr ?? 2
@@ -251,8 +254,8 @@ function konsistenzVertragV42(k: WerkstattKontext): string[] {
   } else out.push(
     `SPUR — diese Fassung der Einheit läuft in der Spur ${spurName(v.spur)}:`,
     v.spur === 'mit_medien'
-      ? '  LF3 arbeitet an einer geprüften Quelle (Raster als Antwortfeld), Seite 4 bietet eine freiwillige Vertiefung.'
-      : '  LF3 arbeitet an einem Abschnitt des Lehrmittels (Raster mit ausgefüllter Beispielzeile), Seite 4 bietet eine Denkhilfe zu LF4.',
+      ? `  LF3 arbeitet an einer geprüften Quelle (Raster als Antwortfeld), Seite ${s4} bietet eine freiwillige Vertiefung.`
+      : `  LF3 arbeitet an einem Abschnitt des Lehrmittels (Raster mit ausgefüllter Beispielzeile), Seite ${s4} bietet eine Denkhilfe zu LF4.`,
     ...v.einspurig.map((e) =>
       e.spur === v.spur
         ? `  Heft ${e.heft} gibt es nur in der Spur ${spurName(e.spur)}.`

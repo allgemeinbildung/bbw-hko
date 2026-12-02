@@ -1,6 +1,7 @@
 {
   "id": "1.3.1_konsum_verantworten_v42_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.3",
   "modul_titel": "Ins Berufsleben einsteigen — überlegt konsumieren",
   "lehrgang": "EFZ_4J",
@@ -85,15 +86,6 @@
         1,
         2,
         4
-      ]
-    },
-    {
-      "ref": "Kap. 17.2",
-      "titel": "Dokumentieren",
-      "unterueberschrift": "Notiztechniken, Markierungen",
-      "seiten": "Seite 381-383",
-      "fuer_leitfrage": [
-        3
       ]
     }
   ],
@@ -196,19 +188,23 @@
     "schritte": [
       {
         "label": "01 Karte einteilen",
-        "hint": "Teilen Sie das Blatt in Felder ein, zum Beispiel nach Existenz- und Wahlbedürfnissen oder nach den Maslow-Stufen (LF1)."
+        "hint": "Teilen Sie das Blatt in Felder ein, zum Beispiel nach Existenz- und Wahlbedürfnissen oder nach den Maslow-Stufen (LF1).",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Einträge verdichten",
-        "hint": "Tragen Sie mindestens acht Einträge ein (fünf haben Sie aus LF2), je Gut → Bedürfnis, als Stichwort."
+        "hint": "Tragen Sie mindestens acht Einträge ein (fünf haben Sie aus LF2), je Gut → Bedürfnis, als Stichwort.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Einflüsse belegen",
-        "hint": "Markieren Sie jeden Eintrag mit Farbe oder Symbol: echt, geweckt oder geweckt, aber berechtigt. Bei geweckten: Einfluss notieren (LF3)."
+        "hint": "Markieren Sie jeden Eintrag mit Farbe oder Symbol: echt, geweckt oder geweckt, aber berechtigt. Bei geweckten: Einfluss notieren (LF3).",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Massstab entscheiden",
-        "hint": "Schreiben Sie Ihren Massstab-Satz aus LF4 an den Rand und darunter Ihren Entscheid zum Handy."
+        "hint": "Schreiben Sie Ihren Massstab-Satz aus LF4 an den Rand und darunter Ihren Entscheid zum Handy.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Prüfen",
@@ -219,7 +215,7 @@
     "abgaben": [
       "Bedürfnis-Landkarte A4 (mind. 8 Einträge, Legende mit drei Markierungen)",
       "Massstab-Satz und Entscheid zum Handy am Kartenrand",
-      "Raster zur Quelle (S. 3)"
+      "LF3: Antworten a) bis c) (S. 5–6)"
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Kaufe ich die Spielkonsole für CHF 450?",
@@ -239,49 +235,70 @@
       ],
       "bloecke": [
         {
-          "titel": "Existenzbedürfnisse",
-          "eintraege": [
-            {
-              "marke": "echt",
-              "text": "Znüni und Mittagessen → Nahrung"
-            },
-            {
-              "marke": "echt",
-              "text": "Regenjacke → Kleidung"
-            },
-            {
-              "marke": "echt",
-              "text": "Neue Brille → medizinische Versorgung"
-            }
-          ]
-        },
-        {
-          "titel": "Wahlbedürfnisse",
-          "eintraege": [
-            {
-              "marke": "geweckt",
-              "text": "Spielkonsole → Unterhaltung, Dazugehörigkeit",
-              "notiz": "Einfluss: Kollegen spielen online"
-            },
-            {
-              "marke": "echt",
-              "text": "Vereinsbeitrag Unihockey → Dazugehörigkeit"
-            },
-            {
-              "marke": "geweckt",
-              "text": "Trikot der Lieblingsmannschaft → Anerkennung",
-              "notiz": "Einfluss: Werbung im Stadion"
-            },
-            {
-              "marke": "berechtigt",
-              "text": "Kinoabend → Unterhaltung",
-              "notiz": "Einfluss: Trailer im Feed; ich gehe aber gern"
-            },
-            {
-              "marke": "echt",
-              "text": "Gitarrensaiten → Selbstverwirklichung"
-            }
-          ]
+          "titel": "Meine Bedürfnis-Landkarte",
+          "netz": {
+            "zentrum": "Kaufe ich die Spielkonsole?",
+            "gruppen": [
+              {
+                "key": "existenz",
+                "text": "Existenzbedürfnisse"
+              },
+              {
+                "key": "wahl",
+                "text": "Wahlbedürfnisse"
+              }
+            ],
+            "knoten": [
+              {
+                "gruppe": "existenz",
+                "marke": "echt",
+                "text": "Znüni und Mittagessen",
+                "kante": "Nahrung"
+              },
+              {
+                "gruppe": "existenz",
+                "marke": "echt",
+                "text": "Regenjacke",
+                "kante": "Kleidung"
+              },
+              {
+                "gruppe": "existenz",
+                "marke": "echt",
+                "text": "Neue Brille",
+                "kante": "medizinische Versorgung"
+              },
+              {
+                "gruppe": "wahl",
+                "marke": "geweckt",
+                "text": "Spielkonsole — Kollegen spielen online",
+                "kante": "Unterhaltung, Dazugehörigkeit"
+              },
+              {
+                "gruppe": "wahl",
+                "marke": "echt",
+                "text": "Vereinsbeitrag Unihockey",
+                "kante": "Dazugehörigkeit"
+              },
+              {
+                "gruppe": "wahl",
+                "marke": "geweckt",
+                "text": "Trikot — Werbung im Stadion",
+                "kante": "Anerkennung"
+              },
+              {
+                "gruppe": "wahl",
+                "marke": "berechtigt",
+                "text": "Kinoabend — Trailer im Feed, ich gehe aber gern",
+                "kante": "Unterhaltung"
+              },
+              {
+                "gruppe": "wahl",
+                "marke": "echt",
+                "text": "Gitarrensaiten",
+                "kante": "Selbstverwirklichung"
+              }
+            ]
+          }
         },
         {
           "titel": "Am Rand",
@@ -388,7 +405,7 @@
         "Begriffe korrekt und situationsangemessen verwendet.",
         "Begriffe differenziert, kontextualisiert und eigenständig auf die Situation bezogen."
       ],
-      "indikator_produkt": "Gut und Bedürfnis sind getrennt; Bedürfnisarten und Maslow-Stufen stimmen."
+      "indikator_produkt": "Gut und Bedürfnis getrennt, Maslow-Stufen stimmen. Übrige Begriffe: Vorgriff auf den KN."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
@@ -403,7 +420,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 6) und eine Beispielzeile im Raster der Quelle.",
+    "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3.",
     "scaffold_100": "Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefungsquelle, falls Ihr Heft eine nennt) und als vierte Farbe auf der Karte zeigen."
   },
   "methoden": [
@@ -542,9 +559,9 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster mit vier Zeilen und Beleg",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): in ganzen Sätzen"
       ]
     },
     {
@@ -573,12 +590,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4, Landkarte beginnen",
+      "text": "LF3 mit der Quelle, LF4",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Landkarte fertigstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "text": "Landkarte erstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz",
       "aktiv": false
     }
   ],
@@ -588,7 +605,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Echte von geweckten Bedürfnissen unterscheiden und einen eigenen Massstab begründen",
-    "lehrmittel_anker": "Kap. 2.7 S. 73-77 (Bedürfnis, Bedürfnisarten, Bedürfnis und Gut, Nachfrage); Kap. 17.2 S. 381-383 (Notizen, Markieren).",
+    "lehrmittel_anker": "Kap. 2.7 S. 73-77 (Bedürfnis, Bedürfnisarten, Bedürfnis und Gut, Nachfrage).",
     "kn_aktivierung": "Im KN muss die Lernende erkennen, welcher Anteil des E-Bike-Wunsches Bedürfnis und welcher Aussendruck ist (Team fährt dasselbe Modell).",
     "transfer_check": "Kann die Lernende einen Konsumwunsch in Bedürfnis und Einfluss zerlegen und ihren Entscheid mit einem Massstab begründen?"
   },
@@ -613,89 +630,54 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 2.7 | S. 73-77",
-          "text": "Werten Sie Ihr Raster aus: Wodurch werden Kaufwünsche und Nachfrage laut Lehrmittel beeinflusst — und welcher Einfluss zeigt sich bei Ihren Kopfhörern? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "text": "Wählen Sie aus LF2 zwei Einträge, bei denen der Wunsch von aussen kam. Schreiben Sie je einen Satz: Was hat den Wunsch geweckt, und was im Lehrmittel belegt das (Seite)?",
           "liefert": "Einflüsse mit Beleg",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 2.7 | S. 73-77",
-            "auftrag": "Suchen Sie in Kap. 2.7 (S. 73–77) drei weitere Aussagen dazu, wodurch Kaufwünsche und Nachfrage beeinflusst werden. Die erste Zeile ist ein Beispiel. Ordnen Sie jeder Aussage einen Begriff aus LF1 oder dem Glossar zu.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 73, Abs. 1",
-              "Werbung weckt Wünsche",
-              "neue Bedürfnisse",
-              "Wahlbedürfnis"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Suchen Sie auf S. 74, 76 und 77 je eine Stelle zu Einkommen, Geld oder Trend."
+              "Lesen Sie S. 73–77 und markieren Sie, was zu Ihren zwei Einträgen passt.",
+              "Passt kein Einfluss zu einem Eintrag? Schreiben Sie das auch auf."
             ],
             "satzanfaenge": [
-              "«Laut Lehrmittel beeinflusst … die Nachfrage, weil …»",
-              "«Bei meinen Kopfhörern wirkte vor allem …»"
+              "«Den Wunsch nach … hat … geweckt.»",
+              "«Im Lehrmittel steht dazu, dass … (S. …)»"
             ],
-            "produkt": "Die Einflüsse notieren Sie auf der Karte bei den geweckten Einträgen (Schritt 03)."
+            "produkt": "Die zwei Einflüsse notieren Sie auf der Karte bei den geweckten Einträgen (Schritt 03)."
           },
           "loesung": {
-            "kern": "Einflüsse auf Kaufwünsche, am eigenen Kauf gezeigt",
+            "kern": "Einflüsse auf Kaufwünsche, an eigenen Einträgen",
             "quelle_ref": "Kap. 2.7 | S. 73-77",
-            "quelle_stand": "2026-10-01",
+            "quelle_stand": "2026-12-01",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Vier Einflüsse mit Seite: Werbung weckt neue Bedürfnisse (S. 73); das begrenzte Einkommen zwingt zur Auswahl (S. 74); mehr verfügbares Geld dehnt die Nachfrage aus (S. 76); ein Trendprodukt steigert die Nachfrage (S. 77).",
-                "quelle": "Kap. 2.7"
+                "label": "a)",
+                "text": "Werbung weckt neue Bedürfnisse (S. 73); mehr verfügbares Geld dehnt die Nachfrage aus (S. 76); ein Trendprodukt steigert die Nachfrage (S. 77). Auch: tieferer Preis (S. 74)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Ein tieferer Preis erhöht die nachgefragte Menge (S. 74); weniger Einkommen in einer Wirtschaftskrise senkt die Nachfrage (S. 77).",
-                "quelle": "Kap. 2.7"
+                "label": "b)",
+                "text": "Werbung im Feed (S. 73), Trend (S. 77), erstmals eigenes Geld (S. 76). Nicht im Lehrmittel: zwei aus der Klasse haben dieselben (eigene Beobachtung)."
               },
               {
-                "label": "Begriffe",
-                "text": "Die Zuordnung zu einem Begriff aus LF1 oder dem Glossar (Wahlbedürfnis, Maslow-Stufe, Werbung, Konsumdruck) steht nicht im Lehrmittel; sie ist eine begründete Deutung der Lernenden. Mehrere Zuordnungen gelten, z. B. Trendprodukt → Dazugehörigkeit oder Anerkennung."
+                "label": "c) Beispiel",
+                "text": "Den Wunsch nach den Sneakers hat die Werbung geweckt. Im Lehrmittel steht dazu, dass Werbung neue Bedürfnisse weckt (S. 73). Beim Game war es der Trend (S. 77). (Beispiele; die Einträge sind persönlich.)"
               },
               {
-                "label": "Befund",
-                "text": "Verbindet mindestens einen Einfluss aus dem Lehrmittel mit dem eigenen Kopfhörer-Kauf, z. B. Werbung (S. 73) oder Trendprodukt (S. 77). Klasse, Kollegen und Spontankauf sind eigene Beobachtungen der Lernenden, nicht aus dem Lehrmittel."
+                "label": "Gut, wenn",
+                "text": "c) zwei eigene Einträge mit Einfluss und Seite nennt. «Kein Einfluss erkennbar» gilt, wenn es begründet ist."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 73, Abs. 1",
-                "Werbung weckt Wünsche",
-                "neue Bedürfnisse",
-                "Wahlbedürfnis"
-              ],
-              [
-                "S. 74",
-                "Begrenztes Einkommen zwingt zur Auswahl",
-                "nicht alle Wünsche lassen sich erfüllen",
-                "Existenz- vor Wahlbedürfnis"
-              ],
-              [
-                "S. 76",
-                "Mehr verfügbares Geld dehnt die Nachfrage aus",
-                "höheres Einkommen, mehr Käufe",
-                "Wahlbedürfnis"
-              ],
-              [
-                "S. 77",
-                "Ein Trendprodukt steigert die Nachfrage",
-                "viele wollen es gleichzeitig",
-                "Dazugehörigkeit (Stufe 3)"
-              ]
-            ],
-            "befund": "Laut Lehrmittel beeinflussen Werbung, das verfügbare Einkommen und Trends, was wir kaufen wollen. Bei meinen Kopfhörern waren es die Werbung im Feed und der Trend in der Klasse. Die Klasse ist meine eigene Beobachtung, nicht aus dem Buch."
+            ]
+          },
+          "anlass": "«Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen.»",
+          "fragen": [
+            "Wodurch entstehen laut Lehrmittel neue Wünsche, und wodurch kaufen Menschen mehr? Nennen Sie drei Einflüsse.",
+            "Vor drei Wochen haben Sie die Kopfhörer bestellt: Welcher dieser Einflüsse hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Lehrmittel?"
+          ],
+          "auftrag": "Lesen Sie in Kap. 2.7 S. 73 sowie S. 74, 76 und 77. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "2.7",
+            "seiten": "S. 73–77",
+            "thema": "Einflüsse auf die Nachfrage"
           }
         },
         {
@@ -703,7 +685,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Das Modell von Maslow ordnet Bedürfnisse in Stufen. Wo passt es auf Ihren Wunsch nach dem Handy, wo nicht? Entscheiden Sie: zusagen oder absagen — und mit welchem Massstab?",
+          "text": "Das Modell von Maslow ordnet Bedürfnisse in Stufen. Wo passt es auf Ihren Wunsch nach dem Handy, wo nicht? Entscheiden Sie: zusagen oder absagen — und mit welchem Massstab, auch für Ihre Sicherheit später?",
           "liefert": "Massstab-Satz und Entscheid zum Handy",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -727,7 +709,7 @@
                 "Eine Grenze des Modells für den eigenen Fall wird gezeigt (z. B. ein Gut trifft mehrere Stufen).",
                 "Der Massstab ist überprüfbar und der Entscheid folgt daraus."
               ],
-              "beispiel_pol_1": "Absage: «Das Handy trifft bei mir vor allem Anerkennung (Stufe 4), ein wenig auch Dazugehörigkeit — so sauber wie im Modell lassen sich die Stufen nicht trennen. Kommunikation deckt mein altes ab. Der Wunsch ist stark, aber das Geld fehlt mir schon seit den Kopfhörern. Mein Massstab: Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe.»",
+              "beispiel_pol_1": "Absage: «Das Handy trifft bei mir vor allem Anerkennung (Stufe 4), ein wenig auch Dazugehörigkeit — so sauber wie im Modell lassen sich die Stufen nicht trennen. Kommunikation deckt mein altes ab, falls es noch läuft. Der Wunsch ist stark, aber das Geld fehlt mir schon seit den Kopfhörern. Mein Massstab: Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe.»",
               "beispiel_pol_2": "Zusage (wenn das eigene Handy ersetzt werden muss): «Maslow trennt die Stufen sauber, bei mir mischen sie sich: Ich brauche ein Handy, das zuverlässig läuft (Sicherheit), und ich will dazugehören (Dazugehörigkeit). 300 Franken sind viel bei meinem Lohn, darum lege ich sie zuerst zur Seite. Mein Massstab: Ich kaufe, wenn ein Sicherheitsbedürfnis dahintersteht und der Preis ins Budget passt.»",
               "nicht_tragfaehig": "Entscheid ohne Massstab oder Modell ohne Bezug zum eigenen Fall."
             }
@@ -739,125 +721,104 @@
         "titel": "Denkhilfe zu LF4",
         "spalten": [
           "Dafür (Bedürfnis, Stufe)",
-          "Dagegen (Einfluss, Kosten)",
+          "Dagegen (Einfluss, was fehlt)",
           "Mein Entscheid"
         ],
-        "hinweis": "Je zwei Stichworte pro Spalte genügen. Der Entscheid muss aus den beiden ersten Spalten folgen.",
+        "hinweis": "Je zwei Stichworte pro Spalte genügen. Bei «Dagegen» zählt auch, was Ihnen später fehlt. Der Entscheid folgt aus den ersten Spalten.",
         "loesung_zeilen": [
           [
-            "Anerkennung (Stufe 4)",
+            "Anerkennung (Maslow-Stufe 4)",
             "Angebot mit Frist, Druck aus der Klasse",
             "Absagen: Der Wunsch ist geweckt"
           ],
           [
-            "Dazugehörigkeit (Stufe 3)",
-            "CHF 300 bei CHF 800 Lohn",
+            "Dazugehörigkeit (Maslow-Stufe 3)",
+            "CHF 300 bei CHF 800 Lohn, fehlt später",
             "Massstab: zwei Wochen warten"
           ]
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zum Lehrmittel-Abschnitt (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "Absatz 2 · Vereinssport ist beliebt · «jede dritte Person» (Beispielwert) · → Begriff aus LF1 oder Glossar"
+          "Frage: Warum ist Vereinssport beliebt? · Stelle markiert · Stichwort: Freunde treffen"
         ]
       },
-      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 6) und die ausgefüllte Beispielzeile im Raster (S. 3)."
+      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Das Lehrmittel sagt (S. …): …»",
+        "«Bei meinem Eintrag … war es …»",
+        "«Darum kam der Wunsch von aussen: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Massstab und Entscheid"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Über welche Wege entstehen laut Quelle Kaufwünsche bei Jugendlichen — und welcher Weg zeigt sich bei Ihren Kopfhörern? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "knoten_ref": "Quelle",
+          "text": "Wählen Sie aus LF2 zwei Einträge, bei denen der Wunsch von aussen kam. Schreiben Sie je einen Satz: Was hat den Wunsch geweckt, und was im Artikel belegt das?",
           "liefert": "Einflüsse mit Beleg",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-131a-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Zuerst das Raster füllen, dann den Befund schreiben.",
-              "Nur Schlüsselwörter ins Raster, keine ganzen Sätze."
+              "Markieren Sie beim Lesen jede Stelle, die einen Weg zeigt.",
+              "Passt kein Weg zu einem Eintrag? Schreiben Sie das auch auf."
             ],
             "satzanfaenge": [
-              "«Die Quelle zeigt, dass …»",
-              "«Bei meinen Kopfhörern wirkte vor allem …»"
+              "«Den Wunsch nach … hat … geweckt.»",
+              "«Im Artikel steht dazu, dass …»"
             ],
-            "produkt": "Die Einflüsse notieren Sie auf der Karte bei den geweckten Einträgen (Schritt 03)."
+            "produkt": "Die zwei Einflüsse notieren Sie auf der Karte bei den geweckten Einträgen (Schritt 03)."
           },
           "loesung": {
-            "kern": "Wege zu Kaufwünschen, am eigenen Kauf gezeigt",
+            "kern": "Wege zu Kaufwünschen, an eigenen Einträgen",
             "quelle_ref": "q-131a-pflicht",
-            "quelle_stand": "2026-10-01",
+            "quelle_stand": "2026-12-01",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Social-Media-Werbung (Abs. 2: 47 %); Influencer-Empfehlungen (Abs. 2: 40 %); Algorithmen wecken Wünsche, Impulse (Abs. 4); Billigplattformen: tiefe Preise, Glücksspielelemente (Abs. 6).",
-                "quelle": "Quelle, Abs. 2–6"
+                "label": "a)",
+                "text": "Drei von: Werbung in sozialen Medien (47 %, Abs. 2), Empfehlungen von Influencern (40 %, Abs. 2), Algorithmen und Impulse (Abs. 4), tiefe Preise und Glücksspielelemente (Abs. 6), Kauf mit einem Klick (Abs. 1)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Kauf per Klick (Abs. 1); fast vier von zehn stöbern wöchentlich in Shops (Abs. 5); Trendprodukte, Elektronik 43,6 % (Abs. 7).",
-                "quelle": "Quelle, Abs. 1, 5, 7"
+                "label": "b)",
+                "text": "Feed zeigte die Kopfhörer tagelang: Werbung, Algorithmus (Abs. 2, 4). Nicht im Artikel: zwei aus der Klasse haben dieselben (eigene Beobachtung)."
               },
               {
-                "label": "Begriffe",
-                "text": "Deutung, mehrere gelten, auch Glossarbegriffe: Influencer → Dazugehörigkeit, Anerkennung; Werbung, tiefer Preis → Wahlbedürfnis; Impuls → Bedürfnis ≠ Gut."
+                "label": "c) Beispiel",
+                "text": "Den Wunsch nach den Sneakers hat ein Influencer geweckt. Im Artikel steht dazu, dass 40 % durch solche Empfehlungen auf Produkte aufmerksam werden. Beim Game war es die Werbung im Feed (47 %). (Beispiele; die Einträge sind persönlich.)"
               },
               {
-                "label": "Befund",
-                "text": "Mind. ein Weg am Kopfhörer-Kauf, z. B. Feed-Werbung, Algorithmus (Abs. 2, 4), Trendprodukt (Abs. 7). Klasse, Kollegen: eigene Beobachtung, nicht im Artikel."
+                "label": "Gut, wenn",
+                "text": "c) zwei eigene Einträge mit Einfluss und passendem Beleg nennt. «Kein Einfluss erkennbar» gilt, wenn es begründet ist."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Getarnte Werbung (Abs. 6); Hauls fördern Spontankäufe (Abs. 7); Dupes über Billigplattformen (Abs. 8); Gefühle: Angst, etwas zu verpassen, Nähe (Abs. 9–10).",
-                "quelle": "Ersatzquelle, Abs. 6–10"
+                "text": "Getarnte Werbung (Abs. 6); Hauls (Abs. 7); Dupes (Abs. 8); Angst, etwas zu verpassen, Nähe (Abs. 9–10)."
               },
               {
                 "label": "Hinweis",
-                "text": "Studie aus Deutschland, 10- bis 17-Jährige: Lehrperson ordnet Wege als übertragbar ein, Prozente nicht als Schweizer Werte.",
-                "quelle": "Quelle, Abs. 2, 8"
+                "text": "Studie aus Deutschland, 10- bis 17-Jährige: Prozente nicht als Schweizer Werte lesen."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Abs. 2",
-                "Werbung in sozialen Medien weckt Kaufwünsche",
-                "47 %",
-                "Wahlbedürfnis"
-              ],
-              [
-                "Abs. 2",
-                "Influencer empfehlen Produkte",
-                "40 %",
-                "Dazugehörigkeit, Anerkennung"
-              ],
-              [
-                "Abs. 4",
-                "Algorithmen wecken Wünsche und Impulse",
-                "Feed zeigt passende Angebote",
-                "Bedürfnis ≠ Gut"
-              ],
-              [
-                "Abs. 6",
-                "Billigplattformen locken mit tiefen Preisen",
-                "Glücksspielelemente",
-                "Wahlbedürfnis"
-              ]
-            ],
-            "befund": "Laut Quelle entstehen Kaufwünsche bei Jugendlichen vor allem über Werbung in sozialen Medien, über Influencer und über Algorithmen. Bei meinen Kopfhörern war es die Werbung im Feed (Abs. 2 und 4). Dass zwei aus meiner Klasse sie hatten, ist meine eigene Beobachtung."
-          }
+            ]
+          },
+          "anlass": "«Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen.»",
+          "fragen": [
+            "Auf welchen Wegen entstehen laut Artikel Kaufwünsche bei Jugendlichen? Nennen Sie drei.",
+            "Vor drei Wochen haben Sie die Kopfhörer bestellt: Welcher dieser Wege hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Artikel?"
+          ]
         },
         {
           "nr": 4,
@@ -903,16 +864,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie den Artikel gemäss QR-Seite. Tragen Sie vier Aussagen ein, die zeigen, über welche Wege Kaufwünsche bei Jugendlichen entstehen. Ordnen Sie jeder Aussage einen Begriff aus LF1 oder dem Glossar zu.",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie den Artikel (QR-Seite) einmal ganz. Beantworten Sie danach die Fragen a) und b) in Stichworten."
         },
         {
           "ref": "q-131a-vertiefung-1",
@@ -932,13 +884,70 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen der Quelle (S. 5)",
         "beispiel": [
-          "Absatz 2 · Vereinssport ist beliebt · «jede dritte Person» (Beispielwert) · → Begriff aus LF1 oder Glossar"
+          "Frage: Warum ist Vereinssport beliebt? · Stelle markiert · Stichwort: Freunde treffen"
         ]
       },
-      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 6) und eine gemeinsam erarbeitete erste Rasterzeile."
+      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Algorithmus",
+          "erklaerung": "Rechenregel, nach der eine Plattform auswählt, was im Feed erscheint."
+        },
+        {
+          "wort": "Impuls",
+          "erklaerung": "plötzlicher Drang, etwas sofort zu tun"
+        },
+        {
+          "wort": "soziale Orientierung",
+          "erklaerung": "sich danach richten, was andere tun"
+        }
+      ],
+      "bruecke": [
+        "«Der Artikel sagt: …»",
+        "«Bei meinem Eintrag … war es …»",
+        "«Darum kam der Wunsch von aussen: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Massstab und Entscheid"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Mangel",
+      "erklaerung": "Etwas fehlt mir."
+    },
+    {
+      "wort": "befriedigen",
+      "erklaerung": "dafür sorgen, dass nichts mehr fehlt"
+    },
+    {
+      "wort": "lebensnotwendig",
+      "erklaerung": "Ohne das kann ich nicht leben."
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe in LF1"
+    },
+    "lf2": {
+      "ref": "hko-gut-zu-beduerfnis",
+      "fuer": "für Ihre fünf Einträge"
+    },
+    "produkt": {
+      "ref": "hko-bedarf-oder-wunsch",
+      "fuer": "für die Markierung der Einträge"
     }
   }
 }

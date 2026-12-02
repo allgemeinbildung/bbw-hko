@@ -18,7 +18,7 @@ import { COLOR, MM, p, h, spacer, tcell, zweiHaelften } from './docx-primitives'
 import { karoFeld } from './docx-raster'
 import { seitenKopfDocx, kastenDocx, gross, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
 import { landingUrl, qrPng } from './qr'
-import { ankerZu, beurteilenLeitfrage, istEba, kernLeitfragen, rasterLeitfrage, worte } from './v42-profil'
+import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istEba, istHeft12, kernLeitfragen, rasterLeitfrage, worte } from './v42-profil'
 
 type Block = Paragraph | Table
 
@@ -42,7 +42,7 @@ const TYP_ETIKETT: Record<string, string> = {
   artikel: 'Artikel', grafik: 'Grafik', video: 'Video', audio: 'Audio', rechtstext: 'Rechtstext', webseite: 'Webseite', datensatz: 'Datensatz',
 }
 
-function typEtikett(q: Quelle): string {
+export function typEtikett(q: Quelle): string {
   return TYP_ETIKETT[q.typ] || q.typ
 }
 
@@ -76,7 +76,7 @@ function verortung(q: Quelle): string {
   return v.von && v.bis ? `${v.von}–${v.bis}` : ''
 }
 
-function herausgeberDatum(q: Quelle): string {
+export function herausgeberDatum(q: Quelle): string {
   return [q.herausgeber, datumCh(q.datum)].filter(Boolean).join(', ')
 }
 
@@ -104,11 +104,11 @@ function rasterBreiten(spalten: string[]): number[] | undefined {
   return spalten.map((_, i) => (i === a ? 38 : i === 3 ? 22 : rest.shift()!))
 }
 
-function pflichtQuelle(sit: SituationJson): Quelle | undefined {
+export function pflichtQuelle(sit: SituationJson): Quelle | undefined {
   return sit.spur === 'mit_medien' ? sit.quellen?.find((q) => q.rolle === 'pflicht') : undefined
 }
 
-function kompetenzen(sit: SituationJson): { nr: string; text: string }[] {
+export function kompetenzen(sit: SituationJson): { nr: string; text: string }[] {
   const resolved = sit.nrlp?.kompetenzen?.filter((k) => k && k.text)
   if (resolved && resolved.length) return resolved
   return sit.nrlp?.kompetenz_text ? [{ nr: sit.nrlp?.nr || '', text: sit.nrlp.kompetenz_text }] : []
@@ -140,7 +140,7 @@ const OHNE_RAND = { top: NIL, bottom: NIL, left: NIL, right: NIL }
 const linie = (color: string, size = 4, style: any = BorderStyle.SINGLE) => ({ style, size, color })
 
 /** Beschriftung in Versalien — Gegenstück zu `.v42-mini`. */
-function mini(text: string, ctx: HeftDocxKontext, after = 30): Paragraph {
+export function mini(text: string, ctx: HeftDocxKontext, after = 30): Paragraph {
   return p(text.toUpperCase(), { run: { color: ctx.akzent, bold: true, size: gross(ctx, 14, 17), font: 'Consolas' }, spacing: { before: 0, after }, keepNext: true })
 }
 
@@ -187,7 +187,7 @@ function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breit
 }
 
 /** Leitfrage: Frage, Meta-Zeile, optional Blöcke vor dem Feld, Schreibfeld; rechts die Scaffold-Spalte. */
-function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: Block[] = [], scaffoldBreite = istEba(ctx.sit) ? 34 : 28): Block[] {
+export function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: Block[] = [], scaffoldBreite = istEba(ctx.sit) ? 34 : 28): Block[] {
   const w = worte(ctx.sit)
   const meta: TextRun[] = []
   if (lf.bloom && w.bloomZeigen) meta.push(new TextRun({ text: `[${lf.bloom}]`, color: ctx.akzent, bold: true, size: 14 }))
@@ -279,7 +279,7 @@ function ausfuellTabelle(spalten: string[], leer: number, zeileMm: number, ctx: 
 }
 
 /** Zwei Zellen nebeneinander ohne Rahmen. */
-function zweiSpalten(links: Block[], rechts: Block[], linksProzent: number, rechtsOpts: { verticalAlign?: any } = {}): Table {
+export function zweiSpalten(links: Block[], rechts: Block[], linksProzent: number, rechtsOpts: { verticalAlign?: any } = {}): Table {
   return new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: [new TableRow({
@@ -303,7 +303,7 @@ function zweiSpalten(links: Block[], rechts: Block[], linksProzent: number, rech
 }
 
 /** Kasten mit Schlussabsatz, falls der Inhalt mit einer Tabelle endet. */
-function kasten(label: string | null, inhalt: Block[], ctx: HeftDocxKontext, labelGroesse?: number): Table {
+export function kasten(label: string | null, inhalt: Block[], ctx: HeftDocxKontext, labelGroesse?: number): Table {
   const letzt = inhalt[inhalt.length - 1]
   return kastenDocx(label, letzt instanceof Table ? [...inhalt, schluss()] : inhalt, ctx, labelGroesse)
 }
@@ -466,12 +466,12 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
 
   // Nur Medien-Spur: flacher Kurzeintrag ohne QR — der QR-Code steht nur auf S. 3.
   if (pflicht) {
-    els.push(kasten(`Quelle für Seite 3 · ${typEtikett(pflicht)}`, [zweiSpalten(
+    els.push(kasten(`Quelle für Seite ${heftSeite(3, ctx.sit)} · ${typEtikett(pflicht)}`, [zweiSpalten(
       [p([
         new TextRun({ text: pflicht.titel, bold: true, size: 20 }),
         new TextRun({ text: ` · ${herausgeberDatum(pflicht)}`, size: 20 }),
       ], { spacing: { after: 0 } })],
-      [p('→ QR-Code auf Seite 3', { run: { italics: true, size: 18, color: COLOR.inkSoft }, alignment: AlignmentType.RIGHT, spacing: { after: 0 } })],
+      [p(`→ QR-Code auf Seite ${heftSeite(3, ctx.sit)}`, { run: { italics: true, size: 18, color: COLOR.inkSoft }, alignment: AlignmentType.RIGHT, spacing: { after: 0 } })],
       74, { verticalAlign: 'bottom' },
     )], ctx))
     els.push(spacer(40))
@@ -594,7 +594,7 @@ export function seite3Docx(ctx: HeftDocxKontext): Block[] {
     els.push(mini('Auftrag', ctx))
     els.push(p(auftrag, { run: { size: gross(ctx, 20, 24) }, spacing: { after: spalten.length ? 40 : 120 } }))
     // Verweis auf die Methodenkarte (S. 6) — Rahmenschrift wie der Verweis auf S. 5.
-    if (spalten.length) els.push(p('→ Hilfe: Methodenkarte zum Raster auf S. 6', { run: { italics: true, size: gross(ctx, 18, 20), color: COLOR.inkSoft }, spacing: { after: 120 } }))
+    if (spalten.length) els.push(p(`→ Hilfe: Methodenkarte zum Raster auf S. ${heftSeite(6, ctx.sit)}`, { run: { italics: true, size: gross(ctx, 18, 20), color: COLOR.inkSoft }, spacing: { after: 120 } }))
   }
 
   if (spalten.length) {
@@ -610,7 +610,7 @@ export function seite3Docx(ctx: HeftDocxKontext): Block[] {
 
 // ── Seite 4 · Wissensecke II ──────────────────────────────────────────────
 
-function denkhilfeDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
+export function denkhilfeDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
   const spalten = k.spalten?.filter(Boolean) ?? []
   return [
     kasten(k.titel, [
@@ -640,7 +640,7 @@ function vertiefungKarte(q: Quelle): Paragraph[] {
  * mit dem Schreibfeld (30 mm) — so stehen die Felder auf gleicher Höhe, wie das subgrid im HTML.
  * Die schmale Mittelspalte ohne Rand ist der Abstand zwischen den Karten.
  */
-function vertiefungDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
+export function vertiefungDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
   const quellen = ctx.sit.quellen?.filter((q) => q.rolle === 'vertiefung').slice(0, 2) ?? []
   if (!quellen.length) return []
   const rand = linie(COLOR.inkSoft, 6)
@@ -667,7 +667,7 @@ function vertiefungDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
   })
   return [kasten(k.titel, [
     karten,
-    p(k.hinweis || 'Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite 3).', { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 80, after: 0 } }),
+    p(k.hinweis || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(ctx.sit) ? S12.quelle : 3}).`, { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 80, after: 0 } }),
   ], ctx)]
 }
 

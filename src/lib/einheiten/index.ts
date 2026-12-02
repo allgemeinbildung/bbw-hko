@@ -1,5 +1,5 @@
 import indexJson from '../../data/einheiten.index.json'
-import type { EinheitIndexEntry, EinheitFullSet, SituationJson, KnJson, PrinzipJson, SetJson, BegleiterMeta, KiJson, LernpromptJson, LernbegleiterJson, DossierJson, MethodeRef, QuelleRef, SpurKey } from './types'
+import type { EinheitIndexEntry, EinheitFullSet, SituationJson, KnJson, PrinzipJson, SetJson, BegleiterMeta, KiJson, LernpromptJson, LernbegleiterJson, DossierJson, MethodeRef, QuelleRef, SpurKey, KartenZuteilung } from './types'
 import { lehrgaengeOf } from './lehrgang'
 import { resolveMethoden } from './methoden'
 import { resolveQuellen } from './quellen'
@@ -138,8 +138,21 @@ function withMethoden(sit: SituationJson | null): SituationJson | null {
   // Auf der Platte steht MethodeRef[], im Typ steht Methode[] — der eine Ort, an dem
   // die beiden Stadien aufeinandertreffen.
   const refs = sit.methoden as unknown as MethodeRef[] | undefined
-  if (!refs?.length) return sit
-  return { ...sit, methoden: resolveMethoden(refs) }
+  const karten = sit.karten as unknown as KartenZuteilung<MethodeRef> | undefined
+  if (!refs?.length && !karten) return sit
+  const out: SituationJson = { ...sit }
+  if (refs?.length) out.methoden = resolveMethoden(refs)
+  // Heft 12: Karten je Seite, gleiche Kartei, gleiche Toleranz (unbekannt = fehlt).
+  if (karten) {
+    const k: KartenZuteilung = {}
+    for (const [pos, ref] of Object.entries(karten) as [keyof KartenZuteilung, MethodeRef][]) {
+      const [m] = resolveMethoden(ref ? [ref] : [])
+      if (!m) continue
+      k[pos] = ref.kurz_beispiel && m.kurz ? { ...m, kurz: { ...m.kurz, beispiel: ref.kurz_beispiel } } : m
+    }
+    out.karten = k
+  }
+  return out
 }
 
 /**
@@ -261,7 +274,8 @@ export function loadEinheit(slug: string, opts?: LoadEinheitOptions): (EinheitFu
     hf_C,
     kn: knRaw,
     prinzip: prinzipRaw,
-    set: fSet,
+    // Heft 12: `heft_form` aus Herausforderung A abgeleitet (nur dann; sonst bleibt das Set wie auf der Platte).
+    set: fSet && hf_A?.heft_form === '12' ? { ...fSet, heft_form: '12' } : fSet,
     begleiter: begleiter ? { raw: begleiter.raw, meta: begleiter.meta } : null,
     kiLiesmich: kiLiesmich ? { raw: kiLiesmich.raw, meta: kiLiesmich.meta } : null,
     ki: pickJson<KiJson>(slug, 'ki'),

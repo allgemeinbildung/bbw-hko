@@ -1,6 +1,7 @@
 {
   "id": "2.1.1_informationen_hinterfragen_hf_B",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "2.1",
   "modul_titel": "Meinungen bilden und mitgestalten — Informationen hinterfragen",
   "lehrgang": "EFZ_4J",
@@ -79,7 +80,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Schnell weitergeben vs. zuerst prüfen",
-    "hint": "Wer sofort weiterleitet, vertraut und warnt andere vielleicht rechtzeitig. Wer zuerst prüft, braucht Zeit, verbreitet aber nichts Falsches. Was gilt wann?"
+    "hint": "Wer sofort weiterleitet, warnt andere vielleicht rechtzeitig. Wer zuerst die Absicht dahinter prüft, verbreitet nichts Falsches. Was gilt wann?"
   },
   "quellen_anker": [
     {
@@ -136,7 +137,7 @@
           },
           {
             "label": "Gewichtung, Wortwahl",
-            "text": "Medienschaffende entscheiden, wie ausführlich sie über ein Ereignis berichten; unausgewogen platziert heisst tendenziös. Wortwahl (im Buch «Sprache»): Beschönigende oder stark abwertende Wörter ergreifen Partei.",
+            "text": "Medienschaffende entscheiden, wie ausführlich sie über ein Ereignis berichten; unausgewogen platziert heisst tendenziös. Wortwahl (im Lehrmittel «Sprache»): Beschönigende oder stark abwertende Wörter ergreifen Partei.",
             "quelle": "Kap. 7.1, S. 188"
           },
           {
@@ -161,7 +162,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 20.7 | S. 447 · eigener Fall",
-      "text": "Beschreiben Sie, wie Sie den Clip mit den drei Checks von S. 447 prüfen würden: Was klärt jeder Check, was bleibt offen? Notieren Sie vier weitere Inhalte, die Ihnen zuletzt angezeigt oder geschickt wurden, mit Herkunft.",
+      "text": "Beschreiben Sie, wie Sie den Clip mit den drei Checks von S. 447 prüfen würden: Was klärt jeder Check, was bleibt offen? Notieren Sie vier weitere Inhalte aus Feed oder Chat mit Herkunft und Fakt oder Meinung.",
       "liefert": "Herkunft und Check für fünf Inhalte",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -215,19 +216,23 @@
     "schritte": [
       {
         "label": "01 Merkmale klären",
-        "hint": "Halten Sie mit LF1 die vier Mittel fest. In «Merkmal» steht eines davon oder was ein Check zeigt, etwa «kein Absender»."
+        "hint": "Halten Sie mit LF1 die vier Mittel fest. In «Merkmal» steht eines davon oder was ein Check zeigt, etwa «kein Absender».",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Fünf Inhalte eintragen",
-        "hint": "Tragen Sie den Clip und die vier Inhalte aus LF2 mit «Woher» und «Fakt/Meinung» ein."
+        "hint": "Tragen Sie den Clip und die vier Inhalte aus LF2 mit «Woher» und «Fakt/Meinung» ein.",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "03 Befund vergleichen",
-        "hint": "Vergleichen Sie den Befund aus LF3 mit Ihrem Protokoll: Was zeigt sich auch bei Ihnen? Ergänzen Sie «Was ich tue» – auch beim Clip."
+        "label": "03 Mit der Quelle vergleichen",
+        "hint": "Vergleichen Sie Ihre Antwort c) aus LF3 mit Ihrem Protokoll: Was zeigt sich auch bei Ihnen? Ergänzen Sie «Was ich tue» – auch beim Clip.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Regel entscheiden",
-        "hint": "Schreiben Sie Ihre Regel aus LF4 als Reflexion unter die Tabelle: drei bis vier Sätze, Ich-Form, mit Begründung und dem, was sie Sie kostet."
+        "hint": "Schreiben Sie Ihre Regel aus LF4 unter die Tabelle: 3–4 Sätze, Ich-Form, mit Begründung, Gegenargument und dem, was sie kostet.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Mit Kriterien prüfen",
@@ -391,7 +396,7 @@
         "Die Begründung ist nachvollziehbar und geordnet.",
         "Die Begründung ist schlüssig; ein Gegenargument und die Folgen des Entscheids sind berücksichtigt."
       ],
-      "indikator_produkt": "Die Regel ist begründet und nennt, was sie mich kostet."
+      "indikator_produkt": "Die Regel ist begründet, nennt ein Gegenargument und was sie mich kostet."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
@@ -406,7 +411,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 6) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
     "scaffold_100": "Prüfen Sie einen Inhalt aus Ihrem Protokoll ganz mit allen drei Checks und notieren Sie, ob Ihre Regel danach noch passt."
   },
   "methoden": [
@@ -542,14 +547,15 @@
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
         "LF1, LF2: Merkmale, drei Checks, fünf Inhalte",
-        "LF4: Grenze der Checks und eigene Regel"
+        "LF4: Grenze der Checks, Regel, Gegenargument"
       ]
     },
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster: 4 Zeilen, je ein Begriff (LF1, LF2, Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): in ganzen Sätzen"
       ]
     },
     {
@@ -578,12 +584,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4 mit eigener Regel, Protokoll beginnen",
+      "text": "LF3 mit der Quelle, LF4 mit eigener Regel",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Protokoll und Reflexion fertigstellen, Feedback-Kriterien, Abschluss",
+      "text": "Protokoll und Reflexion, Feedback-Kriterien, Abschluss mit Begriffsnetz",
       "aktiv": false
     }
   ],
@@ -600,7 +606,7 @@
   "sk_anker": [
     {
       "sk": 1,
-      "wo": "leitfragen[1] + leitfragen[2] — Quellen-Check am Clip; im Raster zur Quelle Wichtiges von Nebensächlichem trennen"
+      "wo": "leitfragen[1] + leitfragen[2] — Quellen-Check am Clip; in LF3 a) Wichtiges von Nebensächlichem trennen"
     },
     {
       "sk": 5,
@@ -618,37 +624,20 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 20.7 | S. 446-447",
-          "text": "Werten Sie Ihr Raster aus: Was sagt das Lehrmittel über die Mediennutzung Jugendlicher und über Fake News — und was davon zeigt sich an Ihren fünf Inhalten aus LF2? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "text": "Vergleichen Sie mit Ihren fünf Inhalten aus LF2. Schreiben Sie zwei bis drei Sätze: Was aus dem Lehrmittel zeigt sich auch bei Ihnen (Seite), und was tun Sie darum anders?",
           "liefert": "Befund zum Vergleich mit dem Protokoll",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 20.7 | S. 446-447",
-            "auftrag": "Lesen Sie Kap. 20.7, S. 446–447, bis zur Tabelle der Checks. Suchen Sie drei weitere Aussagen zu Mediennutzung und Fake News (Zeile 1 ist ein Beispiel). Je Zeile ein Begriff aus LF1, LF2 oder dem Glossar (S. 8).",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 446, Medienkompetenz",
-              "Medien kritisch nutzen",
-              "Schlüsselqualifikation",
-              "Medienkompetenz"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Suchen Sie auf S. 447 unter «Chancen und Gefahren» und unter «Fake News»."
+              "Suchen Sie auf S. 447 unter «Chancen und Gefahren» und unter «Fake News».",
+              "Passt eine Aussage nicht zu Ihren Inhalten? Schreiben Sie das auch auf."
             ],
             "satzanfaenge": [
               "«Laut Lehrmittel nutzen Jugendliche …»",
               "«Bei meinen fünf Inhalten zeigt sich das bei …»"
             ],
-            "produkt": "Der Befund zeigt, wo Ihr Protokoll dem Lehrmittel gleicht; er ergänzt die Spalte «Was ich tue»."
+            "produkt": "Ihre Antwort c) ergänzt im Protokoll die Spalte «Was ich tue» (Schritt 03)."
           },
           "loesung": {
             "kern": "Mediennutzung und Fake News, am eigenen Protokoll",
@@ -656,52 +645,35 @@
             "quelle_stand": "2026-10-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Medienkompetenz heisst auch kritischer Umgang (S. 446); Gefahren wie Sucht, Mobbing, Datenmissbrauch, darum den eigenen Umgang prüfen (S. 447); Falschmeldungen sind im Netz häufig, unter anderem wegen des Kampfs um Aufmerksamkeit (S. 447); Wahrheitsgehalt von Text, Bild und Video einschätzen (S. 447).",
+                "label": "a)",
+                "text": "Kritischer Umgang gehört zur Medienkompetenz (S. 446); Gefahren wie Sucht, Mobbing, Datenmissbrauch (S. 447); Falschmeldungen sind häufig, u. a. wegen des Kampfs um Aufmerksamkeit (S. 447); Echtheit von Text, Bild, Video selbst einschätzen (S. 447).",
                 "quelle": "Kap. 20.7, S. 446-447"
               },
               {
-                "label": "Auch gültig",
-                "text": "Fast alle haben ein eigenes Smartphone (S. 446); im Schnitt über drei Stunden täglich am Smartphone (S. 447); die Mehrheit ist in sozialen Netzwerken, vor allem bei Inhalten von Freunden (S. 447). Werte des Balkendiagramms auf S. 446 gelten nicht als Beleg.",
-                "quelle": "Kap. 20.7, S. 446-447"
+                "label": "b)",
+                "text": "Inhalte von Freunden werden viel genutzt (S. 447); der Clip macht wütend und wird geteilt. Nicht im Lehrmittel: warum der Feed ihn dreimal zeigt.",
+                "quelle": "Kap. 20.7, S. 447"
               },
               {
-                "label": "Begriffe",
-                "text": "Deutung: kritischer Umgang → Medienkompetenz; Gefahren → Selbstschutz; Falschmeldungen → Fake News; Echtheit einschätzen → Google-Check oder Bildmanipulation.",
-                "quelle": "Kap. 7.1; 20.7, S. 447"
+                "label": "c) Beispiel",
+                "text": "Falschmeldungen sind häufig, weil alle um Aufmerksamkeit kämpfen (S. 447). Drei meiner fünf Inhalte kommen aus dem Chat, geprüft habe ich keinen. Künftig frage ich zuerst, wer dahintersteht."
               },
               {
-                "label": "Befund",
-                "text": "Verbindet eine Aussage mit den eigenen fünf Inhalten (z. B. Inhalte von Freunden ungeprüft). Warum der Feed einen Clip oft zeigt, sagt der Abschnitt nicht: Fallüberlegung."
+                "label": "Gut, wenn",
+                "text": "c) eine Aussage mit Seite mit den eigenen Inhalten verbindet. Werte des Balkendiagramms S. 446 gelten nicht als Beleg."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 446, Medienkompetenz",
-                "Medien kritisch nutzen",
-                "Schlüsselqualifikation",
-                "Medienkompetenz"
-              ],
-              [
-                "S. 447, Gefahren",
-                "Netz birgt auch Risiken",
-                "Sucht, Mobbing, Datenmissbrauch",
-                "Selbstschutz"
-              ],
-              [
-                "S. 447, Fake News",
-                "viele Falschmeldungen im Netz",
-                "u. a. Kampf um Aufmerksamkeit",
-                "Fake News"
-              ],
-              [
-                "S. 447, Fake News",
-                "Echtheit selbst einschätzen",
-                "Text, Bild, Video",
-                "Google-Check"
-              ]
-            ],
-            "befund": "Laut Lehrmittel sind Jugendliche täglich lange am Handy, und Falschmeldungen sind im Netz häufig, unter anderem weil alle um Aufmerksamkeit kämpfen. Von meinen fünf Inhalten kommen drei aus dem Chat oder von fremden Konten, geprüft habe ich keinen. Die kritische Haltung, die das Lehrmittel verlangt, fehlt mir noch."
+            ]
+          },
+          "anlass": "«Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet.»",
+          "fragen": [
+            "Was sagt das Lehrmittel über die Mediennutzung Jugendlicher und über Fake News? Nennen Sie drei Aussagen mit Seite.",
+            "Im Chat haben zwei den Clip schon weitergeleitet: Welche dieser Aussagen zeigt sich da? Was am Clip erklärt das Lehrmittel nicht?"
+          ],
+          "auftrag": "Lesen Sie in Kap. 20.7 die Seiten 446–447 bis zur Tabelle der drei Checks. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "20.7",
+            "seiten": "S. 446–447",
+            "thema": "Mediennutzung Jugendlicher und Fake News"
           }
         },
         {
@@ -709,7 +681,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie, welche eigene Regel künftig für zweifelhafte Inhalte gilt.",
+          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie, welche eigene Regel künftig für zweifelhafte Inhalte gilt, und nennen Sie ein Gegenargument.",
           "liefert": "Grenze der Checks, eigene Regel mit Begründung",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -721,7 +693,7 @@
             "satzanfaenge": [
               "«Die drei Checks verlangen, dass ich …»",
               "«In meinem Alltag geht das nicht immer, weil …»",
-              "«Meine Regel: Wenn …, dann … Das kostet mich …»"
+              "«Meine Regel: Wenn …, dann … Dagegen spricht …»"
             ],
             "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion unter der Tabelle."
           },
@@ -732,7 +704,7 @@
                 "Die drei Checks sind mit Namen genannt, und mindestens einer ist an einem Inhalt angewendet (am Clip oder an einem Inhalt des Protokolls).",
                 "Eine Grenze des Modells im eigenen Alltag ist konkret genannt (Zeit, Vertrauen in Freunde, kein Absender auffindbar).",
                 "Die Regel ist ein Wenn-dann-Satz und sagt, was ich mit einem zweifelhaften Inhalt tue: nicht weitergeben, nachfragen, melden oder widersprechen.",
-                "Die Begründung nennt, was die Regel kostet, und erkennt an, dass Vertrauen und Prüfen beide begründbar sind."
+                "Die Begründung nennt ein Gegenargument und was die Regel kostet; Vertrauen und Prüfen bleiben beide begründbar."
               ],
               "beispiel_pol_1": "Quellen-, Fakten- und Google-Check passen zu meinem Fall: Beim Clip über die Ferientage zeigt schon der Quellen-Check, dass kein Absender genannt ist. Grenze: Den Fakten-Check schaffe ich nicht bei jedem Inhalt. Meine Regel: Wenn ein Inhalt mich wütend macht und keinen Absender hat, leite ich ihn erst weiter, wenn ich einen Check gemacht habe. Das kostet Zeit, und manchmal erfahre ich etwas als Letzte. Ich nehme das in Kauf, weil ich meiner Freundin nichts Falsches schicken will, auch wenn ich dem Chat sonst vertraue.",
               "beispiel_pol_2": "Quellen-, Fakten- und Google-Check schaffe ich im Alltag nicht bei allem, der Chat ist zu schnell: Das ist die Grenze des Modells. Beim Clip hätte ich mit dem Google-Check nachsehen können, ob seriöse Portale die Ferientage melden. Meine Regel: Wenn ein Inhalt etwas über Regeln oder Geld behauptet, frage ich im Chat, wer das sagt, und leite ihn erst weiter, wenn jemand einen Absender nennt. So prüfe ich nicht alles, aber das, was mir oder anderen schaden kann, und vertraue meinen Leuten beim Rest.",
@@ -769,45 +741,49 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 20.7 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "Absatz 2 · Bibliothek Musterdorf öffnet länger · «bis 20 Uhr» (Beispielwert) · → Fakt oder Meinung (Glossar)"
+          "Frage: Wann öffnet die Bibliothek? · Stelle markiert · Stichwort: bis 20 Uhr (Beispielwert)"
         ]
       },
-      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 6) und die ausgefüllte Beispielzeile im Raster (S. 3)."
+      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Das Lehrmittel sagt (S. …): …»",
+        "«Bei meinen Inhalten zeigt sich das bei …»",
+        "«Darum tue ich künftig …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihre Regel und das Gegenargument"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Wie prüfen die Befragten, ob eine Nachricht stimmt — und welche Prüfwege nutzen nur wenige? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "knoten_ref": "Quelle",
+          "text": "Vergleichen Sie mit Ihren fünf Inhalten aus LF2. Schreiben Sie zwei bis drei Sätze: Wie prüfen Sie selbst, und welchen seltenen Prüfweg aus der Grafik nehmen Sie künftig dazu?",
           "liefert": "Befund zum Vergleich mit dem Protokoll",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-211b-pflicht",
-            "spalten": [
-              "Was gemessen",
-              "auffälliger Wert",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
               "Wer wurde wann befragt? Mehrfachnennungen: nicht zusammenzählen.",
-              "Nehmen Sie zwei häufige und zwei seltene Prüfwege."
+              "Suchen Sie zuerst die grössten, dann die kleinsten Werte."
             ],
             "satzanfaenge": [
               "«Laut Quelle prüfen … % der Befragten, indem sie …»",
-              "«Nur wenige …»",
-              "«Bei meinen fünf Inhalten mache ich es wie …»"
+              "«Nur wenige …»"
             ],
-            "produkt": "Den Befund vergleichen Sie mit der Spalte «Was ich tue»; Belege sind Wert und Reihe der Grafik."
+            "produkt": "Ihre Antwort c) ergänzt im Protokoll die Spalte «Was ich tue» (Schritt 03)."
           },
           "loesung": {
             "kern": "Prüfwege der Befragten und die Lücken darin",
@@ -815,81 +791,58 @@
             "quelle_stand": "2026-10-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Häufig: Eltern 69 %, Freunde 64 % (R. 1–2), seriöse Medien 51 %, eigenes Wissen 48 %, mehrere Webseiten 47 % (R. 3–5). Selten: Internetadresse 10 %, Lehrperson 8 %, Factcheck-Website 3 % (R. 10–12).",
+                "label": "a)",
+                "text": "Häufig: Eltern 69 %, Freunde 64 %, seriöse Medien 51 % (R. 1–3). Selten: Internetadresse 10 %, Lehrperson 8 %, Factcheck-Website 3 % (R. 10–12).",
                 "quelle": "Quelle, Abb. 10"
               },
               {
-                "label": "Auch gültig",
-                "text": "Absender 37 % (R. 6); je 13 % teilen und warten ab oder prüfen nicht (R. 8–9); 39 % glaubten, eine falsche Nachricht gesehen zu haben (Abs. 1).",
-                "quelle": "Quelle, Abs. 1 und Abb. 10"
+                "label": "b)",
+                "text": "Geholfen hätten Absender prüfen (37 %, R. 6) oder seriöse Medien (51 %). Nicht in der Grafik: wer im Chat ungeprüft weiterleitet.",
+                "quelle": "Quelle, Abb. 10"
               },
               {
-                "label": "Begriffe",
-                "text": "LF1, LF2, Glossar: Vergleich mehrerer Medien, Quellen-Check, Fake News. Gespräch mit Eltern, Freunden: Deutung der Lernenden.",
-                "quelle": "Kap. 7.1 S. 189; 20.7 S. 447"
+                "label": "c) Beispiel",
+                "text": "Meist prüfen die Befragten im Gespräch mit Eltern oder Freunden, kaum jemand prüft die Internetadresse (10 %). Ich mache es wie die Mehrheit; künftig prüfe ich auch den Absender."
               },
               {
-                "label": "Befund",
-                "text": "Verbindet häufige und seltene Prüfwege mit dem eigenen Protokoll (im Chat fragen, Absender nie prüfen)."
-              },
-              {
-                "label": "Lesehilfe",
-                "text": "Selbstauskunft 12- bis 19-Jähriger, Erhebung 2018; Mehrfachnennungen; zeigt Prüfwege, nicht Kanäle."
+                "label": "Gut, wenn",
+                "text": "c) häufige und seltene Prüfwege mit dem eigenen Protokoll verbindet und einen neuen Prüfweg nennt."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Darst. 33 (alle Online-Nutzenden 2025, «würden»): offizielle Quelle 40 % → Quellen-Check, Suchmaschine 38 % → Google-Check; selten Social Media 12 %, KI-Chatbot 11 %. Mind. zwei Quellen-Typen (Abs. 1) → Vergleich mehrerer Medien.",
+                "text": "Darst. 33 (Online-Nutzende 2025, «würden»): offizielle Quelle 40 %, Suchmaschine 38 %; selten Social Media 12 %, KI-Chatbot 11 % (Abs. 1–2).",
                 "quelle": "Ersatzquelle, Abs. 1-2"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Selbstauskunft 12- bis 19-Jähriger, 2018; Mehrfachnennungen; zeigt Prüfwege, nicht Kanäle."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "R. 1 · Gespräch mit Eltern",
-                "69 %",
-                "am häufigsten",
-                "(eigene Deutung)"
-              ],
-              [
-                "R. 3 · seriöse Medien",
-                "51 %",
-                "etwa die Hälfte prüft dort nach",
-                "Vergleich mehrerer Medien"
-              ],
-              [
-                "R. 10 · Adresse des Absenders",
-                "10 %",
-                "kaum jemand prüft sie",
-                "Quellen-Check"
-              ],
-              [
-                "R. 12 · Factcheck-Website",
-                "3 %",
-                "fast niemand nutzt sie",
-                "Fake News"
-              ]
-            ],
-            "befund": "Am häufigsten prüfen die Befragten im Gespräch mit Eltern oder Freunden, etwa die Hälfte prüft in seriösen Medien nach. Kaum jemand prüft die Internetadresse (10 %), fragt eine Lehrperson (8 %) oder nutzt eine Factcheck-Website (3 %). Ich mache es wie die Mehrheit: Ich frage im Chat, aber wer einen Clip gemacht hat, schaue ich nie nach."
-          }
+            ]
+          },
+          "anlass": "«Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet.»",
+          "fragen": [
+            "Wie prüfen die Befragten laut Grafik, ob eine Nachricht stimmt? Nennen Sie zwei häufige und zwei seltene Prüfwege, je mit Wert.",
+            "Im Chat haben zwei den Clip schon weitergeleitet: Welcher Prüfweg aus der Grafik hätte geholfen? Was zum Chat zeigt die Grafik nicht?"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie, welche eigene Regel künftig für zweifelhafte Inhalte gilt.",
+          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie, welche eigene Regel künftig für zweifelhafte Inhalte gilt, und nennen Sie ein Gegenargument.",
           "liefert": "Grenze der Checks, eigene Regel mit Begründung",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Nehmen Sie die kleinen Werte aus Ihrem Raster: Was tun auch Sie selten?",
+              "Nehmen Sie die kleinen Werte aus LF3: Was tun auch Sie selten?",
               "Formulieren Sie Ihre Regel als Wenn-dann-Satz."
             ],
             "satzanfaenge": [
               "«Die drei Checks verlangen, dass ich …»",
               "«In meinem Alltag geht das nicht immer, weil …»",
-              "«Meine Regel: Wenn …, dann … Das kostet mich …»"
+              "«Meine Regel: Wenn …, dann … Dagegen spricht …»"
             ],
             "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion unter der Tabelle."
           },
@@ -900,7 +853,7 @@
                 "Die drei Checks sind mit Namen genannt, und mindestens einer ist an einem Inhalt angewendet (am Clip oder an einem Inhalt des Protokolls).",
                 "Eine Grenze des Modells im eigenen Alltag ist konkret genannt (Zeit, Vertrauen in Freunde, kein Absender auffindbar).",
                 "Die Regel ist ein Wenn-dann-Satz und sagt, was ich mit einem zweifelhaften Inhalt tue: nicht weitergeben, nachfragen, melden oder widersprechen.",
-                "Die Begründung nennt, was die Regel kostet, und erkennt an, dass Vertrauen und Prüfen beide begründbar sind."
+                "Die Begründung nennt ein Gegenargument und was die Regel kostet; Vertrauen und Prüfen bleiben beide begründbar."
               ],
               "beispiel_pol_1": "Quellen-, Fakten- und Google-Check passen zu meinem Fall: Beim Clip über die Ferientage zeigt schon der Quellen-Check, dass kein Absender genannt ist. Grenze: Den Fakten-Check schaffe ich nicht bei jedem Inhalt. Meine Regel: Wenn ein Inhalt mich wütend macht und keinen Absender hat, leite ich ihn erst weiter, wenn ich einen Check gemacht habe. Das kostet Zeit, und manchmal erfahre ich etwas als Letzte. Ich nehme das in Kauf, weil ich meiner Freundin nichts Falsches schicken will, auch wenn ich dem Chat sonst vertraue.",
               "beispiel_pol_2": "Quellen-, Fakten- und Google-Check schaffe ich im Alltag nicht bei allem, der Chat ist zu schnell: Das ist die Grenze des Modells. Beim Clip hätte ich mit dem Google-Check nachsehen können, ob seriöse Portale die Ferientage melden. Meine Regel: Wenn ein Inhalt etwas über Regeln oder Geld behauptet, frage ich im Chat, wer das sagt, und leite ihn erst weiter, wenn jemand einen Absender nennt. So prüfe ich nicht alles, aber das, was mir oder anderen schaden kann, und vertraue meinen Leuten beim Rest.",
@@ -916,16 +869,7 @@
           "fuer_leitfrage": [
             3
           ],
-          "auftrag": "Lesen Sie Grafik und Text (QR-Seite). Vier Zeilen: zwei häufige, zwei seltene Prüfwege. Hinten je ein Begriff aus LF1, LF2 oder dem Glossar (S. 8).",
-          "raster": {
-            "spalten": [
-              "Was gemessen",
-              "auffälliger Wert",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie Grafik und Text (QR-Seite). Klären Sie zuerst, wer wann befragt wurde. Beantworten Sie danach die Fragen a) und b) in Stichworten."
         },
         {
           "ref": "q-211b-vertiefung-1",
@@ -946,12 +890,69 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "fuer": "für das Lesen der Grafik (S. 5)",
         "beispiel": [
-          "Was gemessen: Anteil, der täglich ein Buch liest · auffälliger Wert: «jede vierte Person» (Beispielwert) · Aussage: Lesen ist eher selten · → hier ein Begriff (LF1, LF2, Glossar)"
+          "Was gemessen: Anteil, der täglich ein Buch liest · Wert: «jede vierte Person» (Beispielwert) · Aussage: Lesen ist eher selten"
         ]
       },
-      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 6) und eine gemeinsam erarbeitete erste Rasterzeile."
+      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Mehrfachnennung",
+          "erklaerung": "Eine Person darf mehrere Antworten geben."
+        },
+        {
+          "wort": "seriös",
+          "erklaerung": "sorgfältig und vertrauenswürdig arbeitend"
+        },
+        {
+          "wort": "Factcheck-Website",
+          "erklaerung": "Seite, die Behauptungen nachprüft"
+        }
+      ],
+      "bruecke": [
+        "«Laut Grafik prüfen … % …»",
+        "«Ich selbst prüfe meist …»",
+        "«Darum nehme ich künftig … dazu.»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "hko-grafik-lesen",
+          "fuer": "für die Grafik"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihre Regel und das Gegenargument"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Redaktion",
+      "erklaerung": "Team, das entscheidet, was ein Medium bringt"
+    },
+    {
+      "wort": "tendenziös",
+      "erklaerung": "einseitig, für eine Seite Partei ergreifend"
+    },
+    {
+      "wort": "retuschieren",
+      "erklaerung": "ein Bild nachträglich verändern"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die vier Mittel in LF1"
+    },
+    "lf2": {
+      "ref": "lm-20-7-fake-news-check",
+      "fuer": "für die drei Checks am Clip"
+    },
+    "produkt": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die Zellen der Tabelle"
     }
   }
 }

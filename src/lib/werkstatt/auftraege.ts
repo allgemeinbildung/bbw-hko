@@ -19,6 +19,7 @@
 
 import type { WerkstattKontext, WerkstattHf } from './kontext'
 import { hfAusKontext, SPUR_LABEL } from './kontext'
+import { S12, heftSeite, istHeft12 } from '../einheiten/v42-profil'
 
 export const NIVEAUS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const
 export type Niveau = (typeof NIVEAUS)[number]
@@ -205,7 +206,7 @@ function heftWerkzeuge(h: WerkstattHf): string[] {
   if (v.raster) {
     out.push(
       '',
-      'RASTER ALS ANTWORTFELD VON LF3 (Seite 3):',
+      `RASTER ALS ANTWORTFELD VON LF3 (Seite ${heftSeite(3, v.heft)}):`,
       ...zeile('  Lehrmittel-Abschnitt', v.raster.abschnitt),
       ...zeile('  Auftrag', v.raster.auftrag),
       ...zeile('  Spalten', v.raster.spalten.join(' | ')),
@@ -216,7 +217,7 @@ function heftWerkzeuge(h: WerkstattHf): string[] {
   if (v.kasten) {
     out.push(
       '',
-      v.kasten.typ === 'denkhilfe' ? 'DENKHILFE ZU LF4 (Seite 4, Tabelle):' : 'KASTEN AUF SEITE 4:',
+      v.kasten.typ === 'denkhilfe' ? `DENKHILFE ZU LF4 (Seite ${heftSeite(4, v.heft)}, Tabelle):` : `KASTEN AUF SEITE ${heftSeite(4, v.heft)}:`,
       ...zeile('  Titel', v.kasten.titel),
       ...zeile('  Spaltenköpfe', v.kasten.spalten.join(' | ')),
       ...zeile('  Hinweis', v.kasten.hinweis)
@@ -225,17 +226,17 @@ function heftWerkzeuge(h: WerkstattHf): string[] {
   if (v.beispielbild) {
     out.push(
       '',
-      'BEISPIELBILD (Seite 6) — das Produkt, ausgefüllt an einem anderen Fall:',
+      `BEISPIELBILD (Seite ${heftSeite(6, v.heft)}) — das Produkt, ausgefüllt an einem anderen Fall:`,
       ...zeile('  Titel', v.beispielbild.titel),
       ...zeile('  Blöcke', v.beispielbild.bloecke.join(' · '))
     )
   }
   if (h.produkt.schritte.length) {
-    out.push('', 'SCHRITTE ZUM PRODUKT (Seite 5):', ...liste(h.produkt.schritte.map((x) => `${x.label}: ${x.hint}`)))
+    out.push('', `SCHRITTE ZUM PRODUKT (Seite ${heftSeite(5, v.heft)}):`, ...liste(h.produkt.schritte.map((x) => `${x.label}: ${x.hint}`)))
   }
   if (v.abgaben.length) out.push('', 'ABGABEN:', ...liste(v.abgaben))
   if (v.methoden.length) {
-    out.push('', 'METHODENKARTEN (Seite 6):', ...liste(v.methoden.map((m) => (m.fuer ? `${m.name} — ${m.fuer}` : m.name))))
+    out.push('', `METHODENKARTEN (Seite ${heftSeite(6, v.heft)}):`, ...liste(v.methoden.map((m) => (m.fuer ? `${m.name} — ${m.fuer}` : m.name))))
   }
   if (h.scaffold90 || h.scaffold100) out.push('')
   if (h.scaffold90) out.push(`Stütze laut Heft: ${h.scaffold90}`)
@@ -383,7 +384,7 @@ const v42Differenzierung = {
         'Mehr Anspruch, nicht mehr Umfang: Die Erweiterung verlangt übertragen, bewerten oder die Gegenposition prüfen — nicht mehr Wörter derselben Sorte.',
         h?.scaffold100
           ? `Das Heft nennt bereits ein Plus: «${h.scaffold100}» Baue darauf auf, statt ein zweites daneben zu stellen.`
-          : 'Das Heft nennt noch kein Plus für Schnelle — der Erweiterungsauftrag füllt genau diese Stelle (Seite 5).',
+          : `Das Heft nennt noch kein Plus für Schnelle — der Erweiterungsauftrag füllt genau diese Stelle (Seite ${h?.v42 && istHeft12(h.v42.heft) ? S12.pruefen : 5}).`,
         h?.dekontext.frage
           ? `Nutze die Transferfrage des Hefts als Ausgangspunkt: «${h.dekontext.frage}»`
           : 'Setze bei der Übertragung auf ein anderes Feld an (siehe Transferfeld im Konsistenz-Vertrag).',
@@ -405,7 +406,7 @@ const v42Sprachniveau = {
     if (!h || !v) return []
     const out = [...heftWerkzeuge(h)]
     if (h.produkt.beschreibung) out.push('', `PRODUKT IN EINEM SATZ: ${h.produkt.beschreibung}`)
-    if (v.abschluss.quercheck.length) out.push('', 'QUER-CHECK (Seite 8):', ...liste(v.abschluss.quercheck))
+    if (v.abschluss.quercheck.length) out.push('', `QUER-CHECK (Seite ${heftSeite(8, v.heft)}):`, ...liste(v.abschluss.quercheck))
     if (v.glossar.length) {
       out.push(
         '',

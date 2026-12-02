@@ -417,18 +417,19 @@ function DocKnLpMetadaten({ kn, prinzip, sits = [], abteilung, pageNum, pageTota
 
       <SectionHead num="00 · Sprachförderung">Welche Sprachmodi geübt werden — mit Methode</SectionHead>
       {smIds.length ? (
-        <div>
+        // Ab drei Sprachmodi passen die Karten untereinander nicht mehr auf die Seite: zwei Spalten.
+        <div style={smIds.length > 2 ? { display: 'grid', gridTemplateColumns: '1fr 1fr', columnGap: '3mm', alignItems: 'start' } : undefined}>
           {rezeptionFirst(smIds)
             .map((id) => lookupSprachmodus(id))
             .filter((sm): sm is NonNullable<typeof sm> => Boolean(sm))
             .map((sm) => {
               const detail = smDetails.get(sm.bezeichnung)
               return (
-                <div className="cockpit-card" key={sm.id} style={{ padding: '3mm 4mm', marginBottom: '2.5mm' }}>
+                <div className="cockpit-card" key={sm.id} style={smIds.length > 2 ? { padding: '1.8mm 3mm', marginBottom: '1.5mm' } : { padding: '3mm 4mm', marginBottom: '2.5mm' }}>
                   <h4>{sm.id} · {sm.bezeichnung}</h4>
                   <p style={{ fontSize: '9pt', margin: '1mm 0 0.5mm' }}><strong>Ziel:</strong> {sm.ziel}</p>
                   <p style={{ fontSize: '8.5pt', margin: '0 0 0.5mm', color: 'var(--ink-soft)' }}><strong>Vorgehen:</strong></p>
-                  <ol style={{ fontSize: '8.5pt', lineHeight: 1.4, margin: '0 0 1mm', paddingLeft: '4mm' }}>
+                  <ol style={{ fontSize: '8.5pt', lineHeight: smIds.length > 2 ? 1.2 : 1.4, margin: '0 0 1mm', paddingLeft: '4mm' }}>
                     {sm.schritte.map((s, i) => <li key={i}>{s}</li>)}
                   </ol>
                   <p style={{ fontSize: '8.5pt', margin: 0, color: 'var(--ink-soft)' }}>

@@ -1,6 +1,7 @@
 {
   "id": "{{ORDNER}}_hf_{{A|B}}",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "{{X.Y — Nummer des Lebensbezugs}}",
   "modul_titel": "{{THEMA-TITEL aus dem Datensatz — KURZFORM des Lebensbezugs; in A, B und set.json gleich}}",
   "lehrgang": "{{EFZ_3J|EFZ_4J — kanonisch, in A und B gleich}}",
@@ -161,28 +162,32 @@
     "schritte": [
       {
         "label": "01 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
-        "hint": "{{HINWEIS, nennt LF1 wörtlich — ≤ 140 Zeichen}}"
+        "hint": "{{HINWEIS, nennt LF1 wörtlich — ≤ 140 Zeichen}}",
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 3}}"
       },
       {
         "label": "02 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
-        "hint": "{{HINWEIS, nennt LF2 wörtlich — ≤ 140 Zeichen}}"
+        "hint": "{{HINWEIS, nennt LF2 wörtlich — ≤ 140 Zeichen}}",
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 4}}"
       },
       {
         "label": "03 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
-        "hint": "{{HINWEIS, nennt LF3 wörtlich — ≤ 140 Zeichen}}"
+        "hint": "{{HINWEIS, nennt LF3 wörtlich — ≤ 140 Zeichen}}",
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 6}}"
       },
       {
         "label": "04 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
-        "hint": "{{HINWEIS, nennt LF4 wörtlich — ≤ 140 Zeichen}}"
+        "hint": "{{HINWEIS, nennt LF4 wörtlich — ≤ 140 Zeichen}}",
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 7}}"
       },
       {
         "label": "05 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
-        "hint": "{{HINWEIS: Prüfschritt mit den zwei Feedback-Kriterien oder letzter Produktschritt — ≤ 140 Zeichen}}"
+        "hint": "{{HINWEIS: Prüfschritt mit den zwei Feedback-Kriterien auf S. 10, ohne Fundstelle — ≤ 140 Zeichen}}"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "{{ABGABE — ≤ 80 Zeichen; höchstens 3 Einträge}}"
+      "{{ABGABE — ≤ 80 Zeichen; höchstens 3 Einträge; LF3-Antworten mit Seite S. 5–6}}"
     ],
     "beispielbild": {
       "titel": "{{Beispiel an einem anderen Fall: FALL, der weder im Heft noch im Auftrag noch im KN vorkommt — ≤ 90 Zeichen}}",
@@ -285,7 +290,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "{{STÜTZE, die es im Heft wirklich gibt: Beispiel auf S. 6, Beispielzeile im Raster}}",
+    "scaffold_90": "{{STÜTZE, die es im Heft wirklich gibt: Beispielbild auf S. 8 und die Satzanfänge zu LF3 (S. 5–6)}}",
     "scaffold_100": "{{PLUS-AUFGABE, Sie-Form, ohne das Wort Spur — ≤ 150 Zeichen}}"
   },
   "methoden": [
@@ -380,11 +385,11 @@
       "transfer": "{{EINTRAG für das Feld gilt auch bei …: zwei bis drei andere Situationen, keine davon aus Auftrag oder KN}}",
       "eigene_knoten": {
         "ohne_medien": [
-          "{{BEGRIFF 1 aus dem Raster dieser Spur = glossar-Eintrag mit spur ohne_medien, falls einer geführt ist}}",
+          "{{BEGRIFF 1 aus LF3 dieser Spur = glossar-Eintrag mit spur ohne_medien, falls einer geführt ist}}",
           "{{BEGRIFF 2 — genau 2 Einträge; Schlüssel nur, wenn das Heft die Spur hat}}"
         ],
         "mit_medien": [
-          "{{BEGRIFF 1 aus dem Raster dieser Spur = glossar-Eintrag mit spur mit_medien, falls einer geführt ist}}",
+          "{{BEGRIFF 1 aus LF3 dieser Spur = glossar-Eintrag mit spur mit_medien, falls einer geführt ist}}",
           "{{BEGRIFF 2 — genau 2 Einträge; Schlüssel nur, wenn das Heft die Spur hat}}"
         ]
       },
@@ -411,9 +416,9 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "{{RASTER mit vier Zeilen, in beiden Spuren wahr — ≤ 70 Zeichen}}",
-        "Jede Zeile hat einen Begriff aus LF1",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "{{WORAN b) als vollständig gilt, in beiden Spuren wahr — ≤ 70 Zeichen}}",
+        "LF3 c): in ganzen Sätzen"
       ]
     },
     {
@@ -467,96 +472,81 @@
       "wo": "{{<Feldpfad oder Seite> — <was dort geübt wird>, z. B. leitfragen[3] + Produkt — …}}"
     }
   ],
+  "woerter_lf1": [
+    {
+      "wort": "{{WORT aus Situation oder LF1-Frage, das stolpern lässt — nie ein Begriff, den LF1 erklären lässt; 3 bis 4 Einträge}}",
+      "erklaerung": "{{ERKLÄRUNG in einfachen Worten}}"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "{{ID einer Karte mit kurz in src/data/methoden/ — Karte unter LF1 (S. 3)}}",
+      "fuer": "{{WOFÜR bei LF1}}"
+    },
+    "lf2": {
+      "ref": "{{ID einer Karte mit kurz — Karte unter LF2 (S. 4)}}",
+      "fuer": "{{WOFÜR bei LF2}}"
+    },
+    "produkt": {
+      "ref": "{{ID einer Karte mit kurz — Karte unter der Arbeitsfläche (S. 9)}}",
+      "fuer": "{{WOFÜR beim Produkt}}"
+    }
+  },
   "spuren": {
     "ohne_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "{{Kap. X.Y | S. aa-bb — = raster.knoten_ref}}",
-          "text": "{{LF3: Raster auswerten und Befund in zwei bis drei Sätzen festhalten, höchstens zwei Aufträge — ≤ 220 Zeichen}}",
+          "knoten_ref": "{{Kap. X.Y | S. aa-bb — Lehrmittel-Abschnitt, am Kapiteltext geprüft}}",
+          "text": "{{LF3: Anschluss an LF2 und Auftrag für c), nennt das Lehrmittel; höchstens zwei Aufträge — ≤ 220 Zeichen}}",
           "liefert": "{{BAUSTEIN des Produkts, in beiden Spuren gleich — 3–7 Wörter, ≤ 50 Zeichen}}",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "{{Kap. X.Y | S. aa-bb — Lehrmittel-Abschnitt, am Kapiteltext geprüft}}",
-            "auftrag": "{{LESEAUFTRAG: drei weitere Aussagen suchen, die erste Zeile ist ein Beispiel, je einen Begriff aus LF1 zuordnen — ≤ 220 Zeichen}}",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "{{FUNDSTELLE — ≤ 25 Zeichen}}",
-              "{{KERNAUSSAGE in eigenen Worten — ≤ 25 Zeichen}}",
-              "{{BELEG — ≤ 25 Zeichen}}",
-              "{{BEGRIFF aus LF1 — ≤ 25 Zeichen}}"
-            ]
+          "antwortform": "fragen",
+          "anlass": "«{{ANLASS: ein Satz der Situation in Ich-Form, an den die Fragen anschliessen}}»",
+          "fragen": [
+            "{{FRAGE a): aus den genannten Lehrmittelseiten beantwortbar — ≤ 220 Zeichen}}",
+            "{{FRAGE b): am eigenen Fall; darf bei «nicht im Lehrmittel» enden und sagt es — ≤ 220 Zeichen}}"
+          ],
+          "auftrag": "{{LESEAUFTRAG: nennt Kapitel und Seiten, verlangt a) und b) in Stichworten; Wort «Lehrmittel», nie «Buch» — ≤ 220 Zeichen}}",
+          "abschnitt": {
+            "kap": "{{X.Y — wie knoten_ref}}",
+            "seiten": "{{S. aa–bb — wie knoten_ref}}",
+            "thema": "{{THEMA des Abschnitts als Satzteil}}"
           },
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "{{STRATEGIE 2: wo im Abschnitt zu suchen ist — ≤ 90 Zeichen}}"
+              "{{STRATEGIE 1, nennt eine Seite oder Stelle — ≤ 90 Zeichen}}",
+              "{{STRATEGIE 2 — ≤ 90 Zeichen}}"
             ],
             "satzanfaenge": [
-              "«{{SATZANFANG 1 — mit Guillemets ≤ 60 Zeichen}}»",
-              "«{{SATZANFANG 2 — mit Guillemets ≤ 60 Zeichen; 2 bis 3 Einträge}}»"
+              "«{{SATZANFANG zum Lehrmittel — mit Guillemets ≤ 60 Zeichen}}»",
+              "«{{SATZANFANG zum eigenen Fall — mit Guillemets ≤ 60 Zeichen; 2 bis 3 Einträge}}»"
             ],
-            "produkt": "{{WAS aus dem Raster ins Produkt geht — ≤ 110 Zeichen}}"
+            "produkt": "{{WAS aus c) ins Produkt geht (Schritt 03) — ≤ 110 Zeichen}}"
           },
           "loesung": {
             "kern": "{{KERN der Lösung — ≤ 55 Zeichen}}",
-            "quelle_ref": "{{= raster.knoten_ref}}",
-            "quelle_stand": "{{JJJJ-MM-TT heute}}",
+            "quelle_ref": "{{= knoten_ref}}",
+            "quelle_stand": "{{JJJJ-MM-TT heute, Tag der Prüfung am Kapiteltext}}",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "{{AUSSAGEN mit Seite, eigene Worte; 3 bis 6 Zeilen, alle text zusammen ≤ 900 Zeichen}}",
-                "quelle": "{{Kap. X.Y — ≤ 30 Zeichen}}"
+                "label": "a)",
+                "text": "{{ANTWORT auf a) mit Seite in Klammern, eigene Worte; 3 bis 6 Zeilen, alle text zusammen ≤ 900 Zeichen}}"
               },
               {
-                "label": "Auch gültig",
-                "text": "{{WEITERE AUSSAGEN mit Seite}}",
-                "quelle": "{{Kap. X.Y — ≤ 30 Zeichen}}"
+                "label": "b)",
+                "text": "{{ANTWORT auf b) am Fall der Situation mit Seite; was nicht im Lehrmittel steht, als eigene Beobachtung gekennzeichnet}}"
               },
               {
-                "label": "Begriffe",
-                "text": "{{WELCHE Zuordnungen zu LF1-Begriffen gelten}}"
+                "label": "c) Beispiel",
+                "text": "{{BEISPIEL für c) in ganzen Sätzen, als Beispiel gekennzeichnet}}"
               },
               {
-                "label": "Befund",
-                "text": "{{WAS ein tragfähiger Befund verbindet; was eigene Beobachtung der Lernenden ist}}"
+                "label": "Gut, wenn",
+                "text": "{{WORAN eine tragfähige Antwort c) zu erkennen ist}}"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "{{= raster.beispielzeile[0]}}",
-                "{{= raster.beispielzeile[1]}}",
-                "{{= raster.beispielzeile[2]}}",
-                "{{= raster.beispielzeile[3]}}"
-              ],
-              [
-                "{{FUNDSTELLE}}",
-                "{{KERNAUSSAGE}}",
-                "{{BELEG}}",
-                "{{BEGRIFF aus LF1}}"
-              ],
-              [
-                "{{FUNDSTELLE}}",
-                "{{KERNAUSSAGE}}",
-                "{{BELEG}}",
-                "{{BEGRIFF aus LF1}}"
-              ],
-              [
-                "{{FUNDSTELLE}}",
-                "{{KERNAUSSAGE}}",
-                "{{BELEG}}",
-                "{{BEGRIFF aus LF1}}"
-              ]
-            ],
-            "befund": "{{MÖGLICHER BEFUND in zwei bis drei Sätzen, Ich-Form}}"
+            ]
           }
         },
         {
@@ -613,101 +603,81 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "{{für das Raster zu … (S. 3)}}",
+        "ref": "{{ID der Rezeptionskarte in src/data/methoden/ — = karten.lf3.ref}}",
+        "fuer": "{{für das Lesen des Lehrmittel-Abschnitts (S. 5)}}",
         "beispiel": [
-          "{{NEUTRALES BEISPIEL einer Rasterzeile, Sujet weder aus dem Heft noch aus der Quelle, im Muster der Karte}}"
+          "{{NEUTRALES BEISPIEL im Muster der Karte, Sujet weder aus dem Heft noch aus der Quelle}}"
         ]
       },
-      "scaffold_90": "{{STÜTZE dieser Spur: Beispiel auf S. 6 und die ausgefüllte Beispielzeile im Raster (S. 3)}}"
+      "scaffold_90": "{{STÜTZE dieser Spur: Beispielbild auf S. 8 und die Satzanfänge zu LF3 (S. 5–6)}}",
+      "bruecke": [
+        "«{{SATZANFANG Quelle: Das Lehrmittel sagt (S. …) …}}»",
+        "«{{SATZANFANG eigener Fall}}»",
+        "«{{SATZANFANG Baustein für Schritt 03 — 2 bis 3 Einträge}}»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "{{ID der Rezeptionskarte mit kurz — je Einheit gewählt und im Bericht begründet, nie hko-quelle-raster}}",
+          "fuer": "{{WOFÜR bei LF3}}"
+        },
+        "lf4": {
+          "ref": "{{ID einer Karte mit kurz — Karte bei LF4 (S. 7)}}",
+          "fuer": "{{WOFÜR bei LF4}}"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "{{LF3: Raster zur Quelle auswerten und Befund in zwei bis drei Sätzen festhalten; erst formulieren, wenn die Quelle gelesen ist — ≤ 220 Zeichen}}",
+          "knoten_ref": "Quelle",
+          "text": "{{LF3: Anschluss an LF2 und Auftrag für c), nennt das Medium der Quelle; höchstens zwei Aufträge — ≤ 220 Zeichen}}",
           "liefert": "{{BAUSTEIN des Produkts, in beiden Spuren gleich — 3–7 Wörter, ≤ 50 Zeichen}}",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "{{ID der Quelle mit rolle pflicht}}",
-            "spalten": [
-              "{{SPALTE 1 nach Typ der Quelle — ≤ 18 Zeichen}}",
-              "{{SPALTE 2 nach Typ der Quelle — ≤ 18 Zeichen}}",
-              "{{SPALTE 3 nach Typ der Quelle — ≤ 18 Zeichen}}",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
+          "anlass": "«{{ANLASS: ein Satz der Situation in Ich-Form, an den die Fragen anschliessen}}»",
+          "fragen": [
+            "{{FRAGE a): aus der Quelle beantwortbar — ≤ 220 Zeichen}}",
+            "{{FRAGE b): am eigenen Fall; darf bei «nicht im Artikel» enden und sagt es — ≤ 220 Zeichen}}"
+          ],
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "{{STRATEGIE 1 — ≤ 90 Zeichen}}",
+              "{{STRATEGIE 1, nennt eine Seite oder Stelle — ≤ 90 Zeichen}}",
               "{{STRATEGIE 2 — ≤ 90 Zeichen}}"
             ],
             "satzanfaenge": [
-              "«{{SATZANFANG 1 — mit Guillemets ≤ 60 Zeichen}}»",
-              "«{{SATZANFANG 2 — mit Guillemets ≤ 60 Zeichen; 2 bis 3 Einträge}}»"
+              "«{{SATZANFANG zum Quelle — mit Guillemets ≤ 60 Zeichen}}»",
+              "«{{SATZANFANG zum eigenen Fall — mit Guillemets ≤ 60 Zeichen; 2 bis 3 Einträge}}»"
             ],
-            "produkt": "{{WAS aus dem Raster ins Produkt geht — ≤ 110 Zeichen}}"
+            "produkt": "{{WAS aus c) ins Produkt geht (Schritt 03) — ≤ 110 Zeichen}}"
           },
           "loesung": {
             "kern": "{{KERN der Lösung — ≤ 55 Zeichen}}",
-            "quelle_ref": "{{= raster.quelle_ref}}",
+            "quelle_ref": "{{ID der Quelle mit rolle pflicht}}",
             "quelle_stand": "{{JJJJ-MM-TT heute}}",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "{{AUSSAGEN mit Fundstelle im Ausschnitt, eigene Worte; 3 bis 6 Zeilen, alle text zusammen ≤ 900 Zeichen}}",
-                "quelle": "{{Quelle, Abs. n–m oder Zeitmarke — ≤ 30 Zeichen}}"
+                "label": "a)",
+                "text": "{{ANTWORT auf a) mit Absatz oder Zeitmarke in Klammern, eigene Worte; 3 bis 6 Zeilen, alle text zusammen ≤ 900 Zeichen}}"
               },
               {
-                "label": "Auch gültig",
-                "text": "{{WEITERE AUSSAGEN mit Fundstelle}}",
-                "quelle": "{{Quelle, Fundstelle — ≤ 30 Zeichen}}"
+                "label": "b)",
+                "text": "{{ANTWORT auf b) am Fall der Situation mit Absatz oder Zeitmarke; was nicht in der Quelle steht, als eigene Beobachtung gekennzeichnet}}"
               },
               {
-                "label": "Begriffe",
-                "text": "{{WELCHE Zuordnungen zu LF1-Begriffen gelten}}"
+                "label": "c) Beispiel",
+                "text": "{{BEISPIEL für c) in ganzen Sätzen, als Beispiel gekennzeichnet}}"
               },
               {
-                "label": "Befund",
-                "text": "{{WAS ein tragfähiger Befund verbindet; was eigene Beobachtung der Lernenden ist}}"
+                "label": "Gut, wenn",
+                "text": "{{WORAN eine tragfähige Antwort c) zu erkennen ist}}"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "{{AUSSAGEN mit Fundstelle aus der Ersatzquelle; Zeile entfällt, wenn die Karte kein ersatz_ref hat}}",
-                "quelle": "{{Ersatzquelle, Fundstelle — ≤ 30 Zeichen}}"
+                "text": "{{AUSSAGEN mit Fundstelle aus der Ersatzquelle; Zeile entfällt, wenn die Karte kein ersatz_ref hat}}"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "{{FUNDSTELLE}}",
-                "{{ZELLE Spalte 2}}",
-                "{{ZELLE Spalte 3}}",
-                "{{BEGRIFF aus LF1}}"
-              ],
-              [
-                "{{FUNDSTELLE}}",
-                "{{ZELLE Spalte 2}}",
-                "{{ZELLE Spalte 3}}",
-                "{{BEGRIFF aus LF1}}"
-              ],
-              [
-                "{{FUNDSTELLE}}",
-                "{{ZELLE Spalte 2}}",
-                "{{ZELLE Spalte 3}}",
-                "{{BEGRIFF aus LF1}}"
-              ],
-              [
-                "{{FUNDSTELLE}}",
-                "{{ZELLE Spalte 2}}",
-                "{{ZELLE Spalte 3}}",
-                "{{BEGRIFF aus LF1}}"
-              ]
-            ],
-            "befund": "{{MÖGLICHER BEFUND in zwei bis drei Sätzen, Ich-Form}}"
+            ]
           }
         },
         {
@@ -753,16 +723,7 @@
           "fuer_leitfrage": [
             "{{ZAHLEN: 3 und 4, wenn LF4 die Quelle einbezieht — sonst nur 3}}"
           ],
-          "auftrag": "{{LESE-, SEH- oder HÖRAUFTRAG zur Quelle, nennt sie Quelle, nie Pflichtquelle — ≤ 220 Zeichen}}",
-          "raster": {
-            "spalten": [
-              "{{= leitfragen[LF3].raster.spalten[0]}}",
-              "{{= leitfragen[LF3].raster.spalten[1]}}",
-              "{{= leitfragen[LF3].raster.spalten[2]}}",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "{{LESE-, SEH- oder HÖRAUFTRAG zur Quelle (QR-Seite), verlangt a) und b), nennt sie Quelle, nie Pflichtquelle — ≤ 220 Zeichen}}"
         },
         {
           "ref": "{{ID der Quellenkarte: q-<n><a|b>-vertiefung-1}}",
@@ -782,13 +743,34 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "{{ID der Rezeptionskarte in src/data/methoden/, passend zum Typ der Quelle}}",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "{{ID der Rezeptionskarte in src/data/methoden/ — = karten.lf3.ref}}",
+        "fuer": "{{für das Lesen der Quelle (S. 5)}}",
         "beispiel": [
-          "{{NEUTRALES BEISPIEL einer Rasterzeile, Sujet weder aus dem Heft noch aus der Quelle, im Muster der Karte}}"
+          "{{NEUTRALES BEISPIEL im Muster der Karte, Sujet weder aus dem Heft noch aus der Quelle}}"
         ]
       },
-      "scaffold_90": "{{STÜTZE dieser Spur: Beispiel auf S. 6 und eine gemeinsam erarbeitete erste Rasterzeile}}"
+      "scaffold_90": "{{STÜTZE dieser Spur: Beispielbild auf S. 8 und die Satzanfänge zu LF3 (S. 5–6)}}",
+      "woerter_quelle": [
+        {
+          "wort": "{{SCHWERES WORT der Quelle — 3 bis 4 Einträge}}",
+          "erklaerung": "{{ERKLÄRUNG in einfachen Worten}}"
+        }
+      ],
+      "bruecke": [
+        "«{{SATZANFANG Quelle: Die Quelle sagt …}}»",
+        "«{{SATZANFANG eigener Fall}}»",
+        "«{{SATZANFANG Baustein für Schritt 03 — 2 bis 3 Einträge}}»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "{{ID der Rezeptionskarte mit kurz — je Einheit gewählt und im Bericht begründet}}",
+          "fuer": "{{WOFÜR bei LF3}}"
+        },
+        "lf4": {
+          "ref": "{{ID einer Karte mit kurz — Karte bei LF4 (S. 7)}}",
+          "fuer": "{{WOFÜR bei LF4}}"
+        }
+      }
     }
   }
 }

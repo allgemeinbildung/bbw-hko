@@ -25,19 +25,20 @@ der Ablauf darum herum.
 | P-1a | `docs/cloud-run/prompts/sofort/1a-abschluss-5.2.1.md` |
 | B `<lauf>` §n | `docs/cloud-run/laeufe/<lauf>/BERICHT.md`, N = `NACHTRAG.md` |
 
-## 1. Start — drei Wege, ein Ablauf
+## 1. Start — vier Wege, ein Ablauf
 
 | Start | Auslöser | Beginnt bei | Besonderes |
 |---|---|---|---|
 | **Einzelstart** | ein Satz im Gespräch: «Erzeuge mit der Skill die Einheit aus Bauplan `<ordner>`» — oder Lehrgang und Kompetenz ohne Bauplan | mit freigegebenem Bauplan: Abschnitt 3. Ohne: Phasen 0, 1, Q und der eine Stopp (`SKILL.md` §3), danach Abschnitt 3 | am Schluss Dev-Server und der Stopp vor der Freigabe (Abschnitt 9) |
 | **Schleife** | `docs/cloud-run/prompts/alle-bauplaene-seriell.md` (`/loop` oder `/goal`) | der Prompt bestimmt den nächsten Bauplan; dann Abschnitt 3 | genau eine Einheit je Durchgang; kein Dev-Server, kein Warten auf Pietro |
+| **Umbau auf Heft 12** | der Aufruf nennt einen vorhandenen EFZ-Ordner, der auf 12 Seiten umgestellt werden soll (8→12 oder Altbestand→12) | `references/umbau.md` — Weg 1 (v4.2-Bestand) beginnt beim Bestand und baut nur die betroffenen Felder um, Weg 2 (3er-Set und ältere) ist ein Neubau über den normalen Lauf | ein Worker schreibt nur `src/data/einheiten/<ordner>/`; Karten und Kartei nur der Orchestrator; Status bleibt, wie er ist |
 | **Abschluss** | der Aufruf nennt einen **vorhandenen** Ordner unter `src/data/einheiten/`, der noch `"entwurf"` trägt («bring `<ordner>` bis zur Freigabe») | Bestand aufnehmen: jede Datei gegen den Bauplan lesen, Fehlendes nachziehen (Executor je Datei); dann Abschnitt 4 ab Schritt 6 | nie von sich aus — nur, wenn der Aufruf den Ordner nennt |
 
 [Einzelstart, Schleife: P-einzel, P-loop. Abschluss: E32, P-abschluss, P-1a;
 Rb §1 Schritt 9 und §3 Nr. 1 — die Schleife überspringt einen Ordner ohne
 Commit für immer, darum der eigene Start.]
 
-Alle drei Wege durchlaufen dieselben Schritte aus Abschnitt 4 mit denselben
+Alle vier Wege durchlaufen dieselben Schritte aus Abschnitt 4 mit denselben
 Rollen. Ein Lauf ohne Messung in der Schreibphase, ohne die drei Audits
 (Lösungs-Audit, Fakten-Audit, Lösbarkeitsprobe — `references/audits.md`) oder
 ohne Phase 10 ist kein gültiger Lauf, gleich wie er gestartet wurde. [Rb §3
@@ -137,12 +138,12 @@ Durchgang des Tors: Auftrag 10, Stufe C; E38]
 | # | Schritt | Wer | Reference |
 |---|---|---|---|
 | 1 | Vorprüfung | Orchestrator | Abschnitt 3 |
-| 2 | `prinzip.json`, dann `kn.json`; prüfen. Verlangt Bauplan §9 eine neue Methodenkarte: jetzt anlegen, bevor ein Executor startet | Orchestrator | `phase-2-3-prinzip-kn.md`, `phase-4-heft-kern.md` §8 |
+| 2 | `prinzip.json`, dann `kn.json`; prüfen — im Heft 12 auch gegen die Tabelle «KN-Anforderung → Ort in A/B» (`phase-2-3-prinzip-kn.md` §3.7 Nr. 14). Fehlt die Tabelle im Bauplan (freigegeben vor dem 02.12.2026), legt der Orchestrator sie jetzt aus `kn.json` an, gibt jede Zeile als Auftrag an Executor A bzw. B weiter und nennt das im Bericht. Verlangt Bauplan §9 eine neue Methodenkarte oder eine Kurzform `kurz`: jetzt anlegen, bevor ein Executor startet | Orchestrator | `phase-2-3-prinzip-kn.md`, `phase-4-heft-kern.md` §8 |
 | 3 | `npm run build:einheiten-index` — einmal, damit die Executor exportieren können | Orchestrator | Abschnitt 6 |
 | 4 | Heft A und Heft B — Phasen 4, 5, 6 je Heft, **mit eigener Messung vor der Abgabe**; jeder Executor gibt mit dem Heft `fall.<A\|B>.json` ab | Executor A ∥ Executor B | `phase-4-…`, `phase-5-…`, `phase-6-…`, Abschnitt 6, `belege.md` §6 |
 | 5 | `set.json` (mit `fall.auftrag.json`), danach `begleiter.md` (der Executor Begleiter füllt am Schluss einmal die Marker) | Executor Set → Executor Begleiter | `phase-7-set.md`, `phase-8-begleiter.md` |
 | 6 | **Tor, erster Durchgang:** Teildateien zusammenführen (`fall.json`), `check-all <ordner> --vor-audit`, Export und Messung aller Dokumente, dazu einmal `check-all` über die drei Bestandseinheiten. Grün heisst hier: letzte Zeile «VOR AUDIT — keine Fehler …», Exit 0 — `belege.json` und `fakten.json` stehen noch aus, sonst ist nichts offen. Höchstens drei Reparaturrunden — eine Runde umfasst `check-all` **und** Messung | Orchestrator | `phase-9-tor.md` §1–§2 |
-| 7 | Gegenleser und Audits, **gleichzeitig**: je Heft und Spur ein/e Lernende/r, ein Bogen-Leser, ein Sweep · je Heft und Spur und für den Auftrag ein Lösungs-Audit · ein Fakten-Audit. Die Pakete baut der Orchestrator vorher | Gegenleser, Lösungs-Audit, Fakten-Audit | `gegenleser.md`, `audits.md` §2–§3 |
+| 7 | Gegenleser und Audits, **gleichzeitig**: je Heft und Spur ein/e Lernende/r, ein Bogen-Leser, ein Sweep, im Heft 12 ein Kohärenz-Leser mit den festen Fragen R-KN1, R-KN2, R-INT, R-SPF (`gegenleser.md` §4.5) · je Heft und Spur und für den Auftrag ein Lösungs-Audit · ein Fakten-Audit. Die Pakete baut der Orchestrator vorher | Gegenleser, Lösungs-Audit, Fakten-Audit | `gegenleser.md`, `audits.md` §2–§3 |
 | 7a | Lösbarkeitsprobe, sobald das Produkt eines Lernenden-Gegenlesers vorliegt — je Produkt eine, gleichzeitig | Lösbarkeitsprobe | `audits.md` §4 |
 | 8 | Teildateien zusammenführen. Jeden Befund am Dokument nachprüfen — die der Gegenleser, jedes Urteil der Audits, das nicht «stimmt» bzw. «belegt» heisst, jeden Befund der Probe → genaue Aufträge → Korrekturen → Marker-Skript neu → Tor neu → geänderte Seiten noch einmal lesen, **geänderte Lösungsfelder und Aussagen neu auditieren** (Abschnitt 4.1); höchstens drei Runden. Wer korrigiert: am Heft der Executor A bzw. B, an `set.json` und `begleiter.md` der Executor der Datei, an `prinzip.json`, `kn.json` und an einer in diesem Lauf neu angelegten Methodenkarte der Orchestrator | Orchestrator, Executor der Datei | `gegenleser.md` §2, §5; `audits.md` §2.4–§2.5, §3.3, §4.3 |
 | 9 | **Phase 10, Schritte 1–6:** offene Befunde, Stand des Fakten-Audits, Zahlen, erneutes Lesen und erneutes Audit nach der letzten Änderung, **Tor, zweiter Durchgang** (`check-all <ordner>` **ohne** `--vor-audit`: GRUEN — mit Belegen, Fakten und Probe) und Messung, Gegenhör-Liste; für jeden Punkt mit Kürzel S oder R die Suche nach derselben Stelle (`phase-9-tor.md` §5) | Orchestrator, Audits, Gegenleser | `phase-10-abschluss.md` |
@@ -212,7 +213,10 @@ Build laufen nur bei dir»; P-loop §3]
 
 **Nie:** zwei Einheiten gleichzeitig in einer Session; eine zweite Session im
 selben Arbeitsbaum; `git worktree` (das Lehrmittel ist gitignored und fehlt
-dort); `npm ci`; Branchwechsel. [P-einzel, P-loop; Rb §5.5]
+dort); `npm ci`; Branchwechsel. **Ausnahme Umbau auf Heft 12** (`docs/heft-12/PROJEKT.md`
+§4, §4a): Worker arbeiten je in einem eigenen Worktree unter `D:\OS-wt`; jedes
+Prüfskript läuft dort mit `LEHRMITTEL=<Pfad zu material/_lehrmittel>` des
+Haupt-Repos — ohne diese Variable ist jede Lehrmittel-Prüfung «nicht geprüft». [P-einzel, P-loop; Rb §5.5]
 
 Bricht ein Executor ohne Fortschritt ab (in den Läufen nach rund zehn Minuten,
 meist beim Kürzen von Seite 6): mit kleinen, einzelnen Änderungsaufträgen
@@ -242,21 +246,24 @@ node scripts/messen-v42.mjs <eigener-temp-ordner>
   (`heft-<a|b>-<spur>.html`) und des eigenen Dokuments «Lösungen»
   (`loesungen-<a|b>-<spur>.html`). Im Dokument «Lösungen» steht LF3 auf S. 2,
   LF4 und die Vertiefungen auf S. 3 — ein Überlauf auf «Lösungen S. 3» wird an
-  `erwartungshorizont` bzw. `erwartung` behoben, nicht an LF3.
+  `erwartungshorizont` bzw. `erwartung` behoben, nicht an LF3. Im Heft 12
+  prüft `messen-v42` auch die Seitenzahl: 12 je Heft und Spur.
   [B `2026-10-03-221` §13 Nr. 1]
-- **Seite 8 des Hefts und der Auftragsbogen zählen noch nicht:** Ohne
-  `set.json` zeichnet der Renderer S. 8 ohne Glossar. Beides misst der
+- **Die Netz-Seite des Hefts (Heft 12: S. 11; Bestand: S. 8) und der
+  Auftragsbogen zählen noch nicht:** Ohne `set.json` zeichnet der Renderer
+  das Netz ohne Glossar. Beides misst der
   Orchestrator im Tor. [B `2026-10-05-241` §10]
 - Ein Überlauf wird **im Feld der gemeldeten Seite** behoben, auch wenn das
   Zeichenbudget eingehalten ist (`phase-9-tor.md` §1). Seit E38 (Stufe B)
   führt `check-v42` gemessene Budgets für `erwartung` der Vertiefungen, die
-  Lösungsseiten 3 und 4, die Kartentexte auf S. 6, die Stufentexte und die
+  Lösungsseiten 3 und 4, die Kartentexte (Bestand: S. 6; Heft 12: Kurzform ≤ 50 Wörter, `ERR_V42_KARTE_KURZ`), die Stufentexte und die
   Zahlentabelle des Auftrags; sie sind eine notwendige Grenze, keine
   hinreichende. Kein Budget kennt das Skript für `loesungsbild.hinweis` und
   für Tabellenzellen ausser der ersten Spalte — dort, und überall im Zweifel,
   entscheidet die Messung. [Rb §4; B `2026-10-03-221` §13 Nr. 2,
   B `2026-10-04-421` §10; E38 Stufe B]
-- Hingenommen ist ein Überlauf bis 2 px auf Seite 6; er wird nur gemeldet.
+- Hingenommen ist ein Überlauf bis 2 px auf der Seite mit dem Beispielbild
+  (Heft 12: S. 8; Bestand: S. 6); er wird nur gemeldet.
   [E28 Nr. 2, P-einzel]
 - Meldet ein Skript kurz einen JSON-Fehler in der Datei des **anderen**
   Executors, läuft es nochmals. [P-loop §3]

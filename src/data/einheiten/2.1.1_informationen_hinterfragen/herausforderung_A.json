@@ -1,6 +1,7 @@
 {
   "id": "2.1.1_informationen_hinterfragen_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "2.1",
   "modul_titel": "Meinungen bilden und mitgestalten — Informationen hinterfragen",
   "lehrgang": "EFZ_4J",
@@ -71,7 +72,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Eigenes Interesse vs. Anliegen der anderen Betroffenen",
-    "hint": "Wer einen Vorteil für die eigene Gruppe sucht, kann trotzdem gute Gründe haben. Andere Betroffene zahlen vielleicht den Preis. Wen denken Sie mit?"
+    "hint": "Hinter jeder Aussage steht eine Absicht. Auch wer für die eigene Gruppe spricht, kann gute Gründe haben. Wer zahlt den Preis?"
   },
   "quellen_anker": [
     {
@@ -195,45 +196,51 @@
   "handlungsprodukt": {
     "format": "Kommentierte Übersicht der Beteiligten (Interessen-Übersicht), eine Seite",
     "titel": "Meine Interessen-Übersicht",
-    "format_detail": "Eine Seite, auf der Sie drei bis vier Beteiligte aus der Quelle ordnen: je die Aussage in Stichworten, das Interesse, den Wert dahinter und den Beleg. Sie markieren den Zielkonflikt und halten in zwei Sätzen «Mein Standort» fest. Schreiben Sie so, dass eine Person, die den Beitrag nicht gehört hat, versteht, wer was will und für wen.",
+    "format_detail": "Eine Seite, auf der Sie drei bis vier Beteiligte aus der Quelle ordnen: je die Aussage in Stichworten, das Interesse, den Wert dahinter und den Beleg. Sie markieren den Zielkonflikt, halten in zwei Sätzen «Mein Standort» fest und vertreten ihn zu zweit gegen Rückfragen.",
     "beschreibung": "Ich ordne, wer im Beitrag was sagt und welches Interesse und welcher Wert dahinter steht, markiere den Zielkonflikt und halte meinen eigenen Standort fest.",
     "schritte": [
       {
         "label": "01 Interessengruppen klären",
-        "hint": "Notieren Sie oben auf S. 7 die Begriffe aus LF1 (Partei, Verband, NGO) – und welche Art von Beteiligten im Beitrag nicht zu Wort kommt."
+        "hint": "Notieren Sie oben auf der Arbeitsfläche die Begriffe aus LF1 – und welche Art von Beteiligten im Beitrag nicht zu Wort kommt.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Grundhaltungen zuordnen",
-        "hint": "Tragen Sie auf S. 7 die zwei Stimmen der Situation ein (sie zählen zu den 3–4 Beteiligten), je mit der Grundhaltung aus LF2, an LF3 geprüft."
+        "hint": "Tragen Sie die zwei Stimmen der Situation ein (sie zählen zu den 3–4 Beteiligten), je mit der Grundhaltung aus LF2, an LF3 geprüft.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Beteiligte übernehmen",
-        "hint": "Ergänzen Sie aus dem Raster von LF3 bis auf 3–4 Beteiligte (auch Betroffene, über die nur gesprochen wird): Aussage, Interesse, Wert, Beleg."
+        "hint": "Ergänzen Sie aus LF3 b) und c) auf 3–4 Beteiligte. Wer nicht selbst spricht: Interesse folgern, Wert «nicht genannt».",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Standort festlegen",
-        "hint": "Schreiben Sie den Zielkonflikt als Zeile «… vs. …», markieren Sie ihn und setzen Sie Ihren Standort aus LF4 in zwei Sätzen darunter."
+        "hint": "Schreiben Sie den Zielkonflikt als Zeile «… vs. …», markieren Sie ihn und setzen Sie Ihren Standort aus LF4 in zwei Sätzen darunter.",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "05 Prüfen",
-        "hint": "Schätzen Sie sich mit den zwei Feedback-Kriterien ein. Fehlt bei einer Person Wert oder Beleg, ergänzen Sie ihn."
+        "label": "05 Im Gespräch vertreten",
+        "hint": "Zu zweit: Das Gegenüber fragt zweimal nach («Woran hörst du das?», «Wer zahlt?»), bringt den Einwand aus LF4 und notiert, was überzeugte.",
+        "fundstelle": "S. 7"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Interessen-Übersicht (1 Seite): 3–4 Beteiligte mit Interesse, Wert und Beleg",
-      "Zielkonflikt markiert und 2 Sätze «Mein Standort»"
+      "Interessen-Übersicht (1 Seite): 3–4 Beteiligte, bei mind. 2 mit Wert und Beleg",
+      "Zielkonflikt markiert und 2 Sätze «Mein Standort»",
+      "Gesprächsnotiz (Rückseite der Übersicht): 2 Rückfragen, Einwand, Antworten"
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Sollen Läden am Sonntag öffnen dürfen?",
       "legende": [
         {
-          "key": "interesse",
-          "text": "Interesse"
+          "key": "organisiert",
+          "text": "für eine Organisation"
         },
         {
-          "key": "wert",
-          "text": "Wert dahinter"
+          "key": "betroffen",
+          "text": "betroffen, ohne Organisation"
         },
         {
           "key": "konflikt",
@@ -242,41 +249,46 @@
       ],
       "bloecke": [
         {
-          "titel": "Wer spricht, was will er?",
-          "eintraege": [
-            {
-              "marke": "interesse",
-              "text": "Gewerbeverband (Verband): sonst kauft man online → will mehr Umsatz",
-              "notiz": "Beleg: 00:40"
-            },
-            {
-              "marke": "interesse",
-              "text": "Gewerkschaft (Verband): freier Sonntag für alle → will Arbeitszeit schützen",
-              "notiz": "Beleg: 01:15"
-            },
-            {
-              "marke": "interesse",
-              "text": "Verkäuferin (betroffen, ohne Organisation): will freie Tage planen",
-              "notiz": "Beleg: 02:40"
-            }
-          ]
-        },
-        {
-          "titel": "Wert dahinter",
-          "eintraege": [
-            {
-              "marke": "wert",
-              "text": "Gewerbeverband → Freiheit des Markts"
-            },
-            {
-              "marke": "wert",
-              "text": "Gewerkschaft → Schutz der Angestellten"
-            },
-            {
-              "marke": "wert",
-              "text": "Verkäuferin → Zeit für Familie und Erholung"
-            }
-          ]
+          "titel": "Wer will was, mit welchem Wert?",
+          "netz": {
+            "zentrum": "Läden am Sonntag offen?",
+            "gruppen": [
+              {
+                "key": "pro",
+                "text": "dafür"
+              },
+              {
+                "key": "kontra",
+                "text": "dagegen"
+              }
+            ],
+            "knoten": [
+              {
+                "gruppe": "pro",
+                "marke": "organisiert",
+                "text": "Gewerbeverband: will mehr Umsatz (00:40)",
+                "kante": "Wert: Freiheit des Markts"
+              },
+              {
+                "gruppe": "pro",
+                "marke": "betroffen",
+                "text": "Pendlerin: will nach der Arbeit einkaufen (01:50)",
+                "kante": "Wert: freie Zeiteinteilung"
+              },
+              {
+                "gruppe": "kontra",
+                "marke": "organisiert",
+                "text": "Gewerkschaft: will Arbeitszeit schützen (01:15)",
+                "kante": "Wert: Schutz der Angestellten"
+              },
+              {
+                "gruppe": "kontra",
+                "marke": "betroffen",
+                "text": "Verkäuferin: will freie Tage planen (02:40)",
+                "kante": "Wert: Zeit für Familie"
+              }
+            ]
+          }
         },
         {
           "titel": "Zielkonflikt und Standort",
@@ -289,7 +301,7 @@
               "text": "Mein Standort: wenige offene Sonntage im Jahr, nicht jeden."
             },
             {
-              "text": "Zur Gewerkschaft: Mit Zuschlag und freiwilliger Arbeit trägt das Personal nicht alles."
+              "text": "Rückfrage: «Wer trägt den Preis?» – Das Personal, darum Zuschlag und freiwillige Arbeit."
             }
           ]
         }
@@ -300,12 +312,12 @@
       "hinweis": "Eine mögliche Übersicht, keine Vorlage: Der Standort darf ebenso auf der Seite der Mitte liegen (siehe LF4). Erst zeigen, wenn die eigene Übersicht steht. Die Zeitmarken sind aus dem Transkript berechnet; die Werte der zwei betroffenen Gruppen nennt der Beitrag nicht.",
       "legende": [
         {
-          "key": "interesse",
-          "text": "Interesse"
+          "key": "organisiert",
+          "text": "für eine Organisation"
         },
         {
-          "key": "wert",
-          "text": "Wert dahinter"
+          "key": "betroffen",
+          "text": "betroffen, ohne Organisation"
         },
         {
           "key": "konflikt",
@@ -317,22 +329,22 @@
           "titel": "Wer spricht, was will er?",
           "eintraege": [
             {
-              "marke": "interesse",
-              "text": "Fraktionschefin Mitte (Partei): Ehe soll Wirtschaftsgemeinschaft bleiben → will den Systemwechsel verhindern",
+              "marke": "organisiert",
+              "text": "Fraktionschefin Mitte (Partei, eher konservativ): Ehe soll Wirtschaftsgemeinschaft bleiben → will den Systemwechsel verhindern",
               "notiz": "Beleg: 00:27, 00:49"
             },
             {
-              "marke": "interesse",
-              "text": "Nationalrätin GLP (Partei): Ehe ist nicht gefährdet → will den Wechsel zur Individualbesteuerung",
+              "marke": "organisiert",
+              "text": "Nationalrätin GLP (Partei, eher liberal): Ehe ist nicht gefährdet → will den Wechsel zur Individualbesteuerung",
               "notiz": "Beleg: 00:27, 01:10"
             },
             {
-              "marke": "interesse",
+              "marke": "betroffen",
               "text": "Ehepaare mit zwei ähnlichen Einkommen (betroffen, ohne Organisation) → dürften eher weniger zahlen",
               "notiz": "Beleg: 01:26"
             },
             {
-              "marke": "interesse",
+              "marke": "betroffen",
               "text": "Ehepaare mit einem Einkommen (betroffen, ohne Organisation) → dürften eher mehr zahlen",
               "notiz": "Beleg: 01:26"
             }
@@ -342,17 +354,18 @@
           "titel": "Wert dahinter",
           "eintraege": [
             {
-              "marke": "wert",
+              "marke": "organisiert",
               "text": "Mitte → Ehe als Wirtschaftsgemeinschaft; Steuern sollen kein Lebensmodell vorgeben",
               "notiz": "Beleg: 00:49, 02:07"
             },
             {
-              "marke": "wert",
+              "marke": "organisiert",
               "text": "GLP → wirtschaftliche Eigenständigkeit der Frauen",
               "notiz": "Beleg: 03:15"
             },
             {
-              "text": "Betroffene Paare → kommen nicht selbst zu Wort; ihre Werte nennt der Beitrag nicht"
+              "text": "Betroffene Paare → Wert: «nicht genannt» (sie kommen im Beitrag nicht selbst zu Wort)",
+              "marke": "betroffen"
             }
           ]
         },
@@ -368,6 +381,9 @@
             },
             {
               "text": "Zum Einwand der Mitte: Paare mit einem Einkommen zahlen eher mehr. Ich nehme das in Kauf: Beide wählen, wie viel sie arbeiten."
+            },
+            {
+              "text": "Rückfrage der Mutter: «Woran hörst du das?» – An 03:15: Die GLP-Nationalrätin nennt die Eigenständigkeit der Frauen."
             }
           ]
         }
@@ -384,7 +400,7 @@
         "Fachbegriffe sind korrekt und passend zur Situation verwendet.",
         "Fachbegriffe sind genau unterschieden und eigenständig auf die Situation bezogen."
       ],
-      "indikator_produkt": "Jede Person richtig eingeordnet: Partei, Verband, NGO oder Betroffene ohne Organisation."
+      "indikator_produkt": "Fachbegriffe stimmen: Partei, Verband, NGO oder betroffen. Übrige: Vorgriff auf den KN."
     },
     {
       "kn_kriterium": "Politisches Prinzip",
@@ -395,12 +411,12 @@
         "Interessen und Werte hinter den Aussagen sind korrekt erkannt und belegt.",
         "Das Prinzip ist übertragen: Absender, Interesse und Machart einer neuen Aussage sind eingeordnet."
       ],
-      "indikator_produkt": "Zu jeder Person stehen Interesse und Wert, je mit Beleg aus der Quelle."
+      "indikator_produkt": "Wert und Beleg bei mind. zwei Personen. Machart: Vorgriff auf den KN."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel der Übersicht an einem anderen Fall (S. 6) und eine gemeinsam erarbeitete erste Rasterzeile.",
-    "scaffold_100": "Ordnen Sie eine weitere Stimme ein, etwa die Kantone aus der Vertiefung (S. 4), und zeigen Sie, wie sie den Zielkonflikt verschiebt."
+    "scaffold_90": "Beispiel der Übersicht an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+    "scaffold_100": "Ordnen Sie eine weitere Stimme ein, etwa die Kantone aus der Vertiefung, und zeigen Sie, wie sie den Zielkonflikt verschiebt."
   },
   "methoden": [
     {
@@ -421,7 +437,7 @@
     {
       "ref": "lm-19-2-vier-ohren",
       "fuer": "für das Zuhören: was eine Person über sich und ihr Ziel verrät",
-      "tun": "Achten Sie neben der Sache darauf, was die Person über sich sagt und was sie von Ihnen will. Das gehört in die Spalte «Absicht»."
+      "tun": "Achten Sie neben der Sache darauf, was die Person über sich sagt und was sie erreichen will. Das ist ihr Interesse."
     },
     {
       "ref": "lm-17-3-3b-schema",
@@ -549,17 +565,17 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster zur Quelle mit vier Zeilen und Beleg",
-        "Jede Zeile hat einen Begriff (LF1, LF2 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): in ganzen Sätzen"
       ]
     },
     {
       "produkt": "Interessen-Übersicht",
       "vollstaendig_wenn": [
-        "3–4 Beteiligte mit Interesse, Wert und Beleg",
-        "Zielkonflikt markiert",
-        "2 Sätze «Mein Standort»"
+        "3–4 Beteiligte, bei mind. 2 mit Wert und Beleg",
+        "Zielkonflikt markiert, 2 Sätze «Mein Standort»",
+        "Gespräch geführt, Rückfragen beantwortet"
       ]
     },
     {
@@ -580,12 +596,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4, Übersicht beginnen",
+      "text": "LF3 mit der Quelle, LF4",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Übersicht fertigstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "text": "Übersicht erstellen, Gespräch zu zweit, Feedback-Kriterien, Abschluss",
       "aktiv": false
     }
   ],
@@ -597,16 +613,16 @@
     "kernkonzept": "Interessen und Werte hinter gehörten Aussagen identifizieren und belegen",
     "lehrmittel_anker": "Kap. 6.6 S. 172-173 (Interessenkonflikt, Parteien, politische Grundhaltungen, Grenzen des Schemas); Kap. 6.6 S. 177-179 (Verbände, Gewerkschaften, NGO, Lobby).",
     "kn_aktivierung": "Im KN ordnet die Lernende die zwei Stimmen aus ihrem Lehrbetrieb nach Interesse und Wert ein und belegt beides an deren Worten.",
-    "transfer_check": "Kann die Lernende zu einer neuen gehörten Aussage Absender, Interesse und Wert benennen und mit einem Beleg zeigen?"
+    "transfer_check": "Kann die Lernende zu einer neuen gehörten Aussage Absender, Interesse und Wert benennen, mit einem Beleg zeigen und auf Rückfragen dazu antworten?"
   },
   "sk_anker": [
     {
       "sk": 7,
-      "wo": "leitfragen[2] + Spalte «Absicht» — nachvollziehen, welchen Standpunkt jede Person im Beitrag vertritt"
+      "wo": "leitfragen[2] — in LF3 nachvollziehen, welchen Standpunkt jede Person im Beitrag vertritt"
     },
     {
       "sk": 6,
-      "wo": "leitfragen[3] — den eigenen Standort gegen den stärksten Einwand der Gegenseite begründen"
+      "wo": "leitfragen[3] + Schritt 05 — den eigenen Standort gegen den stärksten Einwand begründen und im Gespräch auf Rückfragen antworten"
     },
     {
       "sk": 5,
@@ -619,31 +635,21 @@
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Wer vertritt in der Quelle welches Interesse – und an welcher Aussage hören Sie es? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "knoten_ref": "Quelle",
+          "text": "Wählen Sie zwei Personen aus dem Beitrag. Schreiben Sie je einen Satz: Was will die Person erreichen, welcher Wert steht dahinter, und an welcher Stelle hören Sie es (Zeitmarke)?",
           "liefert": "Aussage, Interesse und Beleg je Person",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-211a-pflicht",
-            "spalten": [
-              "Wer spricht",
-              "Kernaussage",
-              "Absicht",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Vorab: Heiratsstrafe = Ehepaare mit zwei Einkommen zahlen mehr Steuern als Unverheiratete.",
-              "Paare mit nur einem Einkommen fahren heute besser. Erst Raster füllen, dann Befund."
+              "Vorab: Heute zahlen Ehepaare mit zwei Einkommen oft mehr Steuern als Unverheiratete.",
+              "Erst beim ersten Hören die Personen notieren, beim zweiten die Zeitmarken."
             ],
             "satzanfaenge": [
-              "«In der Quelle will … erreichen, dass …»",
+              "«Im Beitrag will … erreichen, dass …»",
               "«Meine Vermutung aus LF2 trifft (nicht) zu, denn …»"
             ],
-            "produkt": "Rasterzeilen werden Beteiligte der Übersicht – auch solche, über die nur gesprochen wird. Beleg: Zeitmarke."
+            "produkt": "Die zwei Personen werden Beteiligte der Übersicht (Schritte 02 und 03); der Beleg ist die Zeitmarke."
           },
           "loesung": {
             "kern": "Zwei Parteistimmen, zwei betroffene Gruppen",
@@ -651,57 +657,39 @@
             "quelle_stand": "2026-10-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Redaktor: vier Parteien dafür, zwei dagegen (00:27) · Mitte: Ehe bleibt Wirtschaftsgemeinschaft (00:49) · GLP: Ehe nicht gefährdet, fast alle Länder Europas gewechselt (01:10) · Mitte: Steuern sollen kein Lebensmodell vorgeben (02:07).",
-                "quelle": "Quelle, 00:27–02:07"
+                "label": "a)",
+                "text": "Redaktor: vier Parteien dafür, zwei dagegen (00:27) · Mitte: Ehe bleibt Wirtschaftsgemeinschaft, will den Wechsel verhindern (00:49), Steuern sollen kein Lebensmodell vorgeben (02:07) · GLP: Ehe nicht gefährdet (01:10), Eigenständigkeit der Frauen (03:15).",
+                "quelle": "Quelle, 00:27–03:15"
               },
               {
-                "label": "Auch gültig",
-                "text": "Paare mit zwei ähnlichen Einkommen zahlen eher weniger, mit einem eher mehr (01:26) · Mitte wirbt für eigene Initiative (02:30) · GLP: Eigenständigkeit der Frauen (03:15).",
-                "quelle": "Quelle, 01:26, 02:30, 03:15"
+                "label": "b)",
+                "text": "Paare mit zwei ähnlichen Einkommen zahlen eher weniger, mit einem eher mehr (01:26). Was die Schwester und ihr Partner verdienen, sagt der Beitrag nicht.",
+                "quelle": "Quelle, 01:26"
               },
               {
-                "label": "Begriffe",
-                "text": "Partei (Kap. 6.6, S. 172). Grundhaltung ist Deutung (LF2): Mitte eher bewahrend, GLP liberal; beide berufen sich auf «liberal» (02:07, 03:15). 01:26: Betroffene ohne Organisation."
+                "label": "c) Beispiel",
+                "text": "Die Mitte will den Wechsel verhindern; Wert: Ehe als Wirtschaftsgemeinschaft (00:49). Die GLP will ihn; Wert: Eigenständigkeit der Frauen (03:15)."
               },
               {
-                "label": "Befund",
-                "text": "Mind. zwei Interessen mit Zeitmarke, dazu die Betroffenen; Vermutung aus LF2 geprüft."
+                "label": "Gut, wenn",
+                "text": "c) zwei Personen mit Interesse, Wert und Zeitmarke nennt; LF2 geprüft: beide berufen sich auf «liberal» (02:07, 03:15)."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "FDP-Frauen-Initiative mit Allianz F, GLP, Grünen, SP (00:00) · FDP: Gleichstellung, Wohlstand (01:22) · Allianz F (Frauendachverband): Bündnis über Parteien (01:45) · SP: Kompromiss im Parlament (01:55). Nur Befürworterinnen.",
+                "text": "FDP-Frauen-Initiative mit Allianz F, GLP, Grünen, SP (00:00) · FDP: Gleichstellung (01:22) · Allianz F: Bündnis über Parteien (01:45). Nur Befürworterinnen.",
                 "quelle": "Ersatzquelle, 00:00–01:55"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Zeitmarken aus dem Transkript; Abweichung um Sekunden möglich."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "00:27 · Redaktor",
-                "4 Parteien für Individualbesteuerung, 2 dagegen",
-                "ordnet die Lager ein",
-                "Partei"
-              ],
-              [
-                "00:49 · Fraktionschefin Mitte",
-                "Ehe soll Wirtschaftsgemeinschaft bleiben",
-                "will den Systemwechsel verhindern",
-                "Partei · Grundhaltung"
-              ],
-              [
-                "01:10 · Nationalrätin GLP",
-                "Ehe nicht gefährdet, fast alle Länder in Europa gewechselt",
-                "will Bedenken entkräften",
-                "Partei · Grundhaltung"
-              ],
-              [
-                "02:07 · Fraktionschefin Mitte",
-                "Steuern sollen Lebensmodell nicht vorgeben",
-                "will kein Lebensmodell vorschreiben",
-                "Interessenkonflikt"
-              ]
-            ],
-            "befund": "Die Mitte will die Ehe als Wirtschaftsgemeinschaft erhalten (00:49) und lehnt ab, dass Steuern das Lebensmodell vorgeben (02:07); daraus lässt sich folgern, dass sie Paare mit einem Einkommen schonen will, die laut Redaktor mehr zahlen würden (01:26). Die GLP will den Wechsel und die wirtschaftliche Eigenständigkeit der Frauen (01:10, 03:15). Vermutung aus LF2 stimmt nur halb: Beide berufen sich auf «liberal»."
-          }
+            ]
+          },
+          "anlass": "«Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen.»",
+          "fragen": [
+            "Wer spricht im Beitrag, und was will jede Person erreichen? Notieren Sie drei Aussagen mit Zeitmarke.",
+            "Ihre Schwester will heiraten: Welche betroffenen Paare nennt der Beitrag, und wer zahlt eher mehr? Was müssten Sie über Ihre Schwester wissen, das nicht im Beitrag steht?"
+          ]
         },
         {
           "nr": 4,
@@ -748,16 +736,7 @@
             3,
             4
           ],
-          "auftrag": "Hören Sie die Quelle (QR-Code oben) zweimal. Je Zeile eine Aussage; eine Person darf zweimal vorkommen. Zeitmarke vorn in die Spalte «Wer spricht», hinten ein Begriff aus LF1, LF2 oder dem Glossar (S. 8).",
-          "raster": {
-            "spalten": [
-              "Wer spricht",
-              "Kernaussage",
-              "Absicht",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Hören Sie den Beitrag (QR-Seite) zweimal: zuerst, wer spricht, dann die Zeitmarken. Beantworten Sie danach die Fragen a) und b) in Stichworten."
         },
         {
           "ref": "q-211a-vertiefung-1",
@@ -777,13 +756,70 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für das Hören der Quelle (S. 5)",
         "beispiel": [
-          "00:40 (Beispielwert) · Platzwart · Rasen braucht Ruhe · will weniger Spiele am Abend · → Interesse (Glossar)"
+          "Platzwart (Beispiel) · Rasen braucht Ruhe · will weniger Spiele am Abend · 00:40"
         ]
       },
-      "scaffold_90": "Beispiel der Übersicht an einem anderen Fall (S. 6) und eine gemeinsam erarbeitete erste Rasterzeile."
+      "scaffold_90": "Beispiel der Übersicht an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Fraktionschefin",
+          "erklaerung": "leitet die Gruppe einer Partei im Parlament"
+        },
+        {
+          "wort": "Wirtschaftsgemeinschaft",
+          "erklaerung": "Ehepaar, das Einkommen und Ausgaben gemeinsam trägt"
+        },
+        {
+          "wort": "Heiratsstrafe",
+          "erklaerung": "Ehepaare zahlen mehr Steuern als Unverheiratete"
+        }
+      ],
+      "bruecke": [
+        "«Im Beitrag sagt … (Zeitmarke …): …»",
+        "«Meine Vermutung aus LF2 trifft (nicht) zu, denn …»",
+        "«Damit will sie erreichen, dass …; dahinter steht der Wert …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für das Hören des Beitrags"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Standort und Antwort auf den Einwand"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Parole",
+      "erklaerung": "Empfehlung einer Partei, wie man abstimmen soll"
+    },
+    {
+      "wort": "Stimmberechtigte",
+      "erklaerung": "Personen, die abstimmen und wählen dürfen"
+    },
+    {
+      "wort": "Parlament",
+      "erklaerung": "die gewählten Räte, die Gesetze beschliessen"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe in LF1"
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für Ihre Vermutung"
+    },
+    "produkt": {
+      "ref": "hko-akteurskarte",
+      "fuer": "für die Interessen-Übersicht"
     }
   }
 }

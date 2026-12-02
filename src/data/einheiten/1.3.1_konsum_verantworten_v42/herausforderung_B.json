@@ -1,6 +1,7 @@
 {
   "id": "1.3.1_konsum_verantworten_v42_hf_B",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.3",
   "modul_titel": "Ins Berufsleben einsteigen — überlegt konsumieren",
   "lehrgang": "EFZ_4J",
@@ -150,7 +151,7 @@
         "zeilen": [
           {
             "label": "Fixe Kosten",
-            "text": "Bleiben gleich und lassen sich nicht beeinflussen: Krankenkasse, Handy-Abo, Haushaltsbeitrag, auswärtige Verpflegung. Fallwissen, nicht aus dem Lehrmittel: Das Fitness-Jahresabo ist vertraglich gebunden und darum fix, obwohl das Buch Sport bei den variablen Kosten führt.",
+            "text": "Bleiben gleich und lassen sich nicht beeinflussen: Krankenkasse, Handy-Abo, Haushaltsbeitrag, auswärtige Verpflegung. Fallwissen, nicht aus dem Lehrmittel: Das Fitness-Jahresabo ist vertraglich gebunden und darum fix, obwohl das Lehrmittel Sport bei den variablen Kosten führt.",
             "quelle": "Kap. 2.2, S. 48"
           },
           {
@@ -160,7 +161,7 @@
           },
           {
             "label": "Rückstellungen",
-            "text": "Dritte Ausgabengruppe der Budgetliste, im Buch nur aufgezählt: Zahnarzt, Optiker, Ferien, Sparen, Steuern, Diverses — Geld, das für spätere Ausgaben zur Seite gelegt wird.",
+            "text": "Dritte Ausgabengruppe der Budgetliste, im Lehrmittel nur aufgezählt: Zahnarzt, Optiker, Ferien, Sparen, Steuern, Diverses — Geld, das für spätere Ausgaben zur Seite gelegt wird.",
             "quelle": "Kap. 2.2, S. 48"
           },
           {
@@ -188,7 +189,7 @@
           "«Mein Saldo am Monatsende beträgt …»",
           "«Knapp wird es bei …, weil …»"
         ],
-        "produkt": "Hier sammeln Sie die Zahlen; das saubere Budget entsteht auf S. 7."
+        "produkt": "Hier sammeln Sie die Zahlen; das saubere Budget entsteht auf S. 9."
       },
       "loesung": {
         "kern": "Realistisches Budget mit Saldo",
@@ -222,30 +223,35 @@
     "schritte": [
       {
         "label": "01 Budget aufstellen",
-        "hint": "Gliedern Sie Ihr Budget aus LF2 nach den drei Kostenarten aus LF1 und schreiben Sie den Saldo darunter."
+        "hint": "Gliedern Sie Ihr Budget aus LF2 nach den drei Kostenarten aus LF1 und schreiben Sie den Saldo darunter.",
+        "fundstelle": "S. 3 und 4"
       },
       {
         "label": "02 Engpass markieren",
-        "hint": "Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum."
+        "hint": "Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Risiken belegen",
-        "hint": "Markieren Sie die Posten, die zu Schulden führen können — Ihr Befund aus LF3 zeigt, worauf Sie achten."
+        "hint": "Markieren Sie die Posten, die zu Schulden führen können — Ihre Antwort c) auf LF3 zeigt, worauf Sie achten.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Anpassen und Regeln setzen",
-        "hint": "Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen."
+        "hint": "Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Gespräch führen",
-        "hint": "Führen Sie das Budgetgespräch zu zweit: drei Argumente, eine Rückfrage, Ihre Antwort auf den Einwand."
+        "hint": "Zu zweit: Sie bringen drei Argumente und antworten auf den Einwand. Ihr Gegenüber fragt einmal nach und bringt den Einwand. Dann tauschen.",
+        "fundstelle": "S. 7"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Monatsbudget mit Saldo vor und nach den Anpassungen",
       "2–3 Anpassungen (offene Rechnung zuerst, falls vorhanden) und 2 Schutzregeln",
-      "Gesprächsnotiz: 3 Argumente, 1 Rückfrage, Antwort auf den Einwand"
+      "Gesprächsnotiz: 3 Argumente, Rückfrage und Antwort, Antwort auf den Einwand"
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Nettolohn CHF 950, Nachzahlung fürs Handy offen",
@@ -261,124 +267,124 @@
       ],
       "bloecke": [
         {
-          "titel": "Monatsbudget (CHF)",
-          "kopf": [
-            "Posten",
-            "vorher",
-            "nachher"
-          ],
-          "zeilen": [
-            {
-              "zellen": [
-                "Nettolohn",
-                "950",
-                "950"
-              ],
-              "stark": true
-            },
-            {
-              "zellen": [
-                "Fix: Haushaltsbeitrag",
-                "200",
-                "200"
-              ]
-            },
-            {
-              "zellen": [
-                "Fix: Handy-Abo, Musik",
-                "52",
-                "52"
-              ]
-            },
-            {
-              "zellen": [
-                "Fix: Verpflegung auswärts",
-                "180",
-                "180"
-              ]
-            },
-            {
-              "zellen": [
-                "Variabel: Kleider",
-                "140",
-                "90"
-              ],
-              "marke": "knapp"
-            },
-            {
-              "zellen": [
-                "Variabel: Ausgang",
-                "190",
-                "140"
-              ],
-              "marke": "knapp"
-            },
-            {
-              "zellen": [
-                "Variabel: Hobby, Geschenke",
-                "100",
-                "100"
-              ]
-            },
-            {
-              "zellen": [
-                "Rückstellung: Ferien, Sparen",
-                "50",
-                "70"
-              ]
-            },
-            {
-              "zellen": [
-                "Nachzahlung Handy (Roaming)",
-                "90",
-                "90"
-              ],
-              "marke": "risiko"
-            },
-            {
-              "zellen": [
-                "Saldo",
-                "−52",
-                "+28"
-              ],
-              "stark": true
-            }
-          ]
+          "titel": "Monatsbudget vorher und nachher",
+          "balken": {
+            "einheit": "CHF pro Monat · Nettolohn 950",
+            "gruppen": [
+              {
+                "key": "ein",
+                "text": "Einnahmen",
+                "ausblenden": true
+              },
+              {
+                "key": "fix",
+                "text": "Fixe Ausgaben"
+              },
+              {
+                "key": "var",
+                "text": "Variable Ausgaben"
+              },
+              {
+                "key": "rueck",
+                "text": "Rückstellungen, Offenes"
+              }
+            ],
+            "posten": [
+              {
+                "gruppe": "ein",
+                "text": "Nettolohn",
+                "betrag": 950
+              },
+              {
+                "gruppe": "fix",
+                "text": "Haushaltsbeitrag",
+                "betrag": -200
+              },
+              {
+                "gruppe": "fix",
+                "text": "Handy-Abo, Musik",
+                "betrag": -52
+              },
+              {
+                "gruppe": "fix",
+                "text": "Verpflegung auswärts",
+                "betrag": -180
+              },
+              {
+                "gruppe": "var",
+                "text": "Kleider",
+                "betrag": -90,
+                "vorher": -140,
+                "marke": "knapp"
+              },
+              {
+                "gruppe": "var",
+                "text": "Ausgang",
+                "betrag": -140,
+                "vorher": -190,
+                "marke": "knapp"
+              },
+              {
+                "gruppe": "var",
+                "text": "Hobby, Geschenke",
+                "betrag": -100
+              },
+              {
+                "gruppe": "rueck",
+                "text": "Ferien, Sparen",
+                "betrag": -70,
+                "vorher": -50
+              },
+              {
+                "gruppe": "rueck",
+                "text": "Nachzahlung Handy (Roaming)",
+                "betrag": -90,
+                "marke": "risiko"
+              }
+            ],
+            "saldo": "Saldo",
+            "ansicht": "gruppen"
+          }
         },
         {
-          "titel": "Anpassungen und Schutzregeln",
+          "titel": "Markierte Posten",
           "eintraege": [
             {
-              "text": "Nachzahlung am Zahltag zuerst überweisen — sonst folgt eine Mahnung."
+              "marke": "knapp",
+              "text": "Kleider: 140 → 90"
             },
             {
-              "text": "Ausgang und Kleider je CHF 50 tiefer — das steuere ich selbst."
+              "marke": "knapp",
+              "text": "Ausgang: 190 → 140"
             },
             {
-              "text": "Regel 1: Wenn ich ins Ausland fahre, schalte ich das Roaming aus."
-            },
-            {
-              "text": "Regel 2: Wenn der Lohn kommt, lege ich zuerst CHF 70 zur Seite."
+              "marke": "risiko",
+              "text": "Nachzahlung Handy 90 — am Zahltag zuerst"
             }
           ]
         },
         {
           "titel": "Gesprächsnotiz",
-          "eintraege": [
+          "wechsel": [
             {
-              "text": "Argument 1: Der Saldo ist plus 28 statt minus 52."
+              "wer": "Ich",
+              "text": "Die Nachzahlung zahle ich am Zahltag zuerst — sonst folgt eine Mahnung."
             },
             {
-              "text": "Argument 2: Die Nachzahlung ist diesen Monat erledigt."
+              "wer": "Gegenüber",
+              "text": "Und wo sparst du?"
             },
             {
-              "text": "Argument 3: Ausgang bleibt, nur kleiner."
+              "wer": "Ich",
+              "text": "Ausgang und Kleider je CHF 50 weniger. Der Saldo ist dann plus 28 statt minus 52."
             },
             {
-              "text": "Rückfrage: «Wo würdest du zuerst kürzen?»"
+              "wer": "Gegenüber",
+              "text": "Sparst du dich nicht kaputt?"
             },
             {
-              "text": "Einwand «Du sparst dich kaputt» — Antwort: «CHF 140 für Ausgang bleiben mir.»"
+              "wer": "Ich",
+              "text": "Nein, CHF 140 für den Ausgang bleiben mir. Und im Ausland schalte ich das Roaming aus."
             }
           ]
         }
@@ -532,7 +538,7 @@
               "text": "Argument 3: CHF 60 für Ausgang bleiben — ich streiche nicht alles."
             },
             {
-              "text": "Rückfrage: «Was würdest du an meiner Stelle zuerst kürzen?»"
+              "text": "Gegenüber fragt: «Warum zahlst du die Rechnung zuerst?» — Ich: «Sonst kommt die nächste Gebühr dazu.»"
             },
             {
               "text": "Einwand «Dann lebst du nur noch fürs Sparen» — Antwort: «Nein, Ausgang bleibt. Und nächsten Monat ist die Rechnung weg.»"
@@ -563,11 +569,11 @@
         "Der Zusammenhang wird korrekt auf die Situation angewendet.",
         "Das Prinzip wird auf neue Zusammenhänge übertragen (Transfer)."
       ],
-      "indikator_produkt": "Engpass geschlossen oder mehr Spielraum; Schutzregeln setzen bei Schuldenwegen (LF3) an."
+      "indikator_produkt": "Engpass geschlossen, Schutzregeln setzen bei Schuldenwegen an. Übrige: Vorgriff auf KN."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 6) und eine Beispielzeile im Raster der Quelle.",
+    "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 8) und die Satzanfänge zu LF3.",
     "scaffold_100": "Ein zweites Szenario einbauen (unerwartete Optikerrechnung CHF 250) und das Budget mit Rückstellungen anpassen."
   },
   "methoden": [
@@ -586,9 +592,9 @@
       "tun": "Begründen Sie jede Anpassung in drei Teilen wie im Kapitel: Ausgangslage, Begründung, Schluss mit Ihrem Entscheid."
     },
     {
-      "ref": "lm-19-2-vier-ohren",
-      "fuer": "für das Zuhören im Budgetgespräch",
-      "tun": "Hören Sie auf den Einwand Ihres Gegenübers mit allen vier Ohren, bevor Sie antworten."
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für Beträge, die Sie nicht genau kennen",
+      "tun": "Schätzen Sie fehlende Posten Ihres Budgets aus bekannten Beträgen und schreiben Sie «ca.» dazu."
     }
   ],
   "mindmap_zentrum": "Wunsch jetzt oder Sicherheit später",
@@ -700,9 +706,9 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster zur Quelle (S. 3) mit vier Zeilen",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): in ganzen Sätzen"
       ]
     },
     {
@@ -710,7 +716,7 @@
       "vollstaendig_wenn": [
         "Saldo vor und nach den Anpassungen",
         "Zwei überprüfbare Schutzregeln",
-        "Gespräch geführt, Notiz mit Argumenten, Rückfrage, Antwort auf Einwand"
+        "Gespräch geführt, Notiz mit Argumenten, Rückfrage und Antworten"
       ]
     },
     {
@@ -731,12 +737,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4, Anpassungen und Regeln",
+      "text": "LF3 mit der Quelle, LF4",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Budget fertigstellen, Budgetgespräch zu zweit, Feedback-Kriterien, Abschluss",
+      "text": "Budget und Regeln, Budgetgespräch zu zweit, Feedback-Kriterien, Abschluss",
       "aktiv": false
     }
   ],
@@ -771,84 +777,54 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 8.2 | S. 199-200",
-          "text": "Werten Sie Ihr Raster aus: Welche Ursachen und Folgen von Verschuldung nennt das Lehrmittel — und welche zeigt sich schon in Ihrem Budget? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "text": "Welche zwei Posten in Ihrem eigenen Budget (LF2) könnten zu Schulden führen? Begründen Sie jeden mit einer Aussage aus dem Lehrmittel (Seite).",
           "liefert": "Schuldenwege mit Beleg",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 8.2 | S. 199-200",
-            "auftrag": "Suchen Sie in Kap. 8.2 (S. 199–200) drei weitere Aussagen, die Ursachen oder Folgen von Verschuldung zeigen. Die erste Zeile ist ein Beispiel. Ordnen Sie jeder Aussage einen Begriff aus LF1 oder dem Glossar zu.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 199",
-              "Mehr ausgeben als haben",
-              "viele 18- bis 24-Jährige",
-              "Schuldenspirale"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Suchen Sie im Text nach Wörtern wie Wünsche, Zahlungsrückstände, Betreibung."
+              "Lesen Sie S. 199 und 200 und markieren Sie, was zu Ihren zwei Posten passt.",
+              "Kein Posten heikel? Nehmen Sie die zwei mit dem kleinsten Spielraum."
             ],
             "satzanfaenge": [
-              "«Laut Lehrmittel führt … zu Schulden, weil …»",
-              "«In meinem Budget zeigt sich das bei …»"
+              "«Der Posten … ist heikel, weil …»",
+              "«Laut Lehrmittel … (S. …)»"
             ],
-            "produkt": "Die Schuldenwege bestimmen, wo Ihre Schutzregeln ansetzen."
+            "produkt": "Die zwei Posten markieren Sie im Budget (Schritt 03); dort setzen Ihre Schutzregeln an (LF4)."
           },
           "loesung": {
-            "kern": "Ursachen und Folgen von Verschuldung, am eigenen Budget",
+            "kern": "Wege in Schulden, an zwei eigenen Posten",
             "quelle_ref": "Kap. 8.2 | S. 199-200",
-            "quelle_stand": "2026-10-01",
+            "quelle_stand": "2026-12-01",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Vier Aussagen mit Seite: Wünsche wachsen mit Alter und Einkommen (S. 199); mehr ausgeben, als zur Verfügung steht (S. 199); Zahlungsrückstände bei Steuern, Krankenkasse, Miete (S. 200); Betreibung, wenn nach der Nachfrist nicht bezahlt ist (S. 200).",
-                "quelle": "Kap. 8.2"
+                "label": "a)",
+                "text": "Wünsche wachsen mit Alter und Einkommen; man gibt mehr aus, als man hat (S. 199). Folgen: Zahlungsrückstände, nach Ablauf der Nachfrist die Betreibung (S. 200)."
               },
               {
-                "label": "Begriffe",
-                "text": "Mögliche Zuordnungen (Deutung der Lernenden, mehrere gelten): Wünsche → variable Kosten; Krankenkasse, Miete → fixe Kosten; Steuern → Rückstellungen; Betreibung → Schuldenspirale; aus dem Glossar auch Mahnung, Engpass."
+                "label": "b)",
+                "text": "Überblick verschaffen, ausrechnen, wie viel pro Monat für die Rückzahlung bleibt, mit dem Gläubiger eine andere Rückzahlung abmachen (S. 199). Für die Sneakers: Shop kontaktieren, zum Beispiel Teilbeträge vorschlagen (eigener Schluss)."
               },
               {
-                "label": "Befund",
-                "text": "Benennt die offene Rechnung oder die Abos als Ursache oder absehbare Folge im eigenen Budget. Die Mahnung selbst steht nicht in Kap. 8.2, sondern beim Zahlungsverzug (Kap. 2.4, S. 62)."
+                "label": "c) Beispiel",
+                "text": "Der Posten Kleider ist heikel, weil ich oft mehr ausgebe, als ich habe. Laut Lehrmittel geraten so viele in die Schuldenfalle (S. 199). Der Posten Steuern ist heikel, weil ich nichts zurücklege; Rückstände gibt es oft bei Steuern (S. 200). (Beispiele.)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) zwei eigene Posten mit passender Aussage und Seite verbindet. Die Mahnung selbst steht nicht in Kap. 8.2 (Kap. 2.4, S. 62)."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 199",
-                "Mehr ausgeben als haben",
-                "viele 18- bis 24-Jährige",
-                "Schuldenspirale"
-              ],
-              [
-                "S. 199",
-                "Wünsche wachsen mit Alter und Einkommen",
-                "Konsumgesellschaft",
-                "Variable Kosten"
-              ],
-              [
-                "S. 200",
-                "Zahlungsrückstände häufen sich",
-                "Steuern, Krankenkasse, Miete",
-                "Fixe Kosten, Rückstellung"
-              ],
-              [
-                "S. 200",
-                "Nach der Nachfrist droht die Betreibung",
-                "Betreibungsamt fordert das Geld ein",
-                "Schuldenspirale"
-              ]
-            ],
-            "befund": "Das Lehrmittel nennt als Ursachen wachsende Wünsche und Ausgaben über dem Einkommen, als Folgen Zahlungsrückstände und die Betreibung. In meinem Budget zeigt sich die erste Folge schon: eine offene Rechnung mit Mahngebühr."
+            ]
+          },
+          "anlass": "«Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.»",
+          "fragen": [
+            "Wie geraten Jugendliche laut Lehrmittel in Schulden, und was kann folgen, wenn eine Rechnung unbezahlt bleibt?",
+            "Was rät das Lehrmittel (S. 199), wenn das Geld vor dem Monatsende aufgebraucht ist? Was heisst das für die offene Rechnung auf S. 1?"
+          ],
+          "auftrag": "Lesen Sie in Kap. 8.2 S. 199 und auf S. 200 bis und mit dem ersten Absatz zur Betreibung. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "8.2",
+            "seiten": "S. 199–200",
+            "thema": "Schulden und Betreibung"
           }
         },
         {
@@ -916,113 +892,87 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 8.2 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen von Kap. 8.2 (S. 5)",
         "beispiel": [
-          "Absatz 2 · Vereinssport ist beliebt · «jede dritte Person» (Beispielwert) · → Begriff aus LF1 oder Glossar"
+          "Frage: Warum ist Vereinssport beliebt? · Stelle markiert · Stichwort: Freunde treffen"
         ]
       },
-      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 6) und die ausgefüllte Beispielzeile im Raster (S. 3)."
+      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Das Lehrmittel nennt (S. …): …»",
+        "«In meinem Budget passt dazu der Posten …»",
+        "«Er ist heikel, weil …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-16-2-statement",
+          "fuer": "für Ihre Argumente"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Welche Gründe für Schulden nennt die Statistik — und welcher davon zeigt sich schon in Ihrem Budget? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "knoten_ref": "Quelle",
+          "text": "Welche zwei Posten in Ihrem eigenen Budget (LF2) könnten zu Schulden führen? Begründen Sie jeden mit einem Grund aus der Statistik.",
           "liefert": "Schuldenwege mit Beleg",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-131b-pflicht",
-            "spalten": [
-              "Was gemessen",
-              "auffälliger Wert",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Lesen Sie zuerst die Titel genau: Wer wird gezählt, und für welches Jahr gilt der Wert?",
-              "Suchen Sie Zeilen, die zu Ihrem Fall passen, etwa zu Alter, Planung oder Fixkosten."
+              "Titel und Jahr zuerst: Wer wird gezählt, und für welches Jahr gilt der Wert?",
+              "Kein Posten heikel? Nehmen Sie die zwei mit dem kleinsten Spielraum."
             ],
             "satzanfaenge": [
-              "«Laut Statistik nennen … % der Haushalte …»",
-              "«In meinem Budget zeigt sich das bei …»",
-              "«Die Statistik zeigt nicht, …»"
+              "«Der Posten … ist heikel, weil …»",
+              "«Laut Statistik nennen … % als Grund …»"
             ],
-            "produkt": "Die Schuldenwege zeigen, wo Ihre Schutzregeln in LF4 ansetzen; markieren Sie die Posten im Budget."
+            "produkt": "Die zwei Posten markieren Sie im Budget (Schritt 03); dort setzen Ihre Schutzregeln an (LF4)."
           },
           "loesung": {
-            "kern": "Gründe und Dauer der Überschuldung, am eigenen Budget",
+            "kern": "Gründe für Schulden, an zwei eigenen Posten",
             "quelle_ref": "q-131b-pflicht",
-            "quelle_stand": "2026-10-01",
+            "quelle_stand": "2026-12-01",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "2025, z. B.: Unvorsichtige Geldplanung 21 %, Hohe Fixkosten 15 % (2023: 6 %), Auszug Elternhaus 11 % (alle D. 5); Dauer ab 6 Jahren 44 % (D. 4: 20 + 24).",
-                "quelle": "Quelle, S. 7"
+                "label": "a)",
+                "text": "Zum Beispiel: Unvorsichtige Geldplanung 21 %, Hohe Fixkosten 15 %, Auszug aus dem Elternhaus 11 %, Kaufsucht 5 % (Darst. 5, 2025). Auch andere Gründe gelten; die Auswahl ist eigene Einschätzung."
               },
               {
-                "label": "Auch gültig",
-                "text": "Gesundheit/Unfall 29 %, Trennung/Scheidung 27 %, Arbeitslosigkeit 23 % (D. 5); Dauer 3–5 Jahre 33 % (D. 4).",
-                "quelle": "Quelle, S. 7"
+                "label": "b)",
+                "text": "Nichts aufgeschrieben: unvorsichtige Geldplanung; Abos für CHF 130: hohe Fixkosten. Gezählt sind Haushalte, die 2025 erstmals eine Schuldenberatung aufsuchten. Über Lernende ohne Beratung sagt die Statistik nichts."
               },
               {
-                "label": "Begriffe",
-                "text": "Deutung der Lernenden, mehrere gelten: Geldplanung → Saldo; Fixkosten, Auszug → fixe Kosten; lange Dauer → Schuldenspirale; Glossar: Engpass.",
-                "quelle": "Kap. 2.2, S. 48"
+                "label": "c) Beispiel",
+                "text": "Der Posten Abos ist heikel, weil er jeden Monat fest abgeht. Laut Statistik nennen 15 % hohe Fixkosten als Grund. Der Posten Ausgang ist heikel, weil ich ihn nicht plane; 21 % nennen unvorsichtige Geldplanung. (Beispiele.)"
               },
               {
-                "label": "Befund",
-                "text": "Verbindet mind. einen Grund mit dem eigenen Budget: Abos als fixe Kosten; offene Rechnung ohne Notizen = fehlende Planung."
-              },
-              {
-                "label": "Lesehilfe",
-                "text": "Mehrfachnennung: Prozente nicht addieren. Gezählt: Haushalte, die 2025 erstmals eine Schuldenberatung aufsuchen; nicht alle Verschuldeten, meist keine Jungen."
+                "label": "Gut, wenn",
+                "text": "c) zwei eigene Posten mit passendem Grund und Wert verbindet. Mehrfachnennung: Prozente nicht addieren."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Gesamt 8,8 %; 18–24 J. 10,4 % → Rückstellungen; oblig. Schule 12,9 % → Schuldenspirale; Arbeitslose 11,4 % → Saldo. Abgesetzter Balkenteil = Vertrauensbereich; 10,4 gegen 10,6 keine Rangfolge; zeigt wer, nicht warum.",
-                "quelle": "Ersatzquelle"
+                "text": "Sie zeigt, wer betroffen ist (gesamt 8,8 %; 18–24 J. 10,4 %), nicht warum. a) dann: Welche Gruppen? c) Posten mit eigener Begründung."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Grund: unvorsichtige Geldplanung",
-                "21 %",
-                "Rund jeder fünfte Haushalt nennt fehlende Planung",
-                "Saldo"
-              ],
-              [
-                "Grund: hohe Fixkosten",
-                "15 % (2023: 6 %)",
-                "Fixkosten als Grund nehmen stark zu",
-                "Fixe Kosten"
-              ],
-              [
-                "Grund: Auszug aus dem Elternhaus",
-                "11 %",
-                "Der erste eigene Haushalt ist ein Risiko",
-                "Fixe Kosten"
-              ],
-              [
-                "Dauer der Überschuldung",
-                "44 % ab 6 Jahren",
-                "Wer Schulden hat, bleibt oft lange darin",
-                "Schuldenspirale"
-              ]
-            ],
-            "befund": "Die Statistik nennt unvorsichtige Geldplanung, hohe Fixkosten und den Auszug von zu Hause als Gründe; viele bleiben sechs Jahre oder länger überschuldet. In meinem Budget sind es die Abos als fixe Kosten und die Rechnung, die ich nicht eingeplant habe."
-          }
+            ]
+          },
+          "anlass": "«Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.»",
+          "fragen": [
+            "Welche Gründe für Schulden nennt die Statistik? Wählen Sie drei, die auch Menschen in Ihrem Alter treffen können, je mit Prozentwert.",
+            "Welcher Grund zeigt sich in der Situation auf S. 1? Und wen zählt die Statistik: Was kann sie darum über Sie nicht sagen?"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
-          "knoten_ref": "Kap. 8.2 | S. 199-200 · eigenes Budget",
+          "knoten_ref": "Statistik · eigenes Budget",
           "pol_typ": "position_gegenposition",
           "text": "Legen Sie zwei bis drei Anpassungen und zwei Schutzregeln gegen Schulden fest. Hält Ihre wichtigste Anpassung dem stärksten Einwand stand, etwa «Dann lebst du nur noch fürs Sparen» — und warum?",
           "liefert": "Anpassungen, Schutzregeln, Antwort auf Einwand",
@@ -1064,16 +1014,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Statistik (QR-Seite). Tragen Sie vier Werte mit Aussage ein, die zeigen, wie Menschen in Schulden geraten oder wie lange sie darin bleiben. Ordnen Sie jedem Wert einen Begriff aus LF1 oder dem Glossar zu.",
-          "raster": {
-            "spalten": [
-              "Was gemessen",
-              "auffälliger Wert",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie die Statistik (QR-Seite). Beantworten Sie danach die Fragen a) und b) in Stichworten."
         },
         {
           "ref": "q-131b-vertiefung-1",
@@ -1094,12 +1035,69 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "fuer": "für das Lesen der Statistik (S. 5)",
         "beispiel": [
-          "Was gemessen: Anteil mit Vereinssport · auffälliger Wert: «jede dritte Person» (Beispielwert) · Aussage: Vereine erreichen viele · → Begriff aus LF1 oder Glossar"
+          "Titel: Anteil mit Vereinssport · Wert: «jede dritte Person» (Beispielwert) · Aussage: Vereine erreichen viele"
         ]
       },
-      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 6) und eine gemeinsam erarbeitete erste Rasterzeile."
+      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Überschuldung",
+          "erklaerung": "Schulden, die sich aus dem Einkommen nicht mehr in absehbarer Zeit abzahlen lassen"
+        },
+        {
+          "wort": "Mehrfachnennung",
+          "erklaerung": "Man konnte mehrere Gründe angeben."
+        },
+        {
+          "wort": "Workingpoor",
+          "erklaerung": "Menschen, die arbeiten und trotzdem zu wenig Geld zum Leben haben"
+        }
+      ],
+      "bruecke": [
+        "«Die Statistik nennt … (… %).»",
+        "«In meinem Budget passt dazu der Posten …»",
+        "«Er ist heikel, weil …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "hko-grafik-lesen",
+          "fuer": "für die Statistik"
+        },
+        "lf4": {
+          "ref": "lm-16-2-statement",
+          "fuer": "für Ihre Argumente"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Posten",
+      "erklaerung": "eine einzelne Zeile im Budget"
+    },
+    {
+      "wort": "Saldo",
+      "erklaerung": "Differenz zwischen Einnahmen und Ausgaben"
+    },
+    {
+      "wort": "Nettolohn",
+      "erklaerung": "Lohn nach den Abzügen: das Geld, das auf Ihr Konto kommt"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe in LF1"
+    },
+    "lf2": {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für Ihre Zahlen"
+    },
+    "produkt": {
+      "ref": "lm-2-2-budget",
+      "fuer": "für das Monatsbudget"
     }
   }
 }

@@ -1,0 +1,26 @@
+{
+  "id": "hko-begriff-erklaeren",
+  "name": "Einen Begriff erklären",
+  "quelle": "hko",
+  "fuer": "für Begriffe, die man in eigenen Worten erklären soll",
+  "schritte": [
+    "Oberbegriff nennen: Was ist es?",
+    "Merkmal nennen: Was unterscheidet es von Ähnlichem?",
+    "Ein Beispiel und ein Gegenbeispiel nennen."
+  ],
+  "ankommt": "Eine Erklärung grenzt ab. Wer nur ein Beispiel nennt, hat den Begriff noch nicht erklärt.",
+  "beispiel": [
+    "Ein Velo ist ein Fahrzeug (Oberbegriff), das man mit den Beinen antreibt (Merkmal).",
+    "Beispiel: Rennvelo. Gegenbeispiel: Töff."
+  ],
+  "fehler": "Der Begriff steht in der eigenen Erklärung («Ein Bedürfnis ist, was man bedarf»). Abhilfe: Erklärung ohne das Wort selbst schreiben.",
+  "merk": "Oberbegriff, Merkmal, Beispiel — dann sitzt der Begriff.",
+  "kurz": {
+    "schritte": [
+      "Oberbegriff: Was ist es?",
+      "Merkmal: Was unterscheidet es von Ähnlichem?",
+      "Beispiel und Gegenbeispiel nennen"
+    ],
+    "beispiel": "Ein Velo ist ein Fahrzeug, das man mit den Beinen antreibt: Rennvelo, aber nicht Töff."
+  }
+}
