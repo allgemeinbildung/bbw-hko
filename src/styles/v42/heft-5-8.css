@@ -181,6 +181,9 @@
 .v42-s8 .v42-checkliste .cockpit-table { margin-top: 1mm; }
 .v42-s8 .v42-checkliste .cockpit-table th { padding: 1mm 3mm 1mm 0; }
 .v42-s8 .v42-checkliste .cockpit-table td { padding: 1.4mm 3mm 1.2mm 0; }
+/* Kästchen in fester Spalte rechts, mittig darin (Rückmeldung Matthias Däniker, 02.12.2026) —
+   wie in der Word-Fassung, wo die Kästchenspalte zentriert ist. */
+.v42-s8 .v42-checkliste .checkliste-krit .krit-box { flex: 0 0 9mm; margin-left: 0; text-align: center; }
 
 /* Mit Begriffsnetz und Glossar (E17, Stil in begriffsnetz.css): dieselben Blöcke, enger
    gesetzt, damit Netz und Glossar auf die Seite passen. Ohne Netz gilt alles oben. */

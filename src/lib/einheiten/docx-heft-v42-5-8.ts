@@ -341,7 +341,7 @@ function checklisteDocx(ctx: HeftDocxKontext): Block[] {
         children: [
           tcell(p(i === 0 ? b.produkt : '', { run: { bold: true, size: gross(ctx, 18, 21) }, spacing: { after: 0 } }), { width: pct(breite[0]), borders: rand, margins: m }),
           tcell(p(v ? `✔ ${v}` : '', { run: { size: groesse }, spacing: { after: 0 } }), { width: pct(breite[1]), borders: rand, margins: m }),
-          tcell(new Paragraph({ children: [kaestchen()], style: kaestchenStil(22), alignment: AlignmentType.RIGHT, spacing: { after: 0 } }), { width: pct(breite[2]), borders: rand, margins: { ...m, right: 0 } }),
+          tcell(new Paragraph({ children: [kaestchen()], style: kaestchenStil(22), alignment: AlignmentType.CENTER, spacing: { after: 0 } }), { width: pct(breite[2]), borders: rand, margins: { ...m, right: 0 } }),
         ],
       }))
     })
