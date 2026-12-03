@@ -282,11 +282,11 @@
     "schritte": [
       {
         "label": "01 Erwartungen benennen",
-        "hint": "Heft A (S. 2), nur Vorarbeit: Welche Erwartung steckt in jeder Regel, welche Sanktion droht?"
+        "hint": "Heft A (S. 3–4), nur Vorarbeit: Welche Erwartung steckt in jeder Regel, welche Sanktion droht?"
       },
       {
         "label": "02 Gesundheit prüfen",
-        "hint": "Heft B (S. 2), nur Vorarbeit: Was stärkt, was belastet im Fall Körper, Kopf, Kontakte?"
+        "hint": "Heft B (S. 3–4), nur Vorarbeit: Was stärkt, was belastet im Fall Körper, Kopf, Kontakte?"
       },
       {
         "label": "03 Kommentierter Aushang",
@@ -331,16 +331,16 @@
         "heft": "A",
         "titel": "Alle zeigen sich perfekt – und wer bin ich?",
         "inhalte": [
-          "Wert, Norm und Sanktion (S. 2)",
-          "Raster: wie Erwartungen wirken (S. 3)"
+          "Wert, Norm und Sanktion (S. 3–4)",
+          "LF3: wie Erwartungen wirken (S. 5–6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Was die Umfrage zeigt – und was ich daraus mache",
         "inhalte": [
-          "Drei Bereiche der Gesundheit (S. 2)",
-          "Belastungen und Reaktionen aus LF2 (S. 2)"
+          "Drei Bereiche der Gesundheit (S. 3)",
+          "Belastungen und Reaktionen aus LF2 (S. 4)"
         ]
       }
     ],
