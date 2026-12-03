@@ -192,30 +192,30 @@
         "name": "Fachkorrektheit",
         "dimension": "SuK",
         "stufen": [
-          "Fachbegriffe fehlen oder sind falsch verwendet; Aussagen stehen ohne Beleg da.",
-          "Einzelne Fachbegriffe sind korrekt verwendet; Belege fehlen teilweise oder passen nicht zur Aussage.",
-          "Fachbegriffe sind korrekt und zur Situation passend verwendet; die Aussagen sind belegt.",
-          "Fachbegriffe sind differenziert verwendet; Belegtes, Erwartetes und Vermutetes sind eigenständig getrennt."
+          "Begriffe fehlen oder sind falsch. Belege fehlen.",
+          "Einzelne Begriffe stimmen. Belege fehlen oder passen teils nicht.",
+          "Begriffe stimmen und passen zum Fall. Aussagen sind belegt.",
+          "Begriffe differenziert. Belegt, erwartet, vermutet selbständig getrennt."
         ]
       },
       {
         "name": "Argumentation",
         "dimension": "SuK",
         "stufen": [
-          "Keine Begründung erkennbar; Behauptungen stehen für sich.",
-          "Begründung ansatzweise vorhanden; ein Beispiel oder Beleg fehlt weitgehend.",
-          "Begründung nachvollziehbar aufgebaut, mit Beispiel oder Beleg; eine andere Sichtweise ist genannt.",
-          "Begründung schlüssig; der stärkste Einwand ist sachlich beantwortet, Folgen sind bedacht."
+          "Behauptungen ohne Begründung.",
+          "Ansatzweise begründet. Beispiel oder Beleg fehlt weitgehend.",
+          "Klar begründet, mit Beispiel oder Beleg. Andere Sicht genannt.",
+          "Schlüssig. Stärkster Einwand sachlich beantwortet. Folgen bedacht."
         ]
       },
       {
         "name": "Ökologisches Prinzip",
         "dimension": "Ges",
         "stufen": [
-          "Der Zusammenhang von Ursache, Folge und Betroffenen ist nicht hergestellt.",
-          "Ursache oder Folge ist genannt; der Zusammenhang bis zu den Betroffenen bleibt lückenhaft.",
-          "Ursache, Folge und Betroffene sind korrekt verbunden; heutige und künftige Folgen sind auseinandergehalten.",
-          "Der Zusammenhang ist korrekt hergestellt und auf eine weitere Situation übertragen."
+          "Ursache, Folge und Betroffene bleiben unverbunden.",
+          "Ursache oder Folge genannt. Kette bis zu Betroffenen lückenhaft.",
+          "Ursache, Folge und Betroffene korrekt verbunden. Heute und künftig getrennt.",
+          "Kette korrekt und auf eine weitere Situation übertragen."
         ]
       },
       {
@@ -223,9 +223,9 @@
         "dimension": "Ges",
         "stufen": [
           "Keine eigene Position erkennbar.",
-          "Eigene Position angedeutet, aber nicht klar formuliert oder nicht begründet.",
-          "Eigene Position klar in Ich-Form formuliert und begründet.",
-          "Eigene Position in Ich-Form begründet; das Spannungsfeld ist anerkannt, die andere Seite respektvoll gewürdigt."
+          "Position angedeutet, unklar oder unbegründet.",
+          "Position klar in Ich-Form und begründet.",
+          "Ich-Position begründet. Spannungsfeld und Gegenseite respektvoll anerkannt."
         ]
       }
     ],
