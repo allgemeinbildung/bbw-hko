@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden sehen es nicht.
-> Sie erhalten Heft A und Heft B (je acht Seiten, jedes in der Spur ohne Medien oder mit Medien),
+> Sie erhalten Heft A und Heft B (je zwölf Seiten, jedes in der Spur ohne Medien oder mit Medien),
 > den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»**, nur für dich: eine mögliche Lösung zu jedem Feld, von den Leitfragen über Quellenfragen, Denkhilfe und Vertiefungen bis zum Produkt und zum Abschluss.
 > Hier findest du, **wie** du die Einheit führst: einen Zeitplan als Vorschlag, den Einsatz der Spuren, Hinweise zu jeder Heftseite,
@@ -40,8 +40,8 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Meine Woche planen – und umplanen, wenn sie kippt<!--/hko-->» | 1 | 3 | 8 Seiten | Grundsätze und Prioritäten klären, die Woche des Falls durchrechnen, den Umgang mit Änderungen belegen, Reserve festlegen, den Plan zu zweit besprechen und anpassen |
-| Heft B «<!--hko:hf_B.titel-->Vor dem Kompetenznachweis: lesen, verarbeiten, abfragen<!--/hko-->» | 2 | 3 | 8 Seiten | Lernstrategien klären, ein Lernziel setzen, einen Text in fünf Schritten lesen, den Einsatz eines KI-Werkzeugs entscheiden, sich abfragen lassen und jede Rückmeldung prüfen |
+| Heft A «<!--hko:hf_A.titel-->Meine Woche planen – und umplanen, wenn sie kippt<!--/hko-->» | 1 | 3 | 12 Seiten | Grundsätze und Prioritäten klären, die Woche des Falls durchrechnen, den Umgang mit Änderungen belegen, Reserve festlegen, den Plan zu zweit besprechen und anpassen |
+| Heft B «<!--hko:hf_B.titel-->Vor dem Kompetenznachweis: lesen, verarbeiten, abfragen<!--/hko-->» | 2 | 3 | 12 Seiten | Lernstrategien klären, ein Lernziel setzen, einen Text in fünf Schritten lesen, den Einsatz eines KI-Werkzeugs entscheiden, sich abfragen lassen und jede Rückmeldung prüfen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Drei Wochen bis zum Kursabschluss – wie lernen wir?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: einen Ablaufplan für drei Wochen erstellen, den Vorschlag in zwei Minuten frei erklären, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -78,7 +78,7 @@ Ausgehend von den Kriterien des KN: Jedes Heft übt zwei der vier Kriterien, der
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Woran ein Kriterium am Heftprodukt sichtbar wird, steht auf S. 8 jedes Hefts:
+Woran ein Kriterium am Heftprodukt sichtbar wird, steht auf S. 8 jedes Hefts; die Stufen zum Ankreuzen stehen auf S. 10:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 > Fehlt der Puffer, fällt bei der ersten Absenz meist die Rückmeldung zum Auftrag weg — die Lektion, die dem Auftrag seinen Sinn gibt. Verplane ihn darum nicht mit Stoff; er nimmt Nachholarbeit, eine zweite Abfragerunde in Heft B oder gestaffelte Fachgespräche auf. Die Einheit handelt von der Reserve im Plan; der Puffer ist deine.
 
 > [!warnung] Fachgespräch, Planungsgespräch und Abfragerunde brauchen Zeit
-> Das Fachgespräch dauert 30–35 Minuten pro Person; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du es, staffle die Gespräche über Woche 3 (Lektion 3) und Woche 4 samt Puffer, während die anderen am Auftrag weiterarbeiten. Mini Case und Werkschau passen in die zwei Lektionen. In Heft A rechnet das Produkt mit rund fünf Minuten je Plan, pro Paar also mit rund zehn Minuten Gespräch, dazu kommt die Anpassungsnotiz; die Paare arbeiten gleichzeitig, der Plan muss vorher gezeichnet sein. In Heft B braucht die Abfragerunde die ganzen Zeit für die Arbeitsfläche auf S. 9, wenn die Lernenden den Übe-Prompt erst bauen und testen müssen.
+> Das Fachgespräch dauert 30–35 Minuten pro Person; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du es, staffle die Gespräche über Woche 3 (Lektion 3) und Woche 4 samt Puffer, während die anderen am Auftrag weiterarbeiten. Mini Case und Werkschau passen in die zwei Lektionen. In Heft A rechnet das Produkt mit rund fünf Minuten je Plan, pro Paar also mit rund zehn Minuten Gespräch, dazu kommt die Anpassungsnotiz; die Paare arbeiten gleichzeitig, der Plan muss vorher gezeichnet sein. In Heft B braucht die Abfragerunde die ganze Zeit für die Arbeitsfläche auf S. 9, wenn die Lernenden den Übe-Prompt erst bauen und testen müssen.
 
 ### Seitenplan Fassung 4 (135 Minuten, beide Spuren)
 
@@ -223,7 +223,7 @@ In Heft A bleibt der Pol-Typ in beiden Spuren gleich: Der Richtwert des Lehrmitt
 - **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»).
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt die Quelle eines Hefts aus, nimmst du die **Ersatzquelle**: Die Lösung zu LF3 nennt die Ersatzabsätze. Passe den Leseauftrag an (A: Abs. 8–26, B: Abs. 9–14). A fragt bei b) nach einer Aufgabe, die sich verschieben, teilen oder abgeben liesse. B prüft mit Abs. 11–12, wobei der Helfer unterstützt und was Lernende am Ende selbst können müssen. In Heft A hilft das nur halb — Quelle und Ersatzquelle stammen vom selben Herausgeber; ist dessen Website nicht erreichbar, fallen beide aus. In Heft B zeigt die Ersatzquelle Beispiele aus Primarschule und Gymnasium und ist von 2023. Fällt eine Vertiefung aus, entfällt sie — sie ist freiwillig. Geht gar nichts, wechseln die Betroffenen in die **Spur ohne Medien**: Deren LF3 und LF4 arbeiten mit dem Lehrmittel. Halte dafür einige Exemplare beider Hefte in dieser Spur bereit.
+> Fällt die Quelle eines Hefts aus, nimmst du die **Ersatzquelle**: Die Lösung zu LF3 nennt die Ersatzabsätze. Passe den Leseauftrag an (A: Abs. 8–26, B: Abs. 9–14). A fragt bei b) nach einer Aufgabe, die sich verschieben, teilen oder abgeben liesse. B prüft in LF3 und LF4 mit Abs. 11–12 statt Abs. 6 und 8: Abs. 11 sagt, dass KI Helferin ist und nicht Quelle für Fakten, Abs. 12 nennt Wege statt Lösung und was Lernende am Ende selbst können müssen. Die Seitenangaben im Heft (Abs. 6 und 8) gelten dann nicht; nenne die neuen Absätze. In Heft A hilft das nur halb — Quelle und Ersatzquelle stammen vom selben Herausgeber; ist dessen Website nicht erreichbar, fallen beide aus. In Heft B zeigt die Ersatzquelle Beispiele aus Primarschule und Gymnasium und ist von 2023. Fällt eine Vertiefung aus, entfällt sie — sie ist freiwillig. Geht gar nichts, wechseln die Betroffenen in die **Spur ohne Medien**: Deren LF3 und LF4 arbeiten mit dem Lehrmittel. Halte dafür einige Exemplare beider Hefte in dieser Spur bereit.
 
 ## 3. Herausforderung A — Wochenplan besprechen und anpassen
 
@@ -263,17 +263,17 @@ In Heft A bleibt der Pol-Typ in beiden Spuren gleich: Der Richtwert des Lehrmitt
 
 Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Grundsätze und ABC klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Drei Regeln und A, B, C aus LF1 auf S. 9 notieren.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Grundsätze und ABC klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie für den Plan auf S. 9 drei Regeln und A, B, C (aus LF1, S. 3).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meine Woche durchrechnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Rechnung und A–C-Themen aus LF2 übernehmen. Was passt in die Lernzeit?<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Quellenfund umsetzen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Eine Änderung aus LF3 c) mit Fundstelle übernehmen.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Reserve und ABC festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Plan mit Legende nach LF4. Probe: Mi und Fr je zwei Stunden weniger.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Plan besprechen, anpassen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Zu zweit: Plan zeigen, Stärke und Rückfrage nennen, antworten, Änderung mit Grund notieren. Rollen tauschen.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Reserve und ABC festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Alle 15 Abendstunden Mo–Fr neu planen, wie am Sonntag, mit Legende und Reserve nach LF4. Probe: Mi und Fr je 2 Std. weniger.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Plan besprechen, anpassen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Auf S. 9, zu zweit je rund 5 Min.: Plan zeigen, zwei Rückmeldungen hören, auf die Rückfrage antworten, Änderung notieren. Rollen tauschen.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
 - Wochenplan: fest · verschiebbar · Reserve
-- Anpassungsnotiz: zwei erhaltene Rückmeldungen und mein Entscheid
+- Anpassungsnotiz: zwei erhaltene Rückmeldungen, meine Antwort, mein Entscheid
 - Eine selbst gegebene Rückmeldung als Satz
 <!--/hko-->
 
@@ -312,7 +312,7 @@ Die fünf Schritte auf S. 8:
 **S. 9 — Arbeitsfläche.** Geplant wird **die Woche des Falls**, nicht die eigene: alle fünfzehn Abendstunden von Montag bis Freitag mit Legende und Reserve — so, als wäre wieder Sonntag und die Änderung noch nicht bekannt. Die Änderung vom Dienstag (vier Stunden weniger) ist danach die Probe für den neuen Plan, nicht seine Ausgangslage. Die eigene Woche ist die Zusatzaufgabe. Danach das Gespräch in Paaren, je rund fünf Minuten pro Plan: vorstellen, zwei Rückmeldungen erhalten, nachfragen, Anpassungsnotiz schreiben, dann Rollentausch. Abgegeben werden der Plan, die Notiz mit den zwei erhaltenen Rückmeldungen und eine selbst gegebene Rückmeldung in einem Satz. Das Gespräch braucht ein Gegenüber: Bei ungerader Zahl bildest du eine Dreiergruppe, in der jede Person einmal vorstellt.
 
 > [!coaching] Das Planungsgespräch führen lassen
-> Gib die Struktur vor, nicht den Inhalt: eine Stelle nennen, die trägt, und eine, zu der man eine Frage hat — beschreibend, als Ich-Botschaft, ohne zu werten (Kap. 19.1, S. 425). Wer eine Rückmeldung erhält, hört zu, fragt nach und entscheidet selbst, was er ändert; rechtfertigen muss er sich nicht. Geh während der Gespräche durch den Raum und hör auf einen Satz: «Was genau meinst du mit …?» Fällt er, läuft das Gespräch. Die Rückmeldung zum Produkt machst du an der Anpassungsnotiz und den zwei Kriterien fest — Massgeblich sind die Rückfragen und die Änderung in der Notiz.
+> Gib die Struktur vor, nicht den Inhalt: eine Stelle nennen, die trägt, und eine, zu der man eine Frage hat — beschreibend, als Ich-Botschaft, ohne zu werten (Kap. 19.1, S. 425). Wer eine Rückmeldung erhält, hört zu, fragt nach und entscheidet selbst, was er ändert; rechtfertigen muss er sich nicht. Geh während der Gespräche durch den Raum und hör auf einen Satz: «Was genau meinst du mit …?» Fällt er, läuft das Gespräch. Die Rückmeldung zum Produkt machst du an der Anpassungsnotiz und den zwei Kriterien fest — massgeblich sind die Rückfragen und die Änderung in der Notiz.
 
 **S. 10 — Prüfen und überarbeiten.** Die Lernenden prüfen, ob die Notiz auf die Rückfrage eingeht und die Folge für den Plan erklärt.
 
@@ -377,7 +377,7 @@ Die fünf Schritte auf S. 8:
 **<!--hko:hf_A.bewertungsraster[2].produkt-->Wochenplan<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ Plan Montag bis Freitag mit Legende und Reserve
-☐ Anpassungsnotiz: zwei Rückmeldungen und mein Entscheid
+☐ Anpassungsnotiz: zwei Rückmeldungen, meine Antwort, mein Entscheid
 ☐ Eine der zwei gegebenen Rückmeldungen in einem Satz
 <!--/hko-->
 
@@ -428,7 +428,7 @@ Die fünf Schritte auf S. 8:
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Lernziel, Lesevorgehen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ziel und Leseplan aus LF2 übernehmen. An der Quelle von LF3 üben.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Kernaussagen festhalten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Vier eigene Sätze aus LF3 c) für den Probelauf.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Einsatz des Werkzeugs<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Nach LF4 festhalten: Was geht schnell, was üben Sie vertieft, wofür hilft KI?<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Abfragerunde führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->S. 9: vier Fragen einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Abfragerunde führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->S. 9: vier Fragen zu den acht Punkten (LF1, LF3), einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren.<!--/hko-->
 
 **Abgaben**
 
@@ -450,12 +450,13 @@ Die fünf Schritte auf S. 8:
 
 - *Spur ohne Medien:* Kap. 18.4, S. 420–421. Funde zu eigenem Antrieb, aktivem Lernen, Teilzielen und Ablenkung. Frage b) trennt Wiedererkennen vom Erklären. Ob beim Lesen Ablenkung im Spiel war, bleibt im Fall offen.
 - *Spur mit Medien:* PH Zürich, Abs. 6–8. Erst selbst zusammenfassen, dann vergleichen (Abs. 6). Die Aussagen über selbstständiges Lernen und die damals offene Wirkung stammen aus Abs. 8 (Stand 2024). Wie das Werkzeug beim Abfragen eingesetzt wird, leiten die Lernenden selbst ab.
-- Zu zweit erklären sich die Lernenden je einen Fund und fragen bei Unklarheit nach. Für den Probelauf formulieren sie alle vier Funde in eigenen Sätzen und verbinden einen davon mit einer Lernstrategie.
+- Beide Spuren lesen den Abschnitt bzw. Artikel in fünf Schritten (Karte SQ3R, Kap. 17.1, S. 380) und notieren Stichwörter.
+- Zu zweit erklären sich die Lernenden je einen Fund ohne Text, fragen nach und gleichen danach mit den Stichwörtern ab. Für den Probelauf formulieren sie alle vier Funde in eigenen Sätzen und verbinden einen davon mit einer Lernstrategie.
 
 **S. 7 — LF4.** LF4 verlangt einen getrennten Entscheid: für das, was beim Abfragen sass, und für das, was nicht sass – was selbst verarbeitet, was nur durchgegangen wird und wofür das KI-Werkzeug dient. Die Trennlinie gibt die Situation: Der Bruder hat abgefragt, bei der Hälfte fehlte die Antwort.
 
 - *Spur ohne Medien:* Position gegen Gegenposition — die Zusammenfassung der Kollegin durchgehen oder den Stoff selbst verarbeiten (Kap. 17.1, S. 380; Kap. 20.6, S. 444). Verlangt ist, einen Einwand gegen die eigene Wahl zu nennen und zu beantworten. Die Denkhilfe fragt nach: Zusammenfassung durchgehen · Stoff selbst verarbeiten · mein Entscheid. Was die Lernenden hier über das Werkzeug sagen, ist Fallüberlegung, nicht Wissen aus dem Lehrmittel.
-- *Spur mit Medien:* Lehrmittel gegen Quelle — Kap. 20.6, S. 444 sagt, wie Stoff bleibt; die Quelle (Abs. 6 und 8), wann ein KI-Werkzeug dabei hilft. Der Kasten «Vertiefung» ist freiwillig.
+- *Spur mit Medien:* Lehrmittel gegen Quelle — Kap. 20.6, S. 444 sagt, wie Stoff bleibt; die Quelle (Abs. 6 und 8; bei der Ersatzquelle Abs. 11–12), wann ein KI-Werkzeug dabei hilft. Der Kasten «Vertiefung» ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Webseite, Abs. 1–6 und Abs. 12) — warum Antworten geprüft werden
 > Erwartet: Generative KI stellt selbst Inhalte her, etwa Texte, Bilder, Videos oder Musik (Abs. 1). Sie macht Fehler und erfindet Inhalte (Abs. 6) und gibt Erfundenes als wahr aus, zum Beispiel Fakten oder Zitate (Abs. 12). Eingaben können weiterverwendet werden (Abs. 6). Die Folgerung ziehen die Lernenden selbst: jede Rückmeldung an der Unterlage prüfen, nichts Persönliches eingeben.
@@ -568,7 +569,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand j
 **Was du über die Quellen wissen musst**
 
 - **Gleicher Typ in beiden Heften:** Beide Quellen sind Artikel. Für Heft A war ein anderer Typ gesucht; der Ratgebertext trägt LF3 und Schritt 03, der geprüfte Datensatz nicht.
-- **Heft A, Quelle und Ersatzquelle:** beide vom selben Herausgeber, beide ohne Datum (es zählt der Abruftag), beide in Du-Form an Jugendliche allgemein gerichtet. Fällt die Website aus, fallen beide aus. Die Ersatzquelle bringt Beispiele aus der Schule, nicht aus der Lehre, und ihr Ausschnitt enthält vier kurze Verweistitel der Seite.
+- **Heft A, Quelle und Ersatzquelle:** beide vom selben Herausgeber, beide ohne Datum (es zählt der Abruftag), beide in Du-Form an Jugendliche allgemein gerichtet. Fällt die Website aus, fallen beide aus. Die Ersatzquelle bringt Beispiele aus der Schule, nicht aus der Lehre, und ihr Ausschnitt enthält drei kurze Verweistitel der Seite (Abs. 11, 16 und 18).
 - **Heft A, Vertiefung 1:** eine einzelne PDF-Seite aus einem langen Bericht, dessen Nachbarkapitel psychische Krisen behandeln. Stoff des Hefts ist nur der Abschnitt zu Vorfreude und Sorgen; die Zahlen stammen aus einer Befragung von Ende 2024.
 - **Heft B, Quelle:** von 2024, an Lehrpersonen gerichtet, mit Fachsprache und Produktnamen von damals; gelesen wird ein Ausschnitt, nicht der ganze Artikel.
 - **Heft B, Ersatzquelle:** von 2023; die Beispiele stammen aus Primarschule und Gymnasium, nicht aus der Berufsbildung. Ein Absatz ist ein hervorgehobenes Zitat, das einen früheren wiederholt.
