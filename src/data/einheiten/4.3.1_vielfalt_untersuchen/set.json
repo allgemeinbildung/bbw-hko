@@ -1,7 +1,7 @@
 {
   "id": "4.3.1_vielfalt_untersuchen_set",
   "modul": "4.3",
-  "modul_titel": "Verantwortung für mich und andere übernehmen — vielfalt und migration untersuchen",
+  "modul_titel": "Verantwortung für mich und andere übernehmen — Vielfalt und Migration untersuchen",
   "einheit_titel": "Vielfalt untersuchen",
   "lehrgang": "EFZ_3J",
   "lehrgaenge": [
@@ -223,7 +223,7 @@
     },
     {
       "begriff": "ständige Wohnbevölkerung",
-      "definition": "In der Quelle: wer mit Ausweis B, C oder L (ab 12 Monaten) hier wohnt; ohne N und F.",
+      "definition": "Quelle: ständige ausländ. Wohnbevölkerung (Ausweis B, C, L ab 12 Mon.; ohne N und F).",
       "herkunft": "quelle",
       "heft": "B",
       "spur": "mit_medien"
@@ -338,7 +338,7 @@
         "titel": "Unser Team im Porträt – was frage ich, was lasse ich?",
         "inhalte": [
           "Assimilation und Integration: anpassen, Eigenes (S. 4)",
-          "Offene Fragen stellen (Leitfaden und Karte, S. 9)"
+          "Offene Fragen stellen (Leitfaden und Kartenhinweis, S. 9)"
         ]
       },
       {

@@ -3,7 +3,7 @@
   "template": "heft_8page_v42",
   "heft_form": "12",
   "modul": "4.3",
-  "modul_titel": "Verantwortung für mich und andere übernehmen — vielfalt und migration untersuchen",
+  "modul_titel": "Verantwortung für mich und andere übernehmen — Vielfalt und Migration untersuchen",
   "lehrgang": "EFZ_3J",
   "buchstabe": "B",
   "sit_farbe": "#2471A3",
@@ -80,7 +80,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Gründe zu gehen vs. Recht zu bleiben",
-    "hint": "Krieg und Not sind starke Gründe zu gehen. Asyl gibt es nur bei Verfolgung. Soll die Regel eng bleiben oder sich der Lage anpassen? Beides lässt sich begründen."
+    "hint": "Krieg und Not sind Gründe zu gehen, Asyl gibt es nur bei Verfolgung. Wer bleibt, lebt hier mit anderen zusammen: Was erwarten beide Seiten an Anpassen?"
   },
   "quellen_anker": [
     {
@@ -114,7 +114,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie schreiben einen Leserbrief als Antwort auf den Brief in der Zeitung. LF1 liefert die Begriffe für die Gründe, LF2 ein Beispiel mit seiner Folge, LF3 Zahlen als Belege für zwei Argumente, LF4 Ihre Forderung für den Schluss.",
+  "leitfragen_intro": "Sie antworten mit einem Leserbrief. LF1 klärt Begriffe für Gründe, LF2 Beispiele mit Folge, LF3 Belege für zwei Argumente, LF4 Ihre Forderung.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -171,18 +171,18 @@
         "aussagen": [
           {
             "wer": "Noor",
-            "text": "Migration erzeugt weitere Migration.",
+            "text": "Die Genfer Flüchtlingskonvention wurde 1951 geschlossen.",
             "loesung": {
               "stimmt": true,
-              "warum": "Menschen bevorzugen Staaten, in denen schon Landsleute leben (Kap. 3.4, S. 107)."
+              "warum": "Sie wurde 1951 in der Schweiz geschlossen, um Menschen besser vor Verfolgung zu schützen (Kap. 3.4, S. 114)."
             }
           },
           {
             "wer": "Tim",
-            "text": "Menschen wandern ein, aber nie aus der Schweiz aus.",
+            "text": "Migration bedeutet nur das Einwandern in ein Land.",
             "loesung": {
               "stimmt": false,
-              "warum": "Im 19. Jahrhundert wanderten viele Schweizerinnen und Schweizer aus, die meisten nach Nordamerika (Kap. 3.4, S. 109)."
+              "warum": "Laut Lehrmittel bedeutet Migration sowohl Ein- als auch Auswanderung von Menschen (Kap. 3.4, S. 106)."
             }
           }
         ]
@@ -192,52 +192,52 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 3.4 | S. 111, 113-114 · eigener Fall",
-      "text": "Ordnen Sie die drei Menschen der Situation ein: Grund (S. 106, 111), Weg zum Bleiben und Ausweis (Kap. 3.4, S. 113–114). Notieren Sie je eine Folge für die Person oder die Gesellschaft (S. 111 oder eigene Überlegung).",
+      "text": "Ordnen Sie die drei Menschen (S. 1) ein: Grund (S. 106, 111), Weg, Ausweis (soweit aus Fall und S. 113–114 bestimmbar) und eine Folge. Erklären Sie am Nachbarn den Unterschied zwischen offenem Asylgesuch (N) und F.",
       "liefert": "Drei Beispiele mit Grund und Folge",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Personenfreizügigkeit (EU, auch EFTA): Wer eine Stelle hat, darf herkommen (S. 111, 113).",
-          "Vorläufige Aufnahme: meist Asylgesuch abgelehnt; Rückkehr etwa unzumutbar (S. 114)."
+          "EU/EFTA-Freizügigkeit: Stelle genügt (S. 111, 113). Vertragsdauer offen → B oder L.",
+          "S. 113–114: Ausweis N = Asylgesuch offen; Ausweis F = vorläufig aufgenommen."
         ],
         "satzanfaenge": [
-          "«… kam wegen … Das ist ein …-Faktor.»",
-          "«Bleiben darf … wegen … (S. …), Ausweis …»",
-          "«Eine Folge ist: … (S. 111 oder meine Überlegung)»"
+          "«… kam wegen … (…-Faktor); Weg/Ausweis: …»",
+          "«Eine Folge ist … (S. 111 / Überlegung).»",
+          "«Offenes Gesuch (N) heisst …, F heisst …»"
         ],
-        "produkt": "Ein Beispiel mit seiner Folge stützt später die Begründung eines Arguments (S. 9)."
+        "produkt": "Ein Beispiel mit Folge stützt ein Argument im Brief (S. 9)."
       },
       "loesung": {
-        "kern": "Drei Ketten: Grund, Weg, Ausweis, Folge",
+        "kern": "Drei Ketten: Grund, Weg, Ausweis, Folge; N vs. F",
         "zeilen": [
           {
             "label": "Vollständig",
-            "text": "Je Person vier Angaben; Weg und Ausweis mit Seite."
+            "text": "Je Person Grund, Weg, Ausweis (bedingt/offen gilt als vollständig!) und Folge; Unterschied N vs. F mit S. 113–114."
           },
           {
             "label": "Pflegefachfrau",
-            "text": "Grund: Erwerbstätigkeit (S. 111); Pull-Faktor: Deutung. Weg: Personenfreizügigkeit, mit Stelle oder eigenem Lebensunterhalt; S. 111 nennt nur die EU, sie gilt auch für die EFTA. Ausweis: B EU/EFTA bei Vertrag ab einem Jahr, sonst L (S. 113); im Fall offen.",
+            "text": "Erwerbstätigkeit (S. 111; Pull: Deutung). Personenfreizügigkeit (EU/EFTA, S. 111 nennt nur EU). Ausweis B (≥1 J.) oder L (<1 J., S. 113; im Fall offen → bedingte Antwort vollständig).",
             "quelle": "Kap. 3.4, S. 111, 113"
           },
           {
             "label": "Maurer und Familie",
-            "text": "Er: wie oben. Frau und Kinder: Familiennachzug (S. 111), Ausweis nicht im Lehrmittel.",
+            "text": "Er: wie oben (B/L offen). Familie: Familiennachzug (S. 111), Ausweis im Lehrmittel offen (vollständig).",
             "quelle": "Kap. 3.4, S. 111, 113"
           },
           {
-            "label": "Nachbar",
-            "text": "Grund: Krieg, ein Push-Faktor (S. 106). Weg: kein Asylgrund, Rückkehr aber unzumutbar: vorläufige Aufnahme (S. 114), Ausweis F (S. 113). Wer S (Schutzbedürftige, S. 113) nennt: sachlich möglich, die Situation sagt aber F. Folge (Fallüberlegung): Er lebt auf Zeit, kann schlecht planen.",
+            "label": "Nachbar (N vs. F)",
+            "text": "Krieg (Push, S. 106). N = Asylsuchende im laufenden Verfahren (Entscheid offen, S. 113–114); F = vorläufig aufgenommen nach Ablehnung, wenn Rückkehr unzumutbar (S. 114; S sachlich möglich, Fall sagt F). Folge (Überlegung): lebt auf Zeit.",
             "quelle": "Kap. 3.4, S. 113-114"
           },
           {
             "label": "Folgen (S. 111)",
-            "text": "Laut Lehrmittel, ohne Jahr, ungeprüft: Gesundheits- und Sozialwesen ein Drittel ausländischer Herkunft; Gastgewerbe, Bau: rund die halbe Arbeit.",
+            "text": "Laut Lehrmittel (ohne Jahr, ungeprüft): Gesundheit/Soziales 1/3; Gastgewerbe/Bau ca. halbe Arbeit.",
             "quelle": "Kap. 3.4, S. 111"
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Alle drei unter «Asyl» einordnen; Grund und Recht zu bleiben verwechseln."
+            "text": "Alle unter «Asyl» einordnen; N (offen) und F (entschieden) verwechseln."
           }
         ]
       },
@@ -292,7 +292,7 @@
       },
       {
         "label": "05 Brief fertigstellen, prüfen",
-        "hint": "Zählen Sie: 120 bis 150 Wörter? Zwei Belege unterstreichen. Darunter «Meine Belege»: zwei Fundstellen, Ihre Wertung. Zwei Kriterien prüfen."
+        "hint": "120–150 Wörter? Zwei Belege unterstreichen. «Meine Belege»: zwei Fundstellen, Wertung. Kriterien prüfen."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -316,10 +316,10 @@
         {
           "titel": "Leserbrief",
           "text": [
-            "Im Gemeindeblatt stand, die Bibliothek brauche abends niemand. Ich sehe das anders.",
-            "Viele kommen erst abends: Lernende arbeiten bis 17.30 Uhr, die Bibliothek schliesst um 17 Uhr.",
-            "Ein langer Abend kostet wenig: eine Person, drei Stunden Lohn je Donnerstag.",
-            "Gemeindegeld ist knapp, doch leere Räume kosten auch. Ich fordere: donnerstags bis 20 Uhr offen."
+            "Im Blatt stand, abends brauche niemand die Bibliothek. Ich sehe das anders.",
+            "Viele kommen erst abends. Lernende arbeiten bis 17.30 Uhr. Laut Aushang schliesst sie um 17 Uhr.",
+            "Ein langer Abend kostet wenig: eine Aufsicht, drei Stunden Lohn (Budget S. 4).",
+            "Geld ist knapp. Doch leere Räume kosten auch. Ich fordere: donnerstags bis 20 Uhr offen."
           ]
         },
         {
@@ -343,7 +343,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Leserbrief «Wer soll bleiben dürfen?»",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Der Brief fordert, mehr Gründe gelten zu lassen (zweites Beispiel bei LF4); ein Brief, der die enge Regel verteidigt, erreicht ebenso die volle Punktzahl, wenn er begründet und belegt ist. Nicht tragfähig ist ein Brief, der Gruppen abwertet. 145 Wörter, mit Titel 149. Er zeigt die Fassung ohne Medien: Beleg 1 aus LF3 c) (Kap. 3.4, S. 109; vier Werte der Tabelle addiert), Beleg 2 eine Regel aus LF2. Mit der Grafik ersetzt ein Balken das erste Argument, etwa: «Am häufigsten kamen Menschen für die Arbeit: laut Grafik 2025 88 355 Personen, davon 95 Prozent aus EU/EFTA-Staaten» (Fundstelle: Balken «Erwerbstätigkeit», Zahlen 2025). Vorsicht: «Etwa 2,4 Prozent» (S. 114) ist ein Anteil am Bestand der ausländischen Wohnbevölkerung, ohne Jahr, an amtlichen Zahlen nicht nachvollziehbar; kein Beleg zum heutigen Zuzug. «Die wenigsten seien verfolgt» lässt sich mit dem Material des Hefts nicht prüfen. Nicht als Beleg empfehlen: «mehr als die Hälfte aus wirtschaftlichen Gründen» (S. 107, nicht belegbar) und die Branchenanteile (S. 111, ohne Jahr, nicht nachgeprüft). Fallüberlegungen: dass ohne Zugezogene Personal fehlte; dass die Rückkehr unzumutbar ist (S. 114 nennt Krieg als Beispiel, geprüft wird der Einzelfall). Der Brief der Zeitung ist erfunden; das Heft sagt nichts zum heutigen Stand der Politik.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Der Brief fordert, mehr Gründe gelten zu lassen (zweites Beispiel bei LF4); ein Brief, der die enge Regel verteidigt, erreicht ebenso die volle Punktzahl, wenn er begründet und belegt ist. Nicht tragfähig ist ein Brief, der Gruppen abwertet. 147 Wörter (mit Titel 151); jedes Argument und der Schluss haben drei Sätze (3B-Schema mit Beleg). Die im Heft verlangten Unterstreichungen im Fliesstext betreffen die zwei Belege aus «Meine Belege» (im Druck ohne Unterstreichung dargestellt). Er zeigt die Fassung ohne Medien: Beleg 1 trennt Grössenordnung (Tabelle S. 109, vier Werte addiert) und Motiv Wohlstand (Text nach Tabelle, S. 109); Beleg 2 ist eine Regel aus LF2. Mit der Grafik ersetzt ein Balken das erste Argument, begrenzt auf die erfasste Gruppe: «In die ständige ausländische Wohnbevölkerung kamen 2025 am häufigsten Menschen für die Arbeit: 88 355 (95 % EU/EFTA; Balken ‹Erwerbstätigkeit›)». Vorsicht: «Etwa 2,4 Prozent» (S. 114) ist ein Bestandesanteil ohne Jahr; «die wenigsten seien verfolgt» ist nicht prüfbar. Nicht empfehlen: «mehr als die Hälfte aus wirtschaftlichen Gründen» (S. 107) und Branchenanteile (S. 111, ohne Jahr). Fallüberlegungen: Personalmangel; Unzumutbarkeit im Einzelfall. Der Zeitungsbrief ist erfunden.",
       "legende": [
         {
           "key": "beleg",
@@ -359,7 +359,7 @@
           "titel": "Leserbrief",
           "text": [
             "In Ihrer Ausgabe schreibt jemand, hier kämen fast nur noch Menschen, die Asyl wollen, und wer ein besseres Leben suche, solle wieder gehen. Ich widerspreche, denn ein Pull-Faktor wie guter Verdienst ist etwas anderes als ein Asylgrund.",
-            "Erstens ist ein besseres Leben kein Vorwurf. Auch aus der Schweiz gingen Menschen fort, erst aus Not, später auch für Wohlstand. Laut meinem Lehrmittel wanderten 1850 bis 1930 rund 390 000 Menschen nach Übersee aus.",
+            "Erstens ist ein besseres Leben kein Vorwurf. Laut Text nach der Tabelle gingen auch aus der Schweiz Menschen erst aus Not, später für Wohlstand. Die Tabelle nennt für 1850 bis 1930 rund 390 000 Auswandernde nach Übersee.",
             "Zweitens kommen Menschen auch für die Arbeit und nach einer Regel, nicht über Asyl. So kommen Pflegefachleute, ohne die Personal fehlte. Seit 2002 gilt die Personenfreizügigkeit: Aus EU- und EFTA-Staaten darf kommen, wer eine Stelle hat oder den Lebensunterhalt selbst bestreitet.",
             "Richtig ist: Asyl erhält nach der Regel nur, wer verfolgt wird, und Regeln sollen gelten. Aber eine Rückkehr in den Krieg kann unzumutbar sein. Ich fordere: Wer nicht zurückkann, soll bleiben dürfen."
           ]
@@ -369,8 +369,8 @@
           "eintraege": [
             {
               "marke": "beleg",
-              "text": "Rund 390 000 wanderten 1850–1930 nach Übersee aus – Kap. 3.4, S. 109, Tabelle",
-              "notiz": "Beleg 1 (LF3 c), ohne Medien); vier Werte addiert"
+              "text": "Rund 390 000 wanderten 1850–1930 aus (Tabelle); Motiv Wohlstand (Text) – Kap. 3.4, S. 109",
+              "notiz": "Beleg 1 (LF3 c), ohne Medien); Text + Tabelle getrennt"
             },
             {
               "marke": "beleg",
@@ -392,9 +392,9 @@
       "dimension": "SuK",
       "stufen": [
         "Aussagen stehen ohne Begründung da.",
-        "Eine Begründung ist angedeutet, bleibt aber lückenhaft.",
-        "Die Aussagen sind nachvollziehbar begründet und mit einem Beleg gestützt.",
-        "Schlüssig begründet; ein Einwand ist beantwortet, Folgen sind benannt."
+        "Eine Begründung ist angedeutet, bleibt lückenhaft.",
+        "Aussagen sind klar begründet und mit Beleg gestützt.",
+        "Schlüssig begründet; Einwand beantwortet, Folgen benannt."
       ],
       "indikator_produkt": "Zwei Argumente mit Begründung und Beleg; Einwand beantwortet."
     },
@@ -403,16 +403,16 @@
       "dimension": "Ges",
       "stufen": [
         "Eine eigene Position ist nicht erkennbar.",
-        "Eine Position ist angedeutet, bleibt aber unklar oder ohne Grund.",
-        "Die Position steht klar in Ich-Form und ist begründet.",
-        "Begründete Position in Ich-Form; was für die andere Haltung spricht, ist anerkannt."
+        "Position ist angedeutet, aber unklar oder ohne Grund.",
+        "Position steht klar in Ich-Form und ist begründet.",
+        "Begründete Position in Ich-Form; andere Haltung anerkannt."
       ],
       "indikator_produkt": "Forderung in Ich-Form; andere Haltung anerkannt."
     }
   ],
   "lernfortschritt": {
     "scaffold_90": "Der Leserbrief auf S. 8 zeigt die Form an einem anderen Thema; die Satzanfänge auf S. 3 und 4 helfen beim Einordnen der drei Beispiele.",
-    "scaffold_100": "Zeichnen Sie für eines der drei Beispiele die Wirkungskette: Grund → Weg → Ausweis → Folge. Markieren Sie, wo Ihre Forderung etwas ändert."
+    "scaffold_100": "Zeichnen Sie für eine Person die Kette Grund → Weg → Ausweis → Folge und markieren Sie, was Ihre Forderung ändert."
   },
   "methoden": [
     {
@@ -477,12 +477,12 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Sagt mein Schluss in Ich-Form, wer bleiben dürfen soll – und was für die andere Haltung spricht?",
-      "Habe ich den Brief der Zeitung mit zwei Belegen geprüft, je mit Fundstelle in «Meine Belege»?"
+      "Sagt mein Schluss in Ich-Form, wer bleiben soll – und was für die andere Haltung spricht?",
+      "Habe ich den Brief mit zwei Belegen geprüft, je mit Fundstelle in «Meine Belege»?"
     ],
     "mitnahme": [
-      "Gründe zu gehen und Regeln zu bleiben",
       "Mein Beleg mit Zahl und Fundstelle",
+      "Wo Gründe und Regeln nicht reichen",
       "Mir noch unklar"
     ],
     "loesung": {
@@ -530,10 +530,10 @@
         {
           "von": "Forderung",
           "nach": "gilt auch bei …",
-          "text": "braucht Gründe, Regeln und einen Beleg – das"
+          "text": "klärt Gründe, Regeln und Erwartungen im Zusammenleben (anpassen/Eigenes) – das"
         }
       ],
-      "transfer": "Deutung, nicht Lehrmittelaussage: überall, wo eine Gruppe entscheidet, wer dazukommen oder bleiben darf, und der Grund eines Menschen und die geltende Regel nicht dasselbe sagen – etwa beim Einzug in eine Wohngemeinschaft, bei der Vergabe eines Platzes im Wohnheim oder bei der Zulassung zu einer Ausbildung. Auch dort gilt: zuerst Gründe und Regeln kennen, dann fordern.",
+      "transfer": "Deutung, nicht Lehrmittelaussage: überall, wo eine Gruppe entscheidet, wer dazukommen oder bleiben darf, und danach aushandelt, was sich im Zusammenleben anpasst und was eigen bleibt – etwa beim Einzug in eine Wohngemeinschaft oder bei einem Wohnheim im Quartier. Zuerst Gründe und Regeln kennen, Rechtsstatus nicht mit kultureller Anpassung vermischen, dann fordern.",
       "eigene_knoten": {
         "ohne_medien": [
           "Emigration",
@@ -549,8 +549,8 @@
         "Ja, wenn im Brief zwei Belege unterstrichen sind und die Liste «Meine Belege» zu jedem die Fundstelle nennt (Schritte 03 und 05): Seite und Stelle im Lehrmittel oder Balken und Jahr der Quelle. Mindestens ein Beleg ist eine Zahl aus LF3 c)."
       ],
       "mitnahme": [
-        "Menschen gehen wegen Push- und Pull-Faktoren (S. 106). Bleiben dürfen sie nach Regeln: Personenfreizügigkeit (S. 111, 113), Asyl nur bei Verfolgung, sonst allenfalls vorläufige Aufnahme (S. 114). Familiennachzug: S. 111 nennt nur den Grund.",
-        "Zum Beispiel: 1850–1930 wanderten rund 390 000 aus der Schweiz nach Übersee aus (Kap. 3.4, S. 109, Tabelle) – oder mit der Quelle: Erwerbstätigkeit 88 355 (Balken, Zahlen 2025).",
+        "Zum Beispiel: 1850–1930 wanderten rund 390 000 aus der Schweiz nach Übersee aus (Kap. 3.4, S. 109, Tabelle; Motiv im Text danach) – oder mit der Quelle: Erwerbstätigkeit 88 355 (Balken, Zahlen 2025).",
+        "Grenze des Prinzips am Fall: Zahlen und Regeln lösen die Wertfrage nicht (wer bleiben soll, lässt sich nicht ausrechnen), und manches bleibt mit dem Material unbelegbar («die wenigsten seien verfolgt»).",
         "Zum Beispiel, was «vorläufig» für den Alltag einer Person heisst – das sagt das Lehrmittel nicht (S. 113–114 nennen nur Ausweis und Gründe)."
       ]
     }
@@ -598,7 +598,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4, Leserbrief auf S. 9 beginnen",
+      "text": "LF3 bearbeiten, LF4, Leserbrief auf S. 9 beginnen",
       "aktiv": false
     },
     {
@@ -614,7 +614,7 @@
   "prinzip_handoff": {
     "kernkonzept": "Gründe der Migration von den Regeln des Bleibens unterscheiden, eine Behauptung an Zahlen prüfen und eine belegte Forderung vertreten",
     "lehrmittel_anker": "Kap. 3.4 S. 106 (Migration, Push- und Pull-Faktoren) · S. 107-109 (weltweite Migration, Schweiz als Auswanderungsland, Tabelle der Auswanderung nach Übersee) · S. 111 (Einwanderungsgründe, Branchen, Personenfreizügigkeit) · S. 113-114 (duales System, Ausweise, Asyl, vorläufige Aufnahme) · Form des Produkts über die Methodenkarten zu Kap. 17.3 (S. 394, 397)",
-    "kn_aktivierung": "Der KN verlangt, die rechtliche Lage eines Mitspielers im Verein einzuordnen (Asylgesuch offen; Krieg allein ist laut Lehrmittel kein Asylgrund; eine vorläufige Aufnahme ist möglich) und auf den Satz «er muss ja sowieso wieder gehen» mit einer begründeten Position in Ich-Form zu antworten. Genau das üben LF2, LF4 und der Schluss des Leserbriefs.",
+    "kn_aktivierung": "Der KN verlangt, ein offenes Asylgesuch (N) von der vorläufigen Aufnahme (F) zu unterscheiden (Krieg allein ist kein Asylgrund), Fragen des Bleibens von Erwartungen im Zusammenleben zu trennen und begründet in Ich-Form zu antworten – geübt in LF2 (N vs. F), LF4 (Regel, Fall, Zusammenleben) und Schluss.",
     "transfer_check": "Kann die Lernende an einem neuen Beispiel sagen, aus welchem Grund jemand gekommen ist, nach welcher Regel die Person bleiben darf – und dazu eine belegte Forderung vertreten?"
   },
   "sk_anker": [
@@ -638,7 +638,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 3.4 | S. 107-109",
-          "text": "Wählen Sie aus Kap. 3.4 eine Zahl mit Seite als Beleg 1 für Ihren Leserbrief. Schreiben Sie dazu einen Satz, der den Brief aus der Zeitung prüft.",
+          "text": "Wählen Sie aus Kap. 3.4 eine Zahl mit Seite als Beleg 1 für den Brief. Prüfen Sie damit den Satz zum «besseren Leben» – fürs Motiv nennen Sie den Text nach der Tabelle (S. 109).",
           "liefert": "Belege mit Zahl und Fundstelle",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -658,47 +658,47 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Not und Hungersnöte zwangen im 19. Jahrhundert viele zur Emigration (Auswanderungsland Schweiz, S. 109); später kam das Streben nach Wohlstand und besseren Berufschancen dazu (S. 109). Tabelle: 50 000 + 70 000 + 90 000 + 180 000 = rund 390 000 (1850–1930)."
+                "text": "Weltweit (S. 107): Verfolgung/Vertreibung (rund 120 Mio., Stand Mai 2024; Push-Faktor, Deutung), Staaten mit Landsleuten (über 280 Mio.); Prozent zu Wirtschaft nicht belegbar. Schweiz (S. 109): Emigration aus dem Auswanderungsland erst aus Not/Hungersnöten (Push, Deutung), später Wohlstand (Pull, Deutung). Tabelle: 50 000 + 70 000 + 90 000 + 180 000 = rund 390 000 (1850–1930)."
               },
               {
                 "label": "b)",
-                "text": "Deutung: Ein besseres Leben zu suchen ist ein Grund zu wandern, kein Vorwurf: Auch Schweizerinnen und Schweizer gingen für mehr Wohlstand (S. 109). Nicht im Lehrmittel: ob dieser Grund ein Recht zu bleiben gibt (erst S. 113–114)."
+                "text": "Deutung: S. 107 zeigt, dass viele vor Verfolgung fliehen; S. 109 zeigt, dass Menschen auch aus dem Auswanderungsland Schweiz für Wohlstand gingen. Recht zu bleiben: erst S. 113–114."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Beleg 1: Laut Lehrmittel wanderten 1850 bis 1930 rund 390 000 Menschen nach Übersee aus (S. 109, Tabelle, vier Werte addiert). Auch von hier gingen also Menschen, um besser zu leben. (Beispiel.)"
+                "text": "Beleg 1: 1850–1930 wanderten rund 390 000 nach Übersee aus (S. 109, Tabelle, addiert); laut Text danach (S. 109) auch für Wohlstand. Besser leben zu wollen ist also kein Vorwurf. (Beispiel.)"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) eine Zahl mit Seite und Stelle nennt und den Brief prüft. Nicht als Beleg: Karten, Diagramme und «mehr als die Hälfte» (S. 107: amtlich nicht belegbar)."
+                "text": "c) Zahl/Stelle nennt, Tabelle (Menge) und Text (Motiv) trennt und a) Fachwörter zuordnet. Nicht: Karte, Diagramm, «> Hälfte» (S. 107)."
               }
             ]
           },
           "anlass": "«Ich will dem Brief antworten.»",
           "fragen": [
-            "Aus welchen Gründen wanderten laut Lehrmittel Menschen aus der Schweiz aus (S. 109)? Rechnen Sie die vier Werte der Tabelle zusammen: Wie viele waren es von 1850 bis 1930?",
-            "Der Brief sagt: Wer nur ein besseres Leben suche, solle wieder gehen. Was zeigen S. 107 und S. 109 dazu? Was können diese Seiten nicht klären?"
+            "Welche Migrationsgründe nennt S. 107 weltweit und S. 109 für die Schweiz? Addieren Sie die Tabelle S. 109 (1850–1930) und ordnen Sie Fachwörter (LF1/S. 11) zu.",
+            "Der Brief sagt, wer nur ein besseres Leben suche, solle wieder gehen. Was zeigen S. 107 und S. 109 dazu – und was klären sie nicht?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Lesen Sie auf S. 109 nur den Text und die Tabelle, nicht die Karten."
+                "S. 107 und S. 109: nur Text und Tabelle lesen, nicht Karte und Diagramm."
               ],
               "satzanfaenge": [
-                "«Menschen wanderten aus, weil … (S. 109)»",
-                "«Zusammen waren es rund … (S. 109, Tabelle)»"
+                "«Gründe weltweit / Schweiz: … (S. …)»",
+                "«Summe 1850–1930: rund … (S. 109, Tabelle)»"
               ]
             },
             {
               "strategien": [
-                "Was sagt S. 109 über das Streben nach Wohlstand? Und was fehlt dort?"
+                "Was sagt S. 107 zu Verfolgung, S. 109 zu Wohlstand? Was fehlt dort?"
               ],
               "satzanfaenge": [
                 "«Auch aus der Schweiz gingen Menschen, weil …»"
               ]
             }
           ],
-          "auftrag": "Lesen Sie in Kap. 3.4 den Text auf S. 107 und S. 109 mit der Tabelle, nicht die Karten. Beantworten Sie a) und b) in Stichworten.",
+          "auftrag": "Lesen Sie in Kap. 3.4 den Text auf S. 107 und S. 109 samt Tabelle, nicht Karte und Diagramm. Beantworten Sie a) und b) in Stichworten.",
           "abschnitt": {
             "kap": "3.4",
             "seiten": "S. 107–109",
@@ -710,18 +710,18 @@
               "aussagen": [
                 {
                   "wer": "Karim",
-                  "text": "Menschen bevorzugen Staaten, in denen schon Landsleute leben.",
+                  "text": "Seit 1900 hat sich die Schweizer Bevölkerung mehr als verdoppelt.",
                   "loesung": {
                     "stimmt": true,
-                    "warum": "So steht es im Lehrmittel (Kap. 3.4, S. 107)."
+                    "warum": "Laut Lehrmittel hat sich die Bevölkerung seit Beginn des 20. Jahrhunderts mehr als verdoppelt (Kap. 3.4, S. 109)."
                   }
                 },
                 {
                   "wer": "Lina",
-                  "text": "Die Schweiz hat im Weltvergleich wenige Ausländerinnen und Ausländer.",
+                  "text": "Im 19. Jahrhundert wanderten fast alle Schweizer nach Asien aus.",
                   "loesung": {
                     "stimmt": false,
-                    "warum": "Die Schweiz zählt zu den Staaten mit einem hohen Anteil (Kap. 3.4, S. 108)."
+                    "warum": "Die Auswanderer liessen sich auf allen Kontinenten nieder, die meisten wählten jedoch Nordamerika (Kap. 3.4, S. 109)."
                   }
                 }
               ]
@@ -747,18 +747,18 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Asylgrund ist nur Verfolgung (Kap. 3.4, S. 114). Praxis: Der Nachbar bleibt trotz Krieg, vorläufig aufgenommen (S. 114). Was fordern Sie: die enge Regel beibehalten – oder anpassen und mehr Gründe gelten lassen?",
+          "text": "Regel: Asylgrund ist nur Verfolgung (S. 114). Praxis: Der Nachbar bleibt trotz Krieg (F, S. 114). Fordern Sie: Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld für das Zusammenleben (anpassen/Eigenes)?",
           "liefert": "Forderung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "S. 114, Kasten: «unzumutbar» ist die Rückschaffung etwa wegen Krieg oder schwerer Notlage."
+              "Trennen Sie Bleiberecht (S. 114) und Erwartungen im Zusammenleben (anpassen/Eigenes)."
             ],
             "satzanfaenge": [
-              "«Die Regel sagt: … (S. …). Dafür spricht: …»",
-              "«Im Fall geschieht aber: … Das zeigt: …»",
+              "«Die Regel sagt: … (S. …). Im Fall geschieht: …»",
+              "«Im Zusammenleben erwarte ich von beiden Seiten: …»",
               "«Ich fordere …, obwohl …, denn mir ist wichtig: …»"
             ],
             "produkt": "Ihre Forderung wird der letzte Satz des Leserbriefs; davor stehen Einwand und Antwort (S. 9)."
@@ -769,31 +769,31 @@
               "gut_wenn": [
                 "nennt die Regel mit Seite: Als Asylgrund gilt laut Lehrmittel nur Verfolgung; Krieg und Hunger geben kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114)",
                 "nennt die tatsächliche Lage im Fall: Der Nachbar bleibt als vorläufig Aufgenommener, weil die Rückkehr wegen des Kriegs unzumutbar ist (S. 114, Kasten; Ausweis F, S. 113)",
-                "entscheidet sich für eine Forderung in Ich-Form, begründet sie und sagt, was für die andere Haltung spricht",
+                "entscheidet sich für eine Forderung in Ich-Form, begründet sie, nennt was für die andere Haltung spricht und benennt – getrennt vom Rechtsstatus – Erwartungen im Zusammenleben (anpassen und Eigenes bewahren)",
                 "wertet keine Gruppe ab und behauptet nichts über den heutigen Stand der Politik; der Rechtsstand heisst «laut Lehrmittel»"
               ],
-              "beispiel_pol_1": "Ich bin dafür, dass die Regel beim Asyl eng bleibt. Laut Lehrmittel gilt nur Verfolgung als Asylgrund (Kap. 3.4, S. 114). Das finde ich richtig, weil Asyl ein besonderer Schutz ist: Er soll sicher die Menschen erreichen, die verfolgt werden. Für unseren Nachbarn gibt es einen anderen Weg: Er ist vorläufig aufgenommen, weil die Rückkehr in den Krieg unzumutbar ist (S. 114). So muss er nicht in den Krieg zurück; wie lange das gilt, sagt das Lehrmittel nicht. Für die andere Haltung spricht: Wer lange nur vorläufig hier lebt, kann sein Leben schlecht planen (Fallüberlegung, nicht aus dem Lehrmittel). Trotzdem fordere ich: Die Regel bleibt, und niemand wird in einen Krieg zurückgeschickt.",
-              "beispiel_pol_2": "Ich fordere, dass auch Krieg als Grund gilt, um bleiben zu dürfen. Die Regel sagt: Asyl erhält nur, wer verfolgt wird; Krieg und Hunger geben laut Lehrmittel kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114). Tatsächlich bleibt unser Nachbar trotzdem hier, vorläufig aufgenommen (S. 114; Ausweis F, S. 113). Er lebt bei uns, aber nur auf Zeit (Fallüberlegung, nicht aus dem Lehrmittel). Für die enge Regel spricht: Sie ist klar, und Asyl bleibt den Verfolgten vorbehalten. Mir ist aber wichtiger, dass ein Mensch, der nicht zurückkann, hier ein Leben aufbauen darf. Ich gehe dabei davon aus, dass der Krieg andauert (Annahme).",
-              "nicht_tragfaehig": "Eine Forderung ohne Regel und ohne Seite; «Krieg ist ein Asylgrund» als Tatsache (laut S. 114 nicht); eine Antwort, die Gruppen abwertet oder Menschen nach ihrer Herkunft beurteilt; eine Aussage zum heutigen Stand der Politik ohne Beleg."
+              "beispiel_pol_1": "Ich bin dafür, dass die Regel beim Asyl eng bleibt. Laut Lehrmittel gilt nur Verfolgung als Asylgrund (Kap. 3.4, S. 114); Asyl soll gezielt Verfolgte schützen. Unser Nachbar bleibt über die vorläufige Aufnahme, weil die Rückkehr in den Krieg unzumutbar ist (S. 114). Für die andere Haltung spricht: Wer nur vorläufig hier lebt, kann schlecht planen (Fallüberlegung). Vom Rechtsstatus getrennt gilt im Zusammenleben: Wer hier lebt, lernt die Spielregeln und die Sprache, darf aber Eigenes behalten; das Umfeld begegnet ihm respektvoll (Fallüberlegung). Ich fordere: Die Asylregel bleibt eng, niemand wird in einen Krieg zurückgeschickt.",
+              "beispiel_pol_2": "Ich fordere, dass auch Krieg als Grund gilt, um bleiben zu dürfen. Die Regel sagt: Asyl erhält nur, wer verfolgt wird; Krieg gibt laut Lehrmittel kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114). Unser Nachbar bleibt trotzdem vorläufig (S. 114; Ausweis F, S. 113), lebt aber auf Zeit (Fallüberlegung). Für die enge Regel spricht: Sie ist klar. Mir ist wichtiger, dass ein Mensch, der nicht zurückkann, sich etwas aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich von beiden Seiten Offenheit – sich an gemeinsame Regeln anpassen, ohne alles Eigene aufzugeben (Fallüberlegung).",
+              "nicht_tragfaehig": "Eine Forderung ohne Regel und ohne Seite; «Krieg ist ein Asylgrund» als Tatsache (laut S. 114 nicht); Rechtsstatus mit kultureller Assimilation vermischen; eine Antwort, die Gruppen abwertet."
             }
           },
           "stimmen": {
             "form": "sprechblasen",
             "aussagen": [
               {
-                "wer": "Jonas",
-                "text": "Vorläufig aufgenommen wird, wer nicht zurück kann.",
+                "wer": "Mina",
+                "text": "Auf offensichtlich missbräuchliche Gesuche tritt das SEM nicht ein.",
                 "loesung": {
                   "stimmt": true,
-                  "warum": "Gründe sind etwa Krieg oder eine schwere Notlage (Kap. 3.4, S. 114)."
+                  "warum": "So steht es im Abschnitt «Asylverfahren» (Kap. 3.4, S. 114)."
                 }
               },
               {
-                "wer": "Aylin",
-                "text": "Wer die Regel eng lässt, hilft Verfolgten nicht.",
+                "wer": "Lukas",
+                "text": "Wer vorläufig aufgenommen wird, hat laut Lehrmittel immer Asyl.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Eine enge Regel lässt sich begründen, etwa damit, dass Asyl den Verfolgten vorbehalten bleibt (eigene Deutung, nicht im Lehrmittel)."
+                  "warum": "Nein. Eine vorläufige Aufnahme folgt laut Lehrmittel nach einem abgelehnten Asylgesuch, wenn die Rückkehr nicht möglich, unzulässig oder unzumutbar ist (Kap. 3.4, S. 114)."
                 }
               }
             ]
@@ -808,7 +808,7 @@
           "Was im Fall geschieht",
           "Was ich fordere"
         ],
-        "hinweis": "Zwei Zeilen genügen, Stichworte mit Seite. Aus der dritten Spalte wird Ihre Forderung im Schluss des Leserbriefs (S. 9).",
+        "hinweis": "Zwei Blöcke genügen, je mit Seite. Aus «Was ich fordere» entsteht Ihre Forderung im Schluss des Leserbriefs (S. 9).",
         "loesung_zeilen": [
           [
             "Als Asylgrund gilt laut Lehrmittel nur Verfolgung (Kap. 3.4, S. 114)",
@@ -852,7 +852,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Wählen Sie aus der Grafik eine Zahl mit Jahr und Balken als Beleg 1 für Ihren Leserbrief. Schreiben Sie dazu einen Satz, der den Brief aus der Zeitung prüft.",
+          "text": "Wählen Sie aus der Grafik eine Zahl mit Jahr und Balken als Beleg 1 für den Brief. Prüfen Sie damit den Satz «fast nur noch Asyl» – genau für die erfasste Gruppe.",
           "liefert": "Belege mit Zahl und Fundstelle",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -872,50 +872,50 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "2025, Balken: Erwerbstätigkeit 88 355 (häufigster Grund, 95 % EU/EFTA), Familiennachzug 42 170 (47 % Drittstaaten), Aus- und Weiterbildung 17 579, Übertritte aus dem Asylbereich 8119.",
+                "text": "2025 (EU/EFTA; Fachwort): Erwerbstätigkeit 88 355 (95 %; Pull, Deutung), Familiennachzug 42 170 (53 %; Familiennachzug), Aus-/Weiterbildung 17 579 (50 %; Pull), Übertritte 8119 (0 %; Drittstaat). Auch: Ohne Erw. 5087 (92 %), Übrige 4076 (23 %); Total 165 386.",
                 "quelle": "Quelle, S. 11, Balken"
               },
               {
                 "label": "b)",
-                "text": "Gezählt: ständige ausländische Wohnbevölkerung (Ausweis B, C, L ab 12 Monaten; ohne N, F), keine Gesuche. «Fast nur noch Asyl» passt nicht zu den Gründen; «nur 5 Prozent wegen Asyl» ist nicht tragfähig; «die wenigsten seien verfolgt» nicht prüfbar.",
+                "text": "Nur B, C, L ≥12 Mon. (ohne N, F; S. 16). «Fast nur noch Asyl» passt hier nicht; «nur 5 % wegen Asyl» falsch; Verfolgung unprüfbar.",
                 "quelle": "Quelle, S. 11 (Titel), S. 16"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Laut Grafik kamen 2025 am häufigsten Menschen für die Arbeit: 88 355 (Balken «Erwerbstätigkeit»). Aus dem Asylbereich traten 8119 über; Gesuche zählt sie nicht."
+                "text": "In die ständige ausländ. Wohnbevölkerung kamen 2025 meist Leute für Arbeit: 88 355 (Balken «Erwerbstätigkeit»), vs. 8119 Übertritte; Gesuche fehlen."
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) Zahl, Jahr und Balken nennt und den Brief prüft, ohne mehr zu behaupten, als die Grafik zählt."
+                "text": "Zahl, Jahr, Balken, erfasste Gruppe klar begrenzt; a) mit Fachwörtern."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "2024: Erwerbstätigkeit 89 410, Familiennachzug 42 433, Übertritte 11 433; Balken = Text. «Knapp 7 Prozent wegen Asyl» ist auch dort nicht tragfähig.",
+                "text": "2024 (EU/EFTA): Erwerb 89 410 (95 %), Familie 42 433 (51 %), Bildung 17 652 (49 %), Übertritte 11 433 (0 %); Ohne Erw. 4655 (90 %), Übrige 5024 (20 %); Total 170 607 (Def. S. 15).",
                 "quelle": "Ersatzquelle, S. 11"
               },
               {
                 "label": "Hinweis",
-                "text": "Übertritte: Balken 8119, Text 8199; beide gelten."
+                "text": "Übertritte 2025: Balken 8119 richtig (Total 165 386); 8199 nur bei Textvergleich."
               }
             ]
           },
           "anlass": "«Ich will dem Brief antworten.»",
           "fragen": [
-            "Aus welchen Gründen wanderten 2025 Menschen in die ständige ausländische Wohnbevölkerung ein? Welcher Grund ist am häufigsten?",
+            "Aus welchen Gründen wanderten im Grafikjahr Menschen in die ständige ausländische Wohnbevölkerung ein? Welcher Grund war am häufigsten?",
             "Der Brief behauptet, fast nur noch Asylsuchende kämen zu uns. Was sagt die Grafik dazu – und was zählt sie nicht?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Erst Titel und Legende lesen, dann die Balken. Zu jeder Zahl das Jahr notieren."
+                "Titel und Legende lesen, dann die Balken; Jahr notieren."
               ],
               "satzanfaenge": [
-                "«Am häufigsten kamen Menschen wegen … (Balken …)»"
+                "«Häufigster Grund: … (Balken …)»"
               ]
             },
             {
               "strategien": [
-                "Gezählt ist nur, wer Ausweis B, C oder L ab 12 Monaten hat; N und F fehlen."
+                "Gezählt sind nur Ausweis B, C oder L ab 12 Monaten; N und F fehlen (S. 16 / 2024: S. 15)."
               ],
               "satzanfaenge": [
                 "«Die Grafik zählt nicht, wer …»"
@@ -924,11 +924,12 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Zeichnen Sie eine Tabelle mit diesen Spalten und füllen Sie vier Zeilen, je eine pro Balken.",
+              "anweisung": "Zeichnen Sie diese Tabelle für die vier grössten Balken (oder vier nach Wahl inkl. des häufigsten) mit je einem Fachwort.",
               "kopf": [
                 "Grund (Balken)",
                 "Personen",
-                "Anteil EU/EFTA"
+                "Anteil EU/EFTA",
+                "Fachwort"
               ]
             },
             null
@@ -952,53 +953,53 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 und Quelle · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Asylgrund ist nur Verfolgung (Kap. 3.4, S. 114). Praxis: Der Nachbar bleibt trotz Krieg (S. 114); die Quelle zählt Übertritte. Was fordern Sie: Regel beibehalten – oder anpassen und mehr Gründe gelten lassen?",
+          "text": "Regel: Asyl nur bei Verfolgung (S. 114). Fall: Nachbar bleibt (F); Quelle zählt Übertritte. Fordern Sie: Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld für das Zusammenleben (anpassen/Eigenes)?",
           "liefert": "Forderung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Wegweisung heisst: Die Person muss gehen. S. 114, Kasten: drei Gründe, doch zu bleiben.",
-              "Unzulässig: Völkerrecht verbietet es. Unzumutbar: Gefahr wie Krieg. Unmöglich: geht nicht."
+              "S. 114, Kasten: Rückschaffung bei Krieg ist «unzumutbar» (Ausweis F).",
+              "Achtung: Bei «Gefährdung» weicht S. 114 von der SEM-Seite (S. 12) ab."
             ],
             "satzanfaenge": [
-              "«Die Regel sagt: … (S. …). Dafür spricht: …»",
-              "«Im Fall geschieht aber: … Das zeigt: …»",
-              "«Ich fordere …, obwohl …, denn mir ist wichtig: …»"
+              "«Regel (S. …): … Im Fall geschieht: …»",
+              "«Im Zusammenleben erwarte ich von beiden Seiten: …»",
+              "«Ich fordere …, obwohl …, denn …»"
             ],
-            "produkt": "Ihre Forderung wird der letzte Satz des Leserbriefs; davor stehen Einwand und Antwort (S. 9)."
+            "produkt": "Die Forderung ist der Schlusssatz des Briefs; davor Einwand und Antwort (S. 9)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Regel ↔ Praxis im Fall, Forderung",
             "erwartungshorizont": {
               "gut_wenn": [
-                "nennt die Regel mit Seite: Asylgrund ist laut Lehrmittel nur Verfolgung (Kap. 3.4, S. 114)",
-                "nennt die Lage im Fall: Der Nachbar bleibt, vorläufig aufgenommen (S. 114). Grafik 2025: 8119 Übertritte aus dem Asylbereich (Begleittext: 8199; Ersatzquelle, 2024: 11 433)",
-                "liest die Zahl richtig: Wer übertritt, sagt der Ausschnitt nicht. «Etwa 2,4 Prozent» (S. 114): Anteil am Bestand, ohne Jahr, amtlich nicht belegbar; kein Vergleich",
-                "fordert in Ich-Form, begründet, sagt, was für die andere Haltung spricht, und wertet keine Gruppe ab"
+                "Regel mit Seite: Asylgrund ist laut Lehrmittel nur Verfolgung (Kap. 3.4, S. 114)",
+                "Fall und Grafik: Nachbar vorläufig aufgenommen (S. 114); 2025: 8119 Übertritte (2024: 11 433)",
+                "Zahl begrenzt: Wer übertritt, bleibt offen; «2,4 %» (S. 114) ist Bestandesanteil ohne Jahr",
+                "Forderung in Ich-Form, Einwand anerkannt; Rechtsstatus getrennt von Zusammenleben (anpassen/Eigenes)"
               ],
-              "beispiel_pol_1": "Ich bin dafür, dass die Regel beim Asyl eng bleibt. Laut Lehrmittel gilt nur Verfolgung als Asylgrund (Kap. 3.4, S. 114); Asyl soll Verfolgte schützen. Unser Nachbar ist trotzdem geschützt: Er ist vorläufig aufgenommen (S. 114). Laut Grafik wechselten 2025 8119 Personen aus dem Asylbereich in die ständige ausländische Wohnbevölkerung (Balken); wer das ist, sagt die Grafik nicht. Für die andere Haltung spricht: Wer lange nur vorläufig hier lebt, kann schlecht planen (Fallüberlegung). Ich fordere: Die Regel bleibt, und niemand wird in einen Krieg zurückgeschickt.",
-              "beispiel_pol_2": "Ich fordere, dass auch Krieg als Grund gilt, um bleiben zu dürfen. Die Regel sagt: Asyl erhält nur, wer verfolgt wird (Kap. 3.4, S. 114). Unser Nachbar bleibt trotzdem, aber nur vorläufig (S. 114). Die Grafik zählt 2025 nur 8119 Übertritte aus dem Asylbereich, neben 88 355 für die Arbeit (Balken); Gesuche zählt sie nicht. Für die enge Regel spricht: Sie ist klar. Mir ist aber wichtiger, dass ein Mensch, der nicht zurückkann, hier ein Leben aufbauen darf. Ich gehe dabei davon aus, dass der Krieg andauert (Annahme).",
-              "nicht_tragfaehig": "Eine Forderung ohne Regel und Fundstelle; «nur 5 Prozent kommen wegen Asyl» (die Grafik zählt keine Gesuche); «Krieg ist ein Asylgrund» als Tatsache; eine Antwort, die Gruppen abwertet."
+              "beispiel_pol_1": "Ich bin für die enge Asylregel: Laut Lehrmittel gilt nur Verfolgung (S. 114), so bleiben Verfolgte gezielt geschützt. Der Nachbar ist vorläufig aufgenommen (S. 114). 2025 zählte die Grafik 8119 Übertritte (Balken; wer das ist, bleibt offen). Gegen meine Wahl spricht: Vorläufig leben erschwert Planung (Überlegung). Getrennt vom Status gilt im Zusammenleben: gemeinsame Regeln einhalten, Eigenes behalten, Respekt von beiden Seiten (Überlegung). Ich fordere: Regel bleibt, niemand zurück in den Krieg.",
+              "beispiel_pol_2": "Ich fordere, dass auch Krieg zum Bleiben berechtigt. Laut Regel gilt nur Verfolgung (S. 114); der Nachbar bleibt nur vorläufig (S. 114). Die Grafik zeigt 2025 8119 Übertritte neben 88 355 für Arbeit (Balken; Gesuche fehlen). Für die enge Regel spricht Klarheit. Mir ist wichtiger, dass man ein Leben aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich beidseitige Offenheit: gemeinsame Regeln, ohne alles Eigene aufzugeben (Überlegung).",
+              "nicht_tragfaehig": "Ohne Regel/Fundstelle; «nur 5 % wegen Asyl» (keine Gesuche); «Krieg ist Asylgrund»; Status mit Anpassung vermischen; Abwertung."
             }
           },
           "stimmen": {
             "form": "sprechblasen",
             "aussagen": [
               {
-                "wer": "Jonas",
-                "text": "Vorläufig aufgenommen wird, wer nicht zurück kann.",
+                "wer": "Mina",
+                "text": "Auf offensichtlich missbräuchliche Gesuche tritt das SEM nicht ein.",
                 "loesung": {
                   "stimmt": true,
-                  "warum": "Gründe sind etwa Krieg oder eine schwere Notlage (Kap. 3.4, S. 114)."
+                  "warum": "Steht im Abschnitt «Asylverfahren» (Kap. 3.4, S. 114)."
                 }
               },
               {
-                "wer": "Aylin",
-                "text": "Wer die Regel eng lässt, hilft Verfolgten nicht.",
+                "wer": "Lukas",
+                "text": "Wer vorläufig aufgenommen wird, hat laut Lehrmittel immer Asyl.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Eine enge Regel lässt sich begründen, etwa damit, dass Asyl den Verfolgten vorbehalten bleibt (eigene Deutung, nicht im Lehrmittel)."
+                  "warum": "Nein: laut S. 114 nach abgelehntem Gesuch, wenn Wegweisung unzulässig, unzumutbar oder unmöglich ist."
                 }
               }
             ]
@@ -1043,15 +1044,15 @@
       "woerter_quelle": [
         {
           "wort": "Drittstaat",
-          "erklaerung": "ein Staat, der nicht zur EU und nicht zur EFTA gehört"
+          "erklaerung": "Staat ausserhalb von EU und EFTA"
         },
         {
           "wort": "Übertritt",
-          "erklaerung": "Wechsel einer Person aus dem Asylbereich in die Wohnbevölkerung"
+          "erklaerung": "Wechsel aus dem Asylbereich in die Wohnbevölkerung"
         },
         {
-          "wort": "ständige Wohnbevölkerung",
-          "erklaerung": "alle Ausländerinnen und Ausländer, die ab zwölf Monaten hier wohnen"
+          "wort": "ständige ausländische Wohnbevölkerung",
+          "erklaerung": "Ausweis B, C oder L ab 12 Monaten; ohne N und F (S. 16)"
         }
       ],
       "bruecke": [
@@ -1096,8 +1097,9 @@
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",
-      "fuer": "für jedes der zwei Argumente",
-      "tun": "Je Argument drei Sätze: Behauptung, Begründung, Beleg. Der Beleg ist hier eine Zahl oder eine Regel mit Fundstelle."
+      "fuer": "für beide Argumente",
+      "tun": "Statt «Beispiel» nehmen Sie als drittes B einen Beleg (Zahl oder Regel mit Fundstelle).",
+      "kurz_beispiel": "Der Bus braucht mehr Kurse. Morgens bleiben Leute stehen. Laut Fahrplan fährt er nur halbstündlich."
     }
   }
 }
