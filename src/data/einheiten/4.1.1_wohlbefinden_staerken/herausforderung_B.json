@@ -137,19 +137,19 @@
         "form": "sprechblasen",
         "aussagen": [
           {
-            "wer": "Lina",
-            "text": "Gesundheit ist kein Dauerzustand, sie will täglich gepflegt werden.",
-            "loesung": {
-              "stimmt": true,
-              "warum": "Laut Kap. 4.3 (S. 133) ist Gesundheit nichts Starres, sondern muss täglich neu erworben und erhalten werden."
-            }
-          },
-          {
             "wer": "David",
             "text": "Gesund ist, wer keine körperlichen Schmerzen hat.",
             "loesung": {
               "stimmt": false,
               "warum": "Gesundheit umfasst körperliches, geistiges und soziales Wohlergehen – nicht nur den Körper (Kap. 4.3, S. 133)."
+            }
+          },
+          {
+            "wer": "Lina",
+            "text": "Die drei Bereiche zeigt das Lehrmittel auch als Schaubild.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Auf S. 133 zeigt ein Schaubild drei überlappende Kreise: körperliches, geistiges und soziales Wohlbefinden (Kap. 4.3, S. 133)."
             }
           }
         ]
@@ -188,14 +188,14 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 4.3 | S. 136 · eigener Fall",
-      "text": "Berechnen Sie für die vier Zeilen der Umfrage den Anteil in Prozent. Ordnen Sie jede Zeile einem Bereich aus LF1 und einer Belastung oder Reaktion aus der Tabelle in Kap. 4.3 (S. 136) zu.",
+      "text": "Berechnen Sie für die vier Zeilen der Umfrage den Anteil in Prozent. Ordnen Sie jede Zeile einem Bereich aus LF1 zu und, wo eine passt, einer Belastung oder Reaktion aus der Tabelle in Kap. 4.3 (S. 136).",
       "liefert": "vier Anteile mit Bereich und Belastung",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
           "Anteil in Prozent = Anzahl ÷ 20 × 100. Mit anderer Zahl: 5 von 20 sind 25 %.",
-          "Tabelle S. 136: Belastungen, Reaktionen. Passt keine: Bereich, evtl. Strategie (S. 137)."
+          "Tabelle S. 136: Belastungen, Reaktionen. Passt keine, genügt der Bereich."
         ],
         "satzanfaenge": [
           "«… von 20 sind … Prozent.»",
@@ -208,11 +208,11 @@
         "form": "sprechblasen",
         "aussagen": [
           {
-            "wer": "Svenja",
-            "text": "Wenn 8 von 20 sich bewegen, tun es 12 von 20 seltener.",
+            "wer": "Seraina",
+            "text": "Bewegen sich 8 von 20 mindestens zweimal wöchentlich, tun es 12 seltener.",
             "loesung": {
               "stimmt": true,
-              "warum": "Die Grundmenge ist 20; 20 minus 8 ergibt 12 Personen (60 %), die das Merkmal nicht erfüllen."
+              "warum": "Grundmenge 20: 20 − 8 = 12 Personen (60 %) erreichen «mindestens 2-mal pro Woche» nicht."
             }
           },
           {
@@ -239,7 +239,7 @@
           },
           {
             "label": "Bewegung",
-            "text": "Körperlich. Die Zeile zählt, wer sich bewegt (8); 12 von 20 tun es seltener. Tabelle: keine eigene Belastung, allenfalls «Lebensstil»; sonst die Strategie Bewegung (S. 137).",
+            "text": "Körperlich. Gezählt: wer sich mindestens zweimal pro Woche bewegt (8); 12 von 20 seltener. Tabelle: keine eigene Belastung, allenfalls «Lebensstil»; sonst Strategie Bewegung (S. 137).",
             "quelle": "Kap. 4.3, S. 136-137"
           },
           {
@@ -410,7 +410,7 @@
             {
               "marke": "ziel",
               "text": "Ab Montag lege ich an Arbeitstagen um 21.30 Uhr das Handy weg und gehe früher ins Bett als bisher.",
-              "notiz": "wirkt, wenn ich es an 8 von 10 Arbeitstagen schaffe"
+              "notiz": "wirkt, wenn 8 von 10 Tagen klappen und ich fitter aufstehe"
             },
             {
               "marke": "beleg",
@@ -419,7 +419,7 @@
             {
               "marke": "ziel",
               "text": "Ab nächster Woche esse ich am Dienstag und am Donnerstag im Pausenraum statt am Arbeitsplatz.",
-              "notiz": "wirkt, wenn im Kalender zwei Häkchen pro Woche stehen"
+              "notiz": "wirkt, wenn 2 Häkchen pro Woche stehen und ich fertig werde"
             },
             {
               "marke": "beleg",
@@ -665,7 +665,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Ergebnisse einer Umfrage auswerten und daraus begründete, überprüfbare Massnahmen für das Wohlbefinden ableiten",
-    "lehrmittel_anker": "Kap. 4.3 S. 133-135 (Gesundheit als Wert, drei Bereiche, Eigenverantwortung, Ausgleich des Körpers; von S. 134 und 135 nur diese Gedanken); Kap. 4.3 S. 136-137 (Gesundheitsförderung, Stress, Belastungen und Reaktionen, vier Felder von Strategien, Gleichgewicht); Kap. 18.4 S. 421 (kleine, konkrete Teilziele; nur Stütze für die Massnahmen). Methoden: Kap. 17.3 S. 394-395 (3B-Schema), Kap. 16.3 S. 369-370 (Gestaltung), beide nicht gegengelesen. Zum Auswerten einer Umfrage und zu Zahlen für Schlaf oder Bewegung gibt es keinen Lehrmittelbeleg.",
+    "lehrmittel_anker": "Kap. 4.3 S. 133-135 (Gesundheit als Wert, drei Bereiche, Eigenverantwortung, Ausgleich des Körpers; von S. 134 und 135 nur diese Gedanken); Kap. 4.3 S. 136-137 (Gesundheitsförderung, Stress, Belastungen und Reaktionen, vier Felder von Strategien, Gleichgewicht); Kap. 18.4 S. 421 (kleine, konkrete Teilziele; nur Stütze für die Massnahmen). Methoden: Kap. 17.3 S. 394-395 (3B-Schema), Kap. 16.3 S. 369-370 (Gestaltung), Seiten an den Kapiteldateien geprüft. Zum Auswerten einer Umfrage und zu Zahlen für Schlaf oder Bewegung gibt es keinen Lehrmittelbeleg.",
     "kn_aktivierung": "Im KN ordnet die Lernende ein, was der Person fehlt (sechs frühe Tage, der Sonntag reicht nicht zum Erholen, kein Sport mehr), mit den drei Bereichen und den Belastungen, und leitet für die Woche der Person eine überprüfbare Massnahme ab – samt dem, worauf sie dafür verzichtet.",
     "transfer_check": "Kann die Lernende aus Angaben zu einem neuen Fall einen Befund und eine überprüfbare Massnahme mit Beleg ableiten und sagen, was der Entscheid kostet?"
   },
@@ -694,9 +694,9 @@
           "liefert": "Belege zum Einordnen der Ergebnisse",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
-          "anlass": "«Ich schlafe unter der Woche selten mehr als sechs Stunden und esse mittags am Arbeitsplatz.»",
+          "anlass": "«Ich schlafe unter der Woche selten mehr als sechs Stunden und esse mittags am Arbeitsplatz, weil ich sonst nicht fertig werde.»",
           "fragen": [
-            "Welche Belastungen und Strategien gegen Stress nennt das Lehrmittel? Nennen Sie drei mit Seite (mind. eine Strategie).",
+            "Welche Belastungen und Strategien gegen Stress nennt das Lehrmittel? Nennen Sie drei mit Seite, darunter mindestens eine Strategie.",
             "Die Person schläft wenig und isst am Platz: Was aus a) passt dazu? Welche Angabe der Umfrage fehlt im Lehrmittel?"
           ],
           "fragen_hilfen": [
@@ -733,19 +733,19 @@
               "form": "sprechblasen",
               "aussagen": [
                 {
-                  "wer": "Tobias",
-                  "text": "Auch Zeitplanung und Prioritäten helfen gegen Stress.",
-                  "loesung": {
-                    "stimmt": true,
-                    "warum": "Kap. 4.3 (S. 137) nennt im Feld Arbeitsverhalten effiziente Zeit- und Arbeitsplanung sowie Ziele und Prioritäten."
-                  }
-                },
-                {
                   "wer": "Selina",
                   "text": "Stress zeigt sich nur durch körperliche Schmerzen.",
                   "loesung": {
                     "stimmt": false,
                     "warum": "Die Tabelle auf S. 136 nennt neben körperlichen auch psychische Reaktionen wie Müdigkeit und Motivationsverlust."
+                  }
+                },
+                {
+                  "wer": "Tobias",
+                  "text": "Passende Begriffe finde ich im Glossar auf S. 11.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Das Glossar auf S. 11 führt die Begriffe des Hefts, etwa Belastung, Stress und Gleichgewicht."
                   }
                 }
               ]
@@ -755,18 +755,18 @@
               "aussagen": [
                 {
                   "wer": "Nils",
-                  "text": "S. 137 nennt ein Gleichgewicht von vier Bereichen.",
+                  "text": "Was zur Person passt, zeige ich an der Situation, nicht am Gefühl.",
                   "loesung": {
                     "stimmt": true,
-                    "warum": "S. 137 nennt Arbeit/Leistung, Körper/Gesundheit, Familie/Kontakte und Sinn/Kultur."
+                    "warum": "Das Lehrmittel erklärt Belastungen und Strategien allgemein; ob sie bei der Person zutreffen, zeigt die Situation auf S. 1."
                   }
                 },
                 {
                   "wer": "Alina",
-                  "text": "S. 137 schreibt genau sieben Stunden Schlaf vor.",
+                  "text": "Was das Lehrmittel nicht nennt, darf ich bei der Person nicht erwähnen.",
                   "loesung": {
                     "stimmt": false,
-                    "warum": "S. 137 spricht nur von ausreichendem Schlaf; die Grenze «unter 7 Std.» stammt allein aus der erfundenen Umfrage."
+                    "warum": "Doch: Die Person kann Angaben haben, die das Lehrmittel nicht enthält. Sie gehören in b) als «fehlt im Lehrmittel» (eigene Beobachtung)."
                   }
                 }
               ]
@@ -780,7 +780,7 @@
           },
           "scaffolding": {
             "strategien": [
-              "Verbinden Sie mind. zwei Zeilen der Umfrage mit S. 136–137."
+              "Verbinden Sie mindestens zwei Zeilen der Umfrage mit S. 136–137."
             ],
             "satzanfaenge": [
               "«Für Zeile … leite ich aus S. … ab: …»"
@@ -799,17 +799,17 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Stressoren (S. 136): Arbeits-, Zeit- und Erwartungsdruck, Überforderung, ungesunder Lebensstil; Reaktionen: u. a. Schlafstörungen, Müdigkeit. Strategien (S. 137): Gleichgewicht von vier Bereichen, Erholung und Schlaf, Arbeitsplanung/Prioritäten, Bewegung, Entspannung.",
+                "text": "Belastung (Stressor): Arbeits-, Zeit-, Erwartungsdruck, Überforderung, ungesunder Lebensstil; Reaktion: u. a. Schlafstörungen, Müdigkeit (S. 136). Strategie: Gleichgewicht von vier Bereichen, Erholung und Schlaf, Arbeitsplanung, Bewegung, Entspannung (S. 137).",
                 "quelle": "Kap. 4.3, S. 136-137"
               },
               {
                 "label": "b)",
-                "text": "Zur Person passen Zeit-/Arbeitsdruck (Mittagessen am Platz) und fehlende Erholung/Schlaf (S. 136–137). Nicht im Lehrmittel: konkrete Stundenzahlen für Schlaf (wie «unter 7 Std.») oder wie oft Bewegung pro Woche nötig ist (eigene Beobachtung).",
+                "text": "Zeitdruck passt (die Person isst am Platz, weil sie sonst nicht fertig wird; S. 136) und zu wenig Schlaf (S. 136: Schlafstörungen, Müdigkeit; S. 137: Erholung, Schlaf). Nicht im Lehrmittel: Stundenzahlen für Schlaf («unter 7 Std.») oder wie oft Bewegung nötig ist (eigene Beobachtung).",
                 "quelle": "Kap. 4.3, S. 136-137"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Die Zeilen «Druck» (60 %) und «Mittagessen» (55 %) zeigen Belastungen durch Arbeits- und Zeitdruck (S. 136). Bei «Schlaf» (65 %) und «Bewegung» (40 %) fehlen Strategien wie Erholung und Ausgleich (S. 137). (Beispiel.)"
+                "text": "«Druck» (60 %) nennt eine Belastung, die das Lehrmittel kennt: Zeit- und Erwartungsdruck (S. 136). Bei «Schlaf» (65 %) und «Bewegung» (40 %) könnten Strategien wie Erholung und Bewegung ansetzen (S. 137). (Beispiel.)"
               },
               {
                 "label": "Gut, wenn",
@@ -833,8 +833,8 @@
               "Im Lehrmittel: S. 133 (Körper gleicht aus), S. 136–137 (Druck, Strategien)."
             ],
             "satzanfaenge": [
-              "«Für «die Lehre geht vor» spricht, dass …»",
-              "«Für «jetzt ändern» spricht, dass …»",
+              "«Dafür, dass die Lehre vorgeht, spricht …»",
+              "«Dafür, jetzt etwas zu ändern, spricht …»",
               "«Ich entscheide: …; zum Einwand: …; ich verzichte auf …»"
             ],
             "produkt": "S. 9 unten: zwei Sätze in Ich-Form der Person – Antwort auf den Einwand, Verzicht (Schritt 04)."
@@ -843,19 +843,19 @@
             "form": "sprechblasen",
             "aussagen": [
               {
-                "wer": "Cédric",
-                "text": "Auch wenn die Lehre vorgeht, muss ich sagen, worauf ich verzichte.",
-                "loesung": {
-                  "stimmt": true,
-                  "warum": "Jeder Entscheid hat einen Preis; ohne Verzicht bleibt das Spannungsfeld aufgelöst."
-                }
-              },
-              {
-                "wer": "Lea",
+                "wer": "Luana",
                 "text": "Die Umfrage beweist, dass die 20 Lernenden ungesund leben.",
                 "loesung": {
                   "stimmt": false,
                   "warum": "Die Umfrage zeigt nur Anteile für vier Punkte, keine Gründe und kein Urteil über die Befragten."
+                }
+              },
+              {
+                "wer": "Cédric",
+                "text": "Auch wenn die Lehre vorgeht, muss ich sagen, worauf ich verzichte.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Jeder Entscheid hat einen Preis; ohne den Preis bleibt unklar, was der Entscheid kostet."
                 }
               }
             ]
@@ -928,13 +928,13 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Halten Sie in zwei bis drei Sätzen fest, was Sie aus den BFS-Werten für die Umfrage (LF2) ableiten.",
+          "text": "Halten Sie in zwei bis drei Sätzen fest, was Sie aus den BFS-Werten für die Umfrage (LF2) ableiten. Verwenden Sie einen Begriff aus den Wörtern zur Quelle.",
           "liefert": "Belege zum Einordnen der Ergebnisse",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "anlass": "«Ich schlafe unter der Woche selten mehr als sechs Stunden und esse mittags am Arbeitsplatz, weil ich sonst nicht fertig werde.»",
           "fragen": [
-            "Welche Werte nennt die BFS-Erhebung 2022 zu Bewegung (gesamt und unter 25), Sitzdauer der 15- bis 24-Jährigen (G14) und Bewegungsempfehlung (Fussnote 1)? Notieren Sie drei Funde mit Stelle.",
+            "Was nennt die BFS-Erhebung 2022 zu Bewegung (gesamt und unter 25), Sitzdauer (G14, 15–24 Jahre) und Empfehlung (Fussnote 1)? Notieren Sie je Thema einen Fund mit Wert und Stelle.",
             "Zu welchen Zeilen der Umfrage passen die BFS-Werte? Wo fragt die Umfrage anders oder fehlt ein Thema?"
           ],
           "fragen_hilfen": [
@@ -972,19 +972,19 @@
               "form": "sprechblasen",
               "aussagen": [
                 {
-                  "wer": "Elia",
-                  "text": "In G14 addiere ich für ≥ 8 Std. zwei Werte.",
+                  "wer": "Enis",
+                  "text": "Die BFS-Werte gelten für alle Lernenden im Betrieb.",
                   "loesung": {
-                    "stimmt": true,
-                    "warum": "G14 trennt «8 bis weniger als 10 Stunden» (22,5 %) und «10 Stunden und mehr» (21,5 %); zusammen 44 %."
+                    "stimmt": false,
+                    "warum": "Sie gelten für die Bevölkerung ab 15 Jahren bzw. die Altersgruppe 15–24 in der Schweiz (2022), nicht für diesen Betrieb (Quelle, Abs. 2, 4; G14)."
                   }
                 },
                 {
                   "wer": "Jana",
-                  "text": "Die BFS-Quelle zeigt auch Zahlen zum Schlaf.",
+                  "text": "Fragen zwei Erhebungen anders, vergleiche ich ihre Prozente nur mit Vorbehalt.",
                   "loesung": {
-                    "stimmt": false,
-                    "warum": "Kapitel 8 der BFS-Quelle behandelt nur Bewegung und Sitzdauer; zu Schlaf, Essen und Druck steht dort nichts."
+                    "stimmt": true,
+                    "warum": "BFS misst Minuten pro Woche, die Umfrage «mindestens 2-mal pro Woche»; ein Vergleich muss das sagen (Quelle, Abs. 2; Situation)."
                   }
                 }
               ]
@@ -992,7 +992,7 @@
           ],
           "scaffolding": {
             "strategien": [
-              "Verbinden Sie aktiv vs. langes Sitzen mit der Umfrage."
+              "Verbinden Sie «aktiv» und «langes Sitzen» mit der Umfrage."
             ],
             "satzanfaenge": [
               "«Trotz anderer Frage spricht … für …»"
@@ -1000,7 +1000,7 @@
             "produkt": "Ein Wert mit Stelle stützt einen Befund oder eine Massnahme (Schritt 03)."
           },
           "fertig_wenn": [
-            "drei BFS-Werte mit Stelle (a)",
+            "drei Funde mit Wert und Stelle (a)",
             "Bezug und Lücke zur Umfrage (b)",
             "2–3 Sätze Ableitung, Umfrage (c)"
           ],
@@ -1011,30 +1011,30 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "BFS 2022: 76 % ab 15 J. aktiv, 8 % inaktiv (Abs. 2); unter 25 J.: 81 % aktiv, 5 % inaktiv (Abs. 4). G14 (15–24 J.): 21,5 + 22,5 = 44 % sitzen ≥ 8 Std./Tag. Fussnote 1: 150 Min. oder 75 Min. intensiv/Woche (Abs. 8).",
+                "text": "Bewegung: 76 % ab 15 J. aktiv, 8 % inaktiv (Abs. 2); unter 25 J.: 81 % aktiv (Abs. 4). Sitzdauer 15–24 J.: 21,5 + 22,5 = 44 % sitzen 8 Std. und mehr (G14). Empfehlung (Abs. 8): 150 Min. mit leicht beschleunigtem Puls und Atmung oder 75 Min. intensiv pro Woche.",
                 "quelle": "Quelle, Abs. 2, 4, 8; G14"
               },
               {
                 "label": "b)",
-                "text": "Bewegung (40 %) fragt anders als BFS (81 %), stützt aber Handlungsbedarf; langes Sitzen (44 %) passt zum Essen am Platz (55 %). Nicht in der Quelle: Schlaf, Essen, Druck (eigene Beobachtung).",
+                "text": "BFS misst Minuten pro Woche, die Umfrage «mindestens 2-mal pro Woche»: 81 % ↔ 40 % nur mit diesem Vermerk vergleichen. Sitzzeit fehlt in der Umfrage. Nicht in der Quelle: Schlaf, Essen, Druck.",
                 "quelle": "Quelle, Abs. 4; G14"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Laut BFS 2022 sind 81 % unter 25 aktiv (Abs. 4), aber 44 % sitzen ≥ 8 Std./Tag (G14). Trotz anderer Frage stützt das Massnahmen bei Bewegung (40 %) und Mittagspause (55 %). (Beispiel.)"
+                "text": "BFS 2022: 81 % der unter 25-Jährigen bewegen sich ausreichend (Abs. 4), 44 % der 15- bis 24-Jährigen sitzen 8 Std. und mehr (G14). Zum Essen am Platz sagt BFS nichts. (Beispiel.)"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) verbindet Werte samt Fundstelle mit der Umfrage in ganzen Sätzen und vermerkt die andere Fragestellung."
+                "text": "c) nennt Werte mit Stelle, vermerkt die andere Fragestellung, nutzt einen Quellenbegriff."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Studie Juni 2025: 11 % sehr gesund (Abs. 2), 69 % Erschöpfung, 41 % Stress (Abs. 9); fast Hälfte 18–35 J. nicht erholt (Abs. 12).",
+                "text": "Ersatzauftrag: Begleiter, Kap. 2. Im Vorjahr 69 % erschöpft, 41 % gestresst (Abs. 9); 18–35 J.: fast 50 % nicht erholt (Abs. 12).",
                 "quelle": "Ersatzquelle, Abs. 2–12"
               },
               {
                 "label": "Hinweis",
-                "text": "150/75 Min. für Erwachsene; bis 17 J. Ø 60 Min./Tag (hepa.ch, 2023)."
+                "text": "BFS-Fussnote: nur Erwachsene (Begleiter, Kap. 4)."
               }
             ]
           }
@@ -1051,11 +1051,11 @@
           "scaffolding": {
             "strategien": [
               "Einwand der Gegenseite: das stärkste Argument der Haltung, die Sie nicht wählen.",
-              "Belege: Lehrmittel S. 133, 136–137 und die Anteile (LF2); aus der Quelle höchstens einer."
+              "Belege: Lehrmittel S. 133, 136–137, Anteile (LF2); aus der Quelle höchstens einer."
             ],
             "satzanfaenge": [
-              "«Für «die Lehre geht vor» spricht, dass …»",
-              "«Für «jetzt ändern» spricht, dass …»",
+              "«Dafür, dass die Lehre vorgeht, spricht …»",
+              "«Dafür, jetzt etwas zu ändern, spricht …»",
               "«Ich entscheide: …; zum Einwand: …; ich verzichte auf …»"
             ],
             "produkt": "S. 9 unten: zwei Sätze in Ich-Form der Person – Antwort auf den Einwand, Verzicht (Schritt 04)."
@@ -1073,10 +1073,10 @@
               },
               {
                 "wer": "Lukas",
-                "text": "Die BFS-Werte (81 %) und unsere Umfrage (40 %) messen genau dasselbe.",
+                "text": "44 % sitzen lange, also sitzen unsere Lernenden zu lange.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Die BFS-Erhebung misst empfohlene Minuten pro Woche (2022), die Umfrage «mind. 2-mal pro Woche»; ein Vergleich muss das sagen."
+                  "warum": "44 % gelten für 15- bis 24-Jährige in der Schweiz (2022). Über den Betrieb sagt die Zahl nichts (Quelle, G14)."
                 }
               }
             ]
@@ -1091,7 +1091,7 @@
                 "Ein Satz sagt, worauf die Person verzichtet und was die andere Haltung richtig sieht."
               ],
               "beispiel_pol_1": "Ich entscheide: Die Lehre geht jetzt vor, darum ändere ich nur, was meine Arbeit nicht berührt. Ich setze bei Bewegung und Schlaf an. Der stärkste Einwand: 44 % der 15- bis 24-Jährigen sitzen täglich 8 Stunden und mehr (Quelle, G14, Erhebung 2022). Darauf antworte ich: Der Körper gleicht eine Zeit lang aus (Kap. 4.3, S. 133), und die Bewegung hole ich nach der Arbeit. Recht hat die andere Seite darin, dass «später» kein Datum ist. Dafür verzichte ich abends auf Zeit am Handy. Annahme: Die Arbeit lässt sich über Mittag nicht anders einteilen.",
-              "beispiel_pol_2": "Ich entscheide: Ich ändere jetzt etwas, auch bei der Arbeit. Ich setze bei Mittagessen und Schlaf an. Der stärkste Einwand: Dann werde ich nicht fertig, und die Lehre geht vor. Darauf antworte ich: Wer seine Kräfte pflegt und die Arbeit plant, hält dem Druck besser stand (Kap. 4.3, S. 137); und eine Pause weg vom Arbeitsplatz unterbricht das lange Sitzen (Quelle, G14 – der Schluss ist meine Ableitung). Recht hat die andere Seite darin, dass ich an manchen Tagen weniger schaffe; das ist der Preis. Dafür verzichte ich darauf, über Mittag weiterzuarbeiten. Annahme: Die Berufsbildnerin ist mit der Pause einverstanden.",
+              "beispiel_pol_2": "Ich entscheide: Ich ändere jetzt etwas, auch bei der Arbeit. Ich setze bei Mittagessen und Schlaf an. Der stärkste Einwand: Dann werde ich nicht fertig, und die Lehre geht vor. Darauf antworte ich: Wer seine Kräfte pflegt und die Arbeit plant, hält dem Druck besser stand (Kap. 4.3, S. 137); und eine Pause weg vom Arbeitsplatz kann das Sitzen unterbrechen (G14 zeigt nur den Anteil; der Schluss ist meine Ableitung). Recht hat die andere Seite darin, dass ich an manchen Tagen weniger schaffe; das ist der Preis. Dafür verzichte ich darauf, über Mittag weiterzuarbeiten. Annahme: Die Berufsbildnerin ist mit der Pause einverstanden.",
               "nicht_tragfaehig": "Ein Entscheid ohne Einwand, «beides ein bisschen» ohne Verzicht oder ein Urteil über den Lebensstil der zwanzig Befragten statt eines Entscheids der Person im Fall."
             }
           }
@@ -1105,7 +1105,7 @@
             3,
             4
           ],
-          "auftrag": "Öffnen Sie das PDF (QR-Seite) auf S. 16–17 (Kap. 8): ersten Absatz, ersten Absatz unter dem ersten Zwischentitel, Fussnote 1 und Grafik G14 (Reihe 15–24). Beantworten Sie a) und b) in Stichworten."
+          "auftrag": "Öffnen Sie auf der QR-Seite das PDF, S. 16–17: ersten Absatz, ersten Absatz unter dem ersten Zwischentitel, Fussnote 1 und Grafik G14 (Reihe 15–24). Beantworten Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-411b-vertiefung-1",
@@ -1117,7 +1117,7 @@
           "ref": "q-411b-vertiefung-2",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Welche vier Gewohnheiten verbessern laut Beitrag den Schlaf – welche passt zum Fall?",
-          "erwartung": "Zeitmarken im Segment: Ritual in der Stunde vor dem Zubettgehen (00:16–00:36) · gleiche Zeiten für Zubettgehen und Aufstehen, auch am Wochenende (00:47–01:08) · nach längerem Wachliegen aufstehen (01:18–01:35) · Tageslicht am Morgen und Bewegung (01:44–02:03). Fallüberlegung: Zum Fall passt etwa die feste Zeit an Arbeitstagen. Beitrag von 2022 für Menschen mit Schlafproblemen. Wer spricht, ist aus den Untertiteln nicht ersichtlich; die Titel der Tipps stehen nur im Bild. (Nur Untertitel gelesen, nicht gesichtet.)"
+          "erwartung": "Zeitmarken im Segment: Ritual in der Stunde vor dem Zubettgehen (00:16–00:36) · feste Zeit fürs Zubettgehen oder Aufstehen, auch am Wochenende (00:47–01:08) · nach etwa 20 Minuten Wachliegen aufstehen (01:18–01:35) · Tageslicht am Morgen und Bewegung (01:44–02:03). Fallüberlegung: Zum Fall passt etwa die feste Zeit an Arbeitstagen. Beitrag von 2022 für Menschen mit Schlafproblemen. Wer spricht, ist aus den Untertiteln nicht ersichtlich; die Titel der Tipps stehen nur im Bild. (Nur Untertitel gelesen, nicht gesichtet.)"
         }
       ],
       "kasten_s4": {
@@ -1135,19 +1135,15 @@
       "woerter_quelle": [
         {
           "wort": "inaktiv",
-          "erklaerung": "kaum körperlich aktiv im Alltag"
+          "erklaerung": "wöchentlich weniger als eine halbe Stunde Bewegung"
         },
         {
           "wort": "Sitzdauer",
-          "erklaerung": "Stunden, die jemand pro Tag im Sitzen verbringt"
+          "erklaerung": "Stunden pro Tag im Sitzen"
         },
         {
           "wort": "intensiv",
-          "erklaerung": "anstrengend, sodass Puls und Atmung stark steigen"
-        },
-        {
-          "wort": "Altersgruppe",
-          "erklaerung": "alle Befragten eines bestimmten Alters, z. B. 15–24 Jahre"
+          "erklaerung": "anstrengend; Puls und Atmung steigen stark"
         }
       ],
       "bruecke": [
@@ -1158,7 +1154,7 @@
       "karten": {
         "lf3": {
           "ref": "hko-grafik-lesen",
-          "fuer": "für den Text und die Grafik G14 (PDF S. 16–17)"
+          "fuer": "für den Text und die Grafik G14"
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -1178,11 +1174,11 @@
     },
     {
       "wort": "ausbalancieren",
-      "erklaerung": "Belastungen eine Zeit lang ausgleichen"
+      "erklaerung": "etwas eine Zeit lang ausgleichen"
     },
     {
       "wort": "Eigenverantwortung",
-      "erklaerung": "selbst dafür sorgen, was der eigenen Gesundheit guttut"
+      "erklaerung": "selbst für die eigene Gesundheit sorgen"
     }
   ],
   "karten": {
