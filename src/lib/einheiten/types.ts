@@ -348,7 +348,8 @@ export interface QuelleKarte {
 /** Was in `spuren.mit_medien.quellen[]` auf der Platte steht: Kürzel + Einsatz im Heft. */
 export interface QuelleRef {
   ref: string
-  rolle: 'pflicht' | 'vertiefung'
+  /** `ergaenzung`: gehört zum Auftrag der Quelle (Pflichtlektüre, kein eigener Kasten, höchstens eine). */
+  rolle: 'pflicht' | 'ergaenzung' | 'vertiefung'
   fuer_leitfrage?: number[]
   /** Nur Pflichtquelle: Lese-/Seh-/Hörauftrag über dem Raster (Seite 3). */
   auftrag?: string

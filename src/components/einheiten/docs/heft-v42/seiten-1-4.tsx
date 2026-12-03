@@ -122,6 +122,11 @@ export function pflichtQuelle(sit: SituationJson): Quelle | undefined {
   return sit.spur === 'mit_medien' ? sit.quellen?.find((q) => q.rolle === 'pflicht') : undefined
 }
 
+/** Ergänzung zur Quelle: gehört zum Auftrag, steht in derselben Karte und auf der QR-Seite direkt darunter. */
+export function ergaenzungQuelle(sit: SituationJson): Quelle | undefined {
+  return sit.spur === 'mit_medien' ? sit.quellen?.find((q) => q.rolle === 'ergaenzung') : undefined
+}
+
 /** Kompetenz-Sätze: aufgelöstes `nrlp.kompetenzen`, sonst der primäre `kompetenz_text` (wie DocS). */
 export function kompetenzen(sit: SituationJson): { nr: string; text: string }[] {
   const resolved = sit.nrlp?.kompetenzen?.filter((k) => k && k.text)
@@ -339,6 +344,9 @@ export function Quellenkarte({ q, sit }: { q: Quelle; sit: SituationJson }) {
             {ort && lang && ' · '}
             {lang && <><strong>{etikett}:</strong> {lang}</>}
           </p>
+          {ergaenzungQuelle(sit) && (
+            <p className="v42-q-meta"><strong>Dazu:</strong> {ergaenzungQuelle(sit)!.titel} · {herausgeberDatum(ergaenzungQuelle(sit)!)}</p>
+          )}
         </div>
         <div className="v42-qr">
           <QrCode text={url} groesseMm={25} titel={`QR-Code zur Quelle: ${url}`} />
@@ -645,7 +653,7 @@ export function Vertiefung({ k, props }: { k: KastenS4; props: HeftSeiteProps })
         {quellen.map((q, i) => <VertiefungKarte key={q.id} q={q} feldKey={`${props.ns}vertiefung_${i}`} props={props} />)}
       </div>
       <p className="v42-hinweis">
-        {k.hinweis || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(props.sit) ? S12.quelle : 3}).`}
+        {k.hinweis || (istHeft12(props.sit) && quellen.length === 1 ? `Der Link steht auf der QR-Seite (Code auf Seite ${S12.quelle}).` : null) || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(props.sit) ? S12.quelle : 3}).`}
       </p>
     </Kasten>
   )

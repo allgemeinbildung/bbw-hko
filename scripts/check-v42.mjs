@@ -733,9 +733,14 @@ function regel2(datei, sit) {
   const vert = q.filter((x) => x?.rolle === 'vertiefung').length
   if (pflicht !== 1) add('regel', 'ERR_V42_R2', datei, p, R(2), `${pflicht} mit rolle "pflicht"`, 'genau 1')
   if (vert > 2) add('regel', 'ERR_V42_R2', datei, p, R(2), `${vert} mit rolle "vertiefung"`, '≤ 2')
+  const erg = q.filter((x) => x?.rolle === 'ergaenzung').length
+  if (erg > 1) add('regel', 'ERR_V42_R2', datei, p, R(2), `${erg} mit rolle "ergaenzung"`, '≤ 1')
   q.forEach((x, i) => {
-    if (x?.rolle !== 'pflicht' && x?.rolle !== 'vertiefung') {
-      add('regel', 'ERR_V42_R2', datei, `${p}[${i}].rolle`, R(2), zeige(x?.rolle), '"pflicht" oder "vertiefung"')
+    if (!['pflicht', 'ergaenzung', 'vertiefung'].includes(x?.rolle)) {
+      add('regel', 'ERR_V42_R2', datei, `${p}[${i}].rolle`, R(2), zeige(x?.rolle), '"pflicht", "ergaenzung" oder "vertiefung"')
+    }
+    if (x?.rolle === 'ergaenzung' && (x.leitfrage_vertiefung || x.auftrag)) {
+      add('regel', 'ERR_V42_R2', datei, `${p}[${i}]`, R(2), 'leitfrage_vertiefung/auftrag gesetzt', 'Ergänzung: kein eigener Auftrag (steht im Auftrag der Quelle)')
     }
   })
 }
@@ -752,7 +757,7 @@ function regel2Laenge(id, k, rolle) {
       add('regel', 'ERR_V42_R2_LAENGE', datei, feld, `${R(2)} / §5`, `${v} ${einheit}`, `≤ ${soll} ${einheit} (${rolle}, Typ ${typ})`)
     }
   }
-  if (rolle === 'vertiefung') {
+  if (rolle === 'vertiefung' || rolle === 'ergaenzung') {
     if (typ === 'video' || typ === 'audio') zahl('dauer_sek', 360, 'Sek.')
     return
   }

@@ -1070,13 +1070,11 @@
           "fuer_leitfrage": [
             3
           ],
-          "auftrag": "Lesen Sie Grafik und Text (QR-Seite). Klären Sie zuerst, wer wann befragt wurde (Stand 2018). Beantworten Sie danach a) und b) in Stichworten; für b) öffnen Sie auf der QR-Seite auch die Studie 2026."
+          "auftrag": "Lesen Sie Grafik und Text (QR-Seite) und klären Sie zuerst, wer wann befragt wurde. Beantworten Sie a) und b) in Stichworten; für b) brauchen Sie auch die Studie 2026."
         },
         {
           "ref": "q-211b-ergaenzung-2026",
-          "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Welche Wege zur Information gewinnen seit 2018 an Bedeutung, welche verlieren?",
-          "erwartung": "2026 informieren sich Jugendliche am häufigsten über Suchmaschinen (86 %), Messenger (76 %), KI-Anwendungen (66 %) und soziale Netzwerke (60 %) (Abb. 37, S. 44). Seit 2018 mehr: soziale Netzwerke 51 → 60 %; KI erst seit 2024 erfragt, 22 → 66 %. Seit 2018 weniger: Wikipedia 31 → 20 %, Zeitungsportale 25 → 15 % (Abb. 38, S. 45). Für die Regel: Wer KI-Antworten nutzt, prüft Absender und Quellen zusätzlich (Deutung)."
+          "rolle": "ergaenzung"
         },
         {
           "ref": "q-211b-vertiefung-1",

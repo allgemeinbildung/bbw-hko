@@ -549,6 +549,10 @@ export function seite2Docx(ctx: HeftDocxKontext): Block[] {
 
 // ── Seite 3 · Quelle ───────────────────────────────────────────────────────
 
+function ergaenzungQuelleDocx(sit: SituationJson): Quelle | undefined {
+  return sit.spur === 'mit_medien' ? sit.quellen?.find((q) => q.rolle === 'ergaenzung') : undefined
+}
+
 export function seite3Docx(ctx: HeftDocxKontext): Block[] {
   const { sit } = ctx
   const els: Block[] = [...seitenKopfDocx(3, worte(sit).seite3Titel, ctx)]
@@ -572,6 +576,10 @@ export function seite3Docx(ctx: HeftDocxKontext): Block[] {
         p(herausgeberDatum(pflicht), { run: { size: 18, color: COLOR.inkSoft }, spacing: { after: 60 } }),
         p(pflicht.kurzbeschrieb, { run: { size: 19 }, spacing: { after: 60 } }),
         new Paragraph({ children: meta, spacing: { after: 0 } }),
+        ...(() => {
+          const erg = ergaenzungQuelleDocx(sit)
+          return erg ? [new Paragraph({ children: [new TextRun({ text: 'Dazu: ', bold: true, size: 18 }), new TextRun({ text: `${erg.titel} · ${herausgeberDatum(erg)}`, size: 18, color: COLOR.inkSoft })], spacing: { before: 40, after: 0 } })] : []
+        })(),
       ],
       [
         new Paragraph({ children: [qrBild(url, 25)], alignment: AlignmentType.CENTER, spacing: { after: 40 } }),
@@ -669,7 +677,7 @@ export function vertiefungDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
   })
   return [kasten(k.titel, [
     karten,
-    p(k.hinweis || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(ctx.sit) ? S12.quelle : 3}).`, { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 80, after: 0 } }),
+    p(k.hinweis || (istHeft12(ctx.sit) && (ctx.sit.quellen ?? []).filter((q) => q.rolle === 'vertiefung').length === 1 ? `Der Link steht auf der QR-Seite (Code auf Seite ${S12.quelle}).` : null) || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(ctx.sit) ? S12.quelle : 3}).`, { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 80, after: 0 } }),
   ], ctx)]
 }
 

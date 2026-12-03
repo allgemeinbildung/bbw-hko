@@ -208,7 +208,7 @@ Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo
 | LF3, Spur mit Medien | Quelle: Radiobeitrag, SRF Rendez-vous, ganzer Beitrag (3:53 Min.); a) wer spricht und was will, mit Zeitmarke, b) welche betroffenen Paare der Beitrag nennt und was er über die Schwester nicht sagt | Quelle: Grafik aus JAMESfocus (ZHAW), PDF-Seite 20; a) zwei häufige und zwei seltene Prüfwege mit Wert, b) welcher Prüfweg beim Clip geholfen hätte |
 | LF4, Pol-Typ ohne Medien | entfällt | Modell ↔ eigener Fall (drei Checks gegen den eigenen Alltag) |
 | LF4, Pol-Typ mit Medien | Position ↔ Gegenposition (der stärkste Einwand liegt in der Quelle) | Modell ↔ eigener Fall |
-| Kasten | Vertiefung, zwei Karten (Fernsehbeitrag, Abstimmungsbüchlein) auf S. 12 | ohne: Denkhilfe (S. 7) · mit: Vertiefung, zwei Karten (Studie 2026, Erklärseite) auf S. 12 |
+| Kasten | Vertiefung, zwei Karten (Fernsehbeitrag, Abstimmungsbüchlein) auf S. 12 | ohne: Denkhilfe (S. 7) · mit: Vertiefung, eine Karte (Erklärseite) auf S. 12; die Studie 2026 ist Ergänzung zur Quelle und gehört zu LF3 b) |
 | Karte zu LF3 | «Stichwortnotizen» — mitschreiben beim Zuhören | ohne: «Lesen in fünf Schritten (SQ3R)» · mit: «Eine Grafik lesen» |
 | Karte zu LF4 | «3B-Schema» | ohne und mit: «3B-Schema» |
 
@@ -240,7 +240,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso ihr Erwartungshorizont; di
 ### Vorbereitung der Spur mit Medien
 
 - **QR-Seite:** Die QR-Codes führen auf `https://bbw-hko.ch/m/2.1.1_informationen_hinterfragen`, Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst.
-- **Geräte:** **Heft A braucht für alle ein Abspielgerät** mit Internetzugang, weil die ganze Klasse den Radiobeitrag selbst und zweimal hört. Die Vertiefungen von Heft A sind ein Fernsehbeitrag (4:46 Min.) und ein PDF, davon nur S. 59–60. In Heft B ist die Quelle ein PDF ohne Ton, davon nur Seite 20 (Grafik von 2018); die Vertiefungen sind die JAMES-Studie 2026 (PDF, nur Seite 48) und eine Erklärseite.
+- **Geräte:** **Heft A braucht für alle ein Abspielgerät** mit Internetzugang, weil die ganze Klasse den Radiobeitrag selbst und zweimal hört. Die Vertiefungen von Heft A sind ein Fernsehbeitrag (4:46 Min.) und ein PDF, davon nur S. 59–60. In Heft B ist die Quelle ein PDF ohne Ton, davon nur Seite 20 (Grafik von 2018); dazu gehört als Ergänzung zur Quelle die JAMES-Studie 2026 (PDF, nur Seite 48; für LF3 b), nicht freiwillig). Die Vertiefung ist eine Erklärseite.
 - **Kopfhörer:** **für alle in Heft A**, schon für die Quelle auf S. 5. In Heft B nicht nötig, denn keine Quelle hat Ton. Gegengehört sind die Beiträge nicht (Kap. 5).
 - **Links:** Prüfe vor jedem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»). Die PDF-Links springen auf die richtige Seite, manche Handys öffnen trotzdem Seite 1 — sag die Seitenzahl an.
 
