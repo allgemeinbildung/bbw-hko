@@ -1,12 +1,13 @@
 ---
 // src/pages/prompt-builder.astro — Prompt-Builder als Unter-App des nRLP-Graphen.
 // Eingebettet als full-bleed iframe in BBW-Chrome, rollenbewusst.
+// Öffentlich zugänglich: nicht angemeldete Besucher erhalten sicher die Gast-Rolle
+// (keine KT1-Entwürfe, keine archivierten Einheiten).
 import Base from '../layouts/Base.astro'
 import { getAccess } from '../lib/auth'
 
 const access = await getAccess(Astro)
-if (!access) return Astro.redirect('/login')
-const role = access.role ?? 'lp'
+const role = access ? (access.role ?? 'lp') : 'gast'
 ---
 <Base title="Prompt-Builder">
   <div class="nrlp-wrap">
