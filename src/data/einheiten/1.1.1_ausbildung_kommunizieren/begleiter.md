@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument richtet sich an dich als **Lehrperson**; in die Hand der Lernenden gehört es nicht.
-> Die Lernenden bekommen Heft A und Heft B (je acht Seiten, jedes wahlweise in der Spur ohne Medien oder mit Medien),
+> Die Lernenden bekommen Heft A und Heft B (je zwölf Seiten, jedes wahlweise in der Spur ohne Medien oder mit Medien),
 > den Auftragsbogen (vier Seiten) und das KN-Blatt.
 > Für dich liegt zu jedem Heft und jeder Spur ein Dokument **«Lösungen»** bereit: eine mögliche Lösung zu jedem Feld, vom ersten Schreibfeld bis zum Produkt und zum Abschluss.
 > Der Begleiter sagt dir, wie du die Einheit führen kannst — als Vorschlag: Zeitplan, Wahl der Spur, Hinweise zu jeder Heftseite, Stolpersteine, Erwartungshorizonte, Stand der Quellen, Bewertung im KN.
@@ -66,11 +66,11 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich finde mich in meiner Aus
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK4 · SK6 | Merkblatt mit vier bis sechs Regeln (Produktion schriftlich und bildlich) · Erklärung von zwei Minuten (Produktion mündlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->8<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->2<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Die vier Modi des KN sind verteilt: Texte lesen auf S. 3 beider Hefte, das Gespräch im Produkt von Heft A, Schreiben und freies Sprechen im Auftrag. Zwei Lücken weist die Planung aus. Erstens entsteht der digitale Modus von Heft B auf Papier: Die Nachrichten werden im Heft entworfen und zu zweit beantwortet; über den echten Kanal gesendet wird nur in der Zusatzaufgabe. Zweitens trägt Heft B in der Spur ohne Medien den Teil «sicher nutzen» von 1.1.2 nur über zwei Pflichten und über Prüffragen für Webseiten — zu Passwort und Zugriffsschutz steht im Lehrmittel nichts; für 1.1.2 ist die Spur mit Medien darum die vollständigere. Das Suchen und Sich-Orientieren auf Webseiten, das der Datensatz bei 1.1.2 nennt, übt ohne Medien Kap. 20.8, mit Medien nur die Methodenkarte «Gezielt suchen statt lesen». Alle vier SK des Themas kommen vor (2, 4, 6, 8); die Zuordnung von SK8 zu LF3 ist in beiden Heften die schwächste — wer sie nicht mitträgt, setzt in Heft A SK4 an ihre Stelle (Gespräch zu zweit).
+Die vier Modi des KN sind verteilt: Texte lesen auf S. 5 beider Hefte, das Gespräch im Produkt von Heft A, Schreiben und freies Sprechen im Auftrag. Zwei Lücken weist die Planung aus. Erstens entsteht der digitale Modus von Heft B auf Papier: Die Nachrichten werden im Heft entworfen und zu zweit beantwortet; über den echten Kanal gesendet wird nur in der Zusatzaufgabe. Zweitens trägt Heft B in der Spur ohne Medien den Teil «sicher nutzen» von 1.1.2 nur über zwei Pflichten und über Prüffragen für Webseiten — zu Passwort und Zugriffsschutz steht im Lehrmittel nichts; für 1.1.2 ist die Spur mit Medien darum die vollständigere. Das Suchen und Sich-Orientieren auf Webseiten, das der Datensatz bei 1.1.2 nennt, übt ohne Medien Kap. 20.8, mit Medien kann «Gezielt suchen statt lesen» aus der Kartei ergänzt werden. Alle vier SK des Themas kommen vor (2, 4, 6, 8); die Zuordnung von SK8 zu LF3 ist in beiden Heften die schwächste — wer sie nicht mitträgt, setzt in Heft A SK4 an ihre Stelle (Gespräch zu zweit).
 
 ### Bewertung: Note nur im KN
 
-Geplant ist vom Raster des KN her: Jedes Heft übt zwei seiner vier Kriterien, der Auftrag alle vier, erst der KN weist sie nach.
+Jedes Heft gibt Rückmeldung zu zwei Kriterien am eigenen Produkt. Der gemeinsame Auftrag übt alle vier. Die Note entsteht im KN.
 
 | Baustein | Funktion | Kriterien | Note |
 |---|---|---|---|
@@ -79,23 +79,23 @@ Geplant ist vom Raster des KN her: Jedes Heft übt zwei seiner vier Kriterien, d
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Auf S. 5 jedes Hefts steht, woran sich ein Kriterium am Produkt zeigt:
+Auf S. 10 jedes Hefts steht, woran sich ein Kriterium am Produkt zeigt:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
-| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Im Gespräch wird ein Einwand des Betriebs beantwortet und der eigene Vorschlag begründet.<!--/hko--> |
-| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Rechtliches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Der Plan nennt zwei Belege mit Fundstelle und wendet sie richtig auf die Ferienwoche an.<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Chat kurz, E-Mail mit Betreff, Anrede und Gruss; nichts Schützenswertes steht im Chat<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Chat-Nachricht: klare Haltung in Ich-Form; anerkennt, warum der schnelle Weg bequem ist<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Einwand des Betriebs beantworten, Vorschlag begründen.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Rechtliches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Zwei Belege mit Fundstelle auf die Ferienwoche beziehen.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Keine heiklen Daten im Chat. E-Mail mit Betreff, Anrede und Gruss.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->In Ich-Form begründen und den schnellen Weg anerkennen.<!--/hko--> |
 
 Zur Verteilung: Im Gespräch von Heft A hörst du, ob ein Einwand des Betriebs eine Antwort bekommt und der eigene Vorschlag begründet ist; der Gesprächsplan zeigt, ob die Ferienregel richtig auf den Fall bezogen ist. An den zwei Nachrichten von Heft B liest du ab, ob Kanal, Aufbau, Ton und Schutz stimmen und ob die Chat-Nachricht eine Haltung zeigt, die auch sieht, was am bequemen Weg lockt. Der dominante Aspekt der Einheit ist Recht: In Heft A kommt er aus der Kompetenz, in Heft B nur über die Konfliktart (Sorgfalts- und Treuepflicht, Kap. 1.4, S. 31) — darum liegt das Kriterium «Rechtliches Prinzip» bei Heft A.
 
-- Die Kriterien stehen im Heft **im Wortlaut des KN**: vier Stufen, 0 bis 3 Punkte, in beiden Spuren gleich.
+- Die beiden Kriterien je Heft haben vier Stufen mit 0 bis 3 Punkten und gelten für beide Spuren. Die Stufen beschreiben das Heftprodukt.
 - Die Spalte «Selbst» füllen die Lernenden vor der Abgabe aus; für deine Rückmeldung nimmst du dieselbe Skala.
 - Im KN gibt es **zwei Noten**, eine für SuK und eine für Ges (Kap. 7).
 
 > [!coaching] KN-Wortlaut im Heft lesen
-> Die Stufentexte sind die des KN und reichen darum weiter als ein einzelnes Heft. «Rechtliches Prinzip» verlangt für 3 Punkte, dass die Regel auf eine neue Lage übertragen und ihre Grenze benannt wird — ein Gesprächsplan zu einer einzigen Ferienwoche zeigt die Übertragung kaum. Für die Rückmeldung zum Heft gilt die Indikator-Zeile: Stehen im Plan zwei Belege mit Fundstelle, und sind sie richtig auf die Woche bezogen? Dann sind 2 Punkte erreicht. Die höchste Punktzahl — die Regel auf eine neue Lage übertragen — übt das Heft nur an einer Stelle: im Feld «gilt auch bei …» auf S. 8. Weise beim Rückmelden darauf hin; wirklich gefordert ist die Übertragung erst im Auftrag und im KN.
+Die Stufen auf S. 10 prüfen das jeweilige Heftprodukt. In A zeigt die höchste Stufe zum rechtlichen Prinzip, was die Ferienregel im konkreten Fall offenlässt. Der Transfer erhält im Begriffsnetz und auf S. 12 eigene Aufgaben.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Eine Note gibt es nur im KN. Ob du den Auftrag mitzählen willst, wäre ein eigener Entscheid; die Einheit sieht keinen vor.
@@ -125,12 +125,12 @@ In den Heften und auf dem Auftragsbogen steht keine Woche und keine Lektion; die
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, Begriffe klären (LF1), den eigenen Fall ordnen (LF2)<!--/hko--> | Heft A, S. 1–2 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->Raster zur Quelle füllen (LF3), Vorgehen entscheiden (LF4), Plan beginnen<!--/hko--> | Heft A, S. 3–4 und 7 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Gespräch führen, Vereinbarung notieren, Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 5–8 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, Regeln und Pflichten klären (LF1), Kanäle ordnen (LF2)<!--/hko--> | Heft B, S. 1–2 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->Raster zur Quelle (LF3), Weg und Ton entscheiden (LF4), Nachrichten beginnen<!--/hko--> | Heft B, S. 3–4 und 7 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Nachrichten fertig schreiben, Antwort einholen, überarbeiten, Abschluss<!--/hko--> | Heft B, S. 5–8 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, Begriffe klären (LF1), den eigenen Fall ordnen (LF2)<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->Quelle auswerten (LF3), Vorgehen entscheiden (LF4), Plan beginnen<!--/hko--> | Heft A, S. 5–9 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Gespräch führen, Vereinbarung notieren, Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 9–12 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, Regeln und Pflichten klären (LF1), Kanäle ordnen (LF2)<!--/hko--> | Heft B, S. 1–4 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->Quelle auswerten (LF3), Weg und Ton wählen (LF4), Nachrichten beginnen<!--/hko--> | Heft B, S. 5–9 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Nachrichten fertig schreiben, Antwort einholen, überarbeiten, Abschluss<!--/hko--> | Heft B, S. 9–12 |
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, Lage ordnen, Kanäle prüfen, Regeln festlegen, Merkblatt beginnen | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Merkblatt fertig schreiben, Erklärung in Stichworten planen und vor zwei bis drei Personen halten, Selbsteinschätzung | Auftragsbogen A2–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -141,75 +141,73 @@ In den Heften und auf dem Auftragsbogen steht keine Woche und keine Lektion; die
 > Wird es eng, verschwindet erfahrungsgemäss zuerst die Rückmeldung zum Auftrag — und mit ihr der Grund, ihn vor dem KN zu machen. Halte die letzte Lektion darum frei von Stoff. Sie fängt nachzuholende Gespräche aus Heft A, gestaffelte Fachgespräche oder eine ausgefallene Lektion auf.
 
 > [!warnung] Drei Stellen, an denen gesprochen wird, brauchen mehr Zeit
-> Das Fachgespräch rechnet mit 30 bis 35 Minuten je Person; für eine ganze Klasse genügen die zwei KN-Lektionen nicht. Wählst du es, kannst du die Gespräche ab Woche 3, Lektion 3, staffeln und den Puffer dazunehmen, während die anderen am Auftrag arbeiten. Mini Case und Werkschau gehen in zwei Lektionen auf. In Heft A dauert ein Gespräch rund fünf Minuten; in einem Paar führt jede Person ihres einmal, mit Vereinbarungsnotiz und Rückmeldung sind das gut zwanzig der vierzig Minuten von S. 7 — der Gesprächsplan sollte darum schon stehen, wenn die Lektion beginnt. Im Auftrag dauert die Erklärung zwei Minuten; in Dreiergruppen mit kurzer Rückmeldung rechnest du mit rund zehn Minuten je Gruppe.
+> Das Fachgespräch rechnet mit 30 bis 35 Minuten je Person; für eine ganze Klasse genügen die zwei KN-Lektionen nicht. Wählst du es, kannst du die Gespräche ab Woche 3, Lektion 3, staffeln und den Puffer dazunehmen, während die anderen am Auftrag arbeiten. Mini Case und Werkschau gehen in zwei Lektionen auf. In Heft A dauert ein Gespräch rund fünf Minuten; in einem Paar führt jede Person ihres einmal, mit Vereinbarungsnotiz und Rückmeldung sind das gut zwanzig der vierzig Minuten von S. 9 — der Gesprächsplan sollte darum schon stehen, wenn die Lektion beginnt. Im Auftrag dauert die Erklärung zwei Minuten; in Dreiergruppen mit kurzer Rückmeldung rechnest du mit rund zehn Minuten je Gruppe.
 
 ### Seitenplan eines Hefts (135 Minuten, beide Spuren)
 
-Jedes Heft sind zwei gefaltete Bogen A3, also acht Seiten A4; aufgeschlagen liegen S. 6 und S. 7 nebeneinander, die Methodenkarten links, die Arbeitsfläche rechts. Beide Hefte haben beide Spuren, und die Seitenfolge ist überall dieselbe.
+Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
 
-| S. | Titel | Lernende tun | Spur-abhängig | Min. |
-|---|---|---|---|---|
-| 1 | Herausforderung | Situation lesen; in Heft A die vier Angaben der Tabelle einordnen, in Heft B festhalten, was die Gruppe vorhat | mit Medien: Kurzeintrag der Quelle (QR-Code erst auf S. 3) | 8 |
-| 2 | Wissensecke I | LF1 und LF2 schriftlich beantworten, mit Kapitel und Seite | — | 27 |
-| 3 | Quelle | einen Text lesen, vier Rasterzeilen füllen, Befund in zwei bis drei Sätzen | LF3: Lehrmittel-Abschnitt mit Beispielzeile (ohne) oder Artikel ohne Beispielzeile (mit) | 25 |
-| 4 | Wissensecke II | LF4 schriftlich: entscheiden und begründen | Kasten: Denkhilfe (ohne) oder Vertiefung (mit) | 15 |
-| 5 | Auftrag | Produkt, Schritte und Abgaben lesen; nach der Arbeit «Selbst» ankreuzen | — | 5 |
-| 6 | Methoden und Beispiel | Karten nachschlagen, das Beispiel des Produkts ansehen | Karte 2: Beispiel in den Spalten der Spur | — |
-| 7 | Arbeitsfläche | A: Gesprächsplan schreiben, Gespräch zu zweit führen, Vereinbarung notieren · B: zwei Nachrichten schreiben, Antworten einholen, eine Stelle überarbeiten | — | 40 |
-| 8 | Abschluss | Begriffsnetz, Glossar, Quer-Check, «Das nehme ich mit», Checkliste | Glossar: zwei Begriffe der Spur | 15 |
+| S. | Seite | Arbeit der Lernenden | Min. |
+|---|---|---|---:|
+| 1 | Situation | Den Fall lesen und den ersten Entscheid notieren. | 8 |
+| 2 | Mein Ziel | Das persönliche Ziel festhalten und die Leitfragen überblicken. | 4 |
+| 3 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | 12 |
+| 4 | LF2 · Anwenden | A: Streit und Rollen ordnen. B: Kanäle ordnen. | 11 |
+| 5 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz notieren. | 15 |
+| 6 | LF3 b) und c) · Fall und Baustein | Funde auf den Fall beziehen und zwei Belege für Schritt 03 formulieren. | 10 |
+| 7 | LF4 · Beurteilen | Vorgehen begründen. Ohne Medien die Denkhilfe nutzen. | 15 |
+| 8 | Auftrag mit Beispiel | Produkt, Schritte und Beispiel ansehen. | 5 |
+| 9 | Arbeitsfläche | A: Plan, Gespräch und Notiz. B: Nachrichten, Antworten und Überarbeitung. | 40 |
+| 10 | Prüfen und überarbeiten | Produkt anhand der Kriterien prüfen. | 5 |
+| 11 | Begriffsnetz und Glossar | Verbindungen und zwei Wörter aus der eigenen Spur ergänzen. | 5 |
+| 12 | Rückblick | Erste Antwort prüfen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | 5 |
 
-S. 3 ist eng bemessen. Die Texte sind kurz — zwei oder drei Lehrmittelseiten, ein Ausschnitt von 186 Wörtern in Heft A und von 262 in Heft B —, aber der Lexikoneintrag von Heft A ist dicht geschrieben und will zweimal gelesen werden. Die Minuten zählen je Seite, nicht je Lektion. Im Heft selbst steht auf S. 1 nur eine Übersicht in drei Teilen, ohne Zeit.
-
-> [!hinweis] Die dritte Lektion trägt am meisten
-> Rechnest du die Seiten zusammen, kommen auf die dritte Lektion 60 Minuten: S. 5 (5), S. 7 (40) und S. 8 (15). Der Vorschlag zieht darum in beiden Heften den Anfang von S. 7 in die zweite Lektion: In Heft A entsteht dort schon der Gesprächsplan, in Heft B der Entwurf der Nachrichten. Die dritte Lektion gehört dann dem Gespräch beziehungsweise den Antworten und der Überarbeitung; reicht es nicht für S. 8, nimmt der Puffer den Abschluss auf.
-
-> [!warnung] Für manche Lernende sind 135 Minuten knapp
-> Beim Gegenlesen der Hefte lag der geschätzte Zeitbedarf je Heft zwischen 90 und 150 Minuten, mit Deutsch als Zweitsprache bei über drei Stunden. Der Seitenplan ist für diese Lernenden zu eng. Sprachlich dicht sind vor allem die Quelle von Heft B und der erste Absatz der Quelle von Heft A. Mögliche Auswege: die erste Rasterzeile gemeinsam erarbeiten, diese Lernenden in der Spur ohne Medien arbeiten lassen oder den Puffer für S. 8 einsetzen.
+Die 135 Minuten sind ein Richtwert für die Heftarbeit. Plan bzw. Entwürfe können in Lektion 2 beginnen. Für den Transfer im Rückblick, vor allem die Reflexion auf einem Blatt in Heft B, Zeit im Puffer einplanen. Leerblätter bereithalten und das Reflexionsblatt ins Heft legen lassen. Wenn der Artikel sprachlich dicht ist, den ersten Fund zusammen notieren.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Heft A und Heft B liegen je in beiden Spuren vor. Situation, LF1 und LF2, Produkt und Kriterien sind in beiden dieselben; verschieden ist, was auf S. 3 gelesen wird — ein Abschnitt aus dem Lehrmittel mit mehr Stütze oder ein Text aus dem Netz — und was daraus für LF4 folgt.
+Heft A und Heft B liegen je in beiden Spuren vor. Situation, LF1 und LF2, Produkt und Kriterien sind in beiden dieselben; verschieden ist, was auf S. 5 gelesen wird — ein Abschnitt aus dem Lehrmittel mit mehr Stütze oder ein Text aus dem Netz — und was daraus für LF4 folgt.
 
 ### Was gleich ist, was abweicht
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld, Persona, Angaben zum Fall | LF3: gelesener Text, Raster, Lösung |
+| Situation, Leitfrage, Spannungsfeld, Persona, Angaben zum Fall | LF3: gelesener Text, Fragen, Lösung |
 | LF1 und LF2 samt Stützen und Lösungen | LF4: Pol-Typ, Wortlaut, Stützen, Lösung |
 | Produkt, fünf Schritte, Abgaben, Feedback-Kriterien | Quelle, Ersatzquelle und Vertiefungen (nur mit Medien) |
 | Methodenkarten 1, 3 und 4 | Methodenkarte 2: Beispiel in den Spalten der Spur |
-| Begriffsnetz, Kern des Glossars, Abschluss, Checkliste | Kasten auf S. 4 · zwei Glossarbegriffe der Spur |
+| Begriffsnetz, Kern des Glossars, Abschluss, Checkliste | Kasten auf S. 7 oder 12 · zwei Glossarbegriffe der Spur |
 | Gemeinsamer Auftrag und KN | Stütze für die Grundanforderung (80 %) |
 
 ### Die Spuren in dieser Einheit
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | Kap. 1.4, S. 32–34; Raster mit Beispielzeile, gesucht sind drei weitere Aussagen | Kap. 20.8, S. 449–450; Raster mit Beispielzeile, gesucht sind drei weitere Aussagen |
-| LF3, Spur mit Medien | Lexikoneintrag, berufsbildung.ch (SDBB), ohne Datum, Abs. 1–3; Raster ohne Beispielzeile | Empfehlungen des Bundesamts für Cybersicherheit, ohne Datum, Abs. 4–9; Raster ohne Beispielzeile |
+| LF3, Spur ohne Medien | Kap. 1.4, S. 32–34; vier Funde mit Seite | Kap. 20.8, S. 449–450; vier Funde mit Seite |
+| LF3, Spur mit Medien | Lexikoneintrag, berufsbildung.ch (SDBB), ohne Datum, Abs. 1–3; vier Funde mit Absatz | Empfehlungen des Bundesamts für Cybersicherheit, ohne Datum, Abs. 4–9; vier Funde mit Absatz |
 | LF4, Pol-Typ ohne Medien | Regel ↔ Praxis im Fall | Modell ↔ eigener Fall |
 | LF4, Pol-Typ mit Medien | Lehrmittel ↔ Quelle | Modell ↔ eigener Fall |
-| Kasten S. 4 | ohne: Denkhilfe · mit: Vertiefung (2 Karten) | ohne: Denkhilfe · mit: Vertiefung (2 Karten) |
-| Methodenkarte 2 | in beiden Spuren «Raster aus einer Quelle füllen» | in beiden Spuren «Raster aus einer Quelle füllen» |
+| Kasten S. 7 oder 12 | ohne: Denkhilfe · mit: Vertiefung (2 Karten) | ohne: Denkhilfe · mit: Vertiefung (2 Karten) |
+| Rezeptionskarte (S. 5) | Lesen in fünf Schritten (SQ3R) | Lesen in fünf Schritten (SQ3R) |
 
-Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel und ein Gesetzestext: Beide Kompetenzen, die auf S. 3 geübt werden, nennen das Lesen von Texten, einen Hör- oder Sehmodus führt kein Heft. Und in Heft B ist der Pol-Typ in beiden Spuren derselbe; es wechselt nur das Modell — ohne Medien die Prüffragen für Webseiten und die Regeln der E-Mail, mit Medien die Schutzregeln der Quelle.
+Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel und ein Gesetzestext: Beide Kompetenzen, die auf S. 5 geübt werden, nennen das Lesen von Texten, einen Hör- oder Sehmodus führt kein Heft. Und in Heft B ist der Pol-Typ in beiden Spuren derselbe; es wechselt nur das Modell — ohne Medien die Prüffragen für Webseiten und die Regeln der E-Mail, mit Medien die Schutzregeln der Quelle.
 
 ### Spur ohne Medien
 
-- **LF3** stützt sich auf einen Abschnitt des Lehrmittels: in Heft A drei Seiten zu den Rechten der Lernenden, in Heft B zwei Seiten zum Prüfen von Webseiten. Die erste der vier Rasterzeilen ist ausgefüllt und zeigt, wie eine Zeile aussieht.
-- **LF4** kommt ohne Medium aus: Heft A stellt die Ferienregel dem Ferienplan im Betrieb gegenüber, Heft B die Prüffragen und E-Mail-Regeln dem eigenen Fall. Die **Denkhilfe** auf S. 4 wird zuerst ausgefüllt, dann wird geschrieben.
+- **LF3** stützt sich auf einen Abschnitt des Lehrmittels: in Heft A drei Seiten zu den Rechten der Lernenden, in Heft B zwei Seiten zum Prüfen von Webseiten. Auf S. 5 stehen vier Fundzeilen. Auf S. 6 folgen Fallanalyse und zwei Belege.
+- **LF4** kommt ohne Medium aus: Heft A stellt die Ferienregel dem Ferienplan im Betrieb gegenüber, Heft B die Prüffragen und E-Mail-Regeln dem eigenen Fall. Die **Denkhilfe** auf S. 7 wird zuerst ausgefüllt, dann wird geschrieben.
 - **Heft B bleibt in dieser Spur bei dem, was das Lehrmittel hergibt.** Zu Passwort, gemeinsamem Konto und Ablage im Netz sagt es nichts; was die Lernenden dazu schreiben, ist eigene Überlegung am Fall und in den Lösungen so bezeichnet. Belegt sind die Sorgfalts- und die Treuepflicht, die Prüffragen und die Regeln der E-Mail.
 - **Wozu die Spur dient:** Sie ist eine Form der Differenzierung — mehr Gerüst, kein Gerät — und zugleich der Rückweg, wenn ein Link ausfällt.
 
 ### Spur mit Medien
 
-- **LF3** stützt sich auf einen **Artikel**: Auf S. 1 steht der Kurzeintrag, auf S. 3 die Quellenkarte mit QR-Code, der Auftrag und das Raster, diesmal ohne Beispielzeile. Fundstelle ist die Absatznummer.
+- **LF3** stützt sich auf einen **Artikel**: Auf S. 2 steht der Kurzeintrag, auf S. 5 die Quellenkarte mit QR-Code, der Leseauftrag und vier Fundzeilen. Fundstelle ist die Absatznummer.
 - **LF4** nimmt die Quelle auf. In Heft A steht die Aussage des Lehrmittels dem gegenüber, was die Quelle genauer und teils anders sagt; in Heft B liefert die Quelle die Regeln, an denen der Vorschlag der Gruppe gemessen wird.
-- **S. 4** trägt den Kasten «Vertiefung (freiwillig)» mit zwei Karten je Heft, jede mit Leitfrage und Antwortfeld: in Heft A ein Interview und drei Gesetzesartikel, in Heft B zwei Ratgebertexte.
+- **S. 12** trägt den Kasten «Vertiefung (freiwillig)» mit zwei Karten je Heft, jede mit Leitfrage und Antwortfeld: in Heft A ein Interview und drei Gesetzesartikel, in Heft B zwei Ratgebertexte.
 
 ### Welche Spur wann
 
-- Die Wahl triffst du für die Klasse oder für einzelne Lernende. Beide Spuren können im selben Zimmer laufen, weil alles ausser S. 3 und S. 4 gleich ist.
+- Die Wahl triffst du für die Klasse oder für einzelne Lernende. Beide Spuren können im selben Zimmer laufen, weil die Aufgaben auf S. 5–7 und die Spurwörter auf S. 11 wechseln, während das Produkt gleich bleibt.
 - Die Prüfregel dazu: Nur wenn eine Kompetenz das Verstehen von Gesprochenem oder von Film verlangt, ist die Spur mit Medien zwingend. 1.1.1 führt Rezeption schriftlich und bildlich sowie Interaktion und Kollaboration mündlich, 1.1.2 Rezeption schriftlich und bildlich, 1.1.3 Interaktion und Kollaboration digital — beide Spuren sind für beide Hefte zulässig.
 - Für Heft B lohnt sich die Spur mit Medien besonders: Nur dort steht belegt, was «sicher nutzen» technisch heisst (eigenes Passwort je Dienst, zweiter Faktor, Geräte sperren).
 - Die Plattform öffnet zuerst die Spur ohne Medien. Der Export enthält je Heft und Spur das Heft und ein eigenes Dokument «Lösungen».
@@ -226,7 +224,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 - **Links:** Vor dem Einsatz die Links in Kap. 5 prüfen (Spalte «Geprüft am»).
 
 > [!warnung] Wenn ein Link nicht geht
-> Ist die Quelle eines Hefts nicht erreichbar, tritt die **Ersatzquelle** an ihre Stelle; Auftrag und Raster bleiben, die Lösung zu LF3 nennt ihre Absätze. In Heft A stammt sie von einem anderen Kanton und sagt strenger als die Quelle, wohin Ferien gehören; sie wirft zudem die Frage auf, ob bestätigte Ferien geändert werden dürfen — im Fall war die Woche nur erwähnt. Zu Ferien in der Schulzeit hat sie keine Regel: Das Argument mit dem Schultag im November lässt sich mit ihr nicht belegen. An seine Stelle tritt Abs. 8 (Ferien gehören in die Unterrichtsferien — die Novemberwoche liegt nicht dort); der Wunsch der Lernenden ist damit eher besser gestützt als mit der Quelle. In Heft B deckt sie nur die Konten ab, nicht Nachrichten und Geräte, und ist mit 417 Wörtern deutlich länger. Eine Vertiefung, die ausfällt, entfällt; sie ist freiwillig. Geht gar nichts, arbeiten die Betroffenen in der **Spur ohne Medien** weiter — es lohnt sich, von beiden Heften ein paar Exemplare dieser Spur dabeizuhaben.
+> Ist die Quelle eines Hefts nicht erreichbar, tritt die **Ersatzquelle** an ihre Stelle; Die Aufgaben enthalten Angaben für die Ersatzquelle. Die Lösung nennt passende Absätze und zeigt, wo eine eigene Folgerung nötig ist. In Heft A stammt sie von einem anderen Kanton und sagt strenger als die Quelle, wohin Ferien gehören; sie wirft zudem die Frage auf, ob bestätigte Ferien geändert werden dürfen — im Fall war die Woche nur erwähnt. Zu Ferien in der Schulzeit hat sie keine Regel: Das Argument mit dem Schultag im November lässt sich mit ihr nicht belegen. An seine Stelle tritt Abs. 8 (Ferien gehören in die Unterrichtsferien — die Novemberwoche liegt nicht dort); der Wunsch der Lernenden ist damit eher besser gestützt als mit der Quelle. In Heft B deckt sie nur die Konten ab, nicht Nachrichten und Geräte, und ist mit 417 Wörtern deutlich länger. Eine Vertiefung, die ausfällt, entfällt; sie ist freiwillig. Geht gar nichts, arbeiten die Betroffenen in der **Spur ohne Medien** weiter — es lohnt sich, von beiden Heften ein paar Exemplare dieser Spur dabeizuhaben.
 
 ## 3. Herausforderung A — Ferienwunsch klären und ansprechen
 
@@ -245,7 +243,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Seit August bin ich im ersten Lehrjahr. Schon im Mai hat meine Familie für die zweite Woche der Herbstferien eine Reise gebucht. In meinen ersten Tagen im Betrieb habe ich das erwähnt; man hat genickt, eingetragen wurde nichts. Heute hängt der neue Ferienplan im Pausenraum: Wegen eines Grossauftrags gilt im ganzen Oktober eine Feriensperre. Mir ist stattdessen die dritte Novemberwoche eingetragen – mitten in der Schulzeit, mit einem Schultag darin. Meine Eltern fragen, ob sie die Reise absagen müssen. Ein Kollege im dritten Lehrjahr meint, da könne man nichts machen. Ich bin verärgert, aber ich will es mir im Betrieb nicht verderben. Am Freitag kann ich mit meiner Berufsbildnerin oder meinem Berufsbildner darüber reden. Bis dahin will ich klären, was für meine Ferien gilt, was ich erreichen will und wie ich es sage.
+> Seit August bin ich im ersten Lehrjahr. Schon im Mai hat meine Familie für die zweite Woche der Herbstferien eine Reise gebucht. In den ersten Tagen erwähnte ich die Reise. Man nickte, trug aber nichts ein. Heute hängt der neue Ferienplan im Pausenraum: Wegen eines Grossauftrags gilt im ganzen Oktober eine Feriensperre. Mir ist stattdessen die dritte Novemberwoche eingetragen – mitten in der Schulzeit, mit einem Schultag darin. Meine Eltern fragen, ob sie die Reise absagen müssen. Ein Kollege im dritten Lehrjahr meint, da könne man nichts machen. Ich bin verärgert, aber ich will es mir im Betrieb nicht verderben. Am Freitag kann ich mit der Person reden, die mich ausbildet. Bis dahin kläre ich, was für meine Ferien gilt und wie ich mein Ziel anspreche.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Bestehe ich auf meiner Ferienwoche, oder suche ich eine Lösung, mit der auch mein Betrieb leben kann?<!--/hko-->»
@@ -262,41 +260,43 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Mein Gesprächsplan und unsere Vereinbarung<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie führen mit einer Partnerin oder einem Partner ein Gespräch von rund fünf Minuten. Ihr Gegenüber spielt die Berufsbildnerin oder den Berufsbildner und bringt mindestens einen Einwand, auf den Sie antworten. Auf S. 7 steht Ihr Gesprächsplan: Ihr Ziel und Ihr Mindestziel, zwei Belege mit Fundstelle, Ihr erster Satz als Ich-Botschaft, zwei offene Fragen und Ihr Vorschlag. Nach dem Gespräch notieren Sie dort die Vereinbarung in zwei Sätzen und die Rückmeldung Ihres Gegenübers in einem Satz.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Führen Sie zu zweit ein Gespräch von rund fünf Minuten. Ihr Gegenüber spielt den Betrieb, widerspricht und fragt nach. Antworten Sie mit Bezug auf Ihre Belege. Plan auf S. 9: Ziel, Mindestziel, zwei Belege mit Fundstelle, Ich-Botschaft, zwei offene Fragen, Vorschlag. Notieren Sie zwei Sätze zur Vereinbarung und einen zur Rückmeldung.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Konflikt, Strategie klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Vorarbeit mit LF1: Welche der vier Arten zu reagieren streben Sie an? Halten Sie die vier Botschaften für das Zuhören bereit.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Vorarbeit mit LF2: Was ist strittig, was wollen beide Seiten? Daraus wird in Schritt 04 Ihr Ziel.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Schreiben Sie aus Raster und Befund von LF3 zwei Belege mit Fundstelle auf S. 7: einen für Ihren Wunsch, einen für den Betrieb.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Vorgehen entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Auf S. 7: Ziel und Mindestziel (LF4), erster Satz als Ich-Botschaft, zwei offene Fragen (S. 6), Vorschlag – was bringt er beiden?<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Gespräch führen, notieren<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Partnerin oder Partner liest S. 1, spielt den Betrieb, bringt einen Einwand. Rund fünf Minuten; dann Vereinbarung und Rückmeldung notieren.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Konflikt, Strategie klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Reaktion wählen, mit vier Ohren zuhören.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Streitpunkt und beide Ziele notieren.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Aus LF3 c) je ein Beleg mit Fundstelle für Wunsch und Betrieb.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Vorgehen entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Ziel, Mindestziel, Ich-Botschaft, zwei offene Fragen und Vorschlag.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Gespräch führen, notieren<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Rund fünf Minuten zu zweit. Der Betrieb widerspricht, fragt nach und meldet zurück. Antworten Sie mit Beleg.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Gesprächsplan auf S. 7
-- Vereinbarungsnotiz in zwei Sätzen, auf S. 7 unter dem Plan
-- Rückmeldung des Gegenübers in einem Satz, auf S. 7 unter dem Plan
+- Auf S. 9: Plan, Vereinbarung (zwei Sätze), Rückmeldung (ein Satz).
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. In der Spur mit Medien steht hier der Kurzeintrag der Quelle; der QR-Code kommt auf S. 3.
+**S. 1 — Herausforderung (8 Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. In der Spur mit Medien steht auf S. 2 der Kurzeintrag der Quelle; der QR-Code kommt auf S. 5.
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 holt drei Dinge aus dem Lehrmittel: die vier Botschaften einer Äusserung (Kap. 19.2, S. 427–428), die vier Arten, auf einen Konflikt zu reagieren (Kap. 1.4, S. 35), und drei Punkte, die eine Aussprache gelingen lassen (Kap. 1.4, S. 36; Kap. 19.2, S. 429). LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass man als Lernende/r mit der Person spricht, die den Plan macht, gehört dazu; das ist eine Folgerung, das Lehrmittel sagt nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412).
+**S. 2 — Mein Ziel.** Die Lernenden halten fest, was sie erreichen möchten.
+
+**S. 3 — LF1.** LF1 holt drei Dinge aus dem Lehrmittel: die vier Botschaften einer Äusserung (Kap. 19.2, S. 427–428), die vier Arten, auf einen Konflikt zu reagieren (Kap. 1.4, S. 35), und drei Punkte, die eine Aussprache gelingen lassen (Kap. 1.4, S. 36; Kap. 19.2, S. 429).
+
+**S. 4 — LF2.** LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass man als Lernende/r mit der Person spricht, die den Plan macht, gehört dazu; das ist eine Folgerung, das Lehrmittel sagt nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412).
 
 > [!coaching] LF1 und LF2
 > Zwei Dinge lohnt es sich einzufordern. Strittig ist der Zeitpunkt, nicht der Anspruch auf Ferien — wer das trennt, hat das Gespräch schon halb geplant. Und von den vier Botschaften im Satz des Kollegen lässt sich nur der Sachinhalt nachprüfen — ob er stimmt, klärt erst LF3; alles andere ist Deutung. Liest du «Der will mich kleinhalten», frag zurück: «Woran machst du das fest — und was könnte er sonst noch gemeint haben?» Bei den Zielen des Betriebs gehört «vermutlich» dazu; ob es stimmt, zeigt erst das Gespräch.
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — LF3 · Quelle, Fall und Baustein.**
 
-- *Spur ohne Medien:* Kap. 1.4, S. 32–34. Die Beispielzeile belegt die Dauer der Ferien bis zum 20. Altersjahr (S. 33). Weitere Fundstellen: Ferien gehören in die schulfreie Zeit und werden nicht in Geld abgegolten; den Zeitpunkt legt der Betrieb fest und beachtet Wünsche, soweit es ihm möglich ist (alles S. 33); der Pflichtunterricht zählt als Arbeitszeit (S. 32); zwei Wochen gehören an ein Stück (S. 34). Nicht im Lehrmittel steht, was mit einem Schultag in einer Ferienwoche geschieht und ob eine nur erwähnte Woche abgemacht ist.
-- *Spur mit Medien:* ein Lexikoneintrag zur Berufsbildung, Abs. 1–3, 186 Wörter, in dichter Fachsprache. Das Raster fragt nach Anspruch und Zeitpunkt; tragfähig sind fünf Zeilen, vier genügen: Dauer, Rechnung je Lehrjahr, zwei Wochen am Stück, Bestimmungsrecht des Betriebs mit zwei Grenzen der Rücksicht, Unterricht bei Ferien in der Schulzeit. Was mit dem Schultag geschieht, trägt in dieser Einheit nur die Quelle (Abs. 3). Werkzeug ist die Karte «Raster aus einer Quelle füllen».
+- *Spur ohne Medien:* Kap. 1.4, S. 32–34. Ein Fund belegt die Dauer der Ferien bis zum 20. Altersjahr (S. 33). Weitere Fundstellen: Ferien gehören in die schulfreie Zeit und werden nicht in Geld abgegolten; den Zeitpunkt legt der Betrieb fest und beachtet Wünsche, soweit es ihm möglich ist (alles S. 33); der Pflichtunterricht zählt als Arbeitszeit (S. 32); zwei Wochen gehören an ein Stück (S. 34). Nicht im Lehrmittel steht, was mit einem Schultag in einer Ferienwoche geschieht und ob eine nur erwähnte Woche abgemacht ist.
+- *Spur mit Medien:* ein Lexikoneintrag zur Berufsbildung, Abs. 1–3, 186 Wörter, in dichter Fachsprache. Die Funde betreffen Dauer, Lehrjahr, zusammenhängende Ferien, Planung und Schulbesuch. Die Lernenden prüfen die Novemberwoche und begründen auf S. 6 beide Seiten mit je einem Beleg. Die Karte «Lesen in fünf Schritten» stützt das Lesen.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 verlangt einen Entscheid — auf der Herbstferienwoche bestehen und etwas anbieten oder verzichten und eine andere Woche aushandeln — mit Ziel und Mindestziel. Beide Wege haben einen Preis, und beide sollen ihn nennen: Wer besteht, riskiert Streit im ersten Lehrjahr; wer verzichtet, fährt nicht mit.
+**S. 7 — LF4 · Beurteilen.** LF4 verlangt einen Entscheid — auf der Herbstferienwoche bestehen und etwas anbieten oder verzichten und eine andere Woche aushandeln — mit Ziel und Mindestziel. Beide Wege haben einen Preis, und beide sollen ihn nennen: Wer besteht, riskiert Streit im ersten Lehrjahr; wer verzichtet, fährt nicht mit.
 
-- *Spur ohne Medien:* Regel gegen Praxis. Das Lehrmittel sieht Ferien in der schulfreien Zeit vor (Kap. 1.4, S. 33), der Plan des Falls legt die Woche in die Schulzeit. Die Denkhilfe hat drei Spalten: was die Regel vorsieht · wie es im Fall läuft · was ich daraus mache.
+- *Spur ohne Medien:* Regel gegen Praxis. Das Lehrmittel sieht Ferien in der schulfreien Zeit vor (Kap. 1.4, S. 33), der Plan des Falls legt die Woche in die Schulzeit. Je Fund notieren die Lernenden Regel, Anwendung und Folgerung.
 - *Spur mit Medien:* Lehrmittel gegen Quelle. Das Lehrmittel sagt, Ferien sollen in der schulfreien Zeit liegen; die Quelle lässt Ferien in der Schulzeit zu und hält fest, dass der Unterricht dann Pflicht bleibt; die Ersatzquelle formuliert es strenger als beide und kennt keine Regel zu Ferien in der Schulzeit. Diese Abweichung ist gewollt, sie trägt die Frage. Keine der Fassungen ist «die richtige»; verlangt ist, dass beide Pole mit Fundstelle dastehen. Der Kasten «Vertiefung» ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, Abs. 8–13) — an wen ich mich der Reihe nach wende
@@ -310,18 +310,20 @@ Die fünf Schritte auf S. 5:
 > [!coaching] Ein Entscheid mit Mindestziel
 > Eine gute Antwort zu LF4 nennt die Regel mit Seite, sagt, wo sie an ihre Grenze kommt (den Zeitpunkt bestimmt der Betrieb), und endet mit einem Ziel und einem Mindestziel. Schwach: «Ich habe ein Recht auf meine Woche.» Gelungen: «Ich möchte die Woche; wenn das nicht geht, will ich mindestens drei freie Tage und biete dafür einen Einsatz in der ersten Ferienwoche an.» Beide Richtungen tragen — bestehen mit Angebot oder verzichten und eine andere Woche aushandeln —, solange die andere Seite des Konflikts vorkommt. Für die zwei offenen Fragen hilft die Karte «Arten von Fragen».
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen Produkt, Schritte und Abgaben und sehen die zwei Kriterien mit ihrem Indikator. Die Schritte 01 und 02 sind Vorarbeit mit LF1 und LF2; ab Schritt 03 wird auf S. 7 geschrieben: zuerst die zwei Belege, dann Ziel und Mindestziel, der erste Satz als Ich-Botschaft, zwei offene Fragen und der Vorschlag. Schritt 05 ist ein Gespräch, kein Text; das Gegenüber spielt den Betrieb und bringt mindestens einen Einwand. Die Spalte «Selbst» füllen sie aus, wenn die Vereinbarungsnotiz steht.
+**S. 8 — Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und Abgaben und sehen die zwei Kriterien mit ihrem Indikator. Die Schritte 01 und 02 sind Vorarbeit mit LF1 und LF2; ab Schritt 03 wird auf S. 9 geschrieben: zuerst die zwei Belege, dann Ziel und Mindestziel, der erste Satz als Ich-Botschaft, zwei offene Fragen und der Vorschlag. Schritt 05 ist ein Gespräch, kein Text; das Gegenüber spielt den Betrieb, widerspricht und fragt nach. Die Antwort knüpft an den Gesprächsplan an.
 
-**S. 6 — Methoden.** Vier Karten: «Die vier Ohren» für das Zuhören im Gespräch, die Rezeptionskarte für das Raster auf S. 3, «Regeln fürs Feedbackgeben» für den ersten Satz und die Rückmeldung danach, «Arten von Fragen» für die zwei offenen Fragen im Plan. Ein Beispiel tragen die Rezeptionskarte und die Feedback-Karte. Die Karte zu den Fragen stammt aus Kap. 16.4 (S. 373), das nicht zu den Kapiteln dieses Lebensbezugs gehört; ihre Seite ist für diese Einheit nicht am Kapitel nachgeprüft, und der Inhalt der Karten ist nicht gegen die Kapitel gelesen.
+**Beispiel auf S. 8.** Das Beispiel spielt in der Familie: Wer hütet am Samstag den kleinen Bruder? Es zeigt einen Ausschnitt aus dem Gespräch als Wechselrede — mit Ich-Botschaft, offener Frage und Vorschlag — und darunter die Vereinbarung in zwei Sätzen samt Rückmeldung: was die eine Seite bekommt und was sie dafür gibt. Die Bestandteile des Plans stehen im Auftrag auf S. 8. Geschrieben wird auf S. 9. Die mögliche Lösung zum Fall der Ferienwoche liegt im Dokument «Lösungen»; sie trifft eine Annahme, die dort ausgewiesen ist.
 
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel spielt in der Familie: Wer hütet am Samstag den kleinen Bruder? Es zeigt einen Ausschnitt aus dem Gespräch als Wechselrede — mit Ich-Botschaft, offener Frage und Vorschlag — und darunter die Vereinbarung in zwei Sätzen samt Rückmeldung: was die eine Seite bekommt und was sie dafür gibt. Den Gesprächsplan selbst zeigt es nicht; der Titel des Beispiels sagt, dass der Plan auf S. 7 entsteht und seine Teile auf S. 5 stehen. Die mögliche Lösung zum Fall der Ferienwoche liegt im Dokument «Lösungen»; sie trifft eine Annahme, die dort ausgewiesen ist.
-
-**S. 7 — Arbeitsfläche (40 Min.).** Das Produkt ist ein Gespräch; im Heft bleiben der Gesprächsplan und — auf S. 7 unter dem Plan — die Vereinbarungsnotiz und die Rückmeldung des Gegenübers in einem Satz. Die Lernenden arbeiten in Paaren: Eine Person führt ihr Gespräch, die andere spielt die Berufsbildnerin oder den Berufsbildner, rund fünf Minuten; dann wechseln sie, sodass jede Person ihr eigenes Gespräch einmal führt. Wer die Rolle des Betriebs hat, bringt mindestens einen Einwand, wie es Schritt 05 verlangt — ohne ihn gibt es nichts zu verhandeln und nichts, woran sich das Kriterium «Argumentation» zeigen könnte. Bei ungerader Zahl bietet sich eine Dreiergruppe an, in der die dritte Person zuhört und die Rückmeldung gibt. Was im Gespräch geschieht, steht nachher nirgends: Beobachten musst du es selbst. Ein Vorschlag ist, reihum bei jedem Paar ein bis zwei Minuten zuzuhören.
+**S. 9 — Arbeitsfläche.** Das Produkt ist ein Gespräch; im Heft bleiben der Gesprächsplan und — auf S. 9 unter dem Plan — die Vereinbarungsnotiz und die Rückmeldung des Gegenübers in einem Satz. Die Lernenden arbeiten in Paaren: Eine Person führt ihr Gespräch, die andere spielt die Berufsbildnerin oder den Berufsbildner, rund fünf Minuten; dann wechseln sie, sodass jede Person ihr eigenes Gespräch einmal führt. Wer die Rolle des Betriebs hat, bringt einen Einwand, stellt eine Rückfrage und gibt Rückmeldung, wie es Schritt 05 verlangt — ohne ihn gibt es nichts zu verhandeln und nichts, woran sich das Kriterium «Argumentation» zeigen könnte. Bei ungerader Zahl bietet sich eine Dreiergruppe an, in der die dritte Person zuhört und die Rückmeldung gibt. Was im Gespräch geschieht, steht nachher nirgends: Beobachten musst du es selbst. Ein Vorschlag ist, reihum bei jedem Paar ein bis zwei Minuten zuzuhören.
 
 > [!coaching] Das Gespräch führen lassen
-> Gib die Form vor, nicht den Inhalt: Anfang mit dem ersten Satz aus dem Plan, dann eine offene Frage, dann der Vorschlag — und am Schluss sagen beide in eigenen Worten, was jetzt gilt. Hör beim Zuhören auf zwei Dinge: Wird ein Einwand des Betriebs aufgenommen, bevor der Vorschlag kommt? Und fällt ein Beleg («im Lehrmittel steht …», «laut Quelle …») oder nur eine Behauptung? Deine Rückmeldung machst du an den zwei Kriterien, am Plan und an der Notiz fest; ein eigenes Raster für das Gespräch braucht es nicht.
+> Gib die Form vor, nicht den Inhalt: Anfang mit dem ersten Satz aus dem Plan, dann eine offene Frage, dann der Vorschlag — und am Schluss sagen beide in eigenen Worten, was jetzt gilt. Hör beim Zuhören auf zwei Dinge: Wird ein Einwand des Betriebs aufgenommen, bevor der Vorschlag kommt? Und fällt ein Beleg («im Lehrmittel steht …», «laut Quelle …») oder nur eine Behauptung? Deine Rückmeldung machst du an den zwei Kriterien, am Plan und an der Notiz fest.
 
-**S. 8 — Abschluss (15 Min.).** Im Begriffsnetz verbinden die Lernenden die Begriffe des Hefts mit mindestens fünf beschrifteten Linien, eine davon führt zum Feld «gilt auch bei …»; in die zwei leeren Knoten kommt je ein Begriff aus dem eigenen Raster. Darunter steht das Glossar, mit zwei Begriffen der Spur (ohne Medien: Arbeitszeit, Erholung · mit Medien: Lehrjahr, Pflichtunterricht). Die drei Zeilen «Das nehme ich mit» heissen *Mein erster Satz als Ich-Botschaft · Erst klären, was gilt – dann reden · Mir noch unklar*. Der Auftragsbogen greift auf die eigenen Notizen von S. 2 und auf den Gesprächsplan von S. 7 zurück; das Heft sollte darum bei den Lernenden bleiben.
+**S. 10 — Prüfen und überarbeiten.** Die Lernenden prüfen Plan und Notiz mit den beiden Kriterien und ergänzen bei Bedarf die Antwort auf den Einwand oder einen Beleg.
+
+**S. 11 — Begriffsnetz und Glossar.** Mindestens fünf beschriftete Verbindungen, darunter eine zu «gilt auch bei …». Zwei leere Knoten mit Begriffen aus LF3 ergänzen. Ohne Medien passen Arbeitszeit und Erholung, mit Medien Lehrjahr und Pflichtunterricht.
+
+**S. 12 — Rückblick.** Zum ersten Satz und zum belegten Klärungsgespräch zurückkehren. Im Lehrmittel nachlesen und mit Fundstelle festhalten, was zu Anordnungen der Kursleitung (Kap. 1.4, S. 31) und zu zusätzlichen Kurskosten (S. 34) gilt.
 
 ### Typische Stolpersteine
 
@@ -341,7 +343,7 @@ Die fünf Schritte auf S. 5:
 > Das sagt im Fall schon der Kollege aus dem dritten Lehrjahr. Gib den Satz zurück: «Angenommen, er hat recht — was wäre das Mindeste, das du trotzdem ansprechen würdest?» Meist entsteht daraus das Mindestziel.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Wer auf der Woche besteht, riskiert Streit; wer sofort nachgibt, verliert die Reise. Für beides gibt es Gründe – welche wiegen in Ihrem Fall schwerer?<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Sagen Sie klar, was Sie erreichen wollen, und nehmen Sie Rücksicht auf den Betrieb. Welche Lösung trägt für beide?<!--/hko-->»
 > Erklärt jemand das Nachgeben für feige oder das Bestehen für frech, lass ihn die Gründe der anderen Seite in einem Satz aufschreiben, bevor er weiterplant.
 
 ### Tafelbild — Begriffsnetz Heft A
@@ -371,9 +373,9 @@ Die fünf Schritte auf S. 5:
 
 **<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Raster mit vier Zeilen, je mit Fundstelle
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ a) Funde mit Stelle
+☐ b) Fall und offene Frage geklärt
+☐ c) Zwei Belege für Schritt 03
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[2].produkt-->Gespräch<!--/hko-->**
@@ -385,13 +387,12 @@ Die fünf Schritte auf S. 5:
 
 **<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
-☐ Quer-Check abgehakt
-☐ «Das nehme ich mit» ausgefüllt
+☐ Fünf Verbindungen im Netz
+☐ Quer-Check und Rückblick fertig
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** Gesprächsplan mit Ziel und Mindestziel, zwei Belegen, erstem Satz, zwei Fragen und Vorschlag; ein geführtes Gespräch; Vereinbarung in zwei Sätzen; eine Rückmeldung. Als Stütze gibt es das Beispiel auf S. 6, die Satzanfänge bei den Leitfragen und die Methodenkarten; ohne Medien dazu die ausgefüllte Beispielzeile im Raster, mit Medien kann die erste Rasterzeile gemeinsam entstehen. **100 % (Vertiefung):** dasselbe Gespräch ein zweites Mal mit vertauschten Rollen — und die Notiz, welcher Satz aus der Sicht des Betriebs überzeugt hat.
+> **80 % (alle):** Gesprächsplan mit Ziel und Mindestziel, zwei Belegen, erstem Satz, zwei Fragen und Vorschlag; ein geführtes Gespräch; Vereinbarung in zwei Sätzen; eine Rückmeldung. Als Stütze gibt es das Beispiel auf S. 8 und die Hilfen bei LF3. Den ersten Fund kann die Klasse gemeinsam notieren. **100 % (Vertiefung):** dasselbe Gespräch ein zweites Mal mit vertauschten Rollen — und die Notiz, welcher Satz aus der Sicht des Betriebs überzeugt hat.
 
 ## 4. Herausforderung B — Digitale Kanäle sicher und passend nutzen
 
@@ -412,7 +413,7 @@ Das Heft trägt zwei Kompetenzen. Wo ihre Verben im Heft vorkommen:
 | Verb aus dem nRLP | Wo im Heft |
 |---|---|
 | einrichten (1.1.2) | LF3 und LF4: entscheiden, welches Werkzeug mit welchem Zugang für die Fotos taugt. Technisch belegt nur in der Spur mit Medien (Quelle, Abs. 5 und 9); ohne Medien bleibt es bei den Prüffragen für die Seite |
-| sicher nutzen (1.1.2) | LF1 (Sorgfalts- und Treuepflicht), LF3 (Raster), Chat-Nachricht: was nicht hinein darf |
+| sicher nutzen (1.1.2) | LF1 (Sorgfalts- und Treuepflicht), LF3 (Belege), Chat-Nachricht: was nicht hinein darf |
 | verantwortungsvoll einsetzen (1.1.3) | LF2 (Kanäle ordnen), Schritt 04, Chat-Nachricht mit Haltung |
 | zielgruppengerecht einsetzen (1.1.3) | Schritt 05: derselbe Anlass für zwei Adressaten, Antwort aus der Gegenrolle, Überarbeitung |
 
@@ -431,41 +432,44 @@ Der Aspekt Recht steht in der Tabelle oben, obwohl ihn weder 1.1.2 noch 1.1.3 im
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Zwei Nachrichten: an die Gruppe und an die Lehrperson<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie schreiben auf S. 7 zwei Nachrichten zum selben Anlass: eine Chat-Nachricht an die Gruppe (höchstens 40 Wörter), die sagt, welchen Weg Sie für die Fotos vorschlagen und was nicht hinein darf, und eine E-Mail an die Lehrperson (Betreff, Anrede, 50 bis 70 Wörter, Gruss) mit der Bitte um einen Tag mehr Zeit. Eine Partnerin oder ein Partner antwortet auf beide in der Rolle des Adressaten in je einem Satz. Danach überarbeiten Sie eine Stelle und markieren sie. Die zwei Belege aus LF3 notieren Sie neben den Nachrichten; in der Chat-Nachricht steht höchstens ein Grund in eigenen Worten.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Schreiben Sie auf S. 9 in Ich-Form: Chat an die Gruppe (höchstens 40 Wörter) mit Weg und Schutz der Fotos; E-Mail an die Lehrperson (50–70 Wörter, Betreff, Anrede, Gruss) mit Bitte um einen Tag mehr. Ihre Partnerin oder Ihr Partner antwortet je in der Rolle mit einem Satz. Überarbeiten und kennzeichnen Sie eine Stelle. Notieren Sie zwei Belege neben den Nachrichten.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Kanäle und Pflichten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Vorarbeit auf S. 2 (LF1): Was gilt für die E-Mail, was verlangen Sorgfalts- und Treuepflicht?<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Kanäle ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Vorarbeit auf S. 2 (LF2): je Kanal – wofür er taugt, für wen er gedacht ist, was nicht hinein gehört.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Sicherheit belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3: Notieren Sie auf S. 7 neben den Nachrichten zwei Belege mit Fundstelle. In den Chat kommt höchstens ein Grund in eigenen Worten.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Weg und Ton entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Vorarbeit auf S. 4 (LF4): Welchen Weg schlagen Sie für die Fotos vor, in welchem Ton schreiben Sie wem?<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Schreiben und überarbeiten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Schreiben Sie beide auf S. 7. Eine Partnerin oder ein Partner antwortet als Gruppe und als Lehrperson, je ein Satz. Dann eine Stelle ändern.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Kanäle und Pflichten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: E-Mail-Regeln und zwei Pflichten festhalten.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Kanäle ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Zweck, Adressat und Grenze der Kanäle notieren.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Sicherheit belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Zwei Belege mit Fundstelle aus LF3 c). Im Chat höchstens ein Grund in eigenen Worten.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Weg und Ton entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Fotoweg, Schutz und Ton wählen. Lehrperson um einen Tag mehr bitten.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Schreiben und überarbeiten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->In Ich-Form schreiben. Das Gegenüber antwortet für Gruppe und Lehrperson. Änderung kennzeichnen.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Chat (höchstens 40 Wörter), E-Mail (50–70 Wörter), zwei Belege – auf S. 7
-- Zwei Antworten der Partnerin oder des Partners, je ein Satz, auf S. 7
-- Eine überarbeitete Stelle, markiert
+- Auf S. 9: Gruppenchat (max. 40 Wörter), E-Mail (50–70 Wörter), zwei Belege.
+- Je ein Antwortsatz aus der Rolle, eine Stelle überarbeitet und gekennzeichnet.
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Klassenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. In der Spur mit Medien steht der Kurzeintrag der Quelle auf dieser Seite.
+**S. 1 — Herausforderung (8 Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Klassenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. In der Spur mit Medien steht der Kurzeintrag der Quelle auf S. 2.
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 klärt, was das Lehrmittel für die E-Mail regelt — Aufbau, Sprache und Stil (Kap. 17.4, S. 400), CC und BCC (S. 401) — und was Sorgfalts- und Treuepflicht verlangen (Kap. 1.4, S. 31). LF2 ordnet die drei Kanäle des Falls nach Zweck, Adressatenkreis und Grenze. Für den Chat nennt das Lehrmittel keine Regeln: Was die Lernenden dazu schreiben, ist eine Übertragung der E-Mail-Regeln, keine Lehrmittelaussage.
+**S. 2 — Mein Ziel.** Die Lernenden halten fest, was sie erreichen möchten.
+
+**S. 3 — LF1.** LF1 klärt, was das Lehrmittel für die E-Mail regelt — Aufbau, Sprache und Stil (Kap. 17.4, S. 400), CC und BCC (S. 401) — und was Sorgfalts- und Treuepflicht verlangen (Kap. 1.4, S. 31).
+
+**S. 4 — LF2.** LF2 ordnet die drei Kanäle des Falls nach Zweck, Adressatenkreis und Grenze. Für den Chat nennt das Lehrmittel keine Regeln: Was die Lernenden dazu schreiben, ist eine Übertragung der E-Mail-Regeln, keine Lehrmittelaussage.
 
 > [!coaching] LF1 und LF2
 > Bei LF2 hilft es, auf dem Grund zu bestehen: Zu jedem «gehört nicht hinein» gehört eine Regel oder Pflicht aus LF1. Liest du nur «unsicher», frag: «Welche Pflicht meinst du — und wem gegenüber hast du sie?» Wird nach einer Regel für den Chat gefragt, sag offen, dass das Lehrmittel keine hat; die Lernenden übertragen, was für die E-Mail gilt, und das dürfen sie so benennen.
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — LF3 · Quelle, Fall und Baustein.**
 
-- *Spur ohne Medien:* Kap. 20.8, S. 449–450. Die Beispielzeile nimmt die Frage auf, ob eine Seite ohne Unnötiges auskommt (S. 449). Weitere Fundstellen: ob die Seite aktuell und gepflegt ist und ob sie zwielichtige Werbung zeigt (S. 449), wer hinter ihr steht und ob sich Angaben anderswo belegen lassen (S. 450), was die Endung einer Adresse verrät (Tabelle S. 450). Als Begriffe passen neben Medienkompetenz die zwei Glossarbegriffe der Spur, Belegbarkeit und Endung; wer hier Sorgfalts- oder Treuepflicht zuordnet, deutet — S. 31 meint anvertraute Geräte und Geschäftsgeheimnisse, nicht Webseiten. Das Kapitel handelt vom Suchen, nicht vom Ablegen von Dateien; die Übertragung auf die Seite der Gruppe leisten die Lernenden. Zu Passwort, gemeinsamem Konto und Ablage im Netz steht dort nichts.
-- *Spur mit Medien:* Empfehlungen einer Bundesstelle für Privatpersonen, Abs. 4–9, 262 Wörter, drei Abschnitte: Passwörter (Abs. 5), soziale Medien (Abs. 7), Geräte (Abs. 9). LF3 fragt, welche Schutzregeln die Quelle nennt und gegen welche der Vorschlag der Gruppe verstösst. Das Raster sammelt vier Regeln; der Befund nennt zwei Verstösse gegen Abs. 5 — das Passwort ist der Klassenname, also kurz und leicht zu erraten, und es steht im Klassenchat, wo Dritte es lesen. Ein Konto für mehrere Personen verbietet die Quelle nicht ausdrücklich («ein eigenes Passwort» meint dort: für jeden Dienst ein anderes); wer es als Verstoss nennt, soll es als eigene Überlegung kennzeichnen. Die Fotos mit den Kundennamen stützen sich auf die Treuepflicht (Kap. 1.4, S. 31); Abs. 7 der Quelle taugt dafür nur als Analogie. Zu Geschäftsgeheimnissen und zum Ton einer Nachricht sagt die Quelle nichts — das bleibt beim Lehrmittel.
+- *Spur ohne Medien:* Kap. 20.8, S. 449–450. Die Lernenden sammeln drei Prüffragen und einen Fund zur Endung. Weitere Fundstellen: ob die Seite aktuell und gepflegt ist und ob sie zwielichtige Werbung zeigt (S. 449), wer hinter ihr steht und ob sich Angaben anderswo belegen lassen (S. 450), was die Endung einer Adresse verrät (Tabelle S. 450). Als Begriffe passen neben Medienkompetenz die zwei Glossarbegriffe der Spur, Belegbarkeit und Endung; wer hier Sorgfalts- oder Treuepflicht zuordnet, deutet — S. 31 meint anvertraute Geräte und Geschäftsgeheimnisse, nicht Webseiten. Das Kapitel handelt vom Suchen, nicht vom Ablegen von Dateien; die Übertragung auf die Seite der Gruppe leisten die Lernenden. Zu Passwort, gemeinsamem Konto und Ablage im Netz steht dort nichts.
+- *Spur mit Medien:* Empfehlungen einer Bundesstelle für Privatpersonen, Abs. 4–9, 262 Wörter, drei Abschnitte: Passwörter (Abs. 5), soziale Medien (Abs. 7), Geräte (Abs. 9). Die Lernenden notieren zwei Regeln zu Konten, eine zu sozialen Medien und eine zu Geräten. Auf S. 6 erklären sie, warum der Klassenname leicht zu erraten ist und die Weitergabe im Chat den Schutz schwächt. Die Länge des Klassennamens ist unbekannt. Ein Konto für mehrere Personen verbietet die Quelle nicht ausdrücklich («ein eigenes Passwort» meint dort: für jeden Dienst ein anderes); wer es als Verstoss nennt, soll es als eigene Überlegung kennzeichnen. Die Fotos mit den Kundennamen stützen sich auf die Treuepflicht (Kap. 1.4, S. 31); Abs. 7 der Quelle taugt dafür nur als Analogie. Zu Geschäftsgeheimnissen und zum Ton einer Nachricht sagt die Quelle nichts — das bleibt beim Lehrmittel.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 verlangt einen Entscheid über Weg und Ton: die Seite der Gruppe nur unter Bedingungen nutzen oder einen anderen Weg vorschlagen.
+**S. 7 — LF4 · Beurteilen.** LF4 verlangt einen Entscheid über Weg und Ton: die Seite der Gruppe nur unter Bedingungen nutzen oder einen anderen Weg vorschlagen.
 
-- *Spur ohne Medien:* Modell gegen eigenen Fall. Die Denkhilfe hat drei Spalten: Regel mit Seite · passt auf meinen Fall bei … · sagt nichts zu …. Die dritte Spalte ist die wichtige: Dort steht, was die Lernenden selbst überlegen müssen.
+- *Spur ohne Medien:* Modell gegen eigenen Fall. Je Fund notieren die Lernenden Regel und Seite, die Anwendung und was offen bleibt.
 - *Spur mit Medien:* derselbe Pol-Typ mit den Schutzregeln der Quelle als Modell. Der Kasten «Vertiefung» ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, Abs. 1–7) — gefälschte Aufforderung zum Einloggen
@@ -476,18 +480,20 @@ Die fünf Schritte auf S. 5:
 > Erwartet: Er erzeugt starke Passwörter, behält sie und füllt sie ein (Abs. 4); so hat jedes Konto ein eigenes (Abs. 5). Die Schwachstelle ist das eine Hauptpasswort: lang, zufällig, mit zweitem Faktor (Abs. 6). Im Browser speichern geht, ein eigenes Programm ist meist besser (Abs. 8).
 > Grenze: Die Rangliste beliebter Passwörter in Abs. 2 stammt aus einer fremden Erhebung und ist für das Heft nicht verwendet; lass sie nicht als Beleg gelten. Die Box mit Produktnamen gehört nicht zum Ausschnitt.
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen, was verlangt ist: zwei Nachrichten zum selben Anlass und zwei Belege (alles auf S. 7), zwei Antworten, eine überarbeitete Stelle. Die zwei Belege zur Sicherheit liefert LF3; Schritt 03 bringt sie mit Fundstelle als Notiz auf S. 7, neben die Nachrichten. Schritt 05 hat drei Teile — schreiben, sich von einer Partnerin oder einem Partner als Gruppe und als Lehrperson antworten lassen, überarbeiten. Das Kriterium «Position / Werthaltung» verlangt eine klare Haltung in Ich-Form; ein Nein zum Vorschlag der Gruppe muss das nicht sein. Die Spalte «Selbst» kommt nach der Überarbeitung.
+**S. 8 — Auftrag mit Beispiel.** Die Lernenden lesen, was verlangt ist: zwei Nachrichten zum selben Anlass und zwei Belege (alles auf S. 9), zwei Antworten, eine überarbeitete Stelle. Die zwei Belege zur Sicherheit liefert LF3; Schritt 03 bringt sie mit Fundstelle als Notiz auf S. 9, neben die Nachrichten. Schritt 05 hat drei Teile — schreiben, sich von einer Partnerin oder einem Partner als Gruppe und als Lehrperson antworten lassen, überarbeiten. Das Kriterium «Position / Werthaltung» verlangt eine klare Haltung in Ich-Form; ein Nein zum Vorschlag der Gruppe muss das nicht sein. Auf S. 10 prüfen die Lernenden ihre Überarbeitung.
 
-**S. 6 — Methoden.** Vier Karten: «Fake News im Netz erkennen» für die Prüfung der vorgeschlagenen Seite, die Rezeptionskarte für das Raster, «Gezielt suchen statt lesen» für das Auffinden einer Angabe auf einer Webseite, «W-Fragen» für die Vollständigkeit der Nachrichten. Ein Beispiel tragen die erste Karte und die Rezeptionskarte. Das Beispiel der ersten Karte ist im Heft ein eigenes, gekürztes — drei Zeilen zu einer Behauptung aus einem Blog —, damit S. 6 Platz hat; es weicht darum von der Karte in der Methodenkartei ab. Für den Aufbau einer E-Mail gibt es keine Karte; er steht in LF1 und im Lehrmittel (Kap. 17.4, S. 400).
+**Beispiel auf S. 8.** Beim Hoffest zeigt der Chat einen sicheren Weg und eine Änderung nach der Antwort. Die gekürzte E-Mail an die Verwaltung zeigt Betreff, Anrede, Bitte und Gruss. Im Auftrag schreibt jede Person 50–70 Wörter an die Lehrperson. Die Lösung zum Fall liegt im Dokument «Lösungen».
 
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem Hoffest im Wohnhaus: eine Nachricht an die Hausgemeinschaft, eine E-Mail an die Verwaltung, je mit Antwort. Es zeigt zwei Blöcke Fliesstext; die Chat-Nachricht nennt zuerst den bequemen Weg und sagt dann, warum sie ihn nicht nimmt — so sieht die Haltung aus, die das Kriterium meint. Zwei Dinge solltest du wissen: Die E-Mail des Beispiels ist gekürzt — das Heft verlangt 50 bis 70 Wörter, der Titel des Beispiels sagt es. Und die überarbeitete Stelle steht als eigener Absatz «Satz 2 neu: …», weil ein Fliesstext im Druck keine Markierung tragen kann; geändert wird eine Stelle, darum bleibt die E-Mail des Beispiels trotz Antwort, wie sie ist; die Lernenden dürfen auf S. 7 unterstreichen oder ebenfalls einen solchen Absatz schreiben. Die mögliche Lösung zum Fall liegt im Dokument «Lösungen».
-
-**S. 7 — Arbeitsfläche (40 Min.).** Es entstehen eine Chat-Nachricht an die Gruppe (höchstens 40 Wörter) und eine E-Mail an die Lehrperson (Betreff, Anrede, 50 bis 70 Wörter, Gruss). Dann wird das Heft getauscht: Die Partnerin oder der Partner antwortet in je einem Satz, einmal als Gruppe, einmal als Lehrperson. Danach ändert die Autorin oder der Autor eine Stelle und kennzeichnet sie. Die zwei Belege aus LF3 stehen als Notiz neben den Nachrichten; in die Chat-Nachricht selbst kommt höchstens ein Grund in eigenen Worten — eine Fundstelle im Gruppenchat träfe den Ton nicht. Geschrieben wird auf Papier; das Senden über einen echten Kanal ist die Zusatzaufgabe und keine Abgabe.
+**S. 9 — Arbeitsfläche.** Es entstehen eine Chat-Nachricht an die Gruppe (höchstens 40 Wörter) und eine E-Mail an die Lehrperson (Betreff, Anrede, 50 bis 70 Wörter, Gruss). Dann wird das Heft getauscht: Die Partnerin oder der Partner antwortet in je einem Satz, einmal als Gruppe, einmal als Lehrperson. Danach ändert die Autorin oder der Autor eine Stelle und kennzeichnet sie. Die zwei Belege aus LF3 stehen als Notiz neben den Nachrichten; in die Chat-Nachricht selbst kommt höchstens ein Grund in eigenen Worten — eine Fundstelle im Gruppenchat träfe den Ton nicht. Geschrieben wird auf Papier; das Senden über einen echten Kanal ist die Zusatzaufgabe und keine Abgabe.
 
 > [!coaching] Antworten aus der Rolle
 > Der Wert des Produkts liegt in der Antwort. Sag den Antwortenden, sie sollen so reagieren, wie die Gruppe oder die Lehrperson es wirklich tun würde — auch mit einem Einwand («Und wer richtet das ein?»). Eine Antwort wie «Gut geschrieben» ist eine Rückmeldung, keine Antwort aus der Rolle. Bei der Überarbeitung fragst du: «Was an deiner Nachricht hat diese Antwort ausgelöst?» Deine eigene Rückmeldung hängst du an die zwei Kriterien und ihre Indikatoren.
 
-**S. 8 — Abschluss (15 Min.).** Das Begriffsnetz verlangt mindestens fünf beschriftete Linien, eine davon zum Feld «gilt auch bei …», und in den zwei leeren Knoten je einen Begriff aus dem eigenen Raster. Im Glossar stehen zusätzlich zwei Begriffe der Spur (ohne Medien: Endung, Belegbarkeit · mit Medien: Passwort, Zweiter Faktor). Die drei Zeilen «Das nehme ich mit» heissen *Welcher Kanal für wen und in welchem Ton · Was nie in einen Chat gehört · Mir noch unklar*. Der Auftragsbogen verweist auf die Ordnung der Kanäle von S. 2 und auf die zwei Nachrichten von S. 7.
+**S. 10 — Prüfen und überarbeiten.** Die Lernenden prüfen Kanal, Ton und Schutz, die Haltung in Ich-Form und die gekennzeichnete Änderung.
+
+**S. 11 — Begriffsnetz und Glossar.** Mindestens fünf beschriftete Verbindungen, darunter eine zu «gilt auch bei …». Zwei Begriffe aus LF3 wählen. Ohne Medien passen Endung und Belegbarkeit, mit Medien Passwort und zweiter Faktor.
+
+**S. 12 — Rückblick.** Auf einem Blatt ein Produkt aus A oder B wählen und die Wahl in zwei bis drei Sätzen begründen. Danach 200–250 Wörter schreiben: Grundregel, ein konkreter neuer Fall im Vergleich, Grenze der Regel und was beide Hefte zusammen zeigen. Das Blatt kommt ins Heft.
 
 ### Typische Stolpersteine
 
@@ -501,13 +507,13 @@ Die fünf Schritte auf S. 5:
 > «Im Lehrmittel steht, dass man Passwörter nicht teilt» — das steht dort nicht. Solche Sätze sind als Überlegung am Fall willkommen, aber nicht als Beleg. Verlange für jeden Beleg Kapitel und Seite; wo es keine gibt, schreiben die Lernenden «meine Überlegung».
 
 > [!warnung] Die Quelle soll mehr tragen, als sie sagt (Spur mit Medien)
-> Die Quelle richtet sich an Privatpersonen und sagt nichts zu Betriebsgeheimnissen. Wer die zwei Fotos mit ihr begründet, hat in Abs. 7 nur eine Analogie; die Grundlage ist die Treuepflicht (Kap. 1.4, S. 31). Die zwei eigentlichen Verstösse gegen die Quelle betreffen das Passwort (Abs. 5).
+> Die Quelle richtet sich an Privatpersonen und sagt nichts zu Betriebsgeheimnissen. Wer die zwei Fotos mit ihr begründet, hat in Abs. 7 nur eine Analogie; die Grundlage ist die Treuepflicht (Kap. 1.4, S. 31). Die Risiken des Passworts werden mit Abs. 5 erklärt. Seine genaue Länge ist offen.
 
 > [!troubleshooting] Herausforderung B — «Ist doch egal, das machen alle so.»
 > Nimm den Satz ernst, er ist der eine Pol des Hefts. Frag: «Wem gehören die Namen auf deinem Foto — und wer müsste es ausbaden, wenn sie jemand sieht?» Danach: «Wie würdest du es der Gruppe sagen, ohne dass sie dich für kompliziert hält?»
 
 > [!mehrdeutigkeit] Herausforderung B
-> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Ein Konto für alle spart Zeit und hält die Gruppe zusammen; ein sicherer Weg schützt, was nicht allen gehört. Beides lässt sich begründen.<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Sagen Sie klar, was Sie schützen möchten, und nehmen Sie Rücksicht auf die Gruppe: Ein Konto spart Zeit, ein sicherer Weg schützt Daten.<!--/hko-->»
 > Wird der schnelle Weg als dumm oder der sichere als übertrieben abgetan, lass die Person aufschreiben, was die andere Seite gewinnt. Auch «die Seite unter Bedingungen nutzen» ist eine tragfähige Lösung.
 
 ### Tafelbild — Begriffsnetz Heft B
@@ -537,27 +543,26 @@ Die fünf Schritte auf S. 5:
 
 **<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Raster mit vier Zeilen, je mit Fundstelle
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ a) Funde mit Stelle
+☐ b) Fall und offene Frage geklärt
+☐ c) Zwei Belege für Schritt 03
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[2].produkt-->Zwei Nachrichten<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ Chat (höchstens 40 Wörter) und E-Mail (50–70 Wörter)
-☐ Zwei Antworten (je ein Satz), eine Stelle geändert und markiert
-☐ Zwei Belege mit Fundstelle neben den Nachrichten (S. 7)
+☐ Zwei Antworten (je ein Satz), Änderung gekennzeichnet
+☐ Zwei Belege mit Fundstelle neben den Nachrichten (S. 9)
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
-☐ Quer-Check abgehakt
-☐ «Das nehme ich mit» ausgefüllt
+☐ Fünf Verbindungen im Netz
+☐ Quer-Check und Rückblick fertig
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** eine Chat-Nachricht und eine E-Mail im verlangten Umfang, zwei Antworten aus der Rolle, eine überarbeitete und gekennzeichnete Stelle. Als Stütze gibt es das Beispiel auf S. 6 und die Satzanfänge bei den Leitfragen; ohne Medien ist die erste Rasterzeile ausgefüllt, mit Medien kann sie gemeinsam entstehen. **100 % (Vertiefung):** beide Nachrichten nach der Überarbeitung über einen echten Kanal an die Partnerin oder den Partner senden und sich dort antworten lassen — erst hier wird der digitale Modus wirklich digital. Ob und über welchen Kanal das in deiner Klasse geht, entscheidest du.
+> **80 % (alle):** eine Chat-Nachricht und eine E-Mail im verlangten Umfang, zwei Antworten aus der Rolle, eine überarbeitete und gekennzeichnete Stelle. Als Stütze gibt es das Beispiel auf S. 8 und die Hilfen bei LF3. Den ersten Fund kann die Klasse gemeinsam notieren. **100 % (Vertiefung):** beide Nachrichten nach der Überarbeitung über einen echten Kanal an die Partnerin oder den Partner senden und sich dort antworten lassen — erst hier wird der digitale Modus wirklich digital. Ob und über welchen Kanal das in deiner Klasse geht, entscheidest du.
 
 ## 5. Quellen-Stand
 
@@ -578,7 +583,7 @@ Die folgende Tabelle wird beim Laden aus der Quellenkartei erzeugt und zeigt, wa
 
 **Was du über die Quellen wissen musst**
 
-- **Gleicher Typ in beiden Heften:** Beide Quellen sind Artikel, und alle acht Quellen sind Texte. Das folgt aus den Kompetenzen, die auf S. 3 das Lesen verlangen; einen Wechsel auf den Gesetzestext in Heft A verhinderte die Ersatzquelle, die dasselbe Raster tragen muss.
+- **Gleicher Typ in beiden Heften:** Beide Quellen sind Artikel, und alle acht Quellen sind Texte. Das folgt aus den Kompetenzen, die auf S. 5 das Lesen verlangen; einen Wechsel auf den Gesetzestext in Heft A verhinderte die Ersatzquelle, die dieselbe Lesehandlung tragen soll.
 - **Heft A, Quelle:** Seite ohne Datum (es zählt der Tag des Abrufs), gelesen wird ein Ausschnitt von drei Absätzen, die Sprache ist dicht. Die Absätze danach (Abgeltung, Kürzung) gehören nicht zum Auftrag.
 - **Heft A, Ersatzquelle:** Seite eines anderen Kantons, ebenfalls ohne Datum; ihre Regeln stützen sich auf das Obligationenrecht. Sie formuliert strenger als die Quelle, wohin Ferien gehören, und spricht von bestätigten Ferien — im Fall war die Woche nur erwähnt. Eine Regel zu Ferien in der Schulzeit und die Grenze «Schulbesuch» fehlen ihr; der Beleg «Schultag im November» trägt mit ihr nicht. Dafür trägt Abs. 8: Ferien gehören in die Unterrichtsferien. Die Lösung zu LF3 nennt beides.
 - **Heft A, Vertiefung 1:** Die Auskunftsperson vertritt einen Arbeitnehmerverband. Ausserhalb des Ausschnitts steht eine Aussage zu Überstunden, die vom Lehrmittel abweicht; das Heft nennt Überstunden nicht.
@@ -600,7 +605,7 @@ Der Auftrag ist die Probe vor dem KN, mit Rückmeldung statt Note: ein Fall, den
 
 - **Gleiche Anforderung, anderer Fall:** hören, was eine Nachricht auslöst (Heft A), und entscheiden, was über welchen Kanal läuft und was geschützt bleibt (Heft B) — an einem verärgerten Trainer, einer Liste mit Adressen und Eltern, die den Chat verlassen.
 - **In allen Spuren identisch:** Der Auftrag braucht kein Medium. Was der Trainer geschrieben hat und was auf der Liste steht, sagt die Situation; eine Tabelle mit Angaben hat der Auftrag nicht.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt die Stellen: aus Heft A die eigenen Notizen zu den vier Botschaften (S. 2) und den Gesprächsplan mit der Ich-Botschaft (S. 7), aus Heft B die Ordnung der Kanäle (S. 2) und die zwei Nachrichten (S. 7).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt die Stellen: aus Heft A die eigenen Notizen zu den vier Botschaften (S. 4) und den Gesprächsplan mit der Ich-Botschaft (S. 9), aus Heft B die Ordnung der Kanäle (S. 4) und die zwei Nachrichten (S. 9).
 - **Schlüsselkompetenzen:** Der Auftrag nimmt SK4 (Regeln für die Zusammenarbeit eines Teams) und SK6 (die Regeln vor Eltern begründen) wieder auf.
 - **Sachgrundlage:** Die Kapitel hinter dem Fall — Kap. 17.4 (S. 400–401) und Kap. 19.1 (S. 425) — sind keine Rechtskapitel. Das Kriterium «Rechtliches Prinzip» liest sich im Auftrag darum als «was gilt»: Die Regeln des Merkblatts sollen mit dem übereinstimmen, was das Lehrmittel zu Nachrichten und zu Kritik sagt. Regeln für einen Teamchat stehen im Lehrmittel nicht; sie sind eine Übertragung der E-Mail-Regeln und der Regeln für Rückmeldungen. Weil die Stufe mit 2 Punkten im Wortlaut des KN eine Fundstelle verlangt, schreiben die Lernenden unter das Merkblatt zu mindestens einer Regel, worauf sie sich stützt (Schritt 04) — etwa Kap. 17.4, S. 401 für den Schutz von Adressen oder Kap. 19.1, S. 425 für Kritik ohne Blossstellen. Das Merkblatt selbst bleibt ohne Seitenzahlen. Einen rechtlichen Kern hat der Fall trotzdem, auch wenn ihn das Lehrmittel nicht nennt (geprüft am 05.10.2026): Adressen und Telefonnummern sind Personendaten (Datenschutzgesetz, Art. 5 Bst. a) und dürfen nur so verwendet werden, wie es zum Zweck passt, für den sie erhoben wurden (Art. 6 Abs. 3). Verlangt ist das nicht; wer es nennt, hat die Regel auf eine neue Lage übertragen.
 - **Sprachmodi:** Schreiben und freies Sprechen verlangt der KN, kein Heft führt sie; der Auftrag übernimmt beide: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Produktion mündlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->
@@ -622,11 +627,11 @@ Der Auftrag ist die Probe vor dem KN, mit Rückmeldung statt Note: ein Fall, den
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Schreiben Sie mit den Werkzeugen aus Heft A und Heft B das Merkblatt «So melden wir uns» und erklären Sie es am Elternabend.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Lage ordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Übertragen Sie Ihre Notizen zu den vier Botschaften (Heft A, S. 2) auf den Fall: Was ist die Sache, was hört jede Seite heraus?<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Kanäle prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Übertragen Sie Ihre Ordnung der Kanäle (Heft B, S. 2) auf den Teamchat: Welcher Kanal wofür, was gehört nicht hinein?<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Regeln festlegen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Vier bis sechs Regeln: wer was bis wann über welchen Kanal meldet. Notizen zu 01–03 auf ein Notizblatt (keine Abgabe).<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Merkblatt<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Eine Seite: je Regel Kanal, Frist und ein Satz, warum sie allen hilft. Darunter zu einer Regel: Kapitel und Seite im Lehrmittel als Beleg.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Erklärung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Frei sprechen: was war, was gilt, warum es allen hilft, worum Sie bitten. Bei «Warum das allen hilft» einen Einwand der Eltern beantworten.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Lage ordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Übertragen Sie Ihre Notizen zu den vier Botschaften (Heft A, S. 4) auf den Fall: Was ist die Sache, was hört jede Seite heraus?<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Kanäle prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Übertragen Sie Ihre Ordnung der Kanäle (Heft B, S. 4) auf den Teamchat: Welcher Kanal wofür, was gehört nicht hinein?<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Regeln festlegen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Notieren Sie auf einem eigenen Blatt vier bis sechs Regeln: Wer meldet was bis wann und über welchen Kanal? Notizen behalten.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Merkblatt<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Auf A2 je Regel Kanal, Frist und einen Grund nennen. Ergänzen Sie unter dem Blatt den Beleg mit Kapitel und Seite.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Erklärung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Auf A3 frei erklären: Was war, was gilt, was hilft allen, worum bitten Sie? Antworten Sie auf einen Einwand der Eltern.<!--/hko-->
 
 **Abgaben**
 
@@ -641,7 +646,7 @@ Der Auftrag ist die Probe vor dem KN, mit Rückmeldung statt Note: ein Fall, den
 
 ### Ablauf über drei Lektionen (Vorschlag)
 
-Der Bogen hat vier Seiten: A1 mit Situation, Auftrag und dem Kasten zu den Heften · A2 als freie Fläche für das Merkblatt · A3 mit vier Stationen für die Erklärung · A4 mit der Selbsteinschätzung in den Spalten «Selbst» und «Fremd». Die Schritte 01 bis 03 sind Vorarbeit auf einem Notizblatt, das nicht abgegeben wird; halte dafür Papier bereit. Schritt 01 und Schritt 02 verlangen ausdrücklich ein Übertragen: die Notizen zu den vier Botschaften aus Heft A (S. 2) und die Ordnung der Kanäle aus Heft B (S. 2 und S. 7) werden auf den Teamchat angewendet — die Hefte müssen also auf dem Tisch liegen. Der Vorschlag rechnet mit zwei Lektionen für die Arbeit und einer für die Rückmeldung; einteilen kannst du es anders.
+Der Bogen hat vier Seiten: A1 mit Situation, Auftrag und dem Kasten zu den Heften · A2 als freie Fläche für das Merkblatt · A3 mit vier Stationen für die Erklärung · A4 mit der Selbsteinschätzung in den Spalten «Selbst» und «Fremd». Die Schritte 01 bis 03 sind Vorarbeit auf einem Notizblatt, das nicht abgegeben wird; halte dafür Papier bereit. Schritt 01 und Schritt 02 verlangen ausdrücklich ein Übertragen: die Notizen zu den vier Botschaften aus Heft A (S. 4) und die Ordnung der Kanäle aus Heft B (S. 4 und S. 9) werden auf den Teamchat angewendet — die Hefte müssen also auf dem Tisch liegen. Der Vorschlag rechnet mit zwei Lektionen für die Arbeit und einer für die Rückmeldung; einteilen kannst du es anders.
 
 | Lektion | Was geschieht | Bogen | Sozialform |
 |---|---|---|---|
