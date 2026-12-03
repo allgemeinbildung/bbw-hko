@@ -16,5 +16,14 @@
     "Nicht: «Sie hatte anfangs Verständnisprobleme.» — das ist Ihre Zusammenfassung, nicht ihr Satz."
   ],
   "fehler": "Aus dem Gedächtnis rekonstruiert. Nach zehn Minuten erinnert man den Inhalt, nicht den Wortlaut — und der Wortlaut ist der Punkt.",
-  "merk": "Drei Zitate heissen dreimal mitschreiben, nicht dreimal erinnern."
+  "merk": "Drei Zitate heissen dreimal mitschreiben, nicht dreimal erinnern.",
+  "kurz": {
+    "schritte": [
+      "Beim Hören sofort mitschreiben",
+      "Anführungszeichen gleich setzen",
+      "Mundart ins Schriftdeutsche, Wortwahl lassen",
+      "Vorlesen oder nochmals hören"
+    ],
+    "beispiel": "Notiert: «Die sind halt so.» Nicht: «Er fand sie faul.»"
+  }
 }

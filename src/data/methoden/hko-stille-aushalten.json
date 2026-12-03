@@ -17,5 +17,14 @@
     "Nicht: «War er gut oder schlecht?» — damit ist die Geschichte weg."
   ],
   "fehler": "Die Stille selbst gefüllt. Drei Sekunden fühlen sich wie zehn an; wer jetzt nachfragt, bekommt eine Antwort statt einer Geschichte.",
-  "merk": "Drei Sekunden warten. Fast immer redet die andere Person weiter."
+  "merk": "Drei Sekunden warten. Fast immer redet die andere Person weiter.",
+  "kurz": {
+    "schritte": [
+      "Einen Impulssatz vorbereiten",
+      "Impuls setzen, dann schweigen",
+      "Nach einer Antwort drei Sekunden warten",
+      "Nur bei Unklarem nachfragen"
+    ],
+    "beispiel": "«Erzähl vom ersten Arbeitstag.» Stille. Nicht: «War er gut?»"
+  }
 }

@@ -888,13 +888,12 @@
       "fuer": "für die Kette vom Stereotyp zur Diskriminierung"
     },
     "lf2": {
-      "ref": "lm-17-3-3b-schema",
-      "fuer": "für die Einordnung mit Beleg"
+      "ref": "lm-19-2-vier-ohren",
+      "fuer": "für die Frage «Kritik oder Herabsetzung?»"
     },
     "produkt": {
-      "ref": "lm-17-3-3b-schema",
-      "fuer": "für die Begründung Ihrer eigenen Grenze",
-      "kurz_beispiel": "Der Spruch geht zu weit. Er greift den Lehrling an: «faul»."
+      "ref": "hko-woertlich-zitieren",
+      "fuer": "für die Aussagen im Wortlaut in der Tabelle"
     }
   }
 }
