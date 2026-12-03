@@ -1,6 +1,7 @@
 {
   "id": "4.1.1_wohlbefinden_staerken_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "4.1",
   "modul_titel": "Verantwortung für mich und andere übernehmen — Selbstbild und Wohlbefinden stärken",
   "lehrgang": "EFZ_3J",
@@ -71,7 +72,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Dazugehören vs. mir selbst treu bleiben",
-    "hint": "Wer mitmacht, gehört dazu und zeigt nicht, was ihm wichtig ist. Wer bei sich bleibt, wird vielleicht übersehen. Wo zieht die Person im Fall die Grenze?"
+    "hint": "Wer sich dem Einfluss des Umfelds anpasst, gehört dazu und zeigt nicht, was ihm wichtig ist. Wer selbst wählt, wird vielleicht übersehen. Wo liegt die Grenze?"
   },
   "quellen_anker": [
     {
@@ -127,6 +128,27 @@
           "«Eine Sanktion ist …; sie kommt von …»"
         ],
         "produkt": "Mit diesen Begriffen benennen Sie in der Notiz, welche Erwartung wie wirkt."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nadia",
+            "text": "Rollen, die ich übernehme, prägen meine Identität.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Alle gesellschaftlichen Rollen, ob gewählt oder aufgezwungen, prägen die Identität (Kap. 18.1, S. 412)."
+            }
+          },
+          {
+            "wer": "Kilian",
+            "text": "Eine Norm gilt nur, wenn sie in einem Gesetz steht.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Auch ungeschriebene Verhaltensregeln in Gruppen sind Normen; Gesetze entstehen erst später daraus (Kap. 18.2, S. 413–414)."
+            }
+          }
+        ]
       },
       "loesung": {
         "kern": "Zwei Teile der Identität, Wert, Norm, Sanktion",
@@ -184,6 +206,27 @@
         ],
         "produkt": "Daraus wird Rubrik 1 der Notiz: Erwartungen – von wem, woran erkennbar."
       },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Dario",
+            "text": "Hinter derselben Regel können verschiedene Werte stehen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Laut Lehrmittel können einzelne Normen auf mehreren Werten beruhen (Kap. 18.2, S. 414)."
+            }
+          },
+          {
+            "wer": "Miriam",
+            "text": "Im Fall gibt es keine Norm, weil niemand eine Regel genannt hat.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Normen sind oft ungeschriebene Erwartungen, die man am Verhalten und an Reaktionen erkennt (Kap. 18.2, S. 414)."
+            }
+          }
+        ]
+      },
       "loesung": {
         "kern": "Regel, Wert, Sanktion – und der eigene Massstab",
         "zeilen": [
@@ -221,38 +264,42 @@
   "handlungsprodukt": {
     "format": "Strukturierte Notiz nach einem Gespräch zu zweit über Erwartungen",
     "titel": "Meine Notiz nach dem Gespräch über Erwartungen",
-    "format_detail": "Sie führen zuerst ein Gespräch zu zweit, je rund fünf Minuten pro Person, über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Danach schreiben Sie auf S. 7 eine Notiz in Stichworten. Oben stehen drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Einträge), «Wirkung auf das Selbstbild – mit Beleg aus dem Raster» (zwei Einträge) und «Erkenntnis und Entscheid» (mindestens ein Eintrag zur Erkenntnis, dazu der Entscheid). Jeder der mindestens sechs Einträge ist markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», geben Sie eine Aussage Ihres Gegenübers in eigenen Worten wieder.",
+    "format_detail": "Sie führen zuerst ein Gespräch zu zweit (je rund fünf Minuten pro Person) über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Person 1 erläutert ihre Deutung des Falls; Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück und stellt eine Rückfrage zum Entscheid, die Person 1 begründet beantwortet. Danach tauschen Sie die Rollen. Anschliessend schreiben Sie auf S. 9 eine Notiz in Stichworten mit drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Punkte), «Wirkung auf das Selbstbild – mit Beleg aus LF3» (zwei Wirkungen) und «Erkenntnis und Entscheid» (eine Erkenntnis, dazu der Entscheid). Alle mindestens sechs Einträge sind markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», notieren Sie eine Aussage Ihres Gegenübers in eigenen Worten sowie eine Rückfrage mit Antwort.",
     "beschreibung": "Zu zweit sprechen wir über die Erwartungen im Fall und solche, die viele in der Lehre kennen. Eigenes muss niemand erzählen. Danach schreibe ich die Notiz zum Fall.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Diese Begriffe brauchen Sie in der Notiz (S. 7): oben drei Rubriken, unten das Feld «Aus dem Gespräch». Muster: S. 6."
+        "hint": "LF1: Begriffe für die Notiz (S. 9): 3 Rubriken, unten «Aus dem Gespräch».",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "02 Erwartungen im Fall ordnen",
-        "hint": "LF2: Daraus wird Rubrik 1 «Erwartungen»: mindestens drei Einträge, je mit «von wem» und «woran erkennbar»."
+        "label": "02 Erwartungen ordnen",
+        "hint": "LF2: Rubrik 1 (S. 9): mind. 3 Punkte mit «von wem» und «woran erkennbar».",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Wirkung belegen",
-        "hint": "LF3: Rubrik 2 – zwei Wirkungen auf das Selbstbild der Person. Hinter jede: woher sie stammt – Fundstelle (1. Rasterspalte) und Begriff."
+        "hint": "LF3: Rubrik 2 (S. 9): 2 Wirkungen auf das Selbstbild mit Beleg und Begriff.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Entscheid treffen",
-        "hint": "LF4: Daraus wird Rubrik 3 «Erkenntnis und Entscheid»: eine Erkenntnis in Stichworten, der Entscheid als Satz in Ich-Form."
+        "hint": "LF4: Rubrik 3 (S. 9): eine Erkenntnis und den Entscheid in Ich-Form.",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "05 Gespräch führen, notieren",
-        "hint": "Zu zweit, je rund 5 Minuten: über den Fall und Erwartungen, die viele in der Lehre kennen. Start: Impuls, Karte 4 (S. 6). Dann: Notiz S. 7."
+        "label": "05 Gespräch, dann Notiz",
+        "hint": "Zu zweit (S. 9): deuten; Gegenüber fasst zusammen, fragt nach; Tausch, Notiz."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Notiz: 3 Rubriken, mind. 6 Einträge, je markiert wie auf S. 6",
-      "Unten: eine Aussage des Gegenübers, in eigenen Worten",
-      "Ein Satz zum Entscheid, in Ich-Form der Person im Fall"
+      "Notiz (S. 9): 3 Rubriken, mind. 6 markierte Einträge (Beispiel S. 8)",
+      "Unten: Aussage des Gegenübers, Rückfrage und Antwort",
+      "Entscheid in einem Satz, Ich-Form der Person im Fall"
     ],
     "beispielbild": {
-      "titel": "Beispiel, gekürzt: Kleidung am ersten Arbeitstag (Ihre Notiz: mind. 6 Einträge)",
+      "titel": "Beispiel (gekürzt): Kleidung am 1. Tag (Ihre Notiz: mind. 6 Einträge)",
       "legende": [
         {
           "key": "aussen",
@@ -269,30 +316,19 @@
       ],
       "bloecke": [
         {
-          "titel": "Meine Notiz",
+          "titel": "Meine Notiz (Auszug)",
           "eintraege": [
             {
               "marke": "aussen",
-              "text": "Erwartung · Betrieb: schlichte Kleidung ohne Aufdruck",
-              "notiz": "erkennbar: steht im Brief zum ersten Tag"
+              "text": "Erwartung · Betrieb: schlichte Kleidung (Brief 1. Tag)"
+            },
+            {
+              "marke": "aussen",
+              "text": "Wirkung · Norm: eigene Kleider wirken unpassend (S. 40)"
             },
             {
               "marke": "eigen",
-              "text": "Erwartung · ich selbst: Kleider, in denen ich mich wohlfühle",
-              "notiz": "erkennbar: trage ich in der Freizeit immer"
-            },
-            {
-              "marke": "aussen",
-              "text": "Wirkung · Norm: Ich halte meine eigenen Kleider für unpassend",
-              "notiz": "Beleg: S. 40, Abs. 2 (Fundstelle aus dem Raster)"
-            },
-            {
-              "marke": "offen",
-              "text": "Erkenntnis · Die Regel wirkt, bevor ich weiss, ob sie jeden Tag gilt"
-            },
-            {
-              "marke": "aussen",
-              "text": "Entscheid · «Ich komme im schlichten Hemd; meine farbigen Schuhe trage ich später.»"
+              "text": "Entscheid · «Ich komme schlicht; farbige Schuhe später.»"
             }
           ]
         },
@@ -301,19 +337,15 @@
           "wechsel": [
             {
               "wer": "Gegenüber",
-              "text": "Am ersten Tag will niemand auffallen. Darum fragen viele gar nicht, was erlaubt ist."
+              "text": "Am 1. Tag will niemand auffallen; oft nur vermutet."
             },
             {
               "wer": "Ich",
-              "text": "(ich warte, frage nicht nach)"
+              "text": "Du meinst, man passt sich an, bevor man die Regel kennt?"
             },
             {
-              "wer": "Gegenüber",
-              "text": "Oft ist die Regel nur vermutet."
-            },
-            {
-              "wer": "Ich",
-              "text": "Am Schluss: Du meinst, man passt sich an, bevor man die Regel kennt?"
+              "wer": "Rückfrage",
+              "text": "Bleibst du schlicht? – Ich: Ja, ich beobachte erst."
             }
           ]
         }
@@ -358,12 +390,12 @@
             {
               "marke": "aussen",
               "text": "Wirkung · Selbstbild: Ich messe mich, fast ohne es zu merken, an der Gruppe und finde mich blass",
-              "notiz": "Beleg: S. 413, Abs. 4 – mit Quelle: Antwort 4"
+              "notiz": "Beleg: S. 413 – mit Quelle: Antwort 4"
             },
             {
               "marke": "aussen",
               "text": "Wirkung · Norm, Sanktion: «So muss ich sein» – ich bearbeite jedes Bild, lösche bei wenig Reaktionen",
-              "notiz": "Beleg: S. 414, Abs. 3 – mit Quelle: Antwort 2"
+              "notiz": "Beleg: S. 414 – mit Quelle: Antwort 2"
             },
             {
               "marke": "eigen",
@@ -384,15 +416,15 @@
             },
             {
               "wer": "Ich",
-              "text": "(ich warte, frage nicht nach)"
+              "text": "Du meinst, was die Person als Strafe liest, ist für die Freundin eine Frage?"
             },
             {
               "wer": "Gegenüber",
-              "text": "In der Lehre kennen das viele auch: Man zeigt nicht, dass man müde ist."
+              "text": "Genau. Und riskierst du mit dem Arbeitsbild nicht, dass wieder niemand reagiert?"
             },
             {
               "wer": "Ich",
-              "text": "Am Schluss: Du meinst, was die Person als Strafe liest, ist für die Freundin eine Frage?"
+              "text": "Doch, das nehme ich in Kauf – mir ist wichtiger, dass sie mich echt sieht."
             }
           ]
         }
@@ -404,10 +436,10 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Fachbegriffe der Einheit fehlen oder sind falsch verwendet.",
-        "Einzelne Fachbegriffe verwendet, teils ungenau oder falsch zugeordnet.",
-        "Fachbegriffe korrekt verwendet und der Situation passend zugeordnet.",
-        "Fachbegriffe genau verwendet, verbunden und eigenständig auf die Situation bezogen."
+        "Begriffe aus LF1 fehlen oder sind falsch verwendet.",
+        "Einzelne Begriffe aus LF1 verwendet, teils ungenau oder falsch zugeordnet.",
+        "Begriffe aus LF1 korrekt verwendet und dem Fall passend zugeordnet.",
+        "Begriffe aus LF1 genau verwendet, verbunden und eigenständig auf den Fall bezogen."
       ],
       "indikator_produkt": "Wert, Norm, Sanktion und Selbstbild stehen bei der passenden Stelle des Falls"
     },
@@ -415,23 +447,23 @@
       "kn_kriterium": "Identitätskonstrukt",
       "dimension": "Ges",
       "stufen": [
-        "Nicht erkannt, dass das Bild von sich im Austausch mit anderen entsteht.",
-        "Einfluss anderer auf das Bild von sich genannt, aber nicht gezeigt.",
-        "Gezeigt, wie Erwartungen anderer das Bild von sich und das Verhalten prägen.",
-        "Einfluss gezeigt, eigener Anteil benannt und auf eine neue Situation übertragen."
+        "Nicht erkannt, dass das Selbstbild im Austausch mit anderen entsteht.",
+        "Einfluss anderer auf das Selbstbild genannt, aber nicht gezeigt.",
+        "Gezeigt, wie Erwartungen anderer das Selbstbild und das Handeln prägen.",
+        "Einfluss gezeigt, eigener Anteil benannt und auf eine andere Gruppe bezogen."
       ],
-      "indikator_produkt": "Rubrik 2 zeigt mit Beleg, wie eine Erwartung das Bild von sich verändert"
+      "indikator_produkt": "Rubrik 2 zeigt mit Beleg, wie eine Erwartung das Selbstbild verändert"
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 6 steht eine gekürzte Notiz mit Gesprächsausschnitt zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Rubrik.",
-    "scaffold_100": "Ergänzen Sie in Rubrik 3 ein allgemeines Beispiel: Wo gilt sonst eine ähnliche Regel, und was wäre dort die Sanktion?"
+    "scaffold_90": "Auf S. 8 steht eine gekürzte Notiz mit Gesprächsausschnitt zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Rubrik.",
+    "scaffold_100": "Ergänzen Sie in Rubrik 3 ein allgemeines Beispiel: Wo gilt in einer anderen Gruppe eine ähnliche Regel, und was wäre dort die Sanktion?"
   },
   "methoden": [
     {
       "ref": "lm-19-2-vier-ohren",
       "fuer": "für das Zuhören im Gespräch (Schritt 05)",
-      "tun": "Erst am Schluss: eine Aussage des Gegenübers in eigenen Worten wiedergeben («Du meinst: …?») und unten auf S. 7 notieren."
+      "tun": "Erst am Schluss: eine Aussage des Gegenübers in eigenen Worten wiedergeben («Du meinst: …?») und unten auf S. 9 notieren."
     },
     {
       "ref": "__spur__",
@@ -450,7 +482,7 @@
     },
     {
       "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Notiz auf S. 7",
+      "fuer": "für die Notiz auf S. 9",
       "tun": "Die Rubriken sind Ihre Oberbegriffe; darunter Stichworte, nur der Entscheid ist ein Satz. Markieren Sie jeden Eintrag: von aussen, eigener Massstab oder noch offen."
     }
   ],
@@ -588,16 +620,16 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster zur Quelle mit vier Zeilen, je mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): zwei Wirkungen in ganzen Sätzen, mit Fundstelle"
       ]
     },
     {
       "produkt": "Notiz nach dem Gespräch",
       "vollstaendig_wenn": [
         "Drei Rubriken, mind. sechs Einträge, jeder markiert",
-        "Unten: eine Aussage des Gegenübers in eigenen Worten",
+        "Unten: Aussage des Gegenübers sowie Rückfrage und Antwort",
         "Entscheid in einem Satz, Ich-Form der Person im Fall"
       ]
     },
@@ -619,12 +651,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "Raster zur Quelle (LF3), Entscheid treffen (LF4)",
+      "text": "LF3 mit der Quelle (a–c), Entscheid treffen (LF4)",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Gespräch zu zweit, Notiz schreiben, Kriterien prüfen, Abschluss",
+      "text": "Gespräch zu zweit, Notiz schreiben, Prüfen, Abschluss",
       "aktiv": false
     }
   ],
@@ -641,7 +673,7 @@
   "sk_anker": [
     {
       "sk": 11,
-      "wo": "leitfragen[2] — herausarbeiten, dass dieselbe Erwartung Halt gibt und Druck macht (Raster und Befund)"
+      "wo": "leitfragen[2] — herausarbeiten, dass dieselbe Erwartung Halt gibt und Druck macht (LF3 a–c)"
     },
     {
       "sk": 5,
@@ -649,7 +681,7 @@
     },
     {
       "sk": 7,
-      "wo": "handlungsprodukt.schritte[4] + Produkt — im Gespräch die Sicht des Gegenübers in eigenen Worten wiedergeben (Abgabe)"
+      "wo": "handlungsprodukt.schritte[4] + Produkt — im Gespräch die Sicht des Gegenübers wiedergeben und Rückfragen klären (Abgabe)"
     }
   ],
   "spuren": {
@@ -659,94 +691,132 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 18.2 | S. 413-414",
-          "text": "Werten Sie Ihr Raster zu Kap. 18.2 (S. 413–414) aus: Woher kommen Werte und Normen, und wodurch wirken sie, ohne dass man es merkt? Notieren Sie den Befund in zwei bis drei Sätzen.",
+          "text": "Wählen Sie zwei Wirkungen auf das Selbstbild im Fall. Schreiben Sie je einen Satz mit Begriff aus LF1 und Seite (S. 413–414).",
           "liefert": "zwei Belege, wie Erwartungen wirken",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 18.2 | S. 413-414",
-            "auftrag": "Lesen Sie Kap. 18.2, S. 413–414 (bis «Moral»). Zeile 1 ist ein Beispiel. Gesucht: drei weitere Aussagen, wie Werte und Normen entstehen und wirken. Letzte Spalte: Begriff aus LF1 oder Glossar (S. 8).",
-            "spalten": [
-              "Seite",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 413, Abs. 4",
-              "Werte werden vermittelt",
-              "Tradition und Erziehung",
-              "Wert"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
+          "anlass": "«Niemand hat je gesagt, dass man das muss. Meine Bilder bearbeite ich inzwischen jedes Mal, bevor ich sie teile.»",
+          "fragen": [
+            "Woher kommen Werte und Normen laut Lehrmittel, und wie wirken sie auf unser Handeln? Nennen Sie drei Aussagen mit Seite.",
+            "Die Person bearbeitet und löscht Bilder: Welche Aussage aus a) passt dazu? Was fehlt im Lehrmittel?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Notieren Sie zu jeder Aussage sofort die Seite (S. 413 oder 414)."
+              ],
+              "satzanfaenge": [
+                "«Laut Lehrmittel … (S. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Prüfen Sie für jede Aussage aus a), ob sie im Fall vorkommt."
+              ],
+              "satzanfaenge": [
+                "«Hier passt …; im Lehrmittel fehlt …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Stelle (Seite)",
+                "Passender Begriff"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Lukas",
+                  "text": "Normen entlasten, weil man nicht in jeder Lage neu überlegen muss.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Normen geben Orientierungshilfe für den Alltag (Kap. 18.2, S. 414)."
+                  }
+                },
+                {
+                  "wer": "Sina",
+                  "text": "Werte bleiben über Generationen hinweg immer gleich.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Werte verändern sich mit den Lebensumständen; das Lehrmittel nennt das Wertewandel (Kap. 18.2, S. 413)."
+                  }
+                }
+              ]
+            },
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Amir",
+                  "text": "Kap. 18.2 erklärt Normen allgemein, nicht Fotos.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Kap. 18.2 erklärt Werte und Normen allgemein; die Übertragung auf Bilder im Chat ist eigene Deutung."
+                  }
+                },
+                {
+                  "wer": "Lena",
+                  "text": "Strafen kommen nur von Behörden.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Sanktionen erfolgen auch durch Mitmenschen, nicht nur durch Personen in Machtpositionen (Kap. 18.2, S. 414)."
+                  }
+                }
+              ]
+            }
+          ],
+          "auftrag": "Lesen Sie in Kap. 18.2 die Seiten 413–414 bis vor «Moral» (die Beispiele können Sie überspringen). Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "18.2",
+            "seiten": "S. 413–414",
+            "thema": "Wie Werte und Normen entstehen und wirken"
+          },
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Absätze je Seite von oben zählen, ohne Titel. Die Beispiele im Text überspringen."
+              "Verbinden Sie eine Aussage aus a) mit LF2."
             ],
             "satzanfaenge": [
-              "«Laut S. … übernehmen wir Werte durch …»",
-              "«Normen geben Halt, weil …; sie machen Druck, weil …»",
-              "«Für den Fall leite ich ab: Die Regel wirkt, weil …»"
+              "«Laut S. … wirkt … aufs Selbstbild.»"
             ],
-            "produkt": "Für Rubrik 2 leiten Sie ab, wie die Erwartung auf das Selbstbild wirkt; zwei Zeilen belegen es (Schritt 03)."
+            "produkt": "Die zwei Sätze werden Rubrik 2 Ihrer Notiz: Wirkung (Schritt 03)."
           },
+          "fertig_wenn": [
+            "drei Aussagen mit Seite (a)",
+            "Bezug zum Fall, Lücke genannt (b)",
+            "2 Wirkungen, Sätze mit Seite (c)"
+          ],
           "loesung": {
-            "kern": "Vermittelt, verinnerlicht, mit Strafe gestützt",
+            "kern": "Vermittelt, verinnerlicht, orientierend, sanktioniert",
             "quelle_ref": "Kap. 18.2 | S. 413-414",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Werte kommen aus Tradition und Erziehung, sind verinnerlicht und prägen unbemerkt Wahrnehmung und Handeln (S. 413, Abs. 4) · Normen geben Orientierung (S. 414, Abs. 2) · Normen sind Erwartungen aneinander; Verletzung wird bestraft (S. 414, Abs. 3).",
+                "label": "a)",
+                "text": "Werte werden durch Tradition/Erziehung vermittelt und verinnerlicht; sie prägen Wahrnehmung und Handeln unbemerkt (S. 413). Normen geben Orientierung (S. 414) und sind gegenseitige Rollenerwartungen, deren Verletzung Mitmenschen bestrafen (S. 414).",
                 "quelle": "Kap. 18.2, S. 413-414"
               },
               {
-                "label": "Auch gültig",
-                "text": "Normen entstehen aus anerkannten Werten (S. 413, Abs. 2) · mehrere Wertvorstellungen gelten nebeneinander (Abs. 5) · Werte wandeln sich (Abs. 6, vor dem Beispiel) · ein Wert, mehrere Normen (S. 414, Abs. 4).",
+                "label": "b)",
+                "text": "Verinnerlichte Erwartung: Sie bearbeitet Bilder, ohne dass jemand es verlangt (S. 413). Sanktion durch Mitmenschen: kaum Reaktionen, Nachricht der Freundin (S. 414). Nicht im Lehrmittel: Bilder im Chat und Bearbeitung (eigene Beobachtung).",
                 "quelle": "Kap. 18.2, S. 413-414"
               },
               {
-                "label": "Begriffe",
-                "text": "LF1: Wert, Norm, Sanktion, Rolle, Selbstbild; Glossar: Verinnerlichung, Rollenerwartung. «Selbstbild» in Zeile 2 ist Deutung."
+                "label": "c) Beispiel",
+                "text": "Erstens wirken verinnerlichte Werte unbemerkt auf die Wahrnehmung (S. 413): Die Person findet ihren Alltag zu blass. Zweitens macht die Sanktion durch Mitmenschen Druck (S. 414): Nach wenigen Reaktionen löscht sie das Bild. (Beispiel.)"
               },
               {
-                "label": "Befund",
-                "text": "Verbindet Herkunft mit Wirkung, je mit Seite. «Halt», «Druck» und der Satz zum Fall sind Deutung."
-              },
-              {
-                "label": "Zählweise",
-                "text": "Absätze je Seite von oben, ohne Titel; gezählt an der Kapiteldatei, nicht am Buch. Nicht verwenden: Beispiele (S. 413, Abs. 6 ab «Beispiel»; S. 414, Abs. 5), alles ab «Moral»."
+                "label": "Gut, wenn",
+                "text": "c) nennt zwei Wirkungen auf das Selbstbild in ganzen Sätzen, je mit Seite (S. 413/414) und Begriff aus LF1/Glossar; Bildbearbeitung als Deutung."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 413, Abs. 4",
-                "Werte werden vermittelt",
-                "Tradition und Erziehung",
-                "Wert"
-              ],
-              [
-                "S. 413, Abs. 4",
-                "Verinnerlichung: Werte wirken, ohne dass man sie bemerkt",
-                "prägen Wahrnehmung und Handeln",
-                "Selbstbild"
-              ],
-              [
-                "S. 414, Abs. 2",
-                "Normen geben Orientierung",
-                "nicht in jeder Lage neu überlegen",
-                "Norm"
-              ],
-              [
-                "S. 414, Abs. 3",
-                "Normen sind gegenseitige Erwartungen, auch Rollenerwartung",
-                "Verletzung wird bestraft",
-                "Sanktion"
-              ]
-            ],
-            "befund": "Werte übernehme ich aus Tradition und Erziehung so selbstverständlich, dass ich sie kaum bemerke; trotzdem prägen sie, was ich wahrnehme und tue (S. 413, Abs. 4). Normen sind Erwartungen, die Halt geben, weil ich nicht jedes Mal neu überlegen muss (S. 414, Abs. 2), und Druck machen, weil Abweichen bestraft wird (S. 414, Abs. 3). Für den Fall leite ich ab: Die Regel der Gruppe wirkt, obwohl sie nie ausgesprochen wurde."
+            ]
           }
         },
         {
@@ -761,7 +831,7 @@
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Wer hat im Fall was verlangt? Nennen Sie auch den Wert hinter dem Entscheid."
+              "Welchen eigenen Anteil hat die Person? Nennen Sie auch den Wert hinter dem Entscheid."
             ],
             "satzanfaenge": [
               "«Das Modell passt, denn Selbstbild und Fremdbild …»",
@@ -770,6 +840,27 @@
             ],
             "produkt": "Der Entscheid kommt als ein Satz in Ich-Form in Rubrik 3 der Notiz (Schritt 04)."
           },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Yanis",
+                "text": "Auch die Person selbst hat Anteil an ihrem Fremdbild.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Sie bearbeitet und löscht ihre Bilder selbst und prägt so mit, was die Gruppe sieht (Fallüberlegung zu Kap. 18.1, S. 412)."
+                }
+              },
+              {
+                "wer": "Noemi",
+                "text": "Dazugehören zu wollen ist falsch; man muss immer anders sein.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Beide Pole – Anpassung an die Gruppe und eigene Entfaltung – sind laut Kap. 18.1 (S. 412) begründbar."
+                }
+              }
+            ]
+          },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ Fall, Entscheid",
             "erwartungshorizont": {
@@ -777,7 +868,7 @@
                 "Selbstbild und Fremdbild sind am Fall benannt: stolz auf die Arbeit im Betrieb und abends müde – gegen das, was die Gruppe aus den bearbeiteten Bildern sieht.",
                 "Eine Grenze des Modells ist genannt, als Fallüberlegung: S. 412 spricht von gewählten und aufgezwungenen Rollen; im Fall hat niemand etwas verlangt.",
                 "Der Entscheid ist eine der zwei Möglichkeiten, steht in Ich-Form der Person im Fall und nennt, was er kostet und welcher Wert dahintersteht.",
-                "Der eigene Anteil ist benannt (die Person bearbeitet und löscht selbst); für 3 Punkte beim zweiten Kriterium ist der Gedanke auf eine andere Gruppe übertragen."
+                "Der eigene Anteil ist benannt (die Person bearbeitet und löscht selbst); für 3 Punkte beim zweiten Kriterium ist der Gedanke auf eine andere Gruppe bezogen."
               ],
               "beispiel_pol_1": "Das Modell passt: Ich halte mich für jemanden, der im Betrieb etwas kann; die Gruppe sieht nur, wer viel erlebt. Weil kaum jemand reagierte, hielt ich mein Bild für schlecht – so prägt die Gruppe, wie ich mich sehe. Nicht ganz passt es: Niemand zwingt mich, ich bearbeite und lösche selbst. Ich entscheide: Am Samstag teile ich wieder ein bearbeitetes Bild; die Gruppe ist mir wichtig (Wert: Zugehörigkeit). Das kostet mich, dass sie mich anders sieht, als ich bin. So ist es auch in einer Klasse, in der niemand zeigt, dass er lernt.",
               "beispiel_pol_2": "Das Modell passt: Mein Selbstbild (stolz auf die Arbeit, abends müde) und mein Fremdbild in der Gruppe (immer unterwegs) gehen auseinander; das Fremdbild habe ich mit bearbeiteten Bildern selbst gebaut. Nicht ganz passt es: Die Regel wurde nie ausgesprochen und wirkt doch. Ich entscheide: Am Samstag teile ich ein unbearbeitetes Bild von der Arbeit (Wert: Ehrlichkeit). Das kostet mich vielleicht Reaktionen. Annahme: Die Freundin fragt nach, weil ich ihr fehle. In einer neuen Klasse würde ich zuerst die ungeschriebene Regel suchen.",
@@ -814,106 +905,144 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 18.2 (Heft S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "S. 88, Abs. 1 · Zimmerpflanzen brauchen im Winter weniger Wasser · «alle zwei Wochen giessen» (erfundenes Beispiel) · Begriff aus Leitfrage 1, hier: Ruhephase"
+          "Frage: Wie entstehen Regeln im Verein? · Stichwort notiert: aus gemeinsamen Zielen (S. 88)"
         ]
       },
-      "scaffold_90": "Auf S. 6 steht eine gekürzte Notiz mit Gesprächsausschnitt zu einem anderen Fall; im Raster auf S. 3 ist die erste Zeile schon ausgefüllt."
+      "scaffold_90": "Beispiel der Notiz an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Laut S. … gilt: …»",
+        "«Im Fall zeigt sich das bei …»",
+        "«Auf das Selbstbild wirkt das: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für das Lesen von Kap. 18.2 (S. 413–414)"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid und seine Begründung"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Wie entsteht laut der Quelle Druck durch Idealbilder, und wodurch wirkt er darauf, wie jemand sich selbst sieht? Notieren Sie den Befund in zwei bis drei Sätzen.",
+          "knoten_ref": "Quelle",
+          "text": "Wählen Sie zwei Wirkungen auf das Selbstbild im Fall. Schreiben Sie je einen Satz mit Begriff aus LF1 und Antwortnummer.",
           "liefert": "zwei Belege, wie Erwartungen wirken",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-411a-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
+          "anlass": "«Niemand hat je gesagt, dass man das muss. Meine Bilder bearbeite ich inzwischen jedes Mal, bevor ich sie teile.»",
+          "fragen": [
+            "Wie entsteht laut Interview Druck durch Idealbilder, und wie wirkt er auf Jugendliche? Nennen Sie drei Aussagen mit Antwortnummer (1–4).",
+            "Die Person bearbeitet und löscht Bilder: Was aus dem Interview passt dazu? Was ist im Fall anders?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Der gross gesetzte Satz nach Antwort 2 ist nur ein Zitat, keine Antwort."
+              ],
+              "satzanfaenge": [
+                "«Laut Antwort … entsteht Druck, weil …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Quelle: «Körperbild»; im Fall geht es ums Selbstbild."
+              ],
+              "satzanfaenge": [
+                "«Zum Fall passt …; anders ist …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Antwort (1–4)",
+                "Passender Begriff"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Kaja",
+                  "text": "Medien sind nur ein Einfluss unter vielen.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "In Antwort 1 (Abs. 7) sagt die Psychologin, dass viele Aspekte das Körperbild beeinflussen; Medien sind nur einer davon."
+                  }
+                },
+                {
+                  "wer": "Milo",
+                  "text": "Auf Social Media sehen alle dasselbe.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Laut Antwort 4 (Abs. 16) sehen Jugendliche durch algorithmische Empfehlungen unterschiedliche Inhalte."
+                  }
+                }
+              ]
+            }
+          ],
           "scaffolding": {
             "strategien": [
-              "Erst alle vier Antworten lesen. Der gross gesetzte Satz dazwischen ist nur ein Zitat.",
-              "Die Quelle sagt «Körperbild»; im Heft geht es allgemeiner um das Selbstbild."
+              "Verbinden Sie eine Aussage aus a) mit LF2."
             ],
             "satzanfaenge": [
-              "«Laut Antwort … entsteht Druck dadurch, dass …»",
-              "«Die Bilder wirken nah und machen doch Druck, weil …»",
-              "«Für den Fall leite ich ab: …»"
+              "«Laut Antwort … wirkt … aufs Selbstbild.»"
             ],
-            "produkt": "Für Rubrik 2 leiten Sie ab, wie die Erwartung auf das Selbstbild wirkt; zwei Zeilen belegen es (Schritt 03)."
+            "produkt": "Die zwei Sätze werden Rubrik 2 Ihrer Notiz: Wirkung (Schritt 03)."
           },
+          "fertig_wenn": [
+            "3 Aussagen mit Antwortnummer (a)",
+            "Bezug zum Fall, Unterschied (b)",
+            "2 Wirkungen, Sätze mit Beleg (c)"
+          ],
           "loesung": {
-            "kern": "Scheinbare Nähe und Vergleich erzeugen Druck",
+            "kern": "Idealbilder, scheinbare Nähe und Aufwärtsvergleich",
             "quelle_ref": "q-411a-pflicht",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Antwort 1 [Abs. 7]: Ideale kaum erreichbar, Vergleich kann belasten · Antwort 2 [Abs. 10]: wirkt nah und spontan, ist oft bearbeitet; Eindruck «so muss ich aussehen» · Antwort 4 [Abs. 16]: Vergleich nach oben schadet dem Bild von sich.",
-                "quelle": "Quelle, Abs. 7, 10, 16"
+                "label": "a)",
+                "text": "Ideale lösen beim Vergleich Stress aus (Antwort 1). Scheinbare Nähe bearbeiteter Bilder weckt «so muss ich aussehen» (Antwort 2). Aufwärtsvergleich schadet dem Körperbild (Antwort 4). Auch: Mädchen/Jungen (Antwort 3).",
+                "quelle": "Quelle, Antworten 1–4"
               },
               {
-                "label": "Auch gültig",
-                "text": "Antwort 1: Medien nur ein Einfluss unter mehreren · Antwort 3 [Abs. 13]: Unterschied Mädchen/Jungen, nur als «laut Befragung».",
-                "quelle": "Quelle, Abs. 7, 13"
+                "label": "b)",
+                "text": "Scheinbar spontane Bilder wecken Druck (Antwort 2); Vergleich belastet (Antwort 4). Nicht im Interview: Alltag/Arbeit im Freundeskreis statt Körperideale (eigene Beobachtung).",
+                "quelle": "Quelle, Antworten 2, 4"
               },
               {
-                "label": "Begriffe",
-                "text": "LF1 oder Glossar; Zuordnung ist Deutung. Quelle: «Körperbild», Heft: «Bild von sich»; einzelne Ideale sind keine Zeile."
+                "label": "c) Beispiel",
+                "text": "Erstens wecken bearbeitete Bilder den Eindruck, mithalten zu müssen (Antwort 2). Zweitens schwächt der Aufwärtsvergleich das Selbstbild (Antwort 4): Die Person löscht ihr Bild. (Beispiel.)"
               },
               {
-                "label": "Befund",
-                "text": "Verbindet Entstehung und Wirkung; der Satz zum Fall ist Ableitung."
+                "label": "Gut, wenn",
+                "text": "c) zwei Wirkungen in ganzen Sätzen mit Antwortnummer und Begriff; Übertragung auf das Selbstbild."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Dieselbe Studie. Abs. 1: Familie, Gleichaltrige, Medien wirken ein; Druck geht mit tieferem Selbstwert einher · Abs. 3: nur bei einem der Ideale tieferer Selbstwert · Abs. 5: Ältere spüren mehr Druck.",
+                "text": "Dieselbe Studie: Druck senkt Selbstwert (Abs. 1, 5); klarer Effekt beim Schlankheitsideal (Abs. 3); Ältere spüren mehr Druck (Abs. 5).",
                 "quelle": "Ersatzquelle, Abs. 1, 3, 5"
               },
               {
-                "label": "Zählweise und Stand",
-                "text": "Zählung wie im Archivtext; Antworten 1–4 = Abs. 7, 10, 13, 16. ZHAW-Befragung 2024 (12–19 Jahre); die Befragte ist Mitautorin."
+                "label": "Hinweis",
+                "text": "ZHAW-Befragung 2024 (12–19 J.); Antworten 1–4 = Abs. 7, 10, 13, 16."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Antwort 1 [Abs. 7]",
-                "Vergleich mit einem Idealbild kann belasten",
-                "Ideale kaum erreichbar",
-                "Selbstwert"
-              ],
-              [
-                "Antwort 2 [Abs. 10]",
-                "scheinbare Nähe: «so muss ich aussehen»",
-                "wirkt spontan, ist oft aufwendig und bearbeitet",
-                "Norm"
-              ],
-              [
-                "Antwort 3 [Abs. 13]",
-                "Druck, sich zu verändern, wird verschieden stark erlebt",
-                "Ergebnis der Befragung von 2024",
-                "Erwartung"
-              ],
-              [
-                "Antwort 4 [Abs. 16]",
-                "Aufwärtsvergleich schadet dem Bild von sich",
-                "nicht alle sehen dasselbe",
-                "Selbstbild"
-              ]
-            ],
-            "befund": "Laut Quelle zeigen die Bilder kaum erreichbare Ideale; der Vergleich kann belasten (Antwort 1). Die Absender wirken nah und spontan, obwohl oft Bearbeitung dahintersteht; das weckt den Eindruck «so muss ich aussehen» (Antwort 2). Der Vergleich nach oben schadet dem Bild von sich (Antwort 4). Für den Fall leite ich ab: Auch in meiner Gruppe zeigen alle nur das Beste, und ich messe mich daran."
+            ]
           }
         },
         {
@@ -928,7 +1057,7 @@
           "scaffolding": {
             "strategien": [
               "Legen Sie Ihre Antwort auf LF2 neben das, was Sie zu Antwort 2 notiert haben.",
-              "Wer hat im Fall was verlangt? Nennen Sie auch den Wert hinter dem Entscheid."
+              "Welchen eigenen Anteil hat die Person? Nennen Sie auch den Wert hinter dem Entscheid."
             ],
             "satzanfaenge": [
               "«Fürs Lehrmittel spricht: Bestraft wird, indem …»",
@@ -937,14 +1066,35 @@
             ],
             "produkt": "Der Entscheid kommt als ein Satz in Ich-Form in Rubrik 3 der Notiz (Schritt 04)."
           },
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Zoe",
+                "text": "Auch ohne ausgesprochene Regel kann ein Eindruck Druck machen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Antwort 2 zeigt, dass scheinbar spontane Bilder den Eindruck wecken können, man müsse auch so sein."
+                }
+              },
+              {
+                "wer": "Fabio",
+                "text": "Bei LF4 muss ich mich entscheiden, dass die Gruppe schuld ist.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Gesucht ist eine begründete Abwägung beider Erklärungen und ein Entscheid für den Samstag mit Preis – kein Urteil über die Gruppe."
+                }
+              }
+            ]
+          },
           "loesung": {
-            "kern": "Erwartungshorizont: Buch ↔ Quelle, Entscheid",
+            "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
                 "Beide Fundstellen sind am Fall geprüft: S. 414 (Strafe; im Fall: kaum Reaktionen) und Antwort 2 [Abs. 10] (scheinbare Nähe weckt den Eindruck «so muss ich aussehen»). Fallangabe, nicht Quelle: Niemand hat etwas verlangt.",
                 "Die Antwort sagt, was den Fall besser erklärt, und lässt dem anderen Pol, was er richtig sieht.",
                 "Der Entscheid ist eine der zwei Möglichkeiten, in Ich-Form der Person im Fall, mit dem, was er kostet, und dem Wert dahinter.",
-                "Der eigene Anteil ist benannt; für 3 Punkte beim zweiten Kriterium ist der Gedanke auf eine andere Gruppe übertragen."
+                "Der eigene Anteil ist benannt; für 3 Punkte beim zweiten Kriterium ist der Gedanke auf eine andere Gruppe bezogen."
               ],
               "beispiel_pol_1": "Besser erklärt das Lehrmittel den Fall: Die Gruppe hat eine Regel, und wer sie verletzt, wird bestraft – kaum jemand reagierte (S. 414). Zur Quelle passt, dass es niemand verlangt hat: Der Eindruck «so muss ich aussehen» genügt (Antwort 2). Mein Anteil: Ich bearbeite und lösche selbst. Ich entscheide: Am Samstag teile ich wieder ein bearbeitetes Bild; die Gruppe ist mir wichtig (Wert: Zugehörigkeit). Das kostet mich, dass sie mich anders sieht, als ich bin. So ist es auch in einer Klasse, in der niemand zeigt, dass er lernt.",
               "beispiel_pol_2": "Besser erklärt die Quelle den Fall: Bei mir hat niemand etwas verlangt, alle zeigen nur das Beste. Laut Quelle wirkt das nah und spontan und weckt den Eindruck, man müsse auch so sein (Antwort 2); der Vergleich belastet (Antwort 4). Das Lehrmittel sieht richtig: Es gibt eine Strafe, kaum Reaktionen (S. 414). Mein Anteil: Ich bearbeite selbst. Ich entscheide: Am Samstag teile ich ein unbearbeitetes Bild von der Arbeit (Wert: Ehrlichkeit). Das kostet mich vielleicht Reaktionen. In einer neuen Gruppe prüfe ich zuerst, ob eine Regel wirklich gilt.",
@@ -961,16 +1111,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie auf der QR-Seite die ersten vier Fragen mit Antworten (bis vor die Empfehlungen). Gesucht: wie Druck entsteht und wirkt. Spalte «Absatz»: Nummer der Antwort, 1–4. Letzte Spalte: Begriff aus LF1 oder Glossar.",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie auf der QR-Seite die ersten vier Fragen mit Antworten (bis vor die Empfehlungen). Beantworten Sie danach die Fragen a) und b) in Stichworten."
         },
         {
           "ref": "q-411a-vertiefung-1",
@@ -990,13 +1131,78 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (Heft S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen der Quelle (S. 5)",
         "beispiel": [
-          "Antwort 3 · Bibliothek hat neu auch abends offen · «dienstags bis 20 Uhr» (erfundenes Beispiel) · Begriff aus Leitfrage 1, hier: Angebot"
+          "Frage: Warum trainieren viele abends? · Stichwort notiert: Zeit nach der Arbeit (Antwort 3)"
         ]
       },
-      "scaffold_90": "Auf S. 6 steht eine gekürzte Notiz mit Gesprächsausschnitt zu einem anderen Fall; die erste Rasterzeile zur Quelle erarbeiten Sie gemeinsam."
+      "scaffold_90": "Beispiel der Notiz an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "idealisiert",
+          "erklaerung": "so geschönt dargestellt, wie es im Alltag kaum vorkommt"
+        },
+        {
+          "wort": "nahbar",
+          "erklaerung": "wirkt vertraut und wie jemand aus dem eigenen Umfeld"
+        },
+        {
+          "wort": "Aufwärtsvergleich",
+          "erklaerung": "sich mit Menschen vergleichen, die scheinbar besser dastehen"
+        },
+        {
+          "wort": "algorithmisch",
+          "erklaerung": "von einer Software automatisch ausgewählt"
+        }
+      ],
+      "bruecke": [
+        "«Laut Antwort … gilt: …»",
+        "«Im Fall zeigt sich das bei …»",
+        "«Auf das Selbstbild wirkt das: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für das Lesen des Interviews"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid und seine Begründung"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Massstab",
+      "erklaerung": "Regel oder Wert, woran man etwas misst"
+    },
+    {
+      "wort": "Monatsrückblick",
+      "erklaerung": "Sammlung von Bildern, die zeigt, was im Monat los war"
+    },
+    {
+      "wort": "Interaktion",
+      "erklaerung": "Austausch und Kontakt zwischen Menschen"
+    },
+    {
+      "wort": "verinnerlicht",
+      "erklaerung": "so selbstverständlich übernommen, dass man es kaum noch merkt"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe zu Identität, Wert, Norm und Sanktion"
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für die Vermutung zum Wert dahinter"
+    },
+    "produkt": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die strukturierte Notiz mit Rubriken"
     }
   }
 }
