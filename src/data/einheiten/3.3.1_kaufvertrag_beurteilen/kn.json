@@ -229,15 +229,15 @@
     "niveaubaender": [
       {
         "label": "unter 60 %",
-        "definition": "0–1 Punkte dominant (mind. 2 Kriterien auf 0 oder 1 Punkt)"
+        "definition": "Mind. 2 Kriterien: 0–1 P."
       },
       {
         "label": "80 %",
-        "definition": "mehrheitlich 2 Punkte (mind. 3 Kriterien auf 2 Punkte)"
+        "definition": "Mind. 3 Kriterien: 2 P."
       },
       {
         "label": "100 %",
-        "definition": "3 Punkte in mind. 3 von 4 Kriterien"
+        "definition": "Mind. 3 von 4: 3 P."
       }
     ]
   },

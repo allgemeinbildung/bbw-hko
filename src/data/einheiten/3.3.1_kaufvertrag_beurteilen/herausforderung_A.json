@@ -1,6 +1,7 @@
 {
   "id": "3.3.1_kaufvertrag_beurteilen_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "3.3",
   "modul_titel": "Bewusst konsumieren und handeln — beim Einkaufen Rechte einfordern",
   "lehrgang": "EFZ_3J",
@@ -73,7 +74,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Am Vertrag festhalten vs. einen Ausweg suchen",
-    "hint": "Am Kauf festhalten heisst, zum eigenen Wort stehen. Einen Ausweg suchen schont Ihr Geld. Beides lässt sich begründen."
+    "hint": "Die Rechtslage zeigt, ob der Kauf bindet. Ein freiwilliger Ausweg bleibt Verhandlungssache."
   },
   "quellen_anker": [
     {
@@ -107,28 +108,28 @@
       ]
     }
   ],
-  "leitfragen_intro": "Auf S. 7 entsteht Ihr Prüfbericht: vier Zeilen (je eine Prüffrage, S. 5), daneben die Spalten Tatbestand · Rechtslage · Rechtsfolge, darunter der Entscheid. LF1 liefert Regeln zu Vertrag und Alter, LF2 den Tatbestand (was war), LF3 Belege zur Rechtslage (was gilt), LF4 die Rechtsfolge (was folgt).",
+  "leitfragen_intro": "LF1 liefert Regeln, LF2 den Tatbestand, LF3 die Rechtslage und LF4 die Rechtsfolge. Auf S. 9 entsteht Ihr Prüfbericht.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 2.4 | S. 55-60",
-      "text": "Erklären Sie mit Kap. 2.4: Wie entsteht ein Kaufvertrag, wer darf ihn schliessen (S. 55)? Was heisst «anfechtbar» (S. 56–57)? Wann darf man eine Bestellung widerrufen, also zurückziehen (S. 60)?",
+      "text": "Kap. 2.4: Wie entsteht ein Kaufvertrag, wer darf ihn schliessen (S. 55)? Was heisst «anfechtbar» (S. 56–57)? Wann ist ein Widerruf möglich (S. 60)?",
       "liefert": "Regeln zu Vertrag und Alter",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "«Bindend» heisst: Beide müssen den Vertrag einhalten. Ab wann gilt das?",
-          "Zum Alter: Kap. 1.3, S. 25–27 (Handlungsfähigkeit, Faustregel zum Lohn)."
+          "Bindend: Beide halten den Vertrag ein.",
+          "Zum Alter und Lohn: Kap. 1.3, S. 25–27."
         ],
         "satzanfaenge": [
-          "«Ein Kaufvertrag entsteht, sobald …»",
-          "«Unter 18 darf ich allein kaufen, wenn …»",
-          "«Widerrufen darf man nur, wenn …»"
+          "«Ein Vertrag entsteht, wenn …»",
+          "«Unter 18 darf ich kaufen, wenn …»",
+          "«Ein Widerruf ist möglich, wenn …»"
         ],
-        "produkt": "Auf S. 7 in «Rechtslage»: Regel zum Vertrag und zum Alter, mit Seite. Widerruf, «anfechtbar»: für Prüffrage 3."
+        "produkt": "Auf S. 9 in «Rechtslage»: Regel zum Vertrag und zum Alter, mit Seite. Widerruf, «anfechtbar»: für Prüffrage 3."
       },
       "loesung": {
         "kern": "Vertrag, Alter, anfechtbar, Widerruf",
@@ -158,7 +159,11 @@
             "text": "Widerruf (Gesetz) und Rückgabe gleichsetzen."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Vertrag, Alter, Anfechtung erklärt",
+        "Bedingungen für Widerruf genannt"
+      ]
     },
     {
       "nr": 2,
@@ -178,7 +183,7 @@
           "«Geschehen ist bisher: bestellt am …, bezahlt …»",
           "«Ich will …; der Shop will vermutlich …»"
         ],
-        "produkt": "Daraus füllen Sie auf S. 7 die Spalte «Tatbestand»: je Prüffrage ein Stichwort."
+        "produkt": "Daraus füllen Sie auf S. 9 die Spalte «Tatbestand»: je Prüffrage ein Stichwort."
       },
       "loesung": {
         "kern": "Tatbestand: wer, was, wer will was",
@@ -210,30 +215,38 @@
             "text": "Schon urteilen («gilt nicht»), statt den Sachverhalt festzuhalten."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "wer, was und wer will was notiert",
+        "Stand im Ablauf bestimmt"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Prüfbericht zum eigenen Kauf als Tabelle mit Tatbestand, Rechtslage und Rechtsfolge und einem Entscheid",
     "titel": "Prüfbericht zu meinem Kauf",
-    "format_detail": "Sie zeichnen auf S. 7 eine Tabelle mit vier Zeilen (je eine Prüffrage), daneben die Spalten Tatbestand · Rechtslage · Rechtsfolge. Die vier Prüffragen: 1 Ist ein Vertrag entstanden? 2 Bindet er mich in meinem Alter? 3 Gibt mir das Gesetz einen Ausweg (Widerruf, Rücktritt, Anfechtung)? 4 Was sagen die Geschäftsbedingungen? Die Spalten heissen Tatbestand (was war), Rechtslage mit Fundstelle (was gilt und wo es steht) und Rechtsfolge (was daraus für mich folgt). Unter der Tabelle steht Ihr Entscheid in zwei Sätzen mit dem nächsten Schritt. Der Bericht ist für Sie selbst und für den Kollegen, der es anders sieht.",
-    "beschreibung": "Ich prüfe meinen Kauf mit vier Fragen: 1 Vertrag entstanden? 2 Bindet er mich mit 17? 3 Ausweg laut Gesetz (Widerruf, anfechtbar)? 4 Was sagen die Geschäftsbedingungen? Darunter: mein Entscheid.",
+    "format_detail": "Tabelle auf S. 9: vier Prüffragen (S. 2), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und Ihren Kollegen.",
+    "beschreibung": "Vier Prüffragen zu meinem Kauf: 1) Vertrag? 2) Alter? 3) Widerruf, Rücktritt oder Anfechtung? 4) Geschäftsbedingungen? Darunter: mein Entscheid.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Vertrag und Alter klären. Zeichnen Sie auf S. 7 die Tabelle: vier Zeilen (Prüffragen), Spalten Tatbestand · Rechtslage · Rechtsfolge."
+        "hint": "LF1: Vertrag und Alter. Auf S. 9 vier Zeilen mit Tatbestand, Rechtslage und Rechtsfolge.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Tatbestand ordnen",
-        "hint": "LF2: Füllen Sie «Tatbestand»: je Prüffrage ein Stichwort. Ist eine Frage nicht entscheidbar: kein Fehler – «offen» und wovon es abhängt."
+        "hint": "LF2: Je ein Stichwort zum Tatbestand. Bei «offen» den Grund nennen.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Rechtslage belegen",
-        "hint": "«Rechtslage» füllen: LF1 liefert die Regel zu Prüffrage 1 und 2, das Raster (LF3) je eine Zeile zu Prüffrage 3 und 4. Immer mit Fundstelle."
+        "hint": "Regeln mit Fundstelle: Fragen 1–2 aus LF1, Fragen 3–4 aus LF3.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Rechtsfolge beurteilen",
-        "hint": "LF4: Füllen Sie die Spalte «Rechtsfolge». Darunter Ihr Entscheid in zwei Sätzen: Ihr Weg und der nächste Schritt."
+        "hint": "LF4: Rechtsfolge eintragen. Darunter in zwei Sätzen: Ihr Weg und der nächste Schritt.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Bericht fertigstellen",
@@ -242,12 +255,11 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Prüfbericht mit vier Prüfzeilen (Tabelle auf S. 7)",
-      "Entscheid in zwei Sätzen mit nächstem Schritt",
-      "Sie geben das ganze Heft ab; was sonst dazugehört, zeigt die Checkliste (S. 8)"
+      "Prüfbericht (S. 9): vier Zeilen, zwei Sätze zu Entscheid und nächstem Schritt",
+      "Ganzes Heft gemäss Checkliste (S. 10)"
     ],
     "beispielbild": {
-      "titel": "Anderer Fall mit anderen Prüffragen: unbestelltes Buch im Briefkasten",
+      "titel": "Unbestelltes Buch · Auszug aus dem Prüfbericht",
       "legende": [],
       "bloecke": [
         {
@@ -263,32 +275,16 @@
               "zellen": [
                 "1 Vertrag?",
                 "nie bestellt",
-                "kein Angebot, S. 60",
+                "kein Angebot (S. 60)",
                 "kein Vertrag"
               ]
             },
             {
               "zellen": [
-                "2 Zahlen?",
-                "Rechnung CHF 29",
-                "Wille fehlt, S. 55",
-                "nein"
-              ]
-            },
-            {
-              "zellen": [
-                "3 Zurückgeben?",
-                "Buch ist bei mir",
-                "keine Pflicht, S. 60",
-                "nein"
-              ]
-            },
-            {
-              "zellen": [
-                "4 Ausnahme?",
-                "mein Name stimmt",
-                "nur bei Irrtum, S. 60",
-                "keine"
+                "2 Rückgabe?",
+                "kein Irrläufer",
+                "keine Pflicht (S. 60)",
+                "kein Rückversand"
               ]
             }
           ]
@@ -297,10 +293,7 @@
           "titel": "Entscheid",
           "eintraege": [
             {
-              "text": "Ich zahle nicht und schicke nichts zurück: Es gibt keinen Vertrag."
-            },
-            {
-              "text": "Nächster Schritt: Rechnung ablegen."
+              "text": "Ich zahle nicht und sende nichts zurück. Ich lege die Rechnung ab."
             }
           ]
         }
@@ -308,7 +301,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Snowboard-Set im Onlineshop bestellt und bereut",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: «Zum Kauf stehen» ist ebenso tragfähig (erstes Beispiel bei LF4). Erst zeigen, wenn die Prüfberichte stehen. Die Spalte «Rechtslage» stützt sich nur auf das Lehrmittel und passt darum zu jeder Fassung des Hefts; mit der Quelle kommen bei Frage 3 und 4 die Absätze aus dem Raster dazu. Seiten ohne Kapitel meinen Kap. 2.4; S. 62 (Abschnitt Garantie) liegt ausserhalb der Seiten, die das Heft nennt. Aus dem Lehrmittel belegt: Vertrag, Alter, kein Rücktritt. Aus den Geschäftsbedingungen des Falls, nicht aus dem Lehrmittel: die Rückgabe gegen Gutschein. Der Klick bindet mich an mein Angebot (S. 63); ob der Shop mit der Bestätigung per E-Mail schon angenommen hat, lässt S. 63 offen, das Heft entscheidet es nicht: Den Eingang der Bestellung zu bestätigen, ist Pflicht des Shops (UWG Art. 3 Abs. 1 Bst. s) und sagt allein noch nicht, dass er annimmt; es kommt auf den Wortlaut und die Geschäftsbedingungen an. Dass es online keinen gesetzlichen Widerruf gibt, deckt sich mit OR Art. 40b (Stand 1. Oktober 2026): Der Onlinekauf steht nicht in der Liste. Annahmen: Der Shop storniert auf Anfrage vielleicht freiwillig, verpflichtet ist er nicht; die 14 Tage laufen ab Erhalt (der Fall nennt keinen Fristbeginn).",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: «Zum Kauf stehen» ist ebenso tragfähig (erstes Beispiel bei LF4). Erst zeigen, wenn die Prüfberichte stehen. Die Spalte «Rechtslage» stützt sich nur auf das Lehrmittel und passt darum zu jeder Fassung des Hefts; mit der Quelle kommen bei Frage 3 und 4 die Absätze aus LF3 dazu. Seiten ohne Kapitel meinen Kap. 2.4; S. 62 (Abschnitt Garantie) liegt ausserhalb der Seiten, die das Heft nennt. Aus dem Lehrmittel belegt: Vertrag, Alter, kein Rücktritt. Aus den Geschäftsbedingungen des Falls, nicht aus dem Lehrmittel: die Rückgabe gegen Gutschein. Der Klick bindet mich an mein Angebot (S. 63); ob der Shop mit der Bestätigung per E-Mail schon angenommen hat, lässt S. 63 offen, das Heft entscheidet es nicht: Den Eingang der Bestellung zu bestätigen, ist Pflicht des Shops (UWG Art. 3 Abs. 1 Bst. s) und sagt allein noch nicht, dass er annimmt; es kommt auf den Wortlaut und die Geschäftsbedingungen an. Dass es online keinen gesetzlichen Widerruf gibt, deckt sich mit OR Art. 40b (Stand 1. Oktober 2026): Der Onlinekauf steht nicht in der Liste. Annahmen: Der Shop storniert auf Anfrage vielleicht freiwillig, verpflichtet ist er nicht; die 14 Tage laufen ab Erhalt (der Fall nennt keinen Fristbeginn).",
       "legende": [],
       "bloecke": [
         {
@@ -373,27 +366,27 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Begriffe und Regeln der Einheit fehlen oder sind falsch wiedergegeben.",
-        "Einzelne Begriffe und Regeln stimmen, andere sind ungenau oder verwechselt.",
-        "Begriffe und Regeln der Einheit sind korrekt wiedergegeben und passen zum Fall.",
-        "Begriffe und Regeln sind korrekt, passend und eigenständig verknüpft; Ausnahmen und Grenzen sind genannt."
+        "Die Regeln zum Kauf fehlen oder sind falsch.",
+        "Einzelne Regeln stimmen, andere sind ungenau.",
+        "Die Regeln zu Vertrag, Alter und Widerruf stimmen.",
+        "Die Regeln sind korrekt verknüpft; Ausnahmen sind genannt."
       ],
-      "indikator_produkt": "Begriffe und Regeln in «Rechtslage» sind korrekt und passen zur Prüffrage"
+      "indikator_produkt": "Begriffe und Regeln stimmen und passen zum Fall."
     },
     {
       "kn_kriterium": "Rechtliches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Nicht erkennbar, welche Regel aus Gesetz oder Vertrag für den Fall gilt.",
-        "Eine Regel ist genannt, aber nicht oder nur teilweise auf den Fall bezogen.",
-        "Die passende Regel ist richtig auf den Fall angewendet; Gesetz und Vertrag sind auseinandergehalten.",
-        "Das rechtliche Prinzip ist auf einen neuen Fall übertragen; benannt ist auch, wo es keine klare Antwort gibt."
+        "Die Regel für den Fall fehlt.",
+        "Die Regel ist genannt und nur teilweise angewendet.",
+        "Die Regel passt zum Fall. Gesetz und Vertrag sind getrennt.",
+        "Gesetz und Vertrag sind auf den Kauf angewendet. Offene Punkte sind begründet."
       ],
-      "indikator_produkt": "Regel auf den Kauf angewendet; Gesetz und Vertrag auseinandergehalten"
+      "indikator_produkt": "Regel angewendet, Gesetz und Vertrag getrennt."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 6 steht ein ausgefüllter Prüfbericht zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Spalte.",
+    "scaffold_90": "Auf S. 8 steht ein ausgefüllter Prüfbericht zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Spalte.",
     "scaffold_100": "Prüfen Sie eine fünfte Frage: Was wäre anders bei einer Bestellung an der Haustür? Ergänzen Sie eine Zeile."
   },
   "methoden": [
@@ -417,8 +410,8 @@
     },
     {
       "ref": "lm-17-1-sq3r",
-      "fuer": "für das Lesen des Textes zum Raster (S. 3)",
-      "tun": "Fragen Sie vor dem Lesen: Was gilt für meinen Kauf? Markieren Sie nur, was das beantwortet."
+      "fuer": "für das Lesen bei LF3 (S. 5)",
+      "tun": "Fragen Sie vor dem Lesen: Was gilt für meinen Kauf? Notieren Sie die passende Stelle."
     }
   ],
   "mindmap_zentrum": "Rechtslage oder Verhandlungssache",
@@ -460,8 +453,8 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Steht in meinem Prüfbericht bei Frage 2, ob der Kauf mit 17 gilt – mit Regel und Seite?",
-      "Nennt mein Entscheid den Weg und den nächsten Schritt, gestützt auf die Prüffragen 3 und 4?"
+      "Ist erklärt und belegt, ob der Kauf mit 17 gilt?",
+      "Folgt mein nächster Schritt aus Prüffrage 3 und 4?"
     ],
     "mitnahme": [
       "Mein Schema: Tatbestand, Rechtslage, Folge",
@@ -537,25 +530,25 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: Vertrag, Alter, anfechtbar und Widerruf erklärt",
-        "LF2: Tatbestand notiert – wer, was, wer will was",
-        "LF4: Rechtsfolge genannt, ein Weg gewählt"
+        "LF1: Vertrag, Alter, Anfechtung, Widerruf erklärt",
+        "LF2: wer, was, wer will was",
+        "LF4: Rechtsfolge und begründeter Weg"
       ]
     },
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster S. 3: keine Zeile leer, jede mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "a) drei Aussagen mit Fundstelle",
+        "b) Regeln für den eigenen Kauf geklärt",
+        "c) Gesetz und Geschäftsbedingungen belegt"
       ]
     },
     {
       "produkt": "Prüfbericht",
       "vollstaendig_wenn": [
         "Je Prüffrage: Tatbestand, Rechtslage, Rechtsfolge",
-        "«Rechtslage» nennt je Prüffrage eine Fundstelle",
-        "Entscheid in zwei Sätzen mit nächstem Schritt"
+        "Rechtslage jeweils mit Fundstelle",
+        "Zwei Sätze: Entscheid und nächster Schritt"
       ]
     },
     {
@@ -576,7 +569,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "Raster zur Quelle (LF3), Weg abwägen (LF4), Prüfbericht beginnen",
+      "text": "Fundstellen und Fall (LF3), Weg abwägen (LF4), Prüfbericht beginnen",
       "aktiv": false
     },
     {
@@ -598,7 +591,7 @@
   "sk_anker": [
     {
       "sk": 1,
-      "wo": "leitfragen[2] — aus dem Abschnitt bzw. der Quelle nur die Aussagen ins Raster nehmen, die für den eigenen Kauf im Onlineshop zählen"
+      "wo": "leitfragen[2] — aus dem Abschnitt bzw. der Quelle nur die Aussagen mit Fundstelle notieren, die für den eigenen Kauf im Onlineshop zählen"
     },
     {
       "sk": 5,
@@ -606,7 +599,7 @@
     },
     {
       "sk": 3,
-      "wo": "handlungsprodukt.schritte[3] + handlungsprodukt.schritte[4] + Produkt (S. 7) — im Prüfbericht einen gangbaren Weg und den nächsten Schritt festlegen"
+      "wo": "handlungsprodukt.schritte[3] + handlungsprodukt.schritte[4] + Produkt (S. 9) — im Prüfbericht einen gangbaren Weg und den nächsten Schritt festlegen"
     }
   ],
   "spuren": {
@@ -616,95 +609,90 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 2.4 | S. 63-64",
-          "text": "Werten Sie Ihr Raster zu Kap. 2.4 aus: Was gilt im Onlineshop für Vertrag, Rücktritt und Geschäftsbedingungen? Halten Sie in zwei bis drei Sätzen fest, was Sie für Ihren Kauf ableiten.",
+          "text": "Schreiben Sie für Ihren Prüfbericht je einen Satz zu Prüffrage 3 und 4. Was gilt laut Gesetz, was laut Geschäftsbedingungen? Nennen Sie die Fundstellen.",
           "liefert": "Belege zur Rechtslage mit Fundstelle",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 2.4 | S. 63-64",
-            "auftrag": "Lesen Sie Kap. 2.4, S. 63–64 (Internetkauf). Zeile 1 ist ein Beispiel; suchen Sie drei weitere Aussagen zu Ihrem Kauf. Letzte Spalte: Begriff (LF1, Glossar S. 8), zu dem die Aussage gehört.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 63, Internetkauf",
-              "keine Formvorschrift",
-              "Mausklick, E-Mail",
-              "Kaufvertrag"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "«Internetkauf» beginnt mitten auf S. 63. «Rücktritt» = vom Kauf zurücktreten."
+              "Geben Sie pro Satz an, woher die Regel stammt."
             ],
             "satzanfaenge": [
-              "«Laut S. … gilt beim Kauf im Onlineshop, dass …»",
-              "«Nichts sagt der Abschnitt dazu, ob …»",
-              "«Für meinen Kauf leite ich ab: …»"
+              "«Laut … gilt für meinen Kauf …»"
             ],
-            "produkt": "In «Rechtslage»: eine Zeile zu Prüffrage 3 (Gesetz), eine zu Prüffrage 4 (Geschäftsbedingungen)."
+            "produkt": "Die zwei Sätze kommen in «Rechtslage» (Schritt 03)."
           },
           "loesung": {
             "kern": "Klick bindet, in der Regel kein Rücktritt",
             "quelle_ref": "Kap. 2.4 | S. 63-64",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Erst die Bestellung ist das Angebot, der Shop nimmt an, etwa durch Versand · der Klick bindet, in der Regel kein Rücktritt (beide S. 63) · Bestellung ist sofort zu bestätigen, Geschäftsbedingungen dürfen nicht missbräuchlich sein (S. 64).",
-                "quelle": "Kap. 2.4, S. 63-64"
+                "label": "a)",
+                "text": "Vertrag: Form frei, Bestellung meist Angebot, Annahme etwa durch Versand (S. 63). Rücktritt: in der Regel keiner (S. 63). Geschäftsbedingungen: keine missbräuchliche Benachteiligung, der Shop muss die Bestellung bestätigen (S. 64)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Preis direkt bei der Ware · Shops im Ausland: andere Regeln, Rückgabe an Bedingungen geknüpft, Zoll und Mehrwertsteuer (S. 64).",
-                "quelle": "Kap. 2.4, S. 64"
+                "label": "b)",
+                "text": "Bestellt, bezahlt und Bestätigung erhalten (S. 1). Der Klick bindet an das Angebot (S. 63). Ob die E-Mail schon die Annahme ist, bleibt offen (S. 63–64). Die Gutscheinregel steht nur im Fall (S. 1)."
               },
               {
-                "label": "Begriffe",
-                "text": "Aus LF1 und Glossar. Zuordnung ist Deutung: Der Abschnitt sagt «Rücktrittsrecht», nicht «Widerruf»."
+                "label": "c) Beispiel",
+                "text": "Gesetz: Für diesen Onlinekauf gibt es keinen gesetzlichen Widerruf (S. 60, 63). Geschäftsbedingungen: Ich kann das Set ungeöffnet innert 14 Tagen gegen Gutschein zurückgeben (S. 1)."
               },
               {
-                "label": "Befund",
-                "text": "Verbindet «Klick bindet» und «in der Regel kein Rücktritt», mit Seite. Die Rückgabe gegen Gutschein ist Angabe des Falls, nicht aus dem Lehrmittel."
-              },
-              {
-                "label": "Offene Frage",
-                "text": "Ob die Bestätigung per E-Mail schon die Annahme ist, sagt S. 63 nicht eindeutig: offene Frage des Falls, ein Grund, den Shop früh anzuschreiben.",
-                "quelle": "Kap. 2.4, S. 63"
+                "label": "Gut, wenn",
+                "text": "Die drei Themen sind mit Seiten belegt. Die Bestätigung wird von der Annahme getrennt (S. 63–64). In Prüffrage 3 und 4 bleiben Gesetz und Gutscheinregel auseinander (S. 63; Fall S. 1)."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 63, Internetkauf",
-                "keine Formvorschrift",
-                "Mausklick, E-Mail",
-                "Kaufvertrag"
-              ],
-              [
-                "S. 63, Onlineläden",
-                "erst die Bestellung ist das Angebot",
-                "Annahme z. B. durch Versand",
-                "Bestellung"
-              ],
-              [
-                "S. 63, Onlineläden",
-                "Klick bindet, in der Regel kein Rücktritt",
-                "Kauf «per Klick»",
-                "Widerrufsrecht"
-              ],
-              [
-                "S. 64, oben",
-                "Shop bestätigt; Bedingungen nicht missbräuchlich",
-                "Bestellbestätigung",
-                "Geschäftsbedingungen"
+            ]
+          },
+          "anlass": "«Noch ist das Paket nicht unterwegs.»",
+          "fragen": [
+            "Wie läuft der Onlinekauf ab? Was gilt beim Rücktritt und welche Pflichten hat der Shop? Notieren Sie je eine Regel mit Seite.",
+            "Was haben Sie schon getan? Was zeigt die E-Mail? Was bleibt zur Annahme offen, und wo steht die Regel zum Gutschein?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Beginnen Sie bei «Internetkauf» auf S. 63."
               ]
+            },
+            {
+              "strategien": [
+                "Vergleichen Sie Bestellung und Annahme mit S. 1."
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Thema",
+                "Seite",
+                "Regel"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "drei Funde notiert",
+              "jede Stelle angegeben"
             ],
-            "befund": "Im Onlineshop bindet mich schon der Klick; zurücktreten kann ich laut Lehrmittel in der Regel nicht (S. 63). Der Shop muss die Bestellung bestätigen, und seine Geschäftsbedingungen dürfen mich nicht missbräuchlich benachteiligen (S. 64). Für meinen Kauf leite ich ab: Einen Rücktritt gibt mir das Gesetz hier nicht; mir bleibt, was der Shop von sich aus anbietet (Angabe des Falls, nicht aus dem Lehrmittel)."
+            [
+              "Angaben aus S. 1 einbezogen",
+              "eine offene Frage benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "drei Regeln mit Seite (a)",
+            "E-Mail und Gutschein eingeordnet (b)",
+            "zwei Sätze für den Prüfbericht (c)"
+          ],
+          "auftrag": "Lesen Sie im Lehrmittel Kap. 2.4, S. 63–64, den Abschnitt zum Internetkauf. Bearbeiten Sie a) und b).",
+          "abschnitt": {
+            "kap": "2.4",
+            "seiten": "S. 63–64",
+            "thema": "Vertrag und Rücktritt beim Internetkauf"
           }
         },
         {
@@ -712,36 +700,39 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 1.3 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Wenden Sie die drei Arbeitsschritte (Kap. 1.3, S. 27) auf Ihren Kauf an: Was folgt rechtlich, und wozu sagt das Schema nichts? Entscheiden Sie: zum Kauf stehen oder Ausweg beim Shop suchen?",
+          "text": "Was ergibt das Prüfschema (Kap. 1.3, S. 27) für Ihren Kauf? Was bleibt offen? Wählen und begründen Sie Ihren Weg: zum Kauf stehen oder Ausweg suchen.",
           "liefert": "Rechtsfolge und begründeter Weg",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Das Sprichwort «gekauft ist gekauft»: Gilt es für Sie auch, wenn Sie der Kauf reut?"
+              "Nutzen Sie die Denkhilfe.",
+              "Gilt für Sie «gekauft ist gekauft»?"
             ],
             "satzanfaenge": [
-              "«Nach dem Schema folgt für meinen Kauf: …»",
-              "«Nichts sagt das Schema dazu, ob …»",
-              "«Ich wähle …, weil mir wichtig ist, dass …»"
+              "«Aus dem Schema folgt …; offen bleibt …»",
+              "«Ich wähle …, weil …»"
             ],
-            "produkt": "Die Rechtsfolge kommt in die Spalte «Rechtsfolge», Ihr Weg in den Entscheid unter der Tabelle."
+            "produkt": "Rechtsfolge in die Tabelle, Entscheid darunter."
           },
           "loesung": {
             "kern": "Erwartung: Schema ↔ mein Fall, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
-                "Rechtsfolge aus Tatbestand und Regel hergeleitet: Die Bestellung bindet mich (S. 63), mein Alter steht dem nicht entgegen (eigener Lohn, unter zwei Monatslöhnen; Kap. 2.4, S. 55; Kap. 1.3, S. 27); kein gesetzlicher Widerruf oder Rücktritt (S. 60, S. 63).",
-                "Gesetz und Vertrag getrennt: Die Rückgabe gegen Gutschein folgt aus den Geschäftsbedingungen des Falls, nicht aus dem Lehrmittel.",
-                "Grenze des Schemas benannt: Es sagt, was gilt, nicht, welchen Weg ich wähle; offen bleibt, ob der Shop mit der Bestätigung per E-Mail schon angenommen hat (S. 63).",
-                "Der Entscheid ist einer der zwei Wege und nennt die Haltung zu «gekauft ist gekauft»."
+                "Bestellung bindet (S. 63). Eigener Lohn reicht (Kap. 2.4, S. 55; Kap. 1.3, S. 27). Kein gesetzlicher Widerruf oder Rücktritt (S. 60, 63).",
+                "Gutscheinregel stammt aus den Geschäftsbedingungen des Falls.",
+                "Schema klärt die Rechtslage. Annahme per E-Mail und eigener Weg bleiben offen (S. 63).",
+                "Weg gewählt und Haltung zu «gekauft ist gekauft» erklärt."
               ],
-              "beispiel_pol_1": "Nach dem Schema bindet mich mein Klick (S. 63): Mit 17 darf ich mit meinem Lohn kaufen, und CHF 590 liegen unter zwei Monatslöhnen (Kap. 2.4, S. 55; Kap. 1.3, S. 27). Einen Widerruf gibt mir das Gesetz nicht (S. 60, S. 63). Offen lässt das Schema, was ich daraus mache, und ob der Shop schon angenommen hat. Ich stehe zum Kauf: Mein Wort gilt für mich auch, wenn es mich reut.",
-              "beispiel_pol_2": "Mein Klick bindet mich, das Gesetz gibt mir weder Widerruf noch Rücktritt (S. 60, S. 63). Das Schema zeigt aber nicht, was der Shop freiwillig tut; ob er mit der E-Mail schon angenommen hat, lässt S. 63 offen. Darum bitte ich ihn heute schriftlich um Stornierung; sonst gebe ich das Paket ungeöffnet zurück und nehme den Gutschein (Geschäftsbedingungen des Falls). «Gekauft ist gekauft» gilt, aber fragen darf ich.",
-              "nicht_tragfaehig": "«Mit 17 gilt der Kauf nicht» oder «14 Tage Rückgabe immer» ohne Regel und Seite; Gesetz und Geschäftsbedingungen nicht getrennt."
+              "beispiel_pol_1": "Mein Klick bindet mich (S. 63). Mit 17 darf ich mit eigenem Lohn kaufen. CHF 590 liegen unter zwei Monatslöhnen (Kap. 2.4, S. 55; Kap. 1.3, S. 27). Kein Widerruf (S. 60, 63). Offen bleibt, ob der Shop angenommen hat. Ich stehe trotz Reue zu meinem Wort.",
+              "beispiel_pol_2": "Mein Klick bindet mich. Widerruf und Rücktritt fallen weg (S. 60, 63). Das Schema klärt weder die Annahme per E-Mail noch die Kulanz. Ich bitte heute schriftlich um Stornierung. Sonst geht das Paket ungeöffnet gegen Gutschein zurück (Geschäftsbedingungen). Fragen darf ich.",
+              "nicht_tragfaehig": "«Mit 17 ungültig» oder «immer 14 Tage» ohne Beleg. Gesetz und Shopregel vermischt."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Rechtsfolge mit Fundstelle genannt",
+            "Weg gewählt und begründet"
+          ]
         }
       ],
       "kasten_s4": {
@@ -752,7 +743,7 @@
           "Wozu es nichts sagt",
           "Mein Weg – und warum"
         ],
-        "hinweis": "Je eine Zeile für «zum Kauf stehen» und «Ausweg beim Shop suchen»; die dritte ist frei für einen weiteren Weg. Dann entscheiden Sie sich.",
+        "hinweis": "Zum Kauf stehen · Ausweg suchen · eigener Weg (freiwillig).",
         "loesung_zeilen": [
           [
             "Klick bindet mich; Lohn reicht",
@@ -767,143 +758,160 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 2.4 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für Regeln im Lehrmittel",
         "beispiel": [
-          "Erfunden: S. 12 · Waschküche nur mit Eintrag · «2 Stunden» · → ein Begriff aus LF1"
+          "Frage: Wann ist die Halle offen? Notiz: werktags (Absatz 2)."
         ]
       },
-      "scaffold_90": "Auf S. 6 steht ein ausgefüllter Prüfbericht zu einem anderen Fall; im Raster auf S. 3 ist die erste Zeile schon ausgefüllt."
+      "scaffold_90": "S. 8 zeigt einen Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für Regeln im Lehrmittel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Rechtsfolge und Entscheid",
+          "kurz_beispiel": "Ich gehe zu Fuss: fünf Minuten laut Karte."
+        }
+      },
+      "bruecke": [
+        "«Im Lehrmittel steht …»",
+        "«Für meinen Kauf folgt …»"
+      ]
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Was sagt die Quelle zu Rückgabe, Umtausch und Widerruf, und was gilt davon im Onlineshop? Halten Sie in zwei bis drei Sätzen fest, was Sie für Ihren Kauf ableiten.",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie für Prüffrage 3 und 4 je einen Satz mit Fundstelle. Trennen Sie den gesetzlichen Widerruf von der Rückgabe des Shops.",
           "liefert": "Belege zur Rechtslage mit Fundstelle",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-331a-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Erst ganz lesen, dann das Raster füllen: Stichworte, keine Sätze.",
-              "Schreiben Sie den Befund erst nach dem Raster, mit dem Absatz als Beleg."
+              "Geben Sie pro Satz an, woher die Regel stammt."
             ],
             "satzanfaenge": [
-              "«Laut Abs. … gibt das Gesetz …»",
-              "«Freiwillig gewähren Geschäfte dagegen …»",
-              "«Für meinen Kauf leite ich ab: …»"
+              "«Laut … gilt für meinen Kauf …»"
             ],
-            "produkt": "In «Rechtslage»: eine Zeile zu Prüffrage 3 (Gesetz), eine zu Prüffrage 4 (Geschäftsbedingungen)."
+            "produkt": "Die zwei Sätze kommen in «Rechtslage» (Schritt 03)."
           },
           "loesung": {
             "kern": "Gesetz gibt wenig, das Geschäft regelt den Rest",
             "quelle_ref": "q-331a-pflicht",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Abs. 2: kein gesetzliches Recht auf Rückgabe oder Umtausch · Abs. 3: Geschäfte gewähren freiwillig 14 Tage oder mehr · Abs. 4–7: Widerruf nur bei Haustür- und Telefongeschäften, 14 Tage, über 100 Franken · Abs. 9: online wie im Laden.",
-                "quelle": "Quelle, Abs. 2–7 und 9"
+                "label": "a)",
+                "text": "Kein Rückgabe- oder Umtauschrecht (Abs. 2); freiwillige Fristen auch online (Abs. 3, 9). Widerruf: bestimmte Haustür- und Telefonkäufe, 14 Tage, über CHF 100 (Abs. 4–7)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Abs. 13–15: Quittung, Originalverpackung, Zusage auf dem Beleg · Abs. 16: reduzierte Ware.",
-                "quelle": "Quelle, Abs. 13–16"
+                "label": "b)",
+                "text": "Online kein gesetzlicher Widerruf (Abs. 7, 9). Ungeöffnet gegen Gutschein: Fall S. 1. Zum Alter schweigt der Artikel."
               },
               {
-                "label": "Begriffe",
-                "text": "Aus LF1 und Glossar; Zuordnung ist Deutung. Abs. 3 nennt auch die freiwillige Frist «Widerrufsrecht»."
+                "label": "c) Beispiel",
+                "text": "Online habe ich keinen gesetzlichen Widerruf (Abs. 4–7, 9). Der Shop nimmt das Set ungeöffnet innert 14 Tagen gegen Gutschein zurück (S. 1)."
               },
               {
-                "label": "Befund",
-                "text": "Trennt Gesetz (Abs. 4–7) und freiwillige Regel (Abs. 3); Abs. 9: online wie im Geschäft, darum Geschäftsbedingungen lesen. Zum Alter: nichts."
+                "label": "Gut, wenn",
+                "text": "Gesetz und freiwillige Regel sind getrennt und belegt (Abs. 3, 7, 9; S. 1)."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Abs. 1: ohne Mangel kein Anspruch · Abs. 6: Entgegenkommen, ausser vorher zugesagt · Abs. 10–18: Widerruf, sechs Orte · Abs. 19: nicht im Internet, nicht im Laden.",
-                "quelle": "Ersatzquelle, Abs. 1–19"
+                "text": "Kein Anspruch (Abs. 1, 6); freiwillig oder vereinbart (Abs. 6); 14 Tage bei bestimmten Geschäften (Abs. 9–18), online kein Widerruf (Abs. 19). Wertgrenze: Kap. 2.4, S. 60."
               },
               {
-                "label": "Zählweise und Stand",
-                "text": "Wie im Archivtext, Zwischentitel und Listenpunkte mitgezählt (Titel: Abs. 1, 8, 12). Quelle ohne Datum, Abruf 2026-10-05; Ersatzquelle: 2026-02-24."
+                "label": "Hinweis",
+                "text": "Zwischentitel mitzählen. Alter und Annahme: Kap. 2.4, S. 55, 63–64."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Abs. 2",
-                "kein gesetzliches Recht auf Rückgabe, Umtausch",
-                "jedes Geschäft: eigene Regeln",
-                "Kaufvertrag"
-              ],
-              [
-                "Abs. 3",
-                "manche Geschäfte gewähren freiwillig eine Frist",
-                "14 Tage oder mehr",
-                "Geschäftsbedingungen"
-              ],
-              [
-                "Abs. 4–7",
-                "Gesetz regelt nur Haustürgeschäft und Telefonkauf",
-                "14 Tage, über 100 Franken",
-                "Widerrufsrecht"
-              ],
-              [
-                "Abs. 9",
-                "online gelten dieselben Regeln wie im Laden",
-                "darum Bedingungen lesen",
-                "Internetkauf"
+            ]
+          },
+          "anlass": "«Und 14 Tage Rückgabe hast du immer.»",
+          "fragen": [
+            "Was sagt der Artikel zu Rückgabe oder Umtausch, freiwilligen Rückgaberegeln und zum gesetzlichen Widerruf? Notieren Sie je eine Aussage mit Absatz.",
+            "Was gilt davon für Ihren Schweizer Onlinekauf? Was sagen die Geschäftsbedingungen Ihres Shops? Wo finden Sie die Regel zum Alter?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Zählen Sie die Zwischentitel als Absatz mit."
               ]
+            },
+            {
+              "strategien": [
+                "Vergleichen Sie Abs. 9 mit den Angaben auf S. 1."
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Thema",
+                "Absatz",
+                "Aussage"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "drei Funde notiert",
+              "jede Stelle angegeben"
             ],
-            "befund": "Ein gesetzliches Recht auf Rückgabe oder Umtausch gibt es nicht (Abs. 2); widerrufen kann man nur Haustür- und Telefongeschäfte (Abs. 4–7). Online gilt dasselbe wie im Laden (Abs. 9). Für meinen Kauf leite ich ab: Das Gesetz hilft mir nicht; es zählt, was der Shop in seinen Geschäftsbedingungen freiwillig gewährt (Abs. 3)."
-          }
+            [
+              "Angaben aus S. 1 einbezogen",
+              "eine offene Frage benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "drei Aussagen mit Absatz (a)",
+            "Regeln auf den Shop bezogen (b)",
+            "Gesetz und Gutscheinregel getrennt (c)"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.4 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Kap. 2.4 (S. 60, 63) regelt, wann ein Kauf bindet; die Quelle zeigt, was Geschäfte darüber hinaus tun. Was folgt für Ihren Kauf? Entscheiden Sie: zum Kauf stehen oder Ausweg beim Shop suchen?",
+          "text": "Was folgt für Ihren Kauf aus Kap. 2.4 (S. 60, 63) und der Quelle? Wählen Sie: zum Kauf stehen oder beim Shop einen Ausweg suchen. Begründen Sie.",
           "liefert": "Rechtsfolge und begründeter Weg",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Legen Sie LF1 neben das Raster: Wo sagt die Quelle mehr als das Lehrmittel?",
-              "Das Sprichwort «gekauft ist gekauft»: Gilt es für Sie auch, wenn Sie der Kauf reut?"
+              "Was ergänzt die Quelle zu LF1?",
+              "Gilt für Sie «gekauft ist gekauft»?"
             ],
             "satzanfaenge": [
-              "«Laut Lehrmittel (S. …) gilt für meinen Kauf: …»",
-              "«Die Quelle (Abs. …) zeigt dazu, dass …»",
-              "«Ich wähle …, weil mir wichtig ist, dass …»"
+              "«Laut Lehrmittel (S. …) …; laut Quelle (Abs. …) …»",
+              "«Ich wähle …, weil …»"
             ],
-            "produkt": "Die Rechtsfolge kommt in die Spalte «Rechtsfolge», Ihr Weg in den Entscheid unter der Tabelle."
+            "produkt": "Rechtsfolge in die Tabelle, Entscheid darunter."
           },
           "loesung": {
             "kern": "Erwartung: Lehrmittel ↔ Quelle, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
-                "Pol Lehrmittel mit Seite: Der Klick bindet, in der Regel kein Rücktritt (Kap. 2.4, S. 63); Widerruf nur in bestimmten Fällen (S. 60).",
-                "Pol Quelle mit Absatz: Geschäfte dürfen freiwillig mehr gewähren (Abs. 3), darum zählen die Geschäftsbedingungen (Abs. 9). Mit Ersatzquelle: Abs. 6.",
-                "Gesetz und Vertrag getrennt; Rückgabe gegen Gutschein als Regel des Shops erkannt (Angabe des Falls).",
-                "Der Entscheid ist einer der zwei Wege, nennt die Haltung zu «gekauft ist gekauft» und was offen bleibt (etwa: Hat der Shop schon angenommen? S. 63)."
+                "Bestellung bindet (Kap. 2.4, S. 63). Widerruf nur in bestimmten Fällen (S. 60).",
+                "Freiwillige Leistungen (Abs. 3) nach Geschäftsbedingungen (Abs. 9; Ersatzquelle, Abs. 6).",
+                "Gesetz und Gutscheinregel getrennt. Weg, Haltung und offene Annahmefrage benannt (S. 63)."
               ],
-              "beispiel_pol_1": "Laut Lehrmittel bindet mich der Klick, zurücktreten kann ich in der Regel nicht (Kap. 2.4, S. 63); ein Widerruf gilt nur bei Geschäften wie an der Haustür (S. 60). Die Quelle bestätigt: Online gilt dasselbe wie im Laden (Abs. 9). Mein Shop gewährt freiwillig eine Rückgabe (Abs. 3), aber nur gegen Gutschein. Ich stehe zum Kauf: Mein Wort gilt für mich auch, wenn es mich reut. Offen bleibt, ob der Shop schon angenommen hat.",
-              "beispiel_pol_2": "Das Gesetz gibt mir keinen Ausweg: Der Klick bindet mich (Kap. 2.4, S. 63), ein Widerruf gilt für meinen Kauf nicht (S. 60; Quelle, Abs. 4–7). Geschäfte gewähren aber freiwillig mehr (Abs. 3); es kommt auf die Geschäftsbedingungen an (Abs. 9). Ich bitte den Shop heute schriftlich um Stornierung; sonst gebe ich das Paket ungeöffnet zurück und nehme den Gutschein. Ob er mit der Bestätigung schon angenommen hat, lässt S. 63 offen; darum schreibe ich früh. Annahme: Der Shop kommt mir entgegen.",
-              "nicht_tragfaehig": "«14 Tage Rückgabe immer» ohne Fundstelle; die freiwillige Regel des Shops als gesetzliches Recht ausgegeben."
+              "beispiel_pol_1": "Der Klick bindet mein Angebot (S. 63). Online gilt wie im Laden kein gesetzlicher Widerruf (S. 60; Abs. 9). Der Shop nimmt nur gegen Gutschein zurück (Abs. 3; Fall). Ich stehe trotz Reue zum Kauf. Ob der Shop schon angenommen hat, bleibt offen.",
+              "beispiel_pol_2": "Der Klick bindet (S. 63), ein Widerruf greift hier nicht (S. 60; Abs. 4–7). Freiwillige Rückgabe regeln die Geschäftsbedingungen (Abs. 3, 9). Weil die Annahme offen ist, bitte ich heute schriftlich um Stornierung. Sonst sende ich das Paket ungeöffnet gegen Gutschein zurück. Die Stornierung hängt vom Shop ab.",
+              "nicht_tragfaehig": "«Immer 14 Tage Rückgabe» ohne Beleg. Die Shopregel gilt hier als Gesetz."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Rechtsfolge mit Fundstelle genannt",
+            "Weg gewählt und begründet"
+          ]
         }
       ],
       "quellen": [
@@ -914,28 +922,19 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Quelle (QR-Seite); Zwischentitel und Listenpunkte zählen als Absatz. Vier Aussagen zu Ihrem Kauf, je mit dem Begriff (LF1, Glossar), zu dem sie gehört. Je Zeile: Absatz, Kernaussage, Beleg / Zahl.",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie auf der QR-Seite den Artikel (Abs. 1–16). Bearbeiten Sie a) und b)."
         },
         {
           "ref": "q-331a-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Wann gibt das Gesetz ein Widerrufsrecht – und warum fällt mein Kauf nicht darunter?",
-          "erwartung": "Das Angebot muss am Arbeitsplatz, in Wohnräumen, im öffentlichen Verkehr, auf Strassen und Plätzen, an einer Werbeveranstaltung mit Ausflugsfahrt oder Ähnlichem, am Telefon oder über vergleichbare gleichzeitige mündliche Telekommunikation gemacht sein (Art. 40b Bst. a–d); ein Onlineshop fehlt. Dazu: persönlicher Gebrauch, gewerblicher Anbieter, über 100 Franken (Art. 40a Abs. 1). Frist 14 Tage (Art. 40e Abs. 2); gewahrt, wenn der Widerruf am letzten Tag mitgeteilt oder der Post übergeben wird (Abs. 4). Form: nach Art. 40e Abs. 1 keine; Kap. 2.4, S. 60 verlangt noch das Einschreiben, es dient nur dem Beweis. Stand: 2026-10-01."
+          "erwartung": "Art. 40b: Arbeitsplatz, Wohnräume, öffentlicher Verkehr, Strassen und Plätze, Werbeanlass mit Ausflug oder Telefon und ähnliche gleichzeitige mündliche Kanäle. Online fehlt. Art. 40a: privat, gewerblicher Anbieter, über CHF 100. Art. 40e: innert 14 Tagen mitteilen oder der Post übergeben; formfrei, Einschreiben als Beleg (Kap. 2.4, S. 60). Stand 01.10.2026."
         },
         {
           "ref": "q-331a-vertiefung-2",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Warum gilt der Kauf, obwohl die Käuferin noch nicht 18 ist – und was bleibt ihr?",
-          "erwartung": "Gezählt wie im Archivtext, Zwischentitel mit (Abs. 1, 4, 8). Vor 18 keine Verpflichtung ohne Einwilligung der Eltern (Abs. 2–3); Ausnahme: selbst verdientes Geld und Taschengeld (Abs. 5). Der Vertrag gilt, weil der Betrag im Rahmen des Lohns liegt; ohne Abmachung kein Rücktritt (Abs. 9). Ihr bleibt: zahlen und weiterverkaufen (Abs. 10). Stand: 2022-09-29; deckt sich mit Kap. 2.4, S. 55, 63, und Kap. 1.3, S. 25–27."
+          "erwartung": "Zwischentitel mitzählen. Vor 18 braucht es die Zustimmung der Eltern (Abs. 2–3), ausser etwa bei eigenem Lohn oder Taschengeld (Abs. 5). Der Preis liegt im Rahmen des Lohns. Kein Rücktritt ohne Abmachung (Abs. 9). Zahlen und weiterverkaufen (Abs. 10; 29.09.2022; Kap. 2.4, S. 55, 63; Kap. 1.3, S. 25–27)."
         }
       ],
       "kasten_s4": {
@@ -943,13 +942,70 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für Regeln im Artikel",
         "beispiel": [
-          "Erfunden: Abs. 4 · Badi länger offen · «bis 21 Uhr» · → ein Begriff aus LF1"
+          "Frage: Wann ist die Halle offen? Notiz: werktags (Absatz 2)."
         ]
       },
-      "scaffold_90": "Auf S. 6 steht ein ausgefüllter Prüfbericht zu einem anderen Fall; die erste Rasterzeile zur Quelle erarbeiten Sie gemeinsam."
+      "scaffold_90": "S. 8 zeigt einen Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
+      "woerter_quelle": [
+        {
+          "wort": "Umtausch",
+          "erklaerung": "Ware gegen andere Ware wechseln"
+        },
+        {
+          "wort": "freiwillig",
+          "erklaerung": "aus eigenem Entschluss"
+        },
+        {
+          "wort": "Ombudsstelle",
+          "erklaerung": "Stelle, die bei Streit vermittelt"
+        }
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für Regeln im Artikel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Rechtsfolge und Entscheid",
+          "kurz_beispiel": "Ich gehe zu Fuss: fünf Minuten laut Karte."
+        }
+      },
+      "bruecke": [
+        "«Die Quelle sagt …»",
+        "«Für meinen Kauf folgt …»"
+      ]
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "bereuen",
+      "erklaerung": "etwas im Nachhinein bedauern"
+    },
+    {
+      "wort": "Gutschein",
+      "erklaerung": "Guthaben für einen Einkauf"
+    },
+    {
+      "wort": "Kleingedrucktes",
+      "erklaerung": "Bedingungen zu einem Kauf"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Vertrag und Alter"
+    },
+    "lf2": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die Angaben zum Kauf"
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für das Urteil im Prüfbericht"
     }
   }
 }
