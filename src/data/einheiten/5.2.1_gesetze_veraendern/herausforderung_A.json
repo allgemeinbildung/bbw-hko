@@ -116,53 +116,53 @@
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 3.1 | S. 91 · Kap. 1.3 | S. 22-24",
-      "text": "Erklären Sie mit Kap. 3.1 (S. 91) die drei Staatsgewalten in Bund, Kanton und Gemeinde und wozu sie getrennt sind. Halten Sie mit Kap. 1.3 (S. 22, 24) fest, was eine Verordnung braucht und was Rechtsgleichheit heisst.",
+      "text": "Erklären Sie die drei Staatsgewalten (Bund, Kanton, Gemeinde) und wozu sie getrennt sind (Kap. 3.1, S. 91). Notieren Sie, was eine Verordnung braucht und was Rechtsgleichheit heisst (Kap. 1.3, S. 22, 24).",
       "liefert": "Begriffe für alle drei Teile",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "S. 91: je Gewalt Aufgabe und Behörde. Dieses Heft nennt die Diktatur dort «Unrechtsstaat».",
-          "S. 22: die Stufen des Rechts von oben nach unten. S. 24: der erste Rechtsgrundsatz."
+          "S. 91: je Gewalt Aufgabe und Behörde. Diktatur = «Unrechtsstaat» im Heft.",
+          "S. 22: Stufen des Rechts. S. 24: erster Rechtsgrundsatz."
         ],
         "satzanfaenge": [
           "«Die Legislative …, die Exekutive …, die Judikative …»",
-          "«Getrennt sind die drei Gewalten, damit …»",
+          "«Getrennt sind sie, damit …»",
           "«Eine Verordnung braucht …; Rechtsgleichheit heisst …»"
         ],
-        "produkt": "Die Begriffe brauchen Sie in allen drei Teilen des Dokuments und beim Vernetzen der Begriffe (S. 11)."
+        "produkt": "Die Begriffe brauchen Sie im Dokument und im Netz (S. 11)."
       },
       "loesung": {
         "kern": "Drei Gewalten, ihr Zweck, zwei Regeln für das Recht",
         "zeilen": [
           {
             "label": "Legislative",
-            "text": "Gesetzgebende Gewalt: erlässt Gesetze und kontrolliert die Ausführung. Kanton: Kantonsrat; Gemeinde: Gemeindeversammlung oder Gemeindeparlament (S. 91: «Einwohnerrat»).",
+            "text": "Gesetzgebend: erlässt Gesetze, kontrolliert Ausführung. Bund: Parlament (National-/Ständerat); Kanton: Kantonsrat; Gemeinde: Versammlung/Einwohnerrat (ZH: Gemeindeparlament).",
             "quelle": "Kap. 3.1, S. 91"
           },
           {
             "label": "Exekutive",
-            "text": "Ausführende Gewalt: führt Gesetze aus, regiert und verwaltet. Kanton: Regierungsrat; Gemeinde: Gemeinderat oder Stadtrat.",
+            "text": "Ausführend: führt Gesetze aus, regiert, verwaltet. Bund: Bundesrat; Kanton: Regierungsrat; Gemeinde: Gemeinderat/Stadtrat.",
             "quelle": "Kap. 3.1, S. 91"
           },
           {
             "label": "Judikative",
-            "text": "Richterliche Gewalt: Gerichte urteilen. Gemeinde: Bezirks-, Amts- oder Kreisgericht, Friedensrichter. Verwaltungsgericht (S. 167): siehe LF2.",
+            "text": "Richterlich: Gerichte urteilen. Bund: Bundesgericht; Kanton: Ober-/Kantonsgericht; Gemeinde: Bezirks-/Amts-/Kreisgericht, Friedensrichter. Verwaltungsgericht (S. 167): LF2.",
             "quelle": "Kap. 3.1, S. 91 · 6.3, S. 167"
           },
           {
             "label": "Wozu getrennt",
-            "text": "Damit sich Macht nicht ballt und nicht missbraucht wird: Die drei kontrollieren einander und sind voneinander unabhängig. In der Diktatur fehlt die Trennung.",
+            "text": "Gegen Machtballung und Missbrauch: Die drei kontrollieren einander und sind unabhängig. In der Diktatur fehlt die Trennung.",
             "quelle": "Kap. 3.1, S. 91"
           },
           {
             "label": "Verordnung",
-            "text": "Stufen: Verfassung, Gesetz, Verordnung, Reglement. Nichts darf der Verfassung widersprechen; eine Verordnung braucht ein Gesetz (Ausnahme Notverordnung: nicht im Lehrmittel).",
+            "text": "Stufen: Verfassung, Gesetz, Verordnung, Reglement. Nichts widerspricht der Verfassung; Verordnung braucht ein Gesetz (Ausnahme Notverordnung: nicht im Lehrmittel).",
             "quelle": "Kap. 1.3, S. 22"
           },
           {
             "label": "Rechtsgleichheit",
-            "text": "Alle sind vor dem Gesetz gleich; niemand darf diskriminiert werden, auch nicht wegen des Alters. Zum Jugendschutz sagt die Seite nichts.",
+            "text": "Alle sind vor dem Gesetz gleich; keine Diskriminierung, auch nicht wegen des Alters. Zum Jugendschutz sagt die Seite nichts.",
             "quelle": "Kap. 1.3, S. 24"
           }
         ]
@@ -172,7 +172,7 @@
         "aussagen": [
           {
             "wer": "Elif",
-            "text": "Gewalten gibt es auch im Kanton und in der Gemeinde.",
+            "text": "Die drei Gewalten gibt es in Bund, Kanton und Gemeinde.",
             "loesung": {
               "stimmt": true,
               "warum": "Die Tabelle auf S. 91 nennt Bund, Kanton und Gemeinde mit je drei Gewalten."
@@ -180,10 +180,10 @@
           },
           {
             "wer": "Mira",
-            "text": "Die Regierung macht die Gesetze, das Parlament führt sie aus.",
+            "text": "Ein neues Gesetz darf der Verfassung widersprechen.",
             "loesung": {
               "stimmt": false,
-              "warum": "Umgekehrt: Das Parlament erlässt Gesetze, die Regierung führt sie aus (Kap. 3.1, S. 91)."
+              "warum": "Keine andere Rechtsnorm darf der Verfassung widersprechen (Kap. 1.3, S. 22)."
             }
           }
         ]
@@ -193,21 +193,21 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 3.1 | S. 91 · Kap. 1.3 | S. 22-24 · eigener Fall",
-      "text": "Ordnen Sie Ihren Fall zu: Welche Staatsgewalt auf welcher Ebene hat die Regel beschlossen (Kap. 3.1, S. 91)? Notieren Sie zu den drei Prüfpunkten (siehe unten), was Sie wissen und was offen bleibt.",
+      "text": "Ordnen Sie Ihren Fall zu: Welche Gewalt auf welcher Ebene beschloss die Regel (Kap. 3.1, S. 91)? Notieren Sie zu den drei Prüfpunkten (rechts), was Sie wissen und was offen bleibt.",
       "liefert": "Zuordnung des Falls an drei Prüfpunkten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Prüfpunkte: 1 Wer, gestützt worauf? 2 Für alle gleich? 3 Wer überprüft oder ändert?",
-          "Wer beschloss, gestützt worauf? Zu 3: Kap. 6.3 (S. 167), Privatperson gegen Staat."
+          "1 Wer, gestützt worauf? 2 Für alle gleich? 3 Wer prüft oder ändert?",
+          "Zu 3: Kap. 6.3 (S. 167), Privatperson gegen Staat."
         ],
         "satzanfaenge": [
           "«Beschlossen hat …; das ist die … der Gemeinde.»",
-          "«Die Regel gilt (nicht) für alle gleich, denn …»",
+          "«Gilt (nicht) für alle gleich, denn …»",
           "«Offen bleibt, worauf … und wer …»"
         ],
-        "produkt": "Ihre Notizen kommen in den Plan auf der Arbeitsfläche (S. 9) und in Teil 1 «Unser Check» (Schritt 02)."
+        "produkt": "Die Notizen kommen in den Plan (S. 9) und in Teil 1 (Schritt 02)."
       },
       "loesung": {
         "kern": "Exekutive der Gemeinde; Grundlage und Kontrolle offen",
@@ -269,32 +269,32 @@
   "handlungsprodukt": {
     "format": "Gemeinsam geführtes Online-Dokument zu zweit: Rechtsstaat-Check zu einem Fall aus dem Alltag, mit Gegenbild, Urteil, Kommentaren und Antworten",
     "titel": "Rechtsstaat-Check zu zweit: Plan und geteiltes Dokument",
-    "format_detail": "Sie schreiben zu zweit in einem geteilten Dokument, das Ihre Schule bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt und welche Belege es sind, steht auf S. 6 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen, beantwortet die zwei erhaltenen und passt ihren Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 9 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.",
-    "beschreibung": "Ich prüfe zu zweit in einem geteilten Dokument, ob in meinem Fall Macht geteilt und kontrolliert ist, stelle das Gegenbild daneben und kommentiere den anderen Teil.",
+    "format_detail": "Sie schreiben zu zweit in einem geteilten Dokument, das Ihre Schule bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt und welche Belege es sind, steht auf S. 6 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen (fremden Text nicht ändern), beantwortet die zwei erhaltenen und passt den eigenen Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 9 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.",
+    "beschreibung": "Ich prüfe zu zweit in einem geteilten Dokument, ob Macht geteilt und kontrolliert ist, stelle das Gegenbild daneben und kommentiere den anderen Teil.",
     "schritte": [
       {
         "label": "01 Gewalten klären",
-        "hint": "LF1 klärt die Begriffe. Zeichnen Sie auf S. 9 drei Felder: Aufteilung, Stichworte, Kommentare. Wer schreibt welchen Teil?",
+        "hint": "LF1 klärt die Begriffe. Auf S. 9 drei Felder zeichnen: Aufteilung, Stichworte, Kommentare. Wer schreibt welchen Teil?",
         "fundstelle": "S. 3"
       },
       {
         "label": "02 Fall zuordnen",
-        "hint": "«Stichworte»: je Prüfpunkt eine Notiz. Teil 1 «Unser Check»: Ihr Fall (LF2). Teil 2 «Gegenbild»: dieselben Prüfpunkte ohne geteilte Macht.",
+        "hint": "«Stichworte»: je Prüfpunkt eine Notiz. Teil 1: Ihr Fall (LF2). Teil 2: Gegenbild ohne geteilte Macht.",
         "fundstelle": "S. 4"
       },
       {
         "label": "03 Merkmale belegen",
-        "hint": "LF3 liefert die Belege. Schreiben Sie Ihren Teil (1 oder 2) ins Dokument; was in Teil 2 gehört, steht auf S. 6 bei c).",
+        "hint": "LF3 liefert die Belege. Schreiben Sie Ihren Teil (1 oder 2) ins Dokument; Details zu Teil 2 stehen auf S. 6 bei c).",
         "fundstelle": "S. 6"
       },
       {
         "label": "04 Urteil fällen",
-        "hint": "Teil 3 «Unser Urteil» gemeinsam, drei bis vier Sätze: Entscheid aus LF4 und die Kontrolle, die Sie verlangen. Uneins? Dann steht beides da.",
+        "hint": "Teil 3 «Unser Urteil» gemeinsam (3–4 Sätze): Entscheid aus LF4 und verlangte Kontrolle. Uneins? Beide Sichtweisen nennen.",
         "fundstelle": "S. 7"
       },
       {
         "label": "05 Kommentieren und anpassen",
-        "hint": "Entwerfen Sie auf dem Plan (S. 9) zwei Kommentare zum anderen Teil, dann ins Dokument. Antworten Sie und passen Sie Ihren Text an."
+        "hint": "Plan (S. 9): zwei Kommentare entwerfen, ins Dokument setzen (fremden Text nicht ändern). Antworten Sie und passen Sie Ihren Teil an."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -346,7 +346,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: unter 18 ab 22 Uhr nicht mehr auf dem Bahnhofplatz",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. «Unser Check» zeigt alle drei Teile, das Beispiel auf S. 8 nur Teil 1; Teil 3 steht knapp da, ausformuliert im ersten Beispiel von LF4 (das zweite gilt ebenso). Weder Lehrmittel noch Heft sagen, ob ein solches Aufenthaltsverbot rechtens wäre: «offen» ist bei Prüfpunkt 1 (Grundlage) und 2 (ob zulässig) richtig. Annahmen: keine Grundlage genannt; die Gemeinde hat eine Gemeindeversammlung (sonst: Gemeindeparlament). Prüfpunkt 3 ist Fallüberlegung (siehe LF2), keine Aussage über den Rechtsweg. Teil 2: Die Gegenbilder deuten Kap. 3.1, S. 91 (Diktatur: Gewalten nicht getrennt) für die drei Prüfpunkte, ohne Medien dazu die Diktatur-Spalte von S. 162; unabhängige Gerichte nennt keine der zwei Seiten (S. 162: wer herrscht, verurteilt selbst), ungleiche Regeln auch nicht. Mit Medien stehen in Teil 2 zusätzlich zwei Belege aus LF3 als Vergleich: «00:01 · sechs Wochen allein, per Notrecht – die Regierung entscheidet allein (Exekutive)», «00:18 · Parlament kann korrigieren, teils abhängig – die Kontrolle hat Grenzen (Legislative)». Plan (S. 9): drei Felder – Aufteilung, Stichworte je Prüfpunkt wie in Teil 1, zwei Kommentare im Entwurf wie die ersten zwei unten. Plus (S. 10): erwartet «Parlament, also Legislative» – das Referendum zielt auf Beschlüsse des Parlaments (Kap. 6.4, S. 168; «Legislative» ist Ableitung). Falle: Das Gesetz auf der Liste (S. 169) handelt von Verordnungen der Regierung und verleitet zu «Exekutive».",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. «Unser Check» zeigt alle drei Teile, das Beispiel auf S. 8 nur Teil 1; Teil 3 steht knapp da, ausformuliert im ersten Beispiel von LF4 (das zweite gilt ebenso). Weder Lehrmittel noch Heft sagen, ob ein solches Aufenthaltsverbot rechtens wäre: «offen» ist bei Prüfpunkt 1 (Grundlage) und 2 (ob zulässig) richtig. Annahmen: keine Grundlage genannt; die Gemeinde hat eine Gemeindeversammlung (sonst: Gemeindeparlament). Prüfpunkt 3 ist Fallüberlegung (siehe LF2), keine Aussage über den Rechtsweg. Teil 2: Die Gegenbilder deuten Kap. 3.1, S. 91 (Diktatur: Gewalten nicht getrennt) für die drei Prüfpunkte, ohne Medien dazu die Diktatur-Spalte von S. 162; unabhängige Gerichte nennt keine der zwei Seiten (S. 162: wer herrscht, verurteilt selbst), ungleiche Regeln auch nicht. Mit Medien stehen in Teil 2 zusätzlich zwei Belege aus LF3 als Vergleich: «00:01–00:07 · sechs Wochen ‹mehr oder minder allein›, per Notrecht – die Regierung handelt (Exekutive)», «00:18–00:24 · Parlament kann korrigieren, teils abhängig – die Kontrolle hat Grenzen (Legislative)». Plan (S. 9): drei Felder – Aufteilung, Stichworte je Prüfpunkt wie in Teil 1, zwei Kommentare im Entwurf wie die ersten zwei unten. Plus (S. 10): erwartet «Parlament, also Legislative» – das Referendum zielt auf Beschlüsse des Parlaments (Kap. 6.4, S. 168; «Legislative» ist Ableitung). Falle: Das Gesetz auf der Liste (S. 169) handelt von Verordnungen der Regierung und verleitet zu «Exekutive».",
       "legende": [],
       "bloecke": [
         {
@@ -439,7 +439,7 @@
         "Geteilte Macht, gleiche Regeln und Kontrolle kommen nicht vor.",
         "Ein Prüfpunkt ist genannt, aber nicht auf die Situation bezogen.",
         "Geteilte Macht, gleiche Regeln für alle und Kontrolle sind auf die Situation angewendet.",
-        "Die Prüfpunkte sind gegeneinander abgewogen und auf eine neue Situation übertragen."
+        "Alle drei Prüfpunkte sind gegeneinander abgewogen; die verlangte Kontrolle ist begründet."
       ],
       "indikator_produkt": "Fall und Gegenbild stehen an denselben drei Prüfpunkten; das Urteil wägt ab."
     }
@@ -668,7 +668,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 6.2 | S. 162",
-          "text": "Schreiben Sie für Teil 2 «Gegenbild» zwei bis drei Sätze: Wie liefe Ihr Fall ohne getrennte Gewalten? Stützen Sie sich auf zwei Merkmale aus a) und nennen Sie die Seite.",
+          "text": "Schreiben Sie für Teil 2 zwei bis drei Sätze: Wie liefe Ihr Fall ohne getrennte Gewalten? Stützen Sie sich auf zwei Merkmale aus a) mit Fachbegriff und Seite.",
           "liefert": "Zwei Belege für das Gegenbild",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -677,9 +677,9 @@
               "Wählen Sie zwei Merkmale, bei denen Ihr Fall am deutlichsten anders wäre."
             ],
             "satzanfaenge": [
-              "«Ohne getrennte Gewalten gäbe es in meinem Fall …»"
+              "«Ohne getrennte Gewalten gäbe es im Fall …»"
             ],
-            "produkt": "Teil 2 «Gegenbild»: die drei Prüfpunkte für die Diktatur, dazu zwei Belege mit S. 162."
+            "produkt": "Teil 2 «Gegenbild»: drei Prüfpunkte für die Diktatur, zwei Belege (S. 162)."
           },
           "loesung": {
             "kern": "Vier Merkmale; ohne Trennung fehlt die Kontrolle",
@@ -688,28 +688,30 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Vier Merkmale, je Demokratie gegen Diktatur: Gewaltenteilung (drei Gewalten kontrollieren einander; sonst alle Gewalt bei einer Person oder wenigen) · Menschenrechte (garantiert; sonst missachtet) · Wahlen und Abstimmungen (frei; sonst Scheinwahlen) · Meinungs- und Pressefreiheit (freie Medien; sonst staatlich gelenkt).",
+                "text": "Vier Merkmale (Demokratie vs. Diktatur): Gewaltenteilung (Kontrolle vs. alle Macht bei einem/wenigen) · Menschenrechte (garantiert vs. missachtet) · Wahlen/Abstimmungen (frei vs. Scheinwahlen) · Meinungs-/Pressefreiheit (freie vs. gelenkte Medien).",
                 "quelle": "Kap. 6.2, S. 162"
               },
               {
                 "label": "b)",
-                "text": "Dieselbe Stelle macht die Regeln, kontrolliert sie und urteilt; niemand hält sie auf (S. 162). Offen: ob der Gemeinderat allein beschloss und worauf er sich stützt – die Seite sagt nichts zu Gemeinden (Fallüberlegung).",
+                "text": "Dieselbe Stelle macht Regeln, kontrolliert sie und urteilt selbst; niemand hält sie auf (S. 162). Offen: ob der Gemeinderat allein beschloss und worauf er sich stützt – S. 162 sagt nichts zu Gemeinden (Fallüberlegung).",
                 "quelle": "Kap. 6.2, S. 162"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Ohne getrennte Gewalten könnte der Gemeinderat die Regel setzen, selbst kontrollieren und Betroffene verurteilen (S. 162). Auch gäbe es keine freien Medien, die darüber berichten (S. 162). (Beispiel; Ableitung.)"
+                "text": "Ohne Gewaltenteilung (Fachbegriff aus LF1/S. 162) könnte der Gemeinderat die Regel setzen, kontrollieren und Betroffene selbst verurteilen (S. 162). Ohne Pressefreiheit (S. 162) fehlten freie Medien, die berichten. (Beispiel; Ableitung.)",
+                "quelle": "Kap. 6.2, S. 162 (Ableitung)"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) zwei Merkmale mit Seite nennt und sagt, was ohne Trennung wegfällt. Auch gültig: Zeile «Ausprägungen»; die Länderbeispiele sind nicht verlangt."
+                "text": "a) drei der vier Merkmale (S. 162), b) fehlende Kontrolle und Offenes nennt, c) zwei Merkmale mit Fachbegriff und S. 162 auf den Fall bezieht. Länderbeispiele nicht verlangt.",
+                "quelle": "Kap. 6.2, S. 162"
               }
             ]
           },
           "anlass": "«Ich will darum klären: Wer hat die Regel beschlossen und gestützt worauf, gilt sie für alle gleich, und wer kann sie überprüfen oder ändern?»",
           "fragen": [
             "Woran unterscheidet Kap. 6.2 (S. 162) Demokratie und Diktatur? Nennen Sie drei Merkmale und sagen Sie, was in der Diktatur jeweils anders ist.",
-            "Die Situation nennt nur den Gemeinderat. Was würde nach S. 162 in Ihrem Fall fehlen, wenn dieselbe Stelle Regeln macht, anwendet und kontrolliert? Was lässt die Seite offen?"
+            "Die Situation nennt nur den Gemeinderat. Was fehlte nach S. 162, wenn dieselbe Stelle Regeln macht, anwendet und kontrolliert? Was bleibt offen?"
           ],
           "fragen_hilfen": [
             {
@@ -717,7 +719,7 @@
                 "Lesen Sie die Tabelle zeilenweise: erst Demokratie, dann Diktatur."
               ],
               "satzanfaenge": [
-                "«Merkmal …: In der Demokratie …, in der Diktatur …»"
+                "«Merkmal …: Demokratie …, Diktatur …»"
               ]
             },
             {
@@ -725,7 +727,7 @@
                 "Prüfen Sie: Wer macht die Regel, wer wendet sie an, wer kontrolliert?"
               ],
               "satzanfaenge": [
-                "«Ohne getrennte Gewalten fehlt in meinem Fall …»"
+                "«Ohne getrennte Gewalten fehlt im Fall …»"
               ]
             }
           ],
@@ -749,10 +751,10 @@
                 },
                 {
                   "wer": "Yusuf",
-                  "text": "In einer Diktatur gibt es gar keine Wahlen.",
+                  "text": "Diktatur gibt es laut Tabelle nur als Militärdiktatur.",
                   "loesung": {
                     "stimmt": false,
-                    "warum": "Es gibt Scheinwahlen: Die Herrschenden halten sich damit an der Macht (S. 162)."
+                    "warum": "Die Zeile «Ausprägungen» nennt drei Formen: Militärdiktatur, Parteidiktatur und Theokratie (S. 162)."
                   }
                 }
               ]
@@ -762,7 +764,7 @@
               "aussagen": [
                 {
                   "wer": "Lena",
-                  "text": "Was auf der Seite nicht steht, ist für meinen Fall offen.",
+                  "text": "Was nicht auf S. 162 steht, bleibt im Fall offen.",
                   "loesung": {
                     "stimmt": true,
                     "warum": "S. 162 sagt nichts zu Gemeinden; was Sie über den Gemeinderat ableiten, ist Fallüberlegung."
@@ -770,7 +772,7 @@
                 },
                 {
                   "wer": "Ravi",
-                  "text": "Fehlt die Kontrolle, ist die Regel automatisch ungültig.",
+                  "text": "Ohne Kontrolle ist die Regel automatisch ungültig.",
                   "loesung": {
                     "stimmt": false,
                     "warum": "Das wäre ein Rechtsurteil; dazu sagt S. 162 nichts. Sie leiten nur ab, was ohne Kontrolle fehlen würde."
@@ -780,8 +782,7 @@
             }
           ],
           "fertig_wenn": [
-            "zwei Merkmale aus a) gewählt",
-            "je mit Seite (S. 162)",
+            "zwei Merkmale mit Fachbegriff (S. 162)",
             "Fall ohne geteilte Macht beschrieben"
           ],
           "fragen_fundzeilen": [
@@ -801,21 +802,21 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 1.3 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Kap. 1.3 (S. 22–24) und Kap. 3.1 (S. 91) sagen, woran Staatsmacht gebunden ist; im Fall greift eine Behörde rasch durch. Entscheiden Sie: Ist das Durchgreifen vertretbar oder nicht – und welche Kontrolle verlangen Sie?",
+          "text": "Kap. 1.3 (S. 22–24) und Kap. 3.1 (S. 91) binden Staatsmacht; im Fall greift eine Behörde rasch durch. Entscheiden Sie: Ist das Durchgreifen vertretbar – und welche Kontrolle verlangen Sie?",
           "liefert": "Begründetes Urteil mit verlangter Kontrolle",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "3B-Schema (Karte unten). Für «vertretbar»: Kap. 3.1 (S. 91), Kap. 1.3 (S. 23)."
+              "Erst die Denkhilfe ausfüllen, dann schreiben.",
+              "3B-Schema (unten). Für «vertretbar»: S. 91, S. 23."
             ],
             "satzanfaenge": [
-              "«Für das rasche Durchgreifen spricht, dass … (S. …)»",
-              "«Nach S. … gilt aber …; im Fall ist …»",
-              "«Ich halte es für (nicht) vertretbar, denn … Ich verlange …»"
+              "«Dafür spricht … (S. …)»",
+              "«Nach S. … gilt aber …; im Fall …»",
+              "«Ich halte es für (nicht) vertretbar, denn …»"
             ],
-            "produkt": "Ihr Urteil kommt in Teil 3 «Unser Urteil» (Schritt 04); Ihre Antworten zu LF3 stützen es."
+            "produkt": "Kommt in Teil 3 «Unser Urteil» (Schritt 04); LF3 stützt es."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Regel ↔ Praxis im Fall, Urteil",
@@ -824,10 +825,10 @@
                 "nennt eine Regel mit Seite: gegenseitige Kontrolle (Kap. 3.1, S. 91), Verordnung nur mit Gesetz (Kap. 1.3, S. 22), Rechtsgleichheit (S. 24) – für «vertretbar»: Aufgabe der Exekutive (S. 91), Allgemeininteresse (S. 23)",
                 "stellt den Fall daneben: Die Situation nennt nur den Gemeinderat, die Regel trifft nur eine Altersgruppe; worauf sie sich stützt, ist offen",
                 "urteilt in Ich-Form (vertretbar oder nicht), sagt, was für die andere Seite spricht, und nennt die Kontrolle, die verlangt wird",
-                "kein Rechtsurteil («erlaubt», «verboten») – beide Urteile gelten. Zusatz, in LF4 nicht verlangt: Übertragung auf eine neue Lage (drei Punkte beim Politischen Prinzip); sie entsteht im Begriffsnetz bei «gilt auch bei …»"
+                "kein Rechtsurteil («erlaubt», «verboten») – beide Urteile gelten. Der Transfer auf neue Lagen entsteht erst im Netz beim Knoten «gilt auch bei …» (S. 11)"
               ],
-              "beispiel_pol_1": "Ich halte das Durchgreifen für vertretbar. Für Ruhe am Bahnhofplatz zu sorgen, lese ich als Aufgabe der Exekutive: Sie führt aus und verwaltet (Kap. 3.1, S. 91), und im öffentlichen Recht geht das Allgemeininteresse vor (Kap. 1.3, S. 23) – das ist meine Deutung, kein Rechtsurteil. Dagegen spricht: Die Regel trifft nur unter 18-Jährige (Rechtsgleichheit, S. 24), und worauf sie sich stützt, weiss ich nicht (S. 22). Darum verlange ich diese Kontrolle: Der Gemeinderat nennt die Grundlage, und die Legislative der Gemeinde überprüft die Regel. Das gilt auch anderswo: Wer rasch eine Hausordnung für andere setzt, muss sie danach prüfen lassen. Annahme: Die Schäden hören sonst nicht auf.",
-              "beispiel_pol_2": "Ich halte das Durchgreifen so nicht für vertretbar. Die Situation nennt nur den Gemeinderat; dass eine andere Gewalt mitentschieden oder geprüft hat, sehe ich nicht. Die Regel trifft nur eine Altersgruppe – auch mich, obwohl ich nur auf den Zug wartete (Rechtsgleichheit, Kap. 1.3, S. 24). Die Gewalten sollen einander kontrollieren, damit Macht nicht missbraucht wird (Kap. 3.1, S. 91). Für die andere Seite spricht: Die Schäden sind echt, und der längere Weg hilft den Anwohnern heute nicht. Ich verlange darum diese Kontrolle: Zuerst entscheidet die Legislative der Gemeinde mit, und der Gemeinderat nennt die Grundlage. Dasselbe würde ich in einem Jugendtreff fragen, wenn die Leitung über Nacht Regeln nur für die Jüngsten setzt.",
+              "beispiel_pol_1": "Ich halte das Durchgreifen für vertretbar. Für Ruhe am Bahnhofplatz zu sorgen, lese ich als Aufgabe der Exekutive: Sie führt aus und verwaltet (Kap. 3.1, S. 91), und im öffentlichen Recht geht das Allgemeininteresse vor (Kap. 1.3, S. 23) – das ist meine Deutung, kein Rechtsurteil. Dagegen spricht: Die Regel trifft nur unter 18-Jährige (Rechtsgleichheit, S. 24), und worauf sie sich stützt, weiss ich nicht (S. 22). Darum verlange ich diese Kontrolle: Der Gemeinderat nennt die Grundlage, und die Legislative der Gemeinde überprüft die Regel. Annahme: Die Schäden hören sonst nicht auf.",
+              "beispiel_pol_2": "Ich halte das Durchgreifen so nicht für vertretbar. Die Situation nennt nur den Gemeinderat; dass eine andere Gewalt mitentschieden oder geprüft hat, sehe ich nicht. Die Regel trifft nur eine Altersgruppe – auch mich, obwohl ich nur auf den Zug wartete (Rechtsgleichheit, Kap. 1.3, S. 24). Die Gewalten sollen einander kontrollieren, damit Macht nicht missbraucht wird (Kap. 3.1, S. 91). Für die andere Seite spricht: Die Schäden sind echt, und der längere Weg hilft den Anwohnern heute nicht. Ich verlange darum diese Kontrolle: Zuerst entscheidet die Legislative der Gemeinde mit, und der Gemeinderat nennt die Grundlage.",
               "nicht_tragfaehig": "Ein Urteil «erlaubt» oder «verboten» ohne Regel mit Seite; ein Urteil, das nur die eigene Betroffenheit nennt; eine Antwort, die der Gegenseite keinen Grund lässt oder keine Kontrolle nennt."
             }
           },
@@ -844,7 +845,7 @@
               },
               {
                 "wer": "Mia",
-                "text": "Wer «verboten» schreibt, hat das Urteil begründet.",
+                "text": "«Verboten» genügt als begründetes Urteil.",
                 "loesung": {
                   "stimmt": false,
                   "warum": "«Erlaubt» oder «verboten» ist ein Rechtsurteil; dazu sagen Lehrmittel und Heft nichts. Gefragt ist «vertretbar»."
@@ -854,8 +855,7 @@
           },
           "fertig_wenn": [
             "Urteil in Ich-Form",
-            "Gegenseite genannt",
-            "verlangte Kontrolle genannt"
+            "Gegenseite und Kontrolle genannt"
           ]
         }
       ],
@@ -865,9 +865,9 @@
         "spalten": [
           "Was das Recht verlangt",
           "Wie es im Fall läuft",
-          "Was ich daraus schliesse"
+          "Mein Schluss"
         ],
-        "hinweis": "Drei Blöcke: erstes Feld je mit Seite, auch was für «vertretbar» spricht. Drittes Feld: mein Schluss und die Kontrolle, die ich verlange.",
+        "hinweis": "Drei Blöcke: erst Regel mit Seite (auch für «vertretbar»), dann Fall, dann Schluss und Kontrolle.",
         "loesung_zeilen": [
           [
             "Gewalten kontrollieren einander (Kap. 3.1, S. 91)",
@@ -916,18 +916,18 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie für Teil 2 zwei bis drei Sätze: Was zeigt der Beitrag über die Kontrolle der Regierung, und was fehlt ohne geteilte Macht (Kap. 3.1, S. 91)? Nennen Sie eine Zeitmarke.",
+          "text": "Schreiben Sie für Teil 2 zwei bis drei Sätze: Was zeigt der Beitrag über Handeln und Kontrolle der Regierung (zwei Belege aus a) mit Zeitmarke und Fachbegriff), und was fehlt ohne geteilte Macht (Kap. 3.1, S. 91)?",
           "liefert": "Zwei Belege für das Gegenbild",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Nennen Sie die Kontrolle und ihre Grenze aus dem Beitrag, dann was ohne sie fehlte."
+              "Zwei Zeitmarken aus a) mit Fachbegriff wählen, dann Gegenbild (S. 91)."
             ],
             "satzanfaenge": [
               "«Der Beitrag zeigt (Zeitmarke …): …»"
             ],
-            "produkt": "Teil 2: Gegenbild Diktatur (Kap. 3.1, S. 91); dazu als Vergleich Ihre zwei Belege mit Zeitmarke (Schweiz)."
+            "produkt": "Teil 2: Gegenbild (S. 91) plus zwei Belege mit Zeitmarke."
           },
           "loesung": {
             "kern": "Exekutive handelt, Legislative kontrolliert begrenzt",
@@ -936,45 +936,48 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Exekutive handelt: Regierung regiert seit sechs Wochen allein, per Notrecht (00:01–00:07). Legislative kontrolliert: Parlament kann korrigieren, teils abhängig (00:18–00:24); kann selbst verordnen (01:56–02:07), stimmt faktisch zu (02:11–02:16).",
-                "quelle": "Quelle, Zeitmarken"
+                "text": "Exekutive: Bundesrat regiert «mehr oder minder allein» per Notrecht (00:01–00:07; 00:28). Legislative: Parlament korrigiert begrenzt (00:18–00:24), darf verordnen (01:56–02:07), nickt ab (02:11–02:16).",
+                "quelle": "Quelle, 00:01–02:16"
               },
               {
                 "label": "b)",
-                "text": "Fall: nur die Exekutive genannt; wer kontrolliert sie? 2020 anders: Krise im ganzen Land, Notrecht (00:01–00:07) – nicht gleichsetzen (Fallüberlegung).",
+                "text": "Fall: nur Exekutive genannt – wer kontrolliert? 2020: Krise im Land, Notrecht (00:01–00:07), nicht gleichsetzen (Fallüberlegung).",
                 "quelle": "Quelle, 00:01–00:24"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Der Beitrag zeigt: Die Exekutive handelt, das Parlament kontrolliert mit Grenzen (00:18). Ohne geteilte Macht fehlte auch diese Grenze (Kap. 3.1, S. 91). (Beispiel.)"
+                "text": "Exekutive regiert per Notrecht (00:01–00:07; Notrecht: Quelle, Exekutive: LF1); Legislative kontrolliert begrenzt (00:18–00:24). Ohne Gewaltenteilung fehlte das (S. 91). (Beispiel.)",
+                "quelle": "Quelle 00:01, 00:18; S. 91"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) die Kontrolle mit Zeitmarke nennt und das Fehlende für den Fall ableitet. Auch gültig: Motion als langsames Mittel (01:14)."
+                "text": "c) zwei Belege mit Zeitmarke und Fachbegriff (Exekutive, Legislative, Notrecht, Motion 01:14; auch 02:11–02:16) plus Gegenbild (S. 91).",
+                "quelle": "Quelle 00:01–02:16; S. 91"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Judikative: falsche Angabe in den Unterlagen (01:19–01:24); oberstes Gericht hebt die Abstimmung auf (00:06, 01:41–01:48); Weiteres entscheidet die Regierung (01:51).",
-                "quelle": "Ersatzquelle, Zeitmarken"
+                "text": "Ersatzfrage b) Begleiter §2 (2019): falsche Zahlen (01:19–01:24); Bundesgericht hebt Abstimmung auf (00:06–00:21, 01:41–01:48), rügt Regierung (03:17–03:42); Weiteres: Bundesrat (01:51).",
+                "quelle": "Ersatzquelle, 00:06–03:42"
               },
               {
                 "label": "Hinweis",
-                "text": "Stand April 2020. Nicht verwenden: 00:52–01:06."
+                "text": "Stand April 2020. Nicht verwenden: 00:52–01:06.",
+                "quelle": "Quelle, 00:52–01:06"
               }
             ]
           },
           "anlass": "«Ich will darum klären: Wer hat die Regel beschlossen und gestützt worauf, gilt sie für alle gleich, und wer kann sie überprüfen oder ändern?»",
           "fragen": [
-            "Welche Staatsgewalt handelt im Beitrag, welche kontrolliert sie – und wie weit reicht diese Kontrolle? Halten Sie drei Aussagen mit Zeitmarke fest.",
+            "Welche Staatsgewalt handelt, welche kontrolliert – und wie weit reicht die Kontrolle? Notieren Sie drei Aussagen mit Zeitmarke.",
             "Auch im Fall nennt die Situation nur den Gemeinderat. Welche Frage aus dem Beitrag stellen Sie dazu? Was war 2020 anders als bei Ihnen?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Beim ersten Ansehen: wer handelt, wer kontrolliert. Beim zweiten: die Zeitmarken."
+                "1. Ansehen: wer handelt/kontrolliert. 2. Ansehen: Zeitmarken."
               ],
               "satzanfaenge": [
-                "«Die … handelt (Zeitmarke …); kontrolliert wird sie von …»"
+                "«… handelt (…); kontrolliert von …»"
               ]
             },
             {
@@ -1001,19 +1004,19 @@
                 },
                 {
                   "wer": "Ali",
-                  "text": "Das Parlament kann den Bundesrat im Beitrag gar nicht korrigieren.",
+                  "text": "Weil es um den Bund geht, passt die Frage nicht zur Gemeinde.",
                   "loesung": {
                     "stimmt": false,
-                    "warum": "Doch: Es kann korrigieren, ist aber teils vom Entgegenkommen der Regierung abhängig (00:18–00:24)."
+                    "warum": "Die Kontrollfrage («wer handelt, wer kontrolliert?») gilt auf allen Ebenen (S. 91); nur die Antwort von 2020 darf man nicht gleichsetzen."
                   }
                 }
               ]
             }
           ],
           "fertig_wenn": [
-            "Kontrolle aus dem Beitrag mit Zeitmarke",
-            "fehlende Kontrolle ohne geteilte Macht",
-            "für den Fall abgeleitet"
+            "zwei Belege aus a) mit Zeitmarke",
+            "je ein Fachbegriff zugeordnet",
+            "Gegenbild (S. 91) abgeleitet"
           ],
           "fragen_fundzeilen": [
             {
@@ -1032,47 +1035,46 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.1 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Kap. 3.1 (S. 91) sagt, wie sich die Gewalten kontrollieren; die Quelle zeigt eine Regierung in der Krise. Ihr Fall: Ist das Durchgreifen vertretbar oder nicht – und welche Kontrolle verlangen Sie?",
+          "text": "Kap. 3.1 (S. 91) erklärt die Kontrolle der Gewalten; die Quelle zeigt eine Regierung in der Krise. Ihr Fall: Ist das Durchgreifen vertretbar – und welche Kontrolle verlangen Sie?",
           "liefert": "Begründetes Urteil mit verlangter Kontrolle",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Befund aus LF3: Wer handelte, wer kontrollierte, wie weit reichte das?",
-              "3B-Schema (Karte unten): Behauptung, Begründung mit Seite oder Zeitmarke, Beispiel."
+              "Antworten zu LF3: Wer handelte, wer kontrollierte, wie weit?",
+              "3B-Schema (unten): Behauptung, Grund (Seite/Zeitmarke), Beispiel."
             ],
             "satzanfaenge": [
-              "«Laut Kap. 3.1 (S. 91) sollen die Gewalten …»",
-              "«Die Quelle zeigt, dass … (Zeitmarke …)»",
-              "«Ich halte es für (nicht) vertretbar, denn … Ich verlange …»"
+              "«Laut S. 91 sollen die Gewalten …»",
+              "«Die Quelle zeigt … (Zeitmarke …)»",
+              "«Ich halte es für (nicht) vertretbar, denn …»"
             ],
-            "produkt": "Ihr Urteil kommt in Teil 3 «Unser Urteil» (Schritt 04); Ihre Antworten zu LF3 stützen es."
+            "produkt": "Kommt in Teil 3 «Unser Urteil» (Schritt 04); LF3 stützt es."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Urteil",
             "erwartungshorizont": {
               "gut_wenn": [
-                "nennt aus Kap. 3.1 (S. 91): Die Gewalten kontrollieren einander und sind voneinander unabhängig",
-                "nennt aus der Quelle mit Zeitmarke (Stand April 2020): Die Regierung regiert wochenlang allein (00:01); die Kontrolle des Parlaments hat Grenzen (00:18, 02:11) und setzt ab Mai wieder ein (02:43)",
-                "urteilt in Ich-Form über den eigenen Fall (Fallüberlegung: Die Situation nennt nur die Exekutive der Gemeinde), sagt, was für die andere Seite spricht, und nennt die verlangte Kontrolle; kein Rechtsurteil – beide Urteile gelten",
-                "mit Ersatzquelle: Die Quelle zeigt dann einen Fall, in dem die Kontrolle greift – das oberste Gericht rügt die Regierung (03:17–03:42)"
+                "Kap. 3.1 (S. 91): Gewalten kontrollieren einander und sind unabhängig",
+                "Quelle (April 2020): Bundesrat regiert «mehr oder minder allein» (00:01–00:07); Parlamentskontrolle begrenzt (00:18–00:24, 02:11–02:16), ab Mai wieder aktiv (02:43)",
+                "Urteil in Ich-Form (Fallüberlegung: nur Exekutive genannt), Gegenseite und verlangte Kontrolle; kein Rechtsurteil",
+                "Ersatzquelle (2019, Begleiter §2): Bundesgericht hebt Abstimmung auf und rügt Regierung (00:06–00:21, 03:17–03:42)"
               ],
-              "beispiel_pol_1": "Ich halte das Durchgreifen für vertretbar, wenn die Kontrolle rasch folgt. Laut Kap. 3.1 kontrollieren die Gewalten einander (S. 91). In der Quelle stellt die Regierung in der Krise zuerst die Weichen (02:26–02:41), ab Mai bestimmt das Parlament wieder mit (02:43; Stand April 2020). Ich lese das so: Rasch handeln geht, wenn die Kontrolle nachkommt – auch nach den Schäden bei uns. Für die andere Seite spricht: Die Regel trifft nur unter 18-Jährige. Ich verlange, dass der Gemeinderat die Grundlage nennt und die Legislative der Gemeinde die Regel bald überprüft. Dasselbe frage ich bei jeder Hausordnung: Wer prüft sie?",
-              "beispiel_pol_2": "Ich halte das Durchgreifen so nicht für vertretbar. Kap. 3.1 verlangt, dass die Gewalten einander kontrollieren und unabhängig sind (S. 91). In der Quelle hängt das Parlament teils vom Entgegenkommen der Regierung ab (00:18) und stimmt den wichtigen Entscheiden faktisch zu (02:11–02:16; Stand April 2020). Ich lese das so: Regiert eine Gewalt allein, wird die Kontrolle schwach – und bei uns gab es keine Krise im ganzen Land. Für die andere Seite spricht: Die Schäden sind echt. Ich verlange, dass zuerst die Legislative der Gemeinde mitentscheidet. Das würde ich auch in einem Jugendtreff fragen, wenn die Leitung über Nacht Regeln setzt.",
+              "beispiel_pol_1": "Ich halte das Durchgreifen für vertretbar, wenn die Kontrolle rasch folgt. Laut Kap. 3.1 kontrollieren die Gewalten einander (S. 91). In der Quelle stellt die Regierung in der Krise zuerst die Weichen (02:26–02:41), ab Mai bestimmt das Parlament wieder mit (02:43; April 2020). Rasch handeln geht, wenn Kontrolle nachkommt. Dagegen spricht: Die Regel trifft nur unter 18-Jährige. Ich verlange, dass der Gemeinderat die Grundlage nennt und die Legislative der Gemeinde die Regel bald überprüft.",
+              "beispiel_pol_2": "Ich halte das Durchgreifen so nicht für vertretbar. Kap. 3.1 verlangt gegenseitige Kontrolle unabhängiger Gewalten (S. 91). In der Quelle hängt das Parlament teils vom Entgegenkommen der Regierung ab (00:18–00:24) und nickt wichtige Entscheide faktisch ab (02:11–02:16; April 2020). Regiert eine Gewalt allein, wird die Kontrolle schwach – bei uns gab es keine Krise im Land. Dagegen spricht: Die Schäden sind echt. Ich verlange, dass zuerst die Legislative der Gemeinde mitentscheidet.",
               "nicht_tragfaehig": "Ein Urteil ohne Seite und ohne Zeitmarke; die Krise von 2020 mit dem eigenen Fall gleichsetzen; ein Urteil «erlaubt» oder «verboten»; eine Antwort ohne Grund für die Gegenseite oder ohne verlangte Kontrolle."
             }
           },
           "fertig_wenn": [
             "Urteil in Ich-Form",
-            "Gegenseite genannt",
-            "verlangte Kontrolle genannt"
+            "Gegenseite und Kontrolle genannt"
           ],
           "stimmen": {
             "form": "sprechblasen",
             "aussagen": [
               {
                 "wer": "Ben",
-                "text": "Die Quelle zeigt eine Krise im ganzen Land, nicht eine Gemeinde.",
+                "text": "Die Quelle zeigt eine Krise im Land, nicht eine Gemeinde.",
                 "loesung": {
                   "stimmt": true,
                   "warum": "Der Beitrag (Stand April 2020) handelt vom Notrecht der Regierung; Ihr Fall ist ein Entscheid der Gemeinde."
@@ -1080,7 +1082,7 @@
               },
               {
                 "wer": "Anna",
-                "text": "Weil es in der Krise rasch ging, ist es auch bei uns vertretbar.",
+                "text": "Weil es 2020 rasch ging, ist es auch bei uns vertretbar.",
                 "loesung": {
                   "stimmt": false,
                   "warum": "Gleichsetzen geht nicht: Ob das Durchgreifen in Ihrem Fall vertretbar ist, begründen Sie selbst mit Seite und Zeitmarke."
@@ -1098,7 +1100,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie die Quelle (QR-Seite) zweimal an: erst ganz, dann mit Stopp bei den Zeitmarken. Beantworten Sie a) und b) in Stichworten."
+          "auftrag": "Sehen Sie die Quelle (QR-Seite) zweimal an: erst ganz, dann mit Stopp bei Ihren Stellen für a) (mit Zeitmarke). Beantworten Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-521a-vertiefung-1",
@@ -1128,15 +1130,15 @@
       "woerter_quelle": [
         {
           "wort": "Notrecht",
-          "erklaerung": "Regeln für eine Krise, ohne den üblichen Weg der Gesetzgebung."
+          "erklaerung": "Befristete Krisenregeln (wie 2020), ohne normalen Gesetzesweg."
         },
         {
           "wort": "Goodwill",
-          "erklaerung": "Entgegenkommen; wer es hat, hilft freiwillig mit."
+          "erklaerung": "freiwilliges Entgegenkommen"
         },
         {
           "wort": "Konsens",
-          "erklaerung": "Einigung, bei der alle Beteiligten zustimmen."
+          "erklaerung": "Einigung aller"
         },
         {
           "wort": "abgenickt",
@@ -1163,15 +1165,15 @@
   "woerter_lf1": [
     {
       "wort": "durchgreifen",
-      "erklaerung": "Entschlossen handeln, ohne lange zu fragen."
+      "erklaerung": "rasch handeln, ohne lange zu fragen"
     },
     {
       "wort": "Behörde",
-      "erklaerung": "Stelle des Staates, die Regeln umsetzt."
+      "erklaerung": "Stelle des Staates (Rat, Amt, Gericht)"
     },
     {
       "wort": "gestützt",
-      "erklaerung": "Mit einer Grundlage begründet, die es erlaubt."
+      "erklaerung": "auf eine Grundlage begründet"
     }
   ],
   "karten": {
