@@ -85,7 +85,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Absicht eines Beitrags vs. Wirkung bei Betroffenen",
-    "hint": "Das Plakat will auf Ausgrenzung hinweisen. Kann derselbe Satz im Gang auch ausgrenzen?"
+    "hint": "Das Plakat will vielleicht auf Ausgrenzung hinweisen. Kann derselbe Satz im Gang auch ausgrenzen?"
   },
   "quellen_anker": [
     {
@@ -252,7 +252,7 @@
       },
       {
         "label": "03 Argumente belegen",
-        "hint": "LF3: Schreiben Sie je Argument einen Satz mit Behauptung und Grund und ein belegtes Beispiel.",
+        "hint": "LF3: Schreiben Sie zwei Argumente — je einen Satz mit Behauptung und Grund sowie ein belegtes Beispiel.",
         "fundstelle": "S. 6"
       },
       {
@@ -262,10 +262,10 @@
       },
       {
         "label": "05 Redebeitrag halten, prüfen",
-        "hint": "Sprechen Sie eine Minute mit dem Zettel (S. 9). Ihr Gegenüber fragt nach. Antworten Sie, tauschen Sie die Rollen und prüfen Sie sich."
+        "hint": "Stichwortzettel (S. 9) schreiben, eine Minute sprechen. Gegenüber fragt; antworten, Antwort notieren, tauschen. Dann mit Kriterien prüfen."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methodenkarte auf S. 9",
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Kommentar für die Schulzeitung (120–150 Wörter)",
       "Stichwortzettel mit Rückfrage und Antwort"
@@ -442,8 +442,8 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Absicht und Wirkung getrennt? Was frage ich bei einem anderen Plakat die Betroffenen?",
-      "Kann ich meinen Standpunkt mit Einwand vertreten?"
+      "Absicht und Wirkung getrennt? Wo hilft das Trennen allein nicht?",
+      "Steht mein Standpunkt mit Einwand – und was an meinem Kommentar überzeugt?"
     ],
     "mitnahme": [
       "Absicht und Wirkung",
@@ -510,8 +510,8 @@
         ]
       },
       "quercheck": [
-        "Ich trenne, was das Werk zeigen soll, von der möglichen Wirkung (LF2, Kap. 18.3, S. 418). Bei einem anderen Plakat frage ich Betroffene zum Beispiel: Wie kommt der Satz bei Ihnen an? So prüfe ich meine Vermutung.",
-        "Ja, wenn der Standpunkt in Ich-Form «hängen lassen» oder «abhängen» sagt und das zweite, stärkere Argument den Einwand der Gegenseite aufnimmt und beantwortet (LF4); im Lösungsbild die Absätze 2 und 4."
+        "Ich trenne, was das Werk zeigen soll, von der möglichen Wirkung (LF2, Kap. 18.3, S. 418). Allein reicht das Trennen nicht, wenn zwei Werte gegeneinander stehen (z. B. Kritik zeigen vs. Betroffene schützen): Dann muss ich selbst abwägen und entscheiden.",
+        "Ja, wenn der Standpunkt in Ich-Form steht und das zweite, stärkere Argument den Einwand beantwortet (LF4; Lösungsbild Abs. 2 und 4). Als überzeugende Stelle lässt sich z. B. das zweite Argument oder die Würdigung der Gegenseite begründen."
       ],
       "mitnahme": [
         "Erst beschreiben, was ein Beitrag zeigen will und wie er ankommt, dann urteilen",
@@ -603,7 +603,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 12.1 | S. 293-294",
-          "text": "Wählen Sie zwei Aussagen aus dem Lehrmittel, je mit Begriff aus LF1 oder Glossar. Erklären Sie, wie diese Aussagen Ihre Argumente zum Plakat stützen.",
+          "text": "Wählen Sie einen Beleg zum rechtlichen Wandel und einen zu Rollen oder Berufswahl, je mit Begriff (LF1/Glossar). Erklären Sie, wie beide Ihre zwei Argumente stützen.",
           "liefert": "zwei Belege für die Argumente",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -614,7 +614,7 @@
             "satzanfaenge": [
               "«Diese Stelle stützt mein Argument, weil …»"
             ],
-            "produkt": "Zwei Aussagen mit Seite werden Beispiele für Schritt 03."
+            "produkt": "Die zwei Belege mit Seite stützen Ihre zwei Argumente (Schritt 03)."
           },
           "loesung": {
             "kern": "Gleichstellung im Recht und im Berufsalltag",
@@ -631,11 +631,11 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Gleiche Rechte sind eine Norm (S. 294). Wenige Frauen in technischen Berufen zeigen, dass sich der Berufsalltag langsamer ändert (S. 294). Der Spruch an der Werkbank kann deshalb eine alte Rollenerwartung verstärken."
+                "text": "Wertewandel: Gleiche Rechte sind seit 1981 als Norm verankert (S. 294) – Deutung für Argument 1: Das Plakat zeigt den Fortschritt. Berufswahl: Frauen bleiben in technischen Berufen untervertreten (S. 294) – Deutung für Argument 2: Der Spruch kann alte Rollen verstärken."
               },
               {
                 "label": "Gut, wenn",
-                "text": "Zwei Beispiele mit Seite und begründetem Bezug zum Plakat (S. 293–294). Auch das partnerschaftliche Familienrecht (S. 293) ist ein Beleg für Wandel."
+                "text": "Je ein Beleg aus zwei Kategorien mit Seite und begründetem Bezug zu zwei Argumenten (S. 293–294). Auch das partnerschaftliche Familienrecht (S. 293) belegt Wandel."
               }
             ]
           },
@@ -687,7 +687,7 @@
             "seiten": "S. 293–294",
             "thema": "Gleichstellung und Geschlechterrollen"
           },
-          "auftrag": "Lesen Sie Kap. 12.1, S. 293–294, zur Gleichstellung. Beantworten Sie a) und b)."
+          "auftrag": "Lesen Sie in Kap. 12.1, S. 293–294, nur den Fliesstext zur Gleichstellung. Beantworten Sie a) und b)."
         },
         {
           "nr": 4,
@@ -790,7 +790,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Wählen Sie zwei Funde aus dem Artikel, je mit Begriff aus LF1 oder Glossar. Erklären Sie, wie diese Funde Ihre Argumente zum Plakat stützen.",
+          "text": "Wählen Sie zwei verschiedene Funde aus dem Artikel (z. B. Urteil und Gegenurteil oder Entscheid), je mit Begriff (LF1/Glossar). Erklären Sie, wie beide Ihre zwei Argumente stützen.",
           "liefert": "zwei Belege für die Argumente",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -801,7 +801,7 @@
             "satzanfaenge": [
               "«Das stützt mein Argument, weil …»"
             ],
-            "produkt": "Die zwei Funde werden Beispiele für Schritt 03."
+            "produkt": "Die zwei Funde mit Absatz stützen Ihre zwei Argumente (Schritt 03)."
           },
           "loesung": {
             "kern": "Urteile, Absicht und Entscheid unterscheiden",
@@ -810,20 +810,20 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Hochschulangehörige: abwertende Wirkung wegen der Rolle der Frauen im Gedicht (Abs. 3). Dichter: Entfernung schränkt die Kunstfreiheit ein (8). Senat: 8 von 12 für die Entfernung (4). Hochschule: Ehrung des Dichters (5)."
+                "text": "Hochschulangehörige: abwertende Wirkung wegen Frauenbild (Abs. 3). Dichter: Entfernung engt Kunstfreiheit ein (8). Senat: 8 von 12 für Entfernung (4). Hochschule: Ehrung des Dichters (5)."
               },
               {
                 "label": "b)",
-                "text": "Auch das Plakat kann anders wirken als beabsichtigt (Abs. 3, 5). Wie es im Gang ankommt, sagt nur die Situation.",
+                "text": "Absicht und Wirkung können auseinanderfallen (Abs. 3, 5). Im Fall belegt: Eine Lernende lehnt den Satz ab. Offen bleibt: Absicht des Plakats und Wirkung auf andere.",
                 "quelle": "Abs. 3, 5"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Rücksicht ist ein Wert: Ein Werk kann verletzen (Abs. 3). Auch Kunstfreiheit zählt: Der Dichter sieht sie durch die Entfernung bedroht (Abs. 8). Beide Werte helfen, den Entscheid zum Plakat zu begründen."
+                "text": "Rücksicht (Wert): Ein Werk kann verletzend wirken (Abs. 3) – Deutung für ein Argument gegen das Plakat. Kunstfreiheit: Der Dichter sieht sie bedroht (Abs. 8) – Deutung für ein Argument dafür."
               },
               {
                 "label": "Gut, wenn",
-                "text": "Zwei Belege mit Absatz und Bezug zum Plakat. Werte oder Normen sind begründete Zuordnungen (Abs. 3–5, 8)."
+                "text": "Zwei Belege aus verschiedenen Kategorien mit Absatz und Bezug zu zwei Argumenten. Auch gültig: Urteile zur Entfernung in Abs. 2 (Wenzel) und Abs. 9 (Rektor)."
               },
               {
                 "label": "Mit Ersatzquelle",
@@ -831,7 +831,7 @@
               },
               {
                 "label": "Hinweis",
-                "text": "Abs. 6 und 10 berichten über geplante Massnahmen."
+                "text": "Stand Januar 2018; Abs. 6 und 10 nennen geplante Massnahmen."
               }
             ]
           },
@@ -908,7 +908,7 @@
                 "Die Antwort geht auf den Einwand ein; ein Satz sagt, was die andere Sicht richtig sieht.",
                 "Je eine mögliche Folge für Betroffene: Im Gang kann der Spruch verletzen, beim Abhängen kann seine Kritik aus dem Blick geraten."
               ],
-              "beispiel_pol_1": "Ich finde, das Plakat soll hängen bleiben, weil es ein Vorurteil zeigt, um es zu kritisieren. Der stärkste Einwand: Auch ein Werk kann als abwertend aufgefasst werden (Quelle, Abs. 3). Darauf antworte ich: Dann gehört eine Erklärung daneben. Recht hat die andere Seite darin, dass die Absicht allein nicht zählt; hier steht Offenheit gegen Rücksicht. (Die Erklärung ist eine eigene Ableitung: In der Quelle erinnert die Tafel an das entfernte Gedicht und die Debatte, Abs. 10.)",
+              "beispiel_pol_1": "Ich finde, das Plakat soll hängen bleiben, weil es ein Vorurteil zeigt, um es zu kritisieren. Der stärkste Einwand: Auch ein Werk kann als abwertend aufgefasst werden (Quelle, Abs. 3). Darauf antworte ich: Dann gehört eine Erklärung daneben. Recht hat die andere Seite darin, dass die Absicht allein nicht zählt; hier steht Offenheit gegen Rücksicht. (Die Erklärung ist eine eigene Ableitung: In der Quelle kündigt die Hochschule im Januar 2018 eine Tafel an, die an das Gedicht und die Debatte erinnern soll, Abs. 10.)",
               "beispiel_pol_2": "Ich finde, das Plakat soll weg vom Gang, weil die Wirkung zählt: Eine Lernende liest dort den Satz, den sie im Betrieb hört. Der stärkste Einwand: Abhängen greift in die Kunstfreiheit ein (Quelle, Abs. 8). Darauf antworte ich: Abhängen heisst nicht verbieten; im Unterricht lässt es sich zeigen und besprechen. Recht hat die andere Seite darin, dass man einen Missstand zeigen muss, um ihn zu ändern. Annahme: Sie ist nicht die Einzige.",
               "nicht_tragfaehig": "Ein Standpunkt ohne Einwand, ein Einwand, den niemand vertritt, oder «beide haben recht» ohne eigenen Entscheid."
             }
@@ -932,13 +932,13 @@
         {
           "ref": "q-221b-vertiefung-1",
           "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Welchen Standpunkt nimmt der Autor am Schluss ein – und welche Einwände führt er an?",
+          "leitfrage_vertiefung": "Welchen Standpunkt nennt der Autor am Schluss – welche Einwände davor?",
           "erwartung": "Zählung wie auf der Karte, Zwischentitel mitgezählt (Abs. 3, 6, 14). Standpunkt erst im Schluss: Das Strafrecht ist das letzte Mittel; ob man nicht eher bei der Erziehung ansetzen müsste, stellt er als Frage (Abs. 16). Davor gibt er die Sicht der Kommissionspräsidentin wieder (Abs. 1–2), würdigt das Ja mit Vorbehalt (Abs. 15) und führt Einwände an: warum nicht weitere Gruppen (Abs. 7), drei Bedenken eines Strafrechtsprofessors (Abs. 8–13). Der Kommentar im Heft nennt den Standpunkt früher; der Text handelt von der Strafnorm, nicht vom Plakat."
         },
         {
           "ref": "q-221b-vertiefung-2",
           "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Was will die Künstlerin mit ihrer Ausstellung über die Lage von Frauen sichtbar machen?",
+          "leitfrage_vertiefung": "Welchen Zwiespalt der älteren Künstlerin will die Ausstellung zeigen?",
           "erwartung": "Der Beitrag fragt, warum es Frauen in der Kunstwelt leichter haben sollten als in der Gesellschaft (00:26–00:29). Die ältere Künstlerin hat Schmerz, Angst und Wut in ihre Kunst gelegt (00:42–00:52); die jüngere hat das in deren Sprache gefunden und daraus eine Ausstellung gemacht (00:58–01:05). Laut Beitrag will sie das Dilemma der älteren sichtbar machen (01:45–01:47): gefangen in der Rolle als Hausfrau und Mutter, zugleich getrieben, sich als Künstlerin zu befreien (01:37–01:42) – also nicht die Lage aller Frauen. Genannt ist nur die Absicht, nicht die Wirkung. (Bild nicht gesichtet.)"
         }
       ],
@@ -965,7 +965,7 @@
         },
         {
           "wort": "Votum",
-          "erklaerung": "Abstimmungsergebnis"
+          "erklaerung": "Entscheid aus einer Abstimmung"
         }
       ],
       "bruecke": [
