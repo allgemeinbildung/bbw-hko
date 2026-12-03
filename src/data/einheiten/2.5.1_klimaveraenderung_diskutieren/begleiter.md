@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-251a-*.json und q-251b-*.json (5 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je acht Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
 > Beide Hefte gibt es ohne und mit Medien. Die Fassung mit Medien arbeitet in beiden Heften mit einem Fernsehbeitrag und braucht Abspielgerät und Kopfhörer.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
@@ -171,7 +171,7 @@ Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — 
 | LF3 mit Medien, S. 5–6 | SRF Tagesschau, 00:00–02:16. Aussagen zu heute und künftig mit Zeitmarke und Rolle | SRF Arena, 15:10–18:51. Je zwei Aussagen von Befürworter und Bundesrat mit Zeitmarke und Rolle |
 | Rezeptionskarte, S. 5 | Ohne Medien SQ3R, mit Medien Stichwortnotizen | Ohne Medien SQ3R, mit Medien Stichwortnotizen |
 | LF4 ohne Medien, S. 7 | Denkhilfe in Fundzeilen: Lehrmittel, Betrieb, Zukunftsaussage | Denkhilfe in Fundzeilen: Position, Einwand mit Seite, Antwort |
-| LF4 mit Medien, S. 7 | Lehrmittel und Beitrag vergleichen. Vertiefung: SRF Meteo | Einwand aus der Arena mit Zeitmarke und Antwort mit Lehrmittel. Vertiefung: SRF-Erklärvideo |
+| LF4 mit Medien, S. 7 | Lehrmittel und Beitrag vergleichen. Vertiefung auf S. 12: SRF Meteo | Einwand aus der Arena mit Zeitmarke und Antwort mit Lehrmittel. Vertiefung auf S. 12: SRF-Erklärvideo |
 
 Auf S. 5 steht entweder der Lehrmittel-Abschnitt oder die Quellenkarte mit QR-Code. Beide Spuren sichern den wichtigsten Fund im Heft. Auf S. 6 folgen der Bezug zum Fall und der Baustein für Schritt 03. LF1, LF2, Produkt und Kriterien sind gemeinsam.
 
@@ -193,7 +193,7 @@ Auf S. 5 steht entweder der Lehrmittel-Abschnitt oder die Quellenkarte mit QR-Co
 - **Selbst ansehen:** Niemand hat die Videos für diese Einheit gegengesehen; gelesen wurden nur die Untertitel. Sieh beide Quellen und die Ersatzquelle vor dem Druck einmal an und prüfe Zeitmarken und die Zuordnung der Sprechenden (Kap. 5).
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt die Quelle von Heft A aus, gilt die Ersatzquelle: gleicher Auftrag, andere Aussagen und Zeitmarken (Ausschnitt 00:02–03:16 aus einem Beitrag von SRF 10 vor 10 vom selben Tag). Sie ist enger und handelt fast nur von der Hitze; dafür nennt sie den Arbeitsalltag. Die Lösung zu LF3 führt dafür eine eigene Zeile. Heft B hat keine Ersatzquelle: Fällt die Quelle aus, wechselt Heft B in die Spur ohne Medien. Fällt eine Vertiefung aus, entfällt sie. Geht gar nichts, arbeiten beide Hefte ohne Medien.
+> Fällt die Quelle von Heft A aus, gilt die Ersatzquelle: gleicher Auftrag, andere Aussagen und Zeitmarken (Ausschnitt 00:02–03:16 aus einem Beitrag von SRF 10 vor 10 vom selben Tag). Sie ist enger und handelt fast nur von der Hitze; dafür nennt sie den Arbeitsalltag. Die Lösung zu LF3 führt dafür eine eigene Zeile (a bis c). Bei LF4 passt «bis 2100» nicht: Die Ersatzquelle nennt kein Endjahr, sondern Erwärmungsstufen (+1,5 °C bei 00:23, +3 °C bei 01:45). Lass den Zeitraum des Lehrmittels (bis 2060, S. 222) mit diesen Stufen vergleichen; der Erwartungshorizont von LF4 führt dafür einen eigenen Punkt. Heft B hat keine Ersatzquelle: Fällt die Quelle aus, wechselt Heft B in die Spur ohne Medien. Fällt eine Vertiefung aus, entfällt sie. Geht gar nichts, arbeiten beide Hefte ohne Medien.
 
 ## 3. Herausforderung A — Lage beschreiben und Zukunft begründen
 
@@ -225,13 +225,13 @@ Zur Zeile «Aspekte»: Die Einheit führt den Aspekt Ökologie als erste Begegnu
 | <!--hko:hf_A.zahlen_tabelle[3].label-->Umfang der Beschreibung<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[3].wert-->100–130 Wörter<!--/hko--> |
 
 > [!hinweis] Was die Situation trägt
-> Zwei Stimmen im Betrieb deuten denselben Sommer gegensätzlich, und beide überziehen: Die eine schliesst aus einem Sommer nichts, die andere alles. Das Heft lebt davon, dass die Lernenden beides zurückweisen können — mit dem, was gemessen ist. Der Reibungspunkt liegt beim Auftrag selbst: sachlich schreiben, ohne Wertung, für Leute, die sich schon eine Meinung gemacht haben. Die Zahlen der Tabelle sind erfundene Fallzahlen; nachzurechnen gibt es nichts.
+> Zwei Stimmen im Betrieb deuten denselben Sommer gegensätzlich. Der Kollege hat recht: Ein einzelner Sommer belegt keinen Trend. Aber er ist mit einer langfristigen Erwärmung vereinbar, und «früher gab es auch heisse Sommer» widerlegt sie nicht. Die Kollegin behauptet eine Verschärfung jedes Jahr, die niemand belegt hat. Das Heft lebt davon, dass die Lernenden beides auseinanderhalten können — mit dem, was gemessen ist. Der Reibungspunkt liegt beim Auftrag selbst: sachlich schreiben, ohne Wertung, für Leute, die sich schon eine Meinung gemacht haben. Die Zahlen der Tabelle sind erfundene Fallzahlen; nachzurechnen gibt es nichts.
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Beschreibung: Was uns heute trifft und was kommt<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sachtext für die Betriebszeitung, 100–130 Wörter, drei Absätze: Betrieb heute, Gesellschaft heute, Zukunft und Spielraum des Betriebs. Belegen Sie Sachaussagen mit Fundstellen. Kennzeichnen Sie Erlebtes und Vermutungen. Schreiben Sie sachlich. In der Liste «Belege» auf S. 9 kennzeichnen Sie zwei Belege und die Aussage zur Zukunft.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sachtext für die Betriebszeitung, 100–130 Wörter, drei Absätze: Betrieb heute, Gesellschaft heute, Zukunft und Spielraum des Betriebs. Belegen Sie Sachaussagen mit Fundstellen. Kennzeichnen Sie Erlebtes und Vermutungen. Schreiben Sie sachlich. Legen Sie unter dem Text auf S. 9 eine Belegliste an und kennzeichnen Sie darin zwei Belege und die Aussage zur Zukunft.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die Schritte 01–04 stehen auf S. 8, Schritt 05 steht auf S. 10:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Ursache und Folgen klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Aus LF1: Ursache und Folgen für Absatz 2.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meinen Fall einordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Aus LF2: Erlebtes für Absatz 1, getrennt vom Gemessenen.<!--/hko-->
@@ -263,22 +263,22 @@ Die fünf Schritte auf S. 8:
 **S. 7 · LF4.** LF4 verlangt eine begründete Aussage zur Zukunft und den Entscheid, ob sie als «erwartet» oder als Vermutung in Absatz 3 kommt.
 
 - *Spur ohne Medien:* Die Kette Ursache – Folge – Betroffene aus Kap. 9.1 (S. 220, S. 222–223) steht dem eigenen Betrieb gegenüber: Wo passt sie, wo nicht? Die Denkhilfe ordnet in drei Fundzeilen, was das Lehrmittel belegt, was im Betrieb gilt und was daraus folgt.
-- *Spur mit Medien:* Was Kap. 9.1 (S. 222) bis 2060 erwartet, steht dem gegenüber, was die Quelle aus den Szenarien von 2025 bis Ende Jahrhundert berichtet. Die Lernenden entscheiden, worauf sie ihre Aussage stützen. Der Kasten «Vertiefung (freiwillig)» bietet eine Karte: einen kurzen Artikel von SRF Meteo.
+- *Spur mit Medien:* Was Kap. 9.1 (S. 222) bis 2060 erwartet, steht dem gegenüber, was die Quelle aus den Szenarien von 2025 bis Ende Jahrhundert berichtet. Die Lernenden entscheiden, worauf sie ihre Aussage stützen. Die «Vertiefung (freiwillig)» steht erst auf S. 12: ein kurzer Artikel von SRF Meteo.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, ganzer Text: Einleitung und drei Abschnitte) — was an den Szenarien von 2025 neu ist
 > Erwartet: Die Lernenden trennen Gleiches von Neuem. Gleich bleibt der Kern mit vier erwarteten Veränderungen bei Hitze, Schnee, Sommertrockenheit und starkem Niederschlag (Einleitung). Neu ist die Darstellung nach Stufen der weltweiten Erwärmung (erster Abschnitt), eine etwas grössere berechnete Erwärmung als bisher mit der Begründung dafür (zweiter Abschnitt) und erstmals Aussagen zu Hagel und Waldbrandgefahr (dritter Abschnitt).
 > Grenze: Der Artikel sagt nichts zu Arbeitsplätzen und nichts zu einzelnen Betrieben. Seine Zahlen haben den Stand der Szenarien vom November 2025. Er ist am Text geprüft (Stand in Kap. 5), nicht an den Grafiken der Seite.
 
 > [!coaching] Eine vorsichtige Aussage ist keine schwache Aussage
-> Eine gute Antwort auf LF4 nennt die Erwartung mit Fundstelle, sagt, wovon sie abhängt, und kennzeichnet, was für den eigenen Betrieb nur Vermutung ist. Hilfreich ist die Karte «Wirkungskette zeichnen»: hinter jeden Pfeil die Seite oder das Wort «Vermutung». Schwach ist «Es wird immer heisser, also gilt der Hitzeplan bald jeden Sommer». Gelungen ist «Hitzeperioden werden häufiger (S. 222); dass der Hitzeplan bei uns öfter gilt, vermute ich». In der Spur mit Medien gilt zudem: Die Zahlen von Lehrmittel und Quelle messen Verschiedenes — Ort, Zeitraum, Bedingung. Wer sie gegeneinander ausspielt, hat nicht verglichen.
+> Eine gute Antwort auf LF4 nennt die Erwartung mit Fundstelle, sagt, wovon sie abhängt, und kennzeichnet, was für den eigenen Betrieb nur Vermutung ist. Hilfreich ist eine kleine Kette auf einem Blatt (Treibhausgase → Hitze → Betroffene im Betrieb): hinter jeden Pfeil die Seite oder das Wort «Vermutung». Die Karte «Wirkungskette zeichnen» steht im Heft nicht; die Strategie bei LF4 nennt die Kette selbst. Schwach ist «Es wird immer heisser, also gilt der Hitzeplan bald jeden Sommer». Gelungen ist «Hitzeperioden werden häufiger (S. 222); dass der Hitzeplan bei uns öfter gilt, vermute ich». In der Spur mit Medien gilt zudem: Die Zahlen von Lehrmittel und Quelle messen Verschiedenes — Ort, Zeitraum, Bedingung. Wer sie gegeneinander ausspielt, hat nicht verglichen.
 
-**S. 8 · Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und die Indikatoren. Auf S. 10 schätzen sie ihre Arbeit ein. Schritt 05 heisst in diesem Heft: die drei Absätze schreiben, nach der Legende markieren und an den zwei Kriterien prüfen.
+**S. 8 · Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und die Indikatoren. Schritt 05 steht auf S. 10; dort schätzen sie ihre Arbeit ein. Er heisst in diesem Heft: die drei Absätze schreiben, nach der Legende markieren und an den zwei Kriterien prüfen.
 
 **Beispiel auf S. 8.** Das Beispiel steht an einem anderen Fall: Steinschlag an der Zufahrt zu einem Wohnquartier. Es ist gekürzt und zeigt die Form — drei Absätze, darunter die Liste «Belege» mit den Marken «belegt», «erwartet», «vermutet» —, nicht die Lösung. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; zeig sie erst, wenn die eigenen Texte stehen.
 
-**S. 9 · Arbeitsfläche.** Hier entsteht die Beschreibung: Absatz 1, was im Betrieb heute gilt; Absatz 2, was die Gesellschaft heute trifft; Absatz 3, was zu erwarten ist, wovon es abhängt und wo der Betrieb Spielraum hat. Hinter jeder Aussage steht die Fundstelle. Darunter folgt die Liste «Belege»; markiert werden zwei Belege und die eine Aussage zur Zukunft. Der Satz zum Spielraum ist die Stelle, an der das Heft SK12 übt. Sie ist schmal: Eine Beschreibung ist Mitreden, noch kein Mitgestalten. Willst du mehr daraus machen, lass die Texte in der Klasse vorlesen und frag, was eine Betriebsleitung damit anfangen könnte.
+**S. 9 · Arbeitsfläche.** Hier entsteht die Beschreibung: Absatz 1, was im Betrieb heute gilt; Absatz 2, was die Gesellschaft heute trifft; Absatz 3, was zu erwarten ist, wovon es abhängt und wo der Betrieb Spielraum hat. Hinter jeder Aussage steht die Fundstelle. Darunter legen die Lernenden eine Belegliste an; dort kennzeichnen sie zwei Belege und die eine Aussage zur Zukunft. Der Satz zum Spielraum ist die Stelle, an der das Heft SK12 übt. Sie ist schmal: Eine Beschreibung ist Mitreden, noch kein Mitgestalten. Willst du mehr daraus machen, lass die Texte in der Klasse vorlesen und frag, was eine Betriebsleitung damit anfangen könnte.
 
-**S. 10–12 · Prüfen, Begriffsnetz und Rückblick.** Auf S. 10 prüfen und verbessern die Lernenden ihr Produkt. Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Was heute belegt ist», «Meine begründete Aussage zu morgen» und «Ich wähle dieses Werk, weil …». Der Auftragsbogen nutzt die Belegarbeit auf S. 5–7 und die Legende auf S. 8.
+**S. 10–12 · Prüfen, Begriffsnetz und Rückblick.** Auf S. 10 prüfen und verbessern die Lernenden ihr Produkt. Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Was heute belegt ist», «Meine begründete Aussage zu morgen» und «Ich wähle dieses Werk, weil …». In der Spur mit Medien steht auf S. 12 die «Vertiefung (freiwillig)». Der Auftragsbogen nutzt die Belegarbeit auf S. 5–7 und die Legende auf S. 8.
 
 ### Typische Stolpersteine
 
@@ -292,13 +292,13 @@ Die fünf Schritte auf S. 8:
 > Der Anstieg seit Beginn der Messreihe und die Erwartung bis 2060 (Kap. 9.1, S. 222) sind Zahlen über die Welt mit dem Stand des Lehrmittels. Sie gehören nur mit Kapitel und Seite in den Text. Fragt jemand nach neueren Werten, verweise auf die Spur mit Medien: Dort stellt LF4 dem Lehrmittel die Szenarien von 2025 gegenüber.
 
 > [!warnung] Wer bei 00:42 spricht, ist offen (Spur mit Medien)
-> Die Untertitel nennen bei 00:42 weder Namen noch Funktion; die Lösung schreibt «Fachperson». Auch die übrigen Zeitmarken und Rollen stammen aus den Untertiteln, nicht vom Bild. Sieh den Beitrag vor dem Druck an und korrigiere die Lösung, wo das Bild etwas anderes zeigt. Die Aussage der Bundesrätin am Schluss betrifft die Klimapolitik.
+> Die Untertitel nennen bei 00:42 weder Namen noch Funktion; die Lösung schreibt «Fachperson», den Bericht dazwischen «Reporter». Gesichert ist nur die Rolle bei 01:29–01:43: Der Untertitel nennt dort den Klimaforscher (bei 01:27). In der Ersatzquelle sind die Klimawissenschaftlerin (00:52) und die Epidemiologin (01:58) genannt. Auch die übrigen Zeitmarken und Rollen stammen aus den Untertiteln, nicht vom Bild. Sieh den Beitrag vor dem Druck an und korrigiere die Lösung, wo das Bild etwas anderes zeigt. Die Aussage der Bundesrätin am Schluss betrifft die Klimapolitik.
 
 > [!troubleshooting] Herausforderung A — «Ich weiss doch selbst, dass es heisser wird.»
 > Nimm die Erfahrung ernst und frag nach dem Unterschied: «Woran würde ein Kollege, der das Gegenteil erlebt hat, merken, dass du recht hast?» Die Antwort führt zur Seite im Lehrmittel oder zur Zeitmarke — und damit zur Fundstelle, die der Text braucht.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Was zeigt der heisse Sommer heute? Was zeigt die Messreihe für morgen? Beides zählt für die Planung.<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Was zeigt der heisse Sommer heute, was die Messreihe für morgen? Die Betriebsleitung plant mit beidem: Vorsorge heute oder Schäden morgen.<!--/hko-->»
 > Erklärt jemand das eigene Erleben für wertlos oder die Messung für weltfremd, frag, wofür jede Seite taugt: Was zeigt der Sommer über den Betrieb, was die Messreihe über das Land?
 
 ### Tafelbild — Begriffsnetz Heft A
@@ -373,7 +373,7 @@ Die fünf Schritte auf S. 8:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Stichwortkarte: Mein Statement zur Kaufpause<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 9) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage und bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 9) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen. Zuhörende halten fest, ob auf Rückfrage und Einwand eingegangen wird.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
@@ -381,13 +381,13 @@ Die fünf Schritte auf S. 8:
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Position begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: Position und erstes Argument auf die Karte.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Zweites Argument belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3 c): zweites Argument und Einwand, mit Fundstellen.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Position festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: Entscheid und Erwiderung. Schluss mit einer Bitte.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Statement halten, erwidern<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie frei (Karte S. 9). Zuhörende fragen nach, bringen einen Einwand und geben Rückmeldung. Antworten und Rollen wechseln.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Statement halten, erwidern<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie frei (Karte S. 9), erwidern Sie. Zuhörende: Rückfrage, Einwand; notieren, ob darauf eingegangen wird; Rückmeldung.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - Stichwortkarte (S. 9): Position, zwei 3B-Argumente, Einwand, Antwort, Schluss
-- Rückmeldung in einem Satz und ein Punkt, den Sie gelten lassen
+- Rückmeldung der Zuhörenden in einem Satz und ein Punkt, den Sie gelten lassen
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
@@ -406,8 +406,8 @@ Die fünf Schritte auf S. 8:
 
 **S. 7 · LF4.** LF4 verlangt die Position, den stärksten Einwand der Gegenseite und eine Antwort darauf — mit dem Entscheid, zu bleiben oder die Position zu ändern. Sie wägen ab, welcher Verzicht heute die mögliche Wirkung später wert ist.
 
-- *Spur ohne Medien:* Der Einwand kommt aus LF3 und trägt eine Seite (Kap. 9.3, S. 233 oder S. 235). Die Denkhilfe hat drei Fundzeilen: Position und Grund, stärkster Einwand, Antwort. Bei der Antwort steht zuerst, was am Einwand stimmt.
-- *Spur mit Medien:* Der Einwand kommt aus der Quelle und trägt Zeitmarke und Rolle; die Antwort stützt sich auf Kap. 9.3 (S. 233 oder S. 235). Der Kasten «Vertiefung (freiwillig)» bietet eine Karte: ein kurzes Erklärvideo aus derselben Sendung.
+- *Spur ohne Medien:* Der Einwand kommt aus LF3 und stützt sich auf ein Instrument von S. 233. Die Denkhilfe hat drei Fundzeilen: Position und Grund, stärkster Einwand, Antwort. Bei der Antwort steht zuerst, was am Einwand stimmt.
+- *Spur mit Medien:* Der Einwand kommt aus der Quelle und trägt Zeitmarke und Rolle; die Antwort stützt sich auf Kap. 9.3 (S. 233 oder S. 235). Die «Vertiefung (freiwillig)» steht erst auf S. 12: ein kurzes Erklärvideo aus derselben Sendung.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video, 00:00–01:14) — was die Vorlage verlangte und was sie offen liess
 > Erwartet: Die Lernenden nennen die Forderung (die Wirtschaft soll nur so viel verbrauchen und abgeben, wie die Natur auf Dauer erträgt, 00:03–00:09), das Ziel mit Frist bezogen auf den Konsum im Land (00:50–01:01) und das, was offen blieb: den Weg dorthin (01:04). Festgelegt war einzig, dass die Massnahmen sozial tragbar sein müssen (01:07).
@@ -417,12 +417,12 @@ Die fünf Schritte auf S. 8:
 
 **Beispiel auf S. 8.** Das Beispiel steht an einem anderen Fall: ein Grillabend im Freundeskreis und die Frage, wer aufräumt. Es zeigt eine kurze Wechselrede — Kern des Statements, Einwand, Erwiderung — und darunter die Stichwortkarte dazu. Es zeigt die Form, nicht die Lösung. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; dort ist die Karte ausformuliert, im Heft genügen Stichworte.
 
-**S. 9 · Arbeitsfläche.** Hier entsteht die Stichwortkarte: Position in einem Satz, zwei Argumente nach dem 3B-Schema, erwarteter Einwand, Antwort darauf, Schluss mit einer Bitte an die Runde. Danach bildest du Runden zu dritt oder zu viert, die gleichzeitig arbeiten. Eine Person spricht rund zwei Minuten frei. Die Zuhörenden stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung. Die sprechende Person erwidert. Dann wird getauscht, bis alle gesprochen haben. Abgegeben werden die Karte, eine Rückmeldung aus der Runde in einem Satz und ein Punkt der Gegenseite, den die Person gelten lässt. Deine Rückmeldung läuft über die zwei Kriterien des Hefts und stützt sich auf die Karte und die zwei Notizen.
+**S. 9 · Arbeitsfläche.** Hier entsteht die Stichwortkarte: Position in einem Satz, zwei Argumente nach dem 3B-Schema, erwarteter Einwand, Antwort darauf, Schluss mit einer Bitte an die Runde. Danach bildest du Runden zu dritt oder zu viert, die gleichzeitig arbeiten. Eine Person spricht rund zwei Minuten frei. Die Zuhörenden stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung; dazu halten sie fest, ob die Antwort auf Rückfrage und Einwand eingeht. Die sprechende Person erwidert. Dann wird getauscht, bis alle gesprochen haben. Abgegeben werden die Karte, eine Rückmeldung aus der Runde in einem Satz und ein Punkt der Gegenseite, den die Person gelten lässt. Deine Rückmeldung läuft über die zwei Kriterien des Hefts und stützt sich auf die Karte und die zwei Notizen.
 
 > [!coaching] Zuerst sagen, was am Einwand stimmt
 > Gib der Runde eine feste Folge: Statement ohne Unterbruch, dann ein Einwand in einem Satz, dann die Erwiderung. Wer erwidert, gibt den Einwand zuerst in eigenen Worten wieder und sagt, was daran stimmt — erst dann folgt die Antwort in der Ich-Form. Wer zuhört, notiert den Einwand und ob er beantwortet oder übergangen wurde. Hört jemand eine Killerphrase, fragt die Runde nach dem Grund dahinter. Am Schluss darf ein Kompromiss stehen oder die Einsicht, dass man sich nicht einig ist (Kap. 16.1, S. 366).
 
-**S. 10–12 · Prüfen, Begriffsnetz und Rückblick.** Auf S. 10 prüfen und verbessern die Lernenden ihr Produkt. Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Mein stärkstes Argument», «Meine Antwort auf den Einwand» und «Ich wähle dieses Werk, weil …». Der Auftragsbogen greift auf das Argument nach dem 3B-Schema (S. 4) und auf Position, Einwand und Antwort (S. 7 und 9) zurück.
+**S. 10–12 · Prüfen, Begriffsnetz und Rückblick.** Auf S. 10 prüfen und verbessern die Lernenden ihr Produkt. Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Mein stärkstes Argument», «Meine Antwort auf den Einwand» und «Ich wähle dieses Werk, weil …». In der Spur mit Medien steht auf S. 12 die «Vertiefung (freiwillig)». Der Auftragsbogen greift auf das Argument nach dem 3B-Schema (S. 4) und auf Position, Einwand und Antwort (S. 7 und 9) zurück.
 
 ### Typische Stolpersteine
 
@@ -459,7 +459,7 @@ Die fünf Schritte auf S. 8:
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Graue Energie → Verzicht («wird vermieden durch») · Verzicht → Nachhaltigkeit («trägt bei zur») · Regel für alle → Netto-Null-Ziel («soll erreichen helfen») · Verzicht → Regel für alle («ersetzt nicht die») · 3B-Schema → Einwand («hilft beantworten»). Es zählt die Beschriftung, nicht die Wahl der Linien.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Position in 60–80 Wörtern: Grund, mögliche Folge, Stärke der Gegenseite. Beantworten Sie einen zweiten Einwand.<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Position in 60–80 Wörtern: Grund, vorsichtige Aussage zur Folge, was die Gegenseite richtig sieht. Beantworten Sie einen zweiten Einwand.<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -490,7 +490,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** eine Stichwortkarte mit Position, zwei Argumenten, Einwand, Antwort und Schluss, dazu das Statement mit einer Erwiderung. Als Stütze gibt es das Beispiel auf S. 8 und die Satzanfänge auf S. 4. **100 % (Vertiefung):** eine kurze schriftliche Position mit möglicher Folge sowie die Antwort auf einen zweiten Einwand.
+> **80 % (alle):** eine Stichwortkarte mit Position, zwei Argumenten, Einwand, Antwort und Schluss, dazu das Statement mit einer Erwiderung. Als Stütze gibt es das Beispiel auf S. 8 und die Satzanfänge auf S. 4. **100 % (Vertiefung):** eine kurze schriftliche Position mit Grund, vorsichtiger Aussage zur Folge und dem, was die Gegenseite richtig sieht, sowie die Antwort auf einen zweiten Einwand. Das ist die Form der Aufgabe 4 im Mini Case (Kap. 7); die Grundlage dazu legt LF4 in beiden Spuren.
 
 ## 5. Quellen-Stand
 
@@ -550,8 +550,8 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem anderen Leb
 
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->A2, Tabelle mit vier Zeilen: je Vorschlag (zwei je Variante) Art (Appell = Bitte, Anreiz = Belohnung, Vorschrift = Pflicht) und Folge.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Belegtes und Vermutetes<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Markieren Sie in der Tabelle wie in Heft A, was belegt, erwartet oder vermutet ist. Notieren Sie darunter, was Sie nachfragen würden.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Position und Einwand<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Bauen Sie wie in Heft B ein Argument (3B), das Energieverbrauch, Folge und Betroffene verbindet. Auf A2: Argument, Einwand, Antwort.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Aushandlung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Bringen Sie Ihre Position in zwei Sätzen ein, gehen Sie auf die anderen ein und füllen Sie die Felder 1 bis 3 auf Seite A3 aus.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Position und Einwand<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Übertragen Sie die Kette: Ein Argument (3B) verbindet Energieverbrauch, Folge, Betroffene. Auf A2: Argument, Einwand, Antwort.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Aushandlung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Bringen Sie Ihre Position in zwei Sätzen ein, lassen Sie einen Punkt der anderen gelten und füllen Sie die Felder 1 bis 3 (A3) aus.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Rückmeldung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Schreiben Sie in Feld 4 (A3) in zwei Sätzen, worauf sich die Gruppe einigt und was offen bleibt. Schätzen Sie sich dann auf A4 selbst ein.<!--/hko-->
 
 **Abgaben**
@@ -676,8 +676,8 @@ Die Lernenden bereiten sich eine Viertelstunde mit dem Fall vor und machen Notiz
 > Nicht 3 Punkte: Die Begriffe sind richtig aufgesagt, aber die Kette bricht vor den Betroffenen ab oder nennt keine Fundstelle.
 
 > [!erwartungshorizont] Frage 3 (Beurteilen, K3) — Beitrag der Einzelnen oder Regel für alle
-> 2 Punkte: Beide Haltungen sind zugeordnet und je mit einem Grund dafür und dagegen beschrieben — das Sparen der Einzelnen beginnt sofort und kostet den Verein nichts, verpflichtet aber niemanden (Kap. 9.3, S. 233); die Pflicht erreicht alle, kostet aber alle und gilt erst nach einem Beschluss.
-> 3 Punkte zusätzlich: Die Antwort nennt, wer bei jeder Lösung die Kosten trägt, und erkennt die dritte Stimme der Versammlung als Frage nach dem Beleg, nicht nach der Lösung.
+> 2 Punkte: Beide Haltungen sind zugeordnet und je mit einem Grund dafür und dagegen beschrieben — das Sparen der Einzelnen kann sofort beginnen und verpflichtet niemanden (Kap. 9.3, S. 233); die Pflicht erreicht alle Parzellen und braucht einen Beschluss. Wer die CHF 18'000 trägt und was jede Lösung kostet, steht im Fall nicht: Das ist Annahme oder offene Frage.
+> 3 Punkte zusätzlich: Die Antwort nennt, wer bei jeder Lösung die Kosten tragen könnte, und kennzeichnet das als Annahme, weil der Fall es nicht sagt. Sie erkennt die dritte Stimme der Versammlung als Frage nach dem Beleg, nicht nach der Lösung.
 > Nicht 3 Punkte: Eine Haltung wird als unvernünftig abgetan, ohne dass ihr Grund genannt ist.
 
 > [!erwartungshorizont] Frage 5 (Werthaltung, K4) — heute zahlen für einen Schaden, der erst erwartet wird
