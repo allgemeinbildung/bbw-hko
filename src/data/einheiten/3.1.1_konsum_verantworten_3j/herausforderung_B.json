@@ -178,19 +178,19 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 2.1 | S. 46-47 · Kap. 2.2 | S. 48 · eigener Fall · Kap. 8.1 | S. 194-197",
-      "text": "Sammeln oder schätzen Sie eigene Monatszahlen (Einnahmen, drei Kostenarten, offene Rechnungen). Rechnen Sie den Saldo. Wo wird es knapp? Prüfen und benennen Sie das Angebot in der Hilfe mit Kap. 8.1.",
+      "text": "Notieren Sie eigene Monatszahlen (Einnahmen, drei Kostenarten, offene Rechnungen), Saldo und Engpass. Tablet zur Nutzung (12 × CHF 35 + CHF 60 Gebühr): Prüfen Sie Kosten, Vertragsform und Eigentum mit Kap. 8.1.",
       "liefert": "Zahlen, Saldo und knappe Posten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Tablet zur Nutzung: 12 Monatsraten zu CHF 35 plus CHF 60 Gebühr zu Beginn.",
-          "Rechnen Sie Gesamtkosten und ersten Monat. Passt beides zu Ihrem Saldo?"
+          "Beginnen Sie mit dem Nettolohn (Kap. 2.1) und fixen Kosten; fehlende Beträge schätzen.",
+          "Rechnen Sie beim Tablet Gesamtkosten und ersten Monat. Passt beides zu Ihrem Saldo?"
         ],
         "satzanfaenge": [
           "«Mein Saldo am Monatsende beträgt …»",
           "«Knapp wird es bei …»",
-          "«Beim Nutzungsangebot gehört es …, beim Kreditkauf …»"
+          "«Beim Angebot (S. 194) gehört es …, beim Kreditkauf …»"
         ],
         "produkt": "Erstellen Sie auf S. 9 Ihr eigenes Budget. Das Tablet ist ein Rechenbeispiel."
       },
@@ -212,7 +212,7 @@
           },
           {
             "label": "Angebot prüfen",
-            "text": "12 × CHF 35 + CHF 60 = CHF 480. Im ersten Monat CHF 95, danach je CHF 35. Vergleich mit dem Saldo nach Rückstellungen. S. 194 benennt die Vertragsform: Das Tablet gehört weiterhin der Anbieterin. Beim Kreditkauf gehört es in der Regel der kaufenden Person, bei Eigentumsvorbehalt erst mit der letzten Rate.",
+            "text": "12 × CHF 35 + CHF 60 = CHF 480. Im ersten Monat CHF 95, danach je CHF 35. Vergleich mit dem Saldo nach Rückstellungen. S. 194 benennt die Vertragsform (oder Miet-Kauf, S. 196): Das Tablet gehört weiterhin der Anbieterin. Beim Kreditkauf gehört es in der Regel der kaufenden Person, bei Eigentumsvorbehalt erst mit der letzten Rate.",
             "quelle": "Kap. 8.1, S. 194–197"
           }
         ]
@@ -220,7 +220,7 @@
       "fertig_wenn": [
         "Budget mit Saldo und Engpass",
         "Angebot mit Gesamtkosten und erstem Monat",
-        "Vertragsform und Eigentum beim Kreditkauf verglichen"
+        "Vertragsform und Eigentum mit Kap. 8.1 geklärt"
       ]
     }
   ],
@@ -252,7 +252,7 @@
       },
       {
         "label": "05 Budgetgespräch",
-        "hint": "Budget: drei Argumente, Rückfrage, Antwort. Kollegin: Folge erfragen, Einwand nennen. Rückmeldung mit den Kriterien geben. Rollen tauschen."
+        "hint": "Zu zweit: Sie bringen 3 Argumente, 1 Rückfrage und Antwort. Gegenüber: Folge erfragen, Einwand und Rückmeldung (Kriterien). Tauschen."
       }
     ],
     "hilfe_verweis": "Die Karten zu den Leitfragen und auf S. 9 unterstützen Sie.",
@@ -754,7 +754,7 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Halten Sie Ihre vier Funde in Stichworten fest. Übertragen Sie den Fund für b) unten ins Heft.",
+              "anweisung": "Halten Sie vier Stellen (Funde) in Stichworten fest. Übertragen Sie einen Fund für b) unten ins Heft.",
               "kopf": [
                 "Schuldenweg",
                 "Detail",
@@ -783,7 +783,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 8.2 | S. 199-200 · eigenes Budget",
           "pol_typ": "position_gegenposition",
-          "text": "Legen Sie zwei bis drei Anpassungen und zwei Schutzregeln fest. Welche Folge hat es, wenn Sie die wichtigste Anpassung umsetzen oder weglassen? Antworten Sie auf den stärksten Einwand.",
+          "text": "Legen Sie zwei bis drei Anpassungen und zwei Schutzregeln fest. Welche Folgen hat die wichtigste Anpassung — umgesetzt oder weggelassen? Nennen und beantworten Sie den stärksten Einwand dagegen.",
           "liefert": "Anpassungen, Schutzregeln, Antwort auf Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -808,7 +808,7 @@
                 "Die Schutzregeln sind konkret und in einem Monat überprüfbar (Wenn-dann).",
                 "Die Folgen beider Möglichkeiten sind erkennbar. Der Einwand wird beantwortet und der Entscheid begründet."
               ],
-              "beispiel_pol_1": "Dabei bleiben: «Ich kündige das Fitness auf Dezember und kürze Kleider und Schuhe; die offene Rechnung zahle ich diesen Monat zuerst. So reicht das Geld bis Monatsende. Der Einwand stimmt nicht, weil mir 60 Franken für Ausgang bleiben. Regeln: Wenn eine Rechnung kommt, zahle ich sie am Zahltag zuerst. Wenn ich ein Abo abschliesse, dann nur eines, das ich monatlich kündigen kann.»",
+              "beispiel_pol_1": "Dabei bleiben: «Ich kündige Streaming sofort und das Fitness auf Dezember, kürze Kleider und Ausgang; die offene Rechnung zahle ich diesen Monat zuerst. So reicht das Geld bis Monatsende. Der Einwand stimmt nicht, weil mir 60 Franken für Ausgang bleiben. Regeln: Wenn eine Rechnung kommt, zahle ich sie am Zahltag zuerst. Wenn ich ein Abo abschliesse, dann nur eines, das ich monatlich kündigen kann.»",
               "beispiel_pol_2": "Anpassen: «Der Einwand trifft: Wenn ich Ausgang ganz streiche, halte ich das nicht durch. Ich kürze ihn auf die Hälfte, kündige das Fitness und lege 30 Franken als Rückstellung zur Seite; die Rechnung zahle ich in zwei Teilen, das habe ich mit dem Shop abgemacht. Regeln: Wenn ich auf Rechnung bestelle, notiere ich das Zahlungsdatum sofort. Wenn mein Saldo unter 50 Franken fällt, kaufe ich nichts Neues.»",
               "nicht_tragfaehig": "Nur Rückstellungen streichen; Regeln ohne Überprüfbarkeit («Ich will sparsamer sein»); den Einwand übergehen."
             }
@@ -906,8 +906,8 @@
       "fuer": "für Kostenarten und Schuldenspirale"
     },
     "lf2": {
-      "ref": "lm-2-2-budget",
-      "fuer": "für Ihre Einnahmen, Ausgaben und den Saldo"
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für eigene Monatszahlen, die Sie schätzen oder umrechnen"
     },
     "produkt": {
       "ref": "lm-2-2-budget",

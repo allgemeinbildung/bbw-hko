@@ -73,8 +73,8 @@
   "leitfrage": "Welche meiner Wünsche sind echte Bedürfnisse — und nach welchem Massstab entscheide ich, welchem ich folge?",
   "mehrdeutigkeit": {
     "explizit": true,
-    "trade_off": "Eigener Massstab vs. Konsumdruck: Wunsch jetzt oder Sicherheit später",
-    "hint": "Ein geweckter Wunsch kann zu Ihnen passen. Prüfen Sie, welches Bedürfnis dahintersteckt und was Ihnen nach dem Kauf fehlt."
+    "trade_off": "Eigener Massstab vs. sozialer Konsumdruck",
+    "hint": "Ein geweckter Wunsch kann zu Ihnen passen. Wägen Sie Wunsch jetzt gegen Sicherheit später ab und prüfen Sie, was danach fehlt."
   },
   "quellen_anker": [
     {
@@ -92,7 +92,7 @@
       "ref": "Kap. 17.2",
       "titel": "Dokumentieren",
       "unterueberschrift": "Stichwortnotizen",
-      "seiten": "Seite 381-383",
+      "seiten": "Seite 381-382",
       "fuer_leitfrage": [
         3
       ]
@@ -171,7 +171,8 @@
         ],
         "satzanfaenge": [
           "«Hinter … steckt eigentlich das Bedürfnis nach …»",
-          "«Das ist ein Wahlbedürfnis, weil …»"
+          "«Das ist ein Wahlbedürfnis, weil …»",
+          "«Hinter … stehen mehrere Bedürfnisse: … und …»"
         ],
         "produkt": "Die Einträge füllen die Felder Ihrer Karte."
       },
@@ -372,7 +373,7 @@
         "Gut und Bedürfnis werden verwechselt oder fehlen.",
         "Gut und Bedürfnis sind teilweise richtig zugeordnet.",
         "Gut und Bedürfnis sind getrennt und die Kategorien stimmen.",
-        "Die Einträge zeigen begründet, wenn ein Gut mehrere Bedürfnisse erfüllt."
+        "Die Einträge trennen Gut und Bedürfnis sicher und zeigen, wenn ein Gut mehrere Bedürfnisse erfüllt."
       ],
       "indikator_produkt": "Gut und Bedürfnis sind getrennt. Die gewählten Bedürfnisarten oder Maslow-Stufen stimmen."
     },
@@ -390,7 +391,7 @@
   ],
   "lernfortschritt": {
     "scaffold_90": "Produktbeispiel auf S. 8 und gemeinsam einen Fund mit Zeitmarke auf S. 5 notieren.",
-    "scaffold_100": "Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung von S. 7) und als vierte Farbe auf der Karte zeigen."
+    "scaffold_100": "Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung im Rückblick, S. 12) und als vierte Farbe auf der Karte zeigen."
   },
   "methoden": [
     {
@@ -570,7 +571,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Echte von geweckten Bedürfnissen unterscheiden und einen eigenen Massstab begründen",
-    "lehrmittel_anker": "Kap. 2.7 S. 73-77 (Bedürfnis, Bedürfnisarten, Bedürfnis und Gut, Nachfrage); Kap. 17.2 S. 381-383 (Stichwortnotizen).",
+    "lehrmittel_anker": "Kap. 2.7 S. 73-77 (Bedürfnis, Bedürfnisarten, Bedürfnis und Gut, Nachfrage); Kap. 17.2 S. 381-382 (Stichwortnotizen).",
     "kn_aktivierung": "Im KN muss die Lernende erkennen, welcher Anteil des E-Bike-Wunsches Bedürfnis und welcher Aussendruck ist (Team fährt dasselbe Modell).",
     "transfer_check": "Kann die Lernende einen Konsumwunsch in Bedürfnis und Einfluss zerlegen und ihren Entscheid mit einem Massstab begründen?"
   },
@@ -648,7 +649,7 @@
           "anlass": "«Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen.»",
           "fragen": [
             "Welche vier Beobachtungen im Beitrag helfen zu erklären, wie Kaufwünsche entstehen? Notieren Sie je ein Stichwort zum Einfluss, ein Detail aus dem Beitrag und die Zeitmarke.",
-            "Was hat den Kopfhörerwunsch in der Situation geweckt? Vergleichen Sie mit einem Fund. Welche Einzelheit kennen Sie nur aus der Situation?"
+            "Was hat den Kopfhörerwunsch in der Situation geweckt? Vergleichen Sie mit einem Fund. Was steht nur in der Situation, nicht im Beitrag?"
           ],
           "fragen_hilfen": [
             null,
@@ -663,7 +664,7 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Halten Sie Ihre vier Funde in Stichworten fest. Übertragen Sie den Fund für b) unten ins Heft.",
+              "anweisung": "Halten Sie vier Beobachtungen (Funde) in Stichworten fest. Übertragen Sie einen Fund für b) unten ins Heft.",
               "kopf": [
                 "Einfluss",
                 "Detail",
@@ -679,7 +680,7 @@
             ],
             [
               "Kopfhörer mit einem Fund verglichen",
-              "eigene Beobachtung kenntlich gemacht"
+              "genannt, was nur in der Situation steht"
             ]
           ],
           "fertig_wenn": [
@@ -819,7 +820,8 @@
     },
     "produkt": {
       "ref": "hko-bedarf-oder-wunsch",
-      "fuer": "für die Legende Ihrer Bedürfnis-Landkarte"
+      "fuer": "für die Legende Ihrer Bedürfnis-Landkarte",
+      "kurz_beispiel": "Hund, seit einem Video. Ohne Video kein Wunsch: geweckt. Ich habe Zeit dafür: geweckt, aber berechtigt."
     }
   }
 }

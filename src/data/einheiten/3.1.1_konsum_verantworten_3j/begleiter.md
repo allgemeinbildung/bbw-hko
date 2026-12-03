@@ -41,8 +41,8 @@ Beide Hefte haben auf S. 11 ein Begriffsnetz um dasselbe Zentrum: «<!--hko:prin
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3 | 8 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
-| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3 | 8 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
+| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3 | 12 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
+| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3 | 12 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Alle kommen ans Openair<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall, Entscheidungsblatt und Sprachnachricht, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -69,7 +69,7 @@ Jedes Heft verwendet zwei Kriterien für das eigene Produkt. Im gemeinsamen Auft
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-**Woran man es am Heftprodukt sieht** — die Indikatoren stehen auf Seite 5 jedes Hefts:
+**Woran man es am Heftprodukt sieht** — die Indikatoren stehen auf Seite 8 jedes Hefts:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -80,19 +80,19 @@ Jedes Heft verwendet zwei Kriterien für das eigene Produkt. Im gemeinsamen Auft
 
 Warum diese Verteilung: Die Landkarte in Heft A steht und fällt mit korrekten Begriffen (Bedürfnisarten, Maslow, Gut), und Massstab-Satz und Entscheid zum Handy sind eine Ich-Position. Das Budgetgespräch in Heft B verlangt begründete Anpassungen gegen einen Einwand, und Budget, Engpass und Schuldenrisiko werden im eigenen Budget verbunden.
 
-- Die Kriterien stehen in den Heften **im Wortlaut des KN**, mit denselben 0 bis 3 Punkten.
+- Name, Dimension und Skala (0 bis 3 Punkte) entsprechen dem KN; die Stufen formuliert jedes Heft mit den Begriffen, die es selbst übt (kein Vorgriff auf den KN).
 - Die Lernenden kreuzen vor der Abgabe ihre Punkte an (Spalte «Selbst»); du gibst Rückmeldung auf derselben Skala.
 - Bewertet wird im KN **bi-dimensional**: SuK und Ges als zwei getrennte Noten (Kap. 7).
 
-> [!coaching] KN-Wortlaut im Heft lesen
-> Die Stufentexte der Feedback-Kriterien sind wörtlich die des KN. Darum nennt «Fachkorrektheit» bei 0 Punkten Begriffe, die im einzelnen Heft nicht alle vorkommen: «Begriffe (Bedürfnis, Budget, Leasing/Kredit) fehlen oder werden falsch verwendet.» Und «Wirtschaftliches Prinzip» verlangt für 3 Punkte «Transfer» — den zeigen die Lernenden erst im gemeinsamen Auftrag und im KN. Massgebend für die Rückmeldung zum Heft ist darum die Zeile «Woran sehe ich das in meinem Produkt?» — sie sagt, woran das Kriterium im Heftprodukt zu sehen ist.
+> [!coaching] Kriterien im Heft und im KN lesen
+> In den Heften tragen die Feedback-Kriterien denselben Namen, dieselbe Dimension und dieselben 0 bis 3 Punkte wie im KN; die Stufentexte sind aber auf die Begriffe des jeweiligen Hefts zugeschnitten (z. B. Gut und Bedürfnis in Heft A; Saldo, Engpass und Schutzregeln in Heft B). Erst im gemeinsamen Auftrag (A4) und im KN stehen alle vier Kriterien im vollen KN-Wortlaut (inkl. Transfer). Massgebend für die Rückmeldung zum Heftprodukt ist zusätzlich die Zeile «Woran sehe ich das in meinem Produkt?» auf S. 8.
 
 > [!hinweis] Hefte und Auftrag zählen nicht
 > Beide Hefte und der gemeinsame Auftrag sind formativ. Eine Gewichtung des Auftrags wäre ein eigener Entscheid in `set.json`; für diese Einheit ist keiner getroffen. Die Note entsteht nur im KN.
 
 **Mehrdeutigkeit — ein Spannungsfeld je Baustein**
 
-1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Eigener Massstab vs. Konsumdruck: Wunsch jetzt oder Sicherheit später<!--/hko-->
+1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Eigener Massstab vs. sozialer Konsumdruck<!--/hko-->
 2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Momentaner Wunsch vs. langfristige finanzielle Sicherheit<!--/hko-->
 3. Gemeinsamer Auftrag: <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Dazugehören jetzt vs. Rückstellung für später<!--/hko--> — er aktiviert zugleich die Spannungsfelder von A und B.
 4. KN: drei Spannungsfelder in einer Szene (Kap. 7).
@@ -143,12 +143,12 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 | 4 | Anwenden | LF2 am eigenen Fall bearbeiten | 15 |
 | 5 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | 17 |
 | 6 | Analysieren II | Funde auf den Fall übertragen und den Baustein für Schritt 03 schreiben | 8 |
-| 7 | Beurteilen | LF4 begründen; Vertiefung freiwillig | 15 |
+| 7 | Beurteilen | LF4 begründen | 15 |
 | 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel ansehen | 5 |
 | 9 | Arbeitsfläche | Landkarte bzw. Budget fertigstellen | 35 |
 | 10 | Prüfen und überarbeiten | Gespräch in B, eigene Arbeit anhand der Kriterien prüfen | 10 |
 | 11 | Begriffsnetz und Glossar | Begriffe verbinden und zwei eigene Knoten ergänzen | 6 |
-| 12 | Rückblick | Erste Antwort überdenken und wichtigste Erkenntnis festhalten | 4 |
+| 12 | Rückblick | Erste Antwort überdenken, Erkenntnis festhalten; Vertiefung freiwillig (ausserhalb der 135 Min.) | 4 |
 
 Das Produkt beginnt in der zweiten Lektion. Beginne bei Bedarf bereits dort mit S. 8–9. Für Heft B ist S. 10 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
 
@@ -160,7 +160,7 @@ Die drei Kompetenzen 3.1.1, 3.1.2 und 3.1.3 führen im Lehrplan EFZ 3J Rezeption
 |---|---|---|
 | LF3, S. 5–6 | SRF Gesichter & Geschichten, ganzer Labubu-Beitrag (3:15) | SRF DOK, Ausschnitt 01:32–05:03 |
 | LF4, S. 7 | Lehrmittel und Beitrag abwägen | Anpassungen und Einwand abwägen |
-| Vertiefung, S. 7 | Zwei freiwillige Quellen | Zwei freiwillige Quellen |
+| Vertiefung, S. 12 | Zwei freiwillige Quellen | Zwei freiwillige Quellen |
 
 Für die Pflichtquelle gelten die Fragen im Heft. Für a) je ein Leerblatt bereithalten. Die Lernenden schreiben Name und Heftseite oben hin, halten vier Funde fest und übertragen den Fund für b) ins Heft. Das Blatt kommt ins Heft oder zur Abgabe. In b) vergleichen sie mit dem Fall und schreiben in c) den Baustein für Schritt 03. Die Karte «Stichwortnotizen» hilft beim zweiten Sehen.
 
@@ -184,9 +184,9 @@ Für die Pflichtquelle gelten die Fragen im Heft. Für a) je ein Leerblatt berei
 | Aspekte (Ges) | Wirtschaft (R1), Identität und Sozialisation (R2) |
 | Sprachmodi | Rezeption audiovisuell |
 | Schlüsselkompetenzen | SK5, SK3, SK1 |
-| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Eigener Massstab vs. Konsumdruck: Wunsch jetzt oder Sicherheit später<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Eigener Massstab vs. sozialer Konsumdruck<!--/hko--> |
 | KN-Kriterien | Fachkorrektheit (SuK), Position / Werthaltung (Ges) |
-| Lehrmittel | Kap. 2.7, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 73-77<!--/hko-->; Kap. 17.2, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 381-383<!--/hko--> |
+| Lehrmittel | Kap. 2.7, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 73-77<!--/hko-->; Kap. 17.2, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 381-382<!--/hko--> |
 
 **Die Situation**
 
@@ -236,15 +236,7 @@ Schritte 01–04 stehen auf S. 8, der Prüfschritt auf S. 10.
 
 **S. 5–6 – LF3.** Der Beitrag dauert gut drei Minuten. Beim zweiten Sehen sammeln die Lernenden vier konkrete Beobachtungen mit Zeitmarken auf dem Leerblatt. Sie vergleichen einen Fund mit dem Kopfhörerkauf und übertragen einen Einfluss auf einen eigenen Eintrag. Als Begriffe für S. 11 eignen sich Trend und Blind-Box.
 
-**S. 7 – LF4.** Das Lehrmittel hilft, das Bedürfnis zu benennen. Der Beitrag hilft, den Einfluss von aussen abzuwägen. Daraus folgen ein überprüfbarer Massstab und der Entscheid zum Handy. Die Vertiefung ist freiwillig.
-
-> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Audio) — bezahlte Werbung erkennen
-> Erwartet sind zwei bis drei Merkmale: Kennzeichnungswörter wie Werbung, Ad oder gesponsert, oft versteckt · ein Rabattcode oder ein Produkt, das auffällig im Mittelpunkt steht · nur Positives, kein Nachteil · die Prüffrage vor dem Kauf (Vertraue ich der Person, brauche ich das?).
-> Stand: aus dem Begleittext von SRF zum Beitrag. Das Audio selbst ist nicht gegengehört.
-
-> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Video 00:35–06:29) — gefälschte Markenartikel
-> Laut Archiv 02:51–03:02 und 03:59 geht es unter anderem um Aussehen, Trend und Preis. Bei 04:15–04:19 nennt die Reportage die verbotene Einfuhr für den Eigengebrauch. 05:07–05:42 zeigt eine Zollkontrolle. Bei 06:11–06:27 verweist der Zöllner für weitere Schritte auf den Markeninhaber.
-> Weitere Risiken (etwa Gesundheit oder Zahlungsdaten) nennt der Ausschnitt nicht; wer sie anführt, geht über den Ausschnitt hinaus.
+**S. 7 – LF4.** Das Lehrmittel hilft, das Bedürfnis zu benennen. Der Beitrag hilft, den Einfluss von aussen abzuwägen. Daraus folgen ein überprüfbarer Massstab und der Entscheid zum Handy.
 
 > [!coaching] Massstab statt Gefühl
 > Ein Massstab ist dann gut, wenn die Lernende in einem Monat mit Ja oder Nein sagen kann, ob sie ihn eingehalten hat. Die Methodenkarte «3B-Schema» hilft beim Begründen: den Massstab als Behauptung schreiben, in einem Satz begründen und am Beispiel Handy prüfen. «Ich kaufe nur, was ich wirklich brauche» ist noch keiner; «Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe» schon.
@@ -253,7 +245,17 @@ Schritte 01–04 stehen auf S. 8, der Prüfschritt auf S. 10.
 
 **S. 9 – Arbeitsfläche.** Mindestens acht Einträge, je Gut → Bedürfnis. Farbe oder Symbol zeigt die drei Kategorien. Bei geweckten Wünschen steht der Einfluss aus LF3 dabei.
 
-**S. 10–12 – Prüfen, vernetzen und zurückblicken.** Die Lernenden schätzen sich anhand der zwei Kriterien ein und verbessern eine Stelle. Im Begriffsnetz beschriften sie mindestens fünf Verbindungen, davon eine zum Transferfeld «gilt auch bei …». Zwei Begriffe aus ihren LF3-Funden ergänzen die leeren Knoten. Im Rückblick halten sie Massstab, Entscheid und offene Fragen fest. Sie prüfen, wann ihr Massstab bei einem anderen Kauf an Grenzen kommt.
+**S. 10–11 – Prüfen und vernetzen.** Die Lernenden schätzen sich anhand der zwei Kriterien ein und verbessern eine Stelle. Im Begriffsnetz beschriften sie mindestens fünf Verbindungen, davon eine zum Transferfeld «gilt auch bei …». Zwei Begriffe aus ihren LF3-Funden ergänzen die leeren Knoten.
+
+**S. 12 – Rückblick und Vertiefung.** Im Rückblick halten die Lernenden Massstab, Entscheid und offene Fragen fest. Sie prüfen, wann ihr Massstab bei einem anderen Kauf an Grenzen kommt. Beide Vertiefungen sind freiwillig.
+
+> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Audio) — bezahlte Werbung erkennen
+> Erwartet sind zwei bis drei Merkmale: Kennzeichnungswörter wie Werbung, Ad oder gesponsert, oft versteckt · ein Rabattcode oder ein Produkt, das auffällig im Mittelpunkt steht · nur Positives, kein Nachteil · die Prüffrage vor dem Kauf (Vertraue ich der Person, brauche ich das?).
+> Stand: aus dem Begleittext von SRF zum Beitrag. Das Audio selbst ist nicht gegengehört.
+
+> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Video 00:35–06:29) — gefälschte Markenartikel
+> Laut Archiv 02:51–03:02 und 03:59 geht es unter anderem um Aussehen, Trend und Preis. Bei 04:15–04:19 nennt die Reportage die verbotene Einfuhr für den Eigengebrauch. 05:07–05:42 zeigt eine Zollkontrolle. Bei 06:11–06:27 verweist der Zöllner für weitere Schritte auf den Markeninhaber.
+> Weitere Risiken (etwa Gesundheit oder Zahlungsdaten) nennt der Ausschnitt nicht; wer sie anführt, geht über den Ausschnitt hinaus.
 
 ### Typische Stolpersteine
 
@@ -273,7 +275,7 @@ Schritte 01–04 stehen auf S. 8, der Prüfschritt auf S. 10.
 > Wenn eine Lernende jeden Wunsch als echtes Bedürfnis verteidigt: spiegeln statt erklären. «Was würde konkret passieren, wenn du diesen Kauf drei Wochen aufschiebst?» Die Antwort trennt das Bedürfnis von der geweckten Dringlichkeit.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Ein geweckter Wunsch kann zu Ihnen passen. Prüfen Sie, welches Bedürfnis dahintersteckt und was Ihnen nach dem Kauf fehlt.<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Ein geweckter Wunsch kann zu Ihnen passen. Wägen Sie Wunsch jetzt gegen Sicherheit später ab und prüfen Sie, was danach fehlt.<!--/hko-->»
 > Darum ist die Markierung «geweckt, aber berechtigt» kein Ausweg, sondern der Kern der Sache. Wenn jemand «alle haben es» als Begründung nennt, frag zurück: «Und was spricht aus deiner Sicht dafür oder dagegen?»
 
 Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen «in beiden Spuren» sagen, heisst das für dieses Heft «in dieser Spur».
@@ -292,7 +294,7 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Werbung → Geweckter Wunsch («weckt») · Bedürfnis → Gut («wird befriedigt durch») · Konsumdruck → Impulskauf («führt zu») · Massstab → Impulskauf («bremst») · Massstab → «gilt auch bei …» («hilft auch dort beim Entscheiden»). Es zählt, dass die Beschriftung den Zusammenhang nennt, nicht welche fünf Linien gewählt werden.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung von S. 7) und als vierte Farbe auf der Karte zeigen.<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung im Rückblick, S. 12) und als vierte Farbe auf der Karte zeigen.<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -339,7 +341,7 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 | Schlüsselkompetenzen | SK3, SK5, SK9 |
 | Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Momentaner Wunsch vs. langfristige finanzielle Sicherheit<!--/hko--> |
 | KN-Kriterien | Argumentation (SuK), Wirtschaftliches Prinzip (Ges) |
-| Lehrmittel | Kap. 2.1, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 46-47<!--/hko-->; Kap. 2.2, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 48<!--/hko-->; Kap. 8.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 199-200<!--/hko--> |
+| Lehrmittel | Kap. 2.1, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 46-47<!--/hko-->; Kap. 2.2, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 48<!--/hko-->; Kap. 8.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 199-200<!--/hko-->; Kap. 8.1, Seite 194-197 (LF2) |
 
 **Zwei Kompetenzen in einem Heft.** Heft B führt 3.1.2 und 3.1.3 zusammen. Die Verben verteilen sich so:
 
@@ -379,7 +381,7 @@ Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Engpass markieren<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Risiken belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Kennzeichnen Sie Schuldenrisiken in Ihrem Budget. Begründen Sie mindestens einen Posten mit Ihrem Satz aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Anpassen und Regeln setzen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Budget: drei Argumente, Rückfrage, Antwort. Kollegin: Folge erfragen, Einwand nennen. Rückmeldung mit den Kriterien geben. Rollen tauschen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit: Sie bringen 3 Argumente, 1 Rückfrage und Antwort. Gegenüber: Folge erfragen, Einwand und Rückmeldung (Kriterien). Tauschen.<!--/hko-->
 
 **Abgaben**
 
@@ -396,11 +398,21 @@ Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
 **S. 3–4 – LF1 und LF2.** LF1 erklärt die Kostenarten und die Schuldenspirale (Kap. 2.2, S. 48). LF2 sammelt eigene Monatszahlen, berechnet den Saldo und sucht knappe Posten. Im Tablet-Angebot üben die Lernenden Gesamtkosten und Tragbarkeit. Kap. 8.1 S. 194–197 liefert die Vertragsform und den Vergleich mit dem Kreditkauf. Die Gebühr belastet bereits den ersten Monat.
 
 > [!coaching] LF1 und LF2
-> Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — LF2 erlaubt das («wo nötig realistisch geschätzt»). Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 9 verlangt die Methodenkarte, Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
+> Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — die Hilfe zu LF2 und die Karte «Beträge schätzen und umrechnen» unterstützen dabei. Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 9 verlangt die Methodenkarte, Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
 
 **S. 5–6 – LF3.** Den SRF-DOK-Ausschnitt zweimal ansehen und bei 05:03 stoppen. Vier Funde mit Details und Zeitmarken auf dem Leerblatt festhalten. Lohnpfändung und Kündigung kommen als Folgen vor. In b) vergleichen die Lernenden einen Fund mit einem Budgetposten. Wer keinen Engpass hat, denkt eine verspätete Zahlung durch. In c) begründen die Lernenden ein Schuldenrisiko für Schritt 03.
 
-**S. 7 – LF4.** Zwei bis drei Anpassungen und zwei Schutzregeln beurteilen. Die Lernenden prüfen die Folgen der wichtigsten Anpassung und beantworten den stärksten Einwand. Beide Vertiefungen sind freiwillig.
+**S. 7 – LF4.** Zwei bis drei Anpassungen und zwei Schutzregeln beurteilen. Die Lernenden prüfen die Folgen der wichtigsten Anpassung und beantworten den stärksten Einwand.
+
+**S. 8 – Auftrag und Beispiel.** Anpassungen brauchen je einen Grund. Die erste gilt der offenen Rechnung, falls vorhanden. Läuft das Budget bereits ausgeglichen, vergrössern die Lernenden ihren Spielraum.
+
+**S. 9 – Arbeitsfläche.** Im fertigen Budget stehen der Saldo vor und nach den Anpassungen und zwei Schutzregeln. Den Vergleich am eigenen Budget durchführen.
+
+**S. 10 – Prüfen und Gespräch.** Die budgetierende Person begründet mit drei Argumenten, stellt eine Rückfrage und beantwortet den Einwand. Die Kollegin fragt nach einer Folge, bringt einen Einwand und gibt Rückmeldung anhand der Kriterien. Nach 3–4 Minuten Rollen tauschen. Die Gesprächsnotiz gehört zur Abgabe. Das Tandemgespräch ist eine ergänzende Übung, der geführte nRLP-Sprachmodus bleibt Rezeption audiovisuell.
+
+**S. 11 – Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, davon eine zu «gilt auch bei …». Zwei Begriffe aus den LF3-Funden ergänzen das Netz.
+
+**S. 12 – Rückblick und Vertiefung.** Der Quer-Check greift den Umgang mit einer gemahnten Rechnung und die eigene Verantwortung auf. Beide Vertiefungen sind freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Audio 00:04–03:10) — junge Leute und Schulden
 > Gründe: Druck durch soziale Medien (man sieht, was andere kaufen, und will mithalten), Konsumgesellschaft und steigende Preise, der Umgang mit Geld wird zu Hause nicht immer gelernt. Hilfe: Der Verein will Junge früh an bestehende Stellen verweisen und arbeitet mit Unterlagen für Schulen, Gemeinden und Lehrbetriebe sowie mit Berichten von Betroffenen.
@@ -409,14 +421,6 @@ Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
 > [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Webseite) — Ablauf einer Betreibung
 > Ablauf: Begehren beim Betreibungsamt → Zahlungsbefehl → 20 Tage zum Zahlen oder innert 10 Tagen Rechtsvorschlag → ohne Rechtsvorschlag kann fortgesetzt werden, bis zur Lohnpfändung. Eine Mahnung ist üblich, aber keine Voraussetzung. Was tun: zahlen, eine Ratenvereinbarung suchen, sich beraten lassen — oder Rechtsvorschlag erheben, wenn die Forderung nicht stimmt.
 > Massgebend sind Abs. 1–8 im archivierten Abschnitt «Werden Sie betrieben?» der Seite; die Sicht der Gläubigerin darunter gehört nicht zur Aufgabe.
-
-**S. 8 – Auftrag und Beispiel.** Anpassungen brauchen je einen Grund. Die erste gilt der offenen Rechnung, falls vorhanden. Läuft das Budget bereits ausgeglichen, vergrössern die Lernenden ihren Spielraum.
-
-**S. 9 – Arbeitsfläche.** Im fertigen Budget stehen der Saldo vor und nach den Anpassungen und zwei Schutzregeln. Den Vergleich am eigenen Budget durchführen.
-
-**S. 10 – Prüfen und Gespräch.** Die budgetierende Person begründet mit drei Argumenten, stellt eine Rückfrage und beantwortet den Einwand. Die Kollegin fragt nach einer Folge, bringt einen Einwand und gibt Rückmeldung anhand der Kriterien. Nach 3–4 Minuten Rollen tauschen. Die Gesprächsnotiz gehört zur Abgabe. Das Tandemgespräch ist eine ergänzende Übung, der geführte nRLP-Sprachmodus bleibt Rezeption audiovisuell.
-
-**S. 11–12 – Begriffe und Rückblick.** Mindestens fünf beschriftete Verbindungen, davon eine zu «gilt auch bei …». Zwei Begriffe aus den LF3-Funden ergänzen das Netz. Der Quer-Check greift den Umgang mit einer gemahnten Rechnung und die eigene Verantwortung auf.
 
 ### Typische Stolpersteine
 
