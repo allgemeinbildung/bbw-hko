@@ -1,6 +1,7 @@
 {
   "id": "4.3.1_vielfalt_untersuchen_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "4.3",
   "modul_titel": "Verantwortung für mich und andere übernehmen — vielfalt und migration untersuchen",
   "lehrgang": "EFZ_3J",
@@ -75,7 +76,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Vielfalt als Gewinn vs. Vielfalt als Reibung",
-    "hint": "Nur das Starke zeigen freut das Team, lässt aber etwas weg. Auch das Schwierige zeigen ist ehrlicher, kann aber jemanden treffen."
+    "hint": "Nur das Starke freut das Team, lässt aber etwas weg. Das Schwierige ist ehrlich, kann aber treffen, wer sich anpasst."
   },
   "quellen_anker": [
     {
@@ -131,7 +132,7 @@
           "«Menschen wandern ein, zum Beispiel wegen …»",
           "«Menschen leben allein, als … oder im …»"
         ],
-        "produkt": "Mit diesen Begriffen beschreiben Sie Vielfalt (Schritt 01), füllen das Raster (S. 3) und das Netz (S. 8)."
+        "produkt": "Mit diesen Begriffen beschreiben Sie Vielfalt (Schritt 01) und füllen das Netz (S. 11)."
       },
       "loesung": {
         "kern": "Herkunft und Lebensform: zwei Arten von Vielfalt",
@@ -161,6 +162,27 @@
             "text": "Für Schritt 01: Alter und Erstsprache stehen auf diesen Seiten nicht; wer sie nennt, liegt nicht falsch (eigene Beobachtung). Ohne Namen: Niemand wird zugeordnet."
           }
         ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Aisha",
+            "text": "Das Single-Leben ist eine akzeptierte Form des Zusammenlebens.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Das Lehrmittel nennt es als gesellschaftlich akzeptierte Lebensform (Kap. 12.1, S. 292)."
+            }
+          },
+          {
+            "wer": "Marco",
+            "text": "Einwandern kann man nur wegen der Arbeit.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das Lehrmittel nennt mehrere Gründe, etwa Familiennachzug oder Aus- und Weiterbildung (Kap. 3.4, S. 111)."
+            }
+          }
+        ]
       }
     },
     {
@@ -181,7 +203,7 @@
           "«Im Team müssen alle …, zum Beispiel …»",
           "«Behalten darf jede Person …, zum Beispiel …»"
         ],
-        "produkt": "Aus Ihrer Antwort wird Frage 1 auf S. 7 (Schritt 02). Ihr Fazit kommt am Schluss darauf zurück."
+        "produkt": "Aus Ihrer Antwort wird Frage 1 auf S. 9 (Schritt 02). Ihr Fazit kommt am Schluss darauf zurück."
       },
       "loesung": {
         "kern": "Integration: anpassen und Eigenes behalten",
@@ -214,44 +236,69 @@
             "text": "Die zwei Begriffe verwechseln; Anpassung nur von «den anderen» verlangen; eine Herkunft bewerten."
           }
         ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Mira",
+            "text": "Wer sich integriert, darf Teile der eigenen Kultur behalten.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "So unterscheidet das Lehrmittel Integration von Assimilation (Kap. 3.4, S. 112)."
+            }
+          },
+          {
+            "wer": "Dario",
+            "text": "Es ist klar geregelt, wie weit Anpassung gehen muss.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Laut Lehrmittel ist umstritten, wie weit Eingliederung und Anpassung gehen muss (Kap. 3.4, S. 112)."
+            }
+          }
+        ]
       }
     }
   ],
   "handlungsprodukt": {
     "format": "Interview mit Leitfaden, Stichwortnotizen und Fazit",
     "titel": "Mein Interview: sechs Fragen, Notizen, Fazit",
-    "format_detail": "Sie führen ein Interview von rund zehn Minuten mit einer Person aus Ihrem Lehrbetrieb oder aus Ihrer Klasse. Thema ist, wie die Zusammenarbeit in einem gemischten Team läuft. S. 7 ist Ihr Blatt, ohne Linien: links der Leitfaden mit sechs Fragen, hinter jeder Frage steht die Frageart. Mindestens zwei Fragen gelten dem, was gut läuft, zwei dem, was schwierig ist, eine dient zum Nachhaken. Rechts stehen Ihre Stichwortnotizen zu den Antworten, unten Ihr Fazit in drei Sätzen, ohne Namen. Sie fragen nach Erfahrungen im Zusammenarbeiten, nie nach Herkunft, Aufenthalt, Religion oder Familie. Die befragte Person entscheidet, was sie erzählt; sie darf eine Frage auslassen.",
+    "format_detail": "Sie führen ein Interview von rund zehn Minuten mit einer Person aus Ihrem Lehrbetrieb oder aus Ihrer Klasse. Thema ist, wie die Zusammenarbeit in einem gemischten Team läuft. S. 9 ist Ihr Blatt, ohne Linien: links der Leitfaden mit sechs Fragen, hinter jeder Frage steht die Frageart. Mindestens zwei Fragen gelten dem, was gut läuft, zwei dem, was schwierig ist, eine dient zum Nachhaken. Rechts stehen Ihre Stichwortnotizen zu den Antworten, unten Ihr Fazit in drei Sätzen, ohne Namen. Sie fragen nach Erfahrungen im Zusammenarbeiten, nie nach Herkunft, Aufenthalt, Religion oder Familie. Die befragte Person entscheidet, was sie erzählt; sie darf eine Frage auslassen, prüft am Schluss Ihr Fazit und sagt in einem Satz, ob es stimmt.",
     "beschreibung": "Ich befrage eine Person zum Zusammenarbeiten in einem gemischten Team. Sie entscheidet, was sie erzählt. Ich notiere Stichworte und schreibe ein Fazit in drei Sätzen, ohne Namen.",
     "schritte": [
       {
         "label": "01 Vielfalt beschreiben",
-        "hint": "Notieren Sie zu LF1 (S. 2), worin Menschen in Teams verschieden sind, ohne Namen. S. 7 anlegen: links Fragen, rechts Notizen, unten Fazit."
+        "hint": "Notieren Sie zu LF1 (S. 3), worin Menschen in Teams verschieden sind, ohne Namen. S. 9 anlegen: links Fragen, rechts Notizen, unten Fazit.",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "02 Anpassung einordnen",
-        "hint": "Aus LF2 wird Frage 1: Was gilt für alle, was darf jede Person behalten? Nie nach Herkunft, Aufenthalt, Religion oder Familie fragen."
+        "label": "02 Anpassung klären",
+        "hint": "Aus LF2 wird Frage 1: Was gilt für alle, was darf jede Person behalten? Nie nach Herkunft, Aufenthalt, Religion oder Familie fragen.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Fragen ableiten",
-        "hint": "Rasterzeile (LF3) mit Chance: Frage 2. Zeile mit Schwierigkeit: Frage 3. Beide fragen nach dem Zusammenarbeiten."
+        "hint": "Aus LF3 c): Die Frage zur Chance wird Frage 2, die zur Schwierigkeit Frage 3. Beide fragen nach dem Zusammenarbeiten.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "04 Ausrichtung festlegen",
-        "hint": "Frage 4 (Gutes), 5 (Schwieriges): selbst beobachtet. Frage 6: Klärungsfrage, im Gespräch anpassen. LF4 bestimmt Satz 2 (Fazit)."
+        "label": "04 Fazit ausrichten",
+        "hint": "Frage 4 (Gutes), 5 (Schwieriges): selbst beobachtet. Frage 6: Klärungsfrage, im Gespräch anpassen. LF4 bestimmt Satz 2 (Fazit).",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Interview führen, Fazit",
-        "hint": "Nennen Sie den Zweck; die Person darf eine Frage auslassen. Interview führen, Stichworte notieren. Fazit: drei Sätze ohne Namen; ihr zeigen."
+        "hint": "Interview führen: Zweck nennen, fragen, auf S. 9 notieren. Fazit zeigen: Die Person prüft es und gibt eine Rückmeldung in einem Satz."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Leitfaden (S. 7): sechs Fragen, je mit Frageart",
-      "Stichwortnotizen zu den Antworten (S. 7)",
-      "Fazit in drei Sätzen, ohne Namen (S. 7)"
+      "Leitfaden (S. 9): sechs Fragen, je mit Frageart",
+      "Stichwortnotizen zu den Antworten (S. 9)",
+      "Fazit in drei Sätzen, ohne Namen, mit Rückmeldung der Person (S. 9)"
     ],
     "beispielbild": {
-      "titel": "Beispiel, gekürzt: Interview nach dem Hausfest (3 von 6 Fragen, Fazit ganz)",
+      "titel": "Beispiel, gekürzt: Interview nach dem Hausfest",
       "legende": [
         {
           "key": "offen",
@@ -264,22 +311,17 @@
       ],
       "bloecke": [
         {
-          "titel": "Fragen → Stichwortnotizen",
+          "titel": "Zwei der sechs Fragen → Notizen",
           "wechsel": [
-            {
-              "wer": "Frage 2",
-              "marke": "offen",
-              "text": "Was hat am Fest gut geklappt? → alle brachten etwas mit, Kinder spielten zusammen"
-            },
             {
               "wer": "Frage 3",
               "marke": "offen",
-              "text": "Was war am Fest schwierig? → Musik zu laut für den 3. Stock, zwei gingen früh"
+              "text": "Was war schwierig? → Musik zu laut, zwei gingen früh"
             },
             {
               "wer": "Frage 6",
               "marke": "nachhaken",
-              "text": "Was heisst «zu laut» genau? → nach 22 Uhr, Fenster zum Hof offen"
+              "text": "Was heisst «zu laut»? → nach 22 Uhr, Fenster offen"
             }
           ]
         },
@@ -287,7 +329,7 @@
           "titel": "Fazit (drei Sätze, ohne Namen)",
           "eintraege": [
             {
-              "text": "Das Fest hat gut geklappt, weil alle etwas beigetragen haben."
+              "text": "Das Fest hat geklappt, weil alle etwas beitrugen."
             },
             {
               "text": "Schwierig war die Lautstärke: Einige wollten feiern, andere schlafen."
@@ -301,7 +343,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Teamporträt für die Betriebszeitung – Interview mit Fazit",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Interview und Fazit zeigen. Sie folgt dem Entscheid «auch das Schwierige zeigen» (zweites Beispiel bei LF4). Ein Fazit, das nur das Starke zeigt, ist ebenso gültig, wenn der Einwand beantwortet ist; dann nennt Satz 2 eine zweite Stärke. Annahmen: Alle Antworten und Notizen sind erfunden; die Situation nennt nur die Missverständnisse in der Pause und bei einer Anweisung. Frage 1 stammt aus LF2, Frage 2 und 3 aus dem Raster (in beiden Fassungen des Hefts möglich), Frage 4 und 5 aus eigener Beobachtung. Bewertet werden Fragen, Notizen und Fazit – nicht, wie viel die befragte Person erzählt hat. Keine Frage gilt Herkunft, Aufenthalt, Religion oder Familie; das Fazit nennt keine Namen. «Integration» für ein Team ist ein Vergleich: Das Lehrmittel meint Zugewanderte (Kap. 3.4, S. 112). Frage 5 fragt offen nach einer Lage (Pause) und macht keine Sprache zum Problem; das Schwierige nennt die befragte Person selbst. Die Übertragung auf Neues (3 Punkte beim zweiten Kriterium) trägt Satz 3 als Halbsatz («wie in einer neuen Klasse»); ausführlicher zeigt sie sich in LF4 und im Feld «gilt auch bei …» (S. 8).",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Interview und Fazit zeigen. Sie folgt dem Entscheid «auch das Schwierige zeigen» (zweites Beispiel bei LF4). Ein Fazit, das nur das Starke zeigt, ist ebenso gültig, wenn der Einwand beantwortet ist; dann nennt Satz 2 eine zweite Stärke. Annahmen: Alle Antworten und Notizen sind erfunden; die Situation nennt nur die Missverständnisse in der Pause und bei einer Anweisung. Frage 1 stammt aus LF2, Frage 2 und 3 aus LF3 c) (in beiden Spuren möglich), Frage 4 und 5 aus eigener Beobachtung. Bewertet werden Fragen, Notizen und Fazit – nicht, wie viel die befragte Person erzählt hat. Keine Frage gilt Herkunft, Aufenthalt, Religion oder Familie; das Fazit nennt keine Namen. «Integration» für ein Team ist ein Vergleich: Das Lehrmittel meint Zugewanderte (Kap. 3.4, S. 112). Frage 5 fragt offen nach einer Lage (Pause) und macht keine Sprache zum Problem; das Schwierige nennt die befragte Person selbst. Die Übertragung auf Neues (3 Punkte beim zweiten Kriterium) trägt Satz 3 als Halbsatz («wie in einer neuen Klasse»); ausführlicher zeigt sie sich in LF4 und im Feld «gilt auch bei …» (S. 11).",
       "legende": [
         {
           "key": "offen",
@@ -373,10 +415,10 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Fachbegriffe der Einheit fehlen oder sind falsch gebraucht.",
-        "Einige Fachbegriffe stimmen, andere sind ungenau oder verwechselt.",
-        "Fachbegriffe und Angaben sind richtig und passen zur Situation.",
-        "Fachbegriffe richtig und selbstständig verbunden; ihre Grenzen sind benannt."
+        "Begriffe wie Integration oder Frageart fehlen oder sind falsch gebraucht.",
+        "Einige Begriffe stimmen, andere sind ungenau oder verwechselt.",
+        "Begriffe sind richtig gebraucht und passen zur Situation.",
+        "Begriffe sind richtig und selbstständig verbunden; wo ein Begriff nicht ganz passt, steht es da."
       ],
       "indikator_produkt": "Jede Frage trägt die passende Frageart; im Fazit stimmt der Begriff aus LF2."
     },
@@ -384,16 +426,16 @@
       "kn_kriterium": "Identitätskonstrukt",
       "dimension": "Ges",
       "stufen": [
-        "Wer dazugehört und was Menschen voneinander erwarten, kommt nicht vor.",
-        "Zugehörigkeit ist genannt, aber als feste Eigenschaft einer Person oder Gruppe gesehen.",
-        "Zugehörigkeit und Erwartungen sind als etwas beschrieben, das die Beteiligten miteinander aushandeln.",
-        "Anpassen und Eigenes bewahren sind aus beiden Sichten abgewogen und auf Neues übertragen."
+        "Erwartungen im Team und was für alle gilt, kommen im Fazit nicht vor.",
+        "Was für alle gilt, ist genannt, aber als Anweisung, über die im Team niemand redet.",
+        "Was für alle gilt und was bleiben darf, handelt das Team miteinander aus.",
+        "Anpassen und Eigenes bewahren sind für beide Seiten abgewogen und auf eine andere Gruppe übertragen."
       ],
-      "indikator_produkt": "Satz 3 im Fazit zeigt: Was für alle gilt und was bleiben darf, handelt das Team aus."
+      "indikator_produkt": "Satz 3 im Fazit: Was für alle gilt und was bleiben darf, wird ausgehandelt."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt Fragen mit Notizen und ein Fazit; die Satzanfänge auf S. 2 helfen beim Einordnen.",
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt Fragen mit Notizen und ein Fazit; die Satzanfänge auf S. 3 und 4 helfen beim Einordnen.",
     "scaffold_100": "Plus: Befragen Sie eine zweite Person mit demselben Leitfaden. Notieren Sie, wo die zwei Antworten auseinandergehen."
   },
   "methoden": [
@@ -546,13 +588,13 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster zur Quelle (S. 3): alle Zeilen gefüllt",
-        "Jede Zeile hat einen Begriff (LF1, LF2 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 a) und b): mit Seite bzw. Absatz belegt",
+        "LF3 c): eine Frage zur Chance, eine zur Schwierigkeit"
       ]
     },
     {
-      "produkt": "Interview (Abgabe, S. 7)",
+      "produkt": "Interview (Abgabe, S. 9)",
       "vollstaendig_wenn": [
         "Sechs Fragen, je mit Frageart; Gutes und Schwieriges",
         "Stichwortnotizen zu den Antworten",
@@ -572,12 +614,12 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, S. 7 anlegen, Frage 1 schreiben",
+      "text": "Situation, LF1, LF2: Begriffe klären, S. 9 anlegen, Frage 1 schreiben",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4, Fragen 2 bis 5 schreiben, Frage 6 vorbereiten",
+      "text": "LF3 mit der Quelle, LF4, Fragen 2 bis 5 schreiben, Frage 6 vorbereiten",
       "aktiv": false
     },
     {
@@ -599,7 +641,7 @@
   "sk_anker": [
     {
       "sk": 7,
-      "wo": "Produkt (S. 7) + handlungsprodukt.schritte[4] — im Interview eine andere Sicht erfragen, nachhaken und im Fazit fair wiedergeben"
+      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — im Interview eine andere Sicht erfragen, nachhaken und im Fazit fair wiedergeben"
     },
     {
       "sk": 10,
@@ -617,91 +659,108 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 3.4 | S. 111-112",
-          "text": "Welche Chancen und welche Schwierigkeiten der Einwanderung nennt Kap. 3.4 (S. 111–112) – und was sagt es zur Anpassung? Befund in zwei bis drei Sätzen: Was leiten Sie für Ihr Interview ab?",
+          "text": "Leiten Sie mit Kap. 3.4 aus a) und b) zwei Interviewfragen ab: eine zu einer Chance (Frage 2), eine zu einer Schwierigkeit (Frage 3). Beide fragen nach dem Zusammenarbeiten.",
           "liefert": "Chance und Schwierigkeit für zwei Fragen",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 3.4 | S. 111-112",
-            "auftrag": "Lesen Sie Kap. 3.4, S. 111–112. Zeile 1 ist ein Beispiel (eine Chance). Füllen Sie drei eigene Zeilen: mindestens eine Schwierigkeit und eine Aussage zur Anpassung. Vorn stehen Seite und Stichwort des Absatzes.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 111, Spezialisten",
-              "Fachleute fehlen sonst",
-              "Wohlstand für alle wächst",
-              "Einwanderungsgrund"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "S. 111–112. «→ Begriff»: das Fachwort (LF1, LF2, Glossar), mit dem Sie die Zeile benennen."
+              "Fragen Sie nach einer Lage («Wie läuft …?»), nicht nach einer Person oder Herkunft."
             ],
             "satzanfaenge": [
-              "«Als Chance nennt das Lehrmittel … (S. …)»",
-              "«Schwierig ist laut Lehrmittel … (S. …)»",
               "«Für mein Interview leite ich die Frage ab: …»"
             ],
-            "produkt": "Schritt 03: Zeile mit Chance wird Frage 2, mit Schwierigkeit Frage 3 – zur Zusammenarbeit, nie zur Herkunft."
+            "produkt": "Schritt 03: Die Frage zur Chance wird Frage 2, die zur Schwierigkeit Frage 3 – zum Zusammenarbeiten."
           },
           "loesung": {
             "kern": "Gewinn, Schwierigkeiten und offene Anpassung",
             "quelle_ref": "Kap. 3.4 | S. 111-112",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Chance: Fachleute besetzen Stellen, die sonst offen blieben; das stützt den Wohlstand (S. 111). Schwierigkeit (Deutung; S. 112: versäumte Integrationspolitik): Integration lange kein Ziel, Landessprache zweitrangig. Beides (Deutung, S. 111): Die höhere Arbeitslosenquote trifft die Betroffenen; laut Lehrmittel gingen in Krisen mehr, als kamen – Nutzen für die Schweiz. Anpassung: umstritten, wie weit (S. 112).",
-                "quelle": "Kap. 3.4, S. 111-112"
+                "label": "a)",
+                "text": "Chance: Fachleute besetzen sonst offene Stellen und stützen den Wohlstand (S. 111). Schwierigkeit: Integration war lange kein Ziel, die Landessprache galt als zweitrangig (S. 112). Anpassung: umstritten, wie weit (S. 112). Auch: höhere Arbeitslosenquote ohne Schweizer Pass (S. 111)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Bau und Gastgewerbe: laut Lehrmittel (ohne Jahr), nicht nachgeprüft, rund die halbe Arbeit; Personenfreizügigkeit seit 2002 (S. 111).",
-                "quelle": "Kap. 3.4, S. 111"
+                "label": "b)",
+                "text": "Fallüberlegung: Chance im Team: Jede Person kann etwas, das andere nicht können (S. 1). Schwierigkeit: Missverständnisse in der Pause und bei einer Anweisung (S. 1). Das Lehrmittel meint die Gesellschaft, nicht ein Team (S. 111–112)."
               },
               {
-                "label": "Begriffe",
-                "text": "Integration, Assimilation (LF2); Arbeitslosenquote, Landessprache (Glossar). Zeile 1: «Einwanderungsgrund» ist Deutung (Arbeit als Grund, S. 111). Zahlen: ohne Schweizer Pass, nicht Migrationshintergrund."
+                "label": "c) Beispiel",
+                "text": "Frage 2 (Chance): «Was kannst du im Team, das sonst niemand kann?» Frage 3 (Schwierigkeit): «Was hilft, einander zu verstehen – und was nicht?» (Beispiele; beide fragen nach dem Zusammenarbeiten.)"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig: Chance und Schwierigkeit mit Seite, dann Ableitung. Die Fragen sind Fallüberlegung: Das Lehrmittel meint die Gesellschaft, nicht Teams."
+                "label": "Gut, wenn",
+                "text": "c) je eine offene Frage zu Chance und Schwierigkeit enthält, nie zu Herkunft, Aufenthalt, Religion oder Familie. Andere Chancen aus a) gelten auch."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 111, Spezialisten",
-                "Fachleute fehlen sonst",
-                "Wohlstand für alle wächst",
-                "Einwanderungsgrund"
+            ]
+          },
+          "anlass": "«Ich weiss aber, dass es bei uns Missverständnisse gibt.»",
+          "fragen": [
+            "Welche Chance der Einwanderung nennt das Lehrmittel (S. 111), welche Schwierigkeit (S. 112) – und was sagt es zur Anpassung?",
+            "Wo sehen Sie bei uns im Team eine dieser Chancen oder Schwierigkeiten? Was passt nicht auf ein Team, weil das Lehrmittel von der Gesellschaft spricht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 111–112 und notieren Sie bei jeder Aussage die Seite."
               ],
-              [
-                "S. 111, Export der Arbeitslosigkeit",
-                "Quote ohne Schweizer Pass höher; Arbeitslosigkeit im Land gesenkt",
-                "laut Lehrmittel: in Krisen mehr Weg- als Zuzug",
-                "Arbeitslosenquote"
-              ],
-              [
-                "S. 112, Vernachlässigte Integration",
-                "Integration war lange kein Ziel",
-                "Landessprache lernen galt als zweitrangig",
-                "Integration"
-              ],
-              [
-                "S. 112, Assimilation und Integration",
-                "wie weit Anpassung gehen muss, ist umstritten",
-                "Tabelle: ganz anpassen oder Eigenes behalten",
-                "Assimilation"
+              "satzanfaenge": [
+                "«Als Chance nennt das Lehrmittel … (S. …)»",
+                "«Schwierig ist laut Lehrmittel … (S. …)»"
               ]
-            ],
-            "befund": "Laut Lehrmittel bringen Fachleute aus dem Ausland, was sonst fehlte (S. 111). Als Schwierigkeit lese ich, dass Integration lange kein Ziel war und die Sprache als zweitrangig galt (S. 112); wie weit Anpassung gehen muss, ist umstritten. Für mein Interview leite ich ab: Ich frage, was jemand ins Team bringt und was hilft, einander zu verstehen."
-          }
+            },
+            {
+              "strategien": [
+                "Denken Sie an die Pause und an die Anweisung auf S. 1."
+              ],
+              "satzanfaenge": [
+                "«Bei uns zeigt sich das, wenn …»"
+              ]
+            }
+          ],
+          "auftrag": "Lesen Sie in Kap. 3.4 S. 111 und S. 112. Beantworten Sie a) und b) in Stichworten, mit Seite.",
+          "abschnitt": {
+            "kap": "3.4",
+            "seiten": "S. 111–112",
+            "thema": "Einwanderung, Integration und Anpassung"
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Elif",
+                  "text": "Die Arbeitslosenquote ist bei Ausländerinnen und Ausländern höher.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "So steht es im Lehrmittel; zugleich helfen sie, die Arbeitslosigkeit zu senken (Kap. 3.4, S. 111)."
+                  }
+                },
+                {
+                  "wer": "Nico",
+                  "text": "Ausländische Arbeitskräfte arbeiten vor allem in der Industrie.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Vor allem im Gastgewerbe und in der Baubranche, rund die Hälfte der Arbeit (Kap. 3.4, S. 111, ohne Jahr, nicht nachgeprüft)."
+                  }
+                }
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            null,
+            [
+              "eine Chance oder Schwierigkeit im Team genannt",
+              "gesagt, was nicht auf ein Team passt"
+            ]
+          ],
+          "fertig_wenn": [
+            "je eine Frage zu Chance und Schwierigkeit",
+            "beide fragen nach dem Zusammenarbeiten",
+            "keine Frage zu Herkunft oder Religion"
+          ]
         },
         {
           "nr": 4,
@@ -737,6 +796,35 @@
               "beispiel_pol_2": "Mein Fazit zeigt auch, was schwierig ist. Wie weit Anpassung gehen muss, ist umstritten (S. 112); bei uns zeigt sich das in der Pause, wenn zwei Sprachen durcheinandergehen (Fallüberlegung). Der stärkste Einwand: Meine Berufsbildnerin wünscht etwas Positives, und ein offenes Wort kann jemanden treffen. Ich antworte: Satz 2 nennt keine Namen und beschreibt eine Lage, nicht eine Person. Für die andere Wahl spricht: Ein Porträt darf stolz machen. Was für alle gilt und was jede Person behalten darf, handeln beide Seiten aus – auch dort, wo jemand neu in eine Wohngemeinschaft zieht. Annahme: Die befragte Person ist einverstanden.",
               "nicht_tragfaehig": "Wahl ohne Einwand; ein Einwand, der nur zum Schein genannt ist; ein Urteil über eine Herkunft oder eine Person; ein Fazit mit Namen."
             }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Timo",
+                "text": "Ein guter Einwand spricht gegen meine Wahl.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ein Einwand zum Schein hilft nicht: Nennen Sie den besten Grund für die andere Wahl (Erwartungshorizont)."
+                }
+              },
+              {
+                "wer": "Jelena",
+                "text": "Beim Schwierigen nenne ich die Person.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Das Fazit nennt keine Namen: Es beschreibt eine Lage, nicht eine Person."
+                }
+              },
+              {
+                "wer": "Emre",
+                "text": "Beide Wahlen lassen sich gut begründen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Der Entscheid ist offen; tragfähig ist jede Wahl mit Einwand und Antwort darauf."
+                }
+              }
+            ]
           }
         }
       ],
@@ -763,120 +851,129 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 3.4 (S. 3): zweimal lesen, dann je Aussage eine Zeile",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "S. 30, Abfall · Karton wird monatlich geholt · «erster Dienstag» · → Abfuhrplan (erfunden)"
+          "Frage: Wie lange läuft ein Abo? · Stichwort notiert: zwölf Monate, dann kündbar (Absatz 3)"
         ]
       },
-      "scaffold_90": "Die ausgefüllte Beispielzeile im Raster (S. 3) und das Beispiel auf S. 6 zeigen, wie eine Rasterzeile und wie Fragen mit Notizen und Fazit aussehen."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt Fragen mit Notizen und ein Fazit; die Satzanfänge und die Brücke auf S. 5–6 helfen beim Ableiten.",
+      "bruecke": [
+        "«Das Lehrmittel sagt (S. …): …»",
+        "«Bei uns im Team ist es so: …»",
+        "«Darum frage ich im Interview: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Wahl und Einwand"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Welchen Gewinn erhofft die Quelle, welche Schwierigkeiten zeigt sie, wenn Menschen verschiedener Herkunft zusammenarbeiten? Wer musste sich anpassen? Befund in zwei bis drei Sätzen: Was leiten Sie fürs Interview ab?",
+          "knoten_ref": "Quelle",
+          "text": "Leiten Sie mit dem Artikel aus a) und b) zwei Interviewfragen ab: eine zu einer Chance (Frage 2), eine zu einer Schwierigkeit (Frage 3). Beide fragen nach dem Zusammenarbeiten.",
           "liefert": "Chance und Schwierigkeit für zwei Fragen",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-431a-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Wörter: Fachkräftemangel = Fachleute fehlen. Angestammtes Personal = wer schon da ist.",
-              "«→ Begriff»: das Fachwort (LF1, LF2, Glossar), mit dem Sie die Zeile im Befund benennen."
+              "Fragen Sie nach einer Lage («Wie läuft …?»), nicht nach einer Person oder Herkunft."
             ],
             "satzanfaenge": [
-              "«Als Gewinn zeigt die Quelle … (Abs. …)»",
-              "«Schwierig war laut Quelle … (Abs. …)»",
               "«Für mein Interview leite ich die Frage ab: …»"
             ],
-            "produkt": "Schritt 03: Zeile mit Gewinn (Chance) wird Frage 2, mit Schwierigkeit Frage 3 – zur Zusammenarbeit."
+            "produkt": "Schritt 03: Die Frage zum Gewinn wird Frage 2, die zur Schwierigkeit Frage 3 – zum Zusammenarbeiten."
           },
           "loesung": {
             "kern": "Gewinn erhofft; Aufwand, Sprache; Erwartungen unerfüllt",
             "quelle_ref": "q-431a-pflicht",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Gewinn: Entlastung erhofft (Abs. 2); Pflegefachmann glaubt, man war zufrieden (Abs. 5). Schwierig laut Spital: Aufwand für sieben zu gross, Sprache (Abs. 3–4); Erwartungen beider Seiten unerfüllt (Abs. 12).",
-                "quelle": "Quelle, Abs. 2–5 und 12"
+                "label": "a)",
+                "text": "Gewinn: Hilfe gegen den Fachkräftemangel soll das angestammte Personal entlasten (Abs. 2); ein Pflegefachmann glaubt, man war zufrieden (Abs. 5). Schwierig: Aufwand zu gross, Sprachhürden (Abs. 3–4); Erwartungen unerfüllt (Abs. 12)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Spital: wertvolle Erfahrung (Abs. 10). Verband meint: Pflegende fehlen im Herkunftsgebiet (Abs. 8–9).",
-                "quelle": "Quelle, Abs. 8–10"
+                "label": "b)",
+                "text": "Deutung: Im Spital passten sich die Zugezogenen an (Schweizerdeutsch, Abs. 4). Bei uns: Pause, Anweisung (S. 1). Nicht im Artikel: Teams, in denen alle bleiben."
               },
               {
-                "label": "Begriffe, Deutung",
-                "text": "Fachkräftemangel, Sprachhürde (Glossar); Integration, Erwartung (LF2). Deutung: Integration (Abs. 5); Ernüchterung bei den Pflegenden (Abs. 11); Anpassen: Folgerung."
+                "label": "c) Beispiel",
+                "text": "Frage 2 (Gewinn): «Was kannst du im Team, das sonst niemand kann?» Frage 3 (Schwierigkeit): «Was hilft, einander zu verstehen – und was nicht?» (Beispiele.)"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig: Gewinn, Schwierigkeit (je Absatz), wer sich anpasste, Ableitung."
-              },
-              {
-                "label": "Stand, Zählweise",
-                "text": "Artikel vom 15.10.2025. Ohne Nummer: Vorspann, Zwischentitel, Bilder (nach Abs. 3), Legenden."
+                "label": "Gut, wenn",
+                "text": "c) je eine offene Frage zu Gewinn und Schwierigkeit, nie zu Herkunft, Aufenthalt, Religion oder Familie."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Erhebung 2024: fast 90 % nach eigenen Angaben oft Kontakt mit «anderen» (Pass, Religion, Hautfarbe); ein Drittel gestört (Abs. 2). Zwei Drittel offen, Trend gebrochen (Abs. 3). 27 % erlebten Diskriminierung (Abs. 4). Keine Teamstimme; Anpassen entfällt.",
+                "text": "Erhebung 2024: Fast 90 % haben oft Kontakt mit «Anderen», ein Drittel fühlt sich gestört (Abs. 2); 27 % erlebten Diskriminierung (Abs. 4).",
                 "quelle": "Ersatzquelle, Abs. 2–4"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Artikel vom 15.10.2025. Ohne Nummer: Vorspann, Zwischentitel, Bilder. Ein Projekt, kein Land."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Abs. 1–2",
-                "Hilfe von aussen soll das angestammte Personal entlasten",
-                "sieben Fachkräfte seit Frühjahr 2024",
-                "Fachkräftemangel"
+            ]
+          },
+          "anlass": "«Ich weiss aber, dass es bei uns Missverständnisse gibt.»",
+          "fragen": [
+            "Welchen Gewinn erhoffte sich das Spital laut Artikel, und welche Schwierigkeiten nennt er? Notieren Sie den Absatz.",
+            "Wo sehen Sie bei uns im Team Ähnliches? Wer passte sich im Spital an – und was steht im Artikel nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Notieren Sie beim Lesen zu jeder Aussage die Absatznummer."
               ],
-              [
-                "Abs. 3–4",
-                "laut Spital: Aufwand zu gross, unwirtschaftlich; Sprachhürden",
-                "Zertifikat B2; nach der Probezeit 3 von 7 weg",
-                "Sprachhürde"
-              ],
-              [
-                "Abs. 5",
-                "Pflegefachmann: alles gegeben; glaubt, man war zufrieden",
-                "Bild der Achterbahn",
-                "Integration"
-              ],
-              [
-                "Abs. 12",
-                "Bilanz: Erwartungen beider Seiten nicht erfüllt",
-                "nach 18 Monaten, vorerst keine Wiederholung",
-                "Erwartung"
+              "satzanfaenge": [
+                "«Als Gewinn zeigt der Artikel … (Abs. …)»",
+                "«Schwierig war laut Artikel … (Abs. …)»"
               ]
-            ],
-            "befund": "Die Quelle zeigt beides: Sieben Fachkräfte sollten das Team entlasten, und ein Pflegefachmann glaubt, Patienten und Mitarbeitende seien zufrieden gewesen (Abs. 1–2, 5). Schwierig waren laut Spital Aufwand und Sprache (Abs. 3–4), und am Ende blieben die Erwartungen beider Seiten unerfüllt (Abs. 12). Daraus schliesse ich: Anpassen mussten sich vor allem die Zugezogenen. Für mein Interview leite ich ab: Ich frage, was jemand ins Team bringt und was hilft, einander zu verstehen."
-          }
+            },
+            {
+              "strategien": [
+                "Denken Sie an die Pause und an die Anweisung auf S. 1."
+              ],
+              "satzanfaenge": [
+                "«Bei uns zeigt sich das, wenn …»"
+              ]
+            }
+          ],
+          "fragen_fertig_wenn": [
+            null,
+            [
+              "eine Gemeinsamkeit mit dem Team genannt",
+              "gesagt, was im Artikel nicht steht"
+            ]
+          ],
+          "fertig_wenn": [
+            "je eine Frage zu Gewinn und Schwierigkeit",
+            "beide fragen nach dem Zusammenarbeiten",
+            "keine Frage zu Herkunft oder Religion"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Quelle · nur Starkes zeigen ↔ auch Schwieriges zeigen",
           "pol_typ": "position_gegenposition",
-          "text": "Die Quelle nennt erhofften Gewinn und Schwierigkeiten (Raster, S. 3). Was zeigt Ihr Fazit: nur, was das Team stark macht – oder auch, was schwierig ist? Nennen Sie den stärksten Einwand gegen Ihre Wahl und Ihre Antwort.",
+          "text": "Die Quelle nennt erhofften Gewinn und Schwierigkeiten (LF3, S. 5–6). Was zeigt Ihr Fazit: nur, was das Team stark macht – oder auch, was schwierig ist? Nennen Sie den stärksten Einwand dagegen und Ihre Antwort.",
           "liefert": "Entscheid für Satz 2 im Fazit",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Suchen Sie im Raster je einen Beleg für beide Möglichkeiten. Notieren Sie den Absatz.",
+              "Suchen Sie in Ihren Antworten zu LF3 je einen Beleg für beide Möglichkeiten (Absatz).",
               "Einwand: der beste Grund für die andere Wahl – auch aus der Situation (S. 1)."
             ],
             "satzanfaenge": [
@@ -899,6 +996,35 @@
               "beispiel_pol_2": "Mein Fazit zeigt auch, was schwierig ist. In der Quelle waren laut Spital Aufwand und Sprache Hürden, und am Ende waren die Erwartungen beider Seiten nicht erfüllt (Abs. 3–4, 12); bei uns gehen in der Pause zwei Sprachen durcheinander (Fallüberlegung). Der stärkste Einwand: Meine Berufsbildnerin wünscht etwas Positives, und auch das Spital betont den Wert der Erfahrung (Abs. 10). Ich antworte: Satz 2 nennt keine Namen und beschreibt eine Lage, nicht eine Person. Für die andere Wahl spricht: Ein Porträt darf stolz machen. Was für alle gilt und was jede Person behalten darf, handeln beide Seiten aus – auch dort, wo jemand neu in eine Wohngemeinschaft zieht. Annahme: Die befragte Person ist einverstanden.",
               "nicht_tragfaehig": "Wahl ohne Einwand; ein Einwand, der nur zum Schein genannt ist; ein Schluss von den sieben Fachkräften auf ein Land; ein Fazit mit Namen."
             }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Timo",
+                "text": "Ein guter Einwand spricht gegen meine Wahl.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ein Einwand zum Schein hilft nicht: Nennen Sie den besten Grund für die andere Wahl (Erwartungshorizont)."
+                }
+              },
+              {
+                "wer": "Jelena",
+                "text": "Beim Schwierigen nenne ich die Person.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Das Fazit nennt keine Namen: Es beschreibt eine Lage, nicht eine Person."
+                }
+              },
+              {
+                "wer": "Emre",
+                "text": "Beide Wahlen lassen sich gut begründen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Der Entscheid ist offen; tragfähig ist jede Wahl mit Einwand und Antwort darauf."
+                }
+              }
+            ]
           }
         }
       ],
@@ -910,16 +1036,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Quelle (QR-Seite). Füllen Sie vier Zeilen, je zwei zu Gewinn und Schwierigkeiten. Absatz 1 folgt dem Vorspann; Zwischentitel, Bilder, Bildlegenden zählen nicht. Es geht um ein Projekt, nicht um ein Land.",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie den Artikel (QR-Seite) einmal ganz. Absatz 1 folgt dem Vorspann; Zwischentitel und Bilder zählen nicht. Beantworten Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-431a-vertiefung-1",
@@ -939,13 +1056,71 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Artikels (S. 5)",
         "beispiel": [
-          "Abs. 2 · Mensa kocht öfter ohne Fleisch · «3 von 5 Menüs» · → Angebot (erfunden)"
+          "Frage: Wie lange läuft ein Abo? · Stichwort notiert: zwölf Monate, dann kündbar (Absatz 3)"
         ]
       },
-      "scaffold_90": "Lesen Sie den ersten Absatz der Quelle gemeinsam und füllen Sie die erste Rasterzeile zusammen; das Beispiel auf S. 6 zeigt Fragen mit Notizen und ein Fazit."
+      "scaffold_90": "Lesen Sie den ersten Absatz gemeinsam und beantworten Sie a) zusammen; das Beispiel auf S. 8 und die Brücke auf S. 6 helfen beim Ableiten.",
+      "woerter_quelle": [
+        {
+          "wort": "Fachkräftemangel",
+          "erklaerung": "Es fehlen ausgebildete Leute für eine Arbeit."
+        },
+        {
+          "wort": "angestammtes Personal",
+          "erklaerung": "die Mitarbeitenden, die schon lange im Betrieb sind"
+        },
+        {
+          "wort": "Ernüchterung",
+          "erklaerung": "Enttäuschung, weil eine Hoffnung nicht eingetroffen ist"
+        }
+      ],
+      "bruecke": [
+        "«Der Artikel sagt (Abs. …): …»",
+        "«Bei uns im Team ist es so: …»",
+        "«Darum frage ich im Interview: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Wahl und Einwand"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Erstsprache",
+      "erklaerung": "die Sprache, die jemand als Kind zuerst lernt"
+    },
+    {
+      "wort": "Porträt",
+      "erklaerung": "eine kurze Vorstellung einer Person oder Gruppe"
+    },
+    {
+      "wort": "Missverständnis",
+      "erklaerung": "Jemand versteht etwas anders, als es gemeint war."
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe in LF1"
+    },
+    "lf2": {
+      "ref": "hko-akteurskarte",
+      "fuer": "für die Erwartungen im Team: Was gilt für alle, was darf bleiben?"
+    },
+    "produkt": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Leitfaden, Notizen und Fazit",
+      "tun": "Schreiben Sie hinter jede Frage die Art: offen (viele Antworten möglich), Klärungsfrage («Was heisst das genau?») oder Suggestivfrage (gibt die Antwort vor, nicht verwenden). Rechts nur Schlüsselwörter."
     }
   }
 }
