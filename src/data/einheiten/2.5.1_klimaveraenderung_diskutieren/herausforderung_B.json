@@ -1,6 +1,7 @@
 {
   "id": "2.5.1_klimaveraenderung_diskutieren_hf_B",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "2.5",
   "modul_titel": "Meinungen bilden und mitgestalten — Umweltfragen diskutieren",
   "lehrgang": "EFZ_4J",
@@ -60,7 +61,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Eigener Verzicht vs. Regeln für alle",
-    "hint": "Der eigene Verzicht beginnt sofort, erreicht aber nur einen Haushalt. Regeln für alle erreichen viele, gelten aber erst nach einem Beschluss. Was zählt mehr?"
+    "hint": "Heute verzichten oder auf Regeln für alle warten? Wägen Sie den Aufwand heute und den möglichen Nutzen für morgen ab."
   },
   "quellen_anker": [
     {
@@ -94,7 +95,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bereiten ein Statement von rund zwei Minuten vor und beantworten danach einen Einwand. LF1 liefert Begriffe und zwei Arten von Lösungsansatz, LF2 Ihre vorläufige Position mit einem Argument, LF3 Belege für beide Seiten, LF4 Ihre Position mit der Antwort auf den Einwand.",
+  "leitfragen_intro": "LF1 klärt Begriffe und Lösungsansätze. LF2 liefert Position und erstes Argument. LF3 liefert Belege für beide Seiten. LF4 hilft bei der Antwort auf einen Einwand.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -107,7 +108,7 @@
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Markieren Sie auf S. 231 die drei Seiten der Nachhaltigkeit, auf S. 232 zwei Klimaziele.",
+          "Notieren Sie die drei Seiten der Nachhaltigkeit (S. 231).",
           "Suchen Sie auf S. 235 die zwei Wege, auf denen der Verbrauch pro Kopf sinken soll."
         ],
         "satzanfaenge": [
@@ -146,7 +147,11 @@
             "quelle": "Kap. 9.3, S. 233"
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Drei Seiten der Nachhaltigkeit",
+        "Zwei Klimaziele mit Seite"
+      ]
     },
     {
       "nr": 2,
@@ -166,7 +171,7 @@
           "«Das zeigt sich bei uns zum Beispiel an …»",
           "«Unsicher bin ich noch, ob …»"
         ],
-        "produkt": "Position und Argument kommen als Stichworte auf die Stichwortkarte (S. 7)."
+        "produkt": "Position und Argument kommen als Stichworte auf die Stichwortkarte (S. 9)."
       },
       "loesung": {
         "kern": "Vorläufige Position, ein Argument mit drei Teilen",
@@ -194,60 +199,67 @@
             "text": "Eine Behauptung ohne Begründung – oder ein Beispiel, das nur die Begründung wiederholt."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Position in Ich-Form",
+        "Grund und Beispiel"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Statement von zwei Minuten mit Stichwortkarte und Erwiderung auf einen Einwand",
     "titel": "Stichwortkarte: Mein Statement zur Kaufpause",
-    "format_detail": "Ein frei gesprochenes Statement von rund zwei Minuten vor zwei bis drei Zuhörenden, danach Ihre Erwiderung auf einen Einwand aus der Runde. Auf S. 7 steht Ihre Stichwortkarte: Position in einem Satz · zwei Argumente nach dem 3B-Schema · erwarteter Einwand · meine Antwort darauf · Schluss mit Bitte an die Runde. Sprechen Sie frei und in der Ich-Form; die Karte trägt Stichworte, keine ganzen Sätze. Notieren Sie nach dem Statement eine Rückmeldung aus der Runde in einem Satz und einen Punkt der Gegenseite, den Sie gelten lassen.",
-    "beschreibung": "Ich halte vor zwei bis drei Zuhörenden ein Statement von rund zwei Minuten zur Kaufpause, gestützt auf meine Stichwortkarte, und antworte danach sachlich auf einen Einwand aus der Runde.",
+    "format_detail": "Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 9) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage und bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen.",
+    "beschreibung": "Ich spreche rund zwei Minuten frei zur Kaufpause und antworte auf einen Einwand.",
     "schritte": [
       {
         "label": "01 Lösungsansätze ordnen",
-        "hint": "Unterstreichen Sie in Ihrer Antwort zu LF1 (S. 2), was Einzelne beitragen können und welche Ziele für alle gelten – Stoff für Begründungen."
+        "hint": "Aus LF1: Lösungsansatz für die Begründung.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Meine Position begründen",
-        "hint": "Übernehmen Sie aus LF2 Ihre Position und das erste Argument als Stichworte auf die Karte (S. 7)."
+        "hint": "Aus LF2: Position und erstes Argument auf die Karte.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Zweites Argument belegen",
-        "hint": "Stützen Sie Ihr zweites Argument auf eine Rasterzeile aus LF3, mit Fundstelle. Markieren Sie die Zeile, die gegen Ihre Position spricht."
+        "hint": "Aus LF3 c): zweites Argument und Einwand, mit Fundstellen.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Position festlegen",
-        "hint": "Tragen Sie aus LF4 Position, erwarteten Einwand und Antwort auf der Karte ein – mit dem Punkt, den Sie gelten lassen. Schluss: eine Bitte."
+        "hint": "Aus LF4: Entscheid und Erwiderung. Schluss mit einer Bitte.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Statement halten, erwidern",
-        "hint": "Sprechen Sie rund zwei Minuten frei vor zwei bis drei Mitlernenden. Antworten Sie auf einen Einwand, notieren Sie eine Rückmeldung (Karte)."
+        "hint": "Sprechen Sie frei (Karte S. 9). Zuhörende fragen nach, bringen einen Einwand und geben Rückmeldung. Antworten und Rollen wechseln."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Beispiel auf S. 8, Methodenkarte auf S. 9",
     "abgaben": [
-      "Stichwortkarte (S. 7): Position, zwei Argumente, Einwand, Antwort, Schluss",
-      "Eine Rückmeldung aus der Runde in einem Satz",
-      "Ein Punkt der Gegenseite, den ich gelten lasse"
+      "Stichwortkarte (S. 9): Position, zwei 3B-Argumente, Einwand, Antwort, Schluss",
+      "Rückmeldung in einem Satz und ein Punkt, den Sie gelten lassen"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: Wer räumt nach dem Grillabend im Freundeskreis auf?",
+      "titel": "Beispiel: Aufräumen nach dem Grillabend",
       "legende": [],
       "bloecke": [
         {
-          "titel": "Ausschnitt aus der Runde",
+          "titel": "In der Runde",
           "wechsel": [
             {
               "wer": "Ich",
-              "text": "Ich bin für eine feste Regel: Wer kommt, nimmt einen Sack Abfall mit. Das ist fair, alle tragen gleich viel. Letztes Mal räumten nur zwei auf."
+              "text": "Ich bin für eine Regel. Letztes Mal räumten nur zwei auf."
             },
             {
               "wer": "Freundin",
-              "text": "Regeln unter Freunden? Bisher ging es auch ohne."
+              "text": "Sonst klappt es ohne Regel."
             },
             {
               "wer": "Ich",
-              "text": "Stimmt, meistens klappt es – letztes Mal nicht. Testen wir die Regel zweimal, dann entscheiden wir neu?"
+              "text": "Oft ja. Testen wir die Regel zweimal?"
             }
           ]
         },
@@ -255,20 +267,19 @@
           "titel": "Stichwortkarte",
           "eintraege": [
             {
-              "text": "Position: Ich bin für eine feste Regel – jede Person nimmt einen Sack Abfall mit"
+              "text": "Position: Jede Person hilft."
             },
             {
-              "text": "Argumente: 1 fair – alle tragen gleich – zuletzt nur zwei · 2 schneller – kein Streit – zuletzt 20 Min."
+              "text": "1 Fair: Alle helfen. Zuletzt nur zwei."
             },
             {
-              "text": "Erwarteter Einwand: «Bisher ging es auch ohne Regel»"
+              "text": "2 Schneller: Kein Streit. Zuletzt 20 Min."
             },
             {
-              "text": "Meine Antwort: meistens ja (lasse ich gelten) – zuletzt nicht"
+              "text": "Einwand: Geht auch so. Antwort: Oft ja."
             },
             {
-              "text": "Schluss: Bitte an alle – zweimal testen, dann neu entscheiden",
-              "notiz": "Rückmeldung: «klar, aber etwas schnell»"
+              "text": "Bitte: zweimal testen. Feedback: klar."
             }
           ]
         }
@@ -335,34 +346,34 @@
       "kn_kriterium": "Argumentation",
       "dimension": "SuK",
       "stufen": [
-        "Keine Begründung erkennbar; Behauptungen stehen für sich.",
-        "Begründung ansatzweise vorhanden; ein Beispiel oder Beleg fehlt weitgehend.",
-        "Begründung nachvollziehbar aufgebaut, mit Beispiel oder Beleg; eine andere Sichtweise ist genannt.",
-        "Begründung schlüssig; der stärkste Einwand ist sachlich beantwortet, Folgen sind bedacht."
+        "Eine Begründung fehlt.",
+        "Ein Grund ist genannt. Beispiel oder Beleg fehlt.",
+        "Grund und Beispiel oder Beleg passen. Ein Einwand ist genannt.",
+        "Die Argumente tragen. Der stärkste Einwand ist beantwortet."
       ],
-      "indikator_produkt": "Jede Behauptung hat Grund und Beispiel; der Einwand wird beantwortet, nicht übergangen."
+      "indikator_produkt": "Jede Behauptung hat Grund und Beispiel. Sie antworten auf den Einwand."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
       "dimension": "Ges",
       "stufen": [
-        "Keine eigene Position erkennbar.",
-        "Eigene Position angedeutet, aber nicht klar formuliert oder nicht begründet.",
-        "Eigene Position klar in Ich-Form formuliert und begründet.",
-        "Eigene Position in Ich-Form begründet; das Spannungsfeld ist anerkannt, die andere Seite respektvoll gewürdigt."
+        "Die Position fehlt.",
+        "Die Position ist angedeutet.",
+        "Die Position ist in Ich-Form klar begründet.",
+        "Die Position ist begründet. Ein Punkt der Gegenseite wird anerkannt."
       ],
-      "indikator_produkt": "Die Karte beginnt mit «Ich bin für / gegen …» und nennt, was an der Gegenseite stimmt."
+      "indikator_produkt": "Position in Ich-Form. Sie sagen, was an der Gegenseite stimmt."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt eine fertige Stichwortkarte mit Einwand und Erwiderung; die Satzanfänge auf S. 2 helfen beim ersten Satz.",
-    "scaffold_100": "Plus: Bereiten Sie die Antwort auf einen zweiten Einwand vor und sagen Sie, unter welcher Bedingung Sie Ihre Position ändern würden."
+    "scaffold_90": "Das Beispiel auf S. 8 und die Satzanfänge auf S. 4 helfen beim Einstieg.",
+    "scaffold_100": "Position in 60–80 Wörtern: Grund, mögliche Folge, Stärke der Gegenseite. Beantworten Sie einen zweiten Einwand."
   },
   "methoden": [
     {
       "ref": "lm-16-2-statement",
       "fuer": "für den Aufbau Ihres Statements",
-      "tun": "Sie haben rund zwei Minuten, nicht eine: ein Satz zur Ausgangslage, Position, zwei Argumente, am Schluss die Bitte. Frei sprechen, mit Karte."
+      "tun": "Ein Satz zur Lage, dann Position und zwei Argumente. Schliessen Sie mit einer Bitte. Sprechen Sie frei, mit Karte."
     },
     {
       "ref": "__spur__",
@@ -424,13 +435,13 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Kann ich sagen, was unser Haushalt beitragen kann und was nur Regeln für alle erreichen (LF3, LF4)?",
-      "Steht auf meiner Karte ein Einwand der Gegenseite – und eine Antwort, die zuerst sagt, was daran stimmt?"
+      "Was leisten Verzicht und Regeln?",
+      "Wo reicht freiwilliges Handeln allein nicht aus?"
     ],
     "mitnahme": [
       "Mein stärkstes Argument",
       "Meine Antwort auf den Einwand",
-      "Mir noch unklar"
+      "Ich wähle dieses Werk, weil …"
     ],
     "loesung": {
       "verbindungen": [
@@ -492,13 +503,13 @@
         ]
       },
       "quercheck": [
-        "Ja, wenn ich trenne: Unser Haushalt kann graue Energie vermeiden, indem er Altes länger nutzt (Kap. 9.2, S. 230, Folgerung); dass erst Regeln für alle viele erreichen, ist ebenfalls Folgerung. Wie viel die Kaufpause bringt, lässt sich nicht beziffern: S. 230 nennt Zahlen zur grauen Energie, keine zur Wirkung einer Kaufpause.",
+        "Die Kaufpause ist freiwillig. Eine Pflicht für alle Haushalte braucht eine Regel. Vgl. Appell und Verbot (Kap. 9.3, S. 233).",
         "Ja, wenn die Karte den stärksten Einwand mit Fundstelle nennt und die Antwort mit dem beginnt, was daran stimmt (LF4)."
       ],
       "mitnahme": [
         "Zum Beispiel: In neuen Geräten steckt graue Energie; nutzen wir Altes weiter, fällt sie nicht an (Kap. 9.2, S. 230).",
         "Zum Beispiel: Regeln für alle erreichen mehr Leute (Folgerung) – über unsere Käufe entscheiden wir aber selbst, und zwar jetzt.",
-        "Zum Beispiel, wie viel eine Kaufpause in Zahlen bringt – dazu sagt das Lehrmittel nichts."
+        "Ich wähle die Stichwortkarte, weil sie zeigt, wie ich auf einen starken Einwand eingehe."
       ]
     }
   },
@@ -514,9 +525,9 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster mit vier Zeilen und Fundstellen",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "Vier Funde mit Beleg und Begriff",
+        "Bezug zum Fall",
+        "Baustein für Schritt 03"
       ]
     },
     {
@@ -543,7 +554,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4 entscheiden, Stichwortkarte beginnen",
+      "text": "LF3 mit Fundstellen, LF4 entscheiden, Stichwortkarte beginnen",
       "aktiv": false
     },
     {
@@ -553,7 +564,7 @@
     }
   ],
   "dekontextualisierung": {
-    "frage": "Wo sonst muss ich abwägen, ob ich selbst anfange oder auf eine Regel für alle warte – und meine Haltung vor anderen vertreten?",
+    "frage": "Wo lohnt sich Verzicht ohne eine Regel für alle?",
     "ziel": "Wer über die Klimaveränderung mitreden will, wägt ab, was Einzelne tun können und was nur gemeinsame Regeln erreichen — und beantwortet den stärksten Einwand der anderen Seite."
   },
   "prinzip_handoff": {
@@ -565,7 +576,7 @@
   "sk_anker": [
     {
       "sk": 7,
-      "wo": "leitfragen[2] — im Raster nachvollziehen, wo eine andere Seite ansetzt und warum"
+      "wo": "LF3: Aussagen und Gründe beider Seiten mit Fundstelle erfassen"
     },
     {
       "sk": 5,
@@ -573,7 +584,7 @@
     },
     {
       "sk": 6,
-      "wo": "Produkt (S. 7) + handlungsprodukt.schritte[4] — das Statement nach dem 3B-Schema aufbauen und den Einwand beantworten"
+      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — das Statement nach dem 3B-Schema aufbauen und den Einwand beantworten"
     }
   ],
   "spuren": {
@@ -583,90 +594,95 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 9.3 | S. 233",
-          "text": "Wie stark bindet jedes der vier Instrumente des Staats (Kap. 9.3, S. 233) die Einzelnen: bitten, über Geld lenken, vorschreiben, nachher aufräumen? Befund (zwei, drei Sätze): Was leiten Sie daraus für die Kaufpause ab?",
-          "liefert": "Instrumente als Belege für beide Seiten",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 9.3 | S. 233",
-            "auftrag": "Lesen Sie Kap. 9.3, S. 233. Die erste Zeile ist ein Beispiel. Tragen Sie die drei weiteren Instrumente des Staats ein: Instrument, So wirkt es, Beispiel und ein Begriff aus LF1 oder dem Glossar.",
-            "spalten": [
-              "Instrument",
-              "So wirkt es",
-              "Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "Appell · S. 233",
-              "bittet, ohne Pflicht",
-              "Geräte ganz ausschalten",
-              "Verzicht"
-            ]
-          },
+          "text": "Ergänzen Sie Ihre Position aus LF2 um ein Argument und einen Einwand zur Kaufpause. Stützen Sie sich auf das Lehrmittel.",
+          "liefert": "Belege für Argument und Einwand",
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "S. 233: je Instrument ein Feld der Tabelle. Wählen Sie Beispiele aus Haushalt und Abfall."
+              "Nutzen Sie den wichtigsten Fund aus a)."
             ],
             "satzanfaenge": [
-              "«Laut Kap. 9.3 (S. 233) wirkt … so: …»",
-              "«Am wenigsten bindet …; am stärksten bindet …»",
-              "«Für die Kaufpause leite ich daraus ab, dass …»"
+              "«Im Lehrmittel steht … (S. …)»",
+              "«Für meinen Fall folgere ich …»"
             ],
-            "produkt": "Ein Instrument stützt Ihr zweites Argument (mit Seite auf die Karte), eines spricht dagegen: Schritt 03."
+            "produkt": "Nutzen Sie Argument und Einwand für Schritt 03."
           },
           "loesung": {
-            "kern": "Vier Instrumente: von der Bitte bis zum Verbot",
+            "kern": "Zwei Ansätze zur Kaufpause",
             "quelle_ref": "Kap. 9.3 | S. 233",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Appell: bittet, verpflichtet niemanden, der Druck bleibt klein. Anreiz: Wer die Umwelt schont, spart Geld; bei der Lenkungsabgabe zahlt nach dem Verursacherprinzip, wer den Schaden verursacht. Verbot: untersagt Stoffe oder schränkt Tätigkeiten ein. Nachsorge: lässt den Schaden zu und beseitigt ihn nachher, etwa mit Steuergeld.",
+                "label": "a)",
+                "text": "Appell: bittet freiwillig um Stromsparen. Anreiz: lenkt über Geld, z. B. Sackgebühr (Verursacherprinzip). Verbot: schreibt vor, z. B. keine stromfressenden Glühlampen. Nachsorge: beseitigt Schäden nachträglich, z. B. Kläranlage. Alles S. 233.",
                 "quelle": "Kap. 9.3, S. 233"
               },
               {
-                "label": "Auch gültig",
-                "text": "Weitere Beispiele der Seite: Heizkosten je Wohnung abrechnen (Anreiz), Abgabe auf Brennstoffen mit Rückerstattung (Lenkungsabgabe), Kläranlage (Nachsorge); auch jene aus dem Verkehr.",
+                "label": "b)",
+                "text": "Vater: freiwillig beginnen wie bei einem Appell. Schwester: für alle bindende Vorgaben wie ein Verbot. Die Zuordnung ist eine Folgerung aus S. 233. Wie viel die Pause spart, steht dort nicht.",
                 "quelle": "Kap. 9.3, S. 233"
               },
               {
-                "label": "Begriffe",
-                "text": "Appell → Verzicht und Verbot → Regel für alle sind Deutung; das Lehrmittel nennt nur die Instrumente. Dass bei der Nachsorge das Verursacherprinzip nicht gilt, ist Folgerung."
+                "label": "c) Beispiel",
+                "text": "Ein Appell verpflichtet niemanden (S. 233). Wir können freiwillig anfangen. Als Einwand gilt: Andere Haushalte entscheiden weiter selbst.",
+                "quelle": "Kap. 9.3, S. 233"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig, wenn er für alle vier Instrumente sagt, wie stark sie binden, und die Seite nennt. Der Schluss auf den eigenen Haushalt ist Ableitung, nicht aus dem Lehrmittel."
+                "label": "Gut, wenn",
+                "text": "Vier Instrumente mit Wirkung, Beispiel und Begriff. Argument und Einwand sind auf die Kaufpause bezogen.",
+                "quelle": "Kap. 9.3, S. 233"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Appell · S. 233",
-                "bittet, ohne Pflicht",
-                "Geräte ganz ausschalten",
-                "Verzicht"
-              ],
-              [
-                "Anreiz · S. 233",
-                "wer schont, spart; Verursachende zahlen (Lenkungsabgabe)",
-                "Abfallsack mit Gebühr",
-                "Verursacherprinzip"
-              ],
-              [
-                "Verbot · S. 233",
-                "untersagt Stoffe, schränkt Tätigkeiten ein",
-                "keine stromhungrigen Glühlampen mehr",
-                "Regel für alle"
-              ],
-              [
-                "Nachsorge · S. 233",
-                "Schaden zulassen, nachher beseitigen, mit Steuergeld",
-                "Kehricht verbrennen",
-                "Verursacherprinzip (gilt nicht – Folgerung)"
+            ]
+          },
+          "anlass": "«Bei uns zu Hause steht eine Kaufpause zur Diskussion.»",
+          "fragen": [
+            "Wie wirken die vier Instrumente in Kap. 9.3 und welches Beispiel nennt das Lehrmittel jeweils? Notieren Sie je einen passenden Fachbegriff.",
+            "Welches Instrument passt zur Haltung Ihres Vaters, welches zu jener Ihrer Schwester? Begründen Sie Ihre Zuordnung."
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde unter diesen Stichworten. Halten Sie den wichtigsten Fund unten fest.",
+              "kopf": [
+                "Instrument und Seite",
+                "Wirkung",
+                "Beispiel",
+                "Fachbegriff"
               ]
+            },
+            null
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "S. 233: Lesen Sie die vier Einträge unter «Politische Instrumente»."
+              ]
+            },
+            {
+              "strategien": [
+                "Trennen Sie Fallangaben und eigene Schlüsse."
+              ]
+            }
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Vier Funde mit Fundstelle",
+              "Passende Fachbegriffe"
             ],
-            "befund": "Laut Kap. 9.3 (S. 233) bittet der Appell nur, der Anreiz lenkt über Geld (sparen oder, bei der Lenkungsabgabe, als Verursacher zahlen), das Verbot schreibt vor, die Nachsorge beseitigt den Schaden nachher. Meine Folgerung: Anreiz und Verbot binden stärker als eine Bitte. Für die Kaufpause leite ich ab: Sie ist ein freiwilliger Beitrag wie nach einem Appell – sie wirkt in unserem Haushalt, ersetzt aber keine Regel für alle."
+            [
+              "Bezug zum eigenen Fall",
+              "Eigener Schluss erkennbar"
+            ]
+          ],
+          "fertig_wenn": [
+            "Argument und Einwand",
+            "Fundstelle genannt"
+          ],
+          "auftrag": "Lesen Sie Kap. 9.3, S. 233. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "9.3",
+            "seiten": "233",
+            "thema": "Vier politische Instrumente"
           }
         },
         {
@@ -674,21 +690,20 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 9.3 · Eigener Beitrag ↔ Regeln für alle",
           "pol_typ": "position_gegenposition",
-          "text": "Für die Kaufpause stimmen – oder dagegen, solange keine Regeln für alle gelten? Formulieren Sie selbst den stärksten Einwand der Gegenseite, gestützt auf ein Instrument aus dem Raster (S. 233), und antworten Sie darauf.",
+          "text": "Welchen Verzicht nehmen Sie heute für eine mögliche Entlastung in Kauf? Antworten Sie auf den stärksten Einwand mit einem Instrument (S. 233).",
           "liefert": "Position mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Machen Sie aus «Das bringt nichts» ein Argument: Welcher Grund steckt dahinter?"
+              "Notieren Sie Stichworte in der Denkhilfe.",
+              "Fragen Sie: Was spricht gegen mich?"
             ],
             "satzanfaenge": [
-              "«Ich bin für / gegen die Kaufpause, weil …»",
-              "«Der stärkste Einwand lautet: … (Seite)»",
-              "«Daran stimmt, dass … Trotzdem / Darum …»"
+              "«Ich bin dafür / dagegen, weil …»",
+              "«Am Einwand stimmt … Darum …»"
             ],
-            "produkt": "Position, erwarteter Einwand und Antwort kommen als Stichworte auf die Karte (Schritt 04)."
+            "produkt": "Bleiben oder ändern? Auf die Stichwortkarte."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Position ↔ Einwand, Entscheid",
@@ -697,13 +712,18 @@
                 "nennt die eigene Position in einem Satz in der Ich-Form und begründet sie mit Behauptung, Begründung und Beispiel",
                 "formuliert den stärksten Einwand der Gegenseite selbst und stützt ihn auf ein Instrument (Kap. 9.3, S. 233) – nicht den schwächsten",
                 "sagt, was am Einwand stimmt, antwortet darauf und entscheidet: bleiben oder ändern",
-                "bedenkt eine Folge des Entscheids für die Familie und behauptet keine Zahl zur Wirkung der Kaufpause"
+                "bedenkt eine Folge des Entscheids für die Familie und behauptet keine Zahl zur Wirkung der Kaufpause",
+                "nennt einen konkreten Verzicht heute und erklärt, warum die mögliche Wirkung den Aufwand wert ist oder nicht"
               ],
-              "beispiel_pol_1": "Ich bin für die Kaufpause. Behauptung: Unser Haushalt kann sofort etwas beitragen. Begründung: In neuen Geräten und Kleidern steckt graue Energie aus Herstellung und Transport (Kap. 9.2, S. 230); nutzen wir das Alte weiter, fällt sie nicht an – das ist meine Folgerung. Beispiel: Mein Handy läuft noch. Der stärkste Einwand ist der meiner Schwester, und ich stütze ihn auf das Lehrmittel: Ein Appell verpflichtet niemanden, der Druck bleibt klein (Kap. 9.3, S. 233). Das lasse ich gelten; meine Folgerung: Anreize und Verbote erreichen mehr Leute als vier Personen. Ich bleibe trotzdem dabei: Über Regeln für alle entscheiden wir am Sonntag nicht, über unsere Käufe schon, und der persönliche Verzicht gehört laut S. 235 zum Weg. Wie viel die Pause bringt, kann ich nicht beziffern. Damit sie für alle tragbar ist, schlage ich eine Ausnahme vor, wenn etwas kaputtgeht.",
-              "beispiel_pol_2": "Ich bin gegen die Kaufpause, solange keine Regeln für alle gelten. Behauptung: Ein freiwilliger Verzicht von vier Personen ändert wenig – das ist meine Einschätzung, keine Zahl aus dem Lehrmittel. Begründung: Ein Appell verpflichtet niemanden (Kap. 9.3, S. 233); meine Folgerung: Stärker binden Verbote und die Lenkungsabgabe, bei der zahlt, wer den Schaden verursacht. Beispiel: Die Gebühr auf dem Abfallsack trifft jeden Haushalt, nicht nur die Einsichtigen. Der stärkste Einwand ist der meines Vaters: Jemand muss anfangen. Ich stütze ihn auf den Appell – dort kann jede Person etwas beitragen (Kap. 9.3, S. 233) –, und der persönliche Verzicht gehört laut S. 235 zum Weg; zudem steckt in Neuem graue Energie (Kap. 9.2, S. 230). Das lasse ich gelten. Ich ändere meine Position darum in einem Punkt: keine Pflicht für alle vier, aber ich kaufe freiwillig kein neues Handy, solange das alte läuft. Annahme: Niemand in der Familie braucht dringend etwas Neues.",
+              "beispiel_pol_1": "Ich bin für die Kaufpause. In Neuem steckt graue Energie (Kap. 9.2, S. 230). Ich folgere: Mein Handy weiter zu nutzen spart Herstellungsaufwand. Ein Jahr ist mir die mögliche Entlastung wert. Einwand: Appelle verpflichten niemanden (Kap. 9.3, S. 233). Das stimmt. Über unsere Käufe entscheiden wir selbst. Bei einem Defekt soll Ersatz erlaubt bleiben.",
+              "beispiel_pol_2": "Ich bin gegen eine Pflicht für uns vier. Ein Appell verpflichtet niemanden (Kap. 9.3, S. 233). Eine Sackgebühr bindet stärker. Einwand: Wir können selbst beginnen. Das stimmt, Verzicht ist ein Weg (S. 235). Ich behalte mein Handy freiwillig, solange es läuft. Auf nötigen Ersatz würde ich bei unklarem Nutzen nicht verzichten.",
               "nicht_tragfaehig": "Eine Position ohne Begründung; ein Einwand, der nur als Killerphrase abgetan wird; oder eine Antwort, die die Gegenseite abwertet, statt auf sie einzugehen."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Stärkster Einwand mit Fundstelle",
+            "Eigener Entscheid begründet"
+          ]
         }
       ],
       "kasten_s4": {
@@ -714,7 +734,7 @@
           "Stärkster Einwand (mit Seite)",
           "Antwort: bleiben oder ändern?"
         ],
-        "hinweis": "Ein Eintrag je Spalte genügt. Schreiben Sie in Spalte 3 zuerst, was am Einwand stimmt – dann, ob Sie bei Ihrer Position bleiben.",
+        "hinweis": "Ein Stichwort je Fundzeile.",
         "loesung_zeilen": [
           [
             "Für die Kaufpause: In Neuem steckt graue Energie (Kap. 9.2, S. 230)",
@@ -729,123 +749,140 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 9.3 (Heft, S. 3)",
-        "beispiel": [
-          "Hausordnung · S. 12 (Beispielwert) · legt Ruhezeiten fest · keine Waschmaschine nach 22 Uhr · → Rücksicht"
-        ]
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Lehrmittel-Abschnitt"
       },
-      "scaffold_90": "Die ausgefüllte Beispielzeile im Raster (S. 3) und das Beispiel auf S. 6 zeigen, wie eine Zeile und eine fertige Stichwortkarte aussehen."
+      "scaffold_90": "Sichern Sie den ersten Fund gemeinsam. Nutzen Sie das Beispiel auf S. 8.",
+      "bruecke": [
+        "«Im Lehrmittel steht … (Seite)»",
+        "«In meinem Fall … Darum …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Ihre Antwort auf den Einwand"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Wo setzen die zwei Seiten in der Quelle an, um die Klimaveränderung zu bremsen – bei den Einzelnen oder bei Regeln für alle –, und wie begründen sie es? Halten Sie den Befund in zwei bis drei Sätzen fest.",
-          "liefert": "Belege für beide Seiten mit Fundstelle",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-251b-pflicht",
-            "spalten": [
-              "Zeit / wer spricht",
-              "Kernaussage",
-              "Ansatz bei wem",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "knoten_ref": "Quelle",
+          "text": "Ergänzen Sie Ihre Position aus LF2 um ein Argument und einen Einwand zur Kaufpause. Stützen Sie sich auf den Beitrag.",
+          "liefert": "Belege für Argument und Einwand",
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Erst ansehen, dann stoppen. Zahlen der Sprechenden: mit «laut …».",
-              "Fragen Sie: Wer soll etwas ändern – Unternehmen, Staat, Haushalte?"
+              "Nutzen Sie den wichtigsten Fund aus a)."
             ],
             "satzanfaenge": [
-              "«Der Befürworter setzt bei … an, denn … (Zeitmarke)»",
-              "«Der Bundesrat hält dagegen, dass … (Zeitmarke)»",
-              "«Für die Kaufpause leite ich daraus ab, dass …»"
+              "«Im Beitrag heisst es …»",
+              "«Für meinen Fall folgere ich …»"
             ],
-            "produkt": "Eine Aussage stützt Ihr zweites Argument (mit Zeitmarke auf die Karte), eine spricht dagegen: Schritt 03."
+            "produkt": "Nutzen Sie Argument und Einwand für Schritt 03."
           },
           "loesung": {
-            "kern": "Zwei Seiten: Regeln für Hersteller, Last der Haushalte",
+            "kern": "Zwei Ansätze zur Kaufpause",
             "quelle_ref": "q-251b-pflicht",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Befürworter: Ziel gesetzt, Weg beim Parlament (15:29–15:36); behauptet, Nichtstun koste schon jetzt, die Leute zahlten (16:17–16:26). Bundesrat: Unternehmen stellen her, was wir kaufen; kurze Frist träfe die Haushalte (16:55–17:42). Befürworter: sauberere Herstellung statt weniger Konsum, dafür Rahmenbedingungen (18:18–18:42).",
-                "quelle": "Quelle, 15:29-18:42"
+                "label": "a)",
+                "text": "Befürworter: Parlament bestimmt den Weg (15:29–15:36), Herstellungsregeln sollen die Umweltbelastung senken (18:18–18:42). Bundesrat: Firmen stellen her, was wir kaufen (16:55), die kurze Frist belaste Familien, Technik brauche Zeit (17:37–17:47).",
+                "quelle": "15:29–18:42"
               },
               {
-                "label": "Auch gültig",
-                "text": "Bundesrat: Technischer Fortschritt braucht Zeit (17:44–17:47); am Ziel netto null bis 2050 hält er fest (17:06–17:08).",
-                "quelle": "Quelle, 17:06-17:47"
+                "label": "b)",
+                "text": "Die Schwester erwartet Regeln für alle (ähnlich 18:37). Der Vater will mit den eigenen Käufen anfangen (Anschluss an 16:55). Das ist ein Vergleich: Der Bundesrat warnt vor Verzicht unter Zeitdruck.",
+                "quelle": "16:55; 18:37"
               },
               {
-                "label": "Begriffe",
-                "text": "Ansatz und Begriff sind Deutung; die Sprechenden nennen beides nicht."
+                "label": "c) Beispiel",
+                "text": "Unsere Käufe zählen, weil Firmen herstellen, was wir kaufen (16:55). Als Einwand gilt: Regeln für die Herstellung könnten mehr bewirken (18:37).",
+                "quelle": "16:55; 18:37"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig, wenn er beide Seiten mit Zeitmarke nennt und sagt, wo jede ansetzt."
+                "label": "Gut, wenn",
+                "text": "Vier Aussagen mit Rolle, Zeitmarke, Ansatz und Begriff als Deutung. Ein Argument und ein Einwand passen zum Fall.",
+                "quelle": "15:29–18:42"
               },
               {
                 "label": "Hinweis",
-                "text": "Wer spricht, ergibt sich nur aus Anrede und Gesagtem. Die Angaben zu Lebensmittelpreisen (16:07–16:19) und zum Anteil von Unternehmen am Ausstoss (16:42–16:49) sind ungeprüfte Behauptungen. Abgelehnt am 09.02.2025 mit 69,8 % Nein: nicht im Ausschnitt; laut UVEK (uvek.admin.ch/de/uvi, Abruf 2026-10-05)."
+                "text": "Rollen aus Anrede und Inhalt. Genannte Zahlen sind Aussagen aus der Debatte.",
+                "quelle": "16:07–16:49"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "15:29 · Befürworter",
-                "Vorlage setzt nur das Ziel; den Weg bestimmt das Parlament",
-                "bei allen, über Regeln (Deutung)",
-                "Regel für alle"
-              ],
-              [
-                "16:17 · Befürworter",
-                "behauptet: Nichtstun kostet bereits; Leute zahlen, grosse Unternehmen profitieren",
-                "bei den Unternehmen (Deutung)",
-                "Verursacherprinzip"
-              ],
-              [
-                "17:37 · Bundesrat",
-                "warnt: kurze Frist träfe die Haushalte stark; technischer Fortschritt braucht Zeit",
-                "bei Technik und Zeit; Haushalte nur als Warnung",
-                "Verzicht (Deutung)"
-              ],
-              [
-                "18:18 · Befürworter",
-                "nicht weniger Konsum, sondern sauberere Herstellung; dafür Rahmenbedingungen",
-                "bei den Unternehmen",
-                "Regel für alle"
+            ]
+          },
+          "anlass": "«Bei uns zu Hause steht eine Kaufpause zur Diskussion.»",
+          "fragen": [
+            "Wer soll laut Befürworter und Bundesrat etwas ändern, und warum? Halten Sie je zwei Aussagen fest.",
+            "Welche Aussage passt zur Haltung Ihres Vaters, welche zu jener Ihrer Schwester? Wo hinkt der Vergleich?"
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde unter diesen Stichworten. Halten Sie den wichtigsten Fund unten fest.",
+              "kopf": [
+                "Zeitmarke und Rolle",
+                "Kernaussage",
+                "Wer soll handeln?",
+                "Fachbegriff"
               ]
+            },
+            null
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Hören Sie auf die Gründe. Ordnen Sie die Aussagen nach Rolle."
+              ]
+            },
+            {
+              "strategien": [
+                "Trennen Sie Fallangaben und eigene Schlüsse."
+              ]
+            }
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Vier Funde mit Fundstelle",
+              "Passende Fachbegriffe"
             ],
-            "befund": "Der Befürworter setzt bei Regeln für die Herstellung an: Die Vorlage gebe ein Ziel vor, das Parlament den Weg (15:29), und die Unternehmen bräuchten Rahmenbedingungen (18:37). Der Bundesrat hält dagegen, eine kurze Frist zwinge die Haushalte zum Verzicht, während die Technik Zeit brauche (17:37–17:47). Für die Kaufpause leite ich ab: Die zwei streiten im Grossen über dieselbe Frage wie wir zu Hause – wer anfangen muss."
-          }
+            [
+              "Bezug zum eigenen Fall",
+              "Eigener Schluss erkennbar"
+            ]
+          ],
+          "fertig_wenn": [
+            "Argument und Einwand",
+            "Fundstelle genannt"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 9.3 · Eigener Beitrag ↔ Regeln für alle",
           "pol_typ": "position_gegenposition",
-          "text": "Für die Kaufpause stimmen – oder dagegen, solange keine Regeln für alle gelten? Nennen Sie die Aussage der Quelle, die am stärksten gegen Ihre Position spricht (Zeitmarke), und antworten Sie mit Kap. 9.3 (S. 233, 235).",
+          "text": "Welchen Verzicht nehmen Sie heute für eine mögliche Entlastung in Kauf? Antworten Sie auf den stärksten Einwand mit Zeitmarke und Kap. 9.3, S. 233 oder 235.",
           "liefert": "Position mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Notieren Sie den Einwand in eigenen Worten – mit Zeitmarke und wer ihn vorbringt.",
-              "Prüfen Sie Ihre Antwort mit dem 3B-Schema (S. 6): Behauptung, Begründung, Beispiel."
+              "Notieren Sie Rolle und Zeitmarke.",
+              "Nutzen Sie das 3B-Schema (S. 4)."
             ],
             "satzanfaenge": [
-              "«Ich bin für / gegen die Kaufpause, weil …»",
-              "«In der Quelle hält … dagegen, dass … (Zeitmarke)»",
-              "«Daran stimmt, dass … Trotzdem / Darum …»"
+              "«Ich bin dafür / dagegen, weil …»",
+              "«Am Einwand stimmt … Darum …»"
             ],
-            "produkt": "Position, erwarteter Einwand und Antwort kommen als Stichworte auf die Karte (Schritt 04)."
+            "produkt": "Bleiben oder ändern? Auf die Stichwortkarte."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Position ↔ Einwand, Entscheid",
@@ -854,13 +891,18 @@
                 "nennt die Position in einem Satz in der Ich-Form und begründet sie mit Behauptung, Begründung, Beispiel",
                 "nennt die Aussage der Quelle, die am stärksten gegen die eigene Position spricht – mit Zeitmarke und Rolle",
                 "sagt, was am Einwand stimmt, antwortet mit Kap. 9.3 (S. 233 oder S. 235), entscheidet: bleiben oder ändern",
-                "übernimmt keine Zahl der Sprechenden als Tatsache und behauptet keine Zahl zur Wirkung der Kaufpause"
+                "übernimmt keine Zahl der Sprechenden als Tatsache und behauptet keine Zahl zur Wirkung der Kaufpause",
+                "nennt einen konkreten Verzicht heute und erklärt, warum die mögliche Wirkung den Aufwand wert ist oder nicht"
               ],
-              "beispiel_pol_1": "Ich bin für die Kaufpause. Behauptung: Unser Haushalt kann sofort etwas beitragen. Begründung: In Neuem steckt graue Energie aus Herstellung und Transport (Kap. 9.2, S. 230); nutzen wir das Alte weiter, fällt sie nicht an – meine Folgerung. Beispiel: Mein Handy läuft noch. Der stärkste Einwand kommt vom Befürworter: Es gehe nicht um weniger Konsum, sondern um sauberere Herstellung; dafür brauche es Rahmenbedingungen (18:18–18:40). Das lasse ich gelten – meine Folgerung: Regeln erreichen mehr als wir vier. Ich bleibe dabei: Über Regeln entscheiden wir am Sonntag nicht, über unsere Käufe schon; laut Bundesrat stellen Unternehmen her, was wir kaufen (16:55; ich folgere: Unsere Käufe zählen), und der persönliche Verzicht gehört zum Weg (Kap. 9.3, S. 235). Beziffern kann ich die Wirkung nicht. Mein Vorschlag: eine Ausnahme bei einem Defekt.",
-              "beispiel_pol_2": "Ich bin gegen die Kaufpause, solange keine Regeln für alle gelten. Behauptung: Ein freiwilliger Verzicht von vier Personen ändert wenig – meine Einschätzung, keine belegte Zahl. Begründung: Ein Appell verpflichtet niemanden (Kap. 9.3, S. 233); stärker wirken, folgere ich, Anreize und Verbote, und der Befürworter verlangt Rahmenbedingungen für die Herstellung (18:37). Beispiel: Die Gebühr auf dem Abfallsack trifft jeden Haushalt. Der stärkste Einwand kommt vom Bundesrat: Unternehmen stellen her, was wir kaufen (16:55) – wir sind, folgere ich, Teil der Ursache, und das Lehrmittel zählt den persönlichen Verzicht zum Weg (S. 235). Das lasse ich gelten; mein Vater sagt es so: Jemand muss anfangen. Ich ändere in einem Punkt: keine Pflicht für alle vier, aber ich kaufe freiwillig kein neues Handy, solange das alte läuft. Annahme: Niemand braucht dringend Neues.",
-              "nicht_tragfaehig": "Eine Position ohne Begründung; ein Einwand ohne Zeitmarke oder einer, der nur als Killerphrase abgetan wird; oder eine Antwort, die eine Zahl aus der Sendung als Tatsache übernimmt (16:07, 16:42–16:49)."
+              "beispiel_pol_1": "Ich bin für die Kaufpause. Herstellung braucht graue Energie (Kap. 9.2, S. 230). Mein Handy läuft noch, darum behalte ich es ein Jahr. Der Befürworter setzt auf Regeln für sauberere Herstellung (18:18–18:42). Regeln erreichen mehr, das lasse ich gelten. Wir können mit unseren Käufen anfangen. Verzicht ist ein Weg (Kap. 9.3, S. 235).",
+              "beispiel_pol_2": "Ich bin gegen eine Pflicht für uns vier. Ein Appell bleibt freiwillig, eine Sackgebühr erreicht alle Haushalte (Kap. 9.3, S. 233). Der Bundesrat sagt, Firmen stellen her, was wir kaufen (16:55). Das spricht für eigenen Verzicht. Ich behalte mein Handy freiwillig, kaufe aber Ersatz, falls es kaputtgeht. Die Wirkung der Pause ist unklar.",
+              "nicht_tragfaehig": "Position ohne Grund, Einwand ohne Zeitmarke oder eine ungeprüfte Zahl als Tatsache."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Stärkster Einwand mit Fundstelle",
+            "Eigener Entscheid begründet"
+          ]
         }
       ],
       "quellen": [
@@ -871,22 +913,13 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie die Quelle gemäss QR-Seite an; die Initiative wurde am 9.2.2025 abgelehnt. Vier Aussagen, von beiden Sprechern: Zeitmarke und Wer spricht, Kernaussage, Ansatz bei wem, Begriff (LF1, Glossar).",
-          "raster": {
-            "spalten": [
-              "Zeit / wer spricht",
-              "Kernaussage",
-              "Ansatz bei wem",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Sehen Sie den Ausschnitt gemäss QR-Seite an. Beantworten Sie a) und b) in Stichworten. Die Initiative wurde am 9. Februar 2025 abgelehnt."
         },
         {
           "ref": "q-251b-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Was verlangte die Initiative, und was liess sie offen?",
-          "erwartung": "Verlangt: Die Wirtschaft verbraucht nur so viel und gibt nur so viele Schadstoffe ab, wie die Natur auf Dauer erträgt (00:03–00:09). Ziel bis 2035: Der Konsum im Land belastet die Umwelt höchstens gemäss dem Anteil der Schweiz an der Weltbevölkerung (00:50–01:01). Offen blieb der Weg (01:04); fest stand nur: sozial tragbare Massnahmen (01:07). Abgelehnt am 09.02.2025 (nicht im Ausschnitt; siehe Hinweis LF3)."
+          "erwartung": "Belastung auf ein dauerhaft tragbares Mass senken (00:03–00:09). Ziel bis 2035, nach Bevölkerungsanteil (00:50–01:01). Der Weg ist offen, die Massnahmen müssen sozial tragbar sein (01:04–01:07)."
         }
       ],
       "kasten_s4": {
@@ -894,13 +927,66 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
-        "beispiel": [
-          "02:15 (Beispielwert) · Bibliothekarin · Bücher kommen oft zu spät zurück · bei den Ausleihenden · → Leihfrist"
-        ]
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für das Zuhören"
       },
-      "scaffold_90": "Sehen Sie den Anfang gemeinsam an und füllen Sie die erste Rasterzeile zusammen; das Beispiel auf S. 6 zeigt eine fertige Stichwortkarte."
+      "scaffold_90": "Sichern Sie den ersten Fund gemeinsam. Nutzen Sie das Beispiel auf S. 8.",
+      "woerter_quelle": [
+        {
+          "wort": "Initiative",
+          "erklaerung": "Vorschlag zur Änderung der Verfassung."
+        },
+        {
+          "wort": "Rahmenbedingung",
+          "erklaerung": "Vorgabe, die festlegt, was möglich ist."
+        },
+        {
+          "wort": "Technischer Fortschritt",
+          "erklaerung": "Neue oder verbesserte Technik."
+        }
+      ],
+      "bruecke": [
+        "«Der Beitrag zeigt … (Zeitmarke)»",
+        "«In meinem Fall … Darum …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für das Zuhören"
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Ihre Antwort auf den Einwand"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Kaufpause",
+      "erklaerung": "Eine Zeit lang keine neuen Sachen kaufen."
+    },
+    {
+      "wort": "Haushalt",
+      "erklaerung": "Menschen, die zusammen wohnen und wirtschaften."
+    },
+    {
+      "wort": "Vorgabe",
+      "erklaerung": "Eine Regel, an die man sich halten muss."
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für LF1"
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für Ihr erstes Argument"
+    },
+    "produkt": {
+      "ref": "lm-16-2-statement",
+      "fuer": "für Ihr Statement"
     }
   }
 }
