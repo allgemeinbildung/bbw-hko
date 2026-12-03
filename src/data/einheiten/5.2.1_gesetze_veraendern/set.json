@@ -286,11 +286,11 @@
       },
       {
         "label": "02 Prüfpunkte",
-        "hint": "A2, Spalte 3 und 4: betroffener Prüfpunkt · mein Urteil. Werkzeug: Prüfpunkte aus Heft A (S. 2, 7)."
+        "hint": "A2, Spalte 3 und 4: betroffener Prüfpunkt · mein Urteil. Werkzeug: Prüfpunkte aus Heft A (S. 4, 9)."
       },
       {
         "label": "03 Weg und Mehrheit",
-        "hint": "Eigenes Blatt (nicht abgeben): Wer entscheidet wann? Wo bleibe ich fest, wo gebe ich nach? Heft B (S. 4, 7)."
+        "hint": "Eigenes Blatt (nicht abgeben): Wer entscheidet wann? Wo bleibe ich fest, wo gebe ich nach? Heft B (S. 7, 9)."
       },
       {
         "label": "04 Änderungsantrag",
@@ -323,16 +323,16 @@
         "heft": "A",
         "titel": "Durchgreifen – und wer kontrolliert das?",
         "inhalte": [
-          "Drei Prüfpunkte für jede Regel (S. 2, 7)",
-          "3B-Schema für die zwei Argumente (S. 6)"
+          "Drei Prüfpunkte für jede Regel (S. 4, 9)",
+          "3B-Schema für die zwei Argumente (S. 7)"
         ]
       },
       {
         "heft": "B",
         "titel": "Vom Ärger zum Anliegen – und wie es Gesetz wird",
         "inhalte": [
-          "Wegskizze: Station, wer entscheidet, was sich ändert (S. 7)",
-          "Fest bleiben oder nachgeben: mein Entscheid (S. 4, 7)"
+          "Wegskizze: Station, wer entscheidet, was sich ändert (S. 9)",
+          "Fest bleiben oder nachgeben: mein Entscheid (S. 7, 9)"
         ]
       }
     ],

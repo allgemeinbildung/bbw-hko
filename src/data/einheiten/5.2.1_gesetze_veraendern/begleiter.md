@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-521a-*.json und q-521b-*.json (8 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je acht Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
 > Beide Hefte gibt es ohne und mit Medien. Die Fassung mit Medien arbeitet in beiden Heften mit einem Fernsehbeitrag von zweieinhalb bis drei Minuten; dafür braucht es Ton.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
@@ -33,14 +33,14 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->In einem Rechtsstaat ist Macht geteilt und an das Recht gebunden, und Regeln lassen sich auf einem festgelegten Weg ändern — wer etwas verändern will, braucht darum die richtige Stelle, Geduld und eine Mehrheit.<!--/hko-->»
 
-Beide Hefte enden auf S. 8 mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Allein entscheiden oder Macht teilen<!--/hko-->». Heft A fragt von dort aus, wer eine Regel setzen darf und wer das kontrolliert, Heft B, was aus einem Anliegen wird, wenn viele mitreden. Der gemeinsame Auftrag trägt beides in einen Verein, der KN danach in einen weiteren Fall.
+Beide Hefte führen auf S. 11 ein Begriffsnetz um dasselbe Zentrum (S. 12: Rückblick): «<!--hko:prinzip.mindmap_zentrum_kurz-->Allein entscheiden oder Macht teilen<!--/hko-->». Heft A fragt von dort aus, wer eine Regel setzen darf und wer das kontrolliert, Heft B, was aus einem Anliegen wird, wenn viele mitreden. Der gemeinsame Auftrag trägt beides in einen Verein, der KN danach in einen weiteren Fall.
 
 **Die Bausteine**
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Durchgreifen – und wer kontrolliert das?<!--/hko-->» | 1 | 3 | 8 Seiten | Gewalten und Ebenen klären, den Fall an drei Prüfpunkten zuordnen, Merkmale belegen, zu zweit in einem geteilten Dokument schreiben, urteilen, kommentieren und anpassen |
-| Heft B «<!--hko:hf_B.titel-->Vom Ärger zum Anliegen – und wie es Gesetz wird<!--/hko-->» | 2 | 3 | 8 Seiten | Stationen eines Gesetzes klären, Ebene und Stufe bestimmen, Veränderungen belegen, über Weg und Fassung entscheiden, einen Kurzvortrag halten |
+| Heft A «<!--hko:hf_A.titel-->Durchgreifen – und wer kontrolliert das?<!--/hko-->» | 1 | 3 | 12 Seiten | Gewalten und Ebenen klären, den Fall an drei Prüfpunkten zuordnen, Merkmale belegen, zu zweit in einem geteilten Dokument schreiben, urteilen, kommentieren und anpassen |
+| Heft B «<!--hko:hf_B.titel-->Vom Ärger zum Anliegen – und wie es Gesetz wird<!--/hko-->» | 2 | 3 | 12 Seiten | Stationen eines Gesetzes klären, Ebene und Stufe bestimmen, Veränderungen belegen, über Weg und Fassung entscheiden, einen Kurzvortrag halten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Neue Vereinsordnung – was schreibe ich dem Vorstand?<!--/hko-->» | 3 | 3 | 4 Seiten | Neuer Fall: den Entwurf einer Vereinsordnung auswerten, eine Stellungnahme mit Änderungsantrag schreiben, Rückmeldung erhalten |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -66,7 +66,7 @@ Die Einheit gilt für EFZ 3J und EFZ 4J: Lebensbezug und beide Kompetenzen stehe
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK9 · SK11 · SK12 (aus A und B wieder aufgenommen) | Auswertung des Entwurfs als Tabelle (Rezeption schriftlich und bildlich) · Stellungnahme mit Änderungsantrag (Produktion schriftlich und bildlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->9<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->11<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->12<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Von den vier Modi des KN bereitet Heft B das mündliche Produzieren vor (Kurzvortrag), der Auftrag das Lesen eines Dokuments und das schriftliche Produzieren (Auswertung, Stellungnahme). **Eine Lücke bleibt:** Das Gespräch, wie es das Fachgespräch des KN verlangt, wird in der Einheit nirgends als eigenes Produkt geführt. Geübt wird es nur am Rand — in der Rückmeldung der Gruppe nach dem Kurzvortrag (Heft B) und beim Vorlesen der Stellungnahme vor einer Person, die es anders sieht (Auftrag). Wählst du das Fachgespräch, plane dafür eine kurze Übung ein. Das Lesen, Hören und Sehen auf S. 3 der Hefte ist ebenfalls geübt, nicht geführt: Keine der zwei Kompetenzen nennt einen Rezeptionsmodus.
+Von den vier Modi des KN bereitet Heft B das mündliche Produzieren vor (Kurzvortrag), der Auftrag das Lesen eines Dokuments und das schriftliche Produzieren (Auswertung, Stellungnahme). **Eine Lücke bleibt:** Das Gespräch, wie es das Fachgespräch des KN verlangt, wird in der Einheit nirgends als eigenes Produkt geführt. Geübt wird es am Rand — im Kurzvortrag von Heft B, wo die Zuhörenden eine Rückfrage stellen und die vortragende Person antwortet, und beim Vorlesen der Stellungnahme vor einer Person, die es anders sieht (Auftrag). Wählst du das Fachgespräch, plane dafür eine kurze Übung ein. Das Lesen, Hören und Sehen auf S. 5 der Hefte ist ebenfalls geübt, nicht geführt: Keine der zwei Kompetenzen nennt einen Rezeptionsmodus.
 
 Von den Schlüsselkompetenzen des Themas kommen in EFZ 3J alle vier vor (2, 9, 11, 12). EFZ 4J führt für dieses Thema zusätzlich SK5 (Werthaltungen reflektieren) und SK6 (Standpunkte begründen); beide führt die Einheit nicht. SK6 wird trotzdem geübt: im Urteil nach dem 3B-Schema in Heft A und in der Begründung im Kurzvortrag von Heft B. SK2 steht in EFZ 3J auf der Iteration R2, in EFZ 4J auf R3.
 
@@ -81,23 +81,23 @@ Ausgangspunkt ist das Raster des KN mit vier Kriterien: Jedes Heft übt zwei dav
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen im Heft auf S. 5 bei den zwei Kriterien.
+Die Indikatoren stehen im Heft auf S. 8 unter «Woran sehe ich das?», die Stufen auf S. 10.
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
 | A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Gewalt und Ebene stimmen; je Prüfpunkt ein Fachbegriff; Offenes ist benannt.<!--/hko--> |
 | A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Politisches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Fall und Gegenbild stehen an denselben drei Prüfpunkten; das Urteil wägt ab.<!--/hko--> |
 | B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Im Vortrag: ein Grund mit Beispiel und die Antwort auf einen Einwand.<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Forderung in Ich-Form; «Offen» nennt, was ich preisgebe oder in Kauf nehme.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Forderung in Ich-Form; «Offen» nennt den Preis.<!--/hko--> |
 
 Jedes Kriterium steht in dem Heft, dessen Produkt es am deutlichsten zeigt. Der Rechtsstaat-Check von Heft A lebt davon, dass Gewalt, Ebene und Prüfpunkte stimmen und dass Fall und Gegenbild am selben Massstab stehen — darum Fachkorrektheit und Politisches Prinzip. Der Kurzvortrag von Heft B lebt vom Grund mit Beispiel, von der Antwort auf einen Einwand und von dem, was die sprechende Person preisgibt oder in Kauf nimmt — darum Argumentation und Position.
 
-- Die Kriterien stehen im Wortlaut des KN, mit vier Stufen und 0 bis 3 Punkten, in beiden Spuren gleich.
+- Die Kriterien tragen Name und Dimension des KN, mit vier Stufen und 0 bis 3 Punkten, in beiden Spuren gleich. Den Text der Stufen formuliert jedes Heft selbst, mit Begriffen, die es übt; der Auftragsbogen und der KN führen den Wortlaut des KN.
 - Vor der Abgabe füllen die Lernenden die Spalte «Selbst» aus; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN gibt es zwei getrennte Noten, eine für Sprache und Kommunikation (SuK) und eine für Gesellschaft (Ges) (Kap. 7).
 
-> [!coaching] KN-Wortlaut im Heft lesen
-> Die Stufentexte auf S. 5 sind die des KN und nennen darum Leistungen, die das einzelne Heft nicht ganz verlangt. Beim Kriterium «Politisches Prinzip» nennt die Stufe mit 2 Punkten neben geteilter Macht und gleichen Regeln auch die Mitsprache — sie ist in Heft A kaum Thema und kommt erst mit Heft B. Die Stufe mit 3 Punkten verlangt die Übertragung auf eine neue Situation; LF4 verlangt sie nicht, im Heft entsteht sie am ehesten auf S. 8 beim Knoten «gilt auch bei …» oder in einem Satz des Urteils. Massgebend für deine Rückmeldung zum Heft ist deshalb die Indikator-Zeile: Stehen Fall und Gegenbild an denselben drei Prüfpunkten, und wägt das Urteil ab?
+> [!coaching] Stufentexte im Heft lesen
+> Die Stufentexte auf S. 10 sind im Heft selbst formuliert, mit Begriffen, die das Heft übt; Name und Dimension der Kriterien sind die des KN. Beim Kriterium «Politisches Prinzip» verlangt die Stufe mit 2 Punkten in Heft A geteilte Macht, gleiche Regeln und Kontrolle an der Situation; die Mitsprache kommt erst mit Heft B und im KN. Die Stufe mit 3 Punkten verlangt die Übertragung auf eine neue Situation; LF4 verlangt sie nicht, im Heft entsteht sie am ehesten auf S. 11 beim Knoten «gilt auch bei …» oder in einem Satz des Urteils. Massgebend für deine Rückmeldung zum Heft ist die Indikator-Zeile: Stehen Fall und Gegenbild an denselben drei Prüfpunkten, und wägt das Urteil ab?
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Ausserhalb des KN gibt es keine Note. Die Punkte in den Heften und im Auftragsbogen zeigen den Stand, mehr nicht. Willst du den Auftrag gewichten, ist das ein eigener Entscheid, den die Unterlagen nicht vorsehen.
@@ -112,7 +112,7 @@ Jedes Kriterium steht in dem Heft, dessen Produkt es am deutlichsten zeigt. Der 
 > [!mehrdeutigkeit] Der Grundsatz
 > Ob es richtig ist, rasch zu handeln, oder ob der längere Weg über Kontrolle und Mehrheiten der richtige ist, hängt von der Dringlichkeit, von den betroffenen Rechten und von den Beteiligten ab. Das ist eine politische Abwägung, kein Rechtssatz: Ob eine Behörde etwas darf, sagt keine der Unterlagen. Beide Seiten bleiben begründbar, und kein Heft sagt, welche gewinnt. Aufgelöst statt gehalten ist das Spannungsfeld, wenn jemand «das ist verboten» oder «die dürfen das» schreibt und der anderen Seite keinen Grund mehr lässt — oder wenn ein Anliegen nur noch «gerecht» ist und nichts kostet.
 
-## 1. Zeitplan: ein Vorschlag für zwölf Lektionen
+## 1. Zeitplan: ein Vorschlag für zwölf bis sechzehn Lektionen
 
 Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist ein Vorschlag; du teilst die Zeit so ein, wie es zu deiner Klasse passt.
 
@@ -123,21 +123,37 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 | <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
 | <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
+Gibst du jedem Heft fünf Lektionen, verlängern sich die ersten zwei Wochen um je zwei Lektionen (zusammen sechzehn); Auftrag und KN bleiben gleich.
+
 ### Lektion für Lektion (Vorschlag)
+
+**Mit drei Lektionen je Heft** (unterer Wert der Spannen im Seitenplan):
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1, LF2: Begriffe klären, Fall zuordnen, Plan (S. 7) anlegen<!--/hko--> | Heft A, S. 1–2, dazu S. 5 (Schritte 01–02) und S. 7; Lehrmittel |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Raster zur Quelle, LF4 beurteilen, eigenen Teil ins Dokument<!--/hko--> | Heft A, S. 3–5 und 7; Lehrmittel; Gerät mit dem geteilten Dokument; mit Medien: Kopfhörer |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Urteil, Kommentare und Antworten, Text anpassen, Kriterien, Abschluss<!--/hko--> | Heft A, S. 5–8; Gerät mit dem geteilten Dokument |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation, LF1 und LF2: Stationen klären, Ebene und Stufe bestimmen<!--/hko--> | Heft B, S. 1–2, dazu S. 5 (Schritte 01–02) und S. 7; Lehrmittel |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Raster zur Quelle, LF4, Karte und Wegskizze auf S. 7 beginnen<!--/hko--> | Heft B, S. 3–5 und 7; Lehrmittel; mit Medien: Gerät mit Internet, Kopfhörer |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Karte fertigstellen, Kurzvortrag halten, Kriterien, Abschluss<!--/hko--> | Heft B, S. 5–8; Uhr oder Handy zum Stoppen |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1, LF2: Begriffe klären, Fall zuordnen, Plan (S. 9) anlegen<!--/hko--> | Heft A, S. 1–4, dazu S. 8–9 (Schritte 01–02, Plan); Lehrmittel |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4 beurteilen, eigenen Teil ins Dokument<!--/hko--> | Heft A, S. 5–7 und 9; Lehrmittel; Gerät mit dem geteilten Dokument; mit Medien: Kopfhörer |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Urteil, Kommentare und Antworten, Text anpassen, Kriterien, Abschluss<!--/hko--> | Heft A, S. 8–12; Gerät mit dem geteilten Dokument |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation, LF1 und LF2: Stationen klären, Ebene und Stufe bestimmen<!--/hko--> | Heft B, S. 1–4, dazu S. 8–9 (Schritte 01–02); Lehrmittel |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4, Karte und Wegskizze auf S. 9 beginnen<!--/hko--> | Heft B, S. 5–7 und 9; Lehrmittel; mit Medien: Gerät mit Internet, Kopfhörer |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Karte fertigstellen, Kurzvortrag halten, Kriterien, Abschluss<!--/hko--> | Heft B, S. 8–12; Uhr oder Handy zum Stoppen |
 | 3 | 1 | Situation lesen, die vier Punkte des Entwurfs in der Tabelle auswerten (Schritte 01–02), Weg und Mehrheit klären (Schritt 03) | Auftragsbogen A1–A2, Hefte A und B, ein eigenes Blatt |
 | 3 | 2 | Einen Punkt im Wortlaut neu fassen (Schritt 04), Stellungnahme schreiben (Schritt 05), Selbsteinschätzung | Auftragsbogen A3–A4, ein eigenes Blatt |
 | 3 | 3 | Rückmeldung auf den vier Kriterien, Verbesserung | Auftragsbogen A4 |
 | 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
+
+**Mit fünf Lektionen je Heft** (oberer Wert) verteilen sich die Seiten so — für Heft A und Heft B gleich:
+
+| Lektion | Was geschieht | Seiten |
+|---|---|---|
+| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 beginnen | S. 1–4 |
+| 2 | LF1 und LF2 fertig, LF3 beginnen (Lehrmittel-Abschnitt bzw. Quelle, Frage a) | S. 3–5 |
+| 3 | LF3 b) und c), LF4 beginnen | S. 6–7 |
+| 4 | LF4 fertig, Auftrag mit Beispiel, Arbeitsfläche | S. 7–9 |
+| 5 | Arbeitsfläche fertig, Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–12 |
+
+Bei vier Lektionen liegt der Plan dazwischen: Die zusätzliche Lektion geht dorthin, wo die Klasse am meisten Zeit braucht — meist LF3 oder die Arbeitsfläche.
 
 > [!hinweis] Wozu der Puffer da ist
 > Ohne Puffer fällt als Erstes die Rückmeldung zum Auftrag weg, und damit die einzige Stelle, an der die Lernenden vor dem KN alle vier Kriterien an sich selbst gesehen haben. Verplane ihn nicht mit neuem Stoff. Er fängt auch auf, wenn in Heft A das geteilte Dokument nicht auf Anhieb läuft oder in Heft B nicht alle Kurzvorträge in eine Lektion passen. Beides zugleich kann er nicht: Es ist eine Lektion, und was du davon für ein Heft brauchst, fehlt nachher für die Rückmeldung (siehe «So verteilen sich die 135 Minuten» weiter unten).
@@ -145,88 +161,83 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 > [!warnung] Das Fachgespräch passt nicht in zwei Lektionen
 > Das Fachgespräch dauert laut KN-Blatt 30 bis 35 Minuten pro Person, davon 15 bis 20 Minuten im Gespräch mit dir. Bei zwanzig Lernenden sind das fünf bis knapp sieben Stunden reine Gesprächszeit. Staffle es über mehrere Tage oder wähle es nur für einen Teil der Klasse; Mini Case und Werkschau passen in die zwei Lektionen. Der Kurzvortrag von Heft B ist dagegen klein: drei Minuten je Person vor drei bis vier Zuhörenden. In Vierergruppen sind das mit Wechsel und je einer Rückmeldung rund zwanzig Minuten, wenn alle Gruppen gleichzeitig arbeiten. Das sind eigene Rechnungen, keine Angaben der Unterlagen.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (135–225 Minuten, beide Spuren)
 
-Ein Heft besteht aus zwei Bogen A3, gefaltet zu acht Seiten A4; S. 6 und 7 liegen als Doppelseite nebeneinander. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
-| S. | Titel | Lernende tun | Spur-abhängig | Min. |
+| S. | Titel | Lernende tun | Spur-abhängig | Block, Min. |
 |---|---|---|---|---|
-| 1 | Herausforderung | Situation lesen, Leitfrage und Spannungsfeld klären, die Angaben des Falls festhalten | mit Medien: Kurzeintrag zur Quelle | 8 |
-| 2 | Wissensecke I | LF1 und LF2 mit den genannten Lehrmittelseiten beantworten; in Heft A den Fall an drei Prüfpunkten zuordnen, in Heft B Ebene und Stufe bestimmen | — | 27 |
-| 3 | Quelle | Lehrmittel-Abschnitt lesen bzw. Fernsehbeitrag ansehen, Raster mit vier Zeilen füllen, Befund schreiben | LF3 ohne Medien: Lehrmittel-Abschnitt, erste Zeile vorausgefüllt · mit Medien: Quelle mit QR-Code, Raster ohne Beispielzeile | 25 |
-| 4 | Wissensecke II | LF4: abwägen und entscheiden | Kasten: Denkhilfe bzw. Vertiefung (freiwillig) | 15 |
-| 5 | Auftrag | Produkt, fünf Schritte und die zwei Kriterien lesen | — | 5 |
-| 6 | Methoden und Beispiel | Karten nachschlagen, Beispiel an einem anderen Fall ansehen | Karte 2: das Rezeptionswerkzeug mit dem Beispiel der Spur | — |
-| 7 | Arbeitsfläche | Heft A: Plan mit drei Feldern, das Dokument selbst entsteht am Gerät · Heft B: Präsentationskarte und Wegskizze, danach der Kurzvortrag | — | 40 |
-| 8 | Abschluss | Begriffsnetz, Quer-Check, «Das nehme ich mit» | Glossar: zwei zusätzliche Begriffe je Spur | 15 |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1–2: 15–20 |
+| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 5) | |
+| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 3–4: 30–50 |
+| 4 | Anwenden | LF2 mit Karte, «Stimmen aus der Klasse» und «Fertig, wenn …» | — | |
+| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) mit Fundzeilen und eigener Hilfe | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 30–50 |
+| 6 | Analysieren II | LF3 b) am eigenen Fall mit eigener Hilfe, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse» und «Fertig, wenn …» | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 15–25 |
+| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–9: 30–50 |
+| 9 | Arbeitsfläche | Produkt herstellen (Heft A: Plan, das Dokument entsteht am Gerät · Heft B: Karte und Wegskizze, dazu der Kurzvortrag) | — | |
+| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | S. 10: 5–10 |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei zusätzliche Begriffe je Spur | S. 11: 5–10 |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | mit: Kasten «Vertiefung» (freiwillig) | S. 12: 5–10 |
 
-S. 3 ist knapp gerechnet: Ohne Medien ist in beiden Heften eine dichte Lehrmittelseite zu lesen; mit Medien sieht Heft A einen Beitrag von knapp drei Minuten zweimal an, Heft B einen von zweieinhalb Minuten. Die Minuten gelten pro Seite, nicht pro Lektion; S. 6 hat keine eigene Zeit, weil sie beim Arbeiten auf S. 7 offen daneben liegt. Im Heft steht auf S. 1 nur eine Übersicht mit drei Arbeitsabschnitten, ohne Zeitangabe. In Heft A heissen sie «Etappe 1» bis «Etappe 3», weil «Teil 1» bis «Teil 3» dort die drei Teile des Dokuments meint; in Heft B heissen sie «Teil 1» bis «Teil 3».
+Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo gekürzt wird, entscheidest du. Am knappsten sind LF3 (S. 5–6) und die Arbeitsfläche: Mit dem unteren Wert bleiben für Lesen oder Ansehen und drei Fragen 30 Minuten, für Auftrag und Produkt ebenfalls 30. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe. In Heft A heissen sie «Etappe 1» bis «Etappe 3», weil «Teil 1» bis «Teil 3» dort die drei Teile des Dokuments meint; in Heft B heissen sie «Teil 1» bis «Teil 3».
 
-> [!hinweis] So verteilen sich die 135 Minuten auf drei Lektionen — und wo sie nicht reichen
-> Die Rechnung nach den Seitenminuten, für beide Hefte gleich: **Lektion 1** trägt S. 1 und 2 (35 Minuten) und die ersten zehn Minuten von S. 7. **Lektion 2** trägt S. 3, 4 und 5 (25 + 15 + 5 = 45 Minuten). **Lektion 3** trägt die übrigen dreissig Minuten von S. 7 und S. 8 (30 + 15 = 45 Minuten). Das ergibt dreimal 45, zusammen 135 Minuten.
->
-> Die zehn Minuten in Lektion 1 gehören dem Anfang des Produkts: Die Schritte 01 und 02 auf S. 5 folgen in beiden Heften aus LF1 und LF2. In Heft A legen die Paare den Plan an (Aufteilung, Stichworte je Prüfpunkt). In Heft B zeichnen die Lernenden die Tabelle der Wegskizze und füllen auf der Karte «Problem» und «Anliegen» mit Ebene und Stufe; die Übersicht auf S. 1 von Heft B nennt S. 7 erst im zweiten Abschnitt — zieh den Anfang vor. Ein Gerät braucht es dafür in Lektion 1 noch nicht.
->
-> Lektion 2 ist damit voll. Die Übersicht von Heft A sieht dort zusätzlich vor, dass jede Person ihren Teil ins Dokument schreibt, und die von Heft B, dass Karte und Wegskizze weiterwachsen. Dafür bleibt nach den Seitenminuten keine Zeit; es gelingt nur, wo S. 3 und S. 4 schneller gehen als gerechnet.
->
-> Die 135 Minuten sind knapp. Schätzung aus dem Probelesen (einzelne geübte Leserinnen und Leser, keine Klasse): 116 bis 153 Minuten je Heft, ohne das, was ausserhalb des Hefts entsteht. Dazu kommen in Heft A rund 40 bis 75 Minuten für das geteilte Dokument (schreiben, vier Kommentare, vier Antworten, anpassen) und in Heft B rund zwanzig Minuten für die Kurzvorträge. Die dreissig Minuten von Lektion 3 tragen das in Heft A nicht und in Heft B nur, wenn Karte und Wegskizze vorher fast fertig sind.
->
-> Was du darum entscheiden musst: (1) In Heft A schreibt jede Person ihren Teil zwischen Lektion 2 und 3 — das Dokument ist geteilt, das geht ohne die andere Person —, sodass Lektion 3 dem Urteil, den Kommentaren und den Antworten gehört. (2) S. 8 wird in beiden Heften Hausarbeit; sie braucht kein Gerät und keine Gruppe. (3) Reicht beides nicht, nimmst du den Puffer aus Woche 4 für eine vierte Lektion; er fehlt dann für die Rückmeldung zum Auftrag. Zuerst weglassen kannst du, was freiwillig ist: die Plus-Aufgabe und die Vertiefungen auf S. 4. Nicht kürzen solltest du in Heft A die Kommentare und Antworten und in Heft B den Vortrag — sie sind der Sprachmodus der Kompetenz. Das alles sind eigene Rechnungen und Vorschläge, keine Angaben der Unterlagen.
+> [!hinweis] Wo drei Lektionen eng werden
+> Nach dem unteren Wert geht jede Lektion genau auf: S. 1–4 (45), S. 5–7 (45), S. 8–12 (45). Es gibt also keinen Spielraum. In Heft A kommt das geteilte Dokument dazu (schreiben, vier Kommentare, vier Antworten, anpassen: rund 40 bis 75 Minuten, eigene Schätzung), in Heft B die Kurzvorträge (in Vierergruppen mit Wechsel, Rückfrage und Antwort rund zwanzig Minuten, ebenfalls eine eigene Rechnung). Das trägt der Block S. 8–9 nur, wenn Plan, Karte und Wegskizze vorher fast fertig sind. Du entscheidest: (1) In Heft A schreibt jede Person ihren Teil zwischen Lektion 2 und 3 — das Dokument ist geteilt, das geht ohne die andere Person. (2) S. 11–12 werden Hausarbeit; sie brauchen kein Gerät und keine Gruppe. (3) Reicht beides nicht, nimmst du eine vierte Lektion; der Puffer in Woche 4 fehlt dann für die Rückmeldung zum Auftrag. Zuerst weglassen kannst du, was freiwillig ist: die Plus-Aufgabe und die Vertiefungen. Nicht kürzen solltest du in Heft A die Kommentare und Antworten und in Heft B den Vortrag mit der Rückfrage — sie sind der Sprachmodus der Kompetenz.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — Situation, LF1 und LF2, Produkt, Kriterien — und unterscheiden sich nur in der Quelle auf S. 3 und in dem, was daran hängt. Möglich ist das, weil keine der zwei Kompetenzen das Hören oder Sehen eines Beitrags verlangt: 5.2.1 nennt das digitale Zusammenarbeiten, 5.2.2 das mündliche Präsentieren. «Ohne Medien» heisst dabei nur: ohne Medienquelle. Heft A braucht auch in dieser Fassung ein Gerät (siehe unten).
+Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — Situation, LF1 und LF2, Produkt, Kriterien — und unterscheiden sich nur in der Quelle auf S. 5–6 (LF3) und in dem, was daran hängt. Möglich ist das, weil keine der zwei Kompetenzen das Hören oder Sehen eines Beitrags verlangt: 5.2.1 nennt das digitale Zusammenarbeiten, 5.2.2 das mündliche Präsentieren. «Ohne Medien» heisst dabei nur: ohne Medienquelle. Heft A braucht auch in dieser Fassung ein Gerät (siehe unten).
 
 ### Was gleich ist, was abweicht
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld (S. 1) | Kurzeintrag zur Quelle auf S. 1 |
-| LF1 und LF2 mit Lehrmittelseiten (S. 2) | LF3: woraus das Raster gefüllt wird (S. 3) |
-| Produkt, fünf Schritte, Abgaben (S. 5) | LF4: worauf sich Urteil oder Entscheid stützt (S. 4) |
-| Die zwei Feedback-Kriterien mit Punkten (S. 5) | Kasten auf S. 4: Denkhilfe oder Vertiefung |
-| Drei der vier Methodenkarten, Beispiel (S. 6) | Karte 2: das Beispiel des Rezeptionswerkzeugs je Spur |
-| Arbeitsfläche (S. 7) | Fundstellen der Belege: Seite oder Zeitmarke |
-| Begriffsnetz mit vorgegebenen Knoten (S. 8) | Glossar: zwei zusätzliche Begriffe je Spur |
-| Beispiel auf S. 6 als Stütze | Beispielzeile im Raster: nur ohne Medien |
+| Situation, Leitfrage, Spannungsfeld (S. 1) | Kurzeintrag zur Quelle auf S. 2 (nur mit Medien) |
+| LF1 und LF2 mit Wörtern, Karten und Lösungen (S. 3–4) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke, Lösung (S. 5–6) |
+| Produkt, fünf Schritte mit Fundstelle, Abgaben, «Woran sehe ich das?» (S. 8) | LF4: Pol-Typ, Text, Hilfen, Lösung (S. 7) |
+| Die zwei Feedback-Kriterien mit Punkten (S. 10) | Kasten: Denkhilfe auf S. 7 (ohne) bzw. Vertiefung auf S. 12 (mit) |
+| Karten zu LF1, LF2, LF4 und zum Produkt; Beispiel auf S. 8 | Karte zu LF3 (S. 5) und «Wörter zur Quelle» (nur mit Medien) |
+| Arbeitsfläche (S. 9) | Fundstellen der Belege: Seite oder Zeitmarke |
+| Begriffsnetz mit vorgegebenen Knoten, Glossar-Kern (S. 11), Rückblick (S. 12) | Glossar: zwei zusätzliche Begriffe je Spur |
 
 ### Die Spuren in dieser Einheit
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | Kap. 6.2, S. 162; Raster mit Beispielzeile | Kap. 6.5, S. 171; Raster mit Beispielzeile |
-| LF3, Spur mit Medien | Fernsehbeitrag, SRF Tagesschau (April 2020), ganzer Beitrag, 2:49 Min.; Raster ohne Beispielzeile | Fernsehbeitrag, SRF Tagesschau (Oktober 2019), ganzer Beitrag, 2:26 Min.; Raster ohne Beispielzeile |
+| LF3, Spur ohne Medien | Kap. 6.2, S. 162; a) mit drei Merkmalen in Fundzeilen, b) am Gemeinderat, c) für das Gegenbild | Kap. 6.5, S. 171; a) mit drei Stationen in Fundzeilen, b) an den CHF 900, c) für die Wegskizze |
+| LF3, Spur mit Medien | Fernsehbeitrag, SRF Tagesschau (April 2020), ganzer Beitrag, 2:49 Min.; a) mit Fundzeilen (Zeitmarke, Wer, Aussage) | Fernsehbeitrag, SRF Tagesschau (Oktober 2019), ganzer Beitrag, 2:26 Min.; a) mit Fundzeilen (Zeitmarke, Wer, Aussage) |
 | LF4, Pol-Typ ohne Medien | die Regel des Lehrmittels gegenüber dem, was im Fall tatsächlich geschieht | das Modell des Lehrmittels gegenüber dem eigenen Anliegen |
 | LF4, Pol-Typ mit Medien | was das Lehrmittel über die Kontrolle der Gewalten sagt, gegenüber dem, was die Quelle zeigt | das Modell des Lehrmittels gegenüber dem eigenen Anliegen; die Quelle dient als Anschauung |
-| Kasten S. 4 | ohne Medien: Denkhilfe mit drei Spalten · mit Medien: Vertiefung (freiwillig), zwei Karten | ohne Medien: Denkhilfe mit drei Spalten · mit Medien: Vertiefung (freiwillig), zwei Karten |
-| Methodenkarte 2 | in beiden Spuren «Raster aus einer Quelle füllen», Beispiel je Spur | in beiden Spuren «Raster aus einer Quelle füllen», Beispiel je Spur |
+| Kasten | ohne Medien: Denkhilfe in drei Blöcken (S. 7) · mit Medien: Vertiefung (freiwillig), zwei Karten (S. 12) | ohne Medien: Denkhilfe in drei Blöcken (S. 7) · mit Medien: Vertiefung (freiwillig), zwei Karten (S. 12) |
+| Karte zu LF3 (S. 5) | ohne Medien «Lesen in fünf Schritten (SQ3R)», mit Medien «Stichwortnotizen» | ohne Medien «Lesen in fünf Schritten (SQ3R)», mit Medien «Stichwortnotizen» |
 
 In Heft B bleibt der Pol-Typ in beiden Spuren derselbe; mit Medien kommen die Zeitmarken der Quelle als Fundstellen dazu. Beide Hefte arbeiten mit demselben Quellentyp, einem Fernsehbeitrag: Keine der zwei Kompetenzen nennt einen Rezeptionsmodus, darum gilt der des Themas.
 
 ### Spur ohne Medien
 
-- LF3 arbeitet mit dem Lehrmittel: in Heft A mit der Tabelle in Kap. 6.2, S. 162, in Heft B mit Kap. 6.5, S. 171. Die erste Zeile des Rasters ist ausgefüllt und zählt mit; gesucht sind drei weitere.
-- LF4 kommt ohne Medium aus. Die Denkhilfe auf S. 4 hat in beiden Heften drei Spalten: in Heft A, was das Recht verlangt, wie es im Fall läuft und was daraus zu schliessen ist; in Heft B, wer mitredet, was das für die Forderung heisst und welcher Entscheid mit welchem Preis daraus folgt.
+- LF3 arbeitet mit dem Lehrmittel: in Heft A mit der Tabelle in Kap. 6.2, S. 162, in Heft B mit Kap. 6.5, S. 171. Der Kasten «Lehrmittel-Abschnitt» auf S. 5 nennt Kapitel, Seiten und Thema. Unter a) schreiben die Lernenden in Fundzeilen (drei Funde mit je drei Feldern), nicht in eine Tabelle; b) und c) mit der Brücke «Von der Quelle zu mir» stehen auf S. 6. Wer eine Tabelle braucht, zeichnet sie auf ein separates Blatt.
+- LF4 kommt ohne Medium aus. Die Denkhilfe auf S. 7 hat in beiden Heften drei Blöcke mit drei Feldern: in Heft A, was das Recht verlangt, wie es im Fall läuft und was daraus zu schliessen ist; in Heft B, wer mitredet, was das für die Forderung heisst und welcher Entscheid mit welchem Preis daraus folgt.
 - Die Spur ist keine Notlösung. Sie passt, wenn eine Klasse mit dem Lehrmittel sicher arbeitet oder wenn Geräte und Kopfhörer für alle fehlen.
 - Eine Schwäche hat sie in Heft A: Die Kompetenz verlangt auch «aktuelle Ereignisse». Ohne Medien trägt das Heft sie nur über die Plus-Aufgabe, die auf Kap. 6.4, S. 168–169 verweist. Willst du das stärken, bring selbst ein Ereignis mit.
 
 ### Spur mit Medien
 
-- LF3 arbeitet mit der Quelle. S. 1 nennt sie nur kurz; die Karte mit QR-Code, der Auftrag und das Raster stehen auf S. 3. Das Raster hat keine Beispielzeile und keine eigene Spalte für die Zeitmarke; die Lernenden schreiben sie vorn in die erste Zelle jeder Zeile.
+- LF3 arbeitet mit der Quelle. S. 2 nennt sie nur kurz; die Karte mit QR-Code, der Auftrag und die «Wörter zur Quelle» stehen auf S. 5, die Fragen a) bis c) auf S. 5–6. Unter a) halten die Lernenden drei Aussagen mit Zeitmarke in Fundzeilen fest (Zeitmarke, Wer, Aussage); die Zeitmarke ist der Beleg.
 - LF4 bezieht die Quelle ein: in Heft A als Gegenüber zum Lehrmittel (wie sich die Gewalten kontrollieren sollen und wie es in einer Krise lief), in Heft B als Anschauung dafür, wie Nachgeben aussieht.
-- Auf S. 4 steht der Kasten «Vertiefung (freiwillig)»: in Heft A zwei Karten (eine amtliche Seite zur Gewaltenteilung und ein Lexikoneintrag zum Rechtsstaat), in Heft B zwei Karten (eine amtliche Seite zur Gesetzgebung und ein Artikel zum Ausgang der Sache, die die Quelle zeigt). Jede Karte trägt Titel, QR-Code und Leitfrage.
+- Auf S. 12 steht der Kasten «Vertiefung (freiwillig)»: in Heft A zwei Karten (eine amtliche Seite zur Gewaltenteilung und ein Lexikoneintrag zum Rechtsstaat), in Heft B zwei Karten (eine amtliche Seite zur Gesetzgebung und ein Artikel zum Ausgang der Sache, die die Quelle zeigt). Jede Karte trägt Titel, QR-Code und Leitfrage.
 - Das Lehrmittel bleibt auch in dieser Spur nötig: LF1, LF2 und ein Teil von LF4 stützen sich darauf.
 - Die vier Fernsehbeiträge zeigen abgeschlossene Vorgänge von 2019 und 2020. Geprüft sind Titel, Sendedatum, Länge und Abrufbarkeit; gelesen sind die Untertitel. Bild und Ton hat für diese Einheit niemand geprüft (Kap. 5). «Aktuell» sind die Beiträge nicht mehr. Empfehlung: Stell in dieser Spur ein Ereignis des laufenden Jahres mündlich daneben. Es ist kein Stoff des Hefts, und die Lösungen sagen nichts dazu.
 
 ### Welche Spur wann
 
 - Du wählst pro Klasse oder pro Person. Beide Spuren können im selben Zimmer laufen, weil Situation, Produkt und Kriterien dieselben sind.
-- Die Prüfregel: Verlangt die Kompetenz eines Hefts das Hören oder Sehen, gibt es das Heft nur mit Medien. Das trifft hier auf keines zu — darum sind für A und B beide Spuren zulässig. Die Rezeption auf S. 3 ist in beiden Spuren geübt, nicht geführt.
+- Die Prüfregel: Verlangt die Kompetenz eines Hefts das Hören oder Sehen, gibt es das Heft nur mit Medien. Das trifft hier auf keines zu — darum sind für A und B beide Spuren zulässig. Die Rezeption auf S. 5 ist in beiden Spuren geübt, nicht geführt.
 - **Heft A braucht in beiden Spuren ein Gerät und ein geteiltes Dokument mit Kommentarfunktion.** Der Sprachmodus von 5.2.1 ist die digitale Zusammenarbeit; auf Papier wäre er nicht geführt. Das Heft ist werkzeugneutral und spricht vom geteilten Dokument, das die Schule bereitstellt. Ob deine Schule eines bereitstellt, ist für diese Einheit nicht geprüft.
 - Im Export findest du je Heft beide Fassungen und zu jeder das Dokument «Lösungen».
 
 > [!coaching] Zwei Spuren in einem Zimmer
-> Besprich im Plenum, was beide Spuren teilen: die Situation, die Begriffe aus LF1 und den Bau des Produkts. Getrennt bleibt nur S. 3 — die einen lesen im Lehrmittel, die anderen sehen den Beitrag am Gerät. Die Rückmeldung ist vergleichbar, weil Indikatoren und Punkte in beiden Spuren gleich lauten; nur der Beleg ist einmal eine Seite und einmal eine Zeitmarke.
+> Besprich im Plenum, was beide Spuren teilen: die Situation, die Begriffe aus LF1 und den Bau des Produkts. Getrennt bleiben nur S. 5–6 (LF3) — die einen lesen im Lehrmittel, die anderen sehen den Beitrag am Gerät. Die Rückmeldung ist vergleichbar, weil Indikatoren und Punkte in beiden Spuren gleich lauten; nur der Beleg ist einmal eine Seite und einmal eine Zeitmarke.
 
 ### Vorbereitung der Spur mit Medien
 
@@ -238,7 +249,7 @@ In Heft B bleibt der Pol-Typ in beiden Spuren derselbe; mit Medien kommen die Ze
 - **Links:** Prüfe vor dem Einsatz jeden Link aus Kap. 5; die Spalte «Geprüft am» zeigt den letzten Stand.
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt die Quelle eines Hefts aus, gilt die Ersatzquelle: gleicher Auftrag, gleiches Raster, andere Aussagen und Zeitmarken. Die Lösung zu LF3 führt dafür je eine eigene Zeile. Die Ersatzquelle von Heft A zeigt eine andere Kontrolle als die Quelle: Dort greift ein Gericht ein, nicht das Parlament — für LF4 ist sie damit ein Fall, in dem die Kontrolle wirkt. Keine Zahl aus diesem Beitrag gehört ins Heft. Die Ersatzquelle von Heft B zeigt dieselbe Sache wie die Quelle, drei Wochen früher; der Rückzug ist dort erst erwogen. Fällt eine Vertiefung aus, entfällt sie. Geht gar nichts, arbeiten beide Hefte ohne Medien — Heft A braucht das geteilte Dokument trotzdem.
+> Fällt die Quelle eines Hefts aus, gilt die Ersatzquelle: gleicher Auftrag, gleiche Fragen, andere Aussagen und Zeitmarken. Die Lösung zu LF3 führt dafür je eine eigene Zeile. Die Ersatzquelle von Heft A zeigt eine andere Kontrolle als die Quelle: Dort greift ein Gericht ein, nicht das Parlament — für LF4 ist sie damit ein Fall, in dem die Kontrolle wirkt. Keine Zahl aus diesem Beitrag gehört ins Heft. Die Ersatzquelle von Heft B zeigt dieselbe Sache wie die Quelle, drei Wochen früher; der Rückzug ist dort erst erwogen. Fällt eine Vertiefung aus, entfällt sie. Geht gar nichts, arbeiten beide Hefte ohne Medien — Heft A braucht das geteilte Dokument trotzdem.
 
 ## 3. Herausforderung A — Rechtsstaat am Beispiel aufzeigen
 
@@ -277,68 +288,70 @@ In Heft B bleibt der Pol-Typ in beiden Spuren derselbe; mit Medien kommen die Ze
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Rechtsstaat-Check zu zweit: Plan und geteiltes Dokument<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie schreiben zu zweit in einem geteilten Dokument, das Ihre Schule bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Zeilen aus dem Raster (LF3) mit Fundstelle – woher das Gegenbild kommt und welche Zeilen es sind, steht auf S. 3 bei «Ins Produkt». Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen, beantwortet die zwei erhaltenen und passt ihren Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 7 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie schreiben zu zweit in einem geteilten Dokument, das Ihre Schule bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt und welche Belege es sind, steht auf S. 6 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen, beantwortet die zwei erhaltenen und passt ihren Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 9 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8 (die Fundstelle «→ S. n» zeigt, wo der Baustein steht):
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Gewalten und Ebenen klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1 klärt die Begriffe. Zeichnen Sie auf S. 7 drei Felder: Aufteilung, Stichworte, Kommentare. Wer schreibt welchen Teil?<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meinen Fall zuordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->«Stichworte»: je Prüfpunkt eine Notiz. Teil 1 «Unser Check»: Ihr Fall (LF2). Teil 2 «Gegenbild»: dieselben Prüfpunkte ohne geteilte Macht.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Merkmale belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->LF3 liefert die Belege. Schreiben Sie Ihren Teil (1 oder 2) ins Dokument; was in Teil 2 gehört, steht auf S. 3 bei «Ins Produkt».<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Gewalten klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1 klärt die Begriffe. Zeichnen Sie auf S. 9 drei Felder: Aufteilung, Stichworte, Kommentare. Wer schreibt welchen Teil?<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Fall zuordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->«Stichworte»: je Prüfpunkt eine Notiz. Teil 1 «Unser Check»: Ihr Fall (LF2). Teil 2 «Gegenbild»: dieselben Prüfpunkte ohne geteilte Macht.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Merkmale belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->LF3 liefert die Belege. Schreiben Sie Ihren Teil (1 oder 2) ins Dokument; was in Teil 2 gehört, steht auf S. 6 bei c).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Urteil fällen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Teil 3 «Unser Urteil» gemeinsam, drei bis vier Sätze: Entscheid aus LF4 und die Kontrolle, die Sie verlangen. Uneins? Dann steht beides da.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Kommentieren und anpassen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Feld «Kommentare» (S. 7): Entwerfen Sie zwei zum anderen Teil, dann ins Dokument. Antworten Sie und passen Sie Ihren Text an.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Kommentieren und anpassen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Entwerfen Sie auf dem Plan (S. 9) zwei Kommentare zum anderen Teil, dann ins Dokument. Antworten Sie und passen Sie Ihren Text an.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
 - Geteiltes Dokument: Teil 1 und 2 mit vier Kommentaren, vier Antworten
 - Teil 3 «Unser Urteil» in drei bis vier Sätzen
-- Plan (S. 7): Aufteilung, Stichworte, zwei Kommentare im Entwurf
+- Plan (S. 9): Aufteilung, Stichworte, zwei Kommentare im Entwurf
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation und halten fest, was feststeht: wer beschlossen hat, wen die Regel trifft, ab wann sie gilt. Lass sie auch notieren, was nicht dasteht — die Grundlage des Beschlusses und die Stelle, die ihn überprüfen könnte. Mit Medien steht hier zusätzlich der Kurzeintrag zur Quelle. Die Übersicht nennt die drei Arbeitsabschnitte «Etappe 1» bis «Etappe 3»; «Teil 1» bis «Teil 3» meint in diesem Heft nur die drei Teile des Dokuments. Die Liste «Im Lehrmittel» führt drei Kapitel. Gebraucht werden zwei weitere, die dort fehlen: Kap. 6.3, S. 167 (Verwaltungsgericht, für Prüfpunkt 3) und Kap. 6.4, S. 168–169 (Plus-Aufgabe). Sag sie an.
+Die Zeit steht je Block, nicht je Seite (Spannen: Seitenplan in Kap. 1).
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 klärt mit Kap. 3.1 (S. 91) die drei Staatsgewalten und den Zweck ihrer Trennung, mit Kap. 1.3 (S. 22 und 24), was eine Verordnung voraussetzt und was Rechtsgleichheit meint. LF1 liefert damit die Begriffe für alle drei Teile des Dokuments. Die drei Prüfpunkte selbst stehen bei LF2 unter den Hilfen. LF2 wendet sie an: Welche Gewalt welcher Ebene hat beschlossen, und was bleibt zu jedem Prüfpunkt offen? Die Tabelle auf S. 91 ordnet den Gemeinderat der ausführenden Gewalt der Gemeinde zu. Für Prüfpunkt 3 schickt die Hilfe zu Kap. 6.3, S. 167.
+**S. 1–2 — Situation, Mein Ziel (15–20 Min.).** Die Lernenden lesen die Situation und halten fest, was feststeht: wer beschlossen hat, wen die Regel trifft, ab wann sie gilt; dann schreiben sie «Meine erste Antwort». Lass sie auch notieren, was nicht dasteht — die Grundlage des Beschlusses und die Stelle, die ihn überprüfen könnte. S. 2 zeigt Produkt, Weg durch die Leitfragen und die Übersicht; mit Medien steht dort der Kurzeintrag zur Quelle. Die Übersicht nennt die drei Arbeitsabschnitte «Etappe 1» bis «Etappe 3»; «Teil 1» bis «Teil 3» meint in diesem Heft nur die drei Teile des Dokuments. Die Liste «Im Lehrmittel» führt drei Kapitel. Gebraucht werden zwei weitere, die dort fehlen: Kap. 6.3, S. 167 (Verwaltungsgericht, für Prüfpunkt 3) und Kap. 6.4, S. 168–169 (Plus-Aufgabe). Sag sie an.
+
+**S. 3–4 — Verstehen, Anwenden (30–50 Min.).** LF1 (S. 3) klärt mit Kap. 3.1 (S. 91) die drei Staatsgewalten auf Bund, Kanton und Gemeinde und den Zweck ihrer Trennung, mit Kap. 1.3 (S. 22 und 24), was eine Verordnung voraussetzt und was Rechtsgleichheit meint. «Wörter für diese Seite» erklärt durchgreifen, Behörde und gestützt; die Karte «Einen Begriff erklären» hilft beim Formulieren. LF1 liefert die Begriffe für alle drei Teile des Dokuments. LF2 (S. 4) wendet an: Welche Gewalt welcher Ebene hat beschlossen, und was bleibt zu jedem der drei Prüfpunkte offen? Die Prüfpunkte stehen bei LF2 unter den Hilfen. Die Tabelle auf S. 91 ordnet den Gemeinderat der ausführenden Gewalt der Gemeinde zu; der Regierungsrat des KN-Falls ist dort in der Spalte «Kanton» genannt. Für Prüfpunkt 3 schickt die Hilfe zu Kap. 6.3, S. 167.
 
 Zwei Stellen der Lösung zu LF1 gehen über das Lehrmittel hinaus, und du solltest sie kennen. Erstens: Dass eine Verordnung ein Gesetz braucht (S. 22), ist ein Grundsatz mit Ausnahme. In ausserordentlichen Lagen können Bundesrat und Bundesversammlung Verordnungen direkt gestützt auf die Bundesverfassung erlassen (Art. 185 Abs. 3 und Art. 173 Abs. 1 Bst. c). Das Lehrmittel nennt die Ausnahme nicht; die Quelle der Spur mit Medien handelt genau davon. Zweitens: Für das Parlament einer Gemeinde steht in der Tabelle auf S. 91 «Einwohnerrat»; im Kanton Zürich heisst es «Gemeindeparlament» (Gemeindegesetz § 5). Die Lösung führt beide Wörter.
 
 > [!coaching] LF1 und LF2: Offenes ist eine Antwort
 > Besteh in LF2 darauf, dass die Lernenden trennen: Was weiss ich aus der Situation, was sagt das Lehrmittel, was ist meine Überlegung? Eine starke Antwort schreibt bei Prüfpunkt 1 «Grundlage: offen» und nennt daneben den Massstab von S. 22. Eine schwache schreibt «das ist nicht erlaubt». Hilfreiche Rückfrage: «Woher weisst du das — aus der Situation, aus dem Lehrmittel oder von dir?»
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — Analysieren I und II (30–50 Min.).** LF3 hat in beiden Spuren dieselbe Form: ein Anlass aus der Situation, Frage a) an der Quelle (S. 5), Frage b) am eigenen Fall und Frage c) mit der Brücke «Von der Quelle zu mir» (S. 6). Antwort c) liefert den Baustein für Teil 2 «Gegenbild». Unter a) steht ein Feld mit Fundzeilen, keine Tabelle; wer lieber tabellarisch arbeitet, zeichnet sie auf ein separates Blatt.
 
-- *Spur ohne Medien:* Kap. 6.2, S. 162. Die Tabelle stellt Demokratie und Diktatur an vier Merkmalen gegenüber; die Beispielzeile belegt das erste, die Gewaltenteilung. Die drei weiteren Fundstellen liegen in derselben Tabelle. Die Zeile mit den Länderbeispielen ist nicht verlangt und gehört nicht ins Dokument. Unter «Ins Produkt» steht, was davon in Teil 2 «Gegenbild» kommt: die drei Prüfpunkte für die Diktatur, gelesen aus der dritten Spalte des Rasters, und zwei der vier Rasterzeilen nach eigener Wahl, je mit Begriff und Seite. Was im Lehrmittel nicht steht: das Wort «Unrechtsstaat» und jede Aussage dazu, ob Regeln in einer Diktatur ungleich gelten — die Tabelle spricht nur von missachteten Rechten.
-- *Spur mit Medien:* ein Fernsehbeitrag von 2:49 Minuten vom April 2020, laut Auftrag zweimal anzusehen. Das Raster fragt je Zeile nach Bild, Ton, Aussage und einem Begriff; vorn steht die Zeitmarke. Gesucht ist, welche Gewalt handelt, welche sie kontrolliert und wie weit diese Kontrolle reicht. Es gilt die Karte «Raster aus einer Quelle füllen» (S. 6). Die Stelle von 00:52 bis 01:06 mit Einzelheiten zu den damaligen Hilfen gehört nicht in die Antwort. Das Wort «Notrecht» erklärt das Heft in einem Halbsatz; im Lehrmittel steht es nicht. Unter «Ins Produkt» steht, was in Teil 2 kommt: Das Gegenbild stammt in dieser Spur aus Kap. 3.1, S. 91 (in der Diktatur sind die Gewalten nicht getrennt); dazu kommen zwei Rasterzeilen mit Zeitmarke — wer handelt und wer kontrolliert. Kap. 6.2, S. 162 braucht diese Spur nicht.
+- *Spur ohne Medien:* Kap. 6.2, S. 162. Die Tabelle stellt Demokratie und Diktatur an vier Merkmalen gegenüber; a) verlangt drei davon mit dem Gegenstück der Diktatur, je mit der Zeile der Tabelle. Die Zeile mit den Länderbeispielen ist nicht verlangt und gehört nicht ins Dokument. Frage b) stellt den Fall daneben: Was würde fehlen, wenn dieselbe Stelle Regeln macht, anwendet und kontrolliert — und was lässt die Seite offen? In c) schreiben die Lernenden zwei bis drei Sätze für Teil 2 «Gegenbild», gestützt auf zwei Merkmale mit Seite. Was im Lehrmittel nicht steht: das Wort «Unrechtsstaat» und jede Aussage dazu, ob Regeln in einer Diktatur ungleich gelten — die Tabelle spricht nur von missachteten Rechten.
+- *Spur mit Medien:* ein Fernsehbeitrag von 2:49 Minuten vom April 2020, laut Auftrag zweimal anzusehen: erst ganz, dann mit Stopp bei den Zeitmarken. Unter a) halten die Lernenden drei Aussagen mit Zeitmarke fest: welche Gewalt handelt, welche sie kontrolliert und wie weit diese Kontrolle reicht. «Wörter zur Quelle» erklärt Notrecht, Goodwill, Konsens und abgenickt; «Notrecht» ist ein Wort der Quelle, im Lehrmittel steht es nicht. Frage b) stellt die Frage des Beitrags an den Gemeinderat und fragt, was 2020 anders war. In c) schreiben die Lernenden für Teil 2 zwei bis drei Sätze: was der Beitrag über die Kontrolle zeigt und was ohne geteilte Macht fehlte (Kap. 3.1, S. 91). Die Stelle von 00:52 bis 01:06 mit Einzelheiten zu den damaligen Hilfen gehört nicht in die Antwort. Kap. 6.2, S. 162 braucht diese Spur nicht.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 verlangt ein Urteil in Ich-Form und fragt in beiden Spuren dasselbe: vertretbar oder nicht — und welche Kontrolle die Lernenden verlangen. Beide Urteile sind möglich; zu jedem gehört die verlangte Kontrolle.
+**S. 7 — Beurteilen (15–25 Min.).** LF4 verlangt ein Urteil in Ich-Form und fragt in beiden Spuren dasselbe: vertretbar oder nicht — und welche Kontrolle die Lernenden verlangen. Beide Urteile sind möglich; zu jedem gehört die verlangte Kontrolle. Unter den Hilfen steht ein Kasten «Stimmen aus der Klasse» mit zwei Aussagen; die Karte unten zeigt das 3B-Schema.
 
-- *Spur ohne Medien:* Regel gegen Praxis. Die Regel kommt aus Kap. 1.3 (S. 22–24) und Kap. 3.1 (S. 91), die Praxis aus dem Fall. Die Denkhilfe hat drei Spalten und drei Zeilen: was das Recht verlangt (mit Seite), wie es im Fall läuft, was daraus zu schliessen ist. Eine Zeile soll etwas nennen, das für «vertretbar» spricht; die Hilfe verweist dafür auf die Aufgabe der Exekutive (S. 91) und auf S. 23.
-- *Spur mit Medien:* Lehrmittel gegen Quelle. Kap. 3.1 (S. 91) sagt, wie sich die Gewalten kontrollieren sollen; die Quelle zeigt eine Regierung in einer Krise, die laut Beitrag seit Wochen weitgehend allein entscheidet, und ein Parlament, dessen Kontrolle Grenzen hat. Erst danach kommt der eigene Fall. Der Kasten «Vertiefung (freiwillig)» bietet zwei Karten.
+- *Spur ohne Medien:* Regel gegen Praxis. Die Regel kommt aus Kap. 1.3 (S. 22–24) und Kap. 3.1 (S. 91), die Praxis aus dem Fall. Die Denkhilfe vor dem Schreibfeld hat drei Blöcke mit je drei Feldern: was das Recht verlangt (mit Seite), wie es im Fall läuft, was daraus zu schliessen ist. Ein Block soll etwas nennen, das für «vertretbar» spricht; die Hilfe verweist dafür auf die Aufgabe der Exekutive (S. 91) und auf S. 23.
+- *Spur mit Medien:* Lehrmittel gegen Quelle. Kap. 3.1 (S. 91) sagt, wie sich die Gewalten kontrollieren sollen; die Quelle zeigt eine Regierung in einer Krise, die laut Beitrag seit Wochen weitgehend allein entscheidet, und ein Parlament, dessen Kontrolle Grenzen hat. Erst danach kommt der eigene Fall. Der Kasten «Vertiefung (freiwillig)» steht auf S. 12 und bietet zwei Karten.
 
-> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, amtliche Webseite, Abs. 1–7) — Wer hat die Aufsicht über wen?
+> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, S. 12, amtliche Webseite, Abs. 1–7) — Wer hat die Aufsicht über wen?
 > Erwartet: Es gibt drei Gewalten, getrennt auf allen Staatsebenen, damit Macht nicht missbraucht wird; eine Person gehört auf derselben Ebene nur einer Gewalt an (Abs. 1). Die Regierung führt die Geschäfte und setzt die Gesetze um (Abs. 2). Das Parlament macht die Gesetze, wird vom Volk gewählt und hat die Oberaufsicht über Regierung und oberstes Gericht (Abs. 6). Das oberste Gericht schützt die Rechte der Einzelnen und entscheidet im Streit zwischen Einzelnen und Staat (Abs. 7).
 > Grenze: Die Seite beschreibt den Bund, nicht die Gemeinde des Falls. Dass das Parlament auch über das oberste Gericht die Oberaufsicht hat, steht nur auf dieser Seite, nicht im Lehrmittel. Sie trägt kein Datum; es zählt der Tag des Abrufs. Gezählt sind die Absätze des Haupttexts ohne Zwischentitel; die Abschnitte der Seite sind aufklappbar.
 
-> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Lexikoneintrag, ein Absatz, Satz 1–7) — Woran erkenne ich einen Rechtsstaat?
+> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, S. 12, Lexikoneintrag, ein Absatz, Satz 1–7) — Woran erkenne ich einen Rechtsstaat?
 > Erwartet: Staatliches Handeln stützt sich auf Verfassung und Gesetz (Satz 1), die Einzelnen sind vor Eingriffen ohne Grundlage geschützt (Satz 2), die Gewalten sind geteilt (Satz 3), und Gerichte prüfen unabhängig (Satz 4). Als Gegenteil nennt der Eintrag die Diktatur oder den Polizeistaat (Satz 5); nach Satz 6 und 7 ist eine Demokratie ohne Rechtsstaat nur Schein. Wer weiterdenkt, verbindet Satz 1 mit Prüfpunkt 1 und Satz 4 mit Prüfpunkt 3 — das ist Deutung für den Fall.
 > Grenze: Auch hier steht das Wort «Unrechtsstaat» nicht. Der Eintrag ist kurz und in dichter Fachsprache geschrieben. Er trägt das Datum 7. August 2017 und wurde laut Seite zuletzt am 9. Dezember 2022 geändert. Frei lesbar ist nur der Eintrag selbst; die Ratgeber darunter verlangen ein Abo.
 
 > [!coaching] LF4: Ein Urteil, das der Gegenseite einen Grund lässt
-> Eine gute Antwort nennt eine Regel mit Seite, stellt den Fall daneben, sagt, was für die andere Seite spricht, und nennt die Kontrolle, die sie verlangt. Dabei hilft das 3B-Schema (S. 6): Behauptung, Begründung mit Seite, Beispiel aus dem Fall. Nicht tragfähig: «Das ist unfair, ich habe ja nichts gemacht.» Gelungen: «Ich halte es für vertretbar, denn die Schäden sind echt. Dagegen spricht, dass die Regel nur eine Altersgruppe trifft. Ich verlange, dass der Gemeinderat sagt, worauf er sich stützt, und dass die Legislative der Gemeinde die Regel überprüft.» Der letzte Teil ist eine Fallüberlegung, kein Verfahren, das belegt wäre: S. 91 nennt als Aufgabe der Legislative nur die Kontrolle über die Ausführung. Ob und wie sie eine solche Regel überprüfen könnte, sagen weder Lehrmittel noch Heft.
+> Eine gute Antwort nennt eine Regel mit Seite, stellt den Fall daneben, sagt, was für die andere Seite spricht, und nennt die Kontrolle, die sie verlangt. Dabei hilft das 3B-Schema (Karte auf S. 7; Kap. 17.3, S. 394): Behauptung, Begründung mit Seite, Beispiel aus dem Fall. Nicht tragfähig: «Das ist unfair, ich habe ja nichts gemacht.» Gelungen: «Ich halte es für vertretbar, denn die Schäden sind echt. Dagegen spricht, dass die Regel nur eine Altersgruppe trifft. Ich verlange, dass der Gemeinderat sagt, worauf er sich stützt, und dass die Legislative der Gemeinde die Regel überprüft.» Der letzte Teil ist eine Fallüberlegung, kein Verfahren, das belegt wäre: S. 91 nennt als Aufgabe der Legislative nur die Kontrolle über die Ausführung. Ob und wie sie eine solche Regel überprüfen könnte, sagen weder Lehrmittel noch Heft.
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen Produkt, Schritte und die zwei Kriterien und füllen vor der Abgabe die Spalte «Selbst» aus. Schritt 05 ist in diesem Heft das Kommentieren und Anpassen: Erst mit den Kommentaren, den Antworten und dem geänderten Text ist das Produkt fertig.
+**S. 8 — Auftrag mit Beispiel (Block S. 8–9: 30–50 Min.).** Die Lernenden lesen Produkt, die fünf Schritte mit ihrer Fundstelle («→ S. n» sagt, wo der Baustein im Heft steht) und unter «Woran sehe ich das?» die zwei Indikatoren. Schritt 05 ist in diesem Heft das Kommentieren und Anpassen: Erst mit den Kommentaren, den Antworten und dem geänderten Text ist das Produkt fertig. Unten steht «So kann Ihr Produkt aussehen», an einem anderen Fall, einer neuen Regel im Lesesaal einer Gemeindebibliothek. Der Titel nennt es einen Ausschnitt: Es zeigt nur Teil 1 mit den drei Prüfpunkten und darunter eine Wechselrede mit zwei Kommentaren und den Antworten — die Form, nicht die Lösung. Teil 2 und Teil 3 zeigt es nicht, und verlangt sind im Produkt vier Kommentare, nicht zwei. Die mögliche Lösung zum Fall liegt im Dokument «Lösungen».
 
-**S. 6 — Methoden.** Vier Karten: «Gemeinsam in einem Dokument schreiben» für das geteilte Dokument, «Raster aus einer Quelle füllen» für S. 3, das 3B-Schema (Kap. 17.3, S. 394) für das Urteil und die W-Fragen (Kap. 17.2, S. 386) für das Zuordnen in LF2. Ein Beispiel tragen die ersten zwei: ein Wechsel aus Kommentar, Antwort und neuem Text und eine erfundene Rasterzeile je Spur.
-
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall, einer neuen Regel im Lesesaal einer Gemeindebibliothek. Der Titel nennt es einen Ausschnitt: Es zeigt nur Teil 1 mit den drei Prüfpunkten und darunter eine Wechselrede mit zwei Kommentaren, den Antworten und dem neuen Text — die Form, nicht die Lösung. Teil 2 und Teil 3 zeigt es nicht, und verlangt sind im Produkt vier Kommentare, nicht zwei. Die mögliche Lösung zum Fall liegt im Dokument «Lösungen».
-
-**S. 7 — Arbeitsfläche (40 Min.).** Die Seite ist der Plan, ohne Linien: drei Felder für die Aufteilung, die Stichworte zu den drei Prüfpunkten und zwei Kommentare im Entwurf. Das Produkt selbst entsteht am Gerät. Gearbeitet wird zu zweit: Person 1 schreibt Teil 1 zum Fall, Person 2 Teil 2 als Gegenbild mit zwei Rasterzeilen samt Fundstelle (woher das Gegenbild kommt, steht je Spur auf S. 3 bei «Ins Produkt»), Teil 3 schreiben beide gemeinsam: drei bis vier Sätze mit dem Urteil aus LF4 und der verlangten Kontrolle; sind die zwei uneins, steht beides da. Jede Person setzt zwei Kommentare zum Teil der anderen, beantwortet die zwei erhaltenen und passt ihren Text an. Abgegeben wird das Dokument mit sichtbaren Kommentaren und Antworten, dazu der Plan. Bei einer ungeraden Zahl bildest du eine Dreiergruppe und teilst Teil 2 auf; das sehen die Unterlagen nicht vor und ist dein Entscheid.
+**S. 9 — Arbeitsfläche.** Die Seite ist der Plan, ohne Linien: drei Felder für die Aufteilung, die Stichworte zu den drei Prüfpunkten und zwei Kommentare im Entwurf. Das Produkt selbst entsteht am Gerät. Gearbeitet wird zu zweit: Person 1 schreibt Teil 1 zum Fall, Person 2 Teil 2 als Gegenbild mit zwei Belegen aus LF3 samt Fundstelle (woher das Gegenbild kommt, steht je Spur bei LF3 c) auf S. 6), Teil 3 schreiben beide gemeinsam: drei bis vier Sätze mit dem Urteil aus LF4 und der verlangten Kontrolle; sind die zwei uneins, steht beides da. Jede Person setzt zwei Kommentare zum Teil der anderen, beantwortet die zwei erhaltenen und passt ihren Text an. Abgegeben wird das Dokument mit sichtbaren Kommentaren und Antworten, dazu der Plan. Bei einer ungeraden Zahl bildest du eine Dreiergruppe und teilst Teil 2 auf; das sehen die Unterlagen nicht vor und ist dein Entscheid. Die Karte unter der Fläche zeigt das 3B-Schema für Teil 3 und die Antworten auf Kommentare.
 
 > [!coaching] Das geteilte Dokument: Kommentieren heisst fragen, nicht korrigieren
 > Gib die Struktur vor, bevor jemand schreibt: drei Überschriften im Dokument, je Person ein Teil, niemand löscht fremden Text. Ein guter Kommentar fragt nach («Woher wissen wir das?», «Welche Seite?») und lässt die Antwort der anderen Person. Besteh darauf, dass eine Antwort im Dokument steht, bevor der Text geändert wird — sonst siehst du am Schluss nur das Ergebnis und nicht die Zusammenarbeit. Deine Rückmeldung läuft über die zwei Kriterien des Hefts; ein eigenes Raster für das Kommentieren gibt es nicht.
 
-**S. 8 — Abschluss (15 Min.).** Die Lernenden ziehen im Begriffsnetz mindestens fünf Linien und beschriften jede; zwei leere Knoten füllen sie mit Begriffen ihrer Spur, der Knoten «gilt auch bei …» verlangt ein eigenes Beispiel. Das Glossar des Hefts erklärt die vorgegebenen Knoten und je Spur zwei weitere Begriffe. Unter «Das nehme ich mit» stehen drei Zeilen: die drei Prüfpunkte, ein Merksatz dazu, wer wen kontrolliert, und was noch unklar ist. Der Auftragsbogen greift auf die Prüfpunkte zurück.
+**Karten.** Unter jeder Leitfrage und unter der Arbeitsfläche steht eine Karte in Kurzform: «Einen Begriff erklären» (LF1), «Stichwortnotizen» (LF2 und, mit Medien, LF3), «Lesen in fünf Schritten (SQ3R)» (LF3 ohne Medien) und das 3B-Schema (LF4 und Produkt). Die Karten für das geteilte Dokument («Gemeinsam in einem Dokument schreiben») und die W-Fragen (Kap. 17.2, S. 386) stehen im Heft 12 nicht mehr; ihr Inhalt steht in der Begleitung und im Coaching oben.
+
+**S. 10 — Prüfen und überarbeiten (5–10 Min.).** Die Lernenden schätzen sich auf den zwei Kriterien ein (Spalte «Selbst»), schreiben eine Überarbeitung, holen eine Rückmeldung von jemand anderem und gehen die vier Checklisten durch. Die Plus-Aufgabe steht am Seitenende.
+
+**S. 11–12 — Begriffsnetz, Glossar, Rückblick (je 5–10 Min.).** Die Lernenden ziehen im Begriffsnetz (S. 11) mindestens fünf Linien und beschriften jede; zwei leere Knoten füllen sie mit Begriffen ihrer Spur, der Knoten «gilt auch bei …» verlangt ein eigenes Beispiel. Das Glossar erklärt die vorgegebenen Knoten und je Spur zwei weitere Begriffe. Auf S. 12 stehen der Quer-Check, der Vergleich mit der ersten Antwort und unter «Das nehme ich mit» drei Zeilen: die drei Prüfpunkte, ein Merksatz dazu, wer wen kontrolliert, und was noch unklar ist. Der Auftragsbogen greift auf die Prüfpunkte zurück.
 
 ### Typische Stolpersteine
 
@@ -381,7 +394,7 @@ Zwei Stellen der Lösung zu LF1 gehen über das Lehrmittel hinaus, und du sollte
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Gewaltenteilung → Rechtsstaat («gehört zum»; S. 91 unterscheidet im Rechtsstaat drei Gewalten) · Legislative → Exekutive («kontrolliert die») · Judikative → Verwaltungsgericht («dazu gehört das») · Verfassung → Verordnung («steht über Gesetz und») · Unrechtsstaat → Gewaltenteilung («kennt keine»; S. 91 sagt das von der Diktatur, gleichgesetzt hat sie das Heft). Es zählt die Beschriftung, nicht die Wahl der Linien. Die Linie von der Rechtsgleichheit zum Rechtsstaat ist Deutung: Das Lehrmittel führt sie als Rechtsgrundsatz, ohne das Wort «Rechtsstaat».
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Plus: Kap. 6.4 (S. 168–169) – Unterschriftenliste eines Referendums. Wessen Beschluss kommt so vors Volk, und welche Gewalt ist das?<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Kap. 6.4 (S. 168–169) – Unterschriftenliste eines Referendums. Wessen Beschluss kommt so vors Volk, und welche Gewalt ist das?<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -394,16 +407,16 @@ Zwei Stellen der Lösung zu LF1 gehen über das Lehrmittel hinaus, und du sollte
 
 **<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Raster S. 3: alle vier Zeilen gefüllt, je mit Fundstelle
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ LF3: Fragen a) bis c) beantwortet, a) mit Fundstelle
+☐ LF3 b): Bezug zum Fall auf S. 1
+☐ LF3 c): zwei bis drei Sätze für das Gegenbild
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[2].produkt-->Rechtsstaat-Check (Dokument)<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Teil 1, 2 und 3 stehen; in Teil 2 zwei Rasterzeilen
+☐ Teil 1, 2 und 3 stehen; in Teil 2 zwei Belege aus LF3
 ☐ Vier Kommentare und vier Antworten sind sichtbar
-☐ Plan (S. 7): Aufteilung, Stichworte, zwei Kommentare
+☐ Plan (S. 9): Aufteilung, Stichworte, zwei Kommentare
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
@@ -414,7 +427,7 @@ Zwei Stellen der Lösung zu LF1 gehen über das Lehrmittel hinaus, und du sollte
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** das geteilte Dokument mit drei Teilen, vier Kommentaren und vier Antworten, dazu der Plan auf S. 7. Als Stütze gibt es das Beispiel auf S. 6 und die Satzanfänge auf S. 2; ohne Medien dazu die ausgefüllte Beispielzeile im Raster, mit Medien die erste Rasterzeile, die die Klasse gemeinsam füllt (Zeitmarke 00:01). **100 % (Vertiefung):** die Plus-Aufgabe zu Kap. 6.4, S. 168–169 — an der abgebildeten Unterschriftenliste eines Referendums klären, wessen Beschluss so vors Volk kommt und welche Gewalt das ist. Erwartet ist «das Parlament, also die Legislative»: Das Referendum richtet sich gegen Beschlüsse des Parlaments (S. 168); «Legislative» ist die Ableitung daraus. Die Falle: Das Gesetz auf der Liste (S. 169) handelt von Verordnungen der Regierung und verleitet zur Antwort «Exekutive». Die Seite verbindet Heft A mit Heft B und ist in der Spur ohne Medien der einzige Bezug zu einem Ereignis ausserhalb des Falls. Die Liste trägt ein Datum von 2021; über den Ausgang sagt das Heft nichts.
+> **80 % (alle):** das geteilte Dokument mit drei Teilen, vier Kommentaren und vier Antworten, dazu der Plan auf S. 9. Als Stütze gibt es das Beispiel auf S. 8, die Satzanfänge zu LF2 (S. 4) und die Brücke zu LF3 (S. 6); ohne Medien dazu die Hilfen neben a) und b), mit Medien die Fundzeilen mit Zeitmarke. **100 % (Vertiefung):** die Plus-Aufgabe zu Kap. 6.4, S. 168–169 — an der abgebildeten Unterschriftenliste eines Referendums klären, wessen Beschluss so vors Volk kommt und welche Gewalt das ist. Erwartet ist «das Parlament, also die Legislative»: Das Referendum richtet sich gegen Beschlüsse des Parlaments (S. 168); «Legislative» ist die Ableitung daraus. Die Falle: Das Gesetz auf der Liste (S. 169) handelt von Verordnungen der Regierung und verleitet zur Antwort «Exekutive». Die Seite verbindet Heft A mit Heft B und ist in der Spur ohne Medien der einzige Bezug zu einem Ereignis ausserhalb des Falls. Die Liste trägt ein Datum von 2021; über den Ausgang sagt das Heft nichts.
 
 ## 4. Herausforderung B — Anliegen ausarbeiten und präsentieren
 
@@ -453,63 +466,64 @@ Zwei Stellen der Lösung zu LF1 gehen über das Lehrmittel hinaus, und du sollte
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Mein Anliegen: Präsentationskarte und Wegskizze<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie halten einen Kurzvortrag von drei Minuten, frei gesprochen vor drei bis vier Personen, die Ihr Anliegen mittragen sollen. Auf S. 7 bereiten Sie ihn vor. Oben steht die Präsentationskarte mit fünf Zeilen in Stichworten: «Problem» · «Anliegen» (ein Satz in Ich-Form, darunter klein die zuständige Ebene und die Stufe) · «Fest» (was Sie nicht preisgeben) · «Offen» (wo Sie nachgeben – oder, wenn Sie unverändert einbringen, was Sie dafür in Kauf nehmen; dazu ein Einwand, auf den Sie antworten) · «Bitte» (was die Zuhörenden für Ihr Anliegen tun sollen). Vor die Zeile «Fest» setzen Sie einen vollen Kreis, vor die Zeile «Offen» einen leeren. Darunter zeichnen Sie selbst die Tabelle «Wegskizze» mit drei Spalten: Station · Wer entscheidet · Was sich ändern kann. Sie hat vier bis sechs Zeilen; in zwei Zeilen steht in Spalte 3 ein Beleg aus Ihrem Raster (S. 3) mit Fundstelle – er zeigt, dass sich ein Anliegen an dieser Station ändern kann. Unter der Wegskizze notieren Sie nach dem Vortrag die gestoppte Dauer und eine Rückmeldung aus der Gruppe.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie halten einen Kurzvortrag von drei Minuten, frei gesprochen vor drei bis vier Personen, die Ihr Anliegen mittragen sollen. Auf S. 9 bereiten Sie ihn vor. Oben steht die Präsentationskarte mit fünf Zeilen in Stichworten: «Problem» · «Anliegen» (ein Satz in Ich-Form, darunter klein die zuständige Ebene und die Stufe) · «Fest» (was Sie nicht preisgeben) · «Offen» (wo Sie nachgeben – oder, wenn Sie unverändert einbringen, was Sie dafür in Kauf nehmen; dazu ein Einwand, auf den Sie antworten) · «Bitte» (was die Zuhörenden für Ihr Anliegen tun sollen). Vor die Zeile «Fest» setzen Sie einen vollen Kreis, vor die Zeile «Offen» einen leeren. Darunter zeichnen Sie selbst die Tabelle «Wegskizze» mit drei Spalten: Station · Wer entscheidet · Was sich ändern kann. Sie hat vier bis sechs Zeilen; in zwei Zeilen steht in Spalte 3 ein Beleg aus Ihren Antworten zu LF3 (S. 5–6) mit Fundstelle – er zeigt, dass sich ein Anliegen an dieser Station ändern kann. Beim Vortrag notieren die Zuhörenden «Fest» und «Offen» und stellen Ihnen eine Rückfrage; Sie antworten. Unter der Wegskizze notieren Sie nach dem Vortrag die gestoppte Dauer, die Rückfrage und Ihre Antwort.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8 (die Fundstelle «→ S. n» zeigt, wo der Baustein steht):
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Stationen klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: S. 7: oben Platz für die Karte lassen, darunter die Tabelle «Wegskizze» zeichnen: Station · Wer entscheidet · Was sich ändern kann.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Ebene und Stufe bestimmen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: S. 7 oben, Präsentationskarte (fünf Zeilen): «Problem» in Stichworten, «Anliegen» als Satz, darunter Ebene und Stufe.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Veränderungen belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3: In zwei Zeilen der Wegskizze steht in Spalte 3 ein Beleg aus Ihrem Raster (S. 3), mit Fundstelle.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Weg und Fassung entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: Wegskizze: vier bis sechs Stationen. Karte: «Fest»; «Offen»: wo Sie nachgeben oder was Sie in Kauf nehmen. Dazu ein Einwand.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Kurzvortrag halten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Karte: «Bitte» schreiben. Frei vortragen: drei Minuten, vor drei bis vier Personen. Unter der Wegskizze: Dauer, eine Rückmeldung.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Stationen klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: S. 9: oben Platz für die Karte lassen, darunter die Tabelle «Wegskizze» zeichnen: Station · Wer entscheidet · Was sich ändern kann.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Ebene und Stufe<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: S. 9 oben, Präsentationskarte (fünf Zeilen): «Problem» in Stichworten, «Anliegen» als Satz, darunter Ebene und Stufe.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Belege finden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3: Bei zwei Stationen der Wegskizze steht in Spalte 3 ein Beleg aus Ihren Antworten (S. 5–6), mit Fundstelle.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: Wegskizze: vier bis sechs Stationen. Karte: «Fest»; «Offen»: wo Sie nachgeben oder was Sie in Kauf nehmen. Dazu ein Einwand.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Kurzvortrag halten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Karte: «Bitte» schreiben (S. 9). Frei vortragen, drei Minuten. Zuhörende notieren «Fest» und «Offen» und fragen zurück; Sie antworten.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Präsentationskarte, darunter die Wegskizze (S. 7)
-- Eine Rückmeldung aus der Gruppe in einem Satz (S. 7, unter der Wegskizze)
-- Die gestoppte Dauer Ihres Kurzvortrags (S. 7, unter der Wegskizze)
+- Präsentationskarte, darunter die Wegskizze (S. 9)
+- Unter der Wegskizze: gestoppte Dauer, eine Rückfrage und Ihre Antwort
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation und halten die vier Angaben fest: tiefster und höchster Lohn, geforderter Betrag, Zahl der Unterstützenden. Klär hier schon, was das Produkt ist — ein Vortrag vor einer Gruppe, die man gewinnen will, kein Referat über Gesetzgebung. Mit Medien steht zusätzlich der Kurzeintrag zur Quelle auf der Seite.
+Die Zeit steht je Block, nicht je Seite (Spannen: Seitenplan in Kap. 1).
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 verlangt die acht Stationen, über die ein Bundesgesetz entsteht, je mit den Beteiligten (Kap. 6.5, S. 171), und die Wirkung von Referendum und Volksinitiative (Kap. 6.4, S. 168–170). Aus den acht Stationen wählen die Lernenden später vier bis sechs für die Wegskizze — jene, die ihr Anliegen betreffen; das steht bei LF1 unter «Ins Produkt». Beim Gegenvorschlag folgt das Glossar der Bundesverfassung: Die Bundesversammlung empfiehlt Annahme oder Ablehnung einer Volksinitiative und kann ihr einen Gegenentwurf gegenüberstellen (Art. 139). Das Lehrmittel nennt auf S. 170 neben dem Parlament auch den Bundesrat; die Lösung zu LF1 weist auf den Unterschied hin. LF2 wendet an: Welche Ebene ist nach der Aufgabenteilung in Kap. 6.2 (S. 159) zuständig, auf welcher Stufe müsste die Regel stehen (Kap. 1.3, S. 22), und wie lautet das Anliegen in einem Satz? Nach dem Lehrmittel führt beides zum Bund und zur Stufe Gesetz — als Ableitung aus zwei Seiten, nicht als Aussage über geltendes Recht.
+**S. 1–2 — Situation, Mein Ziel (15–20 Min.).** Die Lernenden lesen die Situation und halten die vier Angaben fest: tiefster und höchster Lohn, geforderter Betrag, Zahl der Unterstützenden; dann schreiben sie «Meine erste Antwort». Klär hier schon, was das Produkt ist — ein Vortrag vor einer Gruppe, die man gewinnen will, kein Referat über Gesetzgebung. S. 2 zeigt Produkt, Weg durch die Leitfragen und die Übersicht in drei Teilen; mit Medien steht dort der Kurzeintrag zur Quelle.
+
+**S. 3–4 — Verstehen, Anwenden (30–50 Min.).** LF1 (S. 3) verlangt die acht Stationen, über die ein Bundesgesetz entsteht, je mit den Beteiligten (Kap. 6.5, S. 171), und die Wirkung von Referendum, Volksinitiative und Petition (Kap. 6.4, S. 168–170). «Wörter für diese Seite» erklärt Forderung, zuständig und Mindestlohn. Aus den acht Stationen wählen die Lernenden später vier bis sechs für die Wegskizze — jene, die ihr Anliegen betreffen; das steht bei LF1 unter «Ins Produkt». Die Petition steht allen Urteilsfähigen offen, die Behörde muss sie aber nur zur Kenntnis nehmen (S. 170); der KN fragt später nach dem Unterschied zwischen diesem Weg und dem Weg über ein Ratsmitglied. Beim Gegenvorschlag folgt das Glossar der Bundesverfassung: Die Bundesversammlung empfiehlt Annahme oder Ablehnung einer Volksinitiative und kann ihr einen Gegenentwurf gegenüberstellen (Art. 139). Das Lehrmittel nennt auf S. 170 neben dem Parlament auch den Bundesrat; die Lösung zu LF1 weist auf den Unterschied hin. LF2 (S. 4) wendet an: Welche Ebene ist nach der Aufgabenteilung in Kap. 6.2 (S. 159) zuständig, auf welcher Stufe müsste die Regel stehen (Kap. 1.3, S. 22), und wie lautet das Anliegen in einem Satz? Nach dem Lehrmittel führt beides zum Bund und zur Stufe Gesetz — als Ableitung aus zwei Seiten, nicht als Aussage über geltendes Recht.
 
 > [!coaching] LF1 und LF2: Wer soll was festlegen?
 > Besteh in LF2 auf einem Satz mit drei Teilen: wer, was, für wen. «Die Löhne sollen fairer werden» ist ein Wunsch, kein Anliegen. Hilfreiche Rückfrage: «Wer müsste das beschliessen, damit es morgen für alle gilt — und wo auf S. 159 steht das Stichwort dazu?» Nimm ernst, wenn jemand sagt, die Schule gehöre doch zum Kanton: Die Seite nennt beides, die Schule beim Kanton und die Berufsbildung beim Bund.
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — Analysieren I und II (30–50 Min.).** LF3 hat in beiden Spuren dieselbe Form: ein Anlass aus der Situation, Frage a) an der Quelle (S. 5), Frage b) an den CHF 900 und Frage c) mit der Brücke «Von der Quelle zu mir» (S. 6). Antwort c) liefert den Baustein für die Wegskizze. Unter a) steht ein Feld mit Fundzeilen, keine Tabelle; wer lieber tabellarisch arbeitet, zeichnet sie auf ein separates Blatt.
 
-- *Spur ohne Medien:* Kap. 6.5, S. 171. Gesucht sind die Stationen, an denen andere ein Gesetz verändern oder stoppen können; die Beispielzeile belegt die Vernehmlassung. Weitere Fundstellen liegen bei der Beratung in den Räten und bei Referendumsfrist und Volksabstimmung. Zwei der Rasterzeilen werden später zu Belegen in der Wegskizze, mit Seite. Was im Lehrmittel nicht steht: wie fünf Lernende zu einem Ratsmitglied kommen, das ihr Anliegen einbringt, und alles zu Verfahren in Kanton und Gemeinde.
-- *Spur mit Medien:* ein Fernsehbeitrag von 2:26 Minuten vom Oktober 2019, einmal ganz anzusehen. Das Raster fragt nach Bild, Ton, Aussage und Begriff, mit der Zeitmarke vorn. Gesucht ist, wo sich ein Anliegen auf dem Weg verändert hat, wer es verändert hat und was die Urheber dafür erhalten haben. Der Beitrag endet vor dem Ausgang; der Auftrag auf S. 3 sagt in einem Halbsatz, wie es weiterging, damit niemand die Frage für offen hält. Die Kostenangaben und die Wochenzahlen der neuen Pläne im Beitrag sind Stand 2019 und gehören nicht in die Antwort. Zwei der Rasterzeilen werden später zu Belegen in der Wegskizze, mit Zeitmarke.
+- *Spur ohne Medien:* Kap. 6.5, S. 171. Gesucht sind die Stationen, an denen andere ein Gesetz verändern oder stoppen können: a) verlangt drei davon mit den Beteiligten. Fundstellen liegen bei der Vernehmlassung, bei der Beratung in den Räten und bei Referendumsfrist und Volksabstimmung. Frage b) stellt die Forderung von CHF 900 daneben: Wo könnten Betrag oder Geltung ändern, und was sagt S. 171 dazu nicht? In c) schreiben die Lernenden zwei bis drei Sätze; zwei davon werden Belege in der Wegskizze, mit Seite. Was im Lehrmittel nicht steht: wie fünf Lernende zu einem Ratsmitglied kommen, das ihr Anliegen einbringt, und alles zu Verfahren in Kanton und Gemeinde.
+- *Spur mit Medien:* ein Fernsehbeitrag von 2:26 Minuten vom Oktober 2019, zweimal ganz anzusehen. Unter a) halten die Lernenden drei Aussagen mit Zeitmarke fest: wo sich das Anliegen verändert hat und wer es verändert hat; b) fragt, was das Komitee am Ende erhalten hat, was es dafür aufgab und was für die CHF 900 offen bleibt. «Wörter zur Quelle» erklärt Initianten, Volksbegehren und KMU. Der Beitrag endet vor dem Ausgang; der Auftrag auf S. 5 sagt in einem Halbsatz, wie es weiterging, damit niemand die Frage für offen hält. Die Kostenangaben und die Wochenzahlen der neuen Pläne im Beitrag sind Stand 2019 und gehören nicht in die Antwort. Zwei der Aussagen aus c) werden Belege in der Wegskizze, mit Zeitmarke.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 verlangt einen Entscheid: die Forderung unverändert einbringen oder angepasst, damit eine Mehrheit zustimmt — und was das kostet.
+**S. 7 — Beurteilen (15–25 Min.).** LF4 verlangt einen Entscheid: die Forderung unverändert einbringen oder angepasst, damit eine Mehrheit zustimmt — und was das kostet. Die Hilfe nennt die Wege: Motion (S. 171), Volksinitiative (S. 169) und Petition, die nur zur Kenntnis genommen wird (S. 170). Unter den Hilfen steht ein Kasten «Stimmen aus der Klasse»; die Karte unten zeigt das 3B-Schema.
 
-- *Spur ohne Medien:* Modell gegen eigenen Fall. Das Modell kommt aus Kap. 6.5 (S. 171) und Kap. 6.4 (S. 169–170). Die Denkhilfe hat drei Spalten: wer mitredet (mit Seite), was das für die Forderung heisst, welcher Entscheid mit welchem Preis daraus folgt; zwei Zeilen genügen. Die Hilfe nennt zwei Wege: über ein Ratsmitglied ins Parlament oder die Volksinitiative.
-- *Spur mit Medien:* derselbe Pol-Typ. Die Quelle kommt als Anschauung dazu, wie Nachgeben aussieht; entschieden wird am eigenen Anliegen. Der Kasten «Vertiefung (freiwillig)» bietet zwei Karten.
+- *Spur ohne Medien:* Modell gegen eigenen Fall. Das Modell kommt aus Kap. 6.5 (S. 171) und Kap. 6.4 (S. 169–170). Die Denkhilfe vor dem Schreibfeld hat zwei Blöcke mit je drei Feldern: wer mitredet (mit Seite), was das für die Forderung heisst, welcher Entscheid mit welchem Preis daraus folgt.
+- *Spur mit Medien:* derselbe Pol-Typ. Die Quelle kommt als Anschauung dazu, wie Nachgeben aussieht; entschieden wird am eigenen Anliegen. Der Kasten «Vertiefung (freiwillig)» steht auf S. 12 und bietet zwei Karten.
 
-> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, amtliche Webseite, Abs. 3, 6 und 8–9) — Wer macht wo Gesetze?
+> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, S. 12, amtliche Webseite, Abs. 3, 6 und 8–9) — Wer macht wo Gesetze?
 > Erwartet: Bund, Kantone und Gemeinden haben je eigene Gesetze, die sich unterscheiden können (Abs. 3). Je Ebene beschliesst ein anderes Organ: das Parlament des Bundes, das des Kantons, in der Gemeinde das Parlament oder die Versammlung (Abs. 6). Ein Bundesgesetz gilt erst nach einem vorgeschriebenen Verfahren mit mehreren Beteiligten, wenn beide Räte einig sind und — so die Seite — das Volk einverstanden ist (Abs. 8–9). Genauer ist Kap. 6.5, S. 171: Das Volk stimmt nur ab, wenn das Referendum zustande kommt. Auch gültig: Dringliche Gesetze gelten sofort und befristet (Abs. 10–13).
 > Grenze: Die Seite nennt die Stationen nicht einzeln; das tut Kap. 6.5, S. 171. Die Ausnahme der dringlichen Gesetze steht nicht im Lehrmittel. Die Seite trägt kein Datum; gezählt sind die 13 Absätze des Haupttexts ohne Zwischentitel.
 
-> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Artikel vom 27. September 2020, Abs. 1, 10–11, 13 und 14) — Wer hat am Ende entschieden?
+> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, S. 12, Artikel vom 27. September 2020, Abs. 1, 10–11, 13 und 14) — Wer hat am Ende entschieden?
 > Erwartet: Am Anfang stand eine Volksinitiative; dem Parlament ging sie zu weit, es setzte einen Gegenvorschlag mit der halben Dauer durch (Abs. 10–11). Dagegen wurde das Referendum ergriffen (Abs. 14), und das Volk nahm die Vorlage an — es hat am Ende entschieden (Abs. 1). In Kraft setzt die Regel der Bundesrat (Abs. 13).
 > Grenze: Den Rückzug der Initiative nennt der Artikel nicht; er steht nur in der Quelle. Nicht verwenden: die Stimmbeteiligung (der Artikel nennt zwei verschiedene Werte) und die Kosten. Das Inkrafttreten nennt der Artikel nur als «voraussichtlich». Amtlich nachgeprüft ist (Abruf 6. Oktober 2026): Die Abstimmung fand am 27. September 2020 statt, 60,3 % sagten Ja, und die Regel trat am 1. Januar 2021 in Kraft (Beschluss des Bundesrats vom 21. Oktober 2020). Das ist Hintergrund für dich, kein Stoff des Hefts.
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen Produkt, Schritte und die zwei Kriterien und füllen vor dem Vortrag die Spalte «Selbst» aus. Schritt 05 ist in diesem Heft der Kurzvortrag selbst. Deine Rückmeldung gibst du auf den zwei Kriterien, festgemacht an den Indikatoren und an der abgegebenen S. 7.
+**S. 8 — Auftrag mit Beispiel (Block S. 8–9: 30–50 Min.).** Die Lernenden lesen Produkt, die fünf Schritte mit ihrer Fundstelle («→ S. n») und unter «Woran sehe ich das?» die zwei Indikatoren. Schritt 05 ist in diesem Heft der Kurzvortrag selbst, mit einem Auftrag für beide Rollen: Die Vortragenden tragen frei vor und beantworten eine Rückfrage; die Zuhörenden notieren «Fest» und «Offen» und stellen die Rückfrage. Unten steht «So kann Ihr Produkt aussehen», an einem anderen, erfundenen Fall: einer Kehricht-Sammelstelle im Quartier, die am Samstag offen sein soll. Er spielt auf der Ebene der Gemeinde; die Kehrichtabfuhr führt Kap. 6.2, S. 159 als Aufgabe der Gemeinde. Das Beispiel zeigt eine fertige Präsentationskarte mit den zwei Marken und darunter den Block «Wegskizze» als Tabelle mit drei Spalten und vier Stationen — die Form, nicht die Lösung. Ebene, Stufe, Stationen und die zwei Fundstellen gehören zum erfundenen Fall; «(Art. …)» steht für ein Reglement der Gemeinde, das es nicht gibt. Dauer, Rückfrage und Antwort zeigt das Beispiel nicht. Die mögliche Lösung zum Mindestlohn liegt im Dokument «Lösungen».
 
-**S. 6 — Methoden.** Vier Karten: «Aufbau einer Präsentation» (Kap. 16.3, S. 369–370) für die drei Teile des Vortrags, «Raster aus einer Quelle füllen» für S. 3, «Wegskizze als Tabelle» für die Wegskizze und das 3B-Schema (Kap. 17.3, S. 394) für die Begründung im Hauptteil. Ein Beispiel tragen die Rasterkarte und die Wegskizze. Die Karte «Wegskizze als Tabelle» sagt dasselbe wie der Auftrag: vier bis sechs Zeilen, an jeder Station entscheidet jemand, ein Beleg in zwei Zeilen.
-
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen, erfundenen Fall: einer Kehricht-Sammelstelle im Quartier, die am Samstag offen sein soll. Er spielt auf der Ebene der Gemeinde; die Kehrichtabfuhr führt Kap. 6.2, S. 159 als Aufgabe der Gemeinde. Das Beispiel zeigt eine fertige Präsentationskarte mit den zwei Marken und darunter den Block «Wegskizze» als Tabelle mit drei Spalten und vier Stationen — die Form, nicht die Lösung. Ebene, Stufe, Stationen und die zwei Fundstellen gehören zum erfundenen Fall; «(Regl. Art. …)» steht für ein Reglement der Gemeinde, das es nicht gibt. Dauer und Rückmeldung zeigt das Beispiel nicht. Die mögliche Lösung zum Mindestlohn liegt im Dokument «Lösungen».
-
-**S. 7 — Arbeitsfläche (40 Min.).** Oben entsteht die Präsentationskarte, darunter zeichnen die Lernenden die Wegskizze selbst als Tabelle mit drei Spalten und vier bis sechs Zeilen. Dafür wählen sie aus den acht Stationen von LF1 jene, die ihr Anliegen betreffen. In zwei Zeilen steht in der dritten Spalte ein Beleg aus dem Raster von S. 3, ohne Medien mit Seite, mit Medien mit Zeitmarke; er zeigt an einem anderen Fall, dass sich ein Anliegen an dieser Station ändern kann. Unter der Wegskizze notieren sie nach dem Vortrag die gestoppte Dauer und eine Rückmeldung aus der Gruppe. Die Karte hat fünf Zeilen: Problem, Anliegen mit Ebene und Stufe, Fest, Offen, Bitte. Die Zeile «Offen» nennt, wo die Person nachgibt — oder, wenn sie die Forderung unverändert einbringt, was sie dafür in Kauf nimmt —, dazu einen Einwand, auf den sie antwortet. Im Vortrag kommt als sechster Punkt der Weg dazu — für ihn gibt es keine Zeile auf der Karte, er ist die Wegskizze. Vorgetragen wird frei, drei Minuten, vor drei bis vier Personen. Bilde Gruppen zu vier oder fünf; eine Person stoppt die Zeit, eine gibt eine Rückmeldung in einem Satz, dann wechseln die Rollen. Abgegeben wird S. 7 mit der gestoppten Dauer und der Rückmeldung.
+**S. 9 — Arbeitsfläche.** Oben entsteht die Präsentationskarte, darunter zeichnen die Lernenden die Wegskizze selbst als Tabelle mit drei Spalten und vier bis sechs Zeilen. Dafür wählen sie aus den acht Stationen von LF1 jene, die ihr Anliegen betreffen. Bei zwei Stationen steht in der dritten Spalte ein Beleg aus den Antworten zu LF3 (S. 5–6), ohne Medien mit Seite, mit Medien mit Zeitmarke; er zeigt an einem anderen Fall, dass sich ein Anliegen an dieser Station ändern kann. Die Karte hat fünf Zeilen: Problem, Anliegen mit Ebene und Stufe, Fest, Offen, Bitte. Die Zeile «Offen» nennt, wo die Person nachgibt — oder, wenn sie die Forderung unverändert einbringt, was sie dafür in Kauf nimmt —, dazu einen Einwand, auf den sie antwortet. Im Vortrag kommt als sechster Punkt der Weg dazu — für ihn gibt es keine Zeile auf der Karte, er ist die Wegskizze. Vorgetragen wird frei, drei Minuten, vor drei bis vier Personen. Bilde Gruppen zu vier oder fünf; eine Person stoppt die Zeit. Beide Rollen haben einen Auftrag: Wer zuhört, notiert «Fest» und «Offen» in Stichworten und stellt am Schluss eine Rückfrage; die vortragende Person antwortet mündlich, dann wechseln die Rollen. Unter der Wegskizze notiert die vortragende Person die gestoppte Dauer, die Rückfrage und ihre Antwort. Abgegeben wird S. 9 mit diesen drei Angaben. Die Karte unter der Fläche zeigt «Stichwortnotizen» — für die Stichworte auf der Präsentationskarte und für die Notizen der Zuhörenden.
 
 > [!coaching] Der Kurzvortrag: gewinnen, nicht referieren
-> Gib die Struktur vor: Einleitung mit dem Problem, Hauptteil mit Anliegen, Weg, «Fest» und «Offen», Schluss mit der Bitte. Die Zuhörenden haben eine Aufgabe — sie sagen am Schluss in einem Satz, ob sie mittragen würden und was sie dafür noch brauchen. Geh von Gruppe zu Gruppe und hör auf zwei Dinge: Gibt es einen Grund mit Beispiel und die Antwort auf einen Einwand, und sagt die Person in Ich-Form, was sie preisgibt oder in Kauf nimmt? Das sind die zwei Indikatoren des Hefts; ein eigenes Raster für das Auftreten gibt es nicht.
+> Gib die Struktur vor: Einleitung mit dem Problem, Hauptteil mit Anliegen, Weg, «Fest» und «Offen», Schluss mit der Bitte. Die Zuhörenden haben eine Aufgabe — sie notieren «Fest» und «Offen», stellen eine Rückfrage und sagen am Schluss in einem Satz, ob sie mittragen würden und was sie dafür noch brauchen. Die Rückfrage ist zugleich die Übung für das Fachgespräch des KN: Die vortragende Person antwortet, ohne den Vortrag zu wiederholen. Geh von Gruppe zu Gruppe und hör auf zwei Dinge: Gibt es einen Grund mit Beispiel und die Antwort auf einen Einwand, und sagt die Person in Ich-Form, was sie preisgibt oder in Kauf nimmt? Das sind die zwei Indikatoren des Hefts; ein eigenes Raster für das Auftreten gibt es nicht.
 
-**S. 8 — Abschluss (15 Min.).** Im Begriffsnetz ziehen die Lernenden mindestens fünf beschriftete Linien, füllen zwei leere Knoten mit Begriffen ihrer Spur und suchen für «gilt auch bei …» ein eigenes Beispiel. Das Glossar erklärt die vorgegebenen Knoten und je Spur zwei weitere Begriffe. Unter «Das nehme ich mit» stehen drei Zeilen: das Anliegen in einem Satz mit seinem Weg, wo man nachgibt und wo nicht, und was noch unklar ist. Der Auftragsbogen greift auf die Wegskizze und auf «Fest» und «Offen» zurück.
+**Karten.** Unter jeder Leitfrage und unter der Arbeitsfläche steht eine Karte in Kurzform: «Einen Begriff erklären» (LF1), «Lesen in fünf Schritten (SQ3R)» (LF2 und LF3 ohne Medien), «Stichwortnotizen» (LF3 mit Medien und Produkt) und das 3B-Schema (LF4). Die Karten «Aufbau einer Präsentation» (Kap. 16.3, S. 369–370) und «Wegskizze als Tabelle» stehen im Heft 12 nicht mehr; die Wegskizze beschreibt der Auftrag auf S. 8, den Aufbau des Vortrags das Coaching oben.
+
+**S. 10 — Prüfen und überarbeiten (5–10 Min.).** Die Lernenden schätzen sich auf den zwei Kriterien ein (Spalte «Selbst»), schreiben eine Überarbeitung, holen eine Rückmeldung von jemand anderem und gehen die vier Checklisten durch. Deine Rückmeldung gibst du auf den zwei Kriterien, festgemacht an den Indikatoren und an der abgegebenen S. 9.
+
+**S. 11–12 — Begriffsnetz, Glossar, Rückblick (je 5–10 Min.).** Im Begriffsnetz (S. 11) ziehen die Lernenden mindestens fünf beschriftete Linien, füllen zwei leere Knoten mit Begriffen ihrer Spur und suchen für «gilt auch bei …» ein eigenes Beispiel. Das Glossar erklärt die vorgegebenen Knoten und je Spur zwei weitere Begriffe. Auf S. 12 stehen der Quer-Check, der Vergleich mit der ersten Antwort und unter «Das nehme ich mit» drei Zeilen: das Anliegen in einem Satz mit seinem Weg, wo man nachgibt und wo nicht, und was noch unklar ist. Der Auftragsbogen greift auf die Wegskizze und auf «Fest» und «Offen» zurück.
 
 ### Typische Stolpersteine
 
@@ -523,7 +537,7 @@ Die fünf Schritte auf S. 5:
 > Die Karte hat fünf Zeilen, der Vortrag sechs Punkte. Manche suchen auf der Karte eine Zeile «Weg» oder lassen ihn im Vortrag weg. Zeig auf die Wegskizze: Sie ist der sechste Punkt, und zwei ihrer Zeilen tragen die Belege.
 
 > [!warnung] Die Quelle als Beweis, dass Nachgeben immer richtig ist (Spur mit Medien)
-> Der Beitrag zeigt ein Komitee, das nachgibt und dafür einen Teil erhält. Daraus folgt nicht, dass Nachgeben die bessere Wahl ist — die Lösung lässt beide Entscheide gelten. Der Beitrag ist von 2019; wie es ausging, sagt der Auftrag auf S. 3 in einem Halbsatz, ausführlich steht es in Vertiefung 2. Hintergrund für dich, kein Stoff des Hefts: Der Rückzug war bedingt (so die amtliche Chronologie der Initiative, Eintrag vom 3. Oktober 2019) und wurde erst wirksam, als der Gegenvorschlag des Parlaments in Kraft treten konnte. Hätte das Volk 2020 Nein gesagt, wäre über die Initiative abgestimmt worden. Der Beitrag nennt keine Bedingung. Rückfrage: «Was hätte das Komitee verloren, wenn es fest geblieben wäre — und was hat es so verloren?»
+> Der Beitrag zeigt ein Komitee, das nachgibt und dafür einen Teil erhält. Daraus folgt nicht, dass Nachgeben die bessere Wahl ist — die Lösung lässt beide Entscheide gelten. Der Beitrag ist von 2019; wie es ausging, sagt der Auftrag auf S. 5 in einem Halbsatz, ausführlich steht es in Vertiefung 2. Hintergrund für dich, kein Stoff des Hefts: Der Rückzug war bedingt (so die amtliche Chronologie der Initiative, Eintrag vom 3. Oktober 2019) und wurde erst wirksam, als der Gegenvorschlag des Parlaments in Kraft treten konnte. Hätte das Volk 2020 Nein gesagt, wäre über die Initiative abgestimmt worden. Der Beitrag nennt keine Bedingung. Rückfrage: «Was hätte das Komitee verloren, wenn es fest geblieben wäre — und was hat es so verloren?»
 
 > [!hinweis] Das eigene Anliegen ist erwünscht
 > Die Kompetenz 5.2.2 verlangt ein eigenes politisches Anliegen aus dem eigenen Alltag. Das Heft führt am Fall des Mindestlohns, damit alle dasselbe Werkzeug lernen; die Plus-Aufgabe öffnet danach das eigene Problem. Ermutige dazu, sobald jemand mit Karte und Wegskizze sicher ist — auch als Ersatz für den Fall, nicht nur als Zugabe. Für ein eigenes Anliegen gibt es keine Lösung in den Unterlagen; massgebend bleiben die zwei Indikatoren.
@@ -562,16 +576,16 @@ Die fünf Schritte auf S. 5:
 
 **<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Im Heft: Raster S. 3 voll (alle vier Zeilen)
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ Im Heft: LF3 a) bis c) beantwortet
+☐ LF3 a): je Station oder Aussage mit Fundstelle
+☐ LF3 c): zwei bis drei Sätze für die Wegskizze
 <!--/hko-->
 
-**<!--hko:hf_B.bewertungsraster[2].produkt-->Abgabe: Karte und Wegskizze (S. 7)<!--/hko-->**
+**<!--hko:hf_B.bewertungsraster[2].produkt-->Abgabe: Karte und Wegskizze (S. 9)<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ Karte: fünf Zeilen; Anliegen mit Ebene und Stufe
-☐ Wegskizze: vier bis sechs Stationen, zwei mit Beleg (Raster)
-☐ Nach dem Kurzvortrag: Dauer und eine Rückmeldung notiert
+☐ Wegskizze: vier bis sechs Stationen, zwei mit Beleg (LF3)
+☐ Nach dem Kurzvortrag: Dauer, Rückfrage und Antwort notiert
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
@@ -582,7 +596,7 @@ Die fünf Schritte auf S. 5:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** die Präsentationskarte mit fünf Zeilen, die Wegskizze mit vier bis sechs Stationen und der gehaltene Kurzvortrag mit notierter Dauer und Rückmeldung. Als Stütze gibt es das Beispiel auf S. 6 und die Satzanfänge auf S. 2; ohne Medien dazu die ausgefüllte Beispielzeile im Raster, mit Medien den Anfang der Quelle bis 00:32, den die Klasse gemeinsam ansieht, samt der ersten Rasterzeile. **100 % (Vertiefung):** statt des Mindestlohns ein eigenes Problem aus dem eigenen Alltag — was stört, was wird gefordert, wer ist zuständig. Erst damit ist der Wortlaut der Kompetenz ganz erfüllt.
+> **80 % (alle):** die Präsentationskarte mit fünf Zeilen, die Wegskizze mit vier bis sechs Stationen und der gehaltene Kurzvortrag mit notierter Dauer, Rückfrage und Antwort. Als Stütze gibt es das Beispiel auf S. 8, die Satzanfänge zu LF2 (S. 4) und die Brücke zu LF3 (S. 6); ohne Medien dazu die Hilfen neben a) und b), mit Medien den Anfang der Quelle bis 00:32, den die Klasse gemeinsam ansieht, samt der ersten Aussage in den Fundzeilen. **100 % (Vertiefung):** statt des Mindestlohns ein eigenes Problem aus dem eigenen Alltag — was stört, was wird gefordert, wer ist zuständig. Erst damit ist der Wortlaut der Kompetenz ganz erfüllt.
 
 ## 5. Quellen-Stand
 
@@ -603,12 +617,12 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand j
 
 **Was du über die Quellen wissen musst**
 
-- **Alle vier Fernsehbeiträge:** Niemand hat sie für diese Einheit gesehen oder gehört; gelesen sind die Untertitel von SRF (hochdeutsch, live untertitelt, ohne Sprecherkennung). Geprüft sind Titel, Sendedatum, Länge und Abrufbarkeit (zuletzt am 6. Oktober 2026). Was in den Rasterlösungen in der ersten Zelle nach der Zeitmarke steht — wer spricht und was zu sehen ist —, ist darum aus dem Gesagten erschlossen. Die Lösungen nennen Rollen, keine Namen.
+- **Alle vier Fernsehbeiträge:** Niemand hat sie für diese Einheit gesehen oder gehört; gelesen sind die Untertitel von SRF (hochdeutsch, live untertitelt, ohne Sprecherkennung). Geprüft sind Titel, Sendedatum, Länge und Abrufbarkeit (zuletzt am 6. Oktober 2026). Was in den Lösungen bei den Zeitmarken zu «Bild» und «Sprecher» steht — wer spricht und was zu sehen ist —, ist darum aus dem Gesagten erschlossen. Die Lösungen nennen Rollen, keine Namen.
 - **Heft A, Quelle:** ein Beitrag vom April 2020 über eine landesweite Krise; die Lernenden haben diese Zeit erlebt, als Ereignis ist sie abgeschlossen. Das Wort «Notrecht» ist ein Wort der Quelle, nicht des Lehrmittels; das Heft erklärt es und sagt nichts zur Rechtsgrundlage. Zwei Zeitangaben des Beitrags sind amtlich nachgeprüft und stimmen: «seit sechs Wochen» (die ausserordentliche Lage galt ab dem 16. März 2020) und «ab Anfang Mai» (ausserordentliche Session vom 4. bis 6. Mai 2020). Die Stelle von 00:52 bis 01:06 gehört nicht zum Auftrag.
 - **Heft A, Ersatzquelle:** ein Beitrag von 2019, von dem nur die ersten 3:46 Minuten zählen; das Segment selbst ist länger. Kontrolliert wird die Regierung hier von einem Gericht, nicht vom Parlament. Keine Zahl und kein Stimmenverhältnis aus dem Beitrag gehört ins Heft. Nachgeprüft ist: Das Urteil des Bundesgerichts vom 10. April 2019 hob die Abstimmung vom 28. Februar 2016 auf. Dass das zum ersten Mal geschah, ist eine Aussage des Beitrags; amtlich ist es nicht so formuliert. Was nach dem Urteil geschah, liegt ausserhalb des Ausschnitts und ist nicht recherchiert.
 - **Heft A, Vertiefung 1:** eine amtliche Seite ohne Datum; es zählt der Tag des Abrufs. Die Abschnitte sind aufklappbar.
 - **Heft A, Vertiefung 2:** ein Lexikoneintrag vom 7. August 2017 (laut Seite zuletzt geändert am 9. Dezember 2022), ein Absatz in dichter Fachsprache. Unter dem Eintrag wirbt die Seite für ein Abo; der Eintrag selbst ist frei lesbar.
-- **Heft B, Quelle:** ein Beitrag vom Oktober 2019. Der Ausgang liegt ausserhalb und steht in Vertiefung 2; der Auftrag auf S. 3 nennt ihn in einem Halbsatz. Der Rückzug, den der Beitrag meldet, war bedingt (Kap. 4, Stolperstein zur Quelle). Kostenangaben und die Wochenzahlen der neuen Pläne sind Stand 2019 und nicht zu verwenden.
+- **Heft B, Quelle:** ein Beitrag vom Oktober 2019. Der Ausgang liegt ausserhalb und steht in Vertiefung 2; der Auftrag auf S. 5 nennt ihn in einem Halbsatz. Der Rückzug, den der Beitrag meldet, war bedingt (Kap. 4, Stolperstein zur Quelle). Kostenangaben und die Wochenzahlen der neuen Pläne sind Stand 2019 und nicht zu verwenden.
 - **Heft B, Ersatzquelle:** dieselbe Sache wie die Quelle, drei Wochen früher; der Rückzug ist erst erwogen. Es zählen die ersten 2:32 Minuten, das Segment ist länger. Die Kostenangabe ist Stand 2019.
 - **Heft B, Vertiefung 1:** eine amtliche Seite ohne Datum. Sie nennt die Stationen der Gesetzgebung nicht einzeln und führt mit den dringlichen Gesetzen eine Ausnahme, die nicht im Lehrmittel steht.
 - **Heft B, Vertiefung 2:** ein Agenturtext mit Einschätzung der Redaktion vom Abstimmungssonntag 2020. Die Stimmbeteiligung steht darin mit zwei verschiedenen Werten, das Inkrafttreten nur als «voraussichtlich»; das Heft nennt weder eine Beteiligung noch ein Datum, nur das Jahr 2020. Ergebnis und Inkrafttreten sind amtlich nachgeprüft (Kap. 4, Erwartungshorizont zu Vertiefung 2).
@@ -618,8 +632,8 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand j
 
 **Vor dem Druck und vor jedem Schuljahr prüfen**
 
-- **Bild und Sprecherrollen.** Sieh alle vier Beiträge einmal an und gleiche die erste Zelle jeder Rasterzeile (Spalte «Bild») mit dem ab, was zu sehen und zu hören ist. In den Lösungen steht dort nach der Zeitmarke, wer spricht: in Heft A «Sprecher/in» oder «Politologe», in Heft B eine Rolle mit dem Zusatz «(erschlossen)». Nichts davon ist am Bild geprüft.
-- **Zeitmarken der Lösungen.** Jede Marke ist der Beginn einer Untertitelzeile und an den Untertiteln nachgelesen, nicht im Player. Prüfe dort die vier Rasterzeilen je Heft: in Heft A 00:01, 00:18, 01:14 und 01:56 (mit 02:11), in Heft B 00:11–00:14, 00:18–00:20, 00:36–00:44 und 00:53. Dazu die zwei Marken der Stützen: 00:01 (Heft A, erste Rasterzeile gemeinsam) und 00:32 (Heft B, gemeinsamer Anfang).
+- **Bild und Sprecherrollen.** Sieh alle vier Beiträge einmal an und gleiche die Angaben zu Bild und Sprecher in den Lösungen mit dem ab, was zu sehen und zu hören ist. Dort steht nach der Zeitmarke, wer spricht: in Heft A «Sprecher/in» oder «Politologe», in Heft B eine Rolle mit dem Zusatz «(erschlossen)». Nichts davon ist am Bild geprüft.
+- **Zeitmarken der Lösungen.** Jede Marke ist der Beginn einer Untertitelzeile und an den Untertiteln nachgelesen, nicht im Player. Prüfe dort die Marken der Lösungen a) bis c): in Heft A 00:01–00:07, 00:18–00:24, 01:56–02:07 und 02:11–02:16, in Heft B 00:11–00:14, 00:18–00:20, 00:30–00:32 und 00:36–00:44. Dazu die Marke der Stütze in Heft B: 00:32 (gemeinsamer Anfang).
 - **Schnittmarken der Ersatzquellen.** Prüfe im Player, ob bei der Ersatzquelle von Heft A die Marke 03:46 auf das Ende der Einschätzung des Korrespondenten fällt und bei der Ersatzquelle von Heft B die Marke 02:32 auf das Ende des Berichts vor dem Studiogespräch. Beide Marken stammen aus den Untertiteln.
 - **Ende der Quelle von Heft B.** Die Karte nennt 02:26, der Archivtext endet bei 02:25; die Länge von 145,6 Sekunden ist auf 146 gerundet. Der Unterschied ist eine Sekunde und ändert an den Lösungen nichts; prüfe trotzdem, wo der Beitrag im Player endet.
 - **Der Player stoppt nicht von selbst.** Das Heft nennt die Zeitmarken; halten müssen die Lernenden selbst.
@@ -641,7 +655,7 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem neuen Leben
 
 - **Gleiche Anforderung, anderer Fall:** Statt einer Behörde setzt ein Vereinsvorstand die Regel, statt eines Gesetzes steht eine Vereinsordnung zur Debatte.
 - **In allen Spuren identisch:** Der Auftrag braucht kein Medium und kein Gerät; gelesen wird der Entwurf auf dem Bogen.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt, was aus den Heften zu holen ist — aus Heft A die drei Prüfpunkte (S. 2 und 7) und das 3B-Schema (S. 6), aus Heft B die Wegskizze (S. 7) und den Entscheid zu «Fest» und «Offen» (S. 4 und 7).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt, was aus den Heften zu holen ist — aus Heft A die drei Prüfpunkte (S. 4 und 9) und das 3B-Schema (S. 7), aus Heft B die Wegskizze (S. 9) und den Entscheid zu «Fest» und «Offen» (S. 7 und 9).
 - **Sprachmodi:** Von den vier Modi des KN führen die Hefte nur das mündliche Produzieren; der Auftrag übernimmt darum zwei weitere: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->. Das Gespräch bleibt die Lücke aus Kap. 0.
 - **Schlüsselkompetenzen:** Wieder aufgenommen werden SK9, SK11 und SK12 — die Regel als Zusammenspiel lesen, zwischen zwei begründbaren Seiten entscheiden, sich mit einer Stellungnahme einbringen.
 
@@ -663,8 +677,8 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem neuen Leben
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Prüfen Sie den Entwurf mit den Werkzeugen aus Heft A und Heft B und schreiben Sie dem Vorstand eine Stellungnahme mit einem Änderungsantrag.<!--/hko-->
 
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->A2: je Punkt eine Zeile. Spalte 1 und 2: Punkt · was er für mich bedeutet.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Prüfpunkte<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->A2, Spalte 3 und 4: betroffener Prüfpunkt · mein Urteil. Werkzeug: Prüfpunkte aus Heft A (S. 2, 7).<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Weg und Mehrheit<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Eigenes Blatt (nicht abgeben): Wer entscheidet wann? Wo bleibe ich fest, wo gebe ich nach? Heft B (S. 4, 7).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Prüfpunkte<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->A2, Spalte 3 und 4: betroffener Prüfpunkt · mein Urteil. Werkzeug: Prüfpunkte aus Heft A (S. 4, 9).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Weg und Mehrheit<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Eigenes Blatt (nicht abgeben): Wer entscheidet wann? Wo bleibe ich fest, wo gebe ich nach? Heft B (S. 7, 9).<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Änderungsantrag<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Eigenes Blatt (nicht abgeben): ein Punkt neu, im Wortlaut für die Ordnung.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Stellungnahme<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->A3, 120–150 Wörter: Ausgangslage · zwei Argumente (3B-Schema) · Antrag im Wortlaut · wo ich entgegenkomme.<!--/hko-->
 
