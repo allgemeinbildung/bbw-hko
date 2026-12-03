@@ -21,7 +21,7 @@ quellen_json:
 > Beide Hefte gibt es ohne und mit Medien. Die Fassung mit Medien arbeitet in beiden Heften mit einem Fernsehbeitrag und braucht Abspielgerät und Kopfhörer.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
-> Drei Dinge brauchen deine Vorbereitung: Heft A verlangt für die Bildfolge ein Gerät (auch ohne Medien), Heft B wird zu zweit in einem Heft geschrieben und mit einem anderen Tandem getauscht, und kein Video dieser Einheit ist gegengesehen. Was das heisst, steht in Kap. 2, Kap. 3, Kap. 4 und Kap. 5.
+> Drei Dinge brauchen deine Vorbereitung: Heft A sieht für die Bildfolge als Datei ein Gerät vor (ohne Gerät ist das Live-Zeigen vor der Klasse möglich, Kap. 3), Heft B wird zu zweit in einem Heft geschrieben und mit einem anderen Tandem getauscht, und kein Video dieser Einheit ist gegengesehen. Was das heisst, steht in Kap. 2, Kap. 3, Kap. 4 und Kap. 5.
 > Die Einheit gilt für die drei- und die vierjährige Lehre; was sich zwischen den zwei Lehrgängen unterscheidet, steht in Kap. 0.
 
 ## 0. Die Einheit in einem Blick
@@ -84,14 +84,14 @@ Ausgangspunkt ist die Bewertung des KN mit vier Kriterien: Jedes Heft übt zwei 
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen im Heft auf S. 10 unter dem Namen des Kriteriums.
+Die Produktindikatoren stehen im Heft auf S. 8 («Woran sehe ich das?»), die vier Bewertungsstufen auf S. 10.
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
 | A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Bilder 3–4: je eine Folge mit Dimension und Listenbeleg.<!--/hko--> |
 | A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Bild 6: Entscheid in Ich-Form mit Grund und Einwand.<!--/hko--> |
 | B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Je Grund eine Begründung und ein Beleg. Die Antwort klärt die Rückfrage.<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Wirtschaftliches Prinzip<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Nachfrage erklärt den Sprung. Herstellung und Transport stützen das Urteil.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Wirtschaftliches Prinzip<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Nachfrage erklärt den Preissprung. Herstellung und Transport stützen das Urteil.<!--/hko--> |
 
 Heft A ordnet Fakten und endet mit einer Haltung: Bild 3 und Bild 4 tragen je genau eine Folge mit ihrer Dimension und ihrem Beleg — daran liest du ab, ob Begriff und Fundstelle stimmen —, und das Schlussbild trägt den Entscheid in Ich-Form; darum liegen Fachkorrektheit und Position bei Heft A. Heft B begründet ein Urteil vor anderen: Der gemeinsame Text zeigt, ob jeder Grund Begründung und Beleg hat und ob die Antwort auf die Rückfrage eingeht. Das wirtschaftliche Prinzip zeigt sich daran, dass die Nachfrage den Preissprung erklärt und Herstellung und Transport begründen, welche Rose und welcher Preis fair sind. So trägt jedes Heft je ein Kriterium der Dimension SuK und eines der Dimension Ges.
 
@@ -132,7 +132,7 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 |---|---|---|---|
 | 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Begriffe und der Weg meines Kaufs<!--/hko--> | Heft A, S. 1–4; Lehrmittel |
 | 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Belege und Fall, LF4 entscheiden, Storyboard beginnen<!--/hko--> | Heft A, S. 5–9; Lehrmittel; mit Medien: Abspielgerät, Kopfhörer |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Storyboard fertigstellen, Bildfolge aufnehmen, Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 9–12; Gerät für die Bildfolge (Handy genügt) |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Storyboard abschliessen, Bildfolge zeigen/aufnehmen, Rückfrage, Abschluss<!--/hko--> | Heft A, S. 9–12; Gerät für die Bildfolge (Handy genügt) oder Vorführung |
 | 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Markt klären, Einkaufspreis erklären<!--/hko--> | Heft B, S. 1–4; Lehrmittel |
 | 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Belege und Fall, LF4 entscheiden, Text zu zweit beginnen<!--/hko--> | Heft B, S. 5–9; Lehrmittel; mit Medien: Abspielgerät, Kopfhörer |
 | 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Text fertigstellen, Rückmeldung geben und beantworten, Kriterien, Abschluss<!--/hko--> | Heft B, S. 9–12; je Tandem ein Heft für den Text, Hefte tauschen |
@@ -196,10 +196,10 @@ In Heft B verlangt LF4 in beiden Spuren dasselbe; mit Medien kommt die Zeitmarke
 
 ### Spur ohne Medien
 
-- LF3 arbeitet mit dem Lehrmittel: in Heft A mit Kap. 1.5, S. 39–41, in Heft B mit Kap. 11.2, S. 272–274. Die erste Zeile des Rasters ist ausgefüllt und zählt mit; gesucht sind drei weitere.
+- LF3 arbeitet mit dem Lehrmittel: in Heft A mit Kap. 1.5, S. 39–41, in Heft B mit Kap. 11.2, S. 272–274. Auf S. 5 füllen die Lernenden zu a) drei Fundblöcke mit Seitenzahl, Stichwort und Aussage; auf S. 6 folgen die Fallprüfung b) und der Produktbaustein c) für Schritt 03.
 - Auf S. 7 sammeln die Lernenden in der Denkhilfe Gründe für beide Seiten. In Heft B halten sie auch Marktmodell und Gewinn fest. Der stärkste Einwand geht ins Urteil ein.
 - Die Spur ist keine Notlösung. Sie passt, wenn einzelne Lernende mit dem Lesen sicherer arbeiten als mit dem Mitschreiben zu einem Beitrag.
-- **«Ohne Medien» heisst nicht «ohne Gerät».** Gemeint ist die Quelle auf S. 5. Die Bildfolge von Heft A braucht in beiden Spuren ein Gerät (Kap. 3).
+- **«Ohne Medien» heisst nicht «ohne Gerät».** Gemeint ist die Quelle auf S. 5. Die Bildfolge von Heft A nutzt als Datei in beiden Spuren ein Gerät; ohne Gerät zeigen und sprechen die Lernenden sie live (Kap. 3).
 
 ### Spur mit Medien
 
@@ -226,7 +226,7 @@ In Heft B verlangt LF4 in beiden Spuren dasselbe; mit Medien kommt die Zeitmarke
 - **Vor dem Druck am Player prüfen:** Die Angaben stammen aus Untertiteln. Prüfe bei Heft B den Ausschnitt 03:24–07:22, bei beiden Pflicht- und Ersatzquellen die Zeitmarken sowie die zweite Vertiefung in A. Bildbeobachtungen können Lernende beim Sehen selbst ergänzen.
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt ein Beitrag aus, verwende die Ersatzquelle. In A sammeln die Lernenden einen Kaufanreiz und zwei Folgen. Die ökologische Ergänzung holen sie bei Bedarf aus Kap. 9.2, S. 230. In B verbinden sie die belegte Nachfrage am Valentinstag mit dem Marktmodell auf S. 4. Beide LF3-Lösungen führen eigene Zeitmarken für den Ersatz.
+> Fällt ein Beitrag aus, verwende die Ersatzquelle. In A sammeln die Lernenden einen Kaufanreiz und zwei Folgen; die Umweltfolge für c) holen sie aus Kap. 9.2, S. 230. In B erheben sie Absatzmenge, Herkunft/Weg und Anbau mit Zeitmarken und erklären den Preissprung über Fall und Marktmodell auf S. 4 (Nachfrage ist dabei Deutung). Beide LF3-Lösungen führen eigene Zeitmarken für den Ersatz.
 
 ## 3. Herausforderung A — Konsumgewohnheit prüfen, Alternativen zeigen
 
@@ -272,7 +272,7 @@ Die fünf Schritte auf S. 8:
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Weg meines Kaufs zeichnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Bild 1 zum Kauf, Bild 5 mit zwei Alternativen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Folgen belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Bild 2: Gewohnheit. Bilder 3–4: Umweltfolge und soziale oder ökonomische Folge (LF3 c).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Haltung festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Bild 6: Ich-Entscheid aus LF4 mit Grund und Einwand.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Aufnehmen oder zeigen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->● für Fakten, sonst ○. Das Gegenüber fragt zum Entscheid, Sie antworten. Dann wechseln.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Aufnehmen oder zeigen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->● für Fakten, sonst ○. Gegenüber notiert eine Rückfrage (Grund, Beleg oder Einwand) am Rand, fragt nach; Sie antworten. Dann wechseln.<!--/hko-->
 
 **Abgaben**
 
@@ -293,20 +293,12 @@ Die fünf Schritte auf S. 8:
 **S. 5–6 — LF3 Analysieren.**
 
 - *Ohne Medien:* Kap. 1.5, S. 39–41. In a) gehören Konsumgewohnheit, Abfallfolgen und ein Weg zur Abfallvermeidung mit Seitenzahl ins Heft. In b) steht die Fallangabe zu den alten Kopfhörern neben einer plausiblen Folge und einer offenen Frage. In c) entstehen Belege für zwei Folgen in der Bildfolge. S. 40 trägt ökologische und ökonomische Folgen. Arbeitsbedingungen der konkreten Hersteller bleiben offen.
-- *Mit Medien:* SRF Tagesschau, 21.10.2025, 00:00–03:00. In a) geht es um Verbreitung, Qualität und erwartete Folgen. In b) prüfen die Lernenden die Aussagen an der Sammelbestellung. In c) beziehen sie Beleg und Dimension auf die Bildfolge. Die Umfrage liefert Einschätzungen. Eine befragte Person nennt eine Sorge zu Arbeitsbedingungen, keinen Nachweis für ein Produkt.
+- *Mit Medien:* SRF Tagesschau, 21.10.2025, 00:00–03:00. In a) geht es um Verbreitung, genannte oder erwartete Folgen und Betroffene — jeweils mit Zeitmarke und Status (Fakt, Sorge oder Erwartung). In b) prüfen die Lernenden die Aussagen an der Sammelbestellung. In c) formulieren sie zwei Sprechsätze mit Dimension, Beleg und Status (mit Ersatzquelle kommt die Umweltfolge aus Kap. 9.2, S. 230). Die Umfrage liefert Einschätzungen; Strassenstimmen (01:38 Kinderarbeit/Fairness, 02:25–02:38 Läden) sind Sorgen, keine Nachweise für ein Produkt.
 
 **S. 7 — LF4 Beurteilen.** LF4 verlangt den Entscheid im eigenen Fall — mitbestellen oder weniger kaufen — und eine Antwort auf den stärksten Einwand.
 
 - *Spur ohne Medien:* Zwei Haltungen stehen einander gegenüber: wählen nach dem Nutzen bei knappem Geld (Kap. 2.7, S. 74) und vermeiden vor allem anderen (Kap. 1.5, S. 41). Die Denkhilfe sammelt Stichworte für beide Seiten. Die Lernenden wählen den stärksten Einwand und antworten im Schreibfeld.
-- *Spur mit Medien:* Was Kap. 1.5 als nachhaltigen Konsum beschreibt (S. 37 und S. 41), steht dem gegenüber, was die Quelle über das tatsächliche Kaufen zeigt. Die Lernenden vergleichen und entscheiden. Der Kasten «Vertiefung (freiwillig)» bietet zwei Karten: ein Interview als Artikel und einen Fernsehbeitrag.
-
-> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, Absätze 3–10: das Interview) — warum der schnelle Wunsch gewinnt
-> Erwartet: Die Lernenden nennen, was beim Bestellen zusammenkommt — tiefer Preis, grosse Auswahl, rasche Lieferung, das Gefühl eines guten Fangs, Belohnung und Dazugehören (Abs. 4) —, und dass diese Antriebe im Moment des Kaufs stärker sind als der Wunsch nach Qualität; daraus entsteht hinterher das schlechte Gewissen (Abs. 6). Die zwei Schritte: vor dem Kauf innehalten und einen Tag warten; die Reize verringern, etwa die App löschen oder Meldungen ausschalten (Abs. 10). Auch gültig: wer besonders anfällig ist (Abs. 8).
-> Grenze: Das Interview stützt sich auf dieselbe Umfrage und dieselbe Fachperson wie die Quelle; es vertieft die Auswege, bringt aber keinen zweiten Blick. Zu den ökologischen Folgen sagt es nichts. Zahlen im Text haben den Stand Oktober 2025.
-
-> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Video, 00:00–02:37: ganzer Beitrag) — eine Gebühr auf Kleinpakete
-> Erwartet: Die Lernenden nennen, wer was will und was dagegen spricht. Die EU plant eine Gebühr auf kleine Pakete (00:38–00:53); der Handelsverband will sie auch für die Schweiz, damit das Land nicht zum Umschlagplatz wird (01:03–01:15). Dagegen hält der Konsumentenschutz die Gebühr für unnötig und sieht das Hauptproblem bei der Sicherheit der Produkte und bei fehlenden Kontrollen (01:35–02:00). Stark ist, wer die Gebühr als Instrument des Staats einordnet (Kap. 9.3, S. 233).
-> Stand des Beitrags: 30. März 2026. Er zeigt die Positionen zur geplanten Gebühr und nennt keine Folgen für Abfall oder Energie. Die Zeitmarken stammen aus den Untertiteln.
+- *Spur mit Medien:* Was Kap. 1.5 als nachhaltigen Konsum beschreibt (S. 37 und S. 41), steht dem gegenüber, was die Quelle über das tatsächliche Kaufen zeigt. Die Lernenden vergleichen, entscheiden und antworten auf den stärksten Einwand.
 
 > [!coaching] Eine Haltung ist kein Urteil über andere
 > Eine gute Antwort auf LF4 nennt je eine Fundstelle für beide Seiten, entscheidet in Ich-Form für den eigenen Warenkorb und sagt, was am stärksten Einwand stimmt. Schwach ist «Wer dort bestellt, ist selber schuld» — das ist ein Urteil über andere, keine eigene Haltung. Gelungen ist «Ich bestelle die drei Dinge, fülle aber nicht auf, weil …» ebenso wie «Ich bestelle nicht mit, obwohl …». Hilfreich ist ohne Medien die Denkhilfe: Erst wenn für beide Seiten Gründe vorliegen, wird der stärkste Einwand gewählt und der Entscheid geschrieben. Mit Medien gilt zusätzlich: Das Warten um einen Tag (02:14) ist ein Vorschlag des Beitrags; die Lernenden schreiben «laut Beitrag», nicht «laut Forscherin».
@@ -320,9 +312,17 @@ Die fünf Schritte auf S. 8:
 **S. 9 — Arbeitsfläche.** Hier entsteht das Storyboard: sechs Felder, je mit Bildidee und Sprechsatz — Bild 1 und 2 die Gewohnheit, Bild 3 die ökologische Folge, Bild 4 eine ökonomische oder eine soziale Folge — je nachdem, was das Material belegt —, Bild 5 zwei nachhaltigere Möglichkeiten, Bild 6 die Schlussaussage in Ich-Form. Bild 3 und 4 tragen je genau eine Folge mit Dimension und Beleg, nicht mehrere. Darunter steht die Faktenliste mit zwei bis drei Fakten und ihrer Fundstelle; markiert wird mit ● (Fakt mit Beleg) und ○ (eigene Aussage). Ein «Bild» darf ein Foto, eine Zeichnung oder eine Folie sein. Die Bildfolge selbst entsteht am Gerät: Ein Handy genügt, sechs Bilder und eine Sprachaufnahme reichen. Zwei Wege für die Abgabe, du wählst: als Datei direkt an dich — auf die Plattform wird nichts geladen — oder vor der Klasse bzw. in einer Gruppe gezeigt und live gesprochen. Fehlt ein Gerät, zeigen die Lernenden die Bilder vor der Klasse und sprechen die sechs Sätze dazu — so sieht es das Heft vor; dann ist «Produktion multimedial» nur geplant, nicht ausgeführt. Halte das für dich fest, wenn du die Abdeckung des Lehrplans nachweisen musst.
 
 > [!coaching] Die Bildfolge: erst die Sätze, dann die Bilder
-> Lass die sechs Sprechsätze laut lesen. Auf jedes Bild kommt höchstens ein Stichwort oder eine Zahl. Bei Schritt 05 fragt das Gegenüber nach Entscheid, Beleg oder Einwand. Die vortragende Person antwortet mit einem Grund. Danach wechseln die Rollen.
+> Lass die sechs Sprechsätze laut lesen. Auf jedes Bild kommt höchstens ein Stichwort oder eine Zahl. Bei Schritt 05 notiert das Gegenüber eine Rückfrage (zu Grund, Beleg oder Einwand) am Rand und fragt nach. Die vortragende Person antwortet mit einem Grund. Danach wechseln die Rollen — das findet auch statt, wenn die Bildfolge als Datei abgegeben wird.
 
-**S. 11–12 — Begriffsnetz und Rückblick.** Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Folgen eines Kaufs in drei Dimensionen», «Zwei Wege, nachhaltiger zu konsumieren» und «Mir noch unklar». Der Auftragsbogen greift auf die Dimensionen und Stationen von S. 3–4 und auf die Folgen mit Beleg auf S. 5–6 von S. 3 zurück.
+**S. 11–12 — Begriffsnetz, Rückblick und Vertiefung.** Im Begriffsnetz auf S. 11 ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. Auf S. 12 hat «Das nehme ich mit» drei Zeilen: «Folgen eines Kaufs in drei Dimensionen», «Zwei Wege, nachhaltiger zu konsumieren» und «Mir noch unklar». Der Auftragsbogen greift auf die Dimensionen und Stationen von S. 3–4 und auf die Folgen mit Beleg auf S. 5–6 zurück. In der Spur mit Medien steht auf S. 12 zusätzlich der Kasten «Vertiefung (freiwillig)» mit zwei Karten: ein Interview als Artikel und ein Fernsehbeitrag.
+
+> [!erwartungshorizont] Vertiefung 1 (S. 12, Spur mit Medien, Artikel, Absätze 3–10: das Interview) — warum der schnelle Wunsch gewinnt
+> Erwartet: Die Lernenden nennen, was beim Bestellen zusammenkommt — tiefer Preis, grosse Auswahl, rasche Lieferung, das Gefühl eines guten Fangs, Belohnung und Dazugehören (Abs. 4) —, und dass diese Antriebe im Moment des Kaufs stärker sind als der Wunsch nach Qualität; daraus entsteht hinterher das schlechte Gewissen (Abs. 6). Die zwei Schritte: vor dem Kauf innehalten und einen Tag warten; die Reize verringern, etwa die App löschen oder Meldungen ausschalten (Abs. 10). Auch gültig: wer besonders anfällig ist (Abs. 8).
+> Grenze: Das Interview stützt sich auf dieselbe Umfrage und dieselbe Fachperson wie die Quelle; es vertieft die Auswege, bringt aber keinen zweiten Blick. Zu den ökologischen Folgen sagt es nichts. Zahlen im Text haben den Stand Oktober 2025.
+
+> [!erwartungshorizont] Vertiefung 2 (S. 12, Spur mit Medien, Video, 00:00–02:37: ganzer Beitrag) — eine Gebühr auf Kleinpakete
+> Erwartet: Die Lernenden nennen, wer was will und was dagegen spricht. Die EU plant eine Gebühr auf kleine Pakete (00:38–00:53); der Handelsverband will sie auch für die Schweiz, damit das Land nicht zum Umschlagplatz wird (01:03–01:15). Dagegen hält der Konsumentenschutz die Gebühr für unnötig und sieht das Hauptproblem bei der Sicherheit der Produkte und bei fehlenden Kontrollen (01:35–02:00). Stark ist, wer die Gebühr als Instrument des Staats einordnet (Kap. 9.3, S. 233).
+> Stand des Beitrags: 30. März 2026. Er zeigt die Positionen zur geplanten Gebühr und nennt keine Folgen für Abfall oder Energie. Die Zeitmarken stammen aus den Untertiteln.
 
 ### Typische Stolpersteine
 
@@ -330,13 +330,13 @@ Die fünf Schritte auf S. 8:
 > In LF2 und in der Faktenliste tauchen gern Kilometer, Löhne oder Mengen CO₂ auf, die niemand belegen kann. Das Lehrmittel nennt zum Onlinehandel keine Zahl, und die Situation nennt nur Preise, Gebrauch und Abfall. Du erkennst den Fehler an einer Zahl ohne Seite oder Zeitmarke. Frag: «Wo hast du das gelesen?» — und lass die Aussage als Überlegung zum Fall stehen, ohne Zahl.
 
 > [!warnung] Bild 4: ökonomisch oder sozial — je nach Beleg, nicht beides
-> Bild 3 und Bild 4 tragen je genau eine Folge. Der häufigste Fehler ist ein Bild 4, das zwei Folgen nennt oder eine soziale Folge behauptet, für die das Material nichts hergibt. Ohne Medien belegt Kap. 1.5, S. 39–41 eine ökologische und eine ökonomische Folge (CO₂ aus der Verbrennung, Kosten der Entsorgung, S. 40), eine soziale kaum — dort wird Bild 4 in der Regel ökonomisch. Mit Medien nennt eine Befragte eine Folge für die Herstellenden (01:35) und eine andere eine für die Läden (02:25); beides sind Stimmen, keine Messungen, und gehören als solche in den Sprechsatz. Lass «Fakt mit Beleg» nur durchgehen, wo eine Seite oder Zeitmarke in der Liste steht.
+> Bild 3 und Bild 4 tragen je genau eine Folge. Der häufigste Fehler ist ein Bild 4, das zwei Folgen nennt oder eine soziale Folge behauptet, für die das Material nichts hergibt. Ohne Medien belegt Kap. 1.5, S. 39–41 eine ökologische und eine ökonomische Folge (CO₂ aus der Verbrennung, Kosten der Entsorgung, S. 40), eine soziale kaum — dort wird Bild 4 in der Regel ökonomisch. Mit Medien nennt eine Strassenstimme eine Sorge um Kinderarbeit und Fairness (01:38) und eine andere eine Befürchtung zu schliessenden Läden (02:25–02:38); beides sind persönliche Einschätzungen, keine nachgewiesenen Folgen, und gehören ausdrücklich als Sorge oder Befürchtung in den Sprechsatz. Lass «Fakt mit Beleg» nur durchgehen, wo eine Seite oder Zeitmarke in der Liste steht.
 
 > [!warnung] Schuld statt Haltung
 > Bild 6 kippt leicht in eine Anklage gegen alle, die bestellen, oder in eine Entschuldigung ohne Entscheid. Beides verfehlt das Kriterium «Position / Werthaltung»: Verlangt ist, was ich tue, warum, und was für die andere Seite spricht. Frag: «Was würde dein Kollege aus dem Chat darauf antworten — und was daran stimmt?»
 
 > [!warnung] Umfragewerte sind keine Messung (Spur mit Medien)
-> Die Quelle nennt Anteile aus einer Umfrage und Aussagen von Befragten auf der Strasse. Was jemand befürchtet oder erwartet, ist kein Nachweis einer Folge; die Lösungen kennzeichnen das als Sorge oder Erwartung. Die Folge für die Umwelt (02:49) ist eine Erwartung für den Fall, dass noch mehr bestellt wird. Der Anteil mit schlechtem Gewissen (01:20) ist ein Anteil der Befragten, nicht der Bevölkerung. Jede Zahl gehört mit Zeitmarke und als Stand Oktober 2025 ins Heft.
+> Die Quelle nennt Anteile aus einer Umfrage und Aussagen von Befragten auf der Strasse. Was jemand befürchtet oder erwartet, ist kein Nachweis einer Folge; die Lösungen kennzeichnen das als Sorge, Befürchtung oder Erwartung. Bei 00:12 geht es um über die Hälfte der Schweizer Bevölkerung im Vorjahr (2024), bei 00:54 (60 %) und 01:20 (47 % mit schlechtem Gewissen) um Anteile der Befragten in der Umfrage. Die Aussage zu mehr Abfall (02:49–02:55) ist eine Erwartung von acht von zehn Befragten für den Fall, dass noch häufiger bestellt wird. Jede Zahl gehört mit Zeitmarke und als Stand Oktober 2025 ins Heft.
 
 > [!troubleshooting] Herausforderung A — «Ich hab kein Geld für teure Sachen, was soll ich sonst machen?»
 > Nimm den Satz ernst, er steht so in der Situation. Frag weiter: «Was von den drei Dingen brauchst du wirklich — und was kostet dich ein Gegenstand, der nach zwei Monaten kaputt ist?» Die Antwort führt zu Bild 5: Eine der zwei Möglichkeiten darf weniger kosten als die Bestellung.
@@ -357,7 +357,7 @@ Die fünf Schritte auf S. 8:
 > - Zwei leere Knoten: möglich sind ohne Medien «Siedlungsabfall» und «Littering», mit Medien «schlechtes Gewissen» und «Wegwerfmentalität».
 > - «gilt auch bei …»: zum Beispiel Kaffee unterwegs im Einwegbecher, neue Möbel für das eigene Zimmer, Geschenke, die niemand braucht.
 >
-> **Tragfähige Verbindungen, zum Beispiel:** Nachhaltigkeit → ökologische Dimension («umfasst die») · Konsumgewohnheit → Lebensweg («setzt immer wieder in Gang») · Lebensweg → graue Energie («braucht an jeder Station») · graue Energie → ökologische Dimension («belastet die») · Abfall vermeiden → nachhaltiger Konsum («ist ein Weg zum»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+> **Tragfähige Verbindungen, zum Beispiel:** Nachhaltigkeit → ökologische Dimension («umfasst die») · Konsumgewohnheit → Lebensweg («setzt immer wieder in Gang») · Lebensweg → graue Energie («braucht vor und nach dem Gebrauch») · graue Energie → ökologische Dimension («belastet die») · Abfall vermeiden → nachhaltiger Konsum («ist ein Weg zum»). Es zählt die Beschriftung, nicht die Wahl der Linien.
 >
 > **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Auf einem Blatt (200–250 Wörter): Was zeigt Ihre Bildfolge? Was gilt auch für einen anderen Kauf? Was bleibt bei diesem Vergleich unbelegt?<!--/hko-->
 
@@ -373,7 +373,7 @@ Die fünf Schritte auf S. 8:
 **<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
 ☐ Aussagen mit Fundstelle in a)
-☐ Eigener Fall und Beleggrenze in b)
+☐ Eigener Fall und was offen bleibt in b)
 ☐ Baustein mit Beleg für Schritt 03 aus c)
 <!--/hko-->
 
@@ -429,28 +429,28 @@ Zur Zeile «Lehrmittel»: Kap. 1.2, S. 16–17 (Anspruchsgruppen, Zielkonflikt) 
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Preisbeurteilung zu zweit: unser Preis für die Rosen<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Schreiben Sie zu zweit 6–8 Sätze auf S. 9, mit beiden Namen. Auf die Ausgangslage folgen drei Gründe mit Beleg: Nachfrage, Herstellung, Transport. Nennen Sie einen Einwand und Ihr Urteil mit Preis, Rose und Gewinn. Geben und beantworten Sie die Rückmeldung eines anderen Tandems.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Schreiben Sie zu zweit 6–8 Sätze in ein Heft auf S. 9 (beide Namen, drei Teile: 1 Text, 2 Rückmeldung, 3 Antwort). Auf die Ausgangslage folgen drei Gründe mit Beleg: Nachfrage, Herstellung, Transport. Nennen Sie einen Einwand und Ihr Urteil mit Preis, Rose und Gewinn. Tauschen Sie mit einem anderen Tandem (2–3 Sätze) und antworten Sie in 2 Sätzen (was Sie ändern oder begründet behalten).<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Markt klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->S. 9: Text, Rückmeldung, Antwort. Nutzen Sie LF1.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Markt klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Legen Sie auf S. 9 in einem Heft mit beiden Namen drei Teile an: 1 Text, 2 Rückmeldung, 3 Antwort. Nutzen Sie LF1.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Modell anwenden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ausgangslage, dann ein Satz zur Nachfrage mit Grund und Seite aus LF2.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Preisfaktoren belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3 c): je ein Satz zu Herstellung und Transport mit Beleg und Folgerung.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Preis festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Einwand, dann Preis, Rose und Gewinn. Ohne Beleg: «Annahme».<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Rückmelden und antworten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Heft tauschen. Je Tandem: Stärke nennen und nachfragen. In zwei Sätzen antworten.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Rückmelden und antworten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Heft tauschen. Je Tandem: Stärke und Rückfrage (2–3 Sätze). In 2 Sätzen antworten: Was ändern Sie oder behalten Sie begründet?<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - Preisbeurteilung zu zweit (6–8 Sätze) mit Urteil
-- Rückmeldung und Antwort (2 Sätze), Rückmeldung im anderen Heft (2–3 Sätze)
+- Erhaltene Rückmeldung (2–3 S.) + Antwort (2 S.), gegebene im anderen Heft
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
 **S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 4 je im eigenen Heft bearbeitet werden. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
 
-**S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Paketpreise der Tornetze durch eine bzw. drei Saisons: CHF 18 und CHF 10 pro Saison.
+**S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Angebotspreise der Tornetze durch eine bzw. drei Saisons: CHF 18 und CHF 10 pro Saison.
 
 > [!coaching] LF2: erst das Modell, dann der Tag
 > Besteh darauf, dass die Antwort zwei Dinge nennt: was sich verschiebt (die Nachfrage) und was fast gleich bleibt (das Angebot). «Weil Valentinstag ist» genügt nicht. Wer den Fall mit dem kleineren Angebot wählt, dem hilft die Frage: «Werden an diesem Tag weniger Rosen verkauft als sonst — oder mehr?» Verweise auf die Texte unter den vier Grafiken, nicht auf die Kurven. Dass der Grosshändler selbst das Doppelte zahlt, steht in der Situation, nicht im Lehrmittel: Zu Rosen sagt das Kapitel nichts.
@@ -458,23 +458,15 @@ Die fünf Schritte auf S. 8:
 **S. 5–6 — LF3 Analysieren.**
 
 - *Ohne Medien:* Kap. 11.2, S. 272–274. In a) sind günstigerer und schnellerer Transport, Standortwahl und Folgen belegt. In b) erklärt LF2 den Sprung im Fall. Das Kapitel beziffert weder Anbau noch Fracht der Rosen. In c) stützen je eine Aussage zu Herstellung und Transport das Urteil.
-- *Mit Medien:* SRF Einstein, 13.02.2014, 03:24–07:22. In a) belegen die Lernenden Anbau, Luftfracht und Nachfrage. In b) verbinden sie die Nachfrage mit dem Modell aus LF2. In c) verwenden sie Anbau und Transport als Gründe für das Urteil. Die Energiebilanz und die Margen beziehen sich auf den Beitrag von 2014.
+- *Mit Medien:* SRF Einstein, 13.02.2014, 03:24–07:22. In a) belegen die Lernenden Herstellung (Energievergleich 2014: Ecuador trotz Flug weniger Energie als geheizte Treibhäuser in Holland, 05:28–05:44; ein Betrieb in Holland steigert kaum 03:42, Ecuador stark 05:20–05:24), beide Transportwege (LKW 04:11–04:14, Luftfracht 04:27–04:30) und Nachfrage (06:50–06:57). In b) verbinden sie die Nachfrage mit dem Modell aus LF2. In c) wägen sie Anbau gegen Flug ab und nennen den Stand 2014 als Grenze.
 
 **S. 7 — LF4 Beurteilen.** LF4 verlangt den Preis: CHF 5 oder CHF 3, mit welcher Rose und mit dem Gewinn — und stellt die Frage, was geschieht, wenn bei CHF 5 weniger gekauft wird. Hier sind die Anspruchsgruppen und der Zielkonflikt angebunden (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38).
 
 - *Spur ohne Medien:* Das Modell aus Kap. 2.7 (S. 76–77) steht dem eigenen Fall gegenüber: Kundschaft, Klasse, Lieferant und Produzierende erwarten Verschiedenes (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38). In der Denkhilfe notieren die Lernenden das Modell, die Erwartungen der Anspruchsgruppen und ihren Entscheid. Dass Lernende wenig Geld haben, ist eine Annahme; die Situation sagt nur «Lernende wie wir».
-- *Spur mit Medien:* Dasselbe Gegenüber; das Modell wird zusätzlich mit einer Zeitmarke belegt (06:50 zur Nachfrage, 03:42 zur Produktion eines einzelnen Produzenten — Aussagen von 2014). Der Kasten «Vertiefung (freiwillig)» bietet zwei Karten, beide Artikel.
+- *Spur mit Medien:* Dasselbe Gegenüber; das Modell wird zusätzlich mit einer Zeitmarke belegt (06:50 zur Nachfrage, 03:42 zur Produktion eines einzelnen Produzenten — Aussagen von 2014).
 
 > [!coaching] Zwei Fragen, die das Heft trennt
-> Der Kern von Heft B ist eine Unterscheidung. **Warum kostet die Rose gerade jetzt das Doppelte?** Das erklärt die Nachfrage (LF2) — und nur sie. **Welche Rose und welcher Preis sind fair?** Dazu belegen die Lernenden je eine Aussage zu Herstellung und Transport (LF3) und sagen, was sie daraus folgern: Diese Aussagen zeigen, was an der Rose hängt, nicht, warum ihr Preis gesprungen ist; was daraus für das Urteil folgt, ist eigene Überlegung. Frag bei jedem Grund im Text: «Erklärt dieser Satz den Sprung, oder begründet er euer Urteil?» Der Indikator zum wirtschaftlichen Prinzip prüft genau das. Zur Rechnung: Der Gewinn ist verkaufte Rosen mal Preis, minus 120 bezahlte Rosen mal Einkauf. Das Heft lässt bei CHF 5 zweimal rechnen, mit 120 und mit 80 verkauften Rosen: Die 80 sind eine Annahme, keine Angabe des Falls — sie steht für die Frage von LF4, was geschieht, wenn bei CHF 5 weniger gekauft wird. Wer auch CHF 3 mit 80 rechnet, macht nichts falsch (CHF 24). In der Spur mit Medien sagt die Quelle bei 05:20, dass sich die Produktion in Übersee auf den Tag hin steigern lässt; das widerspricht dem Modell nicht (bei höherem Preis wird mehr angeboten und verkauft). Zur Fairtrade-Rose: Was das Label bei Rosen bewirkt, steht nicht im Lehrmittel. Nachgeschlagen am 5. Oktober 2026 bei fairtrade.net: Für Blumen gibt es keinen Fairtrade-Mindestpreis; die Betriebe zahlen eine Prämie von 10 Prozent ihres Verkaufspreises, über die die Beschäftigten entscheiden, und der Standard regelt Löhne, Verträge und Schutz. «Fair zu den Produzierenden» heisst bei Rosen also: zu den Beschäftigten der Farmen. Im Heft schreiben die Lernenden das als Annahme (Schritt 04). Mit der üblichen Rose reichen bei CHF 5 schon 72 verkaufte Stück für denselben Gewinn wie bei CHF 3 mit allen 120.
-
-> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, Absätze 1–7: ganzer Text) — Rosen aus Übersee: was dafür und was dagegen spricht
-> Erwartet: Die Lernenden stellen beide Seiten nebeneinander. Dafür: Laut einer Studie belasten Fairtrade-Rosen aus Ostafrika das Klima trotz Flug deutlich weniger als Rosen aus beheizten Gewächshäusern (Abs. 3–4), und am Anbau hängen viele Arbeitsplätze (Abs. 2). Dagegen, im Artikel als Berichte wiedergegeben: der hohe Wasserverbrauch und belastetes Wasser (Abs. 5), tiefe Löhne und fehlender Schutz der Arbeitenden (Abs. 6). Das Urteil am Schluss ist eine eigene Begründung.
-> Grenze: Die Studie haben ein Detailhändler und eine Fairtrade-Organisation in Auftrag gegeben; das steht im Text (Abs. 3) und gehört in eine gute Antwort. Zahlen und Studie haben den Stand Februar 2024. Der Text ist mit knapp 500 Wörtern lang für ein Handy. Zum Preis einer Rose sagt er nichts.
-
-> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Artikel, Absätze 1–3: ganzer Text) — warum der Handel den Aufschlag nicht ganz weitergibt
-> Erwartet: Die Lernenden erklären den Mechanismus in zwei Schritten. Weil an einem einzigen Tag weltweit sehr viele Rosen gefragt sind, steigt der Einkaufspreis; damit der Umsatz hält, verzichtet der Handel auf einen Teil der Marge (Abs. 1). Auch gültig: Der Umsatz des Jahres entsteht nicht an den Spitzentagen, gefragt sind zunehmend saisonale und nachhaltig produzierte Blumen (Abs. 2–3). Stark ist, wer den Bezug zum eigenen Verkauf herstellt: Auch die Klasse kann den Aufschlag nicht einfach weitergeben.
-> Grenze: Der Text ist von 2017 und beschreibt einen Mechanismus, keine Zahlen. Zu Herstellung und Transport sagt er nichts.
+> Der Kern von Heft B ist eine Unterscheidung. **Warum kostet die Rose gerade jetzt das Doppelte?** Das erklärt im Modell die steigende Nachfrage (LF2, gestützt auf den Satz des Grosshändlers), sofern das Angebot kaum wächst. **Welche Rose und welcher Preis sind fair?** Dazu belegen die Lernenden je eine Aussage zu Herstellung und Transport (LF3) und sagen, was sie daraus folgern: Diese Aussagen zeigen, was an der Rose hängt, nicht, warum ihr Preis gesprungen ist; was daraus für das Urteil folgt, ist eigene Überlegung. Frag bei jedem Grund im Text: «Erklärt dieser Satz den Sprung, oder begründet er euer Urteil?» Der Indikator zum wirtschaftlichen Prinzip prüft genau das. Zur Rechnung: Der Gewinn ist verkaufte Rosen mal Preis, minus 120 bezahlte Rosen mal Einkauf. Das Heft lässt bei CHF 5 zweimal rechnen, mit 120 und mit 80 verkauften Rosen: Die 80 sind eine Annahme, keine Angabe des Falls — sie steht für die Frage von LF4, was geschieht, wenn bei CHF 5 weniger gekauft wird. Wer auch CHF 3 mit 80 rechnet, macht nichts falsch (CHF 24). In der Spur mit Medien sagt die Quelle bei 05:20, dass sich die Produktion in Übersee auf den Tag hin steigern lässt; das widerspricht dem Modell nicht (bei höherem Preis wird mehr angeboten und verkauft). Zur Fairtrade-Rose: Was das Label bei Rosen bewirkt, steht nicht im Lehrmittel. Nachgeschlagen am 5. Oktober 2026 bei fairtrade.net: Für Blumen gibt es keinen Fairtrade-Mindestpreis; die Betriebe zahlen eine Prämie von 10 Prozent ihres Verkaufspreises, über die die Beschäftigten entscheiden, und der Standard regelt Löhne, Verträge und Schutz. «Fair zu den Produzierenden» heisst bei Rosen also: zu den Beschäftigten der Farmen. Im Heft schreiben die Lernenden das als Annahme (Schritt 04). Mit der üblichen Rose reichen bei CHF 5 schon 72 verkaufte Stück für denselben Gewinn wie bei CHF 3 mit allen 120.
 
 **S. 8 und 10 — Auftrag und Prüfung.** Lies mit der Klasse die Schritte und das Beispiel auf S. 8. Die Selbsteinschätzung und die Überarbeitung folgen auf S. 10.
 
@@ -482,18 +474,26 @@ Die fünf Schritte auf S. 8:
 
 **S. 8 — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: selbst gemachte Karten am Flohmarkt im Quartier. Der Austausch links zeigt, wie die Rückfrage den Preis verändert. Rechts stehen der überarbeitete Text mit drei belegten Gründen und die Rechnung für den Fall, dass alle 40 Karten verkauft werden. Die Musterlösung zu den Rosen steht im Dokument «Lösungen».
 
-**S. 9 — Arbeitsfläche.** Hier entstehen drei Teile, die das Heft nummeriert: 1 der Text zu zweit (sechs bis acht Sätze), 2 die Rückmeldung eines anderen Tandems (zwei bis drei Sätze), 3 die eigene Antwort (zwei Sätze, mit dem, was am Text geändert wird). Im Text erklärt der Grund «Nachfrage» den doppelten Einkaufspreis; die Gründe zu Herstellung und Transport begründen, welche Rose und welcher Preis fair sind. So lässt es sich organisieren:
+**S. 9 — Arbeitsfläche.** Auf der freien Fläche legen die Tandems selbst drei nummerierte Teile an (Schritt 01): 1 der Text zu zweit (sechs bis acht Sätze), 2 die Rückmeldung eines anderen Tandems (zwei bis drei Sätze), 3 die eigene Antwort (zwei Sätze: was am Text geändert oder begründet behalten wird). Im Text erklärt der Grund «Nachfrage» den doppelten Einkaufspreis; die Gründe zu Herstellung und Transport begründen, welche Rose und welcher Preis fair sind. So lässt es sich organisieren:
 
 - **Tandems bilden:** zu zweit, bei ungerader Zahl eine Dreiergruppe. Die zwei Personen dürfen bei LF4 verschieden entschieden haben — dann einigen sie sich in Schritt 04, und der unterlegene Preis wird der Gegengrund im Text.
 - **Ein Heft je Tandem:** Der gemeinsame Text steht in einem der zwei Hefte, mit beiden Namen. Im zweiten Heft bleibt S. 9 für Entwurf und Rechnung; lass dort oben vermerken, in wessen Heft der Text steht.
 - **Hefte tauschen:** Paare je zwei Tandems, die einander ihr Text-Heft geben. Die Rückmeldung steht damit im Heft des anderen Tandems, in Teil 2 unter dessen Text; nach rund zehn Minuten gehen die Hefte zurück. Tauschen immer dieselben zwei Tandems über Kreuz, liegen beim Einsammeln Text, erhaltene und gegebene Rückmeldung in zwei Heften beisammen.
-- **Antworten:** Das Tandem schreibt in Teil 3 zwei Sätze — was an der Rückfrage stimmt und was es am Text ändert — und passt den Text an.
+- **Antworten:** Das Tandem schreibt in Teil 3 zwei Sätze — was an der Rückfrage stimmt und was es am Text ändert oder begründet behält — und passt den Text bei Bedarf an.
 - **Abgabe:** Du brauchst je Tandem das Text-Heft. Die Rückmeldung, die ein Tandem selbst gegeben hat, findest du im Heft des Partner-Tandems. Wer das Produkt später in der Werkschau des KN verwenden will, braucht eine Kopie oder ein Foto der Seite, wenn der Text im Heft der anderen Person steht.
 
 > [!coaching] Die Regeln der Rückmeldung — hier, weil die Karte im Heft fehlt
-> Das Heft verlangt von der Rückmeldung zwei Dinge: eine Stelle, die trägt, und eine Rückfrage. Gib dazu vier Regeln mit. Erstens: die Stelle zeigen, nicht den Text loben — «Der Satz zur Nachfrage nennt die Seite» statt «gut geschrieben». Zweitens: beschreiben, nicht bewerten. Drittens: eine echte Frage stellen, keine verkleidete Korrektur — «Warum nicht die Fairtrade-Rose?» statt «Ihr müsst die Fairtrade-Rose nehmen». Viertens: nichts im fremden Text ändern. Für die Antwort gilt: zuerst sagen, was an der Rückfrage stimmt, dann, was am Text anders wird. Das Heft sagt «Rückfrage» und nicht «Nachfrage», weil «Nachfrage» in diesem Heft der Fachbegriff aus Kap. 2.7 ist; halte dich im Gespräch an dasselbe Wort. Die Karte zu den Feedbackregeln aus dem Lehrmittel steht nicht auf S. 6, weil je Heft nur zwei Karten ein Beispiel tragen können.
+> Das Heft verlangt von der Rückmeldung zwei Dinge: eine Stelle, die trägt, und eine Rückfrage. Gib dazu vier Regeln mit. Erstens: die Stelle zeigen, nicht den Text loben — «Der Satz zur Nachfrage nennt die Seite» statt «gut geschrieben». Zweitens: beschreiben, nicht bewerten. Drittens: eine echte Frage stellen, keine verkleidete Korrektur — «Warum nicht die Fairtrade-Rose?» statt «Ihr müsst die Fairtrade-Rose nehmen». Viertens: nichts im fremden Text ändern. Für die Antwort gilt: zuerst sagen, was an der Rückfrage stimmt, dann, was am Text geändert oder begründet behalten wird. Das Heft sagt «Rückfrage» und nicht «Nachfrage», weil «Nachfrage» in diesem Heft der Fachbegriff aus Kap. 2.7 ist; halte dich im Gespräch an dasselbe Wort. Unter der Arbeitsfläche (S. 9) steht das 3B-Schema für die Gründe; gib die Feedbackregeln darum mündlich mit.
 
-**S. 11–12 — Begriffsnetz und Rückblick.** Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Drei Fragen an jeden Preis», «So begründe ich ein Preisurteil» und «Mir noch unklar». S. 12 füllt jede Person im eigenen Heft aus. Der Auftragsbogen greift auf das Modell von S. 4 und auf das Begründen von S. 7 zurück.
+**S. 11–12 — Begriffsnetz, Rückblick und Vertiefung.** Im Begriffsnetz auf S. 11 ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. Auf S. 12 hat «Das nehme ich mit» drei Zeilen: «Drei Fragen an jeden Preis», «So begründe ich ein Preisurteil» und «Mir noch unklar». S. 12 füllt jede Person im eigenen Heft aus. Der Auftragsbogen greift auf das Modell von S. 4 und auf das Begründen von S. 7 zurück. In der Spur mit Medien steht auf S. 12 zusätzlich der Kasten «Vertiefung (freiwillig)» mit zwei Karten, beide Artikel.
+
+> [!erwartungshorizont] Vertiefung 1 (S. 12, Spur mit Medien, Artikel, Absätze 1–7: ganzer Text) — Rosen aus Übersee: was dafür und was dagegen spricht
+> Erwartet: Die Lernenden stellen beide Seiten nebeneinander. Dafür: Laut einer Studie belasten Fairtrade-Rosen aus Ostafrika das Klima trotz Flug deutlich weniger als Rosen aus beheizten Gewächshäusern (Abs. 3–4), und am Anbau hängen viele Arbeitsplätze (Abs. 2). Dagegen, im Artikel als Berichte wiedergegeben: der hohe Wasserverbrauch und belastetes Wasser (Abs. 5), tiefe Löhne und fehlender Schutz der Arbeitenden (Abs. 6). Das Urteil am Schluss ist eine eigene Begründung.
+> Grenze: Die Studie haben ein Detailhändler und eine Fairtrade-Organisation in Auftrag gegeben; das steht im Text (Abs. 3) und gehört in eine gute Antwort. Zahlen und Studie haben den Stand Februar 2024. Der Text ist mit knapp 500 Wörtern lang für ein Handy. Zum Preis einer Rose sagt er nichts.
+
+> [!erwartungshorizont] Vertiefung 2 (S. 12, Spur mit Medien, Artikel, Absätze 1–3: ganzer Text) — warum der Handel den Aufschlag nicht ganz weitergibt
+> Erwartet: Die Lernenden erklären den Mechanismus in zwei Schritten. Weil an einem einzigen Tag weltweit sehr viele Rosen gefragt sind, steigt der Einkaufspreis; damit der Umsatz hält, verzichtet der Handel auf einen Teil der Marge (Abs. 1). Auch gültig: Der Umsatz des Jahres entsteht nicht an den Spitzentagen, gefragt sind zunehmend saisonale und nachhaltig produzierte Blumen (Abs. 2–3). Stark ist, wer den Bezug zum eigenen Verkauf herstellt: Auch die Klasse kann den Aufschlag nicht einfach weitergeben.
+> Grenze: Der Text ist von 2017 und beschreibt einen Mechanismus, keine Zahlen. Zu Herstellung und Transport sagt er nichts.
 
 ### Typische Stolpersteine
 
@@ -501,7 +501,7 @@ Die fünf Schritte auf S. 8:
 > Viele rechnen den Gewinn aus dem Verkaufspreis allein oder vergessen, dass die Fairtrade-Rose den Einkauf verteuert. Die Rechnung zum Fall lautet: verkaufte Rosen mal Verkaufspreis, minus 120 mal Einkaufspreis. Zu CHF 3 bleiben CHF 144, mit der Fairtrade-Rose CHF 84; zu CHF 5 bleiben CHF 384, mit der Fairtrade-Rose CHF 324. Alle vier Werte gelten nur, wenn alle 120 Rosen verkauft werden — eine gute Antwort nennt diese Annahme. Bleiben bei CHF 5 Rosen übrig, sinkt der Gewinn, denn eingekauft sind alle 120: Mit der üblichen Rose braucht es 72 verkaufte Stück für CHF 144.
 
 > [!warnung] Luftfracht als Grund für den Preissprung
-> Viele schreiben, die Rose koste jetzt das Doppelte, weil sie eingeflogen wird oder weil die Herstellung teuer ist. Beides galt schon in der Woche davor, als sie CHF 0.90 kostete. Den Sprung erklärt die Nachfrage; Herstellung und Transport gehören in den Text als belegte Aussagen, aus denen die Lernenden für ihr Urteil etwas folgern. Du erkennst den Fehler an einem «weil» zwischen Transport und doppeltem Preis. Frag: «Was hat sich seit letzter Woche geändert — der Weg der Rose oder die Zahl der Leute, die eine wollen?»
+> Viele schreiben, die Rose koste jetzt das Doppelte, weil sie eingeflogen wird oder weil die Herstellung teuer ist. Der Fall nennt dafür aber keinen kurzfristigen Grund; der Grosshändler verweist vielmehr auf die hohe Nachfrage («Jetzt wollen alle Rosen»). Im Modell (Kap. 2.7, S. 77) passt das zu mehr Nachfrage bei gleichem Angebot; Herstellung und Transport gehören in den Text als belegte Aussagen, aus denen die Lernenden für ihr Urteil etwas folgern. Du erkennst den Fehler an einem «weil» zwischen Transport und doppeltem Preis. Frag: «Welches Indiz nennt der Grosshändler im Fall — und was passt dazu im Modell auf S. 77?»
 
 > [!warnung] Rosen sind kein Lehrmittelwissen
 > Das Lehrmittel sagt nichts zu Schnittblumen, nichts zu einer Preisrechnung mit Einkauf, Verkauf und Marge und führt «Wirtschaftlichkeit» nicht als Begriff. Was über die Rosen im Text steht, ist Fallangabe (Situation), Rechnung zum Fall oder — mit Medien — Aussage der Quelle. Lass «laut Lehrmittel» nur für das Modell (Kap. 2.7), die weltweite Produktion (Kap. 11.2), die Anspruchsgruppen (Kap. 1.2) und den fairen Handel (Kap. 1.5) gelten. Der Beleg in Klammern darf «Fallangabe» heissen; das ist kein Mangel.
@@ -540,14 +540,14 @@ Die fünf Schritte auf S. 8:
 **<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
 ☐ LF1: Nachfrage, Angebot, Marktgleichgewicht erklärt
-☐ LF2: passender Fall genannt, Einkaufspreis erklärt
+☐ LF2: Fall genannt, Einkaufspreis erklärt, Kosten je Saison
 ☐ LF4: Preis, Rose und Gewinn mit Fundstelle
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
 ☐ Aussagen mit Fundstelle in a)
-☐ Eigener Fall und Beleggrenze in b)
+☐ Eigener Fall und was offen bleibt in b)
 ☐ Baustein mit Beleg für Schritt 03 aus c)
 <!--/hko-->
 
@@ -610,7 +610,7 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem anderen Leb
 - **Gleiche Anforderung, anderer Fall:** Das Belegen von Folgen mit ihrer Dimension aus Heft A und das Beurteilen eines Preises aus Heft B — die Nachfrage erklärt den Anstieg, anderes begründet das Urteil — werden auf zwei Reiseangebote angewendet, die die Lernenden noch nicht kennen.
 - **In allen Spuren identisch:** Der Auftrag braucht kein Medium; die Angebotsübersicht steht ganz in der Situation und in der Zahlentabelle.
 - **Hefte erlaubt und erwünscht:** Heft A: S. 3–4 (Dimensionen und Stationen), S. 5–6 (Folgen mit Beleg). Heft B: S. 4 (Nachfrage und Angebot), S. 7 (Preis und Anspruchsgruppen).
-- **Sprachmodi:** Der Auftrag übt zwei Modi des KN, die kein Heft führt: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->. Die zwei mündlichen Modi des KN deckt auch er nicht ab (Kap. 0).
+- **Sprachmodi:** Der Auftrag übt zwei Modi des KN, die kein Heft führt: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->. Die zwei mündlichen Modi des KN führt auch er nicht; sie werden in Heft A Schritt 05 geübt (Kap. 0).
 - **Schlüsselkompetenzen:** Der Bauplan nennt für den Auftrag keine; hergeleitet aus den Schritten sind es SK9 (Folgen und Preis als zusammenhängendes System lesen, Schritte 02 und 03), SK5 (die Gewohnheit «wir fliegen jedes Jahr» prüfen und eine Position mit Zugeständnis vertreten, Schritte 04 und 05) und SK1 (aus der Übersicht nur die Angaben auswerten, die etwas über Preis oder Folge sagen, Schritt 01). SK3 nimmt er nicht auf: Zur Wahl stehen zwei fertige Angebote.
 
 ### Die Situation
@@ -692,7 +692,7 @@ Die vier Kriterien stehen auf A4 im Wortlaut des KN, mit 0 bis 3 Punkten (Kap. 7
 > - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[0]-->Die Tabelle wertet drei bis vier Angaben der Übersicht aus (Flugpreis, sein Anstieg um CHF 30 in drei Wochen, Zugpreis, Reisezeit) und nennt je Zeile eine Folge mit der richtigen Dimension. Belegt ist dazu nur der Verkehr insgesamt (Kap. 9.4, S. 236–237): 2023 rund 38 Prozent der Endenergie, fast ganz aus Erdölprodukten; 2022 41 Prozent der CO₂-Emissionen der Schweiz, ohne den internationalen Flugverkehr, der dazukommt. Eine Zahl je Flug, je Fahrt oder je Person ist weder verlangt noch belegt; dass der Zug die Umwelt weniger belastet als der Flug, steht in keinem Kapitel und in der Übersicht – Lernende schreiben es als Annahme. Als Grössenordnung für die Lehrperson (Umweltbundesamt Deutschland, Bezugsjahr 2024, abgerufen 5.10.2026): Inlandflug rund 255 g, Bahn im Fernverkehr rund 14 g Treibhausgase je Personenkilometer – Durchschnittswerte, nicht für diese Strecke.<!--/hko-->
 > - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[1]-->Der Anstieg von CHF 59 auf CHF 89 ist mit dem Modell aus Heft B erklärt (Kap. 2.7, S. 77): Vor den Ferien wollen mehr Leute fliegen, die Zahl der Plätze bleibt gleich, der Preis steigt. Das ist eine Fallüberlegung mit dem Modell, für diesen Flug nicht belegt. Lernende kennzeichnen es als Vermutung. Warum der Zugpreis gleich blieb, ist nicht verlangt.<!--/hko-->
 > - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[2]-->Die Empfehlung (100 bis 130 Wörter) nennt in Ich-Form einen Vorschlag, zwei Gründe mit einer Angabe aus der Übersicht und ein Zugeständnis an die andere Seite; die Rechnung stimmt (4 × 89 = 356, 4 × 164 = 656, Unterschied CHF 300).<!--/hko-->
-> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Ich schlage den Zug vor. Erstens: «Wir fliegen jedes Jahr» ist eine Gewohnheit, kein Grund; der Verkehr gehört zu den grössten Energieverbrauchern, und die Folgen tragen später andere. Zweitens: Der Flug wurde in drei Wochen CHF 30 teurer, weil vor den Ferien viele buchen; er kann weiter steigen, der Zugpreis blieb gleich. Ich gebe zu: Der Zug kostet uns CHF 300 mehr und fast einen Ferientag. — Ebenso tragfähig: den Flug vorschlagen, weil CHF 300 für eine Familie viel Geld sind, mit dem Zugeständnis, dass ein Teil der Kosten bei Umwelt und Gesellschaft anfällt, und mit einem eigenen Beitrag (etwa nächstes Jahr ein näheres Ziel).<!--/hko-->
+> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Ich schlage den Zug vor. Erstens: «Wir fliegen jedes Jahr» ist eine Gewohnheit, kein Grund; der Verkehr gehört zu den grössten Energieverbrauchern, und die Folgen tragen später andere. Zweitens: Der Flug wurde in drei Wochen CHF 30 teurer – ich vermute, weil vor den Ferien mehr Leute buchen und die Platzzahl gleich bleibt; er kann weiter steigen, der Zugpreis blieb gleich. Ich gebe zu: Der Zug kostet uns CHF 300 mehr und fast einen Ferientag. — Ebenso tragfähig: den Flug vorschlagen, weil CHF 300 für eine Familie viel Geld sind, mit dem Zugeständnis, dass ein Teil der Kosten bei Umwelt und Gesellschaft anfällt, und mit einem eigenen Beitrag (etwa nächstes Jahr ein näheres Ziel).<!--/hko-->
 > - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->Eine Tabelle, die die Angaben nur abschreibt; eine Preiserklärung ohne Angebot und Nachfrage («die wollen halt mehr verdienen»); eine Empfehlung ohne Grund oder ohne Zugeständnis; erfundene Emissionszahlen je Flug; eine Lösung, die einen der zwei Wege als einzig richtigen darstellt.<!--/hko-->
 
 ### Rückmeldung vor dem KN

@@ -206,6 +206,6 @@
     "Rezeption schriftlich und bildlich",
     "Produktion schriftlich und bildlich"
   ],
-  "modi_auftrag_herleitung": "modi_kn − (modi_pro_heft.A ∪ modi_pro_heft.B), Sonderfall mehr als zwei: die zwei Modi mit je zwei KN-Formen; Produktion mündlich und Interaktion und Kollaboration mündlich nicht abgedeckt",
+  "modi_auftrag_herleitung": "modi_kn − (modi_pro_heft.A ∪ modi_pro_heft.B), Sonderfall mehr als zwei: die zwei Modi mit je zwei KN-Formen; Produktion mündlich und Interaktion und Kollaboration mündlich nicht als Heftmodus geführt, aber in Heft A Schritt 05 geübt",
   "auftrag_lebensbereich": "Familie"
 }
