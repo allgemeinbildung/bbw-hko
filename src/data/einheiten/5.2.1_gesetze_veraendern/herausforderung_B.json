@@ -1,6 +1,7 @@
 {
   "id": "5.2.1_gesetze_veraendern_hf_B",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "5.2",
   "modul_titel": "Mich im Staat orientieren — Gesetze und Entscheide verändern",
   "lehrgang": "EFZ_3J",
@@ -114,7 +115,7 @@
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 6.5 | S. 171 · Kap. 6.4 | S. 168-170",
-      "text": "Nennen Sie die acht Stationen, über die ein Bundesgesetz entsteht, und wer an jeder handelt (Kap. 6.5, S. 171). Was bewirken Referendum und Volksinitiative (Kap. 6.4, S. 168–170)?",
+      "text": "Nennen Sie die acht Stationen, über die ein Bundesgesetz entsteht, und wer an jeder handelt (Kap. 6.5, S. 171). Was bewirken Referendum, Volksinitiative und Petition (Kap. 6.4, S. 168–170)?",
       "liefert": "Stationen eines Gesetzes mit Beteiligten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
@@ -126,26 +127,26 @@
         "satzanfaenge": [
           "«Am Anfang steht …; danach …»",
           "«In der Vernehmlassung dürfen … Stellung nehmen.»",
-          "«Mit dem Referendum können Stimmberechtigte …»"
+          "«Referendum: …; Volksinitiative: …; Petition: …»"
         ],
-        "produkt": "Für die Wegskizze (S. 7) wählen Sie daraus vier bis sechs Stationen, die Ihr Anliegen betreffen."
+        "produkt": "Für die Wegskizze (S. 9) wählen Sie daraus vier bis sechs Stationen, die Ihr Anliegen betreffen."
       },
       "loesung": {
         "kern": "Acht Stationen, viele reden mit; zwei Volksrechte",
         "zeilen": [
           {
             "label": "Stationen 1–4",
-            "text": "Anstoss: Bundesrat oder Motion des Parlaments. Vorentwurf: Fachleute. Vernehmlassung: Kantone, Parteien, Verbände. Entwurf mit Botschaft: Verwaltung überarbeitet, Bundesrat schickt ans Parlament.",
+            "text": "Anstoss: Bundesrat oder Motion. Vorentwurf: Fachleute. Vernehmlassung: Kantone, Parteien, Verbände. Entwurf mit Botschaft: Verwaltung, dann Bundesrat ans Parlament.",
             "quelle": "Kap. 6.5, S. 171"
           },
           {
             "label": "Stationen 5–8",
-            "text": "Behandlung in beiden Räten: Kommission, dann Rat; Differenzbereinigung, ohne Einigung kein Gesetz. Veröffentlichung mit Referendumsfrist (100 Tage). Volksabstimmung, falls das Referendum zustande kommt. Inkrafttreten: meist durch den Bundesrat.",
+            "text": "Beide Räte: Kommission, dann Rat; ohne Einigung (Differenzbereinigung) kein Gesetz. Referendumsfrist 100 Tage; Abstimmung, falls das Referendum zustande kommt; Inkrafttreten meist durch den Bundesrat.",
             "quelle": "Kap. 6.5, S. 171"
           },
           {
             "label": "Wer redet mit",
-            "text": "Bundesrat, Kantone, Parteien, Verbände, Parlament, allenfalls das Volk – darum breit abgestützte Gesetze.",
+            "text": "Bundesrat, Kantone, Parteien, Verbände, Parlament, allenfalls das Volk.",
             "quelle": "Kap. 6.5, S. 171"
           },
           {
@@ -157,6 +158,32 @@
             "label": "Volksinitiative",
             "text": "100 000 Unterschriften in 18 Monaten: Abstimmung über eine Verfassungsänderung, doppeltes Mehr (S. 169–170). Gegenvorschlag: Sache des Parlaments (BV Art. 139; S. 170 nennt auch den Bundesrat).",
             "quelle": "Kap. 6.4, S. 169–170"
+          },
+          {
+            "label": "Petition",
+            "text": "Alle Urteilsfähigen können Bitten an Behörden richten; diese müssen sie zur Kenntnis nehmen, nicht beantworten.",
+            "quelle": "Kap. 6.4, S. 170"
+          }
+        ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Jana",
+            "text": "Das Parlament besteht aus Nationalrat und Ständerat.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Beide Räte beraten ein Gesetz; ohne Einigung kommt kein Gesetz zustande (Kap. 6.5, S. 171)."
+            }
+          },
+          {
+            "wer": "Marco",
+            "text": "Ein Referendum braucht 100 000 Unterschriften.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das Referendum braucht 50 000 Unterschriften oder acht Kantone in 100 Tagen; 100 000 in 18 Monaten braucht die Volksinitiative (S. 168–169)."
+            }
           }
         ]
       }
@@ -179,7 +206,7 @@
           "«Die Regel müsste auf der Stufe … stehen, weil …»",
           "«Ich fordere, dass … festlegt: …»"
         ],
-        "produkt": "Ebene, Stufe und Ihr Satz kommen auf S. 7 in die Präsentationskarte, Zeile «Anliegen»."
+        "produkt": "Ebene, Stufe und Ihr Satz kommen auf S. 9 in die Präsentationskarte, Zeile «Anliegen»."
       },
       "loesung": {
         "kern": "Abgeleitet: Bund, Stufe Gesetz; ein Satz",
@@ -211,44 +238,68 @@
             "text": "«Kanton, weil Schule»: S. 159 nennt die Schule beim Kanton, die Berufsbildung aber beim Bund."
           }
         ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Die Kehrichtabfuhr ist Sache der Gemeinden.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Kap. 6.2, S. 159 nennt sie bei den Gemeindeaufgaben."
+            }
+          },
+          {
+            "wer": "Dario",
+            "text": "Eine Verordnung steht über dem Gesetz.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Die Folge ist Verfassung, Gesetz, Verordnung, Reglement; eine Verordnung braucht ein Gesetz (Kap. 1.3, S. 22)."
+            }
+          }
+        ]
       }
     }
   ],
   "handlungsprodukt": {
     "format": "Kurzvortrag von drei Minuten zum eigenen Anliegen mit Präsentationskarte und Wegskizze",
     "titel": "Mein Anliegen: Präsentationskarte und Wegskizze",
-    "format_detail": "Sie halten einen Kurzvortrag von drei Minuten, frei gesprochen vor drei bis vier Personen, die Ihr Anliegen mittragen sollen. Auf S. 7 bereiten Sie ihn vor. Oben steht die Präsentationskarte mit fünf Zeilen in Stichworten: «Problem» · «Anliegen» (ein Satz in Ich-Form, darunter klein die zuständige Ebene und die Stufe) · «Fest» (was Sie nicht preisgeben) · «Offen» (wo Sie nachgeben – oder, wenn Sie unverändert einbringen, was Sie dafür in Kauf nehmen; dazu ein Einwand, auf den Sie antworten) · «Bitte» (was die Zuhörenden für Ihr Anliegen tun sollen). Vor die Zeile «Fest» setzen Sie einen vollen Kreis, vor die Zeile «Offen» einen leeren. Darunter zeichnen Sie selbst die Tabelle «Wegskizze» mit drei Spalten: Station · Wer entscheidet · Was sich ändern kann. Sie hat vier bis sechs Zeilen; in zwei Zeilen steht in Spalte 3 ein Beleg aus Ihrem Raster (S. 3) mit Fundstelle – er zeigt, dass sich ein Anliegen an dieser Station ändern kann. Unter der Wegskizze notieren Sie nach dem Vortrag die gestoppte Dauer und eine Rückmeldung aus der Gruppe.",
+    "format_detail": "Sie halten einen Kurzvortrag von drei Minuten, frei gesprochen vor drei bis vier Personen, die Ihr Anliegen mittragen sollen. Auf S. 9 bereiten Sie ihn vor. Oben steht die Präsentationskarte mit fünf Zeilen in Stichworten: «Problem» · «Anliegen» (ein Satz in Ich-Form, darunter klein die zuständige Ebene und die Stufe) · «Fest» (was Sie nicht preisgeben) · «Offen» (wo Sie nachgeben – oder, wenn Sie unverändert einbringen, was Sie dafür in Kauf nehmen; dazu ein Einwand, auf den Sie antworten) · «Bitte» (was die Zuhörenden für Ihr Anliegen tun sollen). Vor die Zeile «Fest» setzen Sie einen vollen Kreis, vor die Zeile «Offen» einen leeren. Darunter zeichnen Sie selbst die Tabelle «Wegskizze» mit drei Spalten: Station · Wer entscheidet · Was sich ändern kann. Sie hat vier bis sechs Zeilen; in zwei Zeilen steht in Spalte 3 ein Beleg aus Ihren Antworten zu LF3 (S. 5–6) mit Fundstelle – er zeigt, dass sich ein Anliegen an dieser Station ändern kann. Beim Vortrag notieren die Zuhörenden «Fest» und «Offen» und stellen Ihnen eine Rückfrage; Sie antworten. Unter der Wegskizze notieren Sie nach dem Vortrag die gestoppte Dauer, die Rückfrage und Ihre Antwort.",
     "beschreibung": "Mit Karte und Wegskizze spreche ich frei. Auf der Karte setze ich zwei Marken: voller Kreis = hier bleibe ich fest, leerer Kreis = hier gebe ich nach.",
     "schritte": [
       {
         "label": "01 Stationen klären",
-        "hint": "Aus LF1: S. 7: oben Platz für die Karte lassen, darunter die Tabelle «Wegskizze» zeichnen: Station · Wer entscheidet · Was sich ändern kann."
+        "hint": "Aus LF1: S. 9: oben Platz für die Karte lassen, darunter die Tabelle «Wegskizze» zeichnen: Station · Wer entscheidet · Was sich ändern kann.",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "02 Ebene und Stufe bestimmen",
-        "hint": "Aus LF2: S. 7 oben, Präsentationskarte (fünf Zeilen): «Problem» in Stichworten, «Anliegen» als Satz, darunter Ebene und Stufe."
+        "label": "02 Ebene und Stufe",
+        "hint": "Aus LF2: S. 9 oben, Präsentationskarte (fünf Zeilen): «Problem» in Stichworten, «Anliegen» als Satz, darunter Ebene und Stufe.",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "03 Veränderungen belegen",
-        "hint": "Aus LF3: In zwei Zeilen der Wegskizze steht in Spalte 3 ein Beleg aus Ihrem Raster (S. 3), mit Fundstelle."
+        "label": "03 Belege finden",
+        "hint": "Aus LF3: Bei zwei Stationen der Wegskizze steht in Spalte 3 ein Beleg aus Ihren Antworten (S. 5–6), mit Fundstelle.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "04 Weg und Fassung entscheiden",
-        "hint": "Aus LF4: Wegskizze: vier bis sechs Stationen. Karte: «Fest»; «Offen»: wo Sie nachgeben oder was Sie in Kauf nehmen. Dazu ein Einwand."
+        "label": "04 Entscheiden",
+        "hint": "Aus LF4: Wegskizze: vier bis sechs Stationen. Karte: «Fest»; «Offen»: wo Sie nachgeben oder was Sie in Kauf nehmen. Dazu ein Einwand.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Kurzvortrag halten",
-        "hint": "Karte: «Bitte» schreiben. Frei vortragen: drei Minuten, vor drei bis vier Personen. Unter der Wegskizze: Dauer, eine Rückmeldung."
+        "hint": "Karte: «Bitte» schreiben (S. 9). Frei vortragen, drei Minuten. Zuhörende notieren «Fest» und «Offen» und fragen zurück; Sie antworten."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Präsentationskarte, darunter die Wegskizze (S. 7)",
-      "Eine Rückmeldung aus der Gruppe in einem Satz (S. 7, unter der Wegskizze)",
-      "Die gestoppte Dauer Ihres Kurzvortrags (S. 7, unter der Wegskizze)"
+      "Präsentationskarte, darunter die Wegskizze (S. 9)",
+      "Unter der Wegskizze: gestoppte Dauer, eine Rückfrage und Ihre Antwort"
     ],
     "beispielbild": {
-      "titel": "Anderer Fall (erfunden): Kehricht-Sammelstelle im Quartier",
+      "titel": "Anderer Fall (erfunden): Sammelstelle",
       "legende": [
         {
           "key": "fest",
@@ -264,23 +315,23 @@
           "titel": "Präsentationskarte",
           "eintraege": [
             {
-              "text": "Problem: Sammelstelle nur werktags bis 17 Uhr offen."
+              "text": "Problem: Samstag zu."
             },
             {
-              "text": "Anliegen: Ich fordere, dass sie auch am Samstag offen ist.",
+              "text": "Anliegen: Ich fordere: samstags offen.",
               "notiz": "Ebene: Gemeinde · Stufe: Reglement"
             },
             {
               "marke": "fest",
-              "text": "Fest: jeden Samstag im Jahr."
+              "text": "Fest: jeden Samstag."
             },
             {
               "marke": "offen",
-              "text": "Offen: am Samstag nur bis Mittag.",
-              "notiz": "Einwand: «Das kostet mehr Personal.»"
+              "text": "Offen: nur bis Mittag.",
+              "notiz": "Einwand: «Kosten.»"
             },
             {
-              "text": "Bitte: Unterschreibt unsere Eingabe an den Gemeinderat."
+              "text": "Bitte: Unterschreibt."
             }
           ]
         },
@@ -295,7 +346,7 @@
             {
               "zellen": [
                 "Eingabe",
-                "wir Anwohnenden",
+                "Anwohnende",
                 "noch nichts"
               ]
             },
@@ -303,14 +354,14 @@
               "zellen": [
                 "Prüfung",
                 "Gemeinderat",
-                "Zeiten (Regl. Art. 3)"
+                "Zeiten (Art. 3)"
               ]
             },
             {
               "zellen": [
                 "Beschluss",
-                "Gemeindeversammlung",
-                "Kosten (Regl. Art. 7)"
+                "Versammlung",
+                "Kosten (Art. 7)"
               ]
             },
             {
@@ -326,7 +377,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Mindestlohn von CHF 900 – Karte und Wegskizze",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach dem Kurzvortrag zeigen. Sie folgt dem zweiten Beispiel von LF4 (angepasst, über ein Ratsmitglied ins Parlament). Ebenso gültig ist, wer unverändert einbringt und die Volksinitiative wählt: andere Stationen (Unterschriften sammeln, Empfehlung und Gegenvorschlag, Volksabstimmung – Kap. 6.4, S. 169–170), Stufe «Verfassung» statt «Gesetz» (S. 169), und in der Zeile «Offen» steht, was dafür in Kauf genommen wird (langer Weg, offener Ausgang). Nennen Lernende die Petition (Kap. 6.4, S. 170): Sie steht allen Urteilsfähigen offen, die Behörde muss sie aber nur zur Kenntnis nehmen – als erster Schritt gültig; dass daraus allein keine Regel entsteht, ist Deutung. Die zwei Belege stehen hier mit Seite. In der Fassung mit Medien steht dort eine Zeitmarke aus dem Raster, etwa in der Zeile «Behandlung in den Räten»: «weniger als verlangt – in der Quelle zwei statt vier Wochen (00:11–00:14)». Der Beleg zeigt an einem anderen Fall, dass sich ein Anliegen an dieser Station ändern kann; die Zuordnung zur Station ist Deutung. Fallüberlegung, nicht Lehrmittelaussage: der Brief an ein Ratsmitglied, der Beginn ab dem zweiten Lehrjahr, die Übergangszeit, «Stimmberechtigte» bei der Referendumsfrist (S. 171 nennt dort niemanden; vgl. Kap. 6.4, S. 168), «Ja oder Nein zum ganzen Gesetz» und alles in der Spalte «Was sich ändern kann», was über die Fundstelle hinausgeht. Ebene und Stufe sind eine Ableitung aus Kap. 6.2, S. 159 und Kap. 1.3, S. 22 – das Heft sagt nichts über geltende Lohnregeln und bewertet das Anliegen nicht. Im Beispiel auf S. 6 ist alles erfunden: Fall, Ebene, Stufe, Stationen und die zwei Fundstellen («Regl. Art. …» steht für ein Reglement der Gemeinde). S. 159 nennt die Kehrichtabfuhr als Gemeindeaufgabe, die Behörden der Gemeinde nennt Kap. 3.1, S. 91. Auf dem Blatt der Lernenden stehen unter der Wegskizze zusätzlich die gestoppte Dauer und eine Rückmeldung aus der Gruppe.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach dem Kurzvortrag zeigen. Sie folgt dem zweiten Beispiel von LF4 (angepasst, über ein Ratsmitglied ins Parlament). Ebenso gültig ist, wer unverändert einbringt und die Volksinitiative wählt: andere Stationen (Unterschriften sammeln, Empfehlung und Gegenvorschlag, Volksabstimmung – Kap. 6.4, S. 169–170), Stufe «Verfassung» statt «Gesetz» (S. 169), und in der Zeile «Offen» steht, was dafür in Kauf genommen wird (langer Weg, offener Ausgang). Nennen Lernende die Petition (Kap. 6.4, S. 170): Sie steht allen Urteilsfähigen offen, die Behörde muss sie aber nur zur Kenntnis nehmen – als erster Schritt gültig; dass daraus allein keine Regel entsteht, ist Deutung. Die zwei Belege stehen hier mit Seite. In der Fassung mit Medien steht dort eine Zeitmarke aus den Antworten zu LF3, etwa in der Zeile «Behandlung in den Räten»: «weniger als verlangt – in der Quelle zwei statt vier Wochen (00:11–00:14)». Der Beleg zeigt an einem anderen Fall, dass sich ein Anliegen an dieser Station ändern kann; die Zuordnung zur Station ist Deutung. Fallüberlegung, nicht Lehrmittelaussage: der Brief an ein Ratsmitglied, der Beginn ab dem zweiten Lehrjahr, die Übergangszeit, «Stimmberechtigte» bei der Referendumsfrist (S. 171 nennt dort niemanden; vgl. Kap. 6.4, S. 168), «Ja oder Nein zum ganzen Gesetz» und alles in der Spalte «Was sich ändern kann», was über die Fundstelle hinausgeht. Ebene und Stufe sind eine Ableitung aus Kap. 6.2, S. 159 und Kap. 1.3, S. 22 – das Heft sagt nichts über geltende Lohnregeln und bewertet das Anliegen nicht. Im Beispiel auf S. 8 ist alles erfunden: Fall, Ebene, Stufe, Stationen und die zwei Fundstellen («Regl. Art. …» steht für ein Reglement der Gemeinde). S. 159 nennt die Kehrichtabfuhr als Gemeindeaufgabe, die Behörden der Gemeinde nennt Kap. 3.1, S. 91. Auf dem Blatt stehen unter der Wegskizze zusätzlich Dauer, Rückfrage und Antwort.",
       "legende": [
         {
           "key": "fest",
@@ -431,11 +482,11 @@
         "Die Position steht klar in Ich-Form und ist begründet.",
         "Begründete Position in Ich-Form; benannt ist, was sie kostet und was für die andere Seite spricht."
       ],
-      "indikator_produkt": "Forderung in Ich-Form; «Offen» nennt, was ich preisgebe oder in Kauf nehme."
+      "indikator_produkt": "Forderung in Ich-Form; «Offen» nennt den Preis."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt eine fertige Präsentationskarte mit Wegskizze an einem anderen Fall; die Satzanfänge auf S. 2 helfen beim Einstieg.",
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Präsentationskarte mit Wegskizze an einem anderen Fall; die Satzanfänge zu LF2 (S. 4) helfen beim Einstieg.",
     "scaffold_100": "Nehmen Sie statt des Mindestlohns ein eigenes Problem aus Ihrem Alltag: Was stört Sie, was fordern Sie, wer ist zuständig?"
   },
   "methoden": [
@@ -450,7 +501,7 @@
     },
     {
       "ref": "hko-wegskizze",
-      "fuer": "für die Wegskizze (S. 7): vier bis sechs Zeilen, zwei mit Beleg"
+      "fuer": "für die Wegskizze (S. 9): vier bis sechs Zeilen, zwei mit Beleg"
     },
     {
       "ref": "lm-17-3-3b-schema",
@@ -497,7 +548,7 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Steht auf S. 7, wer zuständig ist und welchen Weg mein Anliegen geht?",
+      "Steht auf S. 9, wer zuständig ist und welchen Weg mein Anliegen geht?",
       "Zeigen «Fest» und «Offen», was von den CHF 900 bleibt und was mich das kostet?"
     ],
     "mitnahme": [
@@ -582,17 +633,17 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Im Heft: Raster S. 3 voll (alle vier Zeilen)",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "Im Heft: LF3 a) bis c) beantwortet",
+        "LF3 a): je Station oder Aussage mit Fundstelle",
+        "LF3 c): zwei bis drei Sätze für die Wegskizze"
       ]
     },
     {
-      "produkt": "Abgabe: Karte und Wegskizze (S. 7)",
+      "produkt": "Abgabe: Karte und Wegskizze (S. 9)",
       "vollstaendig_wenn": [
         "Karte: fünf Zeilen; Anliegen mit Ebene und Stufe",
-        "Wegskizze: vier bis sechs Stationen, zwei mit Beleg (Raster)",
-        "Nach dem Kurzvortrag: Dauer und eine Rückmeldung notiert"
+        "Wegskizze: vier bis sechs Stationen, zwei mit Beleg (LF3)",
+        "Nach dem Kurzvortrag: Dauer, Rückfrage und Antwort notiert"
       ]
     },
     {
@@ -613,7 +664,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4, Karte und Wegskizze auf S. 7 beginnen",
+      "text": "LF3 mit der Quelle, LF4, Karte und Wegskizze auf S. 9 beginnen",
       "aktiv": false
     },
     {
@@ -653,95 +704,133 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 6.5 | S. 171",
-          "text": "An welchen Stationen können laut Kap. 6.5 (S. 171) andere ein Gesetz verändern oder stoppen, und wer ist das? Befund: Was leiten Sie daraus für Ihre Forderung von CHF 900 ab?",
+          "text": "Schreiben Sie zwei bis drei Sätze für die Wegskizze: Wo kann sich Ihre Forderung ändern, und wer ändert sie? Stützen Sie zwei Zeilen mit Kap. 6.5 (S. 171).",
           "liefert": "Belege, wo ein Anliegen sich verändert",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 6.5 | S. 171",
-            "auftrag": "Lesen Sie Kap. 6.5, S. 171. Zeile 1 ist ein Beispiel. Füllen Sie drei weitere: Absatz, Kernaussage, Beleg / Beispiel, Begriff aus LF1 oder Glossar. Zwei davon werden Belege in der Wegskizze (S. 7).",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 171, Vernehmlassung",
-              "Betroffene reden mit",
-              "Änderungsvorschläge",
-              "Vernehmlassung"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Zeile 1 zeigt, wie es geht. Spalte 1: Seite und die fetten Wörter am Absatzanfang.",
-              "Suchen Sie Stellen, an denen jemand ändern, ablehnen oder zurückweisen kann."
+              "Wählen Sie die zwei Stationen, an denen Ihre Forderung am ehesten ändert."
             ],
             "satzanfaenge": [
-              "«Verändern können … an der Station … (S. 171)»",
-              "«Gestoppt wird ein Gesetz, wenn …»",
               "«Für meine CHF 900 leite ich ab: …»"
             ],
-            "produkt": "Wegskizze (S. 7): In zwei Zeilen steht bei «Was sich ändern kann» ein Beleg aus dem Raster, mit Seite."
+            "produkt": "Wegskizze (S. 9): In zwei Zeilen steht bei «Was sich ändern kann» ein Beleg aus Ihren Antworten, mit Seite."
           },
           "loesung": {
             "kern": "Drei Stellen: Vernehmlassung, Räte, Volk",
             "quelle_ref": "Kap. 6.5 | S. 171",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Vernehmlassung: Kantone, Parteien, Verbände schlagen Änderungen vor. Räte: Die Kommission stellt Anträge, der Rat berät im Detail, kann nicht eintreten oder zurückweisen; ohne Einigung der Räte kein Gesetz. Volk: Referendum, dann Abstimmung.",
+                "label": "a)",
+                "text": "Vernehmlassung: Kantone, Parteien, Verbände schlagen Änderungen vor. Räte: Die Kommission stellt Anträge, der Rat berät im Detail, kann nicht eintreten oder zurückweisen; ohne Einigung der Räte kein Gesetz. Volk: Referendum innerhalb der Referendumsfrist, dann Abstimmung.",
                 "quelle": "Kap. 6.5, S. 171"
               },
               {
-                "label": "Auch gültig",
-                "text": "Anstoss: Bundesrat oder Motion des Parlaments – dass hier jemand ein Anliegen stoppt, ist Deutung. Entwurf mit Botschaft: Die Verwaltung überarbeitet nach der Vernehmlassung.",
+                "label": "b)",
+                "text": "Betrag und Geltung können an mehreren Stationen ändern: in der Vernehmlassung, in den Räten, bei der Abstimmung (Fallüberlegung). Nicht auf S. 171: wer die Forderung einbringt, etwa über ein Ratsmitglied.",
                 "quelle": "Kap. 6.5, S. 171"
               },
               {
-                "label": "Begriffe",
-                "text": "Aus LF1: Motion, Vernehmlassung, Botschaft, Differenzbereinigung, Referendum. Aus dem Raster: Kommission, Referendumsfrist. Die Zuordnung ist Deutung."
+                "label": "c) Beispiel",
+                "text": "In der Vernehmlassung können Kantone, Parteien und Verbände meinen Betrag ändern (S. 171). In den Räten kann die Kommission Anträge stellen; ohne Einigung beider Räte kommt kein Gesetz zustande (S. 171). (Beispiel.)"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig: mindestens zwei Stationen mit Beteiligten und Seite, dazu eine Folgerung für die eigene Forderung (Fallüberlegung)."
-              },
-              {
-                "label": "Stand",
-                "text": "Am Kapiteltext geprüft am 05.10.2026; die Zahlen an der Bundesverfassung bestätigt am 06.10.2026 (Art. 141). «Stimmberechtigte» ergreifen das Referendum: S. 168; S. 171 nennt nur die Bedingung."
+                "label": "Gut, wenn",
+                "text": "c) zwei Stationen mit Beteiligten und Seite nennt und sagt, was sich an CHF 900 ändern könnte. Auch gültig: Anstoss (Motion) oder Entwurf mit Botschaft (S. 171)."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 171, Vernehmlassung",
-                "Betroffene reden mit",
-                "Änderungsvorschläge",
-                "Vernehmlassung"
+            ]
+          },
+          "anlass": "«Nur weiss niemand von uns, wer so etwas beschliessen kann.»",
+          "fragen": [
+            "An welchen Stationen können laut Kap. 6.5 (S. 171) andere ein Gesetz verändern oder stoppen? Nennen Sie drei und sagen Sie, wer dort mitredet.",
+            "Ihre Forderung: CHF 900 Mindestlohn für Lernende. An welcher dieser Stationen könnte sich Betrag oder Geltung ändern? Was sagt S. 171 dazu nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Suchen Sie Stellen, an denen jemand ändern, ablehnen oder zurückweisen kann."
               ],
-              [
-                "S. 171, Behandlung in National- und Ständerat",
-                "Kommission beantragt, Rat entscheidet",
-                "Nichteintreten, Zurückweisung; keine Einigung",
-                "Kommission, Differenzbereinigung"
-              ],
-              [
-                "S. 171, Veröffentlichung mit Referendumsfrist",
-                "Frist für das Referendum",
-                "100 Tage ab Veröffentlichung",
-                "Referendumsfrist"
-              ],
-              [
-                "S. 171, Volksabstimmung, wenn Referendum ergriffen wurde",
-                "Volk stimmt ab",
-                "50 000 Unterschriften, acht Kantone",
-                "Referendum"
+              "satzanfaenge": [
+                "«An der Station … können … Änderungen vorschlagen»"
               ]
-            ],
-            "befund": "Laut Kap. 6.5 schlagen Kantone, Parteien und Verbände in der Vernehmlassung Änderungen vor; die Räte beraten im Detail, können nicht eintreten oder zurückweisen, und ohne ihre Einigung gibt es kein Gesetz; kommt das Referendum zustande, stimmt das Volk ab (S. 171). Fallüberlegung: Betrag und Geltung meiner CHF 900 können an mehreren Stationen verändert werden – ich muss wissen, wo ich nachgebe."
-          }
+            },
+            {
+              "strategien": [
+                "Prüfen Sie jede Station: Könnte sie den Betrag oder die Geltung betreffen?"
+              ],
+              "satzanfaenge": [
+                "«Betroffen wäre …; offen bleibt, wer …»"
+              ]
+            }
+          ],
+          "auftrag": "Lesen Sie in Kap. 6.5 die Seite 171. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "6.5",
+            "seiten": "S. 171",
+            "thema": "die acht Stationen eines Gesetzes"
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Mina",
+                  "text": "Die Kommission bereitet ein Geschäft vor, bevor der Rat berät.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Sie stellt Anträge an den Rat (Kap. 6.5, S. 171)."
+                  }
+                },
+                {
+                  "wer": "Luca",
+                  "text": "Sind die Räte uneinig, entscheidet der Bundesrat.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Findet keine Einigung statt, kommt kein neues Gesetz zustande (S. 171)."
+                  }
+                }
+              ]
+            },
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Tim",
+                  "text": "Zu einem Lohn für Lernende sagt S. 171 nichts.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "S. 171 beschreibt den Weg eines Gesetzes; was bei CHF 900 ändert, leiten Sie ab (Fallüberlegung)."
+                  }
+                },
+                {
+                  "wer": "Nora",
+                  "text": "Wer mitredet, muss meiner Forderung zustimmen.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Mitreden heisst nicht zustimmen: Kantone, Parteien und Verbände schlagen in der Vernehmlassung nur Änderungen vor (S. 171)."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "zwei Stationen mit Beteiligten",
+            "je mit Seite (S. 171)",
+            "was sich an CHF 900 ändern könnte"
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Station",
+                "Wer redet mit",
+                "Was kann sich ändern"
+              ],
+              "zeilen": 3
+            },
+            null
+          ]
         },
         {
           "nr": 4,
@@ -755,14 +844,14 @@
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Wege: Motion im Parlament (S. 171) oder Volksinitiative – ändert die Verfassung (S. 169)"
+              "Wege: Motion (S. 171), Volksinitiative (S. 169), Petition: nur zur Kenntnis (S. 170)"
             ],
             "satzanfaenge": [
               "«Auf dem Weg können … meine Forderung ändern (S. …)»",
               "«Mir ist wichtig, dass … bleibt, weil …»",
               "«Ich bringe sie … ein; das kostet mich …»"
             ],
-            "produkt": "Ihr Entscheid wird auf S. 7 zu den Zeilen «Fest» und «Offen»; Ihr Weg füllt die Wegskizze."
+            "produkt": "Ihr Entscheid wird auf S. 9 zu den Zeilen «Fest» und «Offen»; Ihr Weg füllt die Wegskizze."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
@@ -777,6 +866,32 @@
               "beispiel_pol_2": "Ich passe die Forderung an: CHF 900 erst ab dem zweiten Lehrjahr, mit Übergangszeit für kleine Betriebe. Mein Weg führt über ein Ratsmitglied ins Parlament; dort reden an fast jeder Station andere mit, und ohne Einigung der Räte gibt es kein Gesetz (Kap. 6.5, S. 171). Schon ein drohendes Referendum kann dazu führen, dass das Parlament Kompromisse sucht (Kap. 6.4, S. 169). Das kostet mich: Fürs erste Lehrjahr gilt dann kein Mindestlohn – ein Teil derer, für die wir uns einsetzen, geht vorerst leer aus. Für die andere Möglichkeit spricht: Eine klare Forderung ist leichter zu erklären. Annahme: Ein Ratsmitglied reicht die Motion ein.",
               "nicht_tragfaehig": "Ein Entscheid ohne Fundstelle und ohne Preis («Ich bleibe dabei, weil es gerecht ist»); eine Behauptung darüber, was heute für Löhne in der Lehre gilt; «Das regelt der Kanton, weil die Schule kantonal ist» ohne Seite."
             }
+          },
+          "fertig_wenn": [
+            "Weg und Fassung gewählt",
+            "Preis des Entscheids genannt",
+            "Gegenseite genannt"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lia",
+                "text": "Wer nachgibt, sichert oft wenigstens einen Teil.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das ist eine Deutung; den Preis dafür nennen Sie in der Zeile «Offen»."
+                }
+              },
+              {
+                "wer": "Omar",
+                "text": "Wer unverändert einbringt, zahlt keinen Preis.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Auch das kostet: langer Weg, offener Ausgang; die Volksinitiative braucht 100 000 Unterschriften (Kap. 6.4, S. 169)."
+                }
+              }
+            ]
           }
         }
       ],
@@ -788,7 +903,7 @@
           "Was das für CHF 900 heisst",
           "Mein Entscheid, mein Preis"
         ],
-        "hinweis": "Zwei Zeilen genügen, Stichworte mit Seite. Aus Spalte 3 folgt Ihr Entscheid: unverändert oder angepasst – und sein Preis.",
+        "hinweis": "Zwei Blöcke genügen, Stichworte mit Seite. Aus dem dritten Feld folgt Ihr Entscheid: unverändert oder angepasst – und sein Preis.",
         "loesung_zeilen": [
           [
             "Vernehmlassung und Räte: Kantone, Parteien, Verbände schlagen Änderungen vor; Kommissionen und Räte beraten (Kap. 6.5, S. 171)",
@@ -803,103 +918,152 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 6.5 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "S. 40 · Kiosk erhöht Preise · «Brot plus 20 Rp.» (erfunden) · Preis"
+          "Frage: Bis wann gilt der Fahrplan? · Stichwort notiert: bis Dezember (Absatz 2, erfunden)"
         ]
       },
-      "scaffold_90": "Die ausgefüllte Beispielzeile im Raster (S. 3) und das Beispiel auf S. 6 zeigen, wie eine Rasterzeile und eine fertige Karte mit Wegskizze aussehen."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Karte mit Wegskizze; die Satzanfänge zu LF3 (S. 5–6) helfen bei den Belegen.",
+      "bruecke": [
+        "«Laut Lehrmittel kann … ändern (S. 171).»",
+        "«Bei meinen CHF 900 hiesse das: …»",
+        "«Darum steht in der Wegskizze: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid und seinen Preis"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Wo auf dem Weg hat sich das Anliegen in der Quelle verändert, wer hat es verändert, und was hat das Komitee am Ende erhalten? Befund: Was leiten Sie daraus für Ihre Forderung von CHF 900 ab?",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie zwei bis drei Sätze für die Wegskizze: Wo kann sich Ihre Forderung ändern, und wer ändert sie? Stützen Sie zwei Zeilen mit einer Zeitmarke aus dem Beitrag.",
           "liefert": "Belege, wo ein Anliegen sich verändert",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-521b-pflicht",
-            "spalten": [
-              "Bild",
-              "Ton",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Bild: vorn die Zeitmarke, dann was Sie sehen. Ton: wer was sagt. Aussage: was das heisst.",
-              "Initianten = Komitee hinter der Initiative (Volksbegehren). «Zurückziehen»: verzichten."
+              "Wählen Sie die zwei Stellen, an denen Ihre Forderung am ehesten ändert."
             ],
             "satzanfaenge": [
-              "«Verändert hat sich das Anliegen bei … (Zeitmarke …)»",
-              "«Das Komitee erhält am Ende …»",
               "«Für meine CHF 900 leite ich ab: …»"
             ],
-            "produkt": "Wegskizze (S. 7): In zwei Zeilen steht in Spalte 3 ein Beleg aus dem Raster, mit Zeitmarke."
+            "produkt": "Wegskizze (S. 9): In zwei Zeilen steht in Spalte 3 ein Beleg aus Ihren Antworten, mit Zeitmarke."
           },
           "loesung": {
             "kern": "Parlament bietet zwei statt vier, Rückzug",
             "quelle_ref": "q-521b-pflicht",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Stelle und wer: das Parlament. Verlangt waren vier Wochen (00:11–00:12), es bot zwei (00:14, 00:30); «die Hälfte» ist gerechnet. Erhalten: einen Teil und eine Diskussion (00:36–00:44); dafür ziehen die Initianten zurück (00:18–00:20, 00:32).",
-                "quelle": "Quelle, 00:11–00:44"
+                "label": "a)",
+                "text": "Stelle und wer: das Parlament. Verlangt waren vier Wochen (00:11–00:12), es bot zwei (00:14, 00:30); «die Hälfte» ist gerechnet. Die Initianten ziehen zurück (00:18–00:20, 00:32).",
+                "quelle": "Quelle, 00:11–00:32"
               },
               {
-                "label": "Auch gültig",
-                "text": "Neue Initiativen sind geplant (00:53). Eine Seite will bei zwei Wochen bleiben und warnt vor der Belastung für KMU (01:22–01:39), die andere will weitergehen (01:56–02:11).",
-                "quelle": "Quelle, 00:53–02:11"
+                "label": "b)",
+                "text": "Erhalten: einen Teil der Forderung und eine angestossene Diskussion (00:36–00:44); aufgegeben: zwei der vier Wochen. Nicht im Beitrag: was bei einem Mindestlohn ändern könnte.",
+                "quelle": "Quelle, 00:36–00:44"
               },
               {
-                "label": "Begriffe",
-                "text": "Zuordnung ist Deutung, auch «Behandlung in den Räten» (Kap. 6.5, S. 171). «Gegenvorschlag» fällt im Beitrag nicht, gilt als Zuordnung (Kap. 6.4, S. 170). «Zurückziehen»: Wort der Quelle."
+                "label": "c) Beispiel",
+                "text": "Im Beitrag bietet das Parlament zwei statt vier Wochen (00:11–00:14). Bei meinen CHF 900 könnte es ähnlich laufen: weniger als verlangt, dafür ein Anfang – ein Kompromiss. (Beispiel.)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) zwei Stellen mit Zeitmarke nennt und sagt, wo CHF 900 ändern könnte. Auch gültig: neue Initiativen (00:53)."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Nationalrat berät (00:38–00:42); Gegenentwurf des Ständerats (01:00). Er lehnt die Initiative ab, stützt die kürzere Dauer (01:54–02:02); der Urheber erwägt den Rückzug (02:06–02:14).",
+                "text": "Nationalrat berät (00:38–00:42); Gegenentwurf des Ständerats (01:00); er lehnt die Initiative ab (01:54–02:02); der Urheber erwägt den Rückzug (02:06–02:14).",
                 "quelle": "Ersatzquelle, 00:38–02:14"
               },
               {
-                "label": "Stand, Bild",
-                "text": "Beitrag vom 02.10.2019; Ausgang: Vertiefung 2 (Abs. 1, 11, 14). «Bild», Sprecher: aus Untertiteln erschlossen."
+                "label": "Hinweis",
+                "text": "Beitrag vom 02.10.2019; Ausgang: Vertiefung 2. Bild, Sprecher: aus Untertiteln erschlossen."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "00:11–00:14 · Studio, Moderation (erschlossen)",
-                "vier Wochen verlangt, zwei angeboten",
-                "Parlament bietet weniger an",
-                "Gegenvorschlag (Zuordnung)"
+            ]
+          },
+          "anlass": "«Nur weiss niemand von uns, wer so etwas beschliessen kann.»",
+          "fragen": [
+            "Wo auf dem Weg hat sich das Anliegen im Beitrag verändert, und wer hat es verändert? Halten Sie drei Aussagen mit Zeitmarke fest.",
+            "Was hat das Komitee am Ende erhalten, und was gab es dafür auf? Was bleibt für Ihre CHF 900 offen, weil der Beitrag es nicht zeigt?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Beim ersten Ansehen: wer spricht. Beim zweiten: die Zeitmarken."
               ],
-              [
-                "00:18–00:20 · Studio, Moderation (erschlossen)",
-                "Initianten ziehen Volksbegehren zurück",
-                "Verzicht zugunsten des Angebots",
-                "Rückzug"
-              ],
-              [
-                "00:36–00:44 · Vertreter des Komitees (erschlossen)",
-                "Urlaub erreicht, Diskussion angestossen",
-                "Nachgeben bringt einen Teil (Deutung)",
-                "Kompromiss"
-              ],
-              [
-                "00:53 · Bericht, Reporter (erschlossen)",
-                "zwei neue Volksinitiativen geplant",
-                "Anliegen geht anders weiter",
-                "Volksinitiative"
+              "satzanfaenge": [
+                "«Verändert hat sich das Anliegen bei … (Zeitmarke …)»"
               ]
+            },
+            {
+              "strategien": [
+                "Initianten = Komitee hinter der Initiative. «Zurückziehen»: verzichten."
+              ],
+              "satzanfaenge": [
+                "«Das Komitee erhält am Ende …; dafür gibt es auf …»"
+              ]
+            }
+          ],
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Yara",
+                  "text": "Der Beitrag zeigt nicht den ganzen Weg bis zum Gesetz.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Er endet im Oktober 2019; Referendum und Abstimmung 2020 stehen in Vertiefung 2."
+                  }
+                },
+                {
+                  "wer": "Karim",
+                  "text": "Das Komitee hat am Ende gar nichts erreicht.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Es erreichte einen Teil der Forderung und stiess eine Diskussion an (00:36–00:44)."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "zwei Stellen mit Zeitmarke",
+            "wer sie ändert",
+            "was sich an CHF 900 ändern könnte"
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "drei Aussagen mit Zeitmarke",
+              "bei jeder: wer sie macht"
             ],
-            "befund": "In der Quelle hat das Parlament das Anliegen verändert: Verlangt waren vier Wochen, es bot zwei (00:11–00:14). Die Initianten zogen die Initiative zurück (00:18–00:20) und erhielten dafür einen Teil der Forderung und eine angestossene Diskussion (00:36–00:44). Fallüberlegung: Auch bei meinen CHF 900 kann ein Parlament weniger anbieten – ich muss wissen, bis wohin ich nachgebe."
-          }
+            null
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Zeitmarke",
+                "Wer",
+                "Aussage"
+              ],
+              "zeilen": 3
+            },
+            null
+          ]
         },
         {
           "nr": 4,
@@ -913,14 +1077,14 @@
           "scaffolding": {
             "strategien": [
               "Je ein Satz zum Modell (S. 171) und zur Quelle, dann Ihr Entscheid.",
-              "Wege: Motion im Parlament (S. 171) oder Volksinitiative – ändert die Verfassung (S. 169)"
+              "Wege: Motion (S. 171), Volksinitiative (S. 169), Petition: nur zur Kenntnis (S. 170)"
             ],
             "satzanfaenge": [
               "«Auf dem Weg können … meine Forderung ändern (S. …)»",
               "«Mir ist wichtig, dass … bleibt, weil …»",
               "«Ich bringe sie … ein; das kostet mich …»"
             ],
-            "produkt": "Ihr Entscheid wird auf S. 7 zu den Zeilen «Fest» und «Offen»; Ihr Weg füllt die Wegskizze."
+            "produkt": "Ihr Entscheid wird auf S. 9 zu den Zeilen «Fest» und «Offen»; Ihr Weg füllt die Wegskizze."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
@@ -935,6 +1099,32 @@
               "beispiel_pol_2": "Ich passe die Forderung an: CHF 900 erst ab dem zweiten Lehrjahr, mit Übergangszeit für kleine Betriebe. Mein Weg führt über ein Ratsmitglied ins Parlament; ohne Einigung der Räte gibt es kein Gesetz (Kap. 6.5, S. 171). In der Quelle warnt eine Seite vor der Belastung für kleine und mittlere Betriebe (01:39); meine Deutung: Wer entgegenkommt, erreicht eher einen Teil (00:36–00:44). Das kostet mich: Fürs erste Lehrjahr gilt dann kein Mindestlohn – ein Teil derer, für die wir uns einsetzen, geht vorerst leer aus. Für die andere Möglichkeit spricht: Eine klare Forderung ist leichter zu erklären. Annahme: Ein Ratsmitglied reicht die Motion ein.",
               "nicht_tragfaehig": "Entscheid ohne Fundstelle und Preis; die Quelle als Beweis, dass Nachgeben immer richtig ist."
             }
+          },
+          "fertig_wenn": [
+            "Weg und Fassung gewählt",
+            "Preis des Entscheids genannt",
+            "Gegenseite genannt"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lia",
+                "text": "Wer nachgibt, sichert oft wenigstens einen Teil.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das ist eine Deutung; den Preis dafür nennen Sie in der Zeile «Offen»."
+                }
+              },
+              {
+                "wer": "Elias",
+                "text": "Der Beitrag zeigt, dass Nachgeben immer richtig ist.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Er zeigt einen Fall, keine Regel; beide Entscheide lassen sich begründen."
+                }
+              }
+            ]
           }
         }
       ],
@@ -946,16 +1136,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie die Quelle (QR-Seite) ganz an, bis 02:26. Stand 2019: Danach kam das Referendum, 2020 stimmte das Volk zu. Je Zeile: vorn Zeitmarke, Bild, Ton, Aussage, Begriff aus LF1 oder Glossar.",
-          "raster": {
-            "spalten": [
-              "Bild",
-              "Ton",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Sehen Sie die Quelle (QR-Seite) zweimal ganz an, bis 02:26. Stand 2019: Danach kam das Referendum, 2020 stimmte das Volk zu. Beantworten Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-521b-vertiefung-1",
@@ -975,13 +1156,70 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für das Ansehen der Quelle (S. 5)",
         "beispiel": [
-          "00:40 Kiosk · «Brot kostet mehr» (erfunden) · Preise steigen · Preis"
+          "Revisorin (Beispiel) · Kasse stimmt nicht · will Prüfung · 00:35"
         ]
       },
-      "scaffold_90": "Sehen Sie den Anfang der Quelle bis 00:32 gemeinsam an und füllen Sie die erste Rasterzeile zusammen; das Beispiel auf S. 6 zeigt eine fertige Karte mit Wegskizze."
+      "scaffold_90": "Sehen Sie den Anfang der Quelle bis 00:32 gemeinsam an und halten Sie die erste Aussage zusammen fest; das Beispiel auf S. 8 zeigt eine fertige Karte mit Wegskizze.",
+      "woerter_quelle": [
+        {
+          "wort": "Initianten",
+          "erklaerung": "Komitee, das hinter einer Volksinitiative steht."
+        },
+        {
+          "wort": "Volksbegehren",
+          "erklaerung": "anderes Wort für Volksinitiative"
+        },
+        {
+          "wort": "KMU",
+          "erklaerung": "kleine und mittlere Unternehmen"
+        }
+      ],
+      "bruecke": [
+        "«Der Beitrag zeigt (Zeitmarke …): …»",
+        "«Bei meinen CHF 900 hiesse das: …»",
+        "«Darum steht in der Wegskizze: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für das Ansehen des Beitrags"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid und seinen Preis"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Forderung",
+      "erklaerung": "Das, was jemand verlangt."
+    },
+    {
+      "wort": "zuständig",
+      "erklaerung": "Diese Stelle darf entscheiden."
+    },
+    {
+      "wort": "Mindestlohn",
+      "erklaerung": "Lohn, unter den niemand fallen darf."
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Volksrechte in LF1"
+    },
+    "lf2": {
+      "ref": "lm-17-1-sq3r",
+      "fuer": "für das Suchen auf S. 159 und S. 22"
+    },
+    "produkt": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die Stichworte auf Ihrer Karte und als Zuhörende"
     }
   }
 }
