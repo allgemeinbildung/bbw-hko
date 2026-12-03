@@ -167,7 +167,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 20.5 | S. 443 · eigener Fall",
-      "text": "Wie viel Reserve ergibt ALPEN (S. 443) bei 15 Stunden, wie viel bleibt im Sonntagsplan? Ordnen Sie je ein Thema Ihrer Berufskunde-Prüfung mit Grund A, B und C zu.",
+      "text": "Wie viel Reserve ergibt ALPEN (S. 443) bei 15 Stunden, wie viel bleibt im Sonntagsplan? Nennen Sie drei Themen Ihrer Berufskunde-Prüfung: je eines für A, B und C, mit Grund.",
       "liefert": "Zeitrechnung und Prioritäten für Lernstoff",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -205,7 +205,7 @@
           },
           {
             "label": "Lernstoff A–C",
-            "text": "Beispiel: A Sicherheitsregeln, weil geprüft und noch unsicher; B Werkzeugkunde, weil schon geübt; C Zusatzbeispiele, falls Zeit bleibt. Themen und Gründe sind Fallüberlegungen.",
+            "text": "Beispiel: A Sicherheitsregeln, weil geprüft und noch unsicher; B Werkzeugkunde, weil schon geübt; C Zusatzbeispiele, falls Zeit bleibt. Angenommene Themen und eigene Prüfungsthemen mit Grund sind gleichermassen gültig.",
             "quelle": "Kap. 20.5, S. 443"
           },
           {
@@ -228,7 +228,7 @@
     "schritte": [
       {
         "label": "01 Grundsätze und ABC klären",
-        "hint": "Drei Regeln und A, B, C aus LF1 auf S. 9 notieren.",
+        "hint": "Notieren Sie für den Plan auf S. 9 drei Regeln und A, B, C (aus LF1, S. 3).",
         "fundstelle": "S. 3"
       },
       {
@@ -243,18 +243,18 @@
       },
       {
         "label": "04 Reserve und ABC festlegen",
-        "hint": "Plan mit Legende nach LF4. Probe: Mi und Fr je zwei Stunden weniger.",
+        "hint": "Alle 15 Abendstunden Mo–Fr neu planen, wie am Sonntag, mit Legende und Reserve nach LF4. Probe: Mi und Fr je 2 Std. weniger.",
         "fundstelle": "S. 7"
       },
       {
         "label": "05 Plan besprechen, anpassen",
-        "hint": "Zu zweit: Plan zeigen, Stärke und Rückfrage nennen, antworten, Änderung mit Grund notieren. Rollen tauschen."
+        "hint": "Auf S. 9, zu zweit je rund 5 Min.: Plan zeigen, zwei Rückmeldungen hören, auf die Rückfrage antworten, Änderung notieren. Rollen tauschen."
       }
     ],
     "hilfe_verweis": "Die Karte auf S. 9 hilft beim Produkt.",
     "abgaben": [
       "Wochenplan: fest · verschiebbar · Reserve",
-      "Anpassungsnotiz: zwei erhaltene Rückmeldungen und mein Entscheid",
+      "Anpassungsnotiz: zwei erhaltene Rückmeldungen, meine Antwort, mein Entscheid",
       "Eine selbst gegebene Rückmeldung als Satz"
     ],
     "beispielbild": {
@@ -564,7 +564,7 @@
       "produkt": "Wochenplan",
       "vollstaendig_wenn": [
         "Plan Montag bis Freitag mit Legende und Reserve",
-        "Anpassungsnotiz: zwei Rückmeldungen und mein Entscheid",
+        "Anpassungsnotiz: zwei Rückmeldungen, meine Antwort, mein Entscheid",
         "Eine der zwei gegebenen Rückmeldungen in einem Satz"
       ]
     },
@@ -650,7 +650,8 @@
               "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
               "kopf": [
                 "Rat",
-                "Seite"
+                "Seite",
+                "Beispiel"
               ]
             },
             null
@@ -696,7 +697,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Ich trage die kürzeren Abende sofort ein (S. 440). Am Freitag notiere ich, was gelang und was ich nächste Woche ändere (S. 441).",
+                "text": "Ich trage die kürzeren Abende sofort in den Wochenplan ein (S. 440). Am Freitag blicke ich zurück, was gelang (S. 441): Das ist meine Nachkontrolle.",
                 "quelle": "Kap. 20.4, S. 440–441"
               },
               {
@@ -796,7 +797,7 @@
         "lf4": {
           "ref": "lm-17-3-3b-schema",
           "fuer": "für Plan, Grund und Folge",
-          "kurz_beispiel": "Ich starte früh: Der Bus ist oft voll. So bleibe ich pünktlich."
+          "kurz_beispiel": "Ich starte früh: Der Bus ist oft voll. Gestern musste ich stehen."
         }
       }
     },
@@ -811,7 +812,7 @@
           "antwortform": "fragen",
           "anlass": "«Vier Stunden fallen weg, und mein Plan stimmt nicht mehr.»",
           "fragen": [
-            "Welche vier Wege nennt der Artikel gegen zu viele Aufgaben? Notieren Sie je den Weg und den Absatz.",
+            "Wählen Sie vier Wege, die der Artikel gegen zu viele Aufgaben nennt. Notieren Sie je den Weg und den Absatz.",
             "Welcher Rat ist im Sonntagsplan zu wenig umgesetzt? Nutzen Sie LF2. Was lässt sich aus dem Fall nicht ablesen?"
           ],
           "fragen_hilfen": [
@@ -831,7 +832,8 @@
               "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
               "kopf": [
                 "Rat",
-                "Absatz"
+                "Absatz",
+                "Beispiel"
               ]
             },
             null
@@ -952,7 +954,7 @@
           "ref": "q-121a-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Welche Sorgen hatten Lernende vor Lehrbeginn am häufigsten, und welche davon betrifft meine Zeit?",
-          "erwartung": "Am häufigsten genannt (PDF-Seite 14, Abs. 3): Überforderung bei schulischen Aufgaben (63 Prozent), lange Arbeitszeiten und weniger Ferien (63 Prozent), wenig Verständnis für Fehler (60 Prozent). Die Zeit betreffen Schulaufgaben und Arbeitszeiten (eigene Begründung). Abs. 2: worauf sich Lernende gefreut haben. Zahlen: Befragung Ende 2024."
+          "erwartung": "Am häufigsten genannt (PDF-Seite 14, Abs. 3): Überforderung bei schulischen Aufgaben (63 Prozent), lange Arbeitszeiten und weniger Ferien (63 Prozent), wenig Verständnis für Fehler oder persönliche Schwierigkeiten (60 Prozent). Die Zeit betreffen Schulaufgaben und Arbeitszeiten (eigene Begründung). Abs. 2: worauf sich Lernende gefreut haben. Zahlen: Befragung Ende 2024."
         },
         {
           "ref": "q-121a-vertiefung-2",
@@ -1000,7 +1002,7 @@
         "lf4": {
           "ref": "lm-17-3-3b-schema",
           "fuer": "für Plan, Grund und Folge",
-          "kurz_beispiel": "Ich starte früh: Der Bus ist oft voll. So bleibe ich pünktlich."
+          "kurz_beispiel": "Ich starte früh: Der Bus ist oft voll. Gestern musste ich stehen."
         }
       }
     }
@@ -1026,14 +1028,14 @@
     },
     "lf2": {
       "ref": "hko-betraege-schaetzen",
-      "fuer": "für Ihre Zeitrechnung",
-      "kurz_beispiel": "Zwei Wege à eine halbe Stunde: zusammen eine Stunde."
+      "fuer": "für Anteil und Rest in Ihrer Zeitrechnung",
+      "kurz_beispiel": "10 Std., davon 60 % verplant: Anteil 0,6 × 10 = 6 Std. Rest: 10 − 6 = 4 Std."
     },
     "produkt": {
       "ref": "lm-17-2-stichwortnotizen",
       "fuer": "für die Anpassungsnotiz",
       "kurz_beispiel": "Stärke: früher Start. Frage: bei Verspätung? Notiz: Anruf verschieben.",
-      "tun": "Pro Plan rund fünf Minuten Gespräch. Danach die Anpassung notieren."
+      "tun": "Pro Plan rund fünf Minuten Gespräch: eine Stelle, die trägt, und eine Frage, als Ich-Botschaft. Antworten Sie, dann notieren Sie die Anpassung."
     }
   }
 }

@@ -103,7 +103,7 @@
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 20.6 | S. 444",
-      "text": "Kap. 20.6, S. 444 nennt Lernstrategien. Erklären Sie vier davon in eigenen Worten – verteilt lernen, mehrere Eingangskanäle, nur Verstandenes lernen, gegenseitig abfragen – und sagen Sie je, was die Strategie bewirkt.",
+      "text": "Kap. 20.6, S. 444 nennt Lernstrategien. Erklären Sie vier davon in eigenen Worten – verteilt lernen, mehrere Eingangskanäle (Sinne), nur Verstandenes lernen, gegenseitig abfragen – und sagen Sie je, was sie bewirkt.",
       "liefert": "vier Lernstrategien mit ihrer Wirkung",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
@@ -128,7 +128,7 @@
           },
           {
             "label": "Eingangskanäle",
-            "text": "Lesen, anstreichen, herausschreiben, in eigenen Worten wiederholen, jemandem erklären. Wirkung: Der Stoff ist auf mehreren Wegen gespeichert und lässt sich auf mehreren Wegen wiederfinden.",
+            "text": "Lesen, herausschreiben, in eigenen Worten wiederholen, jemandem erklären. Wirkung: Der Stoff ist auf mehreren Wegen gespeichert und lässt sich auf mehreren Wegen wiederfinden.",
             "quelle": "Kap. 20.6, S. 444"
           },
           {
@@ -190,7 +190,7 @@
           },
           {
             "label": "Leseschritte",
-            "text": "Zu Beginn Überblick über beide Kapitel und Fragen an den Text; an den folgenden Tagen abschnittweise lesen mit Randnotizen und die Hauptgedanken wiederholen; an den letzten Tagen den Inhalt ohne Text in Erinnerung rufen.",
+            "text": "Zu Beginn Überblick über beide Kapitel und Fragen an den Text; an den folgenden Tagen abschnittweise lesen, Stichwörter notieren und die Hauptgedanken wiederholen; an den letzten Tagen den Inhalt ohne Text in Erinnerung rufen.",
             "quelle": "Kap. 17.1, S. 380"
           },
           {
@@ -242,7 +242,7 @@
       },
       {
         "label": "05 Abfragerunde führen",
-        "hint": "S. 9: vier Fragen einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren."
+        "hint": "S. 9: vier Fragen zu den acht Punkten (LF1, LF3), einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren."
       }
     ],
     "hilfe_verweis": "Die Karte auf S. 9 hilft beim Produkt.",
@@ -293,7 +293,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Abfragerunde zehn Tage vor dem Kompetenznachweis",
-      "hinweis": "Beispiel ohne Medien. Mit Medien können Fragen 3 und 4 lauten: Wann mit KI vergleichen? Nach eigener Kurzfassung (Abs. 6). Was passiert beim Abgeben der Aufgabe? Ich übe nicht selbst (Abs. 8). Jede Rückmeldung am Absatz prüfen. Fragen und Rückmeldungen sind erfunden.",
+      "hinweis": "Beispiel ohne Medien. Mit Medien können Fragen 3 und 4 lauten: Wann mit KI vergleichen? Nach eigener Zusammenfassung (Abs. 6). Was passiert beim Abgeben der Aufgabe? Ich übe nicht selbst (Abs. 8). Jede Rückmeldung am Absatz prüfen. Fragen und Rückmeldungen sind erfunden.",
       "legende": [
         {
           "key": "sitzt",
@@ -345,7 +345,7 @@
               "zellen": [
                 "Was tun gegen Ablenker?",
                 "vor dem Lernen aufräumen",
-                "richtig; Musik hilft dabei",
+                "richtig; Musik hilft gegen Ablenker",
                 "stimmt nicht, S. 421: Musik lenkt ab"
               ],
               "marke": "offen"
@@ -602,7 +602,7 @@
   "sk_anker": [
     {
       "sk": 4,
-      "wo": "leitfragen[2] (zweite Strategie, in beiden Fassungen des Hefts) — die vier Stichworte mit einer Lernpartnerin oder einem Lernpartner abgleichen und einander je eine Aussage erklären (Kap. 20.6, S. 444)"
+      "wo": "leitfragen[2] (zweite Strategie, in beiden Fassungen des Hefts) — mit einer Lernpartnerin oder einem Lernpartner einander je einen Fund ohne Text erklären, nachfragen und mit den Stichwörtern abgleichen (Kap. 20.6, S. 444)"
     },
     {
       "sk": 6,
@@ -632,7 +632,7 @@
             {
               "strategien": [
                 "S. 420 erklärt den Antrieb. Auf S. 421 stehen Tipps.",
-                "Zu zweit: Erklären Sie einander einen Fund. Fragen Sie bei Unklarheit nach."
+                "Zu zweit: Erklären Sie einander einen Fund ohne Text; gleichen Sie danach ab."
               ]
             },
             {
@@ -646,7 +646,8 @@
               "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
               "kopf": [
                 "Aussage",
-                "Seite"
+                "Seite",
+                "Beispiel"
               ]
             },
             null
@@ -692,7 +693,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Mich trägt Interesse länger als Druck (S. 420). Ich erarbeite den Stoff aktiv (S. 420). Für mein Ziel aus LF2 teile ich ihn in kleine Ziele (S. 421). Ich räume Ablenker weg (S. 421). Dann erkläre ich jeden Teil aus dem Kopf (LF1).",
+                "text": "Mich trägt Interesse länger als Druck (S. 420). Ich erarbeite den Stoff aktiv (S. 420). Für mein Ziel aus LF2 teile ich ihn in kleine Ziele (S. 421): Das ist «verteilt lernen» aus LF1. Ich räume Ablenker weg (S. 421).",
                 "quelle": "Kap. 18.4, S. 420–421"
               },
               {
@@ -702,7 +703,7 @@
               }
             ]
           },
-          "auftrag": "Lesen Sie Kap. 18.4, S. 420–421 im Lehrmittel. Notieren Sie a) und b) in Stichworten.",
+          "auftrag": "Lesen Sie Kap. 18.4, S. 420–421 im Lehrmittel in fünf Schritten (Karte). Notieren Sie a) und b) in Stichworten.",
           "abschnitt": {
             "kap": "Kap. 18.4",
             "seiten": "S. 420-421",
@@ -746,7 +747,7 @@
           },
           "fertig_wenn": [
             "schnell und gründlich abgewogen",
-            "Aufgabe des Werkzeugs und Prüfung genannt"
+            "Aufgabe des Werkzeugs und Einwand genannt"
           ]
         }
       ],
@@ -798,7 +799,7 @@
         "lf4": {
           "ref": "lm-17-3-3b-schema",
           "fuer": "für die Wahl des Lernwegs",
-          "kurz_beispiel": "Ich übe zuerst die Wende: Sie fällt mir schwer. Danach übe ich die Gerade."
+          "kurz_beispiel": "Ich übe zuerst die Wende: Sie fällt mir schwer. Gestern klappte sie nur zweimal von zehn."
         }
       }
     },
@@ -814,13 +815,13 @@
           "anlass": "«Bei der Hälfte der Fragen wusste ich keine Antwort.»",
           "fragen": [
             "Was sagt der Artikel darüber, wie KI das Lernen unterstützen kann und wo Grenzen liegen? Notieren Sie vier Aussagen mit Absatz.",
-            "Was bringt Ihnen die Kurzfassung im Fall? Was bleibt offen, und was müssen Sie selber üben?"
+            "Was bringt Ihnen die Zusammenfassung der Kollegin? Was bleibt offen, und was müssen Sie selber üben?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
                 "Abs. 6 bringt Beispiele. Abs. 8 fragt nach dem Lernen.",
-                "Zu zweit: Erklären Sie einander einen Fund. Fragen Sie bei Unklarheit nach."
+                "Zu zweit: Erklären Sie einander einen Fund ohne Text; gleichen Sie danach ab."
               ]
             },
             {
@@ -834,7 +835,8 @@
               "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
               "kopf": [
                 "Aussage",
-                "Absatz"
+                "Absatz",
+                "Beispiel"
               ]
             },
             null
@@ -870,17 +872,17 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Eigene Kurzfassung zuerst, dann vergleichen (Abs. 6). Selbst steuern, selbst üben und die Wirkung von KI vorsichtig beurteilen (Abs. 8, Aussage Hasslers 2024).",
+                "text": "Eigene Zusammenfassung zuerst, dann vergleichen (Abs. 6). Selbst steuern, selbst üben und die Wirkung von KI vorsichtig beurteilen (Abs. 8, Aussage Hasslers 2024).",
                 "quelle": "Quelle, Abs. 6, 8"
               },
               {
                 "label": "b)",
-                "text": "Die Kurzfassung hilft beim Überblick. Ob sie vollständig ist, bleibt offen. Sie ersetzt das eigene Erarbeiten nicht (8).",
+                "text": "Die Zusammenfassung hilft beim Überblick. Ob sie vollständig ist, bleibt offen. Sie ersetzt das eigene Erarbeiten nicht (8).",
                 "quelle": "Quelle, Abs. 8"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Zuerst selbst zusammenfassen (6). Das Lernen selbst steuern (8). Abgeben heisst laut Hassler: selbst nicht üben (8). Die Wirkung war laut ihm 2024 noch wenig bekannt (8). Für LF2 erkläre ich zuerst selbst (LF1).",
+                "text": "Zuerst selbst zusammenfassen (6). Das Lernen selbst steuern (8). Abgeben heisst laut Hassler: selbst nicht üben (8). Die Wirkung war laut ihm 2024 noch wenig bekannt (8). Für LF2 plane ich zuerst die eigene Zusammenfassung ein: «in eigenen Worten wiederholen» aus LF1.",
                 "quelle": "Quelle, Abs. 6, 8"
               },
               {
@@ -890,7 +892,7 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Wege zeigen und umformulieren (12); Fehler hinterfragen (9), Fakten nachschlagen (11), selbst können (12). Die Kurzfassung kann den Einstieg erleichtern (12), ihre Richtigkeit bleibt offen (9).",
+                "text": "Wege zeigen und umformulieren (12); Fehler hinterfragen (9); Helfer wie ein Taschenrechner, nicht Quelle für Fakten (Rektorin, 11); selbst können (12). Die Zusammenfassung kann den Einstieg erleichtern (12), ihre Richtigkeit bleibt offen (9).",
                 "quelle": "Ersatzquelle, Abs. 9–14"
               },
               {
@@ -906,7 +908,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.6 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Was geht schnell, was üben Sie gründlich (Kap. 20.6, S. 444)? Wofür nutzen Sie das KI-Werkzeug (Quelle, Abs. 6 und 8)? Begründen Sie Ihre Wahl.",
+          "text": "Was geht schnell, was üben Sie gründlich (Kap. 20.6, S. 444)? Wofür nutzen Sie das KI-Werkzeug (Quelle, Abs. 6 und 8)? Begründen Sie Ihre Wahl und sagen Sie, was sie kostet.",
           "liefert": "Entscheid zum Einsatz des Werkzeugs",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -927,7 +929,7 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Der Pol des Lehrmittels steht mit Fundstelle da: nur Verstandenes lernen; in eigenen Worten wiederholen und jemandem erklären (Kap. 20.6, S. 444).",
-                "Der Pol der Quelle steht mit Absatz da: erst selbst, dann vergleichen (Abs. 6); kein Lerneffekt, wenn das Werkzeug die Aufgabe löst (Abs. 8). Bei Ersatz: Abs. 11–12 zu Hilfe, Grenzen und selbstständigem Können.",
+                "Der Pol der Quelle steht mit Absatz da: erst selbst, dann vergleichen (Abs. 6); kein Lerneffekt, wenn das Werkzeug die Aufgabe löst (Abs. 8). Bei Ersatzquelle statt Abs. 6 und 8: Abs. 11 (Helfer, nicht Faktenquelle) und Abs. 12 (Wege zeigen, selbst können).",
                 "Der Entscheid sagt für beide Teile des Stoffs (beim Abfragen gewusst, nicht gewusst), was damit geschieht, und wofür das Werkzeug dient und wofür nicht.",
                 "Es steht da, was der Entscheid kostet (Zeit oder das Risiko einer Lücke)."
               ],
@@ -938,7 +940,7 @@
           },
           "fertig_wenn": [
             "schnell und gründlich abgewogen",
-            "Aufgabe des Werkzeugs und Prüfung genannt"
+            "Werkzeug-Aufgabe und Kosten des Entscheids genannt"
           ]
         }
       ],
@@ -950,7 +952,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie den Artikel auf der QR-Seite, Abs. 6–8. Notieren Sie a) und b) in Stichworten."
+          "auftrag": "Lesen Sie Abs. 6–8 (QR-Seite) in fünf Schritten. Notieren Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-121b-vertiefung-1",
@@ -1004,7 +1006,7 @@
         "lf4": {
           "ref": "lm-17-3-3b-schema",
           "fuer": "für die Wahl des Lernwegs",
-          "kurz_beispiel": "Ich übe zuerst die Wende: Sie fällt mir schwer. Danach übe ich die Gerade."
+          "kurz_beispiel": "Ich übe zuerst die Wende: Sie fällt mir schwer. Gestern klappte sie nur zweimal von zehn."
         }
       }
     }
