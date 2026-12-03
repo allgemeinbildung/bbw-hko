@@ -41,8 +41,8 @@ Heft A und Heft B schliessen mit einem Begriffsnetz, das um dasselbe Zentrum kre
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Nur ein Spruch – oder schon Ausgrenzung?<!--/hko-->» | 1 | 3 | 8 Seiten | die Kette vom Stereotyp zur Diskriminierung klären, das Schema der Strafnorm auf «gesagt» und «gepostet» anwenden, einen Radiobeitrag mit Raster auswerten, drei Aussagen einordnen und die eigene Grenze festlegen |
-| Heft B «<!--hko:hf_B.titel-->Das Plakat im Gang – soll es hängen bleiben?<!--/hko-->» | 2 | 3 | 8 Seiten | Wert, Norm und Wertekonflikt klären, ein Plakat beschreiben, einen Artikel oder einen Lehrmittel-Abschnitt mit Raster auswerten, einen Kommentar schreiben und ihn in einem Redebeitrag vertreten |
+| Heft A «<!--hko:hf_A.titel-->Nur ein Spruch – oder schon Ausgrenzung?<!--/hko-->» | 1 | 3 | 12 Seiten | die Kette vom Stereotyp zur Diskriminierung klären, das Schema der Strafnorm auf «gesagt» und «gepostet» anwenden, einen Radiobeitrag auswerten, drei Aussagen einordnen und die eigene Grenze festlegen |
+| Heft B «<!--hko:hf_B.titel-->Das Plakat im Gang – soll es hängen bleiben?<!--/hko-->» | 2 | 3 | 12 Seiten | Wert, Norm und Wertekonflikt klären, ein Plakat beschreiben, einen Artikel oder einen Lehrmittel-Abschnitt auswerten, einen Kommentar schreiben und ihn in einem Redebeitrag vertreten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Regeln für unseren Team-Chat<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im Verein: Sprüche einordnen, einen Entwurf mit fünf Regeln auswerten, zu dritt zwei Regeln aushandeln, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -67,11 +67,11 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich erlebe Diskussionen übe
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Interaktion und Kollaboration mündlich<!--/hko--> | SK7 · SK6 · SK12 | kommentierte Übersicht zum Entwurf (Rezeption schriftlich und bildlich) · Aushandlungsgespräch zu dritt mit Notiz (Interaktion und Kollaboration mündlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->7<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->5<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->6<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Jeder Modus des KN hat vorher eine Stelle: Das Sprechen und das Schreiben übt Heft B mit Redebeitrag und Kommentar, das Lesen eines Dokuments und das Aushandeln im Gespräch der gemeinsame Auftrag mit seinen zwei Produkten; gelesen wird ausserdem in Heft B auf S. 3, in beiden Spuren. Eine Stelle ohne Verpflichtung gibt es in Heft A: **Rezeption audiovisuell** gehört zur Kompetenz 2.2.1 und wird geführt, geübt wird sie aber nur freiwillig an Vertiefung 1 (ein Ausschnitt aus einem Dokumentarfilm, S. 4); die verpflichtende Quelle auf S. 3 ist ein Radiobeitrag. Willst du, dass alle auch einen Film auswerten, machst du Vertiefung 1 für die Klasse verbindlich. Im Auftrag tauchen SK7 (nachvollziehen, wie die Sprüche ankamen und was die anderen einwenden), SK6 (die eigene Position begründen) und SK12 (Regeln für die eigene Gruppe mitgestalten) wieder auf. Von den fünf SK des Themas T2 bleibt keine unberührt; SK1 trägt nur Heft A, SK12 nur Heft B und der Auftrag.
+Jeder Modus des KN hat vorher eine Stelle: Das Sprechen und das Schreiben übt Heft B mit Redebeitrag und Kommentar, das Lesen eines Dokuments und das Aushandeln im Gespräch der gemeinsame Auftrag mit seinen zwei Produkten; gelesen wird ausserdem in Heft B auf S. 5, in beiden Spuren. Eine Stelle ohne Verpflichtung gibt es in Heft A: **Rezeption audiovisuell** gehört zur Kompetenz 2.2.1 und wird geführt, geübt wird sie aber nur freiwillig an Vertiefung 1 (ein Ausschnitt aus einem Dokumentarfilm, S. 12); die verpflichtende Quelle auf S. 5 ist ein Radiobeitrag. Willst du, dass alle auch einen Film auswerten, machst du Vertiefung 1 für die Klasse verbindlich. Im Auftrag tauchen SK7 (nachvollziehen, wie die Sprüche ankamen und was die anderen einwenden), SK6 (die eigene Position begründen) und SK12 (Regeln für die eigene Gruppe mitgestalten) wieder auf. Von den fünf SK des Themas T2 bleibt keine unberührt; SK1 trägt nur Heft A, SK12 nur Heft B und der Auftrag.
 
 ### Bewertung: Note nur im KN
 
-Ausgangspunkt ist das Raster des KN: Jedes Heft übt zwei seiner vier Kriterien, der gemeinsame Auftrag alle vier, und erst der KN weist sie mit Note nach.
+Ausgangspunkt ist die Kriterien des KN: Jedes Heft übt zwei seiner vier Kriterien, der gemeinsame Auftrag alle vier, und erst der KN weist sie mit Note nach.
 
 | Baustein | Funktion | Kriterien | Note |
 |---|---|---|---|
@@ -80,23 +80,23 @@ Ausgangspunkt ist das Raster des KN: Jedes Heft übt zwei seiner vier Kriterien,
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Auf S. 5 jedes Hefts steht zu jedem Kriterium eine Zeile, woran es am Produkt zu sehen ist:
+Auf S. 8 jedes Hefts steht zu jedem Kriterium eine Zeile, woran es am Produkt zu sehen ist:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
-| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Jede Aussage ist der richtigen Stufe zugeordnet und mit Zeitmarke belegt.<!--/hko--> |
-| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Ethisches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Die drei Sätze trennen, was erlaubt ist, von dem, was Menschen abwertet.<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Zwei Argumente nach 3B, das stärkere zuletzt; es beantwortet den Einwand<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Der Standpunkt steht in Ich-Form und nennt, was die andere Sicht richtig sieht<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Je Aussage: passende Stufe und Zeitmarke.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Ethisches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Erlaubtes und Wirkung sind getrennt. Die eigene Grenze ist begründet.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Zwei 3B-Argumente. Das stärkere kommt zuletzt und beantwortet den Einwand.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Standpunkt in Ich-Form. Die andere Sicht bekommt in einem Punkt recht.<!--/hko--> |
 
 Warum diese Verteilung: Der Prüfbericht in Heft A ordnet jede Aussage einer Stufe der Kette zu — ob das stimmt, liest du am Produkt direkt ab, das ist Fachkorrektheit; und sein Massstab in der Spalte «wie es ankommt» und in den drei Sätzen ist die Würde der Betroffenen, das ethische Prinzip der Einheit. In Heft B entsteht ein Kommentar: Er braucht zwei gebaute Argumente und eine Antwort auf einen Einwand (Argumentation) und einen Standpunkt in Ich-Form, der auch sagt, was die Gegenseite richtig sieht (Position / Werthaltung).
 
-- Die Kriterien stehen in beiden Heften **im Wortlaut des KN**, mit denselben vier Abstufungen von 0 bis 3 Punkten; in Heft B sind sie in beiden Spuren gleich.
+- Die Hefte beschreiben vier Abstufungen von 0 bis 3 Punkten am jeweiligen Produkt. In Heft B gelten dieselben Kriterien in beiden Spuren.
 - Vor der Abgabe kreuzen die Lernenden in der Spalte «Selbst» ihre Punkte an; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN gibt es zwei getrennte Noten, eine für SuK und eine für Ges (Kap. 7).
 
-> [!coaching] KN-Wortlaut im Heft lesen
-> Die Texte der vier Abstufungen sind wörtlich die des KN und reichen darum über das einzelne Heft hinaus. Beim «Ethischen Prinzip» verlangt der Text zu 3 Punkten, dass das Prinzip auf einen **neuen Fall** übertragen ist — den neuen Fall gibt es aber erst im Auftrag und im KN. Ein Prüfbericht in Heft A kann darum gut sein und trotzdem bei 2 Punkten stehen. Für die Rückmeldung zum Heft zählt die Indikator-Zeile auf S. 5; sie sagt, was das Kriterium im Heftprodukt bedeutet.
+> [!coaching] Das Heftprodukt rückmelden
+> Drei Punkte sind im Prüfbericht erreichbar, wenn die eigene Grenze mit der Wirkung auf Betroffene begründet ist und die nächste Handlung klar wird. Den Transfer üben die Lernenden im Rückblick auf S. 12 und im gemeinsamen Auftrag.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Weder die Hefte noch der Auftrag geben eine Note. Wolltest du den Auftrag gewichten, wäre das ein eigener Entscheid; für diese Einheit ist keiner getroffen.
@@ -126,12 +126,12 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–2 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Raster zur Quelle, LF4, Prüfbericht beginnen<!--/hko--> | Heft A, S. 3–4, 6–7; Abspielgerät und Kopfhörer für alle |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Prüfbericht fertigstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 5, 7, 8 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, Begriffe klären (LF1), Plakat beschreiben (LF2)<!--/hko--> | Heft B, S. 1–2 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->Raster zur Quelle (LF3), Standpunkt festlegen (LF4), Kommentar beginnen<!--/hko--> | Heft B, S. 3–4, 6–7 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Kommentar fertig schreiben, Redebeitrag halten, Kriterien prüfen, Abschluss<!--/hko--> | Heft B, S. 5, 7, 8 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1 und LF2<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3, Grenze (LF4), Prüfbericht beginnen<!--/hko--> | Heft A, S. 5–9. Abspielgerät, Kopfhörer und Leerblätter |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Prüfbericht, Prüfung und Rückblick<!--/hko--> | Heft A, S. 9–12 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation, LF1 und LF2<!--/hko--> | Heft B, S. 1–4 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3, Standpunkt (LF4), Kommentar beginnen<!--/hko--> | Heft B, S. 5–9. Leerblätter |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Kommentar, Redebeitrag, Rückblick<!--/hko--> | Heft B, S. 9–12 |
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, die drei Sprüche einordnen, Absicht und Wirkung trennen, den Entwurf mit den fünf Regeln auswerten | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Zu dritt zwei Regeln aushandeln, Gesprächsnotiz ergänzen, Selbsteinschätzung auf den vier Kriterien | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -144,25 +144,24 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 > [!warnung] Fachgespräch und Redebeiträge brauchen mehr Zeit, als die Tabelle zeigt
 > Das Fachgespräch dauert pro Person 30–35 Minuten, Vorbereitung eingerechnet; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du diese Form, verteilst du die Gespräche auf die Rückmeldelektion in Woche 3, die zwei KN-Lektionen und den Puffer, während die anderen am Auftrag weiterarbeiten oder schriftlich verbessern. In Heft B gilt dasselbe im Kleinen: Ein Redebeitrag dauert eine Minute, dazu kommt eine Rückfrage mit Antwort; ein Paar braucht für beide Durchgänge etwa fünf Minuten, und alle Paare sprechen gleichzeitig. Willst du jeden Redebeitrag selbst hören, sind das bei 24 Lernenden zwölf Paare und rund eine Stunde — höre dann je Lektion nur einige Paare. Das Gespräch im Auftrag dauert 6–8 Minuten je Dreiergruppe, ebenfalls gleichzeitig.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (135 Minuten)
 
-Jedes Heft besteht aus zwei Bogen A3, also acht Seiten A4; auf der Doppelseite 6–7 liegen die Methodenkarten neben der Arbeitsfläche. Die Seitenfolge ist in beiden Heften gleich. **Heft A gibt es nur in der Spur mit Medien** — die Spalte «Spur-abhängig» beschreibt darum für Heft A immer die Medien-Spur, für Heft B beide.
+| S. | Teil | Arbeit der Lernenden | Min. |
+|---|---|---|---|
+| 1 | Situation | Fall lesen und offene Fragen notieren | 6 |
+| 2 | Mein Ziel | Produkt und Weg über die Leitfragen ansehen | 4 |
+| 3 | LF1 Verstehen | Kette (A) oder Werte und Normen (B) klären | 11 |
+| 4 | LF2 Anwenden | Privat und öffentlich prüfen (A) oder Plakat beschreiben (B) | 18 |
+| 5 | LF3 Analysieren | a) Vier Funde auf einem separaten Blatt belegen | 17 |
+| 6 | LF3 Analysieren | b) auf den Fall beziehen, c) den Baustein für Schritt 03 schreiben | 8 |
+| 7 | LF4 Beurteilen | Grenze (A) oder Standpunkt (B) begründen. Denkhilfe in B ohne Medien | 14 |
+| 8 | Auftrag mit Beispiel | Fünf Schritte, Beispiel und Abgaben prüfen | 7 |
+| 9 | Arbeitsfläche | Prüfbericht (A) oder Kommentar und Stichwortzettel (B) erstellen | 35 |
+| 10 | Prüfen und überarbeiten | Kriterien anwenden. In B am Schluss sprechen und nachfragen | 5 |
+| 11 | Begriffsnetz und Glossar | Begriffe verbinden und ergänzen | 5 |
+| 12 | Rückblick | Quer-Check und Mitnahme festhalten. Freiwillige Vertiefungen in den Medien-Spuren | 5 |
 
-| S. | Titel | Lernende tun | Spur-abhängig | Min. |
-|---|---|---|---|---|
-| 1 | Herausforderung | Situation lesen, offene Fragen markieren | Kurzeintrag der Quelle (Medien-Spur), QR-Code erst auf S. 3 | 8 |
-| 2 | Wissensecke I | LF1 und LF2 schriftlich | — | 27 |
-| 3 | Quelle | Heft A: Radiobeitrag zweimal hören, Raster füllen, Befund · Heft B: Artikel oder Lehrmittel-Abschnitt lesen, Raster, Befund | LF3: Quelle (mit Medien) oder Lehrmittel-Abschnitt mit Beispielzeile (ohne Medien, nur Heft B) | 25 |
-| 4 | Wissensecke II | LF4 schriftlich | Kasten: Vertiefung (mit Medien) oder Denkhilfe (ohne Medien, nur Heft B) | 15 |
-| 5 | Auftrag | Produkt, Schritte und Abgaben lesen; vor der Abgabe Punkte ankreuzen | — | 5 |
-| 6 | Methoden und Beispiel | nachschlagen; das Beispiel an einem anderen Fall ansehen | Karte 2: Rezeptionswerkzeug der Spur | — |
-| 7 | Arbeitsfläche | Heft A: Prüfbericht mit Tabelle und drei Sätzen · Heft B: Kommentar, Stichwortzettel, Redebeitrag im Gespräch zu zweit | — | 40 |
-| 8 | Abschluss | Begriffsnetz, Glossar, Quer-Check, «Das nehme ich mit», Checkliste | Glossar: Begriffe der Quelle bzw. des Lehrmittel-Abschnitts | 15 |
-
-Seite 3 ist in Heft A knapp gerechnet: Der Ausschnitt dauert knapp vier Minuten, zweimal gehört sind das acht, dazu kommen etwa zwölf Minuten Raster und einige Minuten Befund — und die Ansage vor dem Hören (Kap. 2). Die Minuten gelten pro Seite, nicht pro Lektion; wie die Seiten auf drei Lektionen fallen können, zeigt die Tabelle oben. Auf S. 1 des Hefts steht nur eine Übersicht in drei Teilen, ohne Woche und ohne Zeit.
-
-> [!hinweis] Lektion 3 eines Hefts läuft über
-> Rechnet man die Seiten von Lektion 3 zusammen, ergibt das S. 5 (5) + S. 7 (40) + S. 8 (15) = 60 Minuten, also mehr als eine Lektion. Darum beginnt die Arbeitsfläche schon in Lektion 2, gleich nach LF4; der Abschluss auf S. 8 kann am Anfang der folgenden Lektion stehen. In Heft B sind die Redebeiträge in den 40 Minuten von S. 7 enthalten — fang sie nicht erst in den letzten zehn Minuten an.
+Mit S. 9 bereits in der zweiten Lektion beginnen. Für LF3 a) in allen Spuren Leerblätter bereithalten. Die Lernenden schreiben Name und Heftseite oben aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -172,38 +171,38 @@ Seite 3 ist in Heft A knapp gerechnet: Der Ausschnitt dauert knapp vier Minuten,
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage der Situation, Spannungsfeld, Zahlen, Persona | LF3: Material, Raster, Lösung |
+| Situation, Leitfrage der Situation, Spannungsfeld, Zahlen, Persona | LF3: Material, Fragen, Lösung |
 | LF1 und LF2 mit Stützen und Lösungen | LF4: Pol-Typ, Stützen, Lösung |
 | Produkt mit Schritten, Abgaben und Feedback-Kriterien | Quellen und Vertiefungen (nur mit Medien) |
 | Methodenkarten 1, 3 und 4 | Methodenkarte 2, das Rezeptionswerkzeug |
-| Begriffsnetz, Kern des Glossars, Abschluss, Checkliste | Kasten auf S. 4 (Vertiefung oder Denkhilfe) · Glossarbegriffe aus Quelle bzw. Abschnitt |
+| Begriffsnetz, Kern des Glossars, Abschluss, Checkliste | Denkhilfe auf S. 7 oder Vertiefung auf S. 12 · Glossarbegriffe aus Quelle bzw. Abschnitt |
 | Gemeinsamer Auftrag und KN | die Stütze für die Grundanforderung (80 %) |
 
 ### Die Spuren in dieser Einheit
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | entfällt — 2.2.1 verlangt Rezeption mündlich und audiovisuell | Lehrmittel Kap. 12.1, S. 293–294, nur der Fliesstext; Raster mit Beispielzeile, drei weitere Aussagen |
-| LF3, Spur mit Medien | Quelle: Radiobeitrag, SRF Echo der Zeit, Ausschnitt 00:00–03:37; Raster ohne Beispielzeile | Quelle: Artikel, SRF Kultur, Absätze 1–10 (355 Wörter); Raster ohne Beispielzeile |
+| LF3, Spur ohne Medien | entfällt — 2.2.1 verlangt Rezeption mündlich und audiovisuell | Lehrmittel Kap. 12.1, S. 293–294, vier Funde aus dem Fliesstext |
+| LF3, Spur mit Medien | Quelle: Radiobeitrag, SRF Echo der Zeit, Ausschnitt 00:00–03:37 | Quelle: Artikel, SRF Kultur, Absätze 1–10 (355 Wörter) |
 | LF4, Pol-Typ ohne Medien | entfällt | Position ↔ Gegenposition (beide Haltungen stehen in der Situation) |
-| LF4, Pol-Typ mit Medien | Regel ↔ Praxis (das Schema der Strafnorm gegenüber dem, wie Aussagen ankommen) | Position ↔ Gegenposition; der Einwand darf auch aus dem Raster kommen |
-| Kasten S. 4 | Vertiefung (2 Karten: Ausschnitt aus einem Dokumentarfilm, Seite einer Bundeskommission) | ohne: Denkhilfe · mit: Vertiefung (2 Karten: meinungsbetonter Artikel, Fernsehbeitrag) |
-| Methodenkarte 2 | «Raster aus einer Quelle füllen» | in beiden Spuren «Raster aus einer Quelle füllen», je mit einem Beispiel in den Spalten der Spur |
+| LF4, Pol-Typ mit Medien | Regel ↔ Praxis (das Schema der Strafnorm gegenüber dem, wie Aussagen ankommen) | Position ↔ Gegenposition; der Einwand darf auch aus LF3 kommen |
+| Denkhilfe S. 7 / Vertiefung S. 12 | Vertiefung (2 Karten: Ausschnitt aus einem Dokumentarfilm, Seite einer Bundeskommission) | ohne: Denkhilfe · mit: Vertiefung (2 Karten: meinungsbetonter Artikel, Fernsehbeitrag) |
+| Rezeptionskarte auf S. 5 | «Stichwortnotizen» für das zweite Hören | «Lesen in fünf Schritten (SQ3R)» für Artikel und Lehrmittel |
 
-In Heft B hat LF4 in beiden Spuren denselben Pol-Typ und denselben Entscheid; der Wortlaut weicht nur darin ab, woher der Einwand stammen darf. Die Quelle von Heft B ist ein **Artikel**: Auf S. 3 wird in Heft B also in beiden Spuren gelesen, nicht gehört. Ein Radio- oder Fernsehbeitrag, in dem zwei Stimmen einen künstlerischen Beitrag verschieden beurteilen, war mit Transkript nicht zu finden.
+In Heft B hat LF4 in beiden Spuren denselben Pol-Typ und denselben Entscheid; der Wortlaut weicht nur darin ab, woher der Einwand stammen darf. Die Quelle von Heft B ist ein **Artikel**: Auf S. 5 wird in Heft B also in beiden Spuren gelesen, nicht gehört. Ein Radio- oder Fernsehbeitrag, in dem zwei Stimmen einen künstlerischen Beitrag verschieden beurteilen, war mit Transkript nicht zu finden.
 
 ### Spur ohne Medien
 
-- **Nur Heft B.** LF3 arbeitet mit dem Lehrmittel-Abschnitt Kap. 12.1, S. 293–294 (Gleichstellung, Geschlechterrollen). Das Raster hat vier Zeilen; die erste ist **ausgefüllt** und dient als Beispiel, die Lernenden suchen **drei weitere** Aussagen. Es zählt nur der Fliesstext, nicht die zwei Plakate, die auf S. 293 abgebildet sind.
-- **LF4** stellt die eigene Position gegen den stärksten Einwand der Seite, die man nicht teilt; eine **Denkhilfe** mit drei Spalten auf S. 4 wird vor dem Schreiben ausgefüllt.
+- **Nur Heft B.** LF3 arbeitet mit Kap. 12.1, S. 293–294. Die Lernenden halten zwei rechtliche Änderungen, eine frühere Rollenerwartung und einen Befund zur Berufswahl mit Seitenzahl fest. Grundlage ist der Fliesstext zur Gleichstellung.
+- **LF4** stellt die eigene Position gegen den stärksten Einwand der Seite, die man nicht teilt; eine **Denkhilfe** mit Fundzeilen auf S. 7 wird vor dem Schreiben ausgefüllt.
 - **Warum:** Die Spur ist Differenzierung, kein Notbehelf — mehr Gerüst, weniger Material, kein Gerät nötig.
 - **Heft A hat diese Spur nicht.** Ein Lehrmittel-Abschnitt kann das Hören eines Beitrags nicht ersetzen, und genau das verlangt 2.2.1.
 
 ### Spur mit Medien
 
-- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 1, Quellenkarte mit QR-Code, Auftrag und Raster auf S. 3, **ohne** Beispielzeile. In Heft A ist die Quelle ein Radiobeitrag, in Heft B ein Artikel.
+- **LF3** beginnt auf S. 5 mit der QR-Quelle und Frage a). Auf S. 6 folgen der Vergleich mit dem eigenen Fall und der Baustein für Schritt 03. In Heft A ist die Quelle ein Radiobeitrag, in Heft B ein Artikel.
 - **LF4** bezieht in Heft A die Quelle direkt ein: Sie liefert den Pol «Praxis» — wie eine Aussage bei Betroffenen ankommt. In Heft B stehen beide Pole schon in der Situation; die Quelle liefert je Seite ein Argument und eine dritte Möglichkeit.
-- **S. 4** zeigt im Kasten «Vertiefung (freiwillig)» je Heft zwei weitere Quellen mit einer Leitfrage und einem Antwortfeld.
+- **S. 12** zeigt im Kasten «Vertiefung (freiwillig)» je Heft zwei weitere Quellen mit einer Leitfrage und einem Antwortfeld.
 
 ### Welche Spur wann
 
@@ -219,19 +218,19 @@ In Heft B hat LF4 in beiden Spuren denselben Pol-Typ und denselben Entscheid; de
 
 - **QR-Seite:** Die QR-Codes führen auf `https://bbw-hko.ch/m/2.2.1_ausgrenzung_analysieren`, Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst — auf einem Handy, ohne angemeldet zu sein.
 - **Geräte:** **Heft A braucht für alle ein Abspielgerät** mit Internetzugang, weil die ganze Klasse den Radiobeitrag selbst und zweimal hört. Die Vertiefungen von Heft A sind ein Film (00:03–05:00) und eine Webseite. In Heft B ist die Quelle ein Artikel ohne Ton; die Vertiefungen sind ein zweiter Artikel und ein Fernsehbeitrag (00:19–01:51).
-- **Kopfhörer:** **für alle in Heft A**, schon für die Quelle auf S. 3. In Heft B nur für Vertiefung 2.
+- **Kopfhörer:** **für alle in Heft A**, schon für die Quelle auf S. 5. In Heft B nur für Vertiefung 2.
 - **Ende selbst stoppen:** Bei beiden Filmen müssen die Lernenden das Ende selbst setzen. Vertiefung 1 von Heft A ist der Anfang einer Sendung von 50 Minuten; der Player beginnt vorn, Schluss ist bei 05:00. Vertiefung 2 von Heft B endet bei 01:51 — kurz danach nennt der Beitrag Suizidgedanken. Sag beide Zeiten an.
 - **Links:** Prüfe vor jedem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»). Eine automatische Link-Prüfung gibt es nicht.
 
 > [!warnung] Vor dem Hören ansagen: Die Quelle handelt von Menschen, die bei dir im Zimmer sitzen können
-> Quelle von Heft A ist ein Radiobeitrag über zwei junge Musliminnen mit Kopftuch. Ein Schimpfwort fällt darin nicht; genannt werden aber die festen Bilder, mit denen sie leben (um 02:12 und 02:23). Vertiefung 1 zitiert zwei abwertende Sätze (um 00:13 und 04:50). Sag **vor dem Öffnen des Links** drei Dinge: Im Beitrag erzählen Betroffene, was sie erleben, und der Auftrag ist, Aussagen einzuordnen — nicht, über den Islam oder das Kopftuch zu urteilen. Niemand in der Klasse muss für «seine» Gruppe sprechen oder bestätigen, ob es «wirklich so ist»; wer eine Pause braucht, bekommt sie. Und was abwertet, steht im Heft, im Raster und an der Tafel nur **als Stichwort mit Zeitmarke**, nie ausformuliert.
+> Quelle von Heft A ist ein Radiobeitrag über zwei junge Musliminnen mit Kopftuch. Ein Schimpfwort fällt darin nicht; genannt werden aber die festen Bilder, mit denen sie leben (um 02:12 und 02:23). Vertiefung 1 zitiert zwei abwertende Sätze (um 00:13 und 04:50). Sag **vor dem Öffnen des Links** drei Dinge: Im Beitrag erzählen Betroffene, was sie erleben, und der Auftrag ist, Aussagen einzuordnen — nicht, über den Islam oder das Kopftuch zu urteilen. Niemand in der Klasse muss für «seine» Gruppe sprechen oder bestätigen, ob es «wirklich so ist»; wer eine Pause braucht, bekommt sie. Und was abwertet, steht in den Notizen und an der Tafel nur **als Stichwort mit Zeitmarke**, nie ausformuliert.
 > **Die Situation ist aus der Sicht von jemandem geschrieben, der mitgelacht hat.** Wer selbst zu der Gruppe gehört, über die der Spruch fällt, kommt darin nicht vor. Biete diesen Lernenden vor dem Start an, den Prüfbericht aus der eigenen Sicht zu schreiben — die Tabelle bleibt gleich, die drei Sätze richten sich dann an jemanden, der einen solchen Spruch gemacht hat. Die Frage von LF4 («stehen lassen oder etwas sagen») ist für sie keine Denkübung; verlange den Entscheid nicht vor der Klasse.
-> **Der Beitrag hat keine Gegenstimme und erwähnt eine laufende politische Debatte.** Zwischen etwa 02:28 und 03:15 geht es um ein mögliches Kopftuchverbot an Schulen; dazu äussern sich nur die zwei Frauen und der Reporter, wer ein Verbot befürwortet, kommt nicht vor. Sag das an, bevor gehört wird: Der Beitrag ist ein Erfahrungsbericht, kein Pro und Kontra. Ob ein Verbot richtig wäre, ist **nicht** Gegenstand des Hefts und wird im Unterricht nicht entschieden — geprüft wird, auf welcher Stufe der Kette eine Aussage über Menschen steht und wie sie ankommt. Wer zur Debatte eine Meinung hat, darf sie haben; sie gehört nicht ins Raster. Der Beitrag ist vom April 2026; wie die Debatte heute steht, hat diese Einheit nicht geprüft.
+> **Der Beitrag hat keine Gegenstimme und erwähnt eine laufende politische Debatte.** Zwischen etwa 02:28 und 03:15 geht es um ein mögliches Kopftuchverbot an Schulen; dazu äussern sich nur die zwei Frauen und der Reporter, wer ein Verbot befürwortet, kommt nicht vor. Sag das an, bevor gehört wird: Der Beitrag ist ein Erfahrungsbericht, kein Pro und Kontra. Ob ein Verbot richtig wäre, ist **nicht** Gegenstand des Hefts und wird im Unterricht nicht entschieden — geprüft wird, auf welcher Stufe der Kette eine Aussage über Menschen steht und wie sie ankommt. Wer zur Debatte eine Meinung hat, darf sie haben; sie bleibt ausserhalb des Hörauftrags. Der Beitrag ist vom April 2026; wie die Debatte heute steht, hat diese Einheit nicht geprüft.
 > **Mit der Ersatzquelle** (ein Beitrag über Jenische und Sinti) gilt eine andere Ansage; sie steht im nächsten Kasten und in Kap. 3.
 
 > [!warnung] Wenn ein Link nicht geht
-> **Heft A:** Fällt die Quelle aus, tritt die **Ersatzquelle** an ihre Stelle, ein Radiobeitrag über eine umstrittene Bezeichnung für Jenische und Sinti (00:00–03:51) — gleicher Hörauftrag, gleiches Raster. Sie handelt von einer **anderen Gruppe** als die Quelle; die Situation des Hefts nennt darum keine, sie spricht nur von den «Menschen, um die es im Beitrag geht», und passt zu beiden. Die Ersatzquelle ist **heikler und schwieriger**: Die Bezeichnung fällt oft, um 02:28 wird ein Schimpfwort zitiert, der Player zeigt den Originaltitel mit der Bezeichnung (das Papier nur einen gekürzten), mehrere O-Töne sind in Mundart, und die Stufen der Kette lassen sich nur über Deutung zuordnen. Lies vorher in Kap. 3 die zwei Kästen, die nur für die Ersatzquelle gelten, sag die Wörter vor dem Öffnen des Links an und sprich selbst von «Jenischen und Sinti». Der QR-Code auf S. 3 führt zur Quelle; den Link der Ersatzquelle (Kap. 5) gibst du selbst ab. Gehen Quelle und Ersatzquelle beide nicht, **verschiebst du die Lektion** — eine Fassung ohne Medien gibt es für Heft A nicht.
-> **Heft B:** Fällt die Quelle aus, nimmst du die Ersatzquelle (ein Artikel über ein Wandbild in einem Berner Schulhaus, Absätze 1–6); geht gar nichts, bleibt die Spur ohne Medien mit dem Lehrmittel. Fällt eine **Vertiefung** aus, entfällt sie.
+> **Heft A:** Fällt die Quelle aus, tritt die **Ersatzquelle** an ihre Stelle, ein Radiobeitrag über eine umstrittene Bezeichnung für Jenische und Sinti (00:00–03:51) — gleiche Fragen und andere Funde. Sie handelt von einer **anderen Gruppe** als die Quelle; die Situation des Hefts nennt darum keine, sie spricht nur von den «Menschen, um die es im Beitrag geht», und passt zu beiden. Die Ersatzquelle ist **heikler und schwieriger**: Die Bezeichnung fällt oft, um 02:28 wird ein Schimpfwort zitiert, der Player zeigt den Originaltitel mit der Bezeichnung (das Papier nur einen gekürzten), mehrere O-Töne sind in Mundart, und die Stufen der Kette lassen sich nur über Deutung zuordnen. Lies vorher in Kap. 3 die zwei Kästen, die nur für die Ersatzquelle gelten, sag die Wörter vor dem Öffnen des Links an und sprich selbst von «Jenischen und Sinti». Der QR-Code auf S. 5 führt zur Quelle; den Link der Ersatzquelle (Kap. 5) gibst du selbst ab. Gehen Quelle und Ersatzquelle beide nicht, **verschiebst du die Lektion** — eine Fassung ohne Medien gibt es für Heft A nicht.
+> **Heft B:** Für die Ersatzquelle zum Berner Wandbild (Abs. 1–6) passt du a) an: Was zeigt das Werk, was wollten die Künstler, wie begründet der Verein seine Kritik, und wohin kommt das Werk? b) und c) übertragen diese Funde aufs Plakat. Ohne beide Artikel bleibt die Lehrmittelspur. Fällt eine **Vertiefung** aus, entfällt sie.
 
 ## 3. Herausforderung A — Aussagen auf Ausgrenzung prüfen
 
@@ -264,32 +263,31 @@ In Heft B hat LF4 in beiden Spuren denselben Pol-Typ und denselben Entscheid; de
 | <!--hko:hf_A.zahlen_tabelle[3].label-->Wir sehen uns wieder am<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[3].wert-->Samstag<!--/hko--> |
 
 > [!hinweis] Was die Situation trägt
-> Derselbe Satz liegt in zwei Lagen vor: am Samstag unter Kollegen gesagt, am Sonntag öffentlich geschrieben. Genau diese Unterscheidung braucht das Schema in LF2. Der Reibungspunkt ist, dass das Ich selbst mitgelacht hat — wer jetzt etwas sagt, widerspricht auch sich selbst. Die Situation nennt **weder das Thema des Beitrags noch den Wortlaut des Spruchs**. Das ist Absicht: Quelle und Ersatzquelle handeln von verschiedenen Gruppen, ein ausgeschriebener Spruch passte nur zu einer von beiden, und das Heft soll keinen abwertenden Satz zum Nachsprechen liefern. Fragt jemand, was der Kollege genau gesagt hat: Für die Arbeit gilt die Annahme auf S. 2 — der Spruch drückt ein Vorurteil aus, spricht aber niemandem das gleichberechtigte Dasein ab.
+> Derselbe Satz liegt in zwei Lagen vor: am Samstag unter Kollegen gesagt, am Sonntag öffentlich geschrieben. Genau diese Unterscheidung braucht das Schema in LF2. Der Reibungspunkt ist, dass das Ich selbst mitgelacht hat — wer jetzt etwas sagt, widerspricht auch sich selbst. Die Situation nennt **weder das Thema des Beitrags noch den Wortlaut des Spruchs**. Das ist Absicht: Quelle und Ersatzquelle handeln von verschiedenen Gruppen, ein ausgeschriebener Spruch passte nur zu einer von beiden, und das Heft soll keinen abwertenden Satz zum Nachsprechen liefern. Fragt jemand, was der Kollege genau gesagt hat: Für die Arbeit gilt die Annahme auf S. 4 — der Spruch drückt ein Vorurteil aus, spricht aber niemandem das gleichberechtigte Dasein ab.
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Mein Prüfbericht zu drei Aussagen<!--/hko-->
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Eine Seite mit einer Tabelle von drei Zeilen und fünf Spalten: Aussage in Stichworten · über wen · Stufe (Stereotyp, Vorurteil oder Diskriminierung) · wie es ankommt · Beleg (Zeitmarke). Darunter schreiben Sie drei Sätze: was nach dem Schema aus LF2 erlaubt ist, wo für Sie die Grenze liegt und was Sie das nächste Mal tun. Sie schreiben für die Person aus dem Freundeskreis, die den Satz gesagt hat.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Kette klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Zeichnen Sie auf S. 7 eine Tabelle (5 Spalten, 3 Zeilen). Darüber die drei Stufen aus LF1 mit Merkwort: Bild, Urteil, Handlung.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Schema anwenden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Schreiben Sie unter die Tabelle Satz 1: was nach dem Schema aus LF2 gilt, wenn der Satz gesagt und wenn er gepostet wird.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Aussagen einordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Übernehmen Sie aus dem Raster von LF3 drei Zeilen: Aussage, Stufe, Beleg. Ergänzen Sie selbst «über wen» und «wie es ankommt».<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Grenze festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Schreiben Sie aus LF4 die Sätze 2 und 3 dazu: wo für Sie die Grenze liegt und was Sie das nächste Mal tun.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Schätzen Sie sich mit den zwei Feedback-Kriterien ein und verbessern Sie eine Stelle des Prüfberichts.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Kette klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Zeichnen Sie auf S. 9 eine Tabelle (5 Spalten, 3 Zeilen). Setzen Sie die Stufen aus LF1 darüber.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Schema anwenden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Satz 1 unter der Tabelle: Was gilt nach LF2 privat gesagt und öffentlich gepostet?<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Aussagen einordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Tragen Sie drei Funde aus LF3 ein: Aussage, über wen, Stufe, Wirkung, Zeitmarke.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Grenze festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Aus LF4: Satz 2 nennt Ihre Grenze, Satz 3 sagt, was Sie nächstes Mal tun.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie Ihren Bericht mit den Kriterien. Verbessern Sie eine Stelle.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Prüfbericht (1 Seite): 3 Aussagen mit Stufe, Wirkung und Beleg
-- 3 Sätze: wo für mich die Grenze liegt und was ich nächstes Mal tue
+- Prüfbericht (1 Seite): 3 belegte Aussagen in der Tabelle und 3 Sätze darunter
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden markieren beim Lesen, was offen bleibt — etwa, worum es im Beitrag geht und ob «unter uns gesagt» und «für alle sichtbar geschrieben» dasselbe ist. Der Quer-Check auf S. 8 nimmt diese Frage wieder auf. Unten auf der Seite steht der Kurzeintrag des Radiobeitrags; der QR-Code folgt auf S. 3.
+**S. 1 — Situation.** Die Lernenden notieren, was offen bleibt — etwa, worum es im Beitrag geht und ob «unter uns gesagt» und «für alle sichtbar geschrieben» dasselbe ist. Der Quer-Check auf S. 12 nimmt diese Frage wieder auf. Auf S. 2 steht der Kurzeintrag des Radiobeitrags; der QR-Code folgt auf S. 5.
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 klärt die Kette vom Stereotyp über das Vorurteil zur Diskriminierung, dazu Rassismus als eine ihrer Formen (Kap. 3.4, S. 116–117) und Ausgrenzung (Kap. 18.3, S. 418). LF2 wendet das Schema der Strafnorm auf die zwei Lagen der Situation an (Kap. 3.4, S. 117–118): Was gilt im Freundeskreis, was in der Kommentarspalte — und was beantwortet das Schema nicht? Das Heft fällt dabei **kein rechtliches Urteil** über den Spruch; es arbeitet mit der Annahme, die bei den Stützen steht. Die **Meinungsfreiheit** ist in den Kapiteln dieser Einheit nur in der Aufzählung der Grundrechte genannt (Kap. 3.4, S. 119) und über ihre Grenze an der Strafnorm sichtbar; erklärt wird sie dort nicht. Mehr dazu bietet nur die freiwillige Vertiefung 2 auf S. 4, und die gibt die Sicht einer Bundeskommission wieder.
+**S. 2–4 — Mein Ziel, LF1 und LF2.** LF1 klärt die Kette vom Stereotyp über das Vorurteil zur Diskriminierung, dazu Rassismus als eine ihrer Formen (Kap. 3.4, S. 116–117) und Ausgrenzung (Kap. 18.3, S. 418). LF2 wendet das Schema der Strafnorm auf die zwei Lagen der Situation an (Kap. 3.4, S. 117–118): Was gilt im Freundeskreis, was in der Kommentarspalte — und was beantwortet das Schema nicht? Das Heft fällt dabei **kein rechtliches Urteil** über den Spruch; es arbeitet mit der Annahme, die bei den Stützen steht. Die **Meinungsfreiheit** ist in den Kapiteln dieser Einheit nur in der Aufzählung der Grundrechte genannt (Kap. 3.4, S. 119) und über ihre Grenze an der Strafnorm sichtbar; erklärt wird sie dort nicht. Mehr dazu bietet nur die freiwillige Vertiefung 2 auf S. 12, und die gibt die Sicht einer Bundeskommission wieder.
 
 > [!hinweis] Was im Gesetz steht — falls jemand genauer fragt
 > Das Heft arbeitet mit der Kurzformel des Lehrmittels («das gleichberechtigte Dasein absprechen»). Der Wortlaut ist weiter: **Art. 261bis StGB** («Diskriminierung und Aufruf zu Hass», Fassung in Kraft seit 1. Juli 2020) bestraft, wer **öffentlich** gegen Personen oder Gruppen wegen ihrer Rasse, Ethnie, Religion oder sexuellen Orientierung zu Hass oder Diskriminierung aufruft, herabsetzende Ideologien verbreitet, sie «in einer gegen die Menschenwürde verstossenden Weise» herabsetzt oder diskriminiert, Völkermord leugnet oder ihnen eine für die Allgemeinheit bestimmte Leistung verweigert — mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe. Alter, Geschlecht oder Behinderung nennt die Norm nicht (darum ist im Beispiel auf S. 6 nichts strafbar). Die **Meinungsfreiheit** steht in Art. 16 der Bundesverfassung; Art. 36 erlaubt, Grundrechte einzuschränken, wenn ein Gesetz es vorsieht, ein öffentliches Interesse oder der Schutz der Grundrechte anderer es rechtfertigt und die Einschränkung verhältnismässig ist; die **Menschenwürde** steht in Art. 7. Dass die Strafnorm der Meinungsfreiheit eine Grenze setzt, ist also im Lehrmittel eine Ableitung, im Recht aber belegt (Fedlex, StGB Stand 01.01.2026 und BV, geprüft am 05.10.2026). Andere Straftatbestände — etwa Ehrverletzungen — prüft das Heft nicht; «privat ist keine Straftat» gilt nur für diese eine Norm.
@@ -297,9 +295,9 @@ Die fünf Schritte auf S. 5:
 > [!coaching] LF1 und LF2
 > Bei LF1 hilft die Rückfrage: «Ist das ein Bild im Kopf, ein Urteil über eine Person oder eine Handlung?» Damit trennen die Lernenden die drei Stufen, statt Definitionen abzuschreiben. Bei LF2 bestehst du auf zwei getrennten Prüfungen je Lage — ist es öffentlich, und wird jemandem das gleichberechtigte Dasein abgesprochen? — und auf dem dritten Satzanfang: Was das Schema **nicht** beantwortet, ist der Übergang zu LF4. Wer hier schon schreibt «also ist es in Ordnung», hat das Spannungsfeld des Hefts übersprungen.
 
-**S. 3 — Quelle (25 Min.).** Quelle ist ein Radiobeitrag von SRF Echo der Zeit, davon der Ausschnitt 00:00–03:37: Zwei junge Musliminnen mit Kopftuch erzählen von Blicken und Flüstern im Alltag, von festen Bildern über sie und von einer politischen Debatte, die über sie statt mit ihnen geführt wird; dazwischen ordnet der Reporter ein. Gesprochen wird Hochdeutsch und Mundart gemischt, gut verständlich. Die Lernenden hören zweimal und füllen vier Zeilen: wer spricht (vorn mit Zeitmarke), Kernaussage, wozu gesagt, hinten ein Begriff — wenn möglich eine Stufe der Kette aus LF1, sonst ein Wort aus dem Glossar. Die Spalte «→ Begriff» ist die Brücke zum Prüfbericht: In dessen Tabelle wandern **drei Zeilen nach eigener Wahl**; steht als Begriff schon eine Stufe da, wird sie übernommen, sonst bestimmen die Lernenden die Stufe mit LF1 (Bild, Urteil oder Handlung?). Die Quelle trägt alle drei Stufen: ein Bild (was eine tut, gilt für alle, um 01:17), Urteile (um 02:12 und 02:23) und Handlungen (Blicke und Flüstern, um 00:57). Abwertendes halten sie nur als Stichwort fest. Werkzeug ist die Karte «Raster aus einer Quelle füllen». Eine Beispielzeile gibt es nicht — erarbeite die erste Zeile mit der Klasse gemeinsam, das ist die vorgesehene Stütze. Sag vor dem ersten Hören an, was im Beitrag vorkommt (Kap. 2).
+**S. 5–6 — LF3.** Zum Radiobeitrag (00:00–03:37) hören die Lernenden zuerst ganz und notieren beim zweiten Hören vier Funde auf dem separaten Blatt. Sie halten Zeitmarke, Stimme, Kernaussage und Zweck fest. Mögliche Stellen: Flüstern (ca. 00:57), das Tun einer Frau wird allen zugeschrieben (ca. 01:17), pauschaler Verdacht (ca. 02:12), fehlende Mitsprache (ca. 02:42). Auf S. 6 vergleichen sie einen Fund mit dem Spruch vom Samstag und ordnen drei Funde für den Prüfbericht ein. Die Karte «Stichwortnotizen» stützt das Mitschreiben.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 stellt die Regel gegen die Praxis: Das Schema sagt, was strafbar ist; die Quelle zeigt, wie Aussagen bei Betroffenen ankommen. Die Lernenden legen ihre Grenze fest und entscheiden, ob sie den Satz stehen lassen oder etwas sagen. Der Kasten «Vertiefung» bietet zwei freiwillige Quellen.
+**S. 7 — LF4.** LF4 stellt die Regel gegen die Praxis: Das Schema sagt, was strafbar ist; die Quelle zeigt, wie Aussagen bei Betroffenen ankommen. Die Lernenden legen ihre Grenze fest und entscheiden, ob sie den Satz stehen lassen oder etwas sagen. Auf S. 12 stehen zwei freiwillige Vertiefungen.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video 02:08–04:57) — was ein Pflegefachmann im Spital hört
 > Erwartet: Bemerkungen zu seiner Hautfarbe gehören für ihn zum Alltag (02:22–02:29). Ein Kollege will Patienten mit Sätzen über ihn «beruhigen» — und bewirkt, dass sie an seinem Können zweifeln (02:34–02:56). Er spricht es an; es hört kurz auf und beginnt wieder (03:09–03:15). Seine Betreuerin schliesst von ihm auf alle Menschen seiner Herkunft, und das trifft ihn schwer (04:44–04:57). Gut ist eine Antwort, die Satz und Wirkung getrennt nennt.
@@ -312,15 +310,15 @@ Die fünf Schritte auf S. 5:
 > [!coaching] Die eigene Grenze — erlaubt, gemeint, angekommen
 > Eine gute Antwort auf LF4 hat drei Teile: die Regel mit Seitenzahl, die Praxis mit Zeitmarke aus der Quelle und die eigene Grenze in Ich-Form mit dem Entscheid. Die Karte «Die vier Ohren» hilft bei der Praxis: Was sagt ein Satz auf der Beziehungsseite über die, von denen er handelt? Nicht tragfähig: «Ist ja erlaubt» oder «Das ist verletzend» ohne die andere Seite. Gelungen ist ein Entscheid, der beide Seiten nennt und trotzdem etwas wählt — «stehen lassen» ist dabei genauso zulässig wie «etwas sagen», wenn die Grenze benannt ist.
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen Produkt, Schritte und Abgaben und sehen die zwei Feedback-Kriterien. Schritt 05 ist hier ein Prüfschritt: in der Spalte «Selbst» Punkte ankreuzen und danach eine Stelle des Prüfberichts verbessern.
+**S. 8 und 10 — Auftrag und Prüfung.** Die Lernenden lesen Produkt, Schritte und Abgaben und sehen die zwei Feedback-Kriterien. Schritt 05 ist hier ein Prüfschritt: in der Spalte «Selbst» Punkte ankreuzen und danach eine Stelle des Prüfberichts verbessern.
 
-**S. 6 — Methoden.** Vier Karten: «Wörtlich festhalten» für die Spalte «Kernaussage» (festhalten, was gesagt wurde, nicht die eigene Deutung — abwertende Wörter werden dabei nicht ausgeschrieben). **Diese Karte ist für Gespräche geschrieben, nicht für Aufnahmen — sag das an:** Es gelten Schritt 1 (beim Hören mitschreiben) und Schritt 3 (Mundart in Schriftdeutsch übertragen); Schritt 2 (Anführungszeichen) entfällt, weil im Raster Stichworte stehen, und Schritt 4 heisst bei einer Aufnahme: die Stelle noch einmal hören. Die Karte widerspricht an zwei Stellen den Nachbarkarten: «sofort mitschreiben» gegen «erst ganz hören, beim zweiten Durchgang schreiben», und «Wortwahl und Satzbau lassen» gegen «nur Schlüsselwörter». Für das Raster gelten die Karten «Stichwortnotizen» und «Raster aus einer Quelle füllen»; von «Wörtlich festhalten» bleibt die eine Regel, dass im Raster steht, was gesagt wurde, und nicht, was man davon hält. Dazu das Rezeptionswerkzeug «Raster aus einer Quelle füllen» für S. 3, «Stichwortnotizen» für das Mitschreiben beim Hören und «Die vier Ohren» für die Spalte «wie es ankommt». Die ersten zwei tragen je ein Beispiel; das Beispiel der Rasterkarte hat ein neutrales Sujet aus einem Wohnhaus, damit es nicht wie eine Lösung zum Radiobeitrag aussieht.
+Die Karten stehen auf S. 3–5, 7 und 9. Bei den Hörfunden hilft die Unterscheidung zwischen dem, was eine Person erzählt, und der eigenen Deutung. Abwertendes bleibt ein Stichwort.
 
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem harmlosen anderen Fall: einem Radiogespräch über Jugendliche, gehört am Familientisch. Es zeigt die Form — eine Tabelle mit drei Aussagen und fünf Spalten, darunter drei Sätze — und führt alle drei Stufen der Kette vor, ohne einen verletzenden Satz zu liefern. Die mögliche Lösung zum Radiobeitrag steht im Dokument **«Lösungen»** bei deinen Unterlagen — zeig sie erst, wenn der eigene Prüfbericht steht.
+**S. 8 — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem harmlosen anderen Fall: einem Radiogespräch über Jugendliche, gehört am Familientisch. Es zeigt eine der drei verlangten Tabellenzeilen und die drei Schlusssätze. Die mögliche Lösung zum Radiobeitrag steht im Dokument **«Lösungen»** bei deinen Unterlagen — zeig sie erst, wenn der eigene Prüfbericht steht.
 
-**S. 7 — Arbeitsfläche (40 Min.).** Hier entsteht der Prüfbericht: über der Tabelle die drei Stufen aus LF1, in der Tabelle drei Aussagen aus dem Raster — über wen, Stufe, wie es ankommt, Zeitmarke als Beleg —, darunter drei Sätze: was nach dem Schema erlaubt ist, wo die eigene Grenze liegt, was man das nächste Mal tut. Geschrieben ist er für die Person aus dem Freundeskreis, die den Satz gesagt hat; das hält den Ton sachlich.
+**S. 9 — Arbeitsfläche.** Hier entsteht der Prüfbericht: über der Tabelle die drei Stufen aus LF1, in der Tabelle drei eingeordnete Funde aus LF3 — über wen, Stufe, wie es ankommt, Zeitmarke als Beleg —, darunter drei Sätze: was nach dem Schema erlaubt ist, wo die eigene Grenze liegt, was man das nächste Mal tut. Geschrieben ist er für die Person aus dem Freundeskreis, die den Satz gesagt hat; das hält den Ton sachlich.
 
-**S. 8 — Abschluss (15 Min.).** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus der Quelle. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle. Die drei Zeilen «Das nehme ich mit» halten die Kette fest, den Satz, dass erlaubt noch nicht in Ordnung heisst, und was noch unklar ist. Der Auftragsbogen greift auf die Kette (S. 2) und die Spalten des Prüfberichts (S. 7) zurück — das Heft bleibt darum bei den Lernenden.
+**S. 11–12 — Begriffsnetz, Glossar und Rückblick.** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus der Quelle. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle. Die drei Zeilen «Das nehme ich mit» halten die Kette fest, den Satz, dass erlaubt noch nicht in Ordnung heisst, und was noch unklar ist. Der Auftragsbogen greift auf die Kette (S. 3) und die Spalten des Prüfberichts (S. 9) zurück — das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -331,25 +329,25 @@ Die fünf Schritte auf S. 5:
 > Weil der Satz am Sonntag in der Kommentarspalte steht, gilt er manchen sofort als Straftat. Öffentlich ist nur die erste Bedingung; die zweite ist, ob jemandem das gleichberechtigte Dasein abgesprochen wird (Kap. 3.4, S. 117–118). Ebenso wenig tragfähig ist ein Urteil über den Kollegen: Das Heft entscheidet nicht, ob er sich strafbar gemacht hat, und die Lernenden sollen es auch nicht.
 
 > [!warnung] Der Wortlaut des Spruchs wird erfunden
-> Manche wollen den Spruch «ergänzen», um ihn besser prüfen zu können — und liefern dann selbst abwertende Sätze. Bleib bei der Annahme von S. 2. Dasselbe gilt für das Raster: Was im Beitrag verletzt, steht dort als Stichwort mit Zeitmarke, nicht im Wortlaut.
+> Manche wollen den Spruch «ergänzen», um ihn besser prüfen zu können — und liefern dann selbst abwertende Sätze. Bleib bei der Annahme von S. 4. Was im Beitrag verletzt, steht in den Notizen als Stichwort mit Zeitmarke, nicht im Wortlaut.
 
 > [!warnung] Die Quelle liefert Erfahrungen, keine Sprüche im Wortlaut (Spur mit Medien)
-> Niemand im Beitrag sagt einen abwertenden Satz; die zwei Frauen und der Reporter **berichten**, was ihnen begegnet. Eine «Aussage über die Gruppe» ist im Raster darum ein Bild, ein Urteil oder ein Verhalten, das jemand schildert — so sagt es der Auftrag auf S. 3. In der Spalte «Wer spricht» steht, wer davon berichtet, in der Spalte «Wozu gesagt», wozu die Person es erzählt (etwa: zeigen, was sie erlebt). Das Lehrmittel fasst Rassismus über Hautfarbe und Herkunft; der Beitrag spricht von antimuslimischem Rassismus, also über die Religion — das Glossar des Hefts nennt darum alle drei. Wörtlich fallen «Vorurteile» (in der Anmoderation und um 02:12), «Diskriminierung» (nur in der Anmoderation) und mehrfach «Rassismus»; «Stereotyp» und «Ausgrenzung» fallen nicht. Die Zuordnung zu einer Stufe ist darum eine **Deutung der Lernenden** — naheliegend: Stereotyp, wo das Tun einer Frau allen zugeschrieben wird (um 01:17); Vorurteil bei den festen Bildern und dem Verdacht der Nähe zu Gewalt (um 02:12 und 02:23); Diskriminierung bei Blicken und Flüstern im Bus (um 00:57); Ausgrenzung, wo über die Betroffenen entschieden wird, ohne sie einzubeziehen (um 02:42). Ob ein Blick schon eine «Handlung» ist, darf die Klasse streiten — das ist die Stelle, an der die Kette an ihre Grenze kommt (Plus-Aufgabe). Die Zeitmarken in den Lösungen sind aus dem Transkript berechnet und können um einige Sekunden abweichen — ein Beleg zählt auch dann, wenn er nicht auf die Sekunde stimmt.
+> Niemand im Beitrag sagt einen abwertenden Satz; die zwei Frauen und der Reporter **berichten**, was ihnen begegnet. Eine «Aussage über die Gruppe» ist hier ein Bild, ein Urteil oder ein Verhalten, das jemand schildert — so fragt LF3 auf S. 5. Die Notizen nennen die Stimme und den Zweck ihres Beitrags (etwa: zeigen, was sie erlebt). Das Lehrmittel fasst Rassismus über Hautfarbe und Herkunft; der Beitrag spricht von antimuslimischem Rassismus, also über die Religion — das Glossar des Hefts nennt darum alle drei. Wörtlich fallen «Vorurteile» (in der Anmoderation und um 02:12), «Diskriminierung» (nur in der Anmoderation) und mehrfach «Rassismus»; «Stereotyp» und «Ausgrenzung» fallen nicht. Die Zuordnung zu einer Stufe ist darum eine **Deutung der Lernenden** — naheliegend: Stereotyp, wo das Tun einer Frau allen zugeschrieben wird (um 01:17); Vorurteil bei den festen Bildern und dem Verdacht der Nähe zu Gewalt (um 02:12 und 02:23); Diskriminierung bei Blicken und Flüstern im Bus (um 00:57); Ausgrenzung, wo über die Betroffenen entschieden wird, ohne sie einzubeziehen (um 02:42). Ob ein Blick schon eine «Handlung» ist, darf die Klasse streiten — das ist die Stelle, an der die Kette an ihre Grenze kommt (Plus-Aufgabe). Die Zeitmarken in den Lösungen sind aus dem Transkript berechnet und können um einige Sekunden abweichen — ein Beleg zählt auch dann, wenn er nicht auf die Sekunde stimmt.
 
 > [!warnung] Nur mit der Ersatzquelle: «Die sagen es ja selbst» — eine Selbstbezeichnung ist keine Freigabe
 > Das ist der naheliegende Fehlschluss aus der Ersatzquelle: Zwei Jenische wollen die Bezeichnung für sich behalten, also dürfe sie jeder brauchen. Der Beitrag sagt das nicht. Der Präsident des Kulturvereins unterscheidet selbst (um 02:28): Rassistisch nennt er es, wenn jemand einen anderen damit beschimpft (er gibt ein Beispiel mit einem Schimpfwort); als Name für die eigene Herkunft ist es für ihn keine Schande — es kommt darauf an, **wer** es sagt, **zu wem** und **wozu**. Dazu zwei Dinge, die der Ausschnitt nur streift: Die Dachverbände in Deutschland und Österreich meiden die Bezeichnung als abwertend (um 01:59), und es sprechen nur zwei Personen einer Gruppe — für andere Jenische, für Sinti und für Roma, die im Beitrag nicht vorkommen, sagen sie nichts. Wenn jemand das Wort nach dem Hören «zum Spass» braucht, ist das kein Disziplinarfall neben dem Stoff, sondern der Stoff: Frag mit der Spalte «wie es ankommt» zurück — Selbstbezeichnung oder Zuschreibung von aussen? Im Glossar des Hefts stehen «Selbstbezeichnung» und «Beschimpfung» nicht mehr (es führt die zwei Begriffe der Quelle); gib sie bei der Ersatzquelle an der Tafel vor.
 
 > [!hinweis] Nur mit der Ersatzquelle: Hintergrund zu Jenischen, Sinti und der Stelle um 03:31
-> Du brauchst kein Vorwissen, aber diese vier Sätze solltest du haben. Jenische und Sinti sind Schweizer Minderheiten mit eigener Kultur; die meisten leben sesshaft, nur ein kleiner Teil ist mit dem Wohnwagen unterwegs (der Beitrag nennt die Zahlen um 01:17). Von **1926 bis 1973** nahm das «Hilfswerk für die Kinder der Landstrasse» der Stiftung Pro Juventute mit Hilfe der Behörden **rund 600 jenische Kinder** ihren Eltern weg und brachte sie in Heimen, Anstalten und Pflegefamilien unter. Der Bund hat sich dafür 1986 entschuldigt; im **Februar 2025** hat der Bundesrat anerkannt, dass diese Verfolgung nach heutigem Völkerrecht ein **Verbrechen gegen die Menschlichkeit** war (Bundesamt für Kultur; Medienmitteilung des Bundesrats vom 20.02.2025, geprüft am 05.10.2026). Darauf zielt die Schriftstellerin am Schluss des Ausschnitts: Wichtiger als der Streit um das Wort ist ihr die Aufarbeitung. Im Raster ist das die Zeile zur Stufe «Diskriminierung» — eine Handlung, kein Spruch.
+> Du brauchst kein Vorwissen, aber diese vier Sätze solltest du haben. Jenische und Sinti sind Schweizer Minderheiten mit eigener Kultur; die meisten leben sesshaft, nur ein kleiner Teil ist mit dem Wohnwagen unterwegs (der Beitrag nennt die Zahlen um 01:17). Von **1926 bis 1973** nahm das «Hilfswerk für die Kinder der Landstrasse» der Stiftung Pro Juventute mit Hilfe der Behörden **rund 600 jenische Kinder** ihren Eltern weg und brachte sie in Heimen, Anstalten und Pflegefamilien unter. Der Bund hat sich dafür 1986 entschuldigt; im **Februar 2025** hat der Bundesrat anerkannt, dass diese Verfolgung nach heutigem Völkerrecht ein **Verbrechen gegen die Menschlichkeit** war (Bundesamt für Kultur; Medienmitteilung des Bundesrats vom 20.02.2025, geprüft am 05.10.2026). Darauf zielt die Schriftstellerin am Schluss des Ausschnitts: Wichtiger als der Streit um das Wort ist ihr die Aufarbeitung. Dieser Fund lässt sich als diskriminierende Handlung einordnen.
 
 > [!warnung] Die Klasse streitet über das Kopftuch statt über die Aussagen (Spur mit Medien)
-> Der Beitrag erwähnt die Debatte über ein Kopftuchverbot an Schulen, und manche steigen sofort darauf ein («Dann sollen sie es halt abziehen»). Hol die Klasse mit der Frage des Hefts zurück: «Auf welcher Stufe steht der Satz, den du gerade gesagt hast — Bild, Urteil oder Handlung? Und wie kommt er bei der Frau im Beitrag an?» So wird der Einwurf zum Material statt zum Nebenschauplatz. Mach Betroffene im Zimmer nicht zu Auskunftspersonen; sie entscheiden selbst, ob sie etwas sagen. Und weil im Beitrag niemand spricht, der solche Sätze verteidigt, hat der Entscheid «stehen lassen» in LF4 **keinen Beleg aus der Quelle**: Er ist zulässig, aber als Fallüberlegung zu kennzeichnen (Meinungsfreiheit, Annahme von S. 2). Verlange von beiden Entscheiden dasselbe — Regel, Wirkung mit Zeitmarke, eigene Grenze.
+> Der Beitrag erwähnt die Debatte über ein Kopftuchverbot an Schulen, und manche steigen sofort darauf ein («Dann sollen sie es halt abziehen»). Hol die Klasse mit der Frage des Hefts zurück: «Auf welcher Stufe steht der Satz, den du gerade gesagt hast — Bild, Urteil oder Handlung? Und wie kommt er bei der Frau im Beitrag an?» So wird der Einwurf zum Material statt zum Nebenschauplatz. Mach Betroffene im Zimmer nicht zu Auskunftspersonen; sie entscheiden selbst, ob sie etwas sagen. Und weil im Beitrag niemand spricht, der solche Sätze verteidigt, hat der Entscheid «stehen lassen» in LF4 **keinen Beleg aus der Quelle**: Er ist zulässig, aber als Fallüberlegung zu kennzeichnen (Meinungsfreiheit, Annahme von S. 4). Verlange von beiden Entscheiden dasselbe — Regel, Wirkung mit Zeitmarke, eigene Grenze.
 
 > [!troubleshooting] Herausforderung A — «Ich habe ja selbst mitgelacht, da kann ich jetzt nichts mehr sagen»
 > Spiegeln statt erklären: «Was hat sich zwischen Samstag und Sonntag geändert — am Satz oder bei dir?» Die Antwort führt von der Schuldfrage zur Unterscheidung der zwei Lagen, und daraus wird der erste Satz unter der Tabelle.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Ein Satz kann erlaubt sein und trotzdem Menschen treffen. Wer widerspricht, riskiert die gute Stimmung. Wo liegt für Sie die Grenze?<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Was wir sagen dürfen, kann andere ausgrenzen. Wo liegt für Sie die Grenze?<!--/hko-->»
 > Wer den Kollegen als Rassisten abtut oder den Widerspruch als humorlos, hat das Spannungsfeld aufgelöst. Frag nach, was es kostet, etwas zu sagen, und was es kostet zu schweigen — und für wen.
 
 Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» sagen, heisst das für dieses Heft «in dieser Spur»; einen Abschnitt für die Spur ohne Medien gibt es hier nicht.
@@ -381,9 +379,9 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 
 **<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Raster zur Quelle mit vier Zeilen und Zeitmarke
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ Vier Hörfunde mit Zeitmarke
+☐ Spruch mit einem Fund verglichen
+☐ Drei Einordnungen für den Prüfbericht
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[2].produkt-->Prüfbericht<!--/hko-->**
@@ -401,7 +399,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein vollständiger Prüfbericht — drei Aussagen mit Stufe, Wirkung und Zeitmarke, darunter drei Sätze. Als Stütze gibt es das Beispiel auf S. 6 und die erste Rasterzeile, die du mit der Klasse gemeinsam erarbeitest. **100 % (Vertiefung):** eine vierte Aussage einordnen, etwa aus einer Vertiefung, und zeigen, wo die Kette nicht mehr sauber trennt.
+> **80 % (alle):** ein vollständiger Prüfbericht — drei Aussagen mit Stufe, Wirkung und Zeitmarke, darunter drei Sätze. Als Stütze dienen das Beispiel auf S. 8, die Hörnotizen auf S. 5 und die Satzanfänge auf S. 6. **100 % (Vertiefung):** eine vierte Aussage einordnen, etwa aus einer Vertiefung, und zeigen, wo die Kette nicht mehr sauber trennt.
 
 ## 4. Herausforderung B — Beitrag kommentieren
 
@@ -423,7 +421,7 @@ Heft B trägt zwei Kompetenzen. 2.2.3 ist dabei kein zweites Thema, sondern der 
 | Verb aus dem nRLP | Wo im Heft |
 |---|---|
 | erkennen, beschreiben (2.2.3) | LF2: das Plakat mit fünf Fragen beschreiben; Einleitung des Kommentars |
-| nachvollziehen (2.2.2) | LF3: Urteile und Gründe im Raster festhalten |
+| nachvollziehen (2.2.2) | LF3: Urteile, Gründe und Fundstellen festhalten |
 | entwickeln (2.2.2) | LF4: Standpunkt gegen den stärksten Einwand |
 | ausdrücken (2.2.2) | Produkt: Kommentar und Redebeitrag |
 | reflektieren (2.2.3) | LF4 und Schluss des Kommentars: ein Satz zur Wirkung auf mich |
@@ -448,41 +446,41 @@ Heft B trägt zwei Kompetenzen. 2.2.3 ist dabei kein zweites Thema, sondern der 
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Mein Kommentar zum Plakat – und mein Redebeitrag<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie schreiben für die Leserschaft der Schulzeitung einen Kommentar von 120 bis 150 Wörtern: Einleitung in ein bis zwei Sätzen (was das Plakat zeigt, welche Haltung es einnimmt), Ihr Standpunkt in einem Satz, zwei Argumente (je Behauptung und Begründung in einem Satz, das Beispiel in einem zweiten, kurzen) und ein Schlusssatz mit Ihrer Wertung und dem, was das Plakat bei Ihnen selbst auslöst. Das zweite, stärkere Argument nimmt den Einwand der Gegenseite auf und beantwortet ihn. Dazu schreiben Sie einen Stichwortzettel und vertreten Ihren Standpunkt im Gespräch zu zweit in einem Redebeitrag von einer Minute; Ihr Gegenüber stellt eine Rückfrage, Sie antworten einmal.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie schreiben für die Leserschaft der Schulzeitung einen Kommentar von 120 bis 150 Wörtern: Einleitung in ein bis zwei Sätzen (was das Plakat zeigt, welche Haltung es einnimmt), Ihr Standpunkt in einem Satz, zwei Argumente (je Behauptung und Begründung in einem Satz, das Beispiel in einem zweiten, kurzen) und ein Schlusssatz mit Ihrer Wertung und dem, was das Plakat bei Ihnen selbst auslöst. Das zweite, stärkere Argument nimmt den Einwand der Gegenseite auf und beantwortet ihn. Dazu schreiben Sie einen Stichwortzettel und vertreten Ihren Standpunkt im Gespräch zu zweit in einem Redebeitrag von einer Minute; Ihr Gegenüber stellt eine Rückfrage, Sie antworten einmal. Danach tauschen Sie die Rollen. Auf dem Stichwortzettel halten Sie Ihre Antwort fest.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: Notieren Sie auf S. 7, welche zwei Werte beim Plakat gegeneinander stehen. Darum dreht sich Ihr Kommentar.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Plakat beschreiben<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Schreiben Sie die Einleitung in ein bis zwei Sätzen: was das Plakat zeigt und welche Haltung es einnimmt.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Argumente belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3: Bauen Sie zwei Argumente: Behauptung und Begründung in einem Satz, dazu ein kurzes Beispiel aus dem Raster.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Standpunkt festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Standpunkt zuerst. Ins zweite, stärkere Argument gehören der Einwand und Ihre Antwort. Schluss: Wertung und was es bei Ihnen auslöst.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Redebeitrag halten, prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Schreiben Sie den Stichwortzettel (S. 7), halten Sie den Redebeitrag. Ihr Gegenüber fragt zurück, Sie antworten. Dann die Kriterien prüfen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: Notieren Sie Ihre zwei Werte zum Plakat auf S. 9.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Plakat beschreiben<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Beschreiben Sie das Plakat und seine Haltung in ein bis zwei Sätzen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Argumente belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3: Schreiben Sie je Argument einen Satz mit Behauptung und Grund und ein belegtes Beispiel.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Standpunkt festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Nennen Sie zuerst Ihren Standpunkt. Beantworten Sie den Einwand im zweiten Argument. Schluss: Wertung und Wirkung auf Sie.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Redebeitrag halten, prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie eine Minute mit dem Zettel (S. 9). Ihr Gegenüber fragt nach. Antworten Sie, tauschen Sie die Rollen und prüfen Sie sich.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Kommentar (120–150 Wörter): Beschrieb, Standpunkt, 2 Argumente, Schluss
-- Stichwortzettel und Redebeitrag von 1 Minute im Gespräch zu zweit
+- Kommentar für die Schulzeitung (120–150 Wörter)
+- Stichwortzettel mit Rückfrage und Antwort
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden markieren, wer in der Situation was sagt: zwei Lager und eine Lernende, die der Satz selbst trifft. Offen bleibt, was das Plakat bezweckt — das klärt LF2. In der Spur mit Medien steht unten der Kurzeintrag des Artikels; der QR-Code folgt auf S. 3.
+**S. 1 — Situation.** Die Lernenden notieren, wer in der Situation was sagt: zwei Lager und eine Lernende, die der Satz selbst trifft. Offen bleibt, was das Plakat bezweckt — das klärt LF2. In der Spur mit Medien steht der Kurzeintrag des Artikels auf S. 2; der QR-Code folgt auf S. 5.
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 klärt Wert, Norm, Wertewandel und den Konflikt zweier Werte (Kap. 18.2, S. 413–415; auf S. 415 nur der Absatz zum Dilemma, die Beispiele der Seite braucht es nicht). LF2 beschreibt das Plakat mit den fünf Leitfragen zur Prüfung von Vorurteilen (Kap. 18.3, S. 418): Was zeigt es, welche Haltung steckt vermutlich dahinter, wem kann es nützen, wem schaden? **Kunst ist im Lehrmittel nicht belegt** — kein Kapitel der Einheit behandelt künstlerische Beiträge oder ihre Wirkung. Das Beschreiben der Haltung ist darum eine **Fallüberlegung** mit den fünf Fragen, keine Lehrmittelaussage; die Lösung sagt das ausdrücklich.
+**S. 2–4 — Mein Ziel, LF1 und LF2.** LF1 klärt Wert, Norm, Wertewandel und den Konflikt zweier Werte (Kap. 18.2, S. 413–415; auf S. 415 nur der Absatz zum Dilemma, die Beispiele der Seite braucht es nicht). LF2 beschreibt das Plakat mit den fünf Leitfragen zur Prüfung von Vorurteilen (Kap. 18.3, S. 418): Was zeigt es, welche Haltung steckt vermutlich dahinter, wem kann es nützen, wem schaden? **Kunst ist im Lehrmittel nicht belegt** — kein Kapitel der Einheit behandelt künstlerische Beiträge oder ihre Wirkung. Das Beschreiben der Haltung ist darum eine **Fallüberlegung** mit den fünf Fragen, keine Lehrmittelaussage; die Lösung sagt das ausdrücklich.
 
 > [!coaching] LF1 und LF2
 > Bei LF1 bestehst du auf der Trennung: Der Wert ist das Ziel, die Norm die Regel dazu. Bei LF2 heisst die Regel «erst beschreiben, dann urteilen» — und zwar in zwei Durchgängen: die fünf Fragen zuerst für den Satz, dann für das ganze Plakat. Der Satz drückt ein Vorurteil aus; das Plakat stellt ihn aus. Wer beides trennt, hat die Einleitung des Kommentars schon fast geschrieben. Hilfreiche Rückfrage: «Woran am Plakat erkennst du, dass es den Satz kritisiert — und was sieht jemand, der nur vorbeigeht?»
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — LF3.** Beide Spuren halten die Funde von a) auf einem separaten Blatt fest. Auf S. 6 vergleichen die Lernenden die Funde mit dem Plakat. Für c) wählen sie zwei Belege und verbinden sie mit ihren Argumenten.
 
-- *Spur ohne Medien:* Kap. 12.1, S. 293–294, nur der Fliesstext. Die Beispielzeile belegt den späten Zeitpunkt des Frauenstimmrechts im Bund; drei weitere Aussagen finden die Lernenden zu den früheren Rollen, zum Gleichstellungsartikel und zum heutigen Stand, etwa zur Untervertretung von Frauen in technischen Berufen (S. 294). Zahlen stehen nur mit Jahr und Herausgeber. Über Plakate sagen die Seiten nichts — was daraus für den Fall folgt, ist eine Ableitung der Lernenden.
-- *Spur mit Medien:* ein Artikel von SRF Kultur (Absätze 1–10, 355 Wörter) über ein Gedicht an der Fassade einer Berliner Hochschule: Hochschulangehörige lesen es als abwertend gegenüber Frauen, der Dichter sieht die Freiheit der Kunst verletzt. Das Raster fragt nach Urteilen über das Werk mit ihrem Grund: Absatz, Kernaussage, Beleg oder Zahl, Begriff. Der Vorspann zählt als Absatz 1, Zwischentitel zählen nicht — sag das an, sonst stimmen die Absatznummern nicht mit der Lösung überein.
+- *Ohne Medien:* Kap. 12.1, S. 293–294. Stimmrecht und Gleichstellungsartikel zeigen rechtlichen Wandel. Rollenerwartungen und Berufswahl zeigen, wo Wandel weniger weit geht. Aus dem Abschnitt leiten die Lernenden Fragen zum Plakat ab.
+- *Mit Medien:* SRF Kultur, Abs. 1–10. Das Urteil der Hochschulangehörigen betrifft das Gedicht (Abs. 3), das des Dichters die Entfernung (Abs. 8). Entscheid und Anlass der Anbringung stehen in Abs. 4–5. Vorspann ist Abs. 1. Die Zwischentitel werden übersprungen.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 verlangt einen Standpunkt — hängen lassen oder abhängen — und die Antwort auf den stärksten Einwand der Gegenseite.
+**S. 7 — LF4.** In LF4 wägen die Lernenden die Folgen beider Möglichkeiten ab, begründen ihren Standpunkt und beantworten den stärksten Einwand.
 
-- *Spur ohne Medien:* Position gegen Gegenposition, beide aus der Situation. Die Denkhilfe hat drei Spalten (Standpunkt, stärkster Einwand, Antwort) und drei Zeilen: je eine für die zwei Möglichkeiten, die dritte ist frei für eine weitere.
-- *Spur mit Medien:* derselbe Pol-Typ; der Einwand darf auch aus dem Raster stammen, mit Absatz als Beleg. Der Kasten «Vertiefung» bietet zwei freiwillige Quellen.
+- *Spur ohne Medien:* Position gegen Gegenposition, beide aus der Situation. Die Denkhilfe bietet drei Fundzeilen mit Standpunkt, stärkstem Einwand und Antwort. Je eine Zeile ist für die zwei Möglichkeiten, die dritte bleibt für eine weitere frei.
+- *Spur mit Medien:* derselbe Pol-Typ; der Einwand darf auch aus LF3 stammen, mit Absatz als Beleg. Auf S. 12 stehen zwei freiwillige Vertiefungen.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel Abs. 1–16) — ein Standpunkt, der erst am Schluss kommt
 > Erwartet: Der Autor würdigt zuerst das Ja als Zeichen gegen Hass (Abs. 1–2, 15), führt dann Einwände an — warum nicht auch weitere Gruppen (Abs. 7), dazu drei Bedenken eines Strafrechtsprofessors (Abs. 8–13) — und nennt seinen Standpunkt erst im letzten Absatz: Das Strafrecht ist das letzte Mittel, ansetzen müsste man bei der Erziehung (Abs. 16). Gut ist eine Antwort, die den Bau erkennt und mit dem eigenen Kommentar vergleicht, der den Standpunkt früher nennt.
@@ -492,18 +490,18 @@ Die fünf Schritte auf S. 5:
 > Erwartet: Ausgangspunkt ist, dass Frauen es in der Gesellschaft schwer haben und in der Kunstwelt ebenso (00:26–00:29). Die Künstlerin findet in den Texten einer älteren Künstlerin Schmerz und Wut und baut daraus eine Ausstellung (00:42–01:05). Sichtbar machen will sie deren Zwiespalt: festgehalten in der Rolle als Hausfrau und Mutter und zugleich getrieben, sich in der Kunst zu befreien (01:37–01:47).
 > Grenze: Der Ausschnitt nennt nur die **Absicht**; wie die Ausstellung bei anderen ankommt, sagt er nicht — ein guter Anlass, genau das zu bemerken. Geprüft sind die Untertitel, **das Bild ist nicht gesichtet**. Die Lernenden stoppen bei 01:51; gleich danach folgt ein Satz über Suizidgedanken. Die Ausstellung war 2022.
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen Produkt, Schritte und Abgaben und sehen die zwei Feedback-Kriterien. Schritt 05 ist hier doppelt: erst der Redebeitrag im Gespräch zu zweit, dann die Punkte in der Spalte «Selbst».
+**S. 8 und 10 — Auftrag und Prüfung.** Die Lernenden lesen Produkt, Schritte und Abgaben und sehen die zwei Feedback-Kriterien. Schritt 05 ist hier doppelt: erst der Redebeitrag im Gespräch zu zweit, dann die Punkte in der Spalte «Selbst».
 
-**S. 6 — Methoden.** Vier Karten: «Aufbau einer Stellungnahme» für den Bau des Kommentars, das Rezeptionswerkzeug «Raster aus einer Quelle füllen» für S. 3, das «3B-Schema» für jedes der zwei Argumente und «Eine Diskussion führen» für Redebeitrag und Rückfrage. Die Rasterkarte und die Diskussionskarte tragen je ein Beispiel. Zwei Karten passen nicht ganz zum Auftrag; was du dazu sagen musst, steht bei den Stolpersteinen.
+Die Karten auf S. 3–5 stützen Begriffe, Perspektiven und Lesen. Auf S. 7 steht das 3B-Schema. Die Karte auf S. 9 hilft, den Redebeitrag zu gliedern.
 
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: einem Berg alter Velos als Kunstaktion auf einem Quartierplatz. Es zeigt die Form — einen Kommentar mit markiertem Beschrieb, Standpunkt und Argument, daneben einen Stichwortzettel — und ist **gekürzt**: Es hat nur ein Argument und keinen Schluss; der Titel des Beispiels sagt das. Der Kommentar der Lernenden hat zwei Argumente und einen Schluss. Die mögliche Lösung zum Plakat steht im Dokument **«Lösungen»** — zeig sie erst nach den Redebeiträgen.
+**S. 8 — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: einem Berg alter Velos als Kunstaktion auf einem Quartierplatz. Der Auszug zeigt Beschrieb, Standpunkt und ein Argument. Daneben stehen Stichworte zu Standpunkt, Einwand und Rückfrage. Der Kommentar der Lernenden hat zwei Argumente und einen Schluss. Die mögliche Lösung zum Plakat steht im Dokument **«Lösungen»** — zeig sie erst nach den Redebeiträgen.
 
-**S. 7 — Arbeitsfläche (40 Min.).** Hier entstehen der Kommentar (120–150 Wörter, für die Leserschaft der Schulzeitung; das sind von Hand etwa 15 bis 20 Zeilen, die Fläche reicht neben dem Stichwortzettel) und der Stichwortzettel. Danach folgt der Redebeitrag **im Gespräch zu zweit**: Person 1 trägt ihren Standpunkt in einer Minute vor, frei gesprochen mit dem Zettel; Person 2 stellt eine Rückfrage, Person 1 antwortet einmal; dann wird getauscht. Ein Paar braucht dafür etwa fünf Minuten, alle Paare sprechen gleichzeitig, ohne Aufnahme und ohne Gerät. Abgegeben werden Kommentar und Stichwortzettel auf Papier. Ein eigenes Raster für den Vortrag gibt es nicht: Rückmeldung gibst du auf den zwei Kriterien des Hefts, festgemacht an der Indikator-Zeile und am Stichwortzettel.
+**S. 9 — Arbeitsfläche.** Hier entstehen der Kommentar (120–150 Wörter, für die Leserschaft der Schulzeitung; das sind von Hand etwa 15 bis 20 Zeilen, die Fläche reicht neben dem Stichwortzettel) und der Stichwortzettel. Danach folgt der Redebeitrag **im Gespräch zu zweit**: Person 1 trägt ihren Standpunkt in einer Minute vor, frei gesprochen mit dem Zettel; Person 2 stellt eine Rückfrage, Person 1 antwortet einmal; dann wird getauscht. Ein Paar braucht dafür etwa fünf Minuten, alle Paare sprechen gleichzeitig, ohne Aufnahme und ohne Gerät. Abgegeben werden Kommentar und Stichwortzettel auf Papier. Die Rückmeldung stützt sich auf die Kriterien des Hefts und die notierte Antwort.
 
 > [!coaching] Der Redebeitrag ist kein Vorlesen
 > Gib drei Züge vor: Standpunkt in einem Satz, das stärkere Argument mit Beispiel, ein Satz dazu, was die andere Seite richtig sieht. Wer zuhört, hat eine Aufgabe — die Rückfrage soll den Standpunkt wirklich prüfen, nicht bestätigen; gut ist eine Frage aus der Sicht derer, die der Satz auf dem Plakat trifft. Gesprochen wird über das Plakat, nicht über Personen in der Klasse. Bilde die Paare möglichst aus verschiedenen Standpunkten; dann ist die Rückfrage echt.
 
-**S. 8 — Abschluss (15 Min.).** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum — dasselbe wie in Heft A; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus ihrem Raster. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle bzw. aus dem Lehrmittel-Abschnitt. Die drei Zeilen «Das nehme ich mit» halten fest, dass Absicht und Wirkung getrennt zu beschreiben sind, den Bau aus Standpunkt, zwei Argumenten und stärkstem Einwand und was noch unklar ist. Der Auftragsbogen greift auf S. 2, S. 4 und S. 7 zurück — das Heft bleibt bei den Lernenden.
+**S. 11–12 — Begriffsnetz, Glossar und Rückblick.** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum — dasselbe wie in Heft A; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus der ausgewerteten Quelle. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle bzw. aus dem Lehrmittel-Abschnitt. Die drei Zeilen «Das nehme ich mit» halten fest, dass Absicht und Wirkung getrennt zu beschreiben sind, den Bau aus Standpunkt, zwei Argumenten und stärkstem Einwand und was noch unklar ist. Der Auftragsbogen greift auf S. 4, S. 7 und S. 9 zurück — das Heft bleibt bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -513,8 +511,8 @@ Die fünf Schritte auf S. 5:
 > [!warnung] «Beide haben recht»
 > Der Kommentar wägt ab und entscheidet nichts, oder er widerlegt einen Einwand, den in der Situation niemand vertritt. Verlangt ist ein Entscheid in Ich-Form und der **stärkste** Einwand der Gegenseite. Ein Satz, was die andere Sicht richtig sieht, gehört dazu — er ersetzt den Entscheid nicht.
 
-> [!warnung] Zwei Methodenkarten sagen etwas anderes als der Auftrag
-> Die Karte «Aufbau einer Stellungnahme» trägt den Merksatz, die Antwort stehe erst im Schluss; der **Kommentar** nennt den Standpunkt aber schon im Hauptteil, vor den Argumenten (Kap. 17.3, S. 396), und bringt im Schluss die Wertung — so steht es im Auftrag zur Karte. Die Karte «3B-Schema» spricht im Merksatz von drei Argumenten; der Kommentar verlangt **zwei**. Sag beides an, bevor geschrieben wird: Es gilt der Auftrag im Heft. Vertiefung 1 zeigt den anderen Bau (Standpunkt am Schluss) und macht den Unterschied sichtbar.
+> [!hinweis] Zwei Argumente vorbereiten
+> Die Karte zum 3B-Schema gibt die Form für ein Argument vor. Im Kommentar folgen zwei Argumente auf den Standpunkt. Das zweite nimmt einen Einwand auf. Vertiefung 1 zeigt einen Text, der seine Wertung am Schluss zuspitzt.
 
 > [!warnung] Die Quelle sagt nichts über das Plakat (Spur mit Medien)
 > Manche schreiben, «laut Quelle» müsse das Plakat weg oder bleiben. Der Artikel handelt von einem Gedicht an einer Fassade; die Übertragung auf das Plakat ist eine Ableitung der Lernenden und als solche zu kennzeichnen. Was der Dichter mit dem Gedicht selbst wollte, nennt der Artikel nicht — «Absicht» ist dort nur die der Hochschule, die es als Ehrung anbrachte. Und er zeigt den **Stand vom Januar 2018**. Was danach geschah, steht nicht im Heft; fragt jemand: Im Herbst 2018 wurde die Fassade neu gestaltet, mit einem Gedicht der Preisträgerin, die der Artikel im sechsten Absatz nennt, und am Sockel erinnern Tafeln an das entfernte Gedicht; der Dichter ist im August 2025 gestorben (Presseberichte, geprüft am 05.10.2026; die Seite der Hochschule liess sich nicht abrufen).
@@ -523,7 +521,7 @@ Die fünf Schritte auf S. 5:
 > Spiegeln statt erklären: «Stell dir vor, du bist die Lernende aus der Parallelklasse — und dann die Person, die das Plakat gestaltet hat. Wem müsstest du deinen Entscheid eher erklären können?» Die Antwort zeigt, welcher Wert schwerer wiegt, und daraus wird der Standpunkt.
 
 > [!mehrdeutigkeit] Herausforderung B
-> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Das Plakat will einen Missstand zeigen und wiederholt dabei den Satz, der verletzt. Beides lässt sich begründen. Was wiegt für Sie schwerer?<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Das Plakat will auf Ausgrenzung hinweisen. Kann derselbe Satz im Gang auch ausgrenzen?<!--/hko-->»
 > Wer sagt «Die Absicht ist gut, also ist es gut» oder «Jemand ist verletzt, also muss es weg», hat das Spannungsfeld aufgelöst. Frag nach, was mit dem anderen Wert geschieht, wenn der eigene Entscheid gilt — und ob es eine dritte Möglichkeit gibt.
 
 ### Tafelbild — Begriffsnetz Heft B
@@ -553,16 +551,16 @@ Die fünf Schritte auf S. 5:
 
 **<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Raster zur Quelle mit vier Zeilen, je mit Fundstelle
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ Vier Funde mit Absatz oder Seite
+☐ Absicht und Wirkung am Plakat getrennt
+☐ Zwei Beispiele mit Fundstelle für die Argumente
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[2].produkt-->Kommentar und Redebeitrag<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ Kommentar, 120–150 Wörter, mit 2 Argumenten und Schluss
-☐ Stichwortzettel zum Redebeitrag (S. 7)
-☐ Redebeitrag von 1 Minute, Rückfrage beantwortet
+☐ Stichwortzettel mit Frage und Antwort (S. 9)
+☐ Kurzer Redebeitrag, Rückfrage beantwortet
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
@@ -573,7 +571,7 @@ Die fünf Schritte auf S. 5:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** ein vollständiger Kommentar mit Beschrieb, Standpunkt, zwei Argumenten und Schluss, dazu Stichwortzettel und Redebeitrag mit einer beantworteten Rückfrage. Als Stütze gibt es das gekürzte Beispiel auf S. 6 und die Satzanfänge der Leitfragen; ohne Medien ist die erste Rasterzeile ausgefüllt, mit Medien erarbeitest du sie mit der Klasse. **100 % (Vertiefung):** eine dritte Möglichkeit neben den zwei Haltungen prüfen und den Schluss um einen Vorschlag an die Schulleitung ergänzen.
+> **80 % (alle):** ein vollständiger Kommentar mit Beschrieb, Standpunkt, zwei Argumenten und Schluss, dazu Stichwortzettel und Redebeitrag mit einer beantworteten Rückfrage. Als Stütze gibt es das gekürzte Beispiel auf S. 8 und die Satzanfänge auf S. 6. **100 % (Vertiefung):** eine dritte Möglichkeit neben den zwei Haltungen prüfen und den Schluss um einen Vorschlag an die Schulleitung ergänzen.
 
 ## 5. Quellen-Stand
 
@@ -599,7 +597,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt, wann Abruf, Tit
 - Die **Zeitmarken** in den Lösungen von Heft A sind aus den automatischen Transkripten **berechnet**, nicht gehört. Bei der Quelle ist der Beginn des Beitrags auf 34:37 der Sendung gesetzt (Themenregister; Ende des Beitrags minus die Länge laut Sendeplattform ergibt dasselbe) — die Marken sollten auf wenige Sekunden stimmen. Bei der Ersatzquelle können sie um etwa zehn Sekunden abweichen; ihr Transkript ist an den Mundart-Stellen stark entstellt.
 - **Vertiefung A1** ist der Anfang einer Sendung von 50 Minuten ohne eigenen Ausschnitt-Link; zitiert werden zwei abwertende Sätze. **Vertiefung A2** gibt die Sicht einer Kommission des Bundes wieder; der Rechtsstand der Strafnorm ist am Prüftag am Gesetzestext nachgesehen.
 - **Quelle B** ist ein **Artikel** statt eines Audio- oder Videobeitrags. Der Fall spielt **in Berlin** (ein Schweizer Dichter, Bericht von SRF), und der Artikel zeigt den **Stand vom Januar 2018**: Er endet mit dem Entscheid und einer Ankündigung für den Herbst. Die Ankündigung wurde umgesetzt: Im Herbst 2018 kam ein anderes Gedicht an die Fassade, Tafeln am Sockel erinnern an das entfernte; der Dichter starb im August 2025 (Presseberichte, geprüft am 05.10.2026). Das Heft behauptet nichts über die Zeit nach dem Artikel; die Lösung nennt den Stand in einer eigenen Zeile.
-- **Ersatzquelle B** ist ein Ausschnitt (Absätze 1–6) über ein Wandbild von 1949 in einem Berner Schulhaus. Das Thema ist Rassismus statt Gleichstellung, und Absatz 4 nennt **stereotype Darstellungen** von Menschen — sag das an, bevor gelesen wird, und lass sie im Raster nur als Stichwort stehen. Die Seite «das Bild soll bleiben» spricht nicht selbst; der Artikel nennt nur die Absicht der Künstler. Der Fall ist abgeschlossen. Nach Absatz 6 folgt ein anderer Fall, der nicht zur Aufgabe gehört.
+- **Ersatzquelle B** ist ein Ausschnitt (Absätze 1–6) über ein Wandbild von 1949 in einem Berner Schulhaus. Das Thema ist Rassismus statt Gleichstellung, und Absatz 4 nennt **stereotype Darstellungen** von Menschen — sag das an, bevor gelesen wird, und lass sie in den Notizen nur als Stichwort stehen. Die Seite «das Bild soll bleiben» spricht nicht selbst; der Artikel nennt nur die Absicht der Künstler. Der Fall ist abgeschlossen. Nach Absatz 6 folgt ein anderer Fall, der nicht zur Aufgabe gehört.
 - **Vertiefung B1** ist von SRF als «Analyse» gekennzeichnet und stammt vom Abstimmungssonntag 2020; die Vorlage wurde angenommen. **Vertiefung B2** ist gekürzt (bis 01:51) und zeigt eine Ausstellung von 2022.
 - Gegengehört oder gegengeschaut ist keiner der Audio- und Videobeiträge; geprüft sind Transkripte, Untertitel und die Angaben der Sendeplattform.
 
@@ -626,7 +624,7 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 - **Gleiche Anforderung, anderer Fall:** Wie im KN verbindet der Auftrag beide Hefte auf demselben Niveau; er ist weder eine leichtere Vorstufe noch eine Vorwegnahme des KN.
 - **In allen Spuren identisch:** Hier laufen die Spuren zusammen. Der Auftrag braucht kein Medium; die drei Sprüche und der Entwurf mit den fünf Regeln stehen vollständig in der Situation.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt aus Heft A die Kette (S. 2) und die Spalten des Prüfberichts (S. 7), aus Heft B das Trennen von Absicht und Wirkung (S. 2) und den Standpunkt gegen den stärksten Einwand (S. 4 und S. 7).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt aus Heft A die Kette (S. 3) und die Spalten des Prüfberichts (S. 9), aus Heft B das Trennen von Absicht und Wirkung (S. 4) und den Standpunkt gegen den stärksten Einwand (S. 7 und S. 9).
 - **Sprachmodi:** Der Auftrag trägt genau die Modi des KN, die keines der Hefte führt — Heft A hört, Heft B spricht und schreibt: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Interaktion und Kollaboration mündlich<!--/hko-->.
 
 ### Die Situation
@@ -646,11 +644,11 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie den Entwurf mit den Werkzeugen aus Heft A und Heft B aus und handeln Sie zu dritt zwei Regeln aus, die alle mittragen.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Sprüche einordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Ordnen Sie oben auf A2 die drei Sprüche mit der Kette aus Heft A (S. 2) ein.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Absicht und Wirkung trennen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie dazu wie in Heft B (S. 2) je Spruch, was wohl gemeint war und wie er ankam.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Entwurf auswerten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Notieren Sie je Regel, was sie schützt, was sie einschränkt, ob sie klar oder vage ist. Markieren Sie: «geht zu weit», «reicht nicht».<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Regeln aushandeln<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Vertreten Sie zu dritt Ihre eigene Position, antworten Sie auf einen Einwand und fassen Sie gemeinsam zwei Regeln, die alle mittragen.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Ergebnis festhalten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Ergänzen Sie die Gesprächsnotiz und schätzen Sie sich selbst ein.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Sprüche einordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Ordnen Sie oben auf A2 die drei Sprüche mit der Kette aus Heft A (S. 3) ein.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Absicht und Wirkung trennen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie dazu wie in Heft B (S. 4) je Spruch, was wohl gemeint war und wie er ankam.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Entwurf auswerten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Notieren Sie auf A2 je Regel Schutz, Einschränkung und ob sie klar ist. Markieren Sie: «geht zu weit», «reicht nicht».<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Regeln aushandeln<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Vertreten Sie zu dritt Ihre Position, antworten Sie auf einen Einwand und einigen Sie sich auf zwei Regeln (A3).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Ergebnis festhalten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Ergänzen Sie die Gesprächsnotiz (A3) und schätzen Sie sich selbst ein (A4).<!--/hko-->
 
 **Abgaben**
 
@@ -738,7 +736,7 @@ Der Auftrag spielt in einem anderen Lebensbereich als der KN und verlangt eine a
 <!--/hko-->
 
 > [!hinweis] Warum der Fall neu sein muss
-> Die Persona bleibt dieselbe und neutral; den Transfer trägt der Fall. Neu sind der Gegenstand (ein Film aus dem Team), die Beteiligten (ein Kollege, der selbst mitlacht, und eine Vorgesetzte, die entscheidet) und der Lebensbereich. Anders als in den Heften liegt hier kein Raster und keine Quelle vor: Die Lernenden müssen selbst erkennen, dass die Szene beide Werkzeuge verlangt — die Äusserung einordnen samt dem Schritt in die Öffentlichkeit (Heft A) und Absicht und Wirkung trennen samt eigenem Standpunkt (Heft B). Geprüft wird nicht, ob jemand «das Richtige» tut, sondern ob der Entscheid begründet ist und beide Seiten kennt.
+> Die Persona bleibt dieselbe und neutral; den Transfer trägt der Fall. Neu sind der Gegenstand (ein Film aus dem Team), die Beteiligten (ein Kollege, der selbst mitlacht, und eine Vorgesetzte, die entscheidet) und der Lebensbereich. Die Lernenden erkennen aus der Szene, welche beiden Werkzeuge sie brauchen — die Äusserung einordnen samt dem Schritt in die Öffentlichkeit (Heft A) und Absicht und Wirkung trennen samt eigenem Standpunkt (Heft B). Geprüft wird nicht, ob jemand «das Richtige» tut, sondern ob der Entscheid begründet ist und beide Seiten kennt.
 
 | Aus Heft | zeigt sich im KN als |
 |---|---|

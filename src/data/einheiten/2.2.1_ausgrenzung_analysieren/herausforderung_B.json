@@ -1,6 +1,7 @@
 {
   "id": "2.2.1_ausgrenzung_analysieren_hf_B",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "2.2",
   "modul_titel": "Meinungen bilden und mitgestalten — Ausgrenzung analysieren",
   "lehrgang": "EFZ_3J",
@@ -84,13 +85,12 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Absicht eines Beitrags vs. Wirkung bei Betroffenen",
-    "hint": "Das Plakat will einen Missstand zeigen und wiederholt dabei den Satz, der verletzt. Beides lässt sich begründen. Was wiegt für Sie schwerer?"
+    "hint": "Das Plakat will auf Ausgrenzung hinweisen. Kann derselbe Satz im Gang auch ausgrenzen?"
   },
   "quellen_anker": [
     {
       "ref": "Kap. 18.2",
       "titel": "Werte, Normen, Moral und Ethik",
-      "unterueberschrift": "Wert, Norm, Dilemma",
       "seiten": "Seite 413-415",
       "fuer_leitfrage": [
         1,
@@ -100,7 +100,6 @@
     {
       "ref": "Kap. 18.3",
       "titel": "Perspektivenwechsel",
-      "unterueberschrift": "Vorurteile prüfen, Empathie",
       "seiten": "Seite 418-419",
       "fuer_leitfrage": [
         2
@@ -109,14 +108,13 @@
     {
       "ref": "Kap. 12.1",
       "titel": "Werte",
-      "unterueberschrift": "Gleichstellung, Geschlechterrollen",
       "seiten": "Seite 293-294",
       "fuer_leitfrage": [
         3
       ]
     }
   ],
-  "leitfragen_intro": "Am Schluss steht Ihr Kommentar zum Plakat, den Sie in einem Redebeitrag vertreten. LF1 liefert die Begriffe Wert, Norm und Wertekonflikt, LF2 den Beschrieb des Plakats mit seiner Haltung, LF3 zwei Belege für Ihre Argumente, LF4 Ihren Standpunkt mit der Antwort auf den stärksten Einwand.",
+  "leitfragen_intro": "LF1 klärt die Werte, LF2 das Plakat. LF3 liefert zwei Belege, LF4 Ihren Standpunkt und Einwand.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -172,7 +170,11 @@
             "text": "Wert und Norm gleichsetzen: Der Wert ist das Ziel, die Norm die Regel dazu."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Wert und Norm erklärt",
+        "Wandel und Konflikt unterschieden"
+      ]
     },
     {
       "nr": 2,
@@ -225,94 +227,73 @@
             "text": "Beurteilen statt beschreiben; Satz und Plakat gleichsetzen."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Plakat beschrieben",
+        "Absicht und Wirkung getrennt"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Kommentar zu einem künstlerischen Beitrag (120–150 Wörter), mündlich vertreten in einem Redebeitrag von einer Minute",
     "titel": "Mein Kommentar zum Plakat – und mein Redebeitrag",
-    "format_detail": "Sie schreiben für die Leserschaft der Schulzeitung einen Kommentar von 120 bis 150 Wörtern: Einleitung in ein bis zwei Sätzen (was das Plakat zeigt, welche Haltung es einnimmt), Ihr Standpunkt in einem Satz, zwei Argumente (je Behauptung und Begründung in einem Satz, das Beispiel in einem zweiten, kurzen) und ein Schlusssatz mit Ihrer Wertung und dem, was das Plakat bei Ihnen selbst auslöst. Das zweite, stärkere Argument nimmt den Einwand der Gegenseite auf und beantwortet ihn. Dazu schreiben Sie einen Stichwortzettel und vertreten Ihren Standpunkt im Gespräch zu zweit in einem Redebeitrag von einer Minute; Ihr Gegenüber stellt eine Rückfrage, Sie antworten einmal.",
-    "beschreibung": "Ich schreibe für die Schulzeitung einen Kommentar zum Plakat und vertrete ihn im Gespräch zu zweit in einem Redebeitrag von einer Minute; auf die Rückfrage meines Gegenübers antworte ich einmal.",
+    "format_detail": "Sie schreiben für die Leserschaft der Schulzeitung einen Kommentar von 120 bis 150 Wörtern: Einleitung in ein bis zwei Sätzen (was das Plakat zeigt, welche Haltung es einnimmt), Ihr Standpunkt in einem Satz, zwei Argumente (je Behauptung und Begründung in einem Satz, das Beispiel in einem zweiten, kurzen) und ein Schlusssatz mit Ihrer Wertung und dem, was das Plakat bei Ihnen selbst auslöst. Das zweite, stärkere Argument nimmt den Einwand der Gegenseite auf und beantwortet ihn. Dazu schreiben Sie einen Stichwortzettel und vertreten Ihren Standpunkt im Gespräch zu zweit in einem Redebeitrag von einer Minute; Ihr Gegenüber stellt eine Rückfrage, Sie antworten einmal. Danach tauschen Sie die Rollen. Auf dem Stichwortzettel halten Sie Ihre Antwort fest.",
+    "beschreibung": "Ich schreibe für die Schulzeitung, vertrete meinen Standpunkt im Gespräch und beantworte eine Rückfrage.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Notieren Sie auf S. 7, welche zwei Werte beim Plakat gegeneinander stehen. Darum dreht sich Ihr Kommentar."
+        "hint": "LF1: Notieren Sie Ihre zwei Werte zum Plakat auf S. 9.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Plakat beschreiben",
-        "hint": "LF2: Schreiben Sie die Einleitung in ein bis zwei Sätzen: was das Plakat zeigt und welche Haltung es einnimmt."
+        "hint": "LF2: Beschreiben Sie das Plakat und seine Haltung in ein bis zwei Sätzen.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Argumente belegen",
-        "hint": "LF3: Bauen Sie zwei Argumente: Behauptung und Begründung in einem Satz, dazu ein kurzes Beispiel aus dem Raster."
+        "hint": "LF3: Schreiben Sie je Argument einen Satz mit Behauptung und Grund und ein belegtes Beispiel.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Standpunkt festlegen",
-        "hint": "LF4: Standpunkt zuerst. Ins zweite, stärkere Argument gehören der Einwand und Ihre Antwort. Schluss: Wertung und was es bei Ihnen auslöst."
+        "hint": "LF4: Nennen Sie zuerst Ihren Standpunkt. Beantworten Sie den Einwand im zweiten Argument. Schluss: Wertung und Wirkung auf Sie.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Redebeitrag halten, prüfen",
-        "hint": "Schreiben Sie den Stichwortzettel (S. 7), halten Sie den Redebeitrag. Ihr Gegenüber fragt zurück, Sie antworten. Dann die Kriterien prüfen."
+        "hint": "Sprechen Sie eine Minute mit dem Zettel (S. 9). Ihr Gegenüber fragt nach. Antworten Sie, tauschen Sie die Rollen und prüfen Sie sich."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Hilfe: Methodenkarte auf S. 9",
     "abgaben": [
-      "Kommentar (120–150 Wörter): Beschrieb, Standpunkt, 2 Argumente, Schluss",
-      "Stichwortzettel und Redebeitrag von 1 Minute im Gespräch zu zweit"
+      "Kommentar für die Schulzeitung (120–150 Wörter)",
+      "Stichwortzettel mit Rückfrage und Antwort"
     ],
     "beispielbild": {
-      "titel": "Beispiel, gekürzt: Veloberg auf dem Quartierplatz – Ihrer hat 2 Argumente und Schluss",
-      "legende": [
-        {
-          "key": "beschrieb",
-          "text": "Beschrieb"
-        },
-        {
-          "key": "standpunkt",
-          "text": "Standpunkt"
-        },
-        {
-          "key": "argument",
-          "text": "Argument"
-        }
-      ],
+      "titel": "Veloberg auf dem Quartierplatz · Auszug",
+      "legende": [],
       "bloecke": [
         {
           "titel": "Kommentar",
           "text": [
-            "Auf dem Quartierplatz liegt ein Berg alter Velos. Der Künstler will zeigen, wie viel wir wegwerfen.",
-            "Ich finde: Der Veloberg soll bis zum Herbst bleiben.",
-            "Er bringt Leute ins Gespräch, weil niemand vorbeikommt, ohne hinzusehen. Am Samstag stritten zwölf Personen davor, ob das Kunst ist."
+            "Der Veloberg zeigt, was wir wegwerfen. Ich finde, er soll bleiben.",
+            "Er bringt Leute ins Gespräch, weil er auffällt. Am Samstag stritten zwölf darüber."
           ]
         },
         {
-          "titel": "Stichwortzettel zum Redebeitrag",
-          "eintraege": [
-            {
-              "marke": "beschrieb",
-              "text": "Veloberg auf dem Quartierplatz · soll zeigen, was wir wegwerfen"
-            },
-            {
-              "marke": "standpunkt",
-              "text": "Ich: bleiben lassen bis zum Herbst"
-            },
-            {
-              "marke": "argument",
-              "text": "Gespräch, weil alle hinsehen – zwölf am Samstag"
-            },
-            {
-              "text": "Einwand: versperrt den Platz – Antwort: an den Rand rücken"
-            },
-            {
-              "text": "Rückfrage: «Und wer räumt ab?» – der Künstler"
-            }
+          "titel": "Stichwortzettel",
+          "text": [
+            "Bleiben lassen: bringt Leute ins Gespräch.",
+            "Einwand: zu wenig Platz. An den Rand rücken.",
+            "Wer räumt ab? Der Künstler."
           ]
         }
       ]
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Soll das Plakat im Gang hängen bleiben?",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: «Abhängen» ist ebenso tragfähig (zweites Beispiel bei LF4). Erst nach den Redebeiträgen zeigen. Der Kommentar hat 127 Wörter und zeigt das Muster: Einleitung in zwei Sätzen, Standpunkt, zwei Argumente (Behauptung mit Begründung, dann Beispiel), der Einwand im zweiten beantwortet, ein Schlusssatz. Er stützt sich nur auf die Situation und passt darum zu jeder Fassung des Hefts; bei den Lernenden kommen die Belege aus dem Raster (LF3) dazu. Dass das Plakat den Satz kritisiert, ist eine Deutung; zu Kunst sagt das Lehrmittel nichts. Annahmen: Die Lernende hörte den Satz schon, bevor das Plakat hing; die Rückfrage auf dem Stichwortzettel ist erfunden.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: «Abhängen» ist ebenso tragfähig (zweites Beispiel bei LF4). Erst nach den Redebeiträgen zeigen. Der Kommentar hat 127 Wörter und zeigt das Muster: Einleitung in zwei Sätzen, Standpunkt, zwei Argumente (Behauptung mit Begründung, dann Beispiel), der Einwand im zweiten beantwortet, ein Schlusssatz. Er stützt sich nur auf die Situation und passt darum zu jeder Fassung des Hefts; bei den Lernenden kommen die Belege aus LF3 dazu. Dass das Plakat den Satz kritisiert, ist eine Deutung; zu Kunst sagt das Lehrmittel nichts. Annahmen: Die Lernende hörte den Satz schon, bevor das Plakat hing; die Rückfrage auf dem Stichwortzettel ist erfunden.",
       "legende": [
         {
           "key": "beschrieb",
@@ -378,12 +359,12 @@
       "kn_kriterium": "Argumentation",
       "dimension": "SuK",
       "stufen": [
-        "Behauptungen stehen ohne Begründung da.",
-        "Eine Begründung ist angedeutet, bleibt aber lückenhaft oder ohne Beleg.",
-        "Der Standpunkt ist nachvollziehbar begründet und mit einem Beleg oder Beispiel gestützt.",
-        "Schlüssig begründet; ein Einwand der Gegenseite ist aufgenommen und beantwortet, Folgen sind benannt."
+        "Den Argumenten fehlen Gründe.",
+        "Gründe oder Belege fehlen teilweise.",
+        "Zwei begründete Argumente mit Beispielen.",
+        "Zwei begründete Argumente mit Beispielen. Das zweite beantwortet den Einwand."
       ],
-      "indikator_produkt": "Zwei Argumente nach 3B, das stärkere zuletzt; es beantwortet den Einwand"
+      "indikator_produkt": "Zwei 3B-Argumente. Das stärkere kommt zuletzt und beantwortet den Einwand."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
@@ -392,13 +373,13 @@
         "Eine eigene Position ist nicht erkennbar.",
         "Eine Position ist angedeutet, bleibt aber unklar oder ohne Grund.",
         "Die Position steht klar in Ich-Form und ist nachvollziehbar begründet.",
-        "Begründete Position in Ich-Form; das Spannungsfeld und das, was die andere Sicht richtig sieht, sind anerkannt."
+        "Der Standpunkt in Ich-Form wägt zwei Werte ab und räumt der anderen Sicht etwas ein."
       ],
-      "indikator_produkt": "Der Standpunkt steht in Ich-Form und nennt, was die andere Sicht richtig sieht"
+      "indikator_produkt": "Standpunkt in Ich-Form. Die andere Sicht bekommt in einem Punkt recht."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 6 steht ein gekürzter Kommentar mit Stichwortzettel zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jeden Teil.",
+    "scaffold_90": "Das Beispiel (S. 8) und die Satzanfänge auf S. 6 helfen beim Kommentar.",
     "scaffold_100": "Prüfen Sie eine dritte Möglichkeit neben «hängen lassen» und «abhängen» und ergänzen Sie Ihren Schluss um einen Vorschlag an die Schulleitung."
   },
   "methoden": [
@@ -461,12 +442,12 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Sagt meine Einleitung, was das Plakat zeigt und welche Haltung es vermutlich einnimmt?",
-      "Sagt mein Kommentar klar, ob das Plakat hängen bleiben soll, und antwortet er auf den stärksten Einwand?"
+      "Absicht und Wirkung getrennt? Was frage ich bei einem anderen Plakat die Betroffenen?",
+      "Kann ich meinen Standpunkt mit Einwand vertreten?"
     ],
     "mitnahme": [
-      "Absicht und Wirkung getrennt beschreiben",
-      "Standpunkt, zwei Argumente, stärkster Einwand",
+      "Absicht und Wirkung",
+      "Standpunkt, Belege, Einwand",
       "Mir noch unklar"
     ],
     "loesung": {
@@ -529,7 +510,7 @@
         ]
       },
       "quercheck": [
-        "Ja, wenn die Einleitung das Plakat beschreibt und seine vermutete Haltung nennt (im Lösungsbild Absatz 1: Kritik am Vorurteil). Wie es bei Betroffenen ankommt, klärt LF2; im Kommentar kann es als Argument oder Einwand wiederkehren (Absatz 4).",
+        "Ich trenne, was das Werk zeigen soll, von der möglichen Wirkung (LF2, Kap. 18.3, S. 418). Bei einem anderen Plakat frage ich Betroffene zum Beispiel: Wie kommt der Satz bei Ihnen an? So prüfe ich meine Vermutung.",
         "Ja, wenn der Standpunkt in Ich-Form «hängen lassen» oder «abhängen» sagt und das zweite, stärkere Argument den Einwand der Gegenseite aufnimmt und beantwortet (LF4); im Lösungsbild die Absätze 2 und 4."
       ],
       "mitnahme": [
@@ -551,17 +532,17 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster zur Quelle mit vier Zeilen, je mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "Vier Funde mit Absatz oder Seite",
+        "Absicht und Wirkung am Plakat getrennt",
+        "Zwei Beispiele mit Fundstelle für die Argumente"
       ]
     },
     {
       "produkt": "Kommentar und Redebeitrag",
       "vollstaendig_wenn": [
         "Kommentar, 120–150 Wörter, mit 2 Argumenten und Schluss",
-        "Stichwortzettel zum Redebeitrag (S. 7)",
-        "Redebeitrag von 1 Minute, Rückfrage beantwortet"
+        "Stichwortzettel mit Frage und Antwort (S. 9)",
+        "Kurzer Redebeitrag, Rückfrage beantwortet"
       ]
     },
     {
@@ -577,17 +558,17 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation lesen, Begriffe klären (LF1), Plakat beschreiben (LF2)",
+      "text": "Situation, LF1 und LF2",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "Raster zur Quelle (LF3), Standpunkt festlegen (LF4), Kommentar beginnen",
+      "text": "LF3, Standpunkt (LF4), Kommentar beginnen",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Kommentar fertig schreiben, Redebeitrag halten, Kriterien prüfen, Abschluss",
+      "text": "Kommentar, Redebeitrag, Rückblick",
       "aktiv": false
     }
   ],
@@ -604,7 +585,7 @@
   "sk_anker": [
     {
       "sk": 7,
-      "wo": "leitfragen[1] + leitfragen[2] — die Sicht der Betroffenen und verschiedene Sichtweisen auf einen Beitrag nachvollziehen (Empathie, Raster)"
+      "wo": "LF2 und LF3 (S. 4–6): Wirkungen und verschiedene Sichtweisen auf einen Beitrag nachvollziehen"
     },
     {
       "sk": 6,
@@ -622,110 +603,105 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 12.1 | S. 293-294",
-          "text": "Werten Sie Ihr Raster zu Kap. 12.1 (S. 293–294) aus: Was hat sich bei der Gleichstellung geändert – und was nicht? Halten Sie in zwei bis drei Sätzen fest, was Sie daraus für Ihre zwei Argumente ableiten.",
+          "text": "Wählen Sie zwei Aussagen aus dem Lehrmittel, je mit Begriff aus LF1 oder Glossar. Erklären Sie, wie diese Aussagen Ihre Argumente zum Plakat stützen.",
           "liefert": "zwei Belege für die Argumente",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 12.1 | S. 293-294",
-            "auftrag": "Lesen Sie Kap. 12.1, S. 293–294, nur den Text, ohne die Bilder. Die erste Zeile ist ein Beispiel. Suchen Sie drei weitere Aussagen zur Gleichstellung und ordnen Sie je einen Begriff aus LF1 oder dem Glossar (S. 8) zu.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 293, Gleichstellung",
-              "Stimmrecht erst 1971",
-              "auf Bundesebene",
-              "Wertewandel"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Auf S. 294 steht zuerst, was früher galt, dann je Stichwort, wie es heute steht."
+              "Prüfen Sie: Welcher Fund erklärt mehr als Ihre Vermutung?"
             ],
             "satzanfaenge": [
-              "«Laut S. … hat sich geändert, dass …»",
-              "«Geblieben ist dagegen, dass …»",
-              "«Für mein Argument zum Plakat leite ich ab: …»"
+              "«Diese Stelle stützt mein Argument, weil …»"
             ],
-            "produkt": "Zwei Aussagen mit Seite werden die Beispiele Ihrer zwei Argumente (Schritt 03)."
+            "produkt": "Zwei Aussagen mit Seite werden Beispiele für Schritt 03."
           },
           "loesung": {
-            "kern": "Recht geändert, Rollen wirken nach",
+            "kern": "Gleichstellung im Recht und im Berufsalltag",
             "quelle_ref": "Kap. 12.1 | S. 293-294",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Frauenstimmrecht im Bund erst 1971 (S. 293) · früher verdiente der Mann, die Frau führte den Haushalt · seit 1981 Gleichstellung in der Verfassung · Frauen in technischen Berufen untervertreten (alle S. 294).",
-                "quelle": "Kap. 12.1, S. 293-294"
+                "label": "a)",
+                "text": "Stimmrecht im Bund seit 1971 (S. 293), Gleichstellungsartikel seit 1981 (S. 294). Früher galt der Mann als Ernährer. Laut Lehrmittel sind Frauen in technischen Berufen weiterhin untervertreten (S. 294)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Das Familienrecht geht von Partnerschaft aus (S. 293) · Frauen verdienten 2023 rund 18 % weniger als Männer (so das Lehrmittel, S. 294; Bundesamt für Statistik: 18,0 % im Jahr 2020, 16,2 % 2022, 15,7 % 2024) · Männer haben die besseren Aufstiegschancen (S. 294).",
-                "quelle": "Kap. 12.1, S. 293-294"
+                "label": "b)",
+                "text": "Das Plakat kann eine alte Rollenerwartung sichtbar machen und sie beim Vorbeigehen wiederholen. Das ist eine Deutung zum Fall (S. 294)."
               },
               {
-                "label": "Begriffe",
-                "text": "Wert, Norm, Wertewandel aus LF1; Geschlechterrolle und Gleichstellungsartikel aus dem Glossar. Die Zuordnung ist Deutung der Lernenden.",
-                "quelle": "18.2, S. 413-414; 12.1, S. 294"
+                "label": "c) Beispiel",
+                "text": "Gleiche Rechte sind eine Norm (S. 294). Wenige Frauen in technischen Berufen zeigen, dass sich der Berufsalltag langsamer ändert (S. 294). Der Spruch an der Werkbank kann deshalb eine alte Rollenerwartung verstärken."
               },
               {
-                "label": "Befund",
-                "text": "Nennt mindestens eine Aussage zu «geändert» und eine zu «geblieben», je mit Seite. Was das für das Plakat heisst, ist eine Ableitung: Die Seiten sagen nichts über Plakate."
-              },
-              {
-                "label": "Hinweis",
-                "text": "Nur der Fliesstext zählt, nicht die zwei Plakate auf S. 293. Zahlen nur mit Jahr und Herausgeber (S. 294)."
+                "label": "Gut, wenn",
+                "text": "Zwei Beispiele mit Seite und begründetem Bezug zum Plakat (S. 293–294). Auch das partnerschaftliche Familienrecht (S. 293) ist ein Beleg für Wandel."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 293, Gleichstellung",
-                "Stimmrecht erst 1971",
-                "auf Bundesebene",
-                "Wertewandel"
-              ],
-              [
-                "S. 294, Geschlechterrollen",
-                "früher: Mann verdient, Frau führt den Haushalt",
-                "galt in ganz Europa",
-                "Norm"
-              ],
-              [
-                "S. 294, Gleiche Rechte",
-                "Gleichstellung steht in der Verfassung",
-                "Gleichstellungsartikel, 1981",
-                "Wert · Norm"
-              ],
-              [
-                "S. 294, Ausbildungsniveau",
-                "Frauen in technischen Berufen untervertreten",
-                "Berufswahl nach Geschlecht",
-                "Geschlechterrolle"
+            ]
+          },
+          "anlass": "«In der Pause wird darüber gestritten.»",
+          "fragen": [
+            "Welche zwei Rechte änderten sich? Welche frühere Rolle und welchen Befund zur Berufswahl nennt das Lehrmittel?",
+            "Welche alte Erwartung hören Sie im Spruch an der Werkbank? Wie könnte das Plakat wirken? Was sagt das Lehrmittel dazu nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Suchen Sie nach Rechten, Rollen und Ausbildung."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«Im Spruch steckt die Erwartung, dass …»"
+              ]
+            }
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Rechte, eine alte Rolle, ein Befund",
+              "Zu jedem Fund die Seite"
             ],
-            "befund": "Geändert hat sich das Recht: Stimmrecht seit 1971 (S. 293), Gleichstellung seit 1981 in der Verfassung (S. 294). Geblieben ist, dass Frauen in technischen Berufen untervertreten sind (S. 294). Meine Ableitung für die Argumente, denn über Plakate sagen die Seiten nichts: Der Satz trifft eine Minderheit im Beruf, und die alte Rollenerwartung wirkt nach."
-          }
+            [
+              "Rollenerwartung und Wirkung benannt",
+              "Eigene Deutung kenntlich gemacht"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei Beispiele mit Lehrmittelseite",
+            "Bezug zum Plakat erklärt"
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde.",
+              "kopf": [
+                "Seite",
+                "Thema",
+                "Kernaussage"
+              ],
+              "wichtigstes": "Recht und Berufswahl"
+            },
+            null
+          ],
+          "abschnitt": {
+            "kap": "12.1",
+            "seiten": "S. 293–294",
+            "thema": "Gleichstellung und Geschlechterrollen"
+          },
+          "auftrag": "Lesen Sie Kap. 12.1, S. 293–294, zur Gleichstellung. Beantworten Sie a) und b)."
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 18.2 · hängen lassen ↔ abhängen",
           "pol_typ": "position_gegenposition",
-          "text": "In der Situation stehen zwei Haltungen zum Plakat. Soll es hängen bleiben – oder abgehängt werden? Legen Sie Ihren Standpunkt fest und antworten Sie auf den stärksten Einwand der Seite, die Sie nicht teilen.",
+          "text": "Soll das Plakat hängen bleiben? Wägen Sie die Folgen beider Möglichkeiten ab. Begründen Sie Ihre Wahl und antworten Sie auf den stärksten Einwand.",
           "liefert": "Standpunkt mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Fragen Sie mit LF1: Welche zwei Werte stehen hier gegeneinander?"
+              "Was folgt für Betroffene, wenn das Plakat hängt oder abgehängt wird?",
+              "Nutzen Sie die Denkhilfe: Notieren Sie je eine Folge und den Einwand."
             ],
             "satzanfaenge": [
               "«Ich finde, das Plakat soll …, weil …»",
@@ -741,13 +717,18 @@
                 "Der Standpunkt steht in Ich-Form und ist eine der zwei Möglichkeiten: hängen lassen oder abhängen.",
                 "Der Einwand ist der stärkste der Gegenseite aus der Situation, kein Zerrbild.",
                 "Die Antwort geht auf den Einwand ein und nennt die Werte, die gegeneinander stehen (LF1), etwa Offenheit und Rücksicht.",
-                "Ein Satz sagt, was die andere Sicht richtig sieht. Kap. 12.1 liefert nur die Sachlage; sie stützt beide Seiten, den Wertentscheid treffen die Lernenden."
+                "Ein Satz sagt, was die andere Sicht richtig sieht. Kap. 12.1 liefert nur die Sachlage; sie stützt beide Seiten, den Wertentscheid treffen die Lernenden.",
+                "Je eine mögliche Folge für Betroffene: Im Gang kann der Spruch verletzen, beim Abhängen kann seine Kritik aus dem Blick geraten."
               ],
               "beispiel_pol_1": "Ich finde, das Plakat soll hängen bleiben, weil es ein Vorurteil sichtbar macht: In technischen Berufen sind Frauen untervertreten (Kap. 12.1, S. 294). Der stärkste Einwand: Wer vorbeigeht, liest nur den Spruch. Darauf antworte ich: Dann braucht es daneben zwei erklärende Sätze. Recht hat die andere Seite darin, dass die Absicht allein nicht zählt; hier steht Offenheit gegen Rücksicht.",
               "beispiel_pol_2": "Ich finde, das Plakat soll weg vom Gang, weil die Wirkung zählt: Frauen sind in technischen Berufen eine Minderheit (Kap. 12.1, S. 294), und eine Lernende liest dort den Satz, den sie im Betrieb hört. Der stärkste Einwand: Dann verschwindet auch die Kritik am Satz. Darauf antworte ich: Die Kritik lässt sich im Unterricht zeigen und besprechen. Recht hat die andere Seite darin, dass man einen Missstand zeigen muss, um ihn zu ändern; Rücksicht steht gegen Offenheit.",
               "nicht_tragfaehig": "Ein Standpunkt ohne Einwand, ein Einwand, den in der Situation niemand vertritt, oder «beide haben recht» ohne eigenen Entscheid."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Standpunkt und stärkster Einwand",
+            "Antwort und zwei mögliche Folgen"
+          ]
         }
       ],
       "kasten_s4": {
@@ -778,122 +759,138 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 12.1 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
         "beispiel": [
-          "S. 40, Fahrplan · Bus fährt abends seltener · «alle 30 Minuten» (Beispielwert) · → hier ein Begriff aus LF1"
+          "Was hat sich geändert? Beispiel: Sonntags fährt der Bus öfter (erfunden)."
         ]
       },
-      "scaffold_90": "Auf S. 6 steht ein gekürzter Kommentar mit Stichwortzettel zu einem anderen Fall; im Raster auf S. 3 ist die erste Zeile schon ausgefüllt."
+      "scaffold_90": "Das Beispiel (S. 8) und die Satzanfänge auf S. 6 helfen beim Kommentar.",
+      "bruecke": [
+        "«Im Lehrmittel steht auf S. …: …»",
+        "«Beim Plakat erkenne ich daran …»",
+        "«Für mein Argument heisst das …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Was hat sich geändert? Beispiel: Sonntags fährt der Bus öfter (erfunden)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Standpunkt und Einwand",
+          "kurz_beispiel": "Ich will den Hof öffnen: Er bietet Platz. Letzten Freitag war der Pausenraum voll."
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Wie beurteilen die Stimmen in der Quelle das Werk oder den Entscheid darüber – und womit begründen sie es? Halten Sie in zwei bis drei Sätzen fest, was Sie für Ihre zwei Argumente ableiten.",
+          "knoten_ref": "Quelle",
+          "text": "Wählen Sie zwei Funde aus dem Artikel, je mit Begriff aus LF1 oder Glossar. Erklären Sie, wie diese Funde Ihre Argumente zum Plakat stützen.",
           "liefert": "zwei Belege für die Argumente",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-221b-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Erst ganz lesen, dann das Raster füllen: Stichworte, keine Sätze.",
-              "Schreiben Sie den Befund erst nach dem Raster, mit dem Absatz als Beleg."
+              "Trennen Sie die Aussage im Artikel von Ihrer Deutung zum Plakat."
             ],
             "satzanfaenge": [
-              "«Über das Werk urteilt …, dass …, weil …»",
-              "«Über den Entscheid sagt …, dass …»",
-              "«Für mein Argument zum Plakat leite ich ab: …»"
+              "«Das stützt mein Argument, weil …»"
             ],
-            "produkt": "Zwei Aussagen mit Absatz werden die Beispiele Ihrer zwei Argumente (Schritt 03)."
+            "produkt": "Die zwei Funde werden Beispiele für Schritt 03."
           },
           "loesung": {
-            "kern": "Ein Urteil über das Werk, mehrere über den Entscheid",
+            "kern": "Urteile, Absicht und Entscheid unterscheiden",
             "quelle_ref": "q-221b-pflicht",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Abs. 3: Hochschulangehörige über das Werk – kann Frauen abwerten · Abs. 8: Dichter über den Entscheid – Eingriff in die Kunstfreiheit · Abs. 4: Mehrheit dagegen, ohne genannten Grund · Abs. 5: Tatsache; Ehrung von 2011, Absicht der Hochschule.",
-                "quelle": "Quelle, Abs. 3–5 und 8"
+                "label": "a)",
+                "text": "Hochschulangehörige: abwertende Wirkung wegen der Rolle der Frauen im Gedicht (Abs. 3). Dichter: Entfernung schränkt die Kunstfreiheit ein (8). Senat: 8 von 12 für die Entfernung (4). Hochschule: Ehrung des Dichters (5)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Über den Entscheid: Radioredaktor – Niederlage der Kunst (Abs. 2); Rektor – Bekenntnis zur Kunst (Abs. 9). Abs. 6 und 10: Massnahmen, nur Beleg.",
-                "quelle": "Quelle, Abs. 2, 6, 9, 10"
+                "label": "b)",
+                "text": "Auch das Plakat kann anders wirken als beabsichtigt (Abs. 3, 5). Wie es im Gang ankommt, sagt nur die Situation.",
+                "quelle": "Abs. 3, 5"
               },
               {
-                "label": "Begriffe",
-                "text": "Aus LF1; Zuordnung ist Deutung, auch bei der Ersatzquelle.",
-                "quelle": "Kap. 18.2, S. 413-415"
+                "label": "c) Beispiel",
+                "text": "Rücksicht ist ein Wert: Ein Werk kann verletzen (Abs. 3). Auch Kunstfreiheit zählt: Der Dichter sieht sie durch die Entfernung bedroht (Abs. 8). Beide Werte helfen, den Entscheid zum Plakat zu begründen."
               },
               {
-                "label": "Befund",
-                "text": "Je eine Stimme zum Werk und zum Entscheid, mit Absatz; Übertragung aufs Plakat: Ableitung."
+                "label": "Gut, wenn",
+                "text": "Zwei Belege mit Absatz und Bezug zum Plakat. Werte oder Normen sind begründete Zuordnungen (Abs. 3–5, 8)."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Abs. 3: Wandbild von 1949, Menschen stereotyp dargestellt · Abs. 4: Künstler wollten andere Kulturen zeigen (Wert) · Abs. 5: Verein – kein Rassismus im Schulhaus (Norm), nicht mehr zeitgemäss (Wertewandel) · Abs. 6: Bild ins Museum (Wertekonflikt).",
-                "quelle": "Ersatzquelle, Abs. 3–6"
+                "text": "Abs. 3–6: stereotype Bilder, Absicht der Künstler, Kritik des Vereins, Entscheid fürs Museum."
               },
               {
-                "label": "Stand",
-                "text": "Quelle: Januar 2018; seit Herbst 2018 anderes Gedicht an der Wand (Presse). Ersatzquelle: April 2023, abgeschlossen."
+                "label": "Hinweis",
+                "text": "Abs. 6 und 10 berichten über geplante Massnahmen."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Abs. 3",
-                "Hochschulangehörige über das Werk: kann Frauen abwerten",
-                "Grund: die beanstandete Zeile",
-                "Wertekonflikt"
-              ],
-              [
-                "Abs. 8",
-                "Dichter über den Entscheid: Eingriff in die Kunstfreiheit",
-                "Zitat des Dichters",
-                "Wert"
-              ],
-              [
-                "Abs. 4",
-                "Mehrheitsentscheid: Gedicht wird entfernt, ohne genannten Grund",
-                "8 von 12 Stimmen",
-                "Norm"
-              ],
-              [
-                "Abs. 5",
-                "Tatsache: seit 2011 als Ehrung an der Wand",
-                "Gedicht von 1951",
-                "Wertewandel"
+            ]
+          },
+          "anlass": "«In der Pause wird darüber gestritten.»",
+          "fragen": [
+            "Wer urteilt über das Werk, wer über die Entfernung? Warum? Notieren Sie auch den Entscheid und den Grund für die Anbringung.",
+            "Wie beim Gedicht: Welche Absicht vermuten Sie beim Plakat, wie kann es wirken? Was bleibt dabei offen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Suchen Sie in Abs. 3–5 und 8."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«Das Plakat soll vielleicht …, kann aber …»"
+              ]
+            }
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Stimmen und zwei Fakten mit Absätzen",
+              "Urteil und Entscheid getrennt"
             ],
-            "befund": "Über das Werk urteilen in der Quelle nur Hochschulangehörige: Es könne Frauen abwerten (Abs. 3). Über den Entscheid, es zu entfernen (Abs. 4), urteilt der Dichter: ein Eingriff in die Kunstfreiheit (Abs. 8). Als eigene Übertragung leite ich für meine Argumente ab: Auch beim Plakat steht die Wirkung auf Betroffene gegen die Freiheit, etwas zu zeigen."
-          }
+            [
+              "Absicht und mögliche Wirkung getrennt",
+              "Eine offene Frage benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei Beispiele mit Absatz",
+            "Bezug zum Plakat erklärt"
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde.",
+              "kopf": [
+                "Absatz",
+                "Stimme oder Fakt",
+                "Aussage und Grund"
+              ]
+            },
+            null
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 18.2 · hängen lassen ↔ abhängen",
           "pol_typ": "position_gegenposition",
-          "text": "In der Situation stehen zwei Haltungen zum Plakat. Soll es hängen bleiben – oder abgehängt werden? Legen Sie Ihren Standpunkt fest und antworten Sie auf den stärksten Einwand aus der Situation oder aus Ihrem Raster.",
+          "text": "Soll das Plakat hängen bleiben? Wägen Sie die Folgen beider Möglichkeiten ab. Begründen Sie Ihre Wahl und antworten Sie auf den stärksten Einwand.",
           "liefert": "Standpunkt mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Suchen Sie im Raster die Aussage, die Ihren Standpunkt am härtesten trifft.",
-              "Fragen Sie mit LF1: Welche zwei Werte stehen hier gegeneinander?"
+              "Was folgt für Betroffene, wenn das Plakat hängt oder abgehängt wird?",
+              "Suchen Sie den stärksten Einwand im Fall oder in Ihren Funden aus LF3."
             ],
             "satzanfaenge": [
               "«Ich finde, das Plakat soll …, weil …»",
@@ -907,14 +904,19 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Der Standpunkt steht in Ich-Form: hängen lassen oder abhängen.",
-                "Der Einwand ist der stärkste der Gegenseite, aus der Situation oder mit Absatz aus dem Raster.",
-                "Die Antwort geht auf den Einwand ein; ein Satz sagt, was die andere Sicht richtig sieht."
+                "Der Einwand ist der stärkste der Gegenseite, aus der Situation oder mit Absatz aus LF3.",
+                "Die Antwort geht auf den Einwand ein; ein Satz sagt, was die andere Sicht richtig sieht.",
+                "Je eine mögliche Folge für Betroffene: Im Gang kann der Spruch verletzen, beim Abhängen kann seine Kritik aus dem Blick geraten."
               ],
               "beispiel_pol_1": "Ich finde, das Plakat soll hängen bleiben, weil es ein Vorurteil zeigt, um es zu kritisieren. Der stärkste Einwand: Auch ein Werk kann als abwertend aufgefasst werden (Quelle, Abs. 3). Darauf antworte ich: Dann gehört eine Erklärung daneben. Recht hat die andere Seite darin, dass die Absicht allein nicht zählt; hier steht Offenheit gegen Rücksicht. (Die Erklärung ist eine eigene Ableitung: In der Quelle erinnert die Tafel an das entfernte Gedicht und die Debatte, Abs. 10.)",
               "beispiel_pol_2": "Ich finde, das Plakat soll weg vom Gang, weil die Wirkung zählt: Eine Lernende liest dort den Satz, den sie im Betrieb hört. Der stärkste Einwand: Abhängen greift in die Kunstfreiheit ein (Quelle, Abs. 8). Darauf antworte ich: Abhängen heisst nicht verbieten; im Unterricht lässt es sich zeigen und besprechen. Recht hat die andere Seite darin, dass man einen Missstand zeigen muss, um ihn zu ändern. Annahme: Sie ist nicht die Einzige.",
               "nicht_tragfaehig": "Ein Standpunkt ohne Einwand, ein Einwand, den niemand vertritt, oder «beide haben recht» ohne eigenen Entscheid."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Standpunkt und stärkster Einwand",
+            "Antwort und zwei mögliche Folgen"
+          ]
         }
       ],
       "quellen": [
@@ -925,16 +927,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Quelle (QR-Seite); Vorspann = Abs. 1, ohne Zwischentitel. Gesucht: Stimmen zu Werk und Entscheid, mit Grund oder Beleg. Vier Zeilen: Absatz, Kernaussage, Beleg / Zahl. Letzte Spalte: Begriff (LF1, Glossar).",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie den QR-Artikel. Der Vorspann ist Abs. 1, die Zwischentitel zählen nicht. Beantworten Sie a) und b)."
         },
         {
           "ref": "q-221b-vertiefung-1",
@@ -954,13 +947,72 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Artikel (S. 5)",
         "beispiel": [
-          "Abs. 2 · Gemeinde will den Wochenmarkt verlegen · «drei Standorte geprüft» (Beispielwert) · → hier ein Begriff aus LF1"
+          "Wer ist dagegen? Händlerinnen: zu wenig Platz (Abs. 2)."
         ]
       },
-      "scaffold_90": "Auf S. 6 steht ein gekürzter Kommentar mit Stichwortzettel zu einem anderen Fall; die erste Rasterzeile zur Quelle erarbeiten Sie gemeinsam."
+      "scaffold_90": "Das Beispiel (S. 8) und die Satzanfänge auf S. 6 helfen beim Kommentar.",
+      "woerter_quelle": [
+        {
+          "wort": "Fassade",
+          "erklaerung": "Aussenseite eines Hauses"
+        },
+        {
+          "wort": "Senat",
+          "erklaerung": "hier: Leitungsgremium"
+        },
+        {
+          "wort": "Votum",
+          "erklaerung": "Abstimmungsergebnis"
+        }
+      ],
+      "bruecke": [
+        "«Im Artikel sagt … (Abs. …): …»",
+        "«Beim Plakat könnte …»",
+        "«Für mein Argument heisst das …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel",
+          "kurz_beispiel": "Wer ist dagegen? Händlerinnen: zu wenig Platz (Abs. 2)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Standpunkt und Einwand",
+          "kurz_beispiel": "Ich will den Hof öffnen: Er bietet Platz. Letzten Freitag war der Pausenraum voll."
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Werkbank",
+      "erklaerung": "Arbeitstisch in der Werkstatt"
+    },
+    {
+      "wort": "Haltung",
+      "erklaerung": "wie jemand über etwas denkt"
+    },
+    {
+      "wort": "Schulleitung",
+      "erklaerung": "Personen, die die Schule leiten"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe zum Plakat"
+    },
+    "lf2": {
+      "ref": "lm-19-2-vier-ohren",
+      "fuer": "für Absicht und Wirkung"
+    },
+    "produkt": {
+      "ref": "lm-16-2-statement",
+      "fuer": "für den Redebeitrag"
     }
   }
 }
