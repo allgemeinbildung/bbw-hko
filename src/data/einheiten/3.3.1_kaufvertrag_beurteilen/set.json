@@ -142,37 +142,37 @@
     },
     {
       "begriff": "Prüfungspflicht",
-      "definition": "Pflicht, die Ware nach Erhalt sofort auf Mängel zu prüfen.",
+      "definition": "Ware nach Erhalt sofort auf Mängel prüfen.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Meldepflicht",
-      "definition": "Pflicht, einen Mangel unverzüglich zu melden, am besten eingeschrieben.",
+      "definition": "Mangel unverzüglich melden, am besten eingeschrieben.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Mängelrüge",
-      "definition": "Meldung eines Mangels an das Geschäft; mit ihr stelle ich meine Forderung.",
+      "definition": "Meldung eines Mangels samt Forderung an das Geschäft.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Ersatzlieferung",
-      "definition": "Forderung bei einem Mangel: einwandfreie Ware anstelle der mangelhaften.",
+      "definition": "Forderung bei Mangel: einwandfreie Ware statt mangelhafter.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Minderung",
-      "definition": "Forderung bei einem Mangel: Der Preis wird angemessen herabgesetzt.",
+      "definition": "Forderung bei Mangel: Preis wird angemessen gesenkt.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Wandelung",
-      "definition": "Forderung bei einem Mangel: Der Kauf wird rückgängig gemacht.",
+      "definition": "Forderung bei Mangel: Kauf wird rückgängig gemacht.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
@@ -190,19 +190,19 @@
     },
     {
       "begriff": "Geschäftsbedingungen",
-      "definition": "Regeln des Geschäfts (AGB), Teil des Vertrags; gehen vor, wo kein Gesetz zwingend ist.",
+      "definition": "Vertragsregeln (AGB); gelten, wo kein Gesetz zwingend ist.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Ich-Botschaft",
-      "definition": "Aussage in Ich-Form: Ich sage, was mich stört, statt dem Gegenüber Vorwürfe zu machen.",
+      "definition": "Aussage in Ich-Form: sagen, was stört, ohne Vorwürfe.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "gesetzliche Garantie",
-      "definition": "Ohne andere Abmachung haftet das Geschäft laut Gesetz zwei Jahre für Mängel.",
+      "definition": "Ohne andere Abmachung haftet das Geschäft zwei Jahre für Mängel.",
       "herkunft": "lehrmittel",
       "heft": "B",
       "spur": "ohne_medien"
@@ -398,8 +398,8 @@
         "Der Fristenplan beginnt mit dem Entscheid in Ich-Form und der Antwort an den Onkel und nennt darunter drei bis fünf Schritte in der richtigen Reihenfolge, je mit Tag, Form und Beleg — bei einem Widerruf etwa den eingeschriebenen Brief an die Adresse auf dem Vertragsdoppel mit Kopie und Postquittung — und sagt in einem Satz, dass der Kauf nach Ablauf der Frist gilt und die Rechnung zu zahlen ist.",
         "Die Erklärung übersetzt Fachbegriffe in einfache Worte, folgt den vier Stationen, begründet den gewählten Weg, nimmt den Einwand des Onkels auf und lässt der Grossmutter den Entscheid."
       ],
-      "tragfaehig": "Ich rate zum Widerruf, weil die Frist in fünf Tagen abläuft und danach nur noch Zahlen bleibt. Plan: heute Vertragsdoppel und Rechnung bereitlegen und mit Grossmutter reden; morgen unterschreibt sie den Widerruf; spätestens übermorgen geht er eingeschrieben an die Adresse der Firma, Kopie und Postquittung bewahren wir auf; danach klären wir mit der Firma die Rücksendung der Ware. Der Onkel hat recht damit, dass eine Zusage bindet und ein Brief Mühe macht — aber das Gesetz gibt hier ausdrücklich Bedenkzeit. Ebenso vertretbar: Grossmutter behält das Paket und zahlt, wenn sie es nach dem Gespräch wirklich will und weiss, dass sie bis zum 14. Tag widerrufen könnte. Wer den Widerruf anders als eingeschrieben plant, liegt richtig, wenn der Plan zeigt, wie der Versand belegt wird: Nach OR Art. 40e Abs. 1 ist der Widerruf an keine Form gebunden, beweisen muss ihn die Kundin; der eingeschriebene Brief ist der sichere Weg (Kap. 2.4, S. 60). Nach dem Widerruf geben beide Seiten zurück, was sie erhalten haben (OR Art. 40f Abs. 1); das Lehrmittel sagt dazu nichts.",
-      "nicht_tragfaehig": "Ein Plan ohne Datum oder mit einem Widerruf nach dem 14. Tag; die Behauptung, eine Zusage am Telefon gelte ohnehin nicht oder man könne jeden Kauf 14 Tage lang zurückgeben; ein Plan, der die Frist dem Gespräch mit dem Onkel opfert, ohne das zu benennen; eine Erklärung, die abgelesen wird, Fachbegriffe aneinanderreiht oder über den Kopf der Grossmutter hinweg entscheidet."
+      "tragfaehig": "Ich rate zum Widerruf, weil die vorsichtige Planfrist ab der Zusage in fünf Tagen abläuft; rechtlich beginnt die 14-Tage-Frist nach OR Art. 40e Abs. 2 erst mit Zusage und schriftlicher Information (frühestens gestern mit dem Vertragsdoppel), doch der frühere Termin ist sicherer. Plan: heute Vertragsdoppel und Rechnung bereitlegen und mit Grossmutter reden; morgen unterschreibt sie den Widerruf; spätestens übermorgen geht er eingeschrieben an die Adresse der Firma, Kopie und Postquittung bewahren wir auf; danach klären wir mit der Firma die Rücksendung der Ware. Nach Ablauf der Frist bleibt nur noch Zahlen. Der Onkel hat recht damit, dass eine Zusage bindet und ein Brief Mühe macht — aber das Gesetz gibt hier ausdrücklich Bedenkzeit. Ebenso vertretbar: Grossmutter behält das Paket und zahlt, wenn sie es nach dem Gespräch wirklich will und weiss, dass sie fristgerecht widerrufen könnte. Wer den Widerruf anders als eingeschrieben plant, liegt richtig, wenn der Plan zeigt, wie der Versand belegt wird: Nach OR Art. 40e Abs. 1 ist der Widerruf an keine Form gebunden, beweisen muss ihn die Kundin; der eingeschriebene Brief ist der sichere Weg (Kap. 2.4, S. 60). Nach dem Widerruf geben beide Seiten zurück, was sie erhalten haben (OR Art. 40f Abs. 1); das Lehrmittel sagt dazu nichts.",
+      "nicht_tragfaehig": "Ein Plan ohne Datum oder mit einem Widerruf nach Ablauf der begründeten Frist; die Behauptung, eine Zusage am Telefon gelte ohnehin nicht oder man könne jeden Kauf 14 Tage lang zurückgeben; ein Plan, der die Frist dem Gespräch mit dem Onkel opfert, ohne das zu benennen; eine Erklärung, die abgelesen wird, Fachbegriffe aneinanderreiht oder über den Kopf der Grossmutter hinweg entscheidet."
     },
     "bogen": [
       "situation_auftrag",

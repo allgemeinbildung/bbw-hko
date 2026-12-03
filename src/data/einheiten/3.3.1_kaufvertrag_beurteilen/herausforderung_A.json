@@ -202,7 +202,7 @@
           },
           {
             "label": "Ablauf",
-            "text": "Im Schema sind Bestellung und Bezahlung vorbei, die Lieferung steht aus.",
+            "text": "Im Schema (S. 58) folgt die Bezahlung nach der Lieferung; hier wurde schon bei der Bestellung bezahlt, die Lieferung steht noch aus.",
             "quelle": "Kap. 2.4, S. 58"
           },
           {
@@ -230,7 +230,7 @@
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Vertrag und Alter. Auf S. 9 vier Zeilen mit Tatbestand, Rechtslage und Rechtsfolge.",
+        "hint": "LF1: Vertrag und Alter. Auf S. 9 Tabelle zeichnen: 4 Prüffragen (S. 2) als Zeilen, 3 Spalten wie im Beispiel.",
         "fundstelle": "S. 3"
       },
       {
@@ -301,7 +301,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Snowboard-Set im Onlineshop bestellt und bereut",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: «Zum Kauf stehen» ist ebenso tragfähig (erstes Beispiel bei LF4). Erst zeigen, wenn die Prüfberichte stehen. Die Spalte «Rechtslage» stützt sich nur auf das Lehrmittel und passt darum zu jeder Fassung des Hefts; mit der Quelle kommen bei Frage 3 und 4 die Absätze aus LF3 dazu. Seiten ohne Kapitel meinen Kap. 2.4; S. 62 (Abschnitt Garantie) liegt ausserhalb der Seiten, die das Heft nennt. Aus dem Lehrmittel belegt: Vertrag, Alter, kein Rücktritt. Aus den Geschäftsbedingungen des Falls, nicht aus dem Lehrmittel: die Rückgabe gegen Gutschein. Der Klick bindet mich an mein Angebot (S. 63); ob der Shop mit der Bestätigung per E-Mail schon angenommen hat, lässt S. 63 offen, das Heft entscheidet es nicht: Den Eingang der Bestellung zu bestätigen, ist Pflicht des Shops (UWG Art. 3 Abs. 1 Bst. s) und sagt allein noch nicht, dass er annimmt; es kommt auf den Wortlaut und die Geschäftsbedingungen an. Dass es online keinen gesetzlichen Widerruf gibt, deckt sich mit OR Art. 40b (Stand 1. Oktober 2026): Der Onlinekauf steht nicht in der Liste. Annahmen: Der Shop storniert auf Anfrage vielleicht freiwillig, verpflichtet ist er nicht; die 14 Tage laufen ab Erhalt (der Fall nennt keinen Fristbeginn).",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: «Zum Kauf stehen» ist ebenso tragfähig (erstes Beispiel bei LF4). Erst zeigen, wenn die Prüfberichte stehen. Die Spalte «Rechtslage» stützt sich nur auf das Lehrmittel und passt darum zu jeder Fassung des Hefts; mit der Quelle kommen bei Frage 3 und 4 die Absätze aus LF3 dazu. Seiten ohne Kapitel meinen Kap. 2.4. Aus dem Lehrmittel belegt: Vertrag, Alter, kein Rücktritt, AGB-Grenze (S. 64). Aus den Geschäftsbedingungen des Falls, nicht aus dem Lehrmittel: die Rückgabe gegen Gutschein. Der Klick bindet mich an mein Angebot (S. 63); ob der Shop mit der Bestätigung per E-Mail schon angenommen hat, lässt S. 63 offen, das Heft entscheidet es nicht: Den Eingang der Bestellung zu bestätigen, ist Pflicht des Shops (UWG Art. 3 Abs. 1 Bst. s) und sagt allein noch nicht, dass er annimmt; es kommt auf den Wortlaut und die Geschäftsbedingungen an. Dass es online keinen gesetzlichen Widerruf gibt, deckt sich mit OR Art. 40b (Stand 1. Oktober 2026): Der Onlinekauf steht nicht in der Liste. Annahmen: Der Shop storniert auf Anfrage vielleicht freiwillig, verpflichtet ist er nicht; die 14 Tage laufen ab Erhalt (der Fall nennt keinen Fristbeginn).",
       "legende": [],
       "bloecke": [
         {
@@ -341,7 +341,7 @@
               "zellen": [
                 "4 Geschäftsbedingungen?",
                 "14 Tage, ungeöffnet, gegen Gutschein",
-                "Regel des Shops, nicht Gesetz (Angabe des Falls); Teil des Vertrags: S. 62, Abschnitt Garantie",
+                "Regel des Shops, nicht Gesetz (Fall S. 1); Grenze für AGB: nicht missbräuchlich (S. 64)",
                 "Rückgabe ja, Geld zurück nein"
               ]
             }
@@ -369,7 +369,7 @@
         "Die Regeln zum Kauf fehlen oder sind falsch.",
         "Einzelne Regeln stimmen, andere sind ungenau.",
         "Die Regeln zu Vertrag, Alter und Widerruf stimmen.",
-        "Die Regeln sind korrekt verknüpft; Ausnahmen sind genannt."
+        "Die Regeln sind korrekt verknüpft; Bedingungen sind mit Fundstelle belegt."
       ],
       "indikator_produkt": "Begriffe und Regeln stimmen und passen zum Fall."
     },
@@ -386,7 +386,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 8 steht ein ausgefüllter Prüfbericht zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Spalte.",
+    "scaffold_90": "Auf S. 8 steht ein Auszug aus einem Prüfbericht zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Spalte.",
     "scaffold_100": "Prüfen Sie eine fünfte Frage: Was wäre anders bei einer Bestellung an der Haustür? Ergänzen Sie eine Zeile."
   },
   "methoden": [
@@ -584,7 +584,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Einen Kauf in Tatbestand, Rechtslage und Rechtsfolge prüfen und trennen, was das Gesetz gibt und was der Vertrag gewährt",
-    "lehrmittel_anker": "Kap. 2.4 S. 55-57 (Entstehung, Vertragsfähigkeit unter 18, anfechtbare Verträge), S. 58-60 (Ablauf, Angebot, Bestellung, unbestellte Ware, Widerruf), S. 63-64 (Internetkauf); Kap. 1.3 S. 25-27 (Handlungsfähigkeit, Faustregel, drei Arbeitsschritte). Für eine Zeile des Lösungsbilds zitiert: Kap. 2.4 S. 62 (Geschäftsbedingungen als Teil des Vertrags; Abschnitt Garantie, ausserhalb der Heftseiten). Methoden: Kap. 1.3 S. 27, Kap. 17.1 S. 380. Nicht aus dem Lehrmittel: die freiwillige Rückgabe eines Schweizer Onlineshops (Angabe des Falls).",
+    "lehrmittel_anker": "Kap. 2.4 S. 55-57 (Entstehung, Vertragsfähigkeit unter 18, anfechtbare Verträge), S. 58-60 (Ablauf, Angebot, Bestellung, unbestellte Ware, Widerruf), S. 63-64 (Internetkauf); Kap. 1.3 S. 25-27 (Handlungsfähigkeit, Faustregel, drei Arbeitsschritte). Methoden: Kap. 1.3 S. 27, Kap. 17.1 S. 380. Nicht aus dem Lehrmittel: die freiwillige Rückgabe eines Schweizer Onlineshops (Angabe des Falls).",
     "kn_aktivierung": "Im KN ordnet die Lernende einen Kauf unter Privatpersonen in Tatbestand, Rechtslage und Rechtsfolge und hält auseinander, was die Quittung festlegt («ohne Garantie») und was das Gesetz bei einer falschen Zusage im Inserat erlaubt (anfechtbarer Vertrag).",
     "transfer_check": "Kann die Lernende bei einem neuen Kauf sagen, was geschehen ist, welche Regel gilt und was daraus folgt – und Gesetz und Vertrag auseinanderhalten?"
   },
@@ -629,7 +629,7 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Vertrag: Form frei, Bestellung meist Angebot, Annahme etwa durch Versand (S. 63). Rücktritt: in der Regel keiner (S. 63). Geschäftsbedingungen: keine missbräuchliche Benachteiligung, der Shop muss die Bestellung bestätigen (S. 64)."
+                "text": "Vertrag: Form frei, Bestellung meist Angebot, Annahme etwa durch Versand (S. 63). Rücktritt: in der Regel keiner (S. 63). Shop-Pflichten: Bestellung bestätigen, keine missbräuchlichen AGB; auch gültig: Identität angeben, Preis bei der Ware (S. 64)."
               },
               {
                 "label": "b)",
@@ -645,7 +645,7 @@
               }
             ]
           },
-          "anlass": "«Noch ist das Paket nicht unterwegs.»",
+          "anlass": "«Vorgestern Abend habe ich in einem Schweizer Onlineshop ein Snowboard-Set für CHF 590 bestellt und gleich mit dem Handy bezahlt.»",
           "fragen": [
             "Wie läuft der Onlinekauf ab? Was gilt beim Rücktritt und welche Pflichten hat der Shop? Notieren Sie je eine Regel mit Seite.",
             "Was haben Sie schon getan? Was zeigt die E-Mail? Was bleibt zur Annahme offen, und wo steht die Regel zum Gutschein?"
@@ -759,21 +759,22 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für Regeln im Lehrmittel",
+        "fuer": "für Regeln im Lehrmittel-Abschnitt (S. 5)",
         "beispiel": [
-          "Frage: Wann ist die Halle offen? Notiz: werktags (Absatz 2)."
+          "Frage: Wann ist die Halle offen? Notiert: werktags (S. 12)."
         ]
       },
-      "scaffold_90": "S. 8 zeigt einen Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
+      "scaffold_90": "S. 8 zeigt einen Auszug aus einem Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für Regeln im Lehrmittel"
+          "fuer": "für Regeln im Lehrmittel",
+          "kurz_beispiel": "Frage: Wann ist die Halle offen? Notiert: werktags (S. 12)."
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
           "fuer": "für Rechtsfolge und Entscheid",
-          "kurz_beispiel": "Ich gehe zu Fuss: fünf Minuten laut Karte."
+          "kurz_beispiel": "Ich gehe zu Fuss: 400 Meter laut Karte."
         }
       },
       "bruecke": [
@@ -807,11 +808,11 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Kein Rückgabe- oder Umtauschrecht (Abs. 2); freiwillige Fristen auch online (Abs. 3, 9). Widerruf: bestimmte Haustür- und Telefonkäufe, 14 Tage, über CHF 100 (Abs. 4–7)."
+                "text": "Kein gesetzliches Rückgabe- oder Umtauschrecht bei mangelfreier Ware (Abs. 2); freiwillige Fristen auch online (Abs. 3, 9). Widerruf: bestimmte Haustür- und Telefonkäufe, 14 Tage, über CHF 100 (Abs. 4–7)."
               },
               {
                 "label": "b)",
-                "text": "Online kein gesetzlicher Widerruf (Abs. 7, 9). Ungeöffnet gegen Gutschein: Fall S. 1. Zum Alter schweigt der Artikel."
+                "text": "Online kein gesetzlicher Widerruf (Abs. 7, 9). Ungeöffnet gegen Gutschein: Fall S. 1. Zum Alter schweigt der Artikel; Regel in Kap. 2.4, S. 55 und Kap. 1.3, S. 25–27."
               },
               {
                 "label": "c) Beispiel",
@@ -827,11 +828,11 @@
               },
               {
                 "label": "Hinweis",
-                "text": "Zwischentitel mitzählen. Alter und Annahme: Kap. 2.4, S. 55, 63–64."
+                "text": "Zwischentitel und Listenpunkte mitzählen. Alter und Annahme: Kap. 2.4, S. 55, 63–64; Kap. 1.3, S. 25–27."
               }
             ]
           },
-          "anlass": "«Und 14 Tage Rückgabe hast du immer.»",
+          "anlass": "«Bevor es kommt, will ich klären, ob der Kauf gilt, was das Gesetz mir erlaubt, was der Shop von sich aus anbietet und was ich jetzt tue.»",
           "fragen": [
             "Was sagt der Artikel zu Rückgabe oder Umtausch, freiwilligen Rückgaberegeln und zum gesetzlichen Widerruf? Notieren Sie je eine Aussage mit Absatz.",
             "Was gilt davon für Ihren Schweizer Onlinekauf? Was sagen die Geschäftsbedingungen Ihres Shops? Wo finden Sie die Regel zum Alter?"
@@ -839,7 +840,7 @@
           "fragen_hilfen": [
             {
               "strategien": [
-                "Zählen Sie die Zwischentitel als Absatz mit."
+                "Zählen Sie Zwischentitel und Listenpunkte als Absatz mit."
               ]
             },
             {
@@ -865,8 +866,8 @@
               "jede Stelle angegeben"
             ],
             [
-              "Angaben aus S. 1 einbezogen",
-              "eine offene Frage benannt"
+              "Shop-Regel von S. 1 einbezogen",
+              "Fundort für Altersregel genannt"
             ]
           ],
           "fertig_wenn": [
@@ -922,7 +923,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie auf der QR-Seite den Artikel (Abs. 1–16). Bearbeiten Sie a) und b)."
+          "auftrag": "Lesen Sie auf der QR-Seite den Artikel (Abs. 1–16; Zwischentitel und Listenpunkte mitzählen). Bearbeiten Sie a) und b)."
         },
         {
           "ref": "q-331a-vertiefung-1",
@@ -943,12 +944,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für Regeln im Artikel",
+        "fuer": "für Regeln im Artikel (S. 5)",
         "beispiel": [
           "Frage: Wann ist die Halle offen? Notiz: werktags (Absatz 2)."
         ]
       },
-      "scaffold_90": "S. 8 zeigt einen Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
+      "scaffold_90": "S. 8 zeigt einen Auszug aus einem Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
       "woerter_quelle": [
         {
           "wort": "Umtausch",
@@ -971,7 +972,7 @@
         "lf4": {
           "ref": "lm-17-3-3b-schema",
           "fuer": "für Rechtsfolge und Entscheid",
-          "kurz_beispiel": "Ich gehe zu Fuss: fünf Minuten laut Karte."
+          "kurz_beispiel": "Ich gehe zu Fuss: 400 Meter laut Karte."
         }
       },
       "bruecke": [
@@ -983,7 +984,7 @@
   "woerter_lf1": [
     {
       "wort": "bereuen",
-      "erklaerung": "etwas im Nachhinein bedauern"
+      "erklaerung": "später wünschen, man hätte es nicht gemacht"
     },
     {
       "wort": "Gutschein",

@@ -76,7 +76,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Bestimmt fordern vs. das Gegenüber für eine Lösung gewinnen",
-    "hint": "Die Rechtslage stützt Ihre Forderung. Ob das Geschäft Ihnen entgegenkommt, bleibt Verhandlungssache."
+    "hint": "Das Gesetz stützt Ihre Forderung, der Garantieschein begrenzt sie vielleicht. Rechtslage oder Verhandlungssache – Sie entscheiden."
   },
   "quellen_anker": [
     {
@@ -110,14 +110,14 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie begründen eine Mängelrüge und führen ein Gespräch. LF1 liefert Regeln, LF2 den Briefplan, LF3 einen Beleg mit seiner Grenze und LF4 Forderung, Ton und Antwort auf den Einwand.",
+  "leitfragen_intro": "Sie begründen eine Mängelrüge und führen ein Gespräch. LF1 liefert Regeln, LF2 den Briefplan, LF3 einen Beleg mit seiner Grenze und LF4 Forderung, Einstieg, Ton und Antwort.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 2.4 | S. 61-62 · Kap. 19.2 | S. 429",
-      "text": "Welche Pflichten, Forderungen und Haftungsfrist gelten bei Mängeln (Kap. 2.4, S. 61–62)? Nennen Sie zwei Regeln für die Aussprache (Kap. 19.2, S. 429).",
+      "text": "Welche Pflichten und Forderungen gelten bei Mängeln, und wie lange haftet das Geschäft (Kap. 2.4, S. 61–62)? Nennen Sie zwei Regeln für die Aussprache (Kap. 19.2, S. 429).",
       "liefert": "Pflichten, Forderungen und Regeln fürs Gespräch",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
@@ -239,12 +239,12 @@
       },
       {
         "label": "02 Meinen Fall ordnen",
-        "hint": "LF2: Titel, Anlass und Quittung als Beleg (S. 9).",
+        "hint": "LF2: Adressen, Datum, Anrede, Titel, Anlass, Gruss und Quittung als Beleg (S. 9; Kap. 17.4, S. 398–399).",
         "fundstelle": "S. 4"
       },
       {
         "label": "03 Forderung belegen",
-        "hint": "Regel aus LF3 in den Brief. Fundstelle bei LF3.",
+        "hint": "Regel aus LF3 in den Brief schreiben; die Fundstelle bleibt bei LF3 (nicht im Brief).",
         "fundstelle": "S. 6"
       },
       {
@@ -254,14 +254,15 @@
       },
       {
         "label": "05 Brief, Antwort, Gespräch",
-        "hint": "S. 9: Briefe tauschen. Geschäft: Einwand und Rückfrage. Kaufende Person: Antwort und Lösungsvorschlag."
+        "hint": "S. 9: Brief beenden, tauschen, unter fremdem Brief als Geschäft antworten. Gespräch: Einwand/Frage, Antwort/Vorschlag. Dann eigene Notiz.",
+        "fundstelle": "S. 9"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Brief (80–100 Wörter, Frist, zwei Belege) und Stichworte aus Schritt 04",
       "Unter dem Brief: Antwort des Geschäfts (2–3 Sätze, ein Einwand)",
-      "Eigene Notiz (2 Sätze): Ergebnis und berechtigter Einwand"
+      "Unter eigenem Brief: Notiz (2 Sätze) zu Ergebnis und berechtigtem Einwand"
     ],
     "beispielbild": {
       "titel": "Rucksack mit Nahtbruch · Auszug",
@@ -294,16 +295,16 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Smartphone lädt nach fünf Monaten nicht mehr",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst zeigen, wenn die Gespräche geführt sind. Die Mängelrüge zählt vom Brieftitel bis zum Schluss 90 Wörter; Absender, Empfänger, Datum, Anrede und Gruss sind nicht gezeigt. Sie verlangt Ersatz (erstes Beispiel bei LF4); wer von Anfang an die Reparatur zu besseren Bedingungen verlangt, liegt ebenso richtig (zweites Beispiel). Der Brief stützt sich auf die Quittung und auf Kap. 2.4, S. 62 und passt darum zu jeder Fassung des Hefts; wer mit dem Video gearbeitet hat, nennt als zweiten Beleg das Recht auf Preisnachlass oder Rücktritt. Der Brief nennt die Regel ohne Fundstelle; die Fundstelle (Kap. 2.4, S. 62, bzw. die Zeitmarke) steht bei LF3, so verlangt es Schritt 03. Das Bild zeigt zwei der vier Teile. Die anderen zwei könnten so lauten. Antwort der Partnerperson als Geschäft: «Besten Dank für Ihr Schreiben. Laut Garantieschein reparieren wir defekte Geräte; ein Ersatzgerät ist nicht vorgesehen. Die Reparatur dauert vier bis sechs Wochen.» Ergebnisnotiz: «Wir haben vereinbart, dass das Geschäft repariert und mir für diese Zeit ein Leihgerät gibt. Zu Recht wendet das Geschäft ein, dass der Garantieschein zum Vertrag gehört und nur die Reparatur vorsieht.» Annahme: Die Geschäftsleitung gibt beim Leihgerät nach; die Situation sagt, es gebe keines. Reparatur und Leihgerät sind Fallüberlegungen, nicht aus dem Lehrmittel. Ob der Garantieschein die gesetzlichen Rechte ersetzt oder nur ergänzt, hängt von seinem Wortlaut ab und davon, ob er beim Kauf vereinbart wurde; der Fall sagt es nicht. Wer das im Gespräch einwendet, argumentiert richtig. Dass Geschäftsbedingungen die Rechte bei einem Mangel ändern dürfen, sagen Kap. 2.4, S. 62 und das SECO (Vertiefung 2); ch.ch nennt ausdrücklich den Fall, dass sie nur eine Reparatur vorsehen (beide Seiten am 5. Oktober 2026 gelesen). Neben dem Brief stehen auf S. 9 in Stichworten die Antwort auf den erwartbaren Einwand aus der Situation («nur Reparatur»), die Folge für die Lernenden (vier bis sechs Wochen ohne Gerät) und der Lösungsvorschlag (Schritt 04); der Einwand der Partnerperson folgt erst nach dem Brief. Jede Person schreibt die Antwort des Geschäfts unter den Brief der anderen und die Ergebnisnotiz unter den eigenen. Achten Sie im Gespräch darauf, dass der Einwand zuerst anerkannt und dann beantwortet wird.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst zeigen, wenn die Gespräche geführt sind. Die Mängelrüge zählt vom Brieftitel bis zum Schluss 91 Wörter; Absender, Empfänger, Datum, Anrede und Gruss sind nicht gezeigt. Sie verlangt Ersatz als begründetes Begehren (erstes Beispiel bei LF4; nach OR Art. 206 bei vertretbaren Sachen, Frist Art. 210 Abs. 1); wer von Anfang an die Reparatur zu besseren Bedingungen verlangt, liegt ebenso richtig (zweites Beispiel). Der Brief stützt sich auf die Quittung und auf Kap. 2.4, S. 61–62 und passt darum zu jeder Fassung des Hefts; wer mit dem Video gearbeitet hat, nennt als zweiten Beleg das Recht auf Preisnachlass oder Rücktritt. Der Brief nennt die Regel ohne Fundstelle; die Fundstelle (Kap. 2.4, S. 61–62, bzw. die Zeitmarke) steht bei LF3, so verlangt es Schritt 03. Das Bild zeigt zwei der vier Teile. Die anderen zwei könnten so lauten. Antwort der Partnerperson als Geschäft: «Besten Dank für Ihr Schreiben. Laut Garantieschein reparieren wir defekte Geräte; ein Ersatzgerät ist nicht vorgesehen. Die Reparatur dauert vier bis sechs Wochen.» Ergebnisnotiz: «Wir haben ausgehandelt, dass das Geschäft repariert und mir für diese Zeit ein Leihgerät gibt. Zu Recht weist das Geschäft auf den Garantieschein hin, der nur Reparatur verspricht; ob er andere Rechte wirksam ausschliesst, hängt von der Abmachung ab.» Annahme: Die Geschäftsleitung gibt beim Leihgerät nach; die Situation sagt, es gebe keines. Reparatur und Leihgerät sind Fallüberlegungen, nicht aus dem Lehrmittel. Ob der Garantieschein die gesetzlichen Rechte ersetzt oder nur ergänzt, hängt von seinem Wortlaut ab und davon, ob er beim Kauf vereinbart wurde; der Fall sagt es nicht. Wer das im Gespräch einwendet, argumentiert richtig. Dass Geschäftsbedingungen die Rechte bei einem Mangel ändern dürfen, sagen Kap. 2.4, S. 62 und das SECO (Vertiefung 2); ch.ch nennt ausdrücklich den Fall, dass sie nur eine Reparatur vorsehen (beide Seiten am 5. Oktober 2026 gelesen). Neben dem Brief stehen auf S. 9 in Stichworten die Antwort auf den erwartbaren Einwand aus der Situation («nur Reparatur»), die Folge für die Lernenden (vier bis sechs Wochen ohne Gerät) und der Lösungsvorschlag (Schritt 04); der Einwand der Partnerperson folgt erst nach dem Brief. Jede Person schreibt die Antwort des Geschäfts unter den Brief der anderen und die Ergebnisnotiz unter den eigenen. Achten Sie im Gespräch darauf, dass der Einwand zuerst anerkannt und dann beantwortet wird.",
       "legende": [],
       "bloecke": [
         {
           "titel": "Mängelrüge",
           "text": [
             "Mängelrüge: Smartphone lädt nicht mehr",
-            "Vor fünf Monaten habe ich bei Ihnen ein Smartphone für CHF 420 gekauft. Seit gestern lädt es nicht mehr; fallen gelassen oder nass gemacht habe ich es nicht.",
+            "Vor fünf Monaten habe ich bei Ihnen ein Smartphone für CHF 420 gekauft. Seit gestern lädt es nicht mehr, obwohl es weder gestürzt noch nass geworden ist.",
             "Ich verlange innert zehn Tagen ein einwandfreies Ersatzgerät.",
-            "Erstens ist das Gerät laut Quittung erst fünf Monate alt. Zweitens haften Sie nach Gesetz zwei Jahre für Mängel. Vier bis sechs Wochen Reparatur ohne Leihgerät kann ich nicht überbrücken, denn ich brauche das Gerät täglich für Lehrbetrieb und Schule.",
+            "Erstens ist das Gerät laut Quittung erst fünf Monate alt. Zweitens gelten nach Gesetz zwei Jahre Gewährleistung mit Recht auf Ersatz. Vier bis sechs Wochen Reparatur ohne Leihgerät kann ich nicht überbrücken, denn ich brauche das Gerät täglich für Lehrbetrieb und Schule.",
             "Ich danke Ihnen für eine Antwort bis Ende Woche."
           ]
         },
@@ -491,7 +492,7 @@
         "Ja, wenn die Notiz zwei Sätze hat: erstens das Ergebnis des Gesprächs, zweitens das, was das Geschäft zu Recht einwendet (Schritt 05, dritte Abgabe). Ein Beispiel steht im Hinweis zum Lösungsbild."
       ],
       "mitnahme": [
-        "Ich verlange ein Ersatzgerät innert zehn Tagen: Das Gerät ist laut Quittung fünf Monate alt, und das Geschäft haftet zwei Jahre (Kap. 2.4, S. 62).",
+        "Ich verlange ein Ersatzgerät (eigene Frist: zehn Tage): Das Gerät ist laut Quittung fünf Monate alt, das Gesetz kennt Ersatz und zwei Jahre Frist (Kap. 2.4, S. 61–62); ob der Garantieschein das ausschliesst, bleibt offen.",
         "Schreiben hält die Forderung fest (Kap. 17.4, S. 398); Reden kann rasch eine Lösung bringen (Kap. 19.2, S. 429). Einen entdeckten Mangel melde ich in beiden Fällen sofort (Kap. 2.4, S. 61).",
         "Zum Beispiel: Was tue ich, wenn das Geschäft auch im Gespräch bei seinem Garantieschein bleibt?"
       ]
@@ -555,7 +556,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Einen Mangel schriftlich rügen, die Forderung mit Belegen begründen und sie im Gespräch gegen den Einwand des Gegenübers vertreten",
-    "lehrmittel_anker": "Kap. 2.4 S. 61 (Pflichten bei einer Mängelrüge, drei Forderungen, Haftung) und S. 62 (gesetzliche und vertragliche Garantie, Geschäftsbedingungen; nur der Abschnitt zur Garantie); Kap. 17.4 S. 398-399 (Gliederung und formale Teile des Geschäftsbriefs); Kap. 19.2 S. 429 (Punkte für eine Aussprache). Methodenkarten: Kap. 17.3 S. 394-395 (3B-Schema), Kap. 19.2 S. 427-429 (vier Ohren). Kein Lehrmittelbeleg: Reparatur als Mängelrecht, Leihgerät, Ton nach dem Gegenüber.",
+    "lehrmittel_anker": "Kap. 2.4 S. 61 (Pflichten bei einer Mängelrüge, drei Forderungen, Haftung) und S. 62 (gesetzliche und vertragliche Garantie, Geschäftsbedingungen; nur der Abschnitt zur Garantie); Kap. 17.4 S. 398-399 (Gliederung und formale Teile des Geschäftsbriefs); Kap. 19.2 S. 429 (Punkte für eine Aussprache). Methodenkarten: Kap. 17.3 S. 394 (3B-Schema; S. 395 Sprachhilfen), Kap. 19.2 S. 427-429 (vier Ohren). Kein Lehrmittelbeleg: Reparatur als Mängelrecht, Leihgerät, Ton nach dem Gegenüber.",
     "kn_aktivierung": "Im KN begründet die Lernende gegenüber einer Privatperson, von der sie ein gebrauchtes Gerät gekauft hat, ihre Forderung mit Belegen aus dem Fall, setzt eine Frist und sagt in einem Satz, was die Gegenseite zu Recht einwendet.",
     "transfer_check": "Kann die Lernende bei einem neuen Mangel eine Forderung mit Frist und Beleg formulieren und auf den Einwand des Gegenübers antworten, ohne den sachlichen Ton zu verlieren?"
   },
@@ -600,25 +601,25 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Zwei Jahre gesetzliche Gewährleistung bei Neuware, falls keine andere Regel gilt; diese Verjährungsfrist darf beim Kauf hier nicht verkürzt werden (S. 62, Abs. 1). Eine vereinbarte Garantie kann die Ansprüche ändern; vereinbarte AGB sind Teil des Vertrags (Abs. 2)."
+                "text": "Zwei Jahre bei Neuware; Frist beim Konsumkauf nicht verkürzbar (S. 62). Vertragliche Garantie darf Rechte ändern oder ganz ausschliessen (S. 62). Vereinbarte AGB sind Vertragsteil und gehen dem OR vor (S. 62)."
               },
               {
                 "label": "b)",
-                "text": "Das Gerät ist fünf Monate alt und lädt seit gestern nicht (S. 1). Die gesetzliche Frist allein schliesst eine Forderung nicht aus (S. 62, Abs. 1). Nur Reparatur steht im Garantieschein (S. 1). Ob er die gesetzlichen Rechte ersetzt, bleibt offen (S. 62, Abs. 2; Angaben des Falls)."
+                "text": "Gerät ist fünf Monate alt, lädt seit gestern nicht (S. 1); Frist steht nicht entgegen (S. 62). Garantieschein nennt nur Reparatur (S. 1); ob er andere Rechte wirksam ausschliesst, hängt von der Vereinbarung ab und bleibt offen (S. 62)."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Mein Gerät ist fünf Monate alt (S. 1), die gesetzliche Frist beträgt zwei Jahre (S. 62). Falls der Garantieschein andere Rechte wirksam ausschliesst, schränkt er meine Forderung ein (S. 62, Abs. 2)."
+                "text": "Mein Gerät ist fünf Monate alt (S. 1), die gesetzliche Frist beträgt zwei Jahre (S. 62). Falls der Garantieschein andere Rechte wirksam ausschliesst, begrenzt er meine Forderung (S. 62)."
               },
               {
                 "label": "Gut, wenn",
-                "text": "Regel und mögliche Grenze belegt. Der Abschnitt nennt keinen Anspruch auf Reparatur (S. 62)."
+                "text": "Frist, möglicher Ausschluss und AGB mit S. 62 belegt; kein gesetzlicher Reparaturanspruch (S. 62). Auch gültig: Geschäftsleitung anfragen (S. 62, Kasten)."
               }
             ]
           },
-          "anlass": "«Bei einem Defekt werde nur repariert.»",
+          "anlass": "«Zuerst will ich klären, was mir zusteht, was der Garantieschein daran ändert und wie ich meine Forderung vorbringe, damit das Geschäft darauf eingeht.»",
           "fragen": [
-            "Was steht zur gesetzlichen Frist, zur Garantie im Vertrag und zu den Geschäftsbedingungen? Notieren Sie je eine Aussage mit Fundstelle.",
+            "Was gilt für die gesetzliche Frist, wie weit darf eine vertragliche Garantie vom Gesetz abweichen, und was gilt für AGB? Notieren Sie je eine Aussage mit Seite.",
             "Was stützt Ihre Forderung beim fünf Monate alten Gerät? Was steht im Garantieschein und was bleibt dazu offen?"
           ],
           "fragen_hilfen": [
@@ -655,7 +656,7 @@
             ]
           ],
           "fertig_wenn": [
-            "drei Aussagen mit Fundstelle (a)",
+            "drei Aussagen mit Seite (a)",
             "Garantieschein eingeordnet (b)",
             "Beleg und mögliche Grenze genannt (c)"
           ],
@@ -671,14 +672,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.4 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Gesetz: drei Forderungen (S. 61). Garantieschein: nur Reparatur. Was fordern Sie? Welche Rechte kann der vereinbarte Garantieschein ändern? Begründen Sie.",
-          "liefert": "Forderung, Ton und Antwort auf den Einwand",
+          "text": "Gesetz: drei Forderungen (S. 61). Garantieschein: nur Reparatur. Wählen Sie Ihre Forderung sowie den Einstieg (zuerst Brief oder Gespräch) und begründen Sie beides mit Folgen.",
+          "liefert": "Forderung, Einstieg, Ton und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Schreiben oder sprechen: je eine Folge, dann Ihre Wahl.",
-              "Wägen Sie Folgen für Sie, Geschäft und Umwelt ab."
+              "Schreiben oder sprechen: je eine Folge vergleichen, dann wählen.",
+              "Nutzen Sie die Denkhilfe: Folgen für Sie, Geschäft und Gerät abwägen."
             ],
             "satzanfaenge": [
               "«Laut Gesetz …; laut Garantieschein …»",
@@ -691,12 +692,12 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Drei Forderungen (S. 61) und zwei Jahre (S. 62) mit Fundstelle.",
-                "Reparatur laut Garantieschein (Fall S. 1). Er kann Ansprüche ändern, falls so vereinbart (S. 62).",
-                "Ich-Form: Ersatz oder Geld zurück fordern oder über Reparatur verhandeln. Berechtigten Einwand und eine Folge nennen.",
-                "Brief hält Forderung und Frist fest (Kap. 17.4, S. 398). Gespräch klärt Rückfragen und Lösungen (Kap. 19.2, S. 429). Hier liegt ein Brief nahe. Mangel in beiden Fällen sofort melden (Kap. 2.4, S. 61)."
+                "Reparatur laut Garantieschein (Fall S. 1). Er kann Ansprüche ändern oder ausschliessen, falls vereinbart (S. 62).",
+                "Ich-Form: Ersatz, Minderung oder Wandelung fordern oder über Reparatur verhandeln. Berechtigten Einwand und eine Folge nennen.",
+                "Zuerst schreiben (Belegwert, Kap. 17.4, S. 398) und zuerst sprechen (frühe Klärung, Kap. 19.2, S. 429) verglichen und Wahl begründet; Mangel in beiden Fällen sofort melden (Kap. 2.4, S. 61). Im Rollenspiel folgt der Brief aus der Bitte des Geschäfts."
               ],
-              "beispiel_pol_1": "Ich verlange Ersatz innert zehn Tagen (S. 61). Mein Gerät ist fünf Monate alt (Frist: S. 62). Das Geschäft verweist zu Recht auf «nur Reparatur» (Fall S. 1). Falls der Schein so vereinbart wurde, setze ich bei Ersatz auf Kulanz. Ich schreibe sachlich an die Geschäftsleitung (S. 62; Kap. 19.2, S. 429). Vier bis sechs Wochen ohne Gerät sind zu lang. Mindestziel: Reparatur mit Leihgerät.",
-              "beispiel_pol_2": "Ich akzeptiere Reparatur innert zwei Wochen mit Leihgerät. Ich könnte nach S. 61 Ersatz oder Geld zurück fordern. Das Geschäft verweist zu Recht auf den Schein, sofern er vereinbart wurde (S. 62). Reparatur hält das Gerät in Gebrauch und macht eine Einigung leichter. Verstreicht die Frist, bitte ich um Geld zurück. Annahme: Ein Leihgerät ist verfügbar.",
+              "beispiel_pol_1": "Ich verlange Ersatz (S. 61; eigene Frist: zehn Tage), da das Gerät fünf Monate alt ist (Frist: S. 62). Das Geschäft verweist zu Recht auf «nur Reparatur» (Fall S. 1); falls der Schein vereinbart wurde, setze ich auf Kulanz. Ich beginne mit einem Brief statt direkt zu reden: Ein Gespräch klärt rasch (Kap. 19.2, S. 429), doch der Brief sichert den Beleg (Kap. 17.4, S. 398) und folgt der Bitte des Geschäfts; gemeldet wird sofort (S. 61). Mindestziel: Reparatur mit Leihgerät.",
+              "beispiel_pol_2": "Ich verhandle über Reparatur mit Leihgerät (eigene Wunschfrist: zwei Wochen). Nach S. 61 kämen Ersatz, Minderung (hilft beim Defekt kaum) oder Wandelung infrage; das Geschäft verweist zu Recht auf den Schein, sofern vereinbart (S. 62). Reparatur erhält das Gerät. Allgemein würde ich zuerst sprechen, um die Fronten nicht zu verhärten (Kap. 19.2, S. 429), und das Ergebnis danach schriftlich festhalten (Kap. 17.4, S. 398); hier schreibe ich zuerst, weil das Geschäft darum bat, und melde sofort (S. 61). Annahme: Leihgerät verfügbar.",
               "nicht_tragfaehig": "Forderung ohne Beleg oder Blick auf den Schein. Nachgeben ohne Bedingung."
             }
           },
@@ -714,37 +715,43 @@
           "Gesetz oder Garantieschein?",
           "Folgen"
         ],
-        "hinweis": "Ersatz · Minderung oder Wandelung · Reparatur. Wählen Sie.",
+        "hinweis": "Ersatz · Minderung · Wandelung · Reparatur (drei wählen).",
         "loesung_zeilen": [
           [
             "Ersatz",
             "Gesetz (S. 61); fehlt im Schein",
-            "Rasch erreichbar; Kosten fürs Geschäft; Nutzungsdauer endet."
+            "Rasch ein Gerät; Kosten fürs Geschäft; Altgerät fällt weg."
           ],
           [
-            "Minderung oder Wandelung",
+            "Minderung",
             "Gesetz (S. 61); fehlt im Schein",
-            "Rabatt behebt Defekt nicht; Geld zurück führt zu Neukauf und Verkaufsverlust."
+            "Rabatt behebt den Defekt nicht; Gerät lädt weiter nicht."
+          ],
+          [
+            "Wandelung",
+            "Gesetz (S. 61); fehlt im Schein",
+            "Geld zurück, Neukauf nötig; Verkaufsverlust fürs Geschäft."
           ],
           [
             "Reparatur",
             "Garantieschein (Fall S. 1)",
-            "Vier bis sechs Wochen ohne Gerät; weniger Aufwand; Gerät bleibt in Gebrauch."
+            "4–6 Wochen ohne Gerät; weniger Aufwand; Gerät bleibt nutzbar."
           ]
         ]
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für Regeln im Lehrmittel",
+        "fuer": "für Regeln im Lehrmittel-Abschnitt (S. 5)",
         "beispiel": [
-          "Frage: Wann ist die Halle offen? Notiz: werktags (Absatz 2)."
+          "Frage: Wann ist die Halle offen? Notiert: werktags (S. 12)."
         ]
       },
-      "scaffold_90": "S. 8 zeigt einen Brief und ein Gespräch. Die Satzanfänge helfen beim Belegen.",
+      "scaffold_90": "S. 8 zeigt Auszüge für Brief und Gespräch. Die Satzanfänge helfen beim Belegen.",
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für Regeln im Lehrmittel"
+          "fuer": "für Regeln im Lehrmittel",
+          "kurz_beispiel": "Frage: Wann ist die Halle offen? Notiert: werktags (S. 12)."
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -783,33 +790,33 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Preisnachlass oder Rücktritt (00:26–00:33); abweichende AGB (00:35–00:42); reklamieren, Lösung und Antwort verlangen (01:52–02:04)."
+                "text": "Preisnachlass (Minderung) oder Rücktritt (Wandelung) (00:26–00:33); abweichende AGB (00:35–00:42); reklamieren, Vorschlag und Antwort fordern (01:52–02:04)."
               },
               {
                 "label": "b)",
-                "text": "Das Möbelgeschäft wählt Reparatur oder Rücknahme (00:50–01:02). Unser Schein bietet nur Reparatur (S. 1). Ob er andere Ansprüche ausschliesst, bleibt offen (00:35; Kap. 2.4, S. 62)."
+                "text": "Möbelgeschäft wählt Reparatur oder Rücknahme (00:50–01:02). Garantieschein: nur Reparatur (S. 1). Ob er andere Rechte ausschliesst, bleibt offen (00:35; S. 62)."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Das Gesetz erlaubt einen Preisnachlass (00:30). Ob ich ihn verlangen kann, hängt auch vom Garantieschein ab (00:35–00:42; S. 1)."
+                "text": "Das Gesetz erlaubt Preisnachlass (00:30). Ob er gilt, hängt auch vom Garantieschein ab (00:35–00:42; S. 1)."
               },
               {
                 "label": "Gut, wenn",
-                "text": "Regel und Grenze sind belegt (00:26–00:42; S. 1)."
+                "text": "Regel, Begriffsbezug und Grenze belegt (00:26–00:42; S. 1)."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "a) Rat bei Nichtlieferung (02:07–02:21) und stockender Reparatur (04:01–04:08)? b) Was passt zum Smartphonefall? c) Regel und Grenze aus Kap. 2.4, S. 61–62. Die Nachfrist aus dem ersten Fall gilt hier nicht einfach so."
+                "text": "Auftrag vorab auf 2 Funde anpassen: 1) Nichtlieferung: kurze Nachfrist, sonst Rücktritt/Geld zurück (02:14–02:21; Juristin). 2) Stockende Reparatur: Gerät zurückfordern, anderswo reparieren (04:01–04:08; Rolle vorab prüfen). b) Fall 2 als Grenze für den Smartphonefall (Nachfrist aus Fall 1 gilt hier nicht). c) Regel/Grenze: S. 61–62."
               },
               {
                 "label": "Hinweis",
-                "text": "Zeitmarken aus Untertiteln. Ersatzlieferung: Kap. 2.4, S. 61."
+                "text": "Zeitmarken aus Untertiteln. Ersatz: S. 61."
               }
             ]
           },
           "anlass": "«Eine Kollegin meint, ich könne ein neues Gerät oder mein Geld verlangen.»",
           "fragen": [
-            "Welche Rechte nennt die Juristin, was kann sie einschränken und was rät sie? Notieren Sie je eine Aussage mit Zeitmarke.",
+            "Welche Rechte nennt die Juristin (wie heissen sie in LF1?), was kann sie einschränken und was rät sie? Notieren Sie je eine Aussage mit Zeitmarke.",
             "Was erlaubt die Regel im Möbelgeschäft? Vergleichen Sie sie mit dem Garantieschein auf S. 1. Was bleibt bei Ihrem Kauf offen?"
           ],
           "fragen_hilfen": [
@@ -856,13 +863,13 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.4 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Gesetz: Rechte bei Mangel (S. 61; Video). Garantieschein: nur Reparatur. Fordern Sie Ersatz oder Geld zurück, oder verhandeln Sie? Begründen Sie mit Beleg.",
-          "liefert": "Forderung, Ton und Antwort auf den Einwand",
+          "text": "Gesetz: Rechte bei Mangel (S. 61; Video). Garantieschein: nur Reparatur. Wählen Sie Forderung (Ersatz, Preisnachlass, Geld zurück oder Reparatur) und Einstieg (Brief oder Gespräch); begründen Sie mit Beleg.",
+          "liefert": "Forderung, Einstieg, Ton und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Schreiben oder sprechen: je eine Folge, dann Ihre Wahl.",
+              "Schreiben oder sprechen: je eine Folge vergleichen, dann wählen.",
               "Wägen Sie Folgen für Sie, Geschäft und Umwelt ab."
             ],
             "satzanfaenge": [
@@ -876,12 +883,12 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Rechte (S. 61; Video, 00:26) und abweichende AGB (00:35) belegt.",
-                "Reparatur laut Garantieschein (Fall S. 1). Er kann Ansprüche ändern, falls so vereinbart (S. 62). Ersatzquelle: Niemand muss endlos auf Reparatur warten (04:01).",
-                "Ich-Form: Ersatz oder Geld zurück fordern oder über Reparatur verhandeln. Berechtigten Einwand und eine Folge nennen.",
-                "Brief hält Forderung und Frist fest (Kap. 17.4, S. 398). Gespräch klärt Rückfragen und Lösungen (Kap. 19.2, S. 429). Hier liegt ein Brief nahe. Mangel in beiden Fällen sofort melden (Kap. 2.4, S. 61)."
+                "Reparatur laut Garantieschein (Fall S. 1). Er kann Ansprüche ändern oder ausschliessen, falls vereinbart (S. 62). Ersatzquelle: Niemand muss endlos auf Reparatur warten (04:01).",
+                "Ich-Form: Ersatz, Preisnachlass oder Geld zurück fordern oder über Reparatur verhandeln. Berechtigten Einwand und eine Folge nennen.",
+                "Zuerst schreiben (Belegwert, Kap. 17.4, S. 398) und zuerst sprechen (frühe Klärung, Kap. 19.2, S. 429) verglichen und Wahl begründet; Mangel in beiden Fällen sofort melden (Kap. 2.4, S. 61). Im Rollenspiel folgt der Brief aus der Bitte des Geschäfts."
               ],
-              "beispiel_pol_1": "Ich verlange Ersatz innert zehn Tagen (S. 61). Die Juristin nennt Minderung und Rücktritt (00:26) sowie mögliche abweichende AGB (00:35). Das Geschäft beruft sich zu Recht auf «nur Reparatur». Vier bis sechs Wochen ohne Gerät gehen für mich nicht. Ich bleibe dran (01:52). Mindestziel: Reparatur mit Leihgerät.",
-              "beispiel_pol_2": "Ich verhandle über Reparatur innert zwei Wochen mit Leihgerät. Abweichungen sind möglich (00:35); ob der Garantieschein vorgeht, bleibt offen. Die Juristin rät zu eigenen Vorschlägen (01:52–02:02). Das Gerät bleibt in Gebrauch und das Geschäft kann leichter zustimmen. Falls die Frist verstreicht, verlange ich Geld zurück. Annahme: Ein Leihgerät ist verfügbar.",
+              "beispiel_pol_1": "Ich verlange Ersatz (S. 61; eigene Frist: zehn Tage). Die Juristin nennt Preisnachlass und Rücktritt (00:26) sowie abweichende AGB (00:35). Das Geschäft verweist zu Recht auf «nur Reparatur». Ich beginne mit einem Brief statt direkt zu reden: Sprechen klärt rasch (Kap. 19.2, S. 429), doch der Brief sichert den Beleg (Kap. 17.4, S. 398) und folgt der Bitte des Geschäfts; gemeldet wird sofort (S. 61). Ich bleibe dran (01:52). Mindestziel: Reparatur mit Leihgerät.",
+              "beispiel_pol_2": "Ich verhandle über Reparatur mit Leihgerät (eigene Wunschfrist: zwei Wochen). Preisnachlass löst den Defekt nicht; abweichende AGB sind möglich (00:35), ob der Schein vorgeht, bleibt offen. Die Juristin rät zu eigenen Vorschlägen (01:52–02:02). Reparatur erhält das Gerät. Allgemein würde ich zuerst sprechen, um die Fronten nicht zu verhärten (Kap. 19.2, S. 429), und das Ergebnis schriftlich festhalten (Kap. 17.4, S. 398); hier schreibe ich zuerst, weil das Geschäft darum bat, und melde sofort (S. 61). Annahme: Leihgerät verfügbar.",
               "nicht_tragfaehig": "Forderung ohne Beleg oder Blick auf den Schein. Nachgeben ohne Bedingung."
             }
           },
@@ -899,7 +906,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie auf der QR-Seite das Video bis 02:53. Bearbeiten Sie a) und b)."
+          "auftrag": "Sehen Sie auf der QR-Seite das Video bis 02:53 zweimal: erst für den Überblick, beim zweiten Mal mit Zeitmarke für a) und b)."
         },
         {
           "ref": "q-331b-vertiefung-1",
@@ -911,7 +918,7 @@
           "ref": "q-331b-vertiefung-2",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Was dürfen AGB an meinen Rechten ändern?",
-          "erwartung": "Zwischentitel = Abs. 1. AGB dürfen Rechte bei Mängeln ändern (Abs. 5). Zwei Jahre bei Neuware im Konsumkauf bleiben geschützt (Abs. 4–5). Auch gültig: drei Möglichkeiten (Abs. 4), sofort melden (Abs. 3). SECO, Abruf 05.10.2026."
+          "erwartung": "Zwischentitel = Abs. 1. AGB dürfen Rechte bei Mängeln ändern (Abs. 5). Zwei Jahre bei Neuware im Konsumkauf bleiben geschützt (Abs. 4–5). Auch gültig: drei Möglichkeiten (Abs. 4), sofort melden (Abs. 3). SECO, Abruf 04.10.2026, geprüft 05.10.2026."
         }
       ],
       "kasten_s4": {
@@ -920,13 +927,13 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für Aussagen mit Zeitmarke",
+        "fuer": "für Aussagen mit Zeitmarke (S. 5)",
         "kurz_beispiel": "00:30 · Sprecherin: Halle geschlossen · Grund: Reparatur.",
         "beispiel": [
           "00:30 · Sprecherin: Halle geschlossen · Grund: Reparatur."
         ]
       },
-      "scaffold_90": "S. 8 zeigt einen Brief und ein Gespräch. Die Satzanfänge helfen beim Belegen.",
+      "scaffold_90": "S. 8 zeigt Auszüge für Brief und Gespräch. Die Satzanfänge helfen beim Belegen.",
       "woerter_quelle": [
         {
           "wort": "Preisnachlass",
