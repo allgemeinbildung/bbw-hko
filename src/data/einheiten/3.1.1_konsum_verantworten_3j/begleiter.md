@@ -638,7 +638,7 @@ Der Auftrag spielt bewusst in einem anderen Lebensbereich als der KN (Freizeit s
 **Hybrid-Herausforderung: «<!--hko:kn.hybrid_situation.titel-->0 Prozent — heute unterschreiben<!--/hko-->»**
 
 <!--hko:kn.hybrid_situation.text|quote-->
-> Ich bin im 1. Lehrjahr. Vor mir liegt ein Angebotsblatt aus einem Velogeschäft: E-Bike, Katalogpreis 3900 Franken, in grosser Schrift «0 Prozent Zins», darunter 48 Monatsraten zu 89 Franken. Klein gedruckt stehen 250 Franken Bearbeitungsgebühr, und das Velo gehört bis zur letzten Rate der Leasinggeberin. Der Verkäufer hat mir das Blatt gestern in die Hand gedrückt — gültig bis Samstag. Zwei aus meinem Team fahren dasselbe Modell zur Arbeit. Gleichzeitig wird mein Konto seit dem teureren Handy-Abo schon vor dem 20. eng. Die Zahlen auf dem Blatt und die in meinem Kopf gehen nicht zusammen. Wie gehe ich vor — und warum?
+> Ich bin im 1. Lehrjahr. Vor mir liegt ein Angebotsblatt aus einem Velogeschäft: E-Bike, Katalogpreis 3900 Franken, in grosser Schrift «0 Prozent Zins», darunter 48 Monatsraten zu 89 Franken. Klein gedruckt stehen 250 Franken Bearbeitungsgebühr, und das Velo bleibt Eigentum der Leasinggeberin, auch nach der letzten Rate. Der Verkäufer hat mir das Blatt gestern in die Hand gedrückt — gültig bis Samstag. Zwei aus meinem Team fahren dasselbe Modell zur Arbeit. Gleichzeitig wird mein Konto seit dem teureren Handy-Abo schon vor dem 20. eng. Die Zahlen auf dem Blatt und die in meinem Kopf gehen nicht zusammen. Wie gehe ich vor — und warum?
 <!--/hko-->
 
 > [!hinweis] Warum der Fall neu sein muss
@@ -647,7 +647,7 @@ Der Auftrag spielt bewusst in einem anderen Lebensbereich als der KN (Freizeit s
 | Aus Heft | zeigt sich im KN als |
 |---|---|
 | A (echt oder geweckt) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[0].scene_element-->Zwei aus dem Team fahren dasselbe Modell — echter Bedarf gegen einen durch das Umfeld geweckten Wunsch.<!--/hko--> |
-| B (Budget, Engpass, Schuldenrisiko) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[1].scene_element-->Das Konto wird seit dem teureren Handy-Abo schon vor dem 20. eng — die Rate von 89 Franken muss gegen ein knappes Budget gerechnet werden. «0 Prozent Zins» in grosser Schrift, 48 Raten, 250 Franken Gebühr und Eigentumsvorbehalt im Kleingedruckten, dazu die Frist bis Samstag — verstecktes Verschuldungsrisiko hinter einem attraktiven Angebot.<!--/hko--> |
+| B (Budget, Engpass, Schuldenrisiko) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[1].scene_element-->Das Konto wird seit dem teureren Handy-Abo schon vor dem 20. eng — die Rate von 89 Franken muss gegen ein knappes Budget gerechnet werden. «0 Prozent Zins» in grosser Schrift, 48 Raten, 250 Franken Gebühr und im Kleingedruckten ein Leasing statt eines Kaufs, dazu die Frist bis Samstag — verstecktes Verschuldungsrisiko hinter einem attraktiven Angebot.<!--/hko--> |
 
 Der KN ist derselbe wie in der Einheit für EFZ 4J (Lebensbezug 1.3). Setzt du beide Einheiten in parallelen Klassen ein, kennen sich die Fälle. Das Verschuldungsrisiko hinter dem attraktiven Angebot bereitet Heft B vor (Budget, Engpass, Schuldenwege).
 

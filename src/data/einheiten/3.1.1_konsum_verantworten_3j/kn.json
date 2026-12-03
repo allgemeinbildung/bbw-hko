@@ -23,7 +23,7 @@
       "ort": "eigener Wohnort"
     },
     "emotion_tag": "",
-    "text": "Ich bin im 1. Lehrjahr. Vor mir liegt ein Angebotsblatt aus einem Velogeschäft: E-Bike, Katalogpreis 3900 Franken, in grosser Schrift «0 Prozent Zins», darunter 48 Monatsraten zu 89 Franken. Klein gedruckt stehen 250 Franken Bearbeitungsgebühr, und das Velo gehört bis zur letzten Rate der Leasinggeberin. Der Verkäufer hat mir das Blatt gestern in die Hand gedrückt — gültig bis Samstag. Zwei aus meinem Team fahren dasselbe Modell zur Arbeit. Gleichzeitig wird mein Konto seit dem teureren Handy-Abo schon vor dem 20. eng. Die Zahlen auf dem Blatt und die in meinem Kopf gehen nicht zusammen. Wie gehe ich vor — und warum?",
+    "text": "Ich bin im 1. Lehrjahr. Vor mir liegt ein Angebotsblatt aus einem Velogeschäft: E-Bike, Katalogpreis 3900 Franken, in grosser Schrift «0 Prozent Zins», darunter 48 Monatsraten zu 89 Franken. Klein gedruckt stehen 250 Franken Bearbeitungsgebühr, und das Velo bleibt Eigentum der Leasinggeberin, auch nach der letzten Rate. Der Verkäufer hat mir das Blatt gestern in die Hand gedrückt — gültig bis Samstag. Zwei aus meinem Team fahren dasselbe Modell zur Arbeit. Gleichzeitig wird mein Konto seit dem teureren Handy-Abo schon vor dem 20. eng. Die Zahlen auf dem Blatt und die in meinem Kopf gehen nicht zusammen. Wie gehe ich vor — und warum?",
     "leitfrage": "Wie gehe ich vor — und warum?",
     "aktivierte_trade_offs": [
       "Eigener Massstab vs. sozialer Konsumdruck",
@@ -40,7 +40,7 @@
         },
         {
           "hf_letter": "B",
-          "scene_element": "Das Konto wird seit dem teureren Handy-Abo schon vor dem 20. eng — die Rate von 89 Franken muss gegen ein knappes Budget gerechnet werden. «0 Prozent Zins» in grosser Schrift, 48 Raten, 250 Franken Gebühr und Eigentumsvorbehalt im Kleingedruckten, dazu die Frist bis Samstag — verstecktes Verschuldungsrisiko hinter einem attraktiven Angebot."
+          "scene_element": "Das Konto wird seit dem teureren Handy-Abo schon vor dem 20. eng — die Rate von 89 Franken muss gegen ein knappes Budget gerechnet werden. «0 Prozent Zins» in grosser Schrift, 48 Raten, 250 Franken Gebühr und im Kleingedruckten ein Leasing statt eines Kaufs, dazu die Frist bis Samstag — verstecktes Verschuldungsrisiko hinter einem attraktiven Angebot."
         }
       ],
       "new_dimensions": []
