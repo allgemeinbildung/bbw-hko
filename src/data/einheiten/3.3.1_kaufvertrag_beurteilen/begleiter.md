@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden bekommen es nicht.
-> Die Lernenden arbeiten mit Heft A und Heft B (je acht Seiten, je ohne oder mit Medien),
+> Die Lernenden arbeiten mit Heft A und Heft B (je zwölf Seiten, je ohne oder mit Medien),
 > dem Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und dem KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument «Lösungen» — nur für dich, mit einer möglichen Lösung für jedes Feld.
 > Die Einheit gilt für **EFZ 3J und EFZ 4J**: Das Thema T3 liegt im dreijährigen Lehrgang im 1., im vierjährigen im 2. Lehrjahr.
@@ -91,11 +91,11 @@ Im Heft stehen die zwei Kriterien auf S. 10, je mit einer Indikator-Zeile, die s
 
 Die Verteilung folgt den Produkten. Am Prüfbericht von Heft A sieht man am deutlichsten, ob Begriffe und Regeln stimmen und ob die Regel auf den eigenen Kauf angewendet ist — die Spalten «Rechtslage» und «Rechtsfolge» zeigen genau das. An Brief, Gespräch und Ergebnisnotiz von Heft B sieht man, ob eine Forderung begründet ist und ob jemand klar sagt, was er will, und trotzdem anerkennt, was die Gegenseite einwendet.
 
-- Die Kriterien stehen in den Heften im **Wortlaut des KN**, mit vier Stufen und 0 bis 3 Punkten; sie sind in beiden Spuren gleich.
+- Die Kriterien folgen den vier KN-Kriterien (0 bis 3 Punkte), formulieren die Stufen im Heft 12 aber mit Heft-Begriffen (kein Vorgriff auf den KN); erst der Auftragsbogen nutzt den KN-Wortlaut. Sie sind in beiden Spuren gleich.
 - Die Lernenden kreuzen vor der Abgabe die Spalte «Selbst» an; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN gibt es **zwei getrennte Noten**, eine für Sprache und Kommunikation (SuK) und eine für Gesellschaft (Ges) — siehe Kap. 7.
 
-> [!coaching] Den KN-Wortlaut im Heft richtig lesen
+> [!coaching] Die Kriterien im Heft richtig lesen
 > Die Stufen auf S. 10 beziehen sich auf die Produkte des Hefts. In A zählt, ob die Lernenden Gesetz und Vertrag auf den eigenen Kauf anwenden und begründen, was offen bleibt. In B zählen die Forderung in Ich-Form, die Antwort im Gespräch und die Ergebnisnotiz.
 
 > [!hinweis] Hefte und Auftrag sind formativ
@@ -206,7 +206,7 @@ Die zwei freiwilligen Vertiefungen stehen im Heft 12 auf S. 12.
 
 > [!warnung] Wenn ein Link nicht geht
 > **Heft A:** Fällt die Quelle aus, tritt die **Ersatzquelle** an ihre Stelle, der Ratgeber einer Konsumentenorganisation (Absätze 1–19) — gleiche Fragen und Fundzeilen; die Lösung zu LF3 nennt die Absätze dafür in einer eigenen Zeile. Sie ist kein Behördentext; die Fragen lassen sich damit beantworten, als Hinweis zur Herkunft aber ein guter Anlass für SK 1.
-> **Heft B:** Nutze bei Ausfall die Ersatzquelle (00:52–04:22) und passe LF3 an. Bei a) sammeln die Lernenden Tipps bei ausbleibender Lieferung (02:07–02:21) und stockender Reparatur (04:01–04:08). Bei b) vergleichen sie die Reparatur mit dem Smartphonefall. Bei c) nutzen sie eine Regel mit Seite aus Kap. 2.4, S. 61–62 für den Brief und den Garantieschein als mögliche Grenze.
+> **Heft B:** Nutze bei Ausfall die Ersatzquelle (00:52–04:22) und gib den angepassten Auftrag vorab aus (zwei statt drei Fundzeilen). Bei a) sammeln die Lernenden den Rat bei ausbleibender Lieferung (02:14–02:21) und bei stockender Reparatur (04:01–04:08; Sprecherrolle bei 04:01 vorab am Video prüfen). Bei b) übertragen sie Fall 2 als Grenze auf den Smartphonefall (die Nachfrist aus Fall 1 gilt hier nicht einfach so). Bei c) nutzen sie Regel und Grenze aus Kap. 2.4, S. 61–62 für den Brief und das Gespräch.
 > Fällt eine **Vertiefung** aus, entfällt sie. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien; beide Hefte haben sie.
 
 ## 3. Herausforderung A — Kaufvertrag prüfen und Folgen beurteilen
@@ -247,7 +247,7 @@ Die zwei freiwilligen Vertiefungen stehen im Heft 12 auf S. 12.
 
 Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Vertrag und Alter. Auf S. 9 vier Zeilen mit Tatbestand, Rechtslage und Rechtsfolge.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Vertrag und Alter. Auf S. 9 Tabelle zeichnen: 4 Prüffragen (S. 2) als Zeilen, 3 Spalten wie im Beispiel.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Tatbestand ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Je ein Stichwort zum Tatbestand. Bei «offen» den Grund nennen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Regeln mit Fundstelle: Fragen 1–2 aus LF1, Fragen 3–4 aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Rechtsfolge beurteilen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Rechtsfolge eintragen. Darunter in zwei Sätzen: Ihr Weg und der nächste Schritt.<!--/hko-->
@@ -293,7 +293,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 9 — Arbeitsfläche.** Hier entsteht der Prüfbericht: eine selbst gezeichnete Tabelle mit vier Zeilen (die Prüffragen) und drei Spalten (Tatbestand, Rechtslage mit Fundstelle, Rechtsfolge für mich), darunter der Entscheid in zwei Sätzen mit dem nächsten Schritt. Die Tabelle wird schon in Schritt 01 gezeichnet und füllt sich über LF1 bis LF4; lass sie darum früh anlegen.
 
-**S. 10–12 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 10 prüfen die Lernenden Regeln und Anwendung. Auf S. 11 beschriften sie Verbindungen und ergänzen zwei Begriffe aus ihrer Spur. Auf S. 12 halten sie das Prüfschema, eine Widerrufsregel und eine offene Frage fest. Der Auftragsbogen nutzt S. 3 und 9.
+**S. 10–12 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 10 prüfen die Lernenden Regeln und Anwendung. Auf S. 11 beschriften sie Verbindungen und ergänzen zwei Fachbegriffe aus ihren LF3-Funden. Auf S. 12 halten sie das Prüfschema, eine Widerrufsregel und eine offene Frage fest. Der Auftragsbogen nutzt S. 3 und 9.
 
 ### Typische Stolpersteine
 
@@ -306,8 +306,8 @@ Die fünf Schritte auf S. 8:
 > [!warnung] Wann der Vertrag im Onlineshop zustande kommt, bleibt offen
 > Kap. 2.4, S. 63 sagt zweierlei: Erst die Bestellung sei das Angebot, das der Shop annimmt — und der Klick binde. Ob die Bestätigung per E-Mail im Fall schon die Annahme ist, entscheidet weder das Lehrmittel noch das Heft. Wer das als offene Frage notiert und daraus den Schluss zieht, den Shop früh anzuschreiben, hat mehr verstanden als jemand mit einer glatten Antwort. An anderer Stelle (S. 60) heisst es zudem, wer bestelle, nehme ein Angebot an — das gilt, wo das Geschäft ein verbindliches Angebot gemacht hat, etwa mit Ware und Preisschild im Laden (OR Art. 7 Abs. 3), nicht für den Onlineshop. Das Gesetz entscheidet die Frage für den Fall nicht: Die Bestätigung des Eingangs ist Pflicht des Shops (UWG Art. 3 Abs. 1 Bst. s) und für sich noch keine Annahme; es kommt auf ihren Wortlaut und die Geschäftsbedingungen an. Darum bleibt «offen, hängt von der Bestätigung ab» die richtige Antwort.
 
-> [!warnung] Markt- und Messestand: LF1 auf S. 3 und Lehrmittel S. 60
-> Das Beispiel der Karte «Einen Rechtsfall in drei Schritten lösen» spielt am Marktstand (Korb für CHF 40). Im Heft begründet es den fehlenden Widerruf mit dem Betrag unter 100 Franken — das steht so in Kap. 2.4, S. 60 und im Gesetz. Zum Marktstand selbst sagen Lehrmittel und Gesetz nicht dasselbe: OR Art. 40c (Stand 1. Oktober 2026) schliesst den Widerruf aus, wenn die Kundin die Verhandlungen ausdrücklich gewünscht **oder** am Markt- oder Messestand gekauft hat; Kap. 2.4, S. 60 fasst die zwei Fälle in einem Satz zusammen, der sich wie eine Bedingung liest. Fragt jemand nach: Es gilt das Gesetz.
+> [!warnung] Markt- und Messestand: Lehrmittel S. 60 (LF1) und OR Art. 40c
+> Zum Markt- und Messestand sagen Lehrmittel (Kap. 2.4, S. 60, nachgeschlagen bei LF1 auf S. 3) und Gesetz nicht dasselbe: OR Art. 40c (Stand 1. Oktober 2026) schliesst den Widerruf aus, wenn die Kundin die Verhandlungen ausdrücklich gewünscht **oder** am Markt- oder Messestand gekauft hat; Kap. 2.4, S. 60 fasst die zwei Fälle in einem Satz zusammen, der sich wie eine Bedingung liest. Fragt jemand nach: Es gilt das Gesetz. (Das Marktstand-Beispiel mit CHF 40 steht nur noch in der alten Methoden-Referenz, nicht auf S. 3 des 12-Seiten-Hefts.)
 
 > [!warnung] Absätze zählen (Spur mit Medien)
 > Die Fundzeilen verlangen die Absatznummer, und die Lösung zählt Zwischentitel und Listenpunkte mit. Auf dem Handy sind die Abschnitte der Seite zunächst eingeklappt. Zähl die ersten vier Absätze gemeinsam am Beamer; danach stimmen die Nummern der Klasse mit denen der Lösung überein.
@@ -398,7 +398,7 @@ Die fünf Schritte auf S. 8:
 | <!--hko:hf_B.zahlen_tabelle[3].label-->Reparatur laut Geschäft, ohne Leihgerät<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->4–6 Wochen<!--/hko--> |
 
 > [!hinweis] Was die Situation trägt
-> Die Situation legt einen Widerspruch auf den Tisch: Das Lehrmittel gibt bei einem Mangel drei Forderungen und eine Haftung von zwei Jahren (Kap. 2.4, S. 61–62), der Garantieschein des Falls lässt nur die Reparatur zu — und laut S. 62 geht eine vertragliche Garantie dem Gesetz vor. Der Reibungspunkt ist also echt: Die Kollegin hat nicht einfach recht. **Reparatur, Leihgerät und die Dauer von vier bis sechs Wochen sind Angaben des Falls**; das Lehrmittel nennt die Reparatur als Forderung nicht. Die Situation gibt ausserdem den Ablauf des Produkts vor: zuerst schreiben, dann ein Gespräch.
+> Die Situation legt einen Widerspruch auf den Tisch: Das Lehrmittel gibt bei einem Mangel drei Forderungen und eine Haftung von zwei Jahren (Kap. 2.4, S. 61–62), der Garantieschein des Falls verspricht nur Reparatur — und laut S. 62 kann eine vereinbarte vertragliche Garantie vom Gesetz abweichen; ob der Schein hier wirksam Teil des Vertrags wurde, lässt der Fall offen. Der Reibungspunkt ist also echt: Die Kollegin hat nicht einfach recht. **Reparatur, Leihgerät und die Dauer von vier bis sechs Wochen sind Angaben des Falls**; das Lehrmittel nennt die Reparatur als Forderung nicht. Die Situation gibt ausserdem den Ablauf des Produkts vor: zuerst schreiben, dann ein Gespräch.
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Mängelrüge mit Antwort, Gespräch und Notiz<!--/hko-->
 
@@ -407,17 +407,17 @@ Die fünf Schritte auf S. 8:
 Die fünf Schritte auf S. 8:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: Forderungen und zwei Gesprächsregeln notieren.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Titel, Anlass und Quittung als Beleg (S. 9).<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Forderung belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Regel aus LF3 in den Brief. Fundstelle bei LF3.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Adressen, Datum, Anrede, Titel, Anlass, Gruss und Quittung als Beleg (S. 9; Kap. 17.4, S. 398–399).<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Forderung belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Regel aus LF3 in den Brief schreiben; die Fundstelle bleibt bei LF3 (nicht im Brief).<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Forderung, Ton entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Ich-Form und Frist. Daneben: Antwort auf «nur Reparatur», Folge, Vorschlag.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Brief, Antwort, Gespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->S. 9: Briefe tauschen. Geschäft: Einwand und Rückfrage. Kaufende Person: Antwort und Lösungsvorschlag.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Brief, Antwort, Gespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->S. 9: Brief beenden, tauschen, unter fremdem Brief als Geschäft antworten. Gespräch: Einwand/Frage, Antwort/Vorschlag. Dann eigene Notiz.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - Brief (80–100 Wörter, Frist, zwei Belege) und Stichworte aus Schritt 04
 - Unter dem Brief: Antwort des Geschäfts (2–3 Sätze, ein Einwand)
-- Eigene Notiz (2 Sätze): Ergebnis und berechtigter Einwand
+- Unter eigenem Brief: Notiz (2 Sätze) zu Ergebnis und berechtigtem Einwand
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
@@ -431,10 +431,10 @@ Die fünf Schritte auf S. 8:
 
 **S. 5–6 — LF3.** Ohne Medien auf S. 62 des Lehrmittels Frist, vertragliche Garantie und Geschäftsbedingungen finden. Mit Medien im SRF-Beitrag Rechte, mögliche Grenze und Rat der Juristin notieren. In b) den Garantieschein des Falls einordnen. In c) einen Beleg für den Brief und die mögliche Grenze für das Gespräch festhalten.
 
-**S. 7 — LF4 Beurteilen.** LF4 verlangt den Entscheid: auf Ersatz oder Geld zurück bestehen oder über die Reparatur verhandeln — mit Begründung, Ton und der Antwort auf den erwarteten Einwand.
+**S. 7 — LF4 Beurteilen.** LF4 verlangt den Entscheid: Ersatz, Minderung oder Wandelung fordern oder über die Reparatur verhandeln — dazu der Vergleich zwischen zuerst schreiben und zuerst sprechen (je mit Folge und Wahl), Begründung, Ton und Antwort auf den erwarteten Einwand.
 
-- *Spur ohne Medien:* Regel gegen Praxis im Fall: drei Forderungen nach S. 61 gegen den Garantieschein, der nach S. 62 die Rechte ändern kann, falls die Bedingungen so vereinbart wurden. Die Denkhilfe hat drei Etiketten — Forderung, Gesetz und Garantieschein, Folgen für mich, für das Geschäft und für das Gerät — und je eine Zeile für Ersatz, Geld zurück und Reparatur.
-- *Spur mit Medien:* derselbe Pol-Typ; begründet wird mit einer Aussage aus LF3, also mit Zeitmarke. Der Kasten «Vertiefung (freiwillig)» bietet zwei Texte mit je einer Leitfrage.
+- *Spur ohne Medien:* Regel gegen Praxis im Fall: drei Forderungen nach S. 61 gegen den Garantieschein, der nach S. 62 die Rechte ändern oder ausschliessen kann, falls die Bedingungen so vereinbart wurden. Die Denkhilfe hat drei Etiketten — Forderung, Gesetz oder Garantieschein, Folgen — und lässt drei aus Ersatz, Minderung, Wandelung und Reparatur wählen.
+- *Spur mit Medien:* derselbe Pol-Typ; begründet wird mit einer Aussage aus LF3, also mit Zeitmarke. Der Kasten «Vertiefung (freiwillig)» auf S. 12 bietet zwei Texte mit je einer Leitfrage.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Gesetzestext, Art. 201, 205, 206 und 210) — Erst prüfen und melden, dann fordern
 > Erwartet: Wer kauft, muss die Sache prüfen und einen Mangel sofort melden (Art. 201); zeigt er sich erst später, gilt das ab der Entdeckung. Fordern lässt sich dann, den Kauf rückgängig zu machen oder den Minderwert zu ersetzen (Art. 205). Die Frist beträgt zwei Jahre und lässt sich beim Kauf für den privaten Gebrauch nicht darunter drücken (Art. 210).
@@ -460,18 +460,18 @@ Alle Paare arbeiten gleichzeitig; du gehst herum. Abgegeben wird das Heft mit Br
 > [!coaching] Das Reklamationsgespräch: erst anerkennen, dann antworten
 > Gib den Paaren eine Struktur: Forderung nennen — Einwand anhören — den Einwand in einem Satz anerkennen — antworten und einen Vorschlag machen — festhalten, was gilt. Die Gegenrolle ist kein Gegner: Sie vertritt den Garantieschein und darf nachgeben, wenn der Vorschlag vernünftig ist. Zuhören heisst hier, den Einwand zuerst in eigenen Worten zu wiederholen. Die Rückmeldung gibst du auf den zwei Kriterien des Hefts, festgemacht am Brief und an der Notiz; Brief, Stichworte und Notiz dienen der Rückmeldung. Beachte dabei: Der Indikator für 3 Punkte bei «Argumentation» verlangt, dass der Einwand beantwortet ist — das steht nicht im Brief, sondern in den Stichworten neben dem Brief und fällt im Gespräch. Wirf einen Blick auf diese Stichworte, oder hör bei einigen Paaren zu.
 
-**S. 10–12 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 10 prüfen die Lernenden Forderung, Antwort und Ergebnisnotiz. Auf S. 11 beschriften sie Verbindungen und ergänzen zwei Begriffe aus ihrer Spur. Auf S. 12 notieren sie eine belegte Forderung, ihren Grund für die Reihenfolge und eine offene Frage. Der Auftragsbogen nutzt S. 3, 7 und 9.
+**S. 10–12 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 10 prüfen die Lernenden Forderung, Antwort und Ergebnisnotiz. Auf S. 11 beschriften sie Verbindungen und ergänzen zwei Fachbegriffe aus ihren LF3-Funden. Auf S. 12 notieren sie eine belegte Forderung, ihren Grund für die Reihenfolge und eine offene Frage. Der Auftragsbogen nutzt S. 3, 7 und 9.
 
 ### Typische Stolpersteine
 
 > [!warnung] «Ich habe Anspruch auf ein neues Gerät, fertig»
-> Die Forderung übergeht den Garantieschein. Du erkennst es daran, dass in LF4 oder im Brief kein Wort zum Schein steht. Frag: «Was sagt S. 62 dazu, wenn Vertrag und Gesetz nicht dasselbe sagen?» Bestehen darf man trotzdem — aber mit dem Wissen, dass sich der Ersatz kaum durchsetzen lässt und man auf Entgegenkommen setzt.
+> Die Forderung übergeht den Garantieschein. Du erkennst es daran, dass in LF4 oder im Brief kein Wort zum Schein steht. Frag: «Was sagt S. 62 dazu, wenn Vertrag und Gesetz nicht dasselbe sagen?» Bestehen darf man trotzdem — aber mit dem Wissen, dass der Garantieschein Ersatz ausschliessen kann, falls er wirksam vereinbart wurde, und ein Leihgerät Verhandlungssache bleibt.
 
 > [!warnung] Nachgeben ohne eigene Bedingung
 > Das Gegenstück: «Dann halt reparieren.» Das ist kein Verhandeln. Tragfähig wird der Weg erst mit einer eigenen Bedingung — einer festen Frist, einem Leihgerät — und einem Satz dazu, was geschieht, wenn sie nicht eingehalten wird. Frist und Leihgerät sind Überlegungen zum Fall, kein Lehrmittelstoff; die Lösungen kennzeichnen sie so.
 
 > [!warnung] Zwei oder drei Forderungen? (Spur mit Medien)
-> Das Lehrmittel nennt drei Forderungen (S. 61), die Juristin im Video nennt zwei. Lernende fragen, was nun stimmt. Die Antwort am Gesetz (Stand 1. Oktober 2026): Wandelung und Minderung gibt es bei jedem Kauf (OR Art. 205); den Ersatz zusätzlich, wenn die Ware eine vertretbare Sache ist, also in gleicher Art mehrfach vorkommt (OR Art. 206) — bei einem neuen Seriengerät wie dem Smartphone des Falls trifft das nach üblicher Auslegung zu. Die Juristin nennt die zwei Rechte, die immer gelten; das Lehrmittel alle drei. Beides stimmt; im Brief gilt, was belegt ist — mit Seite oder mit Zeitmarke. Eine Reparatur gibt das Kaufrecht nicht; sie kann im Vertrag vereinbart sein, und der Vertrag darf die gesetzlichen Rechte ersetzen (Kap. 2.4, S. 62; SECO, Vertiefung 2).
+> Das Lehrmittel nennt drei Forderungen (S. 61), die Juristin im Video nennt zwei. Lernende fragen, was nun stimmt. Die Antwort am Gesetz (Stand 1. Oktober 2026): Wandelung und Minderung sieht das Gesetz bei jedem Gewährleistungsfall vor (OR Art. 205); den Ersatz zusätzlich, wenn die Ware eine vertretbare Sache ist, also in gleicher Art mehrfach vorkommt (OR Art. 206) — bei einem neuen Seriengerät wie dem Smartphone des Falls trifft das nach üblicher Auslegung zu. Die Juristin nennt die zwei Rechte, die immer gelten; das Lehrmittel alle drei. Beides stimmt; im Brief gilt, was belegt ist — mit Seite oder mit Zeitmarke. Eine Reparatur gibt das Kaufrecht nicht; sie kann im Vertrag vereinbart sein, und der Vertrag darf die gesetzlichen Rechte ersetzen (Kap. 2.4, S. 62; SECO, Vertiefung 2).
 
 > [!warnung] Die Abwägung nach Folgen ist dünn belegt
 > LF4 lässt Reparatur, Ersatz und Geld zurück auch nach ihren Folgen vergleichen — für die Person, das Geschäft und das Gerät. Das ist die Stelle für SK 9 und zugleich die schwächste SK-Zuordnung der Einheit: Lehrmittel und Quelle liefern dazu nichts, die Lernenden überlegen selbst. Erwarte einen Satz («so bleibt ein fast neues Gerät in Gebrauch»), keine Abhandlung, und bewerte ihn nicht als Fachwissen.
@@ -480,7 +480,7 @@ Alle Paare arbeiten gleichzeitig; du gehst herum. Abgegeben wird das Heft mit Br
 > Spiegle: «Was hat der Verkäufer im Laden gesagt, wer entscheidet? Und was weiss die Geschäftsleitung bis jetzt von dir?» Wer merkt, dass sein Anliegen dort noch gar nicht angekommen ist, sieht, wozu der Brief dient: Er hält fest, was wann verlangt wurde — und öffnet das Gespräch.
 
 > [!mehrdeutigkeit] Herausforderung B
-> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Die Rechtslage stützt Ihre Forderung. Ob das Geschäft Ihnen entgegenkommt, bleibt Verhandlungssache.<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Das Gesetz stützt Ihre Forderung, der Garantieschein begrenzt sie vielleicht. Rechtslage oder Verhandlungssache – Sie entscheiden.<!--/hko-->»
 > Hält jemand bestimmtes Fordern für unhöflich oder Entgegenkommen für Schwäche, frag nach dem Ziel: ein funktionierendes Gerät in nützlicher Frist. Beide Wege führen dorthin, wenn die Forderung belegt ist und der Einwand des Geschäfts ernst genommen wird.
 
 ### Tafelbild — Begriffsnetz Heft B
@@ -651,8 +651,8 @@ Die vier Kriterien stehen auf A4 im Wortlaut des KN (Kap. 7), je mit einem Indik
 > - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[0]-->Der Fall ist richtig geprüft (Kap. 2.4, S. 60; OR Art. 40a, 40b): Auch die mündliche Zusage bindet; weil am Telefon verkauft wurde und der Betrag über 100 Franken liegt, gilt das Widerrufsrecht von 14 Tagen. Gerechnet ab der Zusage vor neun Tagen bleiben fünf Tage. Das ist die vorsichtige Rechnung, die der Auftrag vorgibt. Nach OR Art. 40e Abs. 2 beginnt die Frist erst, wenn die Kundin zugesagt hat und die Angaben zum Widerruf schriftlich kennt (Art. 40d) – im Fall frühestens gestern, mit dem Vertragsdoppel. Wer so rechnet und es begründet, liegt ebenfalls richtig; im Plan zählt dann trotzdem der frühere Termin als sicherer.<!--/hko-->
 > - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[1]-->Der Fristenplan beginnt mit dem Entscheid in Ich-Form und der Antwort an den Onkel und nennt darunter drei bis fünf Schritte in der richtigen Reihenfolge, je mit Tag, Form und Beleg — bei einem Widerruf etwa den eingeschriebenen Brief an die Adresse auf dem Vertragsdoppel mit Kopie und Postquittung — und sagt in einem Satz, dass der Kauf nach Ablauf der Frist gilt und die Rechnung zu zahlen ist.<!--/hko-->
 > - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[2]-->Die Erklärung übersetzt Fachbegriffe in einfache Worte, folgt den vier Stationen, begründet den gewählten Weg, nimmt den Einwand des Onkels auf und lässt der Grossmutter den Entscheid.<!--/hko-->
-> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Ich rate zum Widerruf, weil die Frist in fünf Tagen abläuft und danach nur noch Zahlen bleibt. Plan: heute Vertragsdoppel und Rechnung bereitlegen und mit Grossmutter reden; morgen unterschreibt sie den Widerruf; spätestens übermorgen geht er eingeschrieben an die Adresse der Firma, Kopie und Postquittung bewahren wir auf; danach klären wir mit der Firma die Rücksendung der Ware. Der Onkel hat recht damit, dass eine Zusage bindet und ein Brief Mühe macht — aber das Gesetz gibt hier ausdrücklich Bedenkzeit. Ebenso vertretbar: Grossmutter behält das Paket und zahlt, wenn sie es nach dem Gespräch wirklich will und weiss, dass sie bis zum 14. Tag widerrufen könnte. Wer den Widerruf anders als eingeschrieben plant, liegt richtig, wenn der Plan zeigt, wie der Versand belegt wird: Nach OR Art. 40e Abs. 1 ist der Widerruf an keine Form gebunden, beweisen muss ihn die Kundin; der eingeschriebene Brief ist der sichere Weg (Kap. 2.4, S. 60). Nach dem Widerruf geben beide Seiten zurück, was sie erhalten haben (OR Art. 40f Abs. 1); das Lehrmittel sagt dazu nichts.<!--/hko-->
-> - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->Ein Plan ohne Datum oder mit einem Widerruf nach dem 14. Tag; die Behauptung, eine Zusage am Telefon gelte ohnehin nicht oder man könne jeden Kauf 14 Tage lang zurückgeben; ein Plan, der die Frist dem Gespräch mit dem Onkel opfert, ohne das zu benennen; eine Erklärung, die abgelesen wird, Fachbegriffe aneinanderreiht oder über den Kopf der Grossmutter hinweg entscheidet.<!--/hko-->
+> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Ich rate zum Widerruf, weil die vorsichtige Planfrist ab der Zusage in fünf Tagen abläuft; rechtlich beginnt die 14-Tage-Frist nach OR Art. 40e Abs. 2 erst mit Zusage und schriftlicher Information (frühestens gestern mit dem Vertragsdoppel), doch der frühere Termin ist sicherer. Plan: heute Vertragsdoppel und Rechnung bereitlegen und mit Grossmutter reden; morgen unterschreibt sie den Widerruf; spätestens übermorgen geht er eingeschrieben an die Adresse der Firma, Kopie und Postquittung bewahren wir auf; danach klären wir mit der Firma die Rücksendung der Ware. Nach Ablauf der Frist bleibt nur noch Zahlen. Der Onkel hat recht damit, dass eine Zusage bindet und ein Brief Mühe macht — aber das Gesetz gibt hier ausdrücklich Bedenkzeit. Ebenso vertretbar: Grossmutter behält das Paket und zahlt, wenn sie es nach dem Gespräch wirklich will und weiss, dass sie fristgerecht widerrufen könnte. Wer den Widerruf anders als eingeschrieben plant, liegt richtig, wenn der Plan zeigt, wie der Versand belegt wird: Nach OR Art. 40e Abs. 1 ist der Widerruf an keine Form gebunden, beweisen muss ihn die Kundin; der eingeschriebene Brief ist der sichere Weg (Kap. 2.4, S. 60). Nach dem Widerruf geben beide Seiten zurück, was sie erhalten haben (OR Art. 40f Abs. 1); das Lehrmittel sagt dazu nichts.<!--/hko-->
+> - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->Ein Plan ohne Datum oder mit einem Widerruf nach Ablauf der begründeten Frist; die Behauptung, eine Zusage am Telefon gelte ohnehin nicht oder man könne jeden Kauf 14 Tage lang zurückgeben; ein Plan, der die Frist dem Gespräch mit dem Onkel opfert, ohne das zu benennen; eine Erklärung, die abgelesen wird, Fachbegriffe aneinanderreiht oder über den Kopf der Grossmutter hinweg entscheidet.<!--/hko-->
 
 ### Rückmeldung vor dem KN
 
