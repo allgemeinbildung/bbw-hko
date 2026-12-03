@@ -21,14 +21,21 @@ import { AUFTRAEGE, NIVEAUS, NIVEAU_LABEL, auftragAnzeige } from '../../../lib/w
 import type { SpurKey } from '../../../lib/einheiten/types'
 import { ubFuerKompetenzen, ubLehrgangOf } from '../../../lib/umsetzungsbeispiele'
 
+// `?embed=1`: die Werkstatt steht als Panel im Prompt-Builder (iframe in iframe).
+// Dort hat auch die Gast-Rolle vollen Zugang — der Builder selbst ist öffentlich,
+// und die Werkstatt ist ein Teil davon. Ohne Anmeldung gilt in diesem Modus `gast`.
+// Entwurf-/archivierte Einheiten bleiben auch dann KT1-only (Schranke unten).
+const embed = Astro.url.searchParams.get('embed') === '1'
 const user = Astro.locals.user
-if (!user) return Astro.redirect('/login')
+if (!user && !embed) return Astro.redirect('/login')
 
-const { data: profile } = await Astro.locals.supabase
-  .from('profiles')
-  .select('role, abteilung')
-  .eq('id', user.id)
-  .single()
+const { data: profile } = user
+  ? await Astro.locals.supabase
+      .from('profiles')
+      .select('role, abteilung')
+      .eq('id', user.id)
+      .single()
+  : { data: null }
 
 const role: 'lp' | 'kt1' | 'gast' =
   profile?.role === 'kt1' ? 'kt1' : profile?.role === 'gast' ? 'gast' : 'lp'
@@ -46,7 +53,7 @@ if (!meta || !fullSet) return new Response('Einheit nicht gefunden', { status: 4
 
 // Die Werkstatt erzeugt Material — das ist eine Lehrpersonen-Handlung. Gäste sehen
 // Kataloge, nie Werkzeuge.
-if (role === 'gast') {
+if (role === 'gast' && !embed) {
   return Astro.redirect(
     `/einheiten/${setKey}?error=` + encodeURIComponent('Die Werkstatt steht angemeldeten Lehrpersonen zur Verfügung.')
   )
@@ -95,11 +102,11 @@ const andereSpuren = v42
   : []
 ---
 
-<Einheiten title={`Werkstatt — ${kontext.einheitTitel}`} role={role}>
+<Einheiten title={`Werkstatt — ${kontext.einheitTitel}`} role={role} embed={embed}>
   <div class="max-w-5xl mx-auto" x-data="werkstatt()" x-cloak>
 
     <header class="mb-8">
-      <a href={`/einheiten/${setKey}`} class="text-sm text-slate-500 hover:text-slate-800">← Zurück zur Einheit</a>
+      {!embed && <a href={`/einheiten/${setKey}`} class="text-sm text-slate-500 hover:text-slate-800">← Zurück zur Einheit</a>}
       <h1 class="mt-2 text-2xl font-bold text-slate-900">Werkstatt</h1>
       <p class="mt-1 text-slate-600">
         Zusatzmaterial zu <strong class="text-slate-800">{kontext.einheitTitel}</strong>
@@ -126,7 +133,7 @@ const andereSpuren = v42
         <p class="text-sm font-semibold text-slate-900">
           Spur: {spurName(v42.spur)}
           {andereSpuren.map((k) => (
-            <a href={`/einheiten/${setKey}/werkstatt?spur=${k}`} class="ml-3 font-medium text-[var(--brand-dark)] hover:underline">
+            <a href={`/einheiten/${setKey}/werkstatt?spur=${k}${embed ? '&embed=1' : ''}`} class="ml-3 font-medium text-[var(--brand-dark)] hover:underline">
               zur Spur {spurName(k)} wechseln →
             </a>
           ))}

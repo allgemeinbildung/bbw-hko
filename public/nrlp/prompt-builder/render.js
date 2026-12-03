@@ -371,7 +371,7 @@ function einheitLabel(e) {
 
 function werkstattZeile(e, nah) {
   const meta = [e.kompetenz_nr, nah ? null : 'gleicher Lebensbezug'].filter(Boolean).join(' · ');
-  return `<a class="wk-row" href="/einheiten/${encodeURIComponent(e.id)}/werkstatt" target="_top" rel="noopener"
+  return `<a class="wk-row" data-einheit="${escDouble(e.id)}" data-titel="${escDouble(einheitLabel(e))}" href="/einheiten/${encodeURIComponent(e.id)}/werkstatt" target="_top" rel="noopener"
       title="Werkstatt der Einheit &laquo;${escDouble(escHtml(einheitLabel(e)))}&raquo;">
       <span class="wk-row-main">
         <span class="wk-row-title">${escHtml(einheitLabel(e))}</span>
@@ -410,3 +410,41 @@ export function renderOutputTypeSelect() {
   ).join('');
 }
 
+
+// ─── WERKSTATT-PANEL ──────────────────────────────────────────────────────────
+// Klick auf eine Zeile der Bruecke oeffnet die Werkstatt als Schublade im Builder
+// (`?embed=1`: dieselbe Seite ohne BBW-Kopfleiste). Der Link bleibt als Rueckfall
+// bestehen, falls das Skript nicht laeuft. Gaeste haben vollen Zugang, aber kein
+// «In neuem Tab»: die Vollseite leitet Gaeste um.
+
+function oeffneWerkstattPanel(id, titel) {
+  const panel = document.getElementById('wkp');
+  const frame = document.getElementById('wkp-frame');
+  if (!panel || !frame) return false;
+  const url = '/einheiten/' + encodeURIComponent(id) + '/werkstatt?embed=1';
+  if (frame.dataset.einheit !== id) {
+    frame.dataset.einheit = id;
+    frame.src = url;
+  }
+  document.getElementById('wkp-title').textContent = 'Werkstatt · ' + (titel || id);
+  const tab = document.getElementById('wkp-tab');
+  tab.href = '/einheiten/' + encodeURIComponent(id) + '/werkstatt';
+  tab.classList.toggle('hidden', window.__NRLP_ROLE === 'gast');
+  panel.classList.remove('hidden');
+  return true;
+}
+
+function schliesseWerkstattPanel() {
+  const panel = document.getElementById('wkp');
+  if (panel) panel.classList.add('hidden');
+}
+
+document.addEventListener('click', ev => {
+  const row = ev.target.closest && ev.target.closest('.wk-row[data-einheit]');
+  if (row && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) {
+    if (oeffneWerkstattPanel(row.dataset.einheit, row.dataset.titel)) ev.preventDefault();
+    return;
+  }
+  if (ev.target.closest && ev.target.closest('#wkp-close')) schliesseWerkstattPanel();
+});
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') schliesseWerkstattPanel(); });

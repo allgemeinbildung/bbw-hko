@@ -186,3 +186,15 @@ header a:hover { color: #94a3b8; }
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .wk-row-meta { display: block; font-size: .7rem; color: #94a3b8; }
 .wk-row-go { flex: none; font-size: .72rem; font-weight: 600; color: #6ee7a8; white-space: nowrap; }
+
+/* ─── Werkstatt-Panel ────────────────────────────────────────────────────────
+   Schublade rechts ueber dem Builder; der Builder bleibt dahinter unveraendert. */
+.wkp { position: fixed; top: 0; right: 0; bottom: 0; width: min(980px, 100vw); z-index: 50;
+  display: flex; flex-direction: column; background: #f8fafc;
+  border-left: 1px solid #334155; box-shadow: -12px 0 32px rgba(0,0,0,.45); }
+.wkp-bar { display: flex; align-items: center; gap: .75rem; padding: .55rem .9rem;
+  background: #182234; border-bottom: 1px solid #334155; }
+.wkp-title { flex: 1; min-width: 0; font-size: .85rem; font-weight: 600; color: #e2e8f0;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wkp-bar a.btn { text-decoration: none; }
+#wkp-frame { flex: 1; width: 100%; border: 0; background: #fff; }

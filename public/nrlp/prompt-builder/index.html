@@ -83,6 +83,20 @@
   </div>
 </div>
 
+<!--
+  Werkstatt-Panel: die Werkstatt einer Einheit als Schublade rechts, ohne den Builder
+  zu verlassen. Der Rahmen bleibt beim Schliessen geladen &mdash; Auswahl und Prompt
+  der Werkstatt gehen nicht verloren, der Builder dahinter ohnehin nicht.
+-->
+<aside class="wkp hidden" id="wkp" aria-label="Werkstatt der Einheit">
+  <div class="wkp-bar">
+    <button class="btn sm" id="wkp-close" type="button">&larr; zur&uuml;ck zum Builder</button>
+    <span class="wkp-title" id="wkp-title"></span>
+    <a class="btn sm hidden" id="wkp-tab" target="_top" rel="noopener">In neuem Tab</a>
+  </div>
+  <iframe id="wkp-frame" title="Werkstatt"></iframe>
+</aside>
+
 <script type="module" src="app.js"></script>
 </body>
 </html>
