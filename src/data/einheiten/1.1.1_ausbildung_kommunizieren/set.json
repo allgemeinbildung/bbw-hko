@@ -178,7 +178,7 @@
     },
     {
       "begriff": "BCC",
-      "definition": "Blindkopie; die Empfänger sehen einander nicht, ihre Adressen bleiben geschützt",
+      "definition": "Blindkopie; andere Empfänger sehen Adressen im BCC-Feld nicht – schützt Privatsphäre",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
