@@ -63,7 +63,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Zugehörigkeit als Recht vs. Zugehörigkeit als Leistung",
-    "hint": "Wer hier lebt, soll mitbestimmen – oder der Pass steht am Ende eines Wegs. Beides lässt sich begründen. Welche Meinung halten Sie aus, wo ziehen Sie die Grenze?"
+    "hint": "Wer hier lebt, soll mitbestimmen – oder der Pass steht am Ende eines Wegs. Wie halten Sie die andere Meinung aus, und wo stehen Sie selbst?"
   },
   "quellen_anker": [
     {
@@ -156,10 +156,10 @@
         "aussagen": [
           {
             "wer": "Ida",
-            "text": "Bei der Integration bleibt etwas von der eigenen Kultur.",
+            "text": "Zur Integration gehört mehr als die Sprache.",
             "loesung": {
               "stimmt": true,
-              "warum": "Integration: Anpassung an das neue Umfeld, aber Teile der ursprünglichen Kultur bleiben (Kap. 3.4, S. 112)."
+              "warum": "Ja. Im Kasten auf S. 115 stehen neben der Sprache auch Bildung, Arbeit und weitere Punkte."
             }
           },
           {
@@ -231,19 +231,19 @@
         "form": "sprechblasen",
         "aussagen": [
           {
-            "wer": "Lara",
-            "text": "In einem Dilemma gibt es eine richtige Lösung.",
-            "loesung": {
-              "stimmt": false,
-              "warum": "Nein. Wer dem einen Wert folgt, verletzt den anderen (Kap. 18.2, S. 415)."
-            }
-          },
-          {
             "wer": "Omar",
             "text": "Wer sich einfühlt, muss die Sicht nicht teilen.",
             "loesung": {
               "stimmt": true,
               "warum": "Empathie heisst, sich in Gedanken und Gefühle einer Person einzufühlen, nicht ihr zuzustimmen (Kap. 18.3, S. 419)."
+            }
+          },
+          {
+            "wer": "Lara",
+            "text": "In einem Dilemma gibt es eine richtige Lösung.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Wer dem einen Wert folgt, verletzt den anderen (Kap. 18.2, S. 415)."
             }
           }
         ]
@@ -258,36 +258,36 @@
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Wählen Sie aus Begriffen und Voraussetzungen, was die Frage erklärt – ein Satz zur Sachlage wird Ihre Einleitung.",
+        "hint": "Titel als Frage. LF1: Ein Satz zur Sachlage als Einleitung.",
         "fundstelle": "S. 3"
       },
       {
         "label": "02 Sichtweisen beschreiben",
-        "hint": "LF2: Beschreiben Sie beide Stimmen der Runde mit Wert und Interesse – das werden die zwei Behauptungen im Hauptteil.",
+        "hint": "LF2: Beide Stimmen mit Wert und Interesse als Behauptungen für den Hauptteil.",
         "fundstelle": "S. 4"
       },
       {
         "label": "03 Hauptteil belegen",
-        "hint": "LF3: Je Sichtweise zwei bis drei kurze Sätze: Behauptung, Begründung, Beleg aus Ihrer Antwort c).",
+        "hint": "LF3: Je Sicht 2–3 Sätze: Behauptung, Grund, Beispiel mit Beleg aus c). Stärkere Sicht zuletzt.",
         "fundstelle": "S. 6"
       },
       {
         "label": "04 Standpunkt festlegen",
-        "hint": "LF4: Schreiben Sie den Schluss in Ich-Form: Standpunkt, Antwort auf den stärksten Einwand, ein Satz zur anderen Seite.",
+        "hint": "LF4: Schluss in Ich-Form: Standpunkt, Antwort auf den stärksten Einwand, Satz zur anderen Seite.",
         "fundstelle": "S. 7"
       },
       {
         "label": "05 Votum halten und prüfen",
-        "hint": "Stichwortzettel auf S. 9; Votum in der Runde zu viert in der Klasse, eine Person fragt zurück. Die zwei Kriterien gelten der Stellungnahme."
+        "hint": "Votum mit Zettel (S. 9): Eine Person fragt nach. Wer zuhört, notiert Frage und Antwort. Die Kriterien gelten für den Text."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Hilfe: Methode auf S. 9",
     "abgaben": [
       "Stellungnahme (110–130 Wörter): Frage, 2 Sichtweisen, eigener Standpunkt",
       "Votum von 1 Minute in der Runde, mit Antwort auf eine Rückfrage"
     ],
     "beispielbild": {
-      "titel": "Beispiel, gekürzt: 1 von 2 Sichtweisen – Ihre hat beide",
+      "titel": "Beispiel: 1 von 2 Sichtweisen",
       "legende": [
         {
           "key": "sichtweise",
@@ -306,28 +306,28 @@
         {
           "titel": "Stellungnahme",
           "text": [
-            "Sportplatz am Abend: offen für alle oder zu? Die Gemeinde will ihn ab 20 Uhr abschliessen.",
-            "Die einen wollen ihn offen lassen: Jugendliche brauchen abends einen Treffpunkt, der nichts kostet.",
-            "Ich bin dafür, dass er offen bleibt, aber nur bis 22 Uhr. Die andere Seite hat recht: Wer daneben wohnt, braucht nachts Ruhe."
+            "Sportplatz abends offen? Die Gemeinde will ab 20 Uhr schliessen.",
+            "Offen lassen: Jugendliche brauchen einen Gratis-Treffpunkt. Abends spielen dort zwei Gruppen.",
+            "Ich bin für Öffnung bis 22 Uhr. Die Nachbarn brauchen nachts Ruhe."
           ]
         },
         {
-          "titel": "Stichwortzettel fürs Votum",
+          "titel": "Zettel fürs Votum",
           "eintraege": [
             {
               "marke": "sichtweise",
-              "text": "offen lassen · ab 20 Uhr zu"
+              "text": "offen · ab 20 Uhr zu"
             },
             {
               "marke": "argument",
-              "text": "Treffpunkt ohne Kosten"
+              "text": "Gratis-Treffpunkt"
             },
             {
               "marke": "standpunkt",
-              "text": "Ich: offen bis 22 Uhr; Nachtruhe zählt"
+              "text": "Offen bis 22 Uhr · dann Ruhe"
             },
             {
-              "text": "Rückfrage: «Wer schliesst ab?» – der Platzwart"
+              "text": "«Wer schliesst ab?» – Platzwart"
             }
           ]
         }
@@ -401,23 +401,23 @@
       "kn_kriterium": "Argumentation",
       "dimension": "SuK",
       "stufen": [
-        "Keine Begründung erkennbar; Behauptungen stehen ohne Beleg da.",
-        "Begründung ansatzweise vorhanden; Beleg oder Beispiel fehlt weitgehend.",
-        "Begründung nachvollziehbar aufgebaut, mit Beleg oder Beispiel; eine andere Sichtweise ist genannt.",
-        "Begründung schlüssig; der stärkste Einwand ist beantwortet, Folgen sind bedacht."
+        "Die Begründung fehlt.",
+        "Ein Grund ist genannt, ein Beispiel oder Beleg fehlt.",
+        "Beide Sichtweisen haben je einen Grund und ein Beispiel.",
+        "Beide Sichtweisen sind belegt; der stärkste Einwand ist schlüssig beantwortet."
       ],
-      "indikator_produkt": "Zwei Sichtweisen, je mit Begründung und Beispiel; der stärkste Einwand ist beantwortet"
+      "indikator_produkt": "Zwei Sichtweisen mit Grund und Beispiel. Stärksten Einwand beantwortet."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
       "dimension": "Ges",
       "stufen": [
-        "Keine eigene Position erkennbar.",
-        "Eigene Position angedeutet, aber nicht klar formuliert oder nicht begründet.",
-        "Eigene Position klar in Ich-Form formuliert und begründet.",
-        "Eigene Position in Ich-Form begründet; das Spannungsfeld ist anerkannt, die andere Sicht fair gewürdigt."
+        "Eine eigene Position fehlt.",
+        "Die eigene Position ist angedeutet oder bleibt unbegründet.",
+        "Die Position in Ich-Form ist klar und begründet.",
+        "Die Position ist in Ich-Form begründet und würdigt, was die andere Seite richtig sieht."
       ],
-      "indikator_produkt": "Der Standpunkt steht in Ich-Form und nennt, was die andere Sicht richtig sieht"
+      "indikator_produkt": "Standpunkt in Ich-Form. Was sieht die andere Seite richtig?"
     }
   ],
   "lernfortschritt": {
@@ -595,17 +595,17 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation lesen, Begriffe klären (LF1), zwei Sichtweisen beschreiben (LF2)",
+      "text": "Situation, Begriffe und Sichtweisen (LF1–2)",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, Standpunkt festlegen (LF4), Stellungnahme beginnen",
+      "text": "Belege und Standpunkt (LF3–4), Stellungnahme beginnen",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Stellungnahme fertig schreiben, Votum halten, Kriterien prüfen, Abschluss",
+      "text": "Stellungnahme, Votum, Kriterien und Abschluss",
       "aktiv": false
     }
   ],
@@ -640,7 +640,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 3.4 | S. 115",
-          "text": "Schreiben Sie in zwei bis drei Sätzen: Was auf S. 115 stützt die Sicht «verdienen», was die Sicht «dazugehören»? Je Sichtweise ein Beleg mit Seite und ein Begriff aus LF1 oder LF2.",
+          "text": "Schreiben Sie in zwei bis drei Sätzen, was «verdienen» und «dazugehören» stützt. Je Sicht ein Beleg mit Seite und ein Begriff aus LF1 oder LF2.",
           "liefert": "Belege für beide Sichtweisen im Hauptteil",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -671,7 +671,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Für «verdienen»: Der Bund verlangt zehn Jahre Aufenthalt und erfolgreiche Integration (S. 115, Kasten; Begriff Integration). Für «dazugehören»: Wer hier aufgewachsen ist, erfüllt vieles davon schon; die Hürde ist dann das Verfahren (meine Deutung)."
+                "text": "Für «verdienen»: Der Bund verlangt erfolgreiche Integration (S. 115, Kasten; Integration). Für «dazugehören»: Wer hier aufgewachsen ist, erfüllt bei der Einbürgerung wohl schon einiges, etwa den Schulbesuch (S. 115, Kasten; Einbürgerung; meine Deutung)."
               },
               {
                 "label": "Gut, wenn",
@@ -685,8 +685,8 @@
           },
           "anlass": "«Ich verstehe beide ein Stück weit und will trotzdem nicht ausweichen.»",
           "fragen": [
-            "Wer führt die Einbürgerung durch, wer prüft das Gesuch, und was gilt bei einer Ablehnung? Was sagt die Bildlegende zu den Hürden? Nennen Sie drei Aussagen mit Stichwort.",
-            "Ihr Kollege ist hier geboren und zur Schule gegangen: Was aus dem Kasten erfüllt er vermutlich schon? Was sagt die Seite nicht darüber, ob der Weg zum Pass leichter werden soll?"
+            "Wer bürgert ein und wer prüft? Was gilt bei Ablehnung, was sagt die Bildlegende? Notieren Sie Stichworte.",
+            "Was aus dem Kasten erfüllt Ihr Kollege wohl schon? Was lässt S. 115 zur Frage offen, ob der Weg leichter werden soll?"
           ],
           "fragen_hilfen": [
             {
@@ -714,18 +714,16 @@
           },
           "fragen_fertig_wenn": [
             [
-              "drei Aussagen mit Stichwort notiert",
-              "Aussage zur Bildlegende genannt"
+              "Gemeinde und prüfende Stellen notiert",
+              "Regel bei Ablehnung und Bildlegende erfasst"
             ],
             [
               "erfüllte Voraussetzungen aus dem Kasten genannt",
-              "was die Seite nicht sagt, notiert",
-              "Seite dazu notiert"
+              "was die Seite nicht sagt, notiert"
             ]
           ],
           "fertig_wenn": [
-            "je Sichtweise eine Begründung",
-            "je ein Beleg mit Seite",
+            "je eine Begründung mit Seite und Begriff aus LF1 oder LF2",
             "Deutung als Deutung gekennzeichnet"
           ]
         },
@@ -767,14 +765,6 @@
           "stimmen": {
             "form": "sprechblasen",
             "aussagen": [
-              {
-                "wer": "Pia",
-                "text": "Der stärkste Einwand ist der, der mich am meisten zweifeln lässt.",
-                "loesung": {
-                  "stimmt": true,
-                  "warum": "Ein starker Einwand trifft den eigenen Standpunkt am härtesten; ihn zu beantworten trägt am weitesten."
-                }
-              },
               {
                 "wer": "Eli",
                 "text": "Ein Einwand, den niemand vertritt, zählt auch.",
@@ -868,17 +858,17 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Vorhaben: fünf statt zehn Jahre (00:45). Dagegen: geht zu weit (01:21). Dafür: Recht auf Teilhabe (01:28); dagegen: Bürgerrecht muss man sich verdienen (01:34).",
+                "text": "Dagegen: Auch kürzer Inhaftierte kämen infrage (01:08–01:21). Dafür: Recht auf Teilhabe (01:28). Dagegen: Bürgerrecht verdienen (01:34).",
                 "quelle": "Quelle, 00:45–01:34"
               },
               {
                 "label": "b)",
-                "text": "Dieselben Haltungen wie in der Runde (01:28, 01:34). Pflichten ohne Rechte (01:52) trifft den Kollegen. Nicht im Beitrag: ob, wer hier geboren ist, schneller eingebürgert würde (eigene Beobachtung).",
+                "text": "Dieselben Haltungen wie in der Runde (01:28, 01:34). Pflichten ohne Rechte (01:52) lässt sich auf den Kollegen beziehen. Nicht im Beitrag: ob, wer hier geboren ist, schneller eingebürgert würde (eigene Beobachtung).",
                 "quelle": "Quelle, 01:28–01:52"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Eine Seite: Wer dauerhaft hier lebt, darf mitbestimmen (01:28; Wert: Gleichbehandlung). Die andere: Bürgerrecht muss man sich verdienen (01:34; Wert: Einsatz). In den Hauptteil: Frist von zehn Jahren (00:53; Einbürgerung), Pflichten ohne Rechte (01:52)."
+                "text": "Für tiefere Hürden: Wer dauerhaft hier lebt, soll mitbestimmen (01:28; Wert Gleichbehandlung). Dagegen: Der Pass soll verdient sein (01:34; Wert Einsatz)."
               },
               {
                 "label": "Gut, wenn",
@@ -886,12 +876,12 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Studie: mehr gut Ausgebildete eingebürgert (00:07). Mitautorin: selektiver, Ärmere im Nachteil (00:43). Gemeindepräsident: fair (01:35).",
+                "text": "Studie: mehr gut Ausgebildete (00:07). Mitautorin: mehr Hürden für Ärmere (00:43–01:04). Gemeindepräsident: Prüfung vor Ort fair (01:35–01:47). «Teilhabe» fällt hier nicht.",
                 "quelle": "Ersatzquelle, Abs. 1 und 3–6"
               },
               {
                 "label": "Hinweis",
-                "text": "Parlament empfiehlt Nein, Volk stimmt noch ab (Stand 05.10.2026)."
+                "text": "Zeitmarken nach Untertiteln (± 5 s); Bild nicht gesehen."
               }
             ]
           },
@@ -938,8 +928,8 @@
             ]
           ],
           "fertig_wenn": [
-            "je Sichtweise eine Begründung",
-            "je ein Beleg (Seite oder Zeitmarke)",
+            "je Sichtweise eine Begründung mit Zeitmarke",
+            "je ein Begriff aus LF1 oder LF2",
             "zwei bis drei Sätze"
           ]
         },
@@ -982,19 +972,19 @@
             "form": "sprechblasen",
             "aussagen": [
               {
-                "wer": "Eli",
-                "text": "Ein Einwand, den niemand vertritt, zählt auch.",
-                "loesung": {
-                  "stimmt": false,
-                  "warum": "Nein. Er muss von der Gegenseite stammen, sonst ist er ein Zerrbild."
-                }
-              },
-              {
                 "wer": "Noa",
                 "text": "«Bleiben, wie es ist» ist ein gültiger Standpunkt.",
                 "loesung": {
                   "stimmt": true,
                   "warum": "Beide sind tragfähig, wenn sie begründet sind."
+                }
+              },
+              {
+                "wer": "Eli",
+                "text": "Ein Einwand, den niemand vertritt, zählt auch.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Er muss von der Gegenseite stammen, sonst ist er ein Zerrbild."
                 }
               }
             ]
@@ -1039,10 +1029,6 @@
         {
           "wort": "Initiative",
           "erklaerung": "Vorschlag von Stimmberechtigten, Verfassung oder Gesetz zu ändern"
-        },
-        {
-          "wort": "Ständerat",
-          "erklaerung": "Kammer des Parlaments, in der die Kantone vertreten sind"
         },
         {
           "wort": "Teilhabe",
@@ -1094,8 +1080,9 @@
       "fuer": "für die zwei Sichtweisen: Wert und Interesse"
     },
     "produkt": {
-      "ref": "lm-16-2-statement",
-      "fuer": "für den Stichwortzettel fürs Votum"
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für beide Sichtweisen in Ihrer Stellungnahme",
+      "kurz_beispiel": "Der Platz soll offen bleiben: Treffpunkt für Jugendliche. Abends spielen dort zwei Gruppen."
     }
   }
 }
