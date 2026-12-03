@@ -263,56 +263,56 @@
   "handlungsprodukt": {
     "format": "Vergleichstabelle zu drei Aussagen (eine aus dem Gespräch, zwei aus der Quelle) mit vier Prüffragen, darunter drei Sätze zur Meinungsfreiheit",
     "titel": "Vergleichstabelle: drei Aussagen, vier Prüffragen",
-    "format_detail": "Sie erstellen auf einer Seite eine Tabelle mit vier Spalten: Prüffrage, Aussage im Gespräch, Aussage 1 der Quelle, Aussage 2 der Quelle. Die Tabelle hat fünf Zeilen: zuoberst jede Aussage im Wortlaut, darunter die vier Prüffragen «Über wen?», «Verallgemeinert?», «Kritik oder Herabsetzung?» und «Gedeckt?» (mit Beleg: Seite im Lehrmittel oder Stelle der Quelle). Unter die Tabelle schreiben Sie drei Sätze: was die Meinungsfreiheit hier schützt, wo sie für Sie endet, was Sie am Tisch tun. Die Tabelle ist für Sie selbst und für die Person, die am Tisch gesprochen hat.",
+    "format_detail": "Sie erstellen auf einer Seite eine Tabelle mit vier Spalten: Prüffrage, Aussage im Gespräch, Aussage 1 der Quelle, Aussage 2 der Quelle. Die Tabelle hat fünf Zeilen: zuoberst jede Aussage im Wortlaut, darunter die vier Prüffragen «Über wen?», «Verallgemeinert?», «Kritik oder Herabsetzung?» und «Gedeckt?» (mit Beleg: Seite im Lehrmittel oder Stelle der Quelle). Unter die Tabelle schreiben Sie drei Sätze: was die Meinungsfreiheit hier schützt, wo und warum Sie Ihre Grenze ziehen, was Sie am Tisch tun. Die Tabelle ist für Sie selbst und für die Person, die am Tisch gesprochen hat.",
     "beschreibung": "Ich stelle drei Aussagen nebeneinander, eine vom Tisch, zwei aus der Quelle, prüfe jede mit denselben vier Fragen und halte in drei Sätzen fest, was ich dem Mitarbeiter sage oder warum ich schweige.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "Notieren Sie aus LF1 die Kette vom Stereotyp zur Diskriminierung und den Begriff Ausgrenzung.",
+        "hint": "LF1: Kette vom Stereotyp zur Diskriminierung und Begriff Ausgrenzung.",
         "fundstelle": "S. 3"
       },
       {
         "label": "02 Aussage vom Tisch prüfen",
-        "hint": "Übernehmen Sie aus LF2 eine Aussage wörtlich. Dazu drei Fragen: Über wen? Verallgemeinert? Kritik oder Herabsetzung?",
+        "hint": "LF2: Eine Aussage im Wortlaut. Über wen? Verallgemeinert? Kritik oder Herabsetzung?",
         "fundstelle": "S. 4"
       },
       {
         "label": "03 Aussagen der Quelle prüfen",
-        "hint": "Übernehmen Sie aus LF3 c) zwei Aussagen mit Zeitmarke; hören Sie den Wortlaut nach. Dieselben drei Fragen.",
+        "hint": "LF3 c): Zwei Aussagen mit Zeitmarke. Wortlaut nachhören, dieselben drei Fragen.",
         "fundstelle": "S. 6"
       },
       {
         "label": "04 Urteilen und entscheiden",
-        "hint": "Füllen Sie nach LF4 die Zeile «Gedeckt?» für alle drei Aussagen: ja, nein, Grenzfall? Mit Beleg.",
+        "hint": "LF4: «Gedeckt?» Ja, nein oder Grenzfall? Mit Beleg. Was bleibt beim Grenzfall offen?",
         "fundstelle": "S. 7"
       },
       {
         "label": "05 Drei Sätze, dann prüfen",
-        "hint": "Schreiben Sie die drei Sätze unter die Tabelle. Prüfen Sie mit den zwei Kriterien: Einordnung belegt? Recht und Schranke da?"
+        "hint": "Schreiben Sie die drei Sätze auf S. 9 unter die Tabelle. Prüfen Sie Ihr Produkt mit den zwei Kriterien."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Hilfe: Methode auf S. 9",
     "abgaben": [
       "Vergleichstabelle: 3 Aussagen, je 4 Prüffragen, mit Beleg",
-      "3 Sätze: was die Meinungsfreiheit schützt, wo sie endet, was ich tue"
+      "3 Sätze: Schutz, eigene Grenze mit Grund, was ich tue"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: Familienfest",
+      "titel": "Beispiel: Familienfest und Radiobeitrag",
       "legende": [],
       "bloecke": [
         {
-          "titel": "Vergleichstabelle (Ausschnitt)",
+          "titel": "Tabellenausschnitt",
           "kopf": [
             "Prüffrage",
             "Aussage im Gespräch",
-            "Aussage 1 der Quelle"
+            "Aussage aus der Quelle"
           ],
           "zeilen": [
             {
               "zellen": [
                 "Wortlaut",
                 "Onkel: «Die Jungen sind faul.»",
-                "Chefin: «Die Schule ist zu lasch.»"
+                "Meister (00:40): «Der Lehrling ist faul.»"
               ],
               "stark": true
             },
@@ -320,14 +320,14 @@
               "zellen": [
                 "Kritik oder Herabsetzung?",
                 "Herabsetzung",
-                "Kritik an einer Sache"
+                "Herabsetzung"
               ]
             },
             {
               "zellen": [
                 "Gedeckt?",
                 "ja (S. 186)",
-                "ja (00:40)"
+                "Grenzfall: Persönlichkeitsschutz? (S. 186)"
               ]
             }
           ]
@@ -335,16 +335,16 @@
         {
           "titel": "Drei Sätze",
           "text": [
-            "Geschützt: die Kritik der Chefin, auch der Satz des Onkels.",
-            "Grenze: Schutz der Persönlichkeit (S. 186).",
-            "Ich sage: «die Jungen» gibt es nicht."
+            "Der Spruch des Onkels ist geschützt.",
+            "Der Angriff geht mir zu weit: Er stellt den Lehrling bloss.",
+            "Ich frage, was der Meister an der Arbeit kritisiert."
           ]
         }
       ]
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Znünipause – Spott über den Kunden, zwei Aussagen der Quelle",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage; zeigen, wenn die eigenen Tabellen stehen. Gewählt ist der Spott als «Aussage im Gespräch»; wer die Kritik am Gesetz wählt, kommt zu «Kritik an einer Sache» und «gedeckt: ja», das ist ebenso richtig – das Urteil zum Spott steht dann in LF4 und in den drei Sätzen. Die zwei Aussagen der Quelle sind sinngemäss wiedergegeben; die Lernenden notieren den Wortlaut. Mit der Ersatzquelle stehen andere Aussagen und Zeitmarken da. Die Zeile «Gedeckt?» wendet die Seiten des Lehrmittels an und ist kein rechtliches Urteil. Die drei Sätze folgen dem Entscheid «ansprechen» aus LF4; «stehen lassen» ist gleichwertig, wenn es begründet ist. Annahme: Der Satz über die Berufsfachschule ist eine erfundene Übertragung, die Situation nennt sie nicht.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage; zeigen, wenn die eigenen Tabellen stehen. Gewählt ist der Spott als «Aussage im Gespräch»; wer die Kritik am Gesetz wählt, kommt zu «Kritik an einer Sache» und «gedeckt: ja», das ist ebenso richtig – das Urteil zum Spott steht dann in LF4 und in den drei Sätzen. Die Zitate aus der Quelle zeigen die entscheidenden Satzteile. Mit der Ersatzquelle stehen andere Aussagen und Zeitmarken da. Die Zeile «Gedeckt?» wendet die Seiten des Lehrmittels an und ist kein rechtliches Urteil. Die drei Sätze folgen dem Entscheid «ansprechen» aus LF4; «stehen lassen» ist gleichwertig, wenn es begründet ist.",
       "legende": [],
       "bloecke": [
         {
@@ -360,8 +360,8 @@
               "zellen": [
                 "Wortlaut",
                 "Mitarbeiter über einen Kunden: «der Schwule mit dem Täschchen»",
-                "Gegner des Gesetzes (nach dem Zusammenhang): Die freie Rede ist dadurch bedroht.",
-                "Befürworter: Hetze im Netz gegen die Gruppe bleibt ohne Folgen."
+                "Gegner: «Ich denke durchaus, dass die freie Meinungsäusserung durch das Gesetz bedroht ist […]»",
+                "Befürworter: «[…] zu Hass und Hetze aufrufen – ohne rechtliche Konsequenzen.»"
               ],
               "stark": true
             },
@@ -376,7 +376,7 @@
             {
               "zellen": [
                 "Verallgemeinert?",
-                "ja: Etikett statt Person, ein Merkmal steht für den Menschen",
+                "keine Gruppe, aber ein Etikett statt der Person",
                 "nein",
                 "nein"
               ]
@@ -392,7 +392,7 @@
             {
               "zellen": [
                 "Gedeckt?",
-                "Herabsetzung; spricht aber niemandem das gleichberechtigte Dasein ab (Kap. 3.4, S. 117–118). Offen: Ist der Pausenraum öffentlich?",
+                "Grenzfall: Ob der Pausenraum öffentlich ist und der Persönlichkeitsschutz greift, bleibt offen (Kap. 3.4, S. 117–118; Kap. 7.1, S. 186).",
                 "ja, Meinung (Kap. 7.1, S. 186; Quelle 02:58)",
                 "ja, Meinung (Kap. 7.1, S. 186; Quelle 01:57)"
               ]
@@ -402,9 +402,9 @@
         {
           "titel": "Drei Sätze zur Meinungsfreiheit",
           "text": [
-            "Die Meinungsfreiheit schützt hier die Kritik am Gesetz, am Tisch wie in der Quelle, wo sogar ein Betroffener das Gesetz ablehnt (01:28). Der Spott setzt einen Menschen herab; gemessen an Kap. 3.4, S. 117–118 spricht er aber niemandem das gleichberechtigte Dasein ab.",
-            "Für mich endet sie trotzdem dort, wo ein Mensch wegen eines Merkmals lächerlich gemacht wird; als Schranke nennt das Lehrmittel den Schutz der Persönlichkeit (Kap. 7.1, S. 186). Dieselbe Grenze ziehe ich in der Berufsfachschule, wenn über eine Mitschülerin gespottet wird.",
-            "Ich sage dem Mitarbeiter unter vier Augen: Über das Gesetz streite ich gern mit dir, Sprüche über Kunden will ich am Tisch nicht mehr hören."
+            "Die Meinungsfreiheit schützt hier die Kritik am Gesetz (Kap. 7.1, S. 186; Quelle, 02:58).",
+            "Für mich geht der Spott zu weit, weil er den Kunden wegen eines Merkmals blossstellt.",
+            "Ich sage dem Mitarbeiter unter vier Augen, dass ich solche Sprüche am Tisch nicht hören will."
           ]
         }
       ]
@@ -415,23 +415,23 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Begriffe fehlen oder werden falsch verwendet; Aussagen sind nicht oder falsch eingeordnet.",
-        "Einzelne Begriffe stimmen; die Einordnung der Aussagen bleibt lückenhaft oder ungenau.",
-        "Die Begriffe aus LF1 und LF2 sind korrekt und passend zur Situation verwendet; die Einordnung stimmt.",
-        "Die Begriffe sind genau und eigenständig verwendet; die Einordnung ist belegt, ein Grenzfall ist benannt."
+        "Begriffe fehlen; Aussagen sind falsch oder gar nicht eingeordnet.",
+        "Einzelne Begriffe stimmen; die Einordnung bleibt lückenhaft.",
+        "Begriffe passen; die Aussagen sind richtig eingeordnet.",
+        "Die Einordnung ist belegt und beim Grenzfall steht, was offen bleibt."
       ],
-      "indikator_produkt": "Jede Aussage ist bei allen vier Fragen richtig eingeordnet und belegt"
+      "indikator_produkt": "Alle drei Aussagen nach vier Fragen eingeordnet und belegt"
     },
     {
       "kn_kriterium": "Politisches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Das Prinzip, dass ein Recht gilt und zugleich Grenzen hat, ist nicht angewendet.",
-        "Recht oder Grenze ist genannt, aber nur teilweise auf die Situation angewendet.",
-        "Recht und Grenze sind korrekt auf die Situation angewendet: was geschützt ist und wo der Schutz endet.",
-        "Recht und Grenze sind korrekt angewendet und auf eine weitere Situation übertragen."
+        "Recht und Schranke fehlen.",
+        "Recht oder Schranke ist genannt, bleibt aber allgemein.",
+        "Recht und Schranke sind passend auf die Aussagen angewendet.",
+        "Recht und Schranke sind belegt; die eigene Grenze ist begründet und klar davon getrennt."
       ],
-      "indikator_produkt": "Die drei Sätze nennen, was das Grundrecht schützt und wo seine Schranke liegt"
+      "indikator_produkt": "Die drei Sätze nennen Schutz und Schranke des Grundrechts"
     }
   ],
   "lernfortschritt": {
@@ -649,13 +649,13 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Wählen Sie zwei Aussagen der Quelle aus a). Schreiben Sie je einen Satz: Kritik an einer Sache oder Herabsetzung eines Menschen? Nennen Sie den Begriff aus LF1 und die Zeitmarke.",
+          "text": "Ordnen Sie zwei Aussagen aus a) in je einem Satz ein: Sachkritik oder Herabsetzung? Je mit Zeitmarke und einem Begriff aus LF1 oder LF2.",
           "liefert": "Zwei Aussagen der Quelle mit Beleg",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Wählen Sie zwei Aussagen mit verschiedenem Ziel; die Zeitmarken stehen bei a)."
+              "Nutzen Sie die Aussagen und Zeitmarken aus a)."
             ],
             "satzanfaenge": [
               "«Die Aussage bei … urteilt über …, das ist …»",
@@ -670,17 +670,17 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Befürworter: zu wenig geschützt (01:21); Hetze im Netz ohne Folgen (01:57). Gegner: Sonderrecht wirft zurück (02:49); freie Rede bedroht (02:58). Showpause: Witze erlaubt, nur Hate Speech nicht (03:20–03:30).",
+                "text": "Befürworter: Hetze gegen die Gruppe bleibt ohne Folgen (01:57). Gegner: Sonderrecht schadet der Gleichberechtigung, freie Rede in Gefahr (02:49–02:58). Showpause: Kritik bleibt erlaubt (03:18–03:30).",
                 "quelle": "Quelle, 01:21–03:30"
               },
               {
                 "label": "b)",
-                "text": "Auch ein Gegner lehnt das Gesetz ab (02:49): Kritik an einer Sache. Zu Witzen: erlaubt, ausser Hate Speech (03:20–03:30). Ob Spott im Pausenraum darunter fällt, sagt er nicht (eigene Beobachtung).",
+                "text": "Gegner: Das Sonderrecht schadet der Gleichberechtigung (02:49). Showpause: Witze ja, Hassrede nein (03:20–03:30). Ob der Spott am Tisch darunter fällt, bleibt offen.",
                 "quelle": "Quelle, 02:49–03:30"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Der Gegner sieht die freie Rede bedroht (02:58): Kritik an einer Sache; Begriff Meinungsfreiheit. Der Befürworter nennt Hetze im Netz, die ohne Folgen bleibt (01:57): Lücke im Recht; Begriff Ausgrenzung."
+                "text": "Der Gegner sieht die freie Rede in Gefahr (02:58): Sachkritik, Begriff Meinungsfreiheit. Der Befürworter kritisiert den fehlenden Schutz vor Hetze (01:57): Sachkritik, Begriff Ausgrenzung."
               },
               {
                 "label": "Gut, wenn",
@@ -688,8 +688,8 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Bundesrätin: Hass hat keinen Platz, freie Meinung bleibt (00:23). Aktivistin: verdeckte Ablehnung (01:46). Gegenseite nur referiert (02:35).",
-                "quelle": "Ersatzquelle, 00:23–03:00"
+                "text": "Keller-Sutter: Kritik erwünscht, Hass ohne Platz (00:20–00:43). Rosenwasser: verdeckte Ablehnung (01:46). Bericht über das Nein: Diskussion reicht (02:30–02:35). Der Spott am Tisch bleibt offen.",
+                "quelle": "Ersatzquelle, 00:20–02:35"
               },
               {
                 "label": "Hinweis",
@@ -699,13 +699,13 @@
           },
           "anlass": "«Ich will klären, was von dem Gesagten eine Meinung ist, die ich stehen lassen muss.»",
           "fragen": [
-            "Im Beitrag streiten Befürworter und Gegner des Gesetzes. Was will jede Seite, und wer sieht die freie Rede bedroht, wer nicht? Halten Sie drei Aussagen mit Zeitmarke fest.",
-            "Der Mitarbeiter lehnt das Gesetz ab und spottet über einen Kunden. Welche Stimme im Beitrag lehnt es auch ab, und was sagt eine Stimme zu Witzen über Schwule? Was klärt der Beitrag für Ihren Pausenraum nicht?"
+            "Welche Gründe nennt der Beitrag zum Gesetz? Was sagt er zur freien Rede? Notieren Sie drei Aussagen mit Zeitmarke.",
+            "Der Mitarbeiter lehnt das Gesetz ab und spottet über einen Kunden. Wie wird das Nein im Beitrag begründet, und wo zieht eine Stimme eine Grenze? Was bleibt für den Pausenraum offen?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Sehen Sie die Quelle zweimal an: erst wer spricht, dann die Zeitmarken."
+                "Achten Sie darauf, wer selbst spricht und wessen Sicht berichtet wird."
               ],
               "satzanfaenge": [
                 "«Im Beitrag sagt …, dass …»"
@@ -734,15 +734,15 @@
           "fragen_fertig_wenn": [
             null,
             [
-              "Stimme zum Gesetz mit Zeitmarke genannt",
-              "Aussage zu Witzen mit Zeitmarke genannt",
+              "Grund für das Nein mit Zeitmarke",
+              "Grenze mit Zeitmarke",
               "notiert, was der Beitrag nicht klärt"
             ]
           ],
           "fertig_wenn": [
             "zwei Aussagen mit Zeitmarke gewählt",
             "je Kritik oder Herabsetzung benannt",
-            "je ein Begriff aus LF1 genannt"
+            "je ein Begriff aus LF1 oder LF2"
           ]
         },
         {
@@ -764,7 +764,7 @@
               "«In der Quelle sagt … dazu, dass …»",
               "«Ich entscheide mich für …, weil …»"
             ],
-            "produkt": "Ihr Urteil brauchen Sie für die Zeile «Gedeckt?» (Schritt 04); Ihr Entscheid steht in den drei Sätzen."
+            "produkt": "Ihr Urteil füllt «Gedeckt?» (Schritt 04); Ihr Entscheid kommt unter die Tabelle."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Recht ↔ Stimmen, Entscheid",
@@ -772,11 +772,10 @@
               "gut_wenn": [
                 "nennt, was die Meinungsfreiheit schützt, und eine Schranke, je mit Seite",
                 "zieht eine Aussage der Quelle mit Zeitmarke heran",
-                "trennt, was die Seiten zur Grenze sagen, von der eigenen Grenze und entscheidet: stehen lassen oder ansprechen",
-                "überträgt die eigene Grenze auf eine weitere Situation"
+                "trennt, was die Seiten zur Grenze sagen, von der eigenen Grenze und entscheidet: stehen lassen oder ansprechen"
               ],
-              "beispiel_pol_1": "Das Recht garantiert die freie Meinung (Kap. 7.1, S. 186); die Strafnorm greift erst, wo Menschen öffentlich das gleichberechtigte Dasein abgesprochen wird (Kap. 3.4, S. 117–118). Der Spott spricht niemandem dieses Dasein ab, und eine Stimme in der Showpause will Witze erlaubt lassen (03:18). Ich lasse den Satz in der Runde stehen: Ein Streit vor allen hilft dem Kollegen nicht, der sich nicht zeigen will. Ich lache aber nicht mit, und wird jemand direkt angegangen, sage ich etwas. So halte ich es auch im Bus, wenn Fremde über andere herziehen.",
-              "beispiel_pol_2": "Die Kritik am Gesetz ist eine geschützte Meinung (Kap. 7.1, S. 186); sogar ein Betroffener in der Quelle lehnt das Gesetz ab (01:28). Der Spott spricht niemandem das gleichberechtigte Dasein ab (Kap. 3.4, S. 117–118), macht aber einen Menschen wegen eines Merkmals lächerlich, und einer am Tisch ist mitgemeint. Meine Grenze liegt früher: Ich sage dem Mitarbeiter unter vier Augen, dass ich solche Sprüche nicht hören will. Annahme: Er hört mir zu. Dieselbe Grenze ziehe ich in der Berufsfachschule, wenn über eine Mitschülerin gespottet wird.",
+              "beispiel_pol_1": "Das Recht garantiert die freie Meinung (Kap. 7.1, S. 186); die Strafnorm greift erst, wo Menschen öffentlich das gleichberechtigte Dasein abgesprochen wird (Kap. 3.4, S. 117–118). Der Spott spricht niemandem dieses Dasein ab, und eine Stimme in der Showpause will Witze erlaubt lassen (03:20–03:30). Ich lasse den Satz in der Runde stehen: Ein Streit vor allen hilft dem Kollegen nicht, der sich nicht zeigen will. Ich lache aber nicht mit, und wird jemand direkt angegangen, sage ich etwas.",
+              "beispiel_pol_2": "Die Kritik am Gesetz ist eine geschützte Meinung (Kap. 7.1, S. 186); sogar ein Betroffener in der Quelle lehnt das Gesetz ab (01:28). Der Spott spricht niemandem das gleichberechtigte Dasein ab (Kap. 3.4, S. 117–118), macht aber einen Menschen wegen eines Merkmals lächerlich, und einer am Tisch ist mitgemeint. Meine Grenze liegt früher: Ich sage dem Mitarbeiter unter vier Augen, dass ich solche Sprüche nicht hören will. Annahme: Er hört mir zu.",
               "nicht_tragfaehig": "Ein Entscheid ohne Recht und Schranke («das geht gar nicht», «man darf alles sagen») oder ein rechtliches Urteil über den Mitarbeiter, das die Seiten nicht hergeben."
             }
           },
@@ -797,14 +796,6 @@
                 "loesung": {
                   "stimmt": false,
                   "warum": "Nein. Nicht strafbar heisst nicht in Ordnung: Wo ich meine Grenze ziehe, ist mein Entscheid (Kap. 3.4, S. 117–118)."
-                }
-              },
-              {
-                "wer": "Elia",
-                "text": "Die Stimmen in der Quelle sind sich zur freien Rede nicht einig.",
-                "loesung": {
-                  "stimmt": true,
-                  "warum": "Ein Gegner sieht sie bedroht (02:58), eine Stimme in der Showpause nicht (03:18)."
                 }
               }
             ]
@@ -857,11 +848,7 @@
         },
         {
           "wort": "Hate Speech",
-          "erklaerung": "Hassrede: Aufruf zu Hass gegen eine Gruppe"
-        },
-        {
-          "wort": "kontraproduktiv",
-          "erklaerung": "bewirkt das Gegenteil von dem, was man will"
+          "erklaerung": "Hassrede: Angriffe auf eine Gruppe oder Aufrufe zu Hass"
         }
       ],
       "bruecke": [
@@ -902,11 +889,12 @@
     },
     "lf2": {
       "ref": "lm-17-3-3b-schema",
-      "fuer": "für die Begründung je Aussage"
+      "fuer": "für die Einordnung mit Beleg"
     },
     "produkt": {
-      "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Zellen der Tabelle: Stichworte, Beleg zuerst"
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für die Begründung Ihrer eigenen Grenze",
+      "kurz_beispiel": "Der Spruch geht zu weit. Er greift den Lehrling an: «faul»."
     }
   }
 }
