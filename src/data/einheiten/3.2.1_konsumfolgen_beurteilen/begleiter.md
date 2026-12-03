@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-321a-*.json und q-321b-*.json (8 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je acht Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
 > Beide Hefte gibt es ohne und mit Medien. Die Fassung mit Medien arbeitet in beiden Heften mit einem Fernsehbeitrag und braucht Abspielgerät und Kopfhörer.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
@@ -34,14 +34,14 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Jeder Kauf hat einen Preis, den ich zahle, und Folgen, die andere tragen — bewusst konsumiert, wer beides kennt: wie der Preis entsteht und wer die Folgen trägt.<!--/hko-->»
 
-Beide Hefte enden auf S. 8 mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Günstiger Preis oder faire Folgen<!--/hko-->». Von dort führt der Weg in einen neuen Lebensbereich, die Familie mit ihrer Ferienreise (gemeinsamer Auftrag), und danach in den KN mit einem Fall, den die Lernenden noch nicht kennen.
+Beide Hefte arbeiten auf S. 11 mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Günstiger Preis oder faire Folgen<!--/hko-->». Von dort führt der Weg in einen neuen Lebensbereich, die Familie mit ihrer Ferienreise (gemeinsamer Auftrag), und danach in den KN mit einem Fall, den die Lernenden noch nicht kennen.
 
 **Die Bausteine**
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Billig bestellt – was hängt an meinem Kauf?<!--/hko-->» | 1 | 3 | 8 Seiten | Nachhaltigkeit und graue Energie klären, den Weg des eigenen Kaufs nachzeichnen und zwei Möglichkeiten finden, anders zu handeln, Gewohnheit und Folgen im Raster belegen, eine Haltung festlegen, eine Bildfolge aus sechs Bildern mit Sprechtext planen und aufnehmen oder zeigen |
-| Heft B «<!--hko:hf_B.titel-->Rosen für die Klassenkasse – welcher Preis ist richtig?<!--/hko-->» | 2 | 3 | 8 Seiten | Nachfrage, Angebot und Preisbildung klären, den doppelten Einkaufspreis mit der Nachfrage erklären, Herstellung und Transport im Raster belegen und davon trennen, einen Preis mit Rose und Gewinn festlegen, zu zweit eine Preisbeurteilung schreiben, eine Rückmeldung geben und eine beantworten |
+| Heft A «<!--hko:hf_A.titel-->Billig bestellt – was hängt an meinem Kauf?<!--/hko-->» | 1 | 3 | 12 Seiten | Nachhaltigkeit und graue Energie klären, den Weg des eigenen Kaufs nachzeichnen und zwei Möglichkeiten finden, anders zu handeln, Gewohnheit und Folgen mit Fundstelle belegen, eine Haltung festlegen, eine Bildfolge aus sechs Bildern mit Sprechtext planen und aufnehmen oder zeigen |
+| Heft B «<!--hko:hf_B.titel-->Rosen für die Klassenkasse – welcher Preis ist richtig?<!--/hko-->» | 2 | 3 | 12 Seiten | Nachfrage, Angebot und Preisbildung klären, den doppelten Einkaufspreis mit der Nachfrage erklären, Herstellung und Transport belegen, vom Preisanstieg trennen und Kosten je Saison vergleichen, einen Preis mit Rose und Gewinn festlegen, zu zweit eine Preisbeurteilung schreiben, eine Rückmeldung geben und eine beantworten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Herbstferien – fliegen oder Zug fahren?<!--/hko-->» | 3 | 3 | 4 Seiten | Eine Angebotsübersicht in einer Tabelle auswerten, den Preisanstieg erklären, der Familie eine Empfehlung schreiben, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Den Nachweis an einem neuen Fall erbringen, in einer von drei Formen (Kap. 7) |
 
@@ -54,7 +54,7 @@ Alle Lernenden bearbeiten beide Hefte nacheinander. Der Auftrag führt die Werkz
 | A | 3.2.1 | <!--hko:hf_A.nrlp.kompetenz_text-->Ich kann die Konsumgewohnheiten in unserer Gesellschaft reflektieren und Möglichkeiten der nachhaltigen Konsumation beschreiben.<!--/hko--> |
 | B | 3.2.2 | <!--hko:hf_B.nrlp.kompetenz_text-->Ich kann den Preis und die Wirtschaftlichkeit eines Produkts oder einer Dienstleistung anhand von Herstellung, Transport sowie Angebot und Nachfrage beurteilen.<!--/hko--> |
 
-Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat.<!--/hko-->» Der Datensatz sieht für diesen Lebensbezug 18 Lektionen vor; der Vorschlag in Kap. 1 rechnet mit zwölf. Die übrigen sechs sind frei — zum Beispiel für das Zeigen der Bildfolgen und für die mündliche Probe vor dem Fachgespräch (siehe unten).
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat.<!--/hko-->» Der Datensatz sieht für diesen Lebensbezug 18 Lektionen vor; der Vorschlag in Kap. 1 rechnet mit zwölf. Die übrigen sechs sind frei — zum Beispiel für das Zeigen der Bildfolgen und weitere mündliche Rückfragen.
 
 **Zwei Lehrgänge.** Der Lebensbezug 3.2 steht mit beiden Kompetenzen im Lehrplan der dreijährigen und der vierjährigen Lehre unter denselben Nummern und im selben Wortlaut; die Einheit gilt darum für beide. Geschrieben ist sie nach dem Datensatz EFZ 3J. Was du in einer Klasse EFZ 4J anders liest:
 
@@ -71,11 +71,11 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich konsumiere täglich, was
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK9 · SK5 · SK1 | Auswertung der Angebotsübersicht als Tabelle (Rezeption schriftlich und bildlich) · Empfehlung an die Familie als Nachricht (Produktion schriftlich und bildlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->5<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->9<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->3<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Von den vier Modi des KN sind zwei vorbereitet: Das Lesen eines Falls als Dokument und das Schreiben übt der Auftrag (Tabelle auf A2, Empfehlung auf A3). **Zwei Modi führt die Einheit nirgends:** «Produktion mündlich» und «Interaktion und Kollaboration mündlich» stehen nur im Fachgespräch — das Prinzip-Dokument weist diese Lücke aus. Die Hefte führen, was ihre Kompetenzen verlangen: Heft A die multimediale Produktion, Heft B den schriftlichen Austausch. Wählst du das Fachgespräch, schlage ich eine kurze mündliche Probe davor vor: Lass die Bildfolge von Heft A live sprechen statt abspielen und eine Rückfrage aus der Runde mündlich beantworten (Kap. 3, Hinweis zu S. 7). Das ist ein Vorschlag, keine Vorgabe der Unterlagen. Die Rezeption auf S. 3 ist in beiden Heften geübt, nicht geführt, weil keine der zwei Kompetenzen einen Rezeptionsmodus nennt. Die vier Schlüsselkompetenzen des Themas T3 (1, 3, 5, 9) haben alle einen Platz: SK1 nur in Heft A, SK3 in Heft B und im KN.
+Der Auftragsbogen übt das Lesen eines Falls und die schriftliche Empfehlung. In Heft A, Schritt 05, üben die Lernenden beim Zeigen der Bildfolge das Sprechen und das Antworten auf eine Rückfrage. Heft B übt den schriftlichen Austausch. Die Medien-Spur ergänzt die audiovisuelle Rezeption.
 
 ### Bewertung: Note nur im KN
 
-Ausgangspunkt ist das Raster des KN mit vier Kriterien: Jedes Heft übt zwei davon, der Auftrag alle vier, der KN weist sie nach.
+Ausgangspunkt ist die Bewertung des KN mit vier Kriterien: Jedes Heft übt zwei davon, der Auftrag alle vier, der KN weist sie nach.
 
 | Baustein | Funktion | Kriterien | Note |
 |---|---|---|---|
@@ -84,31 +84,31 @@ Ausgangspunkt ist das Raster des KN mit vier Kriterien: Jedes Heft übt zwei dav
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen im Heft auf S. 5 unter dem Namen des Kriteriums.
+Die Indikatoren stehen im Heft auf S. 10 unter dem Namen des Kriteriums.
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
-| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Bild 3 und 4 nennen je eine Folge mit ihrer Dimension; die Belege stehen in der Liste.<!--/hko--> |
-| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Bild 6 sagt in Ich-Form, was ich tue und warum – und was für die andere Seite spricht.<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Jeder Grund hat Begründung und Beleg; die Antwort geht auf die Rückfrage ein.<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Wirtschaftliches Prinzip<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Nachfrage erklärt den Preissprung; zu Herstellung und Transport steht, was daraus folgt.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Bilder 3–4: je eine Folge mit Dimension und Listenbeleg.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Bild 6: Entscheid in Ich-Form mit Grund und Einwand.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Je Grund eine Begründung und ein Beleg. Die Antwort klärt die Rückfrage.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Wirtschaftliches Prinzip<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Nachfrage erklärt den Sprung. Herstellung und Transport stützen das Urteil.<!--/hko--> |
 
 Heft A ordnet Fakten und endet mit einer Haltung: Bild 3 und Bild 4 tragen je genau eine Folge mit ihrer Dimension und ihrem Beleg — daran liest du ab, ob Begriff und Fundstelle stimmen —, und das Schlussbild trägt den Entscheid in Ich-Form; darum liegen Fachkorrektheit und Position bei Heft A. Heft B begründet ein Urteil vor anderen: Der gemeinsame Text zeigt, ob jeder Grund Begründung und Beleg hat und ob die Antwort auf die Rückfrage eingeht. Das wirtschaftliche Prinzip zeigt sich daran, dass die Nachfrage den Preissprung erklärt und Herstellung und Transport begründen, welche Rose und welcher Preis fair sind. So trägt jedes Heft je ein Kriterium der Dimension SuK und eines der Dimension Ges.
 
-- Die Kriterien stehen im Wortlaut des KN im Heft, mit vier Stufen von 0 bis 3 Punkten — in beiden Spuren gleich.
+- Die Kriterien beschreiben das jeweilige Heftprodukt in vier Stufen von 0 bis 3 Punkten — in beiden Spuren gleich.
 - Die Lernenden füllen vor der Abgabe die Spalte «Selbst» aus; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN entstehen zwei getrennte Noten, eine für SuK und eine für Ges (Kap. 7).
 
-> [!coaching] Den KN-Wortlaut im Heft lesen
-> Die Stufentexte auf S. 5 sind die des KN. Sie nennen darum Leistungen, die ein einzelnes Heft am Produkt nicht verlangt: Für 3 Punkte beim Kriterium «Wirtschaftliches Prinzip» soll das Prinzip «auf einen neuen Fall übertragen» sein — Heft B verlangt das nicht im Text über die Rosen, sondern in der Plus-Aufgabe von S. 5 (ein anderer Preis, der steigt, weil alle dasselbe wollen) und im Begriffsnetz («gilt auch bei …»). In Heft A führt die Plus-Aufgabe zu den «Grenzen» des Kriteriums «Fachkorrektheit»: ein Satz dazu, was die Belege nicht zeigen. Wer 3 Punkte erreichen will, braucht also die Plus-Aufgabe. Massgebend für deine Rückmeldung zum Heft ist die Indikator-Zeile unter dem Kriterium. Sag das den Lernenden, bevor sie die Spalte «Selbst» ausfüllen. In Heft B gilt die Spalte «Selbst» je Person, auch wenn der Text gemeinsam ist.
+> [!coaching] Kriterien im Heft
+> Die Stufen auf S. 10 beziehen sich auf die Bildfolge in A und den Text mit Rückmeldung in B. In Heft B schätzt sich jede Person selbst ein. Die KN-Rubrik steht in Kap. 7.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Ausserhalb des KN gibt es keine Note. Hefte und Auftrag liefern Rückmeldung in Punkten, damit die Lernenden wissen, wo sie stehen. Wenn du den Auftrag gewichten willst, ist das dein eigener Entscheid; die Unterlagen sehen es nicht vor.
 
 **Mehrdeutigkeit — ein Spannungsfeld je Baustein**
 
-1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Günstig und sofort haben vs. weniger kaufen und länger nutzen<!--/hko-->
-2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Preis, den der Markt hergibt vs. Preis, den alle fair finden<!--/hko-->
+1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Günstiger Preis oder faire Folgen: sofort kaufen oder länger nutzen?<!--/hko-->
+2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Günstiger Preis oder faire Folgen für Klasse und Kundschaft?<!--/hko-->
 3. Gemeinsamer Auftrag: <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Günstig und schnell fliegen vs. teurer und länger Zug fahren<!--/hko--> — er aktiviert zugleich das Spannungsfeld von Heft B und die Frage, wer die Folgen eines Kaufs später trägt.
 4. KN: Die Szene verbindet alle vier Spannungsfelder der Einheit (Kap. 7).
 
@@ -130,12 +130,12 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Begriffe und der Weg meines Kaufs<!--/hko--> | Heft A, S. 1–2; Lehrmittel |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Raster zur Quelle, LF4 entscheiden, Storyboard beginnen<!--/hko--> | Heft A, S. 3–5 und 7; Lehrmittel; mit Medien: Abspielgerät, Kopfhörer |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Storyboard fertigstellen, Bildfolge aufnehmen, Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 5–8; Gerät für die Bildfolge (Handy genügt) |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Markt klären, Einkaufspreis erklären<!--/hko--> | Heft B, S. 1–2; Lehrmittel |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Raster zur Quelle, LF4 entscheiden, Text zu zweit beginnen<!--/hko--> | Heft B, S. 3–5 und 7; Lehrmittel; mit Medien: Abspielgerät, Kopfhörer |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Text fertigstellen, Rückmeldung geben und beantworten, Kriterien, Abschluss<!--/hko--> | Heft B, S. 5–8; je Tandem ein Heft für den Text, Hefte tauschen |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Begriffe und der Weg meines Kaufs<!--/hko--> | Heft A, S. 1–4; Lehrmittel |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Belege und Fall, LF4 entscheiden, Storyboard beginnen<!--/hko--> | Heft A, S. 5–9; Lehrmittel; mit Medien: Abspielgerät, Kopfhörer |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Storyboard fertigstellen, Bildfolge aufnehmen, Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 9–12; Gerät für die Bildfolge (Handy genügt) |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Markt klären, Einkaufspreis erklären<!--/hko--> | Heft B, S. 1–4; Lehrmittel |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Belege und Fall, LF4 entscheiden, Text zu zweit beginnen<!--/hko--> | Heft B, S. 5–9; Lehrmittel; mit Medien: Abspielgerät, Kopfhörer |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Text fertigstellen, Rückmeldung geben und beantworten, Kriterien, Abschluss<!--/hko--> | Heft B, S. 9–12; je Tandem ein Heft für den Text, Hefte tauschen |
 | 3 | 1 | Angebotsübersicht lesen, die Tabelle auf A2 füllen (Schritte 01–03), Auswertung zu zweit vergleichen | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Vorschlag festlegen (Schritt 04), Empfehlung an die Familie schreiben (Schritt 05), Selbsteinschätzung | Auftragsbogen A2–A4 |
 | 3 | 3 | Rückmeldung auf den vier Kriterien, Verbesserung | Auftragsbogen A4 |
@@ -150,66 +150,62 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 
 ### Seitenplan eines Hefts (135 Minuten, beide Spuren)
 
-Ein Heft besteht aus zwei Bogen A3, gefaltet zu acht Seiten A4; S. 6 und 7 liegen als Doppelseite nebeneinander. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+Die Seitenfolge gilt für beide Hefte und beide Spuren. Die Minuten sind Richtwerte.
 
-| S. | Titel | Lernende tun | Spur-abhängig | Min. |
-|---|---|---|---|---|
-| 1 | Herausforderung | Situation lesen, Leitfrage und Spannungsfeld klären, Zahlen nachrechnen | mit Medien: Kurzeintrag zur Quelle | 8 |
-| 2 | Wissensecke I | LF1 und LF2 mit den genannten Lehrmittelseiten beantworten | — | 27 |
-| 3 | Quelle | Lehrmittel-Abschnitt lesen bzw. Beitrag ansehen, Raster mit vier Zeilen füllen, Befund schreiben | LF3 ohne Medien: Lehrmittel-Abschnitt, erste Zeile vorausgefüllt · mit Medien: Quelle mit QR-Code, Raster ohne Beispielzeile | 25 |
-| 4 | Wissensecke II | LF4: abwägen und entscheiden | Kasten: Denkhilfe bzw. Vertiefung (freiwillig) | 15 |
-| 5 | Auftrag | Produkt, fünf Schritte und die zwei Kriterien lesen | — | 5 |
-| 6 | Methoden und Beispiel | Karten nachschlagen, Beispiel an einem anderen Fall ansehen | Karte 2: Raster aus einer Quelle füllen, mit dem Beispiel der Spur | — |
-| 7 | Arbeitsfläche | Heft A: Storyboard mit sechs Feldern und Faktenliste; die Bildfolge selbst entsteht am Gerät · Heft B: Text zu zweit, Rückmeldung eines anderen Tandems, Antwort | — | 40 |
-| 8 | Abschluss | Begriffsnetz, Quer-Check, «Das nehme ich mit» | Glossar: zwei zusätzliche Begriffe je Spur | 15 |
+| S. | Titel | Lernende tun | Min. |
+|---|---|---|---|
+| 1 | Situation | Fall lesen, Zahlen und Spannungsfeld klären | 8 |
+| 2 | Mein Ziel | Ziel und Arbeitsschritte klären | 4 |
+| 3 | LF1 Verstehen | Begriffe am Lehrmittel klären | 12 |
+| 4 | LF2 Anwenden | A: Lebensweg zeichnen · B: Marktmodell und Kosten je Saison | 13 |
+| 5 | LF3 Analysieren, a) | Abschnitt lesen oder Beitrag zweimal ansehen, Belege notieren | 13 |
+| 6 | LF3 Analysieren, b) und c) | Belege am Fall prüfen und Sätze für Schritt 03 schreiben | 12 |
+| 7 | LF4 Beurteilen | Abwägen und entscheiden, ohne Medien mit Denkhilfe | 15 |
+| 8 | Auftrag mit Beispiel | Schritte und Beispiel an einem anderen Fall lesen | 5 |
+| 9 | Arbeitsfläche | Storyboard und kurze Rückfrage in A, Text und schriftlicher Austausch in B | 39 |
+| 10 | Prüfen und überarbeiten | Kriterien anwenden und eine Stelle verbessern | 5 |
+| 11 | Begriffsnetz und Glossar | Begriffe verknüpfen | 5 |
+| 12 | Rückblick | Quer-Check, Mitnahme und freiwillige Medien-Vertiefung | 4 |
 
-S. 3 ist knapp gerechnet: Der Beitrag von Heft A dauert drei Minuten, der Ausschnitt von Heft B knapp vier; beide werden zweimal angesehen, danach bleiben siebzehn bis neunzehn Minuten für vier Rasterzeilen und den Befund. Die Minuten gelten pro Seite, nicht pro Lektion; S. 6 hat keine eigene Zeit, weil sie beim Arbeiten auf S. 7 offen daneben liegt. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Zeitangabe.
-
-> [!hinweis] Die dritte Lektion läuft über
-> Nach den Seitenminuten trägt Lektion 1 nur 35 Minuten (S. 1 und 2), Lektion 2 genau 45 (S. 3 bis 5), Lektion 3 aber 55 (S. 7 und 8). Der Vorschlag fängt das auf, indem das Produkt schon in Lektion 2 beginnt. Dafür brauchst du die zehn freien Minuten aus Lektion 1: Lass dort die Seiten für S. 3 ein erstes Mal lesen oder den Beitrag ein erstes Mal ansehen. In Heft A kommt die Aufnahme der Bildfolge zu den 40 Minuten von S. 7 hinzu — das Storyboard muss am Anfang von Lektion 3 stehen. In Heft B müssen die Tandems am Anfang von Lektion 3 einen fertigen Entwurf haben, sonst reicht die Zeit für Tausch und Antwort nicht.
+Beginne S. 5 möglichst am Ende der ersten Lektion. So bleibt in Lektion 2 Zeit, auf S. 9 anzufangen.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — Situation, LF1 und LF2, Produkt, Kriterien — und unterscheiden sich nur in der Quelle auf S. 3 und in dem, was daran hängt. Möglich ist das, weil keine der zwei Kompetenzen das Hören oder Sehen eines Beitrags verlangt: Die Belege lassen sich auch aus dem Lehrmittel holen.
+Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — Situation, LF1 und LF2, Produkt, Kriterien — und unterscheiden sich nur in der Quelle auf S. 5–6 und in dem, was daran hängt. Möglich ist das, weil keine der zwei Kompetenzen das Hören oder Sehen eines Beitrags verlangt: Die Belege lassen sich auch aus dem Lehrmittel holen.
 
 ### Was gleich ist, was abweicht
 
-| Gleich in beiden Spuren (Kern) | Spur-abhängig |
+| Gemeinsam | Je Spur |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld (S. 1) | Kurzeintrag zur Quelle auf S. 1 |
-| LF1 und LF2 mit Lehrmittelseiten (S. 2) | LF3: woraus das Raster gefüllt wird (S. 3) |
-| Produkt, fünf Schritte, Abgaben (S. 5) | LF4: worauf sich der Entscheid stützt (S. 4) |
-| Die zwei Feedback-Kriterien mit Punkten (S. 5) | Kasten auf S. 4: Denkhilfe oder Vertiefung |
-| Drei der vier Methodenkarten, Beispiel (S. 6) | Karte 2: das Beispiel in den Spalten der Spur |
-| Arbeitsfläche (S. 7) | — |
-| Begriffsnetz mit vorgegebenen Knoten (S. 8) | Glossar: zwei zusätzliche Begriffe je Spur |
-| Beispiel auf S. 6 als Stütze | Beispielzeile im Raster: nur ohne Medien |
+| Situation und Ziel (S. 1–2), LF1 und LF2 (S. 3–4) | LF3 mit Lehrmittel-Seiten oder QR und Zeitmarken (S. 5–6) |
+| Produkt, Beispiel und Arbeitsfläche (S. 8–9) | LF4 ohne Medien mit Denkhilfe (S. 7) |
+| Kriterien, Begriffsnetz und Rückblick (S. 10–12) | Zwei zusätzliche Begriffe im Glossar (S. 11) |
 
 ### Die Spuren in dieser Einheit
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | Kap. 1.5, S. 39–41; Raster mit Beispielzeile | Kap. 11.2, S. 272–274; Raster mit Beispielzeile |
-| LF3, Spur mit Medien | Fernsehbeitrag, SRF Tagesschau, 00:00–03:00 (ganzer Beitrag); Raster ohne Beispielzeile | Wissenssendung, SRF Einstein, Ausschnitt 03:24–07:22; Raster ohne Beispielzeile |
+| LF3, Spur ohne Medien | Kap. 1.5, S. 39–41; Fundzeilen mit Seitenzahl | Kap. 11.2, S. 272–274; Fundzeilen mit Seitenzahl |
+| LF3, Spur mit Medien | Fernsehbeitrag, SRF Tagesschau, 00:00–03:00 (ganzer Beitrag); Fundzeilen mit Zeitmarke | Wissenssendung, SRF Einstein, Ausschnitt 03:24–07:22; Fundzeilen mit Zeitmarke |
 | LF4, Pol-Typ ohne Medien | zwei Haltungen: mitbestellen gegenüber weniger kaufen | das Modell des Lehrmittels gegenüber dem eigenen Verkauf: was die Anspruchsgruppen erwarten und was geschieht, wenn bei CHF 5 weniger gekauft wird |
 | LF4, Pol-Typ mit Medien | was das Lehrmittel als nachhaltigen Konsum beschreibt, gegenüber dem, was die Quelle zeigt | das Modell des Lehrmittels gegenüber dem eigenen Verkauf, belegt an der Quelle |
-| Kasten S. 4 | ohne Medien: Denkhilfe · mit Medien: Vertiefung (freiwillig), zwei Karten | ohne Medien: Denkhilfe · mit Medien: Vertiefung (freiwillig), zwei Karten |
-| Methodenkarte 2 | Raster aus einer Quelle füllen, Beispiel je Spur | Raster aus einer Quelle füllen, Beispiel je Spur |
+| Denkhilfe S. 7 / Vertiefung S. 12 | ohne Medien: Denkhilfe · mit Medien: Vertiefung (freiwillig), zwei Karten | ohne Medien: Denkhilfe · mit Medien: Vertiefung (freiwillig), zwei Karten |
+| Rezeptionskarte auf S. 5 | SQ3R oder Stichwortnotizen | SQ3R oder Stichwortnotizen |
 
 In Heft B verlangt LF4 in beiden Spuren dasselbe; mit Medien kommt die Zeitmarke als zweiter Beleg dazu. Beide Quellen sind Videos, weil beide Hefte auf den Rezeptionsmodus des Themas zurückfallen; ein Heft mit einem Hörbeitrag oder einem Artikel als Quelle gibt es darum nicht.
 
 ### Spur ohne Medien
 
 - LF3 arbeitet mit dem Lehrmittel: in Heft A mit Kap. 1.5, S. 39–41, in Heft B mit Kap. 11.2, S. 272–274. Die erste Zeile des Rasters ist ausgefüllt und zählt mit; gesucht sind drei weitere.
-- LF4 kommt ohne Medium aus. Die Denkhilfe auf S. 4 hat in Heft A zwei Spalten — was für das Mitbestellen spricht und was für weniger kaufen spricht; in der Spalte, die nicht gewählt wird, kreisen die Lernenden den stärksten Einwand ein. In Heft B hat sie drei Spalten: was das Modell sagt, was die Anspruchsgruppen wollen und der Entscheid mit Preis und Rose.
+- Auf S. 7 sammeln die Lernenden in der Denkhilfe Gründe für beide Seiten. In Heft B halten sie auch Marktmodell und Gewinn fest. Der stärkste Einwand geht ins Urteil ein.
 - Die Spur ist keine Notlösung. Sie passt, wenn einzelne Lernende mit dem Lesen sicherer arbeiten als mit dem Mitschreiben zu einem Beitrag.
-- **«Ohne Medien» heisst nicht «ohne Gerät».** Gemeint ist die Quelle auf S. 3. Die Bildfolge von Heft A braucht in beiden Spuren ein Gerät (Kap. 3).
+- **«Ohne Medien» heisst nicht «ohne Gerät».** Gemeint ist die Quelle auf S. 5. Die Bildfolge von Heft A braucht in beiden Spuren ein Gerät (Kap. 3).
 
 ### Spur mit Medien
 
-- LF3 arbeitet mit der Quelle. S. 1 nennt sie nur kurz; die Karte mit QR-Code, der Auftrag und das Raster stehen auf S. 3. Das Raster hat keine Beispielzeile; vorn in jeder Zeile steht die Zeitmarke.
+- Auf S. 5 stehen QR-Code, Auftrag und Fundzeilen. Beim zweiten Sehen halten die Lernenden Zeitmarke, Bild/Ton und Aussage fest. Auf S. 6 prüfen sie den eigenen Fall und schreiben den Baustein für Schritt 03.
 - LF4 bezieht die Quelle ein: in Heft A als Gegenüber zum Lehrmittel (was nachhaltig wäre und wie tatsächlich gekauft wird), in Heft B als Beleg für das Modell.
-- Auf S. 4 steht der Kasten «Vertiefung (freiwillig)»: zwei Karten je Heft, jede mit Titel, QR-Code und Leitfrage. In Heft A ein Artikel und ein Video, in Heft B zwei Artikel.
+- Auf S. 12 steht der Kasten «Vertiefung (freiwillig)»: zwei Karten je Heft, jede mit Titel, QR-Code und Leitfrage. In Heft A ein Artikel und ein Video, in Heft B zwei Artikel.
 - Das Lehrmittel bleibt auch in dieser Spur nötig: LF1, LF2 und ein Teil von LF4 stützen sich darauf.
 
 ### Welche Spur wann
@@ -219,7 +215,7 @@ In Heft B verlangt LF4 in beiden Spuren dasselbe; mit Medien kommt die Zeitmarke
 - Im Export findest du je Heft beide Fassungen und zu jeder das Dokument «Lösungen».
 
 > [!coaching] Zwei Spuren in einem Zimmer
-> Besprich im Plenum, was beide Spuren teilen: die Situation, die Begriffe aus LF1 und den Bau des Produkts. Getrennt bleibt nur S. 3 — die einen lesen, die anderen sehen. Die Rückmeldung ist vergleichbar, weil Indikatoren und Punkte in beiden Spuren gleich lauten; nur der Beleg ist einmal eine Seite und einmal eine Zeitmarke. In Heft B dürfen die zwei Personen eines Tandems verschiedene Spuren haben: Dann stehen im gemeinsamen Text Seiten und Zeitmarken nebeneinander.
+> Besprich im Plenum, was beide Spuren teilen: die Situation, die Begriffe aus LF1 und den Bau des Produkts. Getrennt bleibt S. 5–6 — die einen lesen, die anderen sehen. Die Rückmeldung ist vergleichbar, weil Indikatoren und Punkte in beiden Spuren gleich lauten; nur der Beleg ist einmal eine Seite und einmal eine Zeitmarke. In Heft B dürfen die zwei Personen eines Tandems verschiedene Spuren haben: Dann stehen im gemeinsamen Text Seiten und Zeitmarken nebeneinander.
 
 ### Vorbereitung der Spur mit Medien
 
@@ -227,10 +223,10 @@ In Heft B verlangt LF4 in beiden Spuren dasselbe; mit Medien kommt die Zeitmarke
 - **Geräte:** Jede Person oder jedes Paar braucht ein Abspielgerät mit Ton. Die Quelle von Heft A ist ein ganzer Beitrag von drei Minuten. Die Quelle von Heft B ist ein Ausschnitt aus einem Beitrag von siebeneinhalb Minuten: Die Lernenden springen zur Zeitmarke 03:24 und hören bei 07:22 auf. Sag beide Marken an und verlass dich nicht darauf, dass der Player am Ende des Ausschnitts von selbst stoppt.
 - **Kopfhörer:** für beide Quellen, beide Ersatzquellen und für die zweite Vertiefung von Heft A (Video). Die übrigen drei Vertiefungen sind Artikel und brauchen keinen Ton. Alle Beiträge sind von SRF; die Zeitmarken der Lösungen folgen den Untertiteln.
 - **Links:** Prüfe vor dem Einsatz jeden Link aus Kap. 5; die Spalte «Geprüft am» zeigt den letzten Stand.
-- **Selbst ansehen, vor dem Druck:** Niemand hat die Videos für diese Einheit gegengesehen; gelesen wurden nur die Untertitel. Prüfe am Bild: (1) bei beiden Quellen und beiden Ersatzquellen die Spalte «Bild» der Rasterlösungen — sie ist nur aus dem Gesagten erschlossen; (2) bei der Quelle von Heft B, ob 03:24 und 07:22 im Player auf die Sekunde stimmen — die Marken sind aus den Untertiteln der ganzen Sendung gerechnet; (3) die Zeitmarken der Rasterlösungen beider Hefte; (4) die zweite Vertiefung von Heft A, deren Erwartung nur auf den Untertiteln beruht.
+- **Vor dem Druck am Player prüfen:** Die Angaben stammen aus Untertiteln. Prüfe bei Heft B den Ausschnitt 03:24–07:22, bei beiden Pflicht- und Ersatzquellen die Zeitmarken sowie die zweite Vertiefung in A. Bildbeobachtungen können Lernende beim Sehen selbst ergänzen.
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt die Quelle eines Hefts aus, gilt die Ersatzquelle: gleicher Auftrag, gleiches Raster, andere Aussagen und Zeitmarken. Die Lösung zu LF3 führt dafür je eine eigene Zeile. Beide Ersatzquellen zeigen weniger. Die von Heft A (Stand April 2024) nennt keine ökologische Folge und keinen Ausweg — die ökologische Dimension holen die Lernenden dann aus Kap. 9.2, S. 230, wie in der Spur ohne Medien. Die von Heft B (Stand Februar 2024) erklärt den Preis nicht — dass die Nachfrage ihn treibt, schliessen die Lernenden dann mit dem Modell aus Kap. 2.7, S. 77. Fällt eine Vertiefung aus, entfällt sie. Geht gar nichts, arbeiten beide Hefte ohne Medien.
+> Fällt ein Beitrag aus, verwende die Ersatzquelle. In A sammeln die Lernenden einen Kaufanreiz und zwei Folgen. Die ökologische Ergänzung holen sie bei Bedarf aus Kap. 9.2, S. 230. In B verbinden sie die belegte Nachfrage am Valentinstag mit dem Marktmodell auf S. 4. Beide LF3-Lösungen führen eigene Zeitmarken für den Ersatz.
 
 ## 3. Herausforderung A — Konsumgewohnheit prüfen, Alternativen zeigen
 
@@ -242,16 +238,16 @@ In Heft B verlangt LF4 in beiden Spuren dasselbe; mit Medien kommt die Zeitmarke
 | Aspekte (Ges) | <!--hko:hf_A.nrlp.gesellschaft[0].aspekt-->Ökologie<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[1].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) |
 | Sprachmodi | <!--hko:hf_A.nrlp.sprachmodi[0]-->Produktion multimedial<!--/hko--> |
 | Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->1<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->5<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->9<!--/hko--> |
-| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Günstig und sofort haben vs. weniger kaufen und länger nutzen<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Günstiger Preis oder faire Folgen: sofort kaufen oder länger nutzen?<!--/hko--> |
 | KN-Kriterien | Fachkorrektheit (SuK), Position / Werthaltung (Ges) |
 | Lehrmittel | Kap. 9.3, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 231<!--/hko--> · Kap. 9.2, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 230<!--/hko--> · Kap. 1.5, <!--hko:hf_A.quellen_anker[2].seiten-->Seite 37-41<!--/hko--> |
 
-Zu den Zeilen «Persona» und «Aspekte»: Lehrjahr und Runde folgen dem Lehrplan der dreijährigen Lehre. In einer Klasse EFZ 4J sind es das 2. Lehrjahr und beim Aspekt Wirtschaft die zweite Runde (Kap. 0). Die drei Schlüsselkompetenzen sitzen so: SK1 in LF3 (nur Aussagen ins Raster, die Gewohnheit oder Folge belegen), SK5 in LF4 (die eigene Gewohnheit an der Gegenseite prüfen), SK9 im Produkt (Folgen mit ihrer Dimension benennen und belegen, zwei nachhaltigere Möglichkeiten beschreiben). Zusätzlich braucht LF4 ohne Medien das Kap. 2.7, S. 74.
+Zu den Zeilen «Persona» und «Aspekte»: Lehrjahr und Runde folgen dem Lehrplan der dreijährigen Lehre. In einer Klasse EFZ 4J sind es das 2. Lehrjahr und beim Aspekt Wirtschaft die zweite Runde (Kap. 0). Die drei Schlüsselkompetenzen sitzen so: SK1 in LF3 (Belege für Gewohnheit und Folgen auswählen), SK5 in LF4 (die eigene Gewohnheit an der Gegenseite prüfen), SK9 im Produkt (Folgen mit ihrer Dimension benennen und belegen, zwei nachhaltigere Möglichkeiten beschreiben). Zusätzlich braucht LF4 ohne Medien das Kap. 2.7, S. 74.
 
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> In unserem Gruppenchat läuft seit gestern eine Sammelbestellung bei einer Billigplattform: Kopfhörer für CHF 6, eine Lichterkette für CHF 4, eine Sporttasche für CHF 9. Ab CHF 30 ist die Lieferung gratis. Bis heute Abend soll ich schreiben, was ich nehme. In meinem Warenkorb liegen schon alle drei Dinge, zusammen CHF 19. Ein Kollege schreibt: «Dir fehlen nur CHF 11, nimm noch etwas dazu.» Dabei brauche ich eigentlich nichts davon, und die letzten Kopfhörer von dort lagen nach zwei Monaten im Abfall. Andererseits ist mein Lohn knapp, und so günstig bekomme ich die Sachen sonst nirgends. In der Klasse zeigen wir uns bald kurze Bildfolgen zum Einkaufen im Netz; meine soll zeigen, was an so einer Bestellung hängt. Ich will klären, welche Folgen mein Kauf für Umwelt und Menschen hat und was ich stattdessen tun könnte.
+> Im Gruppenchat läuft eine Sammelbestellung bei einer Billigplattform: Kopfhörer für CHF 6, eine Lichterkette für CHF 4, eine Sporttasche für CHF 9. Ab CHF 30 ist die Lieferung gratis. Bis heute Abend soll ich schreiben, was ich nehme. In meinem Warenkorb liegen schon alle drei Dinge, zusammen CHF 19. Ein Kollege schreibt: «Dir fehlen nur CHF 11, nimm noch etwas dazu.» Dabei brauche ich eigentlich nichts davon, und die letzten Kopfhörer von dort lagen nach zwei Monaten im Abfall. Andererseits ist mein Lohn knapp, und so günstig bekomme ich die Sachen sonst nirgends. Bald zeigen wir in der Klasse Bildfolgen zum Einkauf im Netz. Ich will klären, welche Folgen mein Kauf für Umwelt und Menschen hat und was ich stattdessen tun könnte.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Bestelle ich mit, weil es fast nichts kostet – oder lasse ich es, weil ich weiss, was an so einem Kauf hängt?<!--/hko-->»
@@ -268,41 +264,40 @@ Zu den Zeilen «Persona» und «Aspekte»: Lehrjahr und Runde folgen dem Lehrpla
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Storyboard zur Bildfolge: Was an meinem Kauf hängt<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Eine Bildfolge aus sechs Bildern (Foto, Zeichnung oder Folie) mit je einem gesprochenen Satz, 60 bis 90 Sekunden, für Ihre Klasse. Bild 1 und 2 zeigen die Kaufgewohnheit. Bild 3 und 4 tragen je genau eine Folge mit ihrer Dimension und ihrem Beleg: Bild 3 die ökologische, Bild 4 eine ökonomische oder eine soziale – je nachdem, was Ihr Material belegt. Bild 5 zeigt zwei nachhaltigere Möglichkeiten, Bild 6 Ihre Schlussaussage in Ich-Form – mit Grund und mit dem, was für die andere Seite spricht. Sie planen auf S. 7 als Storyboard (S. 7 ist Ihr Blatt): sechs Felder, je mit Bildidee und Sprechsatz. Darunter führen Sie die Faktenliste «Woher die Fakten stammen» mit zwei bis drei Fakten und ihrer Fundstelle (Seite oder Zeitmarke). Markieren Sie je Bild mit den Zeichen der Legende von S. 6: ● wenn der Sprechsatz einen Fakt aus Ihrer Faktenliste enthält, sonst ○ (Ihre eigene Aussage). Aufnehmen können Sie mit dem Handy; ohne Gerät zeigen Sie die Bilder vor der Klasse und sprechen die Sätze dazu.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Planen Sie auf S. 9 sechs Bilder mit je einem Sprechsatz, 60–90 Sekunden. Bilder 1–2 zeigen den Kauf, 3–4 je eine Folge mit Dimension, 5 zwei Alternativen, 6 Ihren Entscheid mit Grund und Einwand. Darunter stehen zwei bis drei Fakten mit Fundstelle. Geben Sie die Bildfolge ab oder zeigen Sie sie.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->S. 7 ist Ihr Blatt: Legen Sie sechs Felder an (Bildidee, Sprechsatz), darunter die Faktenliste. Aus LF1: die Dimensionen für Bild 3 und 4.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Weg meines Kaufs zeichnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Tragen Sie aus LF2 Ihren Kauf in Bild 1 ein und zwei Möglichkeiten, anders zu handeln, in Bild 5.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Folgen belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Bild 2: Gewohnheit. Bild 3: ökologische Folge (LF3 – oder LF1: Energie im Kauf). Bild 4: ökonomische oder soziale. Belege in die Liste.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Haltung festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Schreiben Sie aus LF4 Ihren Entscheid als Sprechsatz in Bild 6: in Ich-Form, mit Grund und mit dem, was für die andere Seite spricht.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Bildfolge aufnehmen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Markieren Sie je Bild (Legende S. 6): ● wenn der Satz einen Fakt aus Ihrer Liste enthält, sonst ○. Aufnehmen: Handy genügt – oder zeigen.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Dimensionen. S. 9: sechs Bildideen mit Sprechsatz, Faktenliste.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Weg meines Kaufs zeichnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Bild 1 zum Kauf, Bild 5 mit zwei Alternativen.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Folgen belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Bild 2: Gewohnheit. Bilder 3–4: Umweltfolge und soziale oder ökonomische Folge (LF3 c).<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Haltung festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Bild 6: Ich-Entscheid aus LF4 mit Grund und Einwand.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Aufnehmen oder zeigen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->● für Fakten, sonst ○. Das Gegenüber fragt zum Entscheid, Sie antworten. Dann wechseln.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Storyboard (S. 7): sechs Bilder mit Bildidee und Sprechsatz, markiert
-- Faktenliste «Woher die Fakten stammen»: zwei bis drei Fakten mit Fundstelle
-- Bildfolge, 60 bis 90 Sekunden: als Datei oder vor der Klasse gezeigt
+- Sechs Bildideen mit Sprechsatz und ●/○, dazu 2–3 Fakten mit Beleg
+- Bildfolge (60–90 Sek.) als Datei oder vor der Klasse
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation, rechnen den Warenkorb nach und unterstreichen die zwei Sätze, die gegeneinander stehen. Kläre, was das Produkt ist: eine Bildfolge mit Fakten und einer Schlussaussage, kein Werbefilm und keine Anklage. In der Spur mit Medien nennt S. 1 die Quelle nur kurz; der QR-Code folgt auf S. 3.
+**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation, rechnen den Warenkorb nach und notieren die zwei gegensätzlichen Gründe. Kläre, was das Produkt ist: eine Bildfolge mit Fakten und einer Schlussaussage, kein Werbefilm und keine Anklage. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 klärt, was Nachhaltigkeit heisst und welche drei Dimensionen sie hat (Kap. 9.3, S. 231), und was graue Energie ist (Kap. 9.2, S. 230). LF2 wendet den Lebensweg eines Produkts in fünf Stationen (S. 230: Rohstoff, Produktion, Transport, Gebrauch, Entsorgung oder Recycling) auf einen Gegenstand aus dem Warenkorb an und fragt, auf welche zwei Stationen der eigene Kaufentscheid wirkt und was sich anders machen liesse. Daraus werden die zwei Möglichkeiten in Bild 5.
+**S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt, was Nachhaltigkeit heisst und welche drei Dimensionen sie hat (Kap. 9.3, S. 231), und was graue Energie ist (Kap. 9.2, S. 230). LF2 wendet den Lebensweg eines Produkts in fünf Stationen (S. 230: Rohstoff, Produktion, Transport, Gebrauch, Entsorgung oder Recycling) auf einen Gegenstand aus dem Warenkorb an und fragt, auf welche zwei Stationen der eigene Kaufentscheid wirkt und was sich anders machen liesse. Daraus werden die zwei Möglichkeiten in Bild 5.
 
 > [!coaching] LF1 und LF2: Wörter und Weg
 > Das Lehrmittel sagt «Aspekte», das Heft und der Lehrplan sagen «Dimensionen» — lass beides gelten und sag es einmal laut. Besteh in LF2 auf allen fünf Stationen: Wer nur Gebrauch und Abfall nennt, hat die graue Energie verpasst, die vor dem Gebrauch anfällt. Frag: «Was ist mit dem Gegenstand passiert, bevor er im Paket lag?» Was die Lernenden zu Herstellung und Weg ihres Gegenstands schreiben, ist eine Überlegung zum Fall; das Lehrmittel nennt dazu keine Zahlen, und erfundene gehören nicht in die Antwort. Auch «länger nutzen» steht so in keinem der Kapitel: Belegt sind vermeiden und vermindern (Kap. 1.5, S. 41) und das richtige Trennen (S. 39); wer «länger nutzen» schreibt, deutet — das ist erlaubt, braucht aber keine Seite.
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — LF3 Analysieren.**
 
-- *Spur ohne Medien:* Kap. 1.5, S. 39–41, drei Seiten zum Abfall als Spiegel des Konsums. Die Beispielzeile belegt, dass sich der Siedlungsabfall in dreissig Jahren verdoppelt hat (S. 39); sie zählt als erste der vier Zeilen. Weitere Fundstellen: die Gründe für mehr Abfall auf S. 39, Verbrennung, Kosten und Littering auf S. 40, die Reihenfolge vermeiden – vermindern – verwerten auf S. 41. S. 40 spricht beim Littering ausdrücklich von ökologischen und ökonomischen Folgen; das Wort «sozial» fällt im Abschnitt nicht. Zum Onlinehandel, zu Billigplattformen und zu Rücksendungen sagt das Lehrmittel nichts — der Schluss auf die Bestellung im Befund ist eine Überlegung zum Fall. Die Zahlen des Abschnitts tragen den Stand des Lehrmittels.
-- *Spur mit Medien:* ein Nachrichtenbeitrag der SRF Tagesschau vom 21. Oktober 2025 zu einer Umfrage, drei Minuten, ganzer Beitrag. Das Raster hat die Spalten «Bild», «Ton», «Aussage» und «→ Begriff»; in «Bild» steht zuerst die Zeitmarke, dann, was zu sehen ist und wer spricht. Gesucht sind die Verbreitung der Gewohnheit und mindestens eine Folge, die die Quelle nennt oder erwartet — und für wen. Als Werkzeug gilt Methodenkarte 2; die erste Zeile erarbeitet ihr gemeinsam. Der Beitrag nennt Firmen beim Namen; in die Unterlagen der Lernenden gehören Rollen und «eine Billigplattform».
+- *Ohne Medien:* Kap. 1.5, S. 39–41. In a) gehören Konsumgewohnheit, Abfallfolgen und ein Weg zur Abfallvermeidung mit Seitenzahl ins Heft. In b) steht die Fallangabe zu den alten Kopfhörern neben einer plausiblen Folge und einer offenen Frage. In c) entstehen Belege für zwei Folgen in der Bildfolge. S. 40 trägt ökologische und ökonomische Folgen. Arbeitsbedingungen der konkreten Hersteller bleiben offen.
+- *Mit Medien:* SRF Tagesschau, 21.10.2025, 00:00–03:00. In a) geht es um Verbreitung, Qualität und erwartete Folgen. In b) prüfen die Lernenden die Aussagen an der Sammelbestellung. In c) beziehen sie Beleg und Dimension auf die Bildfolge. Die Umfrage liefert Einschätzungen. Eine befragte Person nennt eine Sorge zu Arbeitsbedingungen, keinen Nachweis für ein Produkt.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 verlangt den Entscheid im eigenen Fall — mitbestellen oder weniger kaufen — und eine Antwort auf den stärksten Einwand.
+**S. 7 — LF4 Beurteilen.** LF4 verlangt den Entscheid im eigenen Fall — mitbestellen oder weniger kaufen — und eine Antwort auf den stärksten Einwand.
 
-- *Spur ohne Medien:* Zwei Haltungen stehen einander gegenüber: wählen nach dem Nutzen bei knappem Geld (Kap. 2.7, S. 74) und vermeiden vor allem anderen (Kap. 1.5, S. 41). Die Denkhilfe hat zwei Spalten, je eine für jede Seite; in der Spalte, die sie nicht wählen, kreisen die Lernenden den stärksten Einwand ein und antworten darauf im Schreibfeld.
+- *Spur ohne Medien:* Zwei Haltungen stehen einander gegenüber: wählen nach dem Nutzen bei knappem Geld (Kap. 2.7, S. 74) und vermeiden vor allem anderen (Kap. 1.5, S. 41). Die Denkhilfe sammelt Stichworte für beide Seiten. Die Lernenden wählen den stärksten Einwand und antworten im Schreibfeld.
 - *Spur mit Medien:* Was Kap. 1.5 als nachhaltigen Konsum beschreibt (S. 37 und S. 41), steht dem gegenüber, was die Quelle über das tatsächliche Kaufen zeigt. Die Lernenden vergleichen und entscheiden. Der Kasten «Vertiefung (freiwillig)» bietet zwei Karten: ein Interview als Artikel und einen Fernsehbeitrag.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, Absätze 3–10: das Interview) — warum der schnelle Wunsch gewinnt
@@ -311,23 +306,23 @@ Die fünf Schritte auf S. 5:
 
 > [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Video, 00:00–02:37: ganzer Beitrag) — eine Gebühr auf Kleinpakete
 > Erwartet: Die Lernenden nennen, wer was will und was dagegen spricht. Die EU plant eine Gebühr auf kleine Pakete (00:38–00:53); der Handelsverband will sie auch für die Schweiz, damit das Land nicht zum Umschlagplatz wird (01:03–01:15). Dagegen hält der Konsumentenschutz die Gebühr für unnötig und sieht das Hauptproblem bei der Sicherheit der Produkte und bei fehlenden Kontrollen (01:35–02:00). Stark ist, wer die Gebühr als Instrument des Staats einordnet (Kap. 9.3, S. 233).
-> Grenze: Stand 30. März 2026. Nachgeprüft am 5. Oktober 2026: Der Bundesrat hat am 5. Juni 2026 eine Teilrevision des Produktesicherheitsgesetzes in die Vernehmlassung gegeben (bis 28. September 2026); sie sieht neue Pflichten im Onlinehandel und eine mögliche Aufsichtsabgabe auf Produkte vor, die direkt aus dem Ausland geliefert werden (Medienmitteilung auf admin.ch). Entschieden ist nichts. Zur EU berichten Fachmedien, seit 1. Juli 2026 gelte ein Pauschalzoll von 3 Euro auf Kleinsendungen und die Bearbeitungsgebühr folge im November 2026 — am Amtsblatt nicht geprüft. Sag den Stand an oder sieh vor dem Einsatz nach. Der Beitrag ist nicht gegengesehen, die Zeitmarken folgen den Untertiteln. Zu Abfall und Energie sagt er nichts.
+> Stand des Beitrags: 30. März 2026. Er zeigt die Positionen zur geplanten Gebühr und nennt keine Folgen für Abfall oder Energie. Die Zeitmarken stammen aus den Untertiteln.
 
 > [!coaching] Eine Haltung ist kein Urteil über andere
-> Eine gute Antwort auf LF4 nennt je eine Fundstelle für beide Seiten, entscheidet in Ich-Form für den eigenen Warenkorb und sagt, was am stärksten Einwand stimmt. Schwach ist «Wer dort bestellt, ist selber schuld» — das ist ein Urteil über andere, keine eigene Haltung. Gelungen ist «Ich bestelle die drei Dinge, fülle aber nicht auf, weil …» ebenso wie «Ich bestelle nicht mit, obwohl …». Hilfreich ist ohne Medien die Denkhilfe: Erst wenn in beiden Spalten etwas steht, wird der stärkste Einwand eingekreist und der Entscheid geschrieben. Mit Medien gilt zusätzlich: Das Warten um einen Tag (02:14) ist ein Vorschlag des Beitrags; die Lernenden schreiben «laut Beitrag», nicht «laut Forscherin».
+> Eine gute Antwort auf LF4 nennt je eine Fundstelle für beide Seiten, entscheidet in Ich-Form für den eigenen Warenkorb und sagt, was am stärksten Einwand stimmt. Schwach ist «Wer dort bestellt, ist selber schuld» — das ist ein Urteil über andere, keine eigene Haltung. Gelungen ist «Ich bestelle die drei Dinge, fülle aber nicht auf, weil …» ebenso wie «Ich bestelle nicht mit, obwohl …». Hilfreich ist ohne Medien die Denkhilfe: Erst wenn für beide Seiten Gründe vorliegen, wird der stärkste Einwand gewählt und der Entscheid geschrieben. Mit Medien gilt zusätzlich: Das Warten um einen Tag (02:14) ist ein Vorschlag des Beitrags; die Lernenden schreiben «laut Beitrag», nicht «laut Forscherin».
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen Produkt, Schritte und die zwei Kriterien und kreuzen später die Spalte «Selbst» an. Schritt 05 heisst in diesem Heft: jedes der sechs Bilder markieren (Legende auf S. 6) — ● sobald der Sprechsatz einen Fakt aus der Faktenliste enthält, sonst ○ — und die Bildfolge aufnehmen oder zeigen. Ein Satz mit Fakt und eigener Aussage bekommt also ●. Für Bild 3 darf der Beleg auch aus LF1 kommen (Kap. 9.2, S. 230): Gemeint ist dann die Folge, dass für Herstellung und Transport Energie verbraucht ist, bevor der Gegenstand ankommt — «graue Energie» allein ist ein Begriff, noch keine Folge.
+**S. 8 und 10 — Auftrag und Prüfung.** Lies mit der Klasse die Schritte und das Beispiel auf S. 8. Die Selbsteinschätzung und die Überarbeitung folgen auf S. 10.
 
-**S. 6 — Methoden.** Vier Karten: «Aufbau einer Präsentation» für Einstieg, Hauptteil und Schluss der Bildfolge, «Raster aus einer Quelle füllen» für S. 3, «Storyboard zeichnen» für die Planung auf S. 7 und «Gestaltungsregeln» für die Bilder selbst. Ein Beispiel tragen die zweite und die dritte. Zwei Angaben der Storyboard-Karte gelten hier nicht: Sie spricht von sechs bis acht Bildern auf ein bis zwei Minuten und zeigt im Beispiel vier Bilder — in diesem Heft sind es genau sechs Bilder und 60 bis 90 Sekunden, also zehn bis fünfzehn Sekunden je Bild. Sag das, bevor jemand acht Felder zeichnet. Die Rasterkarte spricht vom Sehen und Hören; ohne Medien ist das Lesen gemeint.
+**Karten auf S. 3–7 und S. 9.** Nutze die Karte der jeweiligen Aufgabe. Auf S. 5 helfen SQ3R beim Lesen und Stichwortnotizen beim Sehen. Auf S. 7 hilft das 3B-Schema beim Begründen des Urteils.
 
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: Geräte im Standby zu Hause. Es zeigt die Form — sechs Einträge mit Sprechsatz und Bildidee, darunter die Liste «Woher die Fakten stammen», markiert mit den zwei Zeichen der Legende (Fakt mit Beleg, meine Aussage) —, nicht die Lösung. Gut zu sehen ist, worauf es ankommt: Bild 3 und Bild 4 tragen je genau eine Folge mit ihrer Dimension, und zu jeder steht ein Beleg in der Liste. Die zwei Zahlen (25 bis 70 kWh und 5 bis 14 Franken pro Jahr für ein vernetztes Gerät im Standby) stammen von energieschweiz.ch, abgerufen am 5. Oktober 2026 — das Beispiel zeigt damit auch, wie ein Beleg aussieht, der keine Buchseite ist: Herausgeber und Stand. Die zwei Möglichkeiten in Bild 5 stehen im Lehrmittel als Appell des Staates (Kap. 9.3, S. 233). «Ökonomisch» meint im Beispiel wie im Heft auch Kosten; das Glossar auf S. 8 sagt es. Jedes Bild ist markiert: ● wo der Satz einen Fakt aus der Liste enthält, sonst ○. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; zeig sie erst, wenn die eigenen Storyboards stehen.
+**S. 8 — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: Geräte im Standby zu Hause. Je ein Stichwort nennt die Bildidee, daneben steht der Sprechsatz. Die Faktenliste nennt die Belege zu Bild 3, 4 und 5. Die Zahlen zu Strom und Kosten stammen von EnergieSchweiz (5.10.2026), die Spartipps aus Kap. 9.3, S. 233. Die Musterlösung zum Warenkorb steht im Dokument «Lösungen».
 
-**S. 7 — Arbeitsfläche (40 Min.).** Hier entsteht das Storyboard: sechs Felder, je mit Bildidee und Sprechsatz — Bild 1 und 2 die Gewohnheit, Bild 3 die ökologische Folge, Bild 4 eine ökonomische oder eine soziale Folge — je nachdem, was das Material belegt —, Bild 5 zwei nachhaltigere Möglichkeiten, Bild 6 die Schlussaussage in Ich-Form. Bild 3 und 4 tragen je genau eine Folge mit Dimension und Beleg, nicht mehrere. Darunter steht die Faktenliste mit zwei bis drei Fakten und ihrer Fundstelle; markiert wird mit ● (Fakt mit Beleg) und ○ (eigene Aussage). Ein «Bild» darf ein Foto, eine Zeichnung oder eine Folie sein. Die Bildfolge selbst entsteht am Gerät: Ein Handy genügt, sechs Bilder und eine Sprachaufnahme reichen. Zwei Wege für die Abgabe, du wählst: als Datei direkt an dich — auf die Plattform wird nichts geladen — oder vor der Klasse bzw. in einer Gruppe gezeigt und live gesprochen. Fehlt ein Gerät, zeigen die Lernenden die Bilder vor der Klasse und sprechen die sechs Sätze dazu — so sieht es das Heft vor; dann ist «Produktion multimedial» nur geplant, nicht ausgeführt. Halte das für dich fest, wenn du die Abdeckung des Lehrplans nachweisen musst.
+**S. 9 — Arbeitsfläche.** Hier entsteht das Storyboard: sechs Felder, je mit Bildidee und Sprechsatz — Bild 1 und 2 die Gewohnheit, Bild 3 die ökologische Folge, Bild 4 eine ökonomische oder eine soziale Folge — je nachdem, was das Material belegt —, Bild 5 zwei nachhaltigere Möglichkeiten, Bild 6 die Schlussaussage in Ich-Form. Bild 3 und 4 tragen je genau eine Folge mit Dimension und Beleg, nicht mehrere. Darunter steht die Faktenliste mit zwei bis drei Fakten und ihrer Fundstelle; markiert wird mit ● (Fakt mit Beleg) und ○ (eigene Aussage). Ein «Bild» darf ein Foto, eine Zeichnung oder eine Folie sein. Die Bildfolge selbst entsteht am Gerät: Ein Handy genügt, sechs Bilder und eine Sprachaufnahme reichen. Zwei Wege für die Abgabe, du wählst: als Datei direkt an dich — auf die Plattform wird nichts geladen — oder vor der Klasse bzw. in einer Gruppe gezeigt und live gesprochen. Fehlt ein Gerät, zeigen die Lernenden die Bilder vor der Klasse und sprechen die sechs Sätze dazu — so sieht es das Heft vor; dann ist «Produktion multimedial» nur geplant, nicht ausgeführt. Halte das für dich fest, wenn du die Abdeckung des Lehrplans nachweisen musst.
 
 > [!coaching] Die Bildfolge: erst die Sätze, dann die Bilder
-> Lass zuerst die sechs Sprechsätze schreiben und laut lesen; ein Bild, dessen Satz nichts Neues sagt, fliegt raus oder wird ersetzt. Auf dem Bild steht höchstens ein Stichwort oder eine Zahl, den Satz sprechen die Lernenden. Für die mündliche Probe vor dem Fachgespräch (Kap. 0) eignet sich genau diese Stelle: Die Bildfolge wird in einer Gruppe zu viert live gesprochen, und eine Person, die anders entschieden hat, stellt eine Rückfrage, die mündlich beantwortet wird. Die Plus-Aufgabe des Hefts verlangt etwas anderes: einen Satz dazu, was die Belege nicht zeigen. Bewertet wird die Probe nicht; die Rückmeldung zum Heft bleibt bei den zwei Kriterien und stützt sich auf Storyboard und Faktenliste.
+> Lass die sechs Sprechsätze laut lesen. Auf jedes Bild kommt höchstens ein Stichwort oder eine Zahl. Bei Schritt 05 fragt das Gegenüber nach Entscheid, Beleg oder Einwand. Die vortragende Person antwortet mit einem Grund. Danach wechseln die Rollen.
 
-**S. 8 — Abschluss (15 Min.).** Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Folgen eines Kaufs in drei Dimensionen», «Zwei Wege, nachhaltiger zu konsumieren» und «Mir noch unklar». Der Auftragsbogen greift auf die Dimensionen und Stationen von S. 2 und auf die Folgen mit Beleg im Raster von S. 3 zurück.
+**S. 11–12 — Begriffsnetz und Rückblick.** Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Folgen eines Kaufs in drei Dimensionen», «Zwei Wege, nachhaltiger zu konsumieren» und «Mir noch unklar». Der Auftragsbogen greift auf die Dimensionen und Stationen von S. 3–4 und auf die Folgen mit Beleg auf S. 5–6 von S. 3 zurück.
 
 ### Typische Stolpersteine
 
@@ -364,7 +359,7 @@ Die fünf Schritte auf S. 5:
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Nachhaltigkeit → ökologische Dimension («umfasst die») · Konsumgewohnheit → Lebensweg («setzt immer wieder in Gang») · Lebensweg → graue Energie («braucht an jeder Station») · graue Energie → ökologische Dimension («belastet die») · Abfall vermeiden → nachhaltiger Konsum («ist ein Weg zum»). Es zählt die Beschriftung, nicht die Wahl der Linien.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Plus, für 3 Punkte bei «Fachkorrektheit»: unter die Faktenliste ein Satz dazu, was Ihre Belege nicht zeigen – etwa: Gilt die Zahl für meinen Kauf?<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Auf einem Blatt (200–250 Wörter): Was zeigt Ihre Bildfolge? Was gilt auch für einen anderen Kauf? Was bleibt bei diesem Vergleich unbelegt?<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -377,9 +372,9 @@ Die fünf Schritte auf S. 5:
 
 **<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Raster mit vier Zeilen und Fundstellen
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ Aussagen mit Fundstelle in a)
+☐ Eigener Fall und Beleggrenze in b)
+☐ Baustein mit Beleg für Schritt 03 aus c)
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[2].produkt-->Bildfolge<!--/hko-->**
@@ -396,7 +391,7 @@ Die fünf Schritte auf S. 5:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein Storyboard mit sechs Bildern und Sprechsätzen, in Bild 3 und 4 je eine Folge mit ihrer Dimension, zwei bis drei Fakten mit Fundstelle, dazu die Bildfolge als Datei oder gezeigt. Als Stütze gibt es das Beispiel auf S. 6 und die Satzanfänge auf S. 2, ohne Medien zusätzlich die Beispielzeile im Raster. **100 % (Vertiefung):** die Bildfolge einer Person vorsprechen, die anders entschieden hat, und ihren stärksten Einwand ins Schlussbild aufnehmen.
+> **80 % (alle):** ein Storyboard mit sechs Bildern und Sprechsätzen, in Bild 3 und 4 je eine Folge mit ihrer Dimension, zwei bis drei Fakten mit Fundstelle, dazu die Bildfolge als Datei oder gezeigt. Als Stütze gibt es das Beispiel auf S. 8 und die Satzanfänge auf S. 5–6. **100 % (Vertiefung):** die Bildfolge einer Person vorsprechen, die anders entschieden hat, und ihren stärksten Einwand ins Schlussbild aufnehmen.
 
 ## 4. Herausforderung B — Preis beurteilen und gemeinsam begründen
 
@@ -408,16 +403,16 @@ Die fünf Schritte auf S. 5:
 | Aspekte (Ges) | <!--hko:hf_B.nrlp.gesellschaft[0].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) |
 | Sprachmodi | <!--hko:hf_B.nrlp.sprachmodi[0]-->Interaktion und Kollaboration schriftlich<!--/hko--> |
 | Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->9<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->3<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->5<!--/hko--> |
-| Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Preis, den der Markt hergibt vs. Preis, den alle fair finden<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Günstiger Preis oder faire Folgen für Klasse und Kundschaft?<!--/hko--> |
 | KN-Kriterien | Argumentation (SuK), Wirtschaftliches Prinzip (Ges) |
 | Lehrmittel | Kap. 2.7, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 74-77<!--/hko--> · Kap. 11.2, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 272-274<!--/hko--> · Kap. 1.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 16-17<!--/hko--> |
 
-Zur Zeile «Lehrmittel»: Kap. 1.2, S. 16–17 (Anspruchsgruppen, Zielkonflikt) liegt ausserhalb der Kapitel, die die Zuordnung von Lehrplan und Lehrmittel für diesen Lebensbezug nennt. Das Heft braucht es trotzdem, weil der Lehrplan bei 3.2.2 die Zielkonflikte von Anspruchsgruppen verlangt und nur dieses Kapitel die Begriffe führt. Halte das Buch bereit: LF4 und das Glossar stützen sich darauf. Dazu kommt Kap. 1.5, S. 38 für den fairen Handel. Die drei Schlüsselkompetenzen sitzen so: SK9 in LF3 (Herstellung, Transport und Nachfrage als zusammenhängendes System lesen: was den Preissprung erklärt und was für das Urteil zählt), SK3 in LF4 und Schritt 04 (als Verkaufende einen eigenen Preis festlegen), SK5 im Produkt (begründen, was «fair» hier heisst). In einer Klasse EFZ 4J gelten 2. Lehrjahr und zweite Runde (Kap. 0).
+Zur Zeile «Lehrmittel»: Kap. 1.2, S. 16–17 (Anspruchsgruppen, Zielkonflikt) liegt ausserhalb der Kapitel, die die Zuordnung von Lehrplan und Lehrmittel für diesen Lebensbezug nennt. Das Heft braucht es trotzdem, weil der Lehrplan bei 3.2.2 die Zielkonflikte von Anspruchsgruppen verlangt und nur dieses Kapitel die Begriffe führt. Halte das Lehrmittel bereit: LF4 und das Glossar stützen sich darauf. Dazu kommt Kap. 1.5, S. 38 für den fairen Handel. Die drei Schlüsselkompetenzen sitzen so: SK9 in LF3 (Herstellung, Transport und Nachfrage als zusammenhängendes System lesen: was den Preissprung erklärt und was für das Urteil zählt), SK3 in LF4 und Schritt 04 (als Verkaufende einen eigenen Preis festlegen), SK5 im Produkt (begründen, was «fair» hier heisst). In einer Klasse EFZ 4J gelten 2. Lehrjahr und zweite Runde (Kap. 0).
 
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Unsere Klasse will am Valentinstag in der Mensa 120 Rosen verkaufen; der Gewinn geht in die Klassenkasse für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir der Klasse schriftlich vor, welchen Preis wir verlangen und welche Rose wir bestellen. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.
+> Am Valentinstag verkauft unsere Klasse 120 Rosen in der Mensa. Der Gewinn ist für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir schriftlich Preis und Rose vor. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Welchen Preis verlangen wir – den, der an diesem Tag möglich ist, oder den, den alle fair finden?<!--/hko-->»
@@ -434,41 +429,40 @@ Zur Zeile «Lehrmittel»: Kap. 1.2, S. 16–17 (Anspruchsgruppen, Zielkonflikt) 
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Preisbeurteilung zu zweit: unser Preis für die Rosen<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie schreiben zu zweit (als Tandem) einen Text von sechs bis acht Sätzen an Ihre Klasse, in einem Ihrer zwei Hefte auf S. 7, mit beiden Namen. Der Text beurteilt den Preis anhand von Nachfrage, Herstellung und Transport: Satz 1 nennt die Ausgangslage; der Grund «Nachfrage» (aus LF2) erklärt, warum der Einkauf das Doppelte kostet; dann nennen Sie je eine Aussage zu Herstellung und Transport (aus dem Raster von LF3) und sagen, was Sie daraus für Ihr Urteil folgern – das ist Ihre eigene Überlegung. Jeder der drei Gründe hat Behauptung und Begründung in einem Satz und den Beleg in Klammern (Seite, Zeitmarke oder Fallangabe). Dann folgt, was gegen Ihren Preis spricht, und am Schluss Ihr Urteil mit Preis, Rose und Gewinn. Ein anderes Tandem schreibt darunter (Teil 2) zwei bis drei Sätze Rückmeldung: eine Stelle, die trägt, und eine Rückfrage. Sie antworten in Teil 3 in zwei Sätzen und sagen, was Sie am Text ändern. Ebenso schreiben Sie dem anderen Tandem eine Rückmeldung in dessen Heft.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Schreiben Sie zu zweit 6–8 Sätze auf S. 9, mit beiden Namen. Auf die Ausgangslage folgen drei Gründe mit Beleg: Nachfrage, Herstellung, Transport. Nennen Sie einen Einwand und Ihr Urteil mit Preis, Rose und Gewinn. Geben und beantworten Sie die Rückmeldung eines anderen Tandems.<!--/hko-->
 
-Die fünf Schritte auf S. 5:
+Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Markt klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Sie arbeiten zu zweit (Tandem) in einem Heft. Legen Sie auf S. 7 drei Teile an: 1 unser Text, 2 Rückmeldung, 3 Antwort. LF1: die Begriffe.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Modell anwenden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Schreiben Sie Satz 1 (Ausgangslage), dann aus LF2 den Grund «Nachfrage»: Behauptung und Begründung in einem Satz, die Seite in Klammern.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Preisfaktoren belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Schreiben Sie aus dem Raster (LF3) je eine Aussage zu Herstellung und Transport mit Fundstelle – und was Sie daraus für Ihr Urteil folgern.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Preis festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Einigen Sie sich mit LF4 auf Preis und Rose. Schluss: was dagegen spricht, dann Ihr Urteil mit Gewinn. Unbelegtes als «Annahme» nennen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Rückmelden und antworten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Tauschen Sie das Heft mit einem anderen Tandem: Jedes schreibt in Teil 2, was trägt, und eine Rückfrage. Antwort in Teil 3: zwei Sätze.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Markt klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->S. 9: Text, Rückmeldung, Antwort. Nutzen Sie LF1.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Modell anwenden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ausgangslage, dann ein Satz zur Nachfrage mit Grund und Seite aus LF2.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Preisfaktoren belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3 c): je ein Satz zu Herstellung und Transport mit Beleg und Folgerung.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Preis festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Einwand, dann Preis, Rose und Gewinn. Ohne Beleg: «Annahme».<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Rückmelden und antworten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Heft tauschen. Je Tandem: Stärke nennen und nachfragen. In zwei Sätzen antworten.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Preisbeurteilung zu zweit (S. 7): sechs bis acht Sätze, Urteil am Schluss
-- Rückmeldung eines anderen Tandems und unsere Antwort in zwei Sätzen
-- Unsere Rückmeldung an ein Tandem (in dessen Heft): zwei bis drei Sätze
+- Preisbeurteilung zu zweit (6–8 Sätze) mit Urteil
+- Rückmeldung und Antwort (2 Sätze), Rückmeldung im anderen Heft (2–3 Sätze)
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 4 je im eigenen Heft bearbeitet werden. In der Spur mit Medien nennt S. 1 die Quelle nur kurz; der QR-Code folgt auf S. 3.
+**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 4 je im eigenen Heft bearbeitet werden. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
 
-**S. 2 — Wissensecke I (27 Min.).** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären.
+**S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Paketpreise der Tornetze durch eine bzw. drei Saisons: CHF 18 und CHF 10 pro Saison.
 
 > [!coaching] LF2: erst das Modell, dann der Tag
 > Besteh darauf, dass die Antwort zwei Dinge nennt: was sich verschiebt (die Nachfrage) und was fast gleich bleibt (das Angebot). «Weil Valentinstag ist» genügt nicht. Wer den Fall mit dem kleineren Angebot wählt, dem hilft die Frage: «Werden an diesem Tag weniger Rosen verkauft als sonst — oder mehr?» Verweise auf die Texte unter den vier Grafiken, nicht auf die Kurven. Dass der Grosshändler selbst das Doppelte zahlt, steht in der Situation, nicht im Lehrmittel: Zu Rosen sagt das Kapitel nichts.
 
-**S. 3 — Quelle (25 Min.).**
+**S. 5–6 — LF3 Analysieren.**
 
-- *Spur ohne Medien:* Kap. 11.2, S. 272–274, drei Seiten zu Ursachen und Folgen weltweiter Produktion. Die Beispielzeile belegt den weiten Weg eines Produkts (S. 272). Weitere Fundstellen: billigerer und schnellerer Transport auf S. 272, Herstellung dort, wo es günstig ist, auf S. 273, günstigere Produkte, Druck auf Löhne und mehr Umweltbelastung auf S. 274. Der Befund hält fest, was davon den Preissprung der Rosen erklärt und was nicht: Das Kapitel erklärt ihn nicht — billigerer Transport und günstige Herstellung sprächen eher für tiefere Preise —, den Sprung erklärt die Nachfrage aus LF2. Zu Schnittblumen sagt das Lehrmittel nichts; jeder Schluss auf die Rosen ist eine Überlegung zum Fall. Dass der Transport im Preis steckt, ist nur mittelbar belegt — kein Betrag, kein Anteil.
-- *Spur mit Medien:* ein Ausschnitt aus einer Wissenssendung von SRF Einstein vom 13. Februar 2014, knapp vier Minuten (03:24–07:22). Das Raster hat die Spalten «Bild», «Ton», «Aussage» und «→ Begriff»; in «Bild» steht zuerst die Zeit im Player. Gesucht ist je eine Aussage zu Herstellung, Transport und Nachfrage; der Befund hält fest, dass die Nachfrage den Preissprung erklärt (06:50) und Herstellung und Transport nicht. Der Beitrag ist alt: Verwendbar sind die Verhältnisse, die die Sprechenden nennen, als Aussagen von damals — Mengen, Anteile und Namen nicht. Als Werkzeug gilt Methodenkarte 2; die erste Zeile erarbeitet ihr gemeinsam.
+- *Ohne Medien:* Kap. 11.2, S. 272–274. In a) sind günstigerer und schnellerer Transport, Standortwahl und Folgen belegt. In b) erklärt LF2 den Sprung im Fall. Das Kapitel beziffert weder Anbau noch Fracht der Rosen. In c) stützen je eine Aussage zu Herstellung und Transport das Urteil.
+- *Mit Medien:* SRF Einstein, 13.02.2014, 03:24–07:22. In a) belegen die Lernenden Anbau, Luftfracht und Nachfrage. In b) verbinden sie die Nachfrage mit dem Modell aus LF2. In c) verwenden sie Anbau und Transport als Gründe für das Urteil. Die Energiebilanz und die Margen beziehen sich auf den Beitrag von 2014.
 
-**S. 4 — Wissensecke II (15 Min.).** LF4 verlangt den Preis: CHF 5 oder CHF 3, mit welcher Rose und mit dem Gewinn — und stellt die Frage, was geschieht, wenn bei CHF 5 weniger gekauft wird. Hier sind die Anspruchsgruppen und der Zielkonflikt angebunden (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38).
+**S. 7 — LF4 Beurteilen.** LF4 verlangt den Preis: CHF 5 oder CHF 3, mit welcher Rose und mit dem Gewinn — und stellt die Frage, was geschieht, wenn bei CHF 5 weniger gekauft wird. Hier sind die Anspruchsgruppen und der Zielkonflikt angebunden (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38).
 
-- *Spur ohne Medien:* Das Modell aus Kap. 2.7 (S. 76–77) steht dem eigenen Fall gegenüber: Kundschaft, Klasse, Lieferant und Produzierende erwarten Verschiedenes (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38). Die Denkhilfe ordnet in drei Spalten, was das Modell sagt, was die Anspruchsgruppen wollen und wie der Entscheid lautet. Dass Lernende wenig Geld haben, ist eine Annahme; die Situation sagt nur «Lernende wie wir».
+- *Spur ohne Medien:* Das Modell aus Kap. 2.7 (S. 76–77) steht dem eigenen Fall gegenüber: Kundschaft, Klasse, Lieferant und Produzierende erwarten Verschiedenes (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38). In der Denkhilfe notieren die Lernenden das Modell, die Erwartungen der Anspruchsgruppen und ihren Entscheid. Dass Lernende wenig Geld haben, ist eine Annahme; die Situation sagt nur «Lernende wie wir».
 - *Spur mit Medien:* Dasselbe Gegenüber; das Modell wird zusätzlich mit einer Zeitmarke belegt (06:50 zur Nachfrage, 03:42 zur Produktion eines einzelnen Produzenten — Aussagen von 2014). Der Kasten «Vertiefung (freiwillig)» bietet zwei Karten, beide Artikel.
 
 > [!coaching] Zwei Fragen, die das Heft trennt
@@ -482,16 +476,16 @@ Die fünf Schritte auf S. 5:
 > Erwartet: Die Lernenden erklären den Mechanismus in zwei Schritten. Weil an einem einzigen Tag weltweit sehr viele Rosen gefragt sind, steigt der Einkaufspreis; damit der Umsatz hält, verzichtet der Handel auf einen Teil der Marge (Abs. 1). Auch gültig: Der Umsatz des Jahres entsteht nicht an den Spitzentagen, gefragt sind zunehmend saisonale und nachhaltig produzierte Blumen (Abs. 2–3). Stark ist, wer den Bezug zum eigenen Verkauf herstellt: Auch die Klasse kann den Aufschlag nicht einfach weitergeben.
 > Grenze: Der Text ist von 2017 und beschreibt einen Mechanismus, keine Zahlen. Zu Herstellung und Transport sagt er nichts.
 
-**S. 5 — Auftrag (5 Min.).** Die Lernenden lesen Produkt, Schritte und die zwei Kriterien und kreuzen später je für sich die Spalte «Selbst» an. Schritt 05 heisst in diesem Heft: das Heft mit einem anderen Tandem tauschen, in dessen Teil 2 eine Rückmeldung schreiben und in Teil 3 des eigenen Hefts auf die erhaltene Rückmeldung antworten.
+**S. 8 und 10 — Auftrag und Prüfung.** Lies mit der Klasse die Schritte und das Beispiel auf S. 8. Die Selbsteinschätzung und die Überarbeitung folgen auf S. 10.
 
-**S. 6 — Methoden.** Vier Karten: «Gemeinsam in einem Dokument schreiben» für die Arbeit zu zweit, «Raster aus einer Quelle füllen» für S. 3, «3B-Schema» für jeden der drei Gründe und «Aufbau einer Stellungnahme» für die Reihenfolge im Text. Ein Beispiel tragen die erste und die zweite. Drei Stellen musst du übersetzen. Die erste Karte setzt ein gemeinsames Dokument am Bildschirm voraus («beide schreiben gleichzeitig», «Kommentar») — hier ist es Papier; die Zeile unter dem Kartentitel sagt es («auf Papier: Teile aufteilen; Strittiges an den Rand, nicht überschreiben»), die Schritte der Karte selbst lassen sich in der Einheit nicht ändern. Geschrieben wird nacheinander in ein Heft, niemand streicht im fremden Text, und die Rückfrage steht darunter. Das 3B-Schema nennt als drittes B das Beispiel; im Heft steht dort der Beleg in Klammern. Die Stellungnahme-Karte spricht von einem Titel als Frage; der Text hat keinen Titel, die Frage ist die Leitfrage von S. 1. Eine Karte zu den Regeln der Rückmeldung fehlt auf dieser Seite — sie stehen unten.
+**Karten auf S. 3–7 und S. 9.** Nutze die Karte der jeweiligen Aufgabe. Auf S. 5 helfen SQ3R beim Lesen und Stichwortnotizen beim Sehen. Auf S. 7 hilft das 3B-Schema beim Begründen des Urteils.
 
-**S. 6 unten — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: selbst gemachte Karten am Flohmarkt im Quartier. Es zeigt die Form — oben der Austausch in drei Beiträgen (Entwurf, Rückmeldung des zweiten Tandems, Antwort), darunter der Text in Stichzeilen mit dem Beleg in Klammern (einmal eine Buchseite, sonst Fallangaben wie der Kassenzettel) und der Rechnung im letzten Satz, mit der Annahme «gehen alle weg» —, nicht die Lösung. Gut zu sehen ist, dass die Rückmeldung den Preis verändert hat. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; sie ist zugleich das Mass für den Umfang. Zeig sie erst, wenn Texte und Antworten stehen.
+**S. 8 — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: selbst gemachte Karten am Flohmarkt im Quartier. Der Austausch links zeigt, wie die Rückfrage den Preis verändert. Rechts stehen der überarbeitete Text mit drei belegten Gründen und die Rechnung für den Fall, dass alle 40 Karten verkauft werden. Die Musterlösung zu den Rosen steht im Dokument «Lösungen».
 
-**S. 7 — Arbeitsfläche (40 Min.).** Hier entstehen drei Teile, die das Heft nummeriert: 1 der Text zu zweit (sechs bis acht Sätze), 2 die Rückmeldung eines anderen Tandems (zwei bis drei Sätze), 3 die eigene Antwort (zwei Sätze, mit dem, was am Text geändert wird). Im Text erklärt der Grund «Nachfrage» den doppelten Einkaufspreis; die Gründe zu Herstellung und Transport begründen, welche Rose und welcher Preis fair sind. So lässt es sich organisieren:
+**S. 9 — Arbeitsfläche.** Hier entstehen drei Teile, die das Heft nummeriert: 1 der Text zu zweit (sechs bis acht Sätze), 2 die Rückmeldung eines anderen Tandems (zwei bis drei Sätze), 3 die eigene Antwort (zwei Sätze, mit dem, was am Text geändert wird). Im Text erklärt der Grund «Nachfrage» den doppelten Einkaufspreis; die Gründe zu Herstellung und Transport begründen, welche Rose und welcher Preis fair sind. So lässt es sich organisieren:
 
 - **Tandems bilden:** zu zweit, bei ungerader Zahl eine Dreiergruppe. Die zwei Personen dürfen bei LF4 verschieden entschieden haben — dann einigen sie sich in Schritt 04, und der unterlegene Preis wird der Gegengrund im Text.
-- **Ein Heft je Tandem:** Der gemeinsame Text steht in einem der zwei Hefte, mit beiden Namen. Im zweiten Heft bleibt S. 7 für Entwurf und Rechnung; lass dort oben vermerken, in wessen Heft der Text steht.
+- **Ein Heft je Tandem:** Der gemeinsame Text steht in einem der zwei Hefte, mit beiden Namen. Im zweiten Heft bleibt S. 9 für Entwurf und Rechnung; lass dort oben vermerken, in wessen Heft der Text steht.
 - **Hefte tauschen:** Paare je zwei Tandems, die einander ihr Text-Heft geben. Die Rückmeldung steht damit im Heft des anderen Tandems, in Teil 2 unter dessen Text; nach rund zehn Minuten gehen die Hefte zurück. Tauschen immer dieselben zwei Tandems über Kreuz, liegen beim Einsammeln Text, erhaltene und gegebene Rückmeldung in zwei Heften beisammen.
 - **Antworten:** Das Tandem schreibt in Teil 3 zwei Sätze — was an der Rückfrage stimmt und was es am Text ändert — und passt den Text an.
 - **Abgabe:** Du brauchst je Tandem das Text-Heft. Die Rückmeldung, die ein Tandem selbst gegeben hat, findest du im Heft des Partner-Tandems. Wer das Produkt später in der Werkschau des KN verwenden will, braucht eine Kopie oder ein Foto der Seite, wenn der Text im Heft der anderen Person steht.
@@ -499,7 +493,7 @@ Die fünf Schritte auf S. 5:
 > [!coaching] Die Regeln der Rückmeldung — hier, weil die Karte im Heft fehlt
 > Das Heft verlangt von der Rückmeldung zwei Dinge: eine Stelle, die trägt, und eine Rückfrage. Gib dazu vier Regeln mit. Erstens: die Stelle zeigen, nicht den Text loben — «Der Satz zur Nachfrage nennt die Seite» statt «gut geschrieben». Zweitens: beschreiben, nicht bewerten. Drittens: eine echte Frage stellen, keine verkleidete Korrektur — «Warum nicht die Fairtrade-Rose?» statt «Ihr müsst die Fairtrade-Rose nehmen». Viertens: nichts im fremden Text ändern. Für die Antwort gilt: zuerst sagen, was an der Rückfrage stimmt, dann, was am Text anders wird. Das Heft sagt «Rückfrage» und nicht «Nachfrage», weil «Nachfrage» in diesem Heft der Fachbegriff aus Kap. 2.7 ist; halte dich im Gespräch an dasselbe Wort. Die Karte zu den Feedbackregeln aus dem Lehrmittel steht nicht auf S. 6, weil je Heft nur zwei Karten ein Beispiel tragen können.
 
-**S. 8 — Abschluss (15 Min.).** Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Drei Fragen an jeden Preis», «So begründe ich ein Preisurteil» und «Mir noch unklar». S. 8 füllt jede Person im eigenen Heft aus. Der Auftragsbogen greift auf das Modell von S. 2 und auf das Rechnen und Begründen von S. 4 zurück.
+**S. 11–12 — Begriffsnetz und Rückblick.** Im Begriffsnetz ziehen die Lernenden Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer, einer heisst «gilt auch bei …». Das Glossar des Hefts erklärt die Knoten, dazu zwei Begriffe der gewählten Spur. «Das nehme ich mit» hat drei Zeilen: «Drei Fragen an jeden Preis», «So begründe ich ein Preisurteil» und «Mir noch unklar». S. 12 füllt jede Person im eigenen Heft aus. Der Auftragsbogen greift auf das Modell von S. 4 und auf das Begründen von S. 7 zurück.
 
 ### Typische Stolpersteine
 
@@ -539,7 +533,7 @@ Die fünf Schritte auf S. 5:
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Nachfrage → Preisbildung («bestimmt zusammen mit dem Angebot die») · Preisbildung → Marktgleichgewicht («bildet den Preis dort, wo sich Angebot und Nachfrage treffen: im») · Herstellung → Angebot («liefert die Ware für das») · fairer Handel → Herstellung («verlangt faire Bedingungen bei der») · Anspruchsgruppe → Zielkonflikt («will anderes als die nächste – das führt zum»). Es zählt die Beschriftung, nicht die Wahl der Linien.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Plus, für 3 Punkte bei «Wirtschaftliches Prinzip»: unter Ihre Antwort ein anderer Preis, der steigt, weil alle dasselbe wollen – wer trägt die Folgen?<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Nennen Sie einen anderen Preis, der steigt, weil viele dasselbe wollen. Wer trägt dort die Folgen?<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -552,9 +546,9 @@ Die fünf Schritte auf S. 5:
 
 **<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Raster mit vier Zeilen und Fundstellen
-☐ Jede Zeile hat einen Begriff (LF1 oder Glossar)
-☐ Befund in zwei bis drei Sätzen
+☐ Aussagen mit Fundstelle in a)
+☐ Eigener Fall und Beleggrenze in b)
+☐ Baustein mit Beleg für Schritt 03 aus c)
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[2].produkt-->Preisbeurteilung<!--/hko-->**
@@ -571,7 +565,7 @@ Die fünf Schritte auf S. 5:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** ein gemeinsamer Text mit drei Gründen samt Beleg und dem Urteil am Schluss, eine erhaltene Rückmeldung mit Antwort und eine gegebene Rückmeldung. Als Stütze gibt es das Beispiel auf S. 6 und die Satzanfänge auf S. 2, ohne Medien zusätzlich die Beispielzeile im Raster. **100 % (Vertiefung):** einen dritten Preis durchrechnen und in einem Satz festhalten, für wen er besser und für wen er schlechter wäre.
+> **80 % (alle):** ein gemeinsamer Text mit drei Gründen samt Beleg und dem Urteil am Schluss, eine erhaltene Rückmeldung mit Antwort und eine gegebene Rückmeldung. Als Stütze gibt es das Beispiel auf S. 8 und die Satzanfänge auf S. 5–6. **100 % (Vertiefung):** einen dritten Preis durchrechnen und in einem Satz festhalten, für wen er besser und für wen er schlechter wäre.
 
 ## 5. Quellen-Stand
 
@@ -582,7 +576,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand j
 |---|---|---|---|---|---|---|---|
 | A · Quelle (q-321a-pflicht) | Studie: Scham beim Einkauf auf chinesischen Billigplattformen | SRF Tagesschau | 21.10.2025 | 00:00–03:00 | 3:00 Min. | 04.10.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:3f4393f5-0bf5-4735-a3f4-56e0f648d73d&subdivisions=false) |
 | A · Ersatzquelle (q-321a-pflicht-ersatz) | Onlineangebote Temu: Wo die Kosten für die Billigware anfallen | SRF Tagesschau | 23.04.2024 | 00:00–02:46 | 2:46 Min. | 04.10.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:372b223f-c6ec-4a36-b187-ce3eef9e321e&subdivisions=false) |
-| A · Vertiefung 1 (q-321a-vertiefung-1) | Shoppen und schämen: Wege aus der Billig-Kaufwut | SRF News | 22.10.2025 | Absätze 3–10 (Interview) | 256 Wörter | 04.10.2026 | [srf.ch](https://www.srf.ch/news/wirtschaft/chinesische-plattformen-shoppen-und-schaemen-wege-aus-der-billig-kaufwut) |
+| A · Vertiefung 1 (q-321a-vertiefung-1) | Shoppen und schämen: Wege aus der Billig-Kaufwut | SRF News | 22.10.2025 | Absätze 3–10 (Interview) | 272 Wörter laut Archivzählung | 04.10.2026 | [srf.ch](https://www.srf.ch/news/wirtschaft/chinesische-plattformen-shoppen-und-schaemen-wege-aus-der-billig-kaufwut) |
 | A · Vertiefung 2 (q-321a-vertiefung-2) | Schweizer Detailhandelsverband fordert Gebühr für Kleinpakete | SRF Tagesschau | 30.03.2026 | 00:00–02:37 | 2:37 Min. | 05.10.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:364604df-cca8-4ae5-a1a6-c2fadc82b725&subdivisions=false) |
 | B · Quelle (q-321b-pflicht) | Vier Millionen Rosen für den Valentinstag | SRF Einstein | 13.02.2014 | 03:24–07:22 | 3:58 Min. | 04.10.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:c748952d-7c91-4426-b690-c0d19e2d2994&subdivisions=false) |
 | B · Ersatzquelle (q-321b-pflicht-ersatz) | Vier Millionen Rosen zum Valentinstag | SRF Tagesschau | 14.02.2024 | 00:00–02:45 | 2:45 Min. | 04.10.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:241c3dd5-e85f-470a-8d71-e52077cfc1f6&subdivisions=false) |
@@ -592,13 +586,13 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand j
 
 **Was du über die Quellen wissen musst**
 
-- **Nicht gegengesehen.** Kein Video dieser Einheit wurde angesehen; gelesen wurden nur die Untertitel. Prüfe vor dem Druck am Bild: die Spalte «Bild» in den Rasterlösungen der zwei Quellen und der zwei Ersatzquellen; bei der Quelle von Heft B, ob 03:24 und 07:22 im Player stimmen; die Zeitmarken der Rasterlösungen; die zweite Vertiefung von Heft A.
+- **Bild und Player offen.** Die Lösungen stützen sich auf Archivtexte und Untertitel. Prüfe vor dem Druck den Ausschnitt 03:24–07:22 bei B, die Zeitmarken im Player und die zweite Vertiefung in A.
 - **Beide Quellen sind Videos.** Keine der zwei Kompetenzen nennt einen Rezeptionsmodus; es gilt der des Themas (Rezeption audiovisuell). Heft A und Heft B arbeiten darum mit demselben Typ, und die Rezeption ist in beiden geübt, nicht geführt.
 - **Heft A, Quelle:** ein Nachrichtenbeitrag zu einer Umfrage. Jede Zahl daraus ist ein Stand des Beitrags (Oktober 2025) und gehört mit Zeitmarke ins Heft. Die Folgen nennen Befragte; es sind Einschätzungen, keine Messungen, und die Folge für die Umwelt ist eine Erwartung. Den Ausweg, einen Tag zu warten (02:14), schlägt der Beitrag vor. Der Beitrag nennt Firmen beim Namen, das Heft keine.
 - **Heft A, Ersatzquelle:** ein Beitrag mit Stand April 2024 über ein einzelnes Unternehmen, dessen Name im Titel steht. Er zeigt, wer den tiefen Preis trägt, nennt aber keine ökologische Folge und keinen Ausweg; dafür gilt Kap. 9.2, S. 230. Die Stellungnahmen des Unternehmens stehen nur im Bild und sind nicht ausgewertet.
 - **Heft A, Vertiefung 1:** ein Interview als Artikel, gestützt auf dieselbe Umfrage und dieselbe Fachperson wie die Quelle.
-- **Heft A, Vertiefung 2:** ein Beitrag vom 30. März 2026 zu einer Gebühr auf Kleinpakete. Stand 5. Oktober 2026: In der Schweiz ist nichts entschieden; der Bundesrat hat vom 5. Juni bis 28. September 2026 eine Teilrevision des Produktesicherheitsgesetzes mit einer möglichen Aufsichtsabgabe in die Vernehmlassung gegeben (admin.ch). Zur EU siehe die Grenze bei dieser Vertiefung; das Amtsblatt ist nicht geprüft.
-- **Heft B, Quelle:** ein Ausschnitt aus einer Wissenssendung von 2014. Sie ist gewählt, weil sie den Preis ausdrücklich erklärt. Mengen, Anteile und Namen sind Stand 2014 und stehen nicht im Heft; verwendet werden nur Verhältnisse, als Aussagen von damals. Die Lösungen arbeiten mit vier Marken: 03:39 (Preise), 03:42 (Produktion, ein einzelner Produzent), 05:28 (Energie, Kommentar) und 06:50 (Nachfrage). Wer bei 06:50 spricht, ist aus den Untertiteln erschlossen.
+- **Heft A, Vertiefung 2:** Beitrag vom 30. März 2026 zur Frage einer Gebühr auf Kleinpakete. Die Aussagen geben den damaligen Stand wieder.
+- **Heft B, Quelle:** ein Ausschnitt aus einer Wissenssendung von 2014. Sie ist gewählt, weil sie den Preis ausdrücklich erklärt. Mengen, Anteile und Namen sind Stand 2014 und stehen nicht im Heft; verwendet werden nur Verhältnisse, als Aussagen von damals. Die Lösungen führen unter anderem 03:42 (ein Betrieb), 04:27 (Luftfracht), 05:28 (Anbauenergie) und 06:50 (Nachfrage). Wer bei 06:50 spricht, ist aus den Untertiteln erschlossen.
 - **Heft B, Ersatzquelle:** ein Nachrichtenbeitrag von 2024, ganz und aktueller. Er zeigt, wie gross das Geschäft an diesem Tag ist (00:59), woher die Rosen kommen (01:23) und unter welchen Bedingungen sie wachsen (01:33–02:00). Den Preis erklärt er nicht, und von «Nachfrage» spricht er nicht — das ist Deutung; der Schluss auf den Preis kommt dann aus Kap. 2.7, S. 77.
 - **Heft B, Vertiefungen:** zwei Artikel. Der erste (2024) ist lang und nennt eine Studie, deren Auftraggeber ein eigenes Interesse haben; der zweite ist von 2017 und beschreibt einen Mechanismus ohne Zahlen.
 - **Nicht weiter geprüft:** ob die Umsatz- und Umfragezahlen von 2024 und 2025 überholt sind. Die Unterlagen stellen jede Zahl als Stand des Beitrags dar; tu im Gespräch dasselbe.
@@ -615,7 +609,7 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem anderen Leb
 
 - **Gleiche Anforderung, anderer Fall:** Das Belegen von Folgen mit ihrer Dimension aus Heft A und das Beurteilen eines Preises aus Heft B — die Nachfrage erklärt den Anstieg, anderes begründet das Urteil — werden auf zwei Reiseangebote angewendet, die die Lernenden noch nicht kennen.
 - **In allen Spuren identisch:** Der Auftrag braucht kein Medium; die Angebotsübersicht steht ganz in der Situation und in der Zahlentabelle.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt die Stellen — Heft A, S. 2 (Dimensionen, fünf Stationen) und S. 3 (Folgen mit Beleg im Raster); Heft B, S. 2 (mehr Nachfrage bei gleichem Angebot) und S. 4 (Preis beurteilen: wer erwartet was).
+- **Hefte erlaubt und erwünscht:** Heft A: S. 3–4 (Dimensionen und Stationen), S. 5–6 (Folgen mit Beleg). Heft B: S. 4 (Nachfrage und Angebot), S. 7 (Preis und Anspruchsgruppen).
 - **Sprachmodi:** Der Auftrag übt zwei Modi des KN, die kein Heft führt: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->. Die zwei mündlichen Modi des KN deckt auch er nicht ab (Kap. 0).
 - **Schlüsselkompetenzen:** Der Bauplan nennt für den Auftrag keine; hergeleitet aus den Schritten sind es SK9 (Folgen und Preis als zusammenhängendes System lesen, Schritte 02 und 03), SK5 (die Gewohnheit «wir fliegen jedes Jahr» prüfen und eine Position mit Zugeständnis vertreten, Schritte 04 und 05) und SK1 (aus der Übersicht nur die Angaben auswerten, die etwas über Preis oder Folge sagen, Schritt 01). SK3 nimmt er nicht auf: Zur Wahl stehen zwei fertige Angebote.
 
@@ -644,8 +638,8 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem anderen Leb
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie die Angebotsübersicht mit den Werkzeugen aus Heft A und Heft B aus und schreiben Sie Ihrer Familie eine Empfehlung.<!--/hko-->
 
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->A2: Tabelle mit drei Spalten (Angabe · hinter dem Preis · Folge). Tragen Sie drei bis vier Angaben der Übersicht ein.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Gewohnheit und Folgen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie in «Folge» je Zeile eine Folge mit ihrer Dimension (Heft A, S. 2 und S. 3). Was die Übersicht nicht belegt: «Annahme» dazu.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Preis erklären<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Erklären Sie in «hinter dem Preis» (nur beim Flug) mit dem Modell aus Heft B (S. 2), warum er teurer wurde – als Vermutung, nicht belegt.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Gewohnheit und Folgen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie in «Folge» je Zeile eine Folge mit ihrer Dimension (Heft A, S. 3 und S. 5–6). Was die Übersicht nicht belegt: «Annahme» dazu.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Preis erklären<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Erklären Sie in «hinter dem Preis» (nur beim Flug) mit dem Modell aus Heft B (S. 4), warum er teurer wurde – als Vermutung, nicht belegt.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Vorschlag festlegen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Notieren Sie unter der Tabelle auf A2: Ihr Vorschlag, zwei Gründe, ein Zugeständnis.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Empfehlung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Schreiben Sie auf A3 die Nachricht an Ihre Familie: 100 bis 130 Wörter, in Ich-Form, mit zwei Gründen und einem Zugeständnis.<!--/hko-->
 
@@ -748,7 +742,7 @@ Auftrag und KN unterscheiden sich im Lebensbereich, in den Beteiligten und in de
 | Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | das Prinzip benennen und auf den neuen Fall übertragen | Produktion schriftlich | die Produkte der Hefte sorgfältig erarbeitet und noch vorhanden sind |
 
 > [!coaching] Methodenwahl an die Zeit und an die Vorbereitung koppeln
-> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch musst du staffeln (Kap. 1), und es verlangt zwei Modi, die die Einheit nicht führt: Plane dafür die mündliche Probe ein (Kap. 0 und Kap. 3). Die Rubrik ist in allen drei Formen dieselbe; du kannst die Form auch pro Person wählen. Für die Werkschau brauchst du die Werke: Von Heft A liegt das Storyboard vor, die Bildfolge nur, wenn sie als Datei abgegeben wurde. Von Heft B steht der Text in einem Heft je Tandem — wer ihn wählt, braucht eine Kopie und sagt in der Begründung, welcher Teil von ihr oder ihm stammt.
+> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch musst du staffeln (Kap. 1), und es vertieft die mündliche Rückfrage aus Heft A (S. 8–9). Die Rubrik ist in allen drei Formen dieselbe; du kannst die Form auch pro Person wählen. Für die Werkschau brauchst du die Werke: Von Heft A liegt das Storyboard vor, die Bildfolge nur, wenn sie als Datei abgegeben wurde. Von Heft B steht der Text in einem Heft je Tandem — wer ihn wählt, braucht eine Kopie und sagt in der Begründung, welcher Teil von ihr oder ihm stammt.
 
 **Fachgespräch — Fragen**
 

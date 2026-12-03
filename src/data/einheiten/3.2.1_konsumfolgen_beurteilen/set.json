@@ -280,11 +280,11 @@
       },
       {
         "label": "02 Gewohnheit und Folgen",
-        "hint": "Notieren Sie in «Folge» je Zeile eine Folge mit ihrer Dimension (Heft A, S. 2 und S. 3). Was die Übersicht nicht belegt: «Annahme» dazu."
+        "hint": "Notieren Sie in «Folge» je Zeile eine Folge mit ihrer Dimension (Heft A, S. 3 und S. 5–6). Was die Übersicht nicht belegt: «Annahme» dazu."
       },
       {
         "label": "03 Preis erklären",
-        "hint": "Erklären Sie in «hinter dem Preis» (nur beim Flug) mit dem Modell aus Heft B (S. 2), warum er teurer wurde – als Vermutung, nicht belegt."
+        "hint": "Erklären Sie in «hinter dem Preis» (nur beim Flug) mit dem Modell aus Heft B (S. 4), warum er teurer wurde – als Vermutung, nicht belegt."
       },
       {
         "label": "04 Vorschlag festlegen",
@@ -317,16 +317,16 @@
         "heft": "A",
         "titel": "Billig bestellt – was hängt an meinem Kauf?",
         "inhalte": [
-          "Dimensionen und fünf Stationen eines Produkts (S. 2)",
-          "Folgen mit Beleg im Raster (S. 3)"
+          "Dimensionen und fünf Stationen eines Produkts (S. 3–4)",
+          "Folgen mit Fundstelle belegen (S. 5–6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Rosen für die Klassenkasse – welcher Preis ist richtig?",
         "inhalte": [
-          "Mehr Nachfrage, gleiches Angebot: der Preis steigt (S. 2)",
-          "Preis beurteilen: wer erwartet was? (S. 4)"
+          "Mehr Nachfrage bei gleichem Angebot (S. 4)",
+          "Preis beurteilen: wer erwartet was? (S. 7)"
         ]
       }
     ],
