@@ -292,7 +292,7 @@
       },
       {
         "label": "05 Übersicht prüfen",
-        "hint": "Prüfen Sie Ihre Übersicht mit den zwei Feedback-Kriterien, verbessern Sie die Stelle mit den wenigsten Punkten und geben Sie Seite 9 ab."
+        "hint": "Prüfen Sie mit den Kriterien. Zu zweit: Das Gegenüber spielt den Kollegen und fragt nach, Sie antworten frei. Tauschen. Dann S. 9 abgeben."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -463,7 +463,7 @@
         "Verantwortung für mich und für andere kommt nicht vor.",
         "Verantwortung ist genannt, aber nicht auf die Situation bezogen.",
         "Meine Verantwortung und die gegenüber anderen sind auf die Situation angewendet.",
-        "Was ich selbst trage und was die anderen Versicherten mittragen, ist abgewogen und auf einen neuen Fall übertragen."
+        "Was ich selbst trage und was die anderen Versicherten mittragen, ist abgewogen und zeigt sich in meinen Massnahmen."
       ],
       "indikator_produkt": "Wofür ich einstehe und was ich Geschädigten und Versicherten schulde."
     }
@@ -685,7 +685,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 5.2 | S. 150-151",
-          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei Ihnen bleibt, je mit Seite aus Kap. 5.2 (S. 150–151).",
+          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei Ihnen bleibt, je mit Seite (S. 150–151) und Fachbegriff.",
           "liefert": "Belege zu Zahlung und Rückforderung",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -710,7 +710,7 @@
               },
               {
                 "label": "b)",
-                "text": "Selbstbehalt CHF 1'000 und Rückforderung CHF 2'800 stehen im Schreiben; das passt zu S. 150. Das Handy nennt S. 150 nicht, nur andere Beispiele (Fallüberlegung). Die 20 % auf S. 151 sind ein Einzelfall, keine Regel."
+                "text": "Selbstbehalt CHF 1'000 und Rückforderung CHF 2'800 stehen schon im Schreiben (S. 150); die höhere Prämie (Malus, S. 151) noch nicht. Das Handy nennt S. 150 nicht, nur andere Beispiele (Fallüberlegung). Die 20 % auf S. 151 sind ein Einzelfall."
               },
               {
                 "label": "c) Beispiel",
@@ -718,11 +718,11 @@
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) zwei Belege mit Seite nennt. Auch gültig: Malus (S. 151), Kausalhaftung (S. 150). Das Handy als Beispiel des Lehrmittels gilt nicht."
+                "text": "c) zwei Belege mit Seite und Fachbegriff, etwa Selbstbehalt, Regress (S. 150), Malus (S. 151). Das Handy als Beispiel des Lehrmittels gilt nicht."
               }
             ]
           },
-          "anlass": "«Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen ‹grober Fahrlässigkeit› fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police.»",
+          "anlass": "«Wegen ‹grober Fahrlässigkeit› fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police.»",
           "fragen": [
             "Warum ist die Motorfahrzeughaftpflicht laut Lehrmittel Pflicht? Was bleibt trotzdem bei der Person, die den Schaden verursacht? Nennen Sie drei Dinge mit Seite.",
             "Was davon ist bei Ihrem Unfall schon eingetreten? Zählt Ihr Blick aufs Handy als grob fahrlässig, und was sagt das Lehrmittel dazu nicht?"
@@ -763,7 +763,7 @@
           "fertig_wenn": [
             "Pflicht und drei Dinge mit Seite (a)",
             "Handy an den Beispielen geprüft (b)",
-            "zwei Belege mit Seite (c)"
+            "zwei Belege mit Seite und Begriff (c)"
           ],
           "fragen_stimmen": [
             {
@@ -795,7 +795,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 5.2 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Die Versicherung zahlt (S. 150). Praxis: Ein Teil kommt zu Ihnen zurück (S. 150–151). War Ihr Blick aufs Handy grob fahrlässig (Beispiele S. 150, Definition S. 155)? Was zuerst: absichern oder anders fahren?",
+          "text": "Regel: Die Versicherung zahlt (S. 150). Praxis: Ein Teil kommt zu Ihnen zurück (S. 150–151). War Ihr Blick aufs Handy grob fahrlässig (Beispiele S. 150, «Fahrlässigkeit» S. 155)? Was zuerst: absichern oder anders fahren?",
           "liefert": "Entscheid für drei begründete Massnahmen",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -899,19 +899,19 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei Ihnen bleibt, je mit Absatznummer aus der Quelle.",
+          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei Ihnen bleibt, je mit Stelle und Fachbegriff.",
           "liefert": "Belege zu Zahlung und Rückforderung",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Ein Beleg ist eine Aussage mit Absatznummer, nicht der ganze Absatz.",
+              "Ein Beleg ist eine Aussage mit Stelle, nicht der ganze Absatz.",
               "Wählen Sie die zwei Belege, die am besten zu Ihrem Unfall passen."
             ],
             "satzanfaenge": [
               "«Für meinen Unfall leite ich ab: …»"
             ],
-            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Absatz. Die drei Marken sind auf S. 8 erklärt."
+            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Stelle. Die drei Marken sind auf S. 8 erklärt."
           },
           "loesung": {
             "kern": "Regress meist bei grobem Fehler; Opfer erhält alles",
@@ -929,33 +929,30 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Die Versicherung zahlt zuerst und holt bei grober Fahrlässigkeit einen Teil zurück (Abs. 19). Ablenkung nennt die Quelle als Beispiel (Abs. 14). (Beispiel; Deutung: ob mein Blick dazugehört.)"
+                "text": "Die Versicherung zahlt zuerst und holt bei grober Fahrlässigkeit einen Teil zurück (Rückgriff, Abs. 19). Die Höhe hängt von Fehler und Umständen ab (Abs. 20–22). (Beispiel)"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) zwei Belege mit Absatznummer nennt. Auch gültig: Leistungskürzung (Abs. 6, 10). 20 Prozent als feste Regel gelten nicht."
+                "text": "c) zwei Belege mit Stelle und Fachbegriff: Rückgriff (Abs. 19), Höhe (Abs. 20–22). Auch gültig: Taggeldkürzung in der Unfallversicherung (Abs. 6, 10; andere Versicherung)."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Abs. 23–24 Polizei; Abs. 26 Ausweisentzug; Abs. 29 Regress; Abs. 33 Beispiel. Anders: Auslöser Alkohol; Opfer und Höhe fehlen.",
-                "quelle": "Ersatzquelle, Abs. 23-33"
+                "text": "Alkohol als Auslöser; Rückgriff nur in Abs. 29 (Beispiel Abs. 33). Opfer, Höhe, Handy fehlen: dazu Kap. 5.2, S. 150–151 nehmen.",
+                "quelle": "Ersatzquelle, Abs. 29-33"
               },
               {
                 "label": "Hinweis",
-                "text": "Abruf 2026-10-04; Absätze wie im Archiv gezählt."
+                "text": "Abruf 2026-10-04; Absätze wie im Archiv."
               }
             ]
           },
-          "anlass": "«Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen ‹grober Fahrlässigkeit› fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police.»",
+          "anlass": "«Wegen ‹grober Fahrlässigkeit› fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police.»",
           "fragen": [
-            "Wann darf die Versicherung laut Quelle Geld zurückfordern? Wer erhält trotzdem alles, und wovon hängt die Höhe ab? Nennen Sie je eine Stelle.",
+            "Wann darf die Versicherung laut Quelle Geld zurückfordern? Wer erhält trotzdem alles? Wovon hängt die Höhe ab? Nennen Sie je eine Stelle.",
             "Zählt Ihr Blick aufs Handy als grob fahrlässig? Was nennt die Quelle als Beispiele, und was sagt sie nicht zu Ihrem Fall?"
           ],
           "fragen_hilfen": [
             {
-              "strategien": [
-                "Notieren Sie zu jedem Fund die Absatznummer oder den Zwischentitel."
-              ],
               "satzanfaenge": [
                 "«Die Versicherung fordert zurück, wenn … (Abs. …)»"
               ]
@@ -989,9 +986,9 @@
             ]
           ],
           "fertig_wenn": [
-            "drei Funde mit Absatznummer (a)",
+            "drei Funde mit Stelle (a)",
             "Handy an den Beispielen geprüft (b)",
-            "zwei Belege mit Absatznummer (c)"
+            "zwei Belege mit Stelle und Begriff (c)"
           ]
         },
         {
@@ -1005,11 +1002,11 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Je ein Satz zu Regel und Praxis, dann Ihr Urteil: Es wird die erste Massnahme auf S. 7.",
+              "Je ein Satz zu Regel und Praxis, dann Ihr Urteil: Es wird die erste Massnahme auf S. 9.",
               "Wo «grob fahrlässig» beginnt, hängt vom Einzelfall ab. Abs. 12–15: Definition, Beispiele."
             ],
             "satzanfaenge": [
-              "«Die Regel sagt: … (S. …)»",
+              "«Die Regel sagt: … (Abs. …)»",
               "«Bei mir kommt zurück: …, weil …»",
               "«Ich setze zuerst auf …, denn die anderen Versicherten …»"
             ],
@@ -1060,7 +1057,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Quelle (QR-Seite) bis zum Ende des Abschnitts «Wie läuft ein Rückgriff … ab?». Bearbeiten Sie a) und b); notieren Sie zu jedem Fund die Absatznummer."
+          "auftrag": "Lesen Sie die Quelle (QR-Seite) bis «Wie läuft ein Rückgriff … ab?». Bearbeiten Sie a) und b). Stelle: Absatznummer (Titel = 1; Zwischentitel und Aufzählungspunkte zählen mit) oder Zwischentitel."
         },
         {
           "ref": "q-421b-vertiefung-1",
@@ -1090,7 +1087,7 @@
       "woerter_quelle": [
         {
           "wort": "Rückgriff",
-          "erklaerung": "anderes Wort für Regress: Geld zurückfordern"
+          "erklaerung": "Geld zurückfordern (Regress)"
         },
         {
           "wort": "Leistungskürzung",
@@ -1098,7 +1095,7 @@
         },
         {
           "wort": "Ablenkung",
-          "erklaerung": "Blick oder Gedanken sind nicht beim Verkehr."
+          "erklaerung": "Blick oder Gedanken nicht beim Verkehr."
         }
       ],
       "bruecke": [

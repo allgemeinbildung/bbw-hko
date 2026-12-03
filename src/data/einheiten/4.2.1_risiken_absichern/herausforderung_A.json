@@ -430,7 +430,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Tabelle mit Entscheid; die Satzanfänge auf S. 4 helfen beim Rechnen.",
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge auf S. 4 helfen beim Rechnen.",
     "scaffold_100": "Plus: Ordnen Sie Ihren Entscheid mit Kap. 4.1 (S. 122) ein: Was vermeiden oder vermindern Sie selbst, was sichern Sie ab?"
   },
   "methoden": [
@@ -646,7 +646,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 4.2 | S. 130-131",
-          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Seite aus Kap. 4.2 (S. 130–131): einen zu Krankheit, einen zu Unfall.",
+          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Seite (S. 130–131) und Fachbegriff: einen zu Krankheit, einen zu Unfall.",
           "liefert": "Zwei Belege zur eigenen Lage",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -667,19 +667,19 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Krankheit: Grundversicherung zahlt Arzt, verordnete Medikamente, Spital (S. 130); nicht gedeckt: Zahn, Brille, Transport, nur mit Zusatzversicherung (S. 130). Unfall: Unfallversicherung, Arzt ohne Franchise und Selbstbehalt (S. 131)."
+                "text": "Krankheit: Grundversicherung zahlt Arzt, kassenpflichtige Medikamente, Spital; Brille, Zahn, Transport laut S. 130 (Auswahl) über die Zusatzversicherung. Unfall: Unfallversicherung, Arzt ohne Franchise und Selbstbehalt, auch Transport und Rettung (S. 131). Gesetz: Nötiger Transport bei Krankheit zur Hälfte, höchstens CHF 500 im Jahr (KLV Art. 26)."
               },
               {
                 "label": "b)",
-                "text": "Wer mindestens acht Stunden pro Woche arbeitet, ist über den Betrieb auch in der Freizeit versichert (S. 131). Nach dem Austritt erlischt die Deckung nach 30 Tagen; dann selbst sorgen, etwa mit der Kasse (S. 131). Gesetz: Die Unfalldeckung der Kasse kann ruhen (KVG Art. 8)."
+                "text": "Ab acht Stunden pro Woche gilt die Unfallversicherung des Betriebs auch in der Freizeit (S. 131). Nach dem Austritt erlischt sie nach 30 Tagen; dann selbst sorgen, etwa mit der Kasse (S. 131)."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Krankheit: Die Grundversicherung zahlt Arzt und Spital, Zahnarzt und Brille nicht (S. 130). Unfall: Der Betrieb versichert mich auch in der Freizeit (S. 131). (Beispiel; die Belege sind persönlich.)"
+                "text": "Krankheit: Die Grundversicherung zahlt Arzt und Spital (S. 130). Unfall: Die Unfallversicherung des Betriebs gilt auch in der Freizeit (S. 131). (Beispiel; die Belege sind persönlich.)"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) zwei Belege mit Seite nennt, einen zu Krankheit, einen zu Unfall. Auch gültig: Lohnersatz (S. 131), Prämienverbilligung (S. 130)."
+                "text": "c) zwei Belege mit Seite und Fachbegriff, einen zu Krankheit, einen zu Unfall. Auch gültig: Transport und Rettung, Lohnersatz (S. 131), Prämienverbilligung (S. 130)."
               }
             ]
           },
@@ -760,7 +760,7 @@
           "fertig_wenn": [
             "Krankheit und Unfall mit Seite (a)",
             "Schwelle und Austritt genannt (b)",
-            "zwei Belege mit Seite (c)"
+            "zwei Belege mit Seite und Begriff (c)"
           ]
         },
         {
@@ -849,7 +849,7 @@
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Tabelle mit Entscheid; die Satzanfänge zu LF3 (S. 5–6) helfen beim Belegen.",
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge zu LF3 (S. 5–6) helfen beim Belegen.",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«Bei mir heisst das: …»",
@@ -872,7 +872,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Fundstelle aus der Quelle: einen aus der Grafik, einen aus dem Text.",
+          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Fundstelle und Fachbegriff: einen aus der Grafik, einen aus dem Text.",
           "liefert": "Zwei Belege zur eigenen Lage",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -893,41 +893,41 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Grafik (2023): 45 % ordentliche Franchise 300, 37 % höchste Stufe; Zwischenstufen 1000 und 2000: 3 % und 2 %. Abs. 2: höchste Stufe für Gesunde, spart bis rund 1500 Franken; ab rund 2000 Franken Kosten die tiefste.",
-                "quelle": "Quelle, Abs. 2 und Grafik"
+                "text": "Grafik (Erwachsene ab 19, 2023): 300: 45 %, 500: 9 %, 1000: 3 %, 1500: 5 %, 2000: 2 %, 2500: 37 %. Abs. 2: Höchste Stufe für Gesunde (spart bis rund 1500 Franken); über rund 2000 Franken Kosten die tiefste.",
+                "quelle": "Quelle, Abs. 1-3 und Grafik"
               },
               {
                 "label": "b)",
-                "text": "Bei mir sind beide schon bei CHF 1'500 Kosten gleich teuer (LF2), die Quelle nennt rund 2000 (Abs. 2). Sie zählt alle Erwachsenen und sagt nichts zu meinem Ersparten (Abs. 1–2)."
+                "text": "Bei mir sind beide bei CHF 1'500 gleich teuer, darüber ist die tiefe günstiger (LF2); die Quelle nennt rund 2000 (Abs. 2). Sie zählt alle Erwachsenen, nicht mein Erspartes."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Grafik: 45 % wählen die tiefste, 37 % die höchste Franchise (2023). Abs. 2: Die höchste passt zu Gesunden. Bei mir sind beide schon bei CHF 1'500 gleich teuer (LF2). (Beispiel; Vergleich = Deutung.)"
+                "text": "Grafik: 45 % ordentliche Franchise, 37 % höchste Stufe (2023). Abs. 2: Die höchste passt zu Gesunden. Bei mir gleich teuer bei CHF 1'500 (LF2). (Beispiel; Vergleich = Deutung.)"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) zwei Belege (Grafik, Abs. 2) mit Stelle nennt; der Vergleich mit LF2 ist Deutung."
+                "text": "c) zwei Belege mit Stelle und Fachbegriff, einen aus der Grafik, einen aus dem Text; der Vergleich mit LF2 ist Deutung."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Zahlen 2022, 19- bis 25-Jährige: 47,0 % ordentliche, 41,3 % höchste Franchise. Für wen sich welche Stufe lohnt, fehlt: Frageteil entfällt, Schwelle aus LF2.",
+                "text": "Grafik G 7e (19–25, 2022): 47,0 % ordentliche, 41,3 % höchste. Es fehlt ein Rat, für wen sich welche Stufe lohnt: a) nur Verteilung, b) Schwelle aus LF2.",
                 "quelle": "Ersatzquelle, Grafik G 7e"
               },
               {
                 "label": "Hinweis",
-                "text": "Stand 2023 nennen; Zahlen vom Branchenverband (Herkunft, kein Vorwurf)."
+                "text": "Stand 2023; Branchenverband als Herkunft nennen."
               }
             ]
           },
           "anlass": "«Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262.»",
           "fragen": [
-            "Wie verteilen sich die erwachsenen Versicherten laut Quelle auf die Franchisen? Für wen lohnt sich die höchste, für wen die tiefste Stufe?",
+            "Wie verteilen sich die Erwachsenen laut Grafik auf die Franchisen? Für wen lohnt sich laut Text die höchste, für wen die tiefste Stufe? Nennen Sie drei Funde.",
             "Ab welchen Behandlungskosten ist bei Ihnen die tiefe Franchise günstiger (LF2)? Wie weicht das von der Quelle ab, und was sagt die Quelle nicht über Sie?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Lesen Sie zuerst den Titel der Grafik, dann den grössten und den kleinsten Wert."
+                "Titel der Grafik zuerst, dann grössten und kleinsten Wert."
               ],
               "satzanfaenge": [
                 "«Laut Grafik haben … Prozent die Franchise …»"
@@ -962,7 +962,7 @@
           "fragen_fertig_wenn": [
             [
               "Grafik und Abs. 2 gelesen",
-              "je eine Stelle notiert"
+              "drei Funde mit Wert notiert"
             ],
             [
               "Kosten ab denen die tiefe günstiger ist",
@@ -972,7 +972,7 @@
           "fertig_wenn": [
             "Zahlen aus Grafik und Abs. 2 (a)",
             "Vergleich mit LF2 gerechnet (b)",
-            "zwei Belege mit Stelle (c)"
+            "zwei Belege mit Stelle und Begriff (c)"
           ]
         },
         {
@@ -1067,7 +1067,7 @@
           "Anteil mit Vereinssport: «Jede dritte Person macht mit.» (Beispielwert)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Tabelle mit Entscheid; die Satzanfänge und die Brücke zu LF3 (S. 5–6) helfen beim Belegen.",
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge und die Brücke zu LF3 (S. 5–6) helfen beim Belegen.",
       "woerter_quelle": [
         {
           "wort": "Branchenorganisation",
