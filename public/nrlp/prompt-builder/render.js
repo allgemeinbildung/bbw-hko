@@ -371,7 +371,7 @@ function einheitLabel(e) {
 
 function werkstattZeile(e, nah) {
   const meta = [e.kompetenz_nr, nah ? null : 'gleicher Lebensbezug'].filter(Boolean).join(' · ');
-  return `<a class="wk-row" data-einheit="${escDouble(e.id)}" data-titel="${escDouble(einheitLabel(e))}" href="/einheiten/${encodeURIComponent(e.id)}/werkstatt" target="_top" rel="noopener"
+  return `<a class="wk-row" data-einheit="${escDouble(e.id)}" data-titel="${escDouble(einheitLabel(e))}" href="/einheiten/${encodeURIComponent(e.id)}/werkstatt${window.__NRLP_ROLE === 'gast' ? '?embed=1' : ''}" target="_top" rel="noopener"
       title="Werkstatt der Einheit &laquo;${escDouble(escHtml(einheitLabel(e)))}&raquo;">
       <span class="wk-row-main">
         <span class="wk-row-title">${escHtml(einheitLabel(e))}</span>
