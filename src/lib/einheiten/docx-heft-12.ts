@@ -63,17 +63,13 @@ function stimmenDocx(st: ReturnType<typeof stimmenVon>, ctx: HeftDocxKontext): B
         })],
       })],
     }))
+    // Ankreuzen und «weil …» auf einer Schreiblinie (03.12.2026): zwei Zeilen kosteten in Word je Stimme ~6 mm,
+    // das schob S. 6 (LF3 c) in 1.3.1 ohne Medien auf eine eigene Seite.
     inhalt.push(new Paragraph({
-      children: [kaestchen(), new TextRun({ text: ` ${STIMMEN_JA}    `, size: T }), kaestchen(), new TextRun({ text: ` ${STIMMEN_NEIN}`, size: T })],
+      children: [kaestchen(), new TextRun({ text: ` ${STIMMEN_JA}   `, size: T }), kaestchen(), new TextRun({ text: ` ${STIMMEN_NEIN}   ${STIMMEN_WEIL}`, size: T })],
       style: kaestchenStil(20),
-      keepNext: true,
-      spacing: { before: 60, after: 0 },
-    }))
-    // Schreiblinie: Zeile von 7 mm, die Beschriftung sitzt unten auf der Linie.
-    inhalt.push(new Paragraph({
-      children: [new TextRun({ text: STIMMEN_WEIL, size: T })],
       border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: COLOR.inkSoft, space: 1 } },
-      spacing: { before: 40, after: i < st.aussagen.length - 1 ? 80 : 0, line: 400, lineRule: LineRuleType.EXACT },
+      spacing: { before: 60, after: i < st.aussagen.length - 1 ? 80 : 0, line: 400, lineRule: LineRuleType.EXACT },
     }))
   })
   return [kastenDocx(chat ? STIMMEN_TITEL : st.titel ?? STIMMEN_TITEL, inhalt, ctx, undefined, 'FFFFFF')]
@@ -244,7 +240,7 @@ function hilfenMm(abs: HilfeAbschnitt[], st: ReturnType<typeof stimmenVon>, fert
   if (st) {
     const chat = st.form === 'chat'
     mm += (abs.length ? 3.2 : 0) + 4.5 + 2 * ZEILE_MM + 1.5 + (chat ? 7 : 0)
-    st.aussagen.forEach((a) => { mm += zeilenZahl(chat ? a.text : `${a.wer}: ${a.text}`, ZEICHEN_PANEL - 6) * ZEILE_MM + 2.4 + 6.2 + 6.5 + (chat ? 4.2 : 0) })
+    st.aussagen.forEach((a) => { mm += zeilenZahl(chat ? a.text : `${a.wer}: ${a.text}`, ZEICHEN_PANEL - 6) * ZEILE_MM + 2.4 + 8 + (chat ? 4.2 : 0) }) // Ankreuzen + «weil …» auf einer Linie
   }
   if (fertig.length) mm += (abs.length || st ? 3.2 : 0) + fertigMm(fertig)
   return mm
@@ -536,7 +532,8 @@ const seite6: HeftSeiteDocx = (ctx) => {
   const lf = rasterLeitfrage(sit)
   const els: Block[] = [...seitenKopfDocx(S.lf3b, 'Analysieren II', ctx)]
   if (!lf) return els
-  lf.fragen?.slice(1).forEach((_, j) => els.push(...frageDocx(lf, j + 1, 80, ctx)))
+  // b): 65 statt 80 mm (03.12.2026) — mit Panel wächst die Zeile ohnehin; 80 schob c) in 1.3.1 ohne Medien auf S. 7.
+  lf.fragen?.slice(1).forEach((_, j) => els.push(...frageDocx(lf, j + 1, 65, ctx)))
   const n = lf.fragen?.length ?? 0
   // c): «Von der Quelle zu mir» statt Satzanfänge.
   els.push(...lf12(lf, ctx, Math.max(lf.feld_hoehe_mm || 25, 45), hilfenVon(lf, ctx, { satzTitel: 'Von der Quelle zu mir', satz: sit.bruecke ?? lf.scaffolding?.satzanfaenge, produkt: true }), { nrLabel: `${'abcdef'[n]})` }))
@@ -572,10 +569,11 @@ function schritteDocx(schritte: NonNullable<NonNullable<SituationJson['handlungs
   })
 }
 
-/** S. 8: Unterkante des Textbereichs (mm von oben), Kopf des Bands (Beschriftung), Sicherheitsabstand. */
+/** S. 8: Unterkante des Textbereichs (mm von oben), Kopf des Bands (Beschriftung), Sicherheitsabstand.
+ * Sicherheit 16 statt 4 mm (03.12.2026): die Schätzung des Seitenanfangs lag bei 2.2.1 A rund 7–10 mm zu früh, das Band schob S. 8 auf zwei Seiten. */
 const SEITE_UNTEN_MM = 281
 const BAND_KOPF_MM = 6
-const BAND_SICHER_MM = 4
+const BAND_SICHER_MM = 16
 
 const seite8: HeftSeiteDocx = (ctx) => {
   const { sit } = ctx
