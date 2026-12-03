@@ -151,26 +151,26 @@
       "heft": "B"
     },
     {
+      "begriff": "Algorithmus",
+      "definition": "Programm mit festen Regeln; es wählt im Feed aus, was ich zu sehen bekomme.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Filterblase",
+      "definition": "Ich sehe fast nur, was zu meinen Ansichten passt, und merke es kaum.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
       "begriff": "Fake News",
       "definition": "Absichtlich verbreitete Falschmeldungen, die oft schwer zu durchschauen sind.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
-      "begriff": "Quellen-Check",
-      "definition": "Prüfen, wer der Absender einer Information ist und wie vertrauenswürdig er ist.",
-      "herkunft": "lehrmittel",
-      "heft": "B"
-    },
-    {
-      "begriff": "Fakten-Check",
-      "definition": "Eine Behauptung bei der betroffenen Stelle, etwa einer Behörde, direkt nachprüfen.",
-      "herkunft": "lehrmittel",
-      "heft": "B"
-    },
-    {
-      "begriff": "Google-Check",
-      "definition": "Mit einer Suchmaschine prüfen, ob seriöse Portale es melden; Bilder rückwärts suchen.",
+      "begriff": "Drei Checks",
+      "definition": "Quellen-, Fakten- und Google-Check: drei schnelle Prüfwege für eine Behauptung.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },

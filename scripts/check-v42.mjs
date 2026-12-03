@@ -234,9 +234,11 @@ function budgetLeitfrage(datei, pfad, lf, sollHoehe, eba = false) {
     if (w < 3 || w > 7) add('budget', 'ERR_V42_BUDGET', datei, `${pfad}.liefert`, B, `${w} Woerter «${lf.liefert}»`, '3–7 Woerter')
   }
   const sc = lf.scaffolding ?? {}
-  anzahl(datei, `${pfad}.scaffolding.strategien`, sc.strategien, 2, eba ? 3 : 2)
+  // Heft 12 (§13.2): sind Hilfen den Fragen a)/b) zugeordnet (`fragen_hilfen`), darf bei c) eine Strategie bzw. ein Satzanfang fehlen.
+  const minSc = Array.isArray(lf.fragen_hilfen) && lf.fragen_hilfen.some(Boolean) ? 1 : 2
+  anzahl(datei, `${pfad}.scaffolding.strategien`, sc.strategien, minSc, eba ? 3 : 2)
   ;(sc.strategien ?? []).forEach((s, i) => max(datei, `${pfad}.scaffolding.strategien[${i}]`, s, 90))
-  anzahl(datei, `${pfad}.scaffolding.satzanfaenge`, sc.satzanfaenge, 2, eba ? 4 : 3)
+  anzahl(datei, `${pfad}.scaffolding.satzanfaenge`, sc.satzanfaenge, minSc, eba ? 4 : 3)
   ;(sc.satzanfaenge ?? []).forEach((s, i) => max(datei, `${pfad}.scaffolding.satzanfaenge[${i}]`, s, 60))
   max(datei, `${pfad}.scaffolding.produkt`, sc.produkt, 110)
   if (sollHoehe != null) feldHoehe(datei, `${pfad}.feld_hoehe_mm`, lf.feld_hoehe_mm, sollHoehe)
@@ -554,12 +556,171 @@ function regel1(datei, sit) {
       if (lf.nr === 3 && istZwoelf(sit)) {
         if (!istText(lf.anlass)) add('regel', 'ERR_V42_R1', datei, `${p}[${i}].anlass`, H12, zeige(lf.anlass), 'ein Satz der Situation')
         if (!Array.isArray(lf.fragen) || lf.fragen.length !== 2 || !lf.fragen.every(istText)) add('regel', 'ERR_V42_R1', datei, `${p}[${i}].fragen`, H12, zeige(lf.fragen), 'genau 2 Fragen: a) Quelle, b) eigener Fall')
+        fragenFelder(datei, `${p}[${i}]`, lf)
       }
       if (lf.nr === 4 && !istText(lf.pol_typ)) {
         add('regel', 'ERR_V42_R1', datei, `${p}[${i}].pol_typ`, R(1), zeige(lf.pol_typ), 'gesetzt')
       }
     })
   }
+}
+
+/**
+ * Panel-Baustein «Fertig, wenn …» (`fertig_wenn`, `fragen_fertig_wenn[i]`, Datenvertrag §13.9): zwei bis drei
+ * prüfbare Punkte, je höchstens 60 Zeichen, nur im 12-Seiten-Heft (der Aufruf kommt nur von dort).
+ */
+function fertigWennPruefen(datei, pfad, liste) {
+  if (!Array.isArray(liste) || !liste.every(istText)) return add('regel', 'ERR_V42_R1', datei, pfad, H12, zeige(liste), 'Liste mit 2–3 Texten')
+  anzahl(datei, pfad, liste, 2, 3, 'Punkte')
+  liste.forEach((t, k) => {
+    max(datei, `${pfad}[${k}]`, t, 60)
+    if (/^[☐☒□]/.test(t.trim())) add('regel', 'ERR_V42_R1', datei, `${pfad}[${k}]`, H12, zeige(t), 'ohne Kästchen-Zeichen (der Renderer setzt es)')
+  })
+}
+
+/**
+ * Heft 12, LF3 in Fragenform (Datenvertrag §13.2): die optionalen Felder `fragen_hilfen` (Hilfe neben der
+ * Frage, zu der sie gehört) und `fragen_leitfaden` (vorgedruckte Tabelle statt Karofeld) — beide parallel
+ * zu `fragen`. Form und Budgets sind Befund; eine fehlende Zuordnung der Hilfen ist nur eine Warnung.
+ */
+const zuordnungsWarnungen = []
+function fragenFelder(datei, pfad, lf) {
+  const n = Array.isArray(lf.fragen) ? lf.fragen.length : 2
+  const parallel = (feld) => {
+    if (lf[feld] === undefined) return false
+    if (!Array.isArray(lf[feld]) || lf[feld].length !== n) {
+      add('regel', 'ERR_V42_R1', datei, `${pfad}.${feld}`, H12, zeige(lf[feld]), `Liste parallel zu fragen (${n} Einträge, null = keine)`)
+      return false
+    }
+    return true
+  }
+  if (parallel('fragen_hilfen')) {
+    lf.fragen_hilfen.forEach((h, j) => {
+      if (h === null) return
+      const q = `${pfad}.fragen_hilfen[${j}]`
+      if (!h || typeof h !== 'object' || Array.isArray(h)) return add('regel', 'ERR_V42_R1', datei, q, H12, zeige(h), 'null oder { strategien?, satzanfaenge? }')
+      for (const [feld, grenze, zeichen] of [['strategien', 2, 90], ['satzanfaenge', 3, 60]]) {
+        if (h[feld] === undefined) continue
+        if (!Array.isArray(h[feld]) || !h[feld].every(istText)) { add('regel', 'ERR_V42_R1', datei, `${q}.${feld}`, H12, zeige(h[feld]), 'Liste von Texten'); continue }
+        anzahl(datei, `${q}.${feld}`, h[feld], 0, grenze)
+        h[feld].forEach((t, k) => max(datei, `${q}.${feld}[${k}]`, t, zeichen))
+      }
+      if (!(h.strategien?.length || h.satzanfaenge?.length)) add('regel', 'ERR_V42_R1', datei, q, H12, 'leer', 'null oder mindestens eine Strategie bzw. ein Satzanfang')
+    })
+  }
+  // Tabellen sind im Heft 12 kein Antwortfeld (Entscheid Pietro 03.12.2026): die frühere vorgedruckte Tabelle
+  // `fragen_leitfaden` löst im Renderer keine Tabelle mehr aus, sondern ist ein Befund. Ersatz: `fragen_fundzeilen`.
+  if (lf.fragen_leitfaden !== undefined) {
+    add('regel', 'ERR_V42_TABELLE', datei, `${pfad}.fragen_leitfaden`, `${H12} (Entscheid 03.12.2026)`, 'gesetzt', 'entfällt: keine Tabelle als Antwortfeld — «fragen_fundzeilen» { etiketten, zeilen } statt dessen')
+  }
+  if (parallel('fragen_fundzeilen')) {
+    lf.fragen_fundzeilen.forEach((f, j) => {
+      if (f === null) return
+      const q = `${pfad}.fragen_fundzeilen[${j}]`
+      if (!f || typeof f !== 'object' || Array.isArray(f)) return add('regel', 'ERR_V42_R1', datei, q, H12, zeige(f), 'null oder { etiketten, zeilen }')
+      if (!Array.isArray(f.etiketten) || f.etiketten.length < 2 || f.etiketten.length > 4 || !f.etiketten.every(istText)) add('regel', 'ERR_V42_R1', datei, `${q}.etiketten`, H12, zeige(f.etiketten), '2–4 Etiketten (Text)')
+      else f.etiketten.forEach((t, k) => max(datei, `${q}.etiketten[${k}]`, t, 22))
+      if (!Number.isInteger(f.zeilen) || f.zeilen < 2 || f.zeilen > 4) add('regel', 'ERR_V42_R1', datei, `${q}.zeilen`, H12, zeige(f.zeilen), 'ganze Zahl 2–4 (Blöcke zu mind. 22 mm)')
+    })
+  }
+  // Baustein «Auf einem separaten Blatt» (Entscheid Pietro 03.12.2026): ersetzt Schreibfeld bzw. Fundzeilen der Frage.
+  if (parallel('fragen_separat')) {
+    lf.fragen_separat.forEach((sp, j) => {
+      if (sp === null) return
+      const q = `${pfad}.fragen_separat[${j}]`
+      if (!sp || typeof sp !== 'object' || Array.isArray(sp)) return add('regel', 'ERR_V42_R1', datei, q, H12, zeige(sp), 'null oder { anweisung, kopf, wichtigstes? }')
+      if (!istText(sp.anweisung)) add('regel', 'ERR_V42_R1', datei, `${q}.anweisung`, H12, zeige(sp.anweisung), '1–2 Sätze: was genau auf dem Blatt anzulegen ist')
+      else {
+        max(datei, `${q}.anweisung`, sp.anweisung, 190)
+        const saetze = sp.anweisung.split(/(?<=[.!?»])\s+/).filter(Boolean).length
+        if (saetze > 2) add('regel', 'ERR_V42_R1', datei, `${q}.anweisung`, H12, `${saetze} Sätze`, 'höchstens 2 Sätze')
+        if (/markier/i.test(sp.anweisung)) add('regel', 'ERR_V42_R1', datei, `${q}.anweisung`, H12, 'enthält «markieren»', 'keine «markieren»-Formulierung bei Quellen (harte Regel)')
+      }
+      if (!Array.isArray(sp.kopf) || sp.kopf.length < 2 || sp.kopf.length > 5 || !sp.kopf.every(istText)) add('regel', 'ERR_V42_R1', datei, `${q}.kopf`, H12, zeige(sp.kopf), '2–5 Spalten-/Etikettennamen (Text), eine Zeile')
+      else sp.kopf.forEach((t, k) => max(datei, `${q}.kopf[${k}]`, t, 28))
+      if (sp.wichtigstes !== undefined) { if (!istText(sp.wichtigstes)) add('regel', 'ERR_V42_R1', datei, `${q}.wichtigstes`, H12, zeige(sp.wichtigstes), 'Text oder weglassen'); else max(datei, `${q}.wichtigstes`, sp.wichtigstes, 30) }
+      if (Array.isArray(lf.fragen_fundzeilen) && lf.fragen_fundzeilen[j]) add('regel', 'ERR_V42_R1', datei, q, H12, 'zusammen mit fragen_fundzeilen', '«separat» und «fragen_fundzeilen» schliessen sich je Frage aus')
+    })
+  }
+  // Warnung: viele Fundzeilen auf einer Quellenseite → separates Blatt erwägen.
+  if (Array.isArray(lf.fragen_fundzeilen)) {
+    lf.fragen_fundzeilen.forEach((f, j) => {
+      if (f && Array.isArray(f.etiketten) && Number.isInteger(f.zeilen) && f.etiketten.length * f.zeilen > 9) {
+        zuordnungsWarnungen.push({ datei, pfad: `${pfad}.fragen_fundzeilen[${j}]`, text: `${f.etiketten.length} Etiketten × ${f.zeilen} Zeilen = ${f.etiketten.length * f.zeilen} Felder (mehr als 3 × 3): zu wenig Platz auf der Quellenseite — «fragen_separat» (separates Blatt) erwägen` })
+      }
+    })
+  }
+  if (parallel('fragen_fertig_wenn')) {
+    lf.fragen_fertig_wenn.forEach((l, j) => { if (l !== null) fertigWennPruefen(datei, `${pfad}.fragen_fertig_wenn[${j}]`, l) })
+  }
+  if (lf.fertig_wenn !== undefined) fertigWennPruefen(datei, `${pfad}.fertig_wenn`, lf.fertig_wenn)
+  if (parallel('fragen_stimmen')) {
+    lf.fragen_stimmen.forEach((st, j) => { if (st !== null) stimmenKasten(datei, `${pfad}.fragen_stimmen[${j}]`, st) })
+  }
+  // Warnung: Hilfen, die zu einer Frage gehören, stehen gesammelt bei c) (kein Feld, das sie der Frage zuordnet).
+  const hatStrategien = (lf.scaffolding?.strategien ?? []).some(istText) || (lf.scaffolding?.satzanfaenge ?? []).some(istText)
+  const zugeordnet = Array.isArray(lf.fragen_hilfen) && lf.fragen_hilfen.some((h) => h && ((h.strategien ?? []).length || (h.satzanfaenge ?? []).length))
+  if (hatStrategien && !zugeordnet) {
+    zuordnungsWarnungen.push({ datei, pfad: `${pfad}.fragen_hilfen`, text: 'nicht gesetzt: «So gehen Sie vor» und Satzanfänge stehen alle bei c) (S. 6), auch die zu a) und b) — prüfen, ob eine Hilfe zu a) oder b) gehört' })
+  }
+}
+
+/**
+ * Heft 12: Kasten «Stimmen aus der Klasse» (`Leitfrage.stimmen`, `fragen_stimmen`). Erlaubt nur im EFZ-Heft-12,
+ * an jeder Leitfrage und Teilfrage der Seiten 3–7 (Entscheid Pietro 03.12.2026). Die Felder `fertig_wenn`,
+ * `fragen_fertig_wenn` und `fragen_fundzeilen` gibt es ebenfalls nur dort.
+ */
+const stimmenWarnungen = []
+function stimmenPruefen(datei, sit) {
+  const lfs = []
+  ;(sit.leitfragen ?? []).forEach((lf, i) => lfs.push({ lf, pfad: `leitfragen[${i}]` }))
+  for (const key of SPUR_KEYS) (sit.spuren?.[key]?.leitfragen ?? []).forEach((lf, i) => lfs.push({ lf, pfad: `spuren.${key}.leitfragen[${i}]` }))
+  for (const { lf, pfad } of lfs) {
+    for (const feld of ['stimmen', 'fertig_wenn', 'fragen_fertig_wenn', 'fragen_stimmen', 'fragen_fundzeilen', 'fragen_separat']) {
+      if (lf?.[feld] !== undefined && !istZwoelf(sit)) add('regel', 'ERR_V42_R1', datei, `${pfad}.${feld}`, H12, 'gesetzt', 'nur im 12-Seiten-Heft (heft_form "12", EFZ)')
+    }
+    if (lf?.stimmen === undefined || !istZwoelf(sit)) continue
+    stimmenKasten(datei, `${pfad}.stimmen`, lf.stimmen)
+  }
+}
+
+/**
+ * Ein Kasten «Stimmen aus der Klasse» (`stimmen` an LF1, LF2, LF4 und als Frage c) an LF3, `fragen_stimmen[i]`
+ * als Frage a), b)): Form, 2–3 Aussagen und das Längenbudget sind Befund; fehlende `loesung` und die Zahl der
+ * Fehlvorstellungen (genau eine je Kasten) sind Warnungen (Datenvertrag §13.8).
+ */
+function stimmenKasten(datei, q, st) {
+  if (!st || typeof st !== 'object' || Array.isArray(st)) return add('regel', 'ERR_V42_R1', datei, q, H12, zeige(st), '{ form, titel?, aussagen }')
+  if (st.form !== 'chat' && st.form !== 'sprechblasen') add('regel', 'ERR_V42_R1', datei, `${q}.form`, H12, zeige(st.form), '"chat" oder "sprechblasen"')
+  if (st.titel !== undefined) {
+    if (!istText(st.titel)) add('regel', 'ERR_V42_R1', datei, `${q}.titel`, H12, zeige(st.titel), 'Text oder weglassen')
+    else max(datei, `${q}.titel`, st.titel, 30)
+  }
+  if (!Array.isArray(st.aussagen)) return add('regel', 'ERR_V42_R1', datei, `${q}.aussagen`, H12, zeige(st.aussagen), 'Liste mit 2–3 Aussagen')
+  anzahl(datei, `${q}.aussagen`, st.aussagen, 2, 3, 'Aussagen')
+  const namen = new Set()
+  let falsch = 0
+  let mitLoesung = 0
+  st.aussagen.forEach((a, j) => {
+    const r = `${q}.aussagen[${j}]`
+    if (!a || typeof a !== 'object' || Array.isArray(a)) return add('regel', 'ERR_V42_R1', datei, r, H12, zeige(a), '{ wer, text, loesung? }')
+    if (!istText(a.wer)) add('regel', 'ERR_V42_R1', datei, `${r}.wer`, H12, zeige(a.wer), 'Vorname oder Kürzel')
+    else {
+      max(datei, `${r}.wer`, a.wer, 12)
+      if (namen.has(a.wer.trim().toLowerCase())) add('regel', 'ERR_V42_R1', datei, `${r}.wer`, H12, zeige(a.wer), 'je Aussage eine andere Person')
+      namen.add(a.wer.trim().toLowerCase())
+    }
+    if (!istText(a.text)) add('regel', 'ERR_V42_R1', datei, `${r}.text`, H12, zeige(a.text), 'Text')
+    else max(datei, `${r}.text`, a.text, 80)
+    if (a.loesung === undefined) return
+    if (!a.loesung || typeof a.loesung !== 'object' || typeof a.loesung.stimmt !== 'boolean' || !istText(a.loesung.warum)) return add('regel', 'ERR_V42_R1', datei, `${r}.loesung`, H12, zeige(a.loesung), '{ stimmt: true | false, warum: Text }')
+    max(datei, `${r}.loesung.warum`, a.loesung.warum, 200)
+    mitLoesung += 1
+    if (a.loesung.stimmt === false) falsch += 1
+  })
+  const n = st.aussagen.length
+  if (mitLoesung < n) stimmenWarnungen.push({ datei, pfad: q, code: 'WARN_V42_STIMMEN_LOESUNG', text: `${n - mitLoesung} von ${n} Aussagen ohne loesung { stimmt, warum } — die Lösungen der Lehrperson zeigen sie nicht` })
+  else if (falsch !== 1) stimmenWarnungen.push({ datei, pfad: q, code: 'WARN_V42_STIMMEN_FEHLVORSTELLUNG', text: `${falsch} Aussagen mit stimmt: false — Regel: genau eine typische Fehlvorstellung je Kasten` })
 }
 
 /** Nr. 2: Medien-Spur hat genau 1 Pflichtquelle, hoechstens 2 Vertiefungen. */
@@ -695,6 +856,48 @@ function inLf1(lf1, wort) {
   return false
 }
 
+/**
+ * HARTE REGEL Heft 12 (Entscheid Pietro 03.12.2026): Lernende lesen Quellen und Lehrmittel online — kein
+ * «markieren / unterstreichen / anstreichen / hervorheben» bezogen auf Quelle, Artikel, Text, Lehrmittel oder
+ * das Lesen. Ersatz: «notieren Sie die Absatznummer / Stelle», «schreiben Sie das Stichwort heraus», «halten
+ * Sie die Seite fest». Erlaubt bleibt das Markieren im EIGENEN Produkt (Landkarte, Budget, Übersicht …): Ein Satz,
+ * der ein Wort des eigenen Produkts nennt (EIGENES_PRODUKT), gilt nicht als Verstoss.
+ */
+const MARKIEREN = /markier|unterstreich|anstreich|hervorheb/i
+const MARKIEREN_QUELLE = /quelle|artikel|\btext|lehrmittel|\blesen\b|\blies|gelesen|liest|beitrag|absatz|abschnitt|kapitel|\bstelle|\bseite|\bS\. ?\d/i
+const EIGENES_PRODUKT = /zielkonflikt|landkarte|budget|übersicht|eintrag|einträge|\bposten|legende|symbol|plakat|skizze|\beigen/i
+function markierenSaetze(text) {
+  return String(text ?? '').split(/(?<=[.!?])\s+(?=[A-ZÄÖÜ«"„])|\n/).filter((x) => MARKIEREN.test(x) && MARKIEREN_QUELLE.test(x) && !EIGENES_PRODUKT.test(x))
+}
+function markierenPruefen(datei, pfad, text) {
+  for (const satz of markierenSaetze(text)) {
+    add('regel', 'ERR_V42_MARKIEREN', datei, pfad, `${H12} (Entscheid 03.12.2026)`, `«${kurz(satz.trim())}»`, 'kein Markieren/Unterstreichen von Quelle oder Lehrmittel — «notieren Sie die Absatznummer / Stelle», «schreiben Sie das Stichwort heraus», «halten Sie die Seite fest»')
+  }
+}
+/** Alle Texte einer Heft-12-Einheit, die die Lernenden sehen (ohne Lösungen und Erwartungen der Lehrperson). */
+function markierenWalk(datei, wert, pfad) {
+  if (typeof wert === 'string') return markierenPruefen(datei, pfad, wert)
+  if (Array.isArray(wert)) return wert.forEach((x, i) => markierenWalk(datei, x, `${pfad}[${i}]`))
+  if (wert && typeof wert === 'object') {
+    for (const [k, v] of Object.entries(wert)) {
+      if (/^(loesung|loesung_zeilen|loesungsbild|erwartung|erwartungshorizont|hinweis_lp|lehrperson|begleiter)/.test(k)) continue
+      markierenWalk(datei, v, pfad ? `${pfad}.${k}` : k)
+    }
+  }
+}
+/** Die Anzeige einer Methodenkarte im Heft 12: Kurzform, Merksatz, Lehrmittel-Hinweis, Fehler, Beispiel und Übertragung. */
+function markierenKarte(datei, pfad, k, ref) {
+  const teile = [
+    ['name', k.name], ['fuer', ref.fuer ?? k.fuer], ['tun', ref.tun],
+    ['kurz.merk', k.kurz?.merk ?? k.merk], ['kurz.lesen', k.kurz?.lesen ?? k.lesen], ['fehler', k.fehler],
+    ['kurz.beispiel', ref.kurz_beispiel ?? k.kurz?.beispiel],
+    ...(k.kurz?.schritte ?? []).map((t, i) => [`kurz.schritte[${i}]`, t]),
+    ...(k.quelle === 'hko' ? (k.schritte ?? []).map((t, i) => [`schritte[${i}]`, t]) : []),
+    ...(k.beispiel ?? []).map((t, i) => [`beispiel[${i}]`, t]),
+  ]
+  for (const [feld, text] of teile) markierenPruefen(`methoden/${ref.ref}.json`, `${feld} (angezeigt bei ${datei} › ${pfad})`, text)
+}
+
 /** Heft 12 (§13.1–13.5): gleiche Form in A und B, Karten mit Kurzform ≤ 50 Wörter, Wörter bei LF1, Brücke. */
 function regelHeft12(hefte) {
   const formen = new Set(Object.values(hefte).map((s) => s?.heft_form ?? '8'))
@@ -704,6 +907,7 @@ function regelHeft12(hefte) {
   for (const [L, sit] of Object.entries(hefte)) {
     if (!istZwoelf(sit)) continue
     const datei = `herausforderung_${L}.json`
+    markierenWalk(datei, sit, '')
     const karteRef = (pfad, ref) => {
       if (!ref) return add('regel', 'ERR_V42_KARTE', datei, pfad, `${H12} §13.1`, 'fehlt', 'MethodeRef mit ref und fuer')
       const k = pruefeRef('methode', ref.ref, datei, `${pfad}.ref`)
@@ -712,6 +916,7 @@ function regelHeft12(hefte) {
         add('regel', 'ERR_V42_KARTE_KURZ', `methoden/${ref.ref}.json`, 'kurz', `${H12} §13.5`, 'keine Kurzform', 'kurz.schritte (3–5) und kurz.beispiel')
         return
       }
+      markierenKarte(datei, pfad, k, ref)
       const w = kurzWoerter(k, ref)
       if (w > 50) add('regel', 'ERR_V42_KARTE_KURZ', ref.kurz_beispiel ? datei : `methoden/${ref.ref}.json`, ref.kurz_beispiel ? `${pfad}.kurz_beispiel` : 'kurz', `${H12} §13.5`, `${w} Wörter`, '≤ 50 Wörter')
     }
@@ -776,7 +981,7 @@ function regel5(hefte) {
 }
 
 /** Nr. 6 (Wortlaut): Name, Dimension und vier Stufen zeichengenau aus kn.rubrik_shared. */
-function wortlaut(datei, basis, liste, knKriterien) {
+function wortlaut(datei, basis, liste, knKriterien, stufenFrei = false) {
   ;(liste ?? []).forEach((k, i) => {
     const p = `${basis}[${i}]`
     const kn = knKriterien.find((x) => x.name === k?.kn_kriterium)
@@ -788,6 +993,9 @@ function wortlaut(datei, basis, liste, knKriterien) {
     const soll = kn.stufen ?? []
     const ist = Array.isArray(k.stufen) ? k.stufen : []
     if (ist.length !== 4) add('regel', 'ERR_V42_R6', datei, `${p}.stufen`, R(6), `${ist.length} Stufen`, '4 Stufen')
+    // Heft 12 (Pietro 03.12.2026): Die Hefte legen den KN nicht fest. Name, Dimension und vier Stufen wie im KN,
+    // den Text der Stufen formuliert das Heft mit eigenen Begriffen (R-KN3). Der Auftragsbogen bleibt zeichengenau.
+    if (stufenFrei) return
     for (let j = 0; j < Math.max(ist.length, soll.length); j++) {
       if (ist[j] !== soll[j]) {
         add('regel', 'ERR_V42_R6', datei, `${p}.stufen[${j}]`, `${R(6)} Wortlaut`, `«${kurz(ist[j] ?? '—', 70)}»`, `«${kurz(soll[j] ?? '—', 70)}» (kn.rubrik_shared, zeichengenau)`)
@@ -813,7 +1021,7 @@ function regel6(hefte, set, kn) {
       add('regel', 'ERR_V42_R6', datei, 'feedback_kriterien', R(6), `${fk.length} Kriterien (${suk} SuK, ${ges} Ges)`, 'genau 2 (1 SuK + 1 Ges)')
     }
     fk.forEach((k) => alle.add(k?.kn_kriterium))
-    wortlaut(datei, 'feedback_kriterien', fk, knKriterien)
+    wortlaut(datei, 'feedback_kriterien', fk, knKriterien, istZwoelf(sit))
   }
   if (hefte.A && hefte.B) {
     const fehlt = knKriterien.map((k) => k.name).filter((n) => !alle.has(n))
@@ -1233,6 +1441,7 @@ for (const [L, sit] of Object.entries(hefte)) {
   }
 
   regel1(datei, sit)
+  stimmenPruefen(datei, sit)
   regel2(datei, sit)
   regel3(datei, sit)
   regel4(datei, sit, L, prinzip)
@@ -1370,6 +1579,18 @@ if (warnungen.length) {
     console.log(`  WARN_V42_BUDGET  ${w.datei}${w.pfad ? ` › ${w.pfad}` : ''}  [${w.grund}]`)
     console.log(`      Ist: ${w.ist}  |  Soll: ${w.soll} — gemessen: ${w.gemessen}`)
   }
+}
+
+if (zuordnungsWarnungen.length) {
+  console.log(`
+Warnungen (Zuordnung der Hilfen, Heft 12 — kein Befund, Exit unveraendert) — ${zuordnungsWarnungen.length}`)
+  for (const w of zuordnungsWarnungen) console.log(`  WARN_V42_HILFE_ZUORDNUNG  ${w.datei}${w.pfad ? ` › ${w.pfad}` : ''}  — ${w.text}`)
+}
+
+if (stimmenWarnungen.length) {
+  console.log(`
+Warnungen («Stimmen aus der Klasse», Heft 12 — kein Befund, Exit unveraendert) — ${stimmenWarnungen.length}`)
+  for (const w of stimmenWarnungen) console.log(`  ${w.code}  ${w.datei} › ${w.pfad}  — ${w.text}`)
 }
 
 const proCode = {}

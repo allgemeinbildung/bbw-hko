@@ -337,7 +337,7 @@ nicht, fügt der Bauplan sie selbst als eigenen Unterabschnitt «KN-Anforderung
 
 | KN-Anforderung | Art | KN-Form(en) | Ort in A/B | Fundstelle im Heft | Stand |
 |---|---|---|---|---|---|
-| <Inhalt, Rechnung, Form oder Begriff, den der KN verlangt> | Inhalt · Rechnung · Form · Begriff · Fachgespräch | Mini Case · Werkschau · Transfer-Reflexion | A · B · A und B | LF1–LF4, Schritt 01–05 oder Seite (Heft 12) | geübt · Vorgriff (nur Begriff, R-KN3) · Lücke |
+| <Inhalt, Rechnung, Form oder Begriff, den der KN verlangt> | Inhalt · Rechnung · Form · Begriff · Fachgespräch | Mini Case · Werkschau · Transfer-Reflexion | A · B · A und B | LF1–LF4, Schritt 01–05 oder Seite (Heft 12) | geübt · Lücke |
 
 Regeln:
 
@@ -350,11 +350,12 @@ Regeln:
   Rückfragen der Lehrperson), steht eine Zeile «Antworten auf Rückfragen» mit
   einem Ort: Mindestens ein Heft übt, auf eine Rückfrage zu antworten (etwa
   LF4 als Gespräch mit Auftrag für beide Rollen, R-INT; Phase 4 §6).
-- **R-KN3 Begriffe.** Ein Stufenbegriff der KN-Rubrik, den kein Heft
-  verwendet, steht als «Vorgriff»: Er wird im Heft in «Woran sehe ich das?»
-  (`feedback_kriterien[].indikator_produkt`) als Vorgriff auf den KN
-  gekennzeichnet («Vorgriff», «im KN» oder «Kompetenznachweis»). Das Tor
-  prüft es (`ERR_KOH_KN3`).
+- **R-KN3 Begriffe.** Die Feedback-Kriterien des Hefts
+  (`feedback_kriterien[].stufen`) messen das Heft-Produkt mit Begriffen, die
+  das Heft selbst übt; jeder Stufenbegriff kommt im Text des Hefts vor. Einen
+  «Vorgriff auf den KN» gibt es nicht: Das Heft bereitet auf den KN vor, legt
+  aber keine Lehrperson auf unseren KN fest. Das Tor prüft es
+  (`ERR_KOH_KN3`).
 - Die Tabelle ist eine Planung; nach Phase 6 prüft der Gegenleser sie am
   fertigen Heft (`references/gegenleser.md`, feste Fragen).
 

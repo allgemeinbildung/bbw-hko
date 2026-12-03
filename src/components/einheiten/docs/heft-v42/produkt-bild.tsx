@@ -204,13 +204,14 @@ function Tabelle({ bild, block }: { bild: ProduktBild; block: ProduktBildBlock }
  */
 export function ProduktBildBlatt({ bild, groesse, loesung = false, fuellen = false }: { bild: ProduktBild; groesse: 'klein' | 'gross'; loesung?: boolean; /** Grafische Blöcke wachsen in den Platz des Elternteils (Heft 12, S. 8). */ fuellen?: boolean }) {
   if (hatGrafik(bild)) return <BlattMitGrafik bild={bild} groesse={groesse} loesung={loesung} fuellen={fuellen} />
+  const fuell = fuellen ? { flex: '1 1 0', minHeight: 0 } : {}
   const bloecke = (bild.bloecke || []).filter(Boolean)
   const legende = (bild.legende || []).slice(0, FORMEN.length)
   const gewichte = blockGewichte(bloecke, tabellenBonus(groesse))
   // Höchstens drei Spalten; mehr Blöcke brechen in die nächste Zeile um.
   const spalten = bloecke.length > 3 ? '1fr 1fr 1fr' : gewichte.map((g) => `${g}fr`).join(' ')
   return (
-    <div className={`v42-pb-blatt v42-pb-${groesse}${loesung ? ' v42-pb-loesung' : ''}`}>
+    <div className={`v42-pb-blatt v42-pb-${groesse}${loesung ? ' v42-pb-loesung' : ''}`} style={fuell}>
       <div className="v42-pb-kopf">
         <div className="v42-pb-titel">{bild.titel}</div>
         {legende.length > 0 && (
@@ -224,7 +225,7 @@ export function ProduktBildBlatt({ bild, groesse, loesung = false, fuellen = fal
           </ul>
         )}
       </div>
-      <div className="v42-pb-bloecke" style={{ gridTemplateColumns: spalten } as CSSProperties}>
+      <div className="v42-pb-bloecke" style={{ gridTemplateColumns: spalten, ...(fuellen ? { alignContent: 'start' } : {}) } as CSSProperties}>
         {bloecke.map((b, i) => (
           <section className="v42-pb-block" key={i}>
             <div className="v42-pb-blocktitel">{b.titel}</div>
@@ -313,14 +314,14 @@ export function hatGrafik(bild: ProduktBild | undefined): boolean {
 
 /** Heft S. 6: Band unter den Methodenkarten mit dem Beispielblatt (`klein`). */
 export function BeispielBand({ bild, unterzeile = 'Beispiel an einem anderen Fall — bei Ihnen zählt die Form, nicht der Inhalt.', marke, fuellen = false }: { bild: ProduktBild; unterzeile?: string; /** Fork-Pilot: data-feld-Marke (VERTRAG §10). */ marke?: { 'data-feld'?: string }; /** Heft 12, S. 8: mit grafischem Block füllt das Band den Rest der Seite. */ fuellen?: boolean }) {
-  const wachsen = fuellen && hatGrafik(bild)
+  const wachsen = fuellen
   return (
     <section className="v42-pb-band" {...marke} {...(wachsen ? { style: { flex: '1 1 0', minHeight: 0, display: 'flex', flexDirection: 'column', gap: '0.5mm' } } : {})}>
       <div className="v42-pb-bandkopf">
         <span className="v42-kasten-label v42-pb-label">So kann Ihr Produkt aussehen</span>
         <span className="v42-pb-unterzeile">{unterzeile}</span>
       </div>
-      <ProduktBildBlatt bild={bild} groesse="klein" fuellen={wachsen} />
+      <ProduktBildBlatt bild={bild} groesse={wachsen && !hatGrafik(bild) ? 'gross' : 'klein'} fuellen={wachsen} />
     </section>
   )
 }

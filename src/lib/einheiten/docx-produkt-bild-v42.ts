@@ -256,7 +256,7 @@ function bloeckeMitGrafikDocx(bild: ProduktBild, bloecke: ProduktBildBlock[], g:
  * Einträge (Text, Notizen, Zellen, Markierungen) — Standard Tinte; das Dokument «Lösungen»
  * gibt Lösungsgrün (wie `loesung` im HTML). Titel, Legende, Köpfe bleiben.
  */
-export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: string, tinte: string = COLOR.ink): Table {
+export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: string, tinte: string = COLOR.ink, mindesthoeheTwips?: number): Table {
   const kante = { style: BorderStyle.SINGLE, size: 6, color: COLOR.inkMute }
   const bloecke = bloeckeDocx(bild, groesse, akzent, tinte)
   const zwischen = p('', { spacing: { before: 0, after: 0, line: groesse === 'klein' ? 60 : 160, lineRule: LineRuleType.EXACT } })
@@ -264,7 +264,7 @@ export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: str
   const rand = groesse === 'klein' ? { top: 50, bottom: 50, left: 130, right: 130 } : { top: 200, bottom: 220, left: 260, right: 260 }
   return new Table({
     width: pct(100),
-    rows: [new TableRow({ children: [tcell(inhalt, { borders: { top: kante, bottom: kante, left: kante, right: kante }, margins: rand })] })],
+    rows: [new TableRow({ ...(mindesthoeheTwips ? { height: { value: mindesthoeheTwips, rule: 'atLeast' as any } } : {}), children: [tcell(inhalt, { borders: { top: kante, bottom: kante, left: kante, right: kante }, margins: rand })] })],
   })
 }
 
@@ -276,7 +276,7 @@ export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: str
 export function beispielBandDocx(
   bild: ProduktBild,
   akzent: string,
-  opt: { unterzeile?: string; groesse?: Groesse } = {},
+  opt: { unterzeile?: string; groesse?: Groesse; /** Heft 12, S. 8: Zeile mindestens so hoch (Twips), das Band reicht bis zum Seitenfuss. */ mindesthoeheTwips?: number } = {},
 ): Block[] {
   const { unterzeile, groesse = 'klein' } = opt
   const kopf = new TextRun({ text: 'SO KANN IHR PRODUKT AUSSEHEN', color: akzent, bold: true, size: 14, font: 'Consolas' })
@@ -295,6 +295,6 @@ export function beispielBandDocx(
         spacing: { before: 120, after: 40 },
         keepNext: true,
       }),
-    produktBildDocx(bild, groesse, akzent),
+    produktBildDocx(bild, groesse, akzent, COLOR.ink, opt.mindesthoeheTwips),
   ]
 }

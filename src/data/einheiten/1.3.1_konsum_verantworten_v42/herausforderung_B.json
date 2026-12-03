@@ -146,6 +146,27 @@
         ],
         "produkt": "Die drei Kostenarten gliedern Ihr Budget."
       },
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Mara",
+            "text": "Das Handy-Abo zählt zu den fixen Kosten.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Abokosten Handy stehen bei den festen Kosten (S. 48)."
+            }
+          },
+          {
+            "wer": "Kian",
+            "text": "Rückstellungen braucht man nur bei hohem Lohn.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Rückstellungen (Zahnarzt, Optiker, Ferien, Sparen, Steuern) stehen bei den möglichen Budgetpositionen für Lernende (S. 48)."
+            }
+          }
+        ]
+      },
       "loesung": {
         "kern": "Drei Kostenarten und die Schuldenspirale",
         "zeilen": [
@@ -190,6 +211,27 @@
           "«Knapp wird es bei …, weil …»"
         ],
         "produkt": "Hier sammeln Sie die Zahlen; das saubere Budget entsteht auf S. 9."
+      },
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Zuerst trage ich meine Einnahmen ein, dann die fixen Kosten.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "So steht es in Kap. 2.2, S. 48. Ausgegeben werden kann nur, was eingenommen wurde."
+            }
+          },
+          {
+            "wer": "Nico",
+            "text": "Ich schreibe 50 Franken fürs Essen auf, dann geht mein Budget auf.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Ein Budget braucht eigene, realistische Zahlen. Wunschzahlen gehen nur auf dem Papier auf."
+            }
+          }
+        ]
       },
       "loesung": {
         "kern": "Realistisches Budget mit Saldo",
@@ -564,12 +606,12 @@
       "kn_kriterium": "Wirtschaftliches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Der Zusammenhang von Budget, Bedürfnis und Verschuldungsrisiko wird nicht angewendet.",
+        "Der Zusammenhang von Budget, Saldo und Schulden wird nicht angewendet.",
         "Der Zusammenhang wird teilweise erkennbar.",
         "Der Zusammenhang wird korrekt auf die Situation angewendet.",
         "Das Prinzip wird auf neue Zusammenhänge übertragen (Transfer)."
       ],
-      "indikator_produkt": "Engpass geschlossen, Schutzregeln setzen bei Schuldenwegen an. Übrige: Vorgriff auf KN."
+      "indikator_produkt": "Saldo gerechnet, Engpass geschlossen, Schutzregeln setzen bei Schuldenwegen an."
     }
   ],
   "lernfortschritt": {
@@ -783,12 +825,10 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Lesen Sie S. 199 und 200 und markieren Sie, was zu Ihren zwei Posten passt.",
               "Kein Posten heikel? Nehmen Sie die zwei mit dem kleinsten Spielraum."
             ],
             "satzanfaenge": [
-              "«Der Posten … ist heikel, weil …»",
-              "«Laut Lehrmittel … (S. …)»"
+              "«Der Posten … ist heikel, weil …»"
             ],
             "produkt": "Die zwei Posten markieren Sie im Budget (Schritt 03); dort setzen Ihre Schutzregeln an (LF4)."
           },
@@ -820,12 +860,90 @@
             "Wie geraten Jugendliche laut Lehrmittel in Schulden, und was kann folgen, wenn eine Rechnung unbezahlt bleibt?",
             "Was rät das Lehrmittel (S. 199), wenn das Geld vor dem Monatsende aufgebraucht ist? Was heisst das für die offene Rechnung auf S. 1?"
           ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 199 und 200 und notieren Sie zu jedem Weg und jeder Folge die Seite."
+              ],
+              "satzanfaenge": [
+                "«Laut Lehrmittel … (S. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Suchen Sie auf S. 199 den Rat des Lehrmittels und übertragen Sie ihn auf die Rechnung."
+              ],
+              "satzanfaenge": [
+                "«Für die offene Rechnung heisst das: …»"
+              ]
+            }
+          ],
           "auftrag": "Lesen Sie in Kap. 8.2 S. 199 und auf S. 200 bis und mit dem ersten Absatz zur Betreibung. Beantworten Sie a) und b) in Stichworten.",
           "abschnitt": {
             "kap": "8.2",
             "seiten": "S. 199–200",
             "thema": "Schulden und Betreibung"
-          }
+          },
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Weg oder Folge",
+                "Stelle (Seite)",
+                "Was steht dort"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Jana",
+                  "text": "Das Lehrmittel nennt Jugendliche zwischen 18 und 24 als oft betroffen.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Das steht in Kap. 8.2 auf S. 199."
+                  }
+                },
+                {
+                  "wer": "Livia",
+                  "text": "Eine unbezahlte Rechnung wird nach einer Weile gestrichen.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Die Forderung bleibt bestehen. Nach der Nachfrist kann die Betreibung folgen (S. 200)."
+                  }
+                }
+              ]
+            },
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Noel",
+                  "text": "Lernende können im Rahmen ihres Lohnes betrieben werden.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Auch bei Lernenden kann nach der Nachfrist die Betreibung folgen (S. 200)."
+                  }
+                },
+                {
+                  "wer": "Mia",
+                  "text": "Am besten warte ich, bis der Gläubiger sich meldet.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Das Lehrmittel rät zum Überblick und zu einer abgemachten Rückzahlung (S. 199): selbst aktiv werden."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "zwei Wege und eine Folge mit Seite (a)",
+            "Rat von S. 199 auf die offene Rechnung bezogen (b)",
+            "zwei eigene Posten mit Aussage und Seite (c)"
+          ]
         },
         {
           "nr": 4,
@@ -847,6 +965,27 @@
               "«Ich bleibe dabei, weil … / Ich ändere es, weil …»"
             ],
             "produkt": "Anpassungen und Regeln stehen unter dem Budget; die Antwort auf den Einwand brauchen Sie im Gespräch."
+          },
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Luca",
+                "text": "Eine Schutzregel muss ich nach einem Monat mit Ja oder Nein beantworten können.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Nach einem Monat gilt Ja oder Nein. «Ich will sparsamer sein» lässt sich nicht prüfen."
+                }
+              },
+              {
+                "wer": "Emma",
+                "text": "Eine Mahnung ist nur ein Hinweis, die Rechnung muss ich noch nicht zahlen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die Zahlungsfrist läuft, die Forderung besteht. Nach der Nachfrist kann die Betreibung folgen (S. 200; Verzug Kap. 2.4, S. 62)."
+                }
+              }
+            ]
           },
           "loesung": {
             "kern": "Erwartungshorizont: Entscheid gegen Einwand",
@@ -895,7 +1034,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen von Kap. 8.2 (S. 5)",
         "beispiel": [
-          "Frage: Warum ist Vereinssport beliebt? · Stelle markiert · Stichwort: Freunde treffen"
+          "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
       "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
@@ -927,12 +1066,10 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Titel und Jahr zuerst: Wer wird gezählt, und für welches Jahr gilt der Wert?",
               "Kein Posten heikel? Nehmen Sie die zwei mit dem kleinsten Spielraum."
             ],
             "satzanfaenge": [
-              "«Der Posten … ist heikel, weil …»",
-              "«Laut Statistik nennen … % als Grund …»"
+              "«Der Posten … ist heikel, weil …»"
             ],
             "produkt": "Die zwei Posten markieren Sie im Budget (Schritt 03); dort setzen Ihre Schutzregeln an (LF4)."
           },
@@ -943,7 +1080,7 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Zum Beispiel: Unvorsichtige Geldplanung 21 %, Hohe Fixkosten 15 %, Auszug aus dem Elternhaus 11 %, Kaufsucht 5 % (Darst. 5, 2025). Auch andere Gründe gelten; die Auswahl ist eigene Einschätzung."
+                "text": "Zum Beispiel: Unvorsichtige Geldplanung 21 %, Hohe Fixkosten 15 %, Auszug aus dem Elternhaus 11 %, Kaufsucht 5 % (Darst. 5, 2025). Auch andere Gründe gelten; die Spalte «Trifft auf mich?» ist eigene Einschätzung."
               },
               {
                 "label": "b)",
@@ -967,6 +1104,64 @@
           "fragen": [
             "Welche Gründe für Schulden nennt die Statistik? Wählen Sie drei, die auch Menschen in Ihrem Alter treffen können, je mit Prozentwert.",
             "Welcher Grund zeigt sich in der Situation auf S. 1? Und wen zählt die Statistik: Was kann sie darum über Sie nicht sagen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Mehrfachnennung: Die Prozente ergeben zusammen nicht 100 %."
+              ],
+              "satzanfaenge": [
+                "«Laut Statistik nennen … % als Grund …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Titel und Jahr zuerst: Wer wird gezählt, und für welches Jahr gilt der Wert?"
+              ],
+              "satzanfaenge": [
+                "«Über mich sagt die Statistik nichts, weil …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Grund",
+                "Wert (Prozent)",
+                "Trifft auf mich zu"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Leon",
+                  "text": "Die Prozente ergeben zusammen mehr als 100 %.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Es gab Mehrfachnennungen: Die Prozente lassen sich darum nicht addieren."
+                  }
+                },
+                {
+                  "wer": "Anna",
+                  "text": "Die Statistik zeigt, wie viele Jugendliche Schulden haben.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Sie zeigt Gründe bei Beratenen, nicht den Anteil Jugendlicher mit Schulden."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "zwei eigene Posten genannt",
+            "je ein Grund aus der Statistik",
+            "je der Prozentwert dazu"
           ]
         },
         {
@@ -989,6 +1184,35 @@
               "«Ich bleibe dabei, weil … / Ich ändere es, weil …»"
             ],
             "produkt": "Anpassungen und Regeln stehen unter dem Budget; die Antwort auf den Einwand brauchen Sie im Gespräch."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Tom",
+                "text": "Ein Abo mit monatlicher Kündigung bindet weniger.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Was man monatlich beenden kann, bindet weniger lange als ein Jahresvertrag."
+                }
+              },
+              {
+                "wer": "Lia",
+                "text": "Eine Schutzregel muss ich nicht aufschreiben, ich merke sie mir.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Eine Regel nur im Kopf lässt sich nach einem Monat nicht prüfen. Schreiben Sie sie als Wenn-dann-Satz auf."
+                }
+              },
+              {
+                "wer": "Ivo",
+                "text": "Wenn ein Einwand stimmt, ändere ich meine Anpassung.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Antwort darf heissen: Er stimmt, ich ändere meine Anpassung."
+                }
+              }
+            ]
           },
           "loesung": {
             "kern": "Erwartungshorizont: Entscheid gegen Einwand",

@@ -68,13 +68,28 @@ Feldformen, Budgets und Codes: `references/datenvertrag.md` §13 und
    Heft (Leitfrage oder Schritt) — nicht an `kn_aktivierung`.
 3. **Kern je Heft:** `heft_form`, `woerter_lf1`, `karten` (`lf1`, `lf2`,
    `produkt` — nur Karten mit `kurz`), `fundstelle` an Schritt 01–04,
-   Spannungsfeld (R-SPF), «Woran sehe ich das?» (R-KN3), Interaktion mit
+   Spannungsfeld (R-SPF), «Woran sehe ich das?» und Stufenbegriffe nur aus dem Heft (R-KN3, kein Vorgriff auf den KN), Interaktion mit
    Auftrag für beide Rollen (R-INT) — `references/phase-4-heft-kern.md` §0, §4,
    §6, §7.
 4. **LF3 je Spur, Lösung vor Frage:** aus dem alten Raster und Befund die
    Lösungszeilen `a)`–`Gut, wenn` schreiben, am Archivtext bzw. Kapiteltext
    neu geprüft; dann `anlass`, `fragen`, `text` (c)), Auftrag, ohne Medien
    `abschnitt` — `references/phase-5-spuren.md` §3–§5, O1–O10 (§13).
+   **Hilfen am richtigen Ort:** Gehört eine Strategie oder ein Satzanfang aus
+   `scaffolding` zu Frage a) oder b) (z. B. «Erst beim ersten Hören die
+   Personen notieren …» zu a), kommt sie in `fragen_hilfen[i]` (neben die
+   Frage); `scaffolding` bleibt für c). **Hörleitfaden:** Bei Rezeption
+   mündlich (Hören, Sehen) oder einem Lesezettel steht unter a) statt des
+   Karofelds `fragen_fundzeilen[0]` (Etiketten aus den Daten, 2–4 Blöcke) —
+   **nie eine Tabelle**; ein alter `fragen_leitfaden` wird zu Fundzeilen
+   umgesetzt, die Spaltenköpfe werden Etiketten. Wo die Aufgabe «markieren»
+   verlangt, wird daraus «Absatznummer, Seite oder Stichwort notieren»
+   (harte Regel, `SKILL.md`). Braucht die Antwort mehr Platz als die Quellenseite
+   bietet (mehr als ca. 3 × 3 Felder, Tabelle, Skizze, längerer Text), steht
+   statt der Fundzeilen `fragen_separat[i]` («Auf einem separaten Blatt»: Anweisung
+   + Kopfzeile, im Heft bleibt «Das Wichtigste daraus»); der Begleiter nennt das Blatt.
+   Beide Felder optional; `check-v42` meldet fehlende Zuordnung als
+   `WARN_V42_HILFE_ZUORDNUNG` (`datenvertrag.md` §13.2).
 5. **Wörter zur Quelle** (nur mit Medien), **Brücke**, **Karten** `lf3`/`lf4`
    je Spur; ohne Medien die Rezeptionskarte je Einheit wählen und im Bericht
    begründen (O8).
@@ -96,6 +111,16 @@ Feldformen, Budgets und Codes: `references/datenvertrag.md` §13 und
 - Seitenverweise nach altem Plan («S. 3» für LF3, «S. 8» für das Glossar).
 - Eine Karte ohne `kurz` zugeteilt → `ERR_V42_KARTE_KURZ`; Kurzform selbst
   ergänzt, obwohl nur der Orchestrator die Kartei schreibt.
+- Eine Tabelle als Antwortfeld (`fragen_leitfaden`) stehen gelassen →
+  `ERR_V42_TABELLE`; «markieren» in einer Hilfe, einem Auftrag oder einer Karte,
+  die sich auf Quelle oder Lehrmittel bezieht → `ERR_V42_MARKIEREN`.
+- Panel mit grauer Restfläche (mehr als ca. 25 mm) → «Stimmen aus der Klasse» an der
+  Teilfrage oder «Fertig, wenn …» ergänzen und neu messen.
+- Layout seit 03.12.2026: Frage oben über die volle Breite, darunter Feld links und Hilfen-Panel rechts
+  (gleich hoch); die Karte zeigt mehr aus der Kartei (Schritte, Beispiel, Fehler, Merksatz). Nach dem
+  Umbau **neu messen**: Stimmen und lange Hilfen bestimmen die Zeilenhöhe, die Karte nimmt den Rest —
+  Überlauf auf S. 3, 4, 5 oder 7 heisst Hilfen oder Aussagen kürzen (nicht das Layout ändern).
+  Lehrmittel-Karten (`lm-…`) ohne `fehler` und ohne volles `beispiel` zeigen weniger — das ist erlaubt.
 
 ## 3. Weg 2 — Altbestand (3er-Set und älter) →12
 

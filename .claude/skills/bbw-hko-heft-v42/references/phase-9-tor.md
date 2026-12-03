@@ -20,9 +20,12 @@ in Schritt 6–7 unten.
 
 | Regel | Prüfung | Code |
 |---|---|---|
-| **R-KN3** Begriffe | Ein Stufenbegriff aus `feedback_kriterien[].stufen`, der im Text des Hefts sonst nicht vorkommt, ist in «Woran sehe ich das?» (`indikator_produkt`) als Vorgriff auf den KN gekennzeichnet («Vorgriff», «im KN», «Kompetenznachweis») | `ERR_KOH_KN3` (`check-kohaerenz`) |
+| **R-KN3** Begriffe | Ein Stufenbegriff aus `feedback_kriterien[].stufen`, der im Text des Hefts sonst nicht vorkommt, ist ein Befund: Heft-Kriterien nennen nur Begriffe, die das Heft übt (kein «Vorgriff auf den KN») | `ERR_KOH_KN3` (`check-kohaerenz`) |
 | **R-SPF** Spannungsfeld | `mehrdeutigkeit.trade_off` oder `hint` teilt mindestens ein Inhaltswort mit `prinzip.mindmap_zentrum_kurz` | `ERR_KOH_SPF` (`check-kohaerenz`) |
 | Kein Rasterrest (O10) | kein `raster`-Feld (auch leer), kein `raster_zeilen`, kein `befund`, kein «Raster»/«Beispielzeile» in LF3-Auftrag, Quellen-Auftrag oder `scaffold_90`, keine `hko-quelle-raster` in `methoden` oder `karten` — in beiden Spuren | `ERR_V42_RASTERREST` |
+| Keine Tabelle als Antwortfeld (Entscheid 03.12.2026) | Heft 12: kein `fragen_leitfaden` (Ersatz `fragen_fundzeilen`), kein `raster`; die Denkhilfe wird als Fundzeilen gerendert | `ERR_V42_TABELLE`, `ERR_V42_RASTERREST` |
+| `fragen_separat` («Auf einem separaten Blatt», Entscheid 03.12.2026) | Form, ≤ 2 Sätze, kein «markieren», nie zusammen mit `fragen_fundzeilen` derselben Frage; Warnung bei Fundzeilen > 3 × 3 | `ERR_V42_R1`, `WARN_V42_HILFE_ZUORDNUNG` |
+| Kein Markieren von Quellen (Entscheid 03.12.2026) | Heft 12: kein «markieren / unterstreichen / anstreichen / hervorheben» im Satz mit Quelle, Artikel, Text, Lehrmittel, lesen … (Daten und angezeigte Kartenfassung); Markieren im eigenen Produkt bleibt erlaubt | `ERR_V42_MARKIEREN` |
 | Heftform | `heft_form` in A und B gleich | `ERR_V42_HEFTFORM` |
 | LF3 in Fragenform | `antwortform: "fragen"`, `anlass`, genau 2 `fragen`; ohne Medien `knoten_ref`, `abschnitt.{kap,seiten,thema}`, `auftrag`, kein `woerter_quelle`, keine Quellen | `ERR_V42_R1`, `ERR_V42_R3` |
 | Lösung LF3 | Zeilen `a)`, `b)`, `c) Beispiel`, `Gut, wenn` | `ERR_V42_LOESUNG` |

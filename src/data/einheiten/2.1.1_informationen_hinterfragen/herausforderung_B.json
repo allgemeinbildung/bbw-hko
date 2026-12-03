@@ -104,28 +104,28 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie halten Ihre Mediennutzung in einem Protokoll mit Reflexion fest: LF1 liefert die Merkmale von Manipulation, LF2 Herkunft und Check für fünf Inhalte, LF3 einen Befund zum Vergleich mit dem Protokoll, LF4 die Grenze der Checks und Ihre eigene Regel mit Begründung.",
+  "leitfragen_intro": "Sie halten Ihre Mediennutzung in einem Protokoll mit Reflexion fest: LF1 liefert Merkmale von Manipulation und den Algorithmus, LF2 Herkunft, Check und Anzeige-Grund für fünf Inhalte, LF3 einen Befund zum Vergleich mit dem Protokoll, LF4 die Grenze der Checks und Ihre eigene Regel mit Begründung.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 7.1 | S. 187-189",
-      "text": "Erklären Sie, mit welchen vier Mitteln Medien lenken, was wir wahrnehmen, und was Fake News sind. Nennen Sie zwei Wege, wie Sie sich als Nutzerin oder Nutzer selbst schützen.",
-      "liefert": "Merkmale von Manipulation und Schutzwege",
+      "text": "Erklären Sie, mit welchen vier Mitteln Medien lenken, was wir wahrnehmen, und was Fake News sind. Im Feed wählt ein Algorithmus aus: Was heisst das, was ist eine Filterblase? Nennen Sie zwei Schutzwege.",
+      "liefert": "Merkmale von Manipulation, Algorithmus, Schutzwege",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Erste Tabelle auf S. 188: «Selektion» heisst hier Auswahl, «Sprache» heisst Wortwahl.",
+          "Tabelle S. 188: «Selektion» heisst Auswahl, «Sprache» Wortwahl. Wer wählt im Feed aus?",
           "Fake News: S. 189, S. 447. Selbst tun: S. 189, «Selbstschutz», «Vertrauliche Quellen»."
         ],
         "satzanfaenge": [
           "«Medien lenken meine Wahrnehmung, indem sie …»",
-          "«Fake News sind …»",
-          "«Ich schütze mich, wenn ich …»"
+          "«Ein Algorithmus wählt aus, indem …»",
+          "«Fake News sind …; ich schütze mich, wenn …»"
         ],
-        "produkt": "Die vier Mittel sind Wörter für die Spalte «Merkmal»; dort steht auch, was ein Check zeigt (LF2)."
+        "produkt": "Die vier Mittel sind Wörter für «Merkmal»; der Algorithmus erklärt «Warum?» (LF2)."
       },
       "loesung": {
         "kern": "Vier Mittel der Manipulation, Schutz davor",
@@ -137,7 +137,7 @@
           },
           {
             "label": "Gewichtung, Wortwahl",
-            "text": "Medienschaffende entscheiden, wie ausführlich sie über ein Ereignis berichten; unausgewogen platziert heisst tendenziös. Wortwahl (im Lehrmittel «Sprache»): Beschönigende oder stark abwertende Wörter ergreifen Partei.",
+            "text": "Wie ausführlich über ein Ereignis berichtet wird; unausgewogen heisst tendenziös. Wortwahl (im Lehrmittel «Sprache»): Beschönigende oder abwertende Wörter ergreifen Partei.",
             "quelle": "Kap. 7.1, S. 188"
           },
           {
@@ -147,13 +147,39 @@
           },
           {
             "label": "Fake News",
-            "text": "Absichtlich eingestreute Fehler, die sich nur schwer aufdecken lassen (7.1). S. 447: Falschmeldungen und manipulierte Bilder sind im Netz häufig.",
+            "text": "Absichtlich eingestreute Fehler, schwer aufzudecken (7.1). Falschmeldungen sind im Netz häufig (S. 447).",
             "quelle": "Kap. 7.1 S. 189; 20.7 S. 447"
           },
           {
+            "label": "Algorithmus, Filterblase",
+            "text": "Der Algorithmus wählt und gewichtet im Feed nach festen Regeln, wie die Redaktion bei «Selektion» und «Gewichtung» (S. 188), nur automatisch. Filterblase: Man sieht fast nur, was zu den eigenen Ansichten passt. Beide Begriffe nicht im Lehrmittel: Deutung.",
+            "quelle": "Kap. 7.1, S. 188 (Deutung)"
+          },
+          {
             "label": "Selbstschutz",
-            "text": "Beiträge zum selben Thema in mehreren unabhängigen Medien vergleichen; die Quelle auf Vertrauenswürdigkeit prüfen (Abschnitt «Vertrauliche Quellen»). Warum der Feed einen Clip oft zeigt: Das Kapitel sagt dazu nichts; Fallüberlegung (siehe Vertiefung 1 in der Medien-Fassung).",
+            "text": "Beiträge in mehreren unabhängigen Medien vergleichen; die Quelle prüfen (Abschnitt «Vertrauliche Quellen»).",
             "quelle": "Kap. 7.1, S. 189"
+          }
+        ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Dario",
+            "text": "Eine Redaktion entscheidet über Auswahl und Gewichtung der Themen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Redaktionen entscheiden, was wichtig oder gewinnbringend ist (Kap. 7.1, S. 188)."
+            }
+          },
+          {
+            "wer": "Livia",
+            "text": "Medien wählen aus, also bekomme ich alle Themen gleich gewichtet.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Redaktionen entscheiden, was wichtig oder gewinnbringend ist (S. 188)."
+            }
           }
         ]
       }
@@ -162,8 +188,8 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 20.7 | S. 447 · eigener Fall",
-      "text": "Beschreiben Sie, wie Sie den Clip mit den drei Checks von S. 447 prüfen würden: Was klärt jeder Check, was bleibt offen? Notieren Sie vier weitere Inhalte aus Feed oder Chat mit Herkunft und Fakt oder Meinung.",
-      "liefert": "Herkunft und Check für fünf Inhalte",
+      "text": "Prüfen Sie den Clip mit den drei Checks (S. 447): Was klärt jeder, was bleibt offen? Notieren Sie vier weitere Inhalte (Chat ohne Namen von Personen) mit Herkunft, Fakt/Meinung und Grund der Anzeige.",
+      "liefert": "Herkunft, Check und Anzeige-Grund je Inhalt",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
@@ -172,33 +198,58 @@
           "Fakt: lässt sich nachprüfen, auch wenn noch ungeprüft. Meinung: persönliche Einschätzung."
         ],
         "satzanfaenge": [
-          "«Der Quellen-Check zeigt beim Clip, dass …»",
-          "«Offen bleibt, …»",
-          "«Inhalt Nr. … ist ein Fakt / eine Meinung, weil …»"
+          "«Der Quellen-Check zeigt …; offen bleibt …»",
+          "«Inhalt Nr. … ist ein Fakt / eine Meinung, weil …»",
+          "«Angezeigt wurde er mir wohl, weil …»"
         ],
-        "produkt": "Clip und vier Inhalte stehen damit mit «Woher» und «Fakt/Meinung» im Protokoll."
+        "produkt": "Clip und vier Inhalte stehen mit «Woher», «Fakt/Meinung» und «Warum?» im Protokoll."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Elif",
+            "text": "Ich sehe oft Videos, die zu meinen letzten Videos passen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Typisch für einen Algorithmus: Er wählt nach früher Gesehenem aus (Deutung)."
+            }
+          },
+          {
+            "wer": "Leo",
+            "text": "Wenn mir ein Clip oft angezeigt wird, stimmt er auch.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Oft angezeigt heisst nicht wahr. Prüfen Sie Absender, Fakten und Google-Check (S. 447)."
+            }
+          }
+        ]
       },
       "loesung": {
         "kern": "Drei Checks am Clip, fünf eigene Inhalte",
         "zeilen": [
           {
             "label": "Quellen-Check",
-            "text": "Klärt: kein bekannter Absender, kein Nachrichtenportal, keine Behördenseite; das amtlich wirkende Logo ersetzt keinen Absender. Offen: wer der Mann ist und wem das Logo gehört.",
+            "text": "Klärt: kein bekannter Absender, keine Behördenseite; das Logo ersetzt keinen Absender. Offen: wer der Mann ist, wem das Logo gehört.",
             "quelle": "Kap. 20.7, S. 447"
           },
           {
             "label": "Fakten-Check",
-            "text": "Klärt: Die Behauptung lässt sich bei einer betroffenen Stelle nachfragen, etwa Berufsfachschule oder Lehrbetrieb. Offen: ob sie stimmt, bis eine Antwort kommt; das Heft entscheidet es nicht.",
+            "text": "Klärt: Die Behauptung lässt sich bei einer betroffenen Stelle nachfragen, etwa Berufsfachschule oder Lehrbetrieb. Offen: ob sie stimmt, bis eine Antwort kommt.",
             "quelle": "Kap. 20.7, S. 447"
           },
           {
             "label": "Google-Check",
-            "text": "Klärt: ob seriöse Portale die Behauptung melden; fehlen sie, ist es wohl falsch. Offen: Ein fehlender Treffer ist kein Beweis, und woher die Bilder stammen, zeigt erst die Bildersuche.",
+            "text": "Klärt: ob seriöse Portale die Behauptung melden; fehlen sie, ist es wohl falsch. Offen: Kein Treffer ist kein Beweis; die Bildherkunft zeigt erst die Bildersuche.",
             "quelle": "Kap. 20.7, S. 447"
           },
           {
+            "label": "Warum angezeigt?",
+            "text": "Mögliche Gründe: Konto, dem ich folge; Kontakt hat es geteilt; Werbung; passt zu früher Gesehenem. Beim Clip: wohl oft geteilt (Annahme), genauer Grund unbekannt."
+          },
+          {
             "label": "Erwartet",
-            "text": "Clip plus vier eigene Inhalte mit Herkunft (Feed, Chat, Konto, Portal), je als Fakt oder Meinung eingeordnet; mindestens einer ohne erkennbaren Absender."
+            "text": "Clip plus vier Inhalte mit Herkunft, je als Fakt oder Meinung, mit möglichem Grund der Anzeige; mindestens einer ohne Absender; Chat ohne Namen."
           },
           {
             "label": "Häufiger Fehler",
@@ -211,8 +262,8 @@
   "handlungsprodukt": {
     "format": "Mediennutzungs-Protokoll mit Reflexion: Tabelle mit fünf Inhalten aus Feed und Chat, darunter eine Reflexion mit eigener Regel",
     "titel": "Mein Mediennutzungs-Protokoll mit Reflexion",
-    "format_detail": "Eine Seite: eine Tabelle mit fünf Inhalten, die Ihnen zuletzt angezeigt oder geschickt wurden, darunter der Clip aus der Situation, in den Spalten Inhalt · Woher · Fakt/Meinung · Merkmal · Was ich tue. In «Merkmal» steht eines der vier Mittel aus LF1 oder was ein Check zeigt, etwa «kein Absender». Darunter eine Reflexion in drei bis vier Sätzen, die eine eigene Regel für zweifelhafte Inhalte begründet. Adressat: Sie selbst und eine Person aus dem Gruppenchat.",
-    "beschreibung": "Ich trage den Clip und vier weitere Inhalte in fünf Spalten ein: Inhalt · Woher · Fakt/Meinung · Merkmal · Was ich tue. Darunter lege ich meine Regel für zweifelhafte Inhalte fest.",
+    "format_detail": "Eine Seite: eine Tabelle mit fünf Inhalten, die Ihnen zuletzt angezeigt oder geschickt wurden, darunter der Clip aus der Situation, in den Spalten Inhalt · Woher · Fakt/Meinung · Merkmal · Warum? · Was ich tue. In «Merkmal» steht eines der vier Mittel aus LF1 oder was ein Check zeigt, etwa «kein Absender»; in «Warum?» ein möglicher Grund, warum Ihnen der Inhalt angezeigt wurde, etwa «ich folge dem Konto». Chat-Inhalte tragen Sie ohne Namen von Personen ein. Darunter eine Reflexion in drei bis vier Sätzen, die eine eigene Regel für zweifelhafte Inhalte begründet. Adressat: Sie selbst und eine Person aus dem Gruppenchat.",
+    "beschreibung": "Ich trage den Clip und vier weitere Inhalte in sechs Spalten ein (Inhalt, Woher, Fakt/Meinung, Merkmal, Warum?, Was ich tue). Darunter lege ich meine Regel fest.",
     "schritte": [
       {
         "label": "01 Merkmale klären",
@@ -221,7 +272,7 @@
       },
       {
         "label": "02 Fünf Inhalte eintragen",
-        "hint": "Tragen Sie den Clip und die vier Inhalte aus LF2 mit «Woher» und «Fakt/Meinung» ein.",
+        "hint": "Tragen Sie den Clip und die vier Inhalte aus LF2 ein, mit «Woher», «Fakt/Meinung» und «Warum?» (Anzeige). Chat ohne Namen.",
         "fundstelle": "S. 4"
       },
       {
@@ -249,13 +300,12 @@
       "legende": [],
       "bloecke": [
         {
-          "titel": "Protokoll: 5 Inhalte",
+          "titel": "Protokoll: 2 von 5 Inhalten",
           "kopf": [
             "Inhalt",
             "Woher",
             "Fakt/Meinung",
-            "Merkmal",
-            "Was ich tue"
+            "Warum?"
           ],
           "zeilen": [
             {
@@ -263,44 +313,15 @@
                 "Video: 5 kg weniger",
                 "fremdes Konto",
                 "Fakt, ungeprüft",
-                "Wortwahl",
-                "nicht teilen"
-              ]
-            },
-            {
-              "zellen": [
-                "Trainingszeiten",
-                "Trainerin",
-                "Fakt",
-                "Absender klar",
-                "nutzen"
+                "ähnliche Videos"
               ]
             },
             {
               "zellen": [
                 "Foto: Profi lobt Drink",
-                "Markenwerbung",
+                "Marke",
                 "Meinung",
-                "Bildmanipulation?",
-                "Bildersuche"
-              ]
-            },
-            {
-              "zellen": [
-                "Bericht: Schlaf",
-                "Zeitung online",
-                "Fakt",
-                "Quelle genannt",
-                "behalten"
-              ]
-            },
-            {
-              "zellen": [
-                "Gerücht: Halle zu",
-                "weitergeleitet",
-                "Fakt, ungeprüft",
-                "kein Absender",
-                "nachfragen"
+                "Werbung"
               ]
             }
           ]
@@ -325,33 +346,37 @@
             "Woher",
             "Fakt/Meinung",
             "Merkmal",
+            "Warum?",
             "Was ich tue"
           ],
           "zeilen": [
             {
               "zellen": [
                 "Clip: 5 Ferientage weniger",
-                "fremdes Konto, 3-mal",
+                "fremdes Konto",
                 "Fakt, ungeprüft",
-                "kein Absender; Logo amtlich; «schon beschlossen»",
-                "nicht weiterleiten, nachfragen"
+                "kein Absender, Logo amtlich",
+                "viele teilen ihn",
+                "nachfragen"
               ]
             },
             {
               "zellen": [
                 "Meme über Prüfungen",
-                "Gruppenchat",
+                "Chat",
                 "Meinung",
                 "Witz, kein Beleg",
-                "lachen, liegen lassen"
+                "Kontakt teilte",
+                "liegen lassen"
               ]
             },
             {
               "zellen": [
-                "Sturmwarnung",
-                "Wetter-App",
+                "Sturm-Warnung",
+                "App",
                 "Fakt",
                 "Absender klar",
+                "meine App",
                 "beachten"
               ]
             },
@@ -360,8 +385,9 @@
                 "Foto: Star im Spital",
                 "Fan-Konto",
                 "Fakt, ungeprüft",
-                "Bildmanipulation?",
-                "Bildersuche, nicht teilen"
+                "altes Bild?",
+                "ähnliche Beiträge",
+                "Bildersuche"
               ]
             },
             {
@@ -369,7 +395,8 @@
                 "Video: «Beste Creme!»",
                 "Konto, dem ich folge",
                 "Meinung",
-                "Auswahl: nur Erfolge",
+                "nur Erfolge gezeigt",
+                "ich folge",
                 "nicht teilen"
               ]
             }
@@ -378,7 +405,7 @@
         {
           "titel": "Reflexion mit Regel",
           "text": [
-            "Drei meiner fünf Inhalte kamen aus dem Chat oder von fremden Konten, geprüft hatte ich keinen.",
+            "Drei meiner fünf Inhalte kamen aus dem Chat oder von fremden Konten, geprüft hatte ich keinen. Oft sehe ich, was zu meinen letzten Videos passt.",
             "Meine Regel: Wenn ein Inhalt etwas über Regeln, Geld oder Gesundheit behauptet und ich keinen Absender finde, leite ich ihn nicht weiter und frage im Chat, wer das sagt.",
             "Das kostet Zeit, und manchmal wirke ich misstrauisch gegenüber Freunden. Ich nehme das in Kauf, weil ein falscher Clip, den ich weiterleite, auch unter meinem Namen läuft."
           ]
@@ -425,9 +452,9 @@
       "fuer": "Rezeptionswerkzeug der gewählten Spur"
     },
     {
-      "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Einträge in der Tabelle",
-      "tun": "In jede Zelle Stichworte, höchstens fünf Wörter; ganze Sätze nur in der Reflexion."
+      "ref": "hko-warum-sehe-ich-das",
+      "fuer": "für die Spalte «Warum?»",
+      "tun": "Tragen Sie je Inhalt einen möglichen Grund ein: Konto, Kontakt, Werbung oder früher Gesehenes."
     },
     {
       "ref": "lm-17-3-stellungnahme",
@@ -448,18 +475,18 @@
       "optional": false
     },
     {
-      "titel": "Woran ich Falsches erkenne",
+      "titel": "Wie Inhalte zu mir kommen",
       "punkte": [
-        "Fake News",
-        "Quellen-Check",
-        "Fakten-Check",
-        "Google-Check"
+        "Algorithmus",
+        "Filterblase",
+        "Fake News"
       ],
       "optional": false
     },
     {
-      "titel": "Was ich damit tue",
+      "titel": "Prüfen und entscheiden",
       "punkte": [
+        "Drei Checks",
         "Fakt oder Meinung",
         "Eigene Regel"
       ],
@@ -474,7 +501,7 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Steht beim Clip in «Was ich tue», ob ich ihn weiterleite – und kann ich es begründen?",
+      "Steht beim Clip, warum er mir angezeigt wurde und was ich tue – und kann ich es begründen?",
       "Habe ich eine Regel für den nächsten zweifelhaften Inhalt?"
     ],
     "mitnahme": [
@@ -485,9 +512,14 @@
     "loesung": {
       "verbindungen": [
         {
-          "von": "Wortwahl",
-          "nach": "Fakt oder Meinung",
-          "text": "verrät eine Meinung"
+          "von": "Algorithmus",
+          "nach": "Auswahl",
+          "text": "übernimmt im Feed die"
+        },
+        {
+          "von": "Algorithmus",
+          "nach": "Filterblase",
+          "text": "kann dazu führen, dass eine entsteht"
         },
         {
           "von": "Gewichtung",
@@ -495,24 +527,29 @@
           "text": "ist wie diese eine Entscheidung der Redaktion"
         },
         {
+          "von": "Wortwahl",
+          "nach": "Fakt oder Meinung",
+          "text": "verrät eine Meinung"
+        },
+        {
           "von": "Bildmanipulation",
           "nach": "Fake News",
           "text": "kann Teil sein von"
         },
         {
-          "von": "Google-Check",
-          "nach": "Fake News",
-          "text": "findet alte Bilder in neuem Zusammenhang bei"
-        },
-        {
           "von": "Fake News",
-          "nach": "Quellen-Check",
-          "text": "fallen auf, wenn der Absender fehlt, beim"
+          "nach": "Drei Checks",
+          "text": "fallen auf bei den"
         },
         {
-          "von": "Fakten-Check",
+          "von": "Drei Checks",
           "nach": "Eigene Regel",
-          "text": "geht im Alltag nicht immer, darum braucht es eine"
+          "text": "gehen im Alltag nicht immer, darum braucht es eine"
+        },
+        {
+          "von": "Filterblase",
+          "nach": "Eigene Regel",
+          "text": "ist ein Grund für meine"
         },
         {
           "von": "Eigene Regel",
@@ -532,13 +569,13 @@
         ]
       },
       "quercheck": [
-        "Ja: Ich leite ihn nicht weiter, solange kein Absender auffindbar ist; im Chat frage ich, wer das sagt.",
+        "Ja: Angezeigt wurde er wohl, weil viele ihn teilen (Annahme); ich leite ihn nicht weiter, solange kein Absender auffindbar ist.",
         "Ja: Behauptet ein Inhalt etwas über Regeln, Geld oder Gesundheit und fehlt der Absender, frage ich nach, bevor ich ihn weiterleite."
       ],
       "mitnahme": [
         "Quellen-Check: Wer steht dahinter? Fakten-Check: bei der Stelle nachfragen. Google-Check: Melden es seriöse Portale?",
         "Ohne Absender leite ich nichts weiter; im Chat frage ich, wer das sagt.",
-        "Warum mir ein Inhalt so oft angezeigt wird."
+        "Wie ich erkenne, ob ein Foto oder Video gefälscht ist."
       ]
     }
   },
@@ -546,7 +583,7 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1, LF2: Merkmale, drei Checks, fünf Inhalte",
+        "LF1, LF2: Merkmale, Algorithmus, drei Checks, fünf Inhalte",
         "LF4: Grenze der Checks, Regel, Gegenargument"
       ]
     },
@@ -630,11 +667,9 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Suchen Sie auf S. 447 unter «Chancen und Gefahren» und unter «Fake News».",
               "Passt eine Aussage nicht zu Ihren Inhalten? Schreiben Sie das auch auf."
             ],
             "satzanfaenge": [
-              "«Laut Lehrmittel nutzen Jugendliche …»",
               "«Bei meinen fünf Inhalten zeigt sich das bei …»"
             ],
             "produkt": "Ihre Antwort c) ergänzt im Protokoll die Spalte «Was ich tue» (Schritt 03)."
@@ -669,19 +704,86 @@
             "Was sagt das Lehrmittel über die Mediennutzung Jugendlicher und über Fake News? Nennen Sie drei Aussagen mit Seite.",
             "Im Chat haben zwei den Clip schon weitergeleitet: Welche dieser Aussagen zeigt sich da? Was am Clip erklärt das Lehrmittel nicht?"
           ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Suchen Sie auf S. 447 unter «Chancen und Gefahren» und unter «Fake News»."
+              ],
+              "satzanfaenge": [
+                "«Laut Lehrmittel nutzen Jugendliche …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Prüfen Sie jede Aussage aus a) am Clip: passt sie, oder passt sie nicht?"
+              ],
+              "satzanfaenge": [
+                "«Beim Clip zeigt sich …; nicht erklärt ist …»"
+              ]
+            }
+          ],
           "auftrag": "Lesen Sie in Kap. 20.7 die Seiten 446–447 bis zur Tabelle der drei Checks. Beantworten Sie a) und b) in Stichworten.",
           "abschnitt": {
             "kap": "20.7",
             "seiten": "S. 446–447",
             "thema": "Mediennutzung Jugendlicher und Fake News"
-          }
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Ayla",
+                  "text": "Das Lehrmittel nennt Gefahren digitaler Medien.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Es nennt Sucht, Mobbing und Datenmissbrauch (Kap. 20.7, S. 447)."
+                  }
+                },
+                {
+                  "wer": "Mara",
+                  "text": "Falschmeldungen im Netz sind laut Lehrmittel selten.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Falschmeldungen sind im Netz häufig (S. 447)."
+                  }
+                }
+              ]
+            },
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Luca",
+                  "text": "Das Lehrmittel nennt Fake-News-Checks.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Es nennt Quellen-, Fakten- und Google-Check (S. 447)."
+                  }
+                },
+                {
+                  "wer": "Lia",
+                  "text": "Freunde schicken den Clip, also ist er geprüft.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Man vertraut Freunden grundsätzlich und prüft darum weniger (S. 447, Quellen-Check). Geprüft ist der Inhalt damit nicht."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "drei Aussagen mit Seite (a)",
+            "eine Aussage im Chat erkannt, Lücke am Clip genannt (b)",
+            "2–3 Sätze: Aussage mit Seite, was ich anders tue (c)"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie, welche eigene Regel künftig für zweifelhafte Inhalte gilt, und nennen Sie ein Gegenargument.",
+          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie Ihre Regel für zweifelhafte Inhalte. Gegenargument: Darf man so einen Clip verbieten? (Kap. 7.1, S. 186)",
           "liefert": "Grenze der Checks, eigene Regel mit Begründung",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -704,13 +806,39 @@
                 "Die drei Checks sind mit Namen genannt, und mindestens einer ist an einem Inhalt angewendet (am Clip oder an einem Inhalt des Protokolls).",
                 "Eine Grenze des Modells im eigenen Alltag ist konkret genannt (Zeit, Vertrauen in Freunde, kein Absender auffindbar).",
                 "Die Regel ist ein Wenn-dann-Satz und sagt, was ich mit einem zweifelhaften Inhalt tue: nicht weitergeben, nachfragen, melden oder widersprechen.",
-                "Die Begründung nennt ein Gegenargument und was die Regel kostet; Vertrauen und Prüfen bleiben beide begründbar."
+                "Die Begründung nennt ein Gegenargument und was die Regel kostet; auch «Darf man so einen Clip verbieten?» ist beantwortet (Meinungsfreiheit, Kap. 7.1, S. 186)."
               ],
-              "beispiel_pol_1": "Quellen-, Fakten- und Google-Check passen zu meinem Fall: Beim Clip über die Ferientage zeigt schon der Quellen-Check, dass kein Absender genannt ist. Grenze: Den Fakten-Check schaffe ich nicht bei jedem Inhalt. Meine Regel: Wenn ein Inhalt mich wütend macht und keinen Absender hat, leite ich ihn erst weiter, wenn ich einen Check gemacht habe. Das kostet Zeit, und manchmal erfahre ich etwas als Letzte. Ich nehme das in Kauf, weil ich meiner Freundin nichts Falsches schicken will, auch wenn ich dem Chat sonst vertraue.",
+              "beispiel_pol_1": "Quellen-, Fakten- und Google-Check passen zu meinem Fall: Beim Clip über die Ferientage zeigt schon der Quellen-Check, dass kein Absender genannt ist. Grenze: Den Fakten-Check schaffe ich nicht bei jedem Inhalt. Meine Regel: Wenn ein Inhalt mich wütend macht und keinen Absender hat, leite ich ihn erst weiter, wenn ich einen Check gemacht habe. Das kostet Zeit, und manchmal erfahre ich etwas als Letzte. Ich nehme das in Kauf, weil ich meiner Freundin nichts Falsches schicken will, auch wenn ich dem Chat sonst vertraue. Verbieten will ich ihn nicht: Meinungsfreiheit gilt auch für Falsches, mit Grenzen wie übler Nachrede (S. 186); ich prüfe lieber.",
               "beispiel_pol_2": "Quellen-, Fakten- und Google-Check schaffe ich im Alltag nicht bei allem, der Chat ist zu schnell: Das ist die Grenze des Modells. Beim Clip hätte ich mit dem Google-Check nachsehen können, ob seriöse Portale die Ferientage melden. Meine Regel: Wenn ein Inhalt etwas über Regeln oder Geld behauptet, frage ich im Chat, wer das sagt, und leite ihn erst weiter, wenn jemand einen Absender nennt. So prüfe ich nicht alles, aber das, was mir oder anderen schaden kann, und vertraue meinen Leuten beim Rest.",
               "nicht_tragfaehig": "Nur «Ich prüfe künftig alles» ohne Grenze und Begründung, oder «Freunde schicken nichts Falsches» ohne Bezug zu den drei Checks."
             }
-          }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Mirjam",
+                "text": "Meine Regel sagt, was ich dann tue.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Eine gute Regel nennt die Handlung: nicht weitergeben, nachfragen, melden oder widersprechen."
+                }
+              },
+              {
+                "wer": "Noah",
+                "text": "Eine Regel gilt für alle Inhalte gleich, ich muss nichts mehr einschätzen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Auch mit Regel müssen Sie bei Regeln, Geld oder Gesundheit einschätzen, wie wichtig die Prüfung ist."
+                }
+              }
+            ]
+          },
+          "fertig_wenn": [
+            "einen Check am Clip angewendet",
+            "Regel als Wenn-dann-Satz",
+            "Gegenargument beantwortet"
+          ]
         }
       ],
       "kasten_s4": {
@@ -721,7 +849,7 @@
           "Wo es in meinem Alltag hakt",
           "Meine Regel"
         ],
-        "hinweis": "Zwei der drei Zeilen genügen. Die Regel in der dritten Spalte antwortet auf das, was in der zweiten Spalte hakt.",
+        "hinweis": "Zwei Zeilen genügen. Die Regel antwortet auf das, was hakt. Gegenargument: Darf man so einen Clip verbieten?",
         "loesung_zeilen": [
           [
             "Absender des Clips suchen",
@@ -744,7 +872,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "Frage: Wann öffnet die Bibliothek? · Stelle markiert · Stichwort: bis 20 Uhr (Beispielwert)"
+          "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: bis 20 Uhr (Beispielwert, Absatz 2)"
         ]
       },
       "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
@@ -776,12 +904,10 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Wer wurde wann befragt? Mehrfachnennungen: nicht zusammenzählen.",
-              "Suchen Sie zuerst die grössten, dann die kleinsten Werte."
+              "Wählen Sie einen seltenen Prüfweg, den Sie bisher kaum nutzen."
             ],
             "satzanfaenge": [
-              "«Laut Quelle prüfen … % der Befragten, indem sie …»",
-              "«Nur wenige …»"
+              "«Künftig prüfe ich auch …, weil …»"
             ],
             "produkt": "Ihre Antwort c) ergänzt im Protokoll die Spalte «Was ich tue» (Schritt 03)."
           },
@@ -797,12 +923,12 @@
               },
               {
                 "label": "b)",
-                "text": "Geholfen hätten Absender prüfen (37 %, R. 6) oder seriöse Medien (51 %). Nicht in der Grafik: wer im Chat ungeprüft weiterleitet.",
-                "quelle": "Quelle, Abb. 10"
+                "text": "Geholfen hätten Absender prüfen (37 %, R. 6) oder seriöse Medien (51 %); der Chat fehlt in der Grafik. Seit 2018 (Studie 2026, Abb. 37/38): KI 66 % (2024: 22 %), Suchmaschinen 86 %, Messenger 76 %; Wikipedia 31 → 20 %. KI-Antworten klingen überzeugend, können aber falsch sein (S. 79).",
+                "quelle": "Quelle; Studie 2026, S. 44–45"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Meist prüfen die Befragten im Gespräch mit Eltern oder Freunden, kaum jemand prüft die Internetadresse (10 %). Ich mache es wie die Mehrheit; künftig prüfe ich auch den Absender."
+                "text": "Meist prüfen die Befragten im Gespräch, kaum jemand die Internetadresse (10 %). Ich mache es wie die Mehrheit; künftig prüfe ich auch den Absender."
               },
               {
                 "label": "Gut, wenn",
@@ -810,19 +936,68 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Darst. 33 (Online-Nutzende 2025, «würden»): offizielle Quelle 40 %, Suchmaschine 38 %; selten Social Media 12 %, KI-Chatbot 11 % (Abs. 1–2).",
+                "text": "Darst. 33 (2025, «würden»): offizielle Quelle 40 %, Suchmaschine 38 %; selten Social Media 12 %, KI-Chatbot 11 %.",
                 "quelle": "Ersatzquelle, Abs. 1-2"
               },
               {
                 "label": "Hinweis",
-                "text": "Selbstauskunft 12- bis 19-Jähriger, 2018; Mehrfachnennungen; zeigt Prüfwege, nicht Kanäle."
+                "text": "Grafik 2018: Selbstauskunft, Mehrfachnennungen, zeigt Prüfwege. Studie 2026: zeigt Kanäle, nicht Prüfwege."
               }
             ]
           },
           "anlass": "«Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet.»",
           "fragen": [
-            "Wie prüfen die Befragten laut Grafik, ob eine Nachricht stimmt? Nennen Sie zwei häufige und zwei seltene Prüfwege, je mit Wert.",
-            "Im Chat haben zwei den Clip schon weitergeleitet: Welcher Prüfweg aus der Grafik hätte geholfen? Was zum Chat zeigt die Grafik nicht?"
+            "Wie prüfen die Befragten laut Grafik (Stand 2018), ob eine Nachricht stimmt? Nennen Sie zwei häufige und zwei seltene Prüfwege, je mit Wert.",
+            "Im Chat haben zwei den Clip weitergeleitet: Welcher Prüfweg hätte geholfen? Was hat sich seit 2018 verändert (Studie 2026, QR-Seite): Wo informieren sich Jugendliche heute, und warum muss man KI-Antworten prüfen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Wer wurde wann befragt? Mehrfachnennungen: nicht zusammenzählen.",
+                "Suchen Sie zuerst die grössten, dann die kleinsten Werte."
+              ],
+              "satzanfaenge": [
+                "«Laut Quelle prüfen … % der Befragten, indem sie …»",
+                "«Nur wenige …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Vergleichen Sie die Werte 2018 und 2026: Welche Wege sind neu oder wichtiger?"
+              ],
+              "satzanfaenge": [
+                "«2026 nutzen … %; neu ist …»"
+              ]
+            }
+          ],
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Aylin",
+                  "text": "Wenn eine KI-Antwort überzeugend klingt, stimmt sie auch.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Nein. Sie kann überzeugend klingen und trotzdem falsch sein (JAMES 2026, S. 79)."
+                  }
+                },
+                {
+                  "wer": "Eren",
+                  "text": "Die Studie 2026 zeigt Kanäle, nicht Prüfwege.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Sie zeigt, wo sich Jugendliche informieren. Die Prüfwege zeigt nur die Grafik von 2018."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "zwei bis drei Sätze geschrieben",
+            "eigene Prüfweise genannt",
+            "seltenen Prüfweg aus der Grafik ergänzt"
           ]
         },
         {
@@ -830,7 +1005,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie, welche eigene Regel künftig für zweifelhafte Inhalte gilt, und nennen Sie ein Gegenargument.",
+          "text": "Nehmen Sie die drei Checks als Modell: Wo passen sie zu Ihrem Alltag im Gruppenchat, wo nicht? Entscheiden Sie Ihre Regel für zweifelhafte Inhalte. Gegenargument: Darf man so einen Clip verbieten? (Kap. 7.1, S. 186)",
           "liefert": "Grenze der Checks, eigene Regel mit Begründung",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -853,13 +1028,39 @@
                 "Die drei Checks sind mit Namen genannt, und mindestens einer ist an einem Inhalt angewendet (am Clip oder an einem Inhalt des Protokolls).",
                 "Eine Grenze des Modells im eigenen Alltag ist konkret genannt (Zeit, Vertrauen in Freunde, kein Absender auffindbar).",
                 "Die Regel ist ein Wenn-dann-Satz und sagt, was ich mit einem zweifelhaften Inhalt tue: nicht weitergeben, nachfragen, melden oder widersprechen.",
-                "Die Begründung nennt ein Gegenargument und was die Regel kostet; Vertrauen und Prüfen bleiben beide begründbar."
+                "Die Begründung nennt ein Gegenargument und was die Regel kostet; auch «Darf man so einen Clip verbieten?» ist beantwortet (Meinungsfreiheit, Kap. 7.1, S. 186)."
               ],
-              "beispiel_pol_1": "Quellen-, Fakten- und Google-Check passen zu meinem Fall: Beim Clip über die Ferientage zeigt schon der Quellen-Check, dass kein Absender genannt ist. Grenze: Den Fakten-Check schaffe ich nicht bei jedem Inhalt. Meine Regel: Wenn ein Inhalt mich wütend macht und keinen Absender hat, leite ich ihn erst weiter, wenn ich einen Check gemacht habe. Das kostet Zeit, und manchmal erfahre ich etwas als Letzte. Ich nehme das in Kauf, weil ich meiner Freundin nichts Falsches schicken will, auch wenn ich dem Chat sonst vertraue.",
+              "beispiel_pol_1": "Quellen-, Fakten- und Google-Check passen zu meinem Fall: Beim Clip über die Ferientage zeigt schon der Quellen-Check, dass kein Absender genannt ist. Grenze: Den Fakten-Check schaffe ich nicht bei jedem Inhalt. Meine Regel: Wenn ein Inhalt mich wütend macht und keinen Absender hat, leite ich ihn erst weiter, wenn ich einen Check gemacht habe. Das kostet Zeit, und manchmal erfahre ich etwas als Letzte. Ich nehme das in Kauf, weil ich meiner Freundin nichts Falsches schicken will, auch wenn ich dem Chat sonst vertraue. Verbieten will ich ihn nicht: Meinungsfreiheit gilt auch für Falsches, mit Grenzen wie übler Nachrede (S. 186); ich prüfe lieber.",
               "beispiel_pol_2": "Quellen-, Fakten- und Google-Check schaffe ich im Alltag nicht bei allem, der Chat ist zu schnell: Das ist die Grenze des Modells. Beim Clip hätte ich mit dem Google-Check nachsehen können, ob seriöse Portale die Ferientage melden. Meine Regel: Wenn ein Inhalt etwas über Regeln oder Geld behauptet, frage ich im Chat, wer das sagt, und leite ihn erst weiter, wenn jemand einen Absender nennt. So prüfe ich nicht alles, aber das, was mir oder anderen schaden kann, und vertraue meinen Leuten beim Rest.",
               "nicht_tragfaehig": "Nur «Ich prüfe künftig alles» ohne Grenze und Begründung, oder «Freunde schicken nichts Falsches» ohne Bezug zu den drei Checks."
             }
-          }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Sara",
+                "text": "Kein Treffer im Google-Check beweist, dass eine Meldung falsch ist.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Kein Treffer ist kein Beweis (S. 447)."
+                }
+              },
+              {
+                "wer": "Ben",
+                "text": "Meine Regel ist ein Wenn-dann-Satz.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "So hat die Regel eine Bedingung und eine Handlung, die Sie später prüfen können."
+                }
+              }
+            ]
+          },
+          "fertig_wenn": [
+            "einen Check am Clip angewendet",
+            "Regel als Wenn-dann-Satz",
+            "Gegenargument beantwortet"
+          ]
         }
       ],
       "quellen": [
@@ -869,19 +1070,19 @@
           "fuer_leitfrage": [
             3
           ],
-          "auftrag": "Lesen Sie Grafik und Text (QR-Seite). Klären Sie zuerst, wer wann befragt wurde. Beantworten Sie danach die Fragen a) und b) in Stichworten."
+          "auftrag": "Lesen Sie Grafik und Text (QR-Seite). Klären Sie zuerst, wer wann befragt wurde (Stand 2018). Beantworten Sie danach a) und b) in Stichworten; für b) öffnen Sie auf der QR-Seite auch die Studie 2026."
+        },
+        {
+          "ref": "q-211b-ergaenzung-2026",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Welche Wege zur Information gewinnen seit 2018 an Bedeutung, welche verlieren?",
+          "erwartung": "2026 informieren sich Jugendliche am häufigsten über Suchmaschinen (86 %), Messenger (76 %), KI-Anwendungen (66 %) und soziale Netzwerke (60 %) (Abb. 37, S. 44). Seit 2018 mehr: soziale Netzwerke 51 → 60 %; KI erst seit 2024 erfragt, 22 → 66 %. Seit 2018 weniger: Wikipedia 31 → 20 %, Zeitungsportale 25 → 15 % (Abb. 38, S. 45). Für die Regel: Wer KI-Antworten nutzt, prüft Absender und Quellen zusätzlich (Deutung)."
         },
         {
           "ref": "q-211b-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Warum zeigt mir eine Plattform gerade diese Inhalte – und was ist eine Filterblase?",
           "erwartung": "Plattformen filtern mit festen Schritten (Algorithmus), was jemand sieht (Abs. 1); mit hinein spielen Gerät, Surfverhalten, Likes und Teilen, Standort, Tageszeit und die Kontakte (Abs. 2–7). Filterblase: Man sieht vor allem, was zu den eigenen Ansichten passt, ohne es zu merken (Abs. 10). Gegenmittel: auch anderen folgen, regelmässig hinterfragen (Abs. 11–12)."
-        },
-        {
-          "ref": "q-211b-vertiefung-2",
-          "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Woran erkennt der Moderator, dass das Video gefälscht ist – und was rät die Polizei?",
-          "erwartung": "Erkennen (01:16–01:41): Die Stimme klingt künstlich, die Aussprache passt nicht zu ihm. Studio und Sendung sind echt; ihm macht Angst, wie nah die Fälschung am Original ist (01:43). Polizei (04:10–04:28): Alarm, wenn Promis für hohe Renditen werben; mit jemandem reden; bei Bank oder Polizei nachfragen."
         }
       ],
       "kasten_s4": {
@@ -951,8 +1152,8 @@
       "fuer": "für die drei Checks am Clip"
     },
     "produkt": {
-      "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Zellen der Tabelle"
+      "ref": "hko-warum-sehe-ich-das",
+      "fuer": "für die Spalte «Warum?»"
     }
   }
 }

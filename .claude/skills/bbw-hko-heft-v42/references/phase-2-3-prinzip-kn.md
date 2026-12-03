@@ -217,9 +217,10 @@ Ort in A/B» des Bauplans (`references/phase-1-bauplan.md` §3.15). Verlangt
 eine Aufgabe etwas ohne Zeile dort, wird die Aufgabe geändert — oder der
 Bauplan bekommt die Zeile und das Heft den Ort, vor Phase 4. Bietet der KN
 ein Fachgespräch an (`fachgespraech` oder Rückfragen), übt mindestens ein
-Heft das Antworten auf Rückfragen (R-KN2; Phase 4 §6). Ein Stufenbegriff der
-Rubrik, den kein Heft übt, wird im Heft als Vorgriff gekennzeichnet (R-KN3,
-`ERR_KOH_KN3`; Phase 4 §7).
+Heft das Antworten auf Rückfragen (R-KN2; Phase 4 §6). Die Stufen der
+Feedback-Kriterien im Heft nennen nur Begriffe, die das Heft selbst übt; der KN
+bleibt eigenständig, das Heft nimmt ihn nicht vorweg (R-KN3, `ERR_KOH_KN3`;
+Phase 4 §7).
 
 `sk` — je Typ höchstens drei, alle aus `sk_pro_situation.A` ∪ `.B`. Fachgespräch und Mini Case: die drei aus `primary`. Werkschau: [5, 6, 10] geschnitten mit A ∪ B, aufgefüllt aus `primary` bis drei. `aspekte` — je Typ die Schlüssel von `aspekte` im Prinzip.
 
@@ -283,6 +284,6 @@ Bauplan» vermerkt. Ohne Eintrag in §9 schlägt die Zeile fehl.
 11. **Wortzahl** der Szene ≤ 120, letzter Satz = `leitfrage`, Ich-Form, kein «du», kein Eszett, echte Umlaute.
 12. **Gold-Probe:** Kein Satz, kein Beispiel, keine Zahl, kein Produktname der Gold-Einheit steht in einer der zwei Dateien; gleich sein dürfen nur Schlüssel und Konstanten der Skelette.
 13. **Schlüsselmenge:** beide Dateien haben genau die Schlüssel ihres Skeletts.
-14. **Gegenstück im Heft (R-KN1, R-KN2):** jede Frage und Aufgabe der drei `kn_typen` hat eine Zeile «geübt» in der Tabelle «KN-Anforderung → Ort in A/B» des Bauplans; bietet ein Typ ein Fachgespräch an, steht dort eine Zeile «Antworten auf Rückfragen» mit Ort. Jeder Stufenbegriff ohne Ort ist als «Vorgriff» geführt.
+14. **Gegenstück im Heft (R-KN1, R-KN2):** jede Frage und Aufgabe der drei `kn_typen` hat eine Zeile «geübt» in der Tabelle «KN-Anforderung → Ort in A/B» des Bauplans; bietet ein Typ ein Fachgespräch an, steht dort eine Zeile «Antworten auf Rückfragen» mit Ort. Eine Zeile vom Typ Begriff ohne Ort ist eine «Lücke»; einen «Vorgriff auf den KN» gibt es nicht (R-KN3).
 
 Schlägt eine Zeile fehl, wird die Datei korrigiert und die ganze Liste erneut durchlaufen. Erst danach beginnt Phase 4.

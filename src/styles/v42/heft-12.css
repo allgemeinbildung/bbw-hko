@@ -38,13 +38,70 @@
 .v42-h12 .v42-h12-woerter dd { display: inline; margin: 0; }
 .v42-h12 .v42-h12-woerter > div { margin-bottom: 1mm; }
 
-/* S. 5, 6: LF3 in Fragenform */
-.v42-h12 .v42-h12-s5 { gap: 4mm; }
-.v42-h12 .v42-lf3-anlass { display: flex; gap: 3mm; align-items: baseline; }
-.v42-h12 .v42-lf3-anlass p { flex: 1; font-size: 11.5pt; line-height: 1.4; font-style: italic; }
+/* Leitfrage und Teilfrage (S. 3–7), Entscheid Pietro 03.12.2026: oben die Frage über die volle Breite,
+   darunter eine Zeile — links das Schreibfeld (Karo oder Fundzeilen), rechts das Hilfen-Panel.
+   Das Panel ist eine neutrale helle Fläche mit Kontur (kein Karo, schwarz-weiss lesbar). Feld und Panel
+   sind gleich hoch: die Zeile wächst mit dem Panel und in den freien Platz der Seite, das Feld streckt
+   sich mit (Mindesthöhe = `feld_hoehe_mm` bzw. 30 mm), die Panelfläche ebenso. */
+.v42-h12 .v42-lf12 { flex-direction: column; gap: 0; align-items: stretch; }
+.v42-h12 .v42-lf12 > * { flex-shrink: 0; }
+.v42-h12 .v42-lf12 > .v42-lf12-reihe { flex: 1 1 auto; margin-top: 2mm; }
+.v42-h12 .v42-lf12-reihe { display: flex; gap: 4mm; align-items: stretch; }
+.v42-h12 .v42-lf12-feld { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+.v42-h12 .v42-lf12-feld > .v42-feld-waechst { flex: 1 1 auto; margin-top: 0; }
+.v42-h12 .v42-lf12-feld > .v42-feld-waechst:not(:first-child) { margin-top: 2mm; }
+.v42-h12 .v42-lf12 > .v42-lf12-reihe > .v42-lf12-hilfen { flex: 0 0 80mm; box-sizing: border-box; padding: 2.4mm 3mm; gap: 1.8mm; font-size: 9.5pt; line-height: 1.33; background: #f2f2ef; border: .75pt solid #aaa; border-radius: 1mm; color: var(--ink-soft); }
+.v42-h12 .v42-lf12-hilfen > * { flex-shrink: 0; }
+.v42-h12 .v42-lf12-hilfen .v42-satz, .v42-h12 .v42-lf12-hilfen .v42-h12-woerter { font-size: 9.5pt; }
 .v42-h12 .v42-lf3-frage { display: flex; flex-grow: 1; }
-.v42-h12 .v42-lf3-frage .v42-lf-haupt { flex: 1 1 auto; display: flex; flex-direction: column; }
 .v42-h12 .v42-lf3-frage .feld { flex-grow: 1; }
+/* Fundzeilen statt Tabelle (Entscheid Pietro 03.12.2026): je Fund ein nummerierter Block in voller Breite des
+   Schreibfelds, darin je Etikett eine Zeile mit Linie dahinter. Mindesthöhe je Block 22 mm (inline); die Blöcke
+   teilen sich die Höhe des Felds, das sie ersetzen. */
+.v42-h12 .v42-lf12-feld > .v42-fz-liste { flex: 1 1 auto; margin-top: 0; }
+.v42-h12 .v42-fz-liste { display: flex; flex-direction: column; gap: 2mm; }
+.v42-h12 .v42-fz { flex: 1 1 auto; display: flex; gap: 2.5mm; box-sizing: border-box; padding: 1.5mm 3mm 1mm 2mm; border: .75pt solid var(--sit-akzent); background: #fff; }
+.v42-h12 .v42-fz-nr { flex: 0 0 auto; font: 600 12pt 'IBM Plex Mono', monospace; color: var(--sit-akzent); line-height: 1; padding-top: 1.2mm; min-width: 4mm; }
+.v42-h12 .v42-fz-felder { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; justify-content: space-evenly; }
+.v42-h12 .v42-fz-felder.zwei { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; column-gap: 4mm; }
+.v42-h12 .v42-fz-feld { flex: 1 1 0; display: flex; align-items: flex-end; gap: 2mm; min-height: 7mm; border-bottom: .5pt solid #777; font-size: 9.5pt; }
+.v42-h12 .v42-fz-feld:last-child { border-bottom: .5pt solid #777; }
+.v42-h12 .v42-fz-etikett { flex: 0 0 auto; padding-bottom: .8mm; font-weight: 600; color: var(--ink-soft); }
+.v42-h12 .v42-fz-feld .feld.v42-zeile { flex: 1; min-width: 0; margin: 0; border: 0; background: none; min-height: 6mm; padding: 0 1mm .5mm; font-size: 10pt; line-height: 5.2mm; }
+.v42-h12 .v42-lf12-hilfen .v42-fz-hinweis { font-size: 9pt; line-height: 1.3; font-style: italic; }
+.v42-h12 .v42-lf12 > .v42-lf12-reihe > .v42-lf12-hilfen:has(.v42-fz-hinweis) { gap: 1.1mm; padding-top: 2mm; padding-bottom: 2mm; }
+.v42-h12 .v42-h12-denk { padding-top: 1.6mm; padding-bottom: 1.6mm; }
+.v42-h12 .v42-h12-denk .v42-fz-liste { margin-top: .5mm; gap: 1.5mm; }
+.v42-h12 .v42-h12-denk p.v42-hinweis { margin-top: 1mm; line-height: 1.3; }
+
+/* Baustein «Auf einem separaten Blatt» (Entscheid Pietro 03.12.2026): kompakter Kasten in voller Breite unter der
+   Frage, darunter Feld «Das Wichtigste daraus» neben dem Hilfen-Panel (gleich hoch). */
+.v42-h12 .v42-sep { margin-top: 2mm; padding: 1.4mm 3.5mm 1.5mm; border: 1pt dashed var(--sit-akzent); background: #fff; display: flex; flex-direction: column; gap: .7mm; }
+.v42-h12 .v42-sep-titel { font: 700 10pt 'IBM Plex Mono', monospace; color: var(--sit-akzent); letter-spacing: .03em; text-transform: uppercase; }
+.v42-h12 .v42-sep-symbol { font-size: 13pt; margin-right: 2mm; vertical-align: -1pt; }
+.v42-h12 .v42-sep p { margin: 0; }
+.v42-h12 .v42-sep-text { font-size: 10.5pt; line-height: 1.35; color: var(--ink); }
+.v42-h12 .v42-sep-kopf { font: 600 9.5pt 'IBM Plex Mono', monospace; color: var(--ink-soft); padding: .8mm 2mm; background: #f2f2ef; border-left: 2pt solid var(--sit-akzent); }
+.v42-h12 .v42-sep-kopf-label { font-weight: 400; margin-right: 2mm; }
+.v42-h12 .v42-sep-kopf-label::after { content: ':'; }
+.v42-h12 .v42-sep-hinweis { font-size: 9pt; line-height: 1.3; font-style: italic; color: var(--ink-soft); }
+.v42-h12 .v42-lf12-feld > .v42-wichtig { flex: 1 1 auto; display: flex; flex-direction: column; box-sizing: border-box; padding: 1.8mm 3mm 1mm; border: .75pt solid var(--sit-akzent); background: #fff; min-height: 27mm; }
+.v42-h12 .v42-wichtig-titel { font: 600 8pt 'IBM Plex Mono', monospace; letter-spacing: .05em; text-transform: uppercase; color: var(--sit-akzent); }
+.v42-h12 .v42-wichtig-linien { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-evenly; gap: 1mm; }
+.v42-h12 .v42-wichtig-zeile { flex: 1 1 0; display: flex; align-items: flex-end; min-height: 7.5mm; max-height: 11mm; border-bottom: .5pt solid #777; }
+.v42-h12 .v42-wichtig-zeile .feld.v42-zeile { flex: 1; min-width: 0; margin: 0; border: 0; background: none; min-height: 6mm; padding: 0 1mm .5mm; font-size: 10pt; line-height: 5.2mm; }
+
+/* Mit separatem Blatt ist das Feld kurz: das Panel bekommt mehr Breite (weniger Zeilen, spart Höhe auf der Quellenseite). */
+.v42-h12 .v42-lf12 > .v42-lf12-reihe.v42-sep-reihe > .v42-lf12-hilfen { flex-basis: 100mm; }
+
+/* «Fertig, wenn …»: letzter Baustein des Hilfen-Panels, zwei bis drei Häkchen-Punkte. Weisse Fläche mit Kontur wie «Stimmen». */
+.v42-h12 .v42-fertig { background: #fff; border: .75pt solid var(--ink-soft); border-left: 2pt solid var(--sit-akzent); padding: 1.5mm 2.2mm; color: var(--ink); }
+.v42-h12 .v42-fertig-titel { font: 600 7pt 'IBM Plex Mono', monospace; letter-spacing: .05em; text-transform: uppercase; color: var(--sit-akzent); margin-bottom: .8mm; }
+.v42-h12 .v42-fertig ul { list-style: none; margin: 0; padding: 0; }
+.v42-h12 .v42-fertig li { display: flex; gap: 1.6mm; align-items: baseline; font-size: 9.5pt; line-height: 1.3; margin-bottom: .6mm; }
+.v42-h12 .v42-fertig li:last-child { margin-bottom: 0; }
+.v42-h12 .v42-fertig .v42-box { flex: 0 0 auto; font-size: 11pt; line-height: 1; color: var(--ink); }
+.v42-h12 .v42-fertig button.v42-box { background: none; border: 0; padding: 0; margin: 0; font-family: inherit; cursor: pointer; }
 
 /* Kästen der 12-Seiten-Form (erste Antwort, Überarbeitung, Rückmeldung, Wörter zur Quelle, Woran) */
 .v42-h12 .v42-h12-kasten { padding: 2.5mm 4mm; }
@@ -56,15 +113,18 @@
 .v42-h12 .v42-h12-woran p { font-size: 11pt; line-height: 1.4; margin: 1mm 0; }
 .v42-h12 .v42-h12-fund { display: block; font: 600 8.5pt 'IBM Plex Mono', monospace; color: var(--sit-akzent); }
 
+/* S. 5 und 7 tragen Fundzeilen (Blöcke zu mind. 22 mm) neben Quelle, Panel und Karte: Seitenabstand enger, damit nichts überläuft. */
+.v42-h12 :is(.v42-h12-s5, .v42-h12-s7) { gap: 3.5mm; }
+
 /* S. 8 Auftrag */
 .v42-h12 .v42-h12-s8 { gap: 4mm; }
 .v42-h12 .v42-h12-s8 .v42-schritte li { padding: 2mm 0; }
 .v42-h12 .v42-h12-s8 :is(.v42-schritt-label, .v42-schritt-hint) { font-size: 11pt; }
 .v42-h12 .v42-h12-s8 .v42-abgaben ul { font-size: 11pt; }
-.v42-h12 .v42-h12-s8 .v42-pb-band { flex: 0 0 auto; margin-top: auto; }
+.v42-h12 .v42-h12-s8 .v42-pb-band { flex: 1 1 0; min-height: 0; margin-top: 0; }
 
 /* S. 9 Arbeitsfläche */
-.v42-h12 .v42-h12-s9 .hp-flaeche-wrap { flex: 1 1 auto; min-height: 150mm; }
+.v42-h12 .v42-h12-s9 .hp-flaeche-wrap { flex: 1 1 auto; min-height: 100mm; }
 
 /* S. 10 Prüfen und überarbeiten */
 .v42-h12 .v42-h12-s10 { gap: 3.5mm; }
@@ -86,16 +146,23 @@
 .v42-h12 .v42-h12-s12 .v42-bn-check-raster { grid-template-columns: 1fr; }
 .v42-h12 .v42-h12-s12 .v42-vertiefung .feld.v42-feld { min-height: 22mm; }
 
-/* Kurzkarte unter einer Leitfrage / der Arbeitsfläche (Kartei `kurz`) */
-.v42-h12 .v42-k12 { margin-top: auto; border: .75pt solid #777; border-top: 2pt solid var(--sit-akzent); padding: 2.5mm 4mm; font-size: 10.5pt; line-height: 1.4; }
-.v42-h12 .v42-k12-kopf { display: flex; gap: 3mm; align-items: baseline; }
+/* Methodenkarte unter einer Leitfrage / der Arbeitsfläche (Kartei, Auswahl in `karteInhalt`):
+   Schritte links, Beispiel und typischer Fehler rechts, darunter Übertragung und Merksatz. */
+.v42-h12 .v42-k12 { margin-top: auto; border: .75pt solid #777; border-top: 2pt solid var(--sit-akzent); padding: 2.2mm 4mm 2.2mm; font-size: 9.5pt; line-height: 1.33; }
+.v42-h12 .v42-k12-kopf { display: flex; gap: 3mm; align-items: baseline; margin-bottom: 1.2mm; }
 .v42-h12 .v42-k12-kopf b { font-size: 12pt; }
 .v42-h12 .v42-k12-kopf i { color: var(--ink-soft); flex: 1; }
 .v42-h12 .v42-k12-kopf span { font: 8pt 'IBM Plex Mono', monospace; color: var(--sit-akzent); }
-.v42-h12 .v42-k12 ol { list-style: none; margin: 1.5mm 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 4mm; }
-.v42-h12 .v42-k12-viele ol { grid-template-columns: repeat(5, auto); }
-.v42-h12 .v42-k12 li b { color: var(--sit-akzent); }
-.v42-h12 .v42-k12-bsp { font-style: italic; color: var(--ink-soft); border-top: .5pt dotted #777; padding-top: 1mm; }
+.v42-h12 .v42-k12-raster { display: grid; grid-template-columns: 1.1fr 1fr; column-gap: 6mm; }
+.v42-h12 .v42-k12-mini { font: 600 7pt 'IBM Plex Mono', monospace; letter-spacing: .05em; text-transform: uppercase; color: var(--sit-akzent); margin-bottom: .6mm; }
+.v42-h12 .v42-k12 ol { list-style: none; margin: 0; padding: 0; }
+.v42-h12 .v42-k12 li { display: flex; gap: 1.8mm; margin-bottom: .6mm; }
+.v42-h12 .v42-k12 li b { flex: 0 0 auto; color: var(--sit-akzent); }
+.v42-h12 .v42-k12-lesen { margin-top: 1.2mm; color: var(--ink-soft); }
+.v42-h12 .v42-k12-bsp p { font-style: italic; color: var(--ink-soft); }
+.v42-h12 .v42-k12-fehler { margin-top: 1.6mm; }
+.v42-h12 .v42-k12-tun, .v42-h12 .v42-k12-merk { border-top: .5pt dotted #777; margin-top: 1.5mm; padding-top: 1mm; }
+.v42-h12 .v42-k12-tun + .v42-k12-merk { margin-top: 1mm; }
 .v42-h12 .v42-h12-s9 > .v42-k12 { margin-top: 0; }
 
 /* Nachstellung nach der ersten Messung (1.3.1, vier Hefte) */
@@ -108,3 +175,35 @@
 .v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-h12-kasten > .feld { height: 18mm !important; }
 .v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-h12-kasten > .feld { height: 100mm !important; }
 .v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-mitnahme-zeile .feld.v42-zeile { min-height: 16mm; }
+
+/* Kasten «Stimmen aus der Klasse» (`Leitfrage.stimmen`): unter den Hilfen der Hilfespalte.
+   Kontur statt Farbe, keine Personenbilder; Akzent nur wie bei den übrigen Kästen (Linie links);
+   weisse Fläche auf dem hellen Hilfen-Panel. */
+.v42-h12 .v42-stimmen { background: #fff; padding: 1.5mm 2mm 1.5mm 2.2mm; margin-top: .5mm; color: var(--ink); display: flex; flex-direction: column; gap: 1.2mm; }
+.v42-h12 .v42-stimmen .v42-kasten-label { margin-bottom: 0; }
+.v42-h12 .v42-stimmen .v42-st-anweisung { font-size: 9pt; line-height: 1.3; font-weight: 600; }
+.v42-h12 .v42-st-kopf { font: 600 8pt 'IBM Plex Mono', monospace; letter-spacing: .02em; padding: 1mm 2mm; border: .75pt solid var(--ink-soft); border-radius: 1.5mm 1.5mm 0 0; margin-bottom: -1.2mm; }
+.v42-h12 .v42-st-eintrag { display: flex; flex-direction: column; gap: .6mm; }
+.v42-h12 .v42-st-wer { font: 600 7.5pt 'IBM Plex Mono', monospace; color: var(--ink-soft); }
+.v42-h12 .v42-st-blase { position: relative; font-size: 9pt; line-height: 1.3; padding: 1.2mm 2mm; border: .75pt solid var(--ink-soft); border-radius: 2.5mm; }
+.v42-h12 .v42-st-wahl { display: flex; column-gap: 3mm; font-size: 9pt; white-space: nowrap; line-height: 1.2; padding-top: .6mm; }
+.v42-h12 .v42-st-wahl .v42-box { display: inline-block; font-size: 11pt; line-height: 1; vertical-align: -.5pt; color: var(--ink); }
+.v42-h12 .v42-st-wahl button.v42-box { background: none; border: 0; padding: 0; margin: 0; font-family: inherit; cursor: pointer; }
+.v42-h12 .v42-st-weil { font-size: 9pt; min-height: 6.4mm; }
+.v42-h12 .v42-st-weil .feld.v42-zeile { margin: 0; padding: 0 1mm .5mm; min-height: 6mm; font-size: 9pt; line-height: 5.2mm; }
+/* Chat: Bubbles wechseln die Seite; die rechte trägt eine kräftigere Kontur. */
+.v42-h12 .v42-stimmen-chat .v42-st-eintrag.links .v42-st-blase { margin-right: 5mm; border-radius: 2.5mm 2.5mm 2.5mm .6mm; }
+.v42-h12 .v42-stimmen-chat .v42-st-eintrag.rechts .v42-st-blase { margin-left: 5mm; border-width: 1.5pt; border-radius: 2.5mm 2.5mm .6mm 2.5mm; }
+.v42-h12 .v42-stimmen-chat .v42-st-eintrag.rechts .v42-st-wer { text-align: right; }
+/* Sprechblasen: neutral, alle links, kleiner Zipfel unten links. */
+.v42-h12 .v42-stimmen-blasen .v42-st-blase { margin-bottom: 1.2mm; }
+.v42-h12 .v42-stimmen-blasen .v42-st-blase::before { content: ''; position: absolute; left: 4mm; bottom: -1.5mm; width: 2.4mm; height: 2.4mm; background: var(--paper, #fff); border-right: .75pt solid var(--ink-soft); border-bottom: .75pt solid var(--ink-soft); transform: rotate(45deg); }
+
+/* S. 8, Beispielbild ohne Grafik (Ausschnitt statt Miniatur): das Blatt füllt den Kasten, Schrift gross und lesbar (Druck mind. 12 pt). */
+.v42-h12 .v42-h12-s8 .v42-pb-gross { font-size: 14pt; line-height: 1.45; padding: 5mm 6mm; gap: 5mm; }
+.v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-tabelle { font-size: 12pt; }
+.v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-tabelle th { font-size: 10.5pt; }
+.v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-tabelle td { padding: 5mm 2mm 5mm 0; }
+.v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-bloecke { column-gap: 8mm; }
+.v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-titel { font-size: 13pt; }
+.v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-blocktitel { font-size: 12pt; margin-bottom: 3mm; }

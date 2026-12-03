@@ -145,7 +145,7 @@ export function mini(text: string, ctx: HeftDocxKontext, after = 30): Paragraph 
 }
 
 /** Leerer Schlussabsatz: Word verlangt, dass eine Tabellenzelle mit einem Absatz endet. */
-function schluss(): Paragraph {
+export function schluss(): Paragraph {
   return new Paragraph({ children: [], spacing: { before: 0, after: 0, line: 120, lineRule: LineRuleType.EXACT } })
 }
 
@@ -157,12 +157,12 @@ function qrBild(url: string, mm: number): ImageRun {
 /** Satzbreite der Heftseite in mm (A4 minus 2 × 20 mm Rand). */
 const SATZ_MM = 170
 
-function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breite = 28) {
+export function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breite = 28, extra: (Paragraph | Table)[] = []) {
   const strategien = sc?.strategien?.filter(Boolean) ?? []
   const satzanfaenge = sc?.satzanfaenge?.filter(Boolean) ?? []
   const produkt = sc?.produkt?.trim() ?? ''
-  if (!strategien.length && !satzanfaenge.length && !produkt) return null
-  const els: Paragraph[] = []
+  if (!strategien.length && !satzanfaenge.length && !produkt && !extra.length) return null
+  const els: (Paragraph | Table)[] = []
   const lauf = { size: gross(ctx, 18, 22), color: COLOR.inkSoft }
   if (strategien.length) {
     els.push(mini('So gehen Sie vor', ctx))
@@ -178,6 +178,8 @@ function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breit
     els.push(mini(worte(ctx.sit).insProdukt, ctx))
     els.push(p(produkt, { run: lauf, spacing: { after: 0 } }))
   }
+  // Heft 12: Kasten «Stimmen aus der Klasse» unter den Hilfen; endet auf einem Absatz (Word verlangt das).
+  if (extra.length) els.push(...(els.length ? [new Paragraph({ children: [], spacing: { after: 60 } })] : []), ...extra, schluss())
   return tcell(els, {
     width: { size: breite, type: WidthType.PERCENTAGE },
     verticalAlign: 'top',
@@ -187,7 +189,7 @@ function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext, breit
 }
 
 /** Leitfrage: Frage, Meta-Zeile, optional Blöcke vor dem Feld, Schreibfeld; rechts die Scaffold-Spalte. */
-export function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: Block[] = [], scaffoldBreite = istEba(ctx.sit) ? 34 : 28): Block[] {
+export function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: Block[] = [], scaffoldBreite = istEba(ctx.sit) ? 34 : 28, hilfeExtra: Block[] = []): Block[] {
   const w = worte(ctx.sit)
   const meta: TextRun[] = []
   if (lf.bloom && w.bloomZeigen) meta.push(new TextRun({ text: `[${lf.bloom}]`, color: ctx.akzent, bold: true, size: 14 }))
@@ -209,7 +211,7 @@ export function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vo
     ...vorFeld,
     ...(feldLabel ? [mini(feldLabel, ctx)] : []),
   ]
-  const rechts = scaffoldZelle(lf.scaffolding, ctx, scaffoldBreite)
+  const rechts = scaffoldZelle(lf.scaffolding, ctx, scaffoldBreite, hilfeExtra)
   // Karofeld so breit wie die linke Zelle (abzüglich ihres Innenabstands rechts).
   const anteil = rechts ? (100 - scaffoldBreite) / 100 : 1
   haupt.push(karoFeld(SATZ_MM * anteil - 3, hoeheMm, ctx.akzent), schluss())
@@ -237,7 +239,7 @@ export function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vo
  * Tabelle zum Ausfüllen (Raster S. 3, Denkhilfe S. 4) mit Zeilen in Schreibhöhe.
  * Beispielzeile gestrichelt und kursiv mit Etikett — wie im HTML, ohne Farbe lesbar.
  */
-function ausfuellTabelle(spalten: string[], leer: number, zeileMm: number, ctx: HeftDocxKontext, beispiel?: string[], breiten?: number[], vorgabe?: string[][]): Table {
+export function ausfuellTabelle(spalten: string[], leer: number, zeileMm: number, ctx: HeftDocxKontext, beispiel?: string[], breiten?: number[], vorgabe?: string[][]): Table {
   const rand = linie(COLOR.inkSoft, 6)
   const gleich = Math.floor(100 / spalten.length)
   const kopf = new TableRow({
@@ -610,11 +612,11 @@ export function seite3Docx(ctx: HeftDocxKontext): Block[] {
 
 // ── Seite 4 · Wissensecke II ──────────────────────────────────────────────
 
-export function denkhilfeDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
+export function denkhilfeDocx(k: KastenS4, ctx: HeftDocxKontext, zeileMm = DENKHILFE_ZEILE_MM): Block[] {
   const spalten = k.spalten?.filter(Boolean) ?? []
   return [
     kasten(k.titel, [
-      ...(spalten.length ? [ausfuellTabelle(spalten, 3, DENKHILFE_ZEILE_MM, ctx)] : []),
+      ...(spalten.length ? [ausfuellTabelle(spalten, 3, zeileMm, ctx)] : []),
       ...(k.hinweis ? [p(k.hinweis, { run: { size: gross(ctx, 18, 20), color: COLOR.inkSoft }, spacing: { before: 60, after: 0 } })] : []),
     ], ctx, istEba(ctx.sit) ? 19 : undefined),
     spacer(40),

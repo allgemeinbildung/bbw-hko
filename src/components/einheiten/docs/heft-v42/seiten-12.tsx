@@ -1,10 +1,10 @@
 import type { ComponentType, ReactNode } from 'react'
 import { HandlungsFlaeche } from '../chrome'
-import type { Leitfrage, Methode, SituationJson } from '../../../../lib/einheiten/types'
-import { S12, ankerZu, beurteilenLeitfrage, kernLeitfragen, rasterLeitfrage, worte } from '../../../../lib/einheiten/v42-profil'
+import type { Fundzeilen as FundzeilenSpec, Leitfrage, Methode, SituationJson } from '../../../../lib/einheiten/types'
+import { FERTIG_TITEL, FUNDZEILEN_HINWEIS, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
-import { Denkhilfe, Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
-import { eingabe, FeedbackKriterien, schrittTeile, Zeile } from './seiten-5-8'
+import { Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
+import { eingabe, FeedbackKriterien, Kaestchen, schrittTeile, Zeile } from './seiten-5-8'
 import { Begriffsnetz, ChecklisteZweispaltig, GlossarStreifen } from './begriffsnetz'
 import { BeispielBand } from './produkt-bild'
 import { fm, fmLf } from '../../../../lib/fork/feld'
@@ -46,20 +46,37 @@ const istAbschluss = (produkt: string) => /abschluss/i.test(produkt || '')
 
 // ── Bausteine ──────────────────────────────────────────────────────────────
 
-/** Kurzkarte unter einer Leitfrage bzw. der Arbeitsfläche (Kartei `kurz`, ≤ 50 Wörter). */
-export function KarteKurz({ m }: { m?: Methode }) {
-  if (!m?.kurz) return null
-  const herkunft = m.quelle === 'lehrmittel' ? `▣ Lehrmittel ${[m.kap && `Kap. ${m.kap}`, m.seiten].filter(Boolean).join(' · ')}` : 'Methodenkarte'
-  const schritte = m.kurz.schritte.filter(Boolean)
+/**
+ * Methodenkarte unter einer Leitfrage bzw. der Arbeitsfläche. Zeigt, was die Kartei hergibt
+ * (Auswahl in `karteInhalt`, v42-profil): Schritte mit Erklärung, Beispiel, typischer Fehler,
+ * Merksatz und die Übertragung auf diese Abgabe (`fuer` im Kopf, `tun` darunter).
+ */
+export function KarteKurz({ m, seite }: { m?: Methode; seite: keyof typeof KARTE_UMFANG }) {
+  const k = karteInhalt(m, KARTE_UMFANG[seite])
+  if (!k) return null
   return (
-    <section className={`v42-k12${schritte.length > 3 ? ' v42-k12-viele' : ''}`}>
+    <section className="v42-k12">
       <div className="v42-k12-kopf">
-        <b>{m.name}</b>
-        {m.fuer && <i>{m.fuer}</i>}
-        <span>{herkunft}</span>
+        <b>{k.name}</b>
+        {k.fuer && <i>{k.fuer}</i>}
+        <span>{k.lehrmittel ? '▣ ' : ''}{k.herkunft}</span>
       </div>
-      <ol>{schritte.map((s, i) => <li key={i}><b>{i + 1}</b> {s}</li>)}</ol>
-      {m.kurz.beispiel && <div className="v42-k12-bsp">Beispiel: {m.kurz.beispiel}</div>}
+      <div className="v42-k12-raster">
+        <div className="v42-k12-links">
+          <div className="v42-k12-mini">Schritte</div>
+          <ol>{k.schritte.map((s, i) => <li key={i}><b>{i + 1}</b> <span>{s}</span></li>)}</ol>
+          {k.lesen && <p className="v42-k12-lesen"><b>Im Lehrmittel:</b> {k.lesen}</p>}
+        </div>
+        <div className="v42-k12-rechts">
+          <div className="v42-k12-bsp">
+            <div className="v42-k12-mini">Beispiel</div>
+            {k.beispiel.map((x, i) => <p key={i}>{x}</p>)}
+          </div>
+          {k.fehler && <div className="v42-k12-fehler"><div className="v42-k12-mini">Typischer Fehler</div><p>{k.fehler}</p></div>}
+        </div>
+      </div>
+      {k.tun && <p className="v42-k12-tun"><b>Bei dieser Abgabe:</b> {k.tun}</p>}
+      {k.merk && <p className="v42-k12-merk"><b>Merke:</b> {k.merk}</p>}
     </section>
   )
 }
@@ -78,9 +95,11 @@ function Woerter({ titel, liste }: { titel: string; liste?: { wort: string; erkl
 }
 
 /**
- * Leitfrage im 12-Seiten-Heft: links Frage und Feld, rechts die Hilfen. Anders als im
- * 8-Seiten-Heft steuert die Seite, welche Hilfen stehen (`hilfen`), statt der festen
- * Reihe So gehen Sie vor · Satzanfänge · Ins Produkt.
+ * Leitfrage im 12-Seiten-Heft (Entscheid Pietro 03.12.2026): oben die Frage über die volle Breite,
+ * darunter eine Zeile mit zwei Spalten — links das Schreibfeld, rechts das Hilfen-Panel (neutrale
+ * helle Fläche, kein Karo). Beide Spalten sind gleich hoch; das Feld hat seine Mindesthöhe, das Panel
+ * seinen Inhalt, und die Zeile wächst in den freien Platz der Seite. Anders als im 8-Seiten-Heft
+ * steuert die Seite, welche Hilfen stehen (`hilfen`).
  */
 function Lf12({ lf, nrLabel, feldKey, minMm, props, vorFeld, hilfen, ohneMeta }: {
   lf: Leitfrage
@@ -94,30 +113,163 @@ function Lf12({ lf, nrLabel, feldKey, minMm, props, vorFeld, hilfen, ohneMeta }:
 }) {
   const w = worte(props.sit)
   return (
-    <section className="v42-lf v42-lf-waechst">
-      <div className="v42-lf-haupt">
-        <div className="v42-lf-kopf">
-          <span className="v42-lf-nr">{nrLabel ?? `LF${lf.nr}`}</span>
-          <p className="v42-lf-text" {...fmLf(props.sit, lf, 'text')}>{lf.text}</p>
-        </div>
-        {!ohneMeta && (
-          <div className="v42-lf-meta">
-            {lf.knoten_ref && <span className="v42-ref">{w.fundstelle(lf.knoten_ref)}</span>}
-            {lf.liefert && <span className="v42-liefert">{w.liefert} {lf.liefert}</span>}
-          </div>
-        )}
-        {vorFeld}
-        <Feld minMm={minMm} wert={props.edits[feldKey] || ''} onChange={(v) => props.onEdit(feldKey, v)} editierbar={props.mode === 'fill'} />
+    <section className="v42-lf v42-lf12 v42-lf-waechst">
+      <div className="v42-lf-kopf">
+        <span className="v42-lf-nr">{nrLabel ?? `LF${lf.nr}`}</span>
+        <p className="v42-lf-text" {...fmLf(props.sit, lf, 'text')}>{lf.text}</p>
       </div>
-      {hilfen && <aside className="v42-scaffold" {...fmLf(props.sit, lf, 'scaffolding')}>{hilfen}</aside>}
+      {!ohneMeta && (
+        <div className="v42-lf-meta">
+          {lf.knoten_ref && <span className="v42-ref">{w.fundstelle(lf.knoten_ref)}</span>}
+          {lf.liefert && <span className="v42-liefert">{w.liefert} {lf.liefert}</span>}
+        </div>
+      )}
+      <div className="v42-lf12-reihe">
+        <div className="v42-lf12-feld">
+          {vorFeld}
+          <Feld minMm={minMm} wert={props.edits[feldKey] || ''} onChange={(v) => props.onEdit(feldKey, v)} editierbar={props.mode === 'fill'} />
+        </div>
+        {hilfen && <aside className="v42-scaffold v42-lf12-hilfen" {...fmLf(props.sit, lf, 'scaffolding')}>{hilfen}</aside>}
+      </div>
     </section>
   )
 }
 
-function Strategien({ lf }: { lf: Leitfrage }) {
-  const s = lf.scaffolding?.strategien?.filter(Boolean) ?? []
+/** «So gehen Sie vor»: die Strategien der Leitfrage, oder eine eigene Liste (Hilfe einer Frage). */
+function Strategien({ lf, liste }: { lf?: Leitfrage; liste?: string[] }) {
+  const s = (liste ?? lf?.scaffolding?.strategien)?.filter(Boolean) ?? []
   if (!s.length) return null
   return <div><Mini>So gehen Sie vor</Mini><ul>{s.map((x, i) => <li key={i}>{x}</li>)}</ul></div>
+}
+
+/**
+ * Kasten «Stimmen aus der Klasse» (`Leitfrage.stimmen`): unter den Hilfen der Hilfespalte.
+ * Zwei bis drei Aussagen von Gleichaltrigen, je «stimmt» / «stimmt nicht» zum Ankreuzen und
+ * eine Linie «weil …». Kontur statt Farbe, keine Personenbilder. Die Lösung steht nie hier.
+ * `feldKey` ist der Eingabename der Leitfrage; die Antworten hängen sich mit `_stimme_n_…` an.
+ */
+function Stimmen({ st, feldKey, props }: { st: ReturnType<typeof stimmenVon>; feldKey: string; props: HeftSeiteProps }) {
+  if (!st) return null
+  const chat = st.form === 'chat'
+  const fill = props.mode === 'fill'
+  return (
+    <section className={`v42-kasten v42-stimmen ${chat ? 'v42-stimmen-chat' : 'v42-stimmen-blasen'}`}>
+      <div className="v42-kasten-label">{chat ? STIMMEN_TITEL : st.titel ?? STIMMEN_TITEL}</div>
+      <p className="v42-st-anweisung">{STIMMEN_ANWEISUNG}</p>
+      {chat && <div className="v42-st-kopf">{st.titel ?? STIMMEN_CHAT_NAME}</div>}
+      {st.aussagen.map((a, i) => {
+        const k = `${feldKey}_stimme_${i + 1}`
+        const wahl = props.edits[`${k}_wahl`] || ''
+        const setzeWahl = (w: string) => props.onEdit(`${k}_wahl`, wahl === w ? '' : w)
+        return (
+          <div className={`v42-st-eintrag ${chat && i % 2 === 1 ? 'rechts' : 'links'}`} key={i}>
+            {chat && <span className="v42-st-wer">{a.wer}</span>}
+            <p className="v42-st-blase">{!chat && <b>{a.wer}: </b>}{a.text}</p>
+            <div className="v42-st-wahl">
+              <span><Kaestchen an={wahl === 'ja'} onToggle={fill ? () => setzeWahl('ja') : undefined} label={`${a.wer}: ${STIMMEN_JA}`} /> {STIMMEN_JA}</span>
+              <span><Kaestchen an={wahl === 'nein'} onToggle={fill ? () => setzeWahl('nein') : undefined} label={`${a.wer}: ${STIMMEN_NEIN}`} /> {STIMMEN_NEIN}</span>
+            </div>
+            <div className="v42-h12-zeile v42-st-weil">
+              <span className="v42-h12-zeile-label">{STIMMEN_WEIL}</span>
+              <Zeile value={props.edits[`${k}_weil`] || ''} onChange={fill ? (v) => props.onEdit(`${k}_weil`, v) : undefined} />
+            </div>
+          </div>
+        )
+      })}
+    </section>
+  )
+}
+
+/**
+ * Panel-Baustein «Fertig, wenn …» (`Leitfrage.fertig_wenn`, `fragen_fertig_wenn`): zwei bis drei prüfbare
+ * Häkchen-Punkte zur Antwort, ganz unten im Hilfen-Panel. Kontur wie die übrigen Kästen, kein Karo.
+ */
+function FertigWenn({ punkte, feldKey, props }: { punkte: string[]; feldKey: string; props: HeftSeiteProps }) {
+  if (!punkte.length) return null
+  const fill = props.mode === 'fill'
+  return (
+    <section className="v42-fertig">
+      <div className="v42-fertig-titel">{FERTIG_TITEL}</div>
+      <ul>
+        {punkte.map((x, i) => {
+          const k = `${feldKey}_fertig_${i + 1}`
+          const an = !!props.edits[k]
+          return <li key={i}><Kaestchen an={an} onToggle={fill ? () => props.onEdit(k, an ? '' : 'x') : undefined} label={x} /> <span>{x}</span></li>
+        })}
+      </ul>
+    </section>
+  )
+}
+
+/**
+ * «Fundzeilen» statt Tabelle (Entscheid Pietro 03.12.2026): je Fund ein nummerierter Block in voller Breite
+ * des Schreibfelds, darin je Etikett eine Zeile mit Linie dahinter. Mindesthöhe {@link FUNDZEILE_MM} mm je
+ * Block; die Blöcke wachsen mit dem Feld. Die Eingaben heissen `<keyPrefix>_<Block>_<Etikett>`.
+ */
+function Fundzeilen({ f, keyPrefix, props, marke }: { f: FundzeilenSpec; keyPrefix: string; props: HeftSeiteProps; marke?: Record<string, string | undefined> }) {
+  const fill = props.mode === 'fill'
+  return (
+    <div className="v42-fz-liste" {...marke}>
+      {Array.from({ length: f.zeilen }, (_, n) => (
+        <div className="v42-fz" key={n} style={{ minHeight: `${Math.max(FUNDZEILE_MM, Math.ceil(f.etiketten.length / (f.etiketten.length >= 4 ? 2 : 1)) * 7.3)}mm` }}>
+          <span className="v42-fz-nr">{n + 1}</span>
+          <div className={f.etiketten.length >= 4 ? 'v42-fz-felder zwei' : 'v42-fz-felder'}>
+            {f.etiketten.map((e, j) => {
+              const k = `${keyPrefix}_${n + 1}_${j + 1}`
+              return (
+                <div className="v42-fz-feld" key={j}>
+                  <span className="v42-fz-etikett">{e}:</span>
+                  <Zeile value={props.edits[k] || ''} onChange={fill ? (v) => props.onEdit(k, v) : undefined} />
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+/** Denkhilfe (S. 7, Spur ohne Medien) im Heft 12: keine Tabelle, die Spaltenköpfe werden zu Etiketten von drei Fundzeilen. */
+function DenkhilfeFund({ k, props }: { k: NonNullable<SituationJson['kasten_s4']>; props: HeftSeiteProps }) {
+  const f = fundzeilenVon({ etiketten: k.spalten ?? [] }, 3)
+  return (
+    <Kasten label={k.titel} className="v42-denkhilfe v42-h12-denk">
+      {f && <Fundzeilen f={f} keyPrefix={`${props.ns}denkhilfe`} props={props} />}
+      {k.hinweis && <p className="v42-hinweis">{k.hinweis}</p>}
+    </Kasten>
+  )
+}
+
+/**
+ * Baustein «Auf einem separaten Blatt» (Entscheid Pietro 03.12.2026): kompakter Kasten in voller Breite unter der Frage —
+ * Titel mit Symbol, Anweisung, die Form als EINE Kopfzeile (nur Namen, nichts zum Ausfüllen), Hinweis zur Abgabe.
+ */
+function SeparatKasten({ s, marke }: { s: { anweisung: string; kopf: string[] }; marke?: Record<string, string | undefined> }) {
+  return (
+    <section className="v42-sep" {...marke}>
+      <div className="v42-sep-titel"><span className="v42-sep-symbol" aria-hidden="true">▤</span>{SEPARAT_TITEL}</div>
+      <p className="v42-sep-text">{s.anweisung}</p>
+      <p className="v42-sep-kopf"><span className="v42-sep-kopf-label">{SEPARAT_KOPF_LABEL}</span>{s.kopf.join(' · ')}</p>
+      <p className="v42-sep-hinweis">{SEPARAT_HINWEIS}</p>
+    </section>
+  )
+}
+
+/** Kurzes Feld «Das Wichtigste daraus»: {@link SEPARAT_LINIEN} Linien, die sich auf die Höhe des Panels verteilen. */
+function WichtigstesFeld({ titel, keyPrefix, props }: { titel: string; keyPrefix: string; props: HeftSeiteProps }) {
+  const fill = props.mode === 'fill'
+  return (
+    <div className="v42-wichtig">
+      <div className="v42-wichtig-titel">{titel}</div>
+      <div className="v42-wichtig-linien">
+        {Array.from({ length: SEPARAT_LINIEN }, (_, n) => {
+          const k = `${keyPrefix}_${n + 1}`
+          return <div className="v42-wichtig-zeile" key={n}><Zeile value={props.edits[k] || ''} onChange={fill ? (v) => props.onEdit(k, v) : undefined} /></div>
+        })}
+      </div>
+    </div>
+  )
 }
 
 function Saetze({ titel, saetze }: { titel: string; saetze?: string[] }) {
@@ -294,10 +446,10 @@ function S3(props: HeftSeiteProps) {
           feldKey={`${kern(sit)}lf_${lf.nr}`}
           minMm={60}
           props={props}
-          hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><Woerter titel="Wörter für diese Seite" liste={sit.woerter_lf1} /></>}
+          hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><Woerter titel="Wörter für diese Seite" liste={sit.woerter_lf1} /><Stimmen st={stimmenVon(lf)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /><FertigWenn punkte={fertigWennVon(lf.fertig_wenn)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /></>}
         />
       )}
-      <KarteKurz m={sit.karten?.lf1} />
+      <KarteKurz m={sit.karten?.lf1} seite={3} />
     </>
   )
 }
@@ -315,26 +467,51 @@ function S4(props: HeftSeiteProps) {
           feldKey={`${kern(sit)}lf_${lf.nr}`}
           minMm={60}
           props={props}
-          hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={w.insProdukt} /></>}
+          hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={w.insProdukt} /><Stimmen st={stimmenVon(lf)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /><FertigWenn punkte={fertigWennVon(lf.fertig_wenn)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /></>}
         />
       )}
-      <KarteKurz m={sit.karten?.lf2} />
+      <KarteKurz m={sit.karten?.lf2} seite={4} />
     </>
   )
 }
 
 // ── Seiten 5 und 6 · LF3 in Fragenform ────────────────────────────────────
 
-function Frage({ lf, i, props }: { lf: Leitfrage; i: number; props: HeftSeiteProps }) {
+function Frage({ lf, i, props, woerter }: { lf: Leitfrage; i: number; props: HeftSeiteProps; woerter?: { titel: string; liste?: { wort: string; erklaerung: string }[] } }) {
   const k = `${props.ns}lf_${lf.nr}_frage_${i + 1}`
+  const hilfe = frageHilfe(lf, i)
+  const separat = frageSeparat(lf, i)
+  const fund = separat ? undefined : frageFundzeilen(lf, i)
+  const stimmen = frageStimmen(lf, i)
+  const fertig = frageFertigWenn(lf, i)
   return (
-    <section className="v42-lf3-frage v42-lf-waechst">
-      <div className="v42-lf-haupt">
-        <div className="v42-lf-kopf">
-          <span className="v42-lf-nr">{'abcdef'[i]})</span>
-          <p className="v42-lf-text" {...fmLf(props.sit, lf, 'fragen')}>{lf.fragen![i]}</p>
+    <section className="v42-lf v42-lf12 v42-lf3-frage v42-lf-waechst">
+      <div className="v42-lf-kopf">
+        <span className="v42-lf-nr">{'abcdef'[i]})</span>
+        <p className="v42-lf-text" {...fmLf(props.sit, lf, 'fragen')}>{lf.fragen![i]}</p>
+      </div>
+      {separat && <SeparatKasten s={separat} marke={fmLf(props.sit, lf, 'fragen_separat')} />}
+      <div className={separat ? 'v42-lf12-reihe v42-sep-reihe' : 'v42-lf12-reihe'}>
+        <div className="v42-lf12-feld">
+          {separat ? (
+            <WichtigstesFeld titel={separat.wichtigstes} keyPrefix={`${k}_wichtig`} props={props} />
+          ) : fund ? (
+            // Fundzeilen statt Tabelle: wächst in die Höhe des Felds, das sie ersetzt.
+            <Fundzeilen f={fund} keyPrefix={`${k}_fund`} props={props} marke={fmLf(props.sit, lf, 'fragen_fundzeilen')} />
+          ) : (
+            <Feld minMm={30} wert={props.edits[k] || ''} onChange={(v) => props.onEdit(k, v)} editierbar={props.mode === 'fill'} />
+          )}
         </div>
-        <Feld minMm={30} wert={props.edits[k] || ''} onChange={(v) => props.onEdit(k, v)} editierbar={props.mode === 'fill'} />
+        {(hilfe || fund || separat || stimmen || fertig.length > 0 || woerter?.liste?.length) && (
+          <aside className="v42-scaffold v42-lf12-hilfen" {...fmLf(props.sit, lf, 'fragen_hilfen')}>
+            <Strategien liste={hilfe?.strategien} />
+            <Saetze titel="Satzanfänge" saetze={hilfe?.satzanfaenge} />
+            {woerter && <Woerter titel={woerter.titel} liste={woerter.liste} />}
+            {fund && <p className="v42-fz-hinweis">{FUNDZEILEN_HINWEIS}</p>}
+            <Stimmen st={stimmen} feldKey={k} props={props} />
+            <FertigWenn punkte={fertig} feldKey={k} props={props} />
+          </aside>
+        )}
       </div>
     </section>
   )
@@ -370,13 +547,9 @@ function S5(props: HeftSeiteProps) {
           <p {...fmLf(sit, lf, 'anlass')}>{lf.anlass}</p>
         </section>
       )}
-      {pflicht && (sit.woerter_quelle?.length ?? 0) > 0 && (
-        <Kasten label="Wörter zur Quelle" className="v42-h12-kasten v42-h12-wq">
-          <dl className="v42-h12-woerter">{sit.woerter_quelle!.map((x, i) => <div key={i}><dt>{x.wort}:</dt> <dd>{x.erklaerung}</dd></div>)}</dl>
-        </Kasten>
-      )}
-      {lf?.fragen?.[0] && <Frage lf={lf} i={0} props={props} />}
-      <KarteKurz m={sit.karten?.lf3} />
+      {/* «Wörter zur Quelle» stehen im Hilfen-Panel von Frage a): spart eine Kastenhöhe auf der Seite und füllt das Panel. */}
+      {lf?.fragen?.[0] && <Frage lf={lf} i={0} props={props} woerter={pflicht && (sit.woerter_quelle?.length ?? 0) > 0 ? { titel: 'Wörter zur Quelle', liste: sit.woerter_quelle } : undefined} />}
+      <KarteKurz m={sit.karten?.lf3} seite={5} />
     </>
   )
 }
@@ -396,7 +569,7 @@ function S6(props: HeftSeiteProps) {
           feldKey={`${ns}lf_${lf.nr}`}
           minMm={lf.feld_hoehe_mm || 25}
           props={props}
-          hilfen={<><Strategien lf={lf} /><Saetze titel="Von der Quelle zu mir" saetze={sit.bruecke ?? lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={worte(sit).insProdukt} /></>}
+          hilfen={<><Strategien lf={lf} /><Saetze titel="Von der Quelle zu mir" saetze={sit.bruecke ?? lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={worte(sit).insProdukt} /><Stimmen st={stimmenVon(lf)} feldKey={`${ns}lf_${lf.nr}`} props={props} /><FertigWenn punkte={fertigWennVon(lf.fertig_wenn)} feldKey={`${ns}lf_${lf.nr}`} props={props} /></>}
         />
       )}
     </>
@@ -419,11 +592,11 @@ function S7(props: HeftSeiteProps) {
           feldKey={`${ns}lf_${lf.nr}`}
           minMm={lf.feld_hoehe_mm || 45}
           props={props}
-          vorFeld={k?.typ === 'denkhilfe' ? <Denkhilfe k={k} props={props} /> : undefined}
-          hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={w.insProdukt} /></>}
+          vorFeld={k?.typ === 'denkhilfe' ? <DenkhilfeFund k={k} props={props} /> : undefined}
+          hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={w.insProdukt} />{k?.typ === 'denkhilfe' && <p className="v42-fz-hinweis">{FUNDZEILEN_HINWEIS}</p>}<Stimmen st={stimmenVon(lf)} feldKey={`${ns}lf_${lf.nr}`} props={props} /><FertigWenn punkte={fertigWennVon(lf.fertig_wenn)} feldKey={`${ns}lf_${lf.nr}`} props={props} /></>}
         />
       )}
-      <KarteKurz m={sit.karten?.lf4} />
+      <KarteKurz m={sit.karten?.lf4} seite={7} />
     </>
   )
 }
@@ -484,7 +657,7 @@ function S9(props: HeftSeiteProps) {
           <div className="hp-flaeche-label">{label}</div>
         </div>
       )}
-      <KarteKurz m={props.sit.karten?.produkt} />
+      <KarteKurz m={props.sit.karten?.produkt} seite={9} />
     </>
   )
 }

@@ -11,8 +11,8 @@
 // Die Lösungsfelder selbst (raster_zeilen, befund, loesung_zeilen, erwartung,
 // abschluss.loesung, loesungsbild) liest sonst kein Dokument der Lernenden.
 
-import type { Erwartungshorizont, Leitfrage, ProduktBild, SituationJson, SpurKey } from './types'
-import { ankerZu, beurteilenLeitfrage, istEba, kernLeitfragen, kernTitel, rasterLeitfrage, worte } from './v42-profil'
+import type { Erwartungshorizont, Leitfrage, ProduktBild, SituationJson, SpurKey, Stimmen } from './types'
+import { STIMMEN_TITEL, ankerZu, beurteilenLeitfrage, istEba, istHeft12, kernLeitfragen, kernTitel, rasterLeitfrage, stimmenRoh, worte } from './v42-profil'
 
 export const SPUR_NAME_LS: Record<SpurKey, string> = { ohne_medien: 'ohne Medien', mit_medien: 'mit Medien' }
 
@@ -21,10 +21,22 @@ export const LOESUNG_ERKLAERUNG = 'Grün = mögliche Lösung. Wo Lernende mit ei
 
 export type LsZeile = { label?: string; text: string; quelle?: string }
 
+/** Heft 12, «Stimmen aus der Klasse»: je Aussage, ob sie stimmt, und warum (nur Aussagen mit Lösung). */
+export interface LsStimmen {
+  titel: string
+  aussagen: { wer: string; text: string; stimmt: boolean; warum: string }[]
+}
+
 export interface LsLeitfrage {
   nr: number
   text: string
   zeilen: LsZeile[]
+}
+
+/** Heft 12: ein Kasten «Stimmen aus der Klasse» mit seiner Stelle im Heft («Leitfrage 3 · Frage a)»). Alle stehen auf einer eigenen Seite, damit die Seiten der Leitfragen nicht überlaufen. */
+export interface LsStimmenGruppe {
+  titel: string
+  s: LsStimmen
 }
 
 export interface LsRaster {
@@ -93,6 +105,8 @@ export interface LoesungenModell {
   s2: LsLeitfrage[]
   s3: LsRaster | null
   s4: LsBeurteilen | null
+  /** Heft 12: alle Kästen «Stimmen aus der Klasse» mit Lösung, in der Folge der Leitfragen (leer ohne Heft 12). */
+  stimmen: LsStimmenGruppe[]
   produkt: LsProdukt | null
   abschluss: LsAbschluss | null
 }
@@ -106,6 +120,42 @@ function datumCh(d?: string): string | undefined {
 
 function zeilenVon(lf?: Leitfrage): LsZeile[] {
   return (lf?.loesung?.zeilen ?? []).filter((z) => z && voll(z.text))
+}
+
+/** Die Lösung zum Kasten «Stimmen aus der Klasse» — nur, wenn der Kasten im Heft steht (`stimmenVon`). */
+function stimmenModell(sit: SituationJson, lf?: Leitfrage): LsStimmen | undefined {
+  return stimmenModellVon(sit, lf?.stimmen)
+}
+
+function stimmenModellVon(sit: SituationJson, st?: Stimmen | null): LsStimmen | undefined {
+  if (!istHeft12(sit) || !stimmenRoh(st)) return undefined
+  const aussagen = (st!.aussagen ?? [])
+    .filter((a) => a && voll(a.wer) && voll(a.text) && typeof a.loesung?.stimmt === 'boolean' && voll(a.loesung.warum))
+    .map((a) => ({ wer: a.wer.trim(), text: a.text.trim(), stimmt: a.loesung!.stimmt, warum: a.loesung!.warum.trim() }))
+  return aussagen.length ? { titel: STIMMEN_TITEL, aussagen } : undefined
+}
+
+/** Stimmen zu Frage a), b) und c) der Fragenform (Heft 12): `fragen_stimmen[i]`, c) = `stimmen` der Leitfrage. */
+function stimmenFragen(sit: SituationJson, lf: Leitfrage): { frage: string; s: LsStimmen }[] {
+  const n = lf.fragen?.length ?? 0
+  const alle = [...(lf.fragen_stimmen ?? []).slice(0, n).map((st, i) => ({ frage: `${'abcdef'[i]})`, s: stimmenModellVon(sit, st) })), { frage: `${'abcdef'[n]})`, s: stimmenModell(sit, lf) }]
+  return alle.filter((x): x is { frage: string; s: LsStimmen } => !!x.s)
+}
+
+/** Alle Kästen «Stimmen aus der Klasse» des Hefts 12 mit Lösung: LF1, LF2, LF3 (Fragen a), b), c)), LF4. */
+function stimmenGruppen(sit: SituationJson): LsStimmenGruppe[] {
+  if (!istHeft12(sit)) return []
+  const out: LsStimmenGruppe[] = []
+  for (const lf of kernLeitfragen(sit)) {
+    const s = stimmenModell(sit, lf)
+    if (s) out.push({ titel: `Leitfrage ${lf.nr}`, s })
+  }
+  const l3 = rasterLeitfrage(sit)
+  if (l3) for (const x of stimmenFragen(sit, l3)) out.push({ titel: `Leitfrage ${l3.nr} · Frage ${x.frage}`, s: x.s })
+  const l4 = beurteilenLeitfrage(sit)
+  const s4 = l4 ? stimmenModell(sit, l4) : undefined
+  if (l4 && s4) out.push({ titel: `Leitfrage ${l4.nr}`, s: s4 })
+  return out
 }
 
 /** Wie rasterBreiten() in heft-v42/seiten-1-4.tsx: «Aussage» breit, «→ Begriff» 22 %. */
@@ -227,7 +277,9 @@ export function loesungenModell(sit: SituationJson): LoesungenModell | null {
   const spur: SpurKey = sit.spur ?? 'ohne_medien'
   const L = sit.buchstabe || '?'
   const s2: LsLeitfrage[] = kernLeitfragen(sit)
-    .map((lf) => ({ nr: lf.nr, text: lf.text, zeilen: zeilenVon(lf) }))
+    .map((lf) => {
+      return { nr: lf.nr, text: lf.text, zeilen: zeilenVon(lf) }
+    })
     .filter((x) => x.zeilen.length > 0)
   const bild = sit.handlungsprodukt?.loesungsbild
   const produkt: LsProdukt | null = bild
@@ -243,8 +295,9 @@ export function loesungenModell(sit: SituationJson): LoesungenModell | null {
     s2,
     s3: s3Modell(sit),
     s4: s4Modell(sit),
+    stimmen: stimmenGruppen(sit),
     produkt,
     abschluss: abschlussModell(sit, spur),
   }
-  return m.s2.length || m.s3 || m.s4 || m.produkt || m.abschluss ? m : null
+  return m.s2.length || m.s3 || m.s4 || m.stimmen.length || m.produkt || m.abschluss ? m : null
 }

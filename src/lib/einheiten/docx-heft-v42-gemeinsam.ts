@@ -4,7 +4,7 @@
 // Importiert bewusst nur aus docx-primitives.ts, nie aus docx-builder.ts: der
 // Builder ruft buildHeftV42 auf, ein Rückimport wäre zirkulär.
 
-import { Table, TableRow, Paragraph, TextRun, BorderStyle, WidthType } from 'docx'
+import { Table, TableRow, Paragraph, TextRun, BorderStyle, ShadingType, WidthType } from 'docx'
 import type { SetJson, SituationJson } from './types'
 import { COLOR, p, tcell } from './docx-primitives'
 import { istEba } from './v42-profil'
@@ -60,12 +60,13 @@ export function gross(ctx: HeftDocxKontext, efz: number, eba: number): number {
 
 /** Umrandeter Kasten mit optionaler Beschriftung — Gegenstück zu <Kasten>. */
 /** `labelGroesse` in halben Punkt (Standard EFZ 7 pt, EBA 8.5 pt); EBA-Denkhilfe nutzt 19 (Besprechung 23.10.2026). */
-export function kastenDocx(label: string | null, inhalt: (Paragraph | Table)[], ctx: HeftDocxKontext, labelGroesse = gross(ctx, 14, 17)): Table {
+export function kastenDocx(label: string | null, inhalt: (Paragraph | Table)[], ctx: HeftDocxKontext, labelGroesse = gross(ctx, 14, 17), fuellung?: string): Table {
   const kopf = label ? [p(label.toUpperCase(), { run: { color: ctx.akzent, bold: true, size: labelGroesse } })] : []
   return new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: [new TableRow({
       children: [tcell([...kopf, ...inhalt], {
+        ...(fuellung ? { shading: { type: ShadingType.CLEAR, fill: fuellung, color: 'auto' } } : {}),
         borders: {
           top: { style: BorderStyle.SINGLE, size: 4, color: COLOR.rule },
           bottom: { style: BorderStyle.SINGLE, size: 4, color: COLOR.rule },

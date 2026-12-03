@@ -3,7 +3,7 @@ import { A4Page, SectionHead, sitColors } from './chrome'
 import { ProduktBildBlatt } from './heft-v42/produkt-bild'
 import {
   LOESUNG_ERKLAERUNG, loesungenModell,
-  type LoesungenModell, type LsAbschluss, type LsBeurteilen, type LsLeitfrage, type LsProdukt, type LsRaster, type LsZeile,
+  type LoesungenModell, type LsAbschluss, type LsBeurteilen, type LsLeitfrage, type LsProdukt, type LsRaster, type LsStimmen, type LsStimmenGruppe, type LsZeile,
 } from '../../../lib/einheiten/loesungen-v42'
 import type { Leitfrage, SituationJson } from '../../../lib/einheiten/types'
 import { fm, fmLf, fmSpur } from '../../../lib/fork/feld'
@@ -56,6 +56,26 @@ function Zeilen({ zeilen, hinweis, marke }: { zeilen: LsZeile[]; hinweis?: boole
   )
 }
 
+/** Heft 12: Lösung zu «Stimmen aus der Klasse» — je Aussage das Urteil und der Grund. */
+function Stimmen({ s }: { s: LsStimmen }) {
+  return (
+    <section className="v42-ls-block">
+      <div className="v42-ls-label">{s.titel}</div>
+      <dl className="v42-ls-zeilen v42-ls-stimmen">
+        {s.aussagen.map((a, i) => (
+          <div className="v42-ls-zeile" key={i}>
+            <dt>{a.wer}</dt>
+            <dd>
+              <span className="v42-ls-st-text">«{a.text}»</span>
+              <L><b>{a.stimmt ? 'Stimmt.' : 'Stimmt nicht.'}</b> {a.warum}</L>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  )
+}
+
 function Kopf({ m }: { m: LoesungenModell }) {
   return (
     <header className="v42-ls-kopf">
@@ -79,7 +99,7 @@ function Seite2({ lfs, titel, sit }: { lfs: LsLeitfrage[]; titel: string; sit: S
       {lfs.map((lf) => (
         <section className="v42-ls-block" key={lf.nr}>
           <Frage nr={lf.nr} text={lf.text} />
-          <Zeilen zeilen={lf.zeilen} marke={loesungMarke(sit, lf.nr)} />
+          {lf.zeilen.length > 0 && <Zeilen zeilen={lf.zeilen} marke={loesungMarke(sit, lf.nr)} />}
         </section>
       ))}
     </>
@@ -149,6 +169,31 @@ function Seite3({ r, sit }: { r: LsRaster; sit: SituationJson }) {
       )}
     </>
   )
+}
+
+/** Heft 12: alle Kästen «Stimmen aus der Klasse» auf eigener Seite (nicht bei den Leitfragen), damit deren Seiten nicht überlaufen. */
+function SeiteStimmen({ gruppen, fortsetzung }: { gruppen: LsStimmenGruppe[]; fortsetzung: boolean }) {
+  return (
+    <>
+      <div className="v42-seitenkopf"><SectionHead num="05">Stimmen aus der Klasse{fortsetzung ? ' (Fortsetzung)' : ''}</SectionHead></div>
+      {gruppen.map((g) => <Stimmen key={g.titel} s={{ ...g.s, titel: g.titel }} />)}
+    </>
+  )
+}
+
+/** Zahl der Aussagen, die eine Seite der Lösungen trägt (etwa 14 mm je Aussage samt Urteil und Grund). */
+const AUSSAGEN_JE_SEITE = 13
+
+/** Teilt die Kästen so auf Seiten auf, dass keine mehr als {@link AUSSAGEN_JE_SEITE} Aussagen trägt. */
+function stimmenSeiten(gruppen: LsStimmenGruppe[]): LsStimmenGruppe[][] {
+  const seiten: LsStimmenGruppe[][] = []
+  let n = 0
+  for (const g of gruppen) {
+    if (!seiten.length || n + g.s.aussagen.length > AUSSAGEN_JE_SEITE) { seiten.push([]); n = 0 }
+    seiten[seiten.length - 1].push(g)
+    n += g.s.aussagen.length
+  }
+  return seiten
 }
 
 function Seite4({ b, sit }: { b: LsBeurteilen; sit: SituationJson }) {
@@ -270,6 +315,7 @@ function seitenVon(m: LoesungenModell, sit: SituationJson): { key: string; inhal
   if (m.s2.length) out.push({ key: 's2', inhalt: <Seite2 lfs={m.s2} titel={m.s2Titel} sit={sit} /> })
   if (m.s3) out.push({ key: 's3', inhalt: <Seite3 r={m.s3} sit={sit} /> })
   if (m.s4) out.push({ key: 's4', inhalt: <Seite4 b={m.s4} sit={sit} /> })
+  stimmenSeiten(m.stimmen).forEach((g, i) => out.push({ key: i ? `stimmen${i + 1}` : 'stimmen', inhalt: <SeiteStimmen gruppen={g} fortsetzung={i > 0} /> }))
   if (m.produkt) out.push({ key: 'produkt', inhalt: <SeiteProdukt p={m.produkt} />, marke: fm(sit, 'handlungsprodukt.loesungsbild') })
   if (m.abschluss) out.push({ key: 'abschluss', inhalt: <SeiteAbschluss a={m.abschluss} />, marke: fm(sit, 'abschluss') })
   return out

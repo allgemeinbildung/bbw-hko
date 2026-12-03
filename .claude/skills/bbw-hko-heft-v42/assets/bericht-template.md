@@ -80,7 +80,7 @@ einem Satz: letzte Zeile «VOR AUDIT — keine Fehler …», in Runde n.>
   | Zahlen (`check-zahlen`) | | Datei `zahlen-check.txt` |
   | Kohaerenz (`check-kohaerenz`, mit `--export`) | | Datei `kohaerenz-check.txt` |
   | davon R-KN3 / R-SPF (`ERR_KOH_KN3`, `ERR_KOH_SPF`) | ok / FEHLER | |
-  | Heft 12: `ERR_V42_RASTERREST`, `ERR_V42_HEFTFORM`, `ERR_V42_KARTE`, `ERR_V42_KARTE_KURZ`, `ERR_V42_WOERTER_LF1` | ok / FEHLER / entfällt (8 Seiten) | |
+  | Heft 12: `ERR_V42_RASTERREST`, `ERR_V42_TABELLE`, `ERR_V42_MARKIEREN`, `ERR_V42_HEFTFORM`, `ERR_V42_KARTE`, `ERR_V42_KARTE_KURZ`, `ERR_V42_WOERTER_LF1` | ok / FEHLER / entfällt (8 Seiten) | |
 
   «nicht geprüft» (Archiv oder Lehrmittel fehlte lokal) ist nie grün: Die
   Zeile steht dann auch unter «Offen».

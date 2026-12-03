@@ -31,12 +31,10 @@
       }
     ],
     "sprachmodi": [
-      "Rezeption mündlich",
-      "Rezeption audiovisuell"
+      "Rezeption mündlich"
     ],
     "sprachmodus_ids": [
-      "SM1",
-      "SM2"
+      "SM1"
     ],
     "sk": [
       7,
@@ -118,6 +116,27 @@
         ],
         "produkt": "Die Begriffe stehen in der Übersicht neben jeder Person als Zuordnung."
       },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Jana",
+            "text": "Eine Gewerkschaft vertritt die Interessen von Angestellten.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Gewerkschaften sind Verbände von Arbeitnehmenden (Kap. 6.6, S. 177)."
+            }
+          },
+          {
+            "wer": "Elias",
+            "text": "Wer sich im Radio zu einer Abstimmung äussert, ist damit ein Verband.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Verbände sind Zweckvereinigungen, die die Interessen ihrer Mitglieder vertreten (S. 177)."
+            }
+          }
+        ]
+      },
       "loesung": {
         "kern": "Interessenkonflikt, Partei, Verband, NGO, Lobby",
         "zeilen": [
@@ -172,6 +191,27 @@
         ],
         "produkt": "Die Grundhaltung steht in der Übersicht neben der Person – nach dem Hören geprüft (LF3)."
       },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Noel",
+            "text": "Liberal heisst: viel Freiheit, wenig Eingriffe des Staates.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Liberal heisst: grosse Wirtschaftsfreiheit, nicht zu viele Einschränkungen durch den Staat (S. 172)."
+            }
+          },
+          {
+            "wer": "Aylin",
+            "text": "Liberal und links bedeuten dasselbe.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Links: soziale Umverteilung, Ausbau des Sozialstaats. Liberal: grosse Wirtschaftsfreiheit, Reformen (S. 172)."
+            }
+          }
+        ]
+      },
       "loesung": {
         "kern": "Bewahren eher konservativ, Wechsel eher liberal",
         "zeilen": [
@@ -190,7 +230,11 @@
             "text": "Die Grundhaltung nur aus dem Parteinamen ableiten statt aus der Forderung, oder links und liberal gleichsetzen."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "für beide Stimmen eine Grundhaltung genannt",
+        "je ein Merkmal von S. 172 als Grund notiert"
+      ]
     }
   ],
   "handlungsprodukt": {
@@ -395,12 +439,12 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Fachbegriffe der Einheit fehlen oder werden falsch verwendet.",
-        "Einzelne Fachbegriffe stimmen, andere sind falsch zugeordnet.",
-        "Fachbegriffe sind korrekt und passend zur Situation verwendet.",
-        "Fachbegriffe sind genau unterschieden und eigenständig auf die Situation bezogen."
+        "Begriffe fehlen oder werden falsch verwendet.",
+        "Einzelne Begriffe stimmen, andere sind falsch zugeordnet.",
+        "Begriffe sind korrekt und passend zur Situation verwendet.",
+        "Begriffe sind genau unterschieden und eigenständig auf die Situation bezogen."
       ],
-      "indikator_produkt": "Fachbegriffe stimmen: Partei, Verband, NGO oder betroffen. Übrige: Vorgriff auf den KN."
+      "indikator_produkt": "Partei, Verband, NGO und Lobby stimmen; wer nur betroffen ist, ist keine Gruppe."
     },
     {
       "kn_kriterium": "Politisches Prinzip",
@@ -409,9 +453,9 @@
         "Dass hinter Aussagen Interessen und Werte stehen, wird nicht sichtbar.",
         "Interessen hinter Aussagen sind teilweise erkannt; Werte fehlen oder sind falsch zugeordnet.",
         "Interessen und Werte hinter den Aussagen sind korrekt erkannt und belegt.",
-        "Das Prinzip ist übertragen: Absender, Interesse und Machart einer neuen Aussage sind eingeordnet."
+        "Das Prinzip ist übertragen: Absender und Interesse einer neuen Aussage sind eingeordnet."
       ],
-      "indikator_produkt": "Wert und Beleg bei mind. zwei Personen. Machart: Vorgriff auf den KN."
+      "indikator_produkt": "Wert und Beleg bei mind. zwei Personen."
     }
   ],
   "lernfortschritt": {
@@ -642,8 +686,7 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Vorab: Heute zahlen Ehepaare mit zwei Einkommen oft mehr Steuern als Unverheiratete.",
-              "Erst beim ersten Hören die Personen notieren, beim zweiten die Zeitmarken."
+              "Wählen Sie zwei Personen mit verschiedenem Ziel; die Zeitmarken stehen bei a)."
             ],
             "satzanfaenge": [
               "«Im Beitrag will … erreichen, dass …»",
@@ -687,8 +730,50 @@
           },
           "anlass": "«Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen.»",
           "fragen": [
-            "Wer spricht im Beitrag, und was will jede Person erreichen? Notieren Sie drei Aussagen mit Zeitmarke.",
+            "Wer spricht im Beitrag, und was will jede Person erreichen? Halten Sie drei Aussagen mit Zeitmarke fest.",
             "Ihre Schwester will heiraten: Welche betroffenen Paare nennt der Beitrag, und wer zahlt eher mehr? Was müssten Sie über Ihre Schwester wissen, das nicht im Beitrag steht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Erst beim ersten Hören die Personen notieren, beim zweiten die Zeitmarken."
+              ]
+            },
+            {
+              "strategien": [
+                "Vorab: Heute zahlen Ehepaare mit zwei Einkommen oft mehr Steuern als Unverheiratete."
+              ],
+              "satzanfaenge": [
+                "«Der Beitrag nennt …; nicht im Beitrag steht …»"
+              ]
+            }
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Blatt mit drei Aussagen und Zeitmarken angelegt",
+              "bei jeder Person: was sie erreichen will"
+            ],
+            [
+              "betroffene Paare aus dem Beitrag genannt",
+              "was nicht im Beitrag steht, notiert"
+            ]
+          ],
+          "fertig_wenn": [
+            "drei Aussagen mit Zeitmarke (a)",
+            "betroffene Paare genannt, was fehlt notiert (b)",
+            "zwei Personen mit Ziel, Wert, Zeitmarke (c)"
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Zeichnen Sie eine Tabelle mit diesen Spalten und füllen Sie drei Zeilen.",
+              "kopf": [
+                "Wer spricht",
+                "Zeitmarke",
+                "Aussage",
+                "Will erreichen"
+              ]
+            },
+            null
           ]
         },
         {
@@ -725,6 +810,35 @@
               "beispiel_pol_2": "Ändern (Annahme: meine Schwester will nach der Heirat Teilzeit arbeiten): «Zuerst neigte ich zur GLP (03:15). Laut Redaktor zahlt ein Paar mit einem Einkommen eher mehr (01:26); die Mitte sagt, so lenken Steuern das Lebensmodell (02:07). Mein Standort: jetzt eher Mitte. Ich halte fest, dass sie zugleich für ihre eigene Initiative wirbt (02:30).»",
               "nicht_tragfaehig": "Ein Standort ohne Einwand, ein Einwand ohne Beleg oder «beide haben ein bisschen recht» ohne Entscheid."
             }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Selin",
+                "text": "Ich darf meinen Standort auch ändern.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Aufgabe heisst: bleiben oder ändern. Beides ist gültig, wenn Sie es begründen."
+                }
+              },
+              {
+                "wer": "Marco",
+                "text": "Der stärkste Einwand ist der, den ich ohnehin schon teile.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Der stärkste Einwand kommt von der Gegenseite und braucht einen Beleg: die Zeitmarke im Beitrag."
+                }
+              },
+              {
+                "wer": "Nina",
+                "text": "Beide Politikerinnen berufen sich auf den Begriff liberal.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Im Beitrag berufen sich beide auf «liberal» (02:07, 03:15). Darum zählt das Interesse dahinter, nicht das Wort."
+                }
+              }
+            ]
           }
         }
       ],
@@ -736,7 +850,7 @@
             3,
             4
           ],
-          "auftrag": "Hören Sie den Beitrag (QR-Seite) zweimal: zuerst, wer spricht, dann die Zeitmarken. Beantworten Sie danach die Fragen a) und b) in Stichworten."
+          "auftrag": "Hören Sie den Beitrag (QR-Seite) zweimal: erst wer spricht, dann die Zeitmarken. Legen Sie dabei das Blatt zu a) an und beantworten Sie b) in Stichworten."
         },
         {
           "ref": "q-211a-vertiefung-1",

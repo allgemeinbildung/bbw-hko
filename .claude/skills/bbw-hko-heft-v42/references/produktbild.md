@@ -103,12 +103,13 @@ Alle Felder sind optional und rein additiv; `marke` ist immer ein `key` aus `leg
 2. **Ausschnitt statt Miniatur** (Pietro 02.12.2026). Ein Beispielbild ist nur ein Beispiel: es
    darf auch nur einen **Teil** des Handlungsprodukts exemplarisch zeigen. Lieber ein lesbarer
    Ausschnitt (z. B. nur die Ausgaben-Gruppen und den Saldo, `balken.ansicht: "gruppen"`) als das
-   ganze Produkt in kleiner Schrift.
+   ganze Produkt in kleiner Schrift. Beispiel Tabellenprotokoll (2.1.1 B): 2 der 5 Zeilen mit
+   den Spalten Inhalt/Woher/Fakt-Meinung/Warum? plus die Reflexion; Blocktitel höchstens 32 Zeichen.
 3. **Form statt Lösung.** Es zeigt, wie das Produkt aussieht (Aufbau, Markierungen, Saldo,
    Entscheid), nicht die Antworten des Hefts.
 4. **Kontur statt Farbe.** Die Hefte werden schwarz-weiss kopiert: Unterschiede über gefüllt,
    leer, halb, gestrichelt, grau. Akzentfarbe nur in Blocktiteln, wie bisher.
-5. **Platz S. 8.** Heft 12: die Grafik wächst in den Rest der Seite und skaliert hinein, nie
+5. **Platz S. 8.** Heft 12: der Kasten «So kann Ihr Produkt aussehen» beginnt direkt unter «Woran sehe ich das…» und reicht bis zum Seitenfuss (HTML: flex-grow; Word: Mindesthöhe der Bildzeile, geschätzt in `seite8`, docx-heft-12.ts). Ohne Grafik steht das Blatt in Grösse `gross` (HTML 12–14 pt). die Grafik wächst in den Rest der Seite und skaliert hinein, nie
    darüber hinaus (`.a4-page` schneidet ab). Mit `node scripts/messen-v42.mjs` prüfen, in
    Word die Seitenzahl (12). Mehr Knoten oder Posten machen die Schrift kleiner — lieber
    weniger.

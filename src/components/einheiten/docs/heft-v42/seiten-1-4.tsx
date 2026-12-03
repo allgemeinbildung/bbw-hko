@@ -261,7 +261,7 @@ function LfBlock({ lf, feldKey, hoeheMm, props, vorFeld, wachsen }: {
  * Zeile vor und kennzeichnet sie — gestrichelt und kursiv, weil das Heft
  * schwarz-weiss kopiert wird.
  */
-function AusfuellTabelle({ spalten, leer, zeileMm, beispiel, vorgabe, keyPrefix, props, className, breiten, markeSpalten, markeBeispiel }: {
+export function AusfuellTabelle({ spalten, leer, zeileMm, beispiel, vorgabe, keyPrefix, props, className, breiten, markeSpalten, markeBeispiel }: {
   spalten: string[]
   leer: number
   zeileMm: number

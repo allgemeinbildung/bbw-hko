@@ -1,4 +1,4 @@
-import type { Leitfrage, SituationJson } from './types'
+import type { FrageHilfe, Fundzeilen, Leitfrage, Methode, Separat, SituationJson, StimmeAussage, Stimmen } from './types'
 
 /**
  * Heft v4.2 — Profil je Lehrgang (EFZ / EBA).
@@ -31,6 +31,96 @@ const nachNr = (a: Leitfrage, b: Leitfrage) => a.nr - b.nr
 export function rasterLeitfrage(sit: Sit): Leitfrage | undefined {
   return sit?.leitfragen?.find((l) => l.antwortform === 'raster') ?? sit?.leitfragen?.find((l) => l.nr === 3)
 }
+
+/**
+ * Heft 12, Fragenform: Hilfe, die zu Frage `i` gehört (`fragen_hilfen[i]`), nur wenn sie etwas
+ * enthält. Ohne das Feld `undefined` — dann stehen alle Hilfen bei c) wie bisher.
+ */
+export function frageHilfe(lf: Leitfrage | undefined, i: number): FrageHilfe | undefined {
+  const h = lf?.fragen_hilfen?.[i]
+  const strategien = h?.strategien?.filter(Boolean) ?? []
+  const satzanfaenge = h?.satzanfaenge?.filter(Boolean) ?? []
+  return strategien.length || satzanfaenge.length ? { strategien, satzanfaenge } : undefined
+}
+
+/**
+ * Heft 12, Fragenform: «Fundzeilen» statt Karofeld unter Frage `i` (`fragen_fundzeilen[i]`),
+ * nur wenn Etiketten und Blockzahl brauchbar sind; sonst `undefined` (Karofeld wie bisher).
+ */
+export function frageFundzeilen(lf: Leitfrage | undefined, i: number): Fundzeilen | undefined {
+  return fundzeilenVon(lf?.fragen_fundzeilen?.[i])
+}
+
+/** Fundzeilen aus Etiketten und Blockzahl (auch für die Denkhilfe, deren Spaltenköpfe zu Etiketten werden). */
+export function fundzeilenVon(f: { etiketten?: string[]; zeilen?: number } | null | undefined, vorgabeZeilen?: number): Fundzeilen | undefined {
+  const etiketten = f?.etiketten?.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) ?? []
+  const zeilen = Math.floor(Number(f?.zeilen ?? vorgabeZeilen))
+  if (!etiketten.length || !(zeilen >= 1)) return undefined
+  return { etiketten, zeilen: Math.min(zeilen, 6) }
+}
+
+/**
+ * Heft 12, Fragenform: Baustein «Auf einem separaten Blatt» unter Frage `i` (`fragen_separat[i]`); nur brauchbar
+ * mit Anweisung und mindestens zwei Kopf-Etiketten, sonst `undefined`. Ist zugleich `fragen_fundzeilen[i]` gesetzt,
+ * gewinnt `separat` (check-v42 meldet den Widerspruch als Fehler).
+ */
+export function frageSeparat(lf: Leitfrage | undefined, i: number): Required<Separat> | undefined {
+  const s = lf?.fragen_separat?.[i]
+  const anweisung = s?.anweisung?.trim()
+  const kopf = s?.kopf?.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) ?? []
+  if (!anweisung || kopf.length < 2) return undefined
+  return { anweisung, kopf, wichtigstes: s?.wichtigstes?.trim() || SEPARAT_WICHTIGSTES }
+}
+export const SEPARAT_TITEL = 'Auf einem separaten Blatt'
+export const SEPARAT_KOPF_LABEL = 'Kopfzeile'
+export const SEPARAT_HINWEIS = 'Name und Seite oben aufs Blatt; Blatt ins Heft legen oder mit der Abgabe einreichen.'
+export const SEPARAT_WICHTIGSTES = 'Das Wichtigste daraus'
+/** Linien des kurzen Felds «Das Wichtigste daraus». */
+export const SEPARAT_LINIEN = 3
+
+/** Mindesthöhe eines Fundzeilen-Blocks in mm — HTML und Word teilen sie. */
+export const FUNDZEILE_MM = 22
+
+/** Satz im Hilfen-Panel, wenn die Antwort in Fundzeilen steht (Entscheid Pietro 03.12.2026). */
+export const FUNDZEILEN_HINWEIS = 'Wenn Sie lieber tabellarisch arbeiten: Zeichnen Sie die Tabelle auf ein separates Blatt.'
+
+/** Panel-Baustein «Fertig, wenn …»: Titel und die Punkte (2–3) einer Frage, nur brauchbare. */
+export const FERTIG_TITEL = 'Fertig, wenn …'
+export function fertigWennVon(liste: (string | undefined)[] | null | undefined): string[] {
+  const l = (liste ?? []).filter((x): x is string => typeof x === 'string' && !!x.trim()).map((x) => x.trim())
+  return l.length >= 2 && l.length <= 3 ? l : []
+}
+export const frageFertigWenn = (lf: Leitfrage | undefined, i: number): string[] => fertigWennVon(lf?.fragen_fertig_wenn?.[i])
+
+/** Beschriftung des Kastens und feste Anweisung (Sie-Form) — HTML und Word teilen sie. */
+export const STIMMEN_TITEL = 'Stimmen aus der Klasse'
+export const STIMMEN_CHAT_NAME = 'Klassenchat'
+export const STIMMEN_ANWEISUNG = 'Stimmt das? Kreuzen Sie an und begründen Sie.'
+export const STIMMEN_JA = 'stimmt'
+export const STIMMEN_NEIN = 'stimmt nicht'
+export const STIMMEN_WEIL = 'weil …'
+
+/**
+ * Heft 12: der Kasten «Stimmen aus der Klasse» einer Leitfrage (`stimmen`), nur wenn er brauchbar
+ * ist: bekannte Form und zwei bis drei Aussagen mit Name und Text. Sonst `undefined` — dann
+ * rendert die Hilfespalte wie bisher. Die Lösung (`loesung`) wird hier bewusst weggelassen:
+ * sie gehört nie ins Heft.
+ */
+export function stimmenVon(lf: Leitfrage | undefined): { form: Stimmen['form']; titel?: string; aussagen: Pick<StimmeAussage, 'wer' | 'text'>[] } | undefined {
+  return stimmenRoh(lf?.stimmen)
+}
+
+/** Wie {@link stimmenVon}, aber für einen einzelnen Kasten (`stimmen` bzw. `fragen_stimmen[i]`). */
+export function stimmenRoh(s: Stimmen | null | undefined): { form: Stimmen['form']; titel?: string; aussagen: Pick<StimmeAussage, 'wer' | 'text'>[] } | undefined {
+  if (!s || (s.form !== 'chat' && s.form !== 'sprechblasen')) return undefined
+  const aussagen = (s.aussagen ?? []).filter((a) => a && typeof a.wer === 'string' && a.wer.trim() && typeof a.text === 'string' && a.text.trim()).map((a) => ({ wer: a.wer.trim(), text: a.text.trim() }))
+  if (aussagen.length < 2 || aussagen.length > 3) return undefined
+  const titel = typeof s.titel === 'string' && s.titel.trim() ? s.titel.trim() : undefined
+  return { form: s.form, titel, aussagen }
+}
+
+/** Stimmen zu Frage a)/b) einer Fragenform-Leitfrage (`fragen_stimmen[i]`). */
+export const frageStimmen = (lf: Leitfrage | undefined, i: number) => stimmenRoh(lf?.fragen_stimmen?.[i])
 
 /** Die Leitfrage zum Beurteilen (S. 4): trägt `pol_typ`, sonst — wie bisher — Nr. 4. */
 export function beurteilenLeitfrage(sit: Sit): Leitfrage | undefined {
@@ -284,6 +374,57 @@ const EBA_MEDIEN: V42Worte = {
 
 type MitHeftForm = { lehrgang?: string | null; heft_form?: string | null } | null | undefined
 
+/**
+ * Was die Methodenkarte des Hefts 12 zeigt (S. 3, 4, 5, 6, 7, 9) — eine Auswahl aus der Kartei,
+ * die HTML und Word gleich lesen. Der Umfang richtet sich nach dem Platz der Seite
+ * (`KARTE_UMFANG`, je Seite gemessen mit messen-v42):
+ *  - `knapp`: Kurzform — `kurz.schritte` (3–5 Schritte mit kurzer Erklärung), `kurz.beispiel`, `merk`;
+ *  - `mittel`: dazu der typische Fehler (`fehler`: Symptom und Abhilfe);
+ *  - `voll`: bei `hko`-Karten die vollen `schritte`, das volle `beispiel` (solange es höchstens
+ *    {@link KARTE_BEISPIEL_MAX} Wörter hat), dazu `lesen` (nur Lehrmittel-Karten) und `fehler`.
+ * In jedem Umfang steht `tun`, die Übertragung auf diese Abgabe, wo vorhanden (`fuer` im Kopf).
+ * Ohne `kurz` kann die Karte nicht stehen (Prüfung A4) → `null`.
+ */
+export type KarteUmfang = 'knapp' | 'mittel' | 'voll'
+export const KARTE_BEISPIEL_MAX = 45
+export interface KarteInhalt {
+  name: string
+  fuer?: string
+  /** Lehrmittel: «Lehrmittel Kap. 17.1 · S. 380»; sonst «Methodenkarte». */
+  herkunft: string
+  lehrmittel: boolean
+  schritte: string[]
+  lesen?: string
+  beispiel: string[]
+  fehler?: string
+  merk?: string
+  tun?: string
+}
+export function karteInhalt(m: Methode | undefined, umfang: KarteUmfang = 'voll'): KarteInhalt | null {
+  if (!m?.kurz) return null
+  const lehrmittel = m.quelle === 'lehrmittel'
+  const voll = umfang === 'voll'
+  const schritteVoll = (m.schritte ?? []).filter(Boolean)
+  const bsp = (m.beispiel ?? []).filter(Boolean)
+  const woerter = bsp.join(' ').split(/\s+/).filter(Boolean).length
+  const t = (x?: string) => x?.trim() || undefined
+  return {
+    name: m.name,
+    fuer: t(m.fuer),
+    herkunft: lehrmittel ? `Lehrmittel ${[m.kap && `Kap. ${m.kap}`, m.seiten].filter(Boolean).join(' · ')}` : 'Methodenkarte',
+    lehrmittel,
+    schritte: voll && !lehrmittel && schritteVoll.length ? schritteVoll : m.kurz.schritte.filter(Boolean),
+    lesen: voll && lehrmittel ? t(m.kurz.lesen) ?? t(m.lesen) : undefined,
+    beispiel: voll && bsp.length && woerter <= KARTE_BEISPIEL_MAX ? bsp : [m.kurz.beispiel].filter(Boolean),
+    fehler: umfang === 'knapp' ? undefined : t(m.fehler),
+    merk: t(m.kurz.merk) ?? t(m.merk),
+    tun: t(m.tun),
+  }
+}
+
+/** Umfang der Methodenkarte je Seite des Hefts 12 (Budget: was neben Hilfen und Feld noch Platz hat). */
+export const KARTE_UMFANG = { 3: 'knapp', 4: 'mittel', 5: 'knapp', 7: 'knapp', 9: 'voll' } as const satisfies Record<number, KarteUmfang>
+
 /** Heft 12 gilt nur im EFZ; EBA rendert immer acht Seiten, auch mit dem Feld. */
 export function istHeft12(sit: MitHeftForm): boolean {
   return sit?.heft_form === '12' && !istEba(sit)
@@ -309,7 +450,7 @@ export function heftSeite(alt: number, sit: MitHeftForm): string {
 /** EFZ im Heft 12: dieselben Worte, nur die Seitenverweise nach dem Seitenplan Fassung 4. */
 const EFZ_12: V42Worte = {
   ...EFZ,
-  soStarten: `Lesen Sie die Situation genau. Markieren Sie, was Sie noch nicht wissen oder können — am Ende des Hefts prüfen Sie es im Quer-Check (S. ${S12.rueckblick}).`,
+  soStarten: `Lesen Sie die Situation genau. Halten Sie fest, was Sie noch nicht wissen oder können — am Ende des Hefts prüfen Sie es im Quer-Check (S. ${S12.rueckblick}).`,
   arbeitsflaeche: `Schritte, Abgabe und Beispiel stehen auf S. ${S12.auftrag}.`,
   netzAnweisung: (t) =>
     `Verbinden Sie Begriffe mit Linien und schreiben Sie an jede Linie, wie die zwei Begriffe zusammenhängen — mindestens fünf Verbindungen, eine davon zum Feld «${t}»: eine andere Lage, in der dasselbe gilt. Schreiben Sie in die zwei leeren Knoten je einen Begriff aus LF3 (S. ${S12.quelle}–${S12.lf3b}).`,

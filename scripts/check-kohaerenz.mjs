@@ -44,7 +44,7 @@
  *   ERR_KOH_BEZEICHNER       Das Produkt der Checkliste kommt in Abgaben und Format nicht unter diesem Namen vor.
  *   WARN_KOH_KURZBESCHRIEB   Der Kurzbeschrieb der Karte überlappt die Lösung über der Schwelle — verrät er sie?
  *   ERR_KOH_STUFE_PUNKTE     «Stufe 0–3» statt «Punkte» beim Raster.
- *   ERR_KOH_KN3              Heft 12, R-KN3: Ein Stufenbegriff fehlt im Heft und ist nicht als Vorgriff auf den KN gekennzeichnet.
+ *   ERR_KOH_KN3              Heft 12, R-KN3: Ein Stufenbegriff der Feedback-Kriterien kommt im Heft nicht vor (kein «Vorgriff auf den KN»: das Heft misst sein Produkt mit Heft-Begriffen).
  *   ERR_KOH_SPF              Heft 12, R-SPF: Das Spannungsfeld nennt kein Wort aus prinzip.mindmap_zentrum_kurz.
  *   HINWEIS_EXPORT_UNPASSEND --export enthält keine heft-*.html dieser Einheit.
  *   HINWEIS_KEIN_V42         Die Einheit ist nicht im Format v4.2 — nichts zu prüfen.
@@ -144,14 +144,13 @@ const begriffStamm = (w) => w.toLowerCase().replace(/(?:en|e|n|s)$/, '')
 
 /**
  * R-KN3: Ein Stufenbegriff (gross geschriebenes Inhaltswort der Stufen, nicht am Satzanfang, kein Rubrik-Wort)
- * kommt im Text der Lernenden dieses Hefts vor — oder «Woran sehe ich das?» (`indikator_produkt`) kennzeichnet
- * ihn als Vorgriff auf den KN («Vorgriff», «im KN», «Kompetenznachweis»).
+ * kommt im Text der Lernenden dieses Hefts vor. Die Feedback-Kriterien des Hefts messen das Heft-Produkt mit
+ * Heft-Begriffen; was der KN darüber hinaus verlangt, bleibt dem KN — es gibt keinen «Vorgriff auf den KN»
+ * (Pietro 03.12.2026: Lehrpersonen sollen eigene KN machen können, ohne dass das Heft sie festlegt).
  */
 function regelKn3(B, h, lernende) {
   const heftText = lernende.filter((f) => f.traeger === h.heft && !/^feedback_kriterien\[\d+\]\.stufen/.test(f.pfad)).map((f) => f.text).join(' ').toLowerCase()
   ;(h.json.feedback_kriterien ?? []).forEach((k, i) => {
-    // Pietro 02.12.2026: Die Kennzeichnung «Vorgriff auf den KN» deckt alle Stufenbegriffe des Kriteriums — einzeln nennen geht nicht (Budget §3.1, Fall-Ausschluss R9).
-    const vorgriff = /Vorgriff|im KN\b|Kompetenznachweis/i.test(k?.indikator_produkt ?? '')
     const fehlt = new Set()
     for (const stufe of k?.stufen ?? []) {
       for (const m of String(stufe).matchAll(/\p{Lu}[\p{L}-]{3,}/gu)) {
@@ -160,10 +159,10 @@ function regelKn3(B, h, lernende) {
         if (m.index === 0 || /[.!?:]\s*$/.test(String(stufe).slice(0, m.index))) continue
         if (RUBRIK_WOERTER.has(w.toLowerCase())) continue
         const st = begriffStamm(w)
-        if (!vorgriff && !heftText.includes(st)) fehlt.add(w)
+        if (!heftText.includes(st)) fehlt.add(w)
       }
     }
-    if (fehlt.size) B.fehler('ERR_KOH_KN3', `${h.datei} › feedback_kriterien[${i}].stufen`, `«${k.kn_kriterium}»: ${[...fehlt].join(', ')} — kommt im Heft ${h.heft} nicht vor und ist in «Woran sehe ich das?» nicht als Vorgriff auf den KN gekennzeichnet`)
+    if (fehlt.size) B.fehler('ERR_KOH_KN3', `${h.datei} › feedback_kriterien[${i}].stufen`, `«${k.kn_kriterium}»: ${[...fehlt].join(', ')} — kommt im Heft ${h.heft} nicht vor; das Heft übt den Begriff, oder die Stufe nennt ihn nicht`)
   })
 }
 

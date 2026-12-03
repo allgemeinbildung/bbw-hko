@@ -58,7 +58,6 @@
   },
   "modi_units": [
     "Rezeption mündlich",
-    "Rezeption audiovisuell",
     "Rezeption schriftlich und bildlich",
     "Produktion schriftlich und bildlich"
   ],
@@ -156,8 +155,7 @@
   },
   "modi_pro_heft": {
     "A": [
-      "Rezeption mündlich",
-      "Rezeption audiovisuell"
+      "Rezeption mündlich"
     ],
     "B": [
       "Rezeption schriftlich und bildlich",

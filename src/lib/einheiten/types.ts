@@ -65,7 +65,16 @@ export interface MethodeKarte {
    * der Arbeitsfläche — drei bis fünf Schritte und ein Beispielsatz, zusammen höchstens
    * 50 Wörter. Fehlt sie, kann die Karte im 12-Seiten-Heft nicht stehen (Prüfung A4).
    */
-  kurz?: { schritte: string[]; beispiel: string }
+  kurz?: {
+    schritte: string[]
+    beispiel: string
+    /**
+     * Optional, nur Heft 12: Merksatz bzw. Lehrmittel-Hinweis in einer Fassung, die ohne «markieren/unterstreichen»
+     * auskommt (Lernende lesen Quellen online; harte Regel Heft 12). Fehlt das Feld, gilt `merk` bzw. `lesen` der Karte.
+     */
+    merk?: string
+    lesen?: string
+  }
 }
 
 /** Was in herausforderung_*.json steht: Kürzel plus die einheitenspezifische Übertragung. */
@@ -124,6 +133,63 @@ export interface RasterSpec {
    * dazu je Zeile höchstens eine weitere Zelle. Ersetzt `zeilen`: die Zeilenzahl ist `vorgabe.length`.
    */
   vorgabe?: string[][]
+}
+
+/** Hilfe neben einer Frage der Fragenform (Heft 12), siehe `Leitfrage.fragen_hilfen`. */
+export interface FrageHilfe {
+  strategien?: string[]
+  satzanfaenge?: string[]
+}
+
+/**
+ * «Fundzeilen» statt einer Tabelle (Heft 12, `Leitfrage.fragen_fundzeilen`, Entscheid Pietro 03.12.2026):
+ * je Fund ein nummerierter Block in voller Breite des Schreibfelds, mit kurzen Etiketten und Linien
+ * dahinter («1  Weg: …… · Stelle (Absatz): …… · Beispiel/Wert: ……»). `etiketten` = die Etiketten
+ * (2–4, je ≤ 22 Zeichen), `zeilen` = Zahl der Blöcke (2–4); jeder Block ist mindestens 22 mm hoch.
+ * Ersetzt die frühere vorgedruckte Tabelle (`fragen_leitfaden`) — Tabellen sind im Heft 12 kein Antwortfeld.
+ */
+export interface Fundzeilen {
+  etiketten: string[]
+  zeilen: number
+}
+
+/**
+ * Baustein «Auf einem separaten Blatt» (Heft 12, `Leitfrage.fragen_separat`, Entscheid Pietro 03.12.2026):
+ * Die Antwort ist zu gross für den Platz der Quellenseite (Tabelle, Skizze, mehr als ca. 3×3 Felder, längerer Text).
+ * Statt Schreibfeld oder Fundzeilen steht ein kompakter Kasten in voller Breite: Titel, `anweisung` (1–2 Sätze:
+ * was genau auf dem Blatt anzulegen ist), `kopf` (Spalten-/Etikettennamen als EINE lesbare Zeile, keine
+ * Mini-Tabelle) und ein fester Hinweis (Name und Seite aufs Blatt, Blatt ins Heft legen). Darunter bleibt ein
+ * kurzes Feld `wichtigstes` («Das Wichtigste daraus», 2–3 Linien) neben dem Hilfen-Panel, damit die
+ * Folgefragen im Heft weiterarbeiten können.
+ */
+export interface Separat {
+  anweisung: string
+  kopf: string[]
+  /** Titel des kurzen Felds; fehlt er: «Das Wichtigste daraus». */
+  wichtigstes?: string
+}
+
+/**
+ * Kasten «Stimmen aus der Klasse» (Heft 12, `Leitfrage.stimmen`): zwei bis drei kurze Aussagen
+ * von Gleichaltrigen zum Inhalt der Seite, eine davon eine typische Fehlvorstellung. Die
+ * Lernenden kreuzen «stimmt» oder «stimmt nicht» an und schreiben ein «weil …».
+ * `loesung` je Aussage steht NUR in den Lösungen der Lehrperson, nie im Heft.
+ */
+export interface StimmeAussage {
+  /** Vorname oder Kürzel einer erfundenen Person, nie ein echter Name. */
+  wer: string
+  /** Die Aussage, höchstens etwa 80 Zeichen. */
+  text: string
+  /** Nur Lehrperson: ob die Aussage stimmt, und warum (Fehlvorstellung benennen). */
+  loesung?: { stimmt: boolean; warum: string }
+}
+
+export interface Stimmen {
+  /** `chat`: Gruppenchat mit Bubbles links und rechts · `sprechblasen`: neutrale Sprechblasen. */
+  form: 'chat' | 'sprechblasen'
+  /** `chat`: Gruppenname in der Kopfzeile (Vorgabe «Klassenchat») · `sprechblasen`: Beschriftung des Kastens. */
+  titel?: string
+  aussagen: StimmeAussage[]
 }
 
 /** Erwartungshorizont für LF4 und den gemeinsamen Auftrag — nur Lehrperson, nie im Heft. */
@@ -191,6 +257,43 @@ export interface Leitfrage {
   anlass?: string
   /** Nur `antwortform: 'fragen'`: genau zwei Fragen, a) zur Quelle und b) mein Fall. `text` ist c). */
   fragen?: string[]
+  /**
+   * Nur `antwortform: 'fragen'`: Hilfen neben genau der Frage, zu der sie gehören — parallel zu
+   * `fragen` (Index i = Frage a), b)); `null` oder fehlend = keine eigene Hilfe. Dasselbe Vokabular
+   * wie `scaffolding` (`strategien` = «So gehen Sie vor», `satzanfaenge`). `scaffolding` gehört
+   * dann zu c) allein. Ohne das Feld stehen alle Hilfen bei c) wie bisher.
+   */
+  fragen_hilfen?: (FrageHilfe | null)[]
+  /**
+   * Nur Heft 12, an jeder Leitfrage der Seiten 3–7 (bei LF3 = Frage c): Kasten «Stimmen aus der Klasse»
+   * unter den Hilfen der Hilfespalte. Rein additiv — ohne das Feld rendert alles wie bisher.
+   * Die Lösung (`aussagen[].loesung`) erscheint nur im Lösungsdokument.
+   */
+  stimmen?: Stimmen
+  /**
+   * Nur `antwortform: 'fragen'`: statt des Karofelds unter Frage i «Fundzeilen» (je Fund ein Block
+   * mit Etiketten und Linien) — parallel zu `fragen`; `null` oder fehlend = Karofeld.
+   * Das Hilfen-Panel nennt dann den Ausweg «auf einem separaten Blatt tabellarisch arbeiten».
+   */
+  fragen_fundzeilen?: (Fundzeilen | null)[]
+  /**
+   * Nur `antwortform: 'fragen'`, Heft 12: Baustein «Auf einem separaten Blatt» für Frage i — parallel zu `fragen`;
+   * `null` oder fehlend = nichts. Schliesst `fragen_fundzeilen[i]` aus (je Frage nur eines). Ersetzt das Schreibfeld
+   * durch Kasten + kurzes Feld «Das Wichtigste daraus»; der Satz «Wenn Sie lieber tabellarisch arbeiten …» entfällt.
+   */
+  fragen_separat?: (Separat | null)[]
+  /**
+   * Nur Heft 12: Panel-Baustein «Fertig, wenn …» — zwei bis drei prüfbare Häkchen-Punkte zur Antwort
+   * (bei `fragen`: zu c). Steht unter den Hilfen der Hilfespalte; füllt sonst leere Panelfläche.
+   */
+  fertig_wenn?: string[]
+  /** Nur `antwortform: 'fragen'`, Heft 12: «Fertig, wenn …» je Frage a), b) — parallel zu `fragen`; `null` = keiner. */
+  fragen_fertig_wenn?: (string[] | null)[]
+  /**
+   * Nur `antwortform: 'fragen'`, Heft 12: Kasten «Stimmen aus der Klasse» je Frage a), b) — parallel zu `fragen`;
+   * `null` = keiner. Für c) gilt `stimmen`. Dieselbe Form und Regeln wie `stimmen` (eine Fehlvorstellung je Kasten).
+   */
+  fragen_stimmen?: (Stimmen | null)[]
   /**
    * Nur `antwortform: 'fragen'` in der Spur ohne Medien: Leseauftrag, nennt die Seiten.
    * (Mit Medien steht der Auftrag auf der Pflichtquelle.)

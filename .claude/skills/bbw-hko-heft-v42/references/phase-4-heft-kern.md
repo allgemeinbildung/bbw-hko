@@ -280,17 +280,18 @@ Erfundene Beispiele (Form, nicht Inhalt — keines davon in eine Einheit kopiere
 **`feedback_kriterien`** — genau 2 = 1 SuK + 1 Ges, und zwar die zwei aus
 `prinzip.kn_kriterien_verteilung.<L>`. Je Eintrag `kn_kriterium` (= `name`), `dimension` und die
 vier `stufen` **zeichengenau** aus `kn.rubrik_shared.kriterien` — kopieren, nie tippen, nie
-kürzen, auch wenn eine Stufe etwas nennt, das im Heft nicht vorkommt (E8, E15). A und B zusammen
+kürzen, auch wenn eine Stufe etwas nennt, das im Heft nicht vorkommt (E8, E15). **Heft 12 (Pietro 03.12.2026):** Name, Dimension und vier Stufen wie im KN, den **Text der Stufen formuliert das Heft selbst** mit Begriffen, die es übt (R-KN3) — die Hefte legen den KN nicht fest; der Auftragsbogen bleibt zeichengenau. A und B zusammen
 decken alle Kriterien des KN. Eigener Text ist nur `indikator_produkt` (≤ 90): woran man das
 Kriterium **an diesem Produkt** sieht oder hört — bei einem Gespräch ein beobachtbares Verhalten
 («Der Einwand wird beantwortet, nicht übergangen»), kein Wort aus dem Kriteriennamen. Im Heft 12
 steht es als «Woran sehe ich das?» auf S. 8.
 
-**Stufenbegriff ohne Ort im Heft (R-KN3).** Nennt eine Stufe einen Begriff (gross geschriebenes
-Inhaltswort), der im Text des Hefts sonst nicht vorkommt, kennzeichnet `indikator_produkt` ihn
-als Vorgriff auf den KN — mit «Vorgriff», «im KN» oder «Kompetenznachweis» («Gegenargument:
-Vorgriff auf den KN, hier genügt ein Einwand»). Besser ist, das Heft übt den Begriff. Das Tor
-prüft es (`ERR_KOH_KN3`).
+**Stufenbegriff ohne Ort im Heft (R-KN3).** Heft-Kriterien messen das Heft-Produkt mit Heft-Begriffen.
+Nennt eine Stufe einen Begriff (gross geschriebenes Inhaltswort), der im Text des Hefts sonst nicht
+vorkommt, gibt es zwei Wege: das Heft übt den Begriff (LF, Schritt, Satzanfang), oder die Stufe
+beschreibt dasselbe ohne ihn («Der Einwand wird beantwortet» statt «Gegenargument»). Einen
+«Vorgriff auf den KN» gibt es nicht: Das Heft bereitet auf den KN vor, die Lehrperson soll aber eigene
+KN machen können, ohne dass das Heft sie auf unseren festlegt. Das Tor prüft es (`ERR_KOH_KN3`).
 
 **`lernfortschritt`**, `scaffold_90` — nennt nur Stützen, die es im Heft wirklich gibt (E17):
 das Beispielbild (Heft 12: S. 8; Bestand: S. 6), die Satzanfänge, die Karten. Im Kern nur, was beide Spuren
@@ -389,7 +390,7 @@ des Hefts enthält einen Begriff aus
 `prinzip.hybrid_situation_spec.fall_ausschluss_hefte_und_auftrag` — verglichen wird in
 Kleinbuchstaben und als **Teilwort** (ein kurzer Begriff trifft auch Zusammensetzungen). Das
 gilt für jedes Feld, auch `loesung`, `tun`, `sk_anker`, `dekontextualisierung`, `id`.
-Ausgenommen sind nur `feedback_kriterien[].stufen[]` (KN-Wortlaut, E8) und
+Ausgenommen sind nur `feedback_kriterien[].stufen[]` (KN-Wortlaut, E8; im Heft 12 eigener Wortlaut) und
 `prinzip_handoff.kn_aktivierung`. Fest im Skript gesperrte Wörter gibt es seit E30 nicht
 mehr; gesucht wird nur diese Liste.
 
@@ -403,7 +404,7 @@ mehr; gesucht wird nur diese Liste.
 | `ERR_V42_BUDGET` | check-v42 `budgetKern`, `budgetLeitfrage` | alle Budgets aus §3–§9 |
 | `ERR_V42_R1` | check-v42 `regel1` | Kern: genau LF1 und LF2 |
 | `ERR_V42_R4` | check-v42 `regel4` | Nennt `nrlp.sprachmodi` oder `prinzip.modi_pro_heft.<L>` «Rezeption mündlich» oder «Rezeption audiovisuell», gibt es keine Spur `ohne_medien` — der Kern muss dann ohne Lehrmittel-Abschnitt tragen |
-| `ERR_V42_R6` | check-v42 `regel6` | 2 Kriterien (1 SuK + 1 Ges), Name, Dimension, 4 Stufen zeichengenau; A ∪ B = alle KN-Kriterien |
+| `ERR_V42_R6` | check-v42 `regel6` | 2 Kriterien (1 SuK + 1 Ges), Name, Dimension, 4 Stufen zeichengenau (Heft 12: Stufentext frei); A ∪ B = alle KN-Kriterien |
 | `ERR_V42_METHODEN` · `ERR_V42_KARTE_FEHLT_METHODE` | check-v42 | genau 4 Einträge, genau ein `__spur__`, jede andere `ref` existiert als Karte |
 | `ERR_V42_R7` | check-v42 | `mindmap_zentrum` in A und B identisch |
 | `ERR_V42_R9_FALL` | check-v42 | §10 |

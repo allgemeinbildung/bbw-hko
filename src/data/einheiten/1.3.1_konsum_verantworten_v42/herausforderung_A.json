@@ -111,6 +111,27 @@
         ],
         "produkt": "Die Kategorien teilen Ihre Landkarte in Felder ein."
       },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Noah",
+            "text": "Bedürfnisse sind praktisch unbeschränkt, das Geld ist es nicht.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Bedürfnisse sind praktisch unbegrenzt, die Mittel dazu dagegen beschränkt (S. 73–74)."
+            }
+          },
+          {
+            "wer": "Lara",
+            "text": "Mein Handy ist ein Existenzbedürfnis. Ohne geht heute nichts.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Kein Existenzbedürfnis: Das sind Nahrung, Wohnung, Kleidung, medizinische Versorgung (S. 74). Das Handy gehört eher zu den Wahlbedürfnissen (S. 74); Kommunikation ist Maslow Stufe 3 (S. 73)."
+            }
+          }
+        ]
+      },
       "loesung": {
         "kern": "Bedürfnisarten, Maslow, Bedürfnis vs. Gut",
         "zeilen": [
@@ -136,7 +157,7 @@
           },
           {
             "label": "Bedürfnis ≠ Gut",
-            "text": "Bedürfnisse werden mit Gütern befriedigt. Am Fall: Die Kopfhörer sind ein Gut, dahinter stehen Unterhaltung und Dazugehörigkeit. Häufiger Fehler: Güter als Bedürfnisse eintragen.",
+            "text": "Bedürfnisse werden mit Gütern befriedigt. Am Fall: Die Kopfhörer sind ein Gut, dahinter stehen Unterhaltung und Dazugehörigkeit. Ein Gut ist nicht dasselbe wie das Bedürfnis dahinter.",
             "quelle": "Kap. 2.7, S. 75"
           }
         ]
@@ -160,6 +181,35 @@
           "«Das ist ein Wahlbedürfnis, weil …»"
         ],
         "produkt": "Die Einträge füllen die Felder Ihrer Karte."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Jonas",
+            "text": "Hinter einem Gut können mehrere Bedürfnisse stecken.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Beim Handy zum Beispiel Kommunikation, Sicherheit und Anerkennung (eigene Deutung, nicht im Lehrmittel). Tragen Sie dann die wichtigsten ein."
+            }
+          },
+          {
+            "wer": "Sara",
+            "text": "Mein Bedürfnis Nummer eins: Kopfhörer. Die brauche ich einfach.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Kopfhörer sind ein Gut. Das Bedürfnis dahinter ist zum Beispiel Unterhaltung oder Dazugehören. Im Dreischritt steht erst das Gut, dann das Bedürfnis."
+            }
+          },
+          {
+            "wer": "Elif",
+            "text": "Ohne Nahrung kann ich nicht leben: ein Existenzbedürfnis.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Existenzbedürfnisse sind lebensnotwendig. Dazu gehören Nahrung, Wohnung, Kleidung und medizinische Versorgung."
+            }
+          }
+        ]
       },
       "loesung": {
         "kern": "Gut → Bedürfnis → Art, am eigenen Beispiel",
@@ -400,12 +450,12 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Begriffe (Bedürfnis, Budget, Leasing/Kredit) fehlen oder werden falsch verwendet.",
+        "Begriffe (Bedürfnis, Gut, Existenzbedürfnis, Wahlbedürfnis) fehlen oder werden falsch verwendet.",
         "Begriffe teilweise korrekt verwendet.",
         "Begriffe korrekt und situationsangemessen verwendet.",
         "Begriffe differenziert, kontextualisiert und eigenständig auf die Situation bezogen."
       ],
-      "indikator_produkt": "Gut und Bedürfnis getrennt, Maslow-Stufen stimmen. Übrige Begriffe: Vorgriff auf den KN."
+      "indikator_produkt": "Gut und Bedürfnis getrennt, Existenz-/Wahlbedürfnis unterschieden, Maslow-Stufen stimmen."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
@@ -636,12 +686,10 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Lesen Sie S. 73–77 und markieren Sie, was zu Ihren zwei Einträgen passt.",
               "Passt kein Einfluss zu einem Eintrag? Schreiben Sie das auch auf."
             ],
             "satzanfaenge": [
-              "«Den Wunsch nach … hat … geweckt.»",
-              "«Im Lehrmittel steht dazu, dass … (S. …)»"
+              "«Den Wunsch nach … hat … geweckt.»"
             ],
             "produkt": "Die zwei Einflüsse notieren Sie auf der Karte bei den geweckten Einträgen (Schritt 03)."
           },
@@ -673,12 +721,90 @@
             "Wodurch entstehen laut Lehrmittel neue Wünsche, und wodurch kaufen Menschen mehr? Nennen Sie drei Einflüsse.",
             "Vor drei Wochen haben Sie die Kopfhörer bestellt: Welcher dieser Einflüsse hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Lehrmittel?"
           ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 73–77 und notieren Sie bei jedem Einfluss die Seite."
+              ],
+              "satzanfaenge": [
+                "«Im Lehrmittel steht dazu, dass … (S. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Prüfen Sie jeden Einfluss: Hat er bei den Kopfhörern gewirkt?"
+              ],
+              "satzanfaenge": [
+                "«Dazu kam …, das im Lehrmittel nicht steht.»"
+              ]
+            }
+          ],
           "auftrag": "Lesen Sie in Kap. 2.7 S. 73 sowie S. 74, 76 und 77. Beantworten Sie a) und b) in Stichworten.",
           "abschnitt": {
             "kap": "2.7",
             "seiten": "S. 73–77",
             "thema": "Einflüsse auf die Nachfrage"
-          }
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Elias",
+                  "text": "Wahlbedürfnisse kann man aufschieben.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Sie sind nicht lebensnotwendig; gewählt wird erst, wenn die Existenz gesichert ist (S. 74)."
+                  }
+                },
+                {
+                  "wer": "Nico",
+                  "text": "Ob etwas billig ist, ändert an der Nachfrage nichts.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Ein tieferer Preis kann die Nachfrage steigern (S. 74)."
+                  }
+                }
+              ]
+            },
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Aylin",
+                  "text": "Das Lehrmittel sagt, was wirken kann; ob es bei mir wirkte, prüfe ich.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Die S. 73–77 nennen mögliche Einflüsse. Ob sie im eigenen Fall wirkten, zeigt erst die Prüfung."
+                  }
+                },
+                {
+                  "wer": "Yusuf",
+                  "text": "Was nicht im Lehrmittel steht, hat nicht gewirkt.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Das Lehrmittel nennt nur einige Einflüsse. Im eigenen Fall kann mehr mitgewirkt haben."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "drei Einflüsse mit Seite genannt (a)",
+            "Kopfhörer: ein Einfluss mit, einer ohne Lehrmittelbeleg (b)",
+            "zwei eigene Einträge mit Einfluss und Seite (c)"
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Zeichnen Sie eine Tabelle mit diesen Spalten und füllen Sie drei Zeilen.",
+              "kopf": [
+                "Einfluss",
+                "Stelle (Seite)",
+                "Wirkung"
+              ]
+            },
+            null
+          ]
         },
         {
           "nr": 4,
@@ -700,6 +826,35 @@
               "«Mein Massstab lautet: Ich kaufe nur, wenn …»"
             ],
             "produkt": "Der Massstab-Satz steht am Rand der Landkarte, der Entscheid darunter."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Timo",
+                "text": "Ein guter Massstab lässt sich später überprüfen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Darum eignen sich Wenn-dann-Sätze. Ein reines Gefühl lässt sich nicht prüfen."
+                }
+              },
+              {
+                "wer": "Mia",
+                "text": "Geweckter Wunsch heisst: nie ein echtes Bedürfnis.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ein von aussen geweckter Wunsch kann ein echtes Bedürfnis treffen, zum Beispiel dazuzugehören. Entscheidend ist, ob Sie Ihren Entscheid begründen können."
+                }
+              },
+              {
+                "wer": "Leon",
+                "text": "Ein Gut trifft oft mehrere Stufen nach Maslow.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das Handy kann zugleich Anerkennung und Dazugehörigkeit treffen. Das Modell ordnet sauber, der eigene Fall ist oft gemischt."
+                }
+              }
+            ]
           },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
@@ -742,7 +897,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "Frage: Warum ist Vereinssport beliebt? · Stelle markiert · Stichwort: Freunde treffen"
+          "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
       "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
@@ -774,12 +929,10 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Markieren Sie beim Lesen jede Stelle, die einen Weg zeigt.",
               "Passt kein Weg zu einem Eintrag? Schreiben Sie das auch auf."
             ],
             "satzanfaenge": [
-              "«Den Wunsch nach … hat … geweckt.»",
-              "«Im Artikel steht dazu, dass …»"
+              "«Den Wunsch nach … hat … geweckt.»"
             ],
             "produkt": "Die zwei Einflüsse notieren Sie auf der Karte bei den geweckten Einträgen (Schritt 03)."
           },
@@ -818,6 +971,64 @@
           "fragen": [
             "Auf welchen Wegen entstehen laut Artikel Kaufwünsche bei Jugendlichen? Nennen Sie drei.",
             "Vor drei Wochen haben Sie die Kopfhörer bestellt: Welcher dieser Wege hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Artikel?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Notieren Sie beim Lesen zu jedem Weg die Absatznummer."
+              ],
+              "satzanfaenge": [
+                "«Im Artikel steht dazu, dass …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Prüfen Sie jeden Weg: Hat er bei den Kopfhörern gewirkt?"
+              ],
+              "satzanfaenge": [
+                "«Dazu kam …, das im Artikel nicht steht.»"
+              ]
+            }
+          ],
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Céline",
+                  "text": "Befragt wurden auch Eltern.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Das steht im Artikel (Absatz 8)."
+                  }
+                },
+                {
+                  "wer": "Ali",
+                  "text": "Die Prozente gelten für die Schweiz.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Es ist eine Studie aus Deutschland mit 10- bis 17-Jährigen. Die Werte nicht als Schweizer Zahlen lesen."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "zwei Einträge aus LF2 gewählt",
+            "je der Weg genannt",
+            "je ein Beleg aus dem Artikel (Absatz)"
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Zeichnen Sie eine Tabelle mit diesen Spalten und füllen Sie drei Zeilen.",
+              "kopf": [
+                "Weg",
+                "Stelle (Absatz)",
+                "Beispiel oder Wert"
+              ]
+            },
+            null
           ]
         },
         {
@@ -840,6 +1051,27 @@
               "«Mein Massstab lautet: Ich kaufe nur, wenn …»"
             ],
             "produkt": "Der Massstab-Satz steht am Rand der Landkarte, der Entscheid darunter."
+          },
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Ben",
+                "text": "Ein Massstab muss sich später prüfen lassen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ein Gefühl lässt sich nicht mit Ja oder Nein beantworten."
+                }
+              },
+              {
+                "wer": "Anna",
+                "text": "Was der Feed weckt, ist nie ein echtes Bedürfnis.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Auch ein vom Feed geweckter Wunsch kann ein echtes Bedürfnis treffen, etwa dazuzugehören. Wichtig ist, dass Sie Ihren Entscheid begründen können."
+                }
+              }
+            ]
           },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ Realität, Entscheid",
@@ -887,7 +1119,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen der Quelle (S. 5)",
         "beispiel": [
-          "Frage: Warum ist Vereinssport beliebt? · Stelle markiert · Stichwort: Freunde treffen"
+          "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
       "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",

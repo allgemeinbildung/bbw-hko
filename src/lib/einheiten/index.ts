@@ -148,7 +148,7 @@ function withMethoden(sit: SituationJson | null): SituationJson | null {
     for (const [pos, ref] of Object.entries(karten) as [keyof KartenZuteilung, MethodeRef][]) {
       const [m] = resolveMethoden(ref ? [ref] : [])
       if (!m) continue
-      k[pos] = ref.kurz_beispiel && m.kurz ? { ...m, kurz: { ...m.kurz, beispiel: ref.kurz_beispiel } } : m
+      k[pos] = ref.kurz_beispiel && m.kurz ? { ...m, kurz: { ...m.kurz, beispiel: ref.kurz_beispiel }, beispiel: [ref.kurz_beispiel] } : m
     }
     out.karten = k
   }

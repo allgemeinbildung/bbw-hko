@@ -30,8 +30,101 @@ Was neu ist: LF3 in Fragenform (Anlass, a) Quelle, b) mein Fall, c) Baustein)
 Karte in Kurzform; Wörter für LF1, Wörter zur Quelle (nur mit Medien), Brücke
 «Von der Quelle zu mir», Fundstellen an den Schritten. Die Spur ohne Medien
 folgt den Vorgaben O1–O10 (`references/phase-5-spuren.md` §13). Felder und
-Codes: `references/datenvertrag.md` §13. Bestehende Einheiten umbauen:
+Codes: `references/datenvertrag.md` §13.
+
+**Optionale Felder an LF3** (Entscheid Pietro 03.12.2026, additiv, parallel zu
+`fragen`; `null` = nichts): `fragen_hilfen` setzt «So gehen Sie vor» und
+Satzanfänge **neben die Frage, zu der sie gehören** (sonst stehen alle bei c)
+auf S. 6); `fragen_fundzeilen` ersetzt das Karofeld durch **Fundzeilen**
+(Hörleitfaden, Sehauftrag, Lesezettel — Lehrplan: Rezeption mündlich «mithilfe
+eines Hörleitfadens»): `{ "etiketten": ["Wer spricht", "Zeitmarke", "Aussage",
+"Will erreichen"], "zeilen": 3 }`; dazu `fragen_fertig_wenn` und `fragen_stimmen`
+(unten). **Zu gross für die Quellenseite?** `fragen_separat` («Auf einem separaten
+Blatt», s. u.). Beispiele und Budgets: `references/datenvertrag.md` §13.2.
+
+**HARTE REGEL 1 — keine Tabelle als Antwortfeld im Heft 12** (Entscheid Pietro
+03.12.2026). Lernende schreiben in Karofeld, Linien oder **Fundzeilen**: je Fund
+ein nummeriertes Feld in voller Breite des Schreibfelds (Etikett + Linie, mind.
+22 mm hoch, bei vier Etiketten zwei je Reihe), kein Raster, keine Spaltenköpfe.
+Das Hilfen-Panel nennt den Ausweg «Wenn Sie lieber tabellarisch arbeiten:
+Zeichnen Sie die Tabelle auf ein separates Blatt.» Auch die Denkhilfe auf S. 7
+(Spur ohne Medien) erscheint als Fundzeilen; ihre `spalten` werden zu Etiketten.
+Wer eine Tabelle braucht, baut sie als Produkt auf der Arbeitsfläche (S. 9), nie
+als vorgedrucktes Antwortfeld.
+
+**Regel «separat» (Entscheid Pietro 03.12.2026, Baustein «Auf einem separaten
+Blatt»):** Verlangt eine Quellen-Frage (LF3 a/b, S. 5–6) mehr als ca. 3 × 3 Felder,
+eine Tabelle, eine Skizze oder einen längeren Text, als der Platz der Quellenseite
+hergibt, bekommt sie `fragen_separat[i] = { "anweisung", "kopf": [...] }` statt
+`fragen_fundzeilen[i]` (je Frage nur eines). Das Heft zeigt unter der Frage einen
+Kasten «Auf einem separaten Blatt» (1–2 Sätze, was anzulegen ist; die Form als
+**eine** Kopfzeile aus Spaltennamen, nichts zum Ausfüllen; Hinweis «Name und Seite
+oben aufs Blatt; Blatt ins Heft legen oder mit der Abgabe einreichen») und darunter
+das kurze Feld «Das Wichtigste daraus» (3 Linien) neben dem unveränderten
+Hilfen-Panel, damit b), c) und LF4 im Heft weiterarbeiten können. Der Satz «Wenn Sie
+lieber tabellarisch arbeiten …» entfällt bei dieser Frage. Anweisung: höchstens
+2 Sätze, nie «markieren». Der **Begleiter für die Lehrperson** nennt das Blatt
+(Leerblätter bereithalten, Blatt ins Heft legen oder mit der Abgabe einsammeln). `fragen_leitfaden` und `raster` sind im Heft 12
+**Fehler** (`ERR_V42_TABELLE`, `ERR_V42_RASTERREST`).
+
+**HARTE REGEL 2 — kein Markieren von Quellen und Lehrmitteln** (Entscheid Pietro
+03.12.2026). Lernende lesen Quellen und das Lehrmittel online. Darum steht in
+**keinem Text des Hefts 12** (Hilfen, Aufträge, Schritte, Karten, Stimmen) «markieren»,
+«unterstreichen», «anstreichen» oder «hervorheben» bezogen auf Quelle, Artikel, Text,
+Lehrmittel oder das Lesen. Ersatz: «notieren Sie die Absatznummer / die Stelle»,
+«schreiben Sie das Stichwort heraus», «halten Sie die Seite fest». **Erlaubt** bleibt das
+Markieren im **eigenen** Produkt (Einträge der Landkarte mit Symbol, Posten im eigenen
+Budget, Zielkonflikt in der eigenen Übersicht). Karten der Kartei, die auch andere
+Formate speisen, werden nicht umgeschrieben: Die Kurzform trägt die Heft-12-Fassung
+(`kurz.schritte`, `kurz.beispiel`) und optional `kurz.merk` bzw. `kurz.lesen` statt
+`merk` bzw. `lesen`; das Beispiel der Einheit (`kurz_beispiel`, `methoden_ref_rezeption.beispiel`)
+gilt ebenfalls. Prüfung: `check-v42` (`ERR_V42_MARKIEREN`, Wortliste markier / unterstreich /
+anstreich / hervorheb im selben Satz wie Quelle, Artikel, Text, Lehrmittel, lesen, Beitrag,
+Absatz, Abschnitt, Kapitel, Stelle, Seite; Sätze, die das eigene Produkt nennen — Zielkonflikt,
+Landkarte, Budget, Übersicht, Eintrag, Posten, Legende, Symbol, Plakat, Skizze, «eigen» — gelten
+nicht als Verstoss).
+
+**Kasten «Stimmen aus der Klasse» (optional, Pilot, Entscheid Pietro 03.12.2026; seit
+03.12.2026 an jeder Leitfrage und Teilfrage).**
+Ein Feld `stimmen` an LF1, LF2, LF4 oder an LF3 (= Frage c) bzw. `fragen_stimmen[i]` (Frage a), b))
+setzt unter die Hilfen (S. 3–7) zwei bis drei kurze Aussagen Gleichaltriger, je mit «stimmt» / «stimmt nicht» und «weil …» —
+Edutainment, Vorwissen aktivieren, Mehrdeutigkeit (SK11). Form `chat` (Gruppenchat) oder
+`sprechblasen`; die Lösung steht je Aussage als `loesung { stimmt, warum }` und erscheint nur
+in den Lösungen der Lehrperson. Felder, Budgets, Platzbedarf: `references/datenvertrag.md` §13.8.
+Wann der Kasten gesetzt wird:
+
+- **Nur, wo `messen-v42` Reserve zeigt** (das Panel samt Kasten darf die Seite nicht über die Karte hinaus füllen: der Kasten misst 43 mm mit zwei, 65–94 mm mit drei Aussagen); er ersetzt nie eine Hilfe und verdrängt nie die Karte. Nach dem Setzen messen: kein Überlauf, 12 Seiten.
+- **Eine Fehlvorstellung pro Kasten**: eine typische Verwechslung zum Inhalt der Seite bzw. der Teilfrage (nicht «Falle» ohne Bezug), die anderen Aussagen stimmen. Die Fehlvorstellung steht nicht zuerst. Bei Teilfragen a), b), c) gilt das je Kasten.
+- **Keine Vorwegnahme** (Gegenleser 03.12.2026): Stimmen nehmen die Antwort der Frage nicht vorweg; Aussage zur Frage, nicht eine ihrer Antworten. «Fertig, wenn» deckt a)/b)/c) ab, nicht nur den Haupttext.
+- **Fachlich gedeckt**: jede Aussage und ihr `warum` lassen sich am Kapitel bzw. an der Quelle der Einheit belegen (Seite, Absatz, Zeitmarke in der Lösung der Frage); keine erfundenen Fakten, keine Zahlen, die weder im Lehrmittel noch in der Quelle stehen.
+- **Gleichaltrige, B1**: Vorname oder Kürzel einer erfundenen Person, kein echter Name von Lernenden, Aussage ≤ 80 Zeichen, Alltagssprache der Altersgruppe; die Anweisung des Renderers steht in der Sie-Form.
+- Die Aussage prüft das Wissen **dieser Seite**, die Lösung (`warum`) nennt, was gilt, ohne den Lehrmittel-Text zu kopieren. Höchstens ein Kasten je Panel; die Zahl der Kästen je Heft richtet sich nach dem leeren Platz der Panels (nächster Absatz).
+
+**Leerraum im Hilfen-Panel füllen** (Entscheid Pietro 03.12.2026). Das Panel streckt sich mit dem Schreibfeld; unten bleibt grauer Platz, wo wenig Hilfen stehen. Ziel: **kein Panel mit mehr als etwa 25 mm leerer Fläche unten.** Reihenfolge: (a) wo inhaltlich sinnvoll, «Stimmen aus der Klasse» an der Leitfrage bzw. Teilfrage ergänzen; (b) sonst den Baustein **«Fertig, wenn …»** (`fertig_wenn`, `fragen_fertig_wenn[i]`): zwei bis drei prüfbare Häkchen-Punkte zur Antwort («drei Wege genannt», «je eine Absatznummer»), ≤ 60 Zeichen, ganz unten im Panel. Wörter zur Quelle (S. 5) stehen im Panel von Frage a), nicht mehr als eigener Kasten darüber. Messen mit `messen-v42` (Überlauf) und dem freien Platz je Panel (Unterkante des letzten Panelinhalts bis Panelende); Panels unter 25 mm brauchen nichts.
+
+**Layout der Leitfrage und der Karte (Entscheid Pietro 03.12.2026).** Auf S. 3–7 steht die Frage
+(LF-Nummer bzw. a)/b)/c), Fundzeile) **über die volle Breite**; darunter eine Zeile mit zwei gleich
+hohen Spalten: links das Schreibfeld (Karo oder Fundzeilen, auf S. 7 mit der Denkhilfe in Fundzeilen darüber),
+rechts das **Hilfen-Panel** (helle neutrale Fläche mit Kontur, 80 mm bzw. 46 %, mit allen Hilfen der
+Frage inkl. «Stimmen aus der Klasse» und «Fertig, wenn …»). Das Panel bestimmt die Höhe, das Feld streckt sich mit. Die
+**Methodenkarte** unten zeigt mehr aus der Kartei, Auswahl in `karteInhalt` (`v42-profil.ts`), Umfang je
+Seite in `KARTE_UMFANG` (S. 3, 5, 7 `knapp`, S. 4 `mittel`, S. 9 `voll`, mit `messen-v42` gemessen):
+Schritte mit Erklärung, Beispiel, typischer Fehler (`fehler`), Merksatz (`merk`), bei Lehrmittel-Karten
+`lesen`, dazu `tun`. **Eine Karte braucht dafür** `kurz` (Pflicht), und je vollständiger sie ist, desto
+mehr zeigt sie: `hko-…`-Karten haben alles; Lehrmittel-Karten (`lm-…`) haben meist nur `kurz`, `lesen`
+und `merk` — ein fehlendes Feld bleibt einfach weg (kein Fehlercode). Die Kartei schreibt nur der Orchestrator.
+
+**Kein «Vorgriff auf den KN».** Die Hefte bereiten auf den KN vor, legen aber
+keine Lehrperson auf unseren KN fest: Die Feedback-Kriterien eines Hefts
+(`stufen`, `indikator_produkt`) nennen nur Begriffe, die das Heft selbst übt
+(R-KN3, `ERR_KOH_KN3`). Bestehende Einheiten umbauen:
 [references/umbau.md](references/umbau.md) (8→12 und Altbestand→12).
+
+**Inhalte aus Chats und Feeds der Lernenden nur ohne Namen von Personen** (Entscheid Pietro
+03.12.2026). Wo ein Heft Lernende auffordert, Inhalte aus ihrem Feed oder Chat zu übernehmen (Protokoll,
+Liste, Tabelle), steht in der Aufgabe oder der Hilfe «ohne Namen von Personen»; Beispiele, Beispielbild
+und Lösungsbild nennen die Herkunft nur als «Gruppenchat», «Konto, dem ich folge» o. ä., nie als Namen.
+Aussagen im Kasten «Stimmen aus der Klasse» tragen erfundene Vornamen, nie echte.
 
 Das **8-Seiten-Heft** bleibt beschrieben — für den Bestand ohne `heft_form`
 und als Abgrenzung — und ist für **EBA immer** die Form. Wo die References
@@ -43,7 +136,7 @@ Seiten nennen, steht der Plan von Heft 12 vorn und der Bestand in Klammern.
 |---|---|---|
 | R-KN1 Abdeckung | Jeder Inhalt, jede Rechnung und Form, die der KN verlangt, hat eine Leitfrage oder einen Schritt in A oder B; `kn_aktivierung` behauptet keine Übung, die fehlt | Bauplan-Tabelle «KN-Anforderung → Ort in A/B» (`phase-1-bauplan.md` §3.15), `phase-2-3-prinzip-kn.md`, Gegenleser §4.5 |
 | R-KN2 Fachgespräch | Bietet der KN ein Fachgespräch an, übt mindestens ein Heft das Antworten auf Rückfragen | `phase-4-heft-kern.md` §6, Gegenleser §4.5 |
-| R-KN3 Begriffe | Ein Stufenbegriff ohne Vorkommen im Heft ist in «Woran sehe ich das?» als Vorgriff auf den KN gekennzeichnet | `phase-4-heft-kern.md` §7, Tor: `ERR_KOH_KN3` |
+| R-KN3 Begriffe | Die Feedback-Kriterien des Hefts messen das Heft-Produkt mit Heft-Begriffen: jeder Stufenbegriff kommt im Heft vor. Kein «Vorgriff auf den KN»; der KN bleibt eigenständig, Lehrpersonen können eigene KN machen | `phase-4-heft-kern.md` §7, Tor: `ERR_KOH_KN3` |
 | R-INT Rollen | Jede Interaktion mündlich gibt beiden Rollen einen Auftrag | `phase-4-heft-kern.md` §6, `phase-5-spuren.md` §14, Gegenleser §4.5 |
 | R-SPF Spannungsfeld | Spannungsfeld auf `prinzip.mindmap_zentrum_kurz` zurückführbar und im Heft sichtbar verbunden; Stufen bewerten nur, was das Produkt verlangt | `phase-1-bauplan.md` §3.16, `phase-4-heft-kern.md` §4, Tor: `ERR_KOH_SPF`, Gegenleser §4.5 (Sinn) |
 
