@@ -124,7 +124,7 @@
     },
     {
       "begriff": "Nullgradgrenze",
-      "definition": "Höhe, ab der es friert (01:06).",
+      "definition": "Höhe, in der es 0 °C ist (01:06).",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
@@ -150,7 +150,7 @@
     },
     {
       "begriff": "Graue Energie",
-      "definition": "Energie für Herstellung und Transport eines Produkts.",
+      "definition": "Energie für Herstellung, Transport und Entsorgung eines Produkts.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
@@ -281,11 +281,11 @@
       },
       {
         "label": "03 Position und Einwand",
-        "hint": "Bauen Sie wie in Heft B ein Argument (3B), das Energieverbrauch, Folge und Betroffene verbindet. Auf A2: Argument, Einwand, Antwort."
+        "hint": "Übertragen Sie die Kette: Ein Argument (3B) verbindet Energieverbrauch, Folge, Betroffene. Auf A2: Argument, Einwand, Antwort."
       },
       {
         "label": "04 Aushandlung",
-        "hint": "Bringen Sie Ihre Position in zwei Sätzen ein, gehen Sie auf die anderen ein und füllen Sie die Felder 1 bis 3 auf Seite A3 aus."
+        "hint": "Bringen Sie Ihre Position in zwei Sätzen ein, lassen Sie einen Punkt der anderen gelten und füllen Sie die Felder 1 bis 3 (A3) aus."
       },
       {
         "label": "05 Rückmeldung",

@@ -74,7 +74,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Eigenes Erleben vs. gemessene Entwicklung",
-    "hint": "Was zeigt der heisse Sommer heute? Was zeigt die Messreihe für morgen? Beides zählt für die Planung."
+    "hint": "Was zeigt der heisse Sommer heute, was die Messreihe für morgen? Die Betriebsleitung plant mit beidem: Vorsorge heute oder Schäden morgen."
   },
   "quellen_anker": [
     {
@@ -223,7 +223,7 @@
   "handlungsprodukt": {
     "format": "Faktenorientierte Beschreibung in drei Absätzen mit Fundstellen und einer begründeten Aussage zur Zukunft",
     "titel": "Beschreibung: Was uns heute trifft und was kommt",
-    "format_detail": "Sachtext für die Betriebszeitung, 100–130 Wörter, drei Absätze: Betrieb heute, Gesellschaft heute, Zukunft und Spielraum des Betriebs. Belegen Sie Sachaussagen mit Fundstellen. Kennzeichnen Sie Erlebtes und Vermutungen. Schreiben Sie sachlich. In der Liste «Belege» auf S. 9 kennzeichnen Sie zwei Belege und die Aussage zur Zukunft.",
+    "format_detail": "Sachtext für die Betriebszeitung, 100–130 Wörter, drei Absätze: Betrieb heute, Gesellschaft heute, Zukunft und Spielraum des Betriebs. Belegen Sie Sachaussagen mit Fundstellen. Kennzeichnen Sie Erlebtes und Vermutungen. Schreiben Sie sachlich. Legen Sie unter dem Text auf S. 9 eine Belegliste an und kennzeichnen Sie darin zwei Belege und die Aussage zur Zukunft.",
     "beschreibung": "Ich beschreibe die Folgen der Erwärmung heute und morgen mit Belegen.",
     "schritte": [
       {
@@ -306,7 +306,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Neun Tage Hitzeplan – Beschreibung für die Betriebszeitung",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: Zeigen Sie sie erst nach Schritt 05, wenn die Lernenden ihre Beschreibung geprüft haben. Die Belege stammen aus Kap. 9.1; wer mit der Quelle gearbeitet hat, setzt Zeitmarken und deren Angaben ein. Der Entscheid in Absatz 3 (Aussage für den Betrieb als Vermutung) entspricht einem der zwei Beispiele im Erwartungshorizont von LF4; als «erwartet» ist er ebenso gültig, wenn er begründet ist. Absatz 2 überträgt die Kette von der Ursache zur Folge vom Betrieb auf die Gesellschaft. Hitze am Arbeitsplatz ist Fallüberlegung, nicht aus dem Lehrmittel. Annahme, nicht in der Situation: Alle Mitarbeitenden waren betroffen.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: Zeigen Sie sie erst nach Schritt 05, wenn die Lernenden ihre Beschreibung geprüft haben. Die Belege stammen aus Kap. 9.1; wer mit der Quelle gearbeitet hat, setzt Zeitmarken und deren Angaben ein. Absatz 3 trennt, was für die Schweiz erwartet ist, von dem, was für den Betrieb Vermutung bleibt; beide Beispiele im Erwartungshorizont von LF4 halten diese Trennung, das zweite vorsichtiger. Absatz 2 überträgt die Kette von der Ursache zur Folge vom Betrieb auf die Gesellschaft. Hitze am Arbeitsplatz ist Fallüberlegung, nicht aus dem Lehrmittel. Annahme, nicht in der Situation: Alle Mitarbeitenden waren betroffen.",
       "legende": [
         {
           "key": "belegt",
@@ -325,7 +325,7 @@
         {
           "titel": "Beschreibung",
           "text": [
-            "In unserem Betrieb galt diesen Sommer an neun Tagen der Hitzeplan. Die Arbeit begann um 06.00 Uhr statt um 07.30 Uhr, schwere Arbeiten wurden auf den Morgen gelegt. Betroffen waren alle Mitarbeitenden.",
+            "An neun Tagen dieses Sommers galt in unserem Betrieb der Hitzeplan. Die Arbeit begann um 06.00 Uhr statt um 07.30 Uhr, schwere Arbeiten wurden auf den Morgen gelegt. Betroffen waren alle Mitarbeitenden.",
             "Auch die Gesellschaft ist betroffen: In der Schweiz ist die Temperatur seit 1864 um zwei Grad gestiegen (Kap. 9.1, S. 222). Die Pollensaison dauert länger, mehr Menschen leiden an Allergien (S. 222). Ursache sind Treibhausgase, die der Mensch ausstösst (S. 220).",
             "Zu erwarten ist, dass Hitzeperioden häufiger werden; bis 2060 könnte es ein bis drei Grad wärmer werden (S. 222). Wie stark, hängt vom Ausstoss der Treibhausgase ab (Folgerung aus S. 220 und S. 222). Ich vermute, dass der Hitzeplan bei uns künftig öfter gilt; ein einzelner Sommer belegt das nicht. Spielraum hat der Betrieb beim Arbeitsbeginn."
           ]
@@ -344,6 +344,7 @@
               "notiz": "Kap. 9.1, S. 222"
             },
             {
+              "marke": "belegt",
               "text": "Treibhausgase aus menschlichem Ausstoss sind die wichtigste Ursache",
               "notiz": "Kap. 9.1, S. 220"
             },
@@ -523,8 +524,8 @@
         ]
       },
       "quercheck": [
-        "Der Sommer ist erlebt, die Erwärmung gemessen (S. 222). Die Messung sagt nicht, wann unser Betrieb den Hitzeplan braucht.",
-        "Ja, wenn Absatz 3 die Erwartung mit Fundstelle nennt, den Ausstoss der Treibhausgase als das, wovon sie abhängt (Folgerung aus S. 220 und S. 222), und die Aussage zum eigenen Betrieb als erwartet oder als Vermutung kennzeichnet (LF4)."
+        "Erlebt sind die neun Tage mit Hitzeplan, gemessen ist die Erwärmung um zwei Grad seit 1864 (S. 222). Vermutet ist, dass der Hitzeplan öfter gilt.",
+        "Bei der Frage, wie oft unser Betrieb den Hitzeplan braucht: Die Messreihe gilt für die Schweiz (S. 222), nicht für unseren Standort und nicht für die Regel im Betrieb. Dafür fehlen Angaben über mehrere Sommer."
       ],
       "mitnahme": [
         "Die Temperatur in der Schweiz ist seit 1864 um zwei Grad gestiegen; Pollensaison und Gletscher zeigen die Folgen (Kap. 9.1, S. 222–223).",
@@ -635,7 +636,7 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Heute: Schweiz seit 1864 zwei Grad wärmer, längere Pollensaison (S. 222). Künftig: bis 2060 weitere ein bis drei Grad möglich, mehr Trocken- und Hitzeperioden (S. 222). Alpengletscher verloren bereits Eis und könnten mehrheitlich verschwinden (S. 223). Auch möglich: instabiler Boden bei tauendem Permafrost (S. 223).",
+                "text": "1 S. 222, heute: Schweiz seit 1864 zwei Grad wärmer (Temperaturanstieg). 2 S. 222, heute: Pollensaison länger, mehr Allergien (Pollensaison). 3 S. 222, künftig: bis 2060 weitere ein bis drei Grad, Trocken- und Hitzeperioden häufiger (Hitzeperiode). 4 S. 223, künftig: die meisten Alpengletscher könnten noch in diesem Jahrhundert verschwinden (Gletscher). Auch möglich: Permafrost taut, der Boden wird instabil (S. 223).",
                 "quelle": "Kap. 9.1, S. 222–223"
               },
               {
@@ -655,7 +656,7 @@
               }
             ]
           },
-          "anlass": "«Die Betriebsleitung plant den nächsten Sommer.»",
+          "anlass": "«Meine Aussagen brauchen Belege.»",
           "fragen": [
             "Welche zwei Veränderungen in der Schweiz nennt das Lehrmittel als bereits eingetreten und welche zwei erwartet es? Notieren Sie je Seite und passenden Begriff.",
             "Welche Folge passt zum Hitzeplan aus LF2? Was wissen Sie über Ihren Betrieb, was bleibt offen?"
@@ -711,14 +712,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 9.1 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Wo passt die Kette Ursache, Folge, Betroffene zu Ihrem Betrieb? Gilt der Hitzeplan künftig öfter: erwartet oder vermutet? (Kap. 9.1, S. 220, 222–223)",
+          "text": "Wo passt die Kette Ursache, Folge, Betroffene zu Ihrem Betrieb? Gilt der Hitzeplan künftig öfter? Was ist daran erwartet, was nur vermutet? (Kap. 9.1, S. 220, 222–223)",
           "liefert": "Begründete Aussage zur Zukunft",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
               "Nutzen Sie zuerst die Denkhilfe.",
-              "Notieren Sie zu jedem Pfeil Seite oder Vermutung."
+              "Skizzieren Sie: Gase → Hitze → Betroffene. Hinter jeden Pfeil: Seite oder «Vermutung»."
             ],
             "satzanfaenge": [
               "«Laut Kap. 9.1 führt … zu … (Seite)»",
@@ -732,10 +733,10 @@
               "gut_wenn": [
                 "nennt die Kette mit Fundstelle: Treibhausgase aus menschlichem Ausstoss (Kap. 9.1, S. 220), Temperaturanstieg, häufigere Trocken- und Hitzeperioden (S. 222)",
                 "nennt eine Grenze im eigenen Fall: Das Lehrmittel sagt nichts zu Arbeitsplätzen oder einzelnen Betrieben, und neun Tage in einem Sommer sind keine Messreihe",
-                "entscheidet, ob die Aussage zum Betrieb als erwartet oder als Vermutung in Absatz 3 kommt, und sagt, wovon sie abhängt",
-                "hält heute und künftig auseinander und zeigt dieselbe Kette an einer weiteren Situation"
+                "trennt in Absatz 3, was für die Schweiz erwartet ist und was für den eigenen Betrieb Vermutung bleibt, und sagt, wovon es abhängt",
+                "hält heute und künftig auseinander"
               ],
-              "beispiel_pol_1": "Die Kette aus Kap. 9.1 passt auf unseren Betrieb: Der Mensch stösst Treibhausgase aus und verstärkt den Treibhauseffekt (S. 220); in der Schweiz ist es seit 1864 zwei Grad wärmer geworden, und Trocken- und Hitzeperioden werden häufiger (S. 222). Betroffen sind bei uns alle, die schwer arbeiten – das ist Fallüberlegung, das Lehrmittel nennt keine Arbeitsplätze. Die neun Tage mit Hitzeplan belegen allein nichts, sie passen aber zur gemessenen Entwicklung. Darum schreibe ich als erwartet: Der Hitzeplan gilt künftig öfter, weil Hitzeperioden häufiger werden (S. 222). Wie stark, hängt vom Ausstoss der Treibhausgase ab (Folgerung aus S. 220 und S. 222). Dieselbe Kette führt im Gebirge vom Temperaturanstieg zum tauenden Permafrost und zu Erdrutschen, die Dörfer treffen (S. 223).",
+              "beispiel_pol_1": "Die Kette aus Kap. 9.1 passt auf unseren Betrieb: Der Mensch stösst Treibhausgase aus und verstärkt den Treibhauseffekt (S. 220); in der Schweiz ist es seit 1864 zwei Grad wärmer geworden, und Trocken- und Hitzeperioden werden häufiger (S. 222). Betroffen sind bei uns alle, die schwer arbeiten – das ist Fallüberlegung, das Lehrmittel nennt keine Arbeitsplätze. Die neun Tage mit Hitzeplan belegen allein nichts, sie passen aber zur gemessenen Entwicklung. Erwartet ist, dass Hitzeperioden in der Schweiz häufiger werden (S. 222). Daraus folgere ich: Der Hitzeplan gilt bei uns künftig öfter. Das ist eine begründete Vermutung, kein Satz des Lehrmittels. Wie stark, hängt vom Ausstoss der Treibhausgase ab (Folgerung aus S. 220 und S. 222).",
               "beispiel_pol_2": "Kap. 9.1 belegt die Kette bis zu den häufigeren Hitzeperioden in der Schweiz (S. 220, S. 222). Auf unseren Betrieb passt sie nur zum Teil: Das Lehrmittel nennt keine Zahl von Hitzetagen und nichts zu Arbeitsplätzen, und neun Tage in einem Sommer sind keine Messreihe. Darum trenne ich in Absatz 3: Als erwartet schreibe ich, dass Hitzeperioden häufiger werden (S. 222). Dass deshalb bei uns der Hitzeplan öfter gilt, kennzeichne ich als Vermutung; dafür bräuchte ich Angaben über mehrere Sommer. Wovon es abhängt: vom Ausstoss der Treibhausgase (Folgerung aus S. 220 und S. 222). Dieselbe Vorsicht gilt bei den Pollen: Belegt ist die längere Saison (S. 222), nicht, wie viele in unserem Betrieb darunter leiden.",
               "nicht_tragfaehig": "Eine Aussage zur Zukunft ohne Fundstelle; ein Schluss direkt von den neun Tagen auf die Entwicklung; oder ein Text, der Erwartetes und Vermutetes nicht unterscheidet."
             }
@@ -750,7 +751,7 @@
         "typ": "denkhilfe",
         "titel": "Denkhilfe zu LF4",
         "spalten": [
-          "Was das Lehrmittel belegt",
+          "Was das Lehrmittel sagt",
           "Was in meinem Betrieb gilt",
           "Erwartet oder Vermutung?"
         ],
@@ -772,7 +773,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für den Lehrmittel-Abschnitt"
       },
-      "scaffold_90": "Sichern Sie den ersten Fund gemeinsam. Nutzen Sie das Beispiel auf S. 8.",
+      "scaffold_90": "Sichern Sie den ersten Fund gemeinsam. Nutzen Sie das Beispiel der Karte auf S. 5.",
       "bruecke": [
         "«Im Lehrmittel steht … (Seite)»",
         "«In meinem Fall … Darum …»"
@@ -815,44 +816,44 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Heute: höhere Höchsttemperaturen in Städten (00:42–00:47), höhere Nullgradgrenze seit 1900 (01:06). Künftig: mehr Hitzetage in Zürich (00:54–00:58), mehr Starkniederschläge (01:17). Weniger CO₂-Ausstoss kann die Veränderungen bremsen (01:40–01:43).",
+                "text": "Heute: Höchsttemperatur in Städten +3 °C (00:42 Fachperson; Temperaturanstieg); Nullgradgrenze +500 m (01:06 Reporter; Nullgradgrenze). Künftig: Zürich doppelt bis dreimal so viele Hitzetage (00:54; Hitzeperiode), mehr Starkniederschläge (01:17; Starkniederschlag), beide Reporter. Bedingung: Klimaschutz (01:17), weniger CO₂ (01:40).",
                 "quelle": "00:42–01:43"
               },
               {
                 "label": "b)",
-                "text": "Mehr Hitzetage passen zum Fall. Neun Tage mit Hitzeplan sind eine Fallangabe. Der Beitrag macht keine Vorhersage für den Betrieb.",
+                "text": "Mehr Hitzetage passen zum Fall. Neun Tage sind eine Fallangabe; der Beitrag sagt nichts zum Betrieb.",
                 "quelle": "00:54–00:58"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Die Tagesschau erwartet mehr Hitzetage in Zürich (00:54). Ob unser Hitzeplan öfter gilt, ist meine Vermutung.",
+                "text": "Laut Beitrag hat Zürich bis Ende Jahrhundert doppelt bis dreimal so viele Hitzetage (00:54). Unser Hitzeplan gilt an heissen Tagen. Darum vermute ich: Er gilt öfter.",
                 "quelle": "00:54–00:58"
               },
               {
                 "label": "Gut, wenn",
-                "text": "Vier Aussagen mit Rolle, Zeitmarke, Zeitbezug und Begriff. Die Folgerung bleibt als solche erkennbar.",
+                "text": "Vier Funde mit Rolle, Zeitmarke, Zeitbezug, Begriff; Bedingung genannt.",
                 "quelle": "00:42–01:43"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Heute: Tropennächte in Zürich (01:35) und registrierte Hitzetote (02:12). Künftig: mehr Hitzewellen (01:06), mehr Tropennächte bei global +3 °C (01:45). Arbeit im Freien ist anstrengend (00:45).",
+                "text": "a) Heute: Tropennächte (01:35), Hitzetote (02:12). Künftig: Hitzewellen (01:06), Tropennächte bei global +3 °C (01:45). b) Arbeit im Freien (00:45). c) Bedingung: Erwärmungsstufe.",
                 "quelle": "00:45–02:18"
               },
               {
                 "label": "Hinweis",
-                "text": "Rollen bei unklaren Wechseln als «Fachperson» führen.",
+                "text": "Rollen aus den Untertiteln erschlossen.",
                 "quelle": "00:42–00:47"
               }
             ]
           },
-          "anlass": "«Die Betriebsleitung plant den nächsten Sommer.»",
+          "anlass": "«Meine Aussagen brauchen Belege.»",
           "fragen": [
             "Welche zwei Veränderungen sind schon eingetreten und welche zwei werden erwartet? Wovon hängt ab, wie stark sie ausfallen?",
             "Welche der Aussagen passt zum Hitzeplan aus LF2? Was lässt sich für Ihren Betrieb daraus ableiten?"
           ],
           "fragen_separat": [
             {
-              "anweisung": "Notieren Sie vier Funde unter diesen Stichworten. Ergänzen Sie, wovon die Veränderungen abhängen.",
+              "anweisung": "Notieren Sie vier Funde und die Bedingung unter diesen Stichworten. Halten Sie den wichtigsten Fund unten fest.",
               "kopf": [
                 "Zeitmarke und Rolle",
                 "Aussage",
@@ -876,8 +877,8 @@
           ],
           "fragen_fertig_wenn": [
             [
-              "Vier Funde mit Fundstelle",
-              "Passende Fachbegriffe"
+              "Vier Funde mit Zeitmarke und Begriff",
+              "Bedingung genannt (01:17 oder 01:40)"
             ],
             [
               "Bezug zum eigenen Fall",
@@ -916,7 +917,8 @@
                 "nennt aus Kap. 9.1, S. 222 den Anstieg seit 1864 und die Erwartung bis 2060",
                 "nennt aus der Quelle den Stand von 2025 (00:15, 00:54) und dessen Bedingung (01:17 oder 01:40)",
                 "entscheidet, worauf sich die Aussage in Absatz 3 stützt, nennt Zeitraum und Bedingung und sagt, was für den eigenen Betrieb nur Vermutung ist",
-                "verbindet Ursache, Folge und Betroffene und zeigt die Kette an einer weiteren Situation"
+                "verbindet Ursache, Folge und Betroffene",
+                "mit Ersatzquelle: stellt den Zeitraum bis 2060 (S. 222) der Erwärmungsstufe der Quelle gegenüber (+1,5 °C 00:23; +3 °C 01:45), sie nennt kein Endjahr"
               ],
               "beispiel_pol_1": "Ich stütze mich auf Kap. 9.1: Seit 1864 zwei Grad mehr in der Schweiz, bis 2060 weitere ein bis drei Grad möglich und mehr Hitzeperioden (S. 222). Das passt zur Planung der nächsten Jahrzehnte. Mehr Hitzetage in Zürich bis 2100 (00:54) sind eine andere Aussage. Für unseren Hitzeplan bleibt die Zunahme eine Vermutung. Weniger Ausstoss könnte die Erwärmung bremsen (01:40). Von den Treibhausgasen (S. 220) führt die Kette auch zum tauenden Permafrost und zu gefährdeten Dörfern (S. 223).",
               "beispiel_pol_2": "Ich nutze die Szenarien von 2025. Die Höchsttemperaturen in Städten stiegen schon (00:42). In Zürich sind bis 2100 mehr Hitzetage zu erwarten (00:54). Das Lehrmittel betrachtet die Schweiz bis 2060 (S. 222). Sinkt der Ausstoss, fallen die Folgen weniger stark aus (01:40). Für unseren Betrieb vermute ich mehr Tage mit Hitzeplan. Treibhausgase erwärmen die Luft (S. 220). Die Nullgradgrenze steigt (01:06), das trifft auch den Wintertourismus (01:02).",
@@ -954,7 +956,7 @@
         "ref": "lm-17-2-stichwortnotizen",
         "fuer": "für das Zuhören"
       },
-      "scaffold_90": "Sichern Sie den ersten Fund gemeinsam. Nutzen Sie das Beispiel auf S. 8.",
+      "scaffold_90": "Sichern Sie den ersten Fund gemeinsam. Nutzen Sie das Beispiel der Karte auf S. 5.",
       "woerter_quelle": [
         {
           "wort": "Klimaszenario",
@@ -962,7 +964,7 @@
         },
         {
           "wort": "Nullgradgrenze",
-          "erklaerung": "Höhe, ab der es friert."
+          "erklaerung": "Höhe, in der es 0 °C ist."
         },
         {
           "wort": "Starkniederschlag",
@@ -1011,7 +1013,7 @@
     "produkt": {
       "ref": "lm-17-2-stichwortnotizen",
       "fuer": "für die Stichworte vor dem Schreiben",
-      "kurz_beispiel": "Was: Hitzeplan · Wann: diesen Sommer · Wer: Mitarbeitende · Warum: Hitze."
+      "kurz_beispiel": "Absatz 1: Hitzeplan, neun Tage. Absatz 2: Treibhausgase, 1864. Absatz 3: Hitzeperioden, Vermutung."
     }
   }
 }
