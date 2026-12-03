@@ -40,8 +40,8 @@ Beide Hefte schliessen mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:pri
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Ferien gestrichen – wie sage ich es im Betrieb?<!--/hko-->» | 1 | 3 | 8 Seiten | Begriffe für Zuhören und Konflikt klären, den eigenen Fall ordnen, die Ferienregel belegen, Ziel und Mindestziel festlegen, ein Gespräch zu zweit führen und die Vereinbarung notieren |
-| Heft B «<!--hko:hf_B.titel-->Schnell geteilt – aber sicher und im richtigen Ton?<!--/hko-->» | 2 | 3 | 8 Seiten | Regeln der E-Mail und zwei Pflichten klären, Kanäle ordnen, den sicheren Weg belegen, Weg und Ton entscheiden, zwei Nachrichten schreiben, sich antworten lassen und eine Stelle überarbeiten |
+| Heft A «<!--hko:hf_A.titel-->Ferien gestrichen – wie sage ich es im Betrieb?<!--/hko-->» | 1 | 3 | 12 Seiten | Begriffe für Zuhören und Konflikt klären, den eigenen Fall ordnen, die Ferienregel belegen, Ziel und Mindestziel festlegen, ein Gespräch zu zweit führen und die Vereinbarung notieren |
+| Heft B «<!--hko:hf_B.titel-->Schnell geteilt – aber sicher und im richtigen Ton?<!--/hko-->» | 2 | 3 | 12 Seiten | Regeln der E-Mail und zwei Pflichten klären, Kanäle ordnen, den sicheren Weg belegen, Weg und Ton entscheiden, zwei Nachrichten schreiben, sich antworten lassen und eine Stelle überarbeiten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Absagen im Teamchat – was gilt ab jetzt bei uns?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: ein Merkblatt mit Regeln schreiben, es in zwei Minuten frei erklären, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -79,7 +79,7 @@ Jedes Heft gibt Rückmeldung zu zwei Kriterien am eigenen Produkt. Der gemeinsam
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Auf S. 10 jedes Hefts steht, woran sich ein Kriterium am Produkt zeigt:
+Auf S. 8 jedes Hefts steht unter «Woran sehe ich das in meinem Produkt?», woran sich ein Kriterium am Produkt zeigt (die vier Stufen zum Prüfen stehen auf S. 10):
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -153,7 +153,7 @@ Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
 | 2 | Mein Ziel | Das persönliche Ziel festhalten und die Leitfragen überblicken. | 4 |
 | 3 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | 12 |
 | 4 | LF2 · Anwenden | A: Streit und Rollen ordnen. B: Kanäle ordnen. | 11 |
-| 5 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz notieren. | 15 |
+| 5 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz und Fachwort auf einem separaten Blatt notieren; das Wichtigste im Heft festhalten. | 15 |
 | 6 | LF3 b) und c) · Fall und Baustein | Funde auf den Fall beziehen und zwei Belege für Schritt 03 formulieren. | 10 |
 | 7 | LF4 · Beurteilen | Vorgehen begründen. Ohne Medien die Denkhilfe nutzen. | 15 |
 | 8 | Auftrag mit Beispiel | Produkt, Schritte und Beispiel ansehen. | 5 |
@@ -162,7 +162,7 @@ Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
 | 11 | Begriffsnetz und Glossar | Verbindungen und zwei Wörter aus der eigenen Spur ergänzen. | 5 |
 | 12 | Rückblick | Erste Antwort prüfen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | 5 |
 
-Die 135 Minuten sind ein Richtwert für die Heftarbeit. Plan bzw. Entwürfe können in Lektion 2 beginnen. Für den Transfer im Rückblick, vor allem die Reflexion auf einem Blatt in Heft B, Zeit im Puffer einplanen. Leerblätter bereithalten und das Reflexionsblatt ins Heft legen lassen. Wenn der Artikel sprachlich dicht ist, den ersten Fund zusammen notieren.
+Die 135 Minuten sind ein Richtwert für die Heftarbeit. Plan bzw. Entwürfe können in Lektion 2 beginnen. Für den Transfer im Rückblick, vor allem die Reflexion auf einem Blatt in Heft B, Zeit im Puffer einplanen. Leerblätter für LF3 a) (S. 5) und das Reflexionsblatt in Heft B (S. 12) bereithalten und ins Heft legen oder mit der Abgabe einreichen lassen. Wenn der Artikel sprachlich dicht ist, den ersten Fund zusammen notieren.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -175,33 +175,33 @@ Heft A und Heft B liegen je in beiden Spuren vor. Situation, LF1 und LF2, Produk
 | Situation, Leitfrage, Spannungsfeld, Persona, Angaben zum Fall | LF3: gelesener Text, Fragen, Lösung |
 | LF1 und LF2 samt Stützen und Lösungen | LF4: Pol-Typ, Wortlaut, Stützen, Lösung |
 | Produkt, fünf Schritte, Abgaben, Feedback-Kriterien | Quelle, Ersatzquelle und Vertiefungen (nur mit Medien) |
-| Methodenkarten 1, 3 und 4 | Methodenkarte 2: Beispiel in den Spalten der Spur |
-| Begriffsnetz, Kern des Glossars, Abschluss, Checkliste | Kasten auf S. 7 oder 12 · zwei Glossarbegriffe der Spur |
+| Karten zu LF1 (S. 3), LF2 (S. 4) und Produkt (S. 9) | Karten zu LF3 (S. 5) und LF4 (S. 7) |
+| Begriffsnetz, Kern des Glossars, Abschluss, Checkliste | Denkhilfe (S. 7, ohne Medien) bzw. Vertiefung (S. 12, mit Medien) · zwei Glossarbegriffe der Spur |
 | Gemeinsamer Auftrag und KN | Stütze für die Grundanforderung (80 %) |
 
 ### Die Spuren in dieser Einheit
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | Kap. 1.4, S. 32–34; vier Funde mit Seite | Kap. 20.8, S. 449–450; vier Funde mit Seite |
-| LF3, Spur mit Medien | Lexikoneintrag, berufsbildung.ch (SDBB), ohne Datum, Abs. 1–3; vier Funde mit Absatz | Empfehlungen des Bundesamts für Cybersicherheit, ohne Datum, Abs. 4–9; vier Funde mit Absatz |
+| LF3, Spur ohne Medien | Kap. 1.4, S. 32–34; vier Funde mit Seite und Fachwort (separates Blatt) | Kap. 20.8, S. 449–450; vier Funde mit Seite und Fachwort (separates Blatt) |
+| LF3, Spur mit Medien | Lexikoneintrag, berufsbildung.ch (SDBB), ohne Datum, Abs. 1–3; vier Funde mit Absatz und Fachwort (separates Blatt) | Empfehlungen des Bundesamts für Cybersicherheit, ohne Datum, Abs. 4–9; vier Funde mit Absatz und Fachwort (separates Blatt) |
 | LF4, Pol-Typ ohne Medien | Regel ↔ Praxis im Fall | Modell ↔ eigener Fall |
 | LF4, Pol-Typ mit Medien | Lehrmittel ↔ Quelle | Modell ↔ eigener Fall |
-| Kasten S. 7 oder 12 | ohne: Denkhilfe · mit: Vertiefung (2 Karten) | ohne: Denkhilfe · mit: Vertiefung (2 Karten) |
+| Denkhilfe (S. 7) / Vertiefung (S. 12) | ohne: Denkhilfe (S. 7) · mit: Vertiefung (S. 12, 2 Karten) | ohne: Denkhilfe (S. 7) · mit: Vertiefung (S. 12, 2 Karten) |
 | Rezeptionskarte (S. 5) | Lesen in fünf Schritten (SQ3R) | Lesen in fünf Schritten (SQ3R) |
 
 Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel und ein Gesetzestext: Beide Kompetenzen, die auf S. 5 geübt werden, nennen das Lesen von Texten, einen Hör- oder Sehmodus führt kein Heft. Und in Heft B ist der Pol-Typ in beiden Spuren derselbe; es wechselt nur das Modell — ohne Medien die Prüffragen für Webseiten und die Regeln der E-Mail, mit Medien die Schutzregeln der Quelle.
 
 ### Spur ohne Medien
 
-- **LF3** stützt sich auf einen Abschnitt des Lehrmittels: in Heft A drei Seiten zu den Rechten der Lernenden, in Heft B zwei Seiten zum Prüfen von Webseiten. Auf S. 5 stehen vier Fundzeilen. Auf S. 6 folgen Fallanalyse und zwei Belege.
+- **LF3** stützt sich auf einen Abschnitt des Lehrmittels: in Heft A drei Seiten zu den Rechten der Lernenden, in Heft B zwei Seiten zum Prüfen von Webseiten. Auf S. 5 führt Frage a) auf ein separates Blatt (Tabelle: Aussage · Seite · Fachwort), darunter steht im Heft «Das Wichtigste daraus». Auf S. 6 folgen Fallanalyse und zwei Belege.
 - **LF4** kommt ohne Medium aus: Heft A stellt die Ferienregel dem Ferienplan im Betrieb gegenüber, Heft B die Prüffragen und E-Mail-Regeln dem eigenen Fall. Die **Denkhilfe** auf S. 7 wird zuerst ausgefüllt, dann wird geschrieben.
 - **Heft B bleibt in dieser Spur bei dem, was das Lehrmittel hergibt.** Zu Passwort, gemeinsamem Konto und Ablage im Netz sagt es nichts; was die Lernenden dazu schreiben, ist eigene Überlegung am Fall und in den Lösungen so bezeichnet. Belegt sind die Sorgfalts- und die Treuepflicht, die Prüffragen und die Regeln der E-Mail.
 - **Wozu die Spur dient:** Sie ist eine Form der Differenzierung — mehr Gerüst, kein Gerät — und zugleich der Rückweg, wenn ein Link ausfällt.
 
 ### Spur mit Medien
 
-- **LF3** stützt sich auf einen **Artikel**: Auf S. 2 steht der Kurzeintrag, auf S. 5 die Quellenkarte mit QR-Code, der Leseauftrag und vier Fundzeilen. Fundstelle ist die Absatznummer.
+- **LF3** stützt sich auf einen **Artikel**: Auf S. 2 steht der Kurzeintrag, auf S. 5 die Quellenkarte mit QR-Code, der Leseauftrag und der Kasten «Auf einem separaten Blatt» (Tabelle: Aussage · Absatz · Fachwort) samt «Das Wichtigste daraus». Fundstelle ist die Absatznummer.
 - **LF4** nimmt die Quelle auf. In Heft A steht die Aussage des Lehrmittels dem gegenüber, was die Quelle genauer und teils anders sagt; in Heft B liefert die Quelle die Regeln, an denen der Vorschlag der Gruppe gemessen wird.
 - **S. 12** trägt den Kasten «Vertiefung (freiwillig)» mit zwei Karten je Heft, jede mit Leitfrage und Antwortfeld: in Heft A ein Interview und drei Gesetzesartikel, in Heft B zwei Ratgebertexte.
 
@@ -224,7 +224,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 - **Links:** Vor dem Einsatz die Links in Kap. 5 prüfen (Spalte «Geprüft am»).
 
 > [!warnung] Wenn ein Link nicht geht
-> Ist die Quelle eines Hefts nicht erreichbar, tritt die **Ersatzquelle** an ihre Stelle; Die Aufgaben enthalten Angaben für die Ersatzquelle. Die Lösung nennt passende Absätze und zeigt, wo eine eigene Folgerung nötig ist. In Heft A stammt sie von einem anderen Kanton und sagt strenger als die Quelle, wohin Ferien gehören; sie wirft zudem die Frage auf, ob bestätigte Ferien geändert werden dürfen — im Fall war die Woche nur erwähnt. Zu Ferien in der Schulzeit hat sie keine Regel: Das Argument mit dem Schultag im November lässt sich mit ihr nicht belegen. An seine Stelle tritt Abs. 8 (Ferien gehören in die Unterrichtsferien — die Novemberwoche liegt nicht dort); der Wunsch der Lernenden ist damit eher besser gestützt als mit der Quelle. In Heft B deckt sie nur die Konten ab, nicht Nachrichten und Geräte, und ist mit 417 Wörtern deutlich länger. Eine Vertiefung, die ausfällt, entfällt; sie ist freiwillig. Geht gar nichts, arbeiten die Betroffenen in der **Spur ohne Medien** weiter — es lohnt sich, von beiden Heften ein paar Exemplare dieser Spur dabeizuhaben.
+> Ist die Quelle eines Hefts nicht erreichbar, tritt die **Ersatzquelle** an ihre Stelle; die Aufgaben enthalten Angaben für die Ersatzquelle. Die Lösung nennt passende Absätze und zeigt, wo eine eigene Folgerung nötig ist. In Heft A stammt sie von einem anderen Kanton und sagt strenger als die Quelle, wohin Ferien gehören; sie wirft zudem die Frage auf, ob bestätigte Ferien geändert werden dürfen — im Fall war die Woche nur erwähnt. Zu Ferien in der Schulzeit hat sie keine Regel: Das Argument mit dem Schultag im November lässt sich mit ihr nicht belegen. An seine Stelle tritt Abs. 8 (Ferien gehören in die Unterrichtsferien — die Novemberwoche liegt nicht dort); der Wunsch der Lernenden ist damit eher besser gestützt als mit der Quelle. In Heft B deckt sie nur die Konten ab, nicht Nachrichten und Geräte, und ist mit 417 Wörtern deutlich länger. Eine Vertiefung, die ausfällt, entfällt; sie ist freiwillig. Geht gar nichts, arbeiten die Betroffenen in der **Spur ohne Medien** weiter — es lohnt sich, von beiden Heften ein paar Exemplare dieser Spur dabeizuhaben.
 
 ## 3. Herausforderung A — Ferienwunsch klären und ansprechen
 
@@ -238,7 +238,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 | Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->8<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->6<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->2<!--/hko--> |
 | Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Auf dem Anspruch bestehen vs. eine Lösung für beide suchen<!--/hko--> |
 | KN-Kriterien | Argumentation (SuK), Rechtliches Prinzip (Ges) |
-| Lehrmittel | Kap. 1.4, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 32-36<!--/hko-->; Kap. 19.2, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 426-429<!--/hko-->; Kap. 19.1, <!--hko:hf_A.quellen_anker[2].seiten-->Seite 425<!--/hko-->; als Hintergrund zur Rolle Kap. 18.1, S. 412 |
+| Lehrmittel | Kap. 1.4, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 31-36<!--/hko-->; Kap. 19.2, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 426-429<!--/hko-->; Kap. 19.1, <!--hko:hf_A.quellen_anker[2].seiten-->Seite 425<!--/hko-->; als Hintergrund zur Rolle Kap. 18.1, S. 412 |
 
 **Die Situation**
 
@@ -267,7 +267,7 @@ Die fünf Schritte auf S. 8:
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Konflikt, Strategie klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Reaktion wählen, mit vier Ohren zuhören.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Streitpunkt und beide Ziele notieren.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Aus LF3 c) je ein Beleg mit Fundstelle für Wunsch und Betrieb.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Vorgehen entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Ziel, Mindestziel, Ich-Botschaft, zwei offene Fragen und Vorschlag.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Vorgehen entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Aus LF4 Ziel, Mindestziel und Vorschlag ableiten; für den Plan auf S. 9 Ich-Botschaft und zwei offene Fragen ergänzen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Gespräch führen, notieren<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Rund fünf Minuten zu zweit. Der Betrieb widerspricht, fragt nach und meldet zurück. Antworten Sie mit Beleg.<!--/hko-->
 
 **Abgaben**
@@ -304,8 +304,8 @@ Die fünf Schritte auf S. 8:
 > Grenze: Die Auskunftsperson vertritt einen Arbeitnehmerverband. Gelesen wird nur der Ausschnitt; eine Aussage weiter oben im Artikel (zu Überstunden) weicht vom Lehrmittel ab und ist nicht Stoff des Hefts. Die Infoboxen gehören nicht dazu.
 
 > [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Gesetzestext, OR Art. 329a, 329c und 345a) — was im Gesetz steht und was nicht
-> Erwartet: Den Zeitpunkt bestimmt der Arbeitgeber und nimmt Rücksicht, soweit es sich mit dem Betrieb verträgt (Art. 329c Abs. 2); mindestens zwei Wochen hängen zusammen (Art. 329c Abs. 1); bis zum 20. Altersjahr sind es fünf Wochen je Lehrjahr (Art. 345a Abs. 3). Die zweite Hälfte der Frage zählt ebenso: Zu den Schulferien steht in den drei Artikeln nichts — diese Regel kommt aus Lehrmittel und Lexikon.
-> Grenze: Gesetzessprache; für schwächere Leserinnen und Leser nur mit Begleitung. Gelesen ist die Fassung mit Stand 1. Januar 2026; ob seither eine neuere gilt, ist nicht geprüft — sieh vor dem Druck nach.
+> Erwartet: Den Zeitpunkt bestimmt der Arbeitgeber und nimmt Rücksicht, soweit es sich mit dem Betrieb verträgt (Art. 329c Abs. 2); mindestens zwei Wochen hängen zusammen (Art. 329c Abs. 1); bis zum 20. Altersjahr sind es fünf Wochen je Lehrjahr (Art. 345a Abs. 3). Die zweite Hälfte der Frage zählt ebenso: Zu den Schulferien steht in den drei Artikeln nichts — das Soll «schulfreie Zeit» steht im Lehrmittel (Kap. 1.4, S. 33) und als Pflicht in der Ersatzquelle (Abs. 8); das Lexikon (Abs. 2–3) nennt den Schulbesuch als Grenze der Planung und regelt Ferien ausserhalb der Schulferien.
+> Grenze: Gesetzessprache; für schwächere Leserinnen und Leser nur mit Begleitung. Im lokalen Archiv liegt die Fassung mit Stand 1. Januar 2026; die Quellenkarte führt Stand 1. Oktober 2026 (Prüfstand 05.10.2026, ohne archivierte Oktober-Vergleichsdatei) — sieh vor dem Druck nach.
 
 > [!coaching] Ein Entscheid mit Mindestziel
 > Eine gute Antwort zu LF4 nennt die Regel mit Seite, sagt, wo sie an ihre Grenze kommt (den Zeitpunkt bestimmt der Betrieb), und endet mit einem Ziel und einem Mindestziel. Schwach: «Ich habe ein Recht auf meine Woche.» Gelungen: «Ich möchte die Woche; wenn das nicht geht, will ich mindestens drei freie Tage und biete dafür einen Einsatz in der ersten Ferienwoche an.» Beide Richtungen tragen — bestehen mit Angebot oder verzichten und eine andere Woche aushandeln —, solange die andere Seite des Konflikts vorkommt. Für die zwei offenen Fragen hilft die Karte «Arten von Fragen».
@@ -373,7 +373,7 @@ Die fünf Schritte auf S. 8:
 
 **<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ a) Funde mit Stelle
+☐ a) Vier Funde mit Stelle und Fachwort
 ☐ b) Fall und offene Frage geklärt
 ☐ c) Zwei Belege für Schritt 03
 <!--/hko-->
@@ -439,8 +439,8 @@ Die fünf Schritte auf S. 8:
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Kanäle und Pflichten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: E-Mail-Regeln und zwei Pflichten festhalten.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Kanäle ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Zweck, Adressat und Grenze der Kanäle notieren.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Sicherheit belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Zwei Belege mit Fundstelle aus LF3 c). Im Chat höchstens ein Grund in eigenen Worten.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Weg und Ton entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Fotoweg, Schutz und Ton wählen. Lehrperson um einen Tag mehr bitten.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Schreiben und überarbeiten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->In Ich-Form schreiben. Das Gegenüber antwortet für Gruppe und Lehrperson. Änderung kennzeichnen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Weg und Ton entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Fotoweg, Schutz der Fotos und Ton für Gruppe und Lehrperson wählen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Schreiben und überarbeiten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->In Ich-Form schreiben: Chat (Weg/Schutz) und E-Mail (Bitte um einen Tag mehr). Gegenüber antwortet je Rolle; Änderung kennzeichnen.<!--/hko-->
 
 **Abgaben**
 
@@ -465,7 +465,7 @@ Die fünf Schritte auf S. 8:
 **S. 5–6 — LF3 · Quelle, Fall und Baustein.**
 
 - *Spur ohne Medien:* Kap. 20.8, S. 449–450. Die Lernenden sammeln drei Prüffragen und einen Fund zur Endung. Weitere Fundstellen: ob die Seite aktuell und gepflegt ist und ob sie zwielichtige Werbung zeigt (S. 449), wer hinter ihr steht und ob sich Angaben anderswo belegen lassen (S. 450), was die Endung einer Adresse verrät (Tabelle S. 450). Als Begriffe passen neben Medienkompetenz die zwei Glossarbegriffe der Spur, Belegbarkeit und Endung; wer hier Sorgfalts- oder Treuepflicht zuordnet, deutet — S. 31 meint anvertraute Geräte und Geschäftsgeheimnisse, nicht Webseiten. Das Kapitel handelt vom Suchen, nicht vom Ablegen von Dateien; die Übertragung auf die Seite der Gruppe leisten die Lernenden. Zu Passwort, gemeinsamem Konto und Ablage im Netz steht dort nichts.
-- *Spur mit Medien:* Empfehlungen einer Bundesstelle für Privatpersonen, Abs. 4–9, 262 Wörter, drei Abschnitte: Passwörter (Abs. 5), soziale Medien (Abs. 7), Geräte (Abs. 9). Die Lernenden notieren zwei Regeln zu Konten, eine zu sozialen Medien und eine zu Geräten. Auf S. 6 erklären sie, warum der Klassenname leicht zu erraten ist und die Weitergabe im Chat den Schutz schwächt. Die Länge des Klassennamens ist unbekannt. Ein Konto für mehrere Personen verbietet die Quelle nicht ausdrücklich («ein eigenes Passwort» meint dort: für jeden Dienst ein anderes); wer es als Verstoss nennt, soll es als eigene Überlegung kennzeichnen. Die Fotos mit den Kundennamen stützen sich auf die Treuepflicht (Kap. 1.4, S. 31); Abs. 7 der Quelle taugt dafür nur als Analogie. Zu Geschäftsgeheimnissen und zum Ton einer Nachricht sagt die Quelle nichts — das bleibt beim Lehrmittel.
+- *Spur mit Medien:* Empfehlungen einer Bundesstelle für Privatpersonen (kein Rechtstext), Abs. 4–9, 262 Wörter, drei Abschnitte: Passwörter (Abs. 5), soziale Medien (Abs. 7), Geräte (Abs. 9). Die Lernenden notieren zwei Empfehlungen zu Konten, eine zu sozialen Medien und eine zu Geräten (mit Ersatzquelle vier zu Konten). Auf S. 6 erklären sie, warum der Klassenname leicht zu erraten ist und die Weitergabe im Chat den Schutz schwächt. Die Länge des Klassennamens ist unbekannt. Ein Konto für mehrere Personen nennt die Quelle nicht ausdrücklich («ein eigenes Passwort» meint dort: für jeden Dienst ein anderes); wer es kritisiert, soll es als eigene Überlegung kennzeichnen. Ob die Fotos mit Kundennamen als Geschäftsgeheimnis unter die Treuepflicht (Kap. 1.4, S. 31) fallen, bleibt offen und ist im Betrieb zu klären; Abs. 7 der Quelle taugt dafür nur als Analogie. Zu Geschäftsgeheimnissen und zum Ton einer Nachricht sagt die Quelle nichts — das bleibt beim Lehrmittel.
 
 **S. 7 — LF4 · Beurteilen.** LF4 verlangt einen Entscheid über Weg und Ton: die Seite der Gruppe nur unter Bedingungen nutzen oder einen anderen Weg vorschlagen.
 
@@ -507,7 +507,7 @@ Die fünf Schritte auf S. 8:
 > «Im Lehrmittel steht, dass man Passwörter nicht teilt» — das steht dort nicht. Solche Sätze sind als Überlegung am Fall willkommen, aber nicht als Beleg. Verlange für jeden Beleg Kapitel und Seite; wo es keine gibt, schreiben die Lernenden «meine Überlegung».
 
 > [!warnung] Die Quelle soll mehr tragen, als sie sagt (Spur mit Medien)
-> Die Quelle richtet sich an Privatpersonen und sagt nichts zu Betriebsgeheimnissen. Wer die zwei Fotos mit ihr begründet, hat in Abs. 7 nur eine Analogie; die Grundlage ist die Treuepflicht (Kap. 1.4, S. 31). Die Risiken des Passworts werden mit Abs. 5 erklärt. Seine genaue Länge ist offen.
+> Die Quelle enthält Empfehlungen für Privatpersonen und sagt nichts zu Betriebsgeheimnissen. Wer die zwei Fotos mit ihr begründet, hat in Abs. 7 nur eine Analogie; im Lehrmittel führt der Weg über die Treuepflicht (Kap. 1.4, S. 31), wobei die Einstufung des Einsatzplans offen bleibt und im Betrieb zu klären ist. Die Risiken des Passworts werden als Empfehlung mit Abs. 5 erklärt (mit Ersatzquelle als Fallfolgerung aus Abs. 3/11). Seine genaue Länge ist offen.
 
 > [!troubleshooting] Herausforderung B — «Ist doch egal, das machen alle so.»
 > Nimm den Satz ernst, er ist der eine Pol des Hefts. Frag: «Wem gehören die Namen auf deinem Foto — und wer müsste es ausbaden, wenn sie jemand sieht?» Danach: «Wie würdest du es der Gruppe sagen, ohne dass sie dich für kompliziert hält?»
@@ -543,7 +543,7 @@ Die fünf Schritte auf S. 8:
 
 **<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ a) Funde mit Stelle
+☐ a) Vier Funde mit Stelle und Fachwort
 ☐ b) Fall und offene Frage geklärt
 ☐ c) Zwei Belege für Schritt 03
 <!--/hko-->
@@ -587,7 +587,7 @@ Die folgende Tabelle wird beim Laden aus der Quellenkartei erzeugt und zeigt, wa
 - **Heft A, Quelle:** Seite ohne Datum (es zählt der Tag des Abrufs), gelesen wird ein Ausschnitt von drei Absätzen, die Sprache ist dicht. Die Absätze danach (Abgeltung, Kürzung) gehören nicht zum Auftrag.
 - **Heft A, Ersatzquelle:** Seite eines anderen Kantons, ebenfalls ohne Datum; ihre Regeln stützen sich auf das Obligationenrecht. Sie formuliert strenger als die Quelle, wohin Ferien gehören, und spricht von bestätigten Ferien — im Fall war die Woche nur erwähnt. Eine Regel zu Ferien in der Schulzeit und die Grenze «Schulbesuch» fehlen ihr; der Beleg «Schultag im November» trägt mit ihr nicht. Dafür trägt Abs. 8: Ferien gehören in die Unterrichtsferien. Die Lösung zu LF3 nennt beides.
 - **Heft A, Vertiefung 1:** Die Auskunftsperson vertritt einen Arbeitnehmerverband. Ausserhalb des Ausschnitts steht eine Aussage zu Überstunden, die vom Lehrmittel abweicht; das Heft nennt Überstunden nicht.
-- **Heft A, Vertiefung 2:** Gesetzestext in der geltenden Fassung vom 1. Oktober 2026 (geprüft am 05.10.2026; die drei Artikel lauten gleich wie in der Fassung vom 1. Januar 2026). Die Seite lädt den Text nur im Browser. Eine weitere Fassung ist auf den 1. Juli 2027 angekündigt — dann neu nachsehen.
+- **Heft A, Vertiefung 2:** Gesetzestext — im lokalen Archiv liegt die Fassung vom 1. Januar 2026 (Abruf 03.10.2026); die Quellenkarte nennt Stand 1. Oktober 2026 (Prüfstand 05.10.2026, Wortgleichheit der drei Artikel laut Kartenvermerk, lokale Oktober-Vergleichsdatei noch ausstehend). Die Seite lädt den Text nur im Browser. Eine weitere Fassung ist auf den 1. Juli 2027 angekündigt — dann neu nachsehen.
 - **Heft B, Quelle:** Im abgerufenen Text steht kein Datum. Der Titel ist für das Heft ergänzt; die Seite selbst heisst nur «Erste Schritte». Sie richtet sich an Privatpersonen, nicht an Lernende.
 - **Heft B, Ersatzquelle:** trägt nur den Teil «Konten» von LF3, nichts zu Nachrichten und Geräten, und liegt mit 417 Wörtern nahe an der oberen Grenze für einen Lesetext.
 - **Heft B, Vertiefung 1 und 2:** Die erste duzt und bringt Beispiele aus dem Privatbereich; bei der zweiten ist der Titel gekürzt, und die Box mit Produktnamen gehört nicht zum Ausschnitt.

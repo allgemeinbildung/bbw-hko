@@ -136,7 +136,7 @@
           },
           {
             "label": "CC und BCC",
-            "text": "CC: Kopie zur Kenntnis; alle sehen, wer sie erhält. BCC: Blindkopie; die Empfänger sehen einander nicht, das schützt ihre Privatsphäre, etwa bei einem Versand an viele.",
+            "text": "CC: Kopie zur Kenntnis; alle sehen, wer sie erhält. BCC: Blindkopie; andere Empfänger sehen die Adressen im BCC-Feld nicht, das schützt deren Privatsphäre, etwa bei einem Versand an viele.",
             "quelle": "Kap. 17.4, S. 401"
           },
           {
@@ -241,16 +241,16 @@
       },
       {
         "label": "04 Weg und Ton entscheiden",
-        "hint": "LF4: Fotoweg, Schutz und Ton wählen. Lehrperson um einen Tag mehr bitten.",
+        "hint": "LF4: Fotoweg, Schutz der Fotos und Ton für Gruppe und Lehrperson wählen.",
         "fundstelle": "S. 7"
       },
       {
         "label": "05 Schreiben und überarbeiten",
-        "hint": "In Ich-Form schreiben. Das Gegenüber antwortet für Gruppe und Lehrperson. Änderung kennzeichnen.",
+        "hint": "In Ich-Form schreiben: Chat (Weg/Schutz) und E-Mail (Bitte um einen Tag mehr). Gegenüber antwortet je Rolle; Änderung kennzeichnen.",
         "fundstelle": "S. 9"
       }
     ],
-    "hilfe_verweis": "Methodenkarten auf S. 3–5, 7 und 9",
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Auf S. 9: Gruppenchat (max. 40 Wörter), E-Mail (50–70 Wörter), zwei Belege.",
       "Je ein Antwortsatz aus der Rolle, eine Stelle überarbeitet und gekennzeichnet."
@@ -262,7 +262,7 @@
         {
           "titel": "Chat an die Gruppe",
           "text": [
-            "Code im Chat wär schnell. Ich nutze die Liste im Haus.",
+            "Hauscode im Chat wär schnell. Ich nutze die Liste im Haus.",
             "Antwort: «Bin weg.»",
             "Neu: «Trag dich ein oder ruf mich an.»"
           ]
@@ -293,7 +293,7 @@
             "Hallo zusammen, schnell fertig werden will ich auch. Aber ein Konto für alle mit Passwort im Chat mache ich nicht mit. Vorschlag: Ablage der Schule, eigenes Login. Meine zwei Fotos mit dem Einsatzplan lasse ich weg.",
             "Antwort (aus der Rolle der Gruppe): «Und wer richtet das ein? Dafür haben wir keine Zeit.»",
             "Geändert (Nachricht jetzt 40 Wörter): «Vorschlag: Ablage der Schule, eigenes Login – ich richte sie ein.»",
-            "Notiz daneben, zwei Belege: Treuepflicht (Kap. 1.4, S. 31); wer hinter der Seite steht, ist offen (Kap. 20.8, S. 450) – mit Quelle stattdessen: Passwort wechseln, sobald Dritte es kennen könnten (Abs. 5)."
+            "Notiz daneben, zwei Belege: Treuepflicht – Einsatzplan im Betrieb klären (Kap. 1.4, S. 31); wer hinter der Seite steht, ist offen (Kap. 20.8, S. 450) – mit Quelle stattdessen: Passwort sofort wechseln, wenn Dritte es kennen könnten (Hauptquelle Abs. 5) bzw. mind. 12 Zeichen, eigenes Passwort und 2FA (Ersatzquelle Abs. 11)."
           ]
         },
         {
@@ -404,9 +404,9 @@
       "E-Mail: Passen Betreff, Anrede, Gruss und Ton?"
     ],
     "mitnahme": [
-      "Blatt: Welches Werk aus A/B und warum (2–3 Sätze)?",
-      "200–250 Wörter: Regel, Geltung und Grenze",
-      "Neuer Fall: gleich, anders? Was zeigen A und B?"
+      "Blatt: Welches Werk aus A/B und warum (2–3 S.)?",
+      "200–250 Wörter: Welche Regel gilt, wo endet sie?",
+      "Neuer Fall: gleich/anders? Was zeigen A und B?"
     ],
     "loesung": {
       "verbindungen": [
@@ -485,7 +485,7 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "a) Funde mit Stelle",
+        "a) Vier Funde mit Stelle und Fachwort",
         "b) Fall und offene Frage geklärt",
         "c) Zwei Belege für Schritt 03"
       ]
@@ -555,7 +555,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 20.8 | S. 449-450",
-          "text": "Begründen Sie mit zwei Prüffragen und Seiten, was Sie bei der Gratis-Seite tun. Nutzen Sie ein Fachwort.",
+          "text": "Begründen Sie mit zwei Prüffragen und Seiten, was Sie bei der Gratis-Seite tun. Nutzen Sie je ein Fachwort.",
           "liefert": "zwei Belege zur Sicherheit",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -575,30 +575,30 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Übersicht, Aktualität, Pflege, funktionierende Links, keine fragwürdige Werbung (S. 449). Verantwortliche, Qualität der Links, Angaben anderswo belegbar (S. 450). Die Endung gibt einen ersten Hinweis auf die Herkunft, etwa .gov auf eine staatliche Seite.",
+                "text": "Übersicht, Aktualität, Pflege, gültige Links, keine zwielichtige Werbung (S. 449, Medienkompetenz). Vertrauenswürdige Stellen/Webmaster, Linkqualität, Belegbarkeit anderswo (S. 450, Belegbarkeit). Die Endung gibt einen ersten Hinweis auf Art und Herkunft, z. B. .gov für Staat (S. 450, Endung).",
                 "quelle": "Kap. 20.8, S. 449–450"
               },
               {
                 "label": "b)",
-                "text": "Der Anbieter ist unbekannt. Ob die Seite gepflegt ist und Fotos und Zugang schützt, bleibt offen. Das Kapitel prüft Informationsseiten.",
+                "text": "Bei der Gratis-Seite fehlt, wer dahintersteht (S. 450); Pflege/Werbung bleiben offen (S. 449). Das Kapitel prüft Informationsseiten und sagt nichts zu Fotospeicher oder Zugang.",
                 "quelle": "Kap. 20.8, S. 449–450"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Verantwortliche und Belegbarkeit (S. 450): Anbieter und Umgang mit den Fotos sind nicht überprüft. Ich nutze die Seite vorerst nicht. Das ist meine Folgerung für die Fotoablage.",
-                "quelle": "Kap. 20.8, S. 450"
+                "text": "Beispiel: Belegbarkeit (S. 450): Niemand weiss, wer hinter der Seite steht – ich lade dort keine Betriebsfotos hoch. Medienkompetenz (S. 449): Ohne Prüfung von Pflege und Werbung nutze ich lieber die Schulablage (Übertragung auf eine Fotoablage).",
+                "quelle": "Kap. 20.8, S. 449–450"
               },
               {
                 "label": "Gut, wenn",
-                "text": "Drei Prüffragen und ein Fund zur Endung mit Seiten. Zwei begründete Folgerungen. Die Endung allein beweist keine Sicherheit.",
+                "text": "3 Prüffragen + Endung mit Seite/Fachwort; 2 verschiedene Prüffragen auf Fotoablage übertragen. Endung allein beweist keine Sicherheit.",
                 "quelle": "Kap. 20.8, S. 449–450"
               }
             ]
           },
           "anlass": "«Wer hinter der Seite steht, weiss niemand von uns.»",
           "fragen": [
-            "Notieren Sie mit Seite drei Prüffragen zu Webseiten und was die Endung verrät.",
-            "Welche Prüffrage besteht die Gratis-Seite im Fall noch nicht? Was bleibt zum Schutz der Fotos offen?"
+            "Notieren Sie drei Prüffragen zu Webseiten und einen Hinweis, den die Endung gibt – je mit Seite und Fachwort.",
+            "Welche Information fehlt im Fall bei der Gratis-Seite, wenn Sie sie mit Kap. 20.8 prüfen? Was sagt der Abschnitt zum Schutz von Fotos nicht?"
           ],
           "fragen_hilfen": [
             {
@@ -612,29 +612,30 @@
               ]
             }
           ],
-          "fragen_fundzeilen": [
+          "fragen_separat": [
             {
-              "etiketten": [
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "kopf": [
                 "Aussage",
-                "Seite"
-              ],
-              "zeilen": 4
+                "Seite",
+                "Fachwort"
+              ]
             },
             null
           ],
           "fragen_fertig_wenn": [
             [
-              "Vier Funde mit Stelle notiert",
-              "Prüffragen und Endung berücksichtigt"
+              "Blatt: 4 Funde (Seite, Fachwort)",
+              "Prüffragen und Endung dabei"
             ],
             [
-              "Problem im Fall erklärt",
-              "Offene Frage benannt"
+              "Fehlende Info im Fall benannt",
+              "Grenze beim Schutz von Fotos genannt"
             ]
           ],
           "fertig_wenn": [
-            "Zwei Belege mit Stelle notiert",
-            "Ein Fachwort passend verwendet"
+            "Zwei Belege mit Seite in ganzen Sätzen",
+            "Je Beleg ein Fachwort passend verwendet"
           ],
           "abschnitt": {
             "kap": "20.8",
@@ -669,11 +670,11 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Nennt, wo Prüffragen (S. 449–450) oder E-Mail-Regeln (S. 400–401) auf den Fall passen.",
-                "Nennt eine Grenze: wozu das Lehrmittel schweigt (Passwort, Konto für alle, Ton im Chat).",
+                "Nennt eine Grenze: wozu das Lehrmittel schweigt (Passwort, Konto für alle, Fotoablage, Ton im Chat).",
                 "Entscheidet sich: Seite nur unter Bedingungen nutzen oder anderer Weg – und sagt, in welchem Ton."
               ],
-              "beispiel_pol_1": "Wer hinter der Seite steht, wissen wir nicht (S. 450); zum Konto für alle schweigt das Lehrmittel. Ich nutze die Seite nur für Fotos ohne Namen und lasse meine zwei mit dem Einsatzplan weg (Treuepflicht, S. 31). Das sage ich freundlich: Schnell soll es bleiben.",
-              "beispiel_pol_2": "Die Seite besteht die Prüffrage nicht, wer dahintersteht (S. 450). Zum Passwort schweigt das Lehrmittel; meine Überlegung: Was alle kennen, schützt nichts. Ich schlage die Ablage der Schule vor, ohne Vorwurf – schnell sein wollen wir alle. Annahme: Die Schule hat eine Ablage.",
+              "beispiel_pol_1": "Wer hinter der Seite steht, wissen wir nicht (S. 450); zu Fotoablage und Gruppenkonto schweigt das Lehrmittel. Ich nutze die Seite nur für Fotos ohne Namen und lasse die zwei mit dem Einsatzplan vorsichtshalber weg – ob Geschäftsgeheimnis (Treuepflicht, S. 31), kläre ich im Betrieb. Das sage ich freundlich: Schnell soll es bleiben.",
+              "beispiel_pol_2": "Bei der Seite fehlt die Angabe, wer dahintersteht (S. 450). Zum Passwort schweigt das Lehrmittel; meine Überlegung: Was alle kennen, schützt nichts. Ich schlage die Ablage der Schule vor, ohne Vorwurf – schnell sein wollen wir alle. Annahme: Die Schule hat eine Ablage.",
               "nicht_tragfaehig": "Ein Entscheid ohne Regel mit Seite oder ein blosses «verboten» bzw. «egal», das die andere Seite nicht ernst nimmt."
             }
           },
@@ -740,7 +741,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle · Artikel",
-          "text": "Wählen Sie zwei Schutzregeln mit Absatz. Notieren Sie mit einem Fachwort, was davon für die Fotos oder den Zugang gilt.",
+          "text": "Wählen Sie zwei Schutzregeln mit Absatz und Fachwort. Formulieren Sie je einen Satz, was für Zugang oder Fotos gilt.",
           "liefert": "zwei Belege zur Sicherheit",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -760,67 +761,63 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Konten: offizielle Adresse direkt öffnen, je Dienst eigenes Passwort mit mindestens zwölf Zeichen, zweiter Faktor, Passwortmanager, bekanntes Passwort wechseln (5). Profile: Privatsphäre prüfen, nur Unbedenkliches zeigen (7). Geräte: Updates, Sperre, Apps aus offiziellen Quellen (9).",
+                "text": "Konten: offizielle Adresse, je Dienst eigenes Passwort (mind. 12 Z.), 2FA, Manager, bekanntes wechseln (5: Passwort, Zweiter Faktor). Profile: Privatsphäre, nur Unbedenkliches (7: Privatsphäre). Geräte: Updates, Sperre, offizielle Stores (9: Sorgfaltspflicht, Deutung).",
                 "quelle": "Abs. 5, 7 und 9"
               },
               {
                 "label": "b)",
-                "text": "Der Klassenname ist leicht zu erraten. Seine Länge ist offen. Andere kennen das Passwort aus dem Chat. Die Hauptquelle rät dann zum Wechsel. Zum Gruppenkonto äussert sie sich nicht.",
+                "text": "Klassenname leicht erratbar, Länge offen; im Chat Dritten bekannt – BACS empfiehlt Wechsel (5). Gruppenkonto nicht erwähnt.",
                 "quelle": "Abs. 5"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Passwort (5): starker eigener Zugang. Privatsphäre (7): nur unbedenkliche Bilder teilen. Die Treuepflicht steht in Kap. 1.4, S. 31.",
+                "text": "Beispiel: Passwort (Abs. 5): Im Chat bekannt – BACS empfiehlt ein neues starkes Passwort. Privatsphäre (Abs. 7, Analogie): Nur Unbedenkliches teilen; Kundennamen im Betrieb klären (Treuepflicht, S. 31, offen).",
                 "quelle": "Abs. 5 und 7"
               },
               {
                 "label": "Gut, wenn",
-                "text": "Vier Funde, zwei Folgerungen. Eigenes Urteil erkennbar.",
+                "text": "4 Funde (Absatz/Fachwort), 2 ganze Belegsätze mit Fallbezug.",
                 "quelle": "Abs. 5, 7 und 9"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Wiederverwendung (2–3), Muster (7), Manager (9), Länge und zweiter Faktor (11). Teilen im Chat: eigene Folgerung aus dem Risiko bekannter Zugangsdaten.",
+                "text": "4 Kontenfunde: Wiederverwendung (2–3), Muster (7), Manager (9), 12 Z./2FA (11: Passwort, Zweiter Faktor). b/c: Chat-Risiko als Fallfolgerung (3/11); keine Profil-/Wechselregel; Kundennamen über Kap. 1.4, S. 31 (offen).",
                 "quelle": "Ersatzquelle, Abs. 2–11"
-              },
-              {
-                "label": "Hinweis",
-                "text": "Die Quelle entscheidet weder über Kundennamen noch über den Ton zur Lehrperson.",
-                "quelle": "Abs. 7 · Kap. 1.4, S. 31"
               }
             ]
           },
-          "anlass": "«Wer hinter der Seite steht, weiss niemand von uns.»",
+          "anlass": "«Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!»",
           "fragen": [
-            "Vier Regeln mit Absatz: zwei zu Konten, je eine zu sozialen Medien und Geräten. Ersatz: vier zu Konten.",
+            "Notieren Sie vier Regeln (2 Konten, 1 soziale Medien, 1 Geräte; Ersatz: 4 Konten), je mit Absatz und Fachwort.",
             "Was ist am Klassennamen als Passwort und am Teilen im Chat heikel? Was sagt der Artikel zum Gruppenkonto?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Lesen Sie je Abschnitt mit einer eigenen Frage."
+                "Lesen Sie je Abschnitt mit einer Frage."
               ]
             },
             {
               "satzanfaenge": [
-                "«Ein Problem bei der Gratis-Seite ist …»"
+                "«Am Passwort im Chat ist heikel, dass …»"
               ]
             }
           ],
-          "fragen_fundzeilen": [
+          "fragen_separat": [
             {
-              "etiketten": [
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "kopf": [
                 "Aussage",
-                "Absatz"
-              ],
-              "zeilen": 4
+                "Absatz",
+                "Fachwort"
+              ]
             },
             null
           ],
           "fragen_fertig_wenn": [
             [
-              "Vier Funde mit Stelle notiert",
-              "Themen des gewählten Artikels abgedeckt"
+              "Blatt: 4 Funde (Absatz, Fachwort)",
+              "Themen des Artikels abgedeckt"
             ],
             [
               "Problem im Fall erklärt",
@@ -828,8 +825,8 @@
             ]
           ],
           "fertig_wenn": [
-            "Zwei Belege mit Stelle notiert",
-            "Ein Fachwort passend verwendet"
+            "Zwei Belege mit Absatz in ganzen Sätzen",
+            "Je Beleg ein Fachwort passend verwendet"
           ]
         },
         {
@@ -857,12 +854,12 @@
             "kern": "Erwartungshorizont: Regeln ↔ eigener Fall, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
-                "Wendet eine Regel der Quelle mit Absatz auf den Fall an.",
+                "Wendet eine Empfehlung der Quelle mit Absatz (Hauptquelle Abs. 5/7 bzw. Ersatzquelle Abs. 2–11) auf den Fall an.",
                 "Nennt eine Grenze: wozu die Quelle schweigt (Konto für alle, Geschäftsgeheimnis, Ton).",
                 "Entscheidet sich: nur unter Bedingungen nutzen oder anderer Weg; nennt den Ton."
               ],
-              "beispiel_pol_1": "Die Regeln zum Passwort (Abs. 5: lang, gemischt, Dritten nicht bekannt) passen. Zum Einsatzplan schweigt die Quelle; da gilt die Treuepflicht (S. 31). Ich nutze die Seite nur für Fotos ohne Namen, mit neuem Passwort, das nicht im Chat steht – so bleibt es schnell, und ich sage es freundlich.",
-              "beispiel_pol_2": "Das Passwort im Klassenchat verstösst gegen Abs. 5; zum Konto für alle und zum Ton schweigt die Quelle. Meine Fotos schützt die Treuepflicht (S. 31). Ich schlage die Ablage der Schule mit eigenem Login vor, ohne Vorwurf: Schnell sein wollen wir alle. Annahme: Die Schule hat eine Ablage.",
+              "beispiel_pol_1": "Die BACS-Empfehlungen zum Passwort (Abs. 5: mind. 12 Zeichen, gemischt, bei Bekanntheit wechseln; Ersatz: Abs. 11/3) passen. Zum Einsatzplan schweigt die Quelle; ob Kundennamen ein Geschäftsgeheimnis sind (Treuepflicht, S. 31), kläre ich im Betrieb. Ich nutze die Seite nur für Fotos ohne Namen, mit neuem Passwort ausserhalb des Chats – so bleibt es schnell, und ich sage es freundlich.",
+              "beispiel_pol_2": "Ein im Klassenchat geteiltes Passwort widerspricht der BACS-Empfehlung zum sofortigen Wechsel bei Bekanntheit (Abs. 5; Ersatzquelle: Risiko bekannter Zugangsdaten als Fallfolgerung aus Abs. 3/11). Zum Gruppenkonto und zum Ton schweigt die Quelle; bei den Fotos mit Einsatzplan ist offen, ob sie unter die Treuepflicht (S. 31) fallen – im Zweifel frage ich im Betrieb. Ich schlage die Schulablage mit eigenem Login vor, ohne Vorwurf: Schnell sein wollen wir alle. Annahme: Die Schule hat eine Ablage.",
               "nicht_tragfaehig": "Ein Entscheid ohne Regel mit Fundstelle oder ein blosses «verboten» bzw. «egal», das die andere Seite nicht ernst nimmt."
             }
           },
@@ -880,7 +877,7 @@
             3,
             4
           ],
-          "auftrag": "QR-Text: Abs. 4–9 (Ersatz: Abs. 2–11). Lösen Sie a) und b)."
+          "auftrag": "Lesen Sie über die QR-Seite Abs. 4–9 (Ersatz: Abs. 2–11) und lösen Sie a) und b)."
         },
         {
           "ref": "q-111b-vertiefung-1",
@@ -910,7 +907,7 @@
       "woerter_quelle": [
         {
           "wort": "Zugriff",
-          "erklaerung": "Möglichkeit, ein Konto oder Daten zu öffnen"
+          "erklaerung": "Konto oder Daten öffnen können"
         },
         {
           "wort": "Authentisierung",
@@ -948,8 +945,8 @@
       "erklaerung": "Übersicht, wer wann wo arbeitet"
     },
     {
-      "wort": "Frist",
-      "erklaerung": "Zeit bis zur Abgabe"
+      "wort": "verderben",
+      "erklaerung": "es sich verderben: Streit bekommen, unbeliebt werden"
     }
   ],
   "karten": {
