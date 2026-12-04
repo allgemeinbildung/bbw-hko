@@ -3,9 +3,9 @@ titel: "Begleit-Dokument — Rechte verstehen und nutzen (1.1)"
 untertitel: "Heft A und Heft B mit je zwei Spuren (ohne Medien, mit Medien), gemeinsamer Auftrag und Kompetenznachweis"
 kompetenz: "1.1 — Ich kann Informationen zu meiner Ausbildung gezielt nutzen, um eine Regel zu prüfen und in einem Konflikt einen begründeten nächsten Schritt zu vereinbaren."
 autor: "Kernteam 1 — BBW Winterthur"
-stand: "2026-12-04"
-version: "2.1.0"
-lehrgang: "EFZ 3J"
+stand: "2026-12-05"
+version: "2.1.1"
+lehrgang: "EFZ 3J / EFZ 4J"
 thema: "T1 — Ins Berufsleben einsteigen"
 lebensbezug: "1.1"
 quellen_json:
@@ -39,14 +39,14 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Ferienwoche offen – wie bringe ich meinen Wunsch ein?<!--/hko-->» | 1 | 3–5 | 12 Seiten | Anspruch und Wunsch trennen, Umfang und Datum der Ferien mit Fundstelle prüfen, einen Merkzettel schreiben und das Gespräch zu zweit mit Rollenwechsel führen |
-| Heft B «<!--hko:hf_B.titel-->Zehn Stunden im Plan – was rate ich Noor?<!--/hko-->» | 2 | 3–5 | 12 Seiten | Sachverhalt, Rechtslage und Rechtsfolge trennen, Noors Plan an der Grenze der Arbeitszeit prüfen, einen Rat mit Bedingung belegen und die Beratung zu zweit mit Rollenwechsel führen |
+| Heft A «<!--hko:hf_A.titel-->Ferienwoche offen – wie bringe ich meinen Wunsch ein?<!--/hko-->» | 1 | 2–4 (Richtwert 3) | 12 Seiten | Anspruch und Wunsch trennen, Umfang und Datum der Ferien mit Fundstelle prüfen, einen Merkzettel schreiben und das Gespräch zu zweit mit Rollenwechsel führen |
+| Heft B «<!--hko:hf_B.titel-->Zehn Stunden im Plan – was rate ich Noor?<!--/hko-->» | 2 | 2–4 (Richtwert 3) | 12 Seiten | Sachverhalt, Rechtslage und Rechtsfolge trennen, Noors Plan an der Grenze der Arbeitszeit prüfen, einen Rat mit Bedingung belegen und die Beratung zu zweit mit Rollenwechsel führen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Einen Terminkonflikt zu Hause klären<!--/hko-->» | 3 | 3 | 4 Seiten | eine verbindliche Einladung mit Spielraum prüfen, der Schwester eine Mitteilung schreiben, die Bitte an die Schule mündlich vortragen, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
 Alle Lernenden bearbeiten beide Hefte nacheinander, je in der Spur, die du wählst. Der Auftrag führt die zwei Werkzeuge vor dem KN zusammen: die Trennung von Regel und Spielraum aus A und die Trennung von Bekanntem und Offenem aus B.
 
-**Die Kompetenzen (nRLP EFZ 3J, Lebensbezug 1.1)**
+**Die Kompetenzen (nRLP EFZ 3J / EFZ 4J, Lebensbezug 1.1)**
 
 | Heft | Nr. | Kompetenz |
 |---|---|---|
@@ -88,12 +88,12 @@ Die Indikatoren stehen im Heft auf S. 8 unter «Woran sehe ich das?», die Punkt
 
 Heft A trägt Fachkorrektheit und Rechtliches Prinzip, weil der Merkzettel zeigt, ob der Ferienanspruch vom Wunsch nach einer bestimmten Woche getrennt und belegt ist, und das Gespräch zeigt, ob der Vorschlag im Spielraum bleibt. Heft B trägt Argumentation und Position, weil der Rat an Noor mit Grenze, Seite und Folge begründet sein muss und die beratende Person einen nächsten Schritt in Ich-Form vertritt, ohne Noor die Entscheidung abzunehmen.
 
-- Die Kriterien stehen in der Sprache des Hefts, mit vier Stufen von 0 bis 3 Punkten, in beiden Spuren gleich.
+- Die Kriterien stehen in der Sprache des Hefts, mit 0 bis 3 Punkten und je einer Beschreibung, in beiden Spuren gleich.
 - Die Lernenden füllen die Spalte «Selbst» vor der Abgabe; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
 > [!coaching] KN-Wortlaut im Heft lesen
-> Die Stufen im Heft folgen der Rubrik des KN, sind aber auf das Produkt zugeschnitten. In Heft A verlangt die Stufe mit 3 Punkten bei Rechtliches Prinzip, dass die Regel auf einen anderen Ausbildungstermin übertragen ist; im KN heisst dieselbe Stufe «auf einen neuen Fall übertragen». Im Heft bereiten der Kasten mit den Stimmen auf S. 4 und der Transfer-Ast auf S. 11 diesen Schritt vor. Für die Rückmeldung zum Heft zählt die Indikator-Zeile, nicht eine allgemeine Lesart des Stufentexts.
+> Die Beschreibungen im Heft tragen Name und Dimension des KN, sind aber auf das Produkt zugeschnitten. In Heft A verlangen 3 Punkte bei Rechtliches Prinzip, dass der Vorschlag im Spielraum bleibt und dem Betrieb etwas anbietet. Im KN heisst dieselbe Stelle «auf einen neuen Fall übertragen»: Diese Übertragung zeigen die Lernenden erst im gemeinsamen Auftrag und im KN. Im Heft bereiten sie der Kasten mit den Stimmen auf S. 4 und der Transfer-Ast auf S. 11 vor. Für die Rückmeldung zum Heft zählt die Indikator-Zeile, nicht eine allgemeine Lesart der Beschreibung.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Es gibt keine Note ausserhalb des KN. Willst du den Auftrag gewichten, ist das ein eigener Entscheid, den die Lernenden vorher kennen.
@@ -198,9 +198,9 @@ Beide Hefte haben beide Spuren. Die Spuren teilen Situation, LF1, LF2, Produkt u
 | Was | Heft A | Heft B |
 |---|---|---|
 | LF3, Spur ohne Medien | Kap. 1.4, S. 28–29: Abschluss, Genehmigung und Inhalt des Lehrvertrags; a) Ferien im Vertrag und Genehmigung, b) Bekanntes und Offenes am Ferienplan | Kap. 1.4, S. 35–36: Konflikte im Lehrbetrieb, Hilfe und Aussprache; a) wer vor der Aussprache hilft und wer bei fehlender Einigung, b) Bekanntes und Offenes an Noors Plan |
-| LF3, Spur mit Medien | Amtliche Seite des Kantons Zürich, Abschnitt «Lehrvertrag» bis Ende der Liste; a) Ferien und Genehmigung mit Absatz, b) was die Seite zum Datum nicht sagt | Interview SRF Espresso, eine Frage mit Antwort bis zur Lehraufsicht; a) drei Kontakte in ihrer Reihenfolge, b) was der Text über Noors Plan nicht sagt |
+| LF3, Spur mit Medien | Amtliche Seite des Kantons Zürich, Abschnitt «Lehrvertrag» bis Ende der Liste; a) wie die Ferien geregelt werden, zwei Aussagen mit Absatz, b) was die Quelle zur Wunschwoche nicht sagt | Interview SRF Espresso, eine Frage mit Antwort bis zur Lehraufsicht; a) Schritte oder Forderungen der Quelle in ihrer Reihenfolge (hier: Gespräch, Vertrauensperson, Lehraufsicht), b) was der Text über Noors Plan nicht sagt |
 | LF4, Pol-Typ ohne Medien | Regel und Praxis: Juliwoche halten oder eine andere Woche vorschlagen | Position und Gegenposition: sofort Hilfe holen oder zuerst klären lassen, ob der Plan gilt |
-| LF4, Pol-Typ mit Medien | Regel und Praxis, mit dem Fund aus der Quelle | Position und Gegenposition, mit der Reihenfolge der Kontakte aus der Quelle |
+| LF4, Pol-Typ mit Medien | Regel und Praxis, mit dem Fund aus der Quelle | Position und Gegenposition, mit dem Fund aus der Quelle (beim Espresso-Interview die Reihenfolge der Kontakte) |
 | Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: keine Vertiefung | ohne: Denkhilfe · mit: keine Vertiefung |
 | Karte zu LF3 | Lesen in fünf Schritten (SQ3R) in beiden Spuren | dieselbe Karte in beiden Spuren |
 
@@ -217,7 +217,7 @@ Die Karte SQ3R ist in der Spur ohne Medien gewählt, weil beide Lehrmittel-Absch
 ### Spur mit Medien
 
 - LF3: Quellenkarte mit QR-Code, Leseauftrag, Wörter zur Quelle und a) auf S. 5; b) und c) auf S. 6.
-- LF4: Der Fund aus LF3 fliesst in den Entscheid ein (Heft A: was der Vertrag festlegt und was nicht; Heft B: die Reihenfolge der Kontakte).
+- LF4: Der Fund aus LF3 fliesst in den Entscheid ein (Heft A: was die Quelle festlegt und was sie offenlässt; Heft B: der Fund aus a), beim Espresso-Interview die Reihenfolge der Kontakte).
 - S. 12: kein Kasten «Vertiefung», weil die Einheit keine Vertiefungskarten führt.
 
 ### Welche Spur wann
@@ -237,7 +237,11 @@ Die Karte SQ3R ist in der Spur ohne Medien gewählt, weil beide Lehrmittel-Absch
 - **Links:** Vor dem Einsatz die Links in Kap. 5 prüfen (Spalte «Geprüft am»).
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt die Quelle aus, nimmst du die Ersatzquelle mit demselben Auftrag und denselben Fragen; die Lösung steht unter «Mit Ersatzquelle». In Heft A ist der Ersatz ein Ausschnitt aus dem Espresso-Interview zur Ferienfrage einer Mutter: Er belegt, wer den Zeitpunkt bestimmt, aber nicht, dass Ferien in den Vertrag gehören. In Heft B ist der Ersatz ein Bericht über eine Umfrage der Unia: Er zeigt eine Forderung an Betriebe und Behörden, aber keinen persönlichen Klärungsweg; b) bleibt darum am Fall und an S. 4. Weil Heft B dasselbe Interview nutzt wie der Ersatz von Heft A, lesen manche denselben Artikel zweimal: Weise dann auf den anderen Ausschnitt hin. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien.
+> Fällt die Quelle aus, nimmst du die Ersatzquelle. Auftrag, Fragen a) und b), Hilfen und «Fertig, wenn» im Heft sind so gefasst, dass sie mit beiden Texten tragen; die Lösung steht unter «Mit Ersatzquelle». Der Ersatz liefert aber andere Funde, und die Box «Wörter zur Quelle» erklärt nur den Text der Quelle. Gib darum beim Ersatz diese Wörter mündlich oder auf einem Zettel mit:
+> - **Heft A** (Espresso-Interview, Ferienfrage der Mutter, Abs. 11–13): «einseitig» (nur von einer Seite festgelegt, ohne die andere zu fragen), «Zeitpunkt» (der Moment, in dem etwas geschieht), «Rücksicht» (auf die Wünsche anderer achten). Die Fragen a) und b) liefern hier: Der Betrieb bestimmt den Zeitpunkt (Abs. 12) und soll nach Möglichkeit auf Wünsche eingehen (Abs. 13). Dass Ferien im Vertrag stehen und das Amt ihn genehmigt, belegt der Ersatz nicht; das steht im Lehrmittel auf S. 28–29. c) wird dann «Laut Quelle (Abs. 12–13) bestimmt der Betrieb den Zeitpunkt; offen ist, ob er die Juliwoche trotz Engpass einträgt.»
+> - **Heft B** (SRF-News-Bericht zur Unia-Umfrage, Abs. 1–3): «Vorschriften» (Regeln, die gelten), «Lehrbetriebe» (Betriebe, die Lernende ausbilden), «Aufsichtsbehörden» (Ämter, die kontrollieren). Der Bericht zeigt keinen persönlichen Klärungsweg: a) liefert die Forderungen der Unia (Abs. 2–3), b) bleibt am Fall und an S. 4. Für c) und LF4 stützen sich die Lernenden auf Kap. 1.4, S. 35 (Vertrauensperson, Amt für Berufsbildung). Ein tragfähiges c): «Laut Bericht (Abs. 3) fordert die Unia mehr Kontrollen der Lehrbetriebe; das hilft Noor heute nicht. Wenn der Plan gilt und sich nichts ändert, holt sie eine Vertrauensperson (Kap. 1.4, S. 35).»
+>
+> Weil Heft B dasselbe Interview nutzt wie der Ersatz von Heft A, lesen manche denselben Artikel zweimal: Weise dann auf den anderen Ausschnitt hin. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien.
 
 ## 3. Herausforderung A — Ferienregel klären
 
@@ -299,23 +303,23 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Anspruch und Wunsch. Dass Rechtsnormen Rechte verleihen und verbindlich sind, steht in Kap. 1.3, S. 21; den Ferienanspruch und wer den Zeitpunkt bestimmt, findet man in Kap. 1.4, S. 33. Die Wörterbox erklärt «Stellvertretung», «Eintrag» und «Engpass». Die Karte zu Stichwortnotizen hilft mit zwei Spalten: links, was zusteht, rechts, was gewünscht ist.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 prüft Umfang und Datum getrennt und verlangt eine Bitte mit Grund und Rückfrage. Der Umfang ist mit fünf Wochen erfüllt; das Datum legt die Berufsbildnerin fest und berücksichtigt Wünsche, soweit der Betrieb es zulässt (Kap. 1.4, S. 33); zwei Wochen sind am Stück zu beziehen (S. 34). Die Karte 3B-Schema hilft, die Bitte mit Begründung und Beispiel zu bauen. Der Kasten «Stimmen zu Terminen» stellt zwei Ausbildungstermine gegeneinander: Ayla fragt für ein freiwilliges Turnier um Freigabe (trägt, denn dafür braucht es eine Abmachung oder einen Ferientag), Sven meint, ein obligatorischer Schultag dürfe von den Ferien abgehen (trägt nicht, denn den Pflichtunterricht gibt der Betrieb ohne Lohnabzug frei, Kap. 1.4, S. 34). Besprich den Kasten kurz im Plenum: Er bereitet die Übertragung auf andere Ausbildungstermine vor, die Stufe mit 3 Punkten bei Rechtliches Prinzip verlangt.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 prüft Umfang und Datum getrennt und verlangt eine Bitte mit Grund und Rückfrage. Der Umfang ist mit fünf Wochen erfüllt; das Datum legt die Berufsbildnerin fest und berücksichtigt Wünsche, soweit der Betrieb es zulässt (Kap. 1.4, S. 33); zwei Wochen sind am Stück zu beziehen (S. 34). Die Karte 3B-Schema hilft, die Bitte mit Begründung und Beispiel zu bauen. Der Kasten «Stimmen zu Terminen» stellt zwei Ausbildungstermine gegeneinander: Ayla fragt für ein freiwilliges Turnier um Freigabe (trägt, denn dafür braucht es eine Abmachung oder einen Ferientag), Sven meint, ein obligatorischer Schultag dürfe von den Ferien abgehen (trägt nicht, denn den Pflichtunterricht gibt der Betrieb ohne Lohnabzug frei, Kap. 1.4, S. 34). Besprich den Kasten kurz im Plenum: Er bereitet die Übertragung auf andere Ausbildungstermine vor, die erst der gemeinsame Auftrag und der KN verlangen (bei Rechtliches Prinzip: «auf einen neuen Fall übertragen»).
 
 > [!coaching] LF1 und LF2: Umfang und Datum getrennt prüfen
 > Bestehe darauf, dass in LF2 zwei getrennte Sätze stehen: einer zum Umfang, einer zum Datum. Frage zurück: «Was davon kannst du einfordern, und was musst du aushandeln?» Wer nur «Ich habe ein Recht auf Ferien» schreibt, hat den Umfang geprüft, nicht das Datum. Für die Bitte hilft die offene Frage mit «Wie …?» aus Kap. 1.4, S. 36: Sie öffnet das Gespräch, wo «Warum nicht?» eine Rechtfertigung auslöst.
 
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-- *Spur ohne Medien:* Kap. 1.4, S. 28–29. a) verlangt je eine Aussage mit Seite: dass die Ferien zu den Pflichtangaben des Vertrags gehören (S. 29) und dass das kantonale Amt den Vertrag vor Lehrbeginn prüft und genehmigt (S. 28). b) trennt Bekanntes und Offenes und benennt die Grenze des Vertrags: Er regelt die Ferien, nennt aber kein Datum. Wer das Datum bestimmt, steht nicht auf diesen Seiten, sondern auf S. 33 (Heft S. 4). Gelesen wird mit der Karte SQ3R; die Lesefrage aus dem Fall führt über die Zwischentitel zu den zwei Funden.
-- *Spur mit Medien:* Amtliche Seite des Kantons Zürich, Abschnitt «Lehrvertrag», rund 50 Wörter in zwei Absätzen. a) verlangt dieselben zwei Aussagen mit Absatz (Ferien in der Liste, Genehmigung durch das Amt), b) fragt, was die Seite zum Datum nicht sagt. Die Box erklärt «befristet», «genehmigt» und «Probezeit». Es gilt dieselbe Karte SQ3R.
+- *Spur ohne Medien:* Kap. 1.4, S. 28–29. a) verlangt je eine Aussage mit Seite: dass die Ferien zu den Pflichtangaben des Vertrags gehören (S. 29) und dass das kantonale Amt den Vertrag vor Lehrbeginn prüft und genehmigt (S. 28). b) trennt Bekanntes und Offenes und benennt die Grenze der Seiten: Sie nennen die Ferien als Vertragspunkt, aber kein Datum. Wer das Datum bestimmt, steht nicht auf diesen Seiten, sondern auf S. 33 (Heft S. 4). Gelesen wird mit der Karte SQ3R; die Lesefrage aus dem Fall führt über die Zwischentitel zu den zwei Funden.
+- *Spur mit Medien:* Amtliche Seite des Kantons Zürich, Abschnitt «Lehrvertrag», rund 50 Wörter in zwei Absätzen. a) fragt, wie die Ferien geregelt werden, und verlangt zwei Aussagen mit Absatz (Ferien in der Liste, Genehmigung durch das Amt); mit der Ersatzquelle sind es der Zeitpunkt beim Betrieb und die Rücksicht auf Wünsche. b) fragt, was die Quelle zur Wunschwoche nicht sagt. Die Box erklärt «befristet», «genehmigt» und «Probezeit». Es gilt dieselbe Karte SQ3R.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 stellt zwei Wege gegeneinander: die Juliwoche halten oder eine andere Woche vorschlagen. Beide sind vertretbar, wenn der Ferienanspruch unberührt bleibt und der Vorschlag dem Betrieb etwas anbietet.
 
 - *Spur ohne Medien:* Regel und Praxis; die Denkhilfe hat die Spalten «Wunsch», «Betriebsgrund» und «Spielraum», eine Zeile je Weg genügt.
-- *Spur mit Medien:* Regel und Praxis mit dem Fund aus LF3: Der Vertrag legt die Wochen fest, nicht das Datum; es gibt keinen Kasten «Vertiefung».
+- *Spur mit Medien:* Regel und Praxis mit dem Fund aus LF3: Die Quelle belegt, dass die Ferien im Vertrag stehen, nicht das Datum; es gibt keinen Kasten «Vertiefung».
 
 > [!coaching] Ein Angebot macht den Vorschlag stark
-> Eine gute Antwort nennt die Regel, prüft beide Wege aus Sicht der lernenden Person und des Betriebs und bietet etwas an. Die Karte «Vier Ohren» unter LF4 hilft, die Antwort des Gegenübers zu lesen: Hinter «Im Juli fehlen schon zwei» steht ein Appell, kein Nein. Schwach: «Ferien stehen im Vertrag, also nehme ich den Juli.» Gelungen: «Fünf Wochen stehen mir zu, die Woche legt der Betrieb fest; ich bitte um den Juli und bereite dafür die Übergabe vor.»
+> Eine gute Antwort nennt die Regel, prüft beide Wege aus Sicht der lernenden Person und des Betriebs und bietet etwas an. Die zweite Strategie und die Karte «Vier Ohren» unter LF4 (beide Spuren) helfen, den Betriebsgrund zu hören: Hinter «Im Juli fehlen schon zwei» steht als Sache der Engpass und als Appell die Bitte um eine Lösung, kein Nein. Schwach: «Ferien stehen im Vertrag, also nehme ich den Juli.» Gelungen: «Fünf Wochen stehen mir zu, die Woche legt der Betrieb fest; ich bitte um den Juli und bereite dafür die Übergabe vor.»
 
 **S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen im Heft (S. 3, 4, 6, 7), «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einer Abmeldung vom Turnier wegen eines Familienfests, eine kurze Wechselrede und einen Merkzettel mit Anliegen, Beleg, Rückfrage und Abmachung; es zeigt die Form, nicht die Lösung. Das Lösungsbild zum Fall steht im Dokument «Lösungen»; es arbeitet mit einer Annahme (eine Übergabe entlastet das Lager), die im Fall nicht steht.
 
@@ -331,7 +335,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Punkteskala zeigt die zwei Kriterien Fachkorrektheit und Rechtliches Prinzip mit 0 bis 3 Punkten. Schritt 05 verlangt, die Rückmeldung des Gegenübers aufzunehmen und eine Stelle des Merkzettels zu überarbeiten; dazu Checkliste und Plus (ein zweiter Durchgang mit schwierigerer Rückfrage).
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die vorgegebenen Knoten mit beschrifteten Linien, ergänzen zwei leere Knoten und den Ast «gilt auch bei …». Das Glossar des Hefts steht daneben, je nach Spur mit zwei eigenen Begriffen.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die vorgegebenen Knoten mit beschrifteten Linien, ergänzen zwei leere Knoten und den Ast «gilt auch bei …». Das Glossar des Hefts steht daneben, je nach Spur mit zwei eigenen Begriffen. Stelle zum Ast «gilt auch bei …» mündlich die Frage nach der Grenze: Wann reicht es nicht, Regel und Wunsch zu trennen, und es braucht Hilfe von aussen (etwa wenn der Betrieb den Ferienanspruch selbst verweigert)?
 
 **S. 12 — Rückblick (Block S. 11–12).** Quer-Check, die erste Antwort von S. 1 im Vergleich und die drei Zeilen «Regel und Wunsch auseinanderhalten», «Eine Regel mit Fundstelle einbringen» und «Mir noch unklar». Der Auftragsbogen greift auf S. 3 und S. 4 zurück.
 
@@ -465,7 +469,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Die Seite zeigt das Produkt (Interviewbogen und Beratung), die drei Teile und den Weg über die vier Leitfragen; dazu je nach Spur den Lehrmittel-Abschnitt oder den Kurzeintrag der Quelle.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 erklärt die drei Arbeitsschritte zum Lösen von Rechtsfällen aus Kap. 1.3, S. 27. Das Lehrmittel nennt den ersten Schritt «Tatbestand»; das Heft sagt «Sachverhalt» und erklärt das im Glossar. Die Karte «Einen Begriff erklären» hilft, für alle drei Begriffe dasselbe kleine Beispiel zu nehmen. Der Kasten mit den Stimmen aus der Klasse zeigt zwei Aussagen: Mira notiert zuerst, wer beteiligt ist (trägt), Jan zählt Vermutungen zum Sachverhalt (trägt nicht, denn Vermutungen sind offene Fragen). Lass die zwei Aussagen kurz begründen; sie bereiten die Trennung von Bekanntem und Offenem in LF2 vor.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 erklärt die drei Arbeitsschritte zum Lösen von Rechtsfällen aus Kap. 1.3, S. 27. Das Lehrmittel nennt den ersten Schritt «Tatbestand»; das Heft sagt «Sachverhalt» und erklärt das im Glossar. Die Karte «Einen Begriff erklären» hilft, für alle drei Begriffe dasselbe kleine Beispiel zu nehmen. Der Kasten mit den Stimmen aus der Klasse zeigt zwei Aussagen: Mira sagt, im Lehrmittel-Beispiel (S. 27) gehöre zum Sachverhalt, dass der Sohn nichts abgeben will (trägt), Jan zählt Vermutungen zum Sachverhalt (trägt nicht: Der Sachverhalt hält fest, was vorliegt; eine Vermutung ist noch offen und wird zuerst geklärt, das ist eine Überlegung zum Fall, kein Satz des Lehrmittels). Lass die zwei Aussagen kurz begründen; sie bereiten die Trennung von Bekanntem und Offenem in LF2 vor.
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 prüft Noors Plan in vier kurzen Antworten: Angaben und offene Frage, Regel mit Fundstelle (höchstens neun Stunden pro Tag bis 18, Überstunden eingeschlossen, Kap. 1.4, S. 32), Folge und eine Bitte um Klärung. Gerechnet wird nur die reine Arbeitszeit; die Pausen kommen dazu. Die Karte zu Stichwortnotizen hält die vier Antworten knapp.
 
@@ -475,12 +479,12 @@ Die fünf Schritte auf S. 8:
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 1.4, S. 35–36. a) verlangt je eine Aussage mit Seite: wer vor einer Aussprache helfen kann (eine Vertrauensperson, S. 35) und an wen man sich wendet, wenn keine Einigung gelingt (das Amt für Berufsbildung, das vermittelt, S. 35). S. 36 ergänzt, wie man eine Aussprache vorbereitet: früh, mit Termin und Notizen. b) trennt Bekanntes und Offenes und verlangt die erste Frage («Gilt der Plan schon?») und eine Bedingung für Unterstützung. Die Grenze von neun Stunden steht nicht auf diesen Seiten, sondern auf S. 32 (Heft S. 4). Gelesen wird mit der Karte SQ3R; die Lesefrage «Wer hilft wann?» führt zu den zwei Funden.
-- *Spur mit Medien:* Interview von SRF Espresso, eine Frage mit Antwort, rund 92 Wörter. a) verlangt die drei Kontakte in ihrer Reihenfolge mit Absatz (direktes Gespräch, Vertrauensperson, Lehraufsicht); b) fragt, was der Text über Noors Plan nicht sagt. Die Box erklärt «schuften», «Vertrauensperson» und «Lehraufsicht». Es gilt dieselbe Karte SQ3R.
+- *Spur mit Medien:* Interview von SRF Espresso, eine Frage mit Antwort, rund 92 Wörter. a) fragt nach den Schritten oder Forderungen der Quelle in ihrer Reihenfolge, je eine Aussage mit Absatz; hier sind es die drei Kontakte (direktes Gespräch, Vertrauensperson, Lehraufsicht); beim Ersatz die Forderungen der Unia. b) fragt, was der Text über Noors Plan nicht sagt. Die Box erklärt «schuften», «Vertrauensperson» und «Lehraufsicht». Es gilt dieselbe Karte SQ3R.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt eine Position: Noor sofort zu einer Vertrauensperson raten oder sie zuerst selbst klären lassen, ob der Plan gilt. Die Antwort nennt den stärksten Einwand und antwortet darauf; die Rolle als Beraterin oder Berater wird mitgedacht (Kap. 18.1, S. 412: Rollen prägen, wie wir handeln und gesehen werden).
 
 - *Spur ohne Medien:* Position und Gegenposition; die Denkhilfe hat die Spalten «Handlung», «Vorteil» und «Wann sinnvoll».
-- *Spur mit Medien:* Position und Gegenposition mit der Reihenfolge aus LF3; es gibt keinen Kasten «Vertiefung».
+- *Spur mit Medien:* Position und Gegenposition mit dem Fund aus LF3 (beim Espresso-Interview die Reihenfolge der Kontakte); es gibt keinen Kasten «Vertiefung».
 
 > [!coaching] Ein Rat mit «Wenn …» lässt die Wahl
 > Eine gute Antwort vertritt einen Schritt in Ich-Form, nennt die Grenze mit Seite und knüpft den nächsten Schritt an eine Bedingung. Die Karte zur Diskussion hilft, den Einwand aufzunehmen. Schwach: «Geh sofort zum Amt.» Gelungen: «Ich rate dir, zuerst die Berufsbildnerin zu fragen, ob der Plan gilt, und die neun Stunden zu nennen; wenn sich nichts ändert, holen wir eine Lehrperson dazu.» Beide Positionen sind gültig, auch der sofortige Beizug einer Vertrauensperson, wenn er begründet ist.
@@ -499,12 +503,12 @@ Die fünf Schritte auf S. 8:
 
 **S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Punkteskala zeigt Argumentation und Position mit 0 bis 3 Punkten. Schritt 05 verlangt, nach der Rückmeldung eine Frage oder eine Antwort auf dem Bogen zu überarbeiten; dazu Checkliste und Plus (ein zweiter Durchgang mit einer neuen Angabe).
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit beschrifteten Linien, zwei leeren Knoten und dem Ast «gilt auch bei …»; daneben das Glossar mit zwei Begriffen der Spur.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit beschrifteten Linien, zwei leeren Knoten und dem Ast «gilt auch bei …»; daneben das Glossar mit zwei Begriffen der Spur. Stelle zum Ast «gilt auch bei …» mündlich die Frage nach der Grenze: Wann reicht es nicht, nachzufragen und die Regel zu prüfen, und es braucht sofort Hilfe von aussen?
 
 **S. 12 — Rückblick (Block S. 11–12).** Quer-Check, die erste Antwort im Vergleich und die Zeilen «Sachverhalt, Regel und Folge trennen», «Zwischen Nachfragen und Hilfeholen wählen» und «Mir noch unklar». Der Auftragsbogen greift auf S. 4 und S. 7 zurück.
 
-> [!hinweis] Schreibprobe für die Werkschau
-> Wer im KN die Werkschau wählt, schreibt dort 200–250 Wörter. Willst du das vorher üben, gib nach S. 12 ein separates Blatt als Folgeaufgabe ab, etwa mit diesem erfundenen Impuls: In der Werkstatt dürfen Werkzeuge erst nach einer Freigabe benutzt werden, und eine Kollegin bittet wegen einer knappen Frist, früher anzufangen. Die Lernenden erklären das Prinzip, übertragen es auf diese Lage und sagen mit Blick auf Merkzettel und Interviewbogen, wo eine Rückfrage oder Hilfe nötig ist. Sammle das Blatt ein; es ist Übung, keine Note.
+> [!hinweis] Werkwahl und Schreibprobe für die Werkschau
+> Wer im KN die Werkschau wählt, wählt zuerst eines der beiden Produkte (Merkzettel oder Interviewbogen), begründet die Wahl in 2–3 Sätzen und schreibt dann 200–250 Wörter. Die festen Seiten S. 11 und S. 12 haben dafür keine Felder. Willst du das vorher üben, gib nach S. 12 ein separates Blatt als Folgeaufgabe ab, etwa mit diesem erfundenen Impuls: In der Werkstatt dürfen Werkzeuge erst nach einer Freigabe benutzt werden, und eine Kollegin bittet wegen einer knappen Frist, früher anzufangen. Die Lernenden wählen ein Produkt und begründen die Wahl, erklären das Prinzip, übertragen es auf diese Lage und nennen ausdrücklich eine Grenze: wann es nicht reicht, Regel und Sachverhalt zu prüfen, und wann sofort Hilfe von aussen nötig ist. Dabei vergleichen sie mit beiden Produkten. Sammle das Blatt ein; es ist Übung, keine Note.
 
 ### Typische Stolpersteine
 
@@ -535,13 +539,13 @@ Die fünf Schritte auf S. 8:
 > **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
 > - «<!--hko:hf_B.mindmap_aeste[0].titel-->Den Fall prüfen<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Sachverhalt<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Rechtslage<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[2]-->Rechtsfolge<!--/hko-->
 > - «<!--hko:hf_B.mindmap_aeste[1].titel-->Die Regel belegen<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Anspruch<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Fundstelle<!--/hko-->
-> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Den Weg wählen<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Rückfrage<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Vertrauensperson<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[2]-->Lehraufsicht<!--/hko-->
-> - Zwei leere Knoten, etwa «Aussprache» und «Amt für Berufsbildung» (ohne Medien) oder «Direktes Gespräch» und «Berufsbildungsamt» (mit Medien)
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Den Weg wählen<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Rückfrage<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Vertrauensperson<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[2]-->Kantonale Stelle<!--/hko-->
+> - Zwei leere Knoten, etwa «Aussprache» und «Amt für Berufsbildung» (ohne Medien) oder «Direktes Gespräch» und «Lehraufsicht» (mit Medien); «Amt für Berufsbildung» bzw. «Lehraufsicht» ist dabei der Name der «Kantonalen Stelle»
 > - «gilt auch bei …»: etwa eine ungeklärte Anweisung im Betrieb, eine Frage einer Kollegin zu ihrem Handyabo oder eine Hausregel im Lehrlingsheim
 >
-> **An der Tafel in vier Spalten:** «Angaben» (17 Jahre, zehn Stunden, Plan vorläufig), «Regel» (höchstens neun Stunden bis 18, Kap. 1.4, S. 32), «Folge» (eine Stunde zu viel, falls der Plan gilt) und «Zuständigkeit» (zuerst Berufsbildnerin, dann Vertrauensperson, zuletzt Amt bzw. Lehraufsicht). Unter die Spalte «Angaben» gehört die offene Frage.
+> **An der Tafel in vier Spalten:** «Angaben» (17 Jahre, zehn Stunden, Plan vorläufig), «Regel» (höchstens neun Stunden bis 18, Kap. 1.4, S. 32), «Folge» (eine Stunde zu viel, falls der Plan gilt) und «Zuständigkeit» (zuerst Berufsbildnerin, dann Vertrauensperson, zuletzt die kantonale Stelle, also Amt für Berufsbildung bzw. Lehraufsicht; das Lehrmittel nennt die Vertrauensperson schon vor der Aussprache, das Interview das Gespräch zuerst, beides ist begründbar). Unter die Spalte «Angaben» gehört die offene Frage.
 >
-> **Tragfähige Verbindungen, zum Beispiel:** Sachverhalt → Rechtslage («wird geprüft an der») · Rechtslage → Rechtsfolge («ergibt die») · Rechtslage → Fundstelle («wird belegt mit einer») · Rückfrage → Sachverhalt («klärt den») · Vertrauensperson → Lehraufsicht («kommt vor der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+> **Tragfähige Verbindungen, zum Beispiel:** Sachverhalt → Rechtslage («wird geprüft an der») · Rechtslage → Rechtsfolge («ergibt die») · Rechtslage → Fundstelle («wird belegt mit einer») · Rückfrage → Sachverhalt («klärt den») · Vertrauensperson → Kantonale Stelle («kommt vor der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
 >
 > **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Führen Sie die Beratung ein zweites Mal: Die ratsuchende Person bringt eine neue Angabe ein. Notieren Sie, wie sich Ihr Rat ändert.<!--/hko-->
 
@@ -596,7 +600,8 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand d
 - Seite des Kantons Zürich (Quelle A): amtliche Information ohne Datum, der Abruftag zählt. Sie nennt das Zürcher Mittelschul- und Berufsbildungsamt; in anderen Kantonen heisst die Stelle anders. Der Ausschnitt endet vor den freiwilligen Punkten des Vertrags. Er belegt Vertragsinhalt und Genehmigung, nicht die Regel zum Datum der Ferien.
 - Espresso-Interview (Quelle B, Ersatz A): Eine Fachperson des Gewerkschaftsbunds beantwortet Fragen von Eltern; das ist Auskunft eines Arbeitnehmerverbands, kein Gesetzestext. Heft B liest die Frage zum Vorgehen bei zu langen Tagen, der Ersatz von Heft A die Ferienfrage einer Mutter. Andere Teile des Interviews (Lohn bei Krankheit, Extremfälle) gehören nicht zum Auftrag und sind nicht geprüft.
 - SRF-News-Bericht (Ersatz B): Er stammt von 2024 und gibt eine Umfrage der Unia wieder; die Zahlen sind nicht repräsentativ und kein Lernziel. Der Ausschnitt erwähnt Belästigung, Mobbing und Rassismus in einem Satz; sprich das bei Bedarf kurz an, ohne nach eigenen Erfahrungen zu fragen.
-- Stand des Rechts: Ferienanspruch, Zeitpunkt der Ferien, Höchstarbeitszeit bis 18 und Freigabe für den Pflichtunterricht sind am Lehrmittel (Kap. 1.4, S. 32–34) und an den Gesetzesstellen im Bauplan geprüft, Stand 04.12.2026.
+- Absatznummern: Die Lösungen zählen wie der Archivtext (Seite des Kantons: Abs. 5 = erster Absatz unter «Lehrvertrag», Abs. 6 = Liste; Espresso: Abs. 8–10 = Frage und Antwort zu langen Tagen, Abs. 11–13 = Ferienfrage; SRF News: Abs. 1–3). Auf den Webseiten stehen keine Nummern. Lass jede nachvollziehbare Stelle gelten («erster Absatz unter Lehrvertrag», «Liste», «Antwort, zweiter Absatz»); wichtig ist, dass die Stelle auffindbar ist.
+- Stand des Rechts: Ferienanspruch, Zeitpunkt der Ferien, Höchstarbeitszeit bis 18 und Freigabe für den Pflichtunterricht sind am Lehrmittel (Kap. 1.4, S. 32–34) und an den Gesetzesstellen im Bauplan geprüft, Stand 04.12.2026. Die Freigabe ohne Lohnabzug für die üK (KN-Fall) nennt das Lehrmittel nicht ausdrücklich (S. 31: Besuchspflicht; S. 34: Freigabe für den Unterricht, Kostenfreiheit der üK); sie gilt nach OR 345a Abs. 2 (Bauplan, Fakt 4).
 
 > [!hinweis] Links pflegen
 > Prüfe die Links vor jedem Einsatz der Medien-Spur und halbjährlich. Fällt eine Quelle dauerhaft aus, gilt die Ersatzquelle; für einen neuen Ersatz braucht es eine neue Karte.
@@ -702,7 +707,7 @@ Plane zwischen Abgabe und KN mindestens eine Lektion Rückmeldung ein; das ist e
 | | Gemeinsamer Auftrag | KN |
 |---|---|---|
 | Zweck | Übung mit Rückmeldung | Nachweis |
-| Kriterien | dieselben vier, gleicher Wortlaut, gleiche Stufen | vier KN-Kriterien |
+| Kriterien | dieselben vier, gleicher Wortlaut, gleiche Punkte | vier KN-Kriterien |
 | Situation | neu, verbindet A und B, Familie und Wohnen | neu, verbindet A und B, anderer Lebensbereich |
 | Produkt | Mitteilung und mündliche Bitte | eine der drei KN-Formen |
 | Rückmeldung | Selbsteinschätzung, dann Rückmeldung nach deiner Wahl | Note |
@@ -732,7 +737,7 @@ Die Szene verbindet drei Spannungsfelder:
 <!--/hko-->
 
 > [!hinweis] Warum der Fall neu sein muss
-> Die Persona bleibt gleich und neutral; den Transfer trägt ein obligatorischer Kurstag am dritten Lernort, der in keinem Heft vorkam. Neu ist, dass eine verbindliche Regel (der Kurstag mit der Materialprüfung am Laserschneider) und eine offene Information (ob die Berufsbildnerin die Einteilung für die Eilsendung kennt) in derselben Entscheidung stehen. Für den Kurs gibt der Betrieb die nötige Zeit frei, so wie für den Pflichtunterricht (Kap. 1.4, S. 34). Geprüft wird, ob die Lernenden Sachverhalt und Regel prüfen, die Sicht des Betriebs anhören und den nächsten Schritt begründen.
+> Die Persona bleibt gleich und neutral; den Transfer trägt ein obligatorischer Kurstag am dritten Lernort, der in keinem Heft vorkam. Neu ist, dass eine verbindliche Regel (der Kurstag mit der Materialprüfung am Laserschneider) und eine offene Information (ob die Berufsbildnerin die Einteilung für die Eilsendung kennt) in derselben Entscheidung stehen. Für den Kurs gibt der Betrieb die nötige Zeit frei, so wie für den Pflichtunterricht (Kap. 1.4, S. 31 und S. 34; OR 345a Abs. 2). Die üK als dritter Lernort stehen in Kap. 1.1, S. 12. Geprüft wird, ob die Lernenden Sachverhalt und Regel prüfen, die Sicht des Betriebs anhören und den nächsten Schritt begründen.
 
 | Aus Heft | zeigt sich im KN als |
 |---|---|
@@ -763,7 +768,7 @@ Die Szene verbindet drei Spannungsfelder:
 Die Lernenden bereiten sich eine Viertelstunde mit dem Fall und dem Lehrmittel vor, ohne Internet; das Gespräch dauert danach eine Viertelstunde bis zwanzig Minuten. Stelle zu jeder Antwort eine Rückfrage, die einen Beleg, eine Ergänzung oder den offenen Punkt verlangt.
 
 > [!erwartungshorizont] Frage 1 (Erklären, K2) — Sachverhalt, Regel, offene Frage
-> 2 Punkte: Geplant ist der Kurstag mit der Materialprüfung, zugleich die Einteilung für die Eilsendung; als Regel ist genannt, dass der Kurstag obligatorisch ist und der Betrieb dafür freigibt (Kap. 1.4, S. 34).
+> 2 Punkte: Geplant ist der Kurstag mit der Materialprüfung, zugleich die Einteilung für die Eilsendung; als Regel ist genannt, dass der Kurstag obligatorisch ist (Kap. 1.4, S. 31) und der Betrieb dafür freigibt (Kap. 1.4, S. 34, sinngemäss vom Unterricht auf die üK übertragen; OR 345a Abs. 2). Eine Herleitung aus S. 31 und S. 34 gilt als tragfähig, auch wenn das Lehrmittel die üK-Freigabe nicht wörtlich nennt.
 > 3 Punkte zusätzlich: Die offene Frage ist benannt: Weiss die Berufsbildnerin von der Einteilung, die ein Kollege gemacht hat?
 > Nicht 3 Punkte: eine flüssige Antwort, die vermutet, die Berufsbildnerin wolle den Kurstag streichen.
 
@@ -777,7 +782,7 @@ Die Lernenden bereiten sich eine Viertelstunde mit dem Fall und dem Lehrmittel v
 > 3 Punkte zusätzlich: Die Sicht des Betriebs ist aufgenommen, etwa ein Angebot, die Eilsendung vorzubereiten oder am Vortag länger zu helfen, im Rahmen der Höchstarbeitszeit.
 > Nicht 3 Punkte: eine Antwort, die souverän klingt, aber nur den Kurstag oder nur die Eilsendung kennt.
 
-**Mini Case schriftlich — Aufgaben** (Prüfungsblatt mit dem Fall, Lehrmittel nach deinem Entscheid, kein Internet)
+**Mini Case schriftlich — Aufgaben** (Prüfungsblatt mit dem Fall, kein Internet; Aufgabe 2 verlangt eine Fundstelle: lass das Lehrmittel Kap. 1.4 zu oder lege einen kurzen Auszug bei, nämlich Besuchspflicht der üK (Kap. 1.4, S. 31) und Freigabe ohne Lohnabzug nach OR 345a Abs. 2)
 
 1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie in zwei bis drei Sätzen den Unterschied zwischen der Einladung zum Kurstag und der Einteilung im Betrieb.<!--/hko-->» (Erklären, K2)
 2. «<!--hko:kn.kn_typen[1].aufgaben[1].aufgabe-->Unterscheiden Sie die bekannten Angaben von der offenen Frage und setzen Sie beide in Beziehung zur Regel. Nennen Sie die Fundstelle.<!--/hko-->» (Unterscheiden, K3)

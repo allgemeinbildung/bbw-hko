@@ -165,9 +165,9 @@
       "heft": "B"
     },
     {
-      "begriff": "Lehraufsicht",
-      "definition": "Zuständige Stelle des Kantons, die Lehrverhältnisse begleitet und vermittelt.",
-      "herkunft": "heft",
+      "begriff": "Kantonale Stelle",
+      "definition": "Behörde des Kantons: Sie beaufsichtigt die Lehre und vermittelt bei fehlender Einigung.",
+      "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
@@ -192,8 +192,8 @@
       "spur": "mit_medien"
     },
     {
-      "begriff": "Berufsbildungsamt",
-      "definition": "Kantonale Stelle, bei der die Lehraufsicht für jedes Lehrverhältnis liegt.",
+      "begriff": "Lehraufsicht",
+      "definition": "Stelle beim Kanton, die jedes Lehrverhältnis begleitet und bei Problemen hilft.",
       "herkunft": "quelle",
       "heft": "B",
       "spur": "mit_medien"

@@ -170,7 +170,7 @@
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Umfang: Wie viele Wochen stehen Ihnen zu (S. 33)? Datum: Wer bestimmt es?",
+          "Umfang: Wie viele Wochen Ferienanspruch haben Sie (S. 33)? Datum: Wer bestimmt es?",
           "Bitte: was Sie möchten, warum, und am Schluss eine offene Frage."
         ],
         "satzanfaenge": [
@@ -389,7 +389,7 @@
         "Regel und Spielraum werden nicht unterschieden.",
         "Regel oder Spielraum ist genannt; der Vorschlag folgt kaum daraus.",
         "Regel und Spielraum sind getrennt; der Vorschlag bleibt im Spielraum.",
-        "Der Vorschlag bleibt im Spielraum; die Regel ist auf einen anderen Ausbildungstermin übertragen."
+        "Der Vorschlag bleibt im Spielraum und bietet dem Betrieb etwas an."
       ],
       "indikator_produkt": "Im Gespräch wird die Woche ausgehandelt, ohne den Umfang in Frage zu stellen."
     }
@@ -622,7 +622,7 @@
           "loesung": {
             "kern": "Ferien im Vertrag, Datum offen",
             "quelle_ref": "Kap. 1.4 | S. 28-29",
-            "quelle_stand": "2026-12-04",
+            "quelle_stand": "2026-12-05",
             "zeilen": [
               {
                 "label": "a)",
@@ -631,7 +631,7 @@
               },
               {
                 "label": "b)",
-                "text": "Bekannt: fünf Wochen im Plan, vier mit Eintrag. Offen: die Woche im Juli. Der Vertrag regelt die Ferien, nennt aber kein Datum; wer es bestimmt, steht auf S. 33 (Heft S. 4).",
+                "text": "Bekannt: fünf Wochen im Plan, vier mit Eintrag. Offen: die Woche im Juli. Die Seiten nennen Ferien als Vertragspunkt, aber kein Datum; wer es bestimmt, steht auf S. 33 (Heft S. 4).",
                 "quelle": "Fall; Kap. 1.4, S. 29, 33"
               },
               {
@@ -647,7 +647,7 @@
           "anlass": "«Im Ferienplan für das nächste Jahr stehen fünf Ferienwochen, doch meine gewünschte Woche ist wegen der Stellvertretung noch offen.»",
           "fragen": [
             "Was muss der Lehrvertrag zu den Ferien enthalten, und wer prüft und genehmigt ihn? Notieren Sie je eine Aussage mit Seite.",
-            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was regelt der Lehrvertrag nicht? Für die Wahl der Woche hilft S. 4."
+            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagen die Seiten nicht zum Datum? Für die Wahl der Woche hilft S. 4."
           ],
           "fragen_hilfen": [
             {
@@ -685,7 +685,7 @@
             ],
             [
               "Bekanntes und Offenes getrennt",
-              "Grenze des Vertrags genannt"
+              "Grenze der Seiten genannt"
             ]
           ],
           "auftrag": "Lesen Sie in Kap. 1.4 die Seiten 28–29 zu Abschluss und Inhalt des Lehrvertrags. Beantworten Sie a) und b) in Stichworten.",
@@ -711,7 +711,7 @@
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus: Wunsch, Betriebsgrund, Spielraum.",
-              "Prüfen Sie beide Wege: Ist der Engpass im Lager damit gelöst?"
+              "Prüfen Sie beide Wege: Löst er den Engpass? Hören Sie den Betrieb mit den vier Ohren."
             ],
             "satzanfaenge": [
               "«Die Juliwoche halten geht, wenn …»",
@@ -729,8 +729,8 @@
                 "Der Vorschlag bleibt im Spielraum: kein Verzicht auf den Ferienanspruch, kein Bestehen auf einem Datum als Recht.",
                 "Ein Angebot an den Betrieb ist genannt (z. B. Übergabe vorbereiten, Ersatzwoche)."
               ],
-              "beispiel_pol_1": "Juliwoche halten: «Ich bitte um die Juliwoche, weil meine Familie nur dann verreist. Den Zeitpunkt bestimmt der Betrieb, und der Engpass im Lager ist echt. Darum biete ich an, die Übergabe meiner Bestellungen vorzubereiten. Auch bei einem anderen Ausbildungstermin trenne ich so, was die Regel festlegt und was ich aushandeln kann.»",
-              "beispiel_pol_2": "Andere Woche vorschlagen: «Fünf Wochen stehen mir zu, die Woche bestimmt der Betrieb. Weil im Juli zwei Kolleginnen fehlen, schlage ich die Woche danach vor und frage, ob die Familie die Reise verschieben kann. Annahme: Die Grosseltern sind auch später da. Dieselbe Trennung von Regel und Spielraum hilft mir bei jedem anderen Ausbildungstermin.»",
+              "beispiel_pol_1": "Juliwoche halten: «Ich bitte um die Juliwoche, weil meine Familie nur dann verreist. Den Zeitpunkt bestimmt der Betrieb, und der Engpass im Lager ist echt. Darum biete ich an, die Übergabe meiner Bestellungen vorzubereiten.»",
+              "beispiel_pol_2": "Andere Woche vorschlagen: «Fünf Wochen stehen mir zu, die Woche bestimmt der Betrieb. Weil im Juli zwei Kolleginnen fehlen, schlage ich die Woche danach vor und frage, ob die Familie die Reise verschieben kann. Annahme: Die Grosseltern sind auch später da.»",
               "nicht_tragfaehig": "«Ferien stehen im Vertrag, also bekomme ich die Juliwoche» oder «Der Betrieb entscheidet, also sage ich nichts» – ohne Regel und ohne Spielraum."
             }
           },
@@ -771,7 +771,7 @@
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
       "bruecke": [
-        "«An dieser Stelle steht …»",
+        "«Im Lehrmittel (S. …) steht …»",
         "«In meinem Ferienplan …»",
         "«Für mein Gespräch bedeutet das …»"
       ],
@@ -801,14 +801,14 @@
               "Nehmen Sie den Fund aus a), der zum offenen Punkt aus b) passt."
             ],
             "satzanfaenge": [
-              "«Auf der Seite des Kantons steht (Abs. …) …; offen ist …»"
+              "«Laut Quelle (Abs. …) …; offen ist …»"
             ],
             "produkt": "Ihre Antwort c) kommt als Regelsatz auf den Merkzettel (Schritt 03)."
           },
           "loesung": {
             "kern": "Ferien im Vertrag, Datum offen",
             "quelle_ref": "q-111.4a-pflicht",
-            "quelle_stand": "2026-12-04",
+            "quelle_stand": "2026-12-05",
             "zeilen": [
               {
                 "label": "a)",
@@ -841,16 +841,16 @@
           },
           "anlass": "«Im Ferienplan für das nächste Jahr stehen fünf Ferienwochen, doch meine gewünschte Woche ist wegen der Stellvertretung noch offen.»",
           "fragen": [
-            "Was sagt der Abschnitt «Lehrvertrag» über die Ferien und über die Genehmigung? Notieren Sie je eine Aussage mit Absatz.",
-            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagt die Seite nicht zum Datum? Für die Wahl der Woche hilft S. 4."
+            "Was sagt die Quelle darüber, wie die Ferien geregelt werden? Notieren Sie zwei Aussagen mit Absatz.",
+            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagt die Quelle nicht zu Ihrer Wunschwoche? Für die Wahl der Woche hilft S. 4."
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Lesen Sie den ersten Absatz, dann die Liste darunter."
+                "Lesen Sie den Ausschnitt einmal ganz und notieren Sie zu jeder Aussage den Absatz."
               ],
               "satzanfaenge": [
-                "«Im Lehrvertrag steht … (Abs. …)»"
+                "«Die Quelle sagt, dass … (Abs. …)»"
               ]
             },
             {
@@ -876,11 +876,11 @@
           "fragen_fertig_wenn": [
             [
               "zwei Aussagen mit Absatz",
-              "Ferien und Genehmigung genannt"
+              "Regelung der Ferien beschrieben"
             ],
             [
               "Bekanntes und Offenes getrennt",
-              "Grenze der Seite genannt"
+              "Grenze der Quelle genannt"
             ]
           ],
           "fertig_wenn": [
@@ -899,8 +899,8 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Nutzen Sie den Fund aus LF3: Was legt der Vertrag fest, was nicht?",
-              "Prüfen Sie beide Wege: Ist der Engpass im Lager damit gelöst?"
+              "Nutzen Sie den Fund aus LF3: Was legt die Quelle fest, was lässt sie offen?",
+              "Prüfen Sie beide Wege: Löst er den Engpass? Hören Sie den Betrieb mit den vier Ohren."
             ],
             "satzanfaenge": [
               "«Die Juliwoche halten geht, wenn …»",
@@ -918,8 +918,8 @@
                 "Der Vorschlag bleibt im Spielraum: kein Verzicht auf den Ferienanspruch, kein Bestehen auf einem Datum als Recht.",
                 "Ein Angebot an den Betrieb ist genannt (z. B. Übergabe vorbereiten, Ersatzwoche)."
               ],
-              "beispiel_pol_1": "Juliwoche halten: «Fünf Wochen stehen in meinem Vertrag, das Datum nicht. Ich bitte um die Juliwoche, weil meine Familie nur dann verreist, und biete an, die Übergabe meiner Bestellungen vorzubereiten. So nehme ich den Engpass im Lager ernst. Auch bei einem anderen Ausbildungstermin trenne ich so, was die Regel festlegt und was ich aushandeln kann.»",
-              "beispiel_pol_2": "Andere Woche vorschlagen: «Der Vertrag sichert mir fünf Wochen, die Woche bestimmt der Betrieb. Weil im Juli zwei Kolleginnen fehlen, schlage ich die Woche danach vor und frage, ob die Familie die Reise verschieben kann. Annahme: Die Grosseltern sind auch später da. Dieselbe Trennung von Regel und Spielraum hilft mir bei jedem anderen Ausbildungstermin.»",
+              "beispiel_pol_1": "Juliwoche halten: «Fünf Wochen stehen in meinem Vertrag, das Datum nicht. Ich bitte um die Juliwoche, weil meine Familie nur dann verreist, und biete an, die Übergabe meiner Bestellungen vorzubereiten. So nehme ich den Engpass im Lager ernst.»",
+              "beispiel_pol_2": "Andere Woche vorschlagen: «Der Vertrag sichert mir fünf Wochen, die Woche bestimmt der Betrieb. Weil im Juli zwei Kolleginnen fehlen, schlage ich die Woche danach vor und frage, ob die Familie die Reise verschieben kann. Annahme: Die Grosseltern sind auch später da.»",
               "nicht_tragfaehig": "«Ferien stehen im Vertrag, also bekomme ich die Juliwoche» oder «Der Betrieb entscheidet, also sage ich nichts» – ohne Regel und ohne Spielraum."
             }
           },
@@ -937,7 +937,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie auf der Seite (QR-Seite) den Abschnitt «Lehrvertrag» bis zum Ende der Liste. Beantworten Sie a) und b) in Stichworten."
+          "auftrag": "Lesen Sie den Ausschnitt auf der QR-Seite einmal ganz. Beantworten Sie danach a) und b) in Stichworten."
         }
       ],
       "methoden_ref_rezeption": {
@@ -963,7 +963,7 @@
         }
       ],
       "bruecke": [
-        "«An dieser Stelle steht …»",
+        "«In der Quelle (Abs. …) steht …»",
         "«In meinem Ferienplan …»",
         "«Für mein Gespräch bedeutet das …»"
       ],
