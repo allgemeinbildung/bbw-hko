@@ -4,6 +4,10 @@
   "modul_titel": "Ins Berufsleben einsteigen — mit KI lernen",
   "einheit_titel": "Mit KI üben und Antworten prüfen",
   "lehrgang": "EFZ_3J",
+  "lehrgaenge": [
+    "EFZ_3J",
+    "EFZ_4J"
+  ],
   "thema": "T1",
   "version": "2.1.0",
   "status": "publiziert",

@@ -70,7 +70,7 @@
       "ref": "Kap. 20.6",
       "titel": "Lern- und Prüfungsstrategien",
       "unterueberschrift": "Lerntipps, eigene Worte",
-      "seiten": "Seite 444-445",
+      "seiten": "Seite 444",
       "fuer_leitfrage": [
         1,
         2,
@@ -88,7 +88,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Ihr Umgang mit der KI im Hinweisdialog: LF1 klärt Ihr Lernziel, LF2 liefert zwei Eingaben, LF3 eine Grenze für die Hilfe mit Probe, LF4 Ihre begründete Wahl.",
+  "leitfragen_intro": "Ihr Umgang mit der KI im Hinweisdialog: LF1 klärt Ihr Lernziel, LF2 liefert zwei Eingaben, LF3 eine Grenze für die Hilfe mit Eigenprobe, LF4 Ihre begründete Wahl.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -138,13 +138,34 @@
         "Lernziel als Können formuliert",
         "Auftrag an die KI davon getrennt",
         "ein beobachtbares Zeichen genannt"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Der Auftrag sagt der KI, was sie tun soll.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ja. Der Auftrag beschreibt die Hilfe, etwa einen Hinweis zu einer Stelle. Er dient dem Lernziel."
+            }
+          },
+          {
+            "wer": "Marko",
+            "text": "War es beim Lesen klar, kann ich es.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Klar beim Lesen heisst nicht, dass ich es selbst erklären kann; das zeigt erst der Versuch ohne Vorlage (Situation)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 20.6 | S. 444 · eigener Fall",
-      "text": "Schreiben Sie zwei Eingaben an die KI: Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite, die auf die Antwort eingeht. Probieren Sie beide aus.",
+      "text": "Schreiben Sie zwei Eingaben (Prompts) an die KI: Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite, die auf die Antwort eingeht. Probieren Sie beide aus.",
       "liefert": "Zwei Eingaben an die KI",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -188,13 +209,34 @@
       "fertig_wenn": [
         "Eingabe 1 mit Ziel, Versuch, Bitte",
         "Eingabe 2 geht auf die Antwort ein"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Lena",
+            "text": "Mit Versuch in der Eingabe passt es besser.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ja. Wer nur das Thema eingibt, bekommt meist eine fertige Erklärung. Der Versuch zeigt der KI, wo ich stehe (Fallüberlegung)."
+            }
+          },
+          {
+            "wer": "Jonas",
+            "text": "Eine ganze Lösung ist auch ein Hinweis.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Ein Hinweis ist eine kurze Hilfe an einer Stelle, keine fertige Lösung. Kommt eine Lösung, bitte ich um genau einen Hinweis."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
     "format": "Hinweisdialog mit einer KI und eigene Erklärung mit Beispiel",
     "titel": "Mein Hinweisdialog mit eigener Erklärung",
-    "format_detail": "Ein Dialog mit einer KI in vier Beiträgen: Ihre zwei Eingaben und zwei gekürzte Antworten, in Stichworten oder kurzen Sätzen. Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.",
+    "format_detail": "Ein Dialog mit einer KI in vier Beiträgen: Ihre zwei Eingaben und zwei gekürzte Antworten, in Stichworten oder kurzen Sätzen. Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.",
     "beschreibung": "Ich bitte eine KI um einen gezielten Hinweis statt einer fertigen Erklärung und prüfe mein Können an einem eigenen Beispiel.",
     "schritte": [
       {
@@ -209,7 +251,7 @@
       },
       {
         "label": "03 Grenze und Probe einsetzen",
-        "hint": "Setzen Sie Ihre Antwort c) aus LF3 ein: eine Grenze für die Hilfe und Ihre Probe an einem neuen Beispiel.",
+        "hint": "Setzen Sie Ihre Antwort c) aus LF3 ein: eine Grenze für die Hilfe und Ihre Eigenprobe an einem neuen Beispiel.",
         "fundstelle": "S. 6"
       },
       {
@@ -225,7 +267,7 @@
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Hinweisdialog: zwei Eingaben, zwei gekürzte Antworten",
-      "Eigene Erklärung mit neuem Beispiel und Stelle in der Kursnotiz",
+      "Eigene Erklärung, neues Beispiel mit Grenzfall, Stelle in der Kursnotiz",
       "2–3 Sätze zur Wahl, eine Rückfrage mit Ihrer Antwort"
     ],
     "beispielbild": {
@@ -254,10 +296,10 @@
           ]
         },
         {
-          "titel": "Meine Probe",
+          "titel": "Meine Erklärung und Probe",
           "eintraege": [
             {
-              "text": "Erklärt ohne Vorlage: Brutto vor, Netto nach den Abzügen"
+              "text": "Erklärt ohne Vorlage: Brutto vor, Netto nach den Abzügen. Grenzfall: «Lohn» ohne Zusatz"
             },
             {
               "text": "Probe: eigene Abrechnung, Zeile «Nettolohn»"
@@ -302,7 +344,7 @@
               "text": "Beobachtung: was ich sehe oder höre. Deutung: was ich daraus schliesse."
             },
             {
-              "text": "Neues Beispiel: «Sie schaut auf die Uhr» (Beobachtung), «Sie hat es eilig» (Deutung)"
+              "text": "Neues Beispiel mit Grenzfall: «Sie schaut auf die Uhr» (Beobachtung), «Sie hat es eilig» (Deutung)"
             },
             {
               "text": "Stelle: Kursnotiz, Grenzfall «Sie lacht» / «Sie freut sich»"
@@ -337,7 +379,7 @@
         "Der Umgang mit der Hilfe bleibt offen.",
         "Das Lernziel oder der Zweck der Hilfe ist genannt.",
         "Lernziel, Hilfe und eigene Probe passen zusammen.",
-        "Die Wahl der Hilfe und der eigenen Probe ist auf einen neuen Fall übertragen."
+        "Lernziel, Hilfe, Grenze der Hilfe und eigene Probe passen zusammen; die Wahl ist begründet."
       ],
       "indikator_produkt": "Lernziel, Bitte um einen Hinweis und Probe passen zusammen."
     }
@@ -485,7 +527,7 @@
       "produkt": "Hinweisdialog mit eigener Erklärung",
       "vollstaendig_wenn": [
         "Zwei Eingaben, zwei gekürzte Antworten",
-        "Eigene Erklärung mit neuem Beispiel",
+        "Eigene Erklärung mit neuem Beispiel und Grenzfall",
         "Wahl begründet, Rückfrage beantwortet"
       ]
     },
@@ -547,13 +589,13 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 20.6 | S. 444",
-          "text": "Formulieren Sie für Schritt 03 eine Grenze für die Hilfe der KI und eine eigene Probe an einem neuen Beispiel. Stützen Sie sich auf a) und b).",
+          "text": "Formulieren Sie für Schritt 03 eine Grenze für die Hilfe der KI und eine Eigenprobe an einem neuen Beispiel. Stützen Sie sich auf a) und b).",
           "liefert": "Grenze der Hilfe und eigene Probe",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Grenze: Was soll die KI nicht für Sie tun? Probe: Woran zeigen Sie, dass Sie es können?"
+              "Grenze: Was soll die KI nicht tun? Eigenprobe: Woran zeigen Sie, dass Sie es können?"
             ],
             "satzanfaenge": [
               "«Die KI gibt mir nur …; danach erkläre ich …»"
@@ -588,7 +630,7 @@
           "anlass": "«Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten.»",
           "fragen": [
             "Welche zwei Lerntipps helfen, einen Stoff selbst erklären zu können? Notieren Sie je den Tipp, die Seite und was er für Sie bedeutet.",
-            "Prüfen Sie Ihre erste Erklärung an der Kursnotiz: Was stimmt schon? Planen Sie zwei Gelegenheiten für einen neuen eigenen Versuch, je mit Tätigkeit."
+            "Prüfen Sie Ihren Versuch aus LF2 an der Kursnotiz: Was stimmt schon? Planen Sie Ihre Lernstrategie: zwei Gelegenheiten für einen neuen Versuch, je mit Tätigkeit."
           ],
           "fragen_hilfen": [
             {
@@ -625,7 +667,7 @@
               "Zu jedem Tipp steht die Seite"
             ],
             [
-              "Erste Erklärung an der Kursnotiz geprüft",
+              "Versuch an der Kursnotiz geprüft",
               "Zwei Gelegenheiten mit Tätigkeit geplant"
             ]
           ],
@@ -636,8 +678,32 @@
             "thema": "Lerntipps für eine erfolgreiche Informationsaufnahme"
           },
           "fertig_wenn": [
-            "Der gewählte Schritt ist genannt",
+            "Grenze für die KI-Hilfe genannt",
             "Die Probe passt zum Lernziel"
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Mira",
+                  "text": "Auch Pausen sind ein Lerntipp.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Ja. Das Gehirn braucht Pausen, um Gelerntes zu speichern (Kap. 20.6, S. 444)."
+                  }
+                },
+                {
+                  "wer": "Ben",
+                  "text": "Einmal lange lernen reicht am besten.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Nein. Mehrmaliges, verteiltes Lernen erhöht die Behaltensquote (Kap. 20.6, S. 444)."
+                  }
+                }
+              ]
+            },
+            null
           ]
         },
         {
@@ -645,14 +711,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.6 · Modell ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Laut Lehrmittel festigt Erklären mit eigenen Worten den Stoff. Zuerst die fertige Erklärung lesen und dann selbst erklären, oder zuerst selbst versuchen und dann einen Hinweis holen? Entscheiden Sie.",
+          "text": "Kap. 20.6 (S. 444) nennt Lernstrategien. Erst die fertige Erklärung lesen, dann selbst erklären, oder erst selbst versuchen, dann einen Hinweis holen? Entscheiden Sie. Wo passt die Strategie bei Ihnen nicht?",
           "liefert": "Begründete Wahl des Dialogschritts",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Zu zweit: Person 1 erklärt Wahl und Probe, Person 2 notiert und stellt eine Rückfrage."
+              "Zu zweit: Person 1 erklärt, Person 2 fragt zurück, Person 1 antwortet. Dann tauschen Sie."
             ],
             "satzanfaenge": [
               "«Zuerst lesen hilft, wenn …»",
@@ -666,20 +732,41 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Das Modell ist genannt: Den Stoff mit eigenen Worten wiederholen oder erklären festigt ihn (Kap. 20.6, S. 444).",
-                "Beide Wege sind mit einem Nutzen und einer Eigenprobe verglichen.",
+                "Beide Wege sind mit Nutzen und Eigenprobe verglichen; eine Grenze im eigenen Fall ist genannt.",
                 "Die Wahl ist begründet und nennt einen Nachweis: ein neues Beispiel ohne Vorlage erklären.",
                 "Die Rückfrage von Person 2 ist beantwortet; die Antwort präzisiert die Wahl. Rollen danach getauscht."
               ],
-              "beispiel_pol_1": "Zuerst lesen: «Ich lese die fertige Erklärung einmal zur Orientierung, weil mir der Grenzfall noch unklar ist. Danach lege ich sie weg und erkläre ein neues Beispiel mit eigenen Worten. Mein Nachweis: Ich trenne ‹Sie schaut auf die Uhr› und ‹Sie hat es eilig› ohne Vorlage.»",
-              "beispiel_pol_2": "Zuerst selbst versuchen: «Ich schreibe zuerst meinen eigenen Versuch und hole nur zum unsicheren Satz einen Hinweis. So sehe ich, was ich schon kann. Laut Lehrmittel festigt Erklären mit eigenen Worten den Stoff; mein Nachweis ist ein neues Beispiel, das ich meiner Kollegin erkläre.»",
+              "beispiel_pol_1": "Zuerst lesen: «Ich lese die fertige Erklärung einmal zur Orientierung, weil mir der Grenzfall noch unklar ist. Die Lernstrategie, mit eigenen Worten zu erklären, passt bei mir nur zum Teil: Ohne Vorlage kenne ich den Grenzfall noch nicht. Danach lege ich die Erklärung weg und erkläre ein neues Beispiel. Mein Nachweis: Ich trenne ‹Sie schaut auf die Uhr› und ‹Sie hat es eilig› ohne Vorlage.»",
+              "beispiel_pol_2": "Zuerst selbst versuchen: «Ich schreibe zuerst meinen eigenen Versuch und hole nur zum unsicheren Satz einen Hinweis. So sehe ich, was ich schon kann. Die Lernstrategie, mit eigenen Worten zu erklären, passt nur zum Teil: Beim Grenzfall weiss ich zu wenig, dort hole ich Hilfe. Mein Nachweis ist ein neues Beispiel, das ich meiner Kollegin erkläre.»",
               "nicht_tragfaehig": "Nur «Die KI weiss es besser, ich lese einfach» oder «Ich nutze keine KI» – ohne Bezug zum Lernziel und ohne eigenen Nachweis."
             }
           },
           "fertig_wenn": [
             "beide Wege mit Nutzen verglichen",
-            "Wahl mit Nachweis begründet",
+            "Wahl mit Nachweis und Grenze begründet",
             "Rückfrage beantwortet"
-          ]
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Elif",
+                "text": "Ein Hinweis ersetzt das Erklären nicht.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ja. Ein Hinweis hilft an einer Stelle; erklären und zeigen, was ich kann, muss ich selbst (Fallüberlegung)."
+                }
+              },
+              {
+                "wer": "Tim",
+                "text": "Die KI erklärt besser, ich muss nicht.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Ohne Bildschirm hilft die KI nicht; das Können muss ich selbst zeigen (Situation)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -713,7 +800,7 @@
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
       "bruecke": [
-        "«Die Stelle zeigt mir …»",
+        "«Das Lehrmittel (S. 444) zeigt mir …»",
         "«Für meine Erklärung übernehme ich …»",
         "«Selbst probiere ich …»"
       ],
@@ -734,13 +821,13 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Formulieren Sie für Schritt 03 eine Grenze für die Hilfe der KI und eine eigene Probe an einem neuen Beispiel. Stützen Sie sich auf a) und b).",
+          "text": "Formulieren Sie für Schritt 03 eine Grenze für die Hilfe der KI und eine Eigenprobe an einem neuen Beispiel. Stützen Sie sich auf a) und b).",
           "liefert": "Grenze der Hilfe und eigene Probe",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Grenze: Was soll die KI nicht für Sie tun? Probe: Woran zeigen Sie, dass Sie es können?"
+              "Grenze: Was soll die KI nicht tun? Eigenprobe: Woran zeigen Sie, dass Sie es können?"
             ],
             "satzanfaenge": [
               "«Die KI gibt mir nur …; danach erkläre ich …»"
@@ -754,13 +841,13 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Hilfe: Mit KI ist der Text schnell da, monotone Arbeit kann man abgeben (34:48). Grenze: Vom KI-Text weiss Tobias keinen Satz mehr, den eigenen Text hat Kathrin im Kopf (32:08–32:38). Fazit: Kritisches und Anstrengendes selbst behalten (34:53).",
-                "quelle": "Quelle, 32:08–34:57"
+                "text": "Hilfe: Text von der KI erhalten (33:40), monotone Arbeit abgeben (34:48–34:50). Grenze: Vom KI-Text weiss Tobias keinen Satz mehr (32:12–32:15), den eigenen Text hat die zweite Person im Kopf (31:57–32:38). Fazit: Kritisches und Anstrengendes selbst behalten (34:53).",
+                "quelle": "Quelle, 31:57–34:57"
               },
               {
                 "label": "b)",
                 "text": "Wie ohne Medien: Definition und Beispiel stimmen, beim Grenzfall unsicher; zwei Abende mit neuem Beispiel und Erklären ohne Vorlage. Bezug zu a): Hängen bleibt, was ich selbst erarbeite (eigene Übertragung).",
-                "quelle": "Fall; Quelle, 33:34"
+                "quelle": "Fall; Quelle, 32:38"
               },
               {
                 "label": "c) Beispiel",
@@ -772,14 +859,14 @@
               },
               {
                 "label": "Hinweis",
-                "text": "Der Versuch der Sendung ist ein Experiment mit zwei Personen, keine Studie. Angaben zur Hirnaktivität gehören nicht in den Erwartungshorizont."
+                "text": "Der Versuch der Sendung ist ein Experiment mit zwei Personen, keine Studie. Hirnaktivität gehört nicht in den Erwartungshorizont."
               }
             ]
           },
           "anlass": "«Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten.»",
           "fragen": [
             "Welche Hilfe bietet die KI im Versuch, und wo zeigt sich eine Grenze? Notieren Sie zwei Aussagen mit Zeitmarke und was sie bedeuten.",
-            "Prüfen Sie Ihre erste Erklärung an der Kursnotiz und planen Sie zwei Gelegenheiten für einen neuen eigenen Versuch. Verweisen Sie dabei auf eine Stelle aus a)."
+            "Prüfen Sie Ihren Versuch aus LF2 an der Kursnotiz und planen Sie als Lernstrategie zwei Gelegenheiten für einen neuen Versuch. Verweisen Sie dabei auf eine Stelle aus a)."
           ],
           "fragen_hilfen": [
             {
@@ -816,12 +903,12 @@
               "Zu jeder Aussage steht die Zeitmarke"
             ],
             [
-              "Erste Erklärung an der Kursnotiz geprüft",
+              "Versuch an der Kursnotiz geprüft",
               "Zwei Gelegenheiten mit Bezug zu a)"
             ]
           ],
           "fertig_wenn": [
-            "Der gewählte Schritt ist genannt",
+            "Grenze für die KI-Hilfe genannt",
             "Die Probe passt zum Lernziel"
           ]
         },
@@ -830,14 +917,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Quelle (Fazit) · Modell ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Im Video gilt: Anstrengendes und Kritisches selbst behalten. Zuerst die fertige Erklärung lesen und dann selbst erklären, oder zuerst selbst versuchen und dann einen Hinweis holen? Entscheiden Sie.",
+          "text": "Das Video (34:48–34:57) handelt vom Abgeben an die KI. Erst die fertige Erklärung lesen, dann selbst erklären, oder erst selbst versuchen, dann einen Hinweis holen? Entscheiden Sie. Wo passt das Fazit bei Ihnen nicht?",
           "liefert": "Begründete Wahl des Dialogschritts",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
               "Nutzen Sie Ihre Stelle aus a): Was behalten Sie bei welchem Weg selbst?",
-              "Zu zweit: Person 1 erklärt Wahl und Probe, Person 2 notiert und stellt eine Rückfrage."
+              "Zu zweit: Person 1 erklärt, Person 2 fragt zurück, Person 1 antwortet. Dann tauschen Sie."
             ],
             "satzanfaenge": [
               "«Zuerst lesen hilft, wenn …»",
@@ -851,20 +938,41 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Das Fazit der Sendung ist genannt: Kritisches und Anstrengendes selbst behalten, Monotones abgeben (34:48–34:57).",
-                "Beide Wege sind mit einem Nutzen und einer Eigenprobe verglichen.",
+                "Beide Wege sind mit Nutzen und Eigenprobe verglichen; eine Grenze im eigenen Fall ist genannt.",
                 "Die Wahl ist begründet und nennt einen Nachweis: ein neues Beispiel ohne Vorlage erklären.",
                 "Die Rückfrage von Person 2 ist beantwortet; die Antwort präzisiert die Wahl. Rollen danach getauscht."
               ],
-              "beispiel_pol_1": "Zuerst lesen: «Ich lese die fertige Erklärung einmal, weil mir der Grenzfall unklar ist. Das Erklären behalte ich aber selbst, wie es im Video heisst (34:53). Mein Nachweis: Ich trenne ein neues Beispiel ohne Vorlage.»",
-              "beispiel_pol_2": "Zuerst selbst versuchen: «Ich schreibe zuerst meinen Versuch und hole nur zum unsicheren Satz einen Hinweis. Im Video blieb nur der selbst geschriebene Text im Kopf (32:08). Mein Nachweis ist ein neues Beispiel, das ich meiner Kollegin erkläre.»",
+              "beispiel_pol_1": "Zuerst lesen: «Ich lese die fertige Erklärung einmal, weil mir der Grenzfall unklar ist. Das Anstrengende, hier das Erklären, behalte ich aber selbst, wie es im Video heisst (34:53). Das Fazit sagt nicht, wie viel Hilfe beim Üben erlaubt ist; ich lese nur einmal. Mein Nachweis: Ich trenne ein neues Beispiel ohne Vorlage.»",
+              "beispiel_pol_2": "Zuerst selbst versuchen: «Ich schreibe zuerst meinen Versuch und hole nur zum unsicheren Satz einen Hinweis. Im Video blieb nur der selbst geschriebene Text im Kopf (31:57–32:38). Das Fazit sagt nicht, wie viel Hilfe beim Üben erlaubt ist; darum begrenze ich sie auf einen Hinweis. Mein Nachweis ist ein neues Beispiel, das ich meiner Kollegin erkläre.»",
               "nicht_tragfaehig": "Nur «Laut Video macht KI dumm, also nutze ich keine» oder «Die KI weiss es besser» – ohne Bezug zum Lernziel und ohne eigenen Nachweis."
             }
           },
           "fertig_wenn": [
             "beide Wege mit Nutzen verglichen",
-            "Stelle aus LF3 einbezogen",
+            "Stelle aus LF3 und Grenze genannt",
             "Rückfrage beantwortet"
-          ]
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Aylin",
+                "text": "Laut Video darf man Monotones abgeben.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ja. Abgeben darf man, was man nicht gern tut und nicht anstrengend ist, monotone Arbeit (34:48–34:50)."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Laut Video gibt man Kreatives ab.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Das Kritische, Kreative und Anstrengende behält man selbst (34:53)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [
@@ -939,9 +1047,9 @@
       "kurz_beispiel": "Lernziel: Was ich danach selbst zeige. Nicht: was ich gelesen habe."
     },
     "lf2": {
-      "ref": "lm-16-1-diskussion",
-      "fuer": "für Ihre Rückfrage an die KI",
-      "kurz_beispiel": "«Ist mein Satz eine Deutung? Bitte nur einen Tipp, keine Lösung.»"
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die gekürzten Antworten der KI",
+      "kurz_beispiel": "KI: «Denk an den Schluss deines Textes.» Notiert: Hinweis · Schluss."
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",

@@ -142,7 +142,28 @@
       "fertig_wenn": [
         "drei Begriffe in eigenen Worten erklärt",
         "je ein Beispiel aus dem Fall zugeordnet"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Noor",
+            "text": "Zwei Notizen können sich widersprechen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ja. Notiz 2 (früher) und Notiz 1 (gilt jetzt) sagen nicht dasselbe (Situation)."
+            }
+          },
+          {
+            "wer": "Leo",
+            "text": "Steht es in einer Notiz, gilt es.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Es zählt, welche Notiz gilt und ob die Stelle genau diese Aussage stützt."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -195,7 +216,28 @@
       "fertig_wenn": [
         "beide Aussagen mit Stelle verglichen",
         "Rückfrage nennt Notiz und Satz"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Sara",
+            "text": "Eine KI kann überzeugend falsch liegen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ja. Darum prüfe ich die Aussage selbst an der gültigen Notiz (Fallüberlegung)."
+            }
+          },
+          {
+            "wer": "Ben",
+            "text": "Die KI sagt Ja, also ist es geprüft.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Geprüft ist es erst, wenn ich die Stelle selbst nachgelesen habe."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -221,12 +263,12 @@
       },
       {
         "label": "04 Entscheidung ergänzen",
-        "hint": "Ergänzen Sie mit LF4 Ihren Entscheid, ein Gegenargument und die Folge für die neue Person.",
+        "hint": "Ergänzen Sie mit LF4 Ihren Entscheid, einen Einwand (Gegenargument) und die Folge für die neue Person.",
         "fundstelle": "S. 7"
       },
       {
         "label": "05 Mit Kriterien prüfen",
-        "hint": "Prüfen Sie Fundstellen und Entscheidung mit den Kriterien. Schliessen Sie mit der Grenze Ihrer Prüfung."
+        "hint": "Prüfen Sie Fundstellen und Entscheidung mit den Kriterien. Halten Sie eine Änderung fest. Schliessen Sie mit der Grenze."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -264,13 +306,16 @@
           ]
         },
         {
-          "titel": "Entscheidung und Grenze",
+          "titel": "Aus meiner Prüfnotiz",
           "eintraege": [
             {
               "text": "Rückfrage an die KI: Welche Zeile nennt den Sonntag?"
             },
             {
-              "text": "Ich gebe nur Zeile 1 weiter, mit Fundstelle."
+              "text": "Entscheid: Ich gebe nur Zeile 1 weiter, weil sie belegt ist."
+            },
+            {
+              "text": "Einwand: unvollständig. Folge: Gäste fragen am Sonntag nach."
             },
             {
               "text": "Grenze: Ob der Aushang aktuell ist, steht nicht darauf."
@@ -585,7 +630,7 @@
               },
               {
                 "label": "b)",
-                "text": "Aussage (2) widerspricht Notiz 1, Satz 2 (Beschädigtes zur zuständigen Person). Mögliche Ursache, Fallüberlegung: Ausnahme übersehen oder frühere Notiz 2 übernommen. Person 2 bestätigt nur, wenn die Stelle genau diese Aussage betrifft.",
+                "text": "Aussage (1) steht in Notiz 1, Satz 1. Aussage (2) widerspricht Notiz 1, Satz 2 (Beschädigtes zur zuständigen Person). Mögliche Ursache, Fallüberlegung: Ausnahme übersehen oder frühere Notiz 2 übernommen. Wer zuhört, bestätigt nur eine Stelle, die genau diese Aussage betrifft.",
                 "quelle": "Fall; Kap. 20.6, S. 445"
               },
               {
@@ -601,12 +646,12 @@
           "anlass": "«Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.»",
           "fragen": [
             "Was soll man nach einem Fehler klären, damit der nächste Versuch besser wird? Notieren Sie zwei Hinweise mit Seite und was sie bedeuten.",
-            "Zu zweit: Person 1 nennt die Aussage der Merkhilfe, die nicht stimmt, die Gegenstelle und eine mögliche Ursache. Person 2 liest die Stelle nach und meldet, ob der Beleg passt. Tauschen."
+            "Zu zweit: Person 1 nennt Aussage (1) und ihre Stelle, Person 2 liest nach und meldet, ob der Beleg passt. Tauschen: Person 2 nennt Aussage (2), die Gegenstelle und eine mögliche Ursache."
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Lesen Sie auf S. 445 den Tipp «Lernen Sie aus den Fehlern» Satz für Satz."
+                "Lesen Sie den Tipp auf S. 445 Satz für Satz."
               ],
               "satzanfaenge": [
                 "«Nach einem Fehler kläre ich …»"
@@ -614,7 +659,7 @@
             },
             {
               "strategien": [
-                "Person 2 liest selbst nach und sagt nur «passt» oder «passt nicht, weil …»."
+                "Wer zuhört, liest selbst nach und sagt nur «passt» oder «passt nicht, weil …»."
               ],
               "satzanfaenge": [
                 "«Aussage … widerspricht Notiz 1, Satz …»"
@@ -650,8 +695,32 @@
           },
           "fertig_wenn": [
             "Aussage und Fundstelle genannt",
-            "Die Fundstelle stützt die Aussage",
+            "Fundstelle stützt oder widerlegt die Aussage",
             "Folge für die Übergabe genannt"
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Ayla",
+                  "text": "Ausreden bringen mich nicht weiter.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Ja. Ausreden wie «zu wenig Zeit» nennt das Lehrmittel nutzlosen Selbstbetrug; besser ist eine ehrliche Erklärung (Kap. 20.6, S. 445)."
+                  }
+                },
+                {
+                  "wer": "Mert",
+                  "text": "Ein Fehler ist nur Pech.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Nein. Man soll genau fragen, was man falsch gemacht oder falsch überlegt hat (Kap. 20.6, S. 445)."
+                  }
+                }
+              ]
+            },
+            null
           ]
         },
         {
@@ -693,7 +762,28 @@
             "Position in Ich-Form",
             "Einwand genannt und beantwortet",
             "Folge für die neue Person genannt"
-          ]
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Noor",
+                "text": "Beide Wege kann man gut begründen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ja, wenn Stelle in Notiz 1, Einwand und Folge für die neue Person genannt sind."
+                }
+              },
+              {
+                "wer": "Leo",
+                "text": "Die KI hat es gemacht, also stimmt es.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Für die Übergabe zählt, was die gültige Notiz sagt."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -727,7 +817,7 @@
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
       "bruecke": [
-        "«An dieser Stelle fällt auf …»",
+        "«Das Lehrmittel (S. 445) nennt …»",
         "«In meiner Unterlage steht …»",
         "«Für die Übergabe folgt daraus …»"
       ],
@@ -768,12 +858,12 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Versprechen: korrekte Zusammenfassung vertrauenswürdiger Quellen (Abs. 6). Vorsicht: Antworten oft unvollständig oder veraltet, etwa frühere Nationalräte (Abs. 5); viele unzuverlässig (Abs. 4).",
+                "text": "Hilfe, versprochen: korrekte Zusammenfassung vertrauenswürdiger Quellen (Abs. 6). Vorsicht: Antworten oft unvollständig oder veraltet, etwa frühere Nationalräte (Abs. 5); viele unzuverlässig (Abs. 4).",
                 "quelle": "Quelle, Abs. 4-6"
               },
               {
                 "label": "b)",
-                "text": "Aussage (2) widerspricht Notiz 1, Satz 2. Parallele, eigene Übertragung: Wie im Artikel enthält die Zusammenfassung einen früheren Stand (Notiz 2). Person 2 bestätigt nur eine Stelle, die genau diese Aussage betrifft.",
+                "text": "Aussage (1): Notiz 1, Satz 1; Aussage (2) widerspricht Notiz 1, Satz 2. Parallele, eigene Übertragung: Wie im Artikel steckt in der Zusammenfassung ein früherer Stand (Notiz 2).",
                 "quelle": "Fall; Quelle, Abs. 5"
               },
               {
@@ -786,7 +876,7 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Chatbots können Texte schreiben oder zusammenfassen; doch nicht alles stimmt, manches ist sogar erfunden (Abschnitt «KI: Eine Hilfe im Alltag»).",
+                "text": "Chatbots schreiben oder fassen zusammen, doch nicht alles stimmt, manches ist erfunden (Abschnitt «KI: Eine Hilfe im Alltag»). Parallele in b): stimmt nicht in allem.",
                 "quelle": "Ersatzquelle, Abs. 2"
               },
               {
@@ -797,21 +887,21 @@
           },
           "anlass": "«Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.»",
           "fragen": [
-            "Welche Hilfe verspricht der KI-Chat im Artikel, und welcher Grund zur Vorsicht steht im Text? Notieren Sie je eine Stelle mit Absatz.",
-            "Zu zweit: Person 1 nennt die Aussage der Merkhilfe, die nicht stimmt, die Gegenstelle und eine Parallele zu a). Person 2 liest die Stelle nach und meldet, ob der Beleg passt. Tauschen."
+            "Welche Hilfe nennt der Artikel für KI, und welcher Grund zur Vorsicht steht im Text? Notieren Sie je eine Stelle mit Absatz.",
+            "Zu zweit: Person 1 nennt Aussage (1) und ihre Stelle, Person 2 liest nach und meldet, ob der Beleg passt. Tauschen: Person 2 nennt Aussage (2), die Gegenstelle und eine Parallele zu a)."
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Die zwei Zwischentitel zeigen, wo Versprechen und Vorsicht stehen."
+                "Suchen Sie zuerst, was die KI leisten soll, dann den Satz, der zur Vorsicht rät."
               ],
               "satzanfaenge": [
-                "«Versprochen wird …; aber …»"
+                "«Als Hilfe nennt der Text …; aber …»"
               ]
             },
             {
               "strategien": [
-                "Person 2 liest selbst nach und sagt nur «passt» oder «passt nicht, weil …»."
+                "Wer zuhört, liest selbst nach und sagt nur «passt» oder «passt nicht, weil …»."
               ],
               "satzanfaenge": [
                 "«Aussage … widerspricht Notiz 1, Satz …»"
@@ -831,7 +921,7 @@
           ],
           "fragen_fertig_wenn": [
             [
-              "Versprechen und Vorsicht notiert",
+              "Hilfe und Vorsicht notiert",
               "Zu jeder Stelle steht der Absatz"
             ],
             [
@@ -841,22 +931,22 @@
           ],
           "fertig_wenn": [
             "Aussage und Fundstelle genannt",
-            "Die Fundstelle stützt die Aussage",
+            "Fundstelle stützt oder widerlegt die Aussage",
             "Folge für die Übergabe genannt"
           ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
-          "knoten_ref": "Position ↔ Gegenposition · Quelle, Abs. 5",
+          "knoten_ref": "Position ↔ Gegenposition · Quelle",
           "pol_typ": "position_gegenposition",
-          "text": "Der Artikel zeigt: Eine Zusammenfassung kann veraltet sein. Sofort eine belegte Kurzfassung weitergeben oder zuerst die ganze Merkhilfe überarbeiten? Entscheiden Sie in Ich-Form, mit Einwand und Folge.",
+          "text": "Der Artikel zeigt: Eine KI-Antwort kann falsch sein. Sofort eine belegte Kurzfassung weitergeben oder zuerst die ganze Merkhilfe überarbeiten? Entscheiden Sie in Ich-Form, mit Einwand und Folge.",
           "liefert": "Entscheid mit Einwand und Folge",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Nutzen Sie Ihre Stelle aus a): Was kann eine schnelle Zusammenfassung übersehen?",
+              "Nutzen Sie Ihre Stelle aus a): Was kann in einer schnellen KI-Antwort falsch sein?",
               "Wägen Sie beide Seiten des Spannungsfelds ab: Zeit sparen gegen sichere Auskunft."
             ],
             "satzanfaenge": [
@@ -871,12 +961,12 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "Die Position ist in Ich-Form klar und nennt, was genau weitergegeben wird.",
-                "Der Entscheid stützt sich auf Notiz 1; der Befund aus dem Artikel (veraltete Angaben, Abs. 5) ist als Vergleich genutzt, nicht als Regel für den Betrieb.",
+                "Der Entscheid stützt sich auf Notiz 1; der Befund aus dem Artikel (veraltete Angaben, Abs. 5; Ersatzquelle: «nicht alles stimmt», Abs. 2) ist als Vergleich genutzt, nicht als Regel für den Betrieb.",
                 "Ein Einwand ist genannt und beantwortet, etwa Zeitdruck oder Lücken in der Kurzfassung.",
                 "Die Folge für die neue Person ist konkret; offene Punkte sind benannt."
               ],
               "beispiel_pol_1": "Kurzfassung sofort: «Ich gebe nur weiter, was Notiz 1 belegt. Wie im Artikel kann eine Zusammenfassung einen alten Stand enthalten (Abs. 5), darum streiche ich Aussage (2). Dagegen spricht, dass die Merkhilfe unvollständig bleibt. Dafür ist jeder Satz sicher.»",
-              "beispiel_pol_2": "Zuerst ganz überarbeiten: «Ich überarbeite die ganze Merkhilfe heute noch. Der Artikel zeigt, dass Fehler in sicher klingenden Antworten stecken (Abs. 4). Dagegen spricht die Zeit. Aber die neue Person soll kein Dokument erhalten, das teilweise falsch ist.»",
+              "beispiel_pol_2": "Zuerst ganz überarbeiten: «Ich überarbeite die ganze Merkhilfe heute noch. Der Artikel zeigt, dass viele Antworten auch zu einfachen Fragen unzuverlässig sind (Abs. 4). Dagegen spricht die Zeit. Aber die neue Person soll kein Dokument erhalten, das teilweise falsch ist.»",
               "nicht_tragfaehig": "Nur «KI ist laut Artikel unzuverlässig, ich gebe nichts weiter» oder «Die KI fasst zuverlässig zusammen» – ohne Stelle in der Notiz und ohne Folge."
             }
           },
@@ -884,7 +974,28 @@
             "Position in Ich-Form",
             "Stelle aus LF3 einbezogen",
             "Folge für die neue Person genannt"
-          ]
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Ayla",
+                "text": "Der Artikel ist von 2023.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ja. Er sagt nichts über heutige Werkzeuge (Quellenkarte, Datum)."
+                }
+              },
+              {
+                "wer": "Mert",
+                "text": "Der Artikel sagt, was im Betrieb gilt.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Was im Betrieb gilt, steht in Notiz 1; der Artikel zeigt nur, dass KI-Antworten falsch sein können."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [
@@ -895,7 +1006,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie den Artikel (QR-Seite) ab «KI-Antworten oft unzuverlässig» bis vor «Falsche Bundesrätin und erfundene Skandale». Beantworten Sie a) und b)."
+          "auftrag": "Lesen Sie den Artikel an der Stelle, die auf der QR-Seite unter «Lesen Sie» steht. Beantworten Sie a) und b)."
         }
       ],
       "methoden_ref_rezeption": {
@@ -909,7 +1020,7 @@
       "woerter_quelle": [
         {
           "wort": "Sprachmodell",
-          "erklaerung": "KI-Programm, das Texte schreibt und beantwortet"
+          "erklaerung": "KI-Programm, das Texte schreibt und Fragen beantwortet"
         },
         {
           "wort": "unvollständig",
