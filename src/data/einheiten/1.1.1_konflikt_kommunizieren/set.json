@@ -159,12 +159,6 @@
       "heft": "B"
     },
     {
-      "begriff": "Netiquette",
-      "definition": "Regeln für einen passenden Ton in digitalen Nachrichten, etwa nicht in Grossbuchstaben.",
-      "herkunft": "heft",
-      "heft": "B"
-    },
-    {
       "begriff": "Klärungssatz",
       "definition": "Ein kurzer Satz, der die Sache klar macht und eine Antwort möglich macht.",
       "herkunft": "heft",
@@ -184,11 +178,17 @@
       "spur": "ohne_medien"
     },
     {
-      "begriff": "Tonfall",
-      "definition": "Wie eine Nachricht klingt; er soll zur Person passen, die sie liest.",
+      "begriff": "Betreffzeile",
+      "definition": "Die Zeile über einer E-Mail; sie sagt kurz, worum es geht.",
       "herkunft": "lehrmittel",
       "heft": "B",
       "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Tonfall",
+      "definition": "Wie eine Nachricht klingt, etwa ruhig oder anklagend; er soll zum Gegenüber passen.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
     },
     {
       "begriff": "Interpretieren",

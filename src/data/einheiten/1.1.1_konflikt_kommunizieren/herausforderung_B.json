@@ -92,12 +92,12 @@
       ]
     },
     {
-      "ref": "Kap. 20.7",
-      "titel": "Medienkompetenz",
-      "unterueberschrift": "Chancen und Gefahren digitaler Medien",
-      "seiten": "Seite 447",
+      "ref": "Kap. 20.8",
+      "titel": "Recherchieren",
+      "unterueberschrift": "Suche mit Schlüsselbegriffen",
+      "seiten": "Seite 450",
       "fuer_leitfrage": [
-        1
+        2
       ]
     },
     {
@@ -165,7 +165,28 @@
       "fertig_wenn": [
         "drei Begriffe in eigenen Worten erklärt",
         "je eine Information zugeordnet, mit Grund"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Aaron",
+            "text": "Ein Zweierbereich ist privat, weil er so heisst.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Der Name sagt nichts. Wer einen Bereich öffnen kann, bestimmt das Zugriffsrecht; das prüft man (eigene Deutung, nicht im Lehrmittel)."
+            }
+          },
+          {
+            "wer": "Leila",
+            "text": "Im Gruppenkanal lesen alle Mitglieder mit.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Dort ist der Empfängerkreis die ganze Gruppe; im Fall sind es vier Personen."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -178,7 +199,7 @@
       "scaffolding": {
         "strategien": [
           "Suchen Sie gezielt: Menü «Hilfe» oder Suche mit 2–4 Begriffen (Kap. 20.8, S. 450).",
-          "Ohne Werkzeug: Prüfen Sie dieselben zwei Punkte am Bild der Mitgliederanzeige."
+          "Ohne Werkzeug: Prüfen Sie beide Punkte an den zwei Bildern der Werkzeughilfe."
         ],
         "satzanfaenge": [
           "«Die Hilfe steht unter …»",
@@ -192,7 +213,7 @@
         "zeilen": [
           {
             "label": "Hilfe finden",
-            "text": "Über das Menü «Hilfe» oder die Suche mit wenigen Schlüsselbegriffen, etwa «Bereich Mitglieder» (Substantive, 2–4 Begriffe, S. 450). Ort notieren: Seite der Anleitung oder Menüweg.",
+            "text": "Über das Menü «Hilfe» oder die Suche mit wenigen Schlüsselbegriffen, etwa «Zweierbereich Mitglied» (Substantive in Einzahl, 2–4 Begriffe, S. 450). Ort notieren: Seite der Anleitung oder Menüweg.",
             "quelle": "Kap. 20.8, S. 450"
           },
           {
@@ -207,7 +228,7 @@
           },
           {
             "label": "Ohne Werkzeug",
-            "text": "An der bebilderten Mitgliederanzeige der Werkzeughilfe dieselben zwei Kontrollen; eine Abweichung im Bild benennen und sagen, wie man sie behebt.",
+            "text": "An den bebilderten Seiten der Werkzeughilfe (Mitgliederanzeige und Testnachricht) dieselben zwei Kontrollen; eine Abweichung im Bild benennen und sagen, wie man sie behebt.",
             "quelle": "Werkzeughilfe der Lehrperson"
           },
           {
@@ -219,13 +240,34 @@
       "fertig_wenn": [
         "Ort der Hilfe notiert",
         "zwei Kontrollen mit Ergebnis notiert"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nina",
+            "text": "Die Testnachricht darf schon die Kritik enthalten.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Der Test ist neutral und ohne persönliche Daten (Missbrauch von Daten, Kap. 20.7, S. 447). Persönliches gehört erst in den Wechsel."
+            }
+          },
+          {
+            "wer": "Marco",
+            "text": "Die Mitglieder prüfe ich, bevor ich etwas schreibe.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Erst prüfen, wer mitliest, dann schreiben. Das ist die Fallregel dieser Aufgabe."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
     "format": "Digitaler Klärungswechsel zu zweit mit Vermerk",
     "titel": "Mein Klärungswechsel und mein Vermerk",
-    "format_detail": "Ein Wechsel von vier bis sechs kurzen Beiträgen zu zweit, im Übungswerkzeug oder auf dem Übungsblatt. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Auf S. 9 der Vermerk: Empfängerkreis, Hilfestelle, Ergebnis der Kontrolle, Grund für den Kanal. Übungsrollen statt Namen.",
+    "format_detail": "Ein Wechsel von vier bis sechs kurzen Beiträgen zu zweit, im Übungswerkzeug oder auf dem Übungsblatt. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Auf S. 9 der Vermerk: Empfängerkreis, Hilfestelle, Ergebnis der Kontrolle, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.",
     "beschreibung": "Ich prüfe, wer mitliest, stelle den Arbeitsstand sachlich richtig und kläre die persönliche Rückmeldung zu zweit, so dass die Gegenseite antworten kann.",
     "schritte": [
       {
@@ -256,7 +298,7 @@
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Klärungswechsel mit 4–6 Beiträgen, Übungsrollen statt Namen",
-      "Vermerk auf S. 9: Empfängerkreis, Hilfestelle, Kontrolle, Grund"
+      "Vermerk auf S. 9: Empfängerkreis, Hilfestelle, Kontrolle, Grund, Einwand, Folge"
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Eintrag in der Turnierliste",
@@ -294,6 +336,9 @@
             },
             {
               "text": "Warum: persönliche Klärung"
+            },
+            {
+              "text": "Einwand: Fehler bleibt kurz stehen. Folge: Liste stimmt danach."
             }
           ]
         }
@@ -343,6 +388,9 @@
             },
             {
               "text": "Grund: Stand für alle, Rückmeldung persönlich"
+            },
+            {
+              "text": "Einwand: Jemand könnte sich vorgeführt fühlen. Folge: Alle kennen den Stand, die Rückmeldung bleibt persönlich."
             }
           ]
         }
@@ -359,7 +407,7 @@
         "Die Wahl ist mit dem Ziel begründet; ein Einwand ist genannt.",
         "Die Begründung ist schlüssig; ein Einwand und eine mögliche Folge der Wahl sind berücksichtigt."
       ],
-      "indikator_produkt": "Der Vermerk begründet die Wahl des Kanals mit dem Ziel und nennt Einwand und Folge."
+      "indikator_produkt": "Der Vermerk begründet die Kanalwahl und nennt Einwand und Folge."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
@@ -388,13 +436,14 @@
       "fuer": "Rezeptionswerkzeug der gewählten Spur"
     },
     {
-      "ref": "hko-akteurskarte",
-      "fuer": "für die zwei Rollen im Zweierbereich (LF2)",
-      "tun": "Bestimmen Sie, wer Zugriff braucht und wer nicht, und begründen Sie es mit der Schulvorgabe."
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Hilfestelle und Kontrollen (LF2)",
+      "tun": "Halten Sie in Stichworten fest, wo die Hilfe steht und was jede Kontrolle ergibt."
     },
     {
       "ref": "lm-17-3-3b-schema",
-      "fuer": "für den Grund Ihrer Kanalwahl im Vermerk"
+      "fuer": "für den Grund Ihrer Kanalwahl im Vermerk",
+      "tun": "Begründen Sie Ihre Wahl in drei Teilen: Behauptung, Begründung, Beispiel."
     }
   ],
   "mindmap_zentrum": "Klarheit oder Beziehung?",
@@ -419,7 +468,7 @@
     {
       "titel": "Wie ich kläre",
       "punkte": [
-        "Netiquette",
+        "Tonfall",
         "Klärungssatz",
         "Rückfrage"
       ],
@@ -465,9 +514,9 @@
           "text": "wird geprüft mit einer"
         },
         {
-          "von": "Netiquette",
+          "von": "Tonfall",
           "nach": "Klärungssatz",
-          "text": "gibt den Ton vor für den"
+          "text": "prägt die Wirkung vom"
         },
         {
           "von": "Empfängerkreis",
@@ -484,7 +533,7 @@
       "eigene_knoten": {
         "ohne_medien": [
           "CC und BCC",
-          "Tonfall"
+          "Betreffzeile"
         ],
         "mit_medien": [
           "Interpretieren",
@@ -523,7 +572,7 @@
       "produkt": "Klärungswechsel und Vermerk",
       "vollstaendig_wenn": [
         "4–6 Beiträge, Rollen getauscht, ohne Namen",
-        "Vermerk: Empfängerkreis, Hilfestelle, Kontrolle",
+        "Vermerk: Empfängerkreis, Kontrolle, Grund, Einwand, Folge",
         "Grund für den Kanal in einem Satz"
       ]
     },
@@ -667,6 +716,58 @@
             "zwei Hinweise mit Seite (a)",
             "Übertragbares und Grenze genannt (b)",
             "Satz mit Empfängerkreis und Grund (c)"
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Alma",
+                  "text": "Ein Smiley macht eine geschäftliche E-Mail höflicher.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Emoticons sind im geschäftlichen Bereich unpassend (Kap. 17.4, S. 400)."
+                  }
+                },
+                {
+                  "wer": "Fabio",
+                  "text": "Reine Grossbuchstaben wirken wie Schreien.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "So steht es im Lehrmittel (Kap. 17.4, S. 400)."
+                  }
+                }
+              ]
+            },
+            null
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Rea",
+                "text": "Ein Klärungssatz darf den Vorwurf wiederholen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Er macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
+                }
+              },
+              {
+                "wer": "Cem",
+                "text": "Ein Satz mit Grund wirkt klarer als einer ohne.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Der Grund zeigt, warum der Kanal passt (eigene Überlegung zu dieser Aufgabe)."
+                }
+              }
+            ]
+          },
+          "fragen_fertig_wenn": [
+            null,
+            [
+              "Übertragbares genannt",
+              "Grenze des Hinweises genannt"
+            ]
           ]
         },
         {
@@ -674,8 +775,8 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 19.2 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Nehmen Sie die vier Ohren als Modell: Wie kann die Nachricht im Gruppenkanal gemeint sein, wie verstehen Sie sie? Prüfen Sie eine Lesart mit einer Rückfrage und entscheiden Sie, was Sie wo schreiben.",
-          "liefert": "Kanalwahl mit Grund und Folge",
+          "text": "Prüfen Sie mit den vier Ohren eine Deutung der Nachricht im Kanal. Entscheiden Sie: nur zu zweit klären oder zusätzlich den Stand im Kanal nennen? Dazu: Einwand, Folge, Grenze des Modells.",
+          "liefert": "Kanalwahl mit Grund, Einwand und Folge",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
@@ -684,31 +785,51 @@
               "Fallregel: im Gruppenkanal höchstens der Arbeitsstand, die Klärung zu zweit."
             ],
             "satzanfaenge": [
-              "«Auf dem Sachohr höre ich …, auf dem Beziehungsohr …»",
+              "«Beobachtung: …; Deutung: …»",
               "«Meine Rückfrage lautet …»",
               "«Ich schreibe … in den …, weil …»"
             ],
-            "produkt": "Im Wechsel nennen Sie Stand, Frage und Vorschlag; Ihr Gegenüber prüft, spiegelt und klärt."
+            "produkt": "Wahl, Einwand, Folge kommen in den Vermerk; im Wechsel: Stand, Frage, Vorschlag."
           },
           "loesung": {
             "kern": "Erwartungshorizont: vier Ohren ↔ Kanal im Fall",
             "erwartungshorizont": {
               "gut_wenn": [
                 "Mindestens zwei Ohren sind auf die Nachricht angewendet: Sache (Folien fehlen) und Beziehung oder Appell als Deutung (Kap. 19.2, S. 427-428).",
-                "Eine Lesart wird mit einer Rückfrage geprüft, statt sie als Tatsache zu nehmen (S. 428).",
-                "Die Wahl hält die Fallregel ein: im Gruppenkanal höchstens der Arbeitsstand, die persönliche Klärung im Zweierbereich; eine Folge ist genannt.",
+                "Eine Deutung wird mit einer Rückfrage geprüft, statt sie als Tatsache zu nehmen (S. 428).",
+                "Die Wahl hält die Fallregel ein (im Gruppenkanal höchstens der Arbeitsstand) und nennt einen Einwand und eine Folge.",
                 "Eine Grenze des Modells ist genannt: Die vier Ohren sagen nicht, welcher Kanal passt; das regelt die Schulvorgabe."
               ],
-              "beispiel_pol_1": "Direkt klären: «Auf dem Sachohr höre ich: Die Folien fehlen. Auf dem Beziehungsohr: Du bist unzuverlässig. Das ist aber meine Deutung. Ich frage im Zweierbereich: ‹Konntest du meinen Entwurf im Ordner sehen?› In den Gruppenkanal schreibe ich erst, wenn wir geklärt haben, was stimmt. Folge: Die Gruppe wartet kurz, aber niemand wird vor allen blossgestellt.»",
-              "beispiel_pol_2": "Stand plus Wechsel: «Auf dem Appellohr höre ich: Liefere endlich. Dazu schreibe ich sofort eine neutrale Zeile in den Gruppenkanal: ‹Mein Entwurf liegt seit Montag im Ordner, ich gebe ihn frei.› Den Ärger kläre ich im Zweierbereich mit der Rückfrage, wie die Nachricht gemeint war. Folge: Alle haben den richtigen Stand. Grenze: Das Modell sagt mir nicht, wo ich schreiben soll, das sagt die Schulvorgabe.»",
+              "beispiel_pol_1": "Nur zu zweit klären: «Auf dem Sachohr höre ich: Die Folien fehlen. Auf dem Beziehungsohr: Du bist unzuverlässig. Das ist meine Deutung, keine Beobachtung. Ich frage im Zweierbereich: ‹Konntest du meinen Entwurf im Ordner sehen?› Einwand: Bis dahin glaubt die Gruppe, ich hätte nichts abgegeben. Folge: Niemand wird vor allen blossgestellt, der Stand folgt nach der Klärung. Grenze: Das Modell sagt mir nicht, wo ich schreiben soll, das sagt die Schulvorgabe.»",
+              "beispiel_pol_2": "Stand im Kanal und Wechsel: «Auf dem Appellohr höre ich: Liefere endlich. Dazu schreibe ich sofort eine neutrale Zeile in den Gruppenkanal: ‹Mein Entwurf liegt seit Montag im Ordner, ich gebe ihn frei.› Den Ärger kläre ich im Zweierbereich mit der Rückfrage, wie die Nachricht gemeint war. Annahme: Mein Ordner ist freigegeben. Einwand: Die Person könnte sich vorgeführt fühlen. Folge: Alle haben den richtigen Stand. Grenze: Das Modell sagt mir nicht, wo ich schreiben soll, das sagt die Schulvorgabe.»",
               "nicht_tragfaehig": "Eine persönliche Antwort mit Vorwurf an die ganze Gruppe, oder gar keine Antwort, ohne Bezug zu den vier Ohren und zur Fallregel."
             }
           },
           "fertig_wenn": [
-            "zwei Ohren angewendet",
-            "Rückfrage formuliert",
-            "Wahl mit Folge, Fallregel eingehalten"
-          ]
+            "Deutung mit Rückfrage geprüft",
+            "Einwand, Folge und Grenze genannt"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Jana",
+                "text": "Mit dem Beziehungsohr verstehe ich immer richtig.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Eine Lesart kann danebenliegen. Eine einfache Rückfrage prüft sie (Kap. 19.2, S. 428)."
+                }
+              },
+              {
+                "wer": "Ivo",
+                "text": "Nachrichten haben mehrere Botschaften.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Jede Äusserung enthält vier Botschaften gleichzeitig (Kap. 19.2, S. 427)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -717,19 +838,19 @@
         "spalten": [
           "Kanal",
           "Vorteil",
-          "Grenze"
+          "Einwand"
         ],
-        "hinweis": "Eine Zeile je Kanal genügt. Bei «Grenze»: Was darf dort nicht stehen, und warum?",
+        "hinweis": "Eine Zeile je Kanal genügt. Bei «Einwand»: Was spricht dagegen, und was darf dort nicht stehen?",
         "loesung_zeilen": [
           [
             "Gruppenkanal",
             "alle sehen den richtigen Stand",
-            "keine persönliche Rückmeldung"
+            "persönliche Rückmeldung stünde vor allen"
           ],
           [
             "Zweierbereich",
             "persönlich, nur zwei lesen mit",
-            "Mitglieder vorher prüfen"
+            "Mitglieder vorher prüfen; Gruppe wartet"
           ]
         ]
       },
@@ -742,7 +863,8 @@
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
       "bruecke": [
-        "«Der Hinweis zum Rahmen passt hier, weil …»",
+        "«Im Lehrmittel steht (S. …), dass …»",
+        "«Den Tonfall wähle ich so: …»",
         "«Im gewählten Kanal kläre ich …»"
       ],
       "karten": {
@@ -787,7 +909,7 @@
               },
               {
                 "label": "b)",
-                "text": "Belegt: Entwurf seit Montag im Ordner. Vermutet: ein Vorwurf oder ein gesperrter Ordner. In den Gruppenkanal gehört laut Schulvorgabe nur der Arbeitsstand; den Kanal bestimmt die Fallregel.",
+                "text": "Beobachtung: Die Folien fehlen laut Nachricht; mein Entwurf liegt seit Montag im Ordner. Deutung: ein Vorwurf oder ein gesperrter Ordner. In den Kanal gehört laut Schulvorgabe nur der Arbeitsstand.",
                 "quelle": "Fall; Quelle, Abs. 4"
               },
               {
@@ -811,24 +933,24 @@
           },
           "anlass": "«Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir.»",
           "fragen": [
-            "Welche zwei Stellen im Interview zeigen, wie Wortwahl oder Vorgehen eine Klärung beeinflussen? Notieren Sie sie mit der Frage, unter der sie stehen.",
-            "Was an der Nachricht im Gruppenkanal ist belegt, was nur vermutet? Welcher Teil gehört laut Schulvorgabe in den Gruppenkanal?"
+            "Welche zwei Stellen im Text zeigen, wie Wortwahl, Vorgehen oder Publikum eine Klärung beeinflussen? Notieren Sie sie mit Absatz oder Frage und was sie zeigen.",
+            "Was an der Nachricht im Gruppenkanal ist eine Beobachtung, was nur eine Deutung? Welcher Teil gehört laut Schulvorgabe in den Gruppenkanal?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Lesen Sie die Antworten auf die Fragen zum Vorgehen und zum nächsten Schritt."
+                "Achten Sie auf Wörter und Schritte, die ein Gespräch ruhig halten oder belasten."
               ],
               "satzanfaenge": [
-                "«Die Expertin rät, …»"
+                "«Im Text steht, dass …»"
               ]
             },
             {
               "strategien": [
-                "Trennen Sie, was Sie wissen, von dem, was Sie aus der Nachricht herauslesen."
+                "Beobachtung: was Sie lesen oder sehen. Deutung: was Sie daraus schliessen."
               ],
               "satzanfaenge": [
-                "«Belegt ist …; vermutet ist …»"
+                "«Beobachtung: …; Deutung: …»"
               ]
             }
           ],
@@ -836,7 +958,7 @@
             {
               "etiketten": [
                 "Fund",
-                "Stelle (Frage)",
+                "Stelle (Absatz/Frage)",
                 "Bedeutung"
               ],
               "zeilen": 2
@@ -845,8 +967,39 @@
           ],
           "fertig_wenn": [
             "zwei Funde mit Stelle (a)",
-            "Belegtes und Vermutetes getrennt (b)",
+            "Beobachtung und Deutung getrennt (b)",
             "Satz mit Empfängerkreis und Grund (c)"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Rea",
+                "text": "Ein Klärungssatz darf den Vorwurf wiederholen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Er macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
+                }
+              },
+              {
+                "wer": "Cem",
+                "text": "Ein Satz mit Grund wirkt klarer als einer ohne.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Der Grund zeigt, warum der Kanal passt (eigene Überlegung zu dieser Aufgabe)."
+                }
+              }
+            ]
+          },
+          "fragen_fertig_wenn": [
+            [
+              "zwei Stellen notiert",
+              "je mit Absatz oder Frage"
+            ],
+            [
+              "Beobachtung und Deutung getrennt",
+              "Teil für den Kanal benannt"
+            ]
           ]
         },
         {
@@ -854,21 +1007,21 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 17.4 · sofort im Gruppenkanal korrigieren ↔ zuerst zu zweit klären",
           "pol_typ": "position_gegenposition",
-          "text": "Wägen Sie ab: sofort im Gruppenkanal sachlich korrigieren oder zuerst zu zweit klären? Nutzen Sie einen Fund aus LF3 und die Schulvorgabe, entscheiden Sie und nennen Sie eine Folge Ihrer Wahl.",
-          "liefert": "Kanalwahl mit Grund und Folge",
+          "text": "Wägen Sie ab: sofort im Gruppenkanal sachlich korrigieren oder zuerst zu zweit klären? Nutzen Sie einen Fund aus LF3 und die Schulvorgabe, entscheiden Sie und nennen Sie Einwand und Folge Ihrer Wahl.",
+          "liefert": "Kanalwahl mit Grund, Einwand und Folge",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
               "Fallregel: im Gruppenkanal höchstens der Arbeitsstand, die Klärung zu zweit.",
-              "Prüfen Sie den Einwand: Bleibt der falsche Eindruck stehen, wenn Sie warten?"
+              "Prüfen Sie Ihren Einwand mit den vier Ohren: Wie hört das Beziehungsohr die Korrektur?"
             ],
             "satzanfaenge": [
               "«Für eine rasche Korrektur spricht …»",
               "«Für die Klärung zu zweit spricht …»",
               "«Ich wähle …; die Folge ist …»"
             ],
-            "produkt": "Im Wechsel nennen Sie Stand, Frage und Vorschlag; Ihr Gegenüber prüft, spiegelt und klärt."
+            "produkt": "Wahl, Einwand, Folge kommen in den Vermerk; im Wechsel: Stand, Frage, Vorschlag."
           },
           "loesung": {
             "kern": "Erwartungshorizont: rasch korrigieren ↔ zu zweit klären",
@@ -888,7 +1041,28 @@
             "beide Positionen mit Grund",
             "Fund aus LF3 genutzt",
             "Wahl mit Folge und Einwand"
-          ]
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Luca",
+                "text": "Sofort im Kanal zu korrigieren schützt immer die Beziehung.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Eine Korrektur kann auch vorführen. Sie bleibt beim Arbeitsstand; die Beziehung hängt von Ton und Rahmen ab (Fallregel)."
+                }
+              },
+              {
+                "wer": "Mila",
+                "text": "Eine neutrale Zeile im Kanal ist noch keine Klärung.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Sie stellt den Stand richtig; die persönliche Klärung folgt zu zweit (Fallregel)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [
@@ -925,7 +1099,8 @@
         }
       ],
       "bruecke": [
-        "«Der Hinweis zum Rahmen passt hier, weil …»",
+        "«Im Text steht, dass …»",
+        "«Den Tonfall wähle ich so: …»",
         "«Im gewählten Kanal kläre ich …»"
       ],
       "karten": {
@@ -935,7 +1110,7 @@
         },
         "lf4": {
           "ref": "lm-19-2-vier-ohren",
-          "fuer": "für die Lesarten der Nachricht"
+          "fuer": "für die Lesart Ihrer Korrektur"
         }
       }
     }
@@ -960,9 +1135,9 @@
       "fuer": "für Kanal, Empfängerkreis und Zugriffsrecht"
     },
     "lf2": {
-      "ref": "hko-akteurskarte",
-      "fuer": "für die zwei Rollen im Zweierbereich",
-      "kurz_beispiel": "Betroffene Person: braucht Zugriff · Person mit Rückfrage: braucht Zugriff · übrige Gruppe: kein Zugriff."
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Hilfestelle und Ergebnis der zwei Kontrollen",
+      "kurz_beispiel": "Hilfe: Menü, Abschnitt «Drucken» · Prüfung: Seitenzahl stimmt · Ergebnis: Vorschau ok."
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",

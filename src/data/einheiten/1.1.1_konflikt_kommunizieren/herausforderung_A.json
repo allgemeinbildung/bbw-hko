@@ -116,15 +116,15 @@
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 1.4 | S. 28 · Kap. 19.2 | S. 428-429",
+      "knoten_ref": "Kap. 1.4 | S. 28, 36 · Kap. 19.2 | S. 428-429",
       "text": "Erklären Sie, was eine Abmachung, eine Beobachtung und eine Deutung ist. Ordnen Sie je ein Beispiel aus Ihrem Fall zu. Warum hilft diese Trennung, bevor Sie etwas ansprechen?",
       "liefert": "Abmachung, Beobachtung und Deutung getrennt",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Abmachung: was vereinbart ist. Bei Unklarheit zuerst im Vertrag nachschlagen (S. 28).",
-          "Beobachtung: was sich sehen oder hören lässt. Deutung: wie ich es verstehe (S. 428–429)."
+          "Abmachung: was vereinbart ist; im Zweifel im Vertrag nachschlagen (S. 28).",
+          "Beobachtung: was man sieht oder hört. Deutung: wie ich es verstehe (S. 428–429)."
         ],
         "satzanfaenge": [
           "«Abgemacht ist, dass …»",
@@ -138,7 +138,7 @@
         "zeilen": [
           {
             "label": "Abmachung",
-            "text": "Was beide Seiten vereinbart haben, hier schriftlich im Ausbildungsplan: Übung am Donnerstagnachmittag, Änderungen gemeinsam besprechen. Bei Unklarheit ist das schriftliche Dokument die erste Stelle zum Nachschlagen (der Lehrvertrag, S. 28).",
+            "text": "Was beide Seiten vereinbart haben, hier schriftlich im Ausbildungsplan: Übung am Donnerstagnachmittag, Änderungen gemeinsam besprechen. Das Lehrmittel nennt den Lehrvertrag als erste Stelle zum Nachschlagen (S. 28); im Fall ist es der Plan.",
             "quelle": "Kap. 1.4, S. 28; Fall"
           },
           {
@@ -148,7 +148,7 @@
           },
           {
             "label": "Deutung",
-            "text": "Wie ich das Geschehen verstehe, etwa «Meine Übung ist unwichtig» oder «Der Termin ging vergessen». Entscheidend ist, was das Gegenüber gemeint hat; eine Rückfrage klärt es (S. 428).",
+            "text": "Wie ich das Geschehen verstehe, etwa «Meine Übung ist unwichtig» oder «Der Termin ging vergessen». Das kann danebenliegen: Kommunikation gelingt nur, wenn die Nachricht so verstanden wird, wie sie gemeint ist; eine einfache Rückfrage hilft (S. 428).",
             "quelle": "Kap. 19.2, S. 428"
           },
           {
@@ -165,7 +165,28 @@
       "fertig_wenn": [
         "drei Begriffe in eigenen Worten erklärt",
         "je ein Beispiel aus dem Fall zugeordnet"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nico",
+            "text": "Ich sehe: Sie findet mich lästig.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das ist eine Deutung: Wie jemand etwas findet, sieht man nicht. Eine Beobachtung schildert, was man sehen oder hören kann (Kap. 19.2, S. 429)."
+            }
+          },
+          {
+            "wer": "Selin",
+            "text": "Eine schriftliche Abmachung ist ein Beleg.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Schriftliches lässt sich nachschlagen; der Lehrvertrag ist die erste Stelle dafür (Kap. 1.4, S. 28). Im Fall ist es der Ausbildungsplan."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -219,7 +240,28 @@
         "beide Sätze aus dem Plan notiert",
         "Abweichung benannt",
         "Einstieg ohne Vorwurf formuliert"
-      ]
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Mara",
+            "text": "Im Einstieg sage ich am besten gleich, wer schuld ist.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Wer Schuld sucht, schliesst das Gespräch. Besser: die Beobachtung schildern und offen fragen; nicht Schuldige suchen, sondern Lösungen (Kap. 1.4, S. 36)."
+            }
+          },
+          {
+            "wer": "Tim",
+            "text": "Zuerst notiere ich, was im Plan steht, dann, was abweicht.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "So bleiben Abgemachtes und Beobachtetes getrennt. Vorgehen aus dieser Aufgabe, nicht wörtlich im Lehrmittel."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -359,23 +401,23 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Abmachung, Beobachtung und Deutung sind vermischt; eine Fundstelle fehlt.",
-        "Eine Fundstelle ist genannt; Abmachung, Beobachtung und Deutung sind nur teilweise getrennt.",
-        "Abmachung, Beobachtung und Deutung sind korrekt getrennt und mit passender Fundstelle belegt.",
-        "Die Trennung ist genau; die passende Fundstelle stützt eine Rückfrage zu dem, was noch offen ist."
+        "Abmachung, Beobachtung und Deutung sind vermischt; keine Fundstelle.",
+        "Eine Fundstelle ist genannt; Beobachtung und Deutung sind nur teilweise getrennt.",
+        "Abmachung, Beobachtung und Deutung sind getrennt und mit Fundstelle belegt.",
+        "Die Trennung ist genau; die Fundstelle stützt eine Rückfrage zum Offenen."
       ],
-      "indikator_produkt": "Die Notiz trennt Abmachung, Beobachtung und Deutung und nennt die Fundstelle im Plan."
+      "indikator_produkt": "Die Notiz nennt die Fundstelle im Plan; der Einstieg schildert nur die Beobachtung."
     },
     {
       "kn_kriterium": "Rechtliches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Was abgemacht oder vorgegeben ist, wird nicht genannt oder falsch wiedergegeben.",
-        "Eine Vorgabe ist genannt, aber nicht auf den Fall bezogen.",
-        "Die Vorgabe ist korrekt auf den Fall angewendet, mit Fundstelle.",
-        "Die Vorgabe ist begründet angewendet; gezeigt ist auch, was sie im Fall offenlässt."
+        "Die Abmachung fehlt oder ist falsch wiedergegeben.",
+        "Eine Abmachung ist genannt, aber nicht auf den Fall bezogen.",
+        "Die Abmachung ist auf den Fall angewendet, mit Fundstelle.",
+        "Die Abmachung ist begründet angewendet; gezeigt ist, was sie offenlässt."
       ],
-      "indikator_produkt": "Der nächste Schritt ist an der Vorgabe im Plan geprüft: was sie regelt, was offen bleibt."
+      "indikator_produkt": "Der Schritt ist an der Abmachung im Plan geprüft: was sie regelt und was offen bleibt."
     }
   ],
   "lernfortschritt": {
@@ -394,7 +436,8 @@
     },
     {
       "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Stelle im Plan (LF2)"
+      "fuer": "für die Stelle im Plan (LF2)",
+      "tun": "Notieren Sie Stelle im Plan und Beobachtung nebeneinander, in Stichworten."
     },
     {
       "ref": "lm-16-1-diskussion",
@@ -672,12 +715,64 @@
             "zwei Funde mit Seite (a)",
             "Belegtes und Offenes getrennt (b)",
             "Bitte mit Fundstelle, ohne Vorwurf (c)"
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Emil",
+                  "text": "Konflikte ignorieren ist am besten.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Am nachhaltigsten ist das Gespräch; wer die Kommunikation abbricht, riskiert die Eskalation (Kap. 1.4, S. 35)."
+                  }
+                },
+                {
+                  "wer": "Zoe",
+                  "text": "Schwierigkeiten sind noch kein Lehrabbruchgrund.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "So steht es im Lehrmittel (Kap. 1.4, S. 35). Lassen sich die Schwierigkeiten nicht lösen, kann der Lehrvertrag im gegenseitigen Einverständnis aufgelöst werden."
+                  }
+                }
+              ]
+            },
+            null
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lina",
+                "text": "Eine Bitte darf ruhig wie eine Forderung klingen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Eine Bitte bleibt offen und ohne Schuldzuweisung, damit die Gegenseite antworten kann; nicht Schuldige, sondern Lösungen suchen (Kap. 1.4, S. 36)."
+                }
+              },
+              {
+                "wer": "Omar",
+                "text": "Mit einer offenen Frage lade ich zur Antwort ein.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Offene Fragen mit «wie» führen zu konkreten Antworten (Kap. 1.4, S. 36)."
+                }
+              }
+            ]
+          },
+          "fragen_fertig_wenn": [
+            null,
+            [
+              "Belegtes im Plan notiert",
+              "Offenes als Frage notiert"
+            ]
           ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
-          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall",
+          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall (S. 31, 34)",
           "pol_typ": "recht_praxis",
           "text": "Laut Plan werden Änderungen gemeinsam besprochen, der Betrieb braucht Sie aber für die Lieferung. Sofort am Morgen ansprechen oder danach nachfragen? Entscheiden Sie und sagen Sie, was Sie zusichern.",
           "liefert": "Nächster Schritt mit Zugeständnis",
@@ -686,7 +781,7 @@
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Prüfen Sie beide Wege an der Abmachung: Wird die Änderung so noch besprochen?"
+              "Prüfen Sie beide Wege am Plan und an den Pflichten (Kap. 1.4, S. 31, 34)."
             ],
             "satzanfaenge": [
               "«Sofort ansprechen hat den Vorteil, dass …»",
@@ -699,13 +794,13 @@
             "kern": "Erwartungshorizont: Abmachung ↔ dringender Auftrag",
             "erwartungshorizont": {
               "gut_wenn": [
-                "Die Abmachung ist genannt: Änderungen werden gemeinsam besprochen (Plan, Satz 2); die Lieferung ist als berechtigtes Anliegen des Betriebs anerkannt.",
+                "Die Abmachung ist genannt: Änderungen werden gemeinsam besprochen (Plan, Satz 2); die Lieferung ist als berechtigtes Anliegen des Betriebs anerkannt. Hintergrund: Lernende befolgen Anordnungen (Kap. 1.4, S. 31), der Betrieb bildet fachgemäss aus (S. 34). Offen bleibt, wann die Übung nachgeholt wird.",
                 "Beide Wege sind mit einem Vorteil und einer Bedingung verglichen.",
                 "Der Entscheid ist begründet und enthält ein Zugeständnis an den Betrieb (z. B. Hilfe bei der Lieferung).",
                 "Ein nächster Schritt ist konkret: Ersatztermin erfragen oder ein Gespräch am selben Tag fest abmachen (früh ansprechen, Termin festlegen: Kap. 1.4, S. 36)."
               ],
-              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht an, weil dann die Änderung noch vor dem Nachmittag besprochen ist, wie es im Plan steht. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin. So weiss der Betrieb, dass er auf mich zählen kann, und meine Übung fällt nicht einfach weg.»",
-              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger, und in zehn Minuten unter Druck klärt sich wenig. Ich sage am Morgen nur kurz, dass ich die Übung nach der Lieferung ansprechen möchte, und bitte um fünf Minuten um 17 Uhr. Dann schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
+              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht an, weil dann die Änderung noch vor dem Nachmittag besprochen ist, wie es im Plan steht. Offen lässt der Plan, wann ich die Übung nachhole. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin. So weiss der Betrieb, dass er auf mich zählen kann, und meine Übung fällt nicht einfach weg.»",
+              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger, und in zehn Minuten unter Druck klärt sich wenig. Im Plan steht, dass wir Änderungen gemeinsam besprechen; wann das geschieht, lässt er offen. Ich sage am Morgen nur kurz, dass ich die Übung nach der Lieferung ansprechen möchte, und bitte um fünf Minuten um 17 Uhr. Dann schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
               "nicht_tragfaehig": "Nur «Die Lieferung geht vor, ich sage nichts» oder «Die Übung steht im Plan, also mache ich keine Lieferung» – ohne Bezug zur Abmachung und ohne Zugeständnis."
             }
           },
@@ -713,7 +808,28 @@
             "beide Wege mit Vorteil verglichen",
             "Entscheid begründet",
             "Zugeständnis an den Betrieb genannt"
-          ]
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Chiara",
+                "text": "Zugeständnis heisst: Ich verzichte auf die Übung.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ein Zugeständnis ist etwas, das ich dem Betrieb zusichere, etwa Hilfe bei der Lieferung. Mein Anliegen darf bleiben; Kompromissbereitschaft zeigen (Kap. 1.4, S. 36)."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Ich kann ein Gespräch für heute fest abmachen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Zeit, Ort und Thema festlegen gibt dem Anliegen Gewicht (Kap. 1.4, S. 36)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -747,7 +863,7 @@
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
       "bruecke": [
-        "«Die Stelle zeigt mir …»",
+        "«Im Lehrmittel steht (S. …), dass …»",
         "«Bei meinem Termin weiss ich …»",
         "«Deshalb frage ich …»"
       ],
@@ -777,7 +893,7 @@
               "Leiten Sie aus dem Fund einen Schritt für Ihr Gespräch ab, nicht eine Klage."
             ],
             "satzanfaenge": [
-              "«Im Artikel zeigt sich …; darum bitte ich …»"
+              "«Im Text zeigt sich …; darum bitte ich …»"
             ],
             "produkt": "Ihre Antwort c) kommt als Beleg mit Bitte in die Gesprächsnotiz (Schritt 03)."
           },
@@ -793,7 +909,7 @@
               },
               {
                 "label": "b)",
-                "text": "Belegt im Plan: Übungstermin und gemeinsame Besprechung von Änderungen. Zu fragen: der Ersatztermin. Der Artikel klärt nicht, was im Betrieb abgemacht ist.",
+                "text": "Belegt im Plan: Übungstermin und gemeinsame Besprechung von Änderungen. Zu fragen: der Ersatztermin. Der Text klärt nicht, was im Betrieb abgemacht ist.",
                 "quelle": "Fall; Quelle, Abs. 6"
               },
               {
@@ -811,27 +927,27 @@
               },
               {
                 "label": "Hinweis",
-                "text": "Der Artikel stützt einen Gesprächsschritt, nicht die Abmachung. Lesegrenze vor «Berufsbildner ohne Zeit»."
+                "text": "Der Text stützt einen Gesprächsschritt, nicht die Abmachung. Lesegrenze vor «Berufsbildner ohne Zeit»."
               }
             ]
           },
           "anlass": "«Am Donnerstag soll ich stattdessen eine dringende Lieferung fertig machen, und der Übungstermin bleibt offen.»",
           "fragen": [
-            "Was macht es der Lernenden im Artikel schwer, ein Anliegen anzusprechen? Notieren Sie zwei Stellen mit Abschnitt und was sie zeigen.",
-            "Was ist an Ihrer Abmachung belegt, und was müssen Sie noch fragen? Was kann der Artikel für Ihren Fall nicht klären?"
+            "Was erschwert oder erleichtert im Text das Ansprechen eines Anliegens? Notieren Sie zwei Stellen mit Absatz oder Frage und was sie zeigen.",
+            "Was ist an Ihrer Abmachung belegt, und was müssen Sie noch fragen? Was kann der Text für Ihren Fall nicht klären?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Achten Sie darauf, wo etwas geschieht und wer mehr zu sagen hat."
+                "Achten Sie darauf, was ein Gespräch schwer oder leicht macht: Ort, Ton, Rollen."
               ],
               "satzanfaenge": [
-                "«Schwer wird es, wenn …»"
+                "«Schwer oder leicht wird es, wenn …»"
               ]
             },
             {
               "strategien": [
-                "Massgeblich für Ihre Abmachung bleibt der Plan, nicht der Artikel."
+                "Massgeblich für Ihre Abmachung bleibt der Plan, nicht der Text."
               ],
               "satzanfaenge": [
                 "«Belegt ist …; fragen muss ich …»"
@@ -842,7 +958,7 @@
             {
               "etiketten": [
                 "Fund",
-                "Stelle (Abschnitt)",
+                "Stelle (Absatz/Frage)",
                 "Bedeutung"
               ],
               "zeilen": 2
@@ -850,15 +966,43 @@
             null
           ],
           "fertig_wenn": [
-            "zwei Funde mit Abschnitt (a)",
+            "zwei Funde mit Absatz oder Frage (a)",
             "Belegtes und Offenes getrennt (b)",
             "Bitte mit Fund, ohne Vorwurf (c)"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lina",
+                "text": "Eine Bitte darf ruhig wie eine Forderung klingen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Eine Bitte bleibt offen und ohne Schuldzuweisung, damit die Gegenseite antworten kann; nicht Schuldige, sondern Lösungen suchen (Kap. 1.4, S. 36)."
+                }
+              },
+              {
+                "wer": "Omar",
+                "text": "Mit einer offenen Frage lade ich zur Antwort ein.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Offene Fragen mit «wie» führen zu konkreten Antworten (Kap. 1.4, S. 36)."
+                }
+              }
+            ]
+          },
+          "fragen_fertig_wenn": [
+            null,
+            [
+              "Belegtes im Plan notiert",
+              "Offenes als Frage notiert"
+            ]
           ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
-          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall",
+          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall (S. 31, 34)",
           "pol_typ": "recht_praxis",
           "text": "Laut Plan werden Änderungen gemeinsam besprochen, der Betrieb braucht Sie aber. Sofort am Morgen ansprechen oder danach nachfragen? Nutzen Sie Ihren Fund aus LF3. Entscheiden Sie, was Sie zusichern.",
           "liefert": "Nächster Schritt mit Zugeständnis",
@@ -866,7 +1010,7 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Prüfen Sie beide Wege an der Abmachung: Wird die Änderung so noch besprochen?",
+              "Prüfen Sie beide Wege am Plan und an den Pflichten (Kap. 1.4, S. 31, 34).",
               "Nutzen Sie den Fund aus LF3: Welcher Rahmen macht das Gespräch leichter?"
             ],
             "satzanfaenge": [
@@ -880,13 +1024,13 @@
             "kern": "Erwartungshorizont: Abmachung ↔ dringender Auftrag",
             "erwartungshorizont": {
               "gut_wenn": [
-                "Die Abmachung ist genannt: Änderungen werden gemeinsam besprochen (Plan, Satz 2); die Lieferung ist als berechtigtes Anliegen des Betriebs anerkannt.",
-                "Beide Wege sind mit einem Vorteil und einer Bedingung verglichen; der Fund aus LF3 ist einbezogen (z. B. Gespräch unter vier Augen statt vor anderen, Abs. 3, 6).",
+                "Die Abmachung ist genannt: Änderungen werden gemeinsam besprochen (Plan, Satz 2); die Lieferung ist als berechtigtes Anliegen des Betriebs anerkannt. Hintergrund: Lernende befolgen Anordnungen (Kap. 1.4, S. 31), der Betrieb bildet fachgemäss aus (S. 34). Offen bleibt, wann die Übung nachgeholt wird.",
+                "Beide Wege sind mit einem Vorteil und einer Bedingung verglichen; der Fund aus LF3 ist einbezogen (z. B. Gespräch unter vier Augen statt vor anderen, Abs. 3, 6; mit der Ersatzquelle z. B. nicht anklagend ansprechen, Abs. 5).",
                 "Der Entscheid ist begründet und enthält ein Zugeständnis an den Betrieb (z. B. Hilfe bei der Lieferung).",
                 "Ein nächster Schritt ist konkret: Ersatztermin erfragen oder ein Gespräch am selben Tag fest abmachen."
               ],
-              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht unter vier Augen an. Im Artikel wird deutlich, wie schwer es ist, vor anderen etwas zu sagen (Abs. 3, 6); am Morgen sind wir allein. So ist die Änderung besprochen, wie es im Plan steht. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin.»",
-              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger. Ich bitte nur kurz um fünf Minuten um 17 Uhr, dann ist Ruhe und niemand hört mit. Dort schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
+              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht unter vier Augen an. Im Artikel wird deutlich, wie schwer es ist, vor anderen etwas zu sagen (Abs. 3, 6); am Morgen sind wir allein. So ist die Änderung besprochen, wie es im Plan steht; offen bleibt, wann ich die Übung nachhole. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin.»",
+              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger. Im Plan steht, dass wir Änderungen gemeinsam besprechen; wann, steht dort nicht. Ich bitte nur kurz um fünf Minuten um 17 Uhr, dann ist Ruhe und niemand hört mit. Dort schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
               "nicht_tragfaehig": "Nur «Wie im Artikel: Man kann eh nichts sagen» oder «Die Übung steht im Plan, also mache ich keine Lieferung» – ohne Bezug zur Abmachung und ohne Zugeständnis."
             }
           },
@@ -894,7 +1038,28 @@
             "beide Wege mit Vorteil verglichen",
             "Fund aus LF3 einbezogen",
             "Zugeständnis an den Betrieb genannt"
-          ]
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Chiara",
+                "text": "Zugeständnis heisst: Ich verzichte auf die Übung.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ein Zugeständnis ist etwas, das ich dem Betrieb zusichere, etwa Hilfe bei der Lieferung. Mein Anliegen darf bleiben; Kompromissbereitschaft zeigen (Kap. 1.4, S. 36)."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Ich kann ein Gespräch für heute fest abmachen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Zeit, Ort und Thema festlegen gibt dem Anliegen Gewicht (Kap. 1.4, S. 36)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [
@@ -910,7 +1075,7 @@
       ],
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Artikels (S. 5)",
+        "fuer": "für das Lesen des Textes (S. 5)",
         "beispiel": [
           "Frage: Wann fährt der letzte Bus? · Stichwort notiert: 23.40 Uhr (Beispielwert, Abschnitt 2)"
         ]
@@ -938,7 +1103,7 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für den Artikel"
+          "fuer": "für den Text"
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -950,7 +1115,7 @@
   "woerter_lf1": [
     {
       "wort": "Materialprüfung",
-      "erklaerung": "Übung, bei der man Material auf Fehler kontrolliert"
+      "erklaerung": "Übung, bei der man Material prüft"
     },
     {
       "wort": "Anleitung",

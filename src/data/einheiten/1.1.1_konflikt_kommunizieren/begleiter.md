@@ -5,7 +5,7 @@ kompetenz: "1.1 — Ich kann eine passende Information zur Ausbildung finden, da
 autor: "Kernteam 1 — BBW Winterthur"
 stand: "2026-12-04"
 version: "2.1.0"
-lehrgang: "EFZ 3J"
+lehrgang: "EFZ 3J / EFZ 4J"
 thema: "T1 — Ins Berufsleben einsteigen"
 lebensbezug: "1.1"
 quellen_json:
@@ -38,14 +38,14 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3–5 | 12 Seiten | Abmachung, Beobachtung und Deutung trennen, die Stelle im Plan als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
-| Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3–5 | 12 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, den Zugriff im Zweierbereich prüfen, einen Klärungssatz begründen und den Wechsel zu zweit führen |
+| Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3 (2–4) | 12 Seiten | Abmachung, Beobachtung und Deutung trennen, die Stelle im Plan als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
+| Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3 (2–4) | 12 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, den Zugriff im Zweierbereich prüfen, einen Klärungssatz begründen und den Wechsel zu zweit führen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Einkauf am Samstag – wer übernimmt was?<!--/hko-->» | 3 | 3 | 4 Seiten | eine neue Abmachung im Haushalt prüfen, eine Lösungsskizze schreiben, ein kurzes Votum halten, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
 Alle Lernenden bearbeiten beide Hefte nacheinander, je in der Spur, die du wählst. Der Auftrag führt die zwei Werkzeuge vor dem KN zusammen.
 
-**Die Kompetenzen (nRLP EFZ 3J, Lebensbezug 1.1)**
+**Die Kompetenzen (nRLP EFZ 3J und EFZ 4J, Lebensbezug 1.1)**
 
 | Heft | Nr. | Kompetenz |
 |---|---|---|
@@ -81,19 +81,19 @@ Die Indikatoren stehen im Heft auf S. 8 unter «Woran sehe ich das?», die Punkt
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
-| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Die Notiz trennt Abmachung, Beobachtung und Deutung und nennt die Fundstelle im Plan.<!--/hko--> |
-| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Rechtliches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Der nächste Schritt ist an der Vorgabe im Plan geprüft: was sie regelt, was offen bleibt.<!--/hko--> |
-| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Der Vermerk begründet die Wahl des Kanals mit dem Ziel und nennt Einwand und Folge.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Die Notiz nennt die Fundstelle im Plan; der Einstieg schildert nur die Beobachtung.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Rechtliches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Der Schritt ist an der Abmachung im Plan geprüft: was sie regelt und was offen bleibt.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Der Vermerk begründet die Kanalwahl und nennt Einwand und Folge.<!--/hko--> |
 | B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Der Wechsel vertritt in Ich-Form einen nächsten Schritt und nimmt das Gegenanliegen auf.<!--/hko--> |
 
 Heft A trägt Fachkorrektheit und Rechtliches Prinzip, weil die Gesprächsnotiz zeigt, ob Abmachung, Beobachtung und Deutung getrennt sind und ob der nächste Schritt an der Abmachung im Plan geprüft ist. Heft B trägt Argumentation und Position, weil der Vermerk die Wahl des Kanals begründet und der Wechsel einen nächsten Schritt in Ich-Form vertritt.
 
-- Die Kriterien stehen im Wortlaut des KN, mit vier Stufen von 0 bis 3 Punkten, in beiden Spuren gleich.
+- Die Kriterien tragen Name und Dimension des KN. Die Texte zu 0 bis 3 Punkten formuliert jedes Heft mit den Begriffen, die es übt; in beiden Spuren sind sie gleich.
 - Die Lernenden füllen die Spalte «Selbst» vor der Abgabe; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
-> [!coaching] KN-Wortlaut im Heft lesen
-> Die Stufentexte sind die des KN. In Heft B verlangt die Stufe mit 3 Punkten bei Position / Werthaltung, dass das Anliegen der Gegenseite sichtbar berücksichtigt ist. Im Heft heisst das konkret: Der Wechsel nimmt auf, was die Person mit der Rückfrage braucht. Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile, nicht eine allgemeine Lesart des Stufentexts.
+> [!coaching] Heft-Punkte und KN-Wortlaut
+> Die Texte zu den Punkten gehören dem Heft; der Auftragsbogen und das KN-Blatt tragen den Wortlaut des KN. In Heft B verlangt der Text zu 3 Punkten bei Position / Werthaltung, dass das Anliegen der Gegenseite sichtbar berücksichtigt ist. Im Heft heisst das konkret: Der Wechsel nimmt auf, was die Person mit der Rückfrage braucht. Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile, nicht eine allgemeine Lesart des Punktetexts.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Es gibt keine Note ausserhalb des KN. Willst du den Auftrag gewichten, ist das ein eigener Entscheid, den die Lernenden vorher kennen.
@@ -198,7 +198,7 @@ Beide Hefte haben beide Spuren. Die Spuren teilen Situation, LF1, LF2, Produkt u
 | Was | Heft A | Heft B |
 |---|---|---|
 | LF3, Spur ohne Medien | Kap. 1.4, S. 35–36: Konfliktursache und Vorbereitung der Aussprache; b) am offenen Übungstermin | Kap. 17.4, S. 400–401: Empfängerkreis und Klarheit der E-Mail; b) Übertragung auf Gruppenkanal und Zweierbereich |
-| LF3, Spur mit Medien | Artikel SRF Dialog, Ausschnitt bis vor «Berufsbildner ohne Zeit»; a) was das Ansprechen schwer macht, b) was belegt und was zu fragen ist | Interview SRF Espresso, zwei Fragen; a) wie Wortwahl und Vorgehen die Klärung prägen, b) belegt oder vermutet |
+| LF3, Spur mit Medien | Artikel SRF Dialog, Ausschnitt bis vor «Berufsbildner ohne Zeit»; a) was das Ansprechen erschwert oder erleichtert, b) was belegt und was zu fragen ist | Interview SRF Espresso, zwei Fragen; a) wie Wortwahl, Vorgehen oder Publikum die Klärung prägen, b) Beobachtung oder Deutung |
 | LF4, Pol-Typ ohne Medien | Regel und Praxis: Abmachung im Plan gegen dringenden Auftrag | Modell und eigener Fall: vier Ohren an der Nachricht im Kanal |
 | LF4, Pol-Typ mit Medien | Regel und Praxis, mit dem Fund aus dem Artikel | Position und Gegenposition: sofort im Kanal korrigieren oder zuerst zu zweit klären |
 | Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: keine Vertiefung | ohne: Denkhilfe · mit: keine Vertiefung |
@@ -235,10 +235,16 @@ Die Einheit hat keine Vertiefungsquellen: S. 12 vertieft den Transfer mit dem Ma
 - **Links:** Vor dem Einsatz die Links in Kap. 5 prüfen (Spalte «Geprüft am»).
 
 > [!warnung] Lesegrenze im Artikel von Heft A
-> Der Artikel schildert nach dem Ausschnitt Belästigung und einen Suizidversuch. Sag vor dem Lesen deutlich, wo der Ausschnitt endet, und lass bei Bedarf nur bis zur Einschätzung der Berufsberaterin lesen. Niemand muss eigene Erfahrungen schildern; die Hefte arbeiten mit erfundenen Fällen. Wer betroffen ist, bekommt Raum für ein Gespräch unter vier Augen.
+> Der Ausschnitt endet mit der Einschätzung der Berufsberaterin, direkt vor dem Zwischentitel «Berufsbildner ohne Zeit»; danach folgen Belästigung und ein Suizidversuch. Sag vor dem Lesen deutlich, wo der Ausschnitt endet. Schon im Ausschnitt schildert die junge Frau starke Belastung (Weinen, Schlaflosigkeit, Erbrechen, Gewichtsverlust, Absatz 5). Wer das nicht lesen will, liest nur die Absätze 1–3 und 6; für a) reichen die Absätze 3 und 6. Niemand muss eigene Erfahrungen schildern; die Hefte arbeiten mit erfundenen Fällen. Wer betroffen ist, bekommt Raum für ein Gespräch unter vier Augen.
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt die Quelle aus, nimmst du die Ersatzquelle mit demselben Auftrag und denselben Fragen. In Heft A ist das das Espresso-Interview, in Heft B der Dialog-Artikel; die Lösung steht unter «Mit Ersatzquelle». Der Ersatz zeigt in A keinen Ausbildungsfall, in B keinen digitalen Kanal; b) bleibt darum am eigenen Fall. Weil beide Hefte dieselben zwei Artikel in umgekehrter Rolle nutzen, lesen manche denselben Text zweimal: Weise dann auf die andere Frage hin. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien.
+> Fällt die Quelle aus, nimmst du die Ersatzquelle. In Heft A ist das das Espresso-Interview, in Heft B der Dialog-Artikel; die Lösung steht unter «Mit Ersatzquelle». Frage a) und die Fundzeilen sind für beide Texte formuliert (Stelle mit Absatz oder Frage). Gedruckt ist aber nur der Auftrag der Quelle, und die Wörter zur Quelle gehören zum gedruckten Text. Sag darum die Zeilen der Tabelle unten an oder schreib sie an die Tafel. Der Ersatz zeigt in A keinen Ausbildungsfall, in B keinen digitalen Kanal; b) bleibt darum am eigenen Fall. Weil beide Hefte dieselben zwei Artikel in umgekehrter Rolle nutzen, lesen manche denselben Text zweimal: Weise dann auf die andere Frage hin. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien.
+
+| Mit Ersatzquelle | Heft A (Espresso-Interview) | Heft B (Dialog-Artikel) |
+|---|---|---|
+| Auftrag (statt der gedruckten Zeile) | «Lesen Sie das Interview (QR-Seite) ab der Frage zum Vorgehen im Konflikt bis zur Antwort auf die Frage nach dem nächsten Schritt. Beantworten Sie a) und b) in Stichworten.» | «Lesen Sie den Artikel (QR-Seite) vom Anfang bis vor den Zwischentitel «Berufsbildner ohne Zeit». Beantworten Sie a) und b) in Stichworten.» |
+| Wörter zur Quelle (statt der gedruckten Box) | interpretieren: deuten, wie etwas gemeint ist · anklagend: mit einem Vorwurf · nachdoppeln: noch einmal nachfragen oder nachfassen | Diplomübergabe: Feier, an der man den Abschluss erhält · zurechtweisen: jemandem streng sagen, was falsch war · asymmetrisch: ungleich; eine Seite hat mehr Macht |
+| Stelle notieren | die Frage, unter der die Stelle steht | der Absatz, vom Anfang an gezählt |
 
 ## 3. Herausforderung A — Eine Ausbildungsabmachung klären
 
@@ -297,19 +303,19 @@ Die fünf Schritte auf S. 8:
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Die Seite zeigt das Produkt (Gesprächsnotiz und Gespräch) und den Weg über die vier Leitfragen; in der Spur mit Medien steht dort auch der Kurzeintrag der Quelle.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Abmachung, Beobachtung und Deutung. Dass der Vertrag bei Unklarheiten die erste Stelle zum Nachschlagen ist, steht in Kap. 1.4, S. 28; das wertfreie Schildern und die Rückfrage in Kap. 19.2, S. 428–429. Die Wörterbox erklärt drei Wörter aus der Situation; die Karte «Einen Begriff erklären» hilft mit Beispiel und Gegenbeispiel.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Abmachung, Beobachtung und Deutung. Dass der Vertrag bei Unklarheiten die erste Stelle zum Nachschlagen ist, steht in Kap. 1.4, S. 28; im Fall ist es der Ausbildungsplan. Strittige Fakten und eigene Sichtweisen auseinanderhalten: Kap. 1.4, S. 36. Das wertfreie Schildern und die Rückfrage: Kap. 19.2, S. 428–429; eine Deutung kann danebenliegen, weil Kommunikation nur gelingt, wenn die Nachricht so verstanden wird, wie sie gemeint ist. Die Wörterbox erklärt drei Wörter aus der Situation; die Karte «Einen Begriff erklären» hilft mit Beispiel und Gegenbeispiel.
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt die zwei Sätze aus dem Plan, den Vergleich mit dem Auftrag und einen ersten Satz ohne Vorwurf. Die Karte zu Stichwortnotizen hilft, Stelle und Beobachtung knapp festzuhalten.
 
 > [!coaching] LF1 und LF2: Deutung erkennen
-> Bestehe darauf, dass «Ihr ist meine Übung egal» als Deutung markiert wird, nicht als Beobachtung. Frage zurück: «Woran hast du das gesehen?» Wer nur sagen kann, was er vermutet, hat eine Deutung. Beim Einstieg auf S. 4 hilft die offene Frage mit «Wie …?» aus Kap. 1.4, S. 36.
+> Bestehe darauf, dass «Ihr ist meine Übung egal» als Deutung gekennzeichnet wird, nicht als Beobachtung. Frage zurück: «Woran hast du das gesehen?» Wer nur sagen kann, was er vermutet, hat eine Deutung. Beim Einstieg auf S. 4 hilft die offene Frage mit «Wie …?» aus Kap. 1.4, S. 36.
 
 **S. 5–6 — Analysieren (Block: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 1.4, S. 35–36. a) verlangt einen möglichen Konfliktgrund (S. 35) und einen Hinweis zur Vorbereitung der Aussprache (S. 36), je mit Seite. b) fragt, was davon zum offenen Termin passt und was noch zu fragen ist. Warum der Ersatztermin fehlt, steht nicht im Lehrmittel. Die Karte SQ3R ist gewählt, weil eine klare Lesefrage zu zwei Funden führt.
-- *Spur mit Medien:* Artikel von SRF Dialog, rund 230 Wörter bis vor «Berufsbildner ohne Zeit». a) fragt, was es der Lernenden im Artikel schwer macht, ein Anliegen anzusprechen; b) trennt, was in der eigenen Abmachung belegt ist und was der Artikel nicht klären kann. Die Box erklärt «Diplomübergabe», «zurechtweisen» und «asymmetrisch». Es gilt dieselbe Karte SQ3R.
+- *Spur mit Medien:* Artikel von SRF Dialog, rund 230 Wörter bis vor «Berufsbildner ohne Zeit». a) fragt, was im Text das Ansprechen eines Anliegens erschwert oder erleichtert; b) trennt, was in der eigenen Abmachung belegt ist und was der Text nicht klären kann. Die Box erklärt «Diplomübergabe», «zurechtweisen» und «asymmetrisch». Es gilt dieselbe Karte SQ3R.
 
-**S. 7 — Beurteilen (Block: 10–20 (15) Min.).** LF4 vergleicht zwei Wege: sofort am Morgen ansprechen oder nach der Lieferung nachfragen. Beide sind vertretbar, wenn sie die Abmachung aufnehmen und dem Betrieb etwas zusichern.
+**S. 7 — Beurteilen (Block: 10–20 (15) Min.).** LF4 vergleicht zwei Wege: sofort am Morgen ansprechen oder nach der Lieferung nachfragen. Beide sind vertretbar, wenn sie die Abmachung aufnehmen und dem Betrieb etwas zusichern. Die Regel besteht aus dem Plan und den Pflichten beider Seiten: Lernende befolgen Anordnungen (Kap. 1.4, S. 31), der Betrieb bildet fachgemäss aus (S. 34). Offen lässt die Regel, wann die Übung nachgeholt wird; dort setzt das Zugeständnis an.
 
 - *Spur ohne Medien:* Regel und Praxis; die Denkhilfe hat die Etiketten «Weg», «Vorteil» und «Bedingung».
 - *Spur mit Medien:* Regel und Praxis mit dem Fund aus LF3, etwa ein Gespräch unter vier Augen; es gibt keinen Kasten «Vertiefung».
@@ -412,7 +418,7 @@ Die fünf Schritte auf S. 8:
 | Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->6<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->2<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->4<!--/hko--> |
 | Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Klarheit schaffen vs. Beziehung schützen<!--/hko--> |
 | KN-Kriterien | Argumentation (SuK), Position / Werthaltung (Ges) |
-| Lehrmittel | Kap. 17.4, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 400-401<!--/hko--> · Kap. 20.7, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 447<!--/hko--> · Kap. 19.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 427-428<!--/hko--> |
+| Lehrmittel | Kap. 17.4, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 400-401<!--/hko--> · Kap. 20.8, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 450<!--/hko--> · Kap. 19.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 427-428<!--/hko--> |
 
 Heft B trägt zwei Kompetenzen. So verteilen sich ihre Verben auf das Heft:
 
@@ -443,7 +449,7 @@ Heft B trägt zwei Kompetenzen. So verteilen sich ihre Verben auf das Heft:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Mein Klärungswechsel und mein Vermerk<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Ein Wechsel von vier bis sechs kurzen Beiträgen zu zweit, im Übungswerkzeug oder auf dem Übungsblatt. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Auf S. 9 der Vermerk: Empfängerkreis, Hilfestelle, Ergebnis der Kontrolle, Grund für den Kanal. Übungsrollen statt Namen.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Ein Wechsel von vier bis sechs kurzen Beiträgen zu zweit, im Übungswerkzeug oder auf dem Übungsblatt. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Auf S. 9 der Vermerk: Empfängerkreis, Hilfestelle, Ergebnis der Kontrolle, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
@@ -457,7 +463,7 @@ Die fünf Schritte auf S. 8:
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - Klärungswechsel mit 4–6 Beiträgen, Übungsrollen statt Namen
-- Vermerk auf S. 9: Empfängerkreis, Hilfestelle, Kontrolle, Grund
+- Vermerk auf S. 9: Empfängerkreis, Hilfestelle, Kontrolle, Grund, Einwand, Folge
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
@@ -468,10 +474,10 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt Kanal, Empfängerkreis und Zugriffsrecht. Für den Empfängerkreis hilft Kap. 17.4, S. 400–401 (Hinweise zur E-Mail, CC und BCC), für den Schutz von Daten Kap. 20.7, S. 447. «Zugriffsrecht» ist kein Begriff des Lehrmittels; die Lösung sagt das. Die Karte «Einen Begriff erklären» hilft.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt, in der Werkzeughilfe den Weg zum Zweierbereich zu finden und zwei Dinge zu prüfen: die Mitglieder und eine Testnachricht. Die Suche mit wenigen Schlüsselbegriffen stützt Kap. 20.8, S. 450. Die Akteurskarte hilft, die zwei Rollen zu bestimmen, die Zugriff brauchen.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt, in der Werkzeughilfe den Weg zum Zweierbereich zu finden und zwei Dinge zu prüfen: die Mitglieder und eine Testnachricht. Die Suche mit wenigen Schlüsselbegriffen stützt Kap. 20.8, S. 450. Die Karte «Stichwortnotizen» hilft, die Hilfestelle und das Ergebnis der zwei Kontrollen kurz festzuhalten.
 
 > [!hinweis] Die Werkzeughilfe bereitest du vor
-> Das Lehrmittel liefert keine Bedienanleitung. Gib eine kurze, bebilderte Werkzeughilfe ab: Weg zum Zweierbereich, Bild der Mitgliederanzeige mit genau zwei Übungsrollen und ungefährlichen Beispieldaten. Mit eingerichtetem Übungswerkzeug richten die Paare den Bereich selbst ein und senden die Testnachricht. Ohne Werkzeug prüfen sie dieselben zwei Punkte am Bild; baue dafür eine kleine Abweichung ein, etwa eine dritte Person in der Anzeige. Beides deckt das Lesen der Anleitung und das Prüfen der Einstellungen ab; das Einrichten selbst nur der Weg mit Werkzeug.
+> Das Lehrmittel liefert keine Bedienanleitung. Gib eine kurze, bebilderte Werkzeughilfe ab: Weg zum Zweierbereich, Bild der Mitgliederanzeige mit genau zwei Übungsrollen und ungefährlichen Beispieldaten, dazu das Bild einer neutralen Testnachricht mit Leseanzeige («gesehen von»). Mit eingerichtetem Übungswerkzeug richten die Paare den Bereich selbst ein und senden die Testnachricht. Ohne Werkzeug prüfen sie dieselben zwei Punkte an den beiden Bildern; baue dafür je eine kleine Abweichung ein, etwa eine dritte Person in der Anzeige und eine Leseanzeige, auf der eine Rolle fehlt. Beides deckt das Lesen der Anleitung und das Prüfen der Einstellungen ab; das Einrichten selbst nur der Weg mit Werkzeug.
 
 > [!coaching] LF1 und LF2: erst prüfen, dann schreiben
 > Bestehe darauf, dass vor dem ersten Beitrag die Mitglieder kontrolliert sind. Frage: «Wer liest im Zweierbereich mit, und woher weisst du das?» Die Testnachricht ist neutral; persönliche Rückmeldungen gehören erst in den Wechsel.
@@ -479,12 +485,12 @@ Die fünf Schritte auf S. 8:
 **S. 5–6 — Analysieren (Block: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 17.4, S. 400–401. a) verlangt je einen Hinweis zum Empfängerkreis und zur Klarheit einer Nachricht mit Seite; b) fragt, was sich auf Gruppenkanal und Zweierbereich übertragen lässt. Dass der Hinweis nicht die konkrete Freigabe regelt, ist Teil der Antwort. SQ3R ist gewählt, weil die Lesefrage zwei klare Funde ergibt.
-- *Spur mit Medien:* Interview von SRF Espresso, rund 160 Wörter, zwei Fragen mit Antworten. a) sucht zwei Stellen zu Wortwahl und Vorgehen; b) trennt Belegtes von Vermutetem und bindet den Kanal an die Schulvorgabe. Die Box erklärt «interpretieren», «anklagend» und «nachdoppeln». Es gilt dieselbe Karte SQ3R.
+- *Spur mit Medien:* Interview von SRF Espresso, rund 160 Wörter, zwei Fragen mit Antworten. a) sucht zwei Stellen zu Wortwahl, Vorgehen oder Publikum; b) trennt Beobachtung und Deutung und bindet den Kanal an die Schulvorgabe. Die Box erklärt «interpretieren», «anklagend» und «nachdoppeln». Es gilt dieselbe Karte SQ3R.
 
 **S. 7 — Beurteilen (Block: 10–20 (15) Min.).** LF4 verlangt eine begründete Wahl des Kanals mit einer Folge.
 
-- *Spur ohne Medien:* Modell und eigener Fall: die vier Ohren an der Nachricht im Kanal; die Denkhilfe hat die Etiketten «Kanal», «Vorteil» und «Grenze».
-- *Spur mit Medien:* Position und Gegenposition: sofort im Gruppenkanal korrigieren oder zuerst zu zweit klären, mit einem Fund aus LF3; kein Kasten «Vertiefung».
+- *Spur ohne Medien:* Modell und eigener Fall: eine Deutung der Nachricht mit den vier Ohren und einer Rückfrage prüfen, dann wählen: nur zu zweit klären oder zusätzlich den Stand im Kanal nennen. Verlangt sind Einwand, Folge und eine Grenze des Modells; die Denkhilfe hat die Etiketten «Kanal», «Vorteil» und «Einwand».
+- *Spur mit Medien:* Position und Gegenposition: sofort im Gruppenkanal korrigieren oder zuerst zu zweit klären, mit einem Fund aus LF3, Einwand und Folge; die vier Ohren prüfen, wie die Korrektur gehört wird; kein Kasten «Vertiefung».
 
 **S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen, «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einem Eintrag in einer Turnierliste, eine Wechselrede mit Übungsrollen und einen kurzen Vermerk; es zeigt die Form, nicht die Lösung. Die mögliche Lösung steht im Dokument «Lösungen».
 
@@ -528,11 +534,11 @@ Die fünf Schritte auf S. 8:
 > **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
 > - «<!--hko:hf_B.mindmap_aeste[0].titel-->Wer meine Nachricht sieht<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Kanal<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Empfängerkreis<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[2]-->Zugriffsrecht<!--/hko-->
 > - «<!--hko:hf_B.mindmap_aeste[1].titel-->Was ich aus der Nachricht lese<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Beobachtung<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Deutung<!--/hko-->
-> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Wie ich kläre<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Netiquette<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Klärungssatz<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[2]-->Rückfrage<!--/hko-->
-> - Zwei leere Knoten, etwa «CC und BCC» (ohne Medien) oder «Nachdoppeln» (mit Medien)
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Wie ich kläre<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Tonfall<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Klärungssatz<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[2]-->Rückfrage<!--/hko-->
+> - Zwei leere Knoten, etwa «CC und BCC» und «Betreffzeile» (ohne Medien) oder «Interpretieren» und «Nachdoppeln» (mit Medien)
 > - «gilt auch bei …»: etwa eine umstrittene Fahrgemeinschaft in einem Freizeitkurs; eine neutrale Mitteilung an alle, wenn sich nur die Abfahrtszeit ändert, ein Gespräch zu zweit, wenn sich jemand übergangen fühlt
 >
-> **Tragfähige Verbindungen, zum Beispiel:** Kanal → Empfängerkreis («bestimmt mit den») · Zugriffsrecht → Empfängerkreis («legt fest, wer gehört zum») · Deutung → Rückfrage («wird geprüft mit einer») · Netiquette → Klärungssatz («gibt den Ton vor für den») · Empfängerkreis → Klärungssatz («entscheidet, wo steht der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+> **Tragfähige Verbindungen, zum Beispiel:** Kanal → Empfängerkreis («bestimmt mit den») · Zugriffsrecht → Empfängerkreis («legt fest, wer gehört zum») · Deutung → Rückfrage («wird geprüft mit einer») · Tonfall → Klärungssatz («prägt die Wirkung vom») · Empfängerkreis → Klärungssatz («entscheidet, wo steht der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
 >
 > **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Schreiben Sie eine zweite Fassung Ihrer ersten Nachricht für eine Person, die Sie nicht gut kennen. Was ändern Sie, und warum?<!--/hko-->
 
@@ -555,7 +561,7 @@ Die fünf Schritte auf S. 8:
 **<!--hko:hf_B.bewertungsraster[2].produkt-->Klärungswechsel und Vermerk<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ 4–6 Beiträge, Rollen getauscht, ohne Namen
-☐ Vermerk: Empfängerkreis, Hilfestelle, Kontrolle
+☐ Vermerk: Empfängerkreis, Kontrolle, Grund, Einwand, Folge
 ☐ Grund für den Kanal in einem Satz
 <!--/hko-->
 
@@ -584,7 +590,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand d
 
 **Was du über die Quellen wissen musst**
 
-- Dialog-Artikel (Quelle A, Ersatz B): Bericht von RTS, auf SRF übersetzt. Er schildert Erfahrungen einer einzelnen Lernenden und eine Einschätzung einer Berufsberaterin. Die Erhebungszahlen im Ausschnitt tragen keine Frage und keine Lösung. Nach dem Ausschnitt folgen belastende Schilderungen; die Lesegrenze steht im Auftrag und in Kap. 2.
+- Dialog-Artikel (Quelle A, Ersatz B): Bericht von RTS, auf SRF übersetzt. Er schildert Erfahrungen einer einzelnen Lernenden und eine Einschätzung einer Berufsberaterin. Die Erhebungszahlen im Ausschnitt tragen keine Frage und keine Lösung. Schon Absatz 5 des Ausschnitts schildert starke Belastung; nach dem Ausschnitt folgen weitere belastende Schilderungen. Die Lesegrenze steht im Auftrag und in Kap. 2.
 - Espresso-Interview (Quelle B, Ersatz A): Eine Arbeitsrechtsexpertin spricht über Konflikte am Arbeitsplatz von Erwachsenen. Der Ausschnitt endet vor den rechtlichen Ausführungen; Rechtsfolgen gehören nicht zum Auftrag.
 - Beide Quellen tragen einen Gesprächsschritt, nicht eine Vertragsklausel und nicht die Kanalwahl. Massgeblich bleiben der Plan im Fall (A) und die Schulvorgabe (B).
 
@@ -634,7 +640,7 @@ Der Auftrag ist die Generalprobe mit Rückmeldung: ein neuer Fall im Lebensberei
 <!--/hko-->
 
 > [!coaching] Was die Schwester will, steht nicht im Fall
-> Der Fall sagt nicht, ob die Schwester tauschen würde. Eine begründete Annahme genügt, wenn sie als Annahme markiert ist und der Vorschlag eine Rückfrage an die Schwester enthält.
+> Der Fall sagt nicht, ob die Schwester tauschen würde. Eine begründete Annahme genügt, wenn sie als Annahme gekennzeichnet ist und der Vorschlag eine Rückfrage an die Schwester enthält.
 
 ### Ablauf über drei Lektionen (Vorschlag)
 
@@ -685,7 +691,7 @@ Plane zwischen Abgabe und KN mindestens eine Lektion Rückmeldung ein; das ist e
 | | Gemeinsamer Auftrag | KN |
 |---|---|---|
 | Zweck | Übung mit Rückmeldung | Nachweis |
-| Kriterien | dieselben vier, gleicher Wortlaut, gleiche Stufen | vier KN-Kriterien |
+| Kriterien | dieselben vier, gleicher Wortlaut, gleiche Punkte | vier KN-Kriterien |
 | Situation | neu, verbindet A und B, Familie und Haushalt | neu, verbindet A und B, anderer Lebensbereich |
 | Produkt | Lösungsskizze und Votum | eine der drei KN-Formen |
 | Rückmeldung | Selbsteinschätzung, dann Rückmeldung nach deiner Wahl | Note |
@@ -721,6 +727,9 @@ Auftrag und KN unterscheiden sich im Lebensbereich und in der Form des Produkts.
 | Fachgespräch | <!--hko:kn.kn_typen[0].format-->mündlich, 30-35 Min. total pro Lernende/r<!--/hko--> | Erklären, Anwenden, Abwägen und Antworten auf Rückfragen | Rezeption schriftlich, Produktion und Interaktion mündlich | die Klasse klein ist oder du das Gespräch aus Heft A prüfen willst |
 | Mini Case schriftlich | <!--hko:kn.kn_typen[1].format-->schriftlich, 45-60 Min.<!--/hko--> | Unterscheiden, Entscheiden, konkrete Bitte | Rezeption und Produktion schriftlich | alle gleichzeitig in zwei Lektionen schreiben sollen |
 | Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | Prinzip, Übertragung und Grenze am eigenen Produkt | Produktion schriftlich | Produkte aus A oder B gut dokumentiert vorliegen |
+
+> [!coaching] Mini Case und Werkschau vorbereiten (freiwillig, Vorschlag)
+> Die Hefte haben dafür kein eigenes Feld; sie üben die Bausteine (Erklären, Unterscheiden, Entscheiden, Bitte in Ich-Form) in LF1–LF4 und im Produkt. Willst du die Form vorher üben, nutze den Abschluss-Block (S. 11–12) oder die vierte Lektion: (1) Mini Case: vier kurze Antworten zu einem Fall aus Heft A oder B, die letzte eine konkrete Bitte mit nächstem Schritt. (2) Werkschau: in zwei bis drei Sätzen auf einem separaten Blatt erklären, was das eigene Produkt (Notiz oder Vermerk) genützt hat. (3) Transfer am Ast «gilt auch bei …» (S. 11): 200–250 Wörter zu Grundsatz, Vergleich mit dem neuen Fall und Grenze (wann ist ein rascher Schritt wichtiger als eine sorgfältige Klärung?). Rückmeldung nach deiner Wahl; der Abschluss-Block ist Puffer und fällt zuerst weg.
 
 > [!coaching] Methodenwahl an die Zeit koppeln
 > Der Mini Case und die Werkschau passen in die zwei KN-Lektionen; das Fachgespräch muss gestaffelt werden (Kap. 1). Die Rubrik ist in allen Formen dieselbe.
