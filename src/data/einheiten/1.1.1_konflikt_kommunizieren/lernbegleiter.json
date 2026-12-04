@@ -1,0 +1,122 @@
+{
+  "id": "1.1.1_konflikt_kommunizieren_lernbegleiter",
+  "set_ref": "1.1.1_konflikt_kommunizieren_set",
+  "prinzip_ref": "1.1.1_konflikt_kommunizieren_prinzip",
+  "kn_ref": "1.1.1_konflikt_kommunizieren_kn",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "lernbegleiter": {
+    "version": "1.0",
+    "titel": "KI-Lernbegleiter — repetieren und sich auf den Kompetenznachweis vorbereiten",
+    "ziel": "Sie repetieren mit der KI (künstliche Intelligenz) für den Kompetenznachweis. Ein Prompt ist Ihre Eingabe an die KI.",
+    "kompetenzversprechen": "Ich kann eine passende Information zur Ausbildung finden, damit mein Anliegen begründen und es in einem Gespräch oder digital so vorbringen, dass eine Klärung möglich wird.",
+    "ki_frei_zuerst": {
+      "auftrag": "Schätzen Sie sich zuerst ohne KI ein, von 1 (unsicher) bis 5 (sicher). Beginnen Sie danach mit dem Punkt, der am tiefsten ist.",
+      "selbsteinschaetzung": [
+        "Ich kann eine Abmachung zu meiner Ausbildung finden und mein Anliegen damit begründen.",
+        "Ich kann Beobachtung und Deutung trennen und ohne Vorwurf ansprechen (Kap. 19.2).",
+        "Ich kann Kanal und Empfängerkreis so wählen, dass beide Seiten antworten können."
+      ]
+    },
+    "begriffe": [
+      "Ausbildungsabmachung",
+      "Fundstelle",
+      "Beobachtung",
+      "Deutung",
+      "Anliegen",
+      "Ich-Botschaft",
+      "Rückfrage",
+      "Aussprache",
+      "Kanal",
+      "Empfängerkreis",
+      "Zugriffsrecht",
+      "Klärungssatz",
+      "Tonfall"
+    ],
+    "strategie_karten": [
+      {
+        "key": "retrieval",
+        "technik": "Abfragen lassen",
+        "wann": "Wenn Sie testen wollen, ob Sie die Begriffe aus beiden Heften noch können.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: Konflikte in der Ausbildung klären. Frag mich ab: Anliegen, Ich-Botschaft, Rückfrage, Aussprache, Kanal, Empfängerkreis. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die Lösung der KI vom Glossar in Ihren Heften ab, gilt das Glossar."
+      },
+      {
+        "key": "feynman",
+        "technik": "Selbst erklären",
+        "wann": "Wenn Sie einen Begriff kennen, ihn aber noch nicht selbst erklären können.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: Konflikte in der Ausbildung klären. Mein Begriff und meine Erklärung: [Begriff und Erklärung]. Nenne mir höchstens zwei Lücken. Schreib meine Erklärung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Prüfen Sie jede Lücke, die die KI nennt, im Glossar, bevor Sie etwas ändern."
+      },
+      {
+        "key": "uebungs_feedback",
+        "technik": "Rückmeldung holen",
+        "wann": "Wenn Sie einen Übungsfall im selben Chat gelöst haben und wissen wollen, was fehlt.",
+        "prompt_basis": "Du kennst meinen Übungsfall und meine Lösung aus diesem Chat. Prüfe ein Kriterium. Argumentation: Begründe ich meine Wahl und nenne einen Einwand? Nenne mir Lücken als Fragen. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Du kennst meinen Übungsfall und meine Lösung aus diesem Chat. Prüfe zwei Kriterien. Argumentation: Begründe ich meine Wahl und nenne einen Einwand? Rechtliches Prinzip: Wende ich die Abmachung mit Fundstelle an? Nenne mir je Kriterium eine Lücke als Frage. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt die Kriterien nur aus Ihrem Prompt: Ihre Rückmeldung ist ein Hinweis, keine Note. Schreiben Sie keine Namen in den Prompt."
+      },
+      {
+        "key": "mock_transfer",
+        "technik": "Übungsfall lösen",
+        "wann": "Wenn Sie üben wollen, Ihr Wissen auf einen neuen Fall zu übertragen.",
+        "prompt_basis": "Thema: eine Abmachung klären. Erfinde einen neuen, kurzen Fall: Eine Abmachung passt nicht mehr, und ich will mein Anliegen ansprechen. Nicht: Übung im Betrieb, Folien in der Klasse, Einkauf in der Familie. Gib mir dazu eine Aufgabe. Warte auf meine Lösung. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Thema: eine Abmachung klären. Erfinde einen neuen Fall in einem Ferienjob im Freibad: Der Dienstplan ändert sich, und ich will mein Anliegen ansprechen. Nicht: Übung im Betrieb, Folien in der Klasse, Einkauf in der Familie. Gib mir dazu eine Aufgabe. Warte auf meine Lösung. Nenne mir danach Lücken bei zwei Kriterien. Argumentation: Begründe ich meine Wahl? Position / Werthaltung: Vertrete ich meinen Schritt in Ich-Form? Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Verlangen Sie von der KI nie eine Lösung für Ihren Kompetenznachweis. Üben Sie an neuen Fällen."
+      },
+      {
+        "key": "repetitionsplan",
+        "technik": "Lernplan machen",
+        "wann": "Wenn Sie in der Liste der Begriffe noch Kästchen offen haben.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: Konflikte in der Ausbildung klären. Diese Begriffe kann ich noch nicht erklären: [meine Begriffe]. Ich habe [Anzahl] Tage Zeit. Mach mir einen Lernplan mit kurzen Lernzeiten. Erkläre die Begriffe nicht. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Du bist mein Lerncoach. Thema: Konflikte in der Ausbildung klären. Diese Begriffe übe ich: [meine Begriffe]. Schreib mir zu jedem Begriff eine Frage für eine Lernkarte. Ordne die Fragen nach drei Themen: Abmachung prüfen, Gespräch führen, Nachricht schreiben. Schreib keine Antworten. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die Antworten auf den Lernkarten schreiben Sie selbst, aus dem Glossar in Ihren Heften. Die KI kennt Ihren Alltag nicht: Der Plan ist ein Vorschlag."
+      }
+    ],
+    "kn_typ_tracks": [
+      {
+        "typ": "fachgespraech",
+        "label": "Fachgespräch",
+        "uebungsfokus": "Sie beantworten Fragen zu einem neuen Fall und begründen Ihren nächsten Schritt.",
+        "prompt": "Thema: eine Abmachung klären. Erfinde einen neuen, kurzen Fall in einem Jugendtreff. Nicht: Übung im Betrieb, Folien in der Klasse, Einkauf in der Familie. Stell mir dazu zwei Fragen, eine nach der anderen. Frag auch nach meinem Grund. Antworte in kurzen, einfachen Sätzen."
+      },
+      {
+        "typ": "mini_case_schriftlich",
+        "label": "Mini Case schriftlich",
+        "uebungsfokus": "Sie lösen einen neuen Fall schriftlich: Sie nennen die Abmachung und begründen, welchen Kanal Sie wählen.",
+        "prompt": "Thema: eine Abmachung klären. Erfinde einen neuen Fall in einer Musikschule. Nicht: Übung im Betrieb, Folien in der Klasse, Einkauf in der Familie. Stell mir zwei Aufgaben, eine nach der anderen: Was ist abgemacht? Welchen Kanal wähle ich und warum? Antworte in kurzen, einfachen Sätzen."
+      },
+      {
+        "typ": "werkschau_transfer",
+        "label": "Werkschau + Transfer-Reflexion",
+        "uebungsfokus": "Sie sagen in einem Satz, was Sie gelernt haben, und prüfen ihn an einem neuen Fall.",
+        "prompt": "Thema: eine Abmachung klären. Das habe ich gelernt: [was ich gelernt habe]. Erfinde einen neuen Fall in einer Theatergruppe. Nicht: Übung im Betrieb, Folien in der Klasse, Einkauf in der Familie. Stell mir dazu zwei Fragen, eine nach der anderen. Antworte in kurzen, einfachen Sätzen."
+      }
+    ],
+    "rubrik_fokus": [
+      {
+        "dimension": "SuK",
+        "kriterien": [
+          "Fachkorrektheit",
+          "Argumentation"
+        ],
+        "so_uebst_du": "Sie üben genaue Begriffe mit «Selbst erklären» und Ihre Begründung mit den Fragen zum Fachgespräch oben."
+      },
+      {
+        "dimension": "Ges",
+        "kriterien": [
+          "Rechtliches Prinzip",
+          "Position / Werthaltung"
+        ],
+        "so_uebst_du": "Sie üben mit der schriftlichen Aufgabe oben, die Abmachung zu nennen und Ihre Wahl zu vertreten."
+      }
+    ],
+    "integritaet_warnung": "Die KI stellt Fragen und zeigt Lücken. Was auf Ihrem Blatt steht, schreiben Sie selbst.",
+    "selbstcheck": [
+      "Ich habe an neuen Fällen geübt, nicht an den Fällen aus meinen Heften.",
+      "Ich habe Angaben der KI nachgeschlagen.",
+      "Ich kann eine Abmachung als Fundstelle nennen und mein Anliegen ohne Vorwurf sagen."
+    ]
+  }
+}

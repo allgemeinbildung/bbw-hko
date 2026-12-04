@@ -1,0 +1,115 @@
+{
+  "id": "1.1.1_konflikt_kommunizieren_lernprompt",
+  "set_ref": "1.1.1_konflikt_kommunizieren_set",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Konflikte in der Ausbildung klären». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Am Anfang des Prompts sagen Sie, wer die KI sein soll. So passen ihre Fragen besser zu Ihrem Ziel.",
+        "thema_bezug": "Die KI fragt als Lerncoach die Begriffe aus Heft A ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: Konflikte in der Ausbildung. Frag mich ab: Ausbildungsabmachung, Fundstelle, Beobachtung, Deutung. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Sagt die KI etwas anderes als Ihr Glossar, gilt das Glossar."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und was Sie schon haben. Dann passen ihre Fragen zu Ihrer eigenen Arbeit.",
+        "thema_bezug": "Ihr erster Satz ohne Vorwurf steht in Ihrer Gesprächsnotiz, Heft A.",
+        "beispiel_basis": "Ich bin in der Lehre und will eine Änderung im Plan ansprechen. Mein erster Satz: [mein erster Satz]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt, auch nicht aus dem Betrieb."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie bitten die KI, für die Gegenseite zu sprechen. Sie nennt Einwände: was die andere Seite gegen Ihren Schritt sagen kann. Ob ein Einwand zählt, entscheiden Sie.",
+        "thema_bezug": "In Heft A braucht der Betrieb Ihre Hilfe, in Heft B will die Gruppe Klarheit. Hier hören Sie, was diese Seite gegen Ihren nächsten Schritt sagt.",
+        "beispiel_basis": "Thema: einen Konflikt in der Ausbildung klären. Mein nächster Schritt: [mein nächster Schritt]. Nenne zwei Einwände der Gegenseite, je in einem Satz. Schreib meinen Schritt nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist die Person, die mich ausbildet, und die Arbeit im Betrieb drängt. Thema: einen Konflikt in der Ausbildung klären. Mein nächster Schritt und mein Grund: [Schritt und Grund]. Nenne einen Einwand zum Ablauf und einen zur Abmachung. Schreib meinen Schritt nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt den Fall in Ihrem Heft nicht. Ein Einwand kann gut klingen und trotzdem nicht zum Fall passen.",
+        "baukasten": {
+          "rolle": [
+            "die Person, die mich ausbildet",
+            "ein Mitglied der Gruppe, das Klarheit will",
+            "eine Kollegin, die Ruhe im Team will"
+          ],
+          "kontext": [
+            "mein nächster Schritt aus Heft A",
+            "mein nächster Schritt aus Heft B",
+            "mein erster Satz ohne Vorwurf"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zum Ablauf nennen",
+            "einen Einwand zur Beziehung nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "quellen_anfordern",
+        "titel": "Quellen verlangen",
+        "erklaerung": "Sie verlangen von der KI, dass sie sagt, woher eine Angabe kommt. Dann können Sie die Angabe selbst nachschlagen. Eine Fundstelle der KI stimmt nicht immer.",
+        "thema_bezug": "In Heft A belegen Sie Ihre Bitte mit einer Fundstelle. Hier fragt die KI nach einer Fundstelle, und Sie prüfen sie im Lehrmittel.",
+        "beispiel_basis": "Thema: Rechte und Pflichten in der Lehre. Meine Frage: [meine Frage zur Abmachung]. Nenne mir eine Fundstelle mit Gesetz und Artikel. Ich prüfe jede Fundstelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Fachperson für Berufsbildung. Thema: Rechte und Pflichten in der Lehre. Meine Bitte: [meine Bitte mit Fundstelle]. Sag mir, ob ein Gesetz dazu etwas regelt. Nenne Gesetz und Artikel. Sag mir, wenn du unsicher bist. Ich prüfe jede Angabe im Lehrmittel nach. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Prüfen Sie jede Fundstelle der KI im Lehrmittel (Kap. 1.4). Steht sie dort nicht, übernehmen Sie sie nicht.",
+        "baukasten": {
+          "rolle": [
+            "eine Fachperson für Berufsbildung",
+            "eine Lehrperson an der Berufsfachschule",
+            "ein Lerncoach"
+          ],
+          "kontext": [
+            "meine Bitte aus Heft A",
+            "meine Frage zur Abmachung",
+            "mein Klärungssatz aus Heft B"
+          ],
+          "aufgabe": [
+            "Gesetz und Artikel nennen",
+            "sagen, wo ich nachschlagen kann",
+            "sagen, wenn du unsicher bist"
+          ],
+          "format": [
+            "ein Satz pro Fundstelle",
+            "als Liste",
+            "kurze, einfache Sätze"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt stellt die KI zwei Fragen zu Ihrem ersten Satz aus Heft A. Im zweiten, im selben Chat, fragt sie dort nach, wo Ihre Antwort schwächer war.",
+      "prompt_1": "Du bist mein Lerncoach. Ich will in der Lehre eine Änderung im Plan ansprechen. Mein erster Satz: [mein erster Satz]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Quellen verlangen"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihren nächsten Schritt. Dann antworten Sie auf einen davon, und die KI nennt eine Fundstelle, die Sie im Lehrmittel prüfen.",
+      "prompt_1": "Thema: einen Konflikt in der Ausbildung klären. Mein nächster Schritt: [mein nächster Schritt]. Nenne zwei Einwände der Gegenseite, je in einem Satz. Nummeriere sie. Schreib meinen Schritt nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Nenne eine Fundstelle, an der ich meine Antwort prüfen kann. Ich schlage sie im Lehrmittel nach. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Ist «Mir hat niemand einen neuen Übungstermin genannt» eine Beobachtung oder eine Deutung? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Das ist eine Deutung. Eine Deutung kann stimmen oder falsch sein.",
+      "pruefung": "Ich prüfe im Glossar: Eine Beobachtung schildert ohne Wertung, was man gehört hat. Also ist es eine Beobachtung. Satz zwei stimmt."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}
