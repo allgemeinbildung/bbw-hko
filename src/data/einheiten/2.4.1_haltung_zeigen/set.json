@@ -117,7 +117,7 @@
     },
     {
       "begriff": "Gleichstellung",
-      "definition": "Gleiche Rechte für Frau und Mann; seit 1981 steht das in der Bundesverfassung.",
+      "definition": "Gleiche Rechte für Frauen und Männer. In der Bundesverfassung seit 1981.",
       "herkunft": "lehrmittel",
       "heft": "A",
       "spur": "ohne_medien"
@@ -205,7 +205,7 @@
     },
     {
       "begriff": "Beobachtung",
-      "definition": "Genau hinsehen und hinhören und festhalten, was da ist.",
+      "definition": "Genau hinsehen oder hinhören und festhalten, was am Werk wahrnehmbar ist.",
       "herkunft": "lehrmittel",
       "heft": "B",
       "spur": "ohne_medien"
@@ -281,11 +281,11 @@
       },
       {
         "label": "02 Haltung und Mittel prüfen",
-        "hint": "Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 2, 7)? Keine klare Haltung? Dann «offen»."
+        "hint": "Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 3, 7 und 9)? Haltung unklar? Dann «offen»."
       },
       {
         "label": "03 Urteil und andere Sicht",
-        "hint": "Vorarbeit fürs Urteil, fair wie in Heft B (S. 7): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt."
+        "hint": "Vorarbeit fürs Urteil, fair wie in Heft B (S. 7 und 9): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt."
       },
       {
         "label": "04 Eigene Empfehlung",
@@ -326,16 +326,16 @@
         "heft": "A",
         "titel": "Mein Plakat – wie deutlich zeige ich meine Haltung?",
         "inhalte": [
-          "Werkkommentar: Haltung, Mittel, Wirkung (S. 7)",
-          "Mittel und wie deutlich: LF1, LF4 (S. 2, S. 4)"
+          "Werkkommentar: Haltung, Mittel, Wirkung (S. 9)",
+          "Mittel und wie deutlich: LF1, LF4 (S. 3 und 7)"
         ]
       },
       {
         "heft": "B",
         "titel": "Meine Rezension – klar urteilen und fair bleiben",
         "inhalte": [
-          "Rezension: beschreiben, andere Sicht (S. 7)",
-          "Argument nach 3B, fairer Ton (S. 2)"
+          "Rezension: beschreiben, andere Sicht (S. 9)",
+          "Argument nach 3B, fairer Ton (S. 4 und 7)"
         ]
       }
     ],
