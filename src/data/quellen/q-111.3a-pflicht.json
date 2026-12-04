@@ -1,0 +1,19 @@
+{
+  "id": "q-111.3a-pflicht",
+  "typ": "artikel",
+  "titel": "Diskriminierung und Druck: Duale Ausbildung in der Kritik",
+  "herausgeber": "SRF Dialog (RTS)",
+  "datum": "2026-08-31",
+  "url": "https://www.srf.ch/news/dialog/lernende-klagen-ueber-betriebe-die-schattenseiten-des-erfolgsmodells-berufslehre",
+  "sprachmodus": "Rezeption schriftlich und bildlich",
+  "verortung": {
+    "absaetze": "Anfang bis vor «Berufsbildner ohne Zeit»"
+  },
+  "woerter": 230,
+  "kurzbeschrieb": "Bericht über Lernende, die von Problemen in ihrem Lehrbetrieb erzählen, mit der Einschätzung einer Berufsberaterin zur Beziehung zwischen Lernenden und Ausbildenden.",
+  "sachlage_geprueft": "2026-12-04",
+  "archiv_ref": "q-111.3a-pflicht/gewaehlt",
+  "ersatz_ref": "q-111.3a-pflicht-ersatz",
+  "lizenz_hinweis": "Nur Link. Kein Text des Artikels im Repo. Ausschnitt endet vor dem Zwischentitel «Berufsbildner ohne Zeit»; danach folgen belastende Schilderungen (Lesegrenze im Begleiter).",
+  "konstruiert": false
+}

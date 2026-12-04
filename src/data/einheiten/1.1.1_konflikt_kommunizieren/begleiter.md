@@ -1,809 +1,797 @@
 ---
-titel: "Begleit-Dokument — Konflikte kennen, kommunizieren, klären (1.1.1)"
-kompetenz: "1.1.1 — Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv"
+titel: "Begleit-Dokument — Konflikte in der Ausbildung klären (1.1)"
+untertitel: "Heft A und Heft B mit je zwei Spuren (ohne Medien, mit Medien), gemeinsamer Auftrag und Kompetenznachweis"
+kompetenz: "1.1 — Ich kann eine passende Information zur Ausbildung finden, damit mein Anliegen begründen und es in einem Gespräch oder digital so vorbringen, dass eine Klärung möglich wird."
 autor: "Kernteam 1 — BBW Winterthur"
-stand: "2026-05-22"
+stand: "2026-12-04"
+version: "2.1.0"
 lehrgang: "EFZ 3J"
 thema: "T1 — Ins Berufsleben einsteigen"
 lebensbezug: "1.1"
 quellen_json:
-  - "1.1.1_konflikt_kommunizieren_set.json"
-  - "1.1.1_konflikt_kommunizieren_prinzip.json"
-  - "1.1.1_konflikt_kommunizieren_sit_A.json"
-  - "1.1.1_konflikt_kommunizieren_sit_B.json"
-  - "1.1.1_konflikt_kommunizieren_sit_C.json"
-  - "1.1.1_konflikt_kommunizieren_kn.json"
+  - "set.json"
+  - "prinzip.json"
+  - "herausforderung_A.json"
+  - "herausforderung_B.json"
+  - "kn.json"
+  - "../../quellen/q-111.3{a,b}-pflicht{,-ersatz}.json (4 Quellenkarten)"
 ---
 
-# Begleit-Dokument — Konflikte kennen, kommunizieren, klären (1.1.1)
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten, jedes in der Spur ohne Medien oder mit Medien, dazu den Auftragsbogen und das KN-Blatt.
+> Zu jedem Heft und jeder Spur gibt es ein eigenes Dokument «Lösungen», nur für dich.
+> Hier findest du den Zeitplan als Vorschlag, die Spuren, Hinweise zu jeder Seite, die Stolpersteine und den Kompetenznachweis.
+> Die Einheit verbindet zwei Konfliktarten aus dem Ausbildungsalltag: eine Abmachung im Betrieb und eine Kritik im digitalen Schulkanal.
 
-> Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden. Die Unterlagen für die Lernenden (Situationsblätter A/B/C, das Arbeitsblatt «Austausch & Transfer», KN-Blatt) liegen separat als druckfertige A4-Broschüren vor. Hier steht, **wie** Sie die Einheit führen: Phasenablauf, fertige Scaffolds zum Abgeben, Coaching-Bewegungen, bi-dimensionale Bewertung. Sie sollen die Einheit unterrichten können, ohne anderswo nachschlagen zu müssen.
+## 0. Die Einheit in einem Blick
 
----
+**Das Kompetenzversprechen**
 
-## 0. So funktioniert diese Einheit
+> «<!--hko:kn.kern_kompetenzversprechen-->Ich kann eine passende Information zur Ausbildung finden, damit mein Anliegen begründen und es in einem Gespräch oder digital so vorbringen, dass eine Klärung möglich wird.<!--/hko-->»
 
-Diese Einheit ist ein **3er-Set**: drei Lernsituationen (A, B, C) zur gleichen Kompetenz, gefolgt von einem **Kompetenznachweis (KN)** mit einer neuen Hybrid-Herausforderung. Wenn Sie bisher klassisch unterrichtet haben, sind hier die fünf Dinge, die anders laufen:
+**Das Prinzip, das durch alles trägt**
 
-**1. Von hinten gedacht (Backward Design).** Der KN wurde zuerst definiert, die drei Herausforderungen danach. Das heisst: Jede Herausforderung trägt genau die Bausteine, die im KN wieder auftauchen. Sie müssen nichts „dazu erfinden" — Sie führen die Lernenden durch drei Teilstücke, die der KN am Schluss zusammensetzt.
+> «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Wer einen Konflikt klären will, prüft zuerst die Grundlage und wählt dann eine Form, in der das Anliegen verständlich ist und beide Seiten reagieren können.<!--/hko-->»
 
-**2. Eine Kompetenz, drei Herausforderungen.** A klärt die **Rechtslage** (Lehrvertrag), B wählt **Kanal und Register** einer schriftlichen Antwort, C führt das **Konfliktgespräch**. Erst zusammen ergeben sie das Kompetenzversprechen.
+Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Klarheit oder Beziehung?<!--/hko-->» Heft A übt das im Gespräch mit der ausbildenden Person, Heft B in einem digitalen Wechsel. Der gemeinsame Auftrag überträgt beides auf eine Abmachung im Familienhaushalt, der KN auf einen neuen Fall in einem anderen Lebensbereich.
 
-**3. Phasen-Schichten, nicht vermischen.**
+**Die Bausteine**
 
-| Schicht | Modell | Reichweite |
+| Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
+|---|---|---|---|---|
+| Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3–5 | 12 Seiten | Abmachung, Beobachtung und Deutung trennen, die Stelle im Plan als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
+| Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3–5 | 12 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, den Zugriff im Zweierbereich prüfen, einen Klärungssatz begründen und den Wechsel zu zweit führen |
+| Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Einkauf am Samstag – wer übernimmt was?<!--/hko-->» | 3 | 3 | 4 Seiten | eine neue Abmachung im Haushalt prüfen, eine Lösungsskizze schreiben, ein kurzes Votum halten, sich selbst einschätzen |
+| Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
+
+Alle Lernenden bearbeiten beide Hefte nacheinander, je in der Spur, die du wählst. Der Auftrag führt die zwei Werkzeuge vor dem KN zusammen.
+
+**Die Kompetenzen (nRLP EFZ 3J, Lebensbezug 1.1)**
+
+| Heft | Nr. | Kompetenz |
 |---|---|---|
-| Ganze Einheit | **BBW 4-Phasen** | Einstieg (Situation) → Kompetenzaufbau → Wissensanwendung → KN |
-| Eine Herausforderung (~3 Lektionen) | **AViVA-Bogen** | Ankommen → Vorwissen → Informieren → Verarbeiten → Auswerten |
+| A | 1.1.1 | <!--hko:hf_A.nrlp.kompetenz_text-->Ich kann Informationen zu meiner Ausbildung aus analogen und digitalen Quellen entnehmen und gezielt nutzen, um in Konfliktsituationen angemessen zu kommunizieren.<!--/hko--> |
+| B | 1.1.2 | <!--hko:hf_B.nrlp.kompetenz_text-->Ich kann die ausbildungsrelevanten IT-Infrastrukturen und digitalen Werkzeuge einrichten und sicher nutzen.<!--/hko--> |
+| B | 1.1.3 | Ich kann Kommunikationstechnologien verantwortungsvoll und zielgruppengerecht einsetzen. |
 
-Der AViVA-Bogen ist der sichtbare Fahrplan jeder Herausforderung (Kapitel 3-5) und spannt sich über rund drei Lektionen — ohne feste Taktung, damit die Lernenden selbstständig arbeiten und Sie coachend begleiten. Darunter liegt die **IPERKA-Logik** (Leitfragen = Informieren/Planen/Entscheiden, Handlungsprodukt = Realisieren/Kontrollieren, Reflexion + Transfer = Auswerten/Dekontextualisieren).
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich finde mich in meiner Ausbildung zurecht und kommuniziere auf konstruktive Art und Weise.<!--/hko-->» Der Datensatz sieht für diesen Lebensbezug 15 Lektionen vor; die Einheit plant mit zwölf bis vierzehn.
 
-**4. Bewertet wird das Produkt, bi-dimensional.** Der KN wird auf **zwei getrennten Noten** beurteilt: **SuK** (Sprache und Kommunikation) und **Ges** (Gesellschaft), gleichgewichtet. Die Prozessarbeit in den Herausforderungen ist Übung, kein benoteter KN-Bestandteil — die situationsinternen Checklisten «Vollständigkeit» (Leitfragen, Mindmap, Handlungsprodukt, Reflexion — ohne Gewichtung) sind formative Selbstkontrolle, falls Sie sie führen. Der Transfer wird im eigenständigen «Austausch & Transfer»-Dokument bearbeitet.
+**Sprachmodi, Schlüsselkompetenzen und Produkte — was wo geübt wird**
 
-**5. Mehrdeutigkeit ist gewollt.** In jeder Situation steckt ein echter Zielkonflikt (Rechte durchsetzen vs. Beziehung halten). Die Lernenden sollen ihn **nicht auflösen**, sondern offen benennen und begründet entscheiden. Das ist der Punkt, an dem traditioneller Unterricht am häufigsten kippt — siehe die `[!mehrdeutigkeit]`-Hinweise.
+| Baustein | Sprachmodi | Schlüsselkompetenzen | Produkt |
+|---|---|---|---|
+| Heft A | <!--hko:prinzip.modi_pro_heft.A[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_pro_heft.A[1]-->Interaktion und Kollaboration mündlich<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.A[0]-->8<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[1]-->6<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[2]-->4<!--/hko--> | <!--hko:hf_A.handlungsprodukt.titel-->Meine Gesprächsnotiz und unser Klärungsgespräch<!--/hko--> |
+| Heft B | <!--hko:prinzip.modi_pro_heft.B[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_pro_heft.B[1]-->Interaktion und Kollaboration digital<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.B[0]-->6<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[1]-->2<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[2]-->4<!--/hko--> | <!--hko:hf_B.handlungsprodukt.titel-->Mein Klärungswechsel und mein Vermerk<!--/hko--> |
+| Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Produktion schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion mündlich<!--/hko--> | SK 6, SK 8 | Lösungsskizze (Produktion schriftlich und bildlich) · Votum (Produktion mündlich) |
+| KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->4<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->8<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-> [!hinweis] Lektionentotal
-> Abhängig von der Durchführungs-Variante (Kapitel 2): **3 Lektionen** (Austausch & Transfer) bis **7 Lektionen** (alle drei Herausforderungen einzeln), jeweils zu 45 Minuten, plus den KN. Jede Herausforderung = 2 Erarbeitungs-Lektionen; die Set-Phase (Austausch + Reflexion + Transfer) ist eine gemeinsame Schluss-Lektion.
+Die schriftliche Rezeption des KN üben beide Hefte auf S. 5–6, das Gespräch mit Rückfragen übt Heft A auf S. 7 und S. 9. Die zwei Produktionsmodi des KN führen die Hefte nicht; sie trägt der gemeinsame Auftrag mit Skizze und Votum. Die digitale Interaktion aus Heft B ist kein KN-Modus, sie bereitet aber die Kanalwahl im KN vor. Alle vier Schlüsselkompetenzen des Themas kommen vor; SK 2 nur in Heft B.
 
-> [!hinweis] Diese Unterlagen sind Starthilfe, nicht Vollprogramm
-> Das Set liefert Kompetenz, Herausforderung und Ideen — den roten Faden, nicht die fertige Einheit (Zielanspruch rund 80 %). Die fachlichen Grundlagen (Lehrvertrag, Vier-Ohren-Modell, Kanal- und Registerwahl) üben Sie **vorab im Unterricht**; die Situationsblätter setzen dieses Vorwissen voraus. Ergänzen Sie eigene Beispiele, Inputs und Übungen aus Ihrem Fundus.
+### Bewertung: Note nur im KN
 
----
+Ausgangspunkt ist die Rubrik des KN: Jedes Heft übt zwei ihrer vier Kriterien, der Auftrag alle vier, und erst der KN weist sie mit Note nach.
 
-## 1. Kompetenz, Ressourcen, Architektur
+| Baustein | Funktion | Kriterien | Note |
+|---|---|---|---|
+| Heft A | Übung | <!--hko:prinzip.kn_kriterien_verteilung.A[0]-->Fachkorrektheit<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.A[1]-->Rechtliches Prinzip<!--/hko--> | nein |
+| Heft B | Übung | <!--hko:prinzip.kn_kriterien_verteilung.B[0]-->Argumentation<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.B[1]-->Position / Werthaltung<!--/hko--> | nein |
+| Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
+| KN | Nachweis | alle vier KN-Kriterien | ja |
 
-### Das Kompetenzversprechen
+Die Indikatoren stehen im Heft auf S. 8 unter «Woran sehe ich das?», die Punkteskala mit den zwei Kriterien auf S. 10.
 
-> „Ich erkenne meine Rechte im Konflikt, wähle Kanal und Ton adressatengerecht und führe ein Konfliktgespräch so, dass die Beziehung trägt."
+| Heft | KN-Kriterium | Dim. | Indikator am Produkt |
+|---|---|---|---|
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Die Notiz trennt Abmachung, Beobachtung und Deutung und nennt die Fundstelle im Plan.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Rechtliches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Der nächste Schritt ist an der Vorgabe im Plan geprüft: was sie regelt, was offen bleibt.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Der Vermerk begründet die Wahl des Kanals mit dem Ziel und nennt Einwand und Folge.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Der Wechsel vertritt in Ich-Form einen nächsten Schritt und nimmt das Gegenanliegen auf.<!--/hko--> |
 
-Dieser eine Satz ist der Massstab. Alles in der Einheit zahlt darauf ein: A = Rechte erkennen, B = Kanal/Ton wählen, C = Gespräch führen.
+Heft A trägt Fachkorrektheit und Rechtliches Prinzip, weil die Gesprächsnotiz zeigt, ob Abmachung, Beobachtung und Deutung getrennt sind und ob der nächste Schritt an der Abmachung im Plan geprüft ist. Heft B trägt Argumentation und Position, weil der Vermerk die Wahl des Kanals begründet und der Wechsel einen nächsten Schritt in Ich-Form vertritt.
 
-### Ressourcenanalyse — was die Lernenden können müssen
+- Die Kriterien stehen im Wortlaut des KN, mit vier Stufen von 0 bis 3 Punkten, in beiden Spuren gleich.
+- Die Lernenden füllen die Spalte «Selbst» vor der Abgabe; deine Rückmeldung nutzt dieselbe Skala.
+- Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
-Getrennt nach den zwei Bewertungsdimensionen:
+> [!coaching] KN-Wortlaut im Heft lesen
+> Die Stufentexte sind die des KN. In Heft B verlangt die Stufe mit 3 Punkten bei Position / Werthaltung, dass das Anliegen der Gegenseite sichtbar berücksichtigt ist. Im Heft heisst das konkret: Der Wechsel nimmt auf, was die Person mit der Rückfrage braucht. Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile, nicht eine allgemeine Lesart des Stufentexts.
 
-| GES — Gesellschaftswissen (was wissen) | SuK — Sprache und Kommunikation (was können) |
-|---|---|
-| Rechte/Pflichten Lehrvertrag (OR 321a, 345, 345a; ArG 31) | Argumentieren nach 3B-Schema (Behauptung-Begründung-Beispiel) |
-| Konfliktfallregelung (Selbstkritik → Gespräch → BBV → ABB) | Geschäftsbrief/E-Mail: Anlass-Absicht-Begründung-Schluss, Register |
-| Kommunikationsquadrat Schulz von Thun (Vier Ohren) | Stellungnahme / Positionspapier verfassen |
-| Ich-Botschaft vs. Du-Botschaft | adressatengerechte Sprache, Kanalbegründung |
-| ethische Prüfung (Würde, Macht, Norm — Kap. 18.2) | Gesprächsführung: Ich-Botschaft, aktives Zuhören, Win-Win |
-| Medienkompetenz (privat vs. geschäftlich trennen — Kap. 20.7) | Drehbuch dialogisch strukturieren |
+> [!hinweis] Hefte und Auftrag sind formativ
+> Es gibt keine Note ausserhalb des KN. Willst du den Auftrag gewichten, ist das ein eigener Entscheid, den die Lernenden vorher kennen.
 
-### Verbindungsformel — so hängen GES und SuK zusammen
+**Mehrdeutigkeit — ein Spannungsfeld je Baustein**
 
-> Die Lernende **verfasst eine begründete Position / wählt einen Kanal / führt ein Gespräch** *(SuK-Sprachhandlung)*, indem sie **ihre Rechte aus dem Lehrvertrag / die Medien- und Ethikkriterien / das Vier-Ohren-Modell** *(GES-Wissen)* nutzt, um **im Konflikt handlungsfähig zu bleiben, ohne die Lernbeziehung zu zerstören** *(Handlungsziel)*.
-
-Diese Formel ist Ihr Prüfstein, wenn Sie eine Lernenden-Arbeit ansehen: Ist beides drin — das Fachwissen (GES) **und** die saubere Sprachhandlung (SuK)? Fehlt eine Seite, fehlt die Note auf einer Dimension.
-
-### Bloom-Zielprofil pro Leitfrage
-
-| Leitfrage | K-Stufe | Problemtyp |
-|---|---|---|
-| LF1 — Verstehen | K2 | Erklärproblem |
-| LF2 — Anwenden | K3 | Entscheidungs-/Anwendungsproblem |
-| LF3 — Entscheiden | K3 | Entscheidungsproblem |
-| LF4 — Formulieren | K3+ / K4 | Strategie-/Analyseproblem |
-
-Ziel-Niveau ABU-KN ist K3-K4. Die Einheit fädelt von K2 zu K4 — wenn Sie eine Herausforderung kürzen, halten Sie LF3/LF4 unbedingt drin, sonst bleibt sie auf Reproduktion stehen.
-
-### Mehrdeutigkeits-Architektur
-
-Drei Zielkonflikte spannen das ganze Set auf:
-
-1. **Eigene Rechte durchsetzen** vs. **Beziehung zum Berufsbildner/in erhalten** (A)
-2. **Schnelle digitale Antwort** vs. **überlegtes persönliches Gespräch** (B)
-3. **Klare Position vertreten** vs. **Lernenden-Rolle und Lernchance wahren** (C)
+1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Abmachung einhalten vs. Ablauf sichern<!--/hko-->
+2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Klarheit schaffen vs. Beziehung schützen<!--/hko-->
+3. Gemeinsamer Auftrag: <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Mittagessen wie geplant vs. Aufgaben fair neu verteilen<!--/hko--> — er aktiviert zugleich die Spannungsfelder beider Hefte.
+4. KN: Die Szene verbindet drei Spannungsfelder (Kap. 7).
 
 > [!mehrdeutigkeit] Der Grundsatz
-> In jedem Konflikt trägt mehr als ein legitimes Interesse. Die Aufgabe ist **nicht**, eine Seite zu eliminieren, sondern den Zielkonflikt offen zu benennen und begründet zu entscheiden. Eine Lernende, die schreibt „ich habe recht, also setze ich es durch", hat die Kompetenz **nicht** gezeigt — auch wenn sie juristisch recht hat.
+> Wer einen Konflikt klärt, hat zwei berechtigte Anliegen vor sich: die eigene Abmachung oder Sicht und den Bedarf der anderen Seite. Ein Spannungsfeld ist aufgelöst statt gehalten, wenn eine Antwort nur noch eine Seite kennt («Die Lieferung geht vor, ich sage nichts» oder «Es steht im Plan, also arbeite ich nicht»). Gehalten ist es, wenn der nächste Schritt begründet ist und ein Zugeständnis enthält.
 
-### Zirkularität — wo das wieder auftaucht
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
-| Iteration | Verortung |
-|---|---|
-| **R1 (jetzt)** | T1 — Konflikt im Lehrverhältnis, Grundlagen klären |
-| R2 (Voraussicht) | T4 — Verantwortung im sozialen und gesundheitlichen Zusammenleben |
-| R3 (Voraussicht) | T7 — Konflikte in der Arbeitswelt nach der Lehre (MA-Gespräch, Kündigung, Mobbing) |
+<!-- Entscheid Pietro 02.12.2026: keine Minuten je Einzelseite. Spannen und Richtwert neu 04.12.2026: Blöcke 95–175 Min., Richtwert 135 = 3 Lektionen je Heft (= set.wochenplan), höchstens vier Lektionen; Abschluss ist Puffer. -->
 
-Das erklärt das Niveau: Hier wird **gelegt, nicht abgeschlossen**. Der Transfer (Kapitel 7) ist der Mechanismus, der R1 überhaupt nach R2/R3 trägt — ohne ihn bleibt das Wissen am Schreiner-Fall kleben.
+Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan unten ist ein Vorschlag, du teilst selbst ein. Jedes Heft braucht im Richtwert drei Lektionen, je nach Klasse zwei bis vier. Dazu kommen drei Lektionen für den Auftrag und zwei für den KN mit einer Lektion Puffer.
 
-### Lehrmittel-Anker (alle Herausforderungen)
-
-| Kap. | Titel | Seiten |
+| Woche | Lektionen | Inhalt |
 |---|---|---|
-| 1.4 | Der Lehrvertrag — Rechte/Pflichten, Konfliktfallregelung, Aussprache | 28-37 |
-| 17.1 | Dokumentieren — Notiztechniken, Markieren mit Symbolen | 372-378 |
-| 17.2 | Argumentieren — Stellungnahme, 3B-Schema | 384-392 |
-| 17.3 | Korrespondenz — Geschäftsbrief und E-Mail | 396-404 |
-| 18.1 | Identität — Rollenübernahme, Selbstwert | 408-412 |
-| 18.2 | Werte, Normen, Moral und Ethik — Zwickmühlen | 416-420 |
-| 19.1 | Feedback — geben und annehmen | 422-423 |
-| 19.2 | Konflikte — Win-Win, Vier Ohren, Ich-Botschaften, Aussprache | 424-428 |
-| 20.7 | Medienkompetenz — digitale Kanäle | 446-452 |
+| <!--hko:set.wochenplan[0].woche-->1<!--/hko--> | <!--hko:set.wochenplan[0].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[0].inhalt-->Heft A<!--/hko--> |
+| <!--hko:set.wochenplan[1].woche-->2<!--/hko--> | <!--hko:set.wochenplan[1].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[1].inhalt-->Heft B<!--/hko--> |
+| <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
+| <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
-### 1.6 KI-Einsatz — Nutzungsideen für diese Einheit
+### Lektion für Lektion (Vorschlag)
 
-Diese Einheit lebt vom Argumentieren, von der bewussten Kanal- und Registerwahl und von der Gesprächsvorbereitung — alles Felder, in denen KI als Sparringpartner Wirkung entfalten kann. Der Begleiter macht dazu **keine Regel** (kein Verbot, kein Gebot): **Ob und wie** KI im Unterricht zum Einsatz kommt, entscheiden Sie. Die folgenden Ideen sind Empfehlungen, an denen Sie sich orientieren können — sie schützen jeweils die Eigenleistung, die im KN sichtbar bleiben muss.
+| Woche | Lektion | Was geschieht | Unterlagen |
+|---|---|---|---|
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe trennen, Stelle im Plan, Einstieg)<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Entscheid, Gespräch erproben<!--/hko--> | Heft A, S. 5–9 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Gesprächsnotiz überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 9–12 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe, Hilfe finden, Zugriff prüfen)<!--/hko--> | Heft B, S. 1–4, Werkzeughilfe |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Kanalwahl, Wechsel führen<!--/hko--> | Heft B, S. 5–9 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Nachricht überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft B, S. 9–12 |
+| 3 | 1 | Situation lesen, Abmachung und Kanal klären, Lösungsskizze schreiben | Auftragsbogen A1–A2, Hefte A und B |
+| 3 | 2 | Votum planen und einer Person vortragen, Selbsteinschätzung | Auftragsbogen A3–A4 |
+| 3 | 3 | Rückmeldung, eine Stelle verbessern | Auftragsbogen A4 |
+| 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
+| 4 | 3 | Puffer | — |
 
-> [!ki_einsatz] Nutzungsideen für die ganze Einheit (Empfehlung, kein Muss)
-> Ob und wie KI eingesetzt wird, bleibt Ihr Entscheid. Wenn Sie KI einbinden möchten, wären für diese Kompetenz sinnvoll:
-> - **KI als Sparringpartner beim Argumentieren:** einen fertigen Entwurf (Positionspapier, Konflikt-Schreiben) auf Schlüssigkeit und 3B-Struktur gegenlesen lassen — bleibt es Klärung statt Anklage?
-> - **Register- und Ton-Prüfung:** einen Text daraufhin prüfen lassen, ob das Register zum Kanal und zum Adressaten passt (sachlich vs. vorwurfsvoll, Geschäftston vs. privater Chat-Ton).
-> - **Gegenposition simulieren:** KI die Rolle des Berufsbildner/in oder der Werkstattleitung übernehmen lassen, um die eigene Begründung und die Ich-Botschaften zu härten.
-> - **Nicht:** Texte oder Drehbücher von der KI generieren lassen — die Eigenleistung (SK6 Standpunkte begründen, SK7 Verständnis fördern, SK11 Mehrdeutigkeit halten) muss erkennbar bleiben, sonst trägt der KN nicht.
+**Mit vier Lektionen je Heft** (für A und B gleich):
 
----
+| Lektion | Seiten | Was geschieht |
+|---|---|---|
+| 1 | S. 1–4 | Situation, erste Antwort, LF1 und LF2 |
+| 2 | S. 5–7 | Quelle oder Lehrmittel-Abschnitt, LF4 |
+| 3 | S. 8–9 | Auftrag, Gesprächsnotiz bzw. Vermerk, erste Probe zu zweit |
+| 4 | S. 10–12 | zweite Probe nach der Rückmeldung, Begriffsnetz, Rückblick |
 
-## 2. Durchführungs-Varianten — deine Entscheidung
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie das Begriffsnetz knapp hält und nur eine Probe zu zweit macht.
 
-Sie wählen, wie die drei Herausforderungen verteilt werden. Die Variante bestimmt Lektionentotal **und** wie der KN aussieht. Es gibt **kein** Standardmodell — entscheide nach Klasse, Zeit und Niveau.
+> [!hinweis] Wozu der Puffer da ist
+> Ohne Puffer fällt zuerst die Rückmeldung zum Auftrag weg, und gerade sie bereitet den KN vor. Verplane ihn darum nicht mit neuem Stoff, sondern mit Nachholen und einer zweiten Probe.
 
-Auch die **Reihenfolge** A → B → C ist frei: Der Konzeptbogen zeigt den inhaltlichen Aufbau, nicht eine zwingende Unterrichtssequenz. Sie können Herausforderungen weglassen oder umstellen — im KN wird nur geprüft, was tatsächlich geübt wurde.
+> [!warnung] Gespräche und Fachgespräch brauchen Zeit
+> Das Klärungsgespräch in Heft A dauert rund drei Minuten je Durchgang, mit Rollenwechsel sechs Minuten je Paar; alle Paare sprechen gleichzeitig. Der digitale Wechsel in Heft B braucht etwa gleich lang, dazu die Kontrolle des Zugriffs. Das Fachgespräch im KN dauert 30–35 Minuten je Person: Bei 20 Lernenden passt es nicht in zwei Lektionen. Staffle es über mehrere Halbtage oder wähle für die Klasse den Mini Case und für einzelne das Fachgespräch.
 
-### Variante A — Einzelarbeit, alle drei Herausforderungen
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jede/r bearbeitet A, dann B, dann C selbst.
+Jedes Heft hat drei Bogen A3, also zwölf Seiten A4 nach dem Seitenplan Fassung 4. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
-- **Lektionen:** 3 × 2 Erarbeitung = 6 + 1 Set-Schluss = **7 Lektionen** + KN
-- **Kompetenz:** voll — alle drei Herausforderungen selbst durchlaufen
-- **KN:** ungekürzt, alle drei Herausforderungen aktivierbar
-- **Wann:** wenn Zeit da ist und die Klasse selbstständig arbeitet
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|---|
+| 1 | Situation | den Fall lesen, die erste Antwort in einem Satz notieren | — | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt und Weg durch die Leitfragen ansehen | mit: Kurzeintrag der Quelle | |
+| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 3–4: 15–25 (20) |
+| 4 | Anwenden | LF2 mit Karte; in B Werkzeughilfe und Zugriffstest | — | |
+| 5 | Analysieren I | Abschnitt bzw. Artikel lesen, Frage a) mit zwei Fundzeilen | mit: Quelle mit QR und Wörtern zur Quelle · ohne: Kasten «Lehrmittel-Abschnitt» | S. 5–6: 20–30 (25) |
+| 6 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — | |
+| 7 | Beurteilen | LF4: zwei Wege bzw. Kanäle vergleichen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
+| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Gesprächsnotiz (A) bzw. Wechsel und Vermerk (B), Probe zu zweit | — | |
+| 10 | Prüfen und überarbeiten | Punkteskala, eine Formulierung überarbeiten, Rückmeldung | — | |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Spur | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, Das nehme ich mit | — | |
 
-### Variante B — Einzelarbeit, Auswahl von 1-2 Herausforderungen
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock S. 8–10, weil dort zu zweit gesprochen bzw. geschrieben und die Rolle getauscht wird.
 
-Lernende wählen 1-2 Herausforderungen.
+> [!hinweis] Welche Lektion überläuft
+> Mit dem Richtwert gehen drei Lektionen auf: L1 bis Frage a) auf S. 5, L2 Quelle fertig, S. 7 und Auftrag S. 8, L3 S. 9–12. Eng wird es in L3, wenn alle Paare zwei Durchgänge machen. Fängt die Zeit nicht, macht jedes Paar einen Durchgang mit Rollenwechsel, und die zweite Probe wandert in die vierte Lektion.
 
-- **Lektionen:** 1-2 × 2 = 2-4 + 1 Set-Schluss = **3-5 Lektionen** + KN
-- **Kompetenz:** teilweise — nur die gewählten Herausforderungen selbst erarbeitet
+## 2. Zwei Spuren: ohne Medien und mit Medien
 
-> [!warnung] KN muss mitgekürzt werden
-> Wenn die Lernenden nur A und B gemacht haben, darf der KN nicht die C-Herausforderung (Gesprächsführung) voll abprüfen. Streichen Sie im Fachgespräch Frage 4 (Transfer auf Herausforderung C) bzw. passen Sie die Hybrid-Herausforderung an, damit kein Prüfungsteil verlangt, was nie erarbeitet wurde. Konstruktives Alignment heisst: nur prüfen, was unterrichtet wurde.
+Beide Hefte haben beide Spuren. Die Spuren teilen Situation, LF1, LF2, Produkt und Kriterien; sie unterscheiden sich bei LF3 (Lehrmittel-Abschnitt oder Artikel) und bei LF4 (Denkhilfe oder Einbezug des Funds aus dem Artikel).
 
-### Variante C — Gruppenarbeit mit Austausch & Transfer
+### Was gleich ist, was abweicht
 
-Klasse in A/B/C-Gruppen aufgeteilt, jede macht eine Herausforderung, dann Gruppenpuzzle.
+| Gleich in beiden Spuren (Kern) | Spur-abhängig |
+|---|---|
+| Situation, Leitfrage und erste Antwort (S. 1) | Kurzeintrag der Quelle auf S. 2 (nur mit Medien) |
+| LF1 und LF2 mit Karten (S. 3–4) | LF3 a): Lehrmittel-Abschnitt oder Artikel (S. 5) |
+| Produkt, Schritte, Indikatoren und Beispielbild (S. 8–9) | Wörter zur Quelle (nur mit Medien) |
+| Feedback-Kriterien und Punkteskala (S. 10) | LF4: Denkhilfe (ohne) oder Fund aus LF3 (mit) |
+| Begriffsnetz mit denselben Knoten (S. 11) | zwei Glossarbegriffe der Spur (S. 11) |
+| Rückblick (S. 12) | Stütze: Satzanfänge und Brücke zur jeweiligen Grundlage |
 
-- **Lektionen:** 2 Erarbeitung (eine Herausforderung) + 1 Austausch & Transfer = **3 Lektionen** + KN
-- **Kompetenz:** ein Drittel selbst, zwei Drittel **stellvertretend** über den Austausch
+### Die Spuren in dieser Einheit
 
-> [!warnung] Zwei Drittel werden nur stellvertretend erworben
-> Wer nur A gemacht hat, kennt B und C nur aus dem Austausch & Transfer. Der KN verlangt aber alle drei. Zwei Gegenmittel: (1) Die **Austausch-Qualität** eng moderieren (Kapitel 6) — die Expertenrunde muss wirklich tragen. (2) Die beiden nicht selbst erstellten Handlungsprodukte in **Einzelarbeit nachholen** lassen (keinen zweiten Austausch & Transfer), bevor der KN ansteht. Sonst prüfen Sie Wissen, das nie verarbeitet wurde.
+| Was | Heft A | Heft B |
+|---|---|---|
+| LF3, Spur ohne Medien | Kap. 1.4, S. 35–36: Konfliktursache und Vorbereitung der Aussprache; b) am offenen Übungstermin | Kap. 17.4, S. 400–401: Empfängerkreis und Klarheit der E-Mail; b) Übertragung auf Gruppenkanal und Zweierbereich |
+| LF3, Spur mit Medien | Artikel SRF Dialog, Ausschnitt bis vor «Berufsbildner ohne Zeit»; a) was das Ansprechen schwer macht, b) was belegt und was zu fragen ist | Interview SRF Espresso, zwei Fragen; a) wie Wortwahl und Vorgehen die Klärung prägen, b) belegt oder vermutet |
+| LF4, Pol-Typ ohne Medien | Regel und Praxis: Abmachung im Plan gegen dringenden Auftrag | Modell und eigener Fall: vier Ohren an der Nachricht im Kanal |
+| LF4, Pol-Typ mit Medien | Regel und Praxis, mit dem Fund aus dem Artikel | Position und Gegenposition: sofort im Kanal korrigieren oder zuerst zu zweit klären |
+| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: keine Vertiefung | ohne: Denkhilfe · mit: keine Vertiefung |
+| Karte zu LF3 | Lesen in fünf Schritten (SQ3R) in beiden Spuren: eine Lesefrage führt zu zwei Funden mit Stelle | dieselbe Karte, weil beide Grundlagen kurze Texte sind |
 
-> [!coaching] Variante offen ansagen
-> Sagen Sie der Klasse zu Beginn, welche Variante läuft und warum. Bei C: „Ihr werdet Experten für eine Herausforderung und lernt die anderen zwei von euren Gspänli — im Test braucht ihr alle drei, also hört in der Austauschrunde wirklich zu." Das macht die Stellvertreter-Logik transparent.
+Die Einheit hat keine Vertiefungsquellen: S. 12 vertieft den Transfer mit dem Material aus dem Heft. Darum steht in der Spur mit Medien auf S. 12 kein Kasten «Vertiefung».
 
----
+### Spur ohne Medien
 
-## 3. Herausforderung A — Rechte klären
+- LF3: Der Kasten «Lehrmittel-Abschnitt» auf S. 5 nennt Kapitel, Seiten und Thema; a) wird aus diesen Seiten beantwortet, b) am eigenen Fall, c) auf S. 6 mit der Brücke.
+- LF4: zwei Wege bzw. Kanäle ohne Medium; die Denkhilfe auf S. 7 hat drei Fundzeilen.
+- Die Spur ist Differenzierung, kein Notbehelf: Sie stützt mit Lehrmittelseiten, wo die Medien-Spur mit einem fremden Fall arbeitet.
 
-### Steckbrief
+### Spur mit Medien
+
+- LF3: Quellenkarte mit QR-Code, Leseauftrag, Wörter zur Quelle und a) auf S. 5; b) und c) auf S. 6.
+- LF4: Der Fund aus LF3 fliesst in den Entscheid ein (Heft A: Rahmen des Gesprächs; Heft B: Wortwahl).
+- S. 12: kein Kasten «Vertiefung», weil die Einheit keine Vertiefungskarten führt.
+
+### Welche Spur wann
+
+- Du wählst die Spur pro Klasse oder pro Person; beide Spuren können im selben Raum laufen, weil Produkt und Kriterien gleich sind.
+- Prüfregel: Beide Hefte führen schriftliche Rezeption (1.1.1 bzw. 1.1.2), keine mündliche oder audiovisuelle. Darum sind in beiden Heften beide Spuren zulässig.
+- Die Plattform zeigt zuerst die Spur ohne Medien; der Export enthält beide Spuren und je ein Dokument «Lösungen».
+
+> [!coaching] Zwei Spuren in einem Zimmer
+> Besprich Situation, LF1, LF2 und das Produkt im Plenum. LF3 und LF4 laufen getrennt nach Spur; die Brücke auf S. 6 führt beide Gruppen wieder zum selben Baustein (Bitte bzw. Klärungssatz). Darum bleibt die Rückmeldung zum Produkt vergleichbar.
+
+### Vorbereitung der Spur mit Medien
+
+- **QR-Seite:** https://bbw-hko.ch/m/1.1.1_konflikt_kommunizieren, Anker #a und #b; vor der Lektion einmal öffnen.
+- **Geräte:** Handy oder Laptop zum Lesen; beide Quellen sind Artikel, kein Ton nötig. Heft A liest bis vor den Zwischentitel «Berufsbildner ohne Zeit», Heft B zwei Interviewfragen.
+- **Kopfhörer:** nicht nötig.
+- **Links:** Vor dem Einsatz die Links in Kap. 5 prüfen (Spalte «Geprüft am»).
+
+> [!warnung] Lesegrenze im Artikel von Heft A
+> Der Artikel schildert nach dem Ausschnitt Belästigung und einen Suizidversuch. Sag vor dem Lesen deutlich, wo der Ausschnitt endet, und lass bei Bedarf nur bis zur Einschätzung der Berufsberaterin lesen. Niemand muss eigene Erfahrungen schildern; die Hefte arbeiten mit erfundenen Fällen. Wer betroffen ist, bekommt Raum für ein Gespräch unter vier Augen.
+
+> [!warnung] Wenn ein Link nicht geht
+> Fällt die Quelle aus, nimmst du die Ersatzquelle mit demselben Auftrag und denselben Fragen. In Heft A ist das das Espresso-Interview, in Heft B der Dialog-Artikel; die Lösung steht unter «Mit Ersatzquelle». Der Ersatz zeigt in A keinen Ausbildungsfall, in B keinen digitalen Kanal; b) bleibt darum am eigenen Fall. Weil beide Hefte dieselben zwei Artikel in umgekehrter Rolle nutzen, lesen manche denselben Text zweimal: Weise dann auf die andere Frage hin. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien.
+
+## 3. Herausforderung A — Eine Ausbildungsabmachung klären
 
 | Feld | Inhalt |
 |---|---|
-| Titel | Aufgabe gegen die Abmachung — was steht eigentlich im Lehrvertrag? |
-| Herausforderung | Rechte und Pflichten im Lehrvertrag klären und Position formulieren |
-| Persona | Schreiner/in EFZ, Schreinerei Brunner, Winterthur — 1. LJ, CHF 600, 41 h/Woche |
-| Aspekte (Ges) | Recht (R1), Identität und Sozialisation (R1) |
-| Sprachmodi | Rezeption schriftlich/bildlich · Interaktion und Kollaboration schriftlich |
-| Schlüsselkompetenzen | SK1 Quellen unterscheiden · SK6 Standpunkte begründen · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Konflikt-Landkarte + Positionspapier (A4, 250-300 W, 3B-Schema) |
-| Wissensknoten | lehrvertrag_rechte_pflichten |
+| Titel | <!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko--> |
+| Herausforderung | <!--hko:hf_A.herausforderung.label-->Eine Ausbildungsabmachung klären<!--/hko--> (1.1.1) |
+| Persona | <!--hko:hf_A.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_A.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_A.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_A.nrlp.gesellschaft[0].aspekt-->Recht<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[1].aspekt-->Ethik<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[2].aspekt-->Identität und Sozialisation<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[2].iteration-->R1<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_A.nrlp.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:hf_A.nrlp.sprachmodi[1]-->Interaktion und Kollaboration mündlich<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->8<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->6<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->4<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Abmachung einhalten vs. Ablauf sichern<!--/hko--> |
+| KN-Kriterien | Fachkorrektheit (SuK), Rechtliches Prinzip (Ges) |
+| Lehrmittel | Kap. 1.4, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 28-36<!--/hko--> · Kap. 19.2, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 427-429<!--/hko--> |
 
-> Sie sind Schreiner-Lernende/r im 1. Lehrjahr. Ihr Berufsbildner/in überträgt Ihnen an einem Samstag die alleinige Inventur plus eine berufsfremde Werkstatt-Grundreinigung; zweimal in dieser Woche wurde die 9-Stunden-Grenze für Jugendliche überschritten. Sie fühlen sich verpflichtet, ja zu sagen, und gleichzeitig unsicher: Darf er das überhaupt?
+**Die Situation**
 
-> [!hinweis] Qualität der Situation (8 Merkmale Lernsituation)
-> Authentizität, Verortung (Winterthur, konkrete Zahlen), Problem (kein Reproduktionsauftrag), Affektivität (Verunsicherung), Kognition (K2-K4), Aktivität (Positionspapier), LJ-Passung (1. LJ, Lehrvertrag ist das erste echte Rechtsdokument), Relevanz (jede/r hat einen Lehrvertrag) — alle acht erfüllt. Die Zahlen-Tabelle gibt Ihnen den Realismus-Anker fürs Plenum.
+<!--hko:hf_A.situation_text|quote-->
+> Ich bin im 1. Lehrjahr. In meinem Ausbildungsplan steht für diesen Monat: «Am Donnerstagnachmittag übe ich die Materialprüfung mit Anleitung. Änderungen besprechen wir gemeinsam.» Am Mittwoch erfahre ich kurz vor Feierabend: Am Donnerstag soll ich stattdessen eine dringende Lieferung fertig machen, und der Übungstermin bleibt offen. Die Kundschaft wartet, im Lager ist viel los. Ich habe mich auf die Übung vorbereitet, sie gehört zu meiner Ausbildung. Ich will mithelfen, aber die Übung soll nicht einfach wegfallen. Am Donnerstag um halb acht habe ich zehn Minuten Zeit, mit der Person zu reden, die mich ausbildet. Bis dahin kläre ich, was abgemacht ist und wie ich mein Anliegen so sage, dass wir eine Lösung finden.
+<!--/hko-->
 
-### Unterrichtsfahrplan
+**Leitfrage:** «<!--hko:hf_A.leitfrage-->Wie kläre ich meinen Übungstermin, wenn der Betrieb meine Hilfe für die Lieferung braucht?<!--/hko-->»
 
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
+| Zahl | Wert |
+|---|---|
+| <!--hko:hf_A.zahlen_tabelle[0].label-->Übung laut Ausbildungsplan<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[0].wert-->Do, 13.30–16.30<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[1].label-->Lieferung fertig bis<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[1].wert-->Do, 17.00 Uhr<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[2].label-->Neuer Übungstermin<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[2].wert-->offen<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[3].label-->Zehn Minuten Zeit für ein Gespräch<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[3].wert-->Do, 7.30 Uhr<!--/hko--> |
 
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Herausforderung lesen, erste Reaktion sammeln („Was würden Sie tun?") | Plenum |
-| **Vorwissen** | Bekanntes aktivieren, Konflikt-Landkarte anlegen | Einzel |
-| **Informieren** | LF1 + LF2: Kap. 1.4 lesen, mit Symbolen markieren (Kap. 17.2) | Einzel |
-| **Verarbeiten** | Mindmap ergänzen; LF3 (Konfliktweg) + LF4: Positionspapier nach 3B verfassen | Einzel/Partner |
-| **Auswerten** | Selbstcheck mit Kriterienliste (unten); Murmelrunde: „Welche zwei Punkte sind unzulässig?" | Partner |
+> [!hinweis] Was die Situation trägt
+> Das kurze Falldokument steht vollständig in der Situation: zwei Sätze aus dem Ausbildungsplan. Daran lässt sich prüfen, was abgemacht ist, ohne eine Rechtsfrage zu lösen. Reibung entsteht, weil beide Anliegen berechtigt sind: Die Übung gehört zur Ausbildung, die Lieferung ist dringend. Offen bleibt, warum der Ersatztermin fehlt; genau das sollen die Lernenden erfragen, nicht unterstellen.
 
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
+### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Meine Gesprächsnotiz und unser Klärungsgespräch<!--/hko-->
 
-### Leitfragen mit Coaching-Hinweisen
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Gespräch zu zweit von rund drei Minuten. Sie sprechen als lernende Person, Ihr Gegenüber als ausbildende Person, danach tauschen Sie die Rollen. Vorher notieren Sie auf S. 9 Fundstelle, Einstieg, Bitte und nächsten Schritt, nachher die Vereinbarung in einem Satz.<!--/hko-->
 
-**LF1 (K2):** Rechte und Pflichten aus Lehrvertrag — fünf wichtigste Punkte mit Markier-Symbolen.
+Die fünf Schritte auf S. 8:
 
-> [!coaching] LF1
-> Lassen Sie die Lernenden nicht abschreiben, sondern **markieren mit den drei Symbolen aus Kap. 17.2**: Stern = wichtig, Fragezeichen = strittig, Unterstrich = Definition. Wer markiert, verarbeitet; wer abschreibt, kopiert. Sammeln Sie am Schluss nur die Fragezeichen — die zeigen Ihnen, wo die Klasse unsicher ist.
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Abmachung trennen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 auseinander, was abgemacht ist, was Sie beobachten und was Sie deuten.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Stelle, Einstieg notieren<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 die Stelle im Plan und Ihren ersten Satz in die Notiz.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Beleg und Bitte übernehmen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Übernehmen Sie Ihre Antwort c) aus LF3: einen Beleg mit Rückfrage oder Bitte.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Gespräch erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Zu zweit mit Ihrem Entscheid aus LF4: Sie bitten mit Fundstelle, Ihr Gegenüber nennt den Grund des Betriebs und fragt zurück. Dann tauschen.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Nehmen Sie die Rückmeldung auf und ändern Sie eine Formulierung. Zeigen Sie, was nun besser ist.<!--/hko-->
 
-**LF2 (K3):** ArG 31 + berufsfremde Arbeiten anwenden — die zwei unzulässigen Punkte.
+**Abgaben**
 
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende nennen oft nur den **einen** offensichtlichen Punkt (Reinigung = berufsfremd) und übersehen die **Arbeitszeit** (2× über 9 h). Fragen Sie gezielt nach der Zahlen-Tabelle: „Schauen Sie nochmal auf die Stunden — ist da auch etwas?" Beide Punkte sind die Bewertungsgrundlage fürs Positionspapier.
+<!--hko:hf_A.handlungsprodukt.abgaben|liste-->
+- Gesprächsnotiz auf S. 9: Fundstelle, Einstieg, Bitte, nächster Schritt
+- Gespräch zu zweit mit Rollenwechsel, Vereinbarung in einem Satz
+<!--/hko-->
 
-**LF3 (K3):** Konfliktweg wählen — direktes Gespräch / BBV / kantonales Amt.
+### Hinweise zu jeder Seite
 
-> [!coaching] LF3 — Entscheidung vor Begründung
-> Geben Sie LF3 nicht als offene Frage frei. Lassen Sie zuerst **2 Minuten still entscheiden** (welcher Weg?), dann erst begründen. Die Konfliktfallregelung in Kap. 1.4 hat eine Reihenfolge (zuerst Selbstkritik, dann direktes Gespräch) — die meisten springen sofort zum kantonalen Amt. Das ist die Stelle, an der Sie die Eskalations-Logik sichtbar machen.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen den Fall und die zwei Sätze aus dem Plan. Lass sie die Uhrzeiten in der Tabelle mit dem Text vergleichen: Die Übung und die Lieferung fallen auf denselben Nachmittag. «Meine erste Antwort» hält den spontanen Impuls fest; S. 12 greift sie wieder auf.
 
-> [!troubleshooting] Herausforderung A — Lernende/r will sofort „zum Amt" oder gibt ganz nach
-> Häufigste Blockade bei LF3: Der Zielkonflikt „Recht durchsetzen vs. Beziehung erhalten" lähmt — entweder kippt die/der Lernende in Eskalation (kantonales Amt zuerst) oder gibt resigniert nach. Nicht die Lösung vorgeben. Fragen lassen: „Was möchtest du am Ende — recht haben, oder weiter gut mit deinem Berufsbildner/in arbeiten? Und welcher Weg in der Reihenfolge aus Kap. 1.4 bringt dich diesem Ziel am nächsten?" Sitzt die Einsicht, dass beide Pole legitim sind, entscheidet er die Eskalationsstufe selbst. **Erst dann** zurück zur Konflikt-Landkarte — die geordneten Fakten tragen die Begründung.
+**S. 2 — Mein Ziel (Block S. 1–2).** Die Seite zeigt das Produkt (Gesprächsnotiz und Gespräch) und den Weg über die vier Leitfragen; in der Spur mit Medien steht dort auch der Kurzeintrag der Quelle.
 
-**LF4 (K3+/K4):** Positionspapier nach 3B-Schema.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Abmachung, Beobachtung und Deutung. Dass der Vertrag bei Unklarheiten die erste Stelle zum Nachschlagen ist, steht in Kap. 1.4, S. 28; das wertfreie Schildern und die Rückfrage in Kap. 19.2, S. 428–429. Die Wörterbox erklärt drei Wörter aus der Situation; die Karte «Einen Begriff erklären» hilft mit Beispiel und Gegenbeispiel.
 
-> [!coaching] LF4
-> Bestehen Sie auf der Reihenfolge **Behauptung → Begründung → Beispiel** und auf mindestens einem konkreten OR-/ArG-Verweis in der Begründung. „Das finde ich nicht fair" ist keine Begründung; „OR 345a verlangt berufsbezogene Arbeiten" ist eine.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt die zwei Sätze aus dem Plan, den Vergleich mit dem Auftrag und einen ersten Satz ohne Vorwurf. Die Karte zu Stichwortnotizen hilft, Stelle und Beobachtung knapp festzuhalten.
 
-### Tafelbild — fachliche Soll-Lösung
+> [!coaching] LF1 und LF2: Deutung erkennen
+> Bestehe darauf, dass «Ihr ist meine Übung egal» als Deutung markiert wird, nicht als Beobachtung. Frage zurück: «Woran hast du das gesehen?» Wer nur sagen kann, was er vermutet, hat eine Deutung. Beim Einstieg auf S. 4 hilft die offene Frage mit «Wie …?» aus Kap. 1.4, S. 36.
 
-> [!tafelbild] Erwartungsbild — Mein Lehrvertrag: Rechte und Pflichten
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Pflichten Lernende (OR 321a, 345)** — Hauptpflicht (Anordnungen befolgen) · Sorgfaltspflicht · Treuepflicht (Geschäftsgeheimnisse) · Berufsfachschule besuchen
-> - **Rechte Lernende (OR 322ff., 345a, ArG 31)** — Lohn laut Vertrag · max. 9 h pro Tag bis 18 J. · 5 Wochen Ferien bis 20 J. · nur berufsbezogene Arbeiten · QV ohne Lohnabzug
-> - **Pflichten Berufsbildende (OR 345a)** — fachgerechte Ausbildung · Lohnzahlung · Versicherungspflicht (BU/NBU) · Ferien gewähren · Lehrzeugnis am Ende
-> **Optionale Vertiefung** (für 100 %): **Konfliktwege (Kap. 1.4 S. 36)** — 1. Selbstkritik üben · 2. direktes Gespräch · 3. Berufsbildungsverantwortliche/r · 4. Kantonales Amt für Berufsbildung (ABB). Dieser Ast trägt zugleich LF3 — wer ihn sauber legt, begründet die Eskalationsstufe.
+**S. 5–6 — Analysieren (Block: 20–30 (25) Min.).**
 
-### Scaffold-Werkstatt (zum Abgeben)
+- *Spur ohne Medien:* Kap. 1.4, S. 35–36. a) verlangt einen möglichen Konfliktgrund (S. 35) und einen Hinweis zur Vorbereitung der Aussprache (S. 36), je mit Seite. b) fragt, was davon zum offenen Termin passt und was noch zu fragen ist. Warum der Ersatztermin fehlt, steht nicht im Lehrmittel. Die Karte SQ3R ist gewählt, weil eine klare Lesefrage zu zwei Funden führt.
+- *Spur mit Medien:* Artikel von SRF Dialog, rund 230 Wörter bis vor «Berufsbildner ohne Zeit». a) fragt, was es der Lernenden im Artikel schwer macht, ein Anliegen anzusprechen; b) trennt, was in der eigenen Abmachung belegt ist und was der Artikel nicht klären kann. Die Box erklärt «Diplomübergabe», «zurechtweisen» und «asymmetrisch». Es gilt dieselbe Karte SQ3R.
 
-**Konflikt-Landkarte (80%-Vorlage, ein Beispiel ausgefüllt):**
+**S. 7 — Beurteilen (Block: 10–20 (15) Min.).** LF4 vergleicht zwei Wege: sofort am Morgen ansprechen oder nach der Lieferung nachfragen. Beide sind vertretbar, wenn sie die Abmachung aufnehmen und dem Betrieb etwas zusichern.
 
-| Was ist passiert (Fakten) | Welche Pflicht / welches Recht | Meine Sicht | Sicht Berufsbildner/in |
-|---|---|---|---|
-| *Bsp:* Werkstatt-Grundreinigung am Samstag verlangt | Recht auf nur berufsbezogene Arbeiten (OR 345a, BiVo) | Reinigung gehört nicht zu meiner Ausbildung | „Muss halt auch gemacht werden, gehört zum Betrieb" |
-| 2× über 9 h Arbeitszeit in der Woche | Höchstarbeitszeit Jugendliche, ArG 31 | | |
-| | | | |
+- *Spur ohne Medien:* Regel und Praxis; die Denkhilfe hat die Etiketten «Weg», «Vorteil» und «Bedingung».
+- *Spur mit Medien:* Regel und Praxis mit dem Fund aus LF3, etwa ein Gespräch unter vier Augen; es gibt keinen Kasten «Vertiefung».
 
-**3B-Lückentext (80%-Vorlage):**
+> [!coaching] Ein Zugeständnis macht den Entscheid stark
+> Eine gute Antwort nennt die Abmachung, anerkennt die Lieferung und sagt, was die Person zusichert. Die Karte 3B-Schema hilft, den Entscheid zu begründen und an einem Beispiel zu zeigen. Schwach: «Ich mache die Lieferung und sage nichts.» Gelungen: «Ich helfe bei der Lieferung und bitte um fünf Minuten um 17 Uhr, um einen Ersatztermin festzulegen.»
 
-```
-BEHAUPTUNG (1 Satz, Ich-Form):
-Ich bin der Ansicht, dass __________________________________ nicht mit
-meinem Lehrvertrag vereinbar ist.
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen im Heft, «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einer verschobenen Probe im Chor, eine kurze Wechselrede und eine Notiz mit Stelle, Bitte und Vereinbarung; es zeigt die Form, nicht die Lösung. Die mögliche Lösung zum Fall steht im Dokument «Lösungen».
 
-BEGRÜNDUNG (2-3 Sätze, mind. 1 Artikel):
-Laut ____________ (OR/ArG-Artikel) habe ich das Recht / die Pflicht,
-__________________________. Das wichtigste Argument zuletzt: ___________
-________________________________________________________________________.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Gesprächsnotiz mit Fundstelle, Einstieg, Bitte und nächstem Schritt. Danach sprechen Paare gleichzeitig rund drei Minuten: Die lernende Person legt Fundstelle und Bitte vor und antwortet auf die Rückfrage; die ausbildende Person nennt den Grund des Betriebs, fragt zurück und wiederholt die Vereinbarung. Dann tauschen sie die Rollen. Abgegeben wird die Notiz mit der Vereinbarung in einem Satz; die Karte zur Diskussion steht darunter.
 
-BEISPIEL (konkret aus meiner Woche):
-Konkret zeigte sich das, als _____________________________________________.
+> [!coaching] Das Gegenüber hat auch einen Auftrag
+> Gib der Rolle «Ausbildung» eine echte Aufgabe: den betrieblichen Grund nennen, eine unerwartete Rückfrage stellen («Warum gerade jetzt?») und am Schluss die Vereinbarung wiederholen. So übt auch die zuhörende Person Zuhören und Spiegeln. Achte darauf, dass die lernende Person zuerst zurückfragt und erst dann antwortet.
 
-SCHLUSS (als Wunsch, nicht als Drohung):
-Mir ist wichtig, dass _________________________; deshalb wünsche ich mir
-________________________________________________________________________.
-```
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Punkteskala zeigt die zwei Kriterien Fachkorrektheit und Rechtliches Prinzip. Schritt 05 verlangt, eine Formulierung in der Notiz nach der Rückmeldung zu ändern und zu zeigen, was nun besser ist; dazu Checkliste und Plus.
 
-> [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** Landkarten-Tabelle und 3B-Lückentext oben werden ausgeteilt. **100 % (selbstgesteuert):** Zusatzauftrag — vergleichen Sie Ihren eigenen Lehrvertrag mit der Musterregelung des kantonalen Amts für Berufsbildung und notieren Sie eine Abweichung. Kein zusätzliches Pflicht-Pensum, sondern Vertiefung für die, die schneller sind.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die Knoten mit beschrifteten Linien, ergänzen zwei leere Knoten und den Ast «gilt auch bei …». Das Glossar des Hefts steht daneben.
 
-### Wann ist das Produkt fertig?
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, die erste Antwort von S. 1 im Vergleich und die drei Zeilen «Eine Abmachung als Beleg nutzen», «Eine Bitte mit Rückfrage verbinden» und «Mir noch unklar». Der Auftragsbogen greift auf die Stelle im Plan und den Einstieg zurück.
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
+### Typische Stolpersteine
 
-Leitfragen
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ Rechte und Pflichten aus Kap. 1.4 korrekt zugeordnet
-☐ Konfliktweg aus Kap. 1.4 begründet gewählt
+> [!warnung] Nur eine Seite zählt
+> Viele schreiben entweder «Die Lieferung geht vor» oder «Es steht im Plan». Beides übergeht das andere Anliegen. Frage: «Was sicherst du dem Betrieb zu, damit er deine Bitte annehmen kann?»
 
-Mindmap
-☐ Zentrum und vier Ast-Titel übernommen
-☐ Pro Ast eigene Detail-Punkte ergänzt
-☐ OR-/ArG-Bezug pro Ast erkennbar
+> [!warnung] Deutung als Tatsache
+> In der Notiz steht «Sie hält meine Ausbildung für unwichtig». Das ist eine Deutung. Frage: «Was hast du gesehen oder gehört?» und lass die Beobachtung neu formulieren.
 
-Handlungsprodukt
-☐ Positionspapier auf einer A4-Seite (250–300 Wörter)
-☐ 3B-Aufbau: Behauptung / Begründung mit OR-/ArG-Quelle / Beispiel
-☐ Sachlich formuliert, als Klärung und nicht als Anklage
+> [!warnung] Einstieg mit Vorwurf
+> «Sie halten sich nicht an den Plan» schliesst das Gespräch, bevor es beginnt. Verweise auf die Ich-Form und die offene Frage aus Kap. 1.4, S. 36.
 
-Reflexion
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ Konkrete Konsequenz für den nächsten unklaren Auftrag benannt
+> [!warnung] Der Artikel ersetzt die Abmachung (Spur mit Medien)
+> Manche begründen ihre Bitte nur mit dem Artikel. Der Artikel zeigt, warum das Ansprechen schwer sein kann; was im eigenen Betrieb gilt, steht im Plan.
 
-### KI-Einsatz in dieser Herausforderung
-
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung A (Positionspapier)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Entwurf prüfen lassen:** das fertige Positionspapier auf Sachlichkeit und 3B-Struktur gegenlesen lassen — bleibt es Klärung statt Anklage, und steckt in der Begründung ein konkreter OR-/ArG-Verweis?
-> - **Gegenposition simulieren:** KI die Rolle des Berufsbildner/in übernehmen lassen und Gegenargumente liefern, um die eigene Begründung zu härten.
-> - **Nicht:** das Papier generieren lassen — die Eigenleistung (SK6 Standpunkte begründen) muss erkennbar bleiben.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Markieren mit den drei Symbolen (Kap. 17.2) statt abschreiben — sammle am Schluss nur die Fragezeichen ein.
-> 2. **LF3:** Erst 2 Minuten still entscheiden (welcher Konfliktweg?), dann begründen — so wird die Eskalations-Reihenfolge sichtbar.
-> 3. **LF4:** Reihenfolge Behauptung → Begründung → Beispiel erzwingen, mit mindestens einem OR-/ArG-Verweis.
-> **Zum Abgeben bereit:** Konflikt-Landkarte (80 %-Vorlage) · 3B-Lückentext.
-
-> [!coaching] Perspektivenwechsel
-> Bevor das Positionspapier geschrieben wird: Lassen Sie die Lernende die letzte Spalte der Konflikt-Landkarte („Sicht Berufsbildner/in") zuerst ausfüllen und eine Minute aus seiner Perspektive denken — „Warum verlangt er die Reinigung? Was sieht er, das Sie nicht sehen?" Das verhindert, dass das Positionspapier zur Anklageschrift kippt, und ist genau die Haltung, die im Raster unter „Position/Werthaltung" zählt.
-
-### Mehrdeutigkeit halten
+> [!troubleshooting] Herausforderung A — «Ich trau mich nicht, das zu sagen.»
+> Spiegle: «Was wäre der kleinste Satz, den du sagen könntest?» Oft reicht die Beobachtung mit einer offenen Frage. Lass den Satz zuerst einer Kollegin vorsprechen.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Das Spannungsfeld: **Rechte durchsetzen vs. Lernbeziehung erhalten**. Beide Pole sind legitim — die Lernende hat verankerte Rechte und ist gleichzeitig auf eine tragfähige Beziehung angewiesen. Bewertet wird **nicht**, ob sie nachgibt oder kämpft, sondern ob sie beides sauber ausweist. Wenn jemand das Positionspapier als Anklageschrift formuliert, lenken Sie zurück: „Wie klingt das für Ihren Berufsbildner/in — wollen Sie recht haben oder eine Lösung?"
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Klarheit über die Abmachung hilft, das Anliegen so zu sagen, dass die Beziehung im Betrieb trägt. Was gilt, wenn Plan und dringender Auftrag beide zählen?<!--/hko-->»
+> Erklärt jemand die Lieferung für unwichtig oder die Abmachung für unverbindlich, frag nach dem Preis dieser Haltung: Was verliert der Betrieb, was verlierst du?
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft A
 
-| SK | Demonstration |
-|---|---|
-| **SK1 Quellen unterscheiden** | LF1/LF2: trennt OR-Artikel (relevant) von Bauchgefühl-Argumenten beim Befüllen der Landkarte |
-| **SK6 Standpunkte begründen** | LF4: begründet im Positionspapier nach 3B mit Gesetzes-Verweis |
-| **SK11 Mehrdeutigkeit** | Reflexion R3: benennt den Zielkonflikt explizit, statt eine Seite zu streichen |
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_A.mindmap_zentrum-->Klarheit oder Beziehung?<!--/hko-->»
+>
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_A.mindmap_aeste[0].titel-->Was vereinbart ist<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Ausbildungsabmachung<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->Fundstelle<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[1].titel-->Was ich beobachte<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[1].punkte[0]-->Beobachtung<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[1]-->Deutung<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[2].titel-->Wie ich es anspreche<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Anliegen<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Ich-Botschaft<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[2]-->Rückfrage<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[3]-->Aussprache<!--/hko-->
+> - Zwei leere Knoten, etwa «Konfliktursache» (ohne Medien) oder «Zurechtweisung» (mit Medien)
+> - «gilt auch bei …»: etwa ein Tausch der Instrumente im Musikverein, wenn für einen gemeinsamen Termin etwas anderes abgemacht war
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Ausbildungsabmachung → Fundstelle («steht schriftlich an einer») · Fundstelle → Anliegen («stützt mein») · Deutung → Rückfrage («wird geprüft mit einer») · Beobachtung → Ich-Botschaft («wird geschildert in einer») · Anliegen → Aussprache («wird geklärt in der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Führen Sie das Gespräch ein zweites Mal mit einer schwierigeren Rückfrage. Notieren Sie, welche Antwort getragen hat.<!--/hko-->
 
----
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-## 4. Herausforderung B — Kanal und Register wählen
+**<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1: drei Begriffe mit Beispiel aus dem Fall
+☐ LF2: zwei Sätze aus dem Plan, Abweichung, Einstieg
+☐ LF4: zwei Wege verglichen, Entscheid mit Zugeständnis
+<!--/hko-->
 
-### Steckbrief
+**<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): Beleg mit Bitte, in ganzen Sätzen
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[2].produkt-->Gesprächsnotiz und Gespräch<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Notiz: Fundstelle, Einstieg, Bitte, nächster Schritt
+☐ Gespräch geführt, Rollen getauscht
+☐ Vereinbarung in einem Satz notiert
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung A
+> **80 % (alle):** eine Gesprächsnotiz mit Fundstelle, Einstieg, Bitte und nächstem Schritt und ein Gespräch mit Rollenwechsel; als Stütze dienen das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** das Gespräch ein zweites Mal mit einer schwierigeren Rückfrage führen und notieren, welche Antwort getragen hat.
+
+## 4. Herausforderung B — Einen digitalen Klärungswechsel führen
 
 | Feld | Inhalt |
 |---|---|
-| Titel | Kritik per Chat — welcher Kanal trägt diese Antwort? |
-| Herausforderung | Kanal und Register für eine schriftliche Konfliktantwort wählen |
-| Persona | Automobilfachmann/-frau EFZ, Garage Suter AG, Aarau — 2. LJ, CHF 850 |
-| Aspekte (Ges) | Technologische und digitale Transformation (R1), Ethik (R1) |
-| Sprachmodi | Rezeption schriftlich/bildlich · Interaktion und Kollaboration schriftlich |
-| Schlüsselkompetenzen | SK6 Standpunkte begründen · SK7 Verständnis fördern · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Schriftliche Antwort + Kanalbegründung (A4, zweiteilig) |
-| Wissensknoten | geschäftsbrief_email_register |
+| Titel | <!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko--> |
+| Herausforderung | <!--hko:hf_B.herausforderung.label-->Einen digitalen Klärungswechsel führen<!--/hko--> (1.1.2, 1.1.3) |
+| Persona | <!--hko:hf_B.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_B.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_B.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_B.nrlp.gesellschaft[0].aspekt-->Technologische und digitale Transformation<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_B.nrlp.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:hf_B.nrlp.sprachmodi[1]-->Interaktion und Kollaboration digital<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->6<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->2<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->4<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Klarheit schaffen vs. Beziehung schützen<!--/hko--> |
+| KN-Kriterien | Argumentation (SuK), Position / Werthaltung (Ges) |
+| Lehrmittel | Kap. 17.4, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 400-401<!--/hko--> · Kap. 20.7, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 447<!--/hko--> · Kap. 19.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 427-428<!--/hko--> |
 
-> Sie sind Automobilfachmann-Lernende/r im 2. Lehrjahr. Ihr Berufsbildner/in hat Sie gestern vor Kunden und Mechanikern lautstark kritisiert; heute schickt er Ihnen eine knappe WhatsApp an die **private** Nummer mit Ultimatum bis 18 Uhr. Sie wollen zurückmelden — aber WhatsApp privat, Geschäftsmail oder Brief? Und in welchem Ton?
+Heft B trägt zwei Kompetenzen. So verteilen sich ihre Verben auf das Heft:
 
-### Unterrichtsfahrplan
+| Verb aus dem nRLP | Wo im Heft |
+|---|---|
+| einrichten (1.1.2) | LF2, S. 4: Zweierbereich nach der Werkzeughilfe einrichten oder am Bild prüfen; Schritt 02 |
+| sicher nutzen (1.1.2) | LF2, S. 4: Mitglieder kontrollieren, Testnachricht ohne persönliche Daten; Vermerk S. 9 |
+| verantwortungsvoll einsetzen (1.1.3) | LF1, S. 3 und LF4, S. 7: was in den Gruppenkanal gehört und was zu zweit |
+| zielgruppengerecht einsetzen (1.1.3) | LF3 c), S. 6 und Wechsel auf S. 9: Klärungssatz für den Empfängerkreis |
 
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
+**Die Situation**
 
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Herausforderung lesen | Plenum |
-| **Vorwissen** | „In welchem Kanal würden Sie spontan antworten?" abstimmen | Plenum |
-| **Informieren** | LF1 (Geschäftsbrief/E-Mail, Kap. 17.4) + LF2 (Medienkompetenz, Kap. 20.7) | Einzel |
-| **Verarbeiten** | Kanal-Vergleichstabelle + Mindmap; LF3 (Kanal entscheiden) + LF4: Antwort verfassen; Kanalbegründung schreiben (80–120 W) | Einzel/Partner |
-| **Auswerten** | Blitzlicht „Welcher Kanal hat gewonnen — und warum?"; Partner-Check: passt Register zum Kanal? | Partner |
+<!--hko:hf_B.situation_text|quote-->
+> Ich bin im 1. Lehrjahr. An der Berufsfachschule bereiten wir zu viert eine Präsentation vor und teilen die Folien im Übungswerkzeug der Schule. Gestern Abend schreibt jemand im Gruppenkanal, meine Folien seien immer noch nicht da, dann mache man es halt ohne mich. Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe für die Übung lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich ärgere mich und möchte sofort antworten. Gleichzeitig will ich die Gruppe nicht gegen mich haben. Bevor ich schreibe, kläre ich, was in den Gruppenkanal gehört, was zu zweit, und wie ich sicher bin, dass im Zweierbereich nur wir beide mitlesen.
+<!--/hko-->
 
-### Leitfragen mit Coaching-Hinweisen
+**Leitfrage:** «<!--hko:hf_B.leitfrage-->Wie korrigiere ich den Arbeitsstand so, dass die Gruppe Klarheit hat und die Rückmeldung persönlich geklärt werden kann?<!--/hko-->»
 
-**LF1 (K2):** Aufbau Geschäftsbrief (Anlass-Absicht-Begründung-Schluss) + E-Mail-Regeln.
+| Zahl | Wert |
+|---|---|
+| <!--hko:hf_B.zahlen_tabelle[0].label-->Personen im Gruppenkanal<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[0].wert-->4<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[1].label-->Entwurf im eigenen Ordner seit<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[1].wert-->Montag<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[2].label-->Daumen-Zeichen unter der Nachricht<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[2].wert-->2<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[3].label-->Abgabe der Präsentation<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->in 3 Tagen<!--/hko--> |
 
-**LF2 (K3):** Medienkompetenz — drei Probleme der privaten WhatsApp.
+> [!hinweis] Was die Situation trägt
+> Die Schulvorgabe steht als fiktive Regel vollständig im Fall: Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen gehören in den Zweierbereich. Damit lässt sich die Kanalwahl begründen, ohne eine echte Plattformregel zu kennen. Reibung entsteht, weil der falsche Stand vor allen steht und die Kritik persönlich ist. Offen bleibt, ob die anderen den Ordner überhaupt sehen konnten.
 
-> [!coaching] LF2
-> Die drei Probleme sind nicht offensichtlich. Steuern Sie mit Fragen: „Was passiert mit dieser Nachricht in einem halben Jahr?" (kein Beweismittel/Archiv), „Wer sieht Ihre private Nummer?" (Vermischung privat/geschäftlich), „Was, wenn Sie am Wochenende frei haben?" (Erreichbarkeitsdruck). Drei reichen — nicht in eine Datenschutz-Vorlesung kippen.
+### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Mein Klärungswechsel und mein Vermerk<!--/hko-->
 
-**LF3 (K3):** Kanal entscheiden — WhatsApp / Mail / Brief, je 2 Argumente Kap. 17.4 + 1 Kap. 18.2.
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Ein Wechsel von vier bis sechs kurzen Beiträgen zu zweit, im Übungswerkzeug oder auf dem Übungsblatt. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Auf S. 9 der Vermerk: Empfängerkreis, Hilfestelle, Ergebnis der Kontrolle, Grund für den Kanal. Übungsrollen statt Namen.<!--/hko-->
 
-> [!coaching] LF3
-> Die meisten wählen reflexhaft „kurze WhatsApp zurück". Genau das ist der Lernpunkt. Lassen Sie die **Kanal-Vergleichstabelle** vor der Entscheidung ausfüllen — wer Verbindlichkeit und Beweismittel-Charakter einmal nebeneinander sieht, entscheidet anders. Es gibt **keine** Musterlösung; eine begründete Geschäftsmail und ein begründeter Brief sind beide gültig.
+Die fünf Schritte auf S. 8:
 
-> [!troubleshooting] Herausforderung B — Lernende/r tippt unter Zeitdruck sofort eine knappe WhatsApp zurück
-> Häufigste Blockade bei LF3: Das 18-Uhr-Ultimatum drückt, die/der Lernende will schnell Ruhe und antwortet reflexhaft im selben privaten Kanal — der Zielkonflikt „schnell vs. verbindlich" wird gar nicht erst gesehen. Nicht korrigieren, nicht den richtigen Kanal nennen. Fragen lassen: „Lies deine Antwort in einem halben Jahr nochmal — was beweist sie dann, und auf welchem Kanal?" Sitzt der Beweismittel-Charakter, entscheidet er die Kanalfrage selbst. **Erst dann** die Kanal-Vergleichstabelle austeilen — nicht davor.
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Information zuordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was in den Gruppenkanal gehört und was in den Zweierbereich.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Zugriff prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 die Hilfestelle und die zwei Kontrollen in den Vermerk.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Klärungssatz übernehmen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Übernehmen Sie Ihre Antwort c) aus LF3: einen Klärungssatz mit Grund für den Kanal.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Wechsel führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Mit Ihrer Wahl aus LF4: Die betroffene Person nennt den Stand, fragt und schlägt vor. Die andere prüft, spiegelt und klärt. Dann tauschen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Überarbeiten Sie nach der Rückmeldung eine Nachricht gezielt. Zeigen Sie, was nun klarer ist.<!--/hko-->
 
-**LF4 (K3+/K4):** vollständige Antwort im gewählten Kanal, 200-250 W.
+**Abgaben**
 
-> [!warnung] Typischer Stolperstein bei LF4
-> Lernende rutschen in **Du-Botschaften** und Vorwürfe („Sie haben mich blossgestellt"). Das gehört in eine Ich-Botschaft umgebaut (Vorbereitung für Sit C). Und: keine Emoticons, kein „Hoi" in einer Geschäftsmail — Register-Bruch ist hier der häufigste Punktverlust.
+<!--hko:hf_B.handlungsprodukt.abgaben|liste-->
+- Klärungswechsel mit 4–6 Beiträgen, Übungsrollen statt Namen
+- Vermerk auf S. 9: Empfängerkreis, Hilfestelle, Kontrolle, Grund
+<!--/hko-->
 
-### Tafelbild — fachliche Soll-Lösung
+### Hinweise zu jeder Seite
 
-> [!tafelbild] Erwartungsbild — Kanal · Register · Beweismittel
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Geschäftsbrief (Kap. 17.4 S. 398-402)** — Anlass · Absicht · Begründung · Schluss · Beweismittel-Charakter
-> - **Geschäftliche E-Mail (Kap. 17.4 S. 402-406)** — präzise Betreffzeile · adressatenorientierte Sprache · keine Emoticons · klare Anrede + Gruss · CC/BCC bewusst
-> - **Medienkompetenz (Kap. 20.7)** — privat vs. geschäftlich trennen · verantwortungsvoller Umgang · Kanal passt zum Anlass? · Dokumentation und Archivierung
-> **Optionale Vertiefung** (für 100 %): **Ethische Prüfung (Kap. 18.2)** — Wer hat hier welche Macht? · Welche Norm wird verletzt? · Wahrt mein Ton die Würde beider Seiten? Dieser Ast liefert das dritte (ethische) Argument für die Kanalbegründung in LF3.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen den Fall mit der Schulvorgabe. Lass sie die Vorgabe in eigenen Worten wiederholen, bevor sie die erste Antwort schreiben; S. 12 greift diese Antwort auf.
 
-### Scaffold-Werkstatt (zum Abgeben)
+**S. 2 — Mein Ziel (Block S. 1–2).** Die Seite zeigt den Klärungswechsel mit Vermerk und den Weg über die vier Leitfragen; in der Spur mit Medien den Kurzeintrag des Interviews.
 
-**Kanal-Vergleichstabelle (80%-Vorlage, ausgefüllt):**
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt Kanal, Empfängerkreis und Zugriffsrecht. Für den Empfängerkreis hilft Kap. 17.4, S. 400–401 (Hinweise zur E-Mail, CC und BCC), für den Schutz von Daten Kap. 20.7, S. 447. «Zugriffsrecht» ist kein Begriff des Lehrmittels; die Lösung sagt das. Die Karte «Einen Begriff erklären» hilft.
 
-| Kriterium | WhatsApp (privat) | Geschäftsmail | Brief |
-|---|---|---|---|
-| Schnelligkeit | sofort | Stunden | Tage |
-| Verbindlichkeit / Beweismittel | gering, informell | mittel, dokumentiert | hoch, formell |
-| Register-Passung Konflikt | unpassend (privat) | passend (sachlich) | passend, aber schwerfällig |
-| Privat/geschäftlich getrennt? | nein | ja | ja |
+**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt, in der Werkzeughilfe den Weg zum Zweierbereich zu finden und zwei Dinge zu prüfen: die Mitglieder und eine Testnachricht. Die Suche mit wenigen Schlüsselbegriffen stützt Kap. 20.8, S. 450. Die Akteurskarte hilft, die zwei Rollen zu bestimmen, die Zugriff brauchen.
 
-**Brief-/Mail-Layout-Template (80%-Vorlage):**
+> [!hinweis] Die Werkzeughilfe bereitest du vor
+> Das Lehrmittel liefert keine Bedienanleitung. Gib eine kurze, bebilderte Werkzeughilfe ab: Weg zum Zweierbereich, Bild der Mitgliederanzeige mit genau zwei Übungsrollen und ungefährlichen Beispieldaten. Mit eingerichtetem Übungswerkzeug richten die Paare den Bereich selbst ein und senden die Testnachricht. Ohne Werkzeug prüfen sie dieselben zwei Punkte am Bild; baue dafür eine kleine Abweichung ein, etwa eine dritte Person in der Anzeige. Beides deckt das Lesen der Anleitung und das Prüfen der Einstellungen ab; das Einrichten selbst nur der Weg mit Werkzeug.
 
-```
-Betreff: ____________________________________________
+> [!coaching] LF1 und LF2: erst prüfen, dann schreiben
+> Bestehe darauf, dass vor dem ersten Beitrag die Mitglieder kontrolliert sind. Frage: «Wer liest im Zweierbereich mit, und woher weisst du das?» Die Testnachricht ist neutral; persönliche Rückmeldungen gehören erst in den Wechsel.
 
-Anrede: Sehr geehrte/r ______________ , / Guten Tag ______________
+**S. 5–6 — Analysieren (Block: 20–30 (25) Min.).**
 
-ANLASS    (Worum geht es?)        ___________________________________
-ABSICHT   (Was wollen Sie?)       ___________________________________
-BEGRÜNDUNG (Ihre Sicht, sachlich) __________________________________
-          ___________________________________________________________
-SCHLUSS   (Konkreter Lösungsvorschlag) _____________________________
+- *Spur ohne Medien:* Kap. 17.4, S. 400–401. a) verlangt je einen Hinweis zum Empfängerkreis und zur Klarheit einer Nachricht mit Seite; b) fragt, was sich auf Gruppenkanal und Zweierbereich übertragen lässt. Dass der Hinweis nicht die konkrete Freigabe regelt, ist Teil der Antwort. SQ3R ist gewählt, weil die Lesefrage zwei klare Funde ergibt.
+- *Spur mit Medien:* Interview von SRF Espresso, rund 160 Wörter, zwei Fragen mit Antworten. a) sucht zwei Stellen zu Wortwahl und Vorgehen; b) trennt Belegtes von Vermutetem und bindet den Kanal an die Schulvorgabe. Die Box erklärt «interpretieren», «anklagend» und «nachdoppeln». Es gilt dieselbe Karte SQ3R.
 
-Freundliche Grüsse
-______________________
-```
+**S. 7 — Beurteilen (Block: 10–20 (15) Min.).** LF4 verlangt eine begründete Wahl des Kanals mit einer Folge.
 
-**Kanalbegründung (3-Satz-Gerüst):**
+- *Spur ohne Medien:* Modell und eigener Fall: die vier Ohren an der Nachricht im Kanal; die Denkhilfe hat die Etiketten «Kanal», «Vorteil» und «Grenze».
+- *Spur mit Medien:* Position und Gegenposition: sofort im Gruppenkanal korrigieren oder zuerst zu zweit klären, mit einem Fund aus LF3; kein Kasten «Vertiefung».
 
-```
-Ich wähle ____________ (Kanal), weil ____________ (Pro-Argument 1, Kap. 17.4)
-und ____________ (Pro-Argument 2, Kap. 17.4). Ausserdem ____________
-(Medienkompetenz-Argument zur Trennung privat/geschäftlich, Kap. 20.7).
-```
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen, «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einem Eintrag in einer Turnierliste, eine Wechselrede mit Übungsrollen und einen kurzen Vermerk; es zeigt die Form, nicht die Lösung. Die mögliche Lösung steht im Dokument «Lösungen».
 
-> [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 %:** Vergleichstabelle + Layout-Template austeilen. **100 %:** Zusatz — prüfen Sie, ob Ihre Kanalwahl mit den Compliance-Regeln Ihres Betriebs (Datenschutz, Personalreglement) vereinbar ist.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entstehen der Wechsel und der Vermerk. Zwei Lernende schreiben vier bis sechs kurze Beiträge im Übungswerkzeug oder auf dem Übungsblatt: Die betroffene Person nennt den Stand, fragt und schlägt vor; die Person mit Rückfrage prüft den Stand, spiegelt das Anliegen und klärt eine offene Frage. Danach tauschen sie die Rollen. Übungsrollen statt Namen; abgegeben werden der Wechsel und der Vermerk.
 
-### Wann ist das Produkt fertig?
+> [!coaching] Spiegeln im Chat
+> Gib der Person mit Rückfrage einen festen Satzanfang: «Du meinst, …?» So wird Spiegeln auch schriftlich sichtbar. Achte darauf, dass im Gruppenkanal höchstens eine neutrale Zeile zum Stand steht und die Klärung im Zweierbereich bleibt.
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Punkteskala zeigt Argumentation und Position. Schritt 05 verlangt, eine Nachricht nach der Rückmeldung gezielt zu überarbeiten und zu zeigen, was nun klarer ist.
 
-Leitfragen
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ Aufbau Anlass-Absicht-Begründung-Schluss erklärt
-☐ Drei Medienkompetenz-Probleme der privaten WhatsApp benannt
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit beschrifteten Linien, zwei leeren Knoten und dem Ast «gilt auch bei …»; daneben das Glossar.
 
-Mindmap
-☐ Zentrum und vier Ast-Titel übernommen
-☐ Pro Ast eigene Detail-Punkte ergänzt
-☐ Bezug zu Kap. 17.4 / 20.7 / 18.2 erkennbar
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, die erste Antwort im Vergleich und die Zeilen «Den Empfängerkreis vorab prüfen», «Öffentliche Info, persönliche Klärung» und «Mir noch unklar». Der Auftragsbogen greift die Kanalwahl auf.
 
-Handlungsprodukt
-☐ Kanalbegründung (80–120 Wörter) + Schreiben (200–250 Wörter)
-☐ Aufbau Anlass-Absicht-Begründung-Schluss erkennbar
-☐ Einheitliches Register, korrekte Anrede, keine Emoticons
+### Typische Stolpersteine
 
-Reflexion
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ Konkrete Änderung der eigenen WhatsApp-Nutzung benannt
+> [!warnung] Die Rechtfertigung an alle
+> Wer verletzt ist, schreibt eine lange Antwort mit Vorwurf in den Gruppenkanal. Frage: «Was davon braucht die ganze Gruppe zu wissen?» Meist bleibt eine Zeile zum Stand.
 
-### KI-Einsatz in dieser Herausforderung
+> [!warnung] Zweierbereich ohne Kontrolle
+> Viele halten einen Bereich für privat, weil er so heisst. Lass die Mitgliederanzeige zeigen und die Testnachricht bestätigen.
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung B (Konflikt-Schreiben + Kanalbegründung)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Register prüfen lassen:** den fertigen Antwort-Entwurf daraufhin gegenlesen lassen, ob Ton und Register zum gewählten Kanal und zum Adressaten passen — schleicht sich ein privater Chat-Ton oder eine getarnte Du-Botschaft ein?
-> - **Kanal-Argumente schärfen:** die eigene Kanalbegründung der KI vorlegen und nach Gegenargumenten fragen — hält die Wahl, wenn jemand auf „schnell antworten" pocht?
-> - **Nicht:** das Schreiben oder die Begründung generieren lassen — die zu zeigende Eigenleistung (SK6 begründen, SK7 Wirkung auf den Adressaten antizipieren) muss erkennbar bleiben.
+> [!warnung] Lesart als Tatsache
+> «Die findet mich unzuverlässig» ist eine Lesart auf dem Beziehungsohr. Verlange eine Rückfrage, die sie prüft (Kap. 19.2, S. 428).
 
-### Coaching & Scaffolds — auf einen Blick
+> [!warnung] Interview als Kanalregel (Spur mit Medien)
+> Das Interview handelt vom Arbeitsplatz von Erwachsenen und nennt keinen digitalen Kanal. Den Kanal bestimmt die Schulvorgabe; der Fund stützt Ton und Vorgehen.
 
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF2:** Die drei WhatsApp-Probleme über gezielte Fragen herausarbeiten (Beweismittel? private Nummer? Wochenende?) — nicht in eine Datenschutz-Vorlesung kippen.
-> 2. **LF3:** Kanal-Vergleichstabelle vor der Entscheidung ausfüllen lassen — es gibt keine Musterlösung, Mail und Brief sind beide gültig.
-> 3. **LF4:** Du-Botschaften in Ich-Botschaften umbauen, Register halten (keine Emoticons, kein „Hoi" in der Geschäftsmail).
-> **Zum Abgeben bereit:** Kanal-Vergleichstabelle · Brief-/Mail-Layout-Template · Kanalbegründung-3-Satz-Gerüst.
-
-> [!coaching] Perspektivenwechsel
-> Lassen Sie die Lernende den gewählten Kanal aus Sicht des Empfängers lesen: „Wie wirkt eine schnelle WhatsApp an die Privatnummer auf Ihren Berufsbildner/in — und wie eine sachliche Mail am Morgen?" Die antizipierte Wirkung auf die Gegenseite ist hier der Kern von SK7 (Verständnis fördern) und macht die Kanalbegründung erst tragfähig.
-
-### Mehrdeutigkeit halten
+> [!troubleshooting] Herausforderung B — «Ich schreib einfach gar nichts.»
+> Spiegle: «Was glaubt die Gruppe jetzt über deinen Stand?» Schweigen lässt den falschen Stand stehen. Frage dann, welcher kleinste Satz das richtigstellen würde.
 
 > [!mehrdeutigkeit] Herausforderung B
-> Spannungsfeld: **schnelle digitale Antwort vs. überlegtes, verbindliches Schreiben**. WhatsApp gibt schnell Ruhe, hinterlässt aber kein Dokument; ein Brief ist verbindlich, kostet aber Tage. Bewertet wird, ob die Lernende die **Konsequenzen beider Kanäle** abwägt — nicht, welchen sie wählt. Wenn jemand schreibt „WhatsApp ist halt am schnellsten, fertig", fehlt die Abwägung.
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Klarheit über den Sachverhalt ist wichtig. Wer mitliest, beeinflusst, wie gut die Beziehung eine Korrektur aushält. Was schreibe ich wem?<!--/hko-->»
+> Hält jemand die rasche Korrektur für falsch oder die Klärung zu zweit für feige, frag nach der Folge für die Gruppe und für die Beziehung.
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft B
 
-| SK | Demonstration |
-|---|---|
-| **SK6 Standpunkte begründen** | LF3: begründete Kanal-Entscheidung; LF4: ausformulierte Stellungnahme |
-| **SK7 Verständnis fördern** | Kanalbegründung: antizipiert die Wirkung auf Berufsbildner/Werkstattleitung |
-| **SK11 Mehrdeutigkeit** | LF3: nennt beide Pole des Kanal-Spannungsfelds |
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_B.mindmap_zentrum-->Klarheit oder Beziehung?<!--/hko-->»
+>
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_B.mindmap_aeste[0].titel-->Wer meine Nachricht sieht<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Kanal<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Empfängerkreis<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[2]-->Zugriffsrecht<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[1].titel-->Was ich aus der Nachricht lese<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Beobachtung<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Deutung<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Wie ich kläre<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Netiquette<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Klärungssatz<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[2]-->Rückfrage<!--/hko-->
+> - Zwei leere Knoten, etwa «CC und BCC» (ohne Medien) oder «Nachdoppeln» (mit Medien)
+> - «gilt auch bei …»: etwa eine umstrittene Fahrgemeinschaft in einem Freizeitkurs; eine neutrale Mitteilung an alle, wenn sich nur die Abfahrtszeit ändert, ein Gespräch zu zweit, wenn sich jemand übergangen fühlt
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Kanal → Empfängerkreis («bestimmt mit den») · Zugriffsrecht → Empfängerkreis («legt fest, wer gehört zum») · Deutung → Rückfrage («wird geprüft mit einer») · Netiquette → Klärungssatz («gibt den Ton vor für den») · Empfängerkreis → Klärungssatz («entscheidet, wo steht der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Schreiben Sie eine zweite Fassung Ihrer ersten Nachricht für eine Person, die Sie nicht gut kennen. Was ändern Sie, und warum?<!--/hko-->
 
----
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-## 5. Herausforderung C — Konfliktgespräch führen
+**<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1: drei Begriffe, Zuordnung mit Grund
+☐ LF2: Hilfestelle und zwei Kontrollen
+☐ LF4: Kanal gewählt, mit Grund und Folge
+<!--/hko-->
 
-### Steckbrief
+**<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): Klärungssatz mit Grund für den Kanal
+<!--/hko-->
 
-| Feld | Inhalt |
-|---|---|
-| Titel | Aussprache vorbereiten — vier Ohren statt vier Vorwürfe |
-| Herausforderung | Konfliktgespräch rollenbewusst und beziehungserhaltend führen |
-| Persona | Informatiker/in EFZ (Applikationsentwicklung), Noser Engineering, Luzern — 1. LJ, CHF 700 |
-| Aspekte (Ges) | Ethik (R1), Identität und Sozialisation (R1) |
-| Sprachmodi | Rezeption schriftlich/bildlich · Interaktion und Kollaboration mündlich |
-| Schlüsselkompetenzen | SK4 Teamarbeit · SK7 Verständnis fördern · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Gesprächs-Drehbuch (3 Spalten) + 5-Min-Rollen-Probe + 60-Sek-Selbstauswertung |
-| Wissensknoten | konfliktgespräch_ich_botschaften |
+**<!--hko:hf_B.bewertungsraster[2].produkt-->Klärungswechsel und Vermerk<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ 4–6 Beiträge, Rollen getauscht, ohne Namen
+☐ Vermerk: Empfängerkreis, Hilfestelle, Kontrolle
+☐ Grund für den Kanal in einem Satz
+<!--/hko-->
 
-> Sie sind Informatik-Lernende/r im 1. Lehrjahr. Ein neuer Berufsbildner/in gibt kaum Feedback, kritisiert Sie aber im Sprint-Review vor dem Team mit „Du hörst einfach nicht zu." Sie fühlen sich abgestempelt. Heute bietet er Ihnen 15 Minuten für eine Aussprache an — Sie wollen hin, aber nicht in eine zweite Demütigung laufen.
+**<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
 
-### Unterrichtsfahrplan
+> [!differenzieren] 80 vs. 100 — Herausforderung B
+> **80 % (alle):** ein Wechsel mit vier bis sechs Beiträgen in beiden Rollen und ein Vermerk mit Empfängerkreis, Hilfestelle, Kontrolle und Grund; Stützen sind das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** die erste Nachricht ein zweites Mal für eine Person schreiben, die man nicht gut kennt, und begründen, was sich ändert.
 
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
+## 5. Quellen-Stand
 
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Herausforderung lesen | Plenum |
-| **Vorwissen** | „Wie fühlt sich der Satz an?" | Plenum |
-| **Informieren** | LF1 (Vier Ohren, Kap. 19.2) + LF2 (Ich-Botschaften) | Einzel |
-| **Verarbeiten** | Vier-Ohren-Tabelle + Mindmap; LF3 (Einstieg wählen) + LF4: Drehbuch (3 Spalten); **Rollen-Probe** 5 Min. (Partner spielt Berufsbildner/in) | Einzel/Partner |
-| **Auswerten** | „Auf welchem Ohr hören Sie den Satz zuerst?"; 60-Sek-Selbstauswertung: welche Ich-Botschaft wirkte? | Plenum/Einzel |
+Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand der vier Karten. Das Repository enthält nur Metadaten; die Volltexte liegen im Quellenarchiv ausserhalb.
 
-### Leitfragen mit Coaching-Hinweisen
+<!--hko:quellen|quellenstand-->
+| Rolle | Titel | Herausgeber | Datum | Verortung | Länge | Geprüft am | Link |
+|---|---|---|---|---|---|---|---|
+| A · Quelle (q-111.3a-pflicht) | Diskriminierung und Druck: Duale Ausbildung in der Kritik | SRF Dialog (RTS) | 31.08.2026 | Anfang bis vor «Berufsbildner ohne Zeit» | 230 Wörter | 04.12.2026 | [srf.ch](https://www.srf.ch/news/dialog/lernende-klagen-ueber-betriebe-die-schattenseiten-des-erfolgsmodells-berufslehre) |
+| A · Ersatzquelle (q-111.3a-pflicht-ersatz) | Mobbing: So wehren sich Arbeitnehmende richtig | SRF Kassensturz Espresso | 24.09.2026 | Fragen zu Vorgehen und nächstem Schritt | 158 Wörter | 04.12.2026 | [srf.ch](https://www.srf.ch/sendungen/kassensturz-espresso/espresso/umgang-mit-konflikten-mobbing-so-wehren-sich-arbeitnehmende-richtig) |
+| B · Quelle (q-111.3b-pflicht) | Mobbing: So wehren sich Arbeitnehmende richtig | SRF Kassensturz Espresso | 24.09.2026 | Fragen zu Vorgehen und nächstem Schritt | 158 Wörter | 04.12.2026 | [srf.ch](https://www.srf.ch/sendungen/kassensturz-espresso/espresso/umgang-mit-konflikten-mobbing-so-wehren-sich-arbeitnehmende-richtig) |
+| B · Ersatzquelle (q-111.3b-pflicht-ersatz) | Diskriminierung und Druck: Duale Ausbildung in der Kritik | SRF Dialog (RTS) | 31.08.2026 | Anfang bis vor «Berufsbildner ohne Zeit» | 230 Wörter | 04.12.2026 | [srf.ch](https://www.srf.ch/news/dialog/lernende-klagen-ueber-betriebe-die-schattenseiten-des-erfolgsmodells-berufslehre) |
+<!--/hko-->
 
-**LF1 (K2):** Vier Ebenen Schulz von Thun — den Satz „Du hörst einfach nicht zu" decodieren.
+**Was du über die Quellen wissen musst**
 
-> [!coaching] LF1
-> Machen Sie die vier Ohren am Tafel-Beispiel **gemeinsam** vor, bevor die Lernenden allein arbeiten — das Modell ist neu und kippt sonst. Decodieren Sie den Satz live: Sachohr („du verstehst die Aufgabe nicht"), Selbstkundgabe („ich bin frustriert"), Beziehung („ich nehme dich nicht ernst"), Appell („streng dich an"). Erst dann LF1 freigeben.
+- Dialog-Artikel (Quelle A, Ersatz B): Bericht von RTS, auf SRF übersetzt. Er schildert Erfahrungen einer einzelnen Lernenden und eine Einschätzung einer Berufsberaterin. Die Erhebungszahlen im Ausschnitt tragen keine Frage und keine Lösung. Nach dem Ausschnitt folgen belastende Schilderungen; die Lesegrenze steht im Auftrag und in Kap. 2.
+- Espresso-Interview (Quelle B, Ersatz A): Eine Arbeitsrechtsexpertin spricht über Konflikte am Arbeitsplatz von Erwachsenen. Der Ausschnitt endet vor den rechtlichen Ausführungen; Rechtsfolgen gehören nicht zum Auftrag.
+- Beide Quellen tragen einen Gesprächsschritt, nicht eine Vertragsklausel und nicht die Kanalwahl. Massgeblich bleiben der Plan im Fall (A) und die Schulvorgabe (B).
 
-**LF2 (K3):** drei Du-Botschaften in Ich-Botschaften umformulieren.
+> [!hinweis] Links pflegen
+> Prüfe die Links vor jedem Einsatz der Medien-Spur und halbjährlich. Fällt eine Quelle dauerhaft aus, gilt die Ersatzquelle; für einen neuen Ersatz braucht es eine neue Karte.
 
-> [!warnung] Typischer Stolperstein bei LF2
-> Pseudo-Ich-Botschaften: „Ich finde, dass **du** nie zuhörst" ist eine getarnte Du-Botschaft. Echte Ich-Botschaft = eigenes Empfinden + konkretes Verhalten + Wunsch, **ohne Etikett**. Sammeln Sie zwei, drei Pseudo-Versionen aus der Klasse und reparieren Sie sie gemeinsam.
+## 6. Gemeinsamer Auftrag «Einkauf am Samstag – wer übernimmt was?»
 
-**LF3 (K3):** Gesprächseinstieg wählen — Vorfall / Frage / gemeinsames Ziel, 2 Feedback-Regeln.
+### Funktion
 
-### Tafelbild — fachliche Soll-Lösung
+Der Auftrag ist die Generalprobe mit Rückmeldung: ein neuer Fall im Lebensbereich (<!--hko:set.gemeinsamer_auftrag.lebensbereich-->Familie und gemeinsamer Haushalt<!--/hko-->), mit allen vier KN-Kriterien im gleichen Wortlaut, ohne Note.
 
-> [!tafelbild] Erwartungsbild — Aussprache vorbereiten
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Vier Ohren (Kap. 19.2 S. 427-428)** — Sachohr (Was ist passiert?) · Selbstkundgabeohr (Was sagt das über ihn?) · Beziehungsohr (Wie steht er zu mir?) · Appellohr (Was soll ich tun?)
-> - **Ich-Botschaft statt Du-Botschaft (Kap. 19.2 S. 428)** — „Ich empfinde es als …" · „Mir ist wichtig, dass …" · konkretes Verhalten, kein Etikett · Wunsch statt Vorwurf
-> - **Feedback-Regeln (Kap. 19.1 S. 424-425)** — konkret und beobachtbar · zeitnah · in Ich-Form · Kritik annehmen ohne Rechtfertigung
-> **Optionale Vertiefung** (für 100 %): **Rolle und Selbstwert (Kap. 18.1)** — Rolle als Lernende anerkennen · Selbstwert nicht aufgeben · soziale Interaktion bewusst. Dieser Ast hält das Spannungsfeld „klare Position vs. Lernenden-Rolle" sichtbar.
+- **Gleiche Anforderung, anderer Fall:** Wieder steht eine Abmachung gegen einen Bedarf, und wieder ist zu wählen, wem man was sagt.
+- **In allen Spuren identisch:** Der Fall enthält alles Nötige; der Auftrag braucht kein Medium.
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt S. 3–4 aus Heft A und S. 3 und 7 aus Heft B.
+- **Sprachmodi:** Die zwei Produktionsmodi des KN führt keines der Hefte; der Auftrag übt sie: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Produktion schriftlich und bildlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion mündlich<!--/hko-->
 
-**LF4 (K3+/K4):** Drehbuch erste 5 Minuten — Eröffnung (Ich-Botschaft) + 2 Rückfragen + Win-Win, Rolle/Selbstwert berücksichtigen.
+### Die Situation
 
-> [!coaching] LF4 — kein Monolog
-> Bestehen Sie auf dem **Wechsel** im Drehbuch: Ich sage → ich höre → ich frage. Wer nur einen Eröffnungs-Monolog schreibt, hat das Dialogische verfehlt. Mindestens zwei **offene** Rückfragen (keine Ja/Nein-Fragen), die das Selbstkundgabe- oder Sachohr aktivieren.
+<!--hko:set.gemeinsamer_auftrag.situation_text|quote-->
+> Ich bin im 1. Lehrjahr und wohne bei meiner Familie. Auf unserem Wochenzettel steht: «Ich erledige den Einkauf am Samstagvormittag, meine Schwester kocht. Änderungen sprechen wir direkt ab.» Diesen Samstag muss ich bis 11 Uhr für eine Prüfung lernen. Im Familienchat haben alle zugesagt, um 12.30 Uhr zum Mittagessen zu kommen. Meine Schwester braucht die Zutaten bis 11.30 Uhr. Sage ich nichts, fehlt das Essen. Schreibe ich nur in den Chat, dass ich nicht kann, ist meine Schwester vielleicht verärgert. Ich suche eine faire Lösung.
+<!--/hko-->
 
-> [!troubleshooting] Herausforderung C — Drehbuch wird zur Abrechnung (nur kämpfen) oder verstummt (nur schweigen)
-> Häufigste Blockade bei LF4: Der Zielkonflikt „klare Position vertreten vs. Lernenden-Rolle wahren" kippt in einen Pol — entweder schreibt die/der Lernende einen vorwurfsvollen Eröffnungs-Monolog, oder das Drehbuch wird so vorsichtig, dass das Anliegen verschwindet. Nicht selbst umformulieren. Spiegeln und fragen lassen: „Lies deine Eröffnung laut aus der Rolle des Berufsbildner/in — willst du danach mit ihm reden, oder machst du dicht? Und wo in deinem Drehbuch hört man, dass dir die Sache trotzdem wichtig ist?" Sitzt, dass beide Pole sichtbar bleiben müssen, baut er die Ich-Botschaft plus eine offene Rückfrage selbst ein. **Erst dann** das 3-Spalten-Drehbuch-Template austeilen.
+**Leitfrage:** «<!--hko:set.gemeinsamer_auftrag.leitfrage-->Wie schlage ich eine faire Lösung vor, wenn die Abmachung diesmal nicht passt und alle schon zugesagt haben?<!--/hko-->»
 
-### Scaffold-Werkstatt (zum Abgeben)
+**Spannungsfeld:** <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Mittagessen wie geplant vs. Aufgaben fair neu verteilen<!--/hko-->. Aktiviert werden zugleich:
 
-**Vier-Ohren-Tabelle (80%-Vorlage, Beispielzeile ausgefüllt):**
+<!--hko:set.gemeinsamer_auftrag.aktivierte_trade_offs|liste-->
+- Abmachung einhalten vs. Ablauf sichern
+- Klarheit schaffen vs. Beziehung schützen
+<!--/hko-->
 
-| Aussage | Sachohr | Selbstkundgabe-Ohr | Beziehungsohr | Appell-Ohr |
-|---|---|---|---|---|
-| *„Du hörst einfach nicht zu."* | Du verstehst die Aufgabe nicht | Ich bin frustriert / unter Druck | Ich nehme dich nicht ernst | Streng dich mehr an |
-| (eigene Schlüsselaussage 1) | | | | |
-| (eigene Schlüsselaussage 2) | | | | |
+**Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Prüfen Sie die Abmachung mit Heft A, wählen Sie Adressaten und Kanal mit Heft B und vertreten Sie Ihren Vorschlag schriftlich und mündlich.<!--/hko-->
 
-**Ich-Botschaft-Satzanfänge (Liste zum Aushängen):**
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Abmachung herausziehen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Notieren Sie wie in Heft A (S. 4), was auf dem Wochenzettel abgemacht ist und was diesen Samstag davon abweicht.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Adressaten und Kanal<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Wählen Sie wie in Heft B (S. 7) begründet, wem Sie was sagen: im Familienchat oder direkt mit der Schwester?<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Lösungsskizze<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Schreiben Sie auf A2 5–7 Sätze: Abmachung, zwei Anliegen, Ihr Vorschlag, eine Folge und der konkrete nächste Schritt.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Votum<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Planen Sie auf A3 und tragen Sie Ihren Vorschlag in rund einer Minute vor. Die Person nennt die verstandene Bitte und fragt nach.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Selbsteinschätzung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Schätzen Sie sich auf A4 mit den vier Kriterien ein und verbessern Sie eine Stelle in Skizze oder Votum.<!--/hko-->
 
-```
-„Ich empfinde es als ..., wenn ..."
-„Mir ist wichtig, dass ..."
-„Ich brauche etwas mehr Zeit, um ..., das heisst aber nicht, dass ..."
-„Ich wünsche mir, dass wir ..."
-(Regel: eigenes Empfinden + konkretes Verhalten + Wunsch — kein Etikett.)
-```
+**Abgaben**
 
-**Drehbuch 3-Spalten-Template (Beispielzeile ausgefüllt):**
+<!--hko:set.gemeinsamer_auftrag.abgaben|liste-->
+- Lösungsskizze (A2): 5–7 Sätze mit Vorschlag und nächstem Schritt
+- Votum an die Schwester (A3), rund 1 Minute, frei gesprochen
+- Selbsteinschätzung auf den vier Kriterien (A4)
+<!--/hko-->
 
-| Ich sage | Ich höre | Ich frage |
-|---|---|---|
-| *„Mir ist wichtig, dass wir das in Ruhe anschauen — der Sprint-Review hat mich getroffen."* | (Reaktion auf Beziehungsohr) | *„Wie ist der Satz bei Ihnen gemeint gewesen?"* |
-| | | |
+> [!coaching] Was die Schwester will, steht nicht im Fall
+> Der Fall sagt nicht, ob die Schwester tauschen würde. Eine begründete Annahme genügt, wenn sie als Annahme markiert ist und der Vorschlag eine Rückfrage an die Schwester enthält.
 
-**Win-Win-Satzanfänge:**
+### Ablauf über drei Lektionen (Vorschlag)
 
-```
-„Ein Vorschlag, der uns beiden hilft: ..."
-„Damit Sie ____ bekommen und ich ____ , könnten wir ..."
-```
+Der Bogen hat vier Seiten: A1 Situation und Auftrag, A2 die Fläche für die Lösungsskizze (Schritt 03), A3 die Stationen für das Votum (Schritt 04), A4 die Selbsteinschätzung mit den Spalten «Selbst» und «Fremd».
 
-> [!differenzieren] 80 vs. 100 — Herausforderung C
-> **80 %:** Vier-Ohren-Tabelle + Satzanfänge-Liste austeilen. **100 %:** Drehbuch-Variante mit **eskalierender** Reaktion des Berufsbildner/in — wie reagieren Sie, wenn er emotional wird? Das ist die anspruchsvollste Stufe, weil sie Improvisation unter Druck verlangt.
-
-### Wann ist das Produkt fertig?
-
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-Leitfragen
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ Vier Ohren (Schulz von Thun) korrekt angewandt
-☐ Drei Du-Botschaften in Ich-Botschaften umformuliert
-
-Mindmap
-☐ Zentrum und vier Ast-Titel übernommen
-☐ Pro Ast eigene Detail-Punkte ergänzt
-☐ Bezug zu Kap. 19.1 / 19.2 / 18.1 erkennbar
-
-Handlungsprodukt
-☐ Drehbuch in drei Spalten (Ich sage / Ich höre / Ich frage)
-☐ Eröffnung als Ich-Botschaft + mind. zwei Rückfragen + Win-Win-Vorschlag
-☐ 5-Minuten Rollen-Probe durchgeführt und 60-Sek.-Selbstauswertung
-
-Reflexion
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ Eigenes dominantes Ohr benannt und Transfer formuliert
-
-### KI-Einsatz in dieser Herausforderung
-
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung C (Gesprächs-Drehbuch)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Gegenüber simulieren:** KI die Rolle des Berufsbildner/in spielen lassen, damit die/der Lernende das Drehbuch testet und auf knappe oder gereizte Reaktionen Rückfragen üben kann (Ergänzung zur Partner-Rollen-Probe).
-> - **Ich-Botschaften prüfen lassen:** die drei formulierten Sätze gegenlesen lassen — sind es echte Ich-Botschaften (Empfinden + Verhalten + Wunsch) oder getarnte Du-Botschaften mit Etikett?
-> - **Nicht:** das Drehbuch schreiben lassen — die zu zeigende Eigenleistung (SK7 Verständnis fördern, SK11 das Spannungsfeld halten) muss erkennbar bleiben; gesprochen wird ohnehin in der Rollen-Probe.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Die vier Ohren am Tafel-Beispiel gemeinsam vormachen, bevor die Lernenden allein decodieren — das Modell ist neu.
-> 2. **LF2:** Pseudo-Ich-Botschaften („Ich finde, dass du nie zuhörst") sammeln und gemeinsam reparieren.
-> 3. **LF4:** Den Wechsel Ich sage → ich höre → ich frage erzwingen, mindestens zwei offene Rückfragen.
-> **Zum Abgeben bereit:** Vier-Ohren-Tabelle · Ich-Botschaft-Satzanfänge · Drehbuch-3-Spalten-Template · Win-Win-Satzanfänge.
-
-> [!coaching] Perspektivenwechsel
-> Die Vier-Ohren-Decodierung ist bereits angewandter Perspektivenwechsel. Vertiefen Sie ihn: Lassen Sie die Lernende den Satz „Du hörst einfach nicht zu" einmal laut aus der Rolle des Berufsbildner/in sprechen, bevor sie ihr Drehbuch schreibt — „Welche Not oder welcher Druck steckt dahinter?" Wer die plausible Absicht der Gegenseite zuerst benennt, senkt die Abwehr im Gespräch und hält das Spannungsfeld klar/Beziehung sichtbar.
-
-### Mehrdeutigkeit halten
-
-> [!mehrdeutigkeit] Herausforderung C
-> Spannungsfeld: **klare Position vs. Lernenden-Rolle/Lernchance wahren**. Schweigt die Lernende, verliert sie ihr Anliegen; eskaliert sie, verliert sie die Lernbeziehung. Bewertet wird, wie sauber beide Pole im Gespräch gehalten werden. Im Drehbuch muss beides sichtbar bleiben — nicht nur kämpfen, nicht nur schweigen.
-
-### Wo welche SK geübt wird
-
-| SK | Demonstration |
-|---|---|
-| **SK4 Teamarbeit** | Rollen-Probe mit Partner + Feedback-Austausch nach Kap. 19.1 |
-| **SK7 Verständnis fördern** | LF1: den Standpunkt des Berufsbildner/in auf allen vier Ohren nachvollziehen |
-| **SK11 Mehrdeutigkeit** | Drehbuch hält das Spannungsfeld klar/Rolle sichtbar |
-
----
-
-## 6. Austausch & Transfer — das eigenständige Abschluss-Arbeitsblatt
-
-Austausch und Transfer bilden seit dem Redesign **ein eigenständiges Set-Dokument**, das die Lernenden zusätzlich zu den drei Situationsblättern erhalten — kein Anhang im Situationsheft mehr. Es ist zweiseitig: **Seite 1 Austausch** (die drei Lösungen im Vergleich), **Seite 2 Transfer** (Kapitel 7). Die Set-Schluss-Lektion bringt damit die drei Herausforderungen zusammen; wie der Austausch konkret läuft, hängt von der Durchführungs-Variante (Kapitel 2) ab.
-
-> [!hinweis] Das Arbeitsblatt «Austausch & Transfer» — Aufbau und Wahl der Sozialform
-> Die Lernenden bekommen den Set-Abschluss als eigenes A4-Blatt (zwei Seiten):
-> - **Seite 1 — Austausch:** Oben stehen die drei Handlungsprodukte nebeneinander. Darunter sind **drei Sozialformen zum Ankreuzen** angeboten — **EA** (Einzelauftrag: das gemeinsame Prinzip allein in rund 5 Sätzen mit je einem Beispiel zusammenfassen), **GA** (Austausch & Transfer, 3 Runden) und **PL** (Plenumssynthese). Jede Option hat ein Notizfeld. **Sie wählen eine** — passend zur Durchführungs-Variante: Variante C → GA, Variante A → PL (oder EA), Variante B → EA/PL gemischt. Die Abschnitte unten (verzweigt nach Variante) beschreiben die gewählte Form im Detail.
-> - **Seite 2 — Transfer:** Der Transfer-Auftrag mit **Schreibhilfe (Satzanfänge)** und einem **Selbstcheck** zum Abhaken. Hier geben die Lernenden ihren Transfer ab (Kapitel 7). Sie müssen das Blatt nicht selbst bauen — es liegt fertig im ZIP-Bundle.
-
-### Bei Variante C (Austausch & Transfer) — voller Gruppenpuzzle
-
-Format: Gruppenpuzzle, **30 Minuten**. Neue Gruppen mit je einem A-, B- und C-Experten.
-
-| Runde | Auftrag | Zeit | Deine Moderation |
+| Lektion | Was geschieht | Bogen | Sozialform |
 |---|---|---|---|
-| **1 — Expertise teilen** | Jede/r 90 Sek: Problem, Entscheid, stärkstes Argument | ~5' | Zeit hart stoppen. „90 Sekunden, dann nächste." Verhindert, dass A alles erzählt. |
-| **2 — Gemeinsamkeit abstrahieren** | Was haben alle drei Herausforderungen gemeinsam? Welches Grundprinzip steckt dahinter? | ~12' | Hier entsteht der Transfer. Frag: „Was ist in allen drei gleich, egal ob Rechtsfrage, Kanal oder Gespräch?" |
-| **3 — Transfer** | Welche Herausforderung wäre persönlich am schwierigsten — und warum? | ~10' | Persönlicher Bezug. Lass sie das Prinzip auf sich selbst beziehen, nicht abstrakt bleiben. |
+| 1 | Situation lesen, Schritte 01–02, Lösungsskizze | A1–A2 | Einzelarbeit |
+| 2 | Votum planen und einer Person vortragen, Selbsteinschätzung | A3–A4 | Einzelarbeit, Probe zu zweit |
+| 3 | Rückmeldung, eine Stelle verbessern | A4 | Einzelarbeit oder zu zweit |
 
-> [!warnung] Austausch-&-Transfer-Qualität entscheidet über den KN
-> In Runde 1 muss jeder Experte sein Drittel **wirklich** vermitteln — nicht nur „ich habe halt den Brief geschrieben". Geh herum und hör rein. Wenn eine Gruppe nur referiert, statt das Argument zu teilen, hak nach: „Und warum war das deine Entscheidung?" Ohne tragende Runde 1 fehlt zwei Dritteln der Klasse die KN-Grundlage.
+> [!hinweis] Sozialform
+> Der Auftrag führt zwei Produktionsmodi und keinen Interaktionsmodus; beide Produkte bleiben individuell, die Probe zu zweit ist freiwillig. Empfehlung: <!--hko:set.gemeinsamer_auftrag.sozialform.empfehlung-->Entwerfen Sie Ihren Vorschlag allein. Tragen Sie ihn einer Person vor und prüfen Sie, welche Bitte angekommen ist.<!--/hko-->
 
-> [!coaching] Plenum-Abschluss
-> Sammle nach dem Austausch & Transfer im Plenum **einen** gemeinsamen Prinzipsatz an der Tafel. Das ist die Brücke zum Transfer (Kapitel 7) und fällt dem KN-Transfer-Teil zu.
+### Das Votum an die Schwester
 
-### Bei Variante A (alle drei einzeln) — verkürzter Austausch
+Das Votum richtet sich an die Schwester und dauert rund eine Minute. Es nennt die Abmachung, die zwei Anliegen, einen Vorschlag und ein Zugeständnis; es ist keine Rechtfertigung und kein Vorwurf.
 
-Kein Experten-Austausch & Transfer nötig (alle kennen alle Herausforderungen). Stattdessen Plenum, ~15 Min.: „Was haben die drei gemeinsam? Welches Prinzip lässt sich verallgemeinern?" Direkt weiter zum Transfer.
+- Gesprochen wird live vor einer Person aus der Klasse; sie nennt danach die verstandene Bitte und fragt bei Unklarheit nach.
+- Wer aufnimmt, gibt die Aufnahme direkt dir; nichts wird auf die Plattform geladen.
 
-### Bei Variante B (Auswahl 1-2) — gemischt
+### Kriterien und Indikatoren
 
-Kurzer Austausch in Kleingruppen über die jeweils gemachten Herausforderungen, dann Plenum-Prinzipsatz. Beachte: Lernende kennen nur ihre gewählten Herausforderungen — der KN ist entsprechend zu kürzen (Kapitel 2).
+Die vier Kriterien stehen auf A4 im Wortlaut des KN (Kap. 7).
 
----
+| Kriterium | Dim. | Indikator im Auftrag |
+|---|---|---|
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].indikator_produkt-->Die Skizze trennt, was auf dem Wochenzettel steht, von dem, was ich vermute.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].indikator_produkt-->Der Vorschlag ist begründet; Kanal, Einwand und eine Folge sind genannt.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].kn_kriterium-->Rechtliches Prinzip<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].indikator_produkt-->Die Abmachung «Änderungen direkt absprechen» ist im Vorschlag angewendet.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].indikator_produkt-->Das Votum vertritt in Ich-Form einen Vorschlag und sichert der Schwester etwas zu.<!--/hko--> |
 
-## 7. Transfer — vom Fall zum Prinzip
+### Erwartungshorizont
 
-Im IPERKA-Modell ist das der Schritt **Dekontextualisieren**; für die Lernenden heisst der Auftrag **Transfer**. Das ist die Phase, die R1 überhaupt nach R2/R3 trägt. Hier wird das Wissen vom Schreiner-/Garage-/Informatik-Fall gelöst.
+> [!erwartungshorizont] Gemeinsamer Auftrag — mehrere faire Lösungen sind vertretbar
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[0]-->Die Abmachung ist genannt (Einkauf am Samstagvormittag, Änderungen direkt absprechen) und von der Abweichung getrennt (Lernen bis 11 Uhr).<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[1]-->Beide Anliegen sind anerkannt: Ich brauche Zeit zum Lernen, die Schwester braucht die Zutaten bis 11.30 Uhr; der Kanal ist begründet (zuerst direkt mit der Schwester, dann eine kurze Info im Familienchat, falls sich etwas ändert).<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[2]-->Skizze und Votum enthalten einen konkreten nächsten Schritt und ein Zugeständnis; die Zuhörperson kann die Bitte wiedergeben.<!--/hko-->
+> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Zum Beispiel: Ich frage meine Schwester heute Abend direkt, ob wir tauschen: Sie kauft am Morgen ein, ich koche nächsten Samstag und wasche heute ab. Oder: Ich kaufe am Freitagabend die Hauptzutaten ein, den Rest um 11 Uhr, und sage es meiner Schwester vorher persönlich.<!--/hko-->
+> - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->Nur im Familienchat absagen, ohne mit der Schwester zu sprechen, oder die Abmachung einfach einhalten und nicht lernen, ohne das eigene Anliegen zu nennen.<!--/hko-->
 
-**Auftrag (Set):** Übertrage das Kernprinzip aus deinen Herausforderungen auf einen neuen, selbst gewählten Kontext. Schriftlich, **5-7 Sätze**, Lehrmittelbegriffe verwenden. Abgabe vor dem KN, auf Seite 2 des «Austausch & Transfer»-Arbeitsblatts.
+### Rückmeldung vor dem KN
 
-**Der Anker-Satz** (gehört an die Tafel, nachdem die Klasse ihn selbst erarbeitet hat — nicht vorher vorgeben):
+Plane zwischen Abgabe und KN mindestens eine Lektion Rückmeldung ein; das ist ein Vorschlag. Der Bogen lässt offen, wer die Spalte «Fremd» ausfüllt, und nennt weder Lehrperson noch Note. Du kannst die Paare gegenseitig einschätzen lassen und selbst bei zwei Kriterien nachfragen, etwa bei Rechtliches Prinzip und Position. Der Puffer aus Kap. 1 fängt eine zweite Probe des Votums auf.
 
-> Wer im Konflikt handlungsfähig ist, klärt zuerst die Sachlage und die eigenen Rechte, wählt dann bewusst den Kommunikationskanal und das Register, und führt das Gespräch so, dass beide Seiten ihr Gesicht wahren.
+### Abgrenzung zum KN
 
-> [!lernziel] So sieht guter Transfer aus
-> Ein starker Transfer nimmt das **Prinzip** (klären → Kanal wählen → Gesicht wahren) und zeigt es in einem **fremden** Feld — z. B.: „Als mein Vermieter eine Nebenkosten-Nachzahlung verlangte, habe ich zuerst den Mietvertrag und das OR geprüft (Sachlage/Rechte), dann bewusst einen schriftlichen Brief statt einer WhatsApp gewählt (Kanal/Verbindlichkeit), und so formuliert, dass eine weitere Zusammenarbeit möglich bleibt (Gesicht wahren)." — drei Schritte erkennbar, Lehrmittelbegriffe drin, neuer Kontext.
+| | Gemeinsamer Auftrag | KN |
+|---|---|---|
+| Zweck | Übung mit Rückmeldung | Nachweis |
+| Kriterien | dieselben vier, gleicher Wortlaut, gleiche Stufen | vier KN-Kriterien |
+| Situation | neu, verbindet A und B, Familie und Haushalt | neu, verbindet A und B, anderer Lebensbereich |
+| Produkt | Lösungsskizze und Votum | eine der drei KN-Formen |
+| Rückmeldung | Selbsteinschätzung, dann Rückmeldung nach deiner Wahl | Note |
 
-> [!warnung] Typischer Stolperstein
-> Schwache Transfers **wiederholen** nur den Lehrbetriebs-Fall mit anderen Namen. Wenn jemand wieder über den Berufsbildner/in schreibt, ist das kein Transfer. Verlange einen Kontext **ausserhalb** des Lehrbetriebs (Familie, Verein, WG, Vermieter).
+Auftrag und KN unterscheiden sich im Lebensbereich und in der Form des Produkts. Damit kein Fall der Hefte oder des KN im Auftrag wiederkehrt, sind diese Gegenstände ausgeschlossen:
 
----
+<!--hko:set.gemeinsamer_auftrag.kontext_ausschluss|liste-->
+- Materialprüfung, Lieferung (Heft A)
+- Schulpräsentation, Folien, Zweierbereich (Heft B)
+- ausgefallener ÜK-Prüfposten (KN)
+<!--/hko-->
 
-## 8. Der Kompetenznachweis (KN)
+## 7. Der Kompetenznachweis (KN)
 
-Der KN nimmt eine **neue Hybrid-Herausforderung** und prüft, ob die Lernende alle drei Herausforderungen zusammenführen kann.
+**Hybrid-Herausforderung: «<!--hko:kn.hybrid_situation.titel-->Ein falscher Eintrag im Kurs<!--/hko-->»**
 
-### Hybrid-Herausforderung — „Critical Incident: der Brief vom Lehrlingsverantwortlichen"
+<!--hko:kn.hybrid_situation.text|quote-->
+> Ich bin im 1. Lehrjahr und besuche den überbetrieblichen Kurs. Auf dem Blatt für unseren Lötparcours steht: «Fällt die Abnahmestation aus, trägt die Kursleitung einen Ersatztermin ein.» Letzte Woche war die Station gesperrt. Trotzdem steht in der Übersicht bei mir «fehlt», und ein Ersatztermin ist nicht eingetragen. Im Gruppenkanal des Kurses fragt jemand, warum ich den Platz so lange blockiert habe, zwei setzen ein Fragezeichen dazu. Ich will den Eintrag richtigstellen, aber nicht vor allen über mich reden. Wie kläre ich den Eintrag und meinen Ersatztermin, ohne die Kursgruppe mit der persönlichen Rückmeldung zu belasten?
+<!--/hko-->
 
-Persona: Konstrukteur/in EFZ, Konstruktionsbüro Berger, Olten — 1. LJ, CHF 750. (Bewusst **neue** Persona, kommt in keiner der drei Herausforderungen vor.)
+> [!hinweis] Warum der Fall neu sein muss
+> Die Persona bleibt gleich und neutral; den Transfer trägt der Fall im überbetrieblichen Kurs, der in keinem Heft vorkam. Neu ist, dass Vorgabe und öffentliche Nachfrage in derselben Szene stehen. Geprüft wird, ob die Lernenden zuerst die Grundlage prüfen und dann eine Form wählen, in der beide Seiten reagieren können.
 
-> Der Berufsbildner/in bittet, eine fehlerhafte Zeichnung „vertraulich zwischen uns" zu korrigieren — **ohne** Eintrag in die Lerndokumentation. Beim Zögern Abwertung vor dem Engineering-Review („Du bist halt noch nicht so weit"). Am Morgen eine private WhatsApp mit Ultimatum bis 17 Uhr. Leitfrage: „Wie gehe ich jetzt vor — und welcher Schritt ist der erste?"
-
-So sind die drei Herausforderungen verbaut (Alignment):
-
-| Aus | zeigt sich im KN als |
+| Aus Heft | zeigt sich im KN als |
 |---|---|
-| **A — Rechtsklärung** | Bitte, die Lerndoku **nicht** zu führen („vertraulich") kollidiert mit Lerndoku-Pflicht und Treuepflicht |
-| **B — Kanalwahl** | private WhatsApp mit Ultimatum zwingt zur Entscheidung: informeller Kanal oder verbindlicher, geschäftlicher Kanal? |
-| **C — Aussprache** | Abwertung vor dem Team trifft Rolle/Selbstwert; Aussprache braucht Ich-Botschaft + Win-Win |
+| A (Abmachung als Beleg) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[0].scene_element-->Das Blatt zum Kurs regelt, dass die Kursleitung bei einem Ausfall einen Ersatztermin einträgt — die Vorgabe lässt sich als Beleg nutzen, die Fehlanzeige «fehlt» ist eine Beobachtung, die geklärt werden muss.<!--/hko--> |
+| B (Kanal und Empfängerkreis) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[1].scene_element-->Die Nachfrage im Gruppenkanal verlangt eine Wahl: eine kurze sachliche Richtigstellung für alle oder die persönliche Klärung mit der Kursleitung, ohne die Gruppe mit der Rückmeldung zu belasten.<!--/hko--> |
 
-> [!hinweis] Neue Dimension
-> Der KN fügt eine Schärfung hinzu, die in keiner Einzelsituation so scharf war: Hier steht ein **möglicher Rechtsverstoss** (Lerndoku unterschlagen) im Raum. Der Transfer-Teil verlangt deshalb, dass die Lernende erkennt, **wo die Methode aus Herausforderung C an Grenzen stösst** — reine Beziehungspflege reicht nicht, wenn eine Pflicht verletzt wird.
+**Methodenwahl**
 
-### Methodenwahl — Entscheidungshilfe
-
-Drei Prüfformen sind angelegt, alle mit derselben Rubrik. Du wählst eine (oder kombinierst).
-
-| Methode | Format | Primär prüft | Sprachmodi | Wähle, wenn … |
+| Methode | Format | Prüft primär | Sprachmodi | Wähle, wenn |
 |---|---|---|---|---|
-| **Fachgespräch** | mündlich, 30-35' (15' Vorbereitung + 15-20' Gespräch), 5 Fragen K2→K4 | mündliche Argumentation, Werthaltung | Rez schriftl. + Prod mündl. + Int mündl. | du **mündliche** Kompetenz und Werthaltung sehen willst; kleine Gruppe; Zeit pro Lernende/r vorhanden |
-| **Mini Case schriftlich** | schriftlich, 45-60', 4 Aufgaben K2→K4 | schriftliche Anwendung unter Bedingungen | Rez schriftl. + Prod schriftl. | du die **ganze Klasse gleichzeitig** und vergleichbar prüfen willst |
-| **Werkschau + Transfer** | schriftlich (+ optional 5' Präs.), Werkwahl + Begründung + Reflexion 200-250 W | Reflexion und Transfer über das eigene Produkt | Prod schriftl. | du die **Selbstreflexion** und das Prinzip-Verständnis ins Zentrum stellst |
+| Fachgespräch | <!--hko:kn.kn_typen[0].format-->mündlich, 30-35 Min. total pro Lernende/r<!--/hko--> | Erklären, Anwenden, Abwägen und Antworten auf Rückfragen | Rezeption schriftlich, Produktion und Interaktion mündlich | die Klasse klein ist oder du das Gespräch aus Heft A prüfen willst |
+| Mini Case schriftlich | <!--hko:kn.kn_typen[1].format-->schriftlich, 45-60 Min.<!--/hko--> | Unterscheiden, Entscheiden, konkrete Bitte | Rezeption und Produktion schriftlich | alle gleichzeitig in zwei Lektionen schreiben sollen |
+| Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | Prinzip, Übertragung und Grenze am eigenen Produkt | Produktion schriftlich | Produkte aus A oder B gut dokumentiert vorliegen |
 
-> [!coaching] Methodenwahl an Klasse + Variante koppeln
-> Nach Austausch & Transfer (Variante C) ist die **Werkschau** stimmig — jede/r reflektiert das eigene, real erstellte Produkt. Nach Variante A passt **Mini Case** oder **Fachgespräch**, weil alle drei Herausforderungen selbst durchlaufen wurden. Bei Variante B: Methode an die gemachten Herausforderungen anpassen und Fragen/Aufgaben trimmen.
+> [!coaching] Methodenwahl an die Zeit koppeln
+> Der Mini Case und die Werkschau passen in die zwei KN-Lektionen; das Fachgespräch muss gestaffelt werden (Kap. 1). Die Rubrik ist in allen Formen dieselbe.
 
-> [!hinweis] Ausblick — weitere Prüfformen möglich
-> Die drei hier angelegten KN-Formen (Fachgespräch, Mini Case schriftlich, Werkschau + Transfer) sind ein **Startset**, kein abschliessender Kanon. Dieselbe Hybrid-Herausforderung und dieselbe bi-dimensionale Rubrik tragen auch andere Formen — etwa einen **Critical Incident** (eine zugespitzte Entscheidungsszene mit Stopp-Punkt: „Was tust du jetzt?") oder ein **Produkt mit Präsentation** (ein vor der Klasse verteidigtes Handlungsprodukt). Diese sind bewusst noch nicht ausgearbeitet — wenn du eine brauchst, lässt sie sich auf der bestehenden Rubrik aufsetzen. Reiner Ausblick; im aktuellen Set wählst du aus den drei Formen oben.
+**Fachgespräch — Fragen**
 
-**Fachgespräch — Fragenbogen (steigende Komplexität):**
-
-| # | Typ | K | Fokus |
+| # | Typ | K | Frage |
 |---|---|---|---|
-| 1 | Erklären | K2 | Hauptpflichten (OR 321a, 345) + Lerndoku-Pflicht |
-| 2 | Anwenden | K3 | Kanal-Logik (Kap. 17.4) auf die WhatsApp anwenden + begründen |
-| 3 | Beurteilen | K3 | Recht einfordern UND Beziehung halten — beide Pole gleich gewichten? |
-| 4 | Transfer | K4 | Vergleich mit Herausforderung C: was übernehmen, wo anders, weil Rechtsverstoss im Raum |
-| 5 | Werthaltung | K4 | ethische Werthaltung bei „vertraulich lassen, was dokumentiert gehört" (Kap. 18.2) |
+| 1 | Erklären | K2 | <!--hko:kn.kn_typen[0].fragestruktur[0].frage-->Erklären Sie, was auf dem Blatt zum Kurs vorgegeben ist, was Sie beobachten und was im Gruppenkanal nur eine Deutung ist.<!--/hko--> |
+| 2 | Anwenden | K3 | <!--hko:kn.kn_typen[0].fragestruktur[1].frage-->Wenden Sie die Vorgabe auf Ihren Fall an: Was müsste nach der Vorgabe geschehen sein, und was ist tatsächlich geschehen?<!--/hko--> |
+| 3 | Beurteilen | K3 | <!--hko:kn.kn_typen[0].fragestruktur[2].frage-->Beurteilen Sie zwei Wege: eine kurze Richtigstellung im Gruppenkanal oder zuerst eine persönliche Nachricht an die Kursleitung. Was spricht für welchen Weg, welche Folge hat er?<!--/hko--> |
+| 4 | Transfer | K4 | <!--hko:kn.kn_typen[0].fragestruktur[3].frage-->Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was hilft Ihnen von dort, und was ist hier anders?<!--/hko--> |
+| 5 | Werthaltung | K4 | <!--hko:kn.kn_typen[0].fragestruktur[4].frage-->Welchen nächsten Schritt wählen Sie? Begründen Sie ihn in Ich-Form und sagen Sie, wie das Anliegen der Kursleitung berücksichtigt bleibt.<!--/hko--> |
 
-**Erwartungshorizont je Frage** — was eine Antwort auf welcher Stufe zeigt. Kein Wort-für-Wort-Skript, sondern der Massstab fürs faire, konsistente Benoten (Kriterium *Fachkorrektheit* für die K2-Frage, sonst *Argumentation* / *Position-Werthaltung* / *Ethisches Prinzip* aus `rubrik_shared`).
+Die Lernenden bereiten sich eine Viertelstunde mit dem Fall und dem Lehrmittel vor, ohne Internet; das Gespräch dauert danach eine Viertelstunde bis zwanzig Minuten.
 
-> [!erwartungshorizont] Frage 1 (Erklären, K2) — Pflichten + Lerndoku-Pflicht
-> **Stufe 3 zeigt:** benennt die Hauptpflicht (Anordnungen befolgen, OR 321a), Sorgfalts- und Treuepflicht (OR 345) und ordnet die Lerndokumentations-Pflicht korrekt dem Fall zu (Kap. 1.4) — Begriffe richtig und situationsangemessen.
-> **Stufe 4 zeigt zusätzlich:** verweist präzise auf die einschlägigen OR-Artikel und erklärt, warum die „vertrauliche" Korrektur ohne Lerndoku-Eintrag genau gegen diese Pflicht läuft.
-> **Nicht Stufe 4 (hier: lückenhaft):** zählt nur „man muss halt machen, was der Chef sagt" auf, ohne die Lerndoku-Pflicht überhaupt zu nennen — die zentrale Pflicht des Falls fehlt.
+> [!erwartungshorizont] Frage 1 (Erklären, K2) — Vorgabe, Beobachtung, Deutung
+> 2 Punkte: Vorgabe (Ersatztermin bei Ausfall), Beobachtung (Eintrag «fehlt», kein Termin) und Deutung (der Platz sei blockiert worden) sind getrennt.
+> 3 Punkte zusätzlich: Die Person sagt, welche Rückfrage die Deutung prüfen würde.
+> Nicht 3 Punkte: eine flüssige Antwort, die den Vorwurf im Kanal als Tatsache übernimmt.
 
-> [!erwartungshorizont] Frage 2 (Anwenden, K3) — Kanal-Logik begründen
-> **Stufe 3 zeigt:** wendet die Kanal-Kriterien aus Kap. 17.4 an (Register, Beweismittel-Charakter, Verbindlichkeit), wählt einen sachgerechten geschäftlichen Kanal und begründet die Wahl nachvollziehbar gegenüber dem Berufsbildner/in.
-> **Stufe 4 zeigt zusätzlich:** wägt die Kanäle differenziert ab (privat vs. geschäftlich, schnell vs. verbindlich) und macht die Medienkompetenz-Konsequenz aus Kap. 20.7 explizit, statt nur einen Kanal zu nennen.
-> **Nicht Stufe 4:** „Ich antworte einfach schnell per WhatsApp, dann ist Ruhe." — souverän entschieden, aber löst den Kanal-Zielkonflikt auf, statt ihn abzuwägen → verfehlt den Anwendungs-Kern.
+> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — zwei Wege und ihre Folgen
+> 2 Punkte: Beide Wege sind mit einem Vorteil genannt: eine kurze sachliche Zeile im Kanal klärt den Stand für alle, die persönliche Nachricht an die Kursleitung klärt den Eintrag.
+> 3 Punkte zusätzlich: Eine Folge je Weg und ein Einwand sind genannt, etwa dass eine lange Antwort im Kanal die Beziehung belastet.
+> Nicht 3 Punkte: ein Weg wird ohne Grund als einzig richtig erklärt.
 
-> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — beide Pole gleich gewichten?
-> **Stufe 3 zeigt:** benennt beide Interessen (Recht auf korrekte Lerndoku · Beziehung zum Berufsbildner/in erhalten) und entscheidet begründet, ohne eine Seite zu streichen.
-> **Stufe 4 zeigt zusätzlich:** hält den Zielkonflikt offen aus, zeigt, warum keine Seite eliminiert werden darf, und bezieht die Rechtsverstoss-Schärfung des Hybrid-Falls in die Abwägung ein.
-> **Nicht Stufe 4:** „Ich meld's einfach dem Ausbildungsleiter, fertig." — klingt entschlossen, löst aber den Konflikt einseitig auf → verfehlt das Kompetenzversprechen.
+> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — nächster Schritt mit Zugeständnis
+> 2 Punkte: Ein nächster Schritt ist in Ich-Form vertreten, etwa eine Nachricht an die Kursleitung mit Bitte um Korrektur und Ersatztermin.
+> 3 Punkte zusätzlich: Das Anliegen der Kursleitung ist berücksichtigt, etwa ein Vorschlag für zwei mögliche Termine.
+> Nicht 3 Punkte: eine Antwort, die souverän klingt, aber nur das eigene Anliegen kennt.
 
-> [!erwartungshorizont] Frage 4 (Transfer, K4) — Methode aus Herausforderung C übernehmen, wo anders?
-> **Stufe 3 zeigt:** überträgt die Methode aus Herausforderung C (Vier Ohren, Ich-Botschaft, Win-Win) korrekt auf den Hybrid-Fall und benennt, was gleich bleibt.
-> **Stufe 4 zeigt zusätzlich:** erkennt die Grenze der reinen Beziehungspflege — weil ein möglicher Rechtsverstoss (Lerndoku unterschlagen) im Raum steht, reicht Win-Win nicht; die Sachlage muss zusätzlich geklärt/dokumentiert werden. Transfer und Bruchstelle explizit benannt.
-> **Nicht Stufe 4:** „Genau wie in Herausforderung C: Ich-Botschaft, Win-Win, Beziehung retten — passt." — übernimmt die Methode 1:1 und löst damit den Rechtskonflikt in reine Beziehungspflege auf, übersieht den Rechtsverstoss.
+**Mini Case schriftlich — Aufgaben** (Prüfungsblatt mit dem Fall, Lehrmittel nach deinem Entscheid, kein Internet)
 
-> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — „vertraulich lassen, was dokumentiert gehört"
-> **Stufe 3 zeigt:** formuliert eine begründete ethische Position (Würde, Verantwortung, Perspektivenübernahme, Kap. 18.2) und erklärt, weshalb das „vertrauliche" Weglassen problematisch ist.
-> **Stufe 4 zeigt zusätzlich:** macht sichtbar, dass es nicht nur eine Rechtsfrage ist — die ethische Logik (Verantwortung gegenüber der eigenen Ausbildung, Vertrauen, Vorbildwirkung) trägt auch dort, wo der Paragraph allein nicht greift; Position in Ich-Form mit anerkannter Mehrdeutigkeit.
-> **Nicht Stufe 4:** „Es ist verboten, also mach ich's nicht." — reduziert die Werthaltung auf die Rechtsfrage und löst die ethische Mehrdeutigkeit auf, statt sie zu begründen.
+1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie in zwei bis drei Sätzen, was die Vorgabe auf dem Blatt zum Kurs regelt und wer sie einhalten muss.<!--/hko-->» (Erklären, K2)
+2. «<!--hko:kn.kn_typen[1].aufgaben[1].aufgabe-->Unterscheiden Sie in der Szene, was vorgegeben ist, was Sie beobachten und was jemand deutet. Nennen Sie je ein Beispiel.<!--/hko-->» (Unterscheiden, K3)
+3. «<!--hko:kn.kn_typen[1].aufgaben[2].aufgabe-->Sie können im Gruppenkanal antworten oder zuerst die Kursleitung persönlich anschreiben. Entscheiden Sie sich, begründen Sie den Entscheid und nennen Sie eine Folge.<!--/hko-->» (Entscheiden, K3)
+4. «<!--hko:kn.kn_typen[1].aufgaben[3].aufgabe-->Formulieren Sie in Ich-Form eine konkrete Bitte an die Kursleitung, die Ihren nächsten Schritt und einen Ersatztermin nennt.<!--/hko-->» (Forderung, K4)
 
-### Bi-dimensionale Bewertung — so benotest du
+**Werkschau + Transfer-Reflexion**
 
-Die geteilte Rubrik hat **vier Kriterien auf zwei Dimensionen**. SuK und Ges ergeben **zwei getrennte, gleichgewichtete Noten** — nie zu einer verrechnen.
+<!--hko:kn.kn_typen[2].ablauf|liste-->
+- Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (Klärungsgespräch mit Gesprächsnotiz, digitaler Klärungswechsel mit Vermerk).
+- Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?
+- Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten.
+<!--/hko-->
 
-| Kriterium | Dimension |
-|---|---|
-| Fachkorrektheit (Begriffe Lehrvertrag/Vier Ohren/Ich-Botschaft/Kanal korrekt) | **SuK** |
-| Argumentation (3B-Schema, Zielkonflikte explizit) | **SuK** |
-| Ethisches Prinzip (Würde, Verantwortung, Perspektivenübernahme, Kap. 18.2) | **Ges** |
-| Position / Werthaltung (Ich-Form, Mehrdeutigkeit anerkannt, Wunsch für Beziehung) | **Ges** |
+Die drei Reflexionsfragen:
 
-**Vier Stufen pro Kriterium** (verkürzt; Volltext im KN-JSON `rubrik_shared`):
+1. «<!--hko:kn.kn_typen[2].reflexionsfragen[0]-->Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.<!--/hko-->»
+2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
+3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — wann ist ein rascher Schritt wichtiger als eine sorgfältige Klärung?<!--/hko-->»
 
-| Stufe | Lesart |
-|---|---|
-| **4** | differenziert, kontextualisiert, eigenständig; Zielkonflikte/Transfer explizit |
-| **3** | korrekt und situationsangemessen; nachvollziehbar strukturiert |
-| **2** | teilweise korrekt; ungenau / nur angedeutet |
-| **1** | fehlt, falsch, oder rein als Macht-/Rechtsfrage behandelt |
+**Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 
-**Niveaubänder:**
+| Kriterium | 0 Punkte | 1 Punkt | 2 Punkte | 3 Punkte |
+|---|---|---|---|---|
+| **<!--hko:kn.rubrik_shared.kriterien[0].name-->Fachkorrektheit<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[0].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[0].stufen[0]-->Abmachung, Beobachtung und Deutung sind vermischt; eine Fundstelle fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[1]-->Eine Fundstelle ist genannt; Abmachung, Beobachtung und Deutung sind nur teilweise getrennt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[2]-->Abmachung, Beobachtung und Deutung sind korrekt getrennt und mit passender Fundstelle belegt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[3]-->Die Trennung ist genau; die passende Fundstelle stützt eine Rückfrage zu dem, was noch offen ist.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[1].name-->Argumentation<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[1].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[1].stufen[0]-->Für die Wahl ist keine Begründung zu erkennen.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[1]-->Die Wahl ist genannt; ein Grund, ein Einwand oder eine Folge fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[2]-->Die Wahl ist mit dem Ziel begründet; ein Einwand ist genannt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[3]-->Die Begründung ist schlüssig; ein Einwand und eine mögliche Folge der Wahl sind berücksichtigt.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[2].name-->Rechtliches Prinzip<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[2].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[2].stufen[0]-->Was abgemacht oder vorgegeben ist, wird nicht genannt oder falsch wiedergegeben.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[1]-->Eine Vorgabe ist genannt, aber nicht auf den Fall bezogen.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[2]-->Die Vorgabe ist korrekt auf den Fall angewendet, mit Fundstelle.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[3]-->Die Vorgabe ist begründet angewendet; gezeigt ist auch, was sie im Fall offenlässt.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[3].name-->Position / Werthaltung<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[3].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[3].stufen[0]-->Eine eigene Position fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[1]-->Ein nächster Schritt ist angedeutet, bleibt aber unklar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[2]-->Der nächste Schritt ist klar in Ich-Form vertreten.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[3]-->Der nächste Schritt ist begründet; das Anliegen der Gegenseite ist sichtbar berücksichtigt.<!--/hko--> |
 
-| Band | Definition |
-|---|---|
-| unter 60 % | Stufen 1-2 dominant |
-| **80 %** | mehrheitlich Stufe 3 |
-| **100 %** | Stufe 4 in mindestens 3 Kriterien |
+Niveaubänder: unter 60 %, wenn mindestens zwei Kriterien bei 0 oder 1 Punkt liegen · 80 %, wenn mindestens drei Kriterien 2 Punkte erreichen · 100 %, wenn mindestens drei Kriterien 3 Punkte erreichen.
 
-> [!coaching] Bi-dim sauber halten
-> Trag die zwei Noten **physisch getrennt** ein (zwei Spalten, nie ein Mittelwert). Eine Lernende kann fachlich-sprachlich stark (SuK 100 %) und ethisch flach (Ges 80 %) sein — das ist eine echte, nützliche Information, die ein zusammengezogener Schnitt vernichtet. Aggregiere innerhalb jeder Dimension den Mittelwert der zwei Kriterien.
+```
+Endnote SuK = Mittel(Fachkorrektheit, Argumentation)
+Endnote Ges = Mittel(Rechtliches Prinzip, Position / Werthaltung)
+→ zwei Noten: SuK und Ges bleiben getrennt und werden nicht verrechnet.
+```
+
+> [!warnung] Zwei Noten, nicht eine
+> SuK bewertet, wie genau unterschieden und begründet wird, Ges, wie die Vorgabe angewendet und das Gegenanliegen berücksichtigt wird. Eine gemeinsame Note würde Stärken in einer Dimension hinter Schwächen in der anderen verstecken.
 
 > [!mehrdeutigkeit] Der häufigste Bewertungsfehler
-> Verführung: die „klarste" Lösung am höchsten zu benoten. Aber wer den Zielkonflikt **auflöst** (z. B. „ich melde sofort dem Ausbildungsleiter, fertig"), verfehlt das Kompetenzversprechen — egal wie entschlossen das klingt. Stufe 4 in „Argumentation" und „Position" verlangt, dass **beide** legitimen Interessen sichtbar bleiben und die Entscheidung **begründet** fällt.
+> Die klarste Antwort ist oft die einseitigste: «Ich stelle es im Kanal sofort richtig.» Sie schafft Klarheit, übergeht aber die Beziehung zur Kursleitung und zur Gruppe. 3 Punkte bei Position / Werthaltung gibt es erst, wenn der nächste Schritt das Anliegen der Gegenseite sichtbar aufnimmt.
