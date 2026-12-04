@@ -174,10 +174,10 @@
         "aussagen": [
           {
             "wer": "Mira",
-            "text": "Beim Sachverhalt schreibe ich zuerst auf, wer beteiligt ist.",
+            "text": "Zum Sachverhalt im Beispiel (S. 27) gehört, dass der Sohn nichts abgeben will.",
             "loesung": {
               "stimmt": true,
-              "warum": "Zum Tatbestand gehört, wer beteiligt ist, was vorliegt und was gefordert wird (Kap. 1.3, S. 27)."
+              "warum": "Der Tatbestand im Beispiel nennt Sohn und Eltern, den verlangten Beitrag und dass der Sohn nichts abgeben will (Kap. 1.3, S. 27)."
             }
           },
           {
@@ -185,7 +185,7 @@
             "text": "Was ich vermute, gehört auch schon zum Sachverhalt.",
             "loesung": {
               "stimmt": false,
-              "warum": "Der Sachverhalt hält fest, was vorliegt; Vermutungen sind offene Fragen, die man klärt (Kap. 1.3, S. 27)."
+              "warum": "Der Sachverhalt hält fest, was vorliegt (Kap. 1.3, S. 27). Eine Vermutung ist noch offen und wird zuerst geklärt (Fallüberlegung)."
             }
           }
         ]
@@ -205,7 +205,7 @@
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Regel: Lesen Sie auf S. 32 «Arbeitszeit». Was gilt bis 18 Jahre pro Tag?",
+          "Regel: Lesen Sie S. 32 «Arbeitszeit». Welchen Anspruch hat Noor bis 18 Jahre pro Tag?",
           "Folge: Rechnen Sie nur die reine Arbeitszeit, ohne Pausen."
         ],
         "satzanfaenge": [
@@ -234,7 +234,7 @@
           },
           {
             "label": "Bitte",
-            "text": "Etwa: «Gilt der Plan für Dienstag schon? Bis 18 sind höchstens neun Stunden erlaubt. Könnten wir den Tag anpassen?»"
+            "text": "Etwa: «Gilt der Plan für diesen Tag schon? Bis 18 sind höchstens neun Stunden erlaubt. Könnten wir den Tag anpassen?»"
           },
           {
             "label": "Häufiger Fehler",
@@ -469,7 +469,7 @@
       "punkte": [
         "Rückfrage",
         "Vertrauensperson",
-        "Lehraufsicht"
+        "Kantonale Stelle"
       ],
       "optional": false
     },
@@ -482,7 +482,7 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Stehen auf meinem Bogen Sachverhalt, Regel mit Fundstelle und Folge getrennt – und die offene Frage?",
+      "Stehen auf meinem Bogen Sachverhalt, Regel mit Fundstelle, Folge und offene Frage getrennt?",
       "Habe ich Noor einen Rat gegeben, bei dem sie den nächsten Schritt selbst wählen kann?"
     ],
     "mitnahme": [
@@ -519,7 +519,7 @@
         },
         {
           "von": "Vertrauensperson",
-          "nach": "Lehraufsicht",
+          "nach": "Kantonale Stelle",
           "text": "kommt vor der"
         },
         {
@@ -536,7 +536,7 @@
         ],
         "mit_medien": [
           "Direktes Gespräch",
-          "Berufsbildungsamt"
+          "Lehraufsicht"
         ]
       },
       "quercheck": [
@@ -649,7 +649,7 @@
           "loesung": {
             "kern": "Hilfe vor und nach der Aussprache, Status offen",
             "quelle_ref": "Kap. 1.4 | S. 35-36",
-            "quelle_stand": "2026-12-04",
+            "quelle_stand": "2026-12-05",
             "zeilen": [
               {
                 "label": "a)",
@@ -798,9 +798,9 @@
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
       "bruecke": [
-        "«Dieser Weg passt, wenn …»",
+        "«Laut Lehrmittel (S. …) hilft …»",
         "«Bei Noor ist noch offen …»",
-        "«Vorher frage ich …»"
+        "«Darum rate ich: Wenn …, dann …»"
       ],
       "karten": {
         "lf3": {
@@ -825,17 +825,17 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Nehmen Sie den Schritt aus a), der zur offenen Frage aus b) passt."
+              "Nehmen Sie den Fund aus a), der zur offenen Frage aus b) passt."
             ],
             "satzanfaenge": [
-              "«Im Artikel rät die Fachperson (Abs. …) …; wenn …»"
+              "«Im Artikel steht (Abs. …) …; wenn …»"
             ],
             "produkt": "Ihre Antwort c) kommt als belegter Rat auf den Interviewbogen (Schritt 03)."
           },
           "loesung": {
             "kern": "Gespräch, Vertrauensperson, Lehraufsicht",
             "quelle_ref": "q-111.4b-pflicht",
-            "quelle_stand": "2026-12-04",
+            "quelle_stand": "2026-12-05",
             "zeilen": [
               {
                 "label": "a)",
@@ -868,16 +868,16 @@
           },
           "anlass": "«Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist.»",
           "fragen": [
-            "Welche Schritte nennt die Fachperson, wenn jemand zu lange arbeiten muss? Notieren Sie die Kontakte in ihrer Reihenfolge mit Absatz.",
+            "Welche Schritte oder Forderungen nennt die Quelle zu langen Arbeitstagen von Lernenden? Notieren Sie je eine Aussage mit Absatz, in der Reihenfolge der Quelle.",
             "Trennen Sie in Noors Fall Bekanntes und Offenes. Was sagt der Artikel nicht über ihren Plan? Für die Regel hilft S. 4."
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Achten Sie auf Wörter wie «zuerst», «wenn das nichts bringt»."
+                "Achten Sie auf Wörter wie «erste», «wenn das nichts bringt», «deshalb fordert»."
               ],
               "satzanfaenge": [
-                "«Zuerst …, dann …, zuletzt … (Abs. …)»"
+                "«Die Quelle nennt zuerst …, dann … (Abs. …)»"
               ]
             },
             {
@@ -892,9 +892,9 @@
           "fragen_fundzeilen": [
             {
               "etiketten": [
-                "Kontakt",
+                "Schritt oder Forderung",
                 "Stelle (Absatz)",
-                "Wann"
+                "Wer"
               ],
               "zeilen": 3
             },
@@ -902,8 +902,8 @@
           ],
           "fragen_fertig_wenn": [
             [
-              "drei Kontakte mit Absatz",
-              "Reihenfolge stimmt"
+              "drei Aussagen mit Absatz",
+              "Reihenfolge wie in der Quelle"
             ],
             [
               "Bekanntes und Offenes getrennt",
@@ -926,7 +926,7 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Nutzen Sie die Reihenfolge aus LF3: Wann passt welcher Schritt?",
+              "Nutzen Sie Ihren Fund aus LF3: Wann passt welcher Schritt?",
               "Denken Sie an Ihre Rolle: Sie beraten, Noor entscheidet (Kap. 18.1, S. 412)."
             ],
             "satzanfaenge": [
@@ -951,6 +951,7 @@
             }
           },
           "fertig_wenn": [
+            "Position in Ich-Form",
             "Fund aus LF3 einbezogen",
             "stärkster Einwand beantwortet"
           ]
@@ -964,7 +965,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie im Artikel (QR-Seite) die Frage «Was kann man tun …» mit der Antwort bis zur Lehraufsicht. Beantworten Sie a) und b) in Stichworten."
+          "auftrag": "Lesen Sie den Ausschnitt auf der QR-Seite einmal ganz. Beantworten Sie danach a) und b) in Stichworten."
         }
       ],
       "methoden_ref_rezeption": {
@@ -990,9 +991,9 @@
         }
       ],
       "bruecke": [
-        "«Dieser Weg passt, wenn …»",
+        "«Im Artikel (Abs. …) steht …»",
         "«Bei Noor ist noch offen …»",
-        "«Vorher frage ich …»"
+        "«Darum rate ich: Wenn …, dann …»"
       ],
       "karten": {
         "lf3": {
