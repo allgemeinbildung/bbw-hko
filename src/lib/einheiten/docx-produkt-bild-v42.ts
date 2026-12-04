@@ -13,7 +13,7 @@ import {
   AlignmentType, BorderStyle, LineRuleType, TabStopType, VerticalAlign, WidthType,
 } from 'docx'
 import { COLOR, p, tcell } from './docx-primitives'
-import { blockArt, blockGewichte, istZahl, markeForm, tabellenBonus, type MarkeForm } from '../../components/einheiten/docs/heft-v42/produkt-bild'
+import { blockArt, blockGewichte, istZahl, istZahlSpalte, markeForm, tabellenBonus, tabellenSpaltenBreiten, type MarkeForm } from '../../components/einheiten/docs/heft-v42/produkt-bild'
 import type { ProduktBild, ProduktBildBlock } from './types'
 import { grafikDocx } from './docx-produkt-grafik-v42'
 import { grafikArt } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
@@ -149,12 +149,10 @@ function tabelleDocx(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, tinte: 
   const zeilen = (b.zeilen || []).filter((z) => z && z.zellen?.length)
   const spalten = Math.max(b.kopf?.length || 0, ...zeilen.map((z) => z.zellen.length))
   const mitMarke = zeilen.some((z) => markeForm(bild, z.marke))
-  // Breiten: Markenspalte schmal, erste Textspalte breit, Zahlenspalten gleich.
   const marke = mitMarke ? 6 : 0
-  const rest = 100 - marke
-  const zahl = spalten > 1 ? Math.round((rest * 0.34) / (spalten - 1)) : 0
-  const erste = rest - zahl * (spalten - 1)
-  const breite = (i: number) => (i === 0 ? erste : zahl)
+  const zahlSpalte = Array.from({ length: spalten }, (_, i) => istZahlSpalte(zeilen, i))
+  const breiten = tabellenSpaltenBreiten(b, spalten, mitMarke)
+  const breite = (i: number) => breiten[i] ?? 0
   const rand = { top: 0, bottom: 0, left: 0, right: 50 }
   const punktiert = { ...OHNE, bottom: { style: BorderStyle.DOTTED, size: 4, color: COLOR.inkMute } }
   const rows: TableRow[] = []
@@ -165,7 +163,7 @@ function tabelleDocx(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, tinte: 
       children: [
         ...(mitMarke ? [tcell(zeile([hand('', m.text)], g, { tab: true }), { width: pct(marke), borders: linie, margins: rand })] : []),
         ...Array.from({ length: spalten }, (_, i) => tcell(
-          zeile([hand(b.kopf![i] ?? '', m.text, { bold: true, color: COLOR.inkSoft })], g, { tab: true, align: i > 0 ? AlignmentType.RIGHT : undefined }),
+          zeile([hand(b.kopf![i] ?? '', m.text, { bold: true, color: COLOR.inkSoft })], g, { tab: true, align: zahlSpalte[i] ? AlignmentType.RIGHT : undefined }),
           { width: pct(breite(i)), borders: linie, margins: i === spalten - 1 ? { ...rand, right: 0 } : rand },
         )),
       ],
