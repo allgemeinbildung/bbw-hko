@@ -138,22 +138,22 @@
           },
           {
             "label": "Stimm- und Wahlrecht",
-            "text": "Stimmrecht: über eine Sachfrage entscheiden. Wahlrecht: wählen oder gewählt werden. Voraussetzung gemäss S. 95: Schweizer Bürgerrecht und 18 Jahre, mit kantonaler Ausnahme (S. 95).",
+            "text": "Stimmrecht: über Sachfragen abstimmen. Wahlrecht: wählen oder gewählt werden. Voraussetzung: Schweizer Bürgerrecht und 18 Jahre (Ausnahme Glarus, S. 95).",
             "quelle": "Kap. 3.2, S. 95"
           },
           {
             "label": "Referendum",
-            "text": "Obligatorisch: Die Abstimmung ist vorgeschrieben. Fakultativ: Stimmberechtigte können eine Abstimmung über ein beschlossenes Gesetz verlangen.",
+            "text": "Obligatorisch: Pflicht (doppeltes Mehr). Fakultativ: Stimmberechtigte erzwingen Abstimmung (Bund: 50 000 Unterschriften, 100 Tage, Volksmehr).",
             "quelle": "Kap. 6.4, S. 168"
           },
           {
             "label": "Initiative",
-            "text": "Eine zustande gekommene Initiative führt zur Abstimmung. Auf Bundesebene betrifft sie die Verfassung. Kantone kennen auch Gesetzesinitiativen. Prüfen Sie dort Stimmberechtigung, Frist und Zahl der Unterschriften.",
+            "text": "Bürger/innen, Verbände oder Parteien lancieren sie; nur auf dieser Ebene Stimmberechtigte unterschreiben (Kap. 3.2, S. 94–95). Bund: Verfassung, 100 000 in 18 Monaten, doppeltes Mehr. Kantone: auch Gesetzesinitiativen; Stimmberechtigung, Frist und Zahl dort prüfen.",
             "quelle": "Kap. 6.4, S. 169-170"
           },
           {
             "label": "Petition",
-            "text": "Alle Urteilsfähigen, nicht nur Stimmberechtigte, dürfen Behörden schriftlich bitten oder etwas anregen. Die Behörde muss davon Kenntnis nehmen; eine Antwort schuldet sie nicht, gibt sie aber in der Praxis.",
+            "text": "Alle Urteilsfähigen, nicht nur Stimmberechtigte, dürfen Behörden schriftlich bitten oder anregen. Kenntnisnahme Pflicht; keine Antwortpflicht (Praxis: meist Antwort).",
             "quelle": "Kap. 6.4, S. 170"
           }
         ]
@@ -166,22 +166,22 @@
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 3.2 | S. 94-95 · Kap. 6.4 | S. 168-170 · eigener Fall",
-      "text": "Formulieren Sie Ihr Anliegen in einem Satz. Prüfen Sie dann, welche Wege aus LF1 Ihnen in Ihrem Fall offenstehen und welche verschlossen sind – je mit Grund.",
+      "knoten_ref": "Kap. 3.2 | S. 94-95 · Kap. 6.4 | S. 168-170 · Fall",
+      "text": "Formulieren Sie Ihr Anliegen in einem Satz. Prüfen Sie je Weg aus LF1 mit Grund: offen oder verschlossen?",
       "liefert": "Anliegen und offene Wege im Fall",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Ein Anliegen sagt, was sich ändern soll und für wen – nicht nur, was stört.",
-          "Kap. 6.4 zeigt den Bund. Für Sie zählt je Weg die Voraussetzung: ja, nein, über andere?"
+          "Nennen Sie Ziel und Betroffene, nicht nur, was stört.",
+          "Prüfen Sie je Weg: selbst offen, verschlossen oder über andere?"
         ],
         "satzanfaenge": [
           "«Ich möchte erreichen, dass …»",
           "«Offen steht mir …, weil …»",
           "«Verschlossen ist mir …, weil …»"
         ],
-        "produkt": "Das Anliegen wird der erste Satz des Factsheets, die offenen Wege kommen in den Teil «Wege»."
+        "produkt": "Anliegen und Wege kommen ins Factsheet (Schritt 02)."
       },
       "loesung": {
         "kern": "Anliegen in einem Satz, Wege nach Rechten geordnet",
@@ -309,7 +309,7 @@
           "titel": "Wahl und nächster Schritt",
           "eintraege": [
             {
-              "text": "Petition; Antwort offen (S. 170)."
+              "text": "Petition: schnell und offen; Antwort offen (S. 170)."
             },
             {
               "text": "Bis Monatsende 40 Unterschriften."
@@ -419,7 +419,7 @@
   ],
   "lernfortschritt": {
     "scaffold_90": "Das Factsheet auf S. 8 zeigt die Form. Die Satzanfänge auf S. 4 helfen beim Anliegen.",
-    "scaffold_100": "Plus: Setzen Sie Ihr Factsheet digital um, damit Sie es teilen können – nach den Regeln der Karte «Gestaltungsregeln»."
+    "scaffold_100": "Setzen Sie Ihr Factsheet digital um (Kap. 16.3, S. 371): kurze Stichworte, klare Gliederung, viel freie Fläche, sparsam mit Farben."
   },
   "methoden": [
     {
@@ -612,7 +612,7 @@
   "prinzip_handoff": {
     "kernkonzept": "Ein Anliegen formulieren und den Weg der Mitwirkung nach Rechten, Verbindlichkeit und Wirkung wählen",
     "lehrmittel_anker": "Kap. 3.2 S. 93-95 (Stufen der Rechte, Stimm- und Wahlrecht, Voraussetzungen) · Kap. 6.4 S. 168-170 (Referendum, Initiative, Petitionsrecht) · Kap. 6.6 S. 177-179 (Verbände und ihre Mittel)",
-    "kn_aktivierung": "Der KN verlangt, in der Leiterrunde zwischen Petition und kantonaler Initiative zu wählen: Wer darf welchen Weg nutzen, wie verbindlich ist er, was bewirkt er bis zum Entscheid des Kantonsparlaments – genau das ordnet das Factsheet.",
+    "kn_aktivierung": "Der KN verlangt, zwischen Petition und kantonaler Initiative zu wählen. LF1 unterscheidet Bund und Kanton und nennt, was je Kanton zu klären ist; das Factsheet übt am Gemeindefall, Wege nach Rechten, Verbindlichkeit und Frist abzuwägen.",
     "transfer_check": "Kann die Lernende für ein neues Anliegen sagen, welcher Weg ihr offensteht, wie verbindlich er ist und wer entscheidet?"
   },
   "sk_anker": [
@@ -656,25 +656,25 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Vier von: Initiativen oder Referenden starten, Abstimmungsparolen ausgeben, in der Vernehmlassung Stellung nehmen, in Kommissionen mitarbeiten, lobbyieren (S. 179), Briefe oder Unterschriften sammeln (S. 178). Mitgliederzahl und Geld geben Gewicht (S. 179)."
+                "text": "Vier von: Initiativen/Referenden (Initiative, Referendum), Abstimmungsparolen (Deutung: Stimmrecht), Vernehmlassung bei Gesetzen, Kommissionen, Lobbyieren (Deutung: Wahlrecht; S. 179), Unterschriftenaktionen (Deutung: Petition; S. 178). Gewicht: Mitgliederzahl, Finanzkraft (S. 179)."
               },
               {
                 "label": "b)",
-                "text": "Badegäste können die Petition mittragen (S. 170). Das nutzt die Zahl der Unterstützenden (S. 179). Ohne Amt kann ich für das Freibad nicht im Rat mitarbeiten (Fallüberlegung zu S. 179)."
+                "text": "Hilfreich: Badegäste für die Petition gewinnen (S. 170; Analogie zu Mitgliederzahl S. 179). Verschlossen allein: förmliche Vernehmlassung bei Gesetzen, Kommissionen, Lobbyieren im Rat (Fallüberlegung zu S. 179)."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Ich kann eine Petition einreichen (S. 170) oder weitere Badegäste für eine gemeinsame Stellungnahme gewinnen (S. 179). Ob die Gemeinde offiziell Stellungnahmen einholt, weiss ich nicht."
+                "text": "Ich reiche eine Petition ein (S. 170) und gewinne viele Badegäste für eine gemeinsame Eingabe (Analogie zur Mitgliederstärke, S. 179; keine förmliche Vernehmlassung)."
               },
               {
                 "label": "Gut, wenn",
-                "text": "Vier Funde mit Seitenzahl und zwei belegte Wege. Die Antwort trennt Verbandsmöglichkeiten (S. 178–179) vom eigenen Fall (S. 170)."
+                "text": "Vier Funde mit Seite und Heftbegriff (Deutung wie Unterschriftenaktion zu Petition getrennt); b) nennt offenes und verschlossenes Mittel; c) verknüpft Beleg und Fall."
               }
             ]
           },
           "anlass": "«Trotzdem will ich, dass unser Anliegen gehört wird, bevor entschieden ist.»",
           "fragen": [
-            "Welche vier Mittel nutzen Verbände oder Interessengruppen? Belegen Sie sie mit Seitenzahlen. Was gibt Verbänden laut S. 179 Gewicht?",
+            "Welche vier Mittel nutzen Verbände? Ordnen Sie je einen passenden Heftbegriff (LF1/Glossar) und die Seite zu. Was gibt Verbänden laut S. 179 Gewicht?",
             "Welches dieser Mittel könnte Ihnen beim Freibad helfen? Welches steht Ihnen als einzelner Person nicht offen? Begründen Sie beides."
           ],
           "auftrag": "Lesen Sie Kap. 6.6, S. 177–179. Bearbeiten Sie a) und b) mit Seitenzahlen.",
@@ -703,28 +703,30 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Notieren Sie vier Funde auf einem Blatt mit diesen Angaben.",
+              "anweisung": "Notieren Sie vier Funde mit passendem Begriff aus LF1 oder Glossar auf einem Blatt.",
               "kopf": [
                 "Mittel",
                 "Seite",
-                "Beispiel"
+                "Beispiel",
+                "Heftbegriff"
               ]
             },
             null
           ],
           "fragen_fertig_wenn": [
             [
-              "vier Mittel mit Seite",
-              "Grund für das Gewicht im Heft"
+              "vier Mittel mit Seite und Heftbegriff",
+              "Grund für Gewicht im Heft notiert"
             ],
             [
-              "ein Fund auf Ihre Situation bezogen",
-              "Folgerung kurz begründet"
+              "hilfreiches und verschlossenes Mittel genannt",
+              "beide für das Freibad begründet"
             ]
           ],
           "fertig_wenn": [
-            "zwei Belege mit Fundstellen",
-            "Baustein für Schritt 03 formuliert"
+            "vier Mittel mit Seite und Begriff (a)",
+            "hilfreiches/verschlossenes Mittel begründet (b)",
+            "zwei belegte Wege für Schritt 03 (c)"
           ]
         },
         {
@@ -776,7 +778,7 @@
           "Wie es in meinem Fall läuft",
           "Mein Weg und warum"
         ],
-        "hinweis": "Ein bis zwei Einträge je Spalte genügen. Aus den Spalten 1 und 2 muss folgen, was Sie in Spalte 3 entscheiden.",
+        "hinweis": "Ein bis zwei Blöcke genügen. Aus Regel und Fallnotiz muss folgen, welchen Weg Sie unter «Mein Weg und warum» wählen.",
         "loesung_zeilen": [
           [
             "Petition: Kenntnisnahme Pflicht, Antwort nicht (S. 170)",
@@ -794,7 +796,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
         "beispiel": [
-          "Frage: Wie beteiligt sich der Verein? Notiz: Eingabe an die Gemeinde (S. 12)."
+          "Frage: Wie beteiligt sich der Verein? Notiz: Antrag an den Vorstand (Mustertext, Beispielseite)."
         ]
       },
       "scaffold_90": "Suchen Sie gemeinsam einen Fund im Lehrmittel. Das Produktbeispiel steht auf S. 8.",
@@ -806,7 +808,7 @@
         "lf3": {
           "ref": "lm-17-1-sq3r",
           "fuer": "für den Lehrmittel-Abschnitt",
-          "kurz_beispiel": "Frage: Wie beteiligt sich der Verein? Notiz: Eingabe an die Gemeinde (S. 12)."
+          "kurz_beispiel": "Frage: Wie beteiligt sich der Verein? Notiz: Antrag an den Vorstand (Mustertext, Beispielseite)."
         },
         "lf4": {
           "ref": "hko-akteurskarte",
@@ -841,33 +843,33 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "00:44 Reporter: ordnet die Kenntnisnahme ein. 01:19 grüner Kantonsrat: will eine Abstimmung. 01:40 SVP-Kantonsrätin: will Vorstösse Gewählten vorbehalten. 02:41 FDP-Kantonsrat: lehnt ein Sonderrecht ab. Der Rat lehnt das Vorstossrecht ab (02:59)."
+                "text": "Vollständiges Beispiel: 00:44 Reporter – Petition nur zur Kenntnis genommen (Absicht: einordnen; Begriff: Petition). Weiter: 01:19 Grüne – Abstimmung fordern (Verbindlichkeit; Deutung: politisches Recht); 01:40 SVP – Vorstoss nur für Gewählte (Grenze; Deutung: Wahlrecht); 02:41 FDP – ungewählte Interessengruppe (kein Sonderrecht). 02:59: abgelehnt."
               },
               {
                 "label": "b)",
-                "text": "Ich kann eine Petition einreichen (Lehrmittel S. 170). Ob ein Mitglied des Gemeinderats hilft, muss ich klären. Die Regel der Quelle gilt für den Luzerner Kantonsrat (01:40)."
+                "text": "Petition offen (S. 170). Hilfe im Gemeinderat offen; 01:40 gilt für den Luzerner Kantonsrat."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Ich reiche eine Petition ein (00:44) und bitte ein Gemeinderatsmitglied, das Anliegen einzubringen (Übertragung von 01:40)."
+                "text": "Petition einreichen (S. 170; Kenntnisnahme 00:44) und ein Gemeinderatsmitglied gewinnen (Analogie 01:40: Gewählte haben mehr Gewicht)."
               },
               {
                 "label": "Gut, wenn",
-                "text": "Vier Aussagen mit Rolle, Inhalt, Absicht und Zeit. Zwei Belege unterscheiden Petition und Vorstoss (00:44, 01:40)."
+                "text": "Vier Funde (Rolle, Zeit, Aussage, Absicht, Begriff); b) trennt Luzern/Gemeinde; c) trennt Petition und Vorstoss."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Keine Ersatzquelle auf der Karte. Ch.ch belegt die Petition (Abs. 2, 6, 11)."
+                "text": "Kein Ersatz; bei Ausfall Spur ohne Medien (Kap. 6.6, S. 177–179). ch.ch ist Vertiefung zur Petition (Abs. 2, 6, 11)."
               },
               {
                 "label": "Hinweis",
-                "text": "Luzern, 2023. Das Ende bei ca. 03:25 ist geschätzt."
+                "text": "Luzern 2023; Ende ca. 03:25 geschätzt."
               }
             ]
           },
           "anlass": "«Trotzdem will ich, dass unser Anliegen gehört wird, bevor entschieden ist.»",
           "fragen": [
-            "Was sagen vier Stimmen oder Beiträge zu Petition und Vorstoss? Notieren Sie Rolle, Zeitmarke, Aussage und Absicht.",
+            "Was sagen vier Stimmen zu Petition und Vorstoss? Notieren Sie Rolle, Zeitmarke, Aussage, Absicht und einen passenden Heftbegriff.",
             "Was können Sie fürs Freibad selbst tun? Wofür brauchen Sie andere? Prüfen Sie Ihre Funde mit LF2."
           ],
           "fragen_hilfen": [
@@ -890,29 +892,31 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Notieren Sie vier Funde auf einem Blatt mit diesen Angaben.",
+              "anweisung": "Notieren Sie vier Funde mit passendem Begriff aus LF1 oder Glossar auf einem Blatt.",
               "kopf": [
                 "Rolle",
                 "Zeitmarke",
                 "Aussage",
-                "Absicht"
+                "Absicht",
+                "Heftbegriff"
               ]
             },
             null
           ],
           "fragen_fertig_wenn": [
             [
-              "vier Funde mit Fundstelle",
-              "wichtigste Aussage mit Zeitmarke im Heft"
+              "vier Funde mit Zeitmarke und Heftbegriff",
+              "wichtigste Aussage im Heft notiert"
             ],
             [
-              "ein Fund auf Ihre Situation bezogen",
-              "Folgerung kurz begründet"
+              "notiert, was Sie selbst tun können",
+              "notiert, wofür Sie andere brauchen"
             ]
           ],
           "fertig_wenn": [
-            "zwei Belege mit Fundstellen",
-            "Baustein für Schritt 03 formuliert"
+            "vier Stimmen mit Zeitmarke und Begriff (a)",
+            "eigener Spielraum im Freibad geprüft (b)",
+            "zwei belegte Wege für Schritt 03 (c)"
           ]
         },
         {
@@ -940,14 +944,14 @@
             "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
-                "nennt aus Kap. 6.4, S. 170 und Kap. 3.2, S. 94–95, was mir offensteht (Petition) und was nicht (Stimm- und Wahlrecht)",
-                "nennt aus der Quelle mit Zeitmarke, dass der Rat eine Petition nur zur Kenntnis nimmt (00:44) und Vorstösse Gewählten vorbehalten sind (01:40)",
-                "entscheidet für den eigenen Fall: Petition allein oder zusätzlich eine gewählte Person gewinnen, mit Folge für Wirkung und Abstützung",
+                "nennt aus Kap. 6.4, S. 170 und Kap. 3.2, S. 94–95, was offensteht (Petition) und was nicht (Stimm-/Wahlrecht)",
+                "nennt Quelle mit Rolle/Zeit: Luzerner Kantonsrat nimmt Petition nur zur Kenntnis (00:44, Reporter); SVP-Kantonsrätin betont Vorstossrecht nur für Gewählte (01:40)",
+                "entscheidet für den Fall (Petition allein oder zusätzlich gewählte Person) mit Wirkung und Abstützung",
                 "nennt ausdrücklich eine Grenze des gewählten Wegs"
               ],
-              "beispiel_pol_1": "Kap. 6.4, S. 170 gibt mir die Petition, obwohl ich noch nicht 18 bin; Stimm- und Wahlrecht bleiben mir verschlossen (Kap. 3.2, S. 94–95). Die Quelle zeigt, dass ein Rat eine Petition nur zur Kenntnis nimmt (00:44) und Vorstösse den Gewählten vorbehalten sind (01:40). Ich wähle trotzdem die Petition, weil ich sie selbst und sofort einreichen kann und alle Urteilsfähigen sie mittragen dürfen. Fallüberlegung: Tragen viele mit, sieht der Gemeinderat vor dem Entscheid, wie viele es trifft; das stützt mein Anliegen ab. Grenze: Er muss weder antworten noch etwas ändern. So würde ich überall vorgehen, wo ein Entscheid bald fällt.",
-              "beispiel_pol_2": "Laut Kap. 6.4, S. 170 muss niemand auf meine Petition antworten, und wählen oder abstimmen darf ich noch nicht (Kap. 3.2, S. 94–95). Die Quelle zeigt: Eine Petition wird nur zur Kenntnis genommen (00:44), einen Vorstoss dürfen nur Gewählte einreichen (01:40). Darum reiche ich die Petition ein und gewinne zusätzlich ein Mitglied des Gemeinderats, das mein Anliegen vor dem Entscheid in sechs Wochen anspricht (Fallüberlegung). Das ist aufwendiger, aber besser abgestützt. Grenze: Ob jemand mitmacht, ist offen, und entscheiden wird der ganze Gemeinderat. Das gilt überall, wo ich selbst noch nicht wählen darf.",
-              "nicht_tragfaehig": "Ein Entscheid, der nur eine Seite nennt, ohne Fundstelle (Seite oder Zeitmarke) auskommt oder den Vorstoss als eigenen Weg wählt, obwohl er Gewählten vorbehalten ist."
+              "beispiel_pol_1": "Kap. 6.4, S. 170 gibt mir allgemein die Petition; Stimm- und Wahlrecht bleiben mir verschlossen (Kap. 3.2, S. 94–95). Im Luzerner Fall berichtet der Reporter, der Kantonsrat nehme Petitionen des Jugendparlaments nur zur Kenntnis (00:44), und eine SVP-Kantonsrätin betont, Vorstösse stünden dort nur Gewählten zu (01:40). Ich wähle die Petition, weil ich sie sofort einreichen kann und alle Urteilsfähigen unterschreiben dürfen. Fallüberlegung: Viele Unterschriften zeigen dem Gemeinderat die Betroffenheit. Grenze: Er muss weder antworten noch ändern. Das gilt überall bei baldigen Entscheiden.",
+              "beispiel_pol_2": "Laut Kap. 6.4, S. 170 besteht bei der Petition keine Antwortpflicht; wählen und abstimmen darf ich noch nicht (Kap. 3.2, S. 94–95). Im Luzerner Fall zeigt der Reporter die blosse Kenntnisnahme im Kantonsrat (00:44), und eine SVP-Kantonsrätin betont das Vorstossrecht nur für Gewählte (01:40). Übertragung (Fallüberlegung): Ich reiche die Petition ein und gewinne ein Gemeinderatsmitglied für mein Anliegen vor dem Entscheid in sechs Wochen – aufwendiger, aber breiter abgestützt. Grenze: Ob jemand mitmacht, ist offen; entscheiden wird der ganze Gemeinderat.",
+              "nicht_tragfaehig": "Ein Entscheid ohne Fundstelle, mit nur einer Seite oder mit dem Vorstoss als eigenem Weg, obwohl er im Beitrag (01:40) Gewählten vorbehalten ist."
             }
           },
           "fertig_wenn": [
@@ -964,7 +968,7 @@
             3,
             4
           ],
-          "auftrag": "Hören Sie den Beitrag ab 00:13 bis ca. 03:25. Bearbeiten Sie a) und b)."
+          "auftrag": "Öffnen Sie die QR-Seite und hören Sie den Beitrag (00:13 bis ca. 03:25) zweimal. Beantworten Sie a) mit Zeitmarken und b)."
         },
         {
           "ref": "q-231a-vertiefung-1",
@@ -1045,8 +1049,8 @@
     },
     "lf2": {
       "ref": "hko-akteurskarte",
-      "fuer": "für Ihre Lage und die offenen Wege",
-      "kurz_beispiel": "Quartierfest: Die Gemeinde entscheidet. Anwohnende wünschen Ruhe."
+      "fuer": "für Beteiligte und Wege",
+      "kurz_beispiel": "Quartierfest: Gemeinde entscheidet; Anwohnende wollen Ruhe."
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",

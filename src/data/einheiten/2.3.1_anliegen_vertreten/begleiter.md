@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden sehen es nicht.
-> Sie erhalten Heft A und Heft B (je acht Seiten, jedes in der Spur ohne Medien oder mit Medien),
+> Sie erhalten Heft A und Heft B (je zwölf Seiten, jedes in der Spur ohne Medien oder mit Medien),
 > den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»**, nur für dich: eine mögliche Lösung zu jedem Feld, von den Leitfragen über die Analysefragen, Denkhilfe und Vertiefungen bis zum Produkt und zum Abschluss.
 > Hier findest du, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der Spuren, Hinweise zu jeder Heftseite,
@@ -40,8 +40,8 @@ Beide Hefte laufen auf ein Begriffsnetz mit demselben Zentrum hinaus: «<!--hko:
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Mein Anliegen – auf welchem Weg bringe ich es ein?<!--/hko-->» | 1 | 3 | 8 Seiten | Rechte und Wege klären, das eigene Anliegen formulieren, Mittel belegen, einen Weg wählen, ein Factsheet schreiben |
-| Heft B «<!--hko:hf_B.titel-->Meine Meinung in der Runde vertreten<!--/hko-->» | 2 | 3 | 8 Seiten | ein Argument nach dem 3B-Schema bauen, die Gegenseite belegen, die Position festlegen, in der Gruppe diskutieren |
+| Heft A «<!--hko:hf_A.titel-->Mein Anliegen – auf welchem Weg bringe ich es ein?<!--/hko-->» | 1 | 3 | 12 Seiten | Rechte und Wege klären, das eigene Anliegen formulieren, Mittel belegen, einen Weg wählen, ein Factsheet schreiben |
+| Heft B «<!--hko:hf_B.titel-->Meine Meinung in der Runde vertreten<!--/hko-->» | 2 | 3 | 12 Seiten | ein Argument nach dem 3B-Schema bauen, die Gegenseite belegen, die Position festlegen, in der Gruppe diskutieren |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Mehr Kurstage – was sage ich an der Sitzung?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: ein Schreiben auswerten, ein Statement von zwei Minuten halten, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -89,12 +89,12 @@ Woran das Kriterium am Heftprodukt sichtbar wird, steht auf S. 8 jedes Hefts:
 
 Warum so verteilt: Ein Factsheet über Wege der Mitwirkung ist nur brauchbar, wenn Voraussetzungen und Wirkung stimmen und klar ist, wer entscheidet — darum Fachkorrektheit und Politisches Prinzip in Heft A. In der Diskussion von Heft B hört man am deutlichsten, ob ein Einwand beantwortet wird und ob jemand eine eigene Haltung hat, ohne die Gegenseite abzuwerten.
 
-- Die Kriterien stehen in den Heften **im Wortlaut des KN**, mit denselben vier Stufen und 0 bis 3 Punkten, in beiden Spuren gleich.
+- Die Kriterien tragen in den Heften dieselben Namen, Dimensionen und die 0–3-Punkte-Skala wie im KN; die **Stufentexte formuliert jedes Heft für sein eigenes Produkt** (S. 10, Indikator auf S. 8, kein Vorgriff auf den KN). Der wörtliche KN-Text steht auf dem Auftragsbogen (A4) und im KN-Dokument.
 - Vor der Abgabe kreuzen die Lernenden in der Spalte «Selbst» an; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN wird **bi-dimensional** bewertet: SuK und Ges ergeben zwei getrennte Noten (Kap. 7).
 
-> [!coaching] KN-Wortlaut im Heft lesen
-> Die Stufentexte sind wörtlich die des KN und greifen darum über das einzelne Heft hinaus. «Politisches Prinzip» verlangt für 3 Punkte, dass das Prinzip auf einen neuen Fall übertragen wird — das kann ein Factsheet zum eigenen Anliegen kaum zeigen; es gelingt erst im Auftrag oder im KN. Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile: Sagt das Factsheet, wer entscheidet und warum der gewählte Weg dort Gewicht hat? Dann sind 2 Punkte erreicht, auch ohne Transfer.
+> [!coaching] Heftstufen und KN-Wortlaut unterscheiden
+> Die Hefte A und B messen jeweils das eigene Produkt mit eigenen Stufentexten (S. 10): 3 Punkte sind direkt am Factsheet bzw. an Diskussion und Notiz erreichbar, ohne Transfer auf einen neuen Fall. Für die Rückmeldung im Heft zählen darum die Stufentexte auf S. 10 und der Indikator auf S. 8. Erst der Auftragsbogen (A4) und das KN-Dokument nutzen den wörtlichen KN-Text (inkl. Transfer bei «Politisches Prinzip» für 3 Punkte).
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Weder die Hefte noch der Auftrag ergeben eine Note. Willst du den Auftrag gewichten, ist das ein eigener Entscheid; für diese Einheit ist keiner getroffen.
@@ -180,7 +180,7 @@ Situation, LF1 und LF2, Produkt, Feedback und Begriffsnetz sind gemeinsam. Die Q
 | S. 7 mit Medien | Lehrmittel und Bericht über den Luzerner Kantonsrat | Eigene Position und stärkster Einwand mit Zeitmarke |
 | Karte bei LF3 | Ohne Medien SQ3R; mit Medien Stichwortnotizen | Ohne Medien SQ3R; mit Medien Stichwortnotizen |
 
-Die Lernenden belegen die Funde mit Lehrmittelseiten oder Zeitmarken. Auf S. 7 werden ohne Medien die Fundzeilen der Denkhilfe ausgefüllt. Die Spur mit Medien bietet zwei freiwillige Vertiefungen auf S. 12.
+Die Lernenden belegen die Funde mit Lehrmittelseiten oder Zeitmarken. Auf S. 7 werden ohne Medien die Fundzeilen der Denkhilfe ausgefüllt. Die Spur mit Medien bietet zwei freiwillige Vertiefungen auf S. 12. **Kartenwahl ohne Medien (SQ3R):** In Heft A hilft SQ3R, vor der Suche nach vier Mitteln den Abschnitt über Verbände (Kap. 6.6, S. 177–179) zu überblicken; in Heft B trennt es auf S. 367 rasch Regeln, Killerphrasen und Wendungen.
 
 ### Welche Spur wann
 
@@ -269,7 +269,7 @@ Schritte auf S. 8; der Prüfschritt steht auf S. 10:
 > Grenze: Die Seite trägt kein Datum, es zählt der Abruftag. Wie schnell eine Antwort kommt, sagt sie nicht — für die sechs Wochen im Fall bleibt das offen.
 
 > [!erwartungshorizont] S. 12, Vertiefung 2 (Spur mit Medien, Video 00:14–03:04) — was die Jugendsession erreicht
-> Erwartet: Die Jugendlichen beraten ihre Forderungen und übergeben sie dem Präsidium des Nationalrats (00:14–00:18); was eine Mehrheit findet, geht als Forderung an die Politik, ohne Verbindlichkeit (01:31–01:35); eine Teilnehmerin fühlt sich ernst genommen (02:49); was daraus wird, entscheiden die gewählten Ratsmitglieder (02:58–03:04).
+> Erwartet: Die Jugendlichen beraten ihre Forderungen und übergeben sie dem Präsidium des Nationalrats (00:14–00:18); was eine Mehrheit findet, geht als Forderung an die Politik, ohne Verbindlichkeit (01:31–01:35); eine teilnehmende Person fühlt sich ernst genommen (02:49); was daraus wird, entscheiden die gewählten Ratsmitglieder (02:58–03:04).
 > Grenze: Bericht von 2021 auf Hochdeutsch; die Themen der Forderungen sind Beispiele, kein Stoff des Hefts. Was aus ihnen wurde, ist nicht recherchiert.
 
 > [!coaching] Ein Weg mit Begründung, nicht ein Lieblingsweg
@@ -323,7 +323,7 @@ Schritte auf S. 8; der Prüfschritt steht auf S. 10:
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Stimmrecht → Initiative («ist Voraussetzung für») · Anliegen → Petition («lässt sich einbringen als») · Petition → Kenntnisnahme («verpflichtet nur zur») · Initiative → Verbindlichkeit («schafft – mit Hürden») · Menschenrecht → politisches Recht («gilt für mehr Menschen als»). Es zählt, dass die Beschriftung den Zusammenhang nennt, nicht welche fünf Linien gezogen werden.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Plus: Setzen Sie Ihr Factsheet digital um, damit Sie es teilen können – nach den Regeln der Karte «Gestaltungsregeln».<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Setzen Sie Ihr Factsheet digital um (Kap. 16.3, S. 371): kurze Stichworte, klare Gliederung, viel freie Fläche, sparsam mit Farben.<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -356,7 +356,7 @@ Schritte auf S. 8; der Prüfschritt steht auf S. 10:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein Factsheet mit allen vier Teilen — Anliegen mit Begründung, zwei bis drei Wege mit Voraussetzung und Beleg, gewählter Weg, nächster Schritt. Als Stütze dienen das Beispiel auf S. 8 und ein gemeinsam erarbeiteter Fund zu LF3. **100 % (Vertiefung):** das Factsheet digital umsetzen, nach den Gestaltungsregeln — damit ist auch das digitale Produkt erreicht, das der Lehrplan zu 2.3.1 nennt.
+> **80 % (alle):** ein Factsheet mit allen vier Teilen — Anliegen mit Begründung, zwei bis drei Wege mit Voraussetzung und Beleg, gewählter Weg, nächster Schritt. Als Stütze dienen das Beispiel auf S. 8 und ein gemeinsam erarbeiteter Fund zu LF3. **100 % (Vertiefung):** das Factsheet digital umsetzen, nach den Gestaltungsregeln (Kap. 16.3, S. 371: kurze Stichworte, klare Gliederung, viel freie Fläche, sparsam mit Farben) — damit ist auch das digitale Produkt erreicht, das der Lehrplan zu 2.3.1 nennt.
 
 ## 4. Herausforderung B — Meinung begründen und vertreten
 
@@ -385,21 +385,21 @@ Schritte auf S. 8; der Prüfschritt steht auf S. 10:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Diskussionskarte und Ergebnisnotiz<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Auf S. 9 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten. Jede Person fragt nach, antwortet, gibt Rückmeldung und hält Ergebnis und einen Punkt der Gegenseite fest.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Auf S. 9 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Argument und Ziel klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1 die 3B und die drei möglichen Ergebnisse.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Meinung begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ergänzen Sie das Argument aus LF2 um ein zweites aus Alltag oder Quelle.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Auf Gegenseite eingehen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Belegen Sie mit LF3, wie Sie auf die Gegenseite eingehen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Position festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Nutzen Sie LF4: Position, stärkster Einwand und 3B-Antwort.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Diskussion führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Alle eröffnen, fragen, antworten und geben Rückmeldung. Jemand fasst zusammen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Argument und Ziel klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1 die 3B und die drei Ergebnisse.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Meinung begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ergänzen Sie LF2 um ein zweites Argument (Alltag/Quelle).<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Auf Gegenseite eingehen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Zeigen Sie mit LF3, wie Sie auf die Gegenseite eingehen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Position festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Nutzen Sie LF4: Position, stärkster Einwand, 3B-Antwort.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Diskussion führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu viert, zehn Minuten: Alle eröffnen und antworten. Zuhörende notieren einen Punkt, fragen nach, geben Rückmeldung; jemand fasst zusammen.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Diskussionskarte: zwei Argumente, Bezug, Position, Einwand und Antwort
-- Ergebnisnotiz: Ergebnis, anerkannter Punkt und Rückmeldung
+- Diskussionskarte: Argumente, Bezug, Position, Einwand, Antwort
+- Ergebnisnotiz: Ergebnis, anerkannter Punkt, Rückmeldung
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
@@ -416,11 +416,11 @@ Die fünf Schritte auf S. 8:
 **S. 7 — Beurteilen.** Die Lernenden entscheiden, ob sie ihre Position ändern, und beantworten den stärksten Einwand nach 3B. Ohne Medien formulieren sie den Einwand aus eigener Überlegung mithilfe der Denkhilfe; mit Medien belegen sie ihn mit einer Zeitmarke. Die Vertiefung auf S. 12 ist freiwillig.
 
 > [!erwartungshorizont] S. 12, Vertiefung 1 (Spur mit Medien, Artikel, Abs. 5–10) — Gründe im Nationalrat
-> Erwartet: dagegen — eine Mehrheit der Kantone lehnte in der Vernehmlassung ab (Abs. 7), das Stimmrecht soll an die Mündigkeit gebunden und aktives und passives Wahlrecht sollen nicht getrennt werden (Abs. 8); dafür — Jugendliche nicht abhängen, ein Nachbarland kennt das Alter 16, die Abstimmenden sind im Mittel älter (Abs. 9), das Engagement Junger sei gestiegen und sie seien lange betroffen (Abs. 10). Welcher Grund am schwersten zu entkräften ist, begründen die Lernenden selbst, mit Absatz.
+> Erwartet: dagegen — eine Mehrheit der Kantone lehnte in der Vernehmlassung ab (Abs. 7), das Stimmrecht soll an die Mündigkeit gebunden und aktives und passives Wahlrecht sollen nicht getrennt werden (Abs. 8); dafür — Jugendliche nicht abhängen, ein Nachbarland kennt das Alter 16, hohes Medianalter der Abstimmenden (Mitte der Altersverteilung: 57 Jahre, Abs. 9), das Engagement Junger sei gestiegen und sie seien lange betroffen (Abs. 10). Welcher Grund am schwersten zu entkräften ist, begründen die Lernenden selbst, mit Absatz.
 > Grenze: Ausschnitt einer Agenturmeldung vom 28.02.2024; die Zahlen sind Angaben aus dieser Debatte. Was seither geschah, sagt der Text nicht.
 
 > [!erwartungshorizont] S. 12, Vertiefung 2 (Spur mit Medien, Video 06:21–09:02) — eingehen oder übergehen
-> Erwartet: zwei Stellen, eine von jeder Art. Eingegangen wird bei 06:39–07:17 (ein Einwand wird aufgenommen und für das tiefere Alter gewendet) und bei 08:28–09:02 (ein Bild der Gegenseite wird aufgegriffen und umgedreht). Übergangen wird bei 06:21–06:34 (statt einer Antwort kommt ein neuer Punkt) und bei 07:20–07:30 (auf eine Frage folgt ein Wechsel zu Grundsätzen).
+> Erwartet: zwei Stellen, eine von jeder Art. Eingegangen wird bei 06:39–07:17 (ein Einwand wird aufgenommen und für das tiefere Alter gewendet) und bei 08:28–09:02 (ein Bild der Gegenseite wird aufgegriffen und umgedreht). Ausgewichen wird bei 06:21–06:34 (Gegnerin verneint die Frage, geht aber nicht auf Wissenschaft/Statistik ein, sondern wechselt zur Wahlbeteiligung) und bei 07:20–07:30 (auf eine Frage folgt ein Wechsel zu Grundsätzen).
 > Grenze: Sendung von 2020 zu einem Vorstoss, der seither erledigt ist; Zahlen und Studien im Ausschnitt sind nicht geprüft. Es zählt die Art des Diskutierens, nicht der Stand.
 
 > [!coaching] Den stärksten Einwand wählen, nicht den bequemsten
@@ -474,7 +474,7 @@ Die fünf Schritte auf S. 8:
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Behauptung → Begründung («wird gestützt durch») · Begründung → Beispiel («wird belegt mit») · Position → Einwand («muss sich messen am») · Killerphrase → Diskussionsregel («wird gebremst durch») · Dissens → Position («lässt bestehen»). Auch hier zählt die Beschriftung, nicht die Wahl der Linien.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Plus: Übernehmen Sie in der Runde einmal die Gegenseite und vertreten Sie deren stärkstes Argument nach dem 3B-Schema.<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Übernehmen Sie in der Runde einmal die Gegenseite und vertreten Sie deren stärkstes Argument nach dem 3B-Schema.<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -676,8 +676,8 @@ Auftrag und KN unterscheiden sich im Lebensbereich, in der Stelle, die entscheid
 | # | Typ | K | Frage |
 |---|---|---|---|
 | 1 | Erklären | 2 | <!--hko:kn.kn_typen[0].fragestruktur[0].frage-->Erklären Sie, worin sich eine Petition und eine Initiative unterscheiden: Wer darf sie unterschreiben, und was muss die Behörde damit tun?<!--/hko--> |
-| 2 | Anwenden | 3 | <!--hko:kn.kn_typen[0].fragestruktur[1].frage-->Prüfen Sie für die Beteiligten im Fall, wer bei welchem der zwei Wege mitmachen darf. Was folgt daraus für Ihren Vorschlag?<!--/hko--> |
-| 3 | Beurteilen | 3 | <!--hko:kn.kn_typen[0].fragestruktur[2].frage-->Beurteilen Sie die zwei Vorschläge aus der Leiterrunde: Was spricht für die Petition, was für die Initiative – gemessen am Zeitpunkt des Entscheids?<!--/hko--> |
+| 2 | Anwenden | 3 | <!--hko:kn.kn_typen[0].fragestruktur[1].frage-->Prüfen Sie für die Beteiligten im Fall, unter welchen Voraussetzungen sie bei Petition oder kantonaler Initiative mitmachen dürfen und was offenbleibt. Was folgt daraus für Ihren Vorschlag?<!--/hko--> |
+| 3 | Beurteilen | 3 | <!--hko:kn.kn_typen[0].fragestruktur[2].frage-->Beurteilen Sie die zwei Vorschläge aus der Leiterrunde: Was spricht für die Petition, was für die kantonale Initiative – gemessen am Zeitpunkt des Entscheids und an den offenen Angaben?<!--/hko--> |
 | 4 | Transfer | 4 | <!--hko:kn.kn_typen[0].fragestruktur[3].frage-->Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was ist gleich, was ist hier anders, und was übernehmen Sie daraus?<!--/hko--> |
 | 5 | Werthaltung | 4 | <!--hko:kn.kn_typen[0].fragestruktur[4].frage-->Zwei Mitglieder finden das Sparen richtig. Wie nehmen Sie diesen Einwand ernst, ohne Ihre eigene Position aufzugeben – und wo ziehen Sie für sich die Grenze?<!--/hko--> |
 
@@ -685,8 +685,13 @@ Ablauf: zuerst 15 Minuten Vorbereitung mit Notizen auf A4 (Lehrmittel erlaubt, k
 
 > [!erwartungshorizont] Frage 1 (Erklären, K2) — Petition und Initiative
 > 2 Punkte: Eine Petition dürfen alle Urteilsfähigen unterschreiben, die Behörde muss sie zur Kenntnis nehmen, eine Antwort ist nicht vorgeschrieben (Kap. 6.4, S. 170); eine kantonale Initiative unterschreiben im betreffenden Kanton Stimmberechtigte. Kommt sie zustande, führt sie zur Abstimmung. Massgeblich sind die Regeln des Kantons (Kap. 3.2, S. 95; Kap. 6.4, S. 169–170).
-> 3 Punkte zusätzlich: verbindet den Unterschied mit dem Fall — die Petition geht an das Kantonsparlament, das ohnehin entscheidet; die Initiative ist der verbindlichere, aber langsamere Weg. Zahlen für eine kantonale Initiative nennt das Lehrmittel nicht; sie werden nicht verlangt.
+> 3 Punkte zusätzlich: verbindet den Unterschied mit dem Fall — die Petition geht an das Kantonsparlament, das ohnehin entscheidet; die Initiative ist der verbindlichere, aber langsamere Weg. Zahlen für eine kantonale Initiative nennt das Lehrmittel nicht; sie werden nicht verlangt, wohl aber der Hinweis, was je Kanton zu klären wäre (Unterschriftenzahl, Frist, Rechtsform).
 > Nicht 3 Punkte: «Bei der Initiative braucht es mehr Unterschriften» — richtig, aber ohne Wer darf und Was folgt.
+
+> [!erwartungshorizont] Frage 2 (Anwenden, K3) — Wer darf mitmachen, was bleibt offen?
+> 2 Punkte: prüft bedingt: Bei der Petition dürfen alle urteilsfähigen Personen in der Leiterrunde und im Verein mitmachen (Kap. 6.4, S. 170); bei einer kantonalen Initiative dürfen nur im betreffenden Kanton Stimmberechtigte unterschreiben (i. d. R. Schweizer Bürgerrecht und 18 Jahre, Ausnahme Glarus auf S. 95). Benennt, was im Fall offenbleibt (welcher Kanton, wer in der Leiterrunde stimmberechtigt ist).
+> 3 Punkte zusätzlich: klärt auch, ob eine kantonale Verfassungs- oder Gesetzesinitiative (S. 170) für den konkreten Kürzungsentscheid überhaupt infrage kommt, und leitet daraus für den Vorschlag ab (z. B. breite Petition für alle, allfällige Initiative nur mit stimmberechtigten Verbündeten nach Prüfung der kantonalen Regeln).
+> Nicht 3 Punkte: unterstellt ohne Beleg, alle oder niemand in der Leiterrunde dürfe unterschreiben, ohne die Voraussetzungen zu prüfen.
 
 > [!erwartungshorizont] Frage 3 (Beurteilen, K3) — Petition oder Initiative, gemessen am Zeitpunkt
 > 2 Punkte: wägt ab, dass die Petition vor dem Entscheid in drei Monaten eingereicht sein kann, aber nicht bindet, und dass eine Initiative mehr Gewicht hat, aber Zeit, Stimmberechtigte und Verbündete braucht.
@@ -700,7 +705,7 @@ Ablauf: zuerst 15 Minuten Vorbereitung mit Notizen auf A4 (Lehrmittel erlaubt, k
 
 **Mini Case schriftlich — Aufgaben** (Hybrid-Herausforderung als Prüfungsblatt, Lehrmittel nach deinem Entscheid, kein Internet)
 
-1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie die zwei Wege, die in der Leiterrunde vorgeschlagen werden: Wer darf sie nutzen, und wie verbindlich ist jeder für das Kantonsparlament?<!--/hko-->» (Erklären, K2)
+1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie die zwei Wege, die in der Leiterrunde vorgeschlagen werden: Wer darf sie nutzen, wie verbindlich ist jeder für das Kantonsparlament, und welche kantonalen Regeln bleiben zu klären?<!--/hko-->» (Erklären, K2)
 2. «<!--hko:kn.kn_typen[1].aufgaben[1].aufgabe-->Unterscheiden Sie die Haltungen in der Leiterrunde: Welche Gründe hat jede Seite, und welcher Einwand ist am schwersten zu entkräften?<!--/hko-->» (Unterscheiden, K3)
 3. «<!--hko:kn.kn_typen[1].aufgaben[2].aufgabe-->Entscheiden Sie sich für einen Vorschlag. Stellen Sie zwei Optionen mit ihren Folgen einander gegenüber und begründen Sie Ihre Wahl.<!--/hko-->» (Entscheiden, K3)
 4. «<!--hko:kn.kn_typen[1].aufgaben[3].aufgabe-->Formulieren Sie in Ich-Form Ihren Vorschlag an die Leiterrunde: das Anliegen in einem Satz, eine Begründung nach dem 3B-Schema und einen Satz an die Skeptischen.<!--/hko-->» (Forderung, K4)
