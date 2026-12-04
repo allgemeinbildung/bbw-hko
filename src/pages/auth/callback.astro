@@ -1,4 +1,6 @@
 ---
+import { LOGIN_NEXT_COOKIE, safeNext } from '../../lib/auth'
+
 const code = Astro.url.searchParams.get('code')
 
 if (!code) return Astro.redirect('/login?error=Kein+Autorisierungscode')
@@ -15,9 +17,12 @@ const { data: profile } = await Astro.locals.supabase
   .eq('id', user.id)
   .single()
 
-if (profile?.role === 'gast') return Astro.redirect('/')
+const next = safeNext(Astro.cookies.get(LOGIN_NEXT_COOKIE)?.value)
+Astro.cookies.delete(LOGIN_NEXT_COOKIE, { path: '/' })
+
+if (profile?.role === 'gast') return Astro.redirect(next ?? '/')
 
 if (!profile?.abteilung) return Astro.redirect('/profil-einrichten')
 
-return Astro.redirect(profile.role === 'kt1' ? '/admin' : '/')
+return Astro.redirect(next ?? (profile.role === 'kt1' ? '/admin' : '/'))
 ---

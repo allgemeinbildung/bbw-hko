@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro'
+import { safeNext } from '../../../lib/auth'
 import { createAdminClient } from '../../../lib/supabase'
 import {
   GUEST_ACCOUNT_EMAIL,
@@ -16,7 +17,9 @@ import {
 const GUEST_FAIL = (msg: string) =>
   `/welcome?guest_error=${encodeURIComponent(msg)}`
 
-export const POST: APIRoute = async ({ locals, redirect }) => {
+export const POST: APIRoute = async ({ locals, request, redirect }) => {
+  const form = await request.formData().catch(() => null)
+  const next = safeNext(form?.get('next'))
   const email = GUEST_ACCOUNT_EMAIL
   const password = GUEST_ACCOUNT_PASSWORD
 
@@ -67,5 +70,5 @@ export const POST: APIRoute = async ({ locals, redirect }) => {
     return redirect(GUEST_FAIL('Gast-Zugang derzeit nicht verfügbar. Bitte später erneut versuchen.'))
   }
 
-  return redirect('/')
+  return redirect(next ?? '/')
 }

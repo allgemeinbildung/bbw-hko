@@ -66,3 +66,20 @@ export function hatPasswort(user: App.Locals['user']): boolean {
   const providers: string[] = meta.providers ?? (meta.provider ? [meta.provider] : [])
   return providers.includes('email')
 }
+
+/** Cookie, der das Ziel nach dem Microsoft-Login ueber den OAuth-Umweg traegt. */
+export const LOGIN_NEXT_COOKIE = 'login_next'
+
+/**
+ * Macht aus einem rohen `next`-Wert ein sicheres Ziel auf derselben Seite oder
+ * `null`. Nur Pfade, die mit genau einem `/` beginnen (kein `//host`, kein
+ * `/\\host`), und nie die Login-/Auth-Seiten selbst (sonst Schleife).
+ */
+export function safeNext(raw: unknown): string | null {
+  if (typeof raw !== 'string' || raw.length === 0 || raw.length > 500) return null
+  if (!raw.startsWith('/') || raw.startsWith('//') || raw.startsWith('/\\')) return null
+  if (/[\u0000-\u001f]/.test(raw)) return null
+  const path = raw.split(/[?#]/)[0]
+  if (path === '/login' || path === '/welcome' || path.startsWith('/api/') || path.startsWith('/auth/')) return null
+  return raw
+}

@@ -1,8 +1,11 @@
 ---
 import Base from '../layouts/Base.astro'
+import { safeNext } from '../lib/auth'
 
-if (Astro.locals.user) return Astro.redirect('/')
+const next = safeNext(Astro.url.searchParams.get('next'))
+if (Astro.locals.user) return Astro.redirect(next ?? '/')
 
+const loginHref = next ? `/login?next=${encodeURIComponent(next)}` : '/login'
 const guestError = Astro.url.searchParams.get('guest_error')
 ---
 <Base title="Materialplattform · BBW">
@@ -12,7 +15,7 @@ const guestError = Astro.url.searchParams.get('guest_error')
     <header class="border-b border-slate-100 bg-white shrink-0">
       <div class="max-w-6xl mx-auto px-6 py-2 flex items-center justify-between">
         <img src="/logo-bbw-mark.png" alt="BBW Berufsbildungsschule Winterthur" class="logo-black h-10 w-auto" />
-        <a href="/login" class="text-sm font-medium text-slate-600 hover:text-slate-900 transition">
+        <a href={loginHref} class="text-sm font-medium text-slate-600 hover:text-slate-900 transition">
           Anmelden &rarr;
         </a>
       </div>
@@ -44,7 +47,7 @@ const guestError = Astro.url.searchParams.get('guest_error')
       <!-- CTAs — primary action alone, guest option smaller below -->
       <div class="flex flex-col items-center gap-5">
         <a
-          href="/login"
+          href={loginHref}
           class="px-12 py-3.5 rounded-lg text-white font-semibold text-lg transition hover:opacity-90"
           style="background: var(--brand)"
         >
@@ -53,6 +56,7 @@ const guestError = Astro.url.searchParams.get('guest_error')
 
         <!-- Guest access (read-only, no code required) -->
         <form method="POST" action="/api/auth/guest">
+          {next && <input type="hidden" name="next" value={next} />}
           <button
             type="submit"
             class="px-6 py-2.5 rounded-lg border border-slate-300 text-slate-700 text-base font-medium hover:bg-slate-50 transition"

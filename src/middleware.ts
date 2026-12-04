@@ -1,6 +1,7 @@
 import { createServerClient, parseCookieHeader } from '@supabase/ssr'
 import { defineMiddleware } from 'astro:middleware'
 import ws from 'ws'
+import { safeNext } from './lib/auth'
 
 export const onRequest = defineMiddleware(async ({ request, cookies, locals }, next) => {
   // Canonical host: force the old Vercel deployment URL onto the custom domain.
@@ -31,5 +32,24 @@ export const onRequest = defineMiddleware(async ({ request, cookies, locals }, n
   } = await locals.supabase.auth.getUser()
   locals.user = user
 
-  return next()
+  const response = await next()
+
+  // Nicht angemeldet auf eine geschuetzte Seite: die Seiten leiten alle auf
+  // '/login'. Hier haengen wir das urspruengliche Ziel an, damit man nach dem
+  // Login dort landet und nicht auf der Startseite.
+  if (
+    request.method === 'GET' &&
+    response.status >= 300 && response.status < 400 &&
+    response.headers.get('Location') === '/login' &&
+    reqUrl.pathname !== '/login'
+  ) {
+    const target = safeNext(reqUrl.pathname + reqUrl.search)
+    if (target) {
+      const headers = new Headers(response.headers)
+      headers.set('Location', `/login?next=${encodeURIComponent(target)}`)
+      return new Response(null, { status: response.status, headers })
+    }
+  }
+
+  return response
 })
