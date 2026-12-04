@@ -1,0 +1,19 @@
+{
+  "id": "q-111.4a-pflicht",
+  "typ": "artikel",
+  "titel": "Informationen für Lernende",
+  "herausgeber": "Kanton Zürich",
+  "datum": "o. D.",
+  "url": "https://www.zh.ch/de/bildung/berufslehre/informationen-berufslehre-lernende.html",
+  "sprachmodus": "Rezeption schriftlich und bildlich",
+  "verortung": {
+    "absaetze": "Abschnitt «Lehrvertrag» bis Ende Liste"
+  },
+  "woerter": 50,
+  "kurzbeschrieb": "Amtliche Informationsseite für Lernende: wie die Berufslehre aufgebaut ist und was zum Lehrvertrag gilt.",
+  "sachlage_geprueft": "2026-12-04",
+  "archiv_ref": "q-111.4a-pflicht/gewaehlt",
+  "ersatz_ref": "q-111.4a-pflicht-ersatz",
+  "lizenz_hinweis": "Nur Link. Kein Text der Seite im Repo. Amtliche Seite ohne Datum (Abruftag zählt); Ausschnitt endet vor den freiwilligen Punkten zu Versicherung, Unterkunft und Werkzeug.",
+  "konstruiert": false
+}

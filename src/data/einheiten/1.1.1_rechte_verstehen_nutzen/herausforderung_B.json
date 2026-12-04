@@ -1,17 +1,20 @@
 {
   "id": "1.1.1_rechte_verstehen_nutzen_hf_B",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.1",
-  "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+  "modul_titel": "Ins Berufsleben einsteigen — mit Regeln umgehen",
   "lehrgang": "EFZ_3J",
   "buchstabe": "B",
-  "sit_farbe": "#1A5276",
+  "sit_farbe": "#2471A3",
   "sit_farbe_light": "#D6EAF8",
-  "sit_farbe_mid": "#2E86C1",
-  "titel": "Tatbestand, Rechtslage, Rechtsfolge — ich löse zwei Fälle wie eine Juristin",
-  "emotion_tag": "Konzentration",
-  "wissensknoten": [
-    "rechtsfälle_lösen"
-  ],
+  "sit_farbe_mid": "#3498DB",
+  "titel": "Zehn Stunden im Plan – was rate ich Noor?",
+  "herausforderung": {
+    "buchstabe": "B",
+    "label": "Arbeitszeitfall prüfen"
+  },
+  "prinzip_ref": "1.1.1_rechte_verstehen_nutzen_prinzip",
   "nrlp": {
     "nr": "1.1.1",
     "nr_primary": [
@@ -37,16 +40,16 @@
     ],
     "sprachmodi": [
       "Rezeption schriftlich und bildlich",
-      "Produktion schriftlich und bildlich"
-    ],
-    "sk": [
-      1,
-      3,
-      11
+      "Interaktion und Kollaboration mündlich"
     ],
     "sprachmodus_ids": [
       "SM3",
-      "SM5"
+      "SM7"
+    ],
+    "sk": [
+      6,
+      8,
+      4
     ],
     "kompetenz_id": "1.1.1",
     "lebensbezug_id": "1.1",
@@ -54,387 +57,981 @@
     "lebensbezug_text": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere auf konstruktive Art und Weise."
   },
   "persona": {
-    "beruf": "Bäcker-Konditor-Confiseur/in EFZ",
-    "betrieb": "Beck Brunner Aarau",
-    "ort": "Aarau"
+    "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+    "betrieb": "eigener Lehrbetrieb",
+    "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin Bäcker-Konditor-Lernende im 1. Lehrjahr beim Beck Brunner in Aarau. Mein Mitlernende/r aus dem Polymechanik-Betrieb (siehe Sit A) ist mit der allgemeinen Rechtslage zufrieden, hat aber zwei konkrete Fälle, bei denen er nicht weiterkommt. Fall 1: Sein Berufsbildner/in verlangt, dass er an einem Samstagmorgen eine private Bestellung des Chef/in nach Hause liefert — gegen Bezahlung, aber ausserhalb der Arbeitszeit. Fall 2: Er hat versehentlich einen vertraulichen Kundenfall im Familien-WhatsApp erwähnt; der Berufsbildner/in droht mit Lohnabzug von CHF 200. Ich fühle die Verantwortung, ihm methodisch sauber zu antworten. Im Kap. 1.3 steht die Schritt-für-Schritt-Methode dazu: Tatbestand feststellen, Rechtslage ermitteln, Rechtsfolge ableiten. Ich erstelle eine Fall-Mappe.",
+  "situation_text": "In der Pause an der Berufsfachschule zeigt mir Noor ihren Einsatzplan für den Laden und fragt mich, was sie tun soll. Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist. Wir sind beide im 1. Lehrjahr. Oben auf dem Plan steht «vorläufig», aber er hängt schon im Pausenraum. Noor fragt: «Soll ich einfach mitmachen oder gleich jemanden um Hilfe bitten?» Ich will ihr helfen, kenne aber nur ihre Schilderung. Rate ich zu schnell, macht sie vielleicht einen Schritt, der nicht nötig ist; sage ich nichts, arbeitet sie womöglich zu lange. Die Pause dauert noch zwanzig Minuten. Bis dahin kläre ich mit ihr, was wir wissen, welche Regel gilt und welchen nächsten Schritt sie selbst wählen kann.",
   "zahlen_tabelle": [
     {
-      "label": "Fall 1 — Samstagsfahrt",
-      "wert": "ausserhalb Arbeitszeit, gegen Bezahlung"
+      "label": "Alter von Noor",
+      "wert": "17"
     },
     {
-      "label": "Fall 2 — Lohnabzug-Drohung",
-      "wert": "CHF 200"
+      "label": "Reine Arbeitszeit am Werktag",
+      "wert": "10 Std."
     },
     {
-      "label": "OR Geschäftsgeheimnis",
-      "wert": "Art. 321a Abs. 4"
+      "label": "Pausen",
+      "wert": "zusätzlich"
     },
     {
-      "label": "OR Lohnabzug nur bei Verschulden",
-      "wert": "Art. 321e"
+      "label": "Gilt der Plan schon?",
+      "wert": "offen"
     }
   ],
-  "leitfrage": "Wie wende ich das Schema Tatbestand-Rechtslage-Rechtsfolge aus Kap. 1.3 auf die zwei Fälle meines Mitlernenden an — methodisch sauber und in meiner Rolle als beratende Mitlernende ehrlich?",
-  "leitfragen_intro": "Bearbeiten Sie die vier Leitfragen schriftlich. Nutzen Sie das Lehrmittel Kap. 1.3 (Lösen von Rechtsfällen), Kap. 1.4 (Lehrvertrag) und Kap. 18.1 (Identität / Rolle) als Grundlage.",
+  "leitfrage": "Wie helfe ich Noor jetzt, wenn ich noch nicht weiss, ob der Plan gilt?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Rasch Rat geben vs. zuerst offene Fragen klären",
+    "hint": "Wer die Regel kennt, fragt nach, ob der Plan bereits gilt. Ein rascher Rat kann Noor helfen oder einen unnötigen Schritt auslösen."
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 1.3",
+      "titel": "Rechtsgrundlagen",
+      "unterueberschrift": "Lösen von Rechtsfällen",
+      "seiten": "Seite 27",
+      "fuer_leitfrage": [
+        1,
+        2
+      ]
+    },
+    {
+      "ref": "Kap. 1.4",
+      "titel": "Der Lehrvertrag",
+      "unterueberschrift": "Arbeitszeit, Konflikte",
+      "seiten": "Seite 32-36",
+      "fuer_leitfrage": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 18.1",
+      "titel": "Identität",
+      "unterueberschrift": "Rollen",
+      "seiten": "Seite 412",
+      "fuer_leitfrage": [
+        4
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie bereiten ein Beratungsinterview mit Noor vor: LF1 erklärt die drei Schritte der Fallprüfung, LF2 prüft Noors Plan, LF3 liefert einen belegten Rat mit Bedingung, LF4 Ihre Position zum nächsten Schritt.",
+  "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 1.3 | S. 22-23",
-      "text": "Erklären Sie mit eigenen Worten die drei Schritte der Methode aus Kap. 1.3: Was meint Tatbestand, was Rechtslage und was Rechtsfolge — und in welcher Reihenfolge bearbeitet man sie?",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 1.3 | S. 27",
+      "text": "Erklären Sie, was Sachverhalt, Rechtslage und Rechtsfolge bedeuten. Bilden Sie zu jedem Begriff ein kurzes Beispiel aus dem Alltag.",
+      "liefert": "Drei Schritte der Fallprüfung",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Lesen Sie S. 27 «Lösen von Rechtsfällen»: Was gehört zu jedem Schritt?",
+          "Nehmen Sie für alle drei Begriffe dasselbe kleine Beispiel."
+        ],
+        "satzanfaenge": [
+          "«Zum Sachverhalt gehört …»",
+          "«Die Rechtslage sagt …»",
+          "«Daraus folgt …»"
+        ],
+        "produkt": "Die drei Schritte gliedern Ihren Interviewbogen (Schritt 01)."
+      },
       "loesung": {
-        "kern": "Die drei Schritte in eigenen Worten",
+        "kern": "Sachverhalt, Rechtslage, Rechtsfolge",
         "zeilen": [
-          { "label": "Tatbestand", "text": "Sachverhalt feststellen: Wer ist beteiligt, was liegt vor, was fordern die Beteiligten — wertungsfrei beschrieben.", "quelle": "Kap. 1.3" },
-          { "label": "Rechtslage", "text": "Zutreffende Gesetzestexte suchen: Welches Gesetz ist betroffen, welcher Artikel trifft zu?", "quelle": "Kap. 1.3" },
-          { "label": "Rechtsfolge", "text": "Die Antwort aus dem Gesetz ableiten: Wie lässt sich der Artikel auf diesen Fall anwenden, welche Schlussfolgerung ergibt sich?", "quelle": "Kap. 1.3" },
-          { "label": "Reihenfolge", "text": "Sie ist zwingend: Wer mit der Rechtsfolge beginnt, sucht sich die Artikel zum Wunschergebnis." }
+          {
+            "label": "Sachverhalt",
+            "text": "Im Lehrmittel «Tatbestand»: feststellen, wer beteiligt ist, was vorliegt und was die Beteiligten fordern (S. 27).",
+            "quelle": "Kap. 1.3, S. 27"
+          },
+          {
+            "label": "Rechtslage",
+            "text": "Die passende Regel suchen: Welches Gesetz, welcher Artikel trifft zu (S. 27)?",
+            "quelle": "Kap. 1.3, S. 27"
+          },
+          {
+            "label": "Rechtsfolge",
+            "text": "Die Regel auf die Angaben anwenden und den Schluss ziehen: Was gilt in diesem Fall (S. 27)?",
+            "quelle": "Kap. 1.3, S. 27"
+          },
+          {
+            "label": "Beispiel",
+            "text": "Eigene Beispiele sind gültig, wenn sie die Reihenfolge zeigen: zuerst Angaben, dann Regel, dann Schluss."
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Mit der Rechtsfolge beginnen oder eine Vermutung als Sachverhalt notieren."
+          }
         ]
-      }
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Mira",
+            "text": "Beim Sachverhalt schreibe ich zuerst auf, wer beteiligt ist.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Zum Tatbestand gehört, wer beteiligt ist, was vorliegt und was gefordert wird (Kap. 1.3, S. 27)."
+            }
+          },
+          {
+            "wer": "Jan",
+            "text": "Was ich vermute, gehört auch schon zum Sachverhalt.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Der Sachverhalt hält fest, was vorliegt; Vermutungen sind offene Fragen, die man klärt (Kap. 1.3, S. 27)."
+            }
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "drei Begriffe in eigenen Worten erklärt",
+        "je ein kurzes Beispiel"
+      ]
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 1.4 | S. 31-33",
-      "text": "Wenden Sie das Schema auf Fall 1 (Samstagsfahrt) an: (a) Tatbestand in 2-3 Sätzen ohne Wertung, (b) einschlägige Artikel aus OR/ArG (Tipp: Überstunden, berufsfremde Arbeiten), (c) eine begründete Rechtsfolge.",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 1.4 | S. 32 · eigener Fall",
+      "text": "Prüfen Sie Noors Plan in vier kurzen Antworten: Angaben und offene Frage, Regel mit Fundstelle, Folge sowie eine Bitte um Klärung mit Rückfrage.",
+      "liefert": "Angaben, Regel, Folge und Bitte",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "Regel: Lesen Sie auf S. 32 «Arbeitszeit». Was gilt bis 18 Jahre pro Tag?",
+          "Folge: Rechnen Sie nur die reine Arbeitszeit, ohne Pausen."
+        ],
+        "satzanfaenge": [
+          "«Bekannt ist …; offen ist …»",
+          "«Laut Lehrmittel (S. …) …; daraus folgt …»",
+          "«Gilt der Plan schon? Könnten wir …?»"
+        ],
+        "produkt": "Die vier Antworten kommen auf Ihren Interviewbogen (Schritt 02)."
+      },
       "loesung": {
-        "kern": "Fall 1 (Samstagsfahrt) nach Schema",
+        "kern": "Eine Stunde über der Grenze, Status offen",
         "zeilen": [
-          { "label": "Tatbestand", "text": "Der Berufsbildner verlangt, an einem Samstagmorgen ausserhalb der Arbeitszeit eine private Bestellung des Chefs nach Hause zu liefern; die Fahrt wird bezahlt." },
-          { "label": "Rechtslage 1", "text": "Lernende müssen grundsätzlich nur Arbeiten verrichten, die etwas mit dem Beruf zu tun haben.", "quelle": "OR 345a" },
-          { "label": "Rechtslage 2", "text": "Überstunden sind zulässig, wenn sie betrieblich notwendig und zumutbar sind, und werden mit Freizeit oder 25 Prozent Zuschlag abgegolten.", "quelle": "OR 321c" },
-          { "label": "Rechtsfolge", "text": "Eine private Bestellung des Chefs ist weder betrieblich notwendig noch berufsbezogen — die Anordnung ist unzulässig, auch wenn sie bezahlt wird." },
-          { "label": "Abgrenzung", "text": "Wäre es eine betriebliche Lieferung, bliebe sie zulässig, sofern zumutbar und als Überstunde ausgeglichen; bei unter 18-Jährigen zusätzlich innerhalb der Grenzen von ArG 31.", "quelle": "ArG 31" },
-          { "label": "Häufiger Fehler", "text": "Wertung im Tatbestand («Der Chef nutzt ihn aus»). Wertungen gehören in die Rechtsfolge." }
+          {
+            "label": "Angaben, offen",
+            "text": "Noor ist 17; an einem Werktag zehn Stunden reine Arbeitszeit, Pausen zusätzlich. Offen: ob der Plan gilt («vorläufig», hängt aber schon).",
+            "quelle": "Fall"
+          },
+          {
+            "label": "Regel",
+            "text": "Jugendliche bis 18 Jahre arbeiten höchstens 9 Stunden pro Tag, Überstunden eingeschlossen (S. 32). Das ist Noors Anspruch.",
+            "quelle": "Kap. 1.4, S. 32"
+          },
+          {
+            "label": "Folge",
+            "text": "Der Plan liegt eine Stunde über der Grenze. Gilt er so, ist er nicht zulässig; ist er vorläufig, kann er noch angepasst werden (Fallüberlegung; Annahme: der Laden untersteht dem Arbeitsgesetz)."
+          },
+          {
+            "label": "Bitte",
+            "text": "Etwa: «Gilt der Plan für Dienstag schon? Bis 18 sind höchstens neun Stunden erlaubt. Könnten wir den Tag anpassen?»"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Die Pausen mitrechnen oder «Der Plan ist verboten» schreiben, ohne die offene Frage zu nennen."
+          }
         ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 18.1 | S. 412",
-      "text": "Entscheiden Sie begründet: Beantworten Sie Fall 2 (Lohnabzug-Drohung) wie ein Anwalt — mit klarem 'Ja/Nein' — oder als beratende Mitlernende, die ihre eigene Rolle und Unsicherheit ehrlich benennt? Welcher Weg respektiert Ihre Identität als Lernende (Kap. 18.1) besser?",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Anwalt oder beratende Mitlernende?",
-        "zeilen": [
-          { "label": "Erwartet", "text": "Als beratende Mitlernende antworten — mit klarer Auskunft, aber offengelegter Rolle." },
-          { "label": "Begründung Identität", "text": "Rollen prägen, wer ich bin. Ich handle als Lernende, nicht als Anwältin; die eigene Unsicherheit zu benennen gehört zur Echtheit und ist keine Schwäche.", "quelle": "Kap. 18.1" },
-          { "label": "Konkret", "text": "Rechtslage nennen — ein Abzug ist nur bei nachgewiesenem Verschulden zulässig —, dann auf die Berufsbildungsverantwortliche oder das Kantonale Amt für Berufsbildung verweisen.", "quelle": "OR 321e · Kap. 1.4" },
-          { "label": "Ebenfalls tragfähig", "text": "Ein klares «So nicht», wenn zugleich gesagt wird, worauf es sich stützt und wo die eigene Auskunft endet." },
-          { "label": "Nicht tragfähig", "text": "Ein Ja oder Nein ohne Quelle und ohne Rollenklärung — dann trägt die Auskunft die Verantwortung nicht, die sie auslöst." }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 1.3 | S. 23-25",
-      "text": "Schreiben Sie für einen Fall die Spalte «Rechtsfolge» als Wenn-dann-Mustersatz mit korrektem Fachbegriff.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Rechtsfolge als Wenn-dann-Mustersatz",
-        "zeilen": [
-          { "label": "Muster 1", "text": "«Wenn der Betrieb einen Lohnabzug für einen Schaden vornimmt, ohne dass ein Verschulden nachgewiesen ist, dann ist der Abzug unzulässig und der Lohn bleibt geschuldet.»", "quelle": "OR 321e" },
-          { "label": "Muster 2", "text": "«Wenn eine angeordnete Arbeit nicht berufsbezogen ist, dann muss die lernende Person sie nicht verrichten.»", "quelle": "OR 345a" },
-          { "label": "Massstab", "text": "Ein Fachbegriff korrekt gesetzt (Verschulden, Subsumtion, Rechtsfolge, zumutbar), Artikel in Klammern, keine Wertung im Satz." }
-        ]
-      }
-    }
-  ],
-  "mindmap_zentrum": "Fall-Mappe — Tatbestand, Rechtslage, Rechtsfolge",
-  "mindmap_aeste": [
-    {
-      "titel": "1. Tatbestand",
-      "punkte": [
-        "Sachverhalt sammeln (Wer? Was? Wann? Wo?)",
-        "Wertungsfrei beschreiben",
-        "Relevante Fakten von Nebensächlichem trennen",
-        "Quellen prüfen (Kap. 20.8)"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "2. Rechtslage",
-      "punkte": [
-        "Anwendbares Gesetz finden (OR, ArG, BV)",
-        "Einschlägigen Artikel zitieren",
-        "Allenfalls Auslegungs-Spielraum benennen",
-        "Bei mehreren Quellen: Konflikt sichtbar machen"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "3. Rechtsfolge",
-      "punkte": [
-        "Folgerung sauber aus Rechtslage ableiten",
-        "Subsumtion: Tatbestand unter Norm fassen",
-        "Begründung in 1-2 Sätzen",
-        "Empfehlung formulieren"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Rolle als beratende Mitlernende (Kap. 18.1)",
-      "punkte": [
-        "Unsicherheit benennen ist Stärke, nicht Schwäche",
-        "Auf weiterführende Stellen verweisen (BB, BBV, Amt für BB)",
-        "Verantwortung für Auskunft übernehmen",
-        "Eigene Rolle: kein Anwalt"
-      ],
-      "optional": true
+      },
+      "fertig_wenn": [
+        "Angaben und offene Frage getrennt",
+        "Regel mit Fundstelle, Bitte mit Rückfrage"
+      ]
     }
   ],
   "handlungsprodukt": {
-    "format": "Fall-Mappe",
-    "abgaben": ["Fall-Mappe (A4, 1.5–2 Seiten, 2 Fälle nach Tatbestand–Rechtslage–Rechtsfolge)"],
-    "titel": "Meine Fall-Mappe — zwei Fälle nach Schema Tatbestand-Rechtslage-Rechtsfolge",
-    "format_detail": "Schriftliches A4-Dokument, 1.5-2 Seiten, mit einer Tabelle pro Fall (3 Spalten: Tatbestand, Rechtslage mit Artikel-Zitat, Rechtsfolge mit Begründung). Plus Schlussabsatz mit Restunsicherheiten und Empfehlung für weitere Klärung.",
-    "beschreibung": "Ich erarbeite die Fall-Mappe als methodisch sauber gegliedertes Arbeitsdokument. Sie ist die inhaltliche Vorstufe für das Antwortschreiben in Sit C — das saubere juristische Gerüst stützt die spätere E-Mail oder den Brief. Methode konsequent nach Kap. 1.3.",
+    "format": "Beratungsinterview zu zweit mit Rollenwechsel, mit Interviewbogen",
+    "titel": "Mein Interviewbogen und unsere Beratung",
+    "format_detail": "Ein Beratungsinterview zu zweit, rund vier Minuten pro Durchgang, danach tauschen Sie die Rollen. Die beratende Person fragt nach, spiegelt eine Aussage und begründet den Rat; die ratsuchende Person schildert, fragt zum Rat nach und entscheidet. Vorher füllen Sie auf S. 9 den Interviewbogen aus: Sachverhalt, Regel mit Fundstelle, Folge, offene Frage, nächster Schritt.",
+    "beschreibung": "Ich prüfe Noors Fall in drei Schritten, belege die Regel und berate sie so, dass sie die offene Frage klärt und ihren nächsten Schritt selbst wählt.",
     "schritte": [
       {
-        "label": "Schema-Tabelle vorbereiten",
-        "hint": "Pro Fall eine Tabelle mit drei Spalten: Tatbestand, Rechtslage (Artikel-Zitat), Rechtsfolge. Schema-Vorlage aus Kap. 1.3 S. 23 verwenden."
+        "label": "01 Fallprüfung klären",
+        "hint": "Halten Sie mit LF1 fest, was Sachverhalt, Rechtslage und Rechtsfolge sind, und sagen Sie Noors Frage in eigenen Worten.",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "Tatbestand pro Fall festhalten",
-        "hint": "2-3 Sätze wertungsfrei: Wer hat was wann getan? Welche Fakten sind relevant, welche nicht? Fragezeichen-Symbol aus Kap. 17.2 für offene Punkte."
+        "label": "02 Fall prüfen",
+        "hint": "Übernehmen Sie aus LF2 Angaben, offene Frage, Regel und Folge auf den Interviewbogen.",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "Rechtslage recherchieren",
-        "hint": "Pro Fall den einschlägigen OR-/ArG-Artikel finden (Kap. 1.4 zur Orientierung), wortgenau zitieren. Bei mehreren möglichen Artikeln: Auslegungs-Spielraum benennen."
+        "label": "03 Rat belegen",
+        "hint": "Übernehmen Sie Ihre Antwort c) aus LF3: Rat mit Fundstelle und Wenn-Satz.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "Rechtsfolge ableiten und begründen",
-        "hint": "Klare Subsumtion: Passt der Tatbestand unter die Norm? Wenn ja, welche Folge? Begründung in 1-2 Sätzen. Bei Restzweifel ehrlich markieren."
+        "label": "04 Beratung erproben",
+        "hint": "Zu zweit mit Ihrer Position aus LF4: Die beratende Person fragt nach und spiegelt, die ratsuchende fragt zum Rat zurück. Dann tauschen.",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "Schlussabsatz Rolle und Empfehlung",
-        "hint": "1-2 Sätze: Was können Sie als Mitlernende verlässlich sagen, wo verweisen Sie auf BB, BBV oder kantonales Amt? Rolle nach Kap. 18.1 reflektiert."
+        "label": "05 Mit Kriterien prüfen",
+        "hint": "Nehmen Sie die Rückmeldung auf und überarbeiten Sie eine Frage oder eine Antwort auf dem Bogen."
       }
     ],
-    "schreib_label": "FALL-MAPPE HIER ERARBEITEN",
-    "schreib_note": "-> wissen/rechtsfälle_lösen",
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Tatbestand: … (wertungsfrei beschrieben)»",
-        "«Rechtslage: gemäss OR/ArG Art. … »",
-        "«Rechtsfolge: Wenn …, dann … »",
-        "«Unsicher bin ich bei …, hier verweise ich auf …»"
-      ],
-      "strategien": [
-        "Pro Fall die drei Schritte einzeln und in Reihenfolge ausfüllen",
-        "Tatbestand zuerst ohne Wertung sammeln",
-        "Artikel wortgenau zitieren, dann subsumieren (Tatbestand unter Norm fassen)"
-      ],
-      "struktur": [
-        "Tabelle je Fall: Spalte 1 Tatbestand · Spalte 2 Rechtslage · Spalte 3 Rechtsfolge",
-        "Schlussabsatz: Restunsicherheit – eigene Rolle – Empfehlung"
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Interviewbogen auf S. 9: Sachverhalt, Regel, Folge, Frage, Schritt",
+      "Beratung zu zweit mit Rollenwechsel, Entscheid in einem Satz",
+      "Rückmeldung des Gegenübers zu einer Stelle, in einem Satz"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Lina und ihr Fitnessabo",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Ausschnitt aus der Beratung",
+          "wechsel": [
+            {
+              "wer": "Ich",
+              "text": "Du sagst, dein Abo läuft weiter, obwohl du gekündigt hast?"
+            },
+            {
+              "wer": "Lina",
+              "text": "Ja, per Mail. Was soll ich tun?"
+            },
+            {
+              "wer": "Ich",
+              "text": "Auf dem Abo-Blatt steht: bis Ende Monat kündigen. Wann ging die Mail weg?"
+            },
+            {
+              "wer": "Lina",
+              "text": "Am 28. Aber ob sie ankam, weiss ich nicht."
+            },
+            {
+              "wer": "Ich",
+              "text": "Dann frag am Empfang nach. Was meinst du?"
+            }
+          ]
+        },
+        {
+          "titel": "Interviewbogen",
+          "eintraege": [
+            {
+              "text": "Sachverhalt: Mail am 28. geschickt"
+            },
+            {
+              "text": "Regel: Abo-Blatt «kündigen bis Ende Monat»"
+            },
+            {
+              "text": "Folge: Frist gehalten, wenn die Mail ankam"
+            },
+            {
+              "text": "Offene Frage: Ist die Mail angekommen?"
+            },
+            {
+              "text": "Nächster Schritt: am Empfang nachfragen"
+            }
+          ]
+        }
       ]
     },
-    "musterloesung": {
-      "hinweis": "Erst zeigen, wenn beide Fälle selbst durchgespielt wurden. Beispiel auf Stufe 3: die Methode ist sauber getrennt, die Unsicherheit ist benannt. Andere vertretbare Rechtsfolgen sind möglich — bewertet wird die Trennung der drei Schritte, nicht das Ergebnis.",
-      "abschnitte": [
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Noors Plan mit zehn Stunden",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Beratungen geführt sind. Annahme: Der Laden untersteht dem Arbeitsgesetz; das nennt die Situation nicht. Achten Sie darauf, dass der Rat belegt ist, die offene Frage bleibt und Noor selbst entscheidet.",
+      "legende": [],
+      "bloecke": [
         {
-          "titel": "Fall 1 — Samstagsfahrt",
-          "zeilen": [
-            { "label": "Tatbestand", "text": "Der Berufsbildner verlangt, dass der Lernende an einem Samstagmorgen eine private Bestellung des Chefs zu dessen Wohnung liefert. Die Fahrt liegt ausserhalb der vereinbarten Arbeitszeit. Eine Bezahlung wurde zugesagt." },
-            { "label": "Rechtslage", "text": "Weisungen des Betriebs müssen sich auf die Arbeit und die Ausbildung beziehen (OR 321d). Lernende verrichten die Arbeiten, die der Ausbildung dienen (OR 345). Überstunden sind nur ausnahmsweise zumutbar und werden mit Freizeit oder Zuschlag ausgeglichen (OR 321c). Unter 18 Jahren gilt eine Höchstarbeitszeit von 9 Stunden pro Tag (ArG 31).", "quelle": "OR 321d · 345 · 321c · ArG 31" },
-            { "label": "Rechtsfolge", "text": "Wenn die Fahrt eine private Besorgung des Chefs ist, dann dient sie nicht der Ausbildung — der Lernende muss sie nicht übernehmen. Übernimmt er sie freiwillig, dann zählt die Zeit als Arbeitszeit und ist auszugleichen. Dass eine Bezahlung zugesagt wurde, macht die Anordnung für sich allein nicht zulässig." }
+          "titel": "Ausschnitt aus der Beratung",
+          "wechsel": [
+            {
+              "wer": "Ich",
+              "text": "Du hast an einem Tag zehn Stunden ohne Pausen, richtig?"
+            },
+            {
+              "wer": "Noor",
+              "text": "Ja. Muss ich das machen?"
+            },
+            {
+              "wer": "Ich",
+              "text": "Bis 18 sind höchstens neun Stunden erlaubt (Kap. 1.4, S. 32). Weisst du, ob der Plan schon gilt?"
+            },
+            {
+              "wer": "Noor",
+              "text": "Nein, oben steht «vorläufig»."
+            },
+            {
+              "wer": "Ich",
+              "text": "Dann frag zuerst die Berufsbildnerin, ob er gilt, und nenn die Grenze. Wenn nichts ändert, hol eine Vertrauensperson."
+            },
+            {
+              "wer": "Noor",
+              "text": "Und wenn ich mich nicht traue?"
+            },
+            {
+              "wer": "Ich",
+              "text": "Dann frag zuerst eine Lehrperson. Was passt für dich?"
+            }
           ]
         },
         {
-          "titel": "Fall 2 — Lohnabzug-Drohung",
-          "zeilen": [
-            { "label": "Tatbestand", "text": "Der Lernende hat einen vertraulichen Kundenfall im Familien-WhatsApp erwähnt. Der Berufsbildner kündigt an, CHF 200 vom Lohn abzuziehen." },
-            { "label": "Rechtslage", "text": "Geschäftsgeheimnisse dürfen nicht an Dritte weitergegeben werden (OR 321a Abs. 4). Für einen Schaden haftet die lernende Person nur, wenn sie ihn absichtlich oder fahrlässig verursacht hat; vorausgesetzt sind ein nachgewiesener Schaden, ein Verschulden und der Zusammenhang zwischen beidem (OR 321e).", "quelle": "OR 321a Abs. 4 · OR 321e" },
-            { "label": "Rechtsfolge", "text": "Wenn der Kundenfall vertraulich war, dann liegt eine Verletzung der Treuepflicht vor — der Betrieb darf das beanstanden. Ein Lohnabzug setzt darüber hinaus einen nachgewiesenen Schaden und ein Verschulden voraus. Solange der Betrieb keinen konkreten Schaden nachweist, ist ein einseitiger Abzug von CHF 200 nicht zulässig." }
-          ]
-        },
-        {
-          "titel": "Schlussabsatz — Rolle und Empfehlung",
-          "zeilen": [
-            { "text": "Sicher sagen kann ich: Eine private Samstagsfahrt gehört nicht zur Ausbildung, und ein Lohnabzug braucht ein nachgewiesenes Verschulden. Unsicher bin ich, ob im zweiten Fall überhaupt ein Schaden entstanden ist und wie hoch er wäre — das würde ich mit dem Berufsbildner oder dem kantonalen Amt für Berufsbildung klären. Ich bin Mitlernender und kein Anwalt; meine Auskunft ersetzt keine Rechtsberatung." }
+          "titel": "Interviewbogen",
+          "eintraege": [
+            {
+              "text": "Sachverhalt: 17 Jahre, 10 Std. reine Arbeitszeit an einem Werktag"
+            },
+            {
+              "text": "Regel: höchstens 9 Std. pro Tag bis 18 (Kap. 1.4, S. 32)"
+            },
+            {
+              "text": "Folge: eine Stunde zu viel, falls der Plan gilt"
+            },
+            {
+              "text": "Offene Frage: Ist der Plan endgültig?"
+            },
+            {
+              "text": "Nächster Schritt: Noor fragt die Berufsbildnerin; wenn nichts ändert, Vertrauensperson"
+            }
           ]
         }
       ]
     }
   },
-  "reflexion_fragen": [
+  "feedback_kriterien": [
     {
-      "nr": "R1",
-      "text": "Welcher der beiden Fälle war methodisch schwieriger — und woran lag das?",
-      "sub": null,
-      "feld_hoehe_mm": 10
+      "kn_kriterium": "Argumentation",
+      "dimension": "SuK",
+      "stufen": [
+        "Der Rat ist nicht begründet.",
+        "Ein Grund ist genannt; Fundstelle oder Folge fehlen.",
+        "Der Rat ist mit Fundstelle und Folge begründet.",
+        "Der Rat ist belegt, nennt eine Folge und beantwortet eine Rückfrage."
+      ],
+      "indikator_produkt": "Der Rat nennt die Grenze von neun Stunden mit Seite und was danach geschieht."
     },
     {
-      "nr": "R2",
-      "text": "Wo in meinem Lehralltag werde ich das Schema Tatbestand-Rechtslage-Rechtsfolge selbst nutzen können?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Welche meiner Unsicherheiten habe ich in der Fall-Mappe explizit benannt — und welche habe ich versteckt? Was sagt das über meine Rolle?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle 4 Leitfragen schriftlich beantwortet",
-        "Schema Tatbestand-Rechtslage-Rechtsfolge korrekt erklärt",
-        "Pro Fall einschlägige Artikel genannt"
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Zentrum und vier Ast-Titel übernommen",
-        "Pro Ast eigene Detail-Punkte ergänzt",
-        "Methodenschritte den Ästen zugeordnet"
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Beide Fälle als 3-Spalten-Tabelle (Tatbestand / Rechtslage / Rechtsfolge)",
-        "Pro Fall mindestens ein wortgenaues OR-/ArG-Zitat",
-        "Schlussabsatz mit Restunsicherheit und Rollenklärung"
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle 3 Reflexionsfragen beantwortet",
-        "Eigene Rolle als beratende Mitlernende reflektiert"
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Situation lesen, LF1-LF2, Schema-Verständnis, Mindmap",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Fall-Mappe erarbeiten (2 Fälle)",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "1.1.1_rechte_verstehen_nutzen_prinzip",
-  "herausforderung": {
-    "buchstabe": "B",
-    "label": "Fälle bearbeiten — Tatbestand, Rechtslage und Rechtsfolge methodisch durchspielen"
-  },
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Vollständige Auskunft geben vs. eigene Rechtsunsicherheit ehrlich benennen",
-    "hint": "Beide Pole sind legitim: Eine vollständige Antwort wirkt kompetent, eine ehrliche Unsicherheit schützt vor Falschauskunft. Bewertet wird, ob Sie klar markieren, wo Ihr Wissen sicher ist und wo Sie auf weiterführende Stellen verweisen."
-  },
-  "dekontextualisierung": {
-    "frage": "Wie wende ich das Schema Tatbestand-Rechtslage-Rechtsfolge in einer anderen Rechtsfrage an (z.B. Konsumenten-Reklamation, Mietkonflikt)?",
-    "ziel": "Methodisch sauber von der Sachlage über die Rechtsgrundlage zur begründeten Folgerung — ohne die eigene Rolle und Unsicherheit zu verstecken."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T4 — Verantwortung übernehmen, methodisch über rechtlich-soziale Frageinordnen.",
-    "r3_voraussicht": "T7 — Arbeitsrecht-Fälle im Anstellungsverhältnis (Kündigungsschutz, Arbeitszeit, Lohn)."
-  },
-  "quellen_anker": [
-    {
-      "ref": "Kap. 1.3",
-      "titel": "Rechtsgrundlagen — Lösen von Rechtsfällen (Tatbestand, Rechtslage, Rechtsfolge)",
-      "seiten": "Seite 21-25",
-      "fuer_leitfrage": [
-        1,
-        2,
-        4
-      ]
-    },
-    {
-      "ref": "Kap. 1.4",
-      "titel": "Der Lehrvertrag — Lohnabzüge, Geschäftsgeheimnis, Überstunden",
-      "seiten": "Seite 28-36",
-      "fuer_leitfrage": [
-        2
-      ]
-    },
-    {
-      "ref": "Kap. 18.1",
-      "titel": "Identität — Rolle und Rollenübernahme als Arbeitnehmer/in",
-      "seiten": "Seite 412",
-      "fuer_leitfrage": [
-        3
-      ]
+      "kn_kriterium": "Position / Werthaltung",
+      "dimension": "Ges",
+      "stufen": [
+        "Eine eigene Position zum nächsten Schritt fehlt.",
+        "Ein nächster Schritt ist angedeutet, bleibt aber unklar.",
+        "Der nächste Schritt ist klar in Ich-Form vertreten.",
+        "Der Schritt ist begründet; die Sicht der ratsuchenden Person ist berücksichtigt."
+      ],
+      "indikator_produkt": "Die beratende Person rät in Ich-Form und fragt, was für Noor passt."
     }
   ],
   "lernfortschritt": {
-    "kriterien": [
-      {
-        "kriterium": "Methoden-Treue",
-        "indikator": "Jeder Fall ist sauber in drei Schritten (Tatbestand, Rechtslage, Rechtsfolge) ausgearbeitet — kein Schritt fehlt.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Quellenpräzision",
-        "indikator": "Pro Fall mindestens ein OR-/ArG-Artikel wortgenau zitiert und korrekt zugeordnet.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Rollenklarheit",
-        "indikator": "Schlussabsatz benennt eigene Rolle als Mitlernende und verweist bei Unsicherheit auf weiterführende Stellen.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Mehrdeutigkeit anerkennen",
-        "indikator": "Auslegungs-Spielraum oder Restunsicherheit ist mindestens an einer Stelle explizit markiert.",
-        "gewicht_prozent": 25
-      }
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_100": "Führen Sie die Beratung ein zweites Mal: Die ratsuchende Person bringt eine neue Angabe ein. Notieren Sie, wie sich Ihr Rat ändert."
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Sachverhalt, Rechtslage und Rechtsfolge (LF1)"
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die vier kurzen Antworten (LF2)",
+      "tun": "Notieren Sie nur Stichworte: Angaben, Regel mit Seite, Folge, Bitte."
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für den Rat auf dem Interviewbogen",
+      "tun": "Bauen Sie Ihren Rat als Behauptung, Begründung mit Fundstelle und Beispiel aus Noors Plan."
+    }
+  ],
+  "mindmap_zentrum": "Regel klären und handeln",
+  "mindmap_aeste": [
+    {
+      "titel": "Den Fall prüfen",
+      "punkte": [
+        "Sachverhalt",
+        "Rechtslage",
+        "Rechtsfolge"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Die Regel belegen",
+      "punkte": [
+        "Anspruch",
+        "Fundstelle"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Den Weg wählen",
+      "punkte": [
+        "Rückfrage",
+        "Vertrauensperson",
+        "Lehraufsicht"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Stehen auf meinem Bogen Sachverhalt, Regel mit Fundstelle und Folge getrennt – und die offene Frage?",
+      "Habe ich Noor einen Rat gegeben, bei dem sie den nächsten Schritt selbst wählen kann?"
     ],
-    "scaffold_90": "Schema-Vorlage Kap. 1.3 als ausfüllbare Tabelle, plus Liste der einschlägigen OR-Artikel als Auswahl.",
-    "scaffold_100": "Zusätzlich: Vergleich der eigenen Lösung mit einem Bundesgerichts-Leitentscheid aus der Lehrmittel-Vertiefung."
+    "mitnahme": [
+      "Sachverhalt, Regel und Folge trennen",
+      "Zwischen Nachfragen und Hilfeholen wählen",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Sachverhalt",
+          "nach": "Rechtslage",
+          "text": "wird geprüft an der"
+        },
+        {
+          "von": "Rechtslage",
+          "nach": "Rechtsfolge",
+          "text": "ergibt die"
+        },
+        {
+          "von": "Rechtslage",
+          "nach": "Fundstelle",
+          "text": "wird belegt mit einer"
+        },
+        {
+          "von": "Rechtsfolge",
+          "nach": "Anspruch",
+          "text": "zeigt den"
+        },
+        {
+          "von": "Rückfrage",
+          "nach": "Sachverhalt",
+          "text": "klärt den"
+        },
+        {
+          "von": "Vertrauensperson",
+          "nach": "Lehraufsicht",
+          "text": "kommt vor der"
+        },
+        {
+          "von": "Rechtsfolge",
+          "nach": "gilt auch bei …",
+          "text": "hilft auch bei"
+        }
+      ],
+      "transfer": "Eine ungeklärte Dienstanweisung im Betrieb; eine Frage einer Kollegin zu ihrem Handyabo; eine Hausregel im Lehrlingsheim",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Aussprache",
+          "Amt für Berufsbildung"
+        ],
+        "mit_medien": [
+          "Direktes Gespräch",
+          "Berufsbildungsamt"
+        ]
+      },
+      "quercheck": [
+        "Ja: 17 Jahre, zehn Stunden reine Arbeitszeit; Regel höchstens neun Stunden (S. 32); Folge eine Stunde zu viel; offen, ob der Plan gilt.",
+        "Ja: Noor fragt zuerst, ob der Plan gilt; wenn nichts ändert, holt sie eine Vertrauensperson – sie entscheidet selbst."
+      ],
+      "mitnahme": [
+        "Zuerst Angaben sammeln, dann die Regel, dann die Folge.",
+        "Ein Rat mit «Wenn …» lässt der anderen Person die Wahl.",
+        "Wann ich nicht mehr selbst rate, sondern auf eine Stelle verweise."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1: drei Begriffe mit je einem Beispiel",
+        "LF2: vier Antworten, Regel mit Fundstelle",
+        "LF4: Position, stärkster Einwand und Antwort darauf"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): Rat mit Fundstelle und Wenn-Satz"
+      ]
+    },
+    {
+      "produkt": "Interviewbogen und Beratung",
+      "vollstaendig_wenn": [
+        "Bogen: Sachverhalt, Regel, Folge, Frage, Schritt",
+        "Beratung geführt, Rollen getauscht",
+        "Entscheid und Rückmeldung je in einem Satz"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2 (Fallprüfung, Noors Plan prüfen)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel, LF4 mit Position, Beratung erproben",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Interviewbogen überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo sonst fragt mich jemand um Rat, obwohl noch nicht klar ist, was genau gilt?",
+    "ziel": "Wer einen Ausbildungskonflikt klärt, prüft Sachverhalt und Regel, hört die andere Sicht an und begründet den nächsten Schritt; als Beraterin oder Berater trennt man dabei, was belegt ist und was die ratsuchende Person zuerst klären muss."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Tatbestand-Rechtslage-Rechtsfolge methodisch durchspielen und die eigene Rolle als beratende Mitlernende reflektieren.",
-    "lehrmittel_anker": "Kap. 1.3 S. 21-25 (Schema) plus Kap. 1.4 S. 28-36 (Lehrvertrag) plus Kap. 18.1 S. 412 (Rolle).",
-    "kn_aktivierung": "Im KN erscheint diese Herausforderung als Element Methode — kann die Lernende den Hybrid-Fall in den drei Schritten gliedern und ihre eigene Rolle reflektieren?",
-    "transfer_check": "Vor jeder rechtlichen Auskunft die drei Schritte mental durchgehen und sich ehrlich fragen: 'Was kann ich verlässlich beantworten — und wo verweise ich auf andere?'"
+    "kernkonzept": "Sachverhalt, Regel und Folge trennen, die offene Frage benennen und einen belegten Rat mit Bedingung geben",
+    "lehrmittel_anker": "Kap. 1.3 S. 27 (Lösen von Rechtsfällen), Kap. 1.4 S. 32 (Arbeitszeit), S. 35-36 (Konflikte im Lehrbetrieb, Vertrauensperson, Amt, Aussprache), Kap. 18.1 S. 412 (Rollen).",
+    "kn_aktivierung": "Im KN trennt die lernende Person die bekannten Angaben zur Einteilung von der offenen Frage, ob die Berufsbildnerin davon weiss, und begründet, wen sie zuerst anspricht und wann sie Unterstützung holt.",
+    "transfer_check": "Kann die lernende Person in einem neuen Fall Sachverhalt, Regel und Folge trennen, die offene Frage benennen und einen begründeten nächsten Schritt mit Bedingung vorschlagen?"
   },
   "sk_anker": [
     {
-      "sk": 1,
-      "wo": "Lernende unterscheidet beim Recherchieren des einschlägigen Artikels relevante OR-/ArG-Quellen von irrelevanten Internet-Treffern (LF2, LF4)."
+      "sk": 6,
+      "wo": "spuren.*.leitfragen[0] — LF3 belegt den Rat an Noor mit einer Fundstelle"
     },
     {
-      "sk": 3,
-      "wo": "Lernende strukturiert die zwei Fälle in eine eigene Tabellenarchitektur (LF4) und überträgt das Schema aus Kap. 1.3 antizipativ auf die konkreten Herausforderungen — Problemlösung im methodischen Sinn."
+      "sk": 8,
+      "wo": "spuren.*.leitfragen[1] — LF4 plant den nächsten Schritt je nachdem, ob der Plan gilt (Wenn-dann)"
     },
     {
-      "sk": 11,
-      "wo": "LF3 und mehrdeutigkeit.hint verlangen, dass die Lernende den Zielkonflikt zwischen vollständiger Auskunft und ehrlicher Unsicherheit ausweist statt eine Seite zu eliminieren."
+      "sk": 4,
+      "wo": "handlungsprodukt.schritte[3] — Beratung zu zweit, beide Rollen mit Auftrag, Rollenwechsel"
     }
-  ]
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 1.4 | S. 35-36",
+          "text": "Formulieren Sie mit einem Fund aus a) einen Rat für Noor: mit Fundstelle und einem «Wenn …»-Satz zur offenen Information aus b).",
+          "liefert": "Belegter Rat mit Bedingung",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie den Fund aus a), der zur offenen Frage aus b) passt."
+            ],
+            "satzanfaenge": [
+              "«Laut Lehrmittel (S. …) …; wenn der Plan gilt, …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als belegter Rat auf den Interviewbogen (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Hilfe vor und nach der Aussprache, Status offen",
+            "quelle_ref": "Kap. 1.4 | S. 35-36",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Vor dem Gespräch eine Vertrauensperson beiziehen und das Problem mit ihr besprechen; dann vorbereitet, mit Termin und sachlich argumentieren (S. 35). Gelingt keine Einigung, wird das Amt für Berufsbildung kontaktiert; es vermittelt (S. 35). Aussprache vorbereiten: früh ansprechen, Notizen (S. 36).",
+                "quelle": "Kap. 1.4, S. 35-36"
+              },
+              {
+                "label": "b)",
+                "text": "Bekannt: 17 Jahre, zehn Stunden reine Arbeitszeit, über der Grenze von S. 32. Offen: ob der Plan gilt. Erste Frage: «Ist der Plan endgültig?» Unterstützung, wenn er gilt und ein Gespräch nichts ändert (Fallüberlegung).",
+                "quelle": "Fall; Kap. 1.4, S. 32, 35"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Laut Lehrmittel kann Noor eine Vertrauensperson beiziehen und, wenn keine Einigung gelingt, das Amt kontaktieren (S. 35). Wenn der Plan endgültig ist, soll sie zuerst die Berufsbildnerin darauf ansprechen."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) eine Stelle mit Seite nennt, den offenen Status des Plans aufnimmt und einen Schritt mit «wenn …» vorschlägt. Auch gültig: zuerst die Vertrauensperson, wenn begründet."
+              }
+            ]
+          },
+          "anlass": "«Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist.»",
+          "fragen": [
+            "Wer kann vor einer Aussprache helfen, und an wen wendet man sich, wenn keine Einigung gelingt? Notieren Sie je eine Aussage mit Seite.",
+            "Trennen Sie in Noors Fall Bekanntes und Offenes. Welche Frage stellt Noor zuerst, und wann braucht sie Unterstützung?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 35 den Absatz nach den Konfliktursachen, dann S. 36."
+              ],
+              "satzanfaenge": [
+                "«Vor dem Gespräch hilft … (S. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Was steht auf dem Plan? Was weiss Noor noch nicht?"
+              ],
+              "satzanfaenge": [
+                "«Bekannt ist …; offen ist …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Stelle (Seite)",
+                "Wer"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "zwei Aussagen mit Seite",
+              "Hilfe vorher und bei Streit genannt"
+            ],
+            [
+              "Bekanntes und Offenes getrennt",
+              "erste Frage und Bedingung notiert"
+            ]
+          ],
+          "auftrag": "Lesen Sie in Kap. 1.4 die Seiten 35–36 zu Konflikten im Lehrbetrieb. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "1.4",
+            "seiten": "S. 35–36",
+            "thema": "Konflikte im Lehrbetrieb, Hilfe und Aussprache"
+          },
+          "fertig_wenn": [
+            "Rat mit Seite",
+            "Wenn-Satz zur offenen Frage"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.4 · Rasch Rat geben ↔ zuerst offene Frage klären",
+          "pol_typ": "position_gegenposition",
+          "text": "Sofort zu einer Vertrauensperson raten oder Noor zuerst selbst klären lassen, ob der Plan gilt? Vertreten Sie eine Position und antworten Sie auf den stärksten Einwand.",
+          "liefert": "Position zum nächsten Schritt mit Einwand",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus: Handlung, Vorteil, wann sinnvoll.",
+              "Denken Sie an Ihre Rolle: Sie beraten, Noor entscheidet (Kap. 18.1, S. 412)."
+            ],
+            "satzanfaenge": [
+              "«Sofort Hilfe holen spricht dafür, dass …»",
+              "«Zuerst nachfragen passt, wenn …»",
+              "«Ich rate …; der stärkste Einwand ist …»"
+            ],
+            "produkt": "Zu zweit: Die beratende Person begründet den Rat, die ratsuchende fragt nach und entscheidet."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Rasch raten ↔ zuerst klären",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Regel ist genannt: höchstens neun Stunden pro Tag bis 18 (Kap. 1.4, S. 32); offen bleibt, ob der Plan gilt.",
+                "Eine Position ist in Ich-Form vertreten, der stärkste Einwand genannt und beantwortet.",
+                "Die Folge des Rats für Noor ist genannt (Gespräch, Plan angepasst oder Vertrauensperson).",
+                "Noor entscheidet selbst; die beratende Person bleibt in ihrer Rolle (Kap. 18.1, S. 412)."
+              ],
+              "beispiel_pol_1": "Sofort Unterstützung: «Ich rate Noor, heute noch eine Vertrauensperson einzubeziehen, etwa eine Lehrperson hier an der Schule. Zehn Stunden liegen über der Grenze von neun Stunden, und allein fällt ihr das Gespräch schwer. Der stärkste Einwand: Vielleicht ist der Plan nur vorläufig. Darum bereitet die Vertrauensperson mit ihr zuerst diese Frage vor. Ob sie das will, entscheidet Noor.»",
+              "beispiel_pol_2": "Zuerst klären: «Ich rate Noor, zuerst die Berufsbildnerin zu fragen, ob der Plan gilt, und dabei die Grenze von neun Stunden zu nennen. Der Einwand, dass sie allein zu wenig Gewicht hat, stimmt teilweise. Darum vereinbaren wir: Wenn der Plan gilt und sich nichts ändert, holt sie eine Vertrauensperson. So entscheidet Noor selbst und weiss, wie es weitergeht.»",
+              "nicht_tragfaehig": "«Geh sofort zum Amt» oder «Mach einfach mit» – ohne Regel, ohne offene Frage und ohne Noors Sicht."
+            }
+          },
+          "fertig_wenn": [
+            "Position in Ich-Form",
+            "stärkster Einwand beantwortet"
+          ]
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Handlung",
+          "Vorteil",
+          "Wann sinnvoll"
+        ],
+        "hinweis": "Eine Zeile je Weg genügt. Bei «Wann sinnvoll»: Unter welcher Bedingung passt der Weg zu Noors Lage?",
+        "loesung_zeilen": [
+          [
+            "Sofort Vertrauensperson",
+            "Noor ist nicht allein",
+            "wenn sie sich nicht traut"
+          ],
+          [
+            "Zuerst selbst nachfragen",
+            "klärt, ob der Plan gilt",
+            "wenn der Plan vorläufig ist"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "beispiel": [
+          "Frage: Wer schliesst die Turnhalle ab? · Stichwort notiert: Hauswart (Beispielwert, Abschnitt 3)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Dieser Weg passt, wenn …»",
+        "«Bei Noor ist noch offen …»",
+        "«Vorher frage ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Position, Einwand und Antwort"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Formulieren Sie mit einem Fund aus a) einen Rat für Noor: mit Fundstelle und einem «Wenn …»-Satz zur offenen Information aus b).",
+          "liefert": "Belegter Rat mit Bedingung",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie den Schritt aus a), der zur offenen Frage aus b) passt."
+            ],
+            "satzanfaenge": [
+              "«Im Artikel rät die Fachperson (Abs. …) …; wenn …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als belegter Rat auf den Interviewbogen (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Gespräch, Vertrauensperson, Lehraufsicht",
+            "quelle_ref": "q-111.4b-pflicht",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Probleme nicht für sich behalten (Abs. 9). Zuerst direkt mit der Berufsbildnerin reden, dann eine Vertrauensperson im Betrieb oder an der Schule (Abs. 9), zuletzt die Lehraufsicht des Kantons (Abs. 10).",
+                "quelle": "Quelle, Abs. 9-10"
+              },
+              {
+                "label": "b)",
+                "text": "Bekannt: 17 Jahre, zehn Stunden reine Arbeitszeit. Offen: ob der Plan gilt. Zu Noors Plan sagt der Artikel nichts; die Grenze steht auf Heft-S. 4 (Kap. 1.4, S. 32).",
+                "quelle": "Fall; Kap. 1.4, S. 32"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Die Fachperson rät zuerst zum direkten Gespräch (Abs. 9). Darum fragt Noor zuerst, ob der Plan gilt. Wenn er gilt und sich nichts ändert, holt sie eine Vertrauensperson."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) einen Schritt mit Absatz nennt, den offenen Status aufnimmt und mit «wenn …» weiterführt."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Die Unia verlangt, dass Lehrbetriebe die Vorschriften einhalten und Aufsichtsbehörden mehr kontrollieren (Abs. 3); viele arbeiten oft länger als neun Stunden (Abs. 2).",
+                "quelle": "Ersatzquelle, Abs. 2-3"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Empfehlung einer Fachperson eines Arbeitnehmerverbands, kein Gesetzestext."
+              }
+            ]
+          },
+          "anlass": "«Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist.»",
+          "fragen": [
+            "Welche Schritte nennt die Fachperson, wenn jemand zu lange arbeiten muss? Notieren Sie die Kontakte in ihrer Reihenfolge mit Absatz.",
+            "Trennen Sie in Noors Fall Bekanntes und Offenes. Was sagt der Artikel nicht über ihren Plan? Für die Regel hilft S. 4."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Achten Sie auf Wörter wie «zuerst», «wenn das nichts bringt»."
+              ],
+              "satzanfaenge": [
+                "«Zuerst …, dann …, zuletzt … (Abs. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Was steht auf dem Plan? Was weiss Noor noch nicht?"
+              ],
+              "satzanfaenge": [
+                "«Bekannt ist …; offen ist …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Kontakt",
+                "Stelle (Absatz)",
+                "Wann"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "drei Kontakte mit Absatz",
+              "Reihenfolge stimmt"
+            ],
+            [
+              "Bekanntes und Offenes getrennt",
+              "Grenze des Artikels genannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Rat mit Absatz",
+            "Wenn-Satz zur offenen Frage"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.4 · Rasch Rat geben ↔ zuerst offene Frage klären",
+          "pol_typ": "position_gegenposition",
+          "text": "Sofort zu einer Vertrauensperson raten oder Noor zuerst selbst klären lassen, ob der Plan gilt? Nutzen Sie Ihren Fund aus LF3. Vertreten Sie eine Position und antworten Sie auf den stärksten Einwand.",
+          "liefert": "Position zum nächsten Schritt mit Einwand",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Nutzen Sie die Reihenfolge aus LF3: Wann passt welcher Schritt?",
+              "Denken Sie an Ihre Rolle: Sie beraten, Noor entscheidet (Kap. 18.1, S. 412)."
+            ],
+            "satzanfaenge": [
+              "«Sofort Hilfe holen spricht dafür, dass …»",
+              "«Zuerst nachfragen passt, wenn …»",
+              "«Ich rate …; der stärkste Einwand ist …»"
+            ],
+            "produkt": "Zu zweit: Die beratende Person begründet den Rat, die ratsuchende fragt nach und entscheidet."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Rasch raten ↔ zuerst klären",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Regel ist genannt: höchstens neun Stunden pro Tag bis 18 (Kap. 1.4, S. 32); offen bleibt, ob der Plan gilt.",
+                "Eine Position ist in Ich-Form vertreten, der stärkste Einwand genannt und beantwortet; der Fund aus LF3 ist einbezogen (Reihenfolge, Abs. 9–10).",
+                "Die Folge des Rats für Noor ist genannt (Gespräch, Plan angepasst oder Vertrauensperson).",
+                "Noor entscheidet selbst; die beratende Person bleibt in ihrer Rolle (Kap. 18.1, S. 412)."
+              ],
+              "beispiel_pol_1": "Sofort Unterstützung: «Ich rate Noor, heute noch eine Vertrauensperson einzubeziehen, etwa eine Lehrperson hier an der Schule. Die Fachperson nennt diesen Schritt, wenn das Gespräch allein nichts bringt (Abs. 9), und Noor traut sich kaum. Der stärkste Einwand: Vielleicht ist der Plan nur vorläufig. Darum bereitet die Vertrauensperson mit ihr zuerst diese Frage vor. Ob sie das will, entscheidet Noor.»",
+              "beispiel_pol_2": "Zuerst klären: «Ich rate Noor, zuerst die Berufsbildnerin zu fragen, ob der Plan gilt, und die Grenze von neun Stunden zu nennen – so empfiehlt es auch die Fachperson (Abs. 9). Der Einwand, dass sie allein zu wenig Gewicht hat, stimmt teilweise. Darum vereinbaren wir: Wenn sich nichts ändert, holt sie eine Vertrauensperson. So entscheidet Noor selbst.»",
+              "nicht_tragfaehig": "«Geh sofort zur Lehraufsicht» oder «Mach einfach mit» – ohne Regel, ohne offene Frage und ohne Noors Sicht."
+            }
+          },
+          "fertig_wenn": [
+            "Fund aus LF3 einbezogen",
+            "stärkster Einwand beantwortet"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-111.4b-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Lesen Sie im Artikel (QR-Seite) die Frage «Was kann man tun …» mit der Antwort bis zur Lehraufsicht. Beantworten Sie a) und b) in Stichworten."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Artikels (S. 5)",
+        "beispiel": [
+          "Frage: Wer schliesst die Turnhalle ab? · Stichwort notiert: Hauswart (Beispielwert, Abschnitt 3)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "schuften",
+          "erklaerung": "sehr hart und lange arbeiten"
+        },
+        {
+          "wort": "Vertrauensperson",
+          "erklaerung": "jemand, dem man vertraut und der zuhört"
+        },
+        {
+          "wort": "Lehraufsicht",
+          "erklaerung": "Stelle des Kantons, die Lehrverhältnisse begleitet"
+        }
+      ],
+      "bruecke": [
+        "«Dieser Weg passt, wenn …»",
+        "«Bei Noor ist noch offen …»",
+        "«Vorher frage ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel"
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Position, Einwand und Antwort"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Einsatzplan",
+      "erklaerung": "Plan, wer wann arbeitet"
+    },
+    {
+      "wort": "Werktag",
+      "erklaerung": "Tag von Montag bis Samstag"
+    },
+    {
+      "wort": "vorläufig",
+      "erklaerung": "gilt noch nicht sicher, kann sich ändern"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Sachverhalt, Rechtslage und Rechtsfolge"
+    },
+    "lf2": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die vier kurzen Antworten"
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für Ihren Rat auf dem Interviewbogen"
+    }
+  }
 }
