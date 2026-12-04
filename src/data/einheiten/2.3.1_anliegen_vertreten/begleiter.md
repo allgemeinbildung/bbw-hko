@@ -140,28 +140,28 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 > Fehlt der Puffer, fällt bei der ersten Absenz meist die Rückmeldung zum Auftrag weg — die Lektion, die dem Auftrag seinen Sinn gibt. Verplane den Puffer darum nicht mit Stoff; er nimmt Nachholarbeit, den Abschluss von Heft B oder gestaffelte Fachgespräche auf.
 
 > [!warnung] Fachgespräch und Gruppendiskussion brauchen Zeit
-> Das Fachgespräch dauert 30–35 Minuten pro Person; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du es, staffle die Gespräche über Woche 3 (Lektion 3) und Woche 4 samt Puffer, während die anderen am Auftrag weiterarbeiten. Mini Case und Werkschau passen in die zwei Lektionen. In Heft B diskutieren die Gruppen rund zehn Minuten parallel; mit Ergebnisnotiz und Rückmeldung rechne mit 15–20 Minuten der 35 Minuten auf S. 9. Die Karte muss dafür vorher stehen.
+> Das Fachgespräch dauert 30–35 Minuten pro Person; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du es, staffle die Gespräche über Woche 3 (Lektion 3) und Woche 4 samt Puffer, während die anderen am Auftrag weiterarbeiten. Mini Case und Werkschau passen in die zwei Lektionen. In Heft B diskutieren die Gruppen rund zehn Minuten parallel; mit Ergebnisnotiz und Rückmeldung rechne mit 15–20 Minuten der 45 Minuten des Produktblocks (S. 8–10). Die Karte muss dafür vorher stehen.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-| S. | Titel | Lernende tun | Min. |
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Lesen und erste Antwort notieren | 6 |
-| 2 | Mein Ziel | Produkt, Schritte und Materialien überblicken | 2 |
-| 3 | Verstehen | LF1 bearbeiten, Wörter und Karte nutzen | 14 |
-| 4 | Anwenden | LF2 am eigenen Fall bearbeiten | 13 |
-| 5 | Analysieren I | Audio hören oder Lehrmittel lesen, Funde auf einem separaten Blatt notieren | 17 |
-| 6 | Analysieren II | Funde auf den Fall beziehen und Schritt 03 vorbereiten | 8 |
-| 7 | Beurteilen | LF4 vorbereiten und begründen; Denkhilfe ohne Medien | 15 |
-| 8 | Auftrag | Schritte, Abgabe und Beispiel ansehen | 5 |
-| 9 | Arbeitsfläche | Factsheet schreiben oder Diskussion vorbereiten, führen und auswerten | 35 |
-| 10 | Prüfen und überarbeiten | Sich einschätzen, Feedback nutzen, eine Stelle verbessern | 6 |
-| 11 | Begriffe vernetzen | Netz und Glossar ergänzen | 8 |
-| 12 | Rückblick | Erste Antwort prüfen, Mitnahme notieren, freiwillige Vertiefung | 6 |
+| 1 | Situation | Lesen und erste Antwort notieren | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt, Schritte und Materialien überblicken | |
+| 3 | Verstehen | LF1 bearbeiten, Wörter und Karte nutzen | S. 3–4: 15–25 (20) |
+| 4 | Anwenden | LF2 am eigenen Fall bearbeiten | |
+| 5 | Analysieren I | Audio hören oder Lehrmittel lesen, Funde auf einem separaten Blatt notieren | S. 5–6: 20–30 (25) |
+| 6 | Analysieren II | Funde auf den Fall beziehen und Schritt 03 vorbereiten | |
+| 7 | Beurteilen | LF4 vorbereiten und begründen; Denkhilfe ohne Medien | S. 7: 10–20 (15) |
+| 8 | Auftrag | Schritte, Abgabe und Beispiel ansehen | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Factsheet schreiben oder Diskussion vorbereiten, führen und auswerten | |
+| 10 | Prüfen und überarbeiten | Sich einschätzen, Feedback nutzen, eine Stelle verbessern | |
+| 11 | Begriffe vernetzen | Netz und Glossar ergänzen | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Erste Antwort prüfen, Mitnahme notieren, freiwillige Vertiefung | |
 
 Halte für LF3 a) in beiden Spuren Leerblätter bereit. Name und Heftseite stehen oben; das Blatt kommt ins Heft oder mit zur Abgabe. Die Lernenden halten das Wichtigste im Heft fest, damit sie auf S. 6 weiterarbeiten können.
 
-Die Minuten verteilen sich über drei Lektionen. Beginne S. 5 in Lektion 1 und S. 9 noch in Lektion 2. In Heft B kann Lektion 3 mit der Diskussion beginnen, wenn die Karten schon stehen.
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Beginne S. 5 in Lektion 1 und S. 9 noch in Lektion 2. In Heft B kann Lektion 3 mit der Diskussion beginnen, wenn die Karten schon stehen.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 

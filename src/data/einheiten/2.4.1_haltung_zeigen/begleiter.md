@@ -155,24 +155,26 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 > [!warnung] Das Fachgespräch passt nicht in zwei Lektionen — und das Jury-Gespräch braucht Dreiergruppen
 > Das Fachgespräch dauert pro Person 30–35 Minuten, Vorbereitung eingerechnet; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du diese Form, verteilst du die Gespräche auf die Rückmeldelektion in Woche 3, die zwei KN-Lektionen und den Puffer, während die anderen schriftlich verbessern. Das Jury-Gespräch selbst ist kurz: 6–8 Minuten je Gruppe, alle Gruppen gleichzeitig. Zeit kostet das Davor: Jede Person muss ihre Empfehlung allein festgelegt haben, sonst gibt es nichts zu verhandeln. Leg die Dreiergruppen vor der Lektion fest; geht die Klasse nicht durch drei auf, siehe Kap. 6.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
 Jedes Heft hat zwölf Seiten A4. Beide Spuren folgen derselben Seitenfolge.
 
-| S. | Titel | Lernende tun | Min. |
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und Spannungsfeld benennen | 8 |
-| 2 | Mein Ziel | Produkt und Lernweg überblicken | 4 |
-| 3 | LF1 Verstehen | Mittel und Werte (A) oder Begriffe für das Urteil (B) klären | 12 |
-| 4 | LF2 Anwenden | Haltung und Bildidee festhalten (A) oder Werk und zwei Argumente wählen (B) | 14 |
-| 5 | LF3 Analysieren, a) | Lehrmittel lesen oder den Beitrag über die QR-Seite öffnen. Drei Funde notieren | 16 |
-| 6 | LF3 Analysieren, b) und c) | Funde auf den eigenen Fall übertragen und Baustein für Schritt 03 schreiben | 9 |
-| 7 | LF4 Beurteilen | Deutlichkeit begründen (A) oder andere Sicht und Rückfragen üben (B) | 15 |
-| 8 | Auftrag und Beispiel | Schritte, Abgaben, Indikatoren und Beispiel lesen | 5 |
-| 9 | Arbeitsfläche | Plakat und Werkkommentar (A) oder Rezension (B) ausarbeiten | 32 |
-| 10 | Prüfen und überarbeiten | Kriterien anwenden und Rückmeldung nutzen | 8 |
-| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und zwei eigene Begriffe ergänzen | 7 |
-| 12 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen | 5 |
+| 1 | Situation | Fall lesen und Spannungsfeld benennen | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt und Lernweg überblicken | |
+| 3 | LF1 Verstehen | Mittel und Werte (A) oder Begriffe für das Urteil (B) klären | S. 3–4: 15–25 (20) |
+| 4 | LF2 Anwenden | Haltung und Bildidee festhalten (A) oder Werk und zwei Argumente wählen (B) | |
+| 5 | LF3 Analysieren, a) | Lehrmittel lesen oder den Beitrag über die QR-Seite öffnen. Drei Funde notieren | S. 5–6: 20–30 (25) |
+| 6 | LF3 Analysieren, b) und c) | Funde auf den eigenen Fall übertragen und Baustein für Schritt 03 schreiben | |
+| 7 | LF4 Beurteilen | Deutlichkeit begründen (A) oder andere Sicht und Rückfragen üben (B) | S. 7: 10–20 (15) |
+| 8 | Auftrag und Beispiel | Schritte, Abgaben, Indikatoren und Beispiel lesen | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Plakat und Werkkommentar (A) oder Rezension (B) ausarbeiten | |
+| 10 | Prüfen und überarbeiten | Kriterien anwenden und Rückmeldung nutzen | |
+| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und zwei eigene Begriffe ergänzen | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen | |
+
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg.
 
 Für die Medien-Spur in LF3 zweimaliges Sehen oder Hören einplanen. Die kurzen Rezeptionseinheiten bleiben so zusammenhängend. Beginnt die Arbeitsfläche am Ende der zweiten Lektion, bleibt in der dritten Zeit für die Rückmeldung. Bei Bedarf Begriffsnetz und Rückblick in die nächste Lektion verschieben.
 
@@ -280,7 +282,7 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (8 Min.).** Die Lernenden lesen die Situation und sagen in einem Satz, worin das Dilemma der Ich-Person liegt. Klär gleich hier, wer beim Thema der Situation bleibt und wer ein eigenes nimmt; wer wechselt, braucht in LF2 etwas mehr Zeit. Mit Medien steht der Kurzeintrag auf S. 2. Die Klasse sieht den Beitrag auf S. 5.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und sagen in einem Satz, worin das Dilemma der Ich-Person liegt. Klär gleich hier, wer beim Thema der Situation bleibt und wer ein eigenes nimmt; wer wechselt, braucht in LF2 etwas mehr Zeit. Mit Medien steht der Kurzeintrag auf S. 2. Die Klasse sieht den Beitrag auf S. 5.
 
 **S. 2–4 — Mein Ziel, LF1 und LF2.** Kap. 7.1 (S. 188) nennt vier Mittel, die lenken, wie ein Thema wirkt: Auswahl, Gewichtung, Sprache und Bild. LF1 lässt **drei** davon für das Plakat erklären — Wortwahl, Bildaufbau und Symbol; es sind dieselben drei, die später markiert werden. Auswahl und Gewichtung sind die zwei weiteren des Lehrmittels; sie stehen im Begriffsnetz, werden aber nicht verlangt. Dazu kommen aus Kap. 12.1 (S. 292) zwei innere Werte; die Seite handelt von Partnerschaft, gebraucht wird nur der Gedanke, dass hinter einer Haltung ein Wert steht. LF2 verlangt die eigene Haltung als Ich-Satz mit «weil» und eine geordnet beschriebene Bildidee; die Ordnung (von oben nach unten oder von vorn nach hinten) kommt aus Kap. 17.2, S. 389. Drei Dinge stehen so nicht im Lehrmittel: was «Bildaufbau» und «Symbol» heissen (das Lehrmittel führt sie unter Bildmanipulation in Medien und erklärt nur die Retusche), dass sie auf einem Plakat erlaubte Mittel sind, und dass hinter einer Haltung ein Wert steht. Das erste erklärt das Heft, die zwei anderen sind Übertragungen der Einheit — die Lösung sagt es.
 
@@ -436,7 +438,7 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (8 Min.).** Die Lernenden lesen die Situation und die vier Abschnitte, die das Magazin verlangt: Beschreibung, Urteil, andere Sicht, Schlusssatz. Lass sie bis zum Ende der Seite zwei, drei Werke notieren, die in Frage kommen; entschieden wird in LF2. Mit Medien steht der Kurzeintrag auf S. 2. Die Klasse hört den Beitrag auf S. 5.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und die vier Abschnitte, die das Magazin verlangt: Beschreibung, Urteil, andere Sicht, Schlusssatz. Lass sie bis zum Ende der Seite zwei, drei Werke notieren, die in Frage kommen; entschieden wird in LF2. Mit Medien steht der Kurzeintrag auf S. 2. Die Klasse hört den Beitrag auf S. 5.
 
 **S. 2–4 — Mein Ziel, LF1 und LF2.** LF1 holt die Bausteine aus dem Lehrmittel: womit eine Stellungnahme beginnt und endet (Kap. 17.3, S. 393), woraus ein Argument besteht (S. 394), was ein Kommentar vermeiden soll (S. 396) und was Vorurteil und Empathie heissen (Kap. 18.3, S. 418–419). Das Lehrmittel sagt S. 396 zum Kommentar; dass es auch für den Ton einer Rezension gilt, ist die Übertragung des Hefts. Auf S. 418 brauchen die Lernenden nur den Teil zum Vorurteil; die Beispiele dort nennen Herkunftsgruppen und gehören nicht zur Einheit. LF2 verlangt das eigene Urteil mit zwei Argumenten nach dem 3B-Schema, je mit einer Stelle aus dem Werk als Beispiel — auch das eine Übertragung des Hefts; im Lehrmittel ist das Beispiel ein Beleg. Das Musterbeispiel zum 3B-Schema im Lehrmittel (S. 394) hat ein anderes Thema; die Lernenden übernehmen den Bau, nicht den Inhalt.
 

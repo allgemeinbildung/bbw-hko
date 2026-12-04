@@ -34,10 +34,10 @@
       "Gewichtung",
       "Wortwahl",
       "Bildmanipulation",
+      "Algorithmus",
+      "Filterblase",
       "Fake News",
-      "Quellen-Check",
-      "Fakten-Check",
-      "Google-Check",
+      "Drei Checks",
       "Fakt oder Meinung",
       "Eigene Regel"
     ],
@@ -46,7 +46,7 @@
         "key": "retrieval",
         "technik": "Abfragen lassen",
         "wann": "Wenn Sie wissen wollen, welche Begriffe Sie schon erklären können.",
-        "prompt_basis": "Thema: Informationen hinterfragen. Frag mich diese Begriffe ab: Verband, Lobby, Zielkonflikt, Fake News, Fakten-Check, Google-Check. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "prompt_basis": "Thema: Informationen hinterfragen. Frag mich diese Begriffe ab: Verband, Lobby, Zielkonflikt, Algorithmus, Fake News, Drei Checks. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
         "warnung": "Weicht die Lösung der KI vom Glossar in Ihrem Heft ab, gilt das Glossar."
       },
       {

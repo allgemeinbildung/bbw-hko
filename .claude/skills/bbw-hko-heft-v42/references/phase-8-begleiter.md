@@ -42,7 +42,7 @@ darum **keine Marker in H2** und keine zusätzlichen H2.
 | Kapitel | Zweck | Hergeleitet | Marker (Pflicht) | Zeilen |
 |---|---|---|---|---|
 | `## 0. Die Einheit in einem Blick` | Überblick, Bewertung, Abdeckung | Tätigkeiten je Baustein, Begründung der Kriterien-Verteilung, Abdeckungsabsatz | `kn.kern_kompetenzversprechen`, `prinzip.dekontextualisierungs_anker.anker_statement`, `prinzip.mindmap_zentrum_kurz`, Titel von A, B, Auftrag, Kompetenz- und Lebensbezugstext, Abdeckungstabelle (§2.1), `prinzip.kn_kriterien_verteilung.*`, `hf_X.feedback_kriterien[n].*`, drei `…mehrdeutigkeit.trade_off` | 70–90 |
-| `## 1. Zeitplan: ein Vorschlag für zwölf bis sechzehn Lektionen` (Heft 12; Bestand: zwölf) | Zeit als Vorschlag | Unterlagen-Spalte, Tabelle «Mit fünf Lektionen je Heft», Puffer, Engpässe | `set.wochenplan[n].woche/.lektionen/.inhalt`, `hf_X.wochen_plan[n].text` | 45–60 |
+| `## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen` (Heft 12; Bestand: zwölf) | Zeit als Vorschlag | Unterlagen-Spalte, Tabelle «Mit vier Lektionen je Heft», Puffer, Engpässe | `set.wochenplan[n].woche/.lektionen/.inhalt`, `hf_X.wochen_plan[n].text` | 45–60 |
 | `## 2. Zwei Spuren: ohne Medien und mit Medien` | Spuren erklären, Wahl, Vorbereitung | alles ausser der Tabelle «gleich / abweichend» | keine | 50–65 |
 | `## 3. Herausforderung A — <Label>` | Heft A führen | Hinweise je Seite, Coaching, Stolpersteine, Tafelbild-Prosa | Steckbrief, Situation, Leitfrage, Zahlen, Produkt, Schritte, Abgaben, `mehrdeutigkeit.hint`, Begriffsnetz, `scaffold_100`, vier Checklisten | 140–180 |
 | `## 4. Herausforderung B — <Label>` | Heft B führen | wie §3 | wie §3 mit `hf_B` | 140–180 |
@@ -52,7 +52,7 @@ darum **keine Marker in H2** und keine zusätzlichen H2.
 
 H3 in fester Folge (das Skelett führt alle 27):
 §0 `Bewertung: Note nur im KN` · §1 `Lektion für Lektion (Vorschlag)`,
-`Seitenplan eines Hefts (<Minuten> Minuten, beide Spuren)` (Heft 12: `135–225 Minuten`, zwölf Zeilen nach Fassung 4, Zeit als Block-Spannen, nicht je Seite — §2.0) · §2 `Was gleich ist, was
+`Seitenplan eines Hefts (<Minuten> Minuten, beide Spuren)` (Heft 12: `95–175 Minuten, Richtwert 135`, zwölf Zeilen nach Fassung 4, Zeit als Block-Spannen mit Richtwert, nicht je Seite — §2.0) · §2 `Was gleich ist, was
 abweicht`, `Die Spuren in dieser Einheit`, `Spur ohne Medien`, `Spur mit
 Medien`, `Welche Spur wann`, `Vorbereitung der Spur mit Medien` · §3 und §4 je
 `Produkt: <Marker>`, `Hinweise zu jeder Seite`, `Typische Stolpersteine`,
@@ -75,16 +75,27 @@ KN`, `Abgrenzung zum KN` · §7 keine H3.
 Fest sind auch die Zeiten des Seitenplans; die Spalten «Lernende tun» und
 «Spur-abhängig» werden je Einheit formuliert.
 
-**§2.0 Zeit im Heft 12 — Blöcke statt Seitenminuten (Entscheid Pietro, 02.12.2026).**
-Keine Minuten je Einzelseite. Jedes Heft braucht 3–5 Lektionen, der Seitenplan
-nennt Blöcke mit Spannen, Total 135–225 Minuten: S. 1–2 Situation, Mein Ziel
-15–20 · S. 3–4 LF1, LF2 30–50 · S. 5–6 LF3 30–50 · S. 7 LF4 15–25 · S. 8–9
-Auftrag, Arbeitsfläche 30–50 · S. 10 Prüfen 5–10 · S. 11 Begriffsnetz 5–10 ·
-S. 12 Rückblick 5–10. Dazu steht der Satz: Der untere Wert reicht für drei
-Lektionen, der obere für fünf; wo gekürzt wird, entscheidet die Lehrperson. Die
-«Hinweise zu jeder Seite» nennen die Spanne des Blocks statt Minuten. Der
-Zeitplan in §1 zeigt drei Lektionen je Heft (= `set.wochenplan`) und eine
-Tabelle «Mit fünf Lektionen je Heft». Bestand (8-Seiten-Heft, EBA): Seitenminuten
+**§2.0 Zeit im Heft 12 — Blöcke statt Seitenminuten (Entscheid Pietro, 02.12.2026, Spannen und Richtwert neu 04.12.2026).**
+Keine Minuten je Einzelseite. Der Seitenplan nennt sechs Blöcke mit Spanne und
+Richtwert, weil nicht alle Klassen gleich schnell arbeiten:
+
+| Block | Seiten | Spanne | Richtwert |
+|---|---|---|---|
+| Einstieg | S. 1–2 | 5–15 | 10 |
+| LF1, LF2 | S. 3–4 | 15–25 | 20 |
+| Quelle (LF3) | S. 5–6 | 20–30 | 25 |
+| LF4 | S. 7 | 10–20 | 15 |
+| Produkt (Auftrag, Arbeitsfläche, Prüfen) | S. 8–10 | 30–60 | 45 |
+| Abschluss (Begriffsnetz, Rückblick) | S. 11–12 | 15–25 | 20 |
+| **Total** | | **95–175** | **135** |
+
+Der Richtwert füllt drei Lektionen (= `set.wochenplan`, Zeitplan §1); die
+Spanne reicht von einer schnellen Klasse (gut zwei Lektionen) bis zu vier
+Lektionen. Wo gekürzt wird, entscheidet die Lehrperson; der Abschluss ist
+Puffer und wird zuerst gekürzt — der Begleiter sagt das ausdrücklich. Die
+«Hinweise zu jeder Seite» nennen Spanne und Richtwert des Blocks statt Minuten.
+Der Zeitplan in §1 zeigt drei Lektionen je Heft und eine Tabelle «Mit vier
+Lektionen je Heft». Bestand (8-Seiten-Heft, EBA): Seitenminuten
 wie bisher (Leitfaden §3, Summe 135).
 
 ### 2.1 Abdeckungstabelle in §0 — Modi, SK, Produkte sichtbar machen

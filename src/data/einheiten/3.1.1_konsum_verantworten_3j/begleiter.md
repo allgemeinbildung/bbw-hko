@@ -133,22 +133,24 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 > [!warnung] KN-Form Fachgespräch braucht mehr als zwei Lektionen
 > Ein Fachgespräch dauert 30–35 Minuten pro Person. Für eine ganze Klasse passt das nicht in die zwei KN-Lektionen. Wählst du das Fachgespräch, führst du die Gespräche **gestaffelt** in Woche 3 (Lektion 3) und in Woche 4 inklusive Puffer, während die übrigen Lernenden am Auftrag oder an ihrer Verbesserung arbeiten. Mini Case schriftlich und Werkschau passen in die zwei Lektionen.
 
-### Seitenplan eines Hefts (Fassung 4, Vorschlag für 135 Minuten)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-| S. | Titel | Lernende tun | Min. |
-|---|---|---|---:|
-| 1 | Situation | Fall lesen und erste Antwort notieren | 5 |
-| 2 | Mein Ziel | Produkt und Weg durch das Heft überblicken | 3 |
-| 3 | Verstehen | LF1 mit Lehrmittel und Methodenkarte bearbeiten | 12 |
-| 4 | Anwenden | LF2 am eigenen Fall bearbeiten | 15 |
-| 5 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | 17 |
-| 6 | Analysieren II | Funde auf den Fall übertragen und den Baustein für Schritt 03 schreiben | 8 |
-| 7 | Beurteilen | LF4 begründen | 15 |
-| 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel ansehen | 5 |
-| 9 | Arbeitsfläche | Landkarte bzw. Budget fertigstellen | 35 |
-| 10 | Prüfen und überarbeiten | Gespräch in B, eigene Arbeit anhand der Kriterien prüfen | 10 |
-| 11 | Begriffsnetz und Glossar | Begriffe verbinden und zwei eigene Knoten ergänzen | 6 |
-| 12 | Rückblick | Erste Antwort überdenken, Erkenntnis festhalten; Vertiefung freiwillig (ausserhalb der 135 Min.) | 4 |
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|
+| 1 | Situation | Fall lesen und erste Antwort notieren | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt und Weg durch das Heft überblicken | |
+| 3 | Verstehen | LF1 mit Lehrmittel und Methodenkarte bearbeiten | S. 3–4: 15–25 (20) |
+| 4 | Anwenden | LF2 am eigenen Fall bearbeiten | |
+| 5 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | S. 5–6: 20–30 (25) |
+| 6 | Analysieren II | Funde auf den Fall übertragen und den Baustein für Schritt 03 schreiben | |
+| 7 | Beurteilen | LF4 begründen | S. 7: 10–20 (15) |
+| 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel ansehen | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Landkarte bzw. Budget fertigstellen | |
+| 10 | Prüfen und überarbeiten | Gespräch in B, eigene Arbeit anhand der Kriterien prüfen | |
+| 11 | Begriffsnetz und Glossar | Begriffe verbinden und zwei eigene Knoten ergänzen | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Erste Antwort überdenken, Erkenntnis festhalten; Vertiefung freiwillig (ausserhalb des Richtwerts von 135 Min.) | |
+
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg.
 
 Das Produkt beginnt in der zweiten Lektion. Beginne bei Bedarf bereits dort mit S. 8–9. Für Heft B ist S. 10 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
 

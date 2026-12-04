@@ -141,28 +141,28 @@ In den Heften und auf dem Auftragsbogen steht keine Woche und keine Lektion; die
 > Wird es eng, verschwindet erfahrungsgemäss zuerst die Rückmeldung zum Auftrag — und mit ihr der Grund, ihn vor dem KN zu machen. Halte die letzte Lektion darum frei von Stoff. Sie fängt nachzuholende Gespräche aus Heft A, gestaffelte Fachgespräche oder eine ausgefallene Lektion auf.
 
 > [!warnung] Drei Stellen, an denen gesprochen wird, brauchen mehr Zeit
-> Das Fachgespräch rechnet mit 30 bis 35 Minuten je Person; für eine ganze Klasse genügen die zwei KN-Lektionen nicht. Wählst du es, kannst du die Gespräche ab Woche 3, Lektion 3, staffeln und den Puffer dazunehmen, während die anderen am Auftrag arbeiten. Mini Case und Werkschau gehen in zwei Lektionen auf. In Heft A dauert ein Gespräch rund fünf Minuten; in einem Paar führt jede Person ihres einmal, mit Vereinbarungsnotiz und Rückmeldung sind das gut zwanzig der vierzig Minuten von S. 9 — der Gesprächsplan sollte darum schon stehen, wenn die Lektion beginnt. Im Auftrag dauert die Erklärung zwei Minuten; in Dreiergruppen mit kurzer Rückmeldung rechnest du mit rund zehn Minuten je Gruppe.
+> Das Fachgespräch rechnet mit 30 bis 35 Minuten je Person; für eine ganze Klasse genügen die zwei KN-Lektionen nicht. Wählst du es, kannst du die Gespräche ab Woche 3, Lektion 3, staffeln und den Puffer dazunehmen, während die anderen am Auftrag arbeiten. Mini Case und Werkschau gehen in zwei Lektionen auf. In Heft A dauert ein Gespräch rund fünf Minuten; in einem Paar führt jede Person ihres einmal, mit Vereinbarungsnotiz und Rückmeldung sind das gut zwanzig der 45 Minuten des Produktblocks (S. 8–10) — der Gesprächsplan sollte darum schon stehen, wenn die Lektion beginnt. Im Auftrag dauert die Erklärung zwei Minuten; in Dreiergruppen mit kurzer Rückmeldung rechnest du mit rund zehn Minuten je Gruppe.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
 Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
 
-| S. | Seite | Arbeit der Lernenden | Min. |
-|---|---|---|---:|
-| 1 | Situation | Den Fall lesen und den ersten Entscheid notieren. | 8 |
-| 2 | Mein Ziel | Das persönliche Ziel festhalten und die Leitfragen überblicken. | 4 |
-| 3 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | 12 |
-| 4 | LF2 · Anwenden | A: Streit und Rollen ordnen. B: Kanäle ordnen. | 11 |
-| 5 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz und Fachwort auf einem separaten Blatt notieren; das Wichtigste im Heft festhalten. | 15 |
-| 6 | LF3 b) und c) · Fall und Baustein | Funde auf den Fall beziehen und zwei Belege für Schritt 03 formulieren. | 10 |
-| 7 | LF4 · Beurteilen | Vorgehen begründen. Ohne Medien die Denkhilfe nutzen. | 15 |
-| 8 | Auftrag mit Beispiel | Produkt, Schritte und Beispiel ansehen. | 5 |
-| 9 | Arbeitsfläche | A: Plan, Gespräch und Notiz. B: Nachrichten, Antworten und Überarbeitung. | 40 |
-| 10 | Prüfen und überarbeiten | Produkt anhand der Kriterien prüfen. | 5 |
-| 11 | Begriffsnetz und Glossar | Verbindungen und zwei Wörter aus der eigenen Spur ergänzen. | 5 |
-| 12 | Rückblick | Erste Antwort prüfen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | 5 |
+| S. | Seite | Arbeit der Lernenden | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|
+| 1 | Situation | Den Fall lesen und den ersten Entscheid notieren. | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Das persönliche Ziel festhalten und die Leitfragen überblicken. | |
+| 3 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | S. 3–4: 15–25 (20) |
+| 4 | LF2 · Anwenden | A: Streit und Rollen ordnen. B: Kanäle ordnen. | |
+| 5 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz und Fachwort auf einem separaten Blatt notieren; das Wichtigste im Heft festhalten. | S. 5–6: 20–30 (25) |
+| 6 | LF3 b) und c) · Fall und Baustein | Funde auf den Fall beziehen und zwei Belege für Schritt 03 formulieren. | |
+| 7 | LF4 · Beurteilen | Vorgehen begründen. Ohne Medien die Denkhilfe nutzen. | S. 7: 10–20 (15) |
+| 8 | Auftrag mit Beispiel | Produkt, Schritte und Beispiel ansehen. | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | A: Plan, Gespräch und Notiz. B: Nachrichten, Antworten und Überarbeitung. | |
+| 10 | Prüfen und überarbeiten | Produkt anhand der Kriterien prüfen. | |
+| 11 | Begriffsnetz und Glossar | Verbindungen und zwei Wörter aus der eigenen Spur ergänzen. | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Erste Antwort prüfen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | |
 
-Die 135 Minuten sind ein Richtwert für die Heftarbeit. Plan bzw. Entwürfe können in Lektion 2 beginnen. Für den Transfer im Rückblick, vor allem die Reflexion auf einem Blatt in Heft B, Zeit im Puffer einplanen. Leerblätter für LF3 a) (S. 5) und das Reflexionsblatt in Heft B (S. 12) bereithalten und ins Heft legen oder mit der Abgabe einreichen lassen. Wenn der Artikel sprachlich dicht ist, den ersten Fund zusammen notieren.
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Plan bzw. Entwürfe können in Lektion 2 beginnen. Für den Transfer im Rückblick, vor allem die Reflexion auf einem Blatt in Heft B, Zeit im Puffer einplanen. Leerblätter für LF3 a) (S. 5) und das Reflexionsblatt in Heft B (S. 12) bereithalten und ins Heft legen oder mit der Abgabe einreichen lassen. Wenn der Artikel sprachlich dicht ist, den ersten Fund zusammen notieren.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -278,7 +278,7 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. In der Spur mit Medien steht auf S. 2 der Kurzeintrag der Quelle; der QR-Code kommt auf S. 5.
+**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. In der Spur mit Medien steht auf S. 2 der Kurzeintrag der Quelle; der QR-Code kommt auf S. 5.
 
 **S. 2 — Mein Ziel.** Die Lernenden halten fest, was sie erreichen möchten.
 
@@ -451,7 +451,7 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Klassenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. In der Spur mit Medien steht der Kurzeintrag der Quelle auf S. 2.
+**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Klassenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. In der Spur mit Medien steht der Kurzeintrag der Quelle auf S. 2.
 
 **S. 2 — Mein Ziel.** Die Lernenden halten fest, was sie erreichen möchten.
 

@@ -1,0 +1,115 @@
+{
+  "id": "4.1.1_wohlbefinden_staerken_lernprompt",
+  "set_ref": "4.1.1_wohlbefinden_staerken_set",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-04",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Wohlbefinden stärken». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Am Anfang des Prompts legen Sie fest, wer die KI sein soll. Dann fragt und antwortet sie passender.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus Heft A ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: Selbstbild und Erwartungen. Frag mich ab: Selbstbild, Fremdbild, Norm, Sanktion. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Auch ein Lerncoach irrt: Es gilt das Glossar in Ihren Heften."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und wo Sie stehen. Dann passen ihre Fragen zu Ihrer Arbeit.",
+        "thema_bezug": "Ihre zwei Massnahmen stehen in Ihrer Auswertung in Heft B.",
+        "beispiel_basis": "Ich bin in der Lehre und will besser für mich sorgen. Meine Massnahme: [eine meiner Massnahmen]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Massnahme nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt, auch keine aus dem Fall."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie bitten die KI, die andere Seite zu vertreten. Sie nennt Einwände: was jemand gegen Ihre Sicht sagen kann. Welcher Einwand zählt, entscheiden Sie.",
+        "thema_bezug": "In beiden Heften steht ein Spannungsfeld, etwa Dazugehören gegen sich selbst treu bleiben. Hier hören Sie die andere Seite zu Ihrem Entscheid.",
+        "beispiel_basis": "Thema: Erwartungen und Wohlbefinden. Mein Entscheid: [mein Entscheid mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Schreib meinen Entscheid nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Kollegin, für die Dazugehören vorgeht. Thema: Erwartungen und Wohlbefinden. Mein Entscheid: [mein Entscheid mit Grund]. Nenne mir zwei Einwände aus deiner Sicht, einen zum Dazugehören und einen zur Leistung. Schreib meinen Entscheid nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt den Fall in Ihrem Heft nicht. Ein Einwand, der gut klingt, muss nicht zum Fall passen.",
+        "baukasten": {
+          "rolle": [
+            "eine Kollegin, für die Dazugehören vorgeht",
+            "eine Berufsbildnerin, die viel Leistung erwartet",
+            "ein Freund, der sich gut erholen will"
+          ],
+          "kontext": [
+            "der Entscheid aus Heft A",
+            "der Entscheid aus Heft B",
+            "eine meiner zwei Massnahmen"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zum Dazugehören nennen",
+            "einen Einwand zum Ausruhen nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "format_vorgeben",
+        "titel": "Form der Antwort vorgeben",
+        "erklaerung": "Sie sagen der KI, in welcher Form sie antworten soll: als Liste, als Tabelle oder in wenigen Sätzen. So können Sie die Antwort leichter prüfen.",
+        "thema_bezug": "In Heft A schreiben Sie eine Notiz in drei Teilen, in Heft B eine Tabelle mit Massnahmen. Mit einer festen Form sehen Sie schnell, ob etwas fehlt.",
+        "beispiel_basis": "Thema: Erwartungen und Selbstbild. Meine Notiz in Stichworten: [meine Notiz]. Antworte als Liste mit zwei Punkten: Was fehlt? Was ist unklar? Schreib meine Notiz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist mein Lerncoach. Thema: Lebensstil und Massnahmen. Meine Massnahme: [meine Massnahme mit Beleg]. Prüfe sie mit einer Tabelle mit drei Zeilen: Was tue ich? Ab wann? Woran merke ich, dass es wirkt? Schreib in jede Zeile «da» oder «fehlt». Schreib meine Massnahme nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Eine feste Form macht die Antwort ordentlich, aber nicht richtig. Prüfen Sie jede Zeile an Ihrem Heft.",
+        "baukasten": {
+          "rolle": [
+            "ein Lerncoach",
+            "eine Berufsbildnerin",
+            "ein Kollege aus der Klasse"
+          ],
+          "kontext": [
+            "meine Notiz aus Heft A",
+            "eine Massnahme aus Heft B",
+            "mein Entscheid in Ich-Form"
+          ],
+          "aufgabe": [
+            "sagen, was fehlt",
+            "sagen, was unklar ist",
+            "prüfen, ob man die Massnahme überprüfen kann"
+          ],
+          "format": [
+            "Liste mit zwei Punkten",
+            "Tabelle mit drei Zeilen",
+            "je Zeile «da» oder «fehlt»"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt fragt die KI zu einer Massnahme aus Heft B. Im zweiten, im selben Chat, fragt sie dort nach, wo Ihre Antwort schwächer war.",
+      "prompt_1": "Du bist mein Lerncoach. Ich bin in der Lehre und will besser für mich sorgen. Meine Massnahme: [eine meiner Massnahmen]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Massnahme nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Form der Antwort vorgeben"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihren Entscheid. Dann antworten Sie auf einen davon, und die KI sagt in einer festen Form, was überzeugt und was fehlt.",
+      "prompt_1": "Thema: Erwartungen und Wohlbefinden. Mein Entscheid: [mein Entscheid mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meinen Entscheid nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Prüfe meine Antwort. Antworte als Liste mit zwei Punkten: Was überzeugt? Was fehlt noch? Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. 6 von 20 Lernenden reisen über eine Stunde zur Arbeit. Wie viel Prozent sind das? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "6 von 20 sind 35 Prozent. Das ist weniger als die Hälfte.",
+      "pruefung": "Ich rechne nach: 6 geteilt durch 20 sind 30 Prozent, nicht 35. Weniger als die Hälfte stimmt."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}

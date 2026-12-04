@@ -144,24 +144,24 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 > [!warnung] Fachgespräch und Partnerteil von Heft B brauchen mehr Zeit, als die Tabelle zeigt
 > Das Fachgespräch dauert pro Person 30–35 Minuten, Vorbereitung eingerechnet; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du diese Form, verteilst du die Gespräche auf die Rückmeldelektion in Woche 3, die zwei KN-Lektionen und den Puffer, während die anderen schriftlich verbessern. In Heft B steckt der Engpass auf S. 9: Brief schreiben, Hefte tauschen, als Geschäft antworten, zwei Gespräche von je rund vier Minuten (jede Person einmal mit dem eigenen Brief), danach die Ergebnisnotiz. Für Antwort, beide Gespräche und Notiz braucht ein Paar gut eine Viertelstunde; alle Paare arbeiten gleichzeitig. Wer in Lektion 2 den Brief nicht mindestens beginnt, kommt in Lektion 3 nicht durch.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Beide Hefte folgen dem Seitenplan Fassung 4. Die Zeiten verteilen sich auf drei Lektionen.
+Beide Hefte folgen dem Seitenplan Fassung 4. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg.
 
-| S. | Titel | Lernende tun | Min. |
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen, Angaben und offene Fragen notieren | 8 |
-| 2 | Mein Ziel | Ziel und Weg zum Produkt lesen | 3 |
-| 3 | LF1 Verstehen | Regeln im Lehrmittel nachschlagen | 12 |
-| 4 | LF2 Anwenden | Fall ordnen, in B den Brief planen | 12 |
-| 5 | LF3 Analysieren | Lehrmittel-Abschnitt lesen oder QR-Quelle nutzen; a) Fundstellen notieren | 15 |
-| 6 | LF3 Analysieren | b) auf den Fall beziehen; c) Beleg fürs Produkt schreiben | 10 |
-| 7 | LF4 Beurteilen | Weg bzw. Forderung abwägen; Denkhilfe ohne Medien | 15 |
-| 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel lesen | 5 |
-| 9 | Arbeitsfläche | A: Prüfbericht zeichnen und schreiben; B: Brief, Antwort, Gespräch, Ergebnisnotiz | 40 |
-| 10 | Prüfen und überarbeiten | Produkt mit den Kriterien prüfen und verbessern | 5 |
-| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe ergänzen | 5 |
-| 12 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen; mit Medien freiwillige Vertiefung | 5 |
+| 1 | Situation | Fall lesen, Angaben und offene Fragen notieren | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Ziel und Weg zum Produkt lesen | |
+| 3 | LF1 Verstehen | Regeln im Lehrmittel nachschlagen | S. 3–4: 15–25 (20) |
+| 4 | LF2 Anwenden | Fall ordnen, in B den Brief planen | |
+| 5 | LF3 Analysieren | Lehrmittel-Abschnitt lesen oder QR-Quelle nutzen; a) Fundstellen notieren | S. 5–6: 20–30 (25) |
+| 6 | LF3 Analysieren | b) auf den Fall beziehen; c) Beleg fürs Produkt schreiben | |
+| 7 | LF4 Beurteilen | Weg bzw. Forderung abwägen; Denkhilfe ohne Medien | S. 7: 10–20 (15) |
+| 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel lesen | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | A: Prüfbericht zeichnen und schreiben; B: Brief, Antwort, Gespräch, Ergebnisnotiz | |
+| 10 | Prüfen und überarbeiten | Produkt mit den Kriterien prüfen und verbessern | |
+| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe ergänzen | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen; mit Medien freiwillige Vertiefung | |
 
 Beginne die Arbeitsfläche bereits in Lektion 2. In B brauchen Antwort, zwei Gespräche und Notiz gut eine Viertelstunde. Das Video auf S. 5 dauert knapp drei Minuten; einmal ansehen und beim zweiten Durchgang Zeitmarken notieren.
 

@@ -55,7 +55,7 @@ Heft A und Heft B schliessen mit einem Begriffsnetz um dasselbe Zentrum: «<!--h
 | A | 4.1.1 | <!--hko:hf_A.nrlp.kompetenz_text-->Ich kann den Einfluss von gesellschaftlichen Erwartungen und Normen auf mein Selbstbild analysieren und meine Erkenntnisse daraus festhalten.<!--/hko--> |
 | B | 4.1.2 | <!--hko:hf_B.nrlp.kompetenz_text-->Ich kann Merkmale eines gesunden Lebensstils in Erfahrung bringen, auswerten und daraus gesundheitsfördernde Massnahmen für mich ableiten.<!--/hko--> |
 
-Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich sorge für mein körperliches und psychisches Wohlbefinden.<!--/hko-->» Der nRLP sieht für diesen Lebensbezug zwölf Lektionen vor — so viele braucht die Einheit mit drei Lektionen je Heft; mit fünf Lektionen je Heft sind es sechzehn (Kap. 1). Die Einheit ist am Lehrplan **EFZ 3J** gebaut und gilt auch für **EFZ 4J**: Lebensbezug, beide Kompetenzen, Aspekte und Sprachmodi sind dort unter derselben Nummer gleich formuliert, und das Thema T4 liegt in beiden Lehrgängen im 2. Lehrjahr. Verschieden ist die Liste der Schlüsselkompetenzen des Themas: 4J-Klassen erwerben SK 2, SK 3 und SK 6 in den anderen Lebensbezügen von T4, besonders in 4.4 — diese Einheit trägt sie nicht.
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich sorge für mein körperliches und psychisches Wohlbefinden.<!--/hko-->» Der nRLP sieht für diesen Lebensbezug zwölf Lektionen vor — so viele braucht die Einheit mit drei Lektionen je Heft; mit vier Lektionen je Heft sind es vierzehn (Kap. 1). Die Einheit ist am Lehrplan **EFZ 3J** gebaut und gilt auch für **EFZ 4J**: Lebensbezug, beide Kompetenzen, Aspekte und Sprachmodi sind dort unter derselben Nummer gleich formuliert, und das Thema T4 liegt in beiden Lehrgängen im 2. Lehrjahr. Verschieden ist die Liste der Schlüsselkompetenzen des Themas: 4J-Klassen erwerben SK 2, SK 3 und SK 6 in den anderen Lebensbezügen von T4, besonders in 4.4 — diese Einheit trägt sie nicht.
 
 **Sprachmodi, Schlüsselkompetenzen und Produkte — was wo geübt wird**
 
@@ -131,9 +131,9 @@ Alle Fälle der Einheit haben eine neutrale Ich-Person, und jede Leitfrage, jede
 8. **Im KN geht es um eine Familie mit einer festen Regel** (Kap. 7). Frag niemanden nach der eigenen Familie; der Fall nennt weder eine Herkunft noch einen Beruf der Eltern.
 9. **Die Zahlen in Heft B sind erfunden.** Die Betriebsumfrage gibt es nicht, und die Grenze von sieben Stunden Schlaf ist eine Formulierung dieser Umfrage, keine Empfehlung. Sag das, bevor jemand die eigene Schlafdauer daran misst.
 
-## 1. Zeitplan: ein Vorschlag für zwölf bis sechzehn Lektionen
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
-In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion; wie du die Zeit einteilst, entscheidest du. Jedes Heft braucht **drei bis fünf Lektionen**, der gemeinsame Auftrag drei, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen; mit fünf Lektionen je Heft verlängern sich die ersten zwei Wochen auf je fünf Lektionen (zusammen sechzehn). Zeitangaben stehen nur in diesem Dokument, nirgends in den Unterlagen der Lernenden.
+In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion; wie du die Zeit einteilst, entscheidest du. Jedes Heft braucht im Richtwert **drei Lektionen**, je nach Klasse zwei bis vier; der gemeinsame Auftrag drei, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen; mit vier Lektionen je Heft verlängern sich die ersten zwei Wochen auf je vier Lektionen (zusammen vierzehn). Zeitangaben stehen nur in diesem Dokument, nirgends in den Unterlagen der Lernenden.
 
 | Woche | Lektionen | Inhalt |
 |---|---|---|
@@ -144,7 +144,7 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Lektion für Lektion (Vorschlag)
 
-**Mit drei Lektionen je Heft** (unterer Wert der Spannen im Seitenplan):
+**Mit drei Lektionen je Heft** (Richtwert im Seitenplan):
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
@@ -160,47 +160,46 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 | 4 | 1–2 | Kompetenznachweis in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
 
-**Mit fünf Lektionen je Heft** (oberer Wert) verteilen sich die Seiten so — für Heft A und Heft B gleich:
+**Mit vier Lektionen je Heft** (obere Spanne) verteilen sich die Seiten so — für Heft A und Heft B gleich:
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 beginnen | S. 1–4 |
-| 2 | LF1 und LF2 fertig, LF3 beginnen (Lehrmittel-Abschnitt bzw. Quelle, Frage a) | S. 3–5 |
-| 3 | LF3 b) und c), LF4 beginnen | S. 6–7 |
-| 4 | LF4 fertig, Auftrag mit Beispiel, Arbeitsfläche | S. 7–9 |
-| 5 | Arbeitsfläche fertig, Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–12 |
+| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–4 |
+| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 5–7 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 8–9 |
+| 4 | Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 10–12 |
 
-Bei vier Lektionen liegt der Plan dazwischen: Die zusätzliche Lektion geht dorthin, wo die Klasse am meisten Zeit braucht — meist LF3 oder die Arbeitsfläche.
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss (S. 11–12) zuerst weg.
 
 > [!hinweis] Wozu der Puffer da ist
 > Fehlt der Puffer, fällt bei der ersten Absenz meist die Rückmeldung zum Auftrag weg — und damit der Grund, den Auftrag überhaupt zu machen. Verplane die Lektion darum nicht mit Stoff. Sie nimmt Nachholarbeit auf, ein Nachgespräch, wenn ein Fall jemandem nahegegangen ist, oder einen Teil der gestaffelten Fachgespräche.
 
 > [!warnung] Fachgespräch, Gespräche zu zweit und Statements brauchen Zeit
-> Das Fachgespräch dauert pro Person 30–35 Minuten, Vorbereitung eingerechnet; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du diese Form, verteilst du die Gespräche auf die Rückmeldelektion in Woche 3, die zwei KN-Lektionen und den Puffer, während die anderen am Auftrag weiterarbeiten oder schriftlich verbessern. In Heft A gilt dasselbe im Kleinen: Das Gespräch dauert je rund fünf Minuten pro Person, ein Paar braucht also etwa zehn Minuten, und alle Paare sprechen gleichzeitig — die Zeit ist im Block S. 8–9 (30–50 Minuten) enthalten, die Notiz entsteht danach. Im Auftrag dauert ein Statement 1–2 Minuten vor zwei Personen; eine Dreiergruppe braucht mit kurzer Rückmeldung rund eine Viertelstunde. Willst du jedes Statement selbst hören, sind das bei 24 Lernenden gut 45 Minuten — höre dann nur einige.
+> Das Fachgespräch dauert pro Person 30–35 Minuten, Vorbereitung eingerechnet; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du diese Form, verteilst du die Gespräche auf die Rückmeldelektion in Woche 3, die zwei KN-Lektionen und den Puffer, während die anderen am Auftrag weiterarbeiten oder schriftlich verbessern. In Heft A gilt dasselbe im Kleinen: Das Gespräch dauert je rund fünf Minuten pro Person, ein Paar braucht also etwa zehn Minuten, und alle Paare sprechen gleichzeitig — die Zeit ist im Block S. 8–10 (30–60 Minuten, Richtwert 45) enthalten, die Notiz entsteht danach. Im Auftrag dauert ein Statement 1–2 Minuten vor zwei Personen; eine Dreiergruppe braucht mit kurzer Rückmeldung rund eine Viertelstunde. Willst du jedes Statement selbst hören, sind das bei 24 Lernenden gut 45 Minuten — höre dann nur einige.
 
-### Seitenplan eines Hefts (135–225 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
 Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
-| S. | Titel | Lernende tun | Spur-abhängig | Block, Min. |
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1–2: 15–20 |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 5) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 3–4: 30–50 |
+| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 3–4: 15–25 (20) |
 | 4 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse» (in Heft B: Anteile berechnen) | — | |
-| 5 | Analysieren I | LF3: lesen, Frage a) in Fundzeilen mit eigener Hilfe und Karte | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 30–50 |
+| 5 | Analysieren I | LF3: lesen, Frage a) in Fundzeilen mit eigener Hilfe und Karte | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 20–30 (25) |
 | 6 | Analysieren II | LF3 b) am Fall mit eigener Hilfe und «Stimmen aus der Klasse», c) mit Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse» und Karte | ohne: Denkhilfe (Fundzeilen) vor dem Schreibfeld | S. 7: 15–25 |
-| 8 | Auftrag | Schritte mit Fundstelle (→ S. n), «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–9: 30–50 |
+| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse» und Karte | ohne: Denkhilfe (Fundzeilen) vor dem Schreibfeld | S. 7: 10–20 (15) |
+| 8 | Auftrag | Schritte mit Fundstelle (→ S. n), «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–10: 30–60 (45) |
 | 9 | Arbeitsfläche | Heft A: Gespräch zu zweit (mit Rückfrage), dann Notiz · Heft B: Tabelle mit Balken, Massnahmen, Entscheid; Produktkarte darunter | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | S. 10: 5–10 |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus Abschnitt bzw. Quelle | S. 11: 5–10 |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung (freiwillig)» (2 Karten) | S. 12: 5–10 |
+| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus Abschnitt bzw. Quelle | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung (freiwillig)» (2 Karten) | |
 
-Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo gekürzt wird, entscheidest du. Am knappsten sind LF3 (S. 5–6) und die Arbeitsfläche (S. 8–9): Mit dem unteren Wert bleiben für Lesen und drei Fragen 30 Minuten, für Auftrag und Produkt ebenfalls 30. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten sind LF3 (S. 5–6) und das Produkt (S. 8–10): Mit dem Richtwert bleiben für Lesen und drei Fragen 25 Minuten, für Auftrag, Arbeitsfläche und Prüfen 45. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Nach dem unteren Wert geht jede Lektion genau auf: S. 1–4 (45), S. 5–7 (45), S. 8–12 (45). Es gibt also keinen Spielraum. In Heft B beginnt die Tabelle darum schon in Lektion 2, so sagt es auch die Übersicht im Heft. In Heft A kannst du das Lesen für LF3 in Lektion 1 vorziehen oder Begriffsnetz und Rückblick (S. 11–12) an den Anfang der nächsten Lektion rücken — oder du gibst dem Heft eine vierte Lektion.
+> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 5 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 8, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 9–12). In Heft B beginnt die Tabelle darum schon in Lektion 2, so sagt es auch die Übersicht im Heft. In Heft A kannst du das Lesen für LF3 in Lektion 1 vorziehen; wird es trotzdem eng, fällt zuerst der Abschluss (S. 11–12) weg — oder du gibst dem Heft eine vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -323,19 +322,19 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1–2 — Situation und Mein Ziel (15–20 Min.).** Die Lernenden notieren beim Lesen, wer im Fall etwas erwartet und woran man das merkt — die Gruppe, die Freundin, die Person selbst — und schreiben auf S. 1 «Meine erste Antwort». Offen bleibt, ob überhaupt eine Regel gilt; das klärt LF2. Auf S. 2 stehen Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen und die Lehrmittelkapitel; in der Spur mit Medien zusätzlich der Kurzeintrag des Interviews (QR-Code erst auf S. 5).
+**S. 1–2 — Situation und Mein Ziel (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, wer im Fall etwas erwartet und woran man das merkt — die Gruppe, die Freundin, die Person selbst — und schreiben auf S. 1 «Meine erste Antwort». Offen bleibt, ob überhaupt eine Regel gilt; das klärt LF2. Auf S. 2 stehen Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen und die Lehrmittelkapitel; in der Spur mit Medien zusätzlich der Kurzeintrag des Interviews (QR-Code erst auf S. 5).
 
-**S. 3–4 — Verstehen und Anwenden (30–50 Min.).** LF1 (S. 3, mit «Wörter für diese Seite», Karte «Einen Begriff erklären» und «Stimmen aus der Klasse») klärt die zwei Teile der Identität, Rolle und Selbstwert (Kap. 18.1, S. 412) sowie Wert, Norm und Sanktion (Kap. 18.2, S. 413–414). LF2 (S. 4, mit Karte «3B-Schema» und «Stimmen aus der Klasse») wendet die Kette aus dem Schaubild (Kap. 18.2, S. 417) auf den Fall an: Welche Regel gilt in der Gruppe, welcher Wert steht vermutlich dahinter, woran zeigt sich die Strafe — und was erwartet die Person von sich selbst? Zwei Dinge musst du wissen: Die Wörter **«Selbstbild» und «Fremdbild» stehen nicht im Lehrmittel**; es umschreibt beide, das Heft führt die Kurzwörter ein. Und von S. 414 wird nur bis vor den Teil zur Moral gelesen; die Beispiele auf S. 413–417 braucht es nicht, das Heft verwendet sie bewusst nicht.
+**S. 3–4 — Verstehen und Anwenden (Block S. 3–4: 15–25 (20) Min.).** LF1 (S. 3, mit «Wörter für diese Seite», Karte «Einen Begriff erklären» und «Stimmen aus der Klasse») klärt die zwei Teile der Identität, Rolle und Selbstwert (Kap. 18.1, S. 412) sowie Wert, Norm und Sanktion (Kap. 18.2, S. 413–414). LF2 (S. 4, mit Karte «3B-Schema» und «Stimmen aus der Klasse») wendet die Kette aus dem Schaubild (Kap. 18.2, S. 417) auf den Fall an: Welche Regel gilt in der Gruppe, welcher Wert steht vermutlich dahinter, woran zeigt sich die Strafe — und was erwartet die Person von sich selbst? Zwei Dinge musst du wissen: Die Wörter **«Selbstbild» und «Fremdbild» stehen nicht im Lehrmittel**; es umschreibt beide, das Heft führt die Kurzwörter ein. Und von S. 414 wird nur bis vor den Teil zur Moral gelesen; die Beispiele auf S. 413–417 braucht es nicht, das Heft verwendet sie bewusst nicht.
 
 > [!coaching] LF1 und LF2
 > Bei LF1 bestehst du auf der Trennung: Der Wert ist das, was wichtig ist, die Norm die Regel dazu, die Sanktion das, was beim Abweichen geschieht. Bei LF2 hilft die Rückfrage: «Wer hat das gesagt — und wenn niemand: Woran merkt die Person trotzdem, dass es gilt?» Der Wert hinter der Regel bleibt eine **Vermutung** und soll als solche dastehen; mehrere sind tragfähig. Wer die Gruppe beurteilt («oberflächlich»), statt sie zu beschreiben, hat die Aufgabe verlassen — frag dann, was die Gruppe an der Regel haben könnte.
 
-**S. 5–6 — Analysieren I und II (30–50 Min.).** LF3 hat in beiden Spuren die Fragenform: Anlass aus der Situation, Frage a) in drei Fundzeilen mit eigener Hilfe und Karte «Lesen in fünf Schritten (SQ3R)» (S. 5), dann auf S. 6 Frage b) am Fall (mit «Stimmen aus der Klasse») und Frage c) mit der Brücke «Von der Quelle zu mir» und der Prüfbox «Fertig, wenn …».
+**S. 5–6 — Analysieren I und II (Block S. 5–6: 20–30 (25) Min.).** LF3 hat in beiden Spuren die Fragenform: Anlass aus der Situation, Frage a) in drei Fundzeilen mit eigener Hilfe und Karte «Lesen in fünf Schritten (SQ3R)» (S. 5), dann auf S. 6 Frage b) am Fall (mit «Stimmen aus der Klasse») und Frage c) mit der Brücke «Von der Quelle zu mir» und der Prüfbox «Fertig, wenn …».
 
 - *Spur ohne Medien:* Kasten «Lehrmittel-Abschnitt» (Kap. 18.2, S. 413–414, bis vor «Moral»). Frage a) verlangt drei Aussagen zu Herkunft und Wirkung von Werten und Normen mit Seitenzahl (verinnerlichte Werte auf S. 413, Orientierung und Sanktion auf S. 414); Frage b) prüft den Bezug zum Fall, lässt für dieselbe Regel Halt und Druck sehen (Satzanfang) und nennt, was nicht im Lehrmittel steht; c) hält zwei Wirkungen auf das Selbstbild mit Begriff und Seite fest. Die Sanktion im Fall ist eine Deutung (kaum Reaktionen, ein Satz der Freundin); die Lösung sagt das. Über soziale Medien, Bilder oder Ideale sagt der Abschnitt nichts — die Übertragung auf den Fall ist Ableitung.
 - *Spur mit Medien:* Quelle mit QR-Code und «Wörter zur Quelle» im Panel von Frage a) (Interview von SRF News zu einer Befragung von 12- bis 19-Jährigen, 2024; erste vier Fragen mit Antworten). Als Stelle notieren die Lernenden die **Antwortnummer (1–4)** (Etikett «Antwort oder Absatz»). Zwischen der zweiten Antwort und der dritten Frage steht ein gross gesetztes Zitat — es ist keine Antwort, die Hilfe zu a) weist darauf hin. Frage a) klärt, wie Druck durch Idealbilder entsteht und wirkt; b) vergleicht mit dem Fall und nennt Unterschiede; c) hält zwei Wirkungen mit Begriff und Antwortnummer fest. Einzelne Ideale für junge Frauen und Männer sind nicht gefragt; die dritte Antwort vergleicht Mädchen und Jungen und gehört nur als «laut Befragung» in die Antwort.
 
-**S. 7 — Beurteilen (15–25 Min.).** LF4 (mit «Stimmen aus der Klasse» und Karte «3B-Schema») verlangt einen Entscheid für die Person im Fall — am Samstag der Regel der Gruppe folgen oder nach eigenem Massstab teilen — und was er kostet.
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 (mit «Stimmen aus der Klasse» und Karte «3B-Schema») verlangt einen Entscheid für die Person im Fall — am Samstag der Regel der Gruppe folgen oder nach eigenem Massstab teilen — und was er kostet.
 
 - *Spur ohne Medien:* Modell gegen eigenen Fall. Die Denkhilfe erscheint als Fundzeilen vor dem Schreibfeld (was das Modell von S. 412 sagt, wie es im Fall ist, ob es passt und was folgt); zwei bis drei Einträge genügen. Erwartet ist auch eine Grenze des Modells: Im Fall hat niemand eine Rolle aufgezwungen.
 - *Spur mit Medien:* Lehrmittel gegen Quelle. S. 414 erklärt den Fall über Regel und Strafe, die zweite Antwort des Interviews über Druck, den niemand ausspricht. Die Lernenden sagen, was den Fall besser erklärt, und lassen der anderen Seite, was sie richtig sieht. Die freiwilligen Vertiefungen stehen auf S. 12.
@@ -351,18 +350,18 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Ein Entscheid, der etwas kostet
 > Eine gute Antwort auf LF4 hat drei Teile: was das Modell oder die Fundstelle am Fall erklärt, wo es nicht ganz passt, und den Entscheid in Ich-Form der Person mit seinem Preis und dem Wert dahinter. Die Karte «Stichwortnotizen» hilft beim Ordnen, bevor geschrieben wird. Nicht tragfähig: «Sie soll einfach sie selbst sein» — das nennt keinen Preis. Gelungen ist ein Entscheid, der beide Seiten kennt und trotzdem wählt; der Regel der Gruppe zu folgen ist dabei genauso zulässig wie ein unbearbeitetes Bild von der Arbeit zu teilen, wenn gesagt ist, was es kostet.
 
-**S. 8 — Auftrag und Beispiel (Block S. 8–9: 30–50 Min.).** Die Lernenden lesen die fünf Schritte mit ihren Fundstellen (→ S. 3, 4, 6, 7), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Kleidung am ersten Arbeitstag): ein Auszug der Notiz mit Legende und ein kurzer Gesprächsausschnitt mit Wiedergabe und Rückfrage. Die mögliche Lösung zum Fall steht im Dokument **«Lösungen»** — zeig sie erst nach Gespräch und Notiz. Sag an, was du einsammelst: «Das geben Sie ab» nennt das Produkt von S. 9, die Checkliste auf S. 10/12 hakt das ganze Heft ab.
+**S. 8 — Auftrag und Beispiel (Block S. 8–10: 30–60 (45) Min.).** Die Lernenden lesen die fünf Schritte mit ihren Fundstellen (→ S. 3, 4, 6, 7), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Kleidung am ersten Arbeitstag): ein Auszug der Notiz mit Legende und ein kurzer Gesprächsausschnitt mit Wiedergabe und Rückfrage. Die mögliche Lösung zum Fall steht im Dokument **«Lösungen»** — zeig sie erst nach Gespräch und Notiz. Sag an, was du einsammelst: «Das geben Sie ab» nennt das Produkt von S. 9, die Checkliste auf S. 10/12 hakt das ganze Heft ab.
 
 **S. 9 — Arbeitsfläche.** Zuerst das **Gespräch zu zweit** (beide Rollen haben einen klaren Auftrag): Person 1 deutet den Fall (Erwartungen, Wirkung, Entscheid); Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück («Du meinst: …?») und stellt **eine Rückfrage** zum Entscheid, die Person 1 begründet beantwortet. Danach wird getauscht. Ein Paar braucht rund zehn Minuten, alle Paare sprechen gleichzeitig, ohne Aufnahme und ohne Gerät. Danach entsteht die Notiz auf der freien Arbeitsfläche (darunter steht die Produktkarte «Stichwortnotizen»): drei Rubriken, mindestens sechs markierte Einträge (von aussen, eigener Massstab, noch offen), der Entscheid als ganzer Satz, unten die wiedergegebene Aussage samt Rückfrage und Antwort. Ein eigenes Bewertungsraster für das Gespräch gibt es nicht: Rückmeldung gibst du auf den zwei Kriterien des Hefts (S. 10), festgemacht an den Indikatoren (S. 8) und der Notiz.
 
 > [!coaching] Das Gespräch gilt dem Fall
 > Sag vor dem Gespräch zwei Dinge an: Der Impuls fragt nach dem Fall («Was erwartet die Gruppe von der Person?»), und niemand muss von sich erzählen. Wer zuhört, hat zwei Aufgaben — eine Aussage so wiedergeben, dass das Gegenüber sagt: «Ja, das meine ich», und eine Rückfrage zum Entscheid stellen. Damit üben die Lernenden zugleich das Antworten auf Rückfragen für ein mögliches Fachgespräch im KN. Lass die Paare selbst wählen und geh nicht mit, um mitzuhören: Du liest das Ergebnis in der Notiz.
 
-**S. 10 — Prüfen und überarbeiten (5–10 Min.).** Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (andere Gruppe mit ähnlicher Regel).
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (andere Gruppe mit ähnlicher Regel).
 
-**S. 11 — Begriffe vernetzen (5–10 Min.).** Das Begriffsnetz stellt die zehn Begriffe des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» (eine andere Gruppe, in der dieselbe Regel wirkt) und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um zwei Begriffe aus dem Abschnitt bzw. der Quelle.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Das Begriffsnetz stellt die zehn Begriffe des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» (eine andere Gruppe, in der dieselbe Regel wirkt) und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um zwei Begriffe aus dem Abschnitt bzw. der Quelle.
 
-**S. 12 — Rückblick (5–10 Min.).** Quer-Check, Vergleich mit «Meine erste Antwort» (S. 1), die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 3–4 und S. 5–6 zurück — das Heft bleibt darum bei den Lernenden.
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, Vergleich mit «Meine erste Antwort» (S. 1), die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 3–4 und S. 5–6 zurück — das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -493,19 +492,19 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1–2 — Situation und Mein Ziel (15–20 Min.).** Die Lernenden notieren, was gezählt wurde und in welchen zwei Zeilen sich die Person wiedererkennt, und schreiben auf S. 1 «Meine erste Antwort». Lass sie eine Zeile genau lesen: Die Zeile zur Bewegung zählt, wer sich bewegt, die anderen drei zählen, wem etwas fehlt oder wer belastet ist. Auf S. 2 stehen Produkt, Weg durch die Leitfragen, Übersicht und Lehrmittel; in der Spur mit Medien zusätzlich der Kurzeintrag der Grafik (QR-Code erst auf S. 5).
+**S. 1–2 — Situation und Mein Ziel (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden notieren, was gezählt wurde und in welchen zwei Zeilen sich die Person wiedererkennt, und schreiben auf S. 1 «Meine erste Antwort». Lass sie eine Zeile genau lesen: Die Zeile zur Bewegung zählt, wer sich bewegt, die anderen drei zählen, wem etwas fehlt oder wer belastet ist. Auf S. 2 stehen Produkt, Weg durch die Leitfragen, Übersicht und Lehrmittel; in der Spur mit Medien zusätzlich der Kurzeintrag der Grafik (QR-Code erst auf S. 5).
 
-**S. 3–4 — Verstehen und Anwenden (30–50 Min.).** LF1 (S. 3, mit «Wörter für diese Seite», Karte «Einen Begriff erklären» und «Stimmen aus der Klasse») klärt die drei Bereiche der Gesundheit und zwei Merkmale eines gesunden Lebensstils (Kap. 4.3, S. 133–135). Das Lehrmittel führt dazu keine Liste; die Merkmale sind aus dem Text abgeleitet, mehrere sind richtig. Im Text steht «Wohlergehen», im Schaubild und im Lehrplan «Wohlbefinden» — gemeint ist dasselbe. Von S. 134 und 135 braucht es nur wenige Gedanken; die Seiten enthalten daneben wertende und medizinisch grobe Aussagen zu Gewicht, Kuren und Todesursachen, die das Heft bewusst nicht aufnimmt. LF2 (S. 4, mit Karte «Stichwortnotizen» und «Stimmen aus der Klasse») lässt die vier Anteile berechnen und jede Zeile einem Bereich und einer Belastung oder Reaktion aus der Tabelle auf S. 136 zuordnen.
+**S. 3–4 — Verstehen und Anwenden (Block S. 3–4: 15–25 (20) Min.).** LF1 (S. 3, mit «Wörter für diese Seite», Karte «Einen Begriff erklären» und «Stimmen aus der Klasse») klärt die drei Bereiche der Gesundheit und zwei Merkmale eines gesunden Lebensstils (Kap. 4.3, S. 133–135). Das Lehrmittel führt dazu keine Liste; die Merkmale sind aus dem Text abgeleitet, mehrere sind richtig. Im Text steht «Wohlergehen», im Schaubild und im Lehrplan «Wohlbefinden» — gemeint ist dasselbe. Von S. 134 und 135 braucht es nur wenige Gedanken; die Seiten enthalten daneben wertende und medizinisch grobe Aussagen zu Gewicht, Kuren und Todesursachen, die das Heft bewusst nicht aufnimmt. LF2 (S. 4, mit Karte «Stichwortnotizen» und «Stimmen aus der Klasse») lässt die vier Anteile berechnen und jede Zeile einem Bereich und einer Belastung oder Reaktion aus der Tabelle auf S. 136 zuordnen.
 
 > [!coaching] LF1 und LF2
 > Bei LF1 bestehst du darauf, dass alle drei Bereiche vorkommen — wer Gesundheit nur körperlich versteht, ordnet nachher «Druck» und «Mittagessen» falsch ein. Bei LF2 hilft die Kontrolle: «Wie viele von 20 sind es, und wie viele sind es nicht?» Sie fängt die Verwechslung von Anzahl und Prozent ab und zeigt bei der Zeile zur Bewegung, dass 12 von 20 sich seltener bewegen. Die Zuordnung zu Bereich und Belastung ist Deutung; lass andere begründete Zuordnungen gelten.
 
-**S. 5–6 — Analysieren I und II (30–50 Min.).** LF3 hat in beiden Spuren die Fragenform: Anlass aus der Situation, Frage a) in drei Fundzeilen mit eigener Hilfe und Karte (S. 5), dann auf S. 6 Frage b) am Fall (mit «Stimmen aus der Klasse») und Frage c) mit der Brücke «Von der Quelle zu mir» und «Fertig, wenn …».
+**S. 5–6 — Analysieren I und II (Block S. 5–6: 20–30 (25) Min.).** LF3 hat in beiden Spuren die Fragenform: Anlass aus der Situation, Frage a) in drei Fundzeilen mit eigener Hilfe und Karte (S. 5), dann auf S. 6 Frage b) am Fall (mit «Stimmen aus der Klasse») und Frage c) mit der Brücke «Von der Quelle zu mir» und «Fertig, wenn …».
 
 - *Spur ohne Medien:* Kasten «Lehrmittel-Abschnitt» (Kap. 4.3, S. 136–137) und Karte «Lesen in fünf Schritten (SQ3R)». Frage a) verlangt drei Aussagen zu Belastungen (S. 136) und Strategien (S. 137) mit Seitenzahl, darunter mindestens eine Strategie; b) prüft den Bezug zur Person und nennt, was nicht im Lehrmittel steht (feste Stundenzahlen); c) ordnet die Umfrage in 2–3 Sätzen ein. In der Tabelle der Strategien stehen auch Einträge zu Gewicht und zu einer bestimmten Kostform; sie sind nicht gefragt.
 - *Spur mit Medien:* Quelle mit QR-Code, «Wörter zur Quelle» im Panel von Frage a) und Karte «Eine Grafik lesen» (BFS-Gesundheitsbefragung 2022, PDF-S. 16–17: zwei Textabsätze, Fussnote 1, Grafik G14). Frage a) verlangt drei Funde in Fundzeilen: Bewegung (gesamt und unter 25: zwei Werte, zwei Stellen in einer Zeile), Sitzdauer 15–24 in G14 (zwei Balken zusammenzählen: 21,5 + 22,5 = 44 %) und Bewegungsempfehlung. «Inaktiv» heisst bei BFS weniger als 30 Minuten Bewegung pro Woche in der Freizeit. Frage b) prüft, was zur Betriebsumfrage passt und wo die BFS-Quelle anders fragt oder Themen fehlen; c) leitet in 2–3 Sätzen Schlüsse für die Umfrage ab. Unterschiede nach Geschlecht und Bildungsstand im Begleittext sind nicht gefragt.
 
-**S. 7 — Beurteilen (15–25 Min.).** LF4 (mit «Stimmen aus der Klasse» und Karte «3B-Schema») stellt zwei Haltungen aus dem Fall gegeneinander — die Lehre geht jetzt vor, oder ohne Erholung leidet die Leistung — und verlangt einen Entscheid mit Antwort auf den stärksten Einwand der anderen Seite.
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 (mit «Stimmen aus der Klasse» und Karte «3B-Schema») stellt zwei Haltungen aus dem Fall gegeneinander — die Lehre geht jetzt vor, oder ohne Erholung leidet die Leistung — und verlangt einen Entscheid mit Antwort auf den stärksten Einwand der anderen Seite.
 
 - *Spur ohne Medien:* Die Denkhilfe erscheint als Fundzeilen vor dem Schreibfeld (Haltung, was dafür spricht, stärkster Einwand dagegen), mit Seite oder Zahl. Für die erste Haltung spricht laut Lehrmittel, dass der Körper eine Zeit lang ausgleicht (S. 133), dagegen, dass langer Druck schadet (S. 136).
 - *Spur mit Medien:* derselbe Pol-Typ, dieselbe Frage; als Stütze oder Einwand darf ein Wert aus LF3 (BFS-Quelle) dienen. Die freiwilligen Vertiefungen stehen auf S. 12.
@@ -518,18 +517,18 @@ Die fünf Schritte auf S. 8:
 > Erwartet: ein Ritual in der Stunde vor dem Zubettgehen (00:16–00:36); eine feste Zeit fürs Zubettgehen oder Aufstehen, auch am Wochenende (00:47–01:08); wer nachts nach etwa 20 Minuten nicht mehr einschläft, steht besser auf (01:18–01:35); Tageslicht am Morgen und Bewegung draussen (01:44–02:03). Zum Fall passt etwa die feste Zeit an Arbeitstagen — als Fallüberlegung.
 > Grenze: Der Beitrag von 2022 richtet sich an Menschen mit Schlafproblemen; das Heft fragt nach Gewohnheiten, nicht nach Beschwerden. Die Titel der vier Tipps stehen nur im Bild, und wer spricht, geht aus den Untertiteln nicht hervor. Geprüft sind nur die Untertitel, **Bild und Ton sind nicht gesichtet**.
 
-**S. 8 — Auftrag und Beispiel (Block S. 8–9: 30–50 Min.).** Die Lernenden lesen die fünf Schritte mit ihren Fundstellen (→ S. 3, 4, 6, 7), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Schritt 04 verlangt den Entscheid und die Wahl von zwei Punkten der Umfrage; an diesen setzen in Schritt 05 die zwei Massnahmen an (klein wie Teilziele nach Kap. 18.4, S. 421). Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Arbeitsweg, 20 Befragte, Zahlen erfunden): zwei von vier Tabellenzeilen ohne Balken, eine Massnahme mit Marke (überprüfbar, mit Beleg) und der Entscheid. Die mögliche Lösung zur Betriebsumfrage steht im Dokument **«Lösungen»** — zeig sie erst nach der Abgabe.
+**S. 8 — Auftrag und Beispiel (Block S. 8–10: 30–60 (45) Min.).** Die Lernenden lesen die fünf Schritte mit ihren Fundstellen (→ S. 3, 4, 6, 7), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Schritt 04 verlangt den Entscheid und die Wahl von zwei Punkten der Umfrage; an diesen setzen in Schritt 05 die zwei Massnahmen an (klein wie Teilziele nach Kap. 18.4, S. 421). Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Arbeitsweg, 20 Befragte, Zahlen erfunden): zwei von vier Tabellenzeilen ohne Balken, eine Massnahme mit Marke (überprüfbar, mit Beleg) und der Entscheid. Die mögliche Lösung zur Betriebsumfrage steht im Dokument **«Lösungen»** — zeig sie erst nach der Abgabe.
 
 **S. 9 — Arbeitsfläche.** Hier entsteht die Auswertung in drei Teilen (darunter die Produktkarte «3B-Schema»): Oben die Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken 4 cm = 100 % bzw. 2 mm je Person, Befund in einem Satz — ein Lineal genügt). In der Mitte die zwei Massnahmen der Person im Fall (was ab wann, Wirkung, Beleg aus Tabelle oder LF3). Unten der Entscheid in zwei Sätzen: Antwort auf den Einwand und Verzicht. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen für die Person im Fall. Das Produkt ist schriftlich; gesprochen wird in diesem Heft nicht.
 
 > [!coaching] Eine Massnahme ist erst eine, wenn man sie prüfen kann
 > «Mehr schlafen» ist ein Wunsch. Verlange drei Angaben: was genau, ab wann, woran die Person merkt, dass es wirkt. Das Lehrmittel stützt das mit dem Gedanken, ein Ziel in kleine, konkrete Teile zu zerlegen (Kap. 18.4, S. 421). Und frag bei jeder Massnahme nach dem Preis: Worauf verzichtet die Person dafür? Wer nichts nennen kann, hat meist eine Massnahme gewählt, die nichts ändert. Bewertet wird die Begründung — nie, ob dir die Massnahme vernünftig vorkommt.
 
-**S. 10 — Prüfen und überarbeiten (5–10 Min.).** Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (fünfte Umfragefrage).
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (fünfte Umfragefrage).
 
-**S. 11 — Begriffe vernetzen (5–10 Min.).** Das Begriffsnetz stellt die zehn Begriffe des Hefts als Knoten um dasselbe Zentrum wie in Heft A; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» (eine andere Lage, in der man aus Zahlen eine Massnahme ableitet) und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um zwei Begriffe aus dem Abschnitt bzw. der Quelle.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Das Begriffsnetz stellt die zehn Begriffe des Hefts als Knoten um dasselbe Zentrum wie in Heft A; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» (eine andere Lage, in der man aus Zahlen eine Massnahme ableitet) und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um zwei Begriffe aus dem Abschnitt bzw. der Quelle.
 
-**S. 12 — Rückblick (5–10 Min.).** Quer-Check, Vergleich mit «Meine erste Antwort» (S. 1), die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 3–4 zurück — das Heft bleibt darum bei den Lernenden.
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, Vergleich mit «Meine erste Antwort» (S. 1), die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 3–4 zurück — das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 

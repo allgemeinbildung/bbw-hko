@@ -1,0 +1,125 @@
+{
+  "id": "5.2.1_gesetze_veraendern_ki",
+  "set_ref": "5.2.1_gesetze_veraendern_set",
+  "prinzip_ref": "5.2.1_gesetze_veraendern_prinzip",
+  "kn_ref": "5.2.1_gesetze_veraendern_kn",
+  "anchored_situations": [
+    "5.2.1_gesetze_veraendern_hf_A",
+    "5.2.1_gesetze_veraendern_hf_B"
+  ],
+  "modul": "5.2",
+  "modul_titel": "Mich im Staat orientieren — Gesetze und Entscheide verändern",
+  "thema": "T5",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-04",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
+  "nrlp_anker": {
+    "thema_text": "Mich im Staat orientieren: Ich setze mich mit rechtsstaatlichen Prinzipien, Gesetzes- und Abstimmungsprozessen auseinander und präsentiere ein eigenes politisches Anliegen.",
+    "gesellschaft_details": [
+      {
+        "aspekt": "Politik",
+        "detail": "Demokratische Werte, Gewaltenteilung, Gemeinwohl, Funktionsweise der drei Ebenen der nationalen Politik (Föderalismus), Bundesverfassung",
+        "kompetenz_anker": "5.2.1"
+      },
+      {
+        "aspekt": "Politik",
+        "detail": "Interessengruppen, politische Grundhaltungen, Meinungen und Werte zu politischen Themen, Möglichkeiten zur Teilnahme am politischen Leben",
+        "kompetenz_anker": "5.2.2"
+      }
+    ],
+    "schluesselkompetenzen_texte": [
+      "SK9 — Nachhaltig handeln",
+      "SK11 — Mit Mehrdeutigkeiten umgehen",
+      "SK12 — Partizipation"
+    ]
+  },
+  "ki_leitfragen": {
+    "offen": "Wobei hilft mir die KI, wenn ich eine Regel prüfen oder ändern will?",
+    "kritisch": "Woran merke ich, dass die KI eine Behörde oder den Weg zum Gesetz falsch beschreibt?"
+  },
+  "assignments": [
+    {
+      "key": "ki_1",
+      "pattern": "ai_lernassistent",
+      "titel": "Hält mein Satz? Drei Fragen",
+      "ziel": "Sie lassen sich von der KI befragen und prüfen so, ob Ihr Satz hält.",
+      "bezug": "In Heft A prüfen Sie, ob Macht geteilt und kontrolliert ist, in Heft B, welchen Weg ein Anliegen geht. Wer etwas ändern will, braucht die richtige Stelle, Geduld und eine Mehrheit.",
+      "auftrag": "Nehmen Sie den ersten Satz aus «Unser Urteil» (Heft A) oder Ihr Anliegen in einem Satz (Heft B): Das ist Ihr Satz. Die KI (künstliche Intelligenz) fragt, Sie antworten und entscheiden. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist mein Lerncoach. Thema: Rechtsstaat und Gesetze in der Schweiz. Mein Satz zu einer Regel: [mein Satz mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Zeig auf meine schwächste Antwort. Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Braucht die KI einen Begriff, suchen Sie ihn im Glossar Ihrer Hefte (S. 11). Fehlt er dort, übernehmen Sie ihn nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihren Satz und Ihren Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Ihren Satz und Ihren Grund ohne KI auf.",
+        "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
+        "Entscheiden Sie nach Prompt 2, ob Ihr Satz bleibt oder sich ändert."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Satz und Grund standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben entschieden, ob Ihr Satz bleibt oder sich ändert."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jeden Begriff der KI haben Sie im Glossar gesucht. Fragt die KI nur, gilt das als erfüllt."
+        }
+      ],
+      "reflexion": [
+        "Welche Frage der KI hat Ihren Satz am stärksten geprüft?",
+        "Im Kompetenznachweis begründen Sie Ihr Urteil selbst. Welche Frage der KI stellen Sie sich dort?"
+      ]
+    },
+    {
+      "key": "ki_2",
+      "pattern": "ai_gegenpositionen",
+      "titel": "Plus: Fest bleiben oder nachgeben?",
+      "ziel": "Sie lassen die KI Einwände nennen und entscheiden selbst, wo Sie fest bleiben.",
+      "bezug": "In Heft A wägen Sie ab: rasch durchgreifen oder Macht teilen. In Heft B: fest bleiben oder nachgeben. Für eine Änderung braucht es die richtige Stelle und eine Mehrheit.",
+      "auftrag": "Nehmen Sie Ihr Anliegen in einem Satz (Heft B) oder den ersten Satz aus «Unser Urteil» (Heft A): Das ist Ihr Satz. Die KI (künstliche Intelligenz) nennt zwei Einwände. Ein Einwand ist, was die andere Seite dagegen sagt. Sie wählen den stärkeren Einwand und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du vertrittst die andere Seite. Thema: Rechtsstaat und Gesetze in der Schweiz. Mein Satz zu einer Regel: [mein Satz mit Grund]. Nenne zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Stell mir eine Frage zur schwächsten Stelle meiner Antwort. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Behörde oder einen Begriff, schlagen Sie im Lehrmittel nach (Kap. 3.1, 6.2 bis 6.5). Steht die Angabe dort nicht, übernehmen Sie sie nicht.",
+        "Bleiben Sie im selben Chat: Nur so kennt die KI Ihren Satz noch."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihren Satz, Ihren Grund und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Satz, Grund und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Schlagen Sie jede Behörde und jeden Begriff der KI im Lehrmittel nach.",
+        "Beantworten Sie mit Prompt 2 den Einwand, der für Sie stärker ist.",
+        "Notieren Sie, wo Sie fest bleiben und wo Sie nachgeben, und warum."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Satz, Grund und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jede Behörde und jeden Begriff der KI haben Sie im Lehrmittel nachgeschlagen. Nennt die KI keine, gilt das als erfüllt."
+        },
+        {
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst gewählt, welcher Einwand stärker ist, und darauf geantwortet."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben notiert, wo Sie fest bleiben und wo Sie nachgeben, und warum."
+        }
+      ],
+      "reflexion": [
+        "Welcher Einwand hat Sie am meisten zum Nachdenken gebracht, und warum?",
+        "Wo hat die KI eine Behörde oder den Weg zum Gesetz ungenau beschrieben?",
+        "Im Kompetenznachweis erklären Sie selbst, wie ein Anliegen eine Mehrheit finden kann. Was nehmen Sie aus dieser Übung mit?"
+      ]
+    }
+  ]
+}

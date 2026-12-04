@@ -1,0 +1,115 @@
+{
+  "id": "4.2.1_risiken_absichern_lernprompt",
+  "set_ref": "4.2.1_risiken_absichern_set",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-04",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Risiken absichern». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Am Anfang des Prompts legen Sie fest, wer die KI sein soll. So stellt sie Fragen, die zu Ihrem Lernen passen.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus Heft A ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: Krankenkasse für junge Erwachsene. Frag mich ab: Prämie, Franchise, Police, Solidaritätsprinzip. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Auch ein Lerncoach irrt: Es gilt das Glossar in Ihren Heften."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und in welcher Lage Sie sind. Dann passen ihre Fragen zu Ihrer Arbeit.",
+        "thema_bezug": "Ihre drei Massnahmen stehen in Ihrer Übersicht in Heft B.",
+        "beispiel_basis": "Ich bin in der Lehre und will nicht für einen Schaden selbst zahlen. Eine Massnahme: [eine meiner Massnahmen]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Massnahme nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt, auch keine aus dem Fall."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie bitten die KI, die andere Seite zu vertreten. Sie nennt Einwände: was jemand gegen Ihre Sicht sagen kann. Welcher Einwand zählt, entscheiden Sie.",
+        "thema_bezug": "In Heft A steht ein Spannungsfeld: tiefe Prämie heute oder tragbare Kosten im Ernstfall. Hier hören Sie die andere Seite zu Ihrem Entscheid.",
+        "beispiel_basis": "Thema: Franchise bei der Krankenkasse. Mein Entscheid: [meine Franchise mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Schreib meinen Entscheid nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Kollegin, die die andere Franchise gewählt hat. Thema: Franchise bei der Krankenkasse. Mein Entscheid: [meine Franchise mit Grund]. Nenne mir zwei Einwände aus deiner Sicht, einen zum Geld und einen zur Solidarität. Schreib meinen Entscheid nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt Ihr Geld und Ihre Gesundheit nicht. Ein Einwand, der gut klingt, muss für Ihre Lage nicht stimmen.",
+        "baukasten": {
+          "rolle": [
+            "eine Kollegin mit der anderen Franchise",
+            "ein Kollege, der sagt: «Du bist doch versichert»",
+            "eine Person, die für alle Prämien zahlt"
+          ],
+          "kontext": [
+            "mein Entscheid aus Heft A",
+            "mein Satz an den Kollegen aus Heft B",
+            "eine meiner drei Massnahmen"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zum Geld nennen",
+            "einen Einwand zur Solidarität nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "quellen_anfordern",
+        "titel": "Quellen verlangen",
+        "erklaerung": "Sie verlangen von der KI zu einer Angabe die Stelle, an der man sie nachlesen kann. Das ist eine Quelle. So können Sie prüfen, ob die Angabe stimmt.",
+        "thema_bezug": "Nehmen Sie eine Aussage zur Haftung aus Ihrer Übersicht in Heft B. Ob sie stimmt, prüfen Sie an einer Quelle.",
+        "beispiel_basis": "Thema: Haftpflicht in der Schweiz. Meine Aussage: [meine Aussage zur Haftung]. Nenne mir zwei Quellen, in denen ich das nachlesen kann. Sag zu jeder, wie sie heisst und wer sie herausgibt. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Fachperson für Versicherungen in der Schweiz. Meine Aussage: [meine Aussage zur Haftung]. Nenne mir dazu den Artikel im Gesetz und eine zweite Quelle. Sag auch, wenn du keine sichere Quelle kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI erfindet manchmal Artikel und Quellen. Gibt es eine Quelle nicht, übernehmen Sie die Angabe nicht.",
+        "baukasten": {
+          "rolle": [
+            "eine Fachperson für Versicherungen",
+            "ein Lerncoach",
+            "eine Lehrperson für Recht"
+          ],
+          "kontext": [
+            "meine Aussage zur Haftung",
+            "meine Aussage zur Franchise",
+            "meine Aussage zum Regress"
+          ],
+          "aufgabe": [
+            "zwei Quellen nennen",
+            "den Artikel im Gesetz nennen",
+            "sagen, wenn die Quelle unsicher ist"
+          ],
+          "format": [
+            "Name und Herausgeber",
+            "eine Zeile pro Quelle",
+            "kurze, einfache Sätze"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt fragt die KI zu einer Massnahme aus Heft B. Im zweiten, im selben Chat, fragt sie dort nach, wo Ihre Antwort schwächer war.",
+      "prompt_1": "Du bist mein Lerncoach. Ich bin in der Lehre und will nicht für einen Schaden selbst zahlen. Eine Massnahme: [eine meiner Massnahmen]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Massnahme nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Quellen verlangen"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihren Satz an den Kollegen aus Heft B. Dann verlangen Sie zu einer Regel in einem Einwand eine Quelle und prüfen sie nach.",
+      "prompt_1": "Thema: Haftpflicht und Versicherung. Mein Satz an den Kollegen: [mein Satz]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Steht in Einwand Nummer [Nummer] eine Regel zur Haftung? Nenne mir dazu eine Quelle. Sag, wie sie heisst und wer sie herausgibt. Sag auch, wenn du keine sichere Quelle kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Die Versicherung hat CHF 14'000 bezahlt und fordert 20 Prozent zurück. Wie viel ist das? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "20 Prozent von CHF 14'000 sind CHF 2'600. Das nennt man Regress.",
+      "pruefung": "Ich rechne nach: 14'000 mal 0,2 sind CHF 2'800, nicht 2'600. Regress stimmt: Rückgriff der Versicherung."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}

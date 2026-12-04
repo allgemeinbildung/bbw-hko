@@ -111,11 +111,11 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 > [!mehrdeutigkeit] {{TITEL: Der Grundsatz}}
 > {{2–4 Sätze, auf das Prinzip DIESER Einheit bezogen: warum beide Seiten begründbar bleiben und woran du erkennst, dass ein Spannungsfeld aufgelöst statt gehalten wurde}}
 
-## 1. Zeitplan: ein Vorschlag für zwölf bis sechzehn Lektionen
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
-<!-- Entscheid Pietro 02.12.2026: keine Minuten je Einzelseite. Jedes Heft 12 braucht 3–5 Lektionen (135–225 Min.); der Seitenplan nennt Blöcke mit Spannen. set.wochenplan bildet den unteren Wert ab (3 Lektionen je Heft). -->
+<!-- Entscheid Pietro 02.12.2026: keine Minuten je Einzelseite. Spannen und Richtwert neu 04.12.2026: Blöcke 95–175 Min., Richtwert 135 = 3 Lektionen je Heft (= set.wochenplan), höchstens vier Lektionen; Abschluss ist Puffer. -->
 
-{{ABSATZ, 2–3 Sätze: Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorschlag, die Lehrperson teilt selbst ein; jedes Heft braucht drei bis fünf Lektionen, Auftrag drei, KN zwei plus Puffer}}
+{{ABSATZ, 2–3 Sätze: Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorschlag, die Lehrperson teilt selbst ein; jedes Heft braucht im Richtwert drei Lektionen, je nach Klasse zwei bis vier, Auftrag drei, KN zwei plus Puffer}}
 
 | Woche | Lektionen | Inhalt |
 |---|---|---|
@@ -139,7 +139,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 | 4 | 1–2 | {{KN in der gewählten Form}} | KN-Blatt |
 | 4 | 3 | Puffer | — |
 
-{{TABELLE «Mit fünf Lektionen je Heft»: Lektion 1–5 mit Seiten, für A und B gleich — L1 S. 1–4 beginnen, L2 LF1/LF2 fertig und LF3 a), L3 LF3 b) c) und LF4 beginnen, L4 LF4 fertig und S. 8–9, L5 S. 9–12; dazu ein Satz zu vier Lektionen}}
+{{TABELLE «Mit vier Lektionen je Heft»: Lektion 1–4 mit Seiten, für A und B gleich — L1 S. 1–4, L2 S. 5–7, L3 S. 8–9, L4 S. 10–12; dazu ein Satz zu einer schnellen Klasse, die mit gut zwei Lektionen auskommt}}
 
 > [!hinweis] {{TITEL: Wozu der Puffer da ist}}
 > {{2–3 Sätze: was ohne Puffer als Erstes wegfällt und warum er nicht mit Stoff verplant wird}}
@@ -147,29 +147,29 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->{{= hf_A.nrlp.lebensbezug_te
 > [!warnung] {{TITEL: welche KN-Form oder welches Produkt mehr Zeit braucht}}
 > {{3–4 Sätze, hergeleitet aus kn.kn_typen[].format und aus den Produkten: welche Form nicht in die zwei KN-Lektionen passt und wie sie gestaffelt wird. Bei einem mündlichen oder interaktiven Heftprodukt zusätzlich: Zeitbedarf je Paar oder Gruppe mal Anzahl — siehe phase-8-begleiter.md §7}}
 
-### Seitenplan eines Hefts (135–225 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
 {{ABSATZ, 2 Sätze: drei Bogen A3, zwölf Seiten A4 (Seitenplan Fassung 4); Seitenfolge in beiden Heften und in allen Spuren gleich. Hat ein Heft nur eine Spur, hier sagen}}
 
-| S. | Titel | Lernende tun | Spur-abhängig | Block, Min. |
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | {{TÄTIGKEIT: lesen, Meine erste Antwort}} | {{WAS in der Medien-Spur dazukommt — oder «—»}} | S. 1–2: 15–20 |
+| 1 | Situation | {{TÄTIGKEIT: lesen, Meine erste Antwort}} | {{WAS in der Medien-Spur dazukommt — oder «—»}} | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | {{TÄTIGKEIT: Produkt und Weg durch die Leitfragen ansehen}} | — |  |
-| 3 | Verstehen | {{TÄTIGKEIT: LF1 mit Wörtern für diese Seite und Karte}} | — | S. 3–4: 30–50 |
+| 3 | Verstehen | {{TÄTIGKEIT: LF1 mit Wörtern für diese Seite und Karte}} | — | S. 3–4: 15–25 (20) |
 | 4 | Anwenden | {{TÄTIGKEIT: LF2 mit Karte}} | — |  |
-| 5 | Analysieren I | {{TÄTIGKEIT je nach Typ der Quelle: lesen, hören, sehen; Frage a)}} | {{LF3: Quelle mit QR und Wörtern zur Quelle bzw. Kasten «Lehrmittel-Abschnitt»}} | S. 5–6: 30–50 |
+| 5 | Analysieren I | {{TÄTIGKEIT je nach Typ der Quelle: lesen, hören, sehen; Frage a)}} | {{LF3: Quelle mit QR und Wörtern zur Quelle bzw. Kasten «Lehrmittel-Abschnitt»}} | S. 5–6: 20–30 (25) |
 | 6 | Analysieren II | {{TÄTIGKEIT: b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir»}} | — |  |
-| 7 | Beurteilen | {{TÄTIGKEIT: LF4}} | {{ohne: Denkhilfe vor dem Schreibfeld — oder «—»}} | S. 7: 15–25 |
-| 8 | Auftrag | {{TÄTIGKEIT: Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild}} | — | S. 8–9: 30–50 |
+| 7 | Beurteilen | {{TÄTIGKEIT: LF4}} | {{ohne: Denkhilfe vor dem Schreibfeld — oder «—»}} | S. 7: 10–20 (15) |
+| 8 | Auftrag | {{TÄTIGKEIT: Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild}} | — | S. 8–10: 30–60 (45) |
 | 9 | Arbeitsfläche | {{TÄTIGKEIT: was hier entsteht — bei mündlichem oder interaktivem Produkt Planung und Notiz}} | — |  |
-| 10 | Prüfen und überarbeiten | {{TÄTIGKEIT: Punkteskala, eine Überarbeitung, Rückmeldung}} | — | S. 10: 5–10 |
-| 11 | Begriffe vernetzen | {{TÄTIGKEIT: Begriffsnetz und Glossar}} | {{GLOSSAR: Begriffe der Quelle}} | S. 11: 5–10 |
-| 12 | Rückblick | {{TÄTIGKEIT: Quer-Check, erste Antwort im Vergleich, Das nehme ich mit}} | {{mit: Kasten «Vertiefung» (freiwillig) — oder «—»}} | S. 12: 5–10 |
+| 10 | Prüfen und überarbeiten | {{TÄTIGKEIT: Punkteskala, eine Überarbeitung, Rückmeldung}} | — |  |
+| 11 | Begriffe vernetzen | {{TÄTIGKEIT: Begriffsnetz und Glossar}} | {{GLOSSAR: Begriffe der Quelle}} | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | {{TÄTIGKEIT: Quer-Check, erste Antwort im Vergleich, Das nehme ich mit}} | {{mit: Kasten «Vertiefung» (freiwillig) — oder «—»}} |  |
 
-Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo gekürzt wird, entscheidest du. {{1–2 Sätze: welcher Block in DIESER Einheit am knappsten ist; im Heft steht auf S. 2 nur die Übersicht in Teilen}}
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. {{1–2 Sätze: welcher Block in DIESER Einheit am knappsten ist; im Heft steht auf S. 2 nur die Übersicht in Teilen}}
 
 > [!hinweis] {{TITEL: welche Lektion überläuft}}
-> {{2–3 Sätze, an den Block-Spannen nachgerechnet: mit dem unteren Wert gehen drei Lektionen genau auf (S. 1–4, 5–7, 8–12 je 45 Min.) — wo es in DIESER Einheit eng wird und wie der Vorschlag das auffängt}}
+> {{2–3 Sätze, an den Block-Spannen nachgerechnet: mit dem Richtwert gehen drei Lektionen auf (L1 S. 1–6 bis Quelle a), L2 Quelle fertig, S. 7 und Auftrag S. 8, L3 S. 9–12) — wo es in DIESER Einheit eng wird und wie der Vorschlag das auffängt}}
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -288,11 +288,11 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** {{2–3 Sätze: was die Lernenden beim Lesen tun; was an der Situation nachrechenbar oder zu klären ist; wozu «Meine erste Antwort» dient (S. 12 greift sie auf)}}
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** {{2–3 Sätze: was die Lernenden beim Lesen tun; was an der Situation nachrechenbar oder zu klären ist; wozu «Meine erste Antwort» dient (S. 12 greift sie auf)}}
 
 **S. 2 — Mein Ziel (Block S. 1–2).** {{1–2 Sätze: Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle in der Übersicht}}
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** {{2–3 Sätze: was LF1 klärt — mit Kapitel und Seite als Verweis, in eigenen Worten; welche Wörter die Box erklärt; welche Karte hilft}}
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** {{2–3 Sätze: was LF1 klärt — mit Kapitel und Seite als Verweis, in eigenen Worten; welche Wörter die Box erklärt; welche Karte hilft}}
 
 **S. 4 — Anwenden (Block S. 3–4).** {{2–3 Sätze: was LF2 verlangt; welche Karte hilft}}
 
@@ -318,7 +318,7 @@ Die fünf Schritte auf S. 8:
 > [!coaching] {{TITEL zu LF4 oder zum Kern des Produkts}}
 > {{3–4 Sätze: woran eine gute Antwort zu erkennen ist; welche Karte hilft; ein Gegenbeispiel und ein gelungenes Beispiel in je einem Satz}}
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** {{2–3 Sätze: Schritte mit Fundstelle, «Woran sehe ich das?»; an welchem anderen Fall das Beispielbild steht und was es zeigt (Form, nicht Lösung); wo die mögliche Lösung liegt (Dokument «Lösungen»)}}
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** {{2–3 Sätze: Schritte mit Fundstelle, «Woran sehe ich das?»; an welchem anderen Fall das Beispielbild steht und was es zeigt (Form, nicht Lösung); wo die mögliche Lösung liegt (Dokument «Lösungen»)}}
 
 **S. 9 — Arbeitsfläche (Block S. 8–9).** {{2–4 Sätze: was hier entsteht; welche Karte darunter steht. Bei mündlichem oder interaktivem Produkt: Paare oder Gruppen, Auftrag für beide Rollen, Rollentausch, Dauer je Durchgang, was als Notiz abgegeben wird}}
 
@@ -447,11 +447,11 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** {{2–3 Sätze}}
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** {{2–3 Sätze}}
 
 **S. 2 — Mein Ziel (Block S. 1–2).** {{1–2 Sätze}}
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** {{2–3 Sätze}}
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** {{2–3 Sätze}}
 
 **S. 4 — Anwenden (Block S. 3–4).** {{2–3 Sätze}}
 
@@ -474,7 +474,7 @@ Die fünf Schritte auf S. 8:
 
 {{WIEDERHOLEN: ein Erwartungshorizont je Vertiefungskarte dieses Hefts}}
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** {{2–3 Sätze}}
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** {{2–3 Sätze}}
 
 **S. 9 — Arbeitsfläche (Block S. 8–9).** {{2–4 Sätze; bei mündlichem oder interaktivem Produkt mit Organisation im Zimmer und Auftrag für beide Rollen}}
 

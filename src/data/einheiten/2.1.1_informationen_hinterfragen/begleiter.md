@@ -111,7 +111,7 @@ Warum diese Verteilung: Die Interessen-Übersicht in Heft A steht und fällt dam
 
 ## 1. Zeitplan: ein Vorschlag für zwölf Lektionen
 
-In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion; wie du die Zeit einteilst, entscheidest du. Jedes Heft braucht **drei bis fünf Lektionen**, der gemeinsame Auftrag drei, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen:
+In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion; wie du die Zeit einteilst, entscheidest du. Jedes Heft braucht im Richtwert **drei Lektionen**, je nach Klasse zwei bis vier; der gemeinsame Auftrag drei, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen:
 
 | Woche | Lektionen | Inhalt |
 |---|---|---|
@@ -120,11 +120,11 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 | <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
 | <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
-Gibst du jedem Heft fünf Lektionen, verlängern sich die ersten zwei Wochen um je zwei Lektionen (zusammen sechzehn); Auftrag und KN bleiben gleich.
+Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um je eine Lektion (zusammen vierzehn); Auftrag und KN bleiben gleich.
 
 ### Lektion für Lektion (Vorschlag)
 
-**Mit drei Lektionen je Heft** (unterer Wert der Spannen im Seitenplan):
+**Mit drei Lektionen je Heft** (Richtwert im Seitenplan):
 
 | Baustein | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
@@ -140,50 +140,49 @@ Gibst du jedem Heft fünf Lektionen, verlängern sich die ersten zwei Wochen um 
 | KN | 1–2 | Kompetenznachweis in der gewählten Form | KN-Blatt |
 | KN | 3 | Puffer | — |
 
-**Mit fünf Lektionen je Heft** (oberer Wert) verteilen sich die Seiten so — für Heft A und Heft B gleich:
+**Mit vier Lektionen je Heft** (obere Spanne) verteilen sich die Seiten so — für Heft A und Heft B gleich:
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 beginnen | S. 1–4 |
-| 2 | LF1 und LF2 fertig, LF3 beginnen (Quelle bzw. Lehrmittel-Abschnitt, Frage a) | S. 3–5 |
-| 3 | LF3 b) und c), LF4 beginnen | S. 6–7 |
-| 4 | LF4 fertig, Auftrag mit Beispiel, Arbeitsfläche (Heft A: dazu das Gespräch zu zweit) | S. 7–9 |
-| 5 | Arbeitsfläche fertig, Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–12 |
+| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–4 |
+| 2 | LF3 (Quelle bzw. Lehrmittel-Abschnitt, Fragen a) bis c)) und LF4 | S. 5–7 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche (Heft A: dazu das Gespräch zu zweit) | S. 8–9 |
+| 4 | Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 10–12 |
 
-Bei vier Lektionen liegt der Plan dazwischen: Die zusätzliche Lektion geht dorthin, wo die Klasse am meisten Zeit braucht — in Heft A meist LF3 mit dem zweimaligen Hören, in Heft B die Arbeitsfläche.
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss (S. 11–12) zuerst weg. Wo die vierte Lektion hingehört, zeigt die Klasse — in Heft A meist zu LF3 mit dem zweimaligen Hören, in Heft B zur Arbeitsfläche.
 
 > [!hinweis] Wozu der Puffer da ist
 > Fehlt der Puffer, fällt bei der ersten Absenz meist die Rückmeldung zum Auftrag weg — und damit der Grund, den Auftrag überhaupt zu machen. Verplane die Lektion darum nicht mit Stoff. Sie nimmt Nachholarbeit auf oder einen Teil der gestaffelten Fachgespräche.
 
 > [!warnung] Das Gespräch in Heft A braucht Zeit im Zimmer
-> Das Gespräch zu zweit (Schritt 05) dauert mit Rollentausch rund sechs Minuten je Paar; alle Paare sprechen gleichzeitig. Mit drei Lektionen je Heft muss es mit der Übersicht in den Block S. 8–9 passen (30 Minuten): Lass die Übersicht darum schon in der zweiten Lektion beginnen oder gib Heft A eine vierte Lektion.
+> Das Gespräch zu zweit (Schritt 05) dauert mit Rollentausch rund sechs Minuten je Paar; alle Paare sprechen gleichzeitig. Mit drei Lektionen je Heft muss es mit der Übersicht in den Block S. 8–10 passen (Richtwert 45 Minuten): Lass die Übersicht darum schon in der zweiten Lektion beginnen oder gib Heft A eine vierte Lektion.
 
 > [!warnung] Fachgespräch und Statements brauchen mehr Zeit, als die Tabelle zeigt
 > Das Fachgespräch dauert pro Person 30–35 Minuten, Vorbereitung eingerechnet; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du diese Form, verteilst du die Gespräche auf die Rückmeldelektion in Woche 3, die zwei KN-Lektionen und den Puffer, während die anderen am Auftrag weiterarbeiten oder schriftlich verbessern. Im Auftrag gilt dasselbe im Kleinen: Ein Statement dauert 60–90 Sekunden, in einer Dreiergruppe sind das höchstens fünf Minuten, die Diskussion danach 8–10 Minuten — alle Gruppen arbeiten gleichzeitig. Willst du jedes Statement selbst hören, rechne bei 24 Lernenden mit über einer halben Stunde: Höre dann je Lektion nur einige Gruppen und wechsle in der nächsten.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
 Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. **Heft A gibt es nur in der Spur mit Medien** — die Spalte «Spur-abhängig» beschreibt darum für Heft A immer die Medien-Spur, für Heft B beide. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
-| S. | Titel | Lernende tun | Spur-abhängig | Block, Min. |
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1–2: 15–20 |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 5) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte | — | S. 3–4: 30–50 |
+| 3 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte | — | S. 3–4: 15–25 (20) |
 | 4 | Anwenden | LF2 mit Karte | — | |
-| 5 | Analysieren I | LF3: hören bzw. lesen, Frage a) | ohne (nur Heft B): Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 30–50 |
+| 5 | Analysieren I | LF3: hören bzw. lesen, Frage a) | ohne (nur Heft B): Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 20–30 (25) |
 | 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 | ohne (nur Heft B): Denkhilfe vor dem Schreibfeld | S. 7: 15–25 |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–9: 30–50 |
+| 7 | Beurteilen | LF4 | ohne (nur Heft B): Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
+| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–10: 30–60 (45) |
 | 9 | Arbeitsfläche | Produkt herstellen (Heft A: dazu das Gespräch zu zweit) | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | S. 10: 5–10 |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle bzw. des Lehrmittel-Abschnitts | S. 11: 5–10 |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | S. 12: 5–10 |
+| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle bzw. des Lehrmittel-Abschnitts | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo gekürzt wird, entscheidest du. Am knappsten ist in Heft A der Block S. 5–6: Der Radiobeitrag dauert knapp vier Minuten, zweimal gehört sind das acht; mit dem unteren Wert bleiben für drei Fragen gut zwanzig Minuten. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 5–6: Der Radiobeitrag dauert knapp vier Minuten, zweimal gehört sind das acht; mit dem Richtwert bleiben für drei Fragen gut fünfzehn Minuten, mit dem unteren Wert der Spanne nur gut zehn. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Nach dem unteren Wert geht jede Lektion genau auf: S. 1–4 (45), S. 5–7 (45), S. 8–12 (45). Es gibt also keinen Spielraum. Wird LF3 länger, wandert LF4 in die dritte Lektion, und Begriffsnetz und Rückblick (S. 11–12) rücken an den Anfang der nächsten Lektion — oder du gibst dem Heft eine vierte.
+> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 5 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 8, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 9–12). Wird LF3 länger, fällt zuerst der Abschluss (S. 11–12) weg — oder du gibst dem Heft eine vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -302,20 +301,20 @@ Die fünf Schritte auf S. 8, je mit Fundstelle:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** Die Lernenden notieren beim Lesen, was offen bleibt — etwa, wer die zwei Politikerinnen sind und was die Vorlage überhaupt ändert — und halten «Meine erste Antwort» fest. Der Quer-Check auf S. 12 nimmt beides wieder auf.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, was offen bleibt — etwa, wer die zwei Politikerinnen sind und was die Vorlage überhaupt ändert — und halten «Meine erste Antwort» fest. Der Quer-Check auf S. 12 nimmt beides wieder auf.
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen (LF1 die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung, LF3 Aussage, Interesse und Beleg, LF4 Zielkonflikt und Standort), Übersicht in drei Teilen und die Lehrmittel-Kapitel. Hier steht der Kurzeintrag des Radiobeitrags; der QR-Code folgt auf S. 5.
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** LF1 klärt, warum in der Politik dauernd um Einfluss gerungen wird und wer Interessen vertritt: Parteien, Verbände mit Gewerkschaften, NGO, dazu die Lobby (Kap. 6.6, S. 172 und 177–179). Die Box «Wörter für diese Seite» erklärt Parole, Stimmberechtigte und Parlament; die Karte «Einen Begriff erklären» hilft beim Formulieren. Verbände und NGO kommen im Radiobeitrag nicht vor — LF1 braucht sie trotzdem, damit die Lernenden sehen, welche Art von Beteiligten **fehlt**. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse» (Pilot): zwei Aussagen Gleichaltriger, genau eine davon ist eine Fehlvorstellung (wer nur betroffen ist, vertritt keine Gruppe). Die Auflösung steht in den Lösungen.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt, warum in der Politik dauernd um Einfluss gerungen wird und wer Interessen vertritt: Parteien, Verbände mit Gewerkschaften, NGO, dazu die Lobby (Kap. 6.6, S. 172 und 177–179). Die Box «Wörter für diese Seite» erklärt Parole, Stimmberechtigte und Parlament; die Karte «Einen Begriff erklären» hilft beim Formulieren. Verbände und NGO kommen im Radiobeitrag nicht vor — LF1 braucht sie trotzdem, damit die Lernenden sehen, welche Art von Beteiligten **fehlt**. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse» (Pilot): zwei Aussagen Gleichaltriger, genau eine davon ist eine Fehlvorstellung (wer nur betroffen ist, vertritt keine Gruppe). Die Auflösung steht in den Lösungen.
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt eine begründete Vermutung: Welche der vier Grundhaltungen steht hinter der Stimme, die beim Bisherigen bleiben will, und welche hinter der Stimme für den Wechsel (S. 172–173)? Die Lernenden kennen die zwei Politikerinnen hier noch nicht; geprüft wird die Vermutung erst an der Quelle (LF3). Die Karte «3B-Schema» hilft, die Vermutung zu begründen. Auch hier steht der Kasten «Stimmen aus der Klasse»; die Fehlvorstellung lautet: «Wer etwas ändern will, ist automatisch liberal.»
 
 > [!coaching] LF1 und LF2
 > Bei LF1 hilft die Rückfrage: «Wer ist Mitglied, und was will die Gruppe erreichen?» Damit trennen die Lernenden Partei, Verband und NGO, statt Definitionen abzuschreiben. Bei LF2 bestehst du darauf, dass die Grundhaltung aus der **Forderung** abgeleitet wird, nicht aus dem Parteinamen: Was will die Stimme bewahren, was ändern? Wer merkt, dass eine Stimme nicht sauber passt, hat die Grenze des Schemas erkannt, die das Lehrmittel auf S. 173 selbst nennt. Lass die Grundhaltung nicht daraus ableiten, ob eine Stimme bleiben oder wechseln will (S. 173): Im Beitrag berufen sich beide Politikerinnen auf «liberal» — gutes Material fürs Gespräch über Mehrdeutigkeit (SK 11).
 
-**S. 5–6 — Analysieren (Block: 30–50 Min.).** Quelle ist ein Radiobeitrag von SRF Rendez-vous (3:53 Min., ganzer Beitrag), gesendet vor der Abstimmung: Ein Redaktor ordnet die Lager, eine Politikerin der Mitte und eine der GLP begründen ihr Nein bzw. ihr Ja. Anlass ist der Satz aus der Situation: «Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen.» Die Lernenden hören zweimal — zuerst, wer spricht, dann die Zeitmarken. Frage a) steht auf S. 5 (wer spricht und was will jede Person, drei Aussagen mit Zeitmarke) und wird **auf einem separaten Blatt** festgehalten: Die Lernenden zeichnen eine Tabelle mit den Spalten Wer spricht · Zeitmarke · Aussage · Will erreichen und füllen drei Zeilen für die drei Stimmen (Redaktor, Mitte, GLP); Name und Seite kommen oben aufs Blatt, das Blatt wird ins Heft gelegt oder mit der Abgabe eingereicht (Leerblätter bereithalten). Im Heft bleibt das kurze Feld «Das Wichtigste daraus» (2–3 Linien), damit b) und c) weiterarbeiten können; b) und c) stehen auf S. 6: b) fragt, welche betroffenen Paare der Beitrag nennt und was über das Paar der Schwester **nicht** im Beitrag steht; c) verlangt zwei Personen mit Interesse, Wert und Zeitmarke — der Baustein für Schritt 03, zusammen mit b) (den betroffenen Paaren). Die Brücke enthält die Zeile «Meine Vermutung aus LF2 trifft (nicht) zu, denn …»: Dort prüfen die Lernenden ihre Grundhaltung aus LF2 (Schritt 02). Die Box «Wörter zur Quelle» erklärt Fraktionschefin, Wirtschaftsgemeinschaft und Heiratsstrafe; die Karte «Stichwortnotizen» stützt das Mitschreiben beim Hören. Die Hilfen stehen neben der Frage, zu der sie gehören: das zweimalige Hören bei a), der Hinweis zu den Ehepaaren bei b). Als Stütze: Lass bei Bedarf die erste Zeile des Blatts gemeinsam ausfüllen.
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Quelle ist ein Radiobeitrag von SRF Rendez-vous (3:53 Min., ganzer Beitrag), gesendet vor der Abstimmung: Ein Redaktor ordnet die Lager, eine Politikerin der Mitte und eine der GLP begründen ihr Nein bzw. ihr Ja. Anlass ist der Satz aus der Situation: «Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen.» Die Lernenden hören zweimal — zuerst, wer spricht, dann die Zeitmarken. Frage a) steht auf S. 5 (wer spricht und was will jede Person, drei Aussagen mit Zeitmarke) und wird **auf einem separaten Blatt** festgehalten: Die Lernenden zeichnen eine Tabelle mit den Spalten Wer spricht · Zeitmarke · Aussage · Will erreichen und füllen drei Zeilen für die drei Stimmen (Redaktor, Mitte, GLP); Name und Seite kommen oben aufs Blatt, das Blatt wird ins Heft gelegt oder mit der Abgabe eingereicht (Leerblätter bereithalten). Im Heft bleibt das kurze Feld «Das Wichtigste daraus» (2–3 Linien), damit b) und c) weiterarbeiten können; b) und c) stehen auf S. 6: b) fragt, welche betroffenen Paare der Beitrag nennt und was über das Paar der Schwester **nicht** im Beitrag steht; c) verlangt zwei Personen mit Interesse, Wert und Zeitmarke — der Baustein für Schritt 03, zusammen mit b) (den betroffenen Paaren). Die Brücke enthält die Zeile «Meine Vermutung aus LF2 trifft (nicht) zu, denn …»: Dort prüfen die Lernenden ihre Grundhaltung aus LF2 (Schritt 02). Die Box «Wörter zur Quelle» erklärt Fraktionschefin, Wirtschaftsgemeinschaft und Heiratsstrafe; die Karte «Stichwortnotizen» stützt das Mitschreiben beim Hören. Die Hilfen stehen neben der Frage, zu der sie gehören: das zweimalige Hören bei a), der Hinweis zu den Ehepaaren bei b). Als Stütze: Lass bei Bedarf die erste Zeile des Blatts gemeinsam ausfüllen.
 
-**S. 7 — Beurteilen (Block: 15–25 Min.).** LF4 stellt die eigene Position gegen die Gegenposition: Die Lernenden wählen, welcher Stimme sie eher folgen, nennen den stärksten Einwand der Gegenseite mit Zeitmarke und entscheiden, ob sie dabei bleiben. Die Karte «3B-Schema» hilft beim Bau. Der Kasten «Vertiefung» steht nicht hier, sondern auf S. 12; er ist freiwillig.
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 stellt die eigene Position gegen die Gegenposition: Die Lernenden wählen, welcher Stimme sie eher folgen, nennen den stärksten Einwand der Gegenseite mit Zeitmarke und entscheiden, ob sie dabei bleiben. Die Karte «3B-Schema» hilft beim Bau. Der Kasten «Vertiefung» steht nicht hier, sondern auf S. 12; er ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video 00:57–02:21) — warum die Kantone dagegen sind
 > Erwartet: Die Kantone sehen einen grundlegenden Systemwechsel und einen Eingriff in ihre eigene Steuerhoheit, dazu viel Arbeit für neue Gesetze (00:57–01:17); sie müssten mehr Steuererklärungen bearbeiten und erhielten weniger Geld (01:25–01:39). Die Befürworterin der FDP hält dagegen, ein zweites Einkommen lohne sich dann wieder, und davon hätten auch die Kantone etwas (02:04–02:21). Wer weiterschaut, findet zwei Kantone, die verschieden urteilen (ab 02:33). Gut ist eine Antwort, die die Kantone als eigene Beteiligte mit eigenem Interesse erkennt — weder Partei noch Verband.
@@ -328,18 +327,18 @@ Die fünf Schritte auf S. 8, je mit Fundstelle:
 > [!coaching] Standort gegen Einwand
 > Eine gute Antwort auf LF4 hat drei Teile: wem ich folge und warum, den stärksten Einwand der anderen Seite **mit Zeitmarke** und meinen Entscheid, ob ich bleibe oder wechsle. Nicht tragfähig: «Beide haben ein bisschen recht» — das klingt ausgewogen, entscheidet aber nichts. Gelungen ist etwa: «Ich folge eher der einen Seite; der Einwand, wer dabei mehr zahlt, trifft mich, aber ich bleibe, weil …» — und wer wechselt, darf das genauso begründen.
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** Die Schritte 01–05 tragen je eine Fundstelle (S. 3, 4, 6, 7, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte nennen nur Begriffe, die das Heft übt. Darunter steht ein Beispiel **an einem anderen Fall** (offene Läden am Sonntag), als Netz gezeichnet: Beteiligte links dafür, rechts dagegen, je mit Interesse, Zeitmarke und Wert an der Linie, die Legende unterscheidet Organisation und Betroffene ohne Organisation; daneben Zielkonflikt, Standort und eine beantwortete Rückfrage. Es zeigt die Form, nicht die Lösung. Die mögliche Lösung zum Radiobeitrag steht im Dokument **«Lösungen»** — zeig sie erst, wenn die eigene Übersicht steht.
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–05 tragen je eine Fundstelle (S. 3, 4, 6, 7, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte nennen nur Begriffe, die das Heft übt. Darunter steht ein Beispiel **an einem anderen Fall** (offene Läden am Sonntag), als Netz gezeichnet: Beteiligte links dafür, rechts dagegen, je mit Interesse, Zeitmarke und Wert an der Linie, die Legende unterscheidet Organisation und Betroffene ohne Organisation; daneben Zielkonflikt, Standort und eine beantwortete Rückfrage. Es zeigt die Form, nicht die Lösung. Die mögliche Lösung zum Radiobeitrag steht im Dokument **«Lösungen»** — zeig sie erst, wenn die eigene Übersicht steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–9).** Hier entsteht die Interessen-Übersicht: drei bis vier Beteiligte aus dem Beitrag, mit Aussage in Stichworten, Interesse, Wert und Zeitmarke als Beleg (Wert und Beleg verlangt das Heft bei mindestens zwei Personen), dazu der markierte Zielkonflikt und zwei Sätze «Mein Standort». Zu den Beteiligten zählen auch die zwei Gruppen von Ehepaaren, die der Redaktor als Betroffene nennt; sie sprechen nicht selbst. Für sie gilt: Interesse als Folgerung (Beleg 01:26), Wert «nicht genannt». Darunter steht die Karte «Akteurskarte bauen».
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Interessen-Übersicht: drei bis vier Beteiligte aus dem Beitrag, mit Aussage in Stichworten, Interesse, Wert und Zeitmarke als Beleg (Wert und Beleg verlangt das Heft bei mindestens zwei Personen), dazu der markierte Zielkonflikt und zwei Sätze «Mein Standort». Zu den Beteiligten zählen auch die zwei Gruppen von Ehepaaren, die der Redaktor als Betroffene nennt; sie sprechen nicht selbst. Für sie gilt: Interesse als Folgerung (Beleg 01:26), Wert «nicht genannt». Darunter steht die Karte «Akteurskarte bauen».
 
 > [!coaching] Das Gespräch zu zweit (Schritt 05)
 > Das Gespräch übt, was das Fachgespräch im KN verlangt: auf Rückfragen antworten. Beide Rollen haben einen Auftrag. **Wer spricht**, legt den Standort in einer Minute dar und antwortet auf zwei Rückfragen und den Einwand. **Das Gegenüber** stellt zwei Rückfragen, etwa «Woran hörst du das?» und «Wer zahlt?», bringt den Einwand aus LF4 (den stärksten der Gegenseite) und notiert, welche Antwort überzeugt hat. Dann tauschen. Die Gesprächsnotiz (zwei Rückfragen, Einwand, Antworten) steht auf der Rückseite der Übersicht und gehört zu den Abgaben.
 
-**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle — fehlt bei einer Person mit eigener Stimme Wert oder Beleg, ergänzen sie ihn — und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (eine weitere Stimme, etwa die Kantone).
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle — fehlt bei einer Person mit eigener Stimme Wert oder Beleg, ergänzen sie ihn — und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (eine weitere Stimme, etwa die Kantone).
 
-**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle.
 
-**S. 12 — Rückblick (Block: 5–10 Min.).** Quer-Check, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: wie man ein Interesse zuerst klärt, die Form der Übersicht und was noch unklar ist. Darunter der Kasten «Vertiefung» (freiwillig). Der Auftragsbogen greift auf die Übersicht zurück — das Heft bleibt darum bei den Lernenden.
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: wie man ein Interesse zuerst klärt, die Form der Übersicht und was noch unklar ist. Darunter der Kasten «Vertiefung» (freiwillig). Der Auftragsbogen greift auf die Übersicht zurück — das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -467,23 +466,23 @@ Die fünf Schritte — 01 bis 04 auf S. 8, je mit Fundstelle, Schritt 05 auf S. 
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** Die Lernenden notieren, was sie über den Clip nicht wissen — wer spricht, woher das Logo stammt, warum sie ihn so oft sehen —, und halten «Meine erste Antwort» fest. Genau diese Lücken prüft LF2 mit den drei Checks.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden notieren, was sie über den Clip nicht wissen — wer spricht, woher das Logo stammt, warum sie ihn so oft sehen —, und halten «Meine erste Antwort» fest. Genau diese Lücken prüft LF2 mit den drei Checks.
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Medien-Spur steht hier der Kurzeintrag der Grafik; der QR-Code folgt auf S. 5.
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** LF1 klärt die vier Mittel, mit denen Medien lenken, was wir wahrnehmen — Auswahl der Themen, Gewichtung, Wortwahl, Bildmanipulation —, dazu Fake News und zwei Wege, sich selbst zu schützen (Kap. 7.1, S. 187–189). Neu im Pflichtteil: Im Feed wählt ein **Algorithmus** aus, und eine **Filterblase** entsteht, wenn man fast nur sieht, was zu den eigenen Ansichten passt. Beide Begriffe stehen **nicht im Lehrmittel**; die Lernenden erarbeiten sie über die Auswahl und Gewichtung einer Redaktion auf S. 188 («Wer wählt im Feed aus?»). Die Lösung kennzeichnet das als Deutung. Die Box «Wörter für diese Seite» erklärt Redaktion, tendenziös und retuschieren; die Karte «Einen Begriff erklären» hilft beim Formulieren.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt die vier Mittel, mit denen Medien lenken, was wir wahrnehmen — Auswahl der Themen, Gewichtung, Wortwahl, Bildmanipulation —, dazu Fake News und zwei Wege, sich selbst zu schützen (Kap. 7.1, S. 187–189). Neu im Pflichtteil: Im Feed wählt ein **Algorithmus** aus, und eine **Filterblase** entsteht, wenn man fast nur sieht, was zu den eigenen Ansichten passt. Beide Begriffe stehen **nicht im Lehrmittel**; die Lernenden erarbeiten sie über die Auswahl und Gewichtung einer Redaktion auf S. 188 («Wer wählt im Feed aus?»). Die Lösung kennzeichnet das als Deutung. Die Box «Wörter für diese Seite» erklärt Redaktion, tendenziös und retuschieren; die Karte «Einen Begriff erklären» hilft beim Formulieren.
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 wendet die drei Checks aus Kap. 20.7, S. 447 auf den Clip an und sammelt fünf Inhalte, die den Lernenden zuletzt angezeigt oder geschickt wurden, je mit Herkunft, Fakt oder Meinung und einem möglichen Grund der Anzeige («Warum wurde mir das angezeigt?», Spalte «Warum?»); damit steht das Rohmaterial des Protokolls schon hier. Chat-Inhalte werden **ohne Namen von Personen** notiert. Der Kasten «Stimmen aus der Klasse» (Pilot) steht hier mit der Fehlvorstellung «Wenn mir ein Clip oft angezeigt wird, stimmt er auch.» Die Karte «Fake News im Netz erkennen» fasst die drei Checks zusammen.
 
 > [!coaching] LF1 und LF2
 > Lass bei LF1 zu jedem der vier Mittel ein Beispiel aus dem eigenen Feed suchen; so werden die Begriffe zu Wörtern für die Spalte «Merkmal». Bei LF2 bestehst du darauf, dass jeder Check ein Ergebnis **und** eine offene Stelle hat: Der Quellen-Check zeigt beim Clip, dass kein Absender da ist, sagt aber noch nicht, ob die Behauptung falsch ist. Die fünf Inhalte schreiben die Lernenden aus dem Gedächtnis auf — Stichworte, ohne Namen von Personen, keine Bildschirmfotos. Beim «Warum angezeigt?» ist eine Vermutung erlaubt; den genauen Grund kennt auch die Plattform nicht offen.
 
-**S. 5–6 — Analysieren (Block: 30–50 Min.).** Anlass ist der Satz aus der Situation: «Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet.» Frage a) steht auf S. 5, b) und c) auf S. 6; c) vergleicht mit den eigenen fünf Inhalten aus LF2 und ist der Baustein für Schritt 03.
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation: «Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet.» Frage a) steht auf S. 5, b) und c) auf S. 6; c) vergleicht mit den eigenen fünf Inhalten aus LF2 und ist der Baustein für Schritt 03.
 
 - *Spur ohne Medien:* Kasten «Lehrmittel-Abschnitt» Kap. 20.7, S. 446–447, bis vor die Tabelle der drei Checks (die gehört zu LF2). a) fragt nach drei Aussagen zu Mediennutzung und Fake News mit Seite, b) was davon sich im Klassenchat zeigt und was das Lehrmittel am Clip nicht erklärt. Die Werte im Balkendiagramm auf S. 446 zählen nicht als Beleg, nur der Fliesstext. Karte: «Lesen in fünf Schritten (SQ3R)».
 - *Spur mit Medien:* Quelle ist eine Grafik aus JAMESfocus (ZHAW, PDF-Seite 20): die Abbildung mit zwei Absätzen dazu, rund 220 Wörter. a) fragt nach zwei häufigen und zwei seltenen Prüfwegen mit Wert (**Stand 2018**), b) welcher Prüfweg beim Clip geholfen hätte und, mit der **JAMES-Studie 2026** (Abb. 37, QR-Seite), was sich seit 2018 verändert hat: Wo informieren sich Jugendliche heute, und warum muss man KI-Antworten prüfen? Die Hilfen stehen neben der Frage, zu der sie gehören. Die Box «Wörter zur Quelle» erklärt Mehrfachnennung, seriös und Factcheck-Website; Karte: «Eine Grafik lesen». Lass zuerst Titel und Text lesen: Wer wurde wann befragt, und wofür steht die Prozentzahl?
 
-**S. 7 — Beurteilen (Block: 15–25 Min.).** LF4 nimmt die drei Checks als Modell und misst sie am eigenen Alltag im Gruppenchat; am Ende steht eine eigene Regel mit einem Gegenargument. Die Frage ist in beiden Spuren wortgleich und endet mit dem Gegenargument «Darf man so einen Clip überhaupt verbieten?»: Das Lehrmittel nennt die Meinungsfreiheit mit ihren Grenzen auf Kap. 7.1, S. 186 (Persönlichkeitsschutz, Antirassismusgesetz, Jugendschutz). Die Karte «3B-Schema» hilft beim Bau.
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 nimmt die drei Checks als Modell und misst sie am eigenen Alltag im Gruppenchat; am Ende steht eine eigene Regel mit einem Gegenargument. Die Frage ist in beiden Spuren wortgleich und endet mit dem Gegenargument «Darf man so einen Clip überhaupt verbieten?»: Das Lehrmittel nennt die Meinungsfreiheit mit ihren Grenzen auf Kap. 7.1, S. 186 (Persönlichkeitsschutz, Antirassismusgesetz, Jugendschutz). Die Karte «3B-Schema» hilft beim Bau.
 
 - *Spur ohne Medien:* Modell gegen eigenen Fall, mit der Denkhilfe auf S. 7 (Was die Checks verlangen · Wo es im Alltag hakt · Meine Regel). Zwei Zeilen genügen.
 - *Spur mit Medien:* ebenfalls Modell gegen eigenen Fall; die kleinen Werte aus LF3 (wer den Absender prüft, wer gar nicht prüft) liefern den Anlass für die Regel. Der Kasten «Vertiefung» steht auf S. 12 und ist freiwillig.
@@ -496,18 +495,18 @@ Die fünf Schritte — 01 bis 04 auf S. 8, je mit Fundstelle, Schritt 05 auf S. 
 > Erwartet: Plattformen wählen mit festgelegten Schritten aus, was jemand zu sehen bekommt, wie mit einem Filter — das heisst Algorithmus (Abs. 1). Mit hinein spielen Gerät, Surfverhalten, Likes und Teilen, Standort und Sprache, Tageszeit und das, was die eigenen Kontakte tun (Abs. 2–7); so wird der Newsfeed persönlich zugeschnitten, und wie genau, legen die Plattformen meist nicht offen (Abs. 8–9). Die Filterblase: Man sieht vor allem, was zu den eigenen Interessen und Ansichten passt, Abweichendes fällt weg, ohne dass man es merkt (Abs. 10). Gegenmittel sind, bewusst auch anderen Personen zu folgen und Gezeigtes regelmässig zu hinterfragen (Abs. 11–12).
 > Grenze: Die Seite stammt von einer österreichischen Fachstelle, trägt kein Datum und nennt Plattformen beim Namen. Dass der Clip der Situation dreimal kam, weil Kontakte ihn teilten, ist eine Vermutung, die die Seite nur allgemein stützt.
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7). Schritt 03 verlangt, die Antwort c) aus LF3 mit dem eigenen Protokoll zu vergleichen, Schritt 04 die Regel als Reflexion in Ich-Form, mit Gegenargument. Darunter steht ein Beispiel **an einem anderen Fall**, Inhalten zu Training und Ernährung: eine Tabelle mit fünf Zeilen und sechs Spalten (neu «Warum?»), darunter ein kurzer Fliesstext mit einer Regel, die auch sagt, was sie kostet. Die Tabelle bleibt hier Tabelle — eine grafische Form gäbe das Protokoll nicht her. Die mögliche Lösung zum Clip steht im Dokument **«Lösungen»** der jeweiligen Spur — zeig sie erst, wenn das eigene Protokoll steht.
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7). Schritt 03 verlangt, die Antwort c) aus LF3 mit dem eigenen Protokoll zu vergleichen, Schritt 04 die Regel als Reflexion in Ich-Form, mit Gegenargument. Darunter steht ein Beispiel **an einem anderen Fall**, Inhalten zu Training und Ernährung: eine Tabelle mit fünf Zeilen und sechs Spalten (neu «Warum?»), darunter ein kurzer Fliesstext mit einer Regel, die auch sagt, was sie kostet. Die Tabelle bleibt hier Tabelle — eine grafische Form gäbe das Protokoll nicht her. Die mögliche Lösung zum Clip steht im Dokument **«Lösungen»** der jeweiligen Spur — zeig sie erst, wenn das eigene Protokoll steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–9).** Oben die Tabelle mit fünf Inhalten aus Feed und Chat in den sechs Spalten, darunter die Reflexion in drei bis vier Sätzen mit einer eigenen Regel. Wer keine fünf Inhalte mehr weiss, darf den Clip aus der Situation als einen davon führen. Darunter steht die Karte «Warum sehe ich das?» für die neue Spalte.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Oben die Tabelle mit fünf Inhalten aus Feed und Chat in den sechs Spalten, darunter die Reflexion in drei bis vier Sätzen mit einer eigenen Regel. Wer keine fünf Inhalte mehr weiss, darf den Clip aus der Situation als einen davon führen. Darunter steht die Karte «Warum sehe ich das?» für die neue Spalte.
 
 > [!coaching] Eine Regel, die etwas kostet
 > Eine Regel taugt, wenn man in einer Woche sagen kann, ob man sie eingehalten hat, und wenn sie nennt, worauf man dafür verzichtet. «Ich prüfe künftig alles» hält niemand durch und kostet scheinbar nichts. Tragfähig ist ein Wenn-dann-Satz, der eine Grenze zieht: wann ich prüfe, wann ich nachfrage, wann ich nicht weiterleite. Die Karte «3B-Schema» hilft beim Bau: die Regel als Behauptung, die Begründung, ein Beispiel aus dem Protokoll — und ein Gegenargument, auf das die Regel antwortet.
 
-**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** Hier steht Schritt 05: die Punkteskala der zwei Kriterien (Spalte «Selbst»), eine Überarbeitung — etwa ein fehlendes Gegenargument in der Reflexion —, eine Rückmeldung, Checkliste und Plus.
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05: die Punkteskala der zwei Kriterien (Spalte «Selbst»), eine Überarbeitung — etwa ein fehlendes Gegenargument in der Reflexion —, eine Rückmeldung, Checkliste und Plus.
 
-**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** Begriffsnetz mit mindestens fünf beschrifteten Verbindungen, eine davon zum Feld «gilt auch bei …», und zwei eigene Begriffe aus LF3 in den leeren Knoten; darunter das Glossar des Hefts, je nach Spur mit den Begriffen aus dem Lehrmittel-Abschnitt oder aus der Quelle.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Verbindungen, eine davon zum Feld «gilt auch bei …», und zwei eigene Begriffe aus LF3 in den leeren Knoten; darunter das Glossar des Hefts, je nach Spur mit den Begriffen aus dem Lehrmittel-Abschnitt oder aus der Quelle.
 
-**S. 12 — Rückblick (Block: 5–10 Min.).** Quer-Check (Frage 1 fragt auch, warum der Clip angezeigt wurde), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: die drei Checks, die eigene Regel und das noch Unklare; der Auftragsbogen greift auf die Checks und die Regel zurück. In der Medien-Spur folgt der Kasten «Vertiefung» (freiwillig).
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check (Frage 1 fragt auch, warum der Clip angezeigt wurde), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: die drei Checks, die eigene Regel und das noch Unklare; der Auftragsbogen greift auf die Checks und die Regel zurück. In der Medien-Spur folgt der Kasten «Vertiefung» (freiwillig).
 
 ### Typische Stolpersteine
 

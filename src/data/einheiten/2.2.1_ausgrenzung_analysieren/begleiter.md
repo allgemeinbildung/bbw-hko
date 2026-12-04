@@ -144,22 +144,24 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 > [!warnung] Fachgespräch und Redebeiträge brauchen mehr Zeit, als die Tabelle zeigt
 > Das Fachgespräch dauert pro Person 30–35 Minuten, Vorbereitung eingerechnet; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du diese Form, verteilst du die Gespräche auf die Rückmeldelektion in Woche 3, die zwei KN-Lektionen und den Puffer, während die anderen am Auftrag weiterarbeiten oder schriftlich verbessern. In Heft B gilt dasselbe im Kleinen: Ein Redebeitrag dauert eine Minute, dazu kommt eine Rückfrage mit Antwort; ein Paar braucht für beide Durchgänge etwa fünf Minuten, und alle Paare sprechen gleichzeitig. Willst du jeden Redebeitrag selbst hören, sind das bei 24 Lernenden zwölf Paare und rund eine Stunde — höre dann je Lektion nur einige Paare. Das Gespräch im Auftrag dauert 6–8 Minuten je Dreiergruppe, ebenfalls gleichzeitig.
 
-### Seitenplan eines Hefts (135 Minuten)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-| S. | Teil | Arbeit der Lernenden | Min. |
+| S. | Teil | Arbeit der Lernenden | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und offene Fragen notieren | 6 |
-| 2 | Mein Ziel | Produkt und Weg über die Leitfragen ansehen | 4 |
-| 3 | LF1 Verstehen | Kette (A) oder Werte und Normen (B) klären | 11 |
-| 4 | LF2 Anwenden | Privat und öffentlich prüfen (A) oder Plakat beschreiben (B) | 18 |
-| 5 | LF3 Analysieren | a) Vier Funde auf einem separaten Blatt belegen | 17 |
-| 6 | LF3 Analysieren | b) auf den Fall beziehen, c) den Baustein für Schritt 03 schreiben | 8 |
-| 7 | LF4 Beurteilen | Grenze (A) oder Standpunkt (B) begründen. Denkhilfe in B ohne Medien | 14 |
-| 8 | Auftrag mit Beispiel | Fünf Schritte, Beispiel und Abgaben prüfen | 7 |
-| 9 | Arbeitsfläche | Prüfbericht (A) oder Kommentar und Stichwortzettel (B) erstellen | 35 |
-| 10 | Prüfen und überarbeiten | Kriterien anwenden. In B am Schluss sprechen und nachfragen | 5 |
-| 11 | Begriffsnetz und Glossar | Begriffe verbinden und ergänzen | 5 |
-| 12 | Rückblick | Quer-Check und Mitnahme festhalten. Freiwillige Vertiefungen in den Medien-Spuren | 5 |
+| 1 | Situation | Fall lesen und offene Fragen notieren | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt und Weg über die Leitfragen ansehen | |
+| 3 | LF1 Verstehen | Kette (A) oder Werte und Normen (B) klären | S. 3–4: 15–25 (20) |
+| 4 | LF2 Anwenden | Privat und öffentlich prüfen (A) oder Plakat beschreiben (B) | |
+| 5 | LF3 Analysieren | a) Vier Funde auf einem separaten Blatt belegen | S. 5–6: 20–30 (25) |
+| 6 | LF3 Analysieren | b) auf den Fall beziehen, c) den Baustein für Schritt 03 schreiben | |
+| 7 | LF4 Beurteilen | Grenze (A) oder Standpunkt (B) begründen. Denkhilfe in B ohne Medien | S. 7: 10–20 (15) |
+| 8 | Auftrag mit Beispiel | Fünf Schritte, Beispiel und Abgaben prüfen | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Prüfbericht (A) oder Kommentar und Stichwortzettel (B) erstellen | |
+| 10 | Prüfen und überarbeiten | Kriterien anwenden. In B am Schluss sprechen und nachfragen | |
+| 11 | Begriffsnetz und Glossar | Begriffe verbinden und ergänzen | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check und Mitnahme festhalten. Freiwillige Vertiefungen in den Medien-Spuren | |
+
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg.
 
 Mit S. 9 bereits in der zweiten Lektion beginnen. Für LF3 a) in allen Spuren Leerblätter bereithalten. Die Lernenden schreiben Name und Heftseite oben aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
 

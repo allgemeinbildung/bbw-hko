@@ -142,22 +142,24 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 > [!warnung] Fachgespräch, Planungsgespräch und Abfragerunde brauchen Zeit
 > Das Fachgespräch dauert 30–35 Minuten pro Person; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du es, staffle die Gespräche über Woche 3 (Lektion 3) und Woche 4 samt Puffer, während die anderen am Auftrag weiterarbeiten. Mini Case und Werkschau passen in die zwei Lektionen. In Heft A rechnet das Produkt mit rund fünf Minuten je Plan, pro Paar also mit rund zehn Minuten Gespräch, dazu kommt die Anpassungsnotiz; die Paare arbeiten gleichzeitig, der Plan muss vorher gezeichnet sein. In Heft B braucht die Abfragerunde die ganze Zeit für die Arbeitsfläche auf S. 9, wenn die Lernenden den Übe-Prompt erst bauen und testen müssen.
 
-### Seitenplan Fassung 4 (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-| S. | Titel | Lernende tun | Min. |
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und Ausgangslage klären. | 8 |
-| 2 | Mein Ziel | Eigenes Ziel für das Heft formulieren. | 4 |
-| 3 | LF1 Verstehen | A: Regeln und ABC erklären. B: Lernstrategien und Wirkung erklären. | 10 |
-| 4 | LF2 Anwenden | A: Reserve rechnen und Lernstoff ordnen. B: Lernziel und Leseplan erstellen. | 13 |
-| 5 | LF3 Analysieren, a) | Lehrmittel oder Artikel lesen und vier Funde mit Stellen notieren. | 17 |
-| 6 | LF3 Analysieren, b) und c) | Funde mit dem Fall vergleichen und einen Baustein fürs Produkt ableiten. | 8 |
-| 7 | LF4 Beurteilen | Varianten abwägen. Ohne Medien mit Denkhilfe, mit Medien mit freiwilliger Vertiefung. | 15 |
-| 8 | Auftrag mit Beispiel | Schritte, Abgaben und das Produktbeispiel ansehen. | 5 |
-| 9 | Arbeitsfläche | A: Plan und Gesprächsnotiz. B: Übe-Prompt, Protokoll und Lernstand. | 35 |
-| 10 | Prüfen und überarbeiten | Rückmeldung und Kriterien nutzen. | 8 |
-| 11 | Begriffsnetz und Glossar | Beziehungen beschriften und zwei Begriffe aus LF3 ergänzen. | 7 |
-| 12 | Rückblick | Quer-Check, Mitnahme und Abschluss-Checkliste ausfüllen. | 5 |
+| 1 | Situation | Fall lesen und Ausgangslage klären. | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Eigenes Ziel für das Heft formulieren. | |
+| 3 | LF1 Verstehen | A: Regeln und ABC erklären. B: Lernstrategien und Wirkung erklären. | S. 3–4: 15–25 (20) |
+| 4 | LF2 Anwenden | A: Reserve rechnen und Lernstoff ordnen. B: Lernziel und Leseplan erstellen. | |
+| 5 | LF3 Analysieren, a) | Lehrmittel oder Artikel lesen und vier Funde mit Stellen notieren. | S. 5–6: 20–30 (25) |
+| 6 | LF3 Analysieren, b) und c) | Funde mit dem Fall vergleichen und einen Baustein fürs Produkt ableiten. | |
+| 7 | LF4 Beurteilen | Varianten abwägen. Ohne Medien mit Denkhilfe, mit Medien mit freiwilliger Vertiefung. | S. 7: 10–20 (15) |
+| 8 | Auftrag mit Beispiel | Schritte, Abgaben und das Produktbeispiel ansehen. | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | A: Plan und Gesprächsnotiz. B: Übe-Prompt, Protokoll und Lernstand. | |
+| 10 | Prüfen und überarbeiten | Rückmeldung und Kriterien nutzen. | |
+| 11 | Begriffsnetz und Glossar | Beziehungen beschriften und zwei Begriffe aus LF3 ergänzen. | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, Mitnahme und Abschluss-Checkliste ausfüllen. | |
+
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg.
 
 Halte für LF3 a) Leerblätter bereit. Die Lernenden schreiben vier Funde mit Seite oder Absatz aufs Blatt, übernehmen den wichtigsten ins Heft und legen das Blatt ins Heft oder reichen es mit der Abgabe ein.
 
@@ -279,7 +281,7 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen und rechnen nach: fünf Abende zu drei Stunden, davon vierzehn vergeben, vier fallen weg. Lass sie die fünf Aufgaben des Plans vom Sonntag herausschreiben; sie brauchen sie in LF2 und LF4. In der Spur mit Medien stehen der Kurzeintrag auf S. 2 und die Quellenkarte auf S. 5.
+**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen und rechnen nach: fünf Abende zu drei Stunden, davon vierzehn vergeben, vier fallen weg. Lass sie die fünf Aufgaben des Plans vom Sonntag herausschreiben; sie brauchen sie in LF2 und LF4. In der Spur mit Medien stehen der Kurzeintrag auf S. 2 und die Quellenkarte auf S. 5.
 
 **S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt drei Grundsätze, ABC und einen Vorteil digitaler Planung (Kap. 20.5, S. 442–443). LF2 rechnet neun Stunden verplant und sechs frei nach Richtwert, am Sonntag vierzehn und eine. Danach ordnen die Lernenden je ein Thema ihrer Berufskunde-Prüfung mit Grund nach A, B und C.
 
@@ -439,7 +441,7 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen und halten fest, wie im Fall bisher gelesen wurde und was beim Abfragen fehlte. Lass sie die zwei Wege am Schluss der Situation in je einem Stichwort notieren — es sind die zwei Pole des Hefts. In der Spur mit Medien stehen der Kurzeintrag auf S. 2 und die Quellenkarte auf S. 5.
+**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen und halten fest, wie im Fall bisher gelesen wurde und was beim Abfragen fehlte. Lass sie die zwei Wege am Schluss der Situation in je einem Stichwort notieren — es sind die zwei Pole des Hefts. In der Spur mit Medien stehen der Kurzeintrag auf S. 2 und die Quellenkarte auf S. 5.
 
 **S. 2–4 — Ziel, LF1 und LF2.** LF1 verlangt vier Lernstrategien aus Kap. 20.6, S. 444, je mit ihrer Wirkung: verteilt lernen, mehrere Eingangskanäle, nur Verstandenes lernen, gegenseitig abfragen. LF2 verlangt ein Lernziel, das die fünf SMART-Kriterien erfüllt (Kap. 20.3, S. 438), und ordnet die fünf Leseschritte aus Kap. 17.1, S. 380 den zehn Tagen zu.
 

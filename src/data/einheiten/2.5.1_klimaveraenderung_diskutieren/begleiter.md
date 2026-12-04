@@ -138,24 +138,24 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 > [!warnung] Fachgespräch und Statements brauchen mehr Zeit, als es scheint
 > Das Fachgespräch dauert laut KN-Blatt 30 bis 35 Minuten pro Person, davon 15 bis 20 Minuten im Gespräch mit dir. Bei zwanzig Lernenden sind das fünf bis knapp sieben Stunden reine Gesprächszeit — das passt nicht in zwei Lektionen. Staffle es über mehrere Tage oder wähle es nur für einen Teil der Klasse; Mini Case und Werkschau passen in die zwei Lektionen. In Heft B hält jede Person ein Statement von rund zwei Minuten und erwidert auf einen Einwand: Rechne mit etwa vier Minuten pro Person. In Runden zu dritt oder zu viert, die gleichzeitig laufen, dauert das zwölf bis sechzehn Minuten; im Plenum mit zwanzig Statements sprengt es die Lektion.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Die Zeitangaben sind ein Vorschlag für drei Lektionen. Halte für LF3 in beiden Spuren Leerblätter bereit. Die Lernenden schreiben Name und Heftseite aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Halte für LF3 in beiden Spuren Leerblätter bereit. Die Lernenden schreiben Name und Heftseite aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
 
-| S. | Titel | Lernende tun | Min. |
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall, Leitfrage und Spannungsfeld erschliessen | 7 |
-| 2 | Mein Ziel | Ziel und Vorgehen festhalten | 4 |
-| 3 | LF1 Verstehen | Begriffe und Zusammenhänge im Lehrmittel klären | 13 |
-| 4 | LF2 Anwenden | Wissen auf den eigenen Fall anwenden | 13 |
-| 5 | LF3 Analysieren a) | Lehrmittel lesen oder Beitrag ansehen. Vier Funde auf dem separaten Blatt festhalten | 18 |
-| 6 | LF3 Analysieren b) und c) | Funde auf den Fall beziehen und einen Baustein für Schritt 03 schreiben | 9 |
-| 7 | LF4 Beurteilen | Aussagen oder Positionen abwägen und einen Entscheid begründen | 12 |
-| 8 | Auftrag mit Beispiel | Schritte und Beispiel lesen | 6 |
-| 9 | Arbeitsfläche | Beschreibung oder Stichwortkarte erstellen. In B Statement und Gespräch führen | 35 |
-| 10 | Prüfen und überarbeiten | Produkt prüfen und eine Stelle verbessern | 7 |
-| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe nachschlagen | 6 |
-| 12 | Rückblick | Quercheck, Transfer und Rückblick ausfüllen | 5 |
+| 1 | Situation | Fall, Leitfrage und Spannungsfeld erschliessen | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Ziel und Vorgehen festhalten | |
+| 3 | LF1 Verstehen | Begriffe und Zusammenhänge im Lehrmittel klären | S. 3–4: 15–25 (20) |
+| 4 | LF2 Anwenden | Wissen auf den eigenen Fall anwenden | |
+| 5 | LF3 Analysieren a) | Lehrmittel lesen oder Beitrag ansehen. Vier Funde auf dem separaten Blatt festhalten | S. 5–6: 20–30 (25) |
+| 6 | LF3 Analysieren b) und c) | Funde auf den Fall beziehen und einen Baustein für Schritt 03 schreiben | |
+| 7 | LF4 Beurteilen | Aussagen oder Positionen abwägen und einen Entscheid begründen | S. 7: 10–20 (15) |
+| 8 | Auftrag mit Beispiel | Schritte und Beispiel lesen | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Beschreibung oder Stichwortkarte erstellen. In B Statement und Gespräch führen | |
+| 10 | Prüfen und überarbeiten | Produkt prüfen und eine Stelle verbessern | |
+| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe nachschlagen | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quercheck, Transfer und Rückblick ausfüllen | |
 
 Beginne die Quellenarbeit gegen Ende der ersten Lektion. Der Ausschnitt in Heft B dauert 3:41 Minuten. Plane zwei Durchgänge und sichere den ersten Fund gemeinsam.
 

@@ -56,7 +56,7 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 | B | 1.3.2 | <!--hko:hf_B.nrlp.kompetenzen[0].text-->Ich kann mein Budget realistisch planen, Abweichungen und Risiken identifizieren und entsprechende Anpassungen vornehmen sowie mich mit anderen darüber austauschen.<!--/hko--> |
 | B | 1.3.3 | <!--hko:hf_B.nrlp.kompetenzen[1].text-->Ich kann Risiken der Verschuldung erkennen, mein eigenes Konsumverhalten kritisch reflektieren, Wege zur Vermeidung von Schulden entwickeln und diese mit anderen diskutieren.<!--/hko--> |
 
-Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich treffe überlegte Konsumentscheidungen, die zu mir und meiner Lebenssituation passen.<!--/hko-->» Der nRLP sieht dafür zwölf Lektionen vor — so viele braucht die Einheit, wenn jedes Heft in drei Lektionen läuft; mit fünf Lektionen je Heft sind es sechzehn (Kap. 1).
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich treffe überlegte Konsumentscheidungen, die zu mir und meiner Lebenssituation passen.<!--/hko-->» Der nRLP sieht dafür zwölf Lektionen vor — so viele braucht die Einheit, wenn jedes Heft in drei Lektionen läuft; mit vier Lektionen je Heft sind es vierzehn (Kap. 1).
 
 ### Bewertung: Note nur im KN
 
@@ -100,9 +100,9 @@ Warum diese Verteilung: Die Landkarte in Heft A steht und fällt mit korrekten B
 > [!mehrdeutigkeit] Der Grundsatz
 > Es gibt keinen allgemein «richtigen» Konsumentscheid, nur einen, den die Lernenden für ihre eigene Lebenssituation begründen und verantworten können. Beide Seiten eines Spannungsfelds bleiben begründbar. Wer eine Seite vorschnell für falsch erklärt, hat das Spannungsfeld nicht gehalten, sondern aufgelöst.
 
-## 1. Zeitplan: ein Vorschlag für zwölf bis sechzehn Lektionen
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
-Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit teilst du selbst ein. Jedes Heft braucht **drei bis fünf Lektionen**, der gemeinsame Auftrag drei, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen:
+Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit teilst du selbst ein. Jedes Heft braucht im Richtwert **drei Lektionen**, je nach Klasse zwei bis vier; der gemeinsame Auftrag drei, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen:
 
 | Woche | Lektionen | Inhalt |
 |---|---|---|
@@ -111,11 +111,11 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 | <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
 | <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
-Gibst du jedem Heft fünf Lektionen, verlängern sich die ersten zwei Wochen um je zwei Lektionen (zusammen sechzehn); Auftrag und KN bleiben gleich.
+Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um je eine Lektion (zusammen vierzehn); Auftrag und KN bleiben gleich.
 
 ### Lektion für Lektion (Vorschlag)
 
-**Mit drei Lektionen je Heft** (unterer Wert der Spannen im Seitenplan):
+**Mit drei Lektionen je Heft** (Richtwert im Seitenplan):
 
 | Baustein | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
@@ -131,17 +131,16 @@ Gibst du jedem Heft fünf Lektionen, verlängern sich die ersten zwei Wochen um 
 | KN | 1–2 | Kompetenznachweis in der gewählten Form | KN-Blatt |
 | KN | 3 | Puffer | — |
 
-**Mit fünf Lektionen je Heft** (oberer Wert) verteilen sich die Seiten so — für Heft A und Heft B gleich:
+**Mit vier Lektionen je Heft** (obere Spanne) verteilen sich die Seiten so — für Heft A und Heft B gleich:
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 beginnen | S. 1–4 |
-| 2 | LF1 und LF2 fertig, LF3 beginnen (Lehrmittel-Abschnitt bzw. Quelle, Frage a) | S. 3–5 |
-| 3 | LF3 b) und c), LF4 beginnen | S. 6–7 |
-| 4 | LF4 fertig, Auftrag mit Beispiel, Arbeitsfläche | S. 7–9 |
-| 5 | Arbeitsfläche fertig, Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–12 |
+| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–4 |
+| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 5–7 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 8–9 |
+| 4 | Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 10–12 |
 
-Bei vier Lektionen liegt der Plan dazwischen: Die zusätzliche Lektion geht dorthin, wo die Klasse am meisten Zeit braucht — meist LF3 oder die Arbeitsfläche.
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss (S. 11–12) zuerst weg.
 
 > [!hinweis] Wozu der Puffer da ist
 > Ohne Puffer kippt der Plan bei der ersten Absenz, und gestrichen wird dann meist die Rückmeldung zum Auftrag — genau die Lektion, die den Auftrag sinnvoll macht. Plane den Puffer darum nicht im Voraus mit Stoff: Er fängt Absenzen und Nachholarbeit auf oder trägt die gestaffelten Fachgespräche.
@@ -150,31 +149,31 @@ Bei vier Lektionen liegt der Plan dazwischen: Die zusätzliche Lektion geht dort
 > Ein Fachgespräch dauert 30–35 Minuten pro Person. Für eine ganze Klasse passt das nicht in die zwei KN-Lektionen. Wählst du das Fachgespräch, führst du die Gespräche **gestaffelt** — ab der Rückmeldelektion des Auftrags und in den KN-Lektionen inklusive Puffer —, während die übrigen Lernenden am Auftrag oder an ihrer Verbesserung arbeiten. Mini Case schriftlich und Werkschau passen in die zwei Lektionen.
 
 > [!warnung] Das Budgetgespräch in Heft B braucht Zeit im Zimmer
-> Das Gespräch dauert 3–4 Minuten, mit Rollentausch also rund acht Minuten je Paar; alle Paare sprechen gleichzeitig. Mit drei Lektionen je Heft muss es zusammen mit dem sauberen Budget in den Block S. 8–9 passen (30 Minuten): Lass das Budget darum schon in der zweiten Lektion beginnen oder gib Heft B eine vierte Lektion.
+> Das Gespräch dauert 3–4 Minuten, mit Rollentausch also rund acht Minuten je Paar; alle Paare sprechen gleichzeitig. Mit drei Lektionen je Heft muss es zusammen mit dem sauberen Budget in den Block S. 8–10 passen (Richtwert 45 Minuten): Lass das Budget darum schon in der zweiten Lektion beginnen oder gib Heft B eine vierte Lektion.
 
-### Seitenplan eines Hefts (135–225 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
 Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
-| S. | Titel | Lernende tun | Spur-abhängig | Block, Min. |
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1–2: 15–20 |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 5) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 3–4: 30–50 |
+| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 3–4: 15–25 (20) |
 | 4 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse» | — | |
-| 5 | Analysieren I | LF3: lesen, Frage a) mit Fundzeilen oder separatem Blatt und eigener Hilfe | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 30–50 |
+| 5 | Analysieren I | LF3: lesen, Frage a) mit Fundzeilen oder separatem Blatt und eigener Hilfe | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 20–30 (25) |
 | 6 | Analysieren II | LF3 b) am eigenen Fall mit eigener Hilfe, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 15–25 |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–9: 30–50 |
+| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
+| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–10: 30–60 (45) |
 | 9 | Arbeitsfläche | Produkt herstellen (Heft B: dazu das Budgetgespräch zu zweit) | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | S. 10: 5–10 |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle | S. 11: 5–10 |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | S. 12: 5–10 |
+| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo gekürzt wird, entscheidest du. Am knappsten sind LF3 (S. 5–6) und die Arbeitsfläche: Mit dem unteren Wert bleiben für Lesen und drei Fragen 30 Minuten, für Produkt und Auftrag ebenfalls 30. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten sind LF3 (S. 5–6) und das Produkt: Mit dem Richtwert bleiben für Lesen und drei Fragen 25 Minuten, für Auftrag, Arbeitsfläche und Prüfen 45. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Nach dem unteren Wert geht jede Lektion genau auf: S. 1–4 (45), S. 5–7 (45), S. 8–12 (45). Es gibt also keinen Spielraum. Wird LF3 länger, wandert LF4 in die dritte Lektion, und Begriffsnetz und Rückblick (S. 11–12) rücken an den Anfang der nächsten Lektion — oder du gibst dem Heft eine vierte.
+> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 5 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 8, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 9–12). Wird LF3 länger, fällt zuerst der Abschluss (S. 11–12) weg — oder du gibst dem Heft eine vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -294,23 +293,23 @@ Die fünf Schritte — 01 bis 04 auf S. 8, Schritt 05 auf S. 10:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** Die Lernenden notieren beim Lesen, was offen ist, und halten «Meine erste Antwort» fest. Genau diese Fragen hakt der Quer-Check auf S. 12 wieder ab, und dort vergleichen sie ihre erste Antwort mit dem, was sie jetzt wissen — lass beides darum nicht überspringen.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, was offen ist, und halten «Meine erste Antwort» fest. Genau diese Fragen hakt der Quer-Check auf S. 12 wieder ab, und dort vergleichen sie ihre erste Antwort mit dem, was sie jetzt wissen — lass beides darum nicht überspringen.
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen (LF1 liefert die Kategorien, LF2 die Einträge, LF3 die Einflüsse, LF4 Massstab und Entscheid), Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Medien-Spur steht hier der Kurzeintrag der Quelle; der QR-Code steht auf S. 5, wo sie gebraucht wird.
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** LF1 liefert die Kategorien der Landkarte: Existenz- und Wahlbedürfnis, die fünf Stufen nach Maslow und den Unterschied zwischen Bedürfnis und Gut (Kap. 2.7, S. 73–75), in eigenen Worten. Die Box «Wörter für diese Seite» erklärt Mangel, befriedigen und lebensnotwendig; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» zeigt zwei Aussagen von Gleichaltrigen; die Lernenden kreuzen «stimmt» oder «stimmt nicht» an und begründen kurz. Eine Aussage verwechselt Handy und Existenzbedürfnis, die andere stimmt. Die Auflösung steht im Dokument «Lösungen» beim LF1 — besprich sie erst, wenn alle entschieden haben.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 liefert die Kategorien der Landkarte: Existenz- und Wahlbedürfnis, die fünf Stufen nach Maslow und den Unterschied zwischen Bedürfnis und Gut (Kap. 2.7, S. 73–75), in eigenen Worten. Die Box «Wörter für diese Seite» erklärt Mangel, befriedigen und lebensnotwendig; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» zeigt zwei Aussagen von Gleichaltrigen; die Lernenden kreuzen «stimmt» oder «stimmt nicht» an und begründen kurz. Eine Aussage verwechselt Handy und Existenzbedürfnis, die andere stimmt. Die Auflösung steht im Dokument «Lösungen» beim LF1 — besprich sie erst, wenn alle entschieden haben.
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt fünf eigene Anschaffungen oder Wünsche im Dreischritt Gut → Bedürfnis → Art. Die Karte «Vom Gut zum Bedürfnis» gibt die drei Fragen dafür vor. Die drei «Stimmen aus der Klasse» prüfen den Dreischritt: Eine Aussage trägt ein Gut als Bedürfnis ein (die häufigste Verwechslung, siehe Stolpersteine), zwei stimmen. Die Auflösung steht in den «Lösungen» beim LF2.
 
 > [!coaching] LF1 und LF2
 > Lass die Lernenden zuerst eigene Beispiele in die Pyramide einordnen, bevor du die Fachbegriffe abfragst — so wird die Theorie am eigenen Konsum verankert. Bestehe bei LF2 auf echten, eigenen Beispielen. Wer nur «Essen, Wohnen» nennt, wird aufgefordert, auch die Wahlbedürfnisse offen zu benennen.
 
-**S. 5–6 — Analysieren (Block: 30–50 Min.).** Anlass ist der Satz aus der Situation: «Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen.» Frage a) steht auf S. 5, b) und c) auf S. 6; c) verlangt zwei eigene Einträge aus LF2, je mit Einfluss und Beleg.
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation: «Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen.» Frage a) steht auf S. 5, b) und c) auf S. 6; c) verlangt zwei eigene Einträge aus LF2, je mit Einfluss und Beleg.
 
 - *Spur ohne Medien:* Kasten «Lehrmittel-Abschnitt» Kap. 2.7, S. 73–77. Einen Abschnitt «Einflüsse auf Bedürfnisse» gibt es im Lehrmittel nicht; a) fragt darum, wodurch neue Wünsche entstehen und Menschen mehr kaufen. Der Auftrag führt auf S. 73 (Werbung) und auf die Stellen zu Einkommen, Geld und Trend auf S. 74, 76 und 77 — fünf Seiten wären für die Zeit zu viel. b) fragt, welcher Einfluss bei den Kopfhörern gewirkt hat und was mitwirkte, ohne im Lehrmittel zu stehen. Zu a) gibt es keine Felder im Heft, sondern den Kasten «Auf einem separaten Blatt»: Die Lernenden zeichnen eine Tabelle mit den Spalten Einfluss · Stelle (Seite) · Wirkung und füllen drei Zeilen (Name und Seite oben aufs Blatt, Blatt ins Heft legen oder mit der Abgabe einreichen; Leerblätter bereithalten). Im Heft bleibt das kurze Feld «Das Wichtigste daraus» für b) und LF4, daneben die eigene Hilfe; zu b) steht ebenfalls eine eigene Hilfe; die Hilfe neben c) gilt nur für c). Karte: «Lesen in fünf Schritten (SQ3R)».
 - *Spur mit Medien:* Quelle ist ein Agenturartikel (421 Wörter) über eine Studie mit 10- bis 17-Jährigen; er wird einmal ganz gelesen. a) fragt nach drei Wegen, auf denen Kaufwünsche entstehen, b) nach dem Weg bei den Kopfhörern. Zu a) gibt es keine Felder im Heft, sondern den Kasten «Auf einem separaten Blatt»: Die Lernenden zeichnen eine Tabelle mit den Spalten Weg · Stelle (Absatz) · Beispiel oder Wert und füllen drei Zeilen (Name und Seite oben aufs Blatt, Blatt ins Heft legen oder mit der Abgabe einreichen; Leerblätter bereithalten). Im Heft bleibt das kurze Feld «Das Wichtigste daraus» für b) und LF4, daneben die eigene Hilfe; zu b) steht ebenfalls eine eigene Hilfe; die Hilfe neben c) gilt nur für c). Die Box «Wörter zur Quelle» erklärt Algorithmus, Impuls und soziale Orientierung. Karte: ebenfalls «Lesen in fünf Schritten (SQ3R)».
 
-**S. 7 — Beurteilen (Block: 15–25 Min.).** LF4 verlangt einen überprüfbaren Massstab und den Entscheid zum Handy. Die «Stimmen aus der Klasse» (ohne Medien: drei Sprechblasen, mit Medien: ein Klassenchat mit zwei Beiträgen) stellen die Gegenposition vor dem Schreiben auf die Probe; falsch ist jeweils die Aussage, ein geweckter Wunsch könne nie ein echtes Bedürfnis sein. Auflösung in den «Lösungen» beim LF4.
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt einen überprüfbaren Massstab und den Entscheid zum Handy. Die «Stimmen aus der Klasse» (ohne Medien: drei Sprechblasen, mit Medien: ein Klassenchat mit zwei Beiträgen) stellen die Gegenposition vor dem Schreiben auf die Probe; falsch ist jeweils die Aussage, ein geweckter Wunsch könne nie ein echtes Bedürfnis sein. Auflösung in den «Lösungen» beim LF4.
 
 - *Spur ohne Medien:* Modell gegen eigenen Fall — wo passt Maslow auf den Wunsch nach dem Handy, wo nicht? Die Denkhilfe (Dafür · Dagegen · Mein Entscheid) wird vor dem Schreiben ausgefüllt.
 - *Spur mit Medien:* Lehrmittel gegen Quelle — kann ein geweckter Wunsch ein echtes Bedürfnis treffen? Der Kasten «Vertiefung» steht hier nicht, sondern auf S. 12; er ist freiwillig.
@@ -326,15 +325,15 @@ Die fünf Schritte — 01 bis 04 auf S. 8, Schritt 05 auf S. 10:
 > [!coaching] Massstab statt Gefühl
 > Ein Massstab ist dann gut, wenn die Lernende in einem Monat mit Ja oder Nein sagen kann, ob sie ihn eingehalten hat. Die Karte «3B-Schema» unter LF4 hilft beim Begründen: den Massstab als Behauptung schreiben, in einem Satz begründen und am Beispiel Handy prüfen. «Ich kaufe nur, was ich wirklich brauche» ist noch keiner; «Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe» schon.
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren. Darunter steht ein Beispiel **an einem anderen Fall** (Spielkonsole): Es zeigt die Form — Felder, Einträge im Muster Gut → Bedürfnis, Legende mit drei Zeichen, Massstab und Entscheid am Rand —, nicht die Lösung zum eigenen Fall. Die mögliche Lösung zum Fall des Hefts steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene Karte steht.
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren. Darunter steht ein Beispiel **an einem anderen Fall** (Spielkonsole): Es zeigt die Form — Felder, Einträge im Muster Gut → Bedürfnis, Legende mit drei Zeichen, Massstab und Entscheid am Rand —, nicht die Lösung zum eigenen Fall. Die mögliche Lösung zum Fall des Hefts steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene Karte steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–9).** Mindestens acht Einträge, je Gut → Bedürfnis als Stichwort. Jeder Eintrag bekommt mit Farbe oder Symbol eine von drei Markierungen: echt · geweckt · geweckt, aber berechtigt. Bei geweckten steht der Einfluss aus LF3 dabei. Darunter steht die Karte «Echt oder geweckt prüfen» mit dem Wegdenk-Test.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Mindestens acht Einträge, je Gut → Bedürfnis als Stichwort. Jeder Eintrag bekommt mit Farbe oder Symbol eine von drei Markierungen: echt · geweckt · geweckt, aber berechtigt. Bei geweckten steht der Einfluss aus LF3 dabei. Darunter steht die Karte «Echt oder geweckt prüfen» mit dem Wegdenk-Test.
 
-**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** Hier steht Schritt 05 dieses Hefts: Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle, um einen Punkt mehr zu erreichen, und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (vierte Farbe auf der Karte).
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05 dieses Hefts: Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle, um einen Punkt mehr zu erreichen, und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (vierte Farbe auf der Karte).
 
-**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** Jeder Begriff des Hefts ist ein eigener Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Feld «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff aus LF3 ein. Darunter erklärt das **Glossar des Hefts** dieselben Begriffe, dazu die Begriffe aus der Quelle der Spur.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Jeder Begriff des Hefts ist ein eigener Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Feld «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff aus LF3 ein. Darunter erklärt das **Glossar des Hefts** dieselben Begriffe, dazu die Begriffe aus der Quelle der Spur.
 
-**S. 12 — Rückblick (Block: 5–10 Min.).** Quer-Check mit den zwei Fragen zum Handy, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Mein Massstab · Mein Entscheid · Mir noch unklar*. Der gemeinsame Auftrag greift darauf zurück (Kasten «Das brauchen Sie aus Ihren Heften» auf A1); das Heft bleibt darum bei den Lernenden. Wann der Auftrag folgt, entscheidest du — das Heft nennt keinen Zeitpunkt.
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check mit den zwei Fragen zum Handy, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Mein Massstab · Mein Entscheid · Mir noch unklar*. Der gemeinsame Auftrag greift darauf zurück (Kasten «Das brauchen Sie aus Ihren Heften» auf A1); das Heft bleibt darum bei den Lernenden. Wann der Auftrag folgt, entscheidest du — das Heft nennt keinen Zeitpunkt.
 
 ### Typische Stolpersteine
 
@@ -470,23 +469,23 @@ Die fünf Schritte auf S. 8 (Schritt 05 ist hier das Gespräch, kein Prüfschrit
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** Die Zahlen sind nachrechenbar: Die Abos ergeben 45 + 20 + 65 = 130 Franken, die offene Rechnung 180 Franken plus 20 Franken Mahngebühr = 200 Franken. Diese Zahlen sind der Fall: LF1 zeigt daran die Schuldenspirale, und die Lösungen rechnen damit als **Beispielrechnung**. Ab LF2 arbeiten die Lernenden mit ihren **eigenen** Zahlen, nicht mit denen der Situation. Offene Fragen notieren und «Meine erste Antwort» festhalten lassen — der Rückblick auf S. 12 nimmt beides wieder auf.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Zahlen sind nachrechenbar: Die Abos ergeben 45 + 20 + 65 = 130 Franken, die offene Rechnung 180 Franken plus 20 Franken Mahngebühr = 200 Franken. Diese Zahlen sind der Fall: LF1 zeigt daran die Schuldenspirale, und die Lösungen rechnen damit als **Beispielrechnung**. Ab LF2 arbeiten die Lernenden mit ihren **eigenen** Zahlen, nicht mit denen der Situation. Offene Fragen notieren und «Meine erste Antwort» festhalten lassen — der Rückblick auf S. 12 nimmt beides wieder auf.
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen (LF1 Gliederung und Risikobegriffe, LF2 Zahlen und Saldo, LF3 Schuldenwege, LF4 Anpassungen, Schutzregeln und Antwort auf den Einwand), Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Medien-Spur steht hier der Kurzeintrag der Quelle (die Statistik 2025 der Schuldenberatung Schweiz, Seite 7); der QR-Code steht auf S. 5.
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** LF1 klärt die drei Kostenarten (fix, variabel, Rückstellungen) und den Begriff Schuldenspirale (Kap. 2.2, S. 48) und zeigt an der offenen Rechnung der Situation, wie eine Spirale beginnen kann. Die Box «Wörter für diese Seite» erklärt Posten, Saldo und Nettolohn; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» (Klassenchat) zeigt zwei Aussagen: Das Fitness-Jahresabo gehört zu den fixen Kosten, und Rückstellungen braucht man nur bei hohem Lohn — Letzteres ist die Fehlvorstellung. Auflösung in den «Lösungen» beim LF1.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt die drei Kostenarten (fix, variabel, Rückstellungen) und den Begriff Schuldenspirale (Kap. 2.2, S. 48) und zeigt an der offenen Rechnung der Situation, wie eine Spirale beginnen kann. Die Box «Wörter für diese Seite» erklärt Posten, Saldo und Nettolohn; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» (Klassenchat) zeigt zwei Aussagen: Das Fitness-Jahresabo gehört zu den fixen Kosten, und Rückstellungen braucht man nur bei hohem Lohn — Letzteres ist die Fehlvorstellung. Auflösung in den «Lösungen» beim LF1.
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 sammelt die eigenen Zahlen für ein Monatsbudget — Einnahmen, Ausgaben nach den drei Kostenarten, offene Rechnungen —, berechnet den Saldo und fragt, **bei welchen Posten** es knapp wird. Die Karte «Beträge schätzen und umrechnen» hilft, wo ein Betrag fehlt. Das saubere Budget entsteht erst auf S. 9. Im Klassenchat auf dieser Seite steht eine Aussage, die mit Wunschzahlen rechnet («50 Franken fürs Essen»); sie ist die Fehlvorstellung, die andere stimmt. Auflösung in den «Lösungen» beim LF2.
 
 > [!coaching] LF1 und LF2
 > Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — LF2 erlaubt das («wo nötig realistisch geschätzt»). Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 9 verlangt die Karte «Ein Budget aufstellen», Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
 
-**S. 5–6 — Analysieren (Block: 30–50 Min.).** Anlass ist der letzte Satz der Situation: bis Freitag ein realistisches Budget, ein Weg aus der Rechnung, begründete Anpassungen. Frage a) steht auf S. 5, b) und c) auf S. 6; c) verlangt zwei Posten aus dem **eigenen** Budget (LF2), die zu Schulden führen könnten, je mit Beleg.
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist der letzte Satz der Situation: bis Freitag ein realistisches Budget, ein Weg aus der Rechnung, begründete Anpassungen. Frage a) steht auf S. 5, b) und c) auf S. 6; c) verlangt zwei Posten aus dem **eigenen** Budget (LF2), die zu Schulden führen könnten, je mit Beleg.
 
 - *Spur ohne Medien:* Kasten «Lehrmittel-Abschnitt» Kap. 8.2, S. 199–200, Schulden und Betreibung; zu lesen sind S. 199 und S. 200 bis und mit dem ersten Absatz zur Betreibung. a) fragt, wie Jugendliche in Schulden geraten und was einer unbezahlten Rechnung folgen kann (Lesetabelle: Weg oder Folge · Seite · Was steht dort?), b) was das Lehrmittel rät, wenn das Geld vor Monatsende aufgebraucht ist — und was das für die offene Rechnung heisst. Zu a) und b) steht je eine eigene Hilfe neben der Frage; die Hilfe neben c) gilt nur für c). Die Mahnung selbst kommt in Kap. 8.2 nicht vor; sie steht beim Zahlungsverzug (Kap. 2.4, S. 62). Karte: «Lesen in fünf Schritten (SQ3R)».
 - *Spur mit Medien:* Quelle ist die Statistik 2025 der Schuldenberatung Schweiz, **Seite 7**: «Gründe für die Überschuldung» und «Dauer der Verschuldung» (114 Wörter). a) verlangt drei Gründe mit Prozentwert, die auch Menschen im Alter der Lernenden treffen können (drei Fundzeilen: Grund · Wert (Prozent) · Trifft auf mich zu; das dritte Feld ist eine eigene Einschätzung), b) den Grund, der sich in der Situation zeigt, und wen die Statistik zählt. Zu a) und b) steht je eine eigene Hilfe neben der Frage; die Hilfe neben c) gilt nur für c). Die Box «Wörter zur Quelle» erklärt Überschuldung, Mehrfachnennung und Workingpoor. Karte: «Eine Grafik lesen» — lass zuerst Titel und Jahr genau lesen. Die Seiten 8–9 desselben PDF behandeln Gläubigerarten und gehören nicht zum Auftrag.
 
-**S. 7 — Beurteilen (Block: 15–25 Min.).** LF4 verlangt zwei bis drei Anpassungen, zwei Schutzregeln als Wenn-dann-Satz und eine Antwort auf den stärksten Einwand. Die Aufgabe ist in beiden Spuren wortgleich; die Karte «Aufbau eines Statements» hilft, jede Anpassung zu begründen. Die «Stimmen aus der Klasse» unterscheiden sich je Spur: ohne Medien ein Chat mit zwei Beiträgen (Wenn-dann-Regel stimmt, «Rechnung kann warten» ist die Fehlvorstellung), mit Medien drei Sprechblasen (Abo mit monatlicher Kündigung und Einwand ändern stimmen, «einfach sparsamer sein» als Regel ist die Fehlvorstellung). Auflösung in den «Lösungen» beim LF4.
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt zwei bis drei Anpassungen, zwei Schutzregeln als Wenn-dann-Satz und eine Antwort auf den stärksten Einwand. Die Aufgabe ist in beiden Spuren wortgleich; die Karte «Aufbau eines Statements» hilft, jede Anpassung zu begründen. Die «Stimmen aus der Klasse» unterscheiden sich je Spur: ohne Medien ein Chat mit zwei Beiträgen (Wenn-dann-Regel stimmt, «Rechnung kann warten» ist die Fehlvorstellung), mit Medien drei Sprechblasen (Abo mit monatlicher Kündigung und Einwand ändern stimmen, «einfach sparsamer sein» als Regel ist die Fehlvorstellung). Auflösung in den «Lösungen» beim LF4.
 
 - *Spur ohne Medien:* Die Denkhilfe (Meine Anpassung · Stärkster Einwand · Meine Antwort) wird vor dem Schreiben ausgefüllt. Die Antwort darf auch lauten: Der Einwand stimmt, ich ändere die Anpassung.
 - *Spur mit Medien:* Der Kasten «Vertiefung» auf S. 12 bietet einen Radiobeitrag (Mundart) und eine amtliche Seite zum Ablauf einer Betreibung — beides freiwillig.
@@ -499,18 +498,18 @@ Die fünf Schritte auf S. 8 (Schritt 05 ist hier das Gespräch, kein Prüfschrit
 > Ablauf: Begehren beim Betreibungsamt → Zahlungsbefehl → 20 Tage zum Zahlen oder sofort bzw. innert 10 Tagen Rechtsvorschlag → ohne Rechtsvorschlag kann der Gläubiger die Betreibung fortsetzen, bis zur Lohnpfändung. Eine Mahnung ist üblich, aber keine Voraussetzung. Was tun: zahlen, eine Ratenvereinbarung suchen, sich beraten lassen — oder Rechtsvorschlag erheben, wenn die Forderung nicht stimmt.
 > Massgebend ist der Abschnitt «Werden Sie betrieben?» der Seite; die Sicht der Gläubigerin darunter gehört nicht zur Aufgabe.
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** Die fünf Schritte tragen Fundstellen (S. 3 und 4, S. 4, S. 6, S. 7, S. 7). Schritt 04 verlangt Anpassungen **je mit Grund**, und die Schutzregeln setzen bei den Posten an, die in Schritt 03 als Schuldenrisiko markiert sind; hat jemand eine offene Rechnung, gilt ihr die erste Anpassung (Abgaben). Geht ein eigenes Budget schon auf, markieren die Lernenden in Schritt 02 die Posten mit dem kleinsten Spielraum und vergrössern ihn mit den Anpassungen. Schritt 05 ist in diesem Heft kein Kontrollschritt, sondern das Budgetgespräch; er steht darum auf S. 8, nicht auf S. 10. Das Beispiel darunter steht **an einem anderen Fall** (Nettolohn CHF 950, Nachzahlung fürs Handy offen) und zeigt die Form: Budget mit Saldo vorher und nachher, Markierungen, Anpassungen, Regeln, Gesprächsnotiz. Die Beispielrechnung zum Fall des Hefts steht im Dokument **«Lösungen»**.
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte tragen Fundstellen (S. 3 und 4, S. 4, S. 6, S. 7, S. 7). Schritt 04 verlangt Anpassungen **je mit Grund**, und die Schutzregeln setzen bei den Posten an, die in Schritt 03 als Schuldenrisiko markiert sind; hat jemand eine offene Rechnung, gilt ihr die erste Anpassung (Abgaben). Geht ein eigenes Budget schon auf, markieren die Lernenden in Schritt 02 die Posten mit dem kleinsten Spielraum und vergrössern ihn mit den Anpassungen. Schritt 05 ist in diesem Heft kein Kontrollschritt, sondern das Budgetgespräch; er steht darum auf S. 8, nicht auf S. 10. Das Beispiel darunter steht **an einem anderen Fall** (Nettolohn CHF 950, Nachzahlung fürs Handy offen) und zeigt die Form: Budget mit Saldo vorher und nachher, Markierungen, Anpassungen, Regeln, Gesprächsnotiz. Die Beispielrechnung zum Fall des Hefts steht im Dokument **«Lösungen»**.
 
-**S. 9 — Arbeitsfläche (Block S. 8–9).** Hier entsteht das saubere Budget aus den Zahlen von LF2, mit Saldo vor und nach den Anpassungen. Darunter stehen zwei bis drei Anpassungen, je mit Grund — zuerst für eine offene Rechnung, falls vorhanden —, und zwei Schutzregeln; darunter die Karte «Ein Budget aufstellen». Für das Gespräch bilden die Lernenden Paare: Die eine Person vertritt ihr Budget mit drei Argumenten; die andere spielt die Kollegin, hört zu, stellt eine Rückfrage und bringt einen echten Einwand. Die sprechende Person antwortet auf beides und notiert ihre Argumente, die Rückfrage des Gegenübers mit ihrer Antwort und die Antwort auf den Einwand. Danach werden die Rollen getauscht, damit jede Person ihr eigenes Budget vertritt. Pro Gespräch 3–4 Minuten; die Gesprächsnotiz gehört zur Abgabe.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht das saubere Budget aus den Zahlen von LF2, mit Saldo vor und nach den Anpassungen. Darunter stehen zwei bis drei Anpassungen, je mit Grund — zuerst für eine offene Rechnung, falls vorhanden —, und zwei Schutzregeln; darunter die Karte «Ein Budget aufstellen». Für das Gespräch bilden die Lernenden Paare: Die eine Person vertritt ihr Budget mit drei Argumenten; die andere spielt die Kollegin, hört zu, stellt eine Rückfrage und bringt einen echten Einwand. Die sprechende Person antwortet auf beides und notiert ihre Argumente, die Rückfrage des Gegenübers mit ihrer Antwort und die Antwort auf den Einwand. Danach werden die Rollen getauscht, damit jede Person ihr eigenes Budget vertritt. Pro Gespräch 3–4 Minuten; die Gesprächsnotiz gehört zur Abgabe.
 
 > [!coaching] Das Budgetgespräch
 > Gib vor dem Gespräch eine klare Struktur: Die sprechende Person bringt drei Argumente und antwortet auf die Rückfrage und auf den Einwand. Die Person in der Rolle der Kollegin stellt eine Rückfrage und bringt mindestens einen echten Einwand — etwa «Dann lebst du nur noch fürs Sparen» — und hört zu, bevor sie nachhakt.
 
-**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle — etwa eine Anpassung ohne Grund oder eine Regel, die sich nicht überprüfen lässt — und holen eine Rückmeldung ein, am einfachsten vom Gesprächspartner. Dazu die Checkliste und das Plus (zweites Szenario mit der Optikerrechnung).
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle — etwa eine Anpassung ohne Grund oder eine Regel, die sich nicht überprüfen lässt — und holen eine Rückmeldung ein, am einfachsten vom Gesprächspartner. Dazu die Checkliste und das Plus (zweites Szenario mit der Optikerrechnung).
 
-**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** Begriffsnetz mit mindestens fünf beschrifteten Verbindungen, eine davon zum Feld «gilt auch bei …», und zwei Begriffen aus LF3 in den leeren Knoten; darunter das Glossar des Hefts mit den Begriffen der Quelle der Spur.
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Verbindungen, eine davon zum Feld «gilt auch bei …», und zwei Begriffen aus LF3 in den leeren Knoten; darunter das Glossar des Hefts mit den Begriffen der Quelle der Spur.
 
-**S. 12 — Rückblick (Block: 5–10 Min.).** Quer-Check (Reicht das Geld bis Monatsende? Was tue ich mit einer gemahnten Rechnung?), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Meine wichtigste Anpassung · Meine Schutzregel · Mir noch unklar*. Der gemeinsame Auftrag greift darauf zurück; in der Medien-Spur folgt hier der Kasten «Vertiefung».
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check (Reicht das Geld bis Monatsende? Was tue ich mit einer gemahnten Rechnung?), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Meine wichtigste Anpassung · Meine Schutzregel · Mir noch unklar*. Der gemeinsame Auftrag greift darauf zurück; in der Medien-Spur folgt hier der Kasten «Vertiefung».
 
 ### Typische Stolpersteine
 

@@ -1,0 +1,135 @@
+{
+  "id": "4.2.1_risiken_absichern_ki",
+  "set_ref": "4.2.1_risiken_absichern_set",
+  "prinzip_ref": "4.2.1_risiken_absichern_prinzip",
+  "kn_ref": "4.2.1_risiken_absichern_kn",
+  "anchored_situations": [
+    "4.2.1_risiken_absichern_hf_A",
+    "4.2.1_risiken_absichern_hf_B"
+  ],
+  "modul": "4.2",
+  "modul_titel": "Verantwortung für mich und andere übernehmen — Risiken erkennen und absichern",
+  "thema": "T4",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-04",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
+  "nrlp_anker": {
+    "thema_text": "Verantwortung für mich und andere übernehmen: Ich informiere mich über Risiken im Alltag und finde heraus, wie ich mich absichern kann.",
+    "gesellschaft_details": [
+      {
+        "aspekt": "Ethik",
+        "detail": "Eigenverantwortung, soziale Verantwortung, Solidaritätsprinzip",
+        "kompetenz_anker": "4.2.1"
+      },
+      {
+        "aspekt": "Recht",
+        "detail": "Krankenversicherung, Unfallversicherung",
+        "kompetenz_anker": "4.2.1"
+      },
+      {
+        "aspekt": "Ethik",
+        "detail": "Eigenverantwortung, soziale Verantwortung",
+        "kompetenz_anker": "4.2.2"
+      },
+      {
+        "aspekt": "Recht",
+        "detail": "Haftpflichtversicherung, Regress",
+        "kompetenz_anker": "4.2.2"
+      }
+    ],
+    "schluesselkompetenzen_texte": [
+      "SK5 — Werthaltungen reflektieren",
+      "SK11 — Mit Mehrdeutigkeiten umgehen",
+      "SK10 — Mit Wandel umgehen (Anpassung)"
+    ]
+  },
+  "ki_leitfragen": {
+    "offen": "Wobei hilft mir die KI, wenn ich entscheide, wie ich mich absichere?",
+    "kritisch": "Woran merke ich, dass eine Regel der KI zu Franchise oder Haftung nicht stimmt?"
+  },
+  "assignments": [
+    {
+      "key": "ki_1",
+      "pattern": "ai_entscheidungscoach",
+      "titel": "Meine Franchise: Die KI fragt nach",
+      "ziel": "Sie lassen die KI Fragen zu Ihrem Entscheid stellen und prüfen so, ob er hält.",
+      "bezug": "In Heft A geht es um die Krankenkasse, in Heft B um die Haftpflicht. In beiden entscheiden Sie, wie viel Sie selbst tragen und wie viel die Gemeinschaft.",
+      "auftrag": "Nehmen Sie Ihren Entscheid aus Heft A: welche Franchise Sie wählen und warum. Die KI (künstliche Intelligenz) fragt, Sie antworten und prüfen, ob der Entscheid hält. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist mein Lerncoach. Thema: Franchise bei der Krankenkasse. Mein Entscheid: [meine Franchise mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Zahl oder eine Regel, schlagen Sie sie im Lehrmittel nach (Kap. 4.2, S. 128–131). Steht sie dort nicht, übernehmen Sie sie nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihren Entscheid und Ihren wichtigsten Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Ihren Entscheid und Ihren Grund ohne KI auf.",
+        "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
+        "Entscheiden Sie nach Prompt 2, ob Ihr Entscheid bleibt oder sich ändert."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Entscheid und Grund standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben bestimmt, ob Ihr Entscheid bleibt oder sich ändert."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jede Zahl und Regel der KI haben Sie nachgeschlagen. Fragt die KI nur, gilt das als erfüllt."
+        }
+      ],
+      "reflexion": [
+        "Welche Frage der KI hat Ihren Entscheid am stärksten geprüft?",
+        "Im Kompetenznachweis begründen Sie selbst, was Sie absichern und selbst tragen. Welche Frage nehmen Sie mit?"
+      ]
+    },
+    {
+      "key": "ki_2",
+      "pattern": "ai_gegenpositionen",
+      "titel": "Plus: Der Kollege hält dagegen",
+      "ziel": "Sie lassen die KI für die andere Seite sprechen und entscheiden selbst, welcher Einwand zählt.",
+      "bezug": "In Heft A wägen Sie eine tiefe Prämie gegen tragbare Kosten ab, in Heft B den Schutz der Versicherung gegen eigene Verantwortung. Wer sich absichert, bleibt für sein Verhalten verantwortlich.",
+      "auftrag": "Nehmen Sie Ihren Satz an den Kollegen aus Heft B. Die KI (künstliche Intelligenz) spricht für den Kollegen und nennt zwei Einwände. Ein Einwand ist, was die andere Seite gegen Ihren Satz sagt. Sie wählen den stärkeren und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist ein Kollege und sagst: Wer versichert ist, muss sich keine Sorgen machen. Thema: Haftpflicht und Versicherung. Mein Satz an den Kollegen: [mein Satz]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Stell mir eine Frage zu der Stelle, die noch schwach ist. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Regel zur Haftung, schlagen Sie sie im Lehrmittel nach (Kap. 5.2, S. 150–152). Steht sie dort nicht, übernehmen Sie sie nicht.",
+        "Bleiben Sie für Prompt 2 im selben Chat: Sonst kennt die KI die zwei Einwände nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihren Satz an den Kollegen und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Ihren Satz an den Kollegen und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Schlagen Sie jede Regel zur Haftung, die die KI nennt, im Lehrmittel nach.",
+        "Beantworten Sie mit Prompt 2 den Einwand, der für Sie stärker ist.",
+        "Notieren Sie, ob Ihr Satz bleibt oder sich ändert, und warum."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Ihr Satz und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jede Regel zur Haftung, die die KI nennt, haben Sie nachgeschlagen. Nennt die KI keine, gilt das als erfüllt."
+        },
+        {
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst den stärkeren Einwand gewählt und darauf geantwortet."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben notiert, ob Ihr Satz bleibt oder sich ändert, und warum."
+        }
+      ],
+      "reflexion": [
+        "Welcher Einwand war am schwersten zu beantworten, und warum?",
+        "Wo hat die KI eine Regel genannt, die im Lehrmittel anders steht?",
+        "Im Kompetenznachweis wägen Sie selbst ab, was Sie tragen und was die Gemeinschaft. Welchen Einwand denken Sie mit?"
+      ]
+    }
+  ]
+}

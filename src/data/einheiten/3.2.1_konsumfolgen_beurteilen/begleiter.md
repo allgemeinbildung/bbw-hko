@@ -148,24 +148,24 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 > [!warnung] Fachgespräch, Bildfolgen und Tandems brauchen mehr Zeit, als es scheint
 > Das Fachgespräch dauert laut KN-Blatt 30 bis 35 Minuten pro Person, davon 15 bis 20 Minuten im Gespräch mit dir. Bei zwanzig Lernenden sind das fünf bis knapp sieben Stunden reine Gesprächszeit — das passt nicht in zwei Lektionen. Staffle es über mehrere Tage oder wähle es nur für einen Teil der Klasse; Mini Case und Werkschau passen in die zwei Lektionen. In Heft A dauert eine Bildfolge 60 bis 90 Sekunden: Zwanzig Bildfolgen vor der ganzen Klasse brauchen mit Wechsel gut vierzig Minuten und sprengen die dritte Lektion. Lass sie als Datei abgeben oder in Gruppen zu viert zeigen (rund zehn Minuten). In Heft B kostet der Tausch der Hefte Zeit: Rechne für das Lesen des fremden Texts und die Rückmeldung mit rund zehn Minuten, für Antwort und Anpassung mit weiteren zehn. Das sind eigene Rechnungen, keine Angaben der Unterlagen.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Die Seitenfolge gilt für beide Hefte und beide Spuren. Die Minuten sind Richtwerte.
+Die Seitenfolge gilt für beide Hefte und beide Spuren. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg.
 
-| S. | Titel | Lernende tun | Min. |
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen, Zahlen und Spannungsfeld klären | 8 |
-| 2 | Mein Ziel | Ziel und Arbeitsschritte klären | 4 |
-| 3 | LF1 Verstehen | Begriffe am Lehrmittel klären | 12 |
-| 4 | LF2 Anwenden | A: Lebensweg zeichnen · B: Marktmodell und Kosten je Saison | 13 |
-| 5 | LF3 Analysieren, a) | Abschnitt lesen oder Beitrag zweimal ansehen, Belege notieren | 13 |
-| 6 | LF3 Analysieren, b) und c) | Belege am Fall prüfen und Sätze für Schritt 03 schreiben | 12 |
-| 7 | LF4 Beurteilen | Abwägen und entscheiden, ohne Medien mit Denkhilfe | 15 |
-| 8 | Auftrag mit Beispiel | Schritte und Beispiel an einem anderen Fall lesen | 5 |
-| 9 | Arbeitsfläche | Storyboard und kurze Rückfrage in A, Text und schriftlicher Austausch in B | 39 |
-| 10 | Prüfen und überarbeiten | Kriterien anwenden und eine Stelle verbessern | 5 |
-| 11 | Begriffsnetz und Glossar | Begriffe verknüpfen | 5 |
-| 12 | Rückblick | Quer-Check, Mitnahme und freiwillige Medien-Vertiefung | 4 |
+| 1 | Situation | Fall lesen, Zahlen und Spannungsfeld klären | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Ziel und Arbeitsschritte klären | |
+| 3 | LF1 Verstehen | Begriffe am Lehrmittel klären | S. 3–4: 15–25 (20) |
+| 4 | LF2 Anwenden | A: Lebensweg zeichnen · B: Marktmodell und Kosten je Saison | |
+| 5 | LF3 Analysieren, a) | Abschnitt lesen oder Beitrag zweimal ansehen, Belege notieren | S. 5–6: 20–30 (25) |
+| 6 | LF3 Analysieren, b) und c) | Belege am Fall prüfen und Sätze für Schritt 03 schreiben | |
+| 7 | LF4 Beurteilen | Abwägen und entscheiden, ohne Medien mit Denkhilfe | S. 7: 10–20 (15) |
+| 8 | Auftrag mit Beispiel | Schritte und Beispiel an einem anderen Fall lesen | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Storyboard und kurze Rückfrage in A, Text und schriftlicher Austausch in B | |
+| 10 | Prüfen und überarbeiten | Kriterien anwenden und eine Stelle verbessern | |
+| 11 | Begriffsnetz und Glossar | Begriffe verknüpfen | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, Mitnahme und freiwillige Medien-Vertiefung | |
 
 Beginne S. 5 möglichst am Ende der ersten Lektion. So bleibt in Lektion 2 Zeit, auf S. 9 anzufangen.
 
@@ -283,7 +283,7 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation, rechnen den Warenkorb nach und notieren die zwei gegensätzlichen Gründe. Kläre, was das Produkt ist: eine Bildfolge mit Fakten und einer Schlussaussage, kein Werbefilm und keine Anklage. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
+**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation, rechnen den Warenkorb nach und notieren die zwei gegensätzlichen Gründe. Kläre, was das Produkt ist: eine Bildfolge mit Fakten und einer Schlussaussage, kein Werbefilm und keine Anklage. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
 
 **S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt, was Nachhaltigkeit heisst und welche drei Dimensionen sie hat (Kap. 9.3, S. 231), und was graue Energie ist (Kap. 9.2, S. 230). LF2 wendet den Lebensweg eines Produkts in fünf Stationen (S. 230: Rohstoff, Produktion, Transport, Gebrauch, Entsorgung oder Recycling) auf einen Gegenstand aus dem Warenkorb an und fragt, auf welche zwei Stationen der eigene Kaufentscheid wirkt und was sich anders machen liesse. Daraus werden die zwei Möglichkeiten in Bild 5.
 
@@ -448,7 +448,7 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (8 Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 4 je im eigenen Heft bearbeitet werden. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
+**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 4 je im eigenen Heft bearbeitet werden. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
 
 **S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Angebotspreise der Tornetze durch eine bzw. drei Saisons: CHF 18 und CHF 10 pro Saison.
 
