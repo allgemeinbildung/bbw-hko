@@ -1,0 +1,19 @@
+{
+  "id": "q-111.3b-pflicht",
+  "typ": "artikel",
+  "titel": "Mobbing: So wehren sich Arbeitnehmende richtig",
+  "herausgeber": "SRF Kassensturz Espresso",
+  "datum": "2026-09-24",
+  "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/umgang-mit-konflikten-mobbing-so-wehren-sich-arbeitnehmende-richtig",
+  "sprachmodus": "Rezeption schriftlich und bildlich",
+  "verortung": {
+    "absaetze": "Fragen zu Vorgehen und nächstem Schritt"
+  },
+  "woerter": 158,
+  "kurzbeschrieb": "Interview mit einer Arbeitsrechtsexpertin über Konflikte am Arbeitsplatz: wie man vorgehen kann, wenn einzelne Vorfälle belasten.",
+  "sachlage_geprueft": "2026-12-04",
+  "archiv_ref": "q-111.3b-pflicht/gewaehlt",
+  "ersatz_ref": "q-111.3b-pflicht-ersatz",
+  "lizenz_hinweis": "Nur Link. Kein Text des Interviews im Repo. Ausschnitt: zwei Interviewfragen mit Antworten; er endet vor den rechtlichen Ausführungen zur Fürsorgepflicht.",
+  "konstruiert": false
+}

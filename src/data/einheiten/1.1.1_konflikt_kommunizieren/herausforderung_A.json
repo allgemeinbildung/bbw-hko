@@ -1,17 +1,20 @@
 {
   "id": "1.1.1_konflikt_kommunizieren_hf_A",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.1",
-  "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+  "modul_titel": "Ins Berufsleben einsteigen — Konflikte klären",
   "lehrgang": "EFZ_3J",
   "buchstabe": "A",
   "sit_farbe": "#C0392B",
   "sit_farbe_light": "#FADBD8",
   "sit_farbe_mid": "#E74C3C",
-  "titel": "Aufgabe gegen die Abmachung — was steht eigentlich im Lehrvertrag?",
-  "emotion_tag": "Verunsicherung",
-  "wissensknoten": [
-    "lehrvertrag_rechte_pflichten"
-  ],
+  "titel": "Übung gestrichen – wie spreche ich es an?",
+  "herausforderung": {
+    "buchstabe": "A",
+    "label": "Eine Ausbildungsabmachung klären"
+  },
+  "prinzip_ref": "1.1.1_konflikt_kommunizieren_prinzip",
   "nrlp": {
     "nr": "1.1.1",
     "nr_primary": [
@@ -27,22 +30,26 @@
         "iteration": "R1"
       },
       {
+        "aspekt": "Ethik",
+        "iteration": "R1"
+      },
+      {
         "aspekt": "Identität und Sozialisation",
         "iteration": "R1"
       }
     ],
     "sprachmodi": [
       "Rezeption schriftlich und bildlich",
-      "Interaktion und Kollaboration schriftlich"
-    ],
-    "sk": [
-      1,
-      6,
-      11
+      "Interaktion und Kollaboration mündlich"
     ],
     "sprachmodus_ids": [
       "SM3",
-      "SM8"
+      "SM7"
+    ],
+    "sk": [
+      8,
+      6,
+      4
     ],
     "kompetenz_id": "1.1.1",
     "lebensbezug_id": "1.1",
@@ -50,413 +57,922 @@
     "lebensbezug_text": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere auf konstruktive Art und Weise."
   },
   "persona": {
-    "beruf": "Schreiner/in EFZ",
-    "betrieb": "Schreinerei Brunner Winterthur",
-    "ort": "Winterthur"
+    "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+    "betrieb": "eigener Lehrbetrieb",
+    "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin Schreiner-Lernende im 1. Lehrjahr bei der Schreinerei Brunner in Winterthur. Ich beziehe einen Lehrlingslohn von CHF 600 und arbeite 41 Stunden pro Woche. Letzte Woche hat mir mein Berufsbildner/in an einem Samstagmorgen die alleinige Inventur des Holzlagers plus die Werkstatt-Grundreinigung übertragen — die Reinigung ist eine berufsfremde Aufgabe, die laut meinem Lehrvertrag und der Bildungsverordnung nicht zu meinem Beruf gehört. Auch meine tägliche Arbeitszeit hat in dieser Woche zweimal die 9-Stunden-Grenze für Jugendliche unter 18 Jahren überschritten. Ich fühle mich verpflichtet, ja zu sagen, und gleichzeitig unsicher: Darf mein Berufsbildner/in das überhaupt? Ich möchte mich nicht gleich beschweren, aber ich will auch nicht hilflos bleiben.",
+  "situation_text": "Ich bin im 1. Lehrjahr. In meinem Ausbildungsplan steht für diesen Monat: «Am Donnerstagnachmittag übe ich die Materialprüfung mit Anleitung. Änderungen besprechen wir gemeinsam.» Am Mittwoch erfahre ich kurz vor Feierabend: Am Donnerstag soll ich stattdessen eine dringende Lieferung fertig machen, und der Übungstermin bleibt offen. Die Kundschaft wartet, im Lager ist viel los. Ich habe mich auf die Übung vorbereitet, sie gehört zu meiner Ausbildung. Ich will mithelfen, aber die Übung soll nicht einfach wegfallen. Am Donnerstag um halb acht habe ich zehn Minuten Zeit, mit der Person zu reden, die mich ausbildet. Bis dahin kläre ich, was abgemacht ist und wie ich mein Anliegen so sage, dass wir eine Lösung finden.",
   "zahlen_tabelle": [
     {
-      "label": "Lehrlingslohn LJ1",
-      "wert": "CHF 600"
+      "label": "Übung laut Ausbildungsplan",
+      "wert": "Do, 13.30–16.30"
     },
     {
-      "label": "Arbeitszeit pro Woche",
-      "wert": "41 h"
+      "label": "Lieferung fertig bis",
+      "wert": "Do, 17.00 Uhr"
     },
     {
-      "label": "Höchstarbeitszeit Jugendliche",
-      "wert": "9 h pro Tag (ArG 31)"
+      "label": "Neuer Übungstermin",
+      "wert": "offen"
     },
     {
-      "label": "Ferien-Anspruch unter 20",
-      "wert": "5 Wochen"
+      "label": "Zehn Minuten Zeit für ein Gespräch",
+      "wert": "Do, 7.30 Uhr"
     }
   ],
-  "leitfrage": "Was sagt mein Lehrvertrag, und welche Position kann ich gegenüber meinem Berufsbildner/in sachlich begründen?",
-  "leitfragen_intro": "Bearbeiten Sie die vier Leitfragen schriftlich. Nutzen Sie das Lehrmittel Kap. 1.4 (Der Lehrvertrag), Kap. 17.2 (Dokumentieren) und Kap. 17.3 (Argumentieren) als Grundlage.",
+  "leitfrage": "Wie kläre ich meinen Übungstermin, wenn der Betrieb meine Hilfe für die Lieferung braucht?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Abmachung einhalten vs. Ablauf sichern",
+    "hint": "Klarheit über die Abmachung hilft, das Anliegen so zu sagen, dass die Beziehung im Betrieb trägt. Was gilt, wenn Plan und dringender Auftrag beide zählen?"
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 1.4",
+      "titel": "Der Lehrvertrag",
+      "unterueberschrift": "Grundlage, Konflikte im Lehrbetrieb, Aussprache",
+      "seiten": "Seite 28-36",
+      "fuer_leitfrage": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 19.2",
+      "titel": "Konflikte",
+      "unterueberschrift": "Vier Ohren, Rückfrage, Aussprache",
+      "seiten": "Seite 427-429",
+      "fuer_leitfrage": [
+        1,
+        4
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie bereiten ein Klärungsgespräch mit Gesprächsnotiz vor: LF1 trennt Abmachung, Beobachtung und Deutung, LF2 liefert die Stelle im Plan und einen Einstieg, LF3 einen Beleg mit Bitte, LF4 Ihren nächsten Schritt.",
+  "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 1.4 | S. 31-34",
-      "text": "Welche Rechte und Pflichten regelt der Lehrvertrag für Lernende (Hauptpflicht, Sorgfaltspflicht, Treuepflicht) und welche Pflichten gelten für die Berufsbildenden (Ausbildungspflicht, OR 345a)? Notieren Sie die fünf wichtigsten Punkte mit Markier-Symbolen aus Kap. 17.2.",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 1.4 | S. 28 · Kap. 19.2 | S. 428-429",
+      "text": "Erklären Sie, was eine Abmachung, eine Beobachtung und eine Deutung ist. Ordnen Sie je ein Beispiel aus Ihrem Fall zu. Warum hilft diese Trennung, bevor Sie etwas ansprechen?",
+      "liefert": "Abmachung, Beobachtung und Deutung getrennt",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Abmachung: was vereinbart ist. Bei Unklarheit zuerst im Vertrag nachschlagen (S. 28).",
+          "Beobachtung: was sich sehen oder hören lässt. Deutung: wie ich es verstehe (S. 428–429)."
+        ],
+        "satzanfaenge": [
+          "«Abgemacht ist, dass …»",
+          "«Ich beobachte, dass …»",
+          "«Ich deute das so: …»"
+        ],
+        "produkt": "Die Abmachung ist Ihre Fundstelle, die Beobachtung Ihr Einstieg ins Gespräch (LF2)."
+      },
       "loesung": {
-        "kern": "Fünf Punkte aus dem Lehrvertrag",
+        "kern": "Abmachung, Beobachtung, Deutung am Fall",
         "zeilen": [
-          { "label": "Hauptpflicht", "text": "Ich befolge die Anordnungen und besuche Pflichtunterricht und überbetriebliche Kurse.", "quelle": "OR 345" },
-          { "label": "Sorgfaltspflicht", "text": "Ich trage Sorge zu Arbeitsgeräten, Material und technischen Einrichtungen.", "quelle": "OR 321a" },
-          { "label": "Treuepflicht", "text": "Ich wahre Geschäftsgeheimnisse und unterlasse Schwarzarbeit.", "quelle": "OR 321a" },
-          { "label": "Ausbildungspflicht", "text": "Der Betrieb bildet mich fachgerecht aus und überträgt mir nur berufsbezogene Arbeiten.", "quelle": "OR 345a" },
-          { "label": "Lohn, Ferien, QV", "text": "Der Betrieb zahlt den Lohn laut Vertrag, gewährt bis 20 Jahre fünf Wochen Ferien und meldet mich zum QV an.", "quelle": "OR 345a · BBV 30 ff." },
-          { "label": "Form", "text": "Markiert, nicht abgeschrieben: Stern = wichtig, Fragezeichen = strittig, Unterstreichen = Definition.", "quelle": "Kap. 17.2" }
+          {
+            "label": "Abmachung",
+            "text": "Was beide Seiten vereinbart haben, hier schriftlich im Ausbildungsplan: Übung am Donnerstagnachmittag, Änderungen gemeinsam besprechen. Bei Unklarheit ist das schriftliche Dokument die erste Stelle zum Nachschlagen (der Lehrvertrag, S. 28).",
+            "quelle": "Kap. 1.4, S. 28; Fall"
+          },
+          {
+            "label": "Beobachtung",
+            "text": "Was sich ohne Wertung schildern lässt: Für Donnerstag ist die Lieferung geplant; ein neuer Übungstermin ist nicht genannt.",
+            "quelle": "Kap. 19.2, S. 429"
+          },
+          {
+            "label": "Deutung",
+            "text": "Wie ich das Geschehen verstehe, etwa «Meine Übung ist unwichtig» oder «Der Termin ging vergessen». Entscheidend ist, was das Gegenüber gemeint hat; eine Rückfrage klärt es (S. 428).",
+            "quelle": "Kap. 19.2, S. 428"
+          },
+          {
+            "label": "Warum trennen",
+            "text": "Eine Aussprache gelingt eher, wenn die Situation wert- und interpretationsfrei geschildert wird (S. 429); strittige Fakten und eigene Sichtweisen auseinanderhalten (Kap. 1.4, S. 36).",
+            "quelle": "Kap. 19.2, S. 429; 1.4, S. 36"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Eine Deutung als Tatsache notieren («Sie hält meine Ausbildung für unwichtig»)."
+          }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "drei Begriffe in eigenen Worten erklärt",
+        "je ein Beispiel aus dem Fall zugeordnet"
+      ]
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 1.4 | S. 32-33",
-      "text": "Wenden Sie die Regeln zur Höchstarbeitszeit für Jugendliche (ArG 31, OR 345a) und zu berufsfremden Arbeiten auf Ihre Situation an. Welche zwei Punkte in der Anweisung Ihres Berufsbildner/in sind aus Sicht des Gesetzes unzulässig?",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 1.4 | S. 36 · Falldokument",
+      "text": "Schreiben Sie die zwei Sätze aus Ihrem Ausbildungsplan heraus und vergleichen Sie sie mit dem Auftrag für Donnerstag: Was weicht ab? Notieren Sie einen ersten Satz, der die Änderung ohne Vorwurf anspricht.",
+      "liefert": "Stelle im Plan und Einstieg",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "Notieren Sie zuerst das Stichwort aus dem Plan, dann, was am Donnerstag geplant ist.",
+          "Ohne Vorwurf: Schildern Sie, was Sie beobachten, und fragen Sie offen «Wie …?» (S. 36)."
+        ],
+        "satzanfaenge": [
+          "«Im Plan steht …; geplant ist jetzt …»",
+          "«Mir ist aufgefallen, dass …»",
+          "«Wie können wir …?»"
+        ],
+        "produkt": "Stelle im Plan und erster Satz kommen in Ihre Gesprächsnotiz (Schritt 02)."
+      },
       "loesung": {
-        "kern": "Die zwei unzulässigen Punkte",
+        "kern": "Zwei Aussagen des Plans gegen den Auftrag",
         "zeilen": [
-          { "label": "Unzulässig 1", "text": "Die Werkstatt-Grundreinigung ist berufsfremd — Lernende müssen nur Arbeiten verrichten, die etwas mit dem Beruf zu tun haben.", "quelle": "OR 345a" },
-          { "label": "Unzulässig 2", "text": "Zweimal über 9 Stunden: Für Jugendliche unter 18 gilt die tägliche Höchstarbeitszeit von 9 Stunden inklusive Überstunden, höchstens 45 Stunden pro Woche.", "quelle": "ArG 31" },
-          { "label": "Zulässig bleibt", "text": "Die Inventur selbst. Überstunden dürfen verlangt werden, wenn sie betrieblich notwendig und zumutbar sind — auszugleichen mit Freizeit gleicher Dauer oder 25 Prozent Zuschlag.", "quelle": "OR 321c" },
-          { "label": "Häufiger Fehler", "text": "Nur die Reinigung nennen. Die Arbeitszeit steht in der Zahlen-Tabelle — erst beide Punkte tragen das Positionspapier." }
+          {
+            "label": "Plan, Satz 1",
+            "text": "Übung der Materialprüfung am Donnerstagnachmittag, mit Anleitung: ein vereinbarter Ausbildungsschritt.",
+            "quelle": "Falldokument"
+          },
+          {
+            "label": "Plan, Satz 2",
+            "text": "Änderungen besprechen wir gemeinsam: Eine Änderung ist möglich, aber erst nach einer gemeinsamen Besprechung.",
+            "quelle": "Falldokument"
+          },
+          {
+            "label": "Abweichung",
+            "text": "Die Lieferung ersetzt die Übung, ohne dass die Änderung besprochen wurde; ein Ersatztermin fehlt. Dass die Lieferung dringend ist, bestreitet der Plan nicht."
+          },
+          {
+            "label": "Einstieg",
+            "text": "Etwa: «Mir ist aufgefallen, dass am Donnerstag die Übung geplant war und jetzt die Lieferung. Wie können wir das lösen?» Ich-Form, Beobachtung, offene Frage.",
+            "quelle": "Kap. 1.4, S. 36"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Einstieg mit Vorwurf («Sie halten sich nicht an den Plan») oder nur die eigene Sicht."
+          }
         ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 1.4 | S. 36",
-      "text": "Entscheiden Sie begründet: Sprechen Sie den Konflikt direkt mit dem Berufsbildner/in an, suchen Sie zuerst das Gespräch mit Ihrer Berufsbildungsverantwortlichen, oder wenden Sie sich an das Kantonale Amt für Berufsbildung? Nutzen Sie die Konfliktfallregelung aus Kap. 1.4.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Konfliktweg — die Reihenfolge trägt die Begründung",
-        "zeilen": [
-          { "label": "Reihenfolge", "text": "Zuerst Selbstkritik üben, dann eine Vertrauensperson beiziehen, dann das vorbereitete Gespräch mit dem Berufsbildner, erst zuletzt das Kantonale Amt für Berufsbildung.", "quelle": "Kap. 1.4 | S. 36" },
-          { "label": "Erwartet", "text": "Das direkte Gespräch zuerst — es klärt die Sache, ohne die Lernbeziehung zu belasten, und lässt die Eskalation offen." },
-          { "label": "Ebenfalls tragfähig", "text": "Zuerst die Berufsbildungsverantwortliche, wenn begründet wird, warum das direkte Gespräch nicht sicher erscheint." },
-          { "label": "Nicht tragfähig", "text": "Sofort zum Amt, ohne je gesprochen zu haben — oder nachgeben, ohne die eigene Position je formuliert zu haben." }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 17.3 | S. 394-395",
-      "text": "Schreiben Sie Ihre Kern-Behauptung und eine sachliche, adressatengerechte Begründung (3–4 Sätze, bestimmt aber respektvoll, keine Vorwürfe).",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Behauptung und Begründung nach dem 3B-Schema",
-        "zeilen": [
-          { "label": "Behauptung", "text": "Ich bin der Ansicht, dass die Werkstatt-Grundreinigung am Samstag nicht mit meinem Lehrvertrag vereinbar ist.", "quelle": "Kap. 17.3" },
-          { "label": "Begründung", "text": "Laut OR 345a müssen Lernende nur Arbeiten verrichten, die etwas mit dem Beruf zu tun haben; die Grundreinigung gehört nicht zu meinem Berufsbild.", "quelle": "OR 345a" },
-          { "label": "Begründung 2", "text": "Dazu kommt die Arbeitszeit: Sie lag diese Woche zweimal über 9 Stunden — ArG 31 setzt für unter 18-Jährige genau dort die Grenze.", "quelle": "ArG 31" },
-          { "label": "Schluss", "text": "Mir ist wichtig, dass die Inventur zu meiner Ausbildung beiträgt; deshalb wünsche ich mir, dass wir solche Aufträge vorher gemeinsam anschauen." },
-          { "label": "Nicht tragfähig", "text": "«Das finde ich nicht fair» — ein Gefühl ist keine Begründung, solange kein Artikel dahintersteht." }
-        ]
-      }
-    }
-  ],
-  "mindmap_zentrum": "Mein Lehrvertrag — Rechte und Pflichten",
-  "mindmap_aeste": [
-    {
-      "titel": "Pflichten Lernende (OR 321a, 345)",
-      "punkte": [
-        "Hauptpflicht: Anordnungen befolgen",
-        "Sorgfaltspflicht",
-        "Treuepflicht (Geschäftsgeheimnisse)",
-        "Berufsfachschule besuchen"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Rechte Lernende (OR 322ff., 345a, ArG 31)",
-      "punkte": [
-        "Lohn laut Vertrag",
-        "Max. 9 h pro Tag bis 18 J.",
-        "5 Wochen Ferien bis 20 J.",
-        "Nur berufsbezogene Arbeiten",
-        "QV ohne Lohnabzug"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Pflichten Berufsbildende (OR 345a)",
-      "punkte": [
-        "Fachgerechte Ausbildung",
-        "Lohnzahlung",
-        "Versicherungspflicht (BU/NBU)",
-        "Ferien gewähren",
-        "Lehrzeugnis am Ende"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Konfliktwege (Kap. 1.4 S. 36)",
-      "punkte": [
-        "1. Selbstkritik üben",
-        "2. Direktes Gespräch",
-        "3. Berufsbildungsverantwortliche/r",
-        "4. Kantonales Amt für Berufsbildung (ABB)"
-      ],
-      "optional": true
+      },
+      "fertig_wenn": [
+        "beide Sätze aus dem Plan notiert",
+        "Abweichung benannt",
+        "Einstieg ohne Vorwurf formuliert"
+      ]
     }
   ],
   "handlungsprodukt": {
-    "format": "Positionspapier",
-    "abgaben": ["Positionspapier (A4, 250–300 Wörter, 3B-Schema)"],
-    "titel": "Mein Positionspapier — Was steht im Lehrvertrag",
-    "format_detail": "Einseitiges A4-Positionspapier, ca. 250-300 Wörter, in drei Abschnitten nach dem 3B-Schema (Behauptung / Begründung / Beispiel) aus Kap. 17.3 strukturiert, mit konkreten Quellenverweisen auf OR-/ArG-Artikel.",
-    "beschreibung": "Ich formuliere auf einer A4-Seite eine sachliche, begründete Position zum Vorfall. Das Papier ist die schriftliche Grundlage, mit der ich in Sit B die richtige Kanal- und Register-Wahl treffen kann und in Sit C ins Gespräch gehe. Es ist keine Anklage, sondern eine überprüfbare Klärung der Sachlage.",
+    "format": "Klärungsgespräch zu zweit mit Gesprächsnotiz",
+    "titel": "Meine Gesprächsnotiz und unser Klärungsgespräch",
+    "format_detail": "Ein Gespräch zu zweit von rund drei Minuten. Sie sprechen als lernende Person, Ihr Gegenüber als ausbildende Person, danach tauschen Sie die Rollen. Vorher notieren Sie auf S. 9 Fundstelle, Einstieg, Bitte und nächsten Schritt, nachher die Vereinbarung in einem Satz.",
+    "beschreibung": "Ich prüfe, was im Ausbildungsplan abgemacht ist, bereite mit einem Beleg eine Bitte vor und kläre meinen Übungstermin im Gespräch mit der ausbildenden Person.",
     "schritte": [
       {
-        "label": "Quellen sichten und markieren",
-        "hint": "Kap. 1.4 mit den Symbol-Markierungen aus Kap. 17.2 lesen: Wichtiges = Sterne, Strittiges = Fragezeichen, Definitionen = Unterstreichen."
+        "label": "01 Abmachung trennen",
+        "hint": "Halten Sie mit LF1 auseinander, was abgemacht ist, was Sie beobachten und was Sie deuten.",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "Konflikt-Landkarte anlegen",
-        "hint": "Drei Spalten: (a) Was ist passiert (Fakten), (b) Welche Pflicht/welches Recht betrifft das, (c) Welche Sichtweise habe ich, welche der Berufsbildner/in."
+        "label": "02 Stelle, Einstieg notieren",
+        "hint": "Übernehmen Sie aus LF2 die Stelle im Plan und Ihren ersten Satz in die Notiz.",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "Behauptung formulieren",
-        "hint": "Ein einzelner Satz in Ich-Form, der Ihre Hauptaussage trägt. Vorlage aus Kap. 17.3 S. 393-397."
+        "label": "03 Beleg und Bitte übernehmen",
+        "hint": "Übernehmen Sie Ihre Antwort c) aus LF3: einen Beleg mit Rückfrage oder Bitte.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "Begründung aufbauen",
-        "hint": "Zwei bis drei Sätze, die mindestens einen OR-/ArG-Artikel aus Ihrer Mindmap zitieren. Steigerung: das wichtigste Argument kommt zuletzt."
+        "label": "04 Gespräch erproben",
+        "hint": "Zu zweit mit Ihrem Entscheid aus LF4: Sie bitten mit Fundstelle, Ihr Gegenüber nennt den Grund des Betriebs und fragt zurück. Dann tauschen.",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "Beispiel und Schluss",
-        "hint": "Konkretes Beispiel aus Ihrer Woche (Inventur am Samstag, Überzeit) plus ein Schluss-Satz, der die Klärung als Wunsch (nicht als Drohung) formuliert."
+        "label": "05 Mit Kriterien prüfen",
+        "hint": "Nehmen Sie die Rückmeldung auf und ändern Sie eine Formulierung. Zeigen Sie, was nun besser ist."
       }
     ],
-    "schreib_label": "POSITIONSPAPIER HIER ERARBEITEN",
-    "schreib_note": "-> wissen/lehrvertrag_rechte_pflichten",
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Ich sehe es so: …» (Behauptung)",
-        "«Gemäss OR/ArG Art. … gilt …» (Begründung)",
-        "«Konkret war es so: …» (Beispiel)",
-        "«Mein Wunsch ist …» (Schluss)"
-      ],
-      "strategien": [
-        "Erst Fakten in der Konflikt-Landkarte ordnen, dann formulieren",
-        "Sachlich bleiben: Verhalten beschreiben statt Vorwürfe machen",
-        "Wichtigstes Argument zuletzt setzen"
-      ],
-      "struktur": [
-        "3B-Aufbau: Behauptung – Begründung – Beispiel",
-        "Schluss als Wunsch, nicht als Drohung"
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Gesprächsnotiz auf S. 9: Fundstelle, Einstieg, Bitte, nächster Schritt",
+      "Gespräch zu zweit mit Rollenwechsel, Vereinbarung in einem Satz"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Probe im Chor verschoben",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Ausschnitt aus dem Gespräch",
+          "wechsel": [
+            {
+              "wer": "Ich",
+              "text": "Laut Probenplan üben wir am Dienstag mein Solo. Jetzt ist eine Probe für alle."
+            },
+            {
+              "wer": "Leiterin",
+              "text": "Das Konzert ist bald, alle müssen kommen."
+            },
+            {
+              "wer": "Ich",
+              "text": "Verstehe. Wann holen wir mein Solo nach?"
+            },
+            {
+              "wer": "Leiterin",
+              "text": "Am Donnerstag vor der Probe."
+            },
+            {
+              "wer": "Ich",
+              "text": "Gut, dann komme ich früher."
+            }
+          ]
+        },
+        {
+          "titel": "Notiz",
+          "eintraege": [
+            {
+              "text": "Stelle: Probenplan, Dienstag"
+            },
+            {
+              "text": "Bitte: Solo nachholen"
+            },
+            {
+              "text": "Vereinbart: Do, früher"
+            }
+          ]
+        }
       ]
     },
-    "musterloesung": {
-      "hinweis": "Erst zeigen, wenn ein eigener Entwurf steht. Beispiel auf Stufe 3–4: 3B-Aufbau vollständig, Quellen präzise, Schluss als Wunsch statt Drohung. 268 Wörter.",
-      "abschnitte": [
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Übung oder Lieferung am Donnerstag",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Gespräche geführt sind. Annahme: Der Betrieb kann am Dienstag einen Termin geben, das nennt die Situation nicht. Achten Sie auf Fundstelle, Bitte, Antwort auf die Rückfrage und das Zugeständnis an den Betrieb.",
+      "legende": [],
+      "bloecke": [
         {
-          "titel": "Behauptung",
-          "zeilen": [
+          "titel": "Ausschnitt aus dem Gespräch",
+          "wechsel": [
             {
-              "text": "Ich sehe es so: Die Werkstatt-Grundreinigung gehört nicht zu meiner Ausbildung — die Inventur des Holzlagers dagegen schon. Und an zwei Tagen dieser Woche habe ich länger gearbeitet, als für mich erlaubt ist."
+              "wer": "Ich",
+              "text": "Im Ausbildungsplan steht, dass ich heute Nachmittag die Materialprüfung übe. Jetzt ist die Lieferung geplant."
+            },
+            {
+              "wer": "Ausbildung",
+              "text": "Ja, die Kundschaft wartet. Ich brauche dich am Nachmittag."
+            },
+            {
+              "wer": "Ich",
+              "text": "Bei der Lieferung helfe ich. Im Plan steht auch, dass wir Änderungen gemeinsam besprechen. Wann kann ich die Übung nachholen?"
+            },
+            {
+              "wer": "Ausbildung",
+              "text": "Warum ist dir das gerade jetzt so wichtig?"
+            },
+            {
+              "wer": "Ich",
+              "text": "Ich habe mich vorbereitet, die Übung gehört zu meiner Ausbildung. Ginge es am Dienstag?"
+            },
+            {
+              "wer": "Ausbildung",
+              "text": "Dienstagnachmittag geht. Ich trage es ein."
             }
           ]
         },
         {
-          "titel": "Begründung",
-          "zeilen": [
+          "titel": "Notiz",
+          "eintraege": [
             {
-              "text": "Der Betrieb darf mir die Arbeiten übertragen, die dem Ausbildungsziel dienen. Was ich lernen muss, steht in der Bildungsverordnung und im Lehrvertrag; eine allgemeine Grundreinigung der Werkstatt gehört nicht dazu.",
-              "quelle": "OR 345 · Lehrvertrag"
+              "text": "Fundstelle: Ausbildungsplan, Satz 2 «gemeinsam besprechen»"
             },
             {
-              "text": "Weisungen des Betriebs müssen sich auf die Arbeit und die Ausbildung beziehen — sie decken keine berufsfremden Aufgaben.",
-              "quelle": "OR 321d"
+              "text": "Bitte: Ersatztermin für die Übung"
             },
             {
-              "text": "Für Jugendliche unter 18 Jahren gilt eine Höchstarbeitszeit von 9 Stunden pro Tag. Diese Grenze wurde diese Woche zweimal überschritten.",
-              "quelle": "ArG 31"
-            }
-          ]
-        },
-        {
-          "titel": "Beispiel",
-          "zeilen": [
-            {
-              "text": "Konkret war es so: Am letzten Samstag habe ich zuerst allein das Holzlager inventarisiert und danach die ganze Werkstatt grundgereinigt. Die Inventur habe ich gern gemacht — sie gehört zu meinem Beruf. Die Grundreinigung hat den Tag über die 9 Stunden hinaus verlängert."
-            }
-          ]
-        },
-        {
-          "titel": "Schluss — Wunsch, nicht Drohung",
-          "zeilen": [
-            {
-              "text": "Mein Wunsch ist, dass die Grundreinigung im Team verteilt wird und dass wir Samstagseinsätze vorher zusammen planen, damit die 9 Stunden eingehalten sind."
-            },
-            {
-              "text": "Mir geht es nicht um eine Beschwerde. Ich arbeite gern in der Werkstatt und möchte, dass wir das direkt miteinander klären. Wenn wir hier nicht weiterkommen, würde ich mich an die Berufsbildungsverantwortliche wenden.",
-              "quelle": "Kap. 1.4, S. 36–37"
+              "text": "Vereinbart: Lieferung am Donnerstag, Übung am Dienstag, eingetragen"
             }
           ]
         }
       ]
     }
   },
-  "reflexion_fragen": [
+  "feedback_kriterien": [
     {
-      "nr": "R1",
-      "text": "Welche Stelle in meinem Lehrvertrag oder in Kap. 1.4 hat mich beim Lesen überrascht — und warum?",
-      "sub": null,
-      "feld_hoehe_mm": 10
+      "kn_kriterium": "Fachkorrektheit",
+      "dimension": "SuK",
+      "stufen": [
+        "Abmachung, Beobachtung und Deutung sind vermischt; eine Fundstelle fehlt.",
+        "Eine Fundstelle ist genannt; Abmachung, Beobachtung und Deutung sind nur teilweise getrennt.",
+        "Abmachung, Beobachtung und Deutung sind korrekt getrennt und mit passender Fundstelle belegt.",
+        "Die Trennung ist genau; die passende Fundstelle stützt eine Rückfrage zu dem, was noch offen ist."
+      ],
+      "indikator_produkt": "Die Notiz trennt Abmachung, Beobachtung und Deutung und nennt die Fundstelle im Plan."
     },
     {
-      "nr": "R2",
-      "text": "Wo in meinem Lehralltag werde ich dieses Wissen über Rechte und Pflichten konkret brauchen?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Was ändere ich konkret, wenn der nächste unklare Auftrag kommt — frage ich nach, dokumentiere ich, hole ich Rat?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle 4 Leitfragen schriftlich beantwortet",
-        "Rechte und Pflichten aus Kap. 1.4 korrekt zugeordnet",
-        "Konfliktweg aus Kap. 1.4 begründet gewählt"
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Zentrum und vier Ast-Titel übernommen",
-        "Pro Ast eigene Detail-Punkte ergänzt",
-        "OR-/ArG-Bezug pro Ast erkennbar"
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Positionspapier auf einer A4-Seite (250–300 Wörter)",
-        "3B-Aufbau: Behauptung / Begründung mit OR-/ArG-Quelle / Beispiel",
-        "Sachlich formuliert, als Klärung und nicht als Anklage"
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle 3 Reflexionsfragen beantwortet",
-        "Konkrete Konsequenz für den nächsten unklaren Auftrag benannt"
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Situation lesen, LF1-LF2, Konflikt-Landkarte und Mindmap",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Positionspapier verfassen (3B-Schema)",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "1.1.1_konflikt_kommunizieren_prinzip",
-  "herausforderung": {
-    "buchstabe": "A",
-    "label": "Rechte und Pflichten im Lehrvertrag klären und Position formulieren"
-  },
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Eigene Rechte durchsetzen vs. Beziehung zum Berufsbildner/in erhalten",
-    "hint": "Beide Pole sind legitim: Sie haben vertraglich verankerte Rechte, und Sie sind gleichzeitig auf eine tragfähige Lernbeziehung angewiesen. Bewertet wird nicht, ob Sie nachgeben oder kämpfen, sondern wie sauber Sie beides ausweisen und begründet entscheiden."
-  },
-  "dekontextualisierung": {
-    "frage": "Wie überprüfe ich in einer anderen Vertragssituation (Mietvertrag, Mitgliedschaftsvertrag, Praktikumsvertrag), ob das Verlangte überhaupt rechtlich vereinbart ist?",
-    "ziel": "Sachlage und eigene Rechte VOR der Reaktion klären — das ist die rezeptive Vorstufe jeder konstruktiven Konfliktkommunikation."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T4 — Verantwortung im sozialen Zusammenleben übernehmen.",
-    "r3_voraussicht": "T7 — Arbeitsrecht und Konflikt im Anstellungsverhältnis."
-  },
-  "quellen_anker": [
-    {
-      "ref": "Kap. 1.4",
-      "titel": "Der Lehrvertrag — Pflichten Lernende, Rechte Lernende, Pflichten Berufsbildende",
-      "seiten": "Seite 28-36",
-      "fuer_leitfrage": [
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "ref": "Kap. 17.2",
-      "titel": "Dokumentieren — Notiztechniken und Markieren mit Symbolen",
-      "seiten": "Seite 381-392",
-      "fuer_leitfrage": [
-        1
-      ]
-    },
-    {
-      "ref": "Kap. 17.3",
-      "titel": "Argumentieren — Stellungnahme und 3B-Schema",
-      "seiten": "Seite 393-397",
-      "fuer_leitfrage": [
-        4
-      ]
+      "kn_kriterium": "Rechtliches Prinzip",
+      "dimension": "Ges",
+      "stufen": [
+        "Was abgemacht oder vorgegeben ist, wird nicht genannt oder falsch wiedergegeben.",
+        "Eine Vorgabe ist genannt, aber nicht auf den Fall bezogen.",
+        "Die Vorgabe ist korrekt auf den Fall angewendet, mit Fundstelle.",
+        "Die Vorgabe ist begründet angewendet; gezeigt ist auch, was sie im Fall offenlässt."
+      ],
+      "indikator_produkt": "Der nächste Schritt ist an der Vorgabe im Plan geprüft: was sie regelt, was offen bleibt."
     }
   ],
   "lernfortschritt": {
-    "kriterien": [
-      {
-        "kriterium": "Rechtskenntnis Lehrvertrag",
-        "indikator": "Kann mindestens drei Pflichten und drei Rechte aus Kap. 1.4 benennen und einer OR-/ArG-Quelle zuordnen.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Quellenarbeit",
-        "indikator": "Markiert Lehrmittel-Texte systematisch nach Symbolen aus Kap. 17.2 und bildet daraus eine Konflikt-Landkarte.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Argumentation 3B-Schema",
-        "indikator": "Positionspapier enthält Behauptung, Begründung mit Quellenverweis und konkretes Beispiel.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Mehrdeutigkeit anerkennen",
-        "indikator": "Benennt im Positionspapier den Zielkonflikt zwischen Rechtsdurchsetzung und Beziehungserhalt explizit.",
-        "gewicht_prozent": 25
-      }
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_100": "Führen Sie das Gespräch ein zweites Mal mit einer schwierigeren Rückfrage. Notieren Sie, welche Antwort getragen hat."
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Abmachung, Beobachtung und Deutung (LF1)",
+      "tun": "Erklären Sie jeden Begriff mit einem Beispiel aus Ihrem Fall und einem Gegenbeispiel."
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die Stelle im Plan (LF2)"
+    },
+    {
+      "ref": "lm-16-1-diskussion",
+      "fuer": "für Rückfrage und Antwort im Gespräch",
+      "tun": "Fragen Sie zurück, bevor Sie antworten: «Habe ich richtig verstanden, dass …?» Antworten Sie dann in der Ich-Form."
+    }
+  ],
+  "mindmap_zentrum": "Klarheit oder Beziehung?",
+  "mindmap_aeste": [
+    {
+      "titel": "Was vereinbart ist",
+      "punkte": [
+        "Ausbildungsabmachung",
+        "Fundstelle"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Was ich beobachte",
+      "punkte": [
+        "Beobachtung",
+        "Deutung"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Wie ich es anspreche",
+      "punkte": [
+        "Anliegen",
+        "Ich-Botschaft",
+        "Rückfrage",
+        "Aussprache"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Steht in meiner Notiz eine Fundstelle aus dem Plan – getrennt von dem, was ich nur deute?",
+      "Habe ich eine Bitte und einen nächsten Schritt, der auch die Lieferung berücksichtigt?"
     ],
-    "scaffold_90": "Vorgegebene Konflikt-Landkarten-Tabelle und 3B-Vorlage als Lückentext.",
-    "scaffold_100": "Zusätzlich: Vergleich des eigenen Lehrvertrags mit der Musterregelung des kantonalen Amts."
+    "mitnahme": [
+      "Eine Abmachung als Beleg nutzen",
+      "Eine Bitte mit Rückfrage verbinden",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Ausbildungsabmachung",
+          "nach": "Fundstelle",
+          "text": "steht schriftlich an einer"
+        },
+        {
+          "von": "Fundstelle",
+          "nach": "Anliegen",
+          "text": "stützt mein"
+        },
+        {
+          "von": "Beobachtung",
+          "nach": "Ich-Botschaft",
+          "text": "wird geschildert in einer"
+        },
+        {
+          "von": "Deutung",
+          "nach": "Rückfrage",
+          "text": "wird geprüft mit einer"
+        },
+        {
+          "von": "Rückfrage",
+          "nach": "Aussprache",
+          "text": "gehört in die"
+        },
+        {
+          "von": "Anliegen",
+          "nach": "Aussprache",
+          "text": "wird geklärt in der"
+        },
+        {
+          "von": "Aussprache",
+          "nach": "gilt auch bei …",
+          "text": "hilft auch bei"
+        }
+      ],
+      "transfer": "Instrumententausch im Musikverein, wenn für einen gemeinsamen Termin etwas anderes abgemacht war",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Konfliktursache",
+          "Vorbereitung"
+        ],
+        "mit_medien": [
+          "Zurechtweisung",
+          "Asymmetrische Beziehung"
+        ]
+      },
+      "quercheck": [
+        "Ja: Fundstelle ist Satz 2 des Plans «Änderungen besprechen wir gemeinsam»; dass die Übung «egal» sei, ist nur eine Deutung.",
+        "Ja: Ich helfe bei der Lieferung und bitte um einen Ersatztermin, den wir noch am selben Tag festlegen."
+      ],
+      "mitnahme": [
+        "Zuerst nachlesen, was abgemacht ist, und die Stelle nennen.",
+        "Eine Bitte wirkt, wenn ich sie mit einer offenen Frage verbinde.",
+        "Was gilt, wenn eine mündliche Abmachung nirgends steht."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1: drei Begriffe mit Beispiel aus dem Fall",
+        "LF2: zwei Sätze aus dem Plan, Abweichung, Einstieg",
+        "LF4: zwei Wege verglichen, Entscheid mit Zugeständnis"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): Beleg mit Bitte, in ganzen Sätzen"
+      ]
+    },
+    {
+      "produkt": "Gesprächsnotiz und Gespräch",
+      "vollstaendig_wenn": [
+        "Notiz: Fundstelle, Einstieg, Bitte, nächster Schritt",
+        "Gespräch geführt, Rollen getauscht",
+        "Vereinbarung in einem Satz notiert"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2 (Begriffe trennen, Stelle im Plan, Einstieg)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel, LF4 mit Entscheid, Gespräch erproben",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Gesprächsnotiz überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo sonst stösst eine Abmachung auf einen dringenden Bedarf anderer – und wie spreche ich es so an, dass beide reagieren können?",
+    "ziel": "Wer zuerst prüft, was abgemacht ist, kann sein Anliegen mit einem Beleg vorbringen, statt nur einen Vorwurf zu machen, und findet mit dem Gegenüber einen nächsten Schritt, der beide Anliegen berücksichtigt."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Rechte und Pflichten aus dem Lehrvertrag als Sachgrundlage für eine begründete Position.",
-    "lehrmittel_anker": "Kap. 1.4 S. 28-36 (Lehrvertrag, Konfliktfallregelung) plus Kap. 17.2 S. 381-392 (Dokumentieren) plus Kap. 17.3 S. 393-397 (3B-Schema).",
-    "kn_aktivierung": "Im KN erscheint diese Herausforderung als das Element Rechtsklärung — kann die Lernende benennen, welcher Vertrags-/Gesetzespunkt im Hybrid-Fall greift?",
-    "transfer_check": "Bei jeder neuen Anweisung im Lehrbetrieb zuerst prüfen, ob sie mit Lehrvertrag und Bildungsverordnung vereinbar ist."
+    "kernkonzept": "Eine Abmachung als Beleg nutzen, Beobachtung und Deutung trennen, eine Bitte im Gespräch klären",
+    "lehrmittel_anker": "Kap. 1.4 S. 28 (Lehrvertrag als Grundlage), S. 35-36 (Konflikte im Lehrbetrieb, Aussprache), Kap. 19.2 S. 427-429 (vier Ohren, Rückfrage, Aussprache).",
+    "kn_aktivierung": "Im KN prüft die Lernende die Vorgabe auf dem Blatt zum Lötparcours, trennt sie von der Fehlanzeige und der Nachfrage im Kanal und bittet die Kursleitung begründet um einen Ersatztermin.",
+    "transfer_check": "Kann die Lernende in einem neuen Fall die Abmachung als Beleg nennen, Beobachtung und Deutung trennen und einen nächsten Schritt begründen, der das Anliegen der Gegenseite berücksichtigt?"
   },
   "sk_anker": [
     {
-      "sk": 1,
-      "wo": "Lernende unterscheidet zwischen relevanten Lehrmittel-Quellen (OR-Artikel im Kap. 1.4) und irrelevanten Bauchgefühl-Argumenten beim Befüllen der Konflikt-Landkarte (LF1, LF2)."
+      "sk": 8,
+      "wo": "spuren.*.leitfragen[0] — LF3 ordnet die gestrichene Übung als Teil der eigenen Ausbildung ein und klärt, was noch zu fragen ist"
     },
     {
       "sk": 6,
-      "wo": "Im Positionspapier (LF4) begründet die Lernende ihren Standpunkt nach dem 3B-Schema und stützt ihn mit konkreten Gesetzes-Verweisen."
+      "wo": "spuren.*.leitfragen[1] — LF4 begründet einen nächsten Schritt gegen das Anliegen des Betriebs"
     },
     {
-      "sk": 11,
-      "wo": "Reflexion R3 verlangt, dass die Lernende den Zielkonflikt zwischen Rechtsdurchsetzung und Beziehungserhalt explizit benennt, statt eine Seite zu eliminieren."
+      "sk": 4,
+      "wo": "handlungsprodukt.schritte[3] — Klärungsgespräch zu zweit, beide Rollen mit Auftrag, Rollenwechsel"
     }
-  ]
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 1.4 | S. 35-36",
+          "text": "Formulieren Sie mit einer Fundstelle aus a) eine sachliche Rückfrage oder Bitte für Ihre Gesprächsnotiz. Nehmen Sie dabei auf, was nach b) noch offen ist.",
+          "liefert": "Beleg mit Rückfrage oder Bitte",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie den Fund aus a), der zum offenen Punkt aus b) passt."
+            ],
+            "satzanfaenge": [
+              "«Laut Lehrmittel (S. …) …; darum bitte ich …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als Beleg mit Bitte in die Gesprächsnotiz (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Konfliktgrund und Vorbereitung, am offenen Termin",
+            "quelle_ref": "Kap. 1.4 | S. 35-36",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Grund: Unklare Arbeitsabläufe bergen Konfliktpotenzial (S. 35). Vorbereitung: strittige Fakten und eigene Sicht ordnen, Ziele offenlegen, Notizen machen, Zeit und Ort festlegen (S. 36). Auch gültig: Vertrauensperson beiziehen, sachlich argumentieren (S. 35).",
+                "quelle": "Kap. 1.4, S. 35-36"
+              },
+              {
+                "label": "b)",
+                "text": "Passend: Der Ablauf ist unklar, weil die Änderung nicht besprochen wurde (Plan, Satz 2). Belegt: Übungstermin und Regel zur Änderung. Offen, nicht im Lehrmittel: warum der Ersatztermin fehlt; das ist zu fragen.",
+                "quelle": "Kap. 1.4, S. 35; Fall"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Laut Lehrmittel soll man einen Konflikt früh und mit festem Zeitpunkt ansprechen (S. 36). Darum frage ich am Donnerstagmorgen: «Bei der Lieferung helfe ich. Wann kann ich die Übung nachholen?»"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) einen Fund mit Seite nennt, die Bitte offen formuliert und die Hilfe bei der Lieferung nicht verweigert. Keine Schuldzuweisung."
+              }
+            ]
+          },
+          "anlass": "«Am Donnerstag soll ich stattdessen eine dringende Lieferung fertig machen, und der Übungstermin bleibt offen.»",
+          "fragen": [
+            "Welchen möglichen Grund für Konflikte im Lehrbetrieb und welchen Hinweis zur Vorbereitung einer Aussprache nennt das Lehrmittel? Notieren Sie je ein Stichwort mit Seite.",
+            "Was davon passt zu Ihrem offenen Übungstermin? Was ist in Ihrem Fall belegt, und was müssen Sie noch fragen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 35 «Häufige Konfliktursachen», dann S. 36 «Die Aussprache»."
+              ],
+              "satzanfaenge": [
+                "«Ein möglicher Grund ist …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Trennen Sie: Was steht im Plan? Was wissen Sie noch nicht?"
+              ],
+              "satzanfaenge": [
+                "«Belegt ist …; fragen muss ich …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Fund",
+                "Stelle (Seite)",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "auftrag": "Lesen Sie in Kap. 1.4 die Seiten 35–36 zu Konflikten im Lehrbetrieb. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "1.4",
+            "seiten": "S. 35–36",
+            "thema": "Konflikte im Lehrbetrieb und Vorbereitung der Aussprache"
+          },
+          "fertig_wenn": [
+            "zwei Funde mit Seite (a)",
+            "Belegtes und Offenes getrennt (b)",
+            "Bitte mit Fundstelle, ohne Vorwurf (c)"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall",
+          "pol_typ": "recht_praxis",
+          "text": "Laut Plan werden Änderungen gemeinsam besprochen, der Betrieb braucht Sie aber für die Lieferung. Sofort am Morgen ansprechen oder danach nachfragen? Entscheiden Sie und sagen Sie, was Sie zusichern.",
+          "liefert": "Nächster Schritt mit Zugeständnis",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Prüfen Sie beide Wege an der Abmachung: Wird die Änderung so noch besprochen?"
+            ],
+            "satzanfaenge": [
+              "«Sofort ansprechen hat den Vorteil, dass …»",
+              "«Später nachfragen geht, wenn …»",
+              "«Ich entscheide mich für …; ich sichere zu …»"
+            ],
+            "produkt": "Zu zweit: Sie legen Fundstelle und Bitte vor, Ihr Gegenüber nennt den Grund des Betriebs und fragt zurück."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Abmachung ↔ dringender Auftrag",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Abmachung ist genannt: Änderungen werden gemeinsam besprochen (Plan, Satz 2); die Lieferung ist als berechtigtes Anliegen des Betriebs anerkannt.",
+                "Beide Wege sind mit einem Vorteil und einer Bedingung verglichen.",
+                "Der Entscheid ist begründet und enthält ein Zugeständnis an den Betrieb (z. B. Hilfe bei der Lieferung).",
+                "Ein nächster Schritt ist konkret: Ersatztermin erfragen oder ein Gespräch am selben Tag fest abmachen (früh ansprechen, Termin festlegen: Kap. 1.4, S. 36)."
+              ],
+              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht an, weil dann die Änderung noch vor dem Nachmittag besprochen ist, wie es im Plan steht. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin. So weiss der Betrieb, dass er auf mich zählen kann, und meine Übung fällt nicht einfach weg.»",
+              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger, und in zehn Minuten unter Druck klärt sich wenig. Ich sage am Morgen nur kurz, dass ich die Übung nach der Lieferung ansprechen möchte, und bitte um fünf Minuten um 17 Uhr. Dann schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
+              "nicht_tragfaehig": "Nur «Die Lieferung geht vor, ich sage nichts» oder «Die Übung steht im Plan, also mache ich keine Lieferung» – ohne Bezug zur Abmachung und ohne Zugeständnis."
+            }
+          },
+          "fertig_wenn": [
+            "beide Wege mit Vorteil verglichen",
+            "Entscheid begründet",
+            "Zugeständnis an den Betrieb genannt"
+          ]
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Weg",
+          "Vorteil",
+          "Bedingung"
+        ],
+        "hinweis": "Eine Zeile je Weg genügt. Bei «Bedingung»: Was muss gelten, damit der Weg die Abmachung und die Lieferung berücksichtigt?",
+        "loesung_zeilen": [
+          [
+            "Sofort am Morgen ansprechen",
+            "Änderung vor dem Nachmittag besprochen",
+            "kurz, ruhig, mit Hilfe bei der Lieferung"
+          ],
+          [
+            "Nach der Lieferung nachfragen",
+            "Kein Druck während der Arbeit",
+            "Gespräch am selben Tag fest abmachen"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "beispiel": [
+          "Frage: Wann fährt der letzte Bus? · Stichwort notiert: 23.40 Uhr (Beispielwert, Abschnitt 2)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Die Stelle zeigt mir …»",
+        "«Bei meinem Termin weiss ich …»",
+        "«Deshalb frage ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid und das Zugeständnis"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Formulieren Sie mit einem Fund aus a) eine sachliche Rückfrage oder Bitte für Ihre Gesprächsnotiz. Nehmen Sie dabei auf, was nach b) noch offen ist.",
+          "liefert": "Beleg mit Rückfrage oder Bitte",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Leiten Sie aus dem Fund einen Schritt für Ihr Gespräch ab, nicht eine Klage."
+            ],
+            "satzanfaenge": [
+              "«Im Artikel zeigt sich …; darum bitte ich …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als Beleg mit Bitte in die Gesprächsnotiz (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Was das Ansprechen schwer macht, am offenen Termin",
+            "quelle_ref": "q-111.3a-pflicht",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Zurechtweisung bei kleinen Fehlern vor der Kundschaft (Abs. 3); ungleiche Beziehung, auf Erwachsene zuzugehen ist für Jugendliche schwer und beängstigend (Abs. 6). Ein Termin unter vier Augen ist eigene Ableitung.",
+                "quelle": "Quelle, Abs. 3, 6"
+              },
+              {
+                "label": "b)",
+                "text": "Belegt im Plan: Übungstermin und gemeinsame Besprechung von Änderungen. Zu fragen: der Ersatztermin. Der Artikel klärt nicht, was im Betrieb abgemacht ist.",
+                "quelle": "Fall; Quelle, Abs. 6"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Es ist schwer, auf die ausbildende Person zuzugehen (Abs. 6). Darum bitte ich um zehn Minuten unter vier Augen: «Wann kann ich die Übung nachholen?»"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) einen Fund mit Abschnitt nennt und daraus eine konkrete Rückfrage oder Bitte ableitet, ohne Vorwurf."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Tatsachen und eigene Deutung trennen (Abs. 4); sachlich, nicht anklagend ansprechen (Abs. 5); schriftlich nachfassen, Vorgesetzte einbeziehen (Abs. 6).",
+                "quelle": "Ersatzquelle, Abs. 4-6"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Der Artikel stützt einen Gesprächsschritt, nicht die Abmachung. Lesegrenze vor «Berufsbildner ohne Zeit»."
+              }
+            ]
+          },
+          "anlass": "«Am Donnerstag soll ich stattdessen eine dringende Lieferung fertig machen, und der Übungstermin bleibt offen.»",
+          "fragen": [
+            "Was macht es der Lernenden im Artikel schwer, ein Anliegen anzusprechen? Notieren Sie zwei Stellen mit Abschnitt und was sie zeigen.",
+            "Was ist an Ihrer Abmachung belegt, und was müssen Sie noch fragen? Was kann der Artikel für Ihren Fall nicht klären?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Achten Sie darauf, wo etwas geschieht und wer mehr zu sagen hat."
+              ],
+              "satzanfaenge": [
+                "«Schwer wird es, wenn …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Massgeblich für Ihre Abmachung bleibt der Plan, nicht der Artikel."
+              ],
+              "satzanfaenge": [
+                "«Belegt ist …; fragen muss ich …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Fund",
+                "Stelle (Abschnitt)",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fertig_wenn": [
+            "zwei Funde mit Abschnitt (a)",
+            "Belegtes und Offenes getrennt (b)",
+            "Bitte mit Fund, ohne Vorwurf (c)"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall",
+          "pol_typ": "recht_praxis",
+          "text": "Laut Plan werden Änderungen gemeinsam besprochen, der Betrieb braucht Sie aber. Sofort am Morgen ansprechen oder danach nachfragen? Nutzen Sie Ihren Fund aus LF3. Entscheiden Sie, was Sie zusichern.",
+          "liefert": "Nächster Schritt mit Zugeständnis",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie beide Wege an der Abmachung: Wird die Änderung so noch besprochen?",
+              "Nutzen Sie den Fund aus LF3: Welcher Rahmen macht das Gespräch leichter?"
+            ],
+            "satzanfaenge": [
+              "«Sofort ansprechen hat den Vorteil, dass …»",
+              "«Später nachfragen geht, wenn …»",
+              "«Ich entscheide mich für …; ich sichere zu …»"
+            ],
+            "produkt": "Zu zweit: Sie legen Fundstelle und Bitte vor, Ihr Gegenüber nennt den Grund des Betriebs und fragt zurück."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Abmachung ↔ dringender Auftrag",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Abmachung ist genannt: Änderungen werden gemeinsam besprochen (Plan, Satz 2); die Lieferung ist als berechtigtes Anliegen des Betriebs anerkannt.",
+                "Beide Wege sind mit einem Vorteil und einer Bedingung verglichen; der Fund aus LF3 ist einbezogen (z. B. Gespräch unter vier Augen statt vor anderen, Abs. 3, 6).",
+                "Der Entscheid ist begründet und enthält ein Zugeständnis an den Betrieb (z. B. Hilfe bei der Lieferung).",
+                "Ein nächster Schritt ist konkret: Ersatztermin erfragen oder ein Gespräch am selben Tag fest abmachen."
+              ],
+              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht unter vier Augen an. Im Artikel wird deutlich, wie schwer es ist, vor anderen etwas zu sagen (Abs. 3, 6); am Morgen sind wir allein. So ist die Änderung besprochen, wie es im Plan steht. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin.»",
+              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger. Ich bitte nur kurz um fünf Minuten um 17 Uhr, dann ist Ruhe und niemand hört mit. Dort schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
+              "nicht_tragfaehig": "Nur «Wie im Artikel: Man kann eh nichts sagen» oder «Die Übung steht im Plan, also mache ich keine Lieferung» – ohne Bezug zur Abmachung und ohne Zugeständnis."
+            }
+          },
+          "fertig_wenn": [
+            "beide Wege mit Vorteil verglichen",
+            "Fund aus LF3 einbezogen",
+            "Zugeständnis an den Betrieb genannt"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-111.3a-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Lesen Sie den Artikel (QR-Seite) vom Anfang bis vor den Zwischentitel «Berufsbildner ohne Zeit». Beantworten Sie a) und b) in Stichworten."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Artikels (S. 5)",
+        "beispiel": [
+          "Frage: Wann fährt der letzte Bus? · Stichwort notiert: 23.40 Uhr (Beispielwert, Abschnitt 2)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Diplomübergabe",
+          "erklaerung": "Feier, an der man den Abschluss erhält"
+        },
+        {
+          "wort": "zurechtweisen",
+          "erklaerung": "jemandem streng sagen, was falsch war"
+        },
+        {
+          "wort": "asymmetrisch",
+          "erklaerung": "ungleich; eine Seite hat mehr Macht"
+        }
+      ],
+      "bruecke": [
+        "«Die Stelle zeigt mir …»",
+        "«Bei meinem Termin weiss ich …»",
+        "«Deshalb frage ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid und das Zugeständnis"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Materialprüfung",
+      "erklaerung": "Übung, bei der man Material auf Fehler kontrolliert"
+    },
+    {
+      "wort": "Anleitung",
+      "erklaerung": "Hilfe einer erfahrenen Person beim Üben"
+    },
+    {
+      "wort": "dringend",
+      "erklaerung": "muss sofort erledigt werden"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Abmachung, Beobachtung und Deutung"
+    },
+    "lf2": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die Stelle im Plan und den Einstieg"
+    },
+    "produkt": {
+      "ref": "lm-16-1-diskussion",
+      "fuer": "für Rückfrage und Antwort im Gespräch"
+    }
+  }
 }
