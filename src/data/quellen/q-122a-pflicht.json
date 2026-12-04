@@ -1,0 +1,21 @@
+{
+  "id": "q-122a-pflicht",
+  "typ": "video",
+  "titel": "KI im Kopf – Machen uns ChatGPT und Co. dumm?",
+  "herausgeber": "SRF Einstein",
+  "datum": "2025-12-04",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:c4db64a2-67cf-4bec-93bd-4a6747a077b7&subdivisions=false",
+  "urn": "urn:srf:video:c4db64a2-67cf-4bec-93bd-4a6747a077b7",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "31:49",
+    "bis": "35:45"
+  },
+  "dauer_sek": 236,
+  "kurzbeschrieb": "Wissenssendung: Zwei Personen vergleichen, was ihnen von einem selbst und einem mit KI geschriebenen Text geblieben ist; eine Hirnforscherin zieht ein Fazit zum Umgang mit KI.",
+  "sachlage_geprueft": "2026-12-04",
+  "archiv_ref": "q-122a-pflicht/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf SRF Play. Im Archiv liegt das Untertitel-Transkript des Ausschnitts (Swissdox), nicht im Repo. Ausschnitt 31:49–35:45 der ganzen Sendung; die Lernenden springen im Player an diese Stelle.",
+  "konstruiert": false
+}

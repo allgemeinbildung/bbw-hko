@@ -1,53 +1,347 @@
 {
   "id": "1.2.2_ki_kompetenznachweis_vorbereiten_set",
-  "einheit_titel": "Mit KI auf den Kompetenznachweis vorbereiten",
   "modul": "1.2",
-  "modul_titel": "Ich lerne effektiv und setze meine Ressourcen effizient ein",
+  "modul_titel": "Ins Berufsleben einsteigen — mit KI lernen",
+  "einheit_titel": "Mit KI üben und Antworten prüfen",
   "lehrgang": "EFZ_3J",
   "thema": "T1",
-  "version": "1.0.0",
-  "erstellt_am": "2026-06-18",
+  "version": "2.1.0",
   "status": "publiziert",
   "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
   "kn_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_kn",
   "herausforderungen": [
     "1.2.2_ki_kompetenznachweis_vorbereiten_hf_A",
-    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_B",
-    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_C"
+    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_B"
+  ],
+  "wochenplan": [
+    {
+      "woche": 1,
+      "lektionen": 3,
+      "inhalt": "Heft A"
+    },
+    {
+      "woche": 2,
+      "lektionen": 3,
+      "inhalt": "Heft B"
+    },
+    {
+      "woche": 3,
+      "lektionen": 3,
+      "inhalt": "Gemeinsamer Auftrag (2) + Rückmeldung (1)"
+    },
+    {
+      "woche": 4,
+      "lektionen": 3,
+      "inhalt": "KN (2) + Puffer (1)"
+    }
   ],
   "konzept_progression": [
     {
       "position": 1,
       "herausforderung": "1.2.2_ki_kompetenznachweis_vorbereiten_hf_A",
-      "konzept": "Gezieltes, iteratives Prompten als Werkzeug für echtes Verständnis statt fertiger Antworten."
+      "konzept": "Vom Lernziel her um einen gezielten Hinweis bitten und das eigene Können mit einer Probe an einem neuen Beispiel zeigen"
     },
     {
       "position": 2,
       "herausforderung": "1.2.2_ki_kompetenznachweis_vorbereiten_hf_B",
-      "konzept": "KI-Recherche kritisch prüfen: Quellen, Verlässlichkeit und Nachvollziehbarkeit kontrollieren statt übernehmen."
-    },
-    {
-      "position": 3,
-      "herausforderung": "1.2.2_ki_kompetenznachweis_vorbereiten_hf_C",
-      "konzept": "Persönlicher KI-Lernplan: bewusst entscheiden, wo KI hilft und wo eigene Selbstwirksamkeit aufgebaut wird."
+      "konzept": "Eine KI-Auskunft Aussage für Aussage an der gültigen Unterlage prüfen und nur Belegtes als sicher weitergeben"
     }
   ],
-  "austausch_phase": {
-    "format": "gruppenpuzzle_jigsaw",
-    "dauer_min": 30,
-    "gruppenarbeit_jigsaw": {
-      "runde_1": "Expertise teilen — 90 Sek. pro Person: Problem, Entscheid, stärkstes Argument zur eigenen Herausforderung (Prompten / Recherche prüfen / Lernplan).",
-      "runde_2": "Gemeinsamkeit abstrahieren — Was haben alle drei Herausforderungen gemeinsam? Welches Grundprinzip zum Umgang mit KI steckt dahinter?",
-      "runde_3": "Transfer — Welche Herausforderung wäre persönlich am schwierigsten und warum?"
+  "glossar": [
+    {
+      "begriff": "Lernziel",
+      "definition": "Was ich nach dem Üben selbst zeigen kann, klar und konkret formuliert.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
     },
-    "einzelarbeit_plenum": "Lehrperson leitet Diskussion: Was haben alle drei Herausforderungen gemeinsam? Welches Prinzip zum bewussten KI-Einsatz lässt sich verallgemeinern?",
-    "einzelauftrag": "Fassen Sie das gemeinsame Prinzip Ihrer drei Herausforderungen (gezielt prompten, KI-Recherche prüfen, KI-Lernplan) in 5 Sätzen zusammen und nennen Sie je ein Beispiel aus Ihrem Lehralltag."
-  },
-  "dekontextualisierungs_aufgabe": {
-    "auftrag": "Übertragen Sie das Kernprinzip aus Ihren drei Herausforderungen auf einen neuen, selbst gewählten Kontext, in dem Sie KI für Lernen oder Arbeit einsetzen.",
-    "format": "schriftlich, 5-7 Sätze, Fachbegriffe (Prompt, Halluzination, Quellenkritik, Selbstwirksamkeit) verwenden",
-    "ziel": "KI macht mich schneller, aber nicht automatisch kompetenter. Wer KI nutzt, muss entscheiden, was er ihr überlässt und was er selbst können muss — und ihre Ergebnisse prüfen, bevor er sich darauf verlässt.",
-    "gewicht_prozent": 15,
-    "abgabe": "Woche 3 — vor KN"
+    {
+      "begriff": "Lernstrategie",
+      "definition": "Ein Vorgehen, mit dem ich den Stoff gezielt bearbeite, etwa mit eigenen Worten erklären.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Prompt",
+      "definition": "Meine Eingabe an ein KI-Werkzeug.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Hinweis",
+      "definition": "Eine kurze Hilfe an einer Stelle, an der ich feststecke, keine fertige Lösung.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Eigenprobe",
+      "definition": "Ich zeige mir an einem neuen Beispiel, was ich verstanden habe.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Rückfrage",
+      "definition": "Eine Frage, die eine unklare Stelle in meiner Erklärung prüft.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Lernstoff portionieren",
+      "definition": "Den Stoff in kleine Teile aufteilen, die sich gut lernen lassen.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Verteilt lernen",
+      "definition": "Denselben Stoff mehrmals zu verschiedenen Zeiten üben statt einmal lange.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Denkleistung",
+      "definition": "Was der Kopf beim Denken leistet, etwa beim eigenen Schreiben.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Abgeben",
+      "definition": "Eine Aufgabe der KI überlassen, statt sie selbst zu machen.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Aussage",
+      "definition": "Etwas, das ich in einem Satz überprüfen kann.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Fundstelle",
+      "definition": "Der genaue Ort, an dem ich nachlesen kann, etwa Notiz und Satz.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Quelle",
+      "definition": "Ein Dokument oder eine andere Herkunft einer Information.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Beleg",
+      "definition": "Eine Stelle, die genau die genannte Aussage stützt.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Prüfnotiz",
+      "definition": "Darin stehen meine Prüfschritte, meine Belege und mein Entscheid.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Gegenargument",
+      "definition": "Ein Grund, der gegen meinen ersten Entscheid spricht.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Fehler",
+      "definition": "Stelle, an der ich etwas falsch gemacht oder falsch überlegt habe.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Ursache",
+      "definition": "Der Grund, warum ein Fehler entstanden ist, etwa eine übersehene Ausnahme.",
+      "herkunft": "heft",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Veraltet",
+      "definition": "Eine Angabe gilt für einen früheren Stand, nicht mehr für heute.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Sprachmodell",
+      "definition": "KI-Programm, das Texte schreibt und Fragen beantwortet.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    }
+  ],
+  "spur": "wahl",
+  "gemeinsamer_auftrag": {
+    "titel": "Eine kurze Einführung vorbereiten",
+    "lebensbereich": "Überbetrieblicher Kurs (ÜK)",
+    "persona": {
+      "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+      "betrieb": "eigener Lehrbetrieb",
+      "ort": "eigener Wohnort"
+    },
+    "situation_text": "Ich bin im 1. Lehrjahr und besuche den überbetrieblichen Kurs. Ich soll einem anderen Kursmitglied erklären, wie wir ein Foto für die Dokumentation einer Übung beschreiben. Unsere Kurskarte sagt: «Zeile 1: Nennen Sie die Übungsnummer. Zeile 2: Schreiben Sie einen Satz zum sichtbaren Ergebnis.» Eine KI schlägt mir diesen Beispielsatz vor: «Mia Beispiel hat die Übung um 14.10 Uhr gemacht.» Name und Uhrzeit stehen darin, Übungsnummer und Ergebnis fehlen. Nun muss ich entscheiden, welche Hilfe ich vor meiner Erklärung nutze.",
+    "zahlen_tabelle": [],
+    "leitfrage": "Wie bereite ich eine kurze Erklärung vor, die ich selbst geben und mit der Kurskarte belegen kann?",
+    "mehrdeutigkeit": {
+      "trade_off": "Rasch eine Erklärung vorbereiten vs. einen passenden Beleg selbst zeigen",
+      "hint": "Vertretbar sind beide Wege: den Beispielsatz prüfen und berichtigen oder zuerst selbst schreiben."
+    },
+    "aktivierte_trade_offs": [
+      "Schnelle Hilfe vs. selbst zeigen, was ich kann",
+      "Schnelle Orientierung vs. Aussagen selbst prüfen"
+    ],
+    "sprachmodi": [
+      "Produktion schriftlich und bildlich",
+      "Produktion mündlich"
+    ],
+    "sozialform": {
+      "zulaessig": [
+        "einzel",
+        "partner",
+        "gruppe"
+      ],
+      "empfehlung": "Bereiten Sie Ihre Erklärung einzeln vor. Tragen Sie sie einer Person aus Ihrer Gruppe vor und halten Sie eine eigene Verbesserung fest."
+    },
+    "auftrag": "Bereiten Sie mit Heft A und Heft B eine Lernhinweiskarte vor und erklären Sie Ihre Wahl mündlich.",
+    "schritte": [
+      {
+        "label": "01 Ziel und Probe bestimmen",
+        "hint": "Bestimmen Sie wie in Heft A (S. 3–6), was das Kursmitglied danach kann und woran es das prüft."
+      },
+      {
+        "label": "02 Beispielsatz prüfen",
+        "hint": "Prüfen Sie wie in Heft B (S. 4–6) den Beispielsatz an der Kurskarte: Was ist gestützt, was fehlt?"
+      },
+      {
+        "label": "03 Lernhinweiskarte",
+        "hint": "Schreiben Sie auf A2 Ihre Karte: Beispielsatz, Zeile der Kurskarte, Kontrollfrage."
+      },
+      {
+        "label": "04 Erklärung geben",
+        "hint": "Planen Sie auf A3 und erklären Sie frei in rund einer Minute Ihren Weg, den Gegenweg und eine Folge."
+      },
+      {
+        "label": "05 Selbsteinschätzung",
+        "hint": "Prüfen Sie auf A4 beide Produkte mit den vier Kriterien. Halten Sie eine Änderung fest."
+      }
+    ],
+    "abgaben": [
+      "Lernhinweiskarte (A2): Beispielsatz, Zeile, Kontrollfrage",
+      "Mündliche Erklärung (A3), rund 1 Minute, frei gesprochen",
+      "Selbsteinschätzung auf den vier Kriterien (A4)"
+    ],
+    "produkte": [
+      {
+        "schritt": 3,
+        "form": "flaeche",
+        "modus": "Produktion schriftlich und bildlich"
+      },
+      {
+        "schritt": 4,
+        "form": "spur",
+        "modus": "Produktion mündlich",
+        "stationen": [
+          "Mein Lernziel",
+          "Geprüfte Stelle",
+          "Mein Weg und der Gegenweg",
+          "Eigene Probe"
+        ],
+        "hinweis": "Erläutern Sie zwei Wege und sagen Sie, wofür Sie sich entscheiden. Notieren Sie nur Stichworte. Die zuhörende Person nennt eine Stelle, die verständlich war, und eine, die Sie präzisieren sollen.",
+        "dauer": "rund 1 Minute"
+      }
+    ],
+    "heft_bezug": [
+      {
+        "heft": "A",
+        "titel": "Die KI erklärt es sofort – kann ich es selbst?",
+        "inhalte": [
+          "Lernziel und Auftrag an die KI (S. 3)",
+          "Grenze der Hilfe und eigene Probe (S. 6)",
+          "Wahl mit Nachweis (S. 7)"
+        ]
+      },
+      {
+        "heft": "B",
+        "titel": "Die KI fasst zusammen – darf ich das weitergeben?",
+        "inhalte": [
+          "Aussage, Quelle und Beleg (S. 3)",
+          "Vergleich mit der Unterlage (S. 4)",
+          "Prüfsatz und Entscheid mit Folge (S. 6–7)"
+        ]
+      }
+    ],
+    "feedback_kriterien": [
+      {
+        "kn_kriterium": "Fachkorrektheit",
+        "dimension": "SuK",
+        "stufen": [
+          "Die Erklärung fehlt oder ist falsch.",
+          "Die Erklärung ist teilweise richtig.",
+          "Die Erklärung ist richtig und passt zum Beispiel.",
+          "Die Erklärung ist richtig und zeigt am Beispiel, wo die Grenze liegt."
+        ],
+        "indikator_produkt": "Der Beispielsatz der Karte erfüllt beide Zeilen der Kurskarte und nennt keinen Namen."
+      },
+      {
+        "kn_kriterium": "Argumentation",
+        "dimension": "SuK",
+        "stufen": [
+          "Die Begründung fehlt.",
+          "Ein Grund ist genannt.",
+          "Begründung und Beleg passen zur Entscheidung.",
+          "Begründung und Beleg tragen die Entscheidung; Einwand und Folge sind erklärt."
+        ],
+        "indikator_produkt": "Die Erklärung begründet den gewählten Weg mit der Zeile der Kurskarte und nennt eine Folge."
+      },
+      {
+        "kn_kriterium": "Technologisches Prinzip",
+        "dimension": "Ges",
+        "stufen": [
+          "Der Umgang mit der Hilfe bleibt offen.",
+          "Das Lernziel oder der Zweck der Hilfe ist genannt.",
+          "Lernziel, Hilfe und eigene Probe passen zusammen.",
+          "Die Wahl der Hilfe und der eigenen Probe ist auf einen neuen Fall übertragen."
+        ],
+        "indikator_produkt": "Die Karte zeigt, wofür der Beispielsatz der KI taugt und welche Kontrollfrage das Kursmitglied selbst stellt."
+      },
+      {
+        "kn_kriterium": "Position / Werthaltung",
+        "dimension": "Ges",
+        "stufen": [
+          "Eine eigene Position fehlt.",
+          "Eine Position ist angedeutet.",
+          "Die eigene Position ist in Ich-Form klar.",
+          "Die Position ist begründet und berücksichtigt beide Seiten des Spannungsfelds."
+        ],
+        "indikator_produkt": "Die Erklärung vertritt in Ich-Form die eigene Wahl und anerkennt den Nutzen des Gegenwegs."
+      }
+    ],
+    "kontext_ausschluss": [
+      "Beobachtung und Deutung am Schulbeispiel (Heft A)",
+      "Materialrückgabe im Betrieb (Heft B)",
+      "Tauschregal, Abholzettel, Abholcode (KN)"
+    ],
+    "erwartungshorizont": {
+      "gut_wenn": [
+        "Der Beispielsatz der KI ist an der Kurskarte geprüft: Übungsnummer und Ergebnis fehlen, Name und Uhrzeit verlangt die Karte nicht.",
+        "Die Lernhinweiskarte enthält einen brauchbaren Beispielsatz ohne Namen, die Zeile der Kurskarte als Fundstelle und eine Kontrollfrage für das Kursmitglied.",
+        "Die mündliche Erklärung nennt das Lernziel, den eigenen Weg und den Gegenweg mit einer Folge und dauert rund eine Minute."
+      ],
+      "tragfaehig": "Zum Beispiel: «Übung 4: Die Naht ist gerade und ohne Lücke.» Zeile 1 und 2 der Kurskarte; Kontrollfrage: «Steht in meinem Satz, was man auf dem Foto sieht?» Mündlich: Ich habe zuerst selbst geschrieben und dann verglichen, weil das Kursmitglied den Satz selbst schreiben soll; der Gegenweg wäre schneller, aber der Name wäre stehen geblieben.",
+      "nicht_tragfaehig": "Den Beispielsatz der KI unverändert übernehmen oder nur «Die KI ist unzuverlässig» sagen, ohne Zeile der Kurskarte und ohne eigenen Beispielsatz."
+    },
+    "bogen": [
+      "situation_auftrag",
+      "arbeitsflaeche",
+      "sprechspur",
+      "selbsteinschaetzung"
+    ]
   }
 }

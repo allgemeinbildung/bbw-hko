@@ -1,16 +1,20 @@
 {
   "id": "1.2.2_ki_kompetenznachweis_vorbereiten_hf_B",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.2",
-  "modul_titel": "Ich lerne effektiv und setze meine Ressourcen effizient ein",
+  "modul_titel": "Ins Berufsleben einsteigen — mit KI lernen",
   "lehrgang": "EFZ_3J",
   "buchstabe": "B",
-  "sit_farbe": "#1A5276",
+  "sit_farbe": "#2471A3",
   "sit_farbe_light": "#D6EAF8",
-  "sit_farbe_mid": "#2E86C1",
-  "titel": "Die KI nennt Quellen — aber gibt es sie wirklich?",
-  "wissensknoten": [
-    "ki_recherche_quellenpruefung"
-  ],
+  "sit_farbe_mid": "#3498DB",
+  "titel": "Die KI fasst zusammen – darf ich das weitergeben?",
+  "herausforderung": {
+    "buchstabe": "B",
+    "label": "Eine KI-Auskunft prüfen"
+  },
+  "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
   "nrlp": {
     "nr": "1.2.2",
     "nr_primary": [
@@ -31,14 +35,17 @@
       }
     ],
     "sprachmodi": [
-      "Rezeption schriftlich und bildlich"
-    ],
-    "sk": [
-      1,
-      11
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration digital"
     ],
     "sprachmodus_ids": [
-      "SM3"
+      "SM3",
+      "SM9"
+    ],
+    "sk": [
+      4,
+      6,
+      2
     ],
     "kompetenz_id": "1.2.2",
     "lebensbezug_id": "1.2",
@@ -50,531 +57,915 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr und bereite mich auf meinen nächsten Kompetenznachweis vor. Für den Teil, in dem ich mit Zahlen und Quellen argumentieren muss, lasse ich zuerst die KI recherchieren: «Suche mir aktuelle Quellen zu meinem Thema und fasse sie zusammen.» Nach zwanzig Sekunden habe ich eine Zusammenfassung, die klingt wie aus einem Fachbuch, und vier Links darunter. Aus Neugier klicke ich zwei davon an. Der erste führt auf eine Fehlermeldung — die Seite gibt es nicht. Beim zweiten öffnet sich zwar eine echte Seite, aber der Satz, den die KI daraus zitiert, steht dort nirgends. Zwei von zwei geprüften Links halten nicht, was sie versprechen; zwei habe ich noch nicht angeschaut. Die Zusammenfassung wäre praktisch und die Zeit ist knapp — aber wenn eine erfundene Quelle in meinem Kompetenznachweis landet, steht mein Name darunter, nicht der der KI.",
-  "zahlen_tabelle": [
+  "situation_text": "Ich bin im 1. Lehrjahr. Morgen zeige ich bei einer Übergabe einer neuen Person, wie wir ausgeliehenes Material im Betrieb zurückgeben. Im Ordner liegen zwei kurze Notizen. Notiz 1, «gilt jetzt»: «Satz 1: Ausgeliehenes Material kommt zurück in den Schrank M. Satz 2: Beschädigtes Material nicht zurücklegen, sondern der zuständigen Person bringen.» Notiz 2, «früher»: «Alles Material kommt in die Kiste beim Eingang.» Eine KI hat mir aus beiden Notizen eine Merkhilfe gemacht: «(1) Ausgeliehenes Material kommt in den Schrank M. (2) Alles kann an denselben Ort, auch Beschädigtes.» Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.",
+  "zahlen_tabelle": [],
+  "leitfrage": "Welche Auskunft kann ich nach der Prüfung selbst vertreten, wenn es schnell gehen soll?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Schnelle Orientierung vs. Aussagen selbst prüfen",
+    "hint": "Eine kurze Merkhilfe orientiert schnell. Für die Übergabe zählt, was die gültige Notiz sagt. Was prüfen Sie selbst, bevor Sie etwas weitergeben?"
+  },
+  "quellen_anker": [
     {
-      "label": "Von der KI gelieferte Quellen",
-      "wert": "4 Links"
+      "ref": "Kap. 20.6",
+      "titel": "Lern- und Prüfungsstrategien",
+      "unterueberschrift": "Aus Fehlern lernen",
+      "seiten": "Seite 445",
+      "fuer_leitfrage": [
+        2,
+        3,
+        4
+      ]
     },
     {
-      "label": "Selbst geprüfte Links",
-      "wert": "2 von 4"
-    },
-    {
-      "label": "Davon belegt / nachvollziehbar",
-      "wert": "0 von 2"
+      "ref": "Kap. 17.1",
+      "titel": "Lesetechnik",
+      "unterueberschrift": "Fragen an den Text",
+      "seiten": "Seite 380",
+      "fuer_leitfrage": [
+        1,
+        3
+      ]
     }
   ],
-  "leitfrage": "Wie prüfe ich, ob die Quellen einer KI-Recherche echt und verlässlich sind — bevor ich sie für meinen KN nutze?",
-  "leitfragen_intro": "Ihr Material ist die KI-Recherche, die Sie in dieser Lektion selbst erzeugen, und Ihr eigener kommender Kompetenznachweis. LF1 liefert die drei Prüffragen als Spaltenköpfe; LF2 die ausgefüllten Zeilen der Prüftabelle, LF3 das Gesamturteil, LF4 den ausgeschriebenen Prüf-Eintrag. Bearbeiten Sie die vier Leitfragen schriftlich; Sie arbeiten ohne Lehrmittel.",
+  "leitfragen_intro": "Sie schreiben eine Prüfnotiz zur Merkhilfe der KI: LF1 trennt Aussage, Quelle und Beleg, LF2 liefert den Vergleich mit den Notizen und Ihre Rückfrage an die KI, LF3 einen Prüfsatz, LF4 Ihren Entscheid mit Folge.",
+  "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "ohne Lehrmittel | KI-Tool",
-      "text": "Was bedeutet es, dass ein Sprachmodell «halluzinieren» kann? Erklären Sie in drei bis vier Sätzen, warum eine KI Quellen oder URLs erfinden kann, die echt aussehen, aber nicht existieren, und leiten Sie daraus die drei Fragen ab, mit denen Sie jede Quelle prüfen.",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 17.1 | S. 380 · eigener Fall",
+      "text": "Erklären Sie an Ihrem Fall, was eine Aussage, eine Quelle und ein Beleg sind. Warum kann eine Notiz vorliegen, ohne eine bestimmte Aussage zu stützen?",
+      "liefert": "Aussage, Quelle und Beleg getrennt",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Aussage: ein prüfbarer Satz. Quelle: woher er stammt. Beleg: die Stelle, die ihn stützt.",
+          "Fragen Sie vor dem Lesen: Was will ich wissen? Welche Fakten sind wichtig? (S. 380)"
+        ],
+        "satzanfaenge": [
+          "«Eine Aussage ist …»",
+          "«Die Notiz ist eine Quelle, aber …»",
+          "«Ein Beleg ist erst, wenn …»"
+        ],
+        "produkt": "Die zwei Aussagen der Merkhilfe sind der Ausgangspunkt Ihrer Prüfnotiz (Schritt 01)."
+      },
       "loesung": {
-        "kern": "Warum eine KI Quellen erfindet",
+        "kern": "Aussage, Quelle, Beleg am Fall getrennt",
         "zeilen": [
           {
-            "label": "Halluzination",
-            "text": "Ein Sprachmodell erzeugt Text nach Wahrscheinlichkeit, nicht nach Wahrheit — es kann Titel und URLs erfinden, die plausibel klingen, aber nicht existieren."
+            "label": "Aussage",
+            "text": "Ein Satz, den man prüfen kann, etwa Satz (2) der Merkhilfe: «Alles kann an denselben Ort, auch Beschädigtes.»",
+            "quelle": "Fall"
           },
           {
-            "label": "Warum überzeugend",
-            "text": "Die Form — Name, Jahr, Link — folgt bekannten Mustern echter Quellen, deshalb wirkt eine erfundene Quelle genauso seriös wie eine echte."
+            "label": "Quelle",
+            "text": "Woher eine Information stammt: Notiz 1 (gilt jetzt), Notiz 2 (früher), die Merkhilfe der KI.",
+            "quelle": "Fall"
           },
           {
-            "label": "Sicherer Ton",
-            "text": "Die KI markiert Unsicherheit nicht von selbst — eine falsche Angabe klingt gleich bestimmt wie eine korrekte."
+            "label": "Beleg",
+            "text": "Die genaue Stelle, die genau diese Aussage stützt, etwa Notiz 1, Satz 1 für Aussage (1). Vor dem Lesen fragen, welche Fakten wichtig sind, hilft beim Finden (S. 380).",
+            "quelle": "Kap. 17.1, S. 380; Fall"
           },
           {
-            "label": "Konsequenz",
-            "text": "Deshalb muss jede von der KI genannte Quelle einzeln geöffnet und geprüft werden, bevor sie in den KN übernommen wird."
+            "label": "Warum nicht immer",
+            "text": "Eine Notiz kann vorliegen und trotzdem die Aussage nicht stützen: Notiz 1 nennt eine Ausnahme, Notiz 2 ist veraltet (Fallüberlegung)."
           },
           {
-            "label": "Drei Prüffragen",
-            "text": "Daraus folgen die drei Fragen an jede Quelle: Existiert sie wirklich? Belegt sie, was die KI behauptet? Ist der Herausgeber vertrauenswürdig?"
+            "label": "Häufiger Fehler",
+            "text": "«Es steht in einer Notiz, also stimmt es» – ohne die Stelle und ohne zu prüfen, welche Notiz gilt."
           }
         ]
       },
-      "liefert": "die drei Prüffragen als Spaltenköpfe",
-      "scaffolding": {
-        "strategien": [
-          "Fragen Sie sich, woraus die KI antwortet — aus Sprachmustern, nicht aus Quellen."
-        ],
-        "satzanfaenge": [
-          "«Halluzinieren heisst, dass …»",
-          "«Deshalb prüfe ich zuerst, ob …»"
-        ],
-        "produkt": "Die drei Prüffragen werden zu den Spaltenköpfen der Prüftabelle."
-      }
+      "fertig_wenn": [
+        "drei Begriffe in eigenen Worten erklärt",
+        "je ein Beispiel aus dem Fall zugeordnet"
+      ]
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "KI-Recherche | eigene Prüfung",
-      "text": "Prüfen Sie jede Quelle, die die KI in Ihrer Recherche nennt, nach Ihren drei Fragen: Existiert die Quelle wirklich, steht dort tatsächlich, was die KI behauptet, und ist der Herausgeber vertrauenswürdig? Halten Sie pro Quelle eine Zeile fest.",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 20.6 | S. 445 · eigener Fall",
+      "text": "Vergleichen Sie beide Aussagen der Merkhilfe mit den Notizen: Welche Stelle stützt sie, welche nicht? Schreiben Sie eine Rückfrage an die KI, die nach der genauen Stelle fragt.",
+      "liefert": "Vergleich mit Notiz und Rückfrage",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "Lesen Sie zuerst die gültige Notiz. Die alte zeigt, woher ein Fehler stammen kann.",
+          "Fragen Sie die KI nach Notiz und Satz. Prüfen Sie die Antwort selbst nach."
+        ],
+        "satzanfaenge": [
+          "«Aussage (1) stützt …, weil …»",
+          "«Aussage (2) widerspricht …»",
+          "«In welcher Notiz und welchem Satz steht …?»"
+        ],
+        "produkt": "Vergleich und Rückfrage kommen in den Abschnitt «Prüfung» Ihrer Notiz (Schritt 02)."
+      },
       "loesung": {
-        "kern": "Drei Prüfkriterien angewendet",
+        "kern": "Aussage (1) gestützt, Aussage (2) nicht",
         "zeilen": [
           {
-            "label": "Existiert?",
-            "text": "Link oder Titel im Original suchen — führt er ins Leere oder zu einer Seite, die es nicht gibt, ist die Quelle erfunden."
+            "label": "Aussage (1)",
+            "text": "Gestützt: Notiz 1, Satz 1 nennt den Schrank M für ausgeliehenes Material.",
+            "quelle": "Fall, Notiz 1, Satz 1"
           },
           {
-            "label": "Belegt?",
-            "text": "Auch ein echter Link kann die Behauptung nicht stützen — das ist die subtilste Falle: echte Quelle, falsch zusammengefasst."
+            "label": "Aussage (2)",
+            "text": "Nicht gestützt: Notiz 1, Satz 2 nimmt beschädigtes Material aus. Nur die frühere Notiz 2 nennt einen Ort für alles; sie gilt nicht mehr.",
+            "quelle": "Fall, Notiz 1, Satz 2"
           },
           {
-            "label": "Vertrauenswürdig?",
-            "text": "Herausgeber und Aktualität prüfen — eine amtliche oder Fachquelle wiegt anders als ein Branchenblog mit Eigeninteresse."
+            "label": "Ursache",
+            "text": "Fallüberlegung: Die KI hat die Ausnahme übersehen oder die alte Notiz übernommen. Den Fehler genau benennen und seine Ursache suchen (S. 445).",
+            "quelle": "Kap. 20.6, S. 445"
+          },
+          {
+            "label": "Rückfrage",
+            "text": "Etwa: «In welcher Notiz und in welchem Satz steht, dass auch Beschädigtes an denselben Ort kommt?» Die Antwort prüfe ich selbst an Notiz 1."
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Nur prüfen, ob der Link funktioniert, und Kriterium 2 überspringen — genau dort sitzt die subtilste Halluzination: echter Link, falsch zusammengefasst."
+            "text": "Die KI nur fragen «Stimmt das?» und ihr Ja übernehmen, ohne selbst nachzulesen."
           }
         ]
       },
-      "liefert": "die ausgefüllten Zeilen der Prüftabelle",
-      "scaffolding": {
-        "strategien": [
-          "Klicken Sie jeden Link selbst an — ein plausibler Titel ist kein Beleg."
-        ],
-        "satzanfaenge": [
-          "«Die KI behauptet …, tatsächlich steht dort …»",
-          "«Diese Quelle existiert nicht, weil …»"
-        ],
-        "produkt": "Jede geprüfte Quelle wird zu einer Zeile der Prüftabelle."
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Analysieren",
-      "knoten_ref": "KI-Recherche | eigene Prüfung",
-      "text": "Beurteilen Sie die Recherche als Ganzes an drei Massstäben — Verlässlichkeit (stimmen die Quellen?), Tiefe (bleibt es an der Oberfläche?) und Nachvollziehbarkeit (lässt sich jede Aussage zurückverfolgen?) — und begründen Sie, welchen Teilen Sie vertrauen und welchen nicht.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Gesamturteil: drei Massstäbe",
-        "zeilen": [
-          {
-            "label": "Verlässlichkeit",
-            "text": "Anteil der Quellen, die Existenz- und Beleg-Prüfung tatsächlich bestehen — nicht die Zahl der genannten Quellen zählt, sondern wie viele standhalten."
-          },
-          {
-            "label": "Tiefe",
-            "text": "Bleibt die Recherche bei allgemeinen Aussagen, oder liefert sie Details, die im eigenen Kompetenznachweis wirklich verwertbar sind?"
-          },
-          {
-            "label": "Nachvollziehbarkeit",
-            "text": "Kann jede Aussage bis zur Originalquelle zurückverfolgt werden, oder bleibt sie eine unbelegte Behauptung der KI?"
-          },
-          {
-            "label": "Schwach vs. stark",
-            "text": "Schwach: pauschal «vertrauenswürdig» oder «unzuverlässig» urteilen. Stark: pro Quelle einzeln begründen, welchem Teil vertraut wird und welchem nicht."
-          }
-        ]
-      },
-      "liefert": "das Gesamturteil in drei Massstäben",
-      "scaffolding": {
-        "strategien": [
-          "Zählen Sie zuerst aus, wie viele Quellen die Prüfung bestanden haben."
-        ],
-        "satzanfaenge": [
-          "«Insgesamt halte ich die Recherche für …»",
-          "«Diesem Teil vertraue ich, jenem nicht, weil …»"
-        ],
-        "produkt": "Das Gesamturteil steht unter der Prüftabelle, dreiteilig begründet."
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "eigene Prüfung | Notizen",
-      "text": "Schreiben Sie für eine der geprüften Quellen einen kurzen Prüf-Eintrag von zwei bis drei Sätzen: Was haben Sie kontrolliert, was war das Ergebnis, und würden Sie diese Quelle im KN verwenden? Formulieren Sie so, dass eine Aussenstehende Ihre Prüfung nachvollziehen könnte.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Ein Prüf-Eintrag pro Quelle",
-        "zeilen": [
-          {
-            "label": "Bauteil",
-            "text": "Ein Prüf-Eintrag nennt die Quelle, das Prüfergebnis und die Verwendungs-Entscheidung — nicht die ganze Prüftabelle."
-          },
-          {
-            "label": "Musterformulierung",
-            "text": "«Das Faktenblatt des Bundes zur Berufsbildung existiert, belegt die Zahl, die ich zitiere, und ist als amtliche Quelle vertrauenswürdig — ich verwende es direkt im Kompetenznachweis.»"
-          },
-          {
-            "label": "Massstab",
-            "text": "Eine Aussenstehende Person muss die Prüfung nachvollziehen können, ohne selbst nachzuklicken."
-          }
-        ]
-      },
-      "liefert": "der ausgeschriebene Prüf-Eintrag",
-      "scaffolding": {
-        "strategien": [
-          "Schreiben Sie zu der Quelle, bei der die Prüfung am meisten ergeben hat."
-        ],
-        "satzanfaenge": [
-          "«Kontrolliert habe ich …, Ergebnis …»",
-          "«Im Kompetenznachweis nutze ich sie, weil …»"
-        ],
-        "produkt": "Der Prüf-Eintrag zeigt an einer Quelle, wie die Prüfung nachvollziehbar wird."
-      }
-    }
-  ],
-  "mindmap_zentrum": "KI-Recherche prüfen — vertrauen oder kontrollieren?",
-  "mindmap_aeste": [
-    {
-      "titel": "Warum KI Quellen erfindet",
-      "punkte": [
-        "Sprachmodell sagt das Wahrscheinlichste, nicht das Wahre",
-        "Halluzination: erfundene URLs und Titel",
-        "Antwort klingt sicher, auch wenn sie falsch ist"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Drei Prüfkriterien",
-      "punkte": [
-        "Existiert die Quelle / der Link wirklich?",
-        "Steht dort, was die KI behauptet?",
-        "Ist der Herausgeber vertrauenswürdig und aktuell?"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Recherche bewerten",
-      "punkte": [
-        "Verlässlichkeit: stimmen die Quellen?",
-        "Tiefe: Oberfläche oder echter Gehalt?",
-        "Nachvollziehbarkeit: zurückverfolgbar?",
-        "Welchem Teil vertraue ich, welchem nicht?"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Vertiefung: Modelle vergleichen",
-      "punkte": [
-        "Denselben Prompt in 2–3 Modelle geben",
-        "Outputs nebeneinander legen",
-        "Wo widersprechen sie sich?",
-        "Welches Modell belegt seine Aussagen besser?"
-      ],
-      "optional": true
+      "fertig_wenn": [
+        "beide Aussagen mit Stelle verglichen",
+        "Rückfrage nennt Notiz und Satz"
+      ]
     }
   ],
   "handlungsprodukt": {
-    "format": "KI-Recherche-Analyse",
-    "abgaben": [
-      "KI-Recherche-Analyse mit Prüftabelle aller von der KI genannten Quellen",
-      "Gesamturteil zu Verlässlichkeit, Tiefe und Nachvollziehbarkeit",
-      "Ausgeschriebener Prüf-Eintrag zu einer der geprüften Quellen"
-    ],
-    "titel": "Meine KI-Recherche-Analyse — was hält der Prüfung stand?",
-    "format_detail": "Eine ein- bis zweiseitige Analyse: eine Prüftabelle, in der jede von der KI genannte Quelle nach den drei Prüffragen (existiert / belegt / vertrauenswürdig) abgehakt ist, darunter ein Gesamturteil zu Verlässlichkeit, Tiefe und Nachvollziehbarkeit und ein ausgeschriebener Prüf-Eintrag zu einer Quelle.",
-    "beschreibung": "Ich lasse die KI eine Online-Recherche zu meinem Thema für den nächsten Kompetenznachweis machen und nehme sie anschliessend kritisch auseinander, statt sie einfach zu übernehmen. Ich prüfe jede Quelle, halte das Ergebnis in einer Tabelle fest und ziehe ein begründetes Gesamturteil: Welchen Teilen der Recherche kann ich vertrauen, welche muss ich verwerfen oder selbst nachprüfen?",
+    "format": "Schriftliche Prüfnotiz zu einer KI-Auskunft, 200–250 Wörter",
+    "titel": "Meine Prüfnotiz zur Merkhilfe",
+    "format_detail": "Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die massgebliche Antwort gekürzt), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.",
+    "beschreibung": "Ich prüfe zwei Aussagen einer KI-Merkhilfe an der gültigen Notiz, frage die KI gezielt nach der Stelle und schreibe, was ich bei der Übergabe weitergebe.",
     "schritte": [
       {
-        "label": "KI-Recherche erzeugen und Tabelle anlegen",
-        "hint": "Geben Sie der KI einen klaren Recherche-Auftrag zu Ihrem Thema und verlangen Sie ausdrücklich Quellen mit Links. Kopieren Sie den Output gekürzt in Ihre Analyse und schreiben Sie die drei Prüffragen aus LF1 als Spaltenköpfe darüber."
+        "label": "01 Aussagen herauslösen",
+        "hint": "Lösen Sie mit LF1 die zwei Aussagen der Merkhilfe heraus und trennen Sie Aussage, Quelle und Beleg.",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "Quellen einzeln prüfen",
-        "hint": "Übernehmen Sie aus LF2 pro Quelle eine Zeile: existiert? · belegt sie die Aussage? · vertrauenswürdig? Jede Spalte mit Ja/Nein und einer kurzen Notiz; erfundene oder leere Quellen halten Sie klar als solche fest."
+        "label": "02 Stelle erfragen und prüfen",
+        "hint": "Übernehmen Sie aus LF2 Ihre Rückfrage an die KI und den Vergleich mit der gültigen Notiz.",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "Gesamturteil bilden",
-        "hint": "Setzen Sie das Gesamturteil aus LF3 unter die Tabelle: Verlässlichkeit, Tiefe und Nachvollziehbarkeit, je mit einer Begründung aus Ihren eigenen Tabellenzeilen."
+        "label": "03 Prüfsatz einsetzen",
+        "hint": "Setzen Sie Ihre Antwort c) aus LF3 ein: einen Prüfsatz aus Aussage, Fundstelle und Folge.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "Prüf-Eintrag ausschreiben",
-        "hint": "Schreiben Sie den Prüf-Eintrag aus LF4 zu einer Quelle aus: was Sie kontrolliert haben, was dabei herauskam und ob Sie die Quelle verwenden."
+        "label": "04 Entscheidung ergänzen",
+        "hint": "Ergänzen Sie mit LF4 Ihren Entscheid, ein Gegenargument und die Folge für die neue Person.",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "Gegen die Kriterien gegenlesen",
-        "hint": "Lesen Sie Ihre Analyse gegen die Kriterien unter «vollständig, wenn» gegen: jede Quelle geprüft, jedes Urteil begründet, erfundene Quellen markiert. Überarbeiten Sie die eine Stelle, die noch nicht standhält."
+        "label": "05 Mit Kriterien prüfen",
+        "hint": "Prüfen Sie Fundstellen und Entscheidung mit den Kriterien. Schliessen Sie mit der Grenze Ihrer Prüfung."
       }
     ],
-    "schreib_label": "KI-RECHERCHE-ANALYSE HIER ERARBEITEN",
-    "schreib_note": "-> wissen/ki_recherche_quellenpruefung",
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Die KI behauptet, dass … — geprüft habe ich …»",
-        "«Diese Quelle existiert / existiert nicht, weil …»",
-        "«Insgesamt halte ich die Recherche für … verlässlich, weil …»",
-        "«Diesem Teil vertraue ich, diesem nicht, weil …»"
-      ],
-      "strategien": [
-        "Jede Quelle einzeln prüfen, nicht die Recherche als Ganzes glauben",
-        "Behauptung der KI und tatsächlichen Quelleninhalt direkt nebeneinanderhalten",
-        "Bei Zweifel eine zweite, selbstgewählte Quelle zum Gegencheck nutzen"
-      ],
-      "struktur": [
-        "Kopf: die drei Prüffragen aus LF1 als Spaltenköpfe",
-        "Prüftabelle: eine Zeile pro Quelle (LF2)",
-        "Darunter: Gesamturteil zu Verlässlichkeit, Tiefe, Nachvollziehbarkeit (LF3)",
-        "Abschluss: ausgeschriebener Prüf-Eintrag zu einer Quelle (LF4)"
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Prüfnotiz, 200–250 Wörter: Prüfung, Entscheidung, Grenze",
+      "Rückfrage an die KI und massgebliche Antwort, gekürzt",
+      "Eine Änderung nach dem Gegenlesen, mit Grund"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Merkhilfe zum Aushang im Hallenbad",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Geprüfte Aussagen",
+          "kopf": [
+            "Aussage",
+            "Fundstelle",
+            "Status"
+          ],
+          "zeilen": [
+            {
+              "zellen": [
+                "Bad öffnet um 8 Uhr",
+                "Aushang, Zeile 1",
+                "gestützt"
+              ]
+            },
+            {
+              "zellen": [
+                "Sonntag geschlossen",
+                "Aushang: nur an Feiertagen",
+                "nicht gestützt"
+              ]
+            }
+          ]
+        },
+        {
+          "titel": "Entscheidung und Grenze",
+          "eintraege": [
+            {
+              "text": "Rückfrage an die KI: Welche Zeile nennt den Sonntag?"
+            },
+            {
+              "text": "Ich gebe nur Zeile 1 weiter, mit Fundstelle."
+            },
+            {
+              "text": "Grenze: Ob der Aushang aktuell ist, steht nicht darauf."
+            }
+          ]
+        }
       ]
     },
-    "musterloesung": {
-      "hinweis": "Erst zeigen, wenn die eigene Prüftabelle steht. Beispiel auf Stufe 3–4: jede Quelle einzeln an drei Kriterien geprüft, das Gesamturteil differenziert statt pauschal. Als KN-Thema steht hier «Lehrvertragsauflösungen in der Schweiz» — im eigenen Bogen setzen die Lernenden ihr eigenes Thema ein.",
-      "abschnitte": [
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Merkhilfe zur Materialrückgabe",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Notizen geschrieben sind. Die Antwort der KI auf die Rückfrage ist eine Annahme. Achten Sie auf zwei getrennte Status, die genaue Stelle in Notiz 1 und eine konkrete Weitergabe.",
+      "legende": [],
+      "bloecke": [
         {
-          "titel": "Prüftabelle — Quelle 1",
+          "titel": "Geprüfte Aussagen",
+          "kopf": [
+            "Aussage",
+            "Fundstelle",
+            "Status"
+          ],
           "zeilen": [
             {
-              "label": "Behauptung der KI",
-              "text": "Bundesamt für Statistik (BFS), Statistik der Lehrvertragsauflösungen — «jede vierte Lehre wird vorzeitig aufgelöst»."
+              "zellen": [
+                "(1) Zurück in den Schrank M",
+                "Notiz 1, Satz 1",
+                "gestützt"
+              ]
             },
             {
-              "label": "Existiert?",
-              "text": "✓ Ja. Das BFS führt eine Statistik zu Lehrvertragsauflösungen, die Seite ist erreichbar."
-            },
-            {
-              "label": "Belegt?",
-              "text": "✗ Nein. In der Tabelle finde ich diesen Satz nicht und eine andere Grössenordnung. Die KI hat eine plausibel klingende Zahl erfunden."
-            },
-            {
-              "label": "Vertrauenswürdig?",
-              "text": "✓ Der Herausgeber schon — die zitierte Zahl nicht."
+              "zellen": [
+                "(2) Alles an denselben Ort",
+                "Notiz 1, Satz 2: Ausnahme",
+                "nicht gestützt, stammt aus Notiz 2 (früher)"
+              ]
             }
           ]
         },
         {
-          "titel": "Prüftabelle — Quelle 2",
-          "zeilen": [
+          "titel": "Aus meiner Prüfnotiz",
+          "eintraege": [
             {
-              "label": "Behauptung der KI",
-              "text": "Link auf eine Studie einer Schweizer Hochschule zu den Gründen von Lehrabbrüchen."
+              "text": "Rückfrage: «In welcher Notiz und welchem Satz steht Aussage (2)?» KI (gekürzt): nennt nur Notiz 2."
             },
             {
-              "label": "Existiert?",
-              "text": "✗ Nein. Der Link führt ins Leere, und auch über eine Suche nach dem Titel finde ich diese Studie nirgends."
+              "text": "Entscheidung: Ich gebe Satz 1 weiter und sage die Ausnahme dazu: Beschädigtes zur zuständigen Person."
             },
             {
-              "label": "Belegt?",
-              "text": "— entfällt, die Quelle gibt es nicht."
+              "text": "Gegenargument: Die ganze Merkhilfe zu überarbeiten, kostet Zeit; die Übergabe ist morgen."
             },
             {
-              "label": "Vertrauenswürdig?",
-              "text": "— entfällt. Klassische Halluzination: erfundener Titel, erfundene URL, seriös klingend."
-            }
-          ]
-        },
-        {
-          "titel": "Prüftabelle — Quellen 3 und 4",
-          "zeilen": [
-            {
-              "label": "Quelle 3",
-              "text": "Faktenblatt des Bundes zur Berufsbildung. ✓ existiert · ✓ belegt die Aussage zur Zahl der Lehrverträge · ✓ vertrauenswürdig (amtliche Quelle, mit Jahrgang)."
+              "text": "Folge: Die neue Person legt kein beschädigtes Material zurück."
             },
             {
-              "label": "Quelle 4",
-              "text": "Blog einer Nachhilfe-Plattform. ✓ existiert · ✓ belegt die Aussage · ✗ nur bedingt vertrauenswürdig: Der Herausgeber verkauft selbst Nachhilfe, ist also nicht neutral."
-            }
-          ]
-        },
-        {
-          "titel": "Gesamturteil",
-          "zeilen": [
-            {
-              "label": "Verlässlichkeit",
-              "text": "Von vier Quellen hält eine der Prüfung ganz stand. Eine ist frei erfunden, eine belegt die Behauptung nicht, eine ist parteiisch. Die Zusammenfassung klang deutlich sicherer, als sie ist."
-            },
-            {
-              "label": "Tiefe",
-              "text": "Oberflächlich. Die KI nennt Zahlen und Schlagworte, aber nichts zu den Gründen — und genau die brauche ich für meinen Kompetenznachweis."
-            },
-            {
-              "label": "Nachvollziehbarkeit",
-              "text": "Gering. Ohne eigenes Nachklicken hätte ich zwei falsche Angaben übernommen."
-            },
-            {
-              "label": "Mein Schluss",
-              "text": "Ich verwende nur das Faktenblatt des Bundes direkt. Die KI-Zusammenfassung nutze ich als Suchhilfe, nicht als Beleg. Wenn ich eine Quelle nicht selbst geöffnet habe, zitiere ich sie nicht."
+              "text": "Grenze: Wer die zuständige Person ist, steht in keiner Notiz; das frage ich nach."
             }
           ]
         }
       ]
     }
   },
-  "methoden": [
+  "feedback_kriterien": [
     {
-      "ref": "lm-20-7-fake-news-check",
-      "fuer": "für die Prüfung jeder von der KI genannten Quelle",
-      "tun": "Prüfen Sie jede Quelle mit den drei Checks. Eine Quelle, die Sie nirgends finden, tragen Sie als «erfunden» ein."
+      "kn_kriterium": "Argumentation",
+      "dimension": "SuK",
+      "stufen": [
+        "Die Begründung fehlt.",
+        "Ein Grund ist genannt.",
+        "Begründung und Beleg passen zur Entscheidung.",
+        "Begründung und Beleg tragen die Entscheidung; Einwand und Folge sind erklärt."
+      ],
+      "indikator_produkt": "Die Entscheidung stützt sich auf die gültige Notiz; Einwand und Folge stehen da."
     },
     {
-      "ref": "hko-gezielt-suchen",
-      "fuer": "für das Nachschlagen der genannten Quellen"
-    },
-    {
-      "ref": "lm-20-8-quellenangaben",
-      "fuer": "für den ausgeschriebenen Prüf-Eintrag",
-      "tun": "Schreiben Sie die Quelle so auf, dass jemand anderes sie wiederfindet: Autor, Titel, Datum, Adresse."
-    },
-    {
-      "ref": "lm-16-2-statement",
-      "fuer": "für das Gesamturteil",
-      "tun": "Bauen Sie das Urteil in drei Zügen: Befund aus Ihrer Tabelle, Begründung mit einer Zeile daraus, Schlussfolgerung für Ihren Kompetenznachweis."
-    }
-  ],
-  "reflexion_fragen": [
-    {
-      "nr": "R1",
-      "text": "Was hat mich beim Prüfen der KI-Quellen am meisten überrascht — wie viel hielt der Kontrolle wirklich stand?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R2",
-      "text": "Wo in meiner Ausbildung oder im Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe — verlasse ich mich auf Infos, die ich eigentlich gegenprüfen müsste?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Was prüfe ich beim nächsten KI-Output konkret nach, bevor ich ihn weiterverwende?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle 4 Leitfragen schriftlich beantwortet",
-        "Halluzination korrekt erklärt",
-        "Jede Quelle nach den drei Kriterien geprüft"
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Zentrum und vier Ast-Titel übernommen",
-        "Pro Ast eigene Detail-Punkte ergänzt",
-        "Verbindung zwischen Prüfkriterien und Gesamturteil erkennbar"
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Prüftabelle mit allen KI-Quellen und den drei Prüffragen ausgefüllt",
-        "Erfundene oder leere Quellen klar als solche markiert",
-        "Begründetes Gesamturteil zu Verlässlichkeit, Tiefe und Nachvollziehbarkeit",
-        "Ausgeschriebener Prüf-Eintrag zu einer Quelle vorhanden"
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle 3 Reflexionsfragen beantwortet",
-        "Konkrete Konsequenz für den nächsten KI-Output benannt"
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Herausforderung lesen, LF1-LF2, Mindmap, KI-Recherche erzeugen und Quellen prüfen",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Gesamturteil und Prüf-Eintrag schreiben, Analyse gegen die Kriterien gegenlesen",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
-  "herausforderung": {
-    "buchstabe": "B",
-    "label": "KI-Recherche prüfen"
-  },
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Der KI vertrauen vs. den Output kontrollieren",
-    "hint": "Beide Pole sind legitim: Die KI-Recherche zu übernehmen spart enorm Zeit, und meistens klingt sie plausibel. Gleichzeitig kann eine einzige erfundene Quelle Ihren ganzen KN beschädigen. Bewertet wird nicht, ob Sie der KI misstrauen oder vertrauen, sondern ob Sie begründet entscheiden, welchen Teilen Sie vertrauen können und welche Sie kontrollieren müssen."
-  },
-  "dekontextualisierung": {
-    "frage": "Wie prüfe ich in einer anderen Situation — Betrieb, Schule, Alltag — ob eine KI-Auskunft auf echten Quellen beruht, bevor ich sie weitergebe?",
-    "ziel": "KI macht mich schneller, aber nicht automatisch kompetenter — wer ihre Ergebnisse prüft, bevor er sich darauf verlässt, behält die Verantwortung für das, was er weitergibt."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T4 Verantwortung: KI-Einsatz im Betrieb verantworten.",
-    "r3_voraussicht": "T7 Arbeiten in der Zukunft: KI als Arbeitswerkzeug einordnen."
-  },
-  "quellen_anker": [
-    {
-      "ref": "ohne Lehrmittel",
-      "titel": "KI-Recherche, eigener Kompetenznachweis und eine selbstgewählte verlässliche Quelle zum Gegenprüfen — kein Lehrmittelkapitel",
-      "seiten": "—",
-      "fuer_leitfrage": [
-        1,
-        2,
-        3,
-        4
-      ]
+      "kn_kriterium": "Position / Werthaltung",
+      "dimension": "Ges",
+      "stufen": [
+        "Eine eigene Position fehlt.",
+        "Eine Position ist angedeutet.",
+        "Die eigene Position ist in Ich-Form klar.",
+        "Die Position ist begründet und berücksichtigt beide Seiten des Spannungsfelds."
+      ],
+      "indikator_produkt": "Die Notiz sagt in Ich-Form, was ich weitergebe und was offen bleibt."
     }
   ],
   "lernfortschritt": {
-    "kriterien": [
-      {
-        "kriterium": "Halluzination verstehen",
-        "indikator": "Erklärt, warum ein Sprachmodell Quellen erfinden kann, die echt aussehen.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Quellenprüfung",
-        "indikator": "Prüft jede genannte Quelle nach den drei Kriterien existiert / belegt / vertrauenswürdig.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Recherche bewerten",
-        "indikator": "Bildet ein begründetes Gesamturteil zu Verlässlichkeit, Tiefe und Nachvollziehbarkeit.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Mehrdeutigkeit anerkennen",
-        "indikator": "Benennt den Zielkonflikt zwischen Vertrauen und Kontrolle und entscheidet differenziert.",
-        "gewicht_prozent": 25
-      }
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_100": "Prüfen Sie eine dritte Aussage, die Sie selbst der Merkhilfe hinzufügen. Notieren Sie Fundstelle und Status."
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Aussage, Quelle und Beleg (LF1)"
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-20-7-fake-news-check",
+      "fuer": "für das Prüfen einer KI-Aussage an der Notiz",
+      "tun": "Fragen Sie: Woher stammt die Aussage? Steht sie an der genannten Stelle? Gilt die Notiz noch?"
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für Ihren Entscheid in der Prüfnotiz",
+      "tun": "Nennen Sie Ihren Entscheid, den Grund und die Stelle in der Notiz als Beispiel."
+    }
+  ],
+  "mindmap_zentrum": "Schnelle Hilfe oder selbst prüfen",
+  "mindmap_aeste": [
+    {
+      "titel": "Nachlesen",
+      "punkte": [
+        "Aussage",
+        "Fundstelle"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Belegen",
+      "punkte": [
+        "Quelle",
+        "Beleg"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Entscheiden",
+      "punkte": [
+        "Prüfnotiz",
+        "Gegenargument"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Stützt meine Fundstelle genau die Aussage, und gilt die Notiz noch?",
+      "Habe ich gesagt, was offen bleibt und was das für die neue Person heisst?"
     ],
-    "scaffold_90": "Vorgegebene Prüftabelle (drei Kriterien-Spalten) und eine Liste von Leitfragen zur Quellenbewertung als Lückentext.",
-    "scaffold_100": "Zusätzlich: denselben Recherche-Prompt in zwei bis drei Modelle geben und die Outputs in einer Vergleichsspalte gegenüberstellen (Bloom K4)."
+    "mitnahme": [
+      "Für eine Aussage den passenden Beleg suchen",
+      "Offene Aussagen beim Weitergeben benennen",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Aussage",
+          "nach": "Fundstelle",
+          "text": "wird nachgelesen an der"
+        },
+        {
+          "von": "Quelle",
+          "nach": "Beleg",
+          "text": "ist erst dann ein"
+        },
+        {
+          "von": "Fundstelle",
+          "nach": "Beleg",
+          "text": "wird zum"
+        },
+        {
+          "von": "Beleg",
+          "nach": "Prüfnotiz",
+          "text": "steht mit Status in der"
+        },
+        {
+          "von": "Gegenargument",
+          "nach": "Prüfnotiz",
+          "text": "wird abgewogen in der"
+        },
+        {
+          "von": "Prüfnotiz",
+          "nach": "gilt auch bei …",
+          "text": "hilft auch bei"
+        }
+      ],
+      "transfer": "Eine Abfahrtsangabe am Fahrplan prüfen oder eine Nachricht vor dem Weitergeben mit dem Aushang vergleichen.",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Fehler",
+          "Ursache"
+        ],
+        "mit_medien": [
+          "Veraltet",
+          "Sprachmodell"
+        ]
+      },
+      "quercheck": [
+        "Ja, wenn Aussage (1) mit Notiz 1, Satz 1 belegt ist und ich Notiz 2 als früher erkenne.",
+        "Ja, wenn die Ausnahme für Beschädigtes genannt ist und offen bleibt, wer zuständig ist."
+      ],
+      "mitnahme": [
+        "Jede Aussage einzeln an der gültigen Stelle prüfen.",
+        "Was nicht gestützt ist, gebe ich nicht als sicher weiter.",
+        "Wie ich erkenne, welche Fassung gilt, wenn kein Vermerk dasteht."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1: Aussage, Quelle und Beleg am Fall erklärt",
+        "LF2: beide Aussagen verglichen, Rückfrage an die KI",
+        "LF4: Entscheid in Ich-Form mit Einwand und Folge"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Stelle zu zweit nachgelesen, Rollen getauscht",
+        "LF3 c): in ganzen Sätzen"
+      ]
+    },
+    {
+      "produkt": "Prüfnotiz",
+      "vollstaendig_wenn": [
+        "Zwei Aussagen mit Fundstelle und Status",
+        "Entscheidung mit Begründung, Einwand und Folge",
+        "Grenze der Prüfung, eine Änderung nach dem Gegenlesen"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation und Notizen lesen, LF1 und LF2 (Begriffe, Vergleich, Rückfrage)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel zu zweit, LF4 mit Entscheid",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Prüfnotiz schreiben und überarbeiten, Begriffsnetz, Rückblick",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo sonst gibt mir eine schnelle Zusammenfassung Orientierung, obwohl ich die Auskunft danach selbst vertreten muss?",
+    "ziel": "Wer eine Zusammenfassung weitergibt, prüft jede Aussage an der gültigen Stelle, trennt gestützt und nicht gestützt und sagt, was offen bleibt."
   },
   "prinzip_handoff": {
-    "kernkonzept": "KI-Recherche kritisch prüfen: Quellen, Verlässlichkeit und Nachvollziehbarkeit kontrollieren statt übernehmen.",
-    "lehrmittel_anker": "Ohne Lehrmittel — Material sind die KI-Recherche selbst, der eigene KN und eine selbstgewählte verlässliche Quelle zum Gegenprüfen.",
-    "kn_aktivierung": "Im KN erscheint diese Herausforderung als das Element Quellenkritik — erkennt die Lernende, wo sie einem KI-Output vertrauen kann und wo sie ihn kontrollieren muss?",
-    "transfer_check": "Bevor ich einen KI-Output weiterverwende: prüfen, ob seine Quellen wirklich existieren und belegen, was behauptet wird."
+    "kernkonzept": "Eine KI-Auskunft Aussage für Aussage an der gültigen Unterlage prüfen und nur Belegtes als sicher weitergeben",
+    "lehrmittel_anker": "Kap. 17.1 S. 380 (Fragen an den Text, abschnittweise lesen), Kap. 20.6 S. 445 (nach einem Fehler genau benennen, was falsch war, und die Ursache suchen).",
+    "kn_aktivierung": "Im KN prüft die Lernende die KI-Merkhilfe am gültigen Abholzettel, trennt die gestützte von der nicht gestützten Aussage und entscheidet, was sie den neuen Helfenden weitergibt.",
+    "transfer_check": "Kann die Lernende in einem neuen Fall eine KI-Aussage an der gültigen Stelle prüfen, ihren Status benennen und begründen, was sie weitergibt und was offen bleibt?"
   },
   "sk_anker": [
     {
-      "sk": 1,
-      "wo": "In LF2 und in der Prüftabelle unterscheidet die Lernende echte, belegte Quellen von erfundenen oder unbelegten KI-Quellen."
+      "sk": 4,
+      "wo": "spuren.*.leitfragen[0] — LF3 b) zu zweit: Person 1 nennt Aussage und Stelle, Person 2 liest nach und meldet, ob der Beleg passt, dann Rollenwechsel"
     },
     {
-      "sk": 11,
-      "wo": "In LF3 und im Gesamturteil hält die Lernende den Zielkonflikt zwischen Vertrauen und Kontrolle aus und entscheidet differenziert statt pauschal."
+      "sk": 6,
+      "wo": "spuren.*.leitfragen[1] — LF4 wägt die Weitergabe ab und vertritt den Entscheid mit Einwand und Folge"
+    },
+    {
+      "sk": 2,
+      "wo": "leitfragen[1] + Produkt — die Rückfrage an die KI nach der ersten Antwort gezielt anpassen"
     }
   ],
-  "auftakt_typ": "pfad"
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 20.6 | S. 445",
+          "text": "Schreiben Sie für Schritt 03 einen Prüfsatz: Aussage, Fundstelle in der gültigen Notiz und Folge für die Übergabe. Stützen Sie sich auf a) und b).",
+          "liefert": "Prüfsatz mit Fundstelle und Folge",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Ein Satz, drei Teile: Was sagt die KI? Was steht wo? Was heisst das für die Übergabe?"
+            ],
+            "satzanfaenge": [
+              "«Die Merkhilfe sagt …; laut Notiz 1, Satz … gilt …; darum …»"
+            ],
+            "produkt": "Ihr Prüfsatz kommt in den Abschnitt «Prüfung» der Notiz (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Fehler benennen, Ursache suchen, am Fall prüfen",
+            "quelle_ref": "Kap. 20.6 | S. 445",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Genau benennen, was man falsch gemacht oder falsch überlegt hat; eine ehrliche Erklärung statt einer Ausrede suchen; daraus ableiten, wie man es künftig vermeidet.",
+                "quelle": "Kap. 20.6, S. 445"
+              },
+              {
+                "label": "b)",
+                "text": "Aussage (2) widerspricht Notiz 1, Satz 2 (Beschädigtes zur zuständigen Person). Mögliche Ursache, Fallüberlegung: Ausnahme übersehen oder frühere Notiz 2 übernommen. Person 2 bestätigt nur, wenn die Stelle genau diese Aussage betrifft.",
+                "quelle": "Fall; Kap. 20.6, S. 445"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Die Merkhilfe sagt, alles komme an denselben Ort. Laut Notiz 1, Satz 2 gehört Beschädigtes zur zuständigen Person. Darum gebe ich nur Satz 1 weiter und nenne die Ausnahme."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "der Prüfsatz das entdeckte Problem genau benennt (Vorgehen nach S. 445, eigene Übertragung) und Aussage, Fundstelle und Folge trennt."
+              }
+            ]
+          },
+          "anlass": "«Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.»",
+          "fragen": [
+            "Was soll man nach einem Fehler klären, damit der nächste Versuch besser wird? Notieren Sie zwei Hinweise mit Seite und was sie bedeuten.",
+            "Zu zweit: Person 1 nennt die Aussage der Merkhilfe, die nicht stimmt, die Gegenstelle und eine mögliche Ursache. Person 2 liest die Stelle nach und meldet, ob der Beleg passt. Tauschen."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie auf S. 445 den Tipp «Lernen Sie aus den Fehlern» Satz für Satz."
+              ],
+              "satzanfaenge": [
+                "«Nach einem Fehler kläre ich …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Person 2 liest selbst nach und sagt nur «passt» oder «passt nicht, weil …»."
+              ],
+              "satzanfaenge": [
+                "«Aussage … widerspricht Notiz 1, Satz …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Stelle (Seite)",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Hinweise sind notiert",
+              "Zu jedem Hinweis steht die Seite"
+            ],
+            [
+              "Gegenstelle und Ursache genannt",
+              "Rollen getauscht, Beleg bestätigt"
+            ]
+          ],
+          "auftrag": "Lesen Sie in Kap. 20.6 auf S. 445 den Tipp «Lernen Sie aus den Fehlern». Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "20.6",
+            "seiten": "S. 445",
+            "thema": "Nach der Prüfung aus Fehlern lernen"
+          },
+          "fertig_wenn": [
+            "Aussage und Fundstelle genannt",
+            "Die Fundstelle stützt die Aussage",
+            "Folge für die Übergabe genannt"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Position ↔ Gegenposition · Kap. 20.6 | S. 445",
+          "pol_typ": "position_gegenposition",
+          "text": "Sofort eine belegte Kurzfassung weitergeben oder vor der Übergabe die ganze Merkhilfe überarbeiten? Entscheiden Sie in Ich-Form und nennen Sie einen Einwand und die Folge für die neue Person.",
+          "liefert": "Entscheid mit Einwand und Folge",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Wägen Sie beide Seiten des Spannungsfelds ab: Zeit sparen gegen sichere Auskunft."
+            ],
+            "satzanfaenge": [
+              "«Meine Position: Ich gebe … weiter, weil …»",
+              "«Dagegen spricht …»",
+              "«Für die neue Person folgt daraus …»"
+            ],
+            "produkt": "Entscheid, Einwand und Folge kommen als Abschnitt «Entscheidung» in die Notiz (Schritt 04)."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Kurzfassung ↔ ganze Überarbeitung",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Position ist in Ich-Form klar und nennt, was genau weitergegeben wird.",
+                "Der Entscheid stützt sich auf Notiz 1: Satz 1 gilt, Satz 2 nennt die Ausnahme; Aussage (2) gilt nicht.",
+                "Ein Einwand ist genannt und beantwortet, etwa Zeitdruck oder Lücken in der Kurzfassung.",
+                "Die Folge für die neue Person ist konkret: kein beschädigtes Material zurücklegen; offene Punkte sind benannt."
+              ],
+              "beispiel_pol_1": "Kurzfassung sofort: «Ich gebe nur weiter, was Notiz 1 belegt: zurück in den Schrank M, Beschädigtes zur zuständigen Person. Dagegen spricht, dass die Merkhilfe so unvollständig bleibt. Für die neue Person ist aber jeder Satz sicher, und sie kann morgen anfangen.»",
+              "beispiel_pol_2": "Zuerst ganz überarbeiten: «Ich überarbeite die ganze Merkhilfe heute noch und streiche Aussage (2). Dagegen spricht die Zeit. Aber sonst gebe ich ein Dokument weiter, das teilweise falsch ist, und die neue Person legt vielleicht Beschädigtes zurück.»",
+              "nicht_tragfaehig": "Nur «Die KI hat es zusammengefasst, das reicht» oder «KI ist unzuverlässig, ich gebe nichts weiter» – ohne Stelle in der Notiz und ohne Folge."
+            }
+          },
+          "fertig_wenn": [
+            "Position in Ich-Form",
+            "Einwand genannt und beantwortet",
+            "Folge für die neue Person genannt"
+          ]
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Haltung",
+          "Grund",
+          "Folge"
+        ],
+        "hinweis": "Eine Zeile je Haltung genügt. Bei «Folge»: Was heisst das für die neue Person morgen?",
+        "loesung_zeilen": [
+          [
+            "Belegte Kurzfassung sofort",
+            "nur Gestütztes, wenig Zeit",
+            "sicher, aber unvollständig"
+          ],
+          [
+            "Ganze Merkhilfe überarbeiten",
+            "kein falscher Satz bleibt stehen",
+            "vollständig, kostet Zeit"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "beispiel": [
+          "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«An dieser Stelle fällt auf …»",
+        "«In meiner Unterlage steht …»",
+        "«Für die Übergabe folgt daraus …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid mit Grund und Beispiel"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie für Schritt 03 einen Prüfsatz: Aussage, Fundstelle in der gültigen Notiz und Folge für die Übergabe. Stützen Sie sich auf a) und b).",
+          "liefert": "Prüfsatz mit Fundstelle und Folge",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Ein Satz, drei Teile: Was sagt die KI? Was steht wo? Was heisst das für die Übergabe?"
+            ],
+            "satzanfaenge": [
+              "«Die Merkhilfe sagt …; laut Notiz 1, Satz … gilt …; darum …»"
+            ],
+            "produkt": "Ihr Prüfsatz kommt in den Abschnitt «Prüfung» der Notiz (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Versprochen verlässlich, oft veraltet; am Fall prüfen",
+            "quelle_ref": "q-122b-pflicht",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Versprechen: korrekte Zusammenfassung vertrauenswürdiger Quellen (Abs. 6). Vorsicht: Antworten oft unvollständig oder veraltet, etwa frühere Nationalräte (Abs. 5); viele unzuverlässig (Abs. 4).",
+                "quelle": "Quelle, Abs. 4-6"
+              },
+              {
+                "label": "b)",
+                "text": "Aussage (2) widerspricht Notiz 1, Satz 2. Parallele, eigene Übertragung: Wie im Artikel enthält die Zusammenfassung einen früheren Stand (Notiz 2). Person 2 bestätigt nur eine Stelle, die genau diese Aussage betrifft.",
+                "quelle": "Fall; Quelle, Abs. 5"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Die Merkhilfe sagt, alles komme an denselben Ort. Laut Notiz 1, Satz 2 gehört Beschädigtes zur zuständigen Person. Darum gebe ich nur Satz 1 weiter und nenne die Ausnahme."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "Rückschluss aus dem Artikel und eigene Prüfung an der Notiz getrennt sind."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Chatbots können Texte schreiben oder zusammenfassen; doch nicht alles stimmt, manches ist sogar erfunden (Abschnitt «KI: Eine Hilfe im Alltag»).",
+                "quelle": "Ersatzquelle, Abs. 2"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Test von 2023, kein Urteil über heutige Werkzeuge; der Artikel stützt nicht die Regel im Betrieb."
+              }
+            ]
+          },
+          "anlass": "«Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.»",
+          "fragen": [
+            "Welche Hilfe verspricht der KI-Chat im Artikel, und welcher Grund zur Vorsicht steht im Text? Notieren Sie je eine Stelle mit Absatz.",
+            "Zu zweit: Person 1 nennt die Aussage der Merkhilfe, die nicht stimmt, die Gegenstelle und eine Parallele zu a). Person 2 liest die Stelle nach und meldet, ob der Beleg passt. Tauschen."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Die zwei Zwischentitel zeigen, wo Versprechen und Vorsicht stehen."
+              ],
+              "satzanfaenge": [
+                "«Versprochen wird …; aber …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Person 2 liest selbst nach und sagt nur «passt» oder «passt nicht, weil …»."
+              ],
+              "satzanfaenge": [
+                "«Aussage … widerspricht Notiz 1, Satz …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Stelle (Absatz)",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Versprechen und Vorsicht notiert",
+              "Zu jeder Stelle steht der Absatz"
+            ],
+            [
+              "Gegenstelle und Parallele genannt",
+              "Rollen getauscht, Beleg bestätigt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Aussage und Fundstelle genannt",
+            "Die Fundstelle stützt die Aussage",
+            "Folge für die Übergabe genannt"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Position ↔ Gegenposition · Quelle, Abs. 5",
+          "pol_typ": "position_gegenposition",
+          "text": "Der Artikel zeigt: Eine Zusammenfassung kann veraltet sein. Sofort eine belegte Kurzfassung weitergeben oder zuerst die ganze Merkhilfe überarbeiten? Entscheiden Sie in Ich-Form, mit Einwand und Folge.",
+          "liefert": "Entscheid mit Einwand und Folge",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Nutzen Sie Ihre Stelle aus a): Was kann eine schnelle Zusammenfassung übersehen?",
+              "Wägen Sie beide Seiten des Spannungsfelds ab: Zeit sparen gegen sichere Auskunft."
+            ],
+            "satzanfaenge": [
+              "«Meine Position: Ich gebe … weiter, weil …»",
+              "«Dagegen spricht …»",
+              "«Für die neue Person folgt daraus …»"
+            ],
+            "produkt": "Entscheid, Einwand und Folge kommen als Abschnitt «Entscheidung» in die Notiz (Schritt 04)."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Kurzfassung ↔ ganze Überarbeitung",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Position ist in Ich-Form klar und nennt, was genau weitergegeben wird.",
+                "Der Entscheid stützt sich auf Notiz 1; der Befund aus dem Artikel (veraltete Angaben, Abs. 5) ist als Vergleich genutzt, nicht als Regel für den Betrieb.",
+                "Ein Einwand ist genannt und beantwortet, etwa Zeitdruck oder Lücken in der Kurzfassung.",
+                "Die Folge für die neue Person ist konkret; offene Punkte sind benannt."
+              ],
+              "beispiel_pol_1": "Kurzfassung sofort: «Ich gebe nur weiter, was Notiz 1 belegt. Wie im Artikel kann eine Zusammenfassung einen alten Stand enthalten (Abs. 5), darum streiche ich Aussage (2). Dagegen spricht, dass die Merkhilfe unvollständig bleibt. Dafür ist jeder Satz sicher.»",
+              "beispiel_pol_2": "Zuerst ganz überarbeiten: «Ich überarbeite die ganze Merkhilfe heute noch. Der Artikel zeigt, dass Fehler in sicher klingenden Antworten stecken (Abs. 4). Dagegen spricht die Zeit. Aber die neue Person soll kein Dokument erhalten, das teilweise falsch ist.»",
+              "nicht_tragfaehig": "Nur «KI ist laut Artikel unzuverlässig, ich gebe nichts weiter» oder «Die KI fasst zuverlässig zusammen» – ohne Stelle in der Notiz und ohne Folge."
+            }
+          },
+          "fertig_wenn": [
+            "Position in Ich-Form",
+            "Stelle aus LF3 einbezogen",
+            "Folge für die neue Person genannt"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-122b-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Lesen Sie den Artikel (QR-Seite) ab «KI-Antworten oft unzuverlässig» bis vor «Falsche Bundesrätin und erfundene Skandale». Beantworten Sie a) und b)."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Artikels (S. 5)",
+        "beispiel": [
+          "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Sprachmodell",
+          "erklaerung": "KI-Programm, das Texte schreibt und beantwortet"
+        },
+        {
+          "wort": "unvollständig",
+          "erklaerung": "es fehlt etwas Wichtiges"
+        },
+        {
+          "wort": "vertrauenswürdig",
+          "erklaerung": "man kann sich darauf verlassen"
+        }
+      ],
+      "bruecke": [
+        "«An dieser Stelle fällt auf …»",
+        "«In meiner Unterlage steht …»",
+        "«Für die Übergabe folgt daraus …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid mit Grund und Beispiel"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Übergabe",
+      "erklaerung": "jemandem eine Aufgabe weitergeben und erklären"
+    },
+    {
+      "wort": "Merkhilfe",
+      "erklaerung": "kurzer Text, der hilft, sich etwas zu merken"
+    },
+    {
+      "wort": "ausgeliehen",
+      "erklaerung": "für eine Zeit von jemandem bekommen"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Aussage, Quelle und Beleg",
+      "kurz_beispiel": "Beleg: die Stelle, die genau diese Aussage stützt. Nicht: irgendein Dokument zum Thema."
+    },
+    "lf2": {
+      "ref": "lm-20-7-fake-news-check",
+      "fuer": "für den Vergleich mit der Notiz",
+      "kurz_beispiel": "«Bus fährt stündlich»: Fahrplan, Zeile 3 sagt halbstündlich. So nicht weitergeben."
+    },
+    "produkt": {
+      "ref": "lm-20-7-fake-news-check",
+      "fuer": "für die Prüfung in Ihrer Notiz",
+      "kurz_beispiel": "Aussage, Stelle, Status: «gestützt» oder «nicht gestützt». Offenes benennen."
+    }
+  }
 }

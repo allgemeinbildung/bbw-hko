@@ -1,0 +1,19 @@
+{
+  "id": "q-122b-pflicht",
+  "typ": "artikel",
+  "titel": "Wahlen 2023 – KI gibt Falschinformationen zu Schweizer Wahlen",
+  "herausgeber": "SRF News",
+  "datum": "2023-10-04",
+  "url": "https://www.srf.ch/news/schweiz/wahlen-2023/wahlen-2023-ki-gibt-falschinformationen-zu-schweizer-wahlen",
+  "sprachmodus": "Rezeption schriftlich und bildlich",
+  "verortung": {
+    "absaetze": "Abs. 4–6, zwei Zwischentitel"
+  },
+  "woerter": 221,
+  "kurzbeschrieb": "Bericht über einen Test von 2023: Ein KI-Chat versprach Zusammenfassungen verlässlicher Quellen, lieferte aber zu den Wahlen oft unvollständige oder veraltete Angaben.",
+  "sachlage_geprueft": "2026-12-04",
+  "archiv_ref": "q-122b-pflicht/gewaehlt",
+  "ersatz_ref": "q-122b-pflicht-ersatz",
+  "lizenz_hinweis": "Nur Link. Kein Text des Artikels im Repo. Ausschnitt vom Zwischentitel «KI-Antworten oft unzuverlässig» bis vor «Falsche Bundesrätin und erfundene Skandale». Historischer Test von 2023, kein Urteil über heutige Werkzeuge.",
+  "konstruiert": false
+}
