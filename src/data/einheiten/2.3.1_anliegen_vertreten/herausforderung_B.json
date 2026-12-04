@@ -826,7 +826,7 @@
           },
           "anlass": "«Am Ende braucht unsere Gruppe ein Ergebnis für die Klasse, auch wenn wir uns nicht einig werden.»",
           "fragen": [
-            "Notieren Sie vier Aussagen zum Stimmrechtsalter 16 (beide Seiten): Rolle, Zeitmarke, Aussage, Absicht und passender Heftbegriff.",
+            "Notieren Sie vier Aussagen zu Stimmrechtsalter 16 (beide Seiten) mit Rolle, Zeitmarke, Absicht und Heftbegriff.",
             "Welcher Grund aus dem Beitrag könnte in Ihrer Gruppe gegen Ihre Meinung sprechen? Warum ist er für Ihre Runde wichtig?"
           ],
           "fragen_hilfen": [
@@ -849,7 +849,7 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Notieren Sie vier Funde mit passendem Begriff aus LF1 oder Glossar auf einem Blatt.",
+              "anweisung": "Schreiben Sie die vier Funde auf ein Blatt.",
               "kopf": [
                 "Rolle",
                 "Zeitmarke",
@@ -925,7 +925,7 @@
             3,
             4
           ],
-          "auftrag": "Öffnen Sie die QR-Seite und hören Sie das Streitgespräch (07:42–11:18) zweimal. Beantworten Sie a) mit Zeitmarken und b). Die Abstimmung endete mit Nein."
+          "auftrag": "Hören Sie das Streitgespräch (07:42–11:18) über die QR-Seite zweimal. Beantworten Sie a) mit Zeitmarken und b)."
         },
         {
           "ref": "q-231b-vertiefung-1",
@@ -963,7 +963,7 @@
         },
         {
           "wort": "Beteiligung",
-          "erklaerung": "wie viele ihr Stimmrecht nutzen"
+          "erklaerung": "wie viele abstimmen"
         }
       ],
       "bruecke": [

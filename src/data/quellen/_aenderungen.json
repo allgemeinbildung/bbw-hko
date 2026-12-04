@@ -26,5 +26,12 @@
     "art": "fehler",
     "beleg": "woerter 256 -> 272 (check-zeiger zaehlt Abs. 3-10 im Archiv mit 272; Abnahme 3.2.1 P11).",
     "verbraucher": ["3.2.1_konsumfolgen_beurteilen"]
+  },
+  {
+    "karte": "q-231b-pflicht",
+    "datum": "2026-12-04",
+    "art": "fehler",
+    "beleg": "kurzbeschrieb gekuerzt (gleicher Inhalt), damit Heft 12 Seite 5 in Word (Heft B mit Medien) die Karte «Stichwortnotizen» noch aufnimmt (13 -> 12 Seiten).",
+    "verbraucher": ["2.3.1_anliegen_vertreten"]
   }
 ]
