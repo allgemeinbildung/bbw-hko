@@ -1,8 +1,10 @@
 ---
-titel: "Begleit-Dokument — Mit KI auf den Kompetenznachweis vorbereiten (1.2.2)"
-kompetenz: "1.2.2 — Ich kann KI-Werkzeuge gezielt einsetzen, um mich auf einen Kompetenznachweis vorzubereiten, und entscheide dabei begründet, wo ich der KI vertraue und wo ich ihre Ergebnisse selbst überprüfe."
+titel: "Begleit-Dokument — Mit KI üben und Antworten prüfen (1.2)"
+untertitel: "Zwei Hefte mit je zwölf Seiten, beide mit Spur ohne Medien und Spur mit Medien, ein gemeinsamer Auftrag und der Kompetenznachweis"
+kompetenz: "1.2 — Ich kann mich gezielt vorbereiten, indem ich eine KI um passende Hilfe bitte, ihre Aussagen prüfe und mein Können selbst zeige."
 autor: "Kernteam 1 — BBW Winterthur"
-stand: "2026-06-18"
+stand: "2026-12-04"
+version: "2.1.0"
 lehrgang: "EFZ 3J"
 thema: "T1 — Ins Berufsleben einsteigen"
 lebensbezug: "1.2"
@@ -11,786 +13,759 @@ quellen_json:
   - "prinzip.json"
   - "herausforderung_A.json"
   - "herausforderung_B.json"
-  - "herausforderung_C.json"
   - "kn.json"
+  - "../../quellen/q-122*.json (3 Quellenkarten)"
 ---
 
-# Begleit-Dokument — Mit KI auf den Kompetenznachweis vorbereiten (1.2.2)
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten Heft A und Heft B mit je zwölf Seiten, jedes in der Spur ohne Medien und in der Spur mit Medien, dazu den Auftragsbogen und am Schluss ein KN-Blatt.
+> Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen» nur für dich.
+> Hier findest du den Zeitplan als Vorschlag, die Spuren, Hinweise zu jeder Seite, Stolpersteine, den Quellen-Stand, den Auftrag und den Kompetenznachweis.
+> Beide Hefte verlangen ein KI-Werkzeug, das die Lernenden an der Schule nutzen dürfen; das Material für jede Eingabe ist erfunden und steht im Heft.
 
-> Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden. Die Unterlagen für die Lernenden (Herausforderungsblätter A/B/C, das Arbeitsblatt «Austausch & Transfer», KN-Blatt) liegen separat als druckfertige A4-Broschüren vor. Hier steht, **wie** Sie die Einheit führen: Phasenablauf, fertige Scaffolds zum Abgeben, Coaching-Bewegungen, bi-dimensionale Bewertung. Sie sollen die Einheit unterrichten können, ohne anderswo nachschlagen zu müssen.
+## 0. Die Einheit in einem Blick
 
----
+**Das Kompetenzversprechen**
 
-## 0. So funktioniert diese Einheit
+> «<!--hko:kn.kern_kompetenzversprechen-->Ich kann mich gezielt vorbereiten, indem ich eine KI um passende Hilfe bitte, ihre Aussagen prüfe und mein Können selbst zeige.<!--/hko-->»
 
-Diese Einheit ist ein **3er-Set**: drei Herausforderungen (A, B, C) zur gleichen Kompetenz, gefolgt von einem **Kompetenznachweis (KN)** mit einer neuen Hybrid-Herausforderung. Das Thema ist «lernen lernen mit KI» — die Lernenden üben, KI-Werkzeuge für die eigene KN-Vorbereitung einzusetzen und dabei zu entscheiden, wo sie der KI vertrauen und wo sie kontrollieren. Wenn Sie bisher klassisch unterrichtet haben, sind hier die fünf Dinge, die anders laufen:
+**Das Prinzip, das durch alles trägt**
 
-**1. Von hinten gedacht (Backward Design).** Der KN wurde zuerst definiert, die drei Herausforderungen danach. Das heisst: Jede Herausforderung trägt genau die Bausteine, die im KN wieder auftauchen. Sie müssen nichts «dazu erfinden» — Sie führen die Lernenden durch drei Teilstücke, die der KN am Schluss zusammensetzt.
+> «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Wer rasch Hilfe holen kann, entscheidet vom Lernziel her, was die Hilfe leisten soll und was die Person selbst erklären oder belegen will.<!--/hko-->»
 
-**2. Eine Kompetenz, drei Herausforderungen.** A übt **gezielt prompten** (fragen, um zu verstehen), B übt **KI-Recherche prüfen** (Quellen kontrollieren statt übernehmen), C übt **KI-Lernplan gestalten** (entscheiden, wo KI hilft und wo nicht). Erst zusammen ergeben sie das Kompetenzversprechen.
+Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Schnelle Hilfe oder selbst prüfen<!--/hko-->». Heft A prüft den Nutzen der Hilfe am eigenen Können, Heft B an einer Fundstelle. Der gemeinsame Auftrag überträgt beides auf einen Fall im überbetrieblichen Kurs, der KN auf einen Fall im Quartier.
 
-**3. Phasen-Schichten, nicht vermischen.**
+**Die Bausteine**
 
-| Schicht | Modell | Reichweite |
+| Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
+|---|---|---|---|---|
+| Heft A «<!--hko:hf_A.titel-->Die KI erklärt es sofort – kann ich es selbst?<!--/hko-->» | 1 | 3–4 | 12 Seiten | Lernziel klären, zwei Eingaben an die KI erproben, Hilfe begrenzen, eigenes Können an einem neuen Beispiel zeigen, Wahl begründen |
+| Heft B «<!--hko:hf_B.titel-->Die KI fasst zusammen – darf ich das weitergeben?<!--/hko-->» | 2 | 3–4 | 12 Seiten | Aussagen einer KI-Merkhilfe herauslösen, an der gültigen Notiz prüfen, gezielt zurückfragen, Prüfnotiz mit Entscheid schreiben |
+| Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Eine kurze Einführung vorbereiten<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im ÜK: Lernhinweiskarte schreiben, die eigene Wahl mündlich erklären, Rückmeldung |
+| Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
+
+Alle Lernenden bearbeiten beide Hefte nacheinander. Der Auftrag führt sie vor dem KN zusammen.
+
+**Die Kompetenzen (nRLP EFZ 3J, Lebensbezug 1.2)**
+
+| Heft | Nr. | Kompetenz |
 |---|---|---|
-| Ganze Einheit | **BBW 4-Phasen** | Einstieg (Herausforderung) → Kompetenzaufbau → Wissensanwendung → KN |
-| Eine Lernaufgabe | **IPERKA** | Informieren → Planen → Entscheiden → Realisieren → Kontrollieren → Auswerten |
-| Eine Herausforderung (~3 Lektionen) | **AViVA-Bogen** | Ankommen → Vorwissen → Informieren → Verarbeiten → Auswerten |
+| A | 1.2.2 | <!--hko:hf_A.nrlp.kompetenz_text-->Ich kann mich auf den nächsten Kompetenznachweis zielgerichtet und effektiv vorbereiten.<!--/hko--> |
+| B | 1.2.2 | <!--hko:hf_B.nrlp.kompetenz_text-->Ich kann mich auf den nächsten Kompetenznachweis zielgerichtet und effektiv vorbereiten.<!--/hko--> |
 
-Der AViVA-Bogen ist der sichtbare Fahrplan jeder Herausforderung (Kapitel 3-5) und spannt sich über rund drei Lektionen — ohne feste Taktung, damit die Lernenden selbstständig arbeiten und Sie coachend begleiten.
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich lerne effektiv und setze meine Ressourcen effizient ein.<!--/hko-->» Beide Hefte vertiefen dieselbe Kompetenz 1.2.2; die Kompetenz 1.2.1 (Lern- und Arbeitszeit planen) trägt die Einheit «1.2.1_lernzeit_planen». Der Datensatz weist dem Lebensbezug sechs Lektionen zu; diese Einheit braucht mehr, weil sie zwei Hefte, Auftrag und KN umfasst.
 
-**4. Bewertet wird das Produkt, bi-dimensional.** Der KN wird auf **zwei getrennten Noten** beurteilt: **SuK** (Sprache und Kommunikation) und **Ges** (Gesellschaft), gleichgewichtet. Die Prozessarbeit in den Herausforderungen ist Übung, kein benoteter KN-Bestandteil — die situationsinternen Checklisten «Vollständigkeit» (Leitfragen, Mindmap, Handlungsprodukt, Reflexion) sind formative Selbstkontrolle. Der Transfer wird im eigenständigen «Austausch & Transfer»-Dokument bearbeitet.
+**Sprachmodi, Schlüsselkompetenzen und Produkte — was wo geübt wird**
 
-**5. Mehrdeutigkeit ist gewollt.** In jeder Herausforderung steckt ein echter Zielkonflikt — im Kern: **der KI vertrauen vs. ihre Ergebnisse kontrollieren**. Die Lernenden sollen ihn **nicht auflösen** («immer KI» oder «nie KI»), sondern offen benennen und begründet entscheiden. Das ist der Punkt, an dem Unterricht zu KI am häufigsten kippt — siehe die `[!mehrdeutigkeit]`-Hinweise.
+| Baustein | Sprachmodi | Schlüsselkompetenzen | Produkt |
+|---|---|---|---|
+| Heft A | <!--hko:prinzip.modi_pro_heft.A[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_pro_heft.A[1]-->Interaktion und Kollaboration digital<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.A[0]-->8<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[1]-->6<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[2]-->2<!--/hko--> | <!--hko:hf_A.handlungsprodukt.titel-->Mein Hinweisdialog mit eigener Erklärung<!--/hko--> |
+| Heft B | <!--hko:prinzip.modi_pro_heft.B[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_pro_heft.B[1]-->Interaktion und Kollaboration digital<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.B[0]-->4<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[1]-->6<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[2]-->2<!--/hko--> | <!--hko:hf_B.handlungsprodukt.titel-->Meine Prüfnotiz zur Merkhilfe<!--/hko--> |
+| Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Produktion schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion mündlich<!--/hko--> | SK 2, 6, 8 | Lernhinweiskarte (schriftlich) · Erklärung von rund einer Minute (mündlich) |
+| KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->2<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->8<!--/hko--> | Fachgespräch · Mini Case · Werkschau mit Transfer |
 
-> [!hinweis] Lektionentotal
-> Abhängig von der Durchführungs-Variante (Kapitel 2): **3 Lektionen** (Austausch & Transfer, Variante C) bis **7 Lektionen** (alle drei Herausforderungen einzeln, Variante A), jeweils zu 45 Minuten, plus den KN. Jede Herausforderung = 2 Erarbeitungs-Lektionen; die Set-Phase (Austausch + Reflexion + Transfer) ist eine gemeinsame Schluss-Lektion.
+Die schriftliche Rezeption üben beide Hefte auf S. 5–6, die digitale Interaktion mit der KI auf S. 4 und im Produkt. Schriftliche und mündliche Produktion bereitet der Auftrag vor. Die mündliche Interaktion des Fachgesprächs hat im Auftrag keinen eigenen Platz; sie wird in Heft A auf S. 7 verbindlich geübt (Person 1 erklärt, Person 2 fragt zurück) und in Heft B auf S. 6 (zwei Rollen prüfen dieselbe Stelle). Alle vier SK des Themas kommen vor: SK 4 nur in Heft B.
 
-> [!hinweis] Diese Unterlagen sind Starthilfe, nicht Vollprogramm
-> Das Set liefert Kompetenz, Herausforderung und Ideen — den roten Faden, nicht die fertige Einheit (Zielanspruch rund 80 %). Die fachlichen Grundlagen (was ein Prompt ist, wie KI «halluziniert», was Selbstwirksamkeit bedeutet) führen Sie **vorab im Unterricht** ein; die Herausforderungsblätter setzen dieses Vorwissen voraus. **Wichtig:** Die Lernenden brauchen Zugang zu einem KI-Tool und je einen echten eigenen kommenden KN als Übungsmaterial — es gibt bewusst kein Lehrmittelkapitel.
+### Bewertung: Note nur im KN
 
----
+Ausgangspunkt ist die Rubrik des KN: Jedes Heft übt zwei ihrer Kriterien, der Auftrag alle vier, der KN weist sie nach.
 
-## 1. Kompetenz, Ressourcen, Architektur
+| Baustein | Funktion | Kriterien | Note |
+|---|---|---|---|
+| Heft A | Übung | <!--hko:prinzip.kn_kriterien_verteilung.A[0]-->Fachkorrektheit<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.A[1]-->Technologisches Prinzip<!--/hko--> | nein |
+| Heft B | Übung | <!--hko:prinzip.kn_kriterien_verteilung.B[0]-->Argumentation<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.B[1]-->Position / Werthaltung<!--/hko--> | nein |
+| Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
+| KN | Nachweis | alle vier KN-Kriterien | ja |
 
-### Das Kompetenzversprechen
+Die Indikatoren stehen im Heft unter «Woran sehe ich das?» auf S. 8, die Punkteskala auf S. 10.
 
-> „<!--hko:kn.kern_kompetenzversprechen-->Ich kann KI-Werkzeuge gezielt einsetzen, um mich auf einen Kompetenznachweis vorzubereiten, und entscheide dabei begründet, wo ich der KI vertraue und wo ich ihre Ergebnisse selbst überprüfe.<!--/hko-->"
+| Heft | KN-Kriterium | Dim. | Indikator am Produkt |
+|---|---|---|---|
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Die eigene Erklärung stimmt mit der Kursnotiz und zeigt den Grenzfall.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Technologisches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Lernziel, Bitte um einen Hinweis und Probe passen zusammen.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Die Entscheidung stützt sich auf die gültige Notiz; Einwand und Folge stehen da.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Die Notiz sagt in Ich-Form, was ich weitergebe und was offen bleibt.<!--/hko--> |
 
-Dieser eine Satz ist der Massstab. Alles in der Einheit zahlt darauf ein: A = gezielt fragen, B = Ergebnisse prüfen, C = Einsatz steuern.
+Heft A übt die Fachkorrektheit an der eigenen Erklärung, die an der Kursnotiz geprüft wird, und das technologische Prinzip am Zusammenspiel von Lernziel, Bitte um einen Hinweis und eigener Probe. Heft B übt die Argumentation an der Entscheidung in der Prüfnotiz und die Position an dem, was die Lernenden bei der Übergabe vertreten.
 
-### Ressourcenanalyse — was die Lernenden können müssen
+- Die Kriterien stehen im Wortlaut des KN, mit vier Stufen von 0 bis 3 Punkten, in beiden Spuren gleich.
+- Die Lernenden füllen die Spalte «Selbst» vor der Abgabe aus; deine Rückmeldung nutzt dieselbe Skala.
+- Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
-Getrennt nach den zwei Bewertungsdimensionen:
+> [!coaching] KN-Wortlaut im Heft lesen
+> Die Stufen im Heft sind die des KN. Die höchste Stufe beim technologischen Prinzip verlangt, die Wahl der Hilfe und der Probe auf einen neuen Fall zu übertragen. Im Heft A zeigt sich das erst auf S. 11 und S. 12, nicht im Dialog selbst. Für die Rückmeldung zum Heft zählt die Zeile «Woran sehe ich das?».
 
-| GES — Gesellschaftswissen (was wissen) | SuK — Sprache und Kommunikation (was können) |
-|---|---|
-| Was ein Sprachmodell (LLM) ist und wie es antwortet | Einen Prompt klar formulieren (Rolle, Ziel, Kontext, Format) |
-| Was «Halluzination» bedeutet (erfundene Quellen) | Iterativ nachfragen und Lernfortschritt schriftlich festhalten |
-| Quellenkritik: existiert / belegt / vertrauenswürdig | Eine Prüftabelle aufbauen und ein Gesamturteil begründen |
-| Selbstwirksamkeit: Können entsteht durch eigenes Üben | Einen Lernplan strukturieren (Schritt – Ziel – Begründung) |
-| Lernstrategien für die KN-Vorbereitung | Verantwortungsvolle Nutzung in Ich-Form formulieren |
-| Verantwortungsvoller KI-Einsatz (Hilfe statt Ersatz) | Mit KI-Tools nach Konventionen interagieren (digital) |
+> [!hinweis] Hefte und Auftrag sind formativ
+> Ausserhalb des KN gibt es keine Note. Willst du den Auftrag gewichten, ist das dein eigener Entscheid; der Bogen nennt weder Note noch Gewicht.
 
-### Verbindungsformel — so hängen GES und SuK zusammen
+**Mehrdeutigkeit — ein Spannungsfeld je Baustein**
 
-> Die Lernende **formuliert gezielte Prompts, prüft Quellen und plant ihren Lernweg schriftlich** *(SuK-Sprachhandlung)*, indem sie **weiss, wie ein Sprachmodell antwortet, was Halluzination ist und wie Selbstwirksamkeit entsteht** *(GES-Wissen)*, um **sich wirksam auf den KN vorzubereiten, ohne die Kontrolle über den eigenen Lernprozess abzugeben** *(Handlungsziel)*.
-
-Diese Formel ist Ihr Prüfstein: Ist beides drin — das Wissen über KI (GES) **und** die saubere Sprachhandlung (SuK)? Fehlt eine Seite, fehlt die Note auf einer Dimension.
-
-### Bloom-Zielprofil pro Leitfrage
-
-| Leitfrage | K-Stufe | Problemtyp |
-|---|---|---|
-| LF1 — Verstehen | K2 | Erklärproblem (Prompt / Halluzination / Selbstwirksamkeit) |
-| LF2 — Anwenden | K3 | Anwendungsproblem (am eigenen KN-Thema) |
-| LF3 — Entscheiden / Analysieren | K3 (Herausforderung B: K4) | Entscheidungs- bzw. Analyseproblem |
-| LF4 — Formulieren | K3+ / K4 | Sprachform-Teilaufgabe (Kommentar / Prüf-Eintrag / Übe-Prompts) |
-
-LF4 trainiert jeweils den Output-Sprachmodus als **fokussierte Teilaufgabe**, die ins Handlungsprodukt einfliesst — nicht das ganze Produkt. In Herausforderung B liegt LF3 auf K4 (die KI-Recherche analytisch bewerten).
-
-### Mehrdeutigkeits-Architektur
-
-Drei Zielkonflikte spannen das ganze Set auf — sie sind Operationalisierungen von SK11:
-
-1. **Effizienz** vs. **echtes Verständnis** (Herausforderung A)
-2. **Der KI vertrauen** vs. **den Output kontrollieren** (Herausforderung B)
-3. **Abkürzung nehmen** vs. **eigene Selbstwirksamkeit aufbauen** (Herausforderung C)
+1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Schnelle Hilfe vs. selbst zeigen, was ich kann<!--/hko-->
+2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Schnelle Orientierung vs. Aussagen selbst prüfen<!--/hko-->
+3. Gemeinsamer Auftrag: <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Rasch eine Erklärung vorbereiten vs. einen passenden Beleg selbst zeigen<!--/hko--> — er aktiviert die Spannungsfelder beider Hefte zugleich.
+4. KN: Die Szene verbindet alle drei Spannungsfelder der Einheit (Kap. 7).
 
 > [!mehrdeutigkeit] Der Grundsatz
-> Es gibt keine «richtige» KI-Nutzung. Die Aufgabe ist **nicht**, sich für «immer KI» oder «nie KI» zu entscheiden, sondern jede Entscheidung — wo die KI hilft und wo nicht — begründbar zu halten. Eine Lernende, die schreibt «KI macht alles, fertig» oder «KI ist Betrug, ich nutze sie nie», hat die Kompetenz **nicht** gezeigt. Bewertet wird die Qualität der Abwägung, nicht die Wahl.
+> Schnelle Hilfe ist nicht falsch, und selbst prüfen ist nicht immer nötig. Beide Seiten bleiben begründbar, solange jemand vom Ziel her sagt, was die Hilfe leisten soll und was er selbst zeigt oder belegt. Aufgelöst statt gehalten ist das Spannungsfeld, wenn eine Antwort nur «KI ist gefährlich» oder nur «die KI weiss es besser» sagt.
 
-### Zirkularität — wo das wieder auftaucht
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
-| Iteration | Verortung |
-|---|---|
-| **R1 (jetzt)** | T1 — KI als Lernwerkzeug für die eigene KN-Vorbereitung |
-| R2 (Voraussicht) | T4 — Verantwortung: KI-Einsatz im Betrieb verantworten |
-| R3 (Voraussicht) | T7 — Arbeiten in der Zukunft: KI als Arbeitswerkzeug einordnen |
+<!-- Entscheid Pietro 02.12.2026: keine Minuten je Einzelseite. Spannen und Richtwert neu 04.12.2026: Blöcke 95–175 Min., Richtwert 135 = 3 Lektionen je Heft (= set.wochenplan), höchstens vier Lektionen; Abschluss ist Puffer. -->
 
-Das erklärt das Niveau: Hier wird **gelegt, nicht abgeschlossen**. Der Transfer (Kapitel 7) ist der Mechanismus, der R1 überhaupt nach R2/R3 trägt — ohne ihn bleibt das Wissen am konkreten KN-Fall kleben.
+Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorschlag, und du teilst selbst ein. Jedes Heft braucht im Richtwert drei Lektionen, je nach Klasse zwei bis vier; der Auftrag braucht drei, der KN zwei plus einen Puffer.
 
-### Lehrmittel-Anker (alle Herausforderungen)
-
-| Quelle | Titel | Seiten |
+| Woche | Lektionen | Inhalt |
 |---|---|---|
-| ohne Lehrmittel | KI-Tools, eigener kommender KN und eine selbstgewählte verlässliche Quelle als Material | — |
+| <!--hko:set.wochenplan[0].woche-->1<!--/hko--> | <!--hko:set.wochenplan[0].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[0].inhalt-->Heft A<!--/hko--> |
+| <!--hko:set.wochenplan[1].woche-->2<!--/hko--> | <!--hko:set.wochenplan[1].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[1].inhalt-->Heft B<!--/hko--> |
+| <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
+| <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
-> [!hinweis] Kein Lehrmittelkapitel — bewusst
-> Diese Einheit hat keinen Buchanker. Das Material sind die KI-Tools selbst, der eigene kommende KN jeder Lernenden und je eine selbstgewählte verlässliche Prüfquelle. Sorgen Sie vorab dafür, dass alle Lernenden Zugang zu einem KI-Tool haben und ein echtes KN-Thema mitbringen, an dem sie üben.
+### Lektion für Lektion (Vorschlag)
 
-### 1.6 KI-Einsatz — Nutzungsideen für diese Einheit
+| Woche | Lektion | Was geschieht | Unterlagen |
+|---|---|---|---|
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1 und LF2 (Lernziel, zwei Eingaben)<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Rückfrage<!--/hko--> | Heft A, S. 5–8 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Dialog prüfen und überarbeiten, Begriffsnetz, Rückblick<!--/hko--> | Heft A, S. 9–12 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation und Notizen lesen, LF1 und LF2 (Begriffe, Vergleich, Rückfrage)<!--/hko--> | Heft B, S. 1–4 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel zu zweit, LF4 mit Entscheid<!--/hko--> | Heft B, S. 5–8 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Prüfnotiz schreiben und überarbeiten, Begriffsnetz, Rückblick<!--/hko--> | Heft B, S. 9–12 |
+| 3 | 1 | Situation lesen, Beispielsatz an der Kurskarte prüfen, Lernhinweiskarte schreiben | Auftragsbogen A1–A2, Hefte A und B |
+| 3 | 2 | Erklärung planen und einer Person vortragen, Selbsteinschätzung | Auftragsbogen A3–A4 |
+| 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
+| 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
+| 4 | 3 | Puffer | — |
 
-Diese Einheit hat KI zum Thema — die Lernenden setzen KI-Werkzeuge selbst ein. Davon getrennt zu denken ist die Frage, **wie Sie als Lehrperson** KI beim Führen der Einheit nutzen könnten. **Ob und wie** Sie das tun, bleibt vollständig Ihr Entscheid — das Folgende sind Empfehlungen, keine Regel und keine Vorgabe. Achten Sie nur darauf, dass die Eigenleistung der Lernenden (das Prompten, Prüfen und Steuern, das im KN zählt) erkennbar Ihre eigene bleibt.
+**Mit vier Lektionen je Heft** (für A und B gleich):
 
-> [!ki_einsatz] KI-Nutzungsideen für die ganze Einheit (LP entscheidet Ob/Wie)
-> Sinnvoll wären auf Einheits-Ebene zum Beispiel:
-> - **Ersatzfälle erzeugen:** zu den drei Herausforderungen zusätzliche konkrete Fälle und KN-Themen generieren lassen — als Auffangnetz für Lernende, die gerade keinen eigenen kommenden Kompetenznachweis haben. Die Personas bleiben neutral; konkret wird der Fall, nicht der Beruf.
-> - **Halluzination demonstrieren:** vor dem Unterricht selbst einen Recherche-Prompt zu einem Nischenthema testen, um ein eigenes Beispiel mit echten und erfundenen Quellen für Herausforderung B in der Hand zu haben.
-> - **Erwartungsbild schärfen:** die eigene Soll-Lösung gegen einen KI-Entwurf gegenlesen, um zu prüfen, ob Sie im Tafelbild (Kap. 3-5) einen Pflicht-Ast übersehen haben.
-> - **Fragenpool ergänzen:** zusätzliche Fachgespräch- oder Mini-Case-Varianten zur Hybrid-Herausforderung (Kap. 8) entwerfen lassen, die Sie anschliessend selbst auf Stufe und Zielkonflikt prüfen.
+| Lektion | Seiten | Schwerpunkt |
+|---|---|---|
+| 1 | S. 1–4 | Situation, LF1, LF2 mit den zwei Eingaben bzw. dem Vergleich |
+| 2 | S. 5–7 | LF3 mit Quelle oder Lehrmittel, LF4 mit Rückfrage |
+| 3 | S. 8–9 | Auftrag und Arbeitsfläche |
+| 4 | S. 10–12 | Prüfen und überarbeiten, Begriffsnetz, Rückblick |
 
----
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 11–12 als Hausaufgabe abschliesst.
 
-## 2. Durchführungs-Varianten — deine Entscheidung
+> [!hinweis] Wozu der Puffer da ist
+> Ohne Puffer fällt zuerst die Rückmeldung zum Auftrag weg, und gerade sie bereitet auf den KN vor. Verplane ihn darum nicht mit Stoff, sondern für Nachzügler, für einen Ausfall des KI-Werkzeugs oder für ein gestaffeltes Fachgespräch.
 
-Sie wählen, wie die drei Herausforderungen verteilt werden. Die Variante bestimmt Lektionentotal **und** wie der KN aussieht. Es gibt **kein** Standardmodell — entscheide nach Klasse, Zeit und Niveau.
+> [!warnung] Fachgespräch braucht mehr als zwei Lektionen
+> Das Fachgespräch dauert 30–35 Minuten je Person, mit 15 Minuten Vorbereitung. In zwei Lektionen schaffst du damit drei bis vier Personen. Staffle das Fachgespräch über mehrere Wochen oder wähle für die Klasse den Mini Case und führe Fachgespräche nur mit einzelnen Lernenden. Die zwei Eingaben an die KI in den Heften brauchen funktionierende Geräte; plane bei der ersten Nutzung zehn Minuten für die Anmeldung ein.
 
-Auch die **Reihenfolge** A → B → C ist frei: Der Konzeptbogen zeigt den inhaltlichen Aufbau, nicht eine zwingende Unterrichtssequenz. Sie können Herausforderungen weglassen oder umstellen — im KN wird nur geprüft, was tatsächlich geübt wurde.
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-### Variante A — Einzelarbeit, alle drei Herausforderungen
+Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 nach Seitenplan Fassung 4. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
-Jede/r bearbeitet A, dann B, dann C selbst.
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|---|
+| 1 | Situation | Situation mit Kursnotiz bzw. Notizen und KI-Merkhilfe lesen, «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle ansehen | Quelle nur in der Spur mit Medien |  |
+| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 3–4: 15–25 (20) |
+| 4 | Anwenden | LF2: in A zwei Eingaben an die KI, in B Vergleich mit den Notizen und Rückfrage | — |  |
+| 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video sehen (A) oder Artikel lesen (B), Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 5–6: 20–30 (25) |
+| 6 | Analysieren II | b) am eigenen Fall (in B zu zweit), c) mit der Brücke «Von der Quelle zu mir» | — |  |
+| 7 | Beurteilen | LF4: zwei Wege abwägen und entscheiden; in A mit Rückfrage zu zweit | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
+| 8 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Hinweisdialog mit eigener Erklärung (A) bzw. Prüfnotiz (B) | — |  |
+| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste | — |  |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | — |  |
 
-- **Lektionen:** 3 × 2 Erarbeitung = 6 + 1 Set-Schluss = **7 Lektionen** + KN
-- **Kompetenz:** voll — alle drei Herausforderungen selbst durchlaufen
-- **KN:** ungekürzt, alle drei Herausforderungen aktivierbar
-- **Wann:** wenn Zeit da ist und die Klasse selbstständig arbeitet
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 3–4, weil die zwei Eingaben an die KI Wartezeit am Gerät brauchen, und in Heft B das Produkt mit 200–250 Wörtern.
 
-### Variante B — Einzelarbeit, Auswahl von 1-2 Herausforderungen
+> [!hinweis] Welche Lektion überläuft
+> Mit dem Richtwert gehen drei Lektionen auf: L1 S. 1–4, L2 S. 5–8, L3 S. 9–12. In Heft B wird L3 eng, weil die Prüfnotiz länger ist; lass die Lernenden auf einem Zusatzblatt mit Seite und Name weiterschreiben und verschiebe den Rückblick, wenn nötig, in den Auftrag.
 
-Lernende wählen 1-2 Herausforderungen.
+## 2. Zwei Spuren: ohne Medien und mit Medien
 
-- **Lektionen:** 1-2 × 2 = 2-4 + 1 Set-Schluss = **3-5 Lektionen** + KN
-- **Kompetenz:** teilweise — nur die gewählten Herausforderungen selbst erarbeitet
+Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich nur auf S. 5–7, beim Glossar und bei der Stütze.
 
-> [!warnung] KN muss mitgekürzt werden
-> Wenn die Lernenden nur A und B gemacht haben, darf der KN nicht die C-Herausforderung (Lernplan) voll abprüfen. Streichen Sie im Fachgespräch Frage 4 (Transfer auf Herausforderung C) bzw. passen Sie die Hybrid-Herausforderung an, damit kein Prüfungsteil verlangt, was nie erarbeitet wurde. Konstruktives Alignment heisst: nur prüfen, was unterrichtet wurde.
+### Was gleich ist, was abweicht
 
-### Variante C — Gruppenarbeit mit Austausch & Transfer
+| Gleich in beiden Spuren (Kern) | Spur-abhängig |
+|---|---|
+| Situation mit Fallunterlagen, Leitfrage, Spannungsfeld | LF3: Lehrmittel-Abschnitt oder Quelle mit QR-Code |
+| LF1 und LF2 mit Karten | Fragen a) und b) von LF3, Brücke auf S. 6 |
+| Produkt, fünf Schritte, Abgaben | LF4: Bezug auf das Lehrmittel oder auf die Quelle |
+| Feedback-Kriterien und Punkteskala | ohne Medien Denkhilfe auf S. 7 |
+| Begriffsnetz mit Zentrum und drei Ästen | zwei Glossarbegriffe aus LF3 der Spur |
+| Rückblick und Checkliste | Stütze (Satzanfänge zu LF3, Wörter zur Quelle) |
 
-Klasse in A/B/C-Gruppen aufgeteilt, jede macht eine Herausforderung, dann Gruppenpuzzle.
+### Die Spuren in dieser Einheit
 
-- **Lektionen:** 2 Erarbeitung (eine Herausforderung) + 1 Austausch & Transfer = **3 Lektionen** + KN
-- **Kompetenz:** ein Drittel selbst, zwei Drittel **stellvertretend** über den Austausch
+| Was | Heft A | Heft B |
+|---|---|---|
+| LF3, Spur ohne Medien | Kap. 20.6, S. 444: Lerntipps; a) zwei Tipps fürs Erklären, b) erste Erklärung prüfen, zwei Gelegenheiten planen | Kap. 20.6, S. 445: aus Fehlern lernen; a) was nach einem Fehler zu klären ist, b) Gegenstelle und Ursache zu zweit |
+| LF3, Spur mit Medien | Video SRF Einstein, 31:49–35:45; a) Hilfe und Grenze mit Zeitmarke, b) wie ohne Medien mit Bezug zu a) | Artikel SRF News (2023), Abs. 4–6; a) Versprechen und Vorsicht, b) Gegenstelle und Parallele zu zweit |
+| LF4, Pol-Typ ohne Medien | Modell aus dem Lehrmittel gegen den eigenen Dialog | Position gegen Gegenposition |
+| LF4, Pol-Typ mit Medien | Fazit des Videos gegen den eigenen Dialog | Position gegen Gegenposition, mit Befund des Artikels |
+| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: keine Vertiefung | ohne: Denkhilfe · mit: keine Vertiefung |
+| Karte zu LF3 | ohne: SQ3R (Lesen mit Fragen); mit: «Wörtlich festhalten», weil Aussagen aus dem Video mit Zeitmarke notiert werden | SQ3R in beiden Spuren, weil Lehrmittel und Artikel Texte sind |
 
-> [!warnung] Zwei Drittel werden nur stellvertretend erworben
-> Wer nur A gemacht hat, kennt B und C nur aus dem Austausch & Transfer. Der KN verlangt aber alle drei. Zwei Gegenmittel: (1) Die **Austausch-Qualität** eng moderieren (Kapitel 6) — die Expertenrunde muss wirklich tragen. (2) Die beiden nicht selbst erstellten Handlungsprodukte in **Einzelarbeit nachholen** lassen, bevor der KN ansteht. Sonst prüfen Sie Wissen, das nie verarbeitet wurde.
+Die Bausteine c) von LF3 sind in beiden Spuren eines Hefts wortgleich, damit Schritt 03 in beiden Spuren dasselbe verlangt.
 
-> [!coaching] Variante offen ansagen
-> Sagen Sie der Klasse zu Beginn, welche Variante läuft und warum. Bei C: «Ihr werdet Experten für eine Herausforderung und lernt die anderen zwei von euren Gspänli — im KN braucht ihr alle drei, also hört in der Austauschrunde wirklich zu.» Das macht die Stellvertreter-Logik transparent.
+### Spur ohne Medien
 
----
+- LF3: Kasten «Lehrmittel-Abschnitt» auf S. 5 mit Kapitel, Seite und Thema; a) aus dieser Seite, b) am eigenen Fall, c) mit der Brücke auf S. 6.
+- LF4: zwei Wege ohne Medium; die Denkhilfe auf S. 7 ordnet sie in Fundzeilen.
+- Die Spur ist Differenzierung, kein Notbehelf: Sie übt den geführten Modus «Rezeption schriftlich» direkt am Lehrmittel.
 
-## 3. Herausforderung A — Gezielt prompten
+### Spur mit Medien
 
-### Steckbrief
+- LF3: Quelle mit QR-Code, Auftrag, Wörter zur Quelle und a) auf S. 5, b) und c) auf S. 6.
+- LF4: In A zieht die Frage das Fazit des Videos bei, in B den Befund des Artikels zu veralteten Angaben.
+- S. 12: Es gibt keine Vertiefung; der Rückblick hat dafür mehr Platz.
+
+### Welche Spur wann
+
+- Du wählst je Klasse oder je Person; beide Spuren können im selben Zimmer laufen, weil Produkt, Schritte und Kriterien gleich sind.
+- Prüfregel: Die Kompetenz 1.2.2 verlangt «Rezeption schriftlich und bildlich» und «Interaktion und Kollaboration digital», keine mündliche oder audiovisuelle Rezeption. Darum ist die Spur ohne Medien in beiden Heften zulässig. Das Video in Heft A ist ein zusätzlicher Zugang, kein Pflichtmodus.
+- Die Plattform zeigt zuerst die Spur ohne Medien; der Export enthält beide Spuren und je Spur ein Dokument «Lösungen».
+
+> [!coaching] Zwei Spuren in einem Zimmer
+> Im Plenum besprichst du LF1, LF2 und das Produkt gemeinsam; LF3 und LF4 arbeiten die Lernenden nach Spur getrennt. Weil der Baustein c) in beiden Spuren gleich lautet, vergleichst du am Ende dieselbe Grenze der Hilfe bzw. denselben Prüfsatz. Die Rückmeldung bleibt vergleichbar, weil die Kriterien nicht von der Spur abhängen.
+
+### Vorbereitung der Spur mit Medien
+
+- **QR-Seite:** https://bbw-hko.ch/m/1.2.2_ki_kompetenznachweis_vorbereiten mit den Ankern #a und #b; öffne sie vor der Lektion einmal.
+- **Geräte:** Heft A: Video, Ton nötig, Einstieg bei 31:49 (die Sendung beginnt sonst am Anfang). Heft B: Artikel am Bildschirm, ab dem Zwischentitel «KI-Antworten oft unzuverlässig».
+- **Kopfhörer:** für das Video in Heft A; Hochdeutsch und Mundart gemischt, Untertitel lassen sich zuschalten.
+- **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»).
+- **KI-Werkzeug (beide Spuren):** Kläre vor Heft A, welches KI-Werkzeug die Klasse an der Schule nutzen darf, und lass die Anmeldung vorher testen. Das Material für alle Eingaben ist erfunden und steht im Heft; persönliche Daten gehören nicht in die Eingaben. Fällt das Werkzeug aus, spielt eine Lernperson die KI nach den Lösungen von LF2; das bleibt eine Übung der Strategie und ersetzt den digitalen Modus nicht.
+
+> [!warnung] Wenn ein Link nicht geht
+> Fällt der Artikel in Heft B aus, nimmst du die Ersatzquelle mit demselben Auftrag und denselben Fragen; sie zeigt nur, dass Chatbots Texte schreiben und zusammenfassen und dass nicht alles stimmt, aber keinen veralteten Stand. Für das Video in Heft A gibt es keine Ersatzquelle; geht es nicht, arbeiten die Lernenden in der Spur ohne Medien. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien, die beide Hefte haben.
+
+## 3. Herausforderung A — Einen KI-Hinweis erproben
 
 | Feld | Inhalt |
 |---|---|
-| Titel | <!--hko:hf_A.titel-->Die KI antwortet sofort — aber lerne ich dabei etwas?<!--/hko--> |
-| Sub-Herausforderung | Gezielt prompten |
-| Persona | <!--hko:hf_A.persona|persona-->Lernende/r EFZ, 1. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Technologische und digitale Transformation (R1), Identität und Sozialisation (R1) |
-| Sprachmodi | Interaktion und Kollaboration digital (mit KI-Tools interagieren) |
-| Schlüsselkompetenzen | SK3 Innovation und Problemlösung · SK2 Ziele setzen und anpassen · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Prompt-Protokoll (kommentierter KI-Dialog, 1-2 A4) |
-| Wissensknoten | gezieltes_prompten_lernprozess |
+| Titel | <!--hko:hf_A.titel-->Die KI erklärt es sofort – kann ich es selbst?<!--/hko--> |
+| Herausforderung | <!--hko:hf_A.herausforderung.label-->Einen KI-Hinweis erproben<!--/hko--> (1.2.2) |
+| Persona | <!--hko:hf_A.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_A.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_A.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_A.nrlp.gesellschaft[0].aspekt-->Technologische und digitale Transformation<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[1].aspekt-->Identität und Sozialisation<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_A.nrlp.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:hf_A.nrlp.sprachmodi[1]-->Interaktion und Kollaboration digital<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->8<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->6<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->2<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Schnelle Hilfe vs. selbst zeigen, was ich kann<!--/hko--> |
+| KN-Kriterien | Fachkorrektheit (SuK), Technologisches Prinzip (Ges) |
+| Lehrmittel | Kap. 20.6, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 444-445<!--/hko--> · Kap. 20.3, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 438<!--/hko--> |
 
-> Ich bin im 1. Lehrjahr. In zwei Wochen ist mein nächster KN, und ich muss den Stoff dort ohne Hilfsmittel selbst erklären können. Gestern Abend habe ich mein Thema in einen KI-Chat kopiert und «erklär mir das» dahintergesetzt — nach vier Sekunden stand eine glatte Antwort da, rund dreihundert Wörter. Zwanzig Minuten später wollte ich sie mir selbst nacherzählen: Es kamen drei Sätze zusammen, dann war Schluss.
+**Die Situation**
 
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität (jede/r bereitet sich auf KN vor), Verortung (konkretes Tool, konkrete Zahlen), Problem (kein Reproduktionsauftrag), Affektivität (das frustrierende «klang gut, verstanden nichts»), Kognition (K2-K4), Aktivität (Prompt-Protokoll), LJ-Passung (1. LJ, erster eigener KN), Relevanz (KI-Nutzung ist Alltag) — alle acht erfüllt.
-
-### Unterrichtsfahrplan
-
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Herausforderung lesen, eigene KI-Erfahrungen sammeln («Wem ging es schon so?») | Plenum |
-| **Vorwissen** | Was macht eine gute Frage aus? Prompt-Bausteine sammeln | Plenum |
-| **Informieren** | LF1 (Prompt-Bausteine) + LF2 (drei Prompts zum eigenen KN-Thema) | Einzel |
-| **Verarbeiten** | Mindmap ergänzen; LF3 (übernehmen vs. nachhaken) + LF4: Prompt-Protokoll erstellen, Lernfortschritt markieren | Einzel/Partner |
-| **Auswerten** | Murmelrunde: «Welcher Prompt hat am meisten gebracht — und warum?» | Partner |
-
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** Was ist ein Prompt, und warum liefert eine vage Frage eine vage Antwort?
-
-> [!coaching] LF1
-> Lassen Sie die Lernenden den Unterschied **selbst erleben**, bevor Sie ihn erklären: Alle tippen «Erkläre mir [ihr KN-Thema]» und lesen die Antwort. Dann sammeln Sie an der Tafel, was fehlte. Erst danach geben Sie die vier Bausteine (Rolle, Ziel, Kontext, Format) frei. Wer den Frust einmal gespürt hat, prompted danach anders.
-
-**LF2 (K3):** Drei aufeinander aufbauende Prompts zum eigenen KN-Thema.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende formulieren drei **gleich vage** Prompts statt einer Steigerung. Bestehen Sie auf dem Aufbau: breit → mit Rolle/Ziel → gezielt nachhakend. Der dritte Prompt soll eine Kontrollfrage enthalten («Erkläre es so, dass ich es weitererklären kann»).
-
-**LF3 (K3):** Pro Antwort entscheiden — übernehmen oder nachhaken?
-
-> [!coaching] LF3 — Markieren statt nur lesen
-> Geben Sie den Lernenden zwei Symbole: Häkchen = «hier habe ich verstanden», Fragezeichen = «hier hat mir die KI nur Arbeit abgenommen». Das Markieren zwingt zur ehrlichen Selbsteinschätzung — genau der Kern der Herausforderung. Sammeln Sie am Schluss nur die Fragezeichen ein, sie zeigen Ihnen die Lücken.
-
-> [!troubleshooting] Herausforderung A — Lernende/r übernimmt die erste glatte Antwort und will weiter
-> Nicht erklären, warum das zu wenig ist. Fragen lassen: «Klappen Sie die Antwort zu — könnten Sie das morgen ohne KI erklären?» Bleibt es still, sitzt der Punkt: Tempo hat das Verstehen nicht ersetzt. **Erst dann** das Häkchen/Fragezeichen-Markieren ansetzen — die Lücke, die er gerade selbst gespürt hat, ist genau die Stelle, an der er nachhaken muss.
-
-**LF4 (K3+/K4):** Kurzkommentar zum stärksten Prompt.
-
-> [!coaching] LF4
-> Verlangen Sie eine **Begründung mit Wirkung**, nicht «der war gut». Gut ist: «Dieser Prompt half, weil er die KI gezwungen hat, mir eine Kontrollfrage zu stellen, statt nur zu erklären.» Das ist die fokussierte Sprachform-Teilaufgabe, die ins Protokoll einfliesst.
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — Gezielt prompten: fragen, um zu verstehen
-> **Pflicht-Äste** (Lernende sollen alle finden):
-> - **Bausteine eines guten Prompts** — <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Rolle vorgeben («Du bist meine Lerncoach/in»)<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->Ziel nennen («Ich will es selbst erklären können»)<!--/hko--> · Kontext geben (mein KN-Thema, mein Stand) · <!--hko:hf_A.mindmap_aeste[0].punkte[3]-->Format wünschen (Beispiel, Schritte, Frage zurück)<!--/hko-->
-> - **Iterativ nachfragen** — «Erkläre einfacher / mit einem Beispiel» · «Stell mir eine Kontrollfrage» · «Was habe ich noch nicht verstanden?» · Schritt für Schritt statt eine Riesenantwort
-> - **Verstehen statt übernehmen** — Antwort zuklappen, selbst wiederholen · mit eigenen Worten nacherzählen · Lücken erkennen und gezielt nachfragen · Lernfortschritt markieren
->
-> **Optionale Vertiefung** (für 100 %): **Stolpersteine** — zu vage gefragt → schwammige Antwort · erste Antwort kopiert, nichts behalten · keine Kontrollfrage gestellt
-
-### Scaffold-Werkstatt (zum Abgeben)
-
-**Prompt-Bausteine-Liste (80%-Vorlage, zum Aushängen):**
-
-```
-ROLLE:    „Du bist meine Lerncoach/in für das Thema ____________."
-ZIEL:     „Mein Ziel ist, dass ich es selbst erklären kann — bitte ____________."
-KONTEXT:  „Mein KN-Thema ist ____________, mein Stand ist ____________."
-FORMAT:   „Erkläre mit einem Beispiel / in Schritten / stell mir danach eine Frage."
-NACHHAKEN: „Erkläre nochmals einfacher." · „Stell mir eine Kontrollfrage."
-```
-
-**Prompt-Protokoll-Raster (80%-Vorlage, eine Zeile ausgefüllt):**
-
-| Prompt (was ich gefragt habe) | KI-Antwort (gekürzt) | Markierung |
-|---|---|---|
-| *Bsp:* «Erkläre mir das Thema» (vage) | *lange, glatte Liste* | ? nichts behalten |
-| (geschärfter Prompt mit Rolle/Ziel) | | |
-| (Nachfrage / Kontrollfrage) | | |
-
-> [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** Bausteine-Liste und Protokoll-Raster werden ausgeteilt. **100 % (selbstgesteuert):** Zusatzauftrag — denselben Ausgangs-Prompt zweimal stellen (einmal vage, einmal scharf) und die beiden Antworten direkt gegenüberstellen. Kein zusätzliches Pflicht-Pensum, sondern Vertiefung für die, die schneller sind.
-
-### Wann ist das Produkt fertig?
-
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-Leitfragen
-<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ Gutes und schlechtes Prompten an eigenen Beispielen unterschieden
-☐ Übernehmen vs. Nachhaken pro Antwort begründet entschieden
+<!--hko:hf_A.situation_text|quote-->
+> Ich bin im 1. Lehrjahr. In der Schule soll ich bald an einem neuen Beispiel erklären, woran ich eine Beobachtung von einer Deutung unterscheide. In meiner Kursnotiz steht: «Beobachtung: was man sehen oder hören kann. Deutung: was man daraus schliesst. Grenzfall: ‹Sie lacht› ist eine Beobachtung, ‹Sie freut sich› schon eine Deutung.» Gestern habe ich eine KI gefragt. Sie hat mir sofort eine fertige Erklärung mit Beispiel geschrieben, und beim Lesen war alles klar. Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten. Bis zur Prüfung habe ich zwei freie Abende. Ich will die KI weiter nutzen, aber so, dass ich am Schluss selbst erklären kann, was ich gelernt habe.
 <!--/hko-->
 
-Mindmap
-<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Zentrum und vier Ast-Titel übernommen
-☐ Pro Ast eigene Detail-Punkte ergänzt
-☐ Verbindung zwischen Prompt-Bausteinen und Lernfortschritt erkennbar
+**Leitfrage:** «<!--hko:hf_A.leitfrage-->Wie nutze ich die schnelle Hilfe, damit ich den Unterschied selbst erklären kann?<!--/hko-->»
+
+> [!hinweis] Was die Situation trägt
+> Die Situation ist voraussetzungsfrei: Die Kursnotiz mit Definition und Grenzfall steht im Text, darum können alle Lernenden eine KI-Antwort selbst prüfen, auch wenn die KI anders antwortet als erwartet. Der Reibungspunkt ist das Stocken ohne Bildschirm: Wer die fertige Erklärung gelesen hat, hat sie noch nicht selbst. Das Lernziel ist bewusst klein, damit die Lernenden die Strategie üben und nicht den Stoff.
+
+### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Mein Hinweisdialog mit eigener Erklärung<!--/hko-->
+
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Dialog mit einer KI in vier Beiträgen: Ihre zwei Eingaben und zwei gekürzte Antworten, in Stichworten oder kurzen Sätzen. Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.<!--/hko-->
+
+Die fünf Schritte auf S. 8:
+
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Lernziel festhalten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was Sie danach selbst zeigen können und was die KI dafür leisten soll.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Zwei Eingaben erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre zwei Eingaben und kürzen Sie die Antworten der KI auf Stichworte.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Grenze und Probe einsetzen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Setzen Sie Ihre Antwort c) aus LF3 ein: eine Grenze für die Hilfe und Ihre Probe an einem neuen Beispiel.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Wahl begründen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Begründen Sie mit LF4 Ihre Wahl in 2–3 Sätzen. Ihr Gegenüber stellt eine Rückfrage, Sie antworten.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie Erklärung und Dialog mit den Kriterien. Halten Sie eine Änderung mit Grund fest.<!--/hko-->
+
+**Abgaben**
+
+<!--hko:hf_A.handlungsprodukt.abgaben|liste-->
+- Hinweisdialog: zwei Eingaben, zwei gekürzte Antworten
+- Eigene Erklärung mit neuem Beispiel und Stelle in der Kursnotiz
+- 2–3 Sätze zur Wahl, eine Rückfrage mit Ihrer Antwort
 <!--/hko-->
 
-Handlungsprodukt (Prompt-Protokoll)
-<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Die vier Prompt-Bausteine am Ausgangs-Prompt abgehakt
-☐ Mindestens drei iterativ verbesserte Prompts mit KI-Antworten dokumentiert
-☐ Lernfortschritt mit Häkchen und Fragezeichen im Dialog markiert
-☐ Kurzkommentar zum stärksten Prompt vorhanden
-<!--/hko-->
+### Hinweise zu jeder Seite
 
-Reflexion
-<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ Konkrete Konsequenz für den nächsten KI-Dialog benannt
-<!--/hko-->
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit der Kursnotiz und schreiben ihre erste Antwort spontan. Lass die Kursnotiz laut lesen: Definition, Grenzfall und Beispiel sind der Massstab für alles Weitere. «Meine erste Antwort» kommt auf S. 12 zurück.
 
-### KI-Einsatz in dieser Herausforderung
+**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung A (Prompt-Protokoll)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Gegen-Prompt prüfen lassen:** das fertige Prompt-Protokoll von der KI auf Schärfe gegenlesen lassen — «Welche meiner Prompts waren noch vage, welche gezielt?» — und die Rückmeldung als zusätzliche Markierungs-Ebene nutzen.
-> - **Kontrollfrage-Coach:** die KI die Rolle einer Prüferin übernehmen lassen, die nach jeder Erklärung eine Kontrollfrage stellt — so härtet die Lernende ihr eigenes Verständnis, statt sich Antworten liefern zu lassen.
-> - **Nicht:** die Begründung zum stärksten Prompt von der KI schreiben lassen — die Eigenleistung (SK3 eigene bessere Prompts entwickeln, das Benennen des Zielkonflikts) muss erkennbar bleiben.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt ein Lernziel, also ein Können, das man beobachten kann, vom Auftrag an die KI. Gute Ziele sind klar und konkret (Kap. 20.3, S. 438); den Stoff mit eigenen Worten erklären ist ein Lerntipp (Kap. 20.6, S. 444). Die Wörterbox erklärt «ins Stocken geraten», «ohne Bildschirm» und «Grenzfall»; die Karte «Einen Begriff erklären» hilft.
 
-### Coaching & Scaffolds — auf einen Blick
+**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt zwei Eingaben: zuerst Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite Eingabe, die auf die Antwort eingeht. Die Karte «Eine Diskussion führen» zeigt die Rückfrage. Die Antworten der KI notieren die Lernenden gekürzt.
 
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Den Frust «klang gut, verstanden nichts» selbst erleben lassen, bevor die vier Bausteine kommen.
-> 2. **LF3:** Mit Häkchen/Fragezeichen markieren — sammle am Schluss die Fragezeichen ein.
-> 3. **LF4:** Begründung mit Wirkung verlangen («half, weil …»), nicht «der war gut».
-> **Zum Abgeben bereit:** Prompt-Bausteine-Liste · Prompt-Protokoll-Raster.
+> [!coaching] Ein Hinweis, keine Lösung
+> Bestehe darauf, dass die erste Eingabe einen eigenen Versuch enthält; ohne Versuch kann die KI nur eine fertige Lösung liefern. Frage zurück: «Woran merkst du, dass die Antwort zu deinem zweiten Satz passt?» Liefert die KI trotzdem eine ganze Erklärung, ist das kein Fehler der Lernenden, sondern der Anlass für die zweite Eingabe.
 
-> [!coaching] Perspektivenwechsel
-> Lassen Sie die Lernende einmal die Rolle der KI einnehmen: «Wenn Sie nur diese vage Frage bekommen hätten — was hätten Sie geantwortet?» Wer versteht, dass das Modell auf eine schwammige Frage gar nichts Besseres liefern *kann*, hört auf, der KI die Schuld zu geben, und übernimmt Verantwortung für die eigene Frage. Genau das aktiviert SK3 (Problemlösung) statt passivem Konsum.
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-### Mehrdeutigkeit halten
+- *Spur ohne Medien:* Kap. 20.6, S. 444. a) verlangt zwei Lerntipps, die beim Erklären helfen, etwa den Stoff mit eigenen Worten erklären, verteilt lernen oder sich gegenseitig abfragen. b) prüft die erste Erklärung an der Kursnotiz und plant zwei Gelegenheiten für einen neuen Versuch. Zum Umgang mit einer KI sagt das Lehrmittel nichts; die Übertragung leisten die Lernenden. Rezeptionskarte ist SQ3R, weil sie das Lesen mit einer Frage vor dem Lesen verbindet.
+- *Spur mit Medien:* Video, 236 Sekunden, ab 31:49. a) fragt nach der Hilfe der KI im Versuch und nach einer Grenze, mit Zeitmarke; b) wie ohne Medien, mit Bezug zu a). Die Wörterbox erklärt «Merkfähigkeit», «prompten» und «Denkleistung». Die Karte «Wörtlich festhalten» hilft, Aussagen mit Zeitmarke zu notieren.
+
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: zuerst die fertige Erklärung lesen und dann selbst erklären, oder zuerst selbst versuchen und dann einen Hinweis holen. Danach erklärt Person 1 Wahl und Probe, Person 2 notiert eine Rückfrage und stellt sie, Person 1 antwortet; dann tauschen sie.
+
+- *Spur ohne Medien:* Modell aus dem Lehrmittel gegen den eigenen Dialog; die Denkhilfe hat die Etiketten «Weg», «Nutzen», «Eigenprobe».
+- *Spur mit Medien:* Fazit des Videos gegen den eigenen Dialog; es gibt keine Vertiefung.
+
+> [!coaching] Beide Wege sind möglich
+> Eine gute Antwort wählt einen Weg und nennt einen Nachweis: ein neues Beispiel ohne Vorlage erklären. Schwach ist «Ich lese einfach die Erklärung», weil dort kein Nachweis steht. Gelungen ist «Ich lese einmal zur Orientierung, lege es weg und trenne dann ein neues Beispiel selbst». Achte darauf, dass Person 2 wirklich eine Rückfrage stellt und nicht nur zustimmt.
+
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Dialog zu Brutto- und Nettolohn als Wechselrede mit einer kurzen Probe daneben: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
+
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Hinweisdialog: zwei Eingaben, zwei gekürzte Antworten, die eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz und 2–3 Sätze zur Wahl. Die Karte «3B-Schema» hilft bei der Begründung.
+
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Punkteskala mit den zwei Kriterien, eine Überarbeitung mit Grund, Rückmeldung einer anderen Person, Checkliste und Plus. Schritt 05 ist in diesem Heft ein Prüfschritt.
+
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die sechs Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
+
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Hilfe passend zum Lernziel wählen», «Mein Können mit einem Beispiel prüfen» und «Mir noch unklar». Der Auftragsbogen greift darauf zurück.
+
+### Typische Stolpersteine
+
+> [!warnung] Lesen gilt als Können
+> Lernende notieren «Ich habe die Erklärung verstanden» als Lernziel. Du erkennst es daran, dass kein beobachtbares Zeichen dasteht. Frage: «Was zeigst du jemandem ohne Bildschirm?»
+
+> [!warnung] Nur das Thema eingegeben
+> Die erste Eingabe lautet «Erkläre Beobachtung und Deutung», und die Antwort wird abgeschrieben. Frage: «Wo ist dein eigener Versuch, und zu welchem Satz willst du einen Hinweis?»
+
+> [!warnung] Die KI als Massstab
+> Lernende prüfen die Antwort der KI an einer zweiten KI-Antwort statt an der Kursnotiz. Erinnere daran, dass die Kursnotiz der Massstab ist; die KI kann sich irren.
+
+> [!warnung] Hirnforschung als Lösung (Spur mit Medien)
+> Lernende übernehmen aus dem Video die Angabe zur Hirnaktivität als Beweis. Der Versuch der Sendung ist ein Experiment mit zwei Personen; für die Antwort zählt die Grenze, die sich daraus für den eigenen Dialog ergibt.
+
+> [!troubleshooting] Herausforderung A — «Die KI erklärt es besser als ich, wozu soll ich es selbst können?»
+> Spiegle die Situation: «In der Prüfung hast du keinen Bildschirm. Was brauchst du dann?» Frage danach, welche Hilfe trotzdem nützt, ohne dass sie dir das Erklären abnimmt.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Das Spannungsfeld: **Effizienz vs. echtes Verständnis**. Eine schnelle, fertige Antwort spart Zeit, und Zeit ist vor dem KN knapp. Aber die schönste Antwort nützt nichts, wenn sie im KN nicht selbst wiedergegeben werden kann. Bewertet wird, ob die Lernende **bewusst entscheidet**, wann Tempo reicht und wann sie auf Verständnis bestehen muss. Wenn jemand schreibt «erste Antwort war perfekt, fertig», lenken Sie zurück: «Könnten Sie das morgen ohne KI erklären?»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Eine fertige Erklärung spart Zeit. Ob Sie den Stoff können, zeigt erst Ihre eigene Erklärung. Wie viel Hilfe nehmen Sie, und wie prüfen Sie sich?<!--/hko-->»
+> Erklärt jemand die fertige Erklärung für verboten, frage nach dem Nutzen zur Orientierung. Erklärt jemand die eigene Probe für überflüssig, frage nach dem Nachweis.
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft A
 
-| SK | Demonstration |
-|---|---|
-| **SK3 Innovation und Problemlösung** | LF2/Protokoll: entwickelt eigenständig bessere Prompts, statt bei der Standardfrage zu bleiben |
-| **SK2 Ziele setzen und anpassen** | LF3: setzt sich pro Antwort das Ziel «verstehen statt übernehmen» und passt das Vorgehen an |
-| **SK11 Mehrdeutigkeit** | LF4/R3: benennt den Zielkonflikt zwischen Tempo und Verständnis explizit |
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_A.mindmap_zentrum-->Schnelle Hilfe oder selbst prüfen<!--/hko-->»
+>
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_A.mindmap_aeste[0].titel-->Ziel klären<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Lernziel<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->Lernstrategie<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[1].titel-->Hilfe wählen<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[1].punkte[0]-->Prompt<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[1]-->Hinweis<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[2].titel-->Eigenes Können prüfen<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Eigenprobe<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Rückfrage<!--/hko-->
+> - Zwei leere Knoten: ohne Medien etwa «Lernstoff portionieren», «Verteilt lernen»; mit Medien etwa «Denkleistung», «Abgeben».
+> - «gilt auch bei …»: eine Spielanleitung selbst erklären, eine Wegbeschreibung ohne Vorlage wiedergeben.
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Prompt → Hinweis («verlangt genau einen») · Hinweis → Eigenprobe («wird geprüft mit einer») · Lernziel → Hinweis («bestimmt, wozu ich bitte um einen») · Lernstrategie → Eigenprobe («zeigt sich beim Erklären in der») · Rückfrage → Eigenprobe («macht eine unklare Stelle sichtbar in der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Machen Sie eine zweite Probe mit einem schwierigeren Beispiel. Notieren Sie, ob Sie dafür noch einen Hinweis brauchten.<!--/hko-->
 
----
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-## 4. Herausforderung B — KI-Recherche prüfen
+**<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1: Lernziel und Auftrag getrennt
+☐ LF2: zwei Eingaben, Antworten gekürzt
+☐ LF4: Wahl mit Nachweis
+<!--/hko-->
 
-### Steckbrief
+**<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): in ganzen Sätzen
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[2].produkt-->Hinweisdialog mit eigener Erklärung<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Zwei Eingaben, zwei gekürzte Antworten
+☐ Eigene Erklärung mit neuem Beispiel
+☐ Wahl begründet, Rückfrage beantwortet
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung A
+> **80 % (alle):** ein Hinweisdialog mit zwei Eingaben, einer eigenen Erklärung an einem neuen Beispiel und 2–3 Sätzen zur Wahl; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** eine zweite Probe mit einem schwierigeren Beispiel, mit der Notiz, ob dafür noch ein Hinweis nötig war.
+
+## 4. Herausforderung B — Eine KI-Auskunft prüfen
 
 | Feld | Inhalt |
 |---|---|
-| Titel | <!--hko:hf_B.titel-->Die KI nennt Quellen — aber gibt es sie wirklich?<!--/hko--> |
-| Sub-Herausforderung | KI-Recherche prüfen |
-| Persona | <!--hko:hf_B.persona|persona-->Lernende/r EFZ, 1. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Technologische und digitale Transformation (R1), Identität und Sozialisation (R1) |
-| Sprachmodi | Rezeption schriftlich und bildlich (Quellen prüfend lesen) |
-| Schlüsselkompetenzen | SK1 Quellen unterscheiden · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | KI-Recherche-Analyse mit Prüftabelle (1-2 A4) |
-| Wissensknoten | ki_recherche_quellenpruefung |
+| Titel | <!--hko:hf_B.titel-->Die KI fasst zusammen – darf ich das weitergeben?<!--/hko--> |
+| Herausforderung | <!--hko:hf_B.herausforderung.label-->Eine KI-Auskunft prüfen<!--/hko--> (1.2.2) |
+| Persona | <!--hko:hf_B.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_B.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_B.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_B.nrlp.gesellschaft[0].aspekt-->Technologische und digitale Transformation<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_B.nrlp.gesellschaft[1].aspekt-->Identität und Sozialisation<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_B.nrlp.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:hf_B.nrlp.sprachmodi[1]-->Interaktion und Kollaboration digital<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->4<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->6<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->2<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Schnelle Orientierung vs. Aussagen selbst prüfen<!--/hko--> |
+| KN-Kriterien | Argumentation (SuK), Position / Werthaltung (Ges) |
+| Lehrmittel | Kap. 20.6, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 445<!--/hko--> · Kap. 17.1, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 380<!--/hko--> |
 
-> Ich bin im 1. Lehrjahr und lasse für meinen nächsten KN die KI recherchieren. Ich bekomme eine Zusammenfassung, die klingt wie aus einem Fachbuch, und vier Links darunter. Zwei klicke ich an: Der erste führt auf eine Fehlermeldung, beim zweiten steht der zitierte Satz nirgends. Zwei von zwei geprüften Links halten nicht, was sie versprechen — und zwei habe ich noch nicht angeschaut.
+**Die Situation**
 
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität, Verortung (konkretes KN-Thema, vier Links), Problem (echte Unsicherheit), Affektivität (das Misstrauen nach dem ersten toten Link), Kognition (bis K4 — analytisches Bewerten), Aktivität (Prüftabelle), LJ-Passung, Relevanz (Quellenkritik bei KI ist eine Schlüsselkompetenz der Gegenwart) — alle acht erfüllt.
-
-### Unterrichtsfahrplan
-
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Herausforderung lesen | Plenum |
-| **Vorwissen** | «Würden Sie einer KI-Quelle vertrauen?» abstimmen | Plenum |
-| **Informieren** | LF1 (Halluzination) + LF2 (KI-Recherche erzeugen, Quellen prüfen) | Einzel |
-| **Verarbeiten** | Prüftabelle + Mindmap; LF3 (Recherche bewerten, K4) + LF4: Prüf-Eintrag schreiben | Einzel/Partner |
-| **Auswerten** | Blitzlicht «Wie viel hielt der Prüfung stand?»; Partner-Check der Tabellen | Partner |
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** Was heisst «halluzinieren» bei einem Sprachmodell?
-
-> [!coaching] LF1
-> Demonstrieren Sie es live: Bitten Sie die KI vor der Klasse um «drei wissenschaftliche Quellen mit Seitenzahlen» zu einem Nischenthema und klicken Sie die Links an. Wenn einer ins Leere führt, ist der Begriff «Halluzination» sofort begreifbar — viel stärker als jede Definition.
-
-**LF2 (K3):** Eigene KI-Recherche erzeugen und jede Quelle nach drei Kriterien prüfen.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende prüfen nur, **ob der Link funktioniert**, und übersehen Kriterium 2 (steht dort wirklich, was die KI behauptet?). Genau dort sitzt die subtilste Halluzination: echter Link, aber falsch zusammengefasst. Steuern Sie gezielt: «Suchen Sie die Behauptung im Originaltext — finden Sie sie?»
-
-**LF3 (K4):** Gesamtbild analysieren — Verlässlichkeit, Tiefe, Nachvollziehbarkeit.
-
-> [!coaching] LF3 — die K4-Stelle
-> Das ist die anspruchsvollste Leitfrage. Geben Sie drei Bewertungsachsen vor (verlässlich? tief? nachvollziehbar?) und verlangen Sie pro Achse einen Satz mit Beleg aus der eigenen Prüftabelle. So wird aus «die Recherche war mittel» eine echte Analyse.
-
-> [!troubleshooting] Herausforderung B — Lernende/r will die ganze Recherche pauschal verwerfen oder pauschal übernehmen
-> Nicht widersprechen. Spiegeln lassen: «Sie sagen, die Recherche ist unbrauchbar — welche einzelne Quelle hat denn die Prüfung bestanden, welche nicht?» (bzw. bei «alles gut»: «Zeigen Sie mir die Zeile in Ihrer Tabelle, wo Sie das belegt haben.») Sobald die Lernende Quelle für Quelle trennen muss, kippt das Pauschalurteil in die geforderte Differenzierung. **Erst dann** das 3-Achsen-Gesamturteil verlangen — es baut auf dieser quellenweisen Trennung auf.
-
-**LF4 (K3+/K4):** Prüf-Eintrag zu einer Quelle.
-
-> [!coaching] LF4
-> Der Prüf-Eintrag muss **nachvollziehbar** sein: was geprüft, was Ergebnis, Verwendung ja/nein. Das ist die fokussierte rezeptive Sprachform — die Lernende dokumentiert ihre Quellenlektüre so, dass eine Aussenstehende sie nachvollziehen könnte.
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — KI-Recherche prüfen: vertrauen oder kontrollieren?
-> **Pflicht-Äste** (Lernende sollen alle finden):
-> - **Warum KI Quellen erfindet** — <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Sprachmodell sagt das Wahrscheinlichste, nicht das Wahre<!--/hko--> · Halluzination: erfundene URLs und Titel · <!--hko:hf_B.mindmap_aeste[0].punkte[2]-->Antwort klingt sicher, auch wenn sie falsch ist<!--/hko-->
-> - **Drei Prüfkriterien** — Existiert die Quelle / der Link wirklich? · Steht dort, was die KI behauptet? · <!--hko:hf_B.mindmap_aeste[1].punkte[2]-->Ist der Herausgeber vertrauenswürdig und aktuell?<!--/hko-->
-> - **Recherche bewerten** — Verlässlichkeit: stimmen die Quellen? · Tiefe: Oberfläche oder echter Gehalt? · Nachvollziehbarkeit: zurückverfolgbar? · Welchem Teil vertraue ich, welchem nicht?
->
-> **Optionale Vertiefung** (für 100 %): **Modelle vergleichen** — denselben Prompt in 2-3 Modelle geben · Outputs nebeneinander legen · Wo widersprechen sie sich? · Welches Modell belegt seine Aussagen besser?
-
-### Scaffold-Werkstatt (zum Abgeben)
-
-**Prüftabelle (80%-Vorlage, eine Zeile ausgefüllt):**
-
-| Quelle (Titel / Link) | Existiert? | Belegt die Aussage? | Vertrauenswürdig (Herausgeber/Datum)? |
-|---|---|---|---|
-| *Bsp:* «Studie einer Hochschule 2024», Link XY | nein (toter Link) | — | — |
-| (Quelle 2) | | | |
-| (Quelle 3) | | | |
-
-**Gesamturteil-Gerüst (3-Achsen):**
-
-```
-VERLÄSSLICHKEIT: Von ____ genannten Quellen waren ____ echt und belegt.
-                 Darum halte ich die Recherche für ____ verlässlich.
-TIEFE:           Die Recherche bleibt an der Oberfläche / geht in die Tiefe, weil ____.
-NACHVOLLZIEHBARKEIT: Ich kann ____ der Aussagen zurückverfolgen, ____ nicht.
-FAZIT:           Diesem Teil vertraue ich: ____ . Diesen prüfe ich selbst nach: ____ .
-```
-
-> [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 %:** Prüftabelle + Gesamturteil-Gerüst austeilen. **100 %:** Zusatz — denselben Recherche-Prompt in zwei bis drei verschiedene Modelle geben und in einer Vergleichsspalte gegenüberstellen: Wo widersprechen sie sich, welches belegt besser? Das ist die optionale K4-Vertiefung, kein Pflichtteil.
-
-### Wann ist das Produkt fertig?
-
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-Leitfragen
-<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ Halluzination korrekt erklärt
-☐ Jede Quelle nach den drei Kriterien geprüft
+<!--hko:hf_B.situation_text|quote-->
+> Ich bin im 1. Lehrjahr. Morgen zeige ich bei einer Übergabe einer neuen Person, wie wir ausgeliehenes Material im Betrieb zurückgeben. Im Ordner liegen zwei kurze Notizen. Notiz 1, «gilt jetzt»: «Satz 1: Ausgeliehenes Material kommt zurück in den Schrank M. Satz 2: Beschädigtes Material nicht zurücklegen, sondern der zuständigen Person bringen.» Notiz 2, «früher»: «Alles Material kommt in die Kiste beim Eingang.» Eine KI hat mir aus beiden Notizen eine Merkhilfe gemacht: «(1) Ausgeliehenes Material kommt in den Schrank M. (2) Alles kann an denselben Ort, auch Beschädigtes.» Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.
 <!--/hko-->
 
-Mindmap
-<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Zentrum und vier Ast-Titel übernommen
-☐ Pro Ast eigene Detail-Punkte ergänzt
-☐ Verbindung zwischen Prüfkriterien und Gesamturteil erkennbar
+**Leitfrage:** «<!--hko:hf_B.leitfrage-->Welche Auskunft kann ich nach der Prüfung selbst vertreten, wenn es schnell gehen soll?<!--/hko-->»
+
+> [!hinweis] Was die Situation trägt
+> Die drei Unterlagen stehen vollständig in der Situation: eine gültige Notiz mit Ausnahme, eine frühere Notiz und die Merkhilfe der KI mit einer gestützten und einer pauschalen Aussage. So ist der Prüfweg nachvollziehbar, auch wenn eine echte KI anders antwortet. Der Reibungspunkt ist der Zeitdruck vor der Übergabe: Die Merkhilfe ist praktisch, aber nur zur Hälfte gedeckt.
+
+### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Prüfnotiz zur Merkhilfe<!--/hko-->
+
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die massgebliche Antwort gekürzt), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.<!--/hko-->
+
+Die fünf Schritte auf S. 8:
+
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Aussagen herauslösen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Lösen Sie mit LF1 die zwei Aussagen der Merkhilfe heraus und trennen Sie Aussage, Quelle und Beleg.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Stelle erfragen und prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre Rückfrage an die KI und den Vergleich mit der gültigen Notiz.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Prüfsatz einsetzen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Setzen Sie Ihre Antwort c) aus LF3 ein: einen Prüfsatz aus Aussage, Fundstelle und Folge.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Entscheidung ergänzen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Ergänzen Sie mit LF4 Ihren Entscheid, ein Gegenargument und die Folge für die neue Person.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Prüfen Sie Fundstellen und Entscheidung mit den Kriterien. Schliessen Sie mit der Grenze Ihrer Prüfung.<!--/hko-->
+
+**Abgaben**
+
+<!--hko:hf_B.handlungsprodukt.abgaben|liste-->
+- Prüfnotiz, 200–250 Wörter: Prüfung, Entscheidung, Grenze
+- Rückfrage an die KI und massgebliche Antwort, gekürzt
+- Eine Änderung nach dem Gegenlesen, mit Grund
 <!--/hko-->
 
-Handlungsprodukt (KI-Recherche-Analyse)
-<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Prüftabelle mit allen KI-Quellen und den drei Prüffragen ausgefüllt
-☐ Erfundene oder leere Quellen klar als solche markiert
-☐ Begründetes Gesamturteil zu Verlässlichkeit, Tiefe und Nachvollziehbarkeit
-☐ Ausgeschriebener Prüf-Eintrag zu einer Quelle vorhanden
-<!--/hko-->
+### Hinweise zu jeder Seite
 
-Reflexion
-<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ Konkrete Konsequenz für den nächsten KI-Output benannt
-<!--/hko-->
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die zwei Notizen und die Merkhilfe und schreiben ihre erste Antwort. Lass sie zuerst nur sagen, welche Notiz «gilt jetzt» heisst; daran hängt die ganze Prüfung. «Meine erste Antwort» kommt auf S. 12 zurück.
 
-### KI-Einsatz in dieser Herausforderung
+**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur der Artikel in der Übersicht.
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung B (KI-Recherche-Analyse)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Material liefern lassen:** die KI bewusst eine Recherche mit Quellen zum eigenen KN-Thema erzeugen lassen — genau dieser Output ist das Prüfobjekt, das die Lernende anschliessend selbst kontrolliert.
-> - **Gegen-Modell zum Quercheck:** eine zweite KI bitten, eine von der ersten genannte Quelle zu verifizieren — und die widersprüchlichen Aussagen als Anlass nehmen, im Original nachzusehen statt einem Modell zu glauben.
-> - **Nicht:** das Gesamturteil von der KI formulieren lassen — die zu zeigende Kompetenz (SK1 echte von erfundenen Quellen unterscheiden) verlangt, dass die Prüfung und das Urteil sichtbar von der Lernenden stammen.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Aussage, Quelle und Beleg am eigenen Fall: Eine Notiz kann vorliegen und die Aussage trotzdem nicht stützen. Vor dem Lesen Fragen stellen, ist der zweite Schritt der SQ3R-Methode (Kap. 17.1, S. 380). Die Wörterbox erklärt «Übergabe», «Merkhilfe» und «ausgeliehen».
 
-### Coaching & Scaffolds — auf einen Blick
+**S. 4 — Anwenden (Block S. 3–4).** LF2 vergleicht beide Aussagen der Merkhilfe mit den Notizen und verlangt eine Rückfrage an die KI nach Notiz und Satz. Die Karte «Fake News im Netz erkennen» ist auf die Notiz zugeschnitten: Woher stammt die Aussage, steht sie an der Stelle, gilt die Notiz noch?
 
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Halluzination live demonstrieren (Links anklicken vor der Klasse) statt definieren.
-> 2. **LF2:** Auf Kriterium 2 bestehen — steht die Behauptung wirklich im Originaltext?
-> 3. **LF3:** Drei Bewertungsachsen vorgeben, pro Achse ein Satz mit Beleg aus der Prüftabelle.
-> **Zum Abgeben bereit:** Prüftabelle · Gesamturteil-Gerüst (3-Achsen).
+> [!coaching] Die Antwort der KI selbst nachlesen
+> Bestehe darauf, dass die Lernenden die Antwort der KI auf die Rückfrage selbst an Notiz 1 prüfen. Frage: «Welcher Satz welcher Notiz sagt das?» Eine KI, die die frühere Notiz nennt, liefert gerade den Hinweis auf die Ursache des Fehlers.
 
-> [!coaching] Perspektivenwechsel
-> Lassen Sie die Lernende die Position der Lehrperson einnehmen, die den KN korrigiert: «Wenn in Ihrem KN eine erfundene Quelle steht — wie wirkt das auf die bewertende Person?» Diese antizipierte Aussensicht macht spürbar, warum die Kontrolle nicht Misstrauen, sondern Verantwortung ist — und stützt die Abwägung im Spannungsfeld Vertrauen/Kontrolle (SK11).
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-### Mehrdeutigkeit halten
+- *Spur ohne Medien:* Kap. 20.6, S. 445, Tipp «Lernen Sie aus den Fehlern». a) verlangt, was nach einem Fehler zu klären ist: was genau falsch war und eine ehrliche Erklärung statt einer Ausrede. b) zu zweit: Person 1 nennt die falsche Aussage, die Gegenstelle und eine Ursache, Person 2 liest nach und meldet, ob der Beleg passt; dann tauschen. Das Lehrmittel spricht von Prüfungen, nicht von KI; die Übertragung auf die Merkhilfe leisten die Lernenden. Rezeptionskarte ist SQ3R.
+- *Spur mit Medien:* Artikel SRF News von 2023, Abs. 4–6, 221 Wörter. a) fragt nach dem Versprechen des KI-Chats und nach dem Grund zur Vorsicht; b) wie ohne Medien, mit einer Parallele zu a). Die Wörterbox erklärt «Sprachmodell», «unvollständig» und «vertrauenswürdig».
+
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 stellt zwei Haltungen gegenüber: sofort eine belegte Kurzfassung weitergeben oder zuerst die ganze Merkhilfe überarbeiten. Verlangt sind eine Position in Ich-Form, ein Einwand und die Folge für die neue Person.
+
+- *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe hat die Etiketten «Haltung», «Grund», «Folge».
+- *Spur mit Medien:* Position gegen Gegenposition mit dem Befund des Artikels zu veralteten Angaben; es gibt keine Vertiefung.
+
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter «Woran sehe ich das?». Das Beispielbild zeigt eine Prüfung zum Aushang eines Hallenbads: eine Tabelle mit zwei Aussagen, Fundstelle und Status und daneben Entscheidung und Grenze. Eine mögliche Lösung steht im Dokument «Lösungen».
+
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Prüfnotiz mit 200–250 Wörtern in drei Abschnitten: Prüfung, Entscheidung, Grenze. Die Lernenden bauen den Vergleich selbst. Halte Zusatzblätter bereit; wer mehr Platz braucht, schreibt mit Seite und Name weiter und legt das Blatt ins Heft.
+
+> [!coaching] Status zuerst, Text danach
+> Lass die Lernenden zuerst je Aussage nur drei Wörter notieren: Aussage, Stelle, Status. Erst dann schreiben sie den Text. So bleibt die Prüfung sichtbar und geht nicht in einem langen Absatz unter.
+
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Punkteskala mit den zwei Kriterien, eine Überarbeitung von Fundstelle, Aussage oder Entscheidung, Rückmeldung, Checkliste und Plus. Schritt 05 schliesst die Notiz mit der Grenze der Prüfung ab.
+
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit sechs Begriffen, zwei Begriffen aus LF3 und dem Ast «gilt auch bei …», daneben das Glossar.
+
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Für eine Aussage den passenden Beleg suchen», «Offene Aussagen beim Weitergeben benennen» und «Mir noch unklar».
+
+### Typische Stolpersteine
+
+> [!warnung] Es steht ja in einer Notiz
+> Lernende halten Aussage (2) für belegt, weil Notiz 2 sie stützt. Frage: «Welche Notiz gilt jetzt?»
+
+> [!warnung] Die KI bestätigt sich selbst
+> Die Rückfrage lautet nur «Stimmt das?», und das Ja der KI wird übernommen. Frage: «Wo hast du es selbst nachgelesen?»
+
+> [!warnung] Alles oder nichts
+> In LF4 steht «Die KI ist unzuverlässig, ich gebe nichts weiter». Das löst das Spannungsfeld auf, statt es abzuwägen; frage nach dem Teil, der gestützt ist.
+
+> [!warnung] Der Artikel als Regel (Spur mit Medien)
+> Lernende leiten aus dem Artikel eine Regel für den Betrieb ab. Der Artikel berichtet über einen Test von 2023 und stützt nur den Prüfschritt; was im Betrieb gilt, steht in Notiz 1.
+
+> [!troubleshooting] Herausforderung B — «Die Merkhilfe passt doch fast, das reicht für morgen.»
+> Spiegle: «Was macht die neue Person morgen mit einem beschädigten Gerät, wenn sie nur die Merkhilfe hat?» Frage dann, welcher Teil sich ohne Risiko weitergeben lässt.
 
 > [!mehrdeutigkeit] Herausforderung B
-> Spannungsfeld: **der KI vertrauen vs. den Output kontrollieren**. Die Recherche zu übernehmen spart enorm Zeit, und meistens klingt sie plausibel — eine einzige erfundene Quelle kann aber den ganzen KN beschädigen. Bewertet wird, ob die Lernende **begründet differenziert**, welchen Teilen sie vertraut und welche sie kontrolliert. Wenn jemand schreibt «alles geprüft, alles gut» ohne sichtbare Prüfung, fehlt die Kontrolle; wenn jemand «KI ist Schrott, nichts brauchbar» schreibt, fehlt die Differenzierung.
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Eine kurze Merkhilfe orientiert schnell. Für die Übergabe zählt, was die gültige Notiz sagt. Was prüfen Sie selbst, bevor Sie etwas weitergeben?<!--/hko-->»
+> Erklärt jemand die schnelle Kurzfassung für unverantwortlich, frage nach der Zeit bis zur Übergabe. Erklärt jemand die Prüfung für übertrieben, frage nach der Folge für die neue Person.
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft B
 
-| SK | Demonstration |
-|---|---|
-| **SK1 Quellen unterscheiden** | LF2/Prüftabelle: trennt echte, belegte Quellen von erfundenen oder unbelegten KI-Quellen |
-| **SK11 Mehrdeutigkeit** | LF3/Gesamturteil: hält den Zielkonflikt Vertrauen/Kontrolle aus und entscheidet differenziert |
-
----
-
-## 5. Herausforderung C — KI-Lernplan gestalten
-
-### Steckbrief
-
-| Feld | Inhalt |
-|---|---|
-| Titel | <!--hko:hf_C.titel-->Soll die KI für mich lernen — oder ich mit ihr?<!--/hko--> |
-| Sub-Herausforderung | KI-Lernplan gestalten |
-| Persona | <!--hko:hf_C.persona|persona-->Lernende/r EFZ, 1. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Technologische und digitale Transformation (R1), Identität und Sozialisation (R1) |
-| Sprachmodi | Interaktion und Kollaboration digital (KI als Lernpartnerin) |
-| Schlüsselkompetenzen | SK2 Ziele setzen und anpassen · SK5 Werthaltungen reflektieren · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Persönlicher KI-Lernplan + drei Übe-Prompts (1-2 A4) |
-| Wissensknoten | ki_lernplan_selbstwirksamkeit |
-
-> Ich bin im 1. Lehrjahr. In drei Wochen ist mein nächster KN, dort muss ich ohne Hilfsmittel selbst erklären. Lernzeit habe ich etwa zwei Stunden pro Woche. Gestern habe ich die KI achtzehn Lernkarten erzeugen lassen und mich vorbereitet gefühlt; heute Morgen konnte ich zwei davon frei wiedergeben. Sechs Stunden habe ich noch — ich muss entscheiden, wo die KI für mich arbeitet und wo ich selbst durch muss.
-
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität, Verortung (konkretes KN-Thema, knappe Lernzeit), Problem (echtes Steuerungsproblem), Affektivität (die Falle «gefühlt vorbereitet»), Kognition (K2-K4), Aktivität (Lernplan), LJ-Passung, Relevanz (Selbstwirksamkeit ist der Kern jeder Vorbereitung) — alle acht erfüllt.
-
-### Unterrichtsfahrplan
-
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Herausforderung lesen | Plenum |
-| **Vorwissen** | «Was lässt du die KI machen, was machst du selbst?» sammeln | Plenum |
-| **Informieren** | LF1 (gefühlt vs. wirklich vorbereitet) + LF2 (Lernschritte, KI-Einsatz zuordnen) | Einzel |
-| **Verarbeiten** | Lernplan-Tabelle + Mindmap; LF3 (pro Schritt entscheiden) + LF4: drei Übe-Prompts; Verantwortungs-Check | Einzel/Partner |
-| **Auswerten** | «Bei wie vielen Schritten musst du selbst durch?»; Partner-Check der Lernpläne | Partner |
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** «sich vorbereitet fühlen» vs. «wirklich vorbereitet sein» — Selbstwirksamkeit.
-
-> [!coaching] LF1
-> Machen Sie die Falle greifbar mit einem Mini-Test: «Lesen Sie 60 Sekunden eine KI-Zusammenfassung, klappen Sie sie zu, erklären Sie sie der Banknachbarin.» Die Lücke zwischen «klang vertraut» und «konnte es erklären» ist der ganze Lernpunkt — danach versteht jede/r, was Selbstwirksamkeit meint.
-
-**LF2 (K3):** KN-Thema in Lernschritte aufteilen, KI-Einsatz zuordnen.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende schreiben «KI hilft überall» oder «KI nirgends». Bestehen Sie auf einer **Schritt-für-Schritt-Zuordnung**: Manche Schritte (Lernkarten erzeugen, abfragen lassen) profitieren von KI, andere (frei erklären können) müssen ohne geübt werden. Erst diese Differenzierung macht den Plan brauchbar.
-
-**LF3 (K3):** Pro Schritt entscheiden — mit KI oder bewusst ohne, je mit Ziel.
-
-> [!coaching] LF3
-> Verlangen Sie pro Lernschritt ein **überprüfbares Ziel** («Ich kann die Abzüge auf einer Lohnabrechnung frei aufzählen»), nicht «ich lerne die Lohnabrechnung». Nur an einem konkreten Ziel lässt sich entscheiden, ob KI hilft oder im Weg steht.
-
-> [!troubleshooting] Herausforderung C — Lernende/r schreibt zu jedem Schritt «mit KI» (Zeitdruck) und gibt das Üben ab
-> Nicht über Selbstwirksamkeit dozieren. Fragen lassen: «Stellen Sie sich vor, im KN sitzen Sie ohne KI — bei welchem dieser Schritte würden Sie ins Schwimmen kommen?» Der Schritt, den er nennt, beantwortet die Entscheidung selbst: dort muss er bewusst ohne KI üben. **Erst dann** die Spalte «Begründung» ausfüllen lassen — sie hält fest, warum genau dieser Schritt nicht delegierbar ist.
-
-**LF4 (K3+/K4):** Drei Übe-Prompts, die abfragen statt abnehmen.
-
-> [!coaching] LF4
-> Der Unterschied ist subtil und wichtig: «Erkläre mir mein Thema» (nimmt ab) vs. «Frag mich zu meinem Thema ab und sag mir, was ich vergessen habe» (lässt üben). Sammeln Sie zwei, drei Lernenden-Prompts und sortieren Sie sie gemeinsam in «nimmt ab» und «lässt üben».
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — Mein KI-Lernplan: helfen lassen ohne abgeben
-> **Pflicht-Äste** (Lernende sollen alle finden):
-> - **Lernschritte zum KN** — Thema in Teilschritte aufteilen · pro Schritt ein konkretes Ziel · Reihenfolge und Zeit grob planen
-> - **Wo die KI hilft** — Lernkarten und Quizfragen erzeugen · mich abfragen lassen · Erklärungen vereinfachen · Feedback auf meine Erklärung geben
-> - **Wo ich bewusst ohne arbeite** — frei erklären, ohne nachzulesen · selbst zusammenfassen · üben wie im KN (ohne KI) · Selbstwirksamkeit aufbauen
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_B.mindmap_zentrum-->Schnelle Hilfe oder selbst prüfen<!--/hko-->»
 >
-> **Optionale Vertiefung** (für 100 %): **Verantwortungsvoll nutzen** — ehrlich bleiben: was kann ich selbst? · KI als Hilfe, nicht als Ersatz · nicht abgeben, was ich können muss
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_B.mindmap_aeste[0].titel-->Nachlesen<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Aussage<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Fundstelle<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[1].titel-->Belegen<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Quelle<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Beleg<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Entscheiden<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Prüfnotiz<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Gegenargument<!--/hko-->
+> - Zwei leere Knoten: ohne Medien etwa «Fehler», «Ursache»; mit Medien etwa «Veraltet», «Sprachmodell».
+> - «gilt auch bei …»: eine Abfahrtsangabe am Fahrplan prüfen, eine Nachricht vor dem Weitergeben mit dem Aushang vergleichen.
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Aussage → Fundstelle («wird nachgelesen an der») · Quelle → Beleg («ist erst dann ein») · Fundstelle → Beleg («wird zum») · Beleg → Prüfnotiz («steht mit Status in der») · Gegenargument → Prüfnotiz («wird abgewogen in der»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Prüfen Sie eine dritte Aussage, die Sie selbst der Merkhilfe hinzufügen. Notieren Sie Fundstelle und Status.<!--/hko-->
 
-### Scaffold-Werkstatt (zum Abgeben)
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-**Lernplan-Tabelle (80%-Vorlage, eine Zeile ausgefüllt):**
+**<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1: Aussage, Quelle und Beleg am Fall erklärt
+☐ LF2: beide Aussagen verglichen, Rückfrage an die KI
+☐ LF4: Entscheid in Ich-Form mit Einwand und Folge
+<!--/hko-->
 
-| Lernschritt | Mein Ziel | Mit KI / bewusst ohne | Begründung |
+**<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Stelle zu zweit nachgelesen, Rollen getauscht
+☐ LF3 c): in ganzen Sätzen
+<!--/hko-->
+
+**<!--hko:hf_B.bewertungsraster[2].produkt-->Prüfnotiz<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Zwei Aussagen mit Fundstelle und Status
+☐ Entscheidung mit Begründung, Einwand und Folge
+☐ Grenze der Prüfung, eine Änderung nach dem Gegenlesen
+<!--/hko-->
+
+**<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung B
+> **80 % (alle):** eine Prüfnotiz mit zwei Aussagen, Fundstelle und Status, einer Entscheidung mit Einwand und Folge und der Grenze der Prüfung; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** eine selbst ergänzte dritte Aussage mit Fundstelle und Status prüfen.
+
+## 5. Quellen-Stand
+
+Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand. Im Repository stehen nur Metadaten, keine Volltexte.
+
+<!--hko:quellen|quellenstand-->
+| Rolle | Titel | Herausgeber | Datum | Verortung | Länge | Geprüft am | Link |
+|---|---|---|---|---|---|---|---|
+| A · Quelle (q-122a-pflicht) | KI im Kopf – Machen uns ChatGPT und Co. dumm? | SRF Einstein | 04.12.2025 | 31:49–35:45 | 3:56 Min. | 04.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:c4db64a2-67cf-4bec-93bd-4a6747a077b7&subdivisions=false) |
+| B · Quelle (q-122b-pflicht) | Wahlen 2023 – KI gibt Falschinformationen zu Schweizer Wahlen | SRF News | 04.10.2023 | Abs. 4–6, zwei Zwischentitel | 221 Wörter | 04.12.2026 | [srf.ch](https://www.srf.ch/news/schweiz/wahlen-2023/wahlen-2023-ki-gibt-falschinformationen-zu-schweizer-wahlen) |
+| B · Ersatzquelle (q-122b-pflicht-ersatz) | Chancen und Risiken von KI – Künstliche Intelligenz einfach erklärt | SRF school | 06.09.2023 | Abschnitt «KI: Eine Hilfe im Alltag» | 80 Wörter | 04.12.2026 | [srf.ch](https://www.srf.ch/sendungen/school/medien-und-informatik/chancen-und-risiken-von-ki-kuenstliche-intelligenz-einfach-erklaert) |
+<!--/hko-->
+
+**Was du über die Quellen wissen musst**
+
+- **Video Einstein (Heft A):** Wissenssendung von 2025. Der Ausschnitt zeigt einen Versuch mit zwei Personen, keine Studie; Angaben zur Hirnaktivität gehören nicht in die Antworten. Die Sendung ist 37 Minuten lang, verwendet wird nur 31:49–35:45. Es gibt keine Ersatzquelle.
+- **Artikel Wahlen 2023 (Heft B):** Bericht über einen Test von 2023 mit einem damaligen KI-Chat. Er sagt nichts über heutige Werkzeuge; Zahlen aus dem nicht verwendeten Teil gehören nicht zum Auftrag.
+- **Ersatzquelle SRF school (Heft B):** Erklärseite von 2023 für jüngere Lernende, ein Absatz. Sie zeigt den Grund zur Vorsicht allgemein, aber keinen veralteten Stand.
+
+> [!hinweis] Links pflegen
+> Prüfe die Links vor jedem Einsatz der Spur mit Medien und halbjährlich. Fällt eine Quelle dauerhaft aus, arbeitet die Klasse in der Spur ohne Medien, bis eine neue Karte vorliegt.
+
+## 6. Gemeinsamer Auftrag «Eine kurze Einführung vorbereiten»
+
+### Funktion
+
+Der Auftrag ist eine Generalprobe mit Rückmeldung: ein neuer Fall im Lebensbereich (<!--hko:set.gemeinsamer_auftrag.lebensbereich-->Überbetrieblicher Kurs (ÜK)<!--/hko-->), alle vier KN-Kriterien im gleichen Wortlaut, ohne Note.
+
+- **Gleiche Anforderung, anderer Fall:** Die Lernenden wählen eine Hilfe vom Ziel her und prüfen einen KI-Beispielsatz an einer Vorgabe, diesmal an einer Kurskarte im ÜK.
+- **In allen Spuren identisch:** Der Auftrag braucht weder ein Medium noch ein KI-Werkzeug; der Beispielsatz der KI steht auf A1.
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt die Seiten aus beiden Heften.
+- **Sprachmodi:** Die Hefte decken schriftliche und mündliche Produktion des KN nicht ab; darum führt der Auftrag <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Produktion schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion mündlich<!--/hko-->.
+
+### Die Situation
+
+<!--hko:set.gemeinsamer_auftrag.situation_text|quote-->
+> Ich bin im 1. Lehrjahr und besuche den überbetrieblichen Kurs. Ich soll einem anderen Kursmitglied erklären, wie wir ein Foto für die Dokumentation einer Übung beschreiben. Unsere Kurskarte sagt: «Zeile 1: Nennen Sie die Übungsnummer. Zeile 2: Schreiben Sie einen Satz zum sichtbaren Ergebnis.» Eine KI schlägt mir diesen Beispielsatz vor: «Mia Beispiel hat die Übung um 14.10 Uhr gemacht.» Name und Uhrzeit stehen darin, Übungsnummer und Ergebnis fehlen. Nun muss ich entscheiden, welche Hilfe ich vor meiner Erklärung nutze.
+<!--/hko-->
+
+**Leitfrage:** «<!--hko:set.gemeinsamer_auftrag.leitfrage-->Wie bereite ich eine kurze Erklärung vor, die ich selbst geben und mit der Kurskarte belegen kann?<!--/hko-->»
+
+**Spannungsfeld:** <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Rasch eine Erklärung vorbereiten vs. einen passenden Beleg selbst zeigen<!--/hko-->. Aktiviert werden zugleich:
+
+<!--hko:set.gemeinsamer_auftrag.aktivierte_trade_offs|liste-->
+- Schnelle Hilfe vs. selbst zeigen, was ich kann
+- Schnelle Orientierung vs. Aussagen selbst prüfen
+<!--/hko-->
+
+**Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Bereiten Sie mit Heft A und Heft B eine Lernhinweiskarte vor und erklären Sie Ihre Wahl mündlich.<!--/hko-->
+
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Ziel und Probe bestimmen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Bestimmen Sie wie in Heft A (S. 3–6), was das Kursmitglied danach kann und woran es das prüft.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Beispielsatz prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Prüfen Sie wie in Heft B (S. 4–6) den Beispielsatz an der Kurskarte: Was ist gestützt, was fehlt?<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Lernhinweiskarte<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Schreiben Sie auf A2 Ihre Karte: Beispielsatz, Zeile der Kurskarte, Kontrollfrage.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Erklärung geben<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Planen Sie auf A3 und erklären Sie frei in rund einer Minute Ihren Weg, den Gegenweg und eine Folge.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Selbsteinschätzung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie auf A4 beide Produkte mit den vier Kriterien. Halten Sie eine Änderung fest.<!--/hko-->
+
+**Abgaben**
+
+<!--hko:set.gemeinsamer_auftrag.abgaben|liste-->
+- Lernhinweiskarte (A2): Beispielsatz, Zeile, Kontrollfrage
+- Mündliche Erklärung (A3), rund 1 Minute, frei gesprochen
+- Selbsteinschätzung auf den vier Kriterien (A4)
+<!--/hko-->
+
+> [!coaching] Was die Kurskarte nicht verlangt
+> Die Kurskarte verlangt Übungsnummer und Ergebnis, sie verbietet Name und Uhrzeit nicht ausdrücklich. Als begründete Annahme genügt: Für eine Dokumentation zählt, was auf dem Foto zu sehen ist; ein vollständiger Name gehört nicht in einen Beispielsatz. Die Übungsnummer und das Ergebnis dürfen die Lernenden erfinden.
+
+### Ablauf über drei Lektionen (Vorschlag)
+
+Der Bogen hat vier Seiten: A1 Situation und Auftrag, A2 die Arbeitsfläche für die Lernhinweiskarte (Schritt 03), A3 die Stationen für die mündliche Erklärung (Schritt 04), A4 die Selbsteinschätzung mit den Spalten «Selbst» und «Fremd».
+
+| Lektion | Was geschieht | Bogen | Sozialform |
 |---|---|---|---|
-| *Bsp:* Fachbegriffe des Themas | Ich kann sie frei aufzählen | mit KI | Lernkarten und Abfragen gehen so schneller |
-| (Schritt 2) | | | |
-| (Schritt 3) | | | |
+| 1 | Situation lesen, Ziel und Probe bestimmen, Beispielsatz prüfen, Lernhinweiskarte schreiben | A1–A2 | einzeln |
+| 2 | Erklärung planen und einer Person vortragen, Selbsteinschätzung | A3–A4 | einzeln, dann zu zweit |
+| 3 | Rückmeldung, Verbesserung von Karte oder Erklärung | A4 | einzeln |
 
-**Übe-Prompt-Muster (80%-Vorlage):**
+> [!hinweis] Sozialform
+> Der Auftrag führt keinen Interaktionsmodus; das Produkt entsteht einzeln, die zuhörende Person gibt nur eine Rückmeldung. Empfehlung: <!--hko:set.gemeinsamer_auftrag.sozialform.empfehlung-->Bereiten Sie Ihre Erklärung einzeln vor. Tragen Sie sie einer Person aus Ihrer Gruppe vor und halten Sie eine eigene Verbesserung fest.<!--/hko-->
 
-```
-ABFRAGEN:  „Frag mich zu ____________ ab und sag mir, was ich vergessen habe."
-FEEDBACK:  „Ich erkläre dir jetzt ____________ — wo ist meine Erklärung lückenhaft?"
-VEREINFACHEN: „Erkläre ____________ einfacher, dann frage ich dich, ob ich es richtig verstanden habe."
-VERANTWORTUNGS-CHECK: „Lasse ich die KI irgendwo etwas tun, das ich im KN selbst können muss? → ____________"
-```
+### Die kurze Erklärung
 
-> [!differenzieren] 80 vs. 100 — Herausforderung C
-> **80 %:** Lernplan-Tabelle + Übe-Prompt-Muster austeilen. **100 %:** Zusatz — einen Lernschritt einmal mit und einmal ohne KI durchspielen und vergleichen, bei welchem Weg das Können besser hängen bleibt.
+Die Erklärung richtet sich an ein Kursmitglied, dauert rund eine Minute und nennt Lernziel, geprüfte Stelle, eigenen Weg mit Gegenweg und eine Probe. Sie ist kein Referat: Die Stationen auf A3 tragen nur Stichworte. Die zuhörende Person nennt eine verständliche Stelle und eine zum Präzisieren.
 
-### Wann ist das Produkt fertig?
+- Die Erklärung wird live gegeben; abgegeben werden die Stichworte auf A3 und die Verbesserung auf A4.
+- Nichts wird auf die Plattform geladen, auch keine Aufnahme.
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
+### Kriterien und Indikatoren
 
-Leitfragen
-<!--hko:hf_C.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ Unterschied zwischen gefühlter und echter Vorbereitung erklärt
-☐ Pro Lernschritt KI-Einsatz begründet entschieden
+Die vier Kriterien stehen auf A4 im Wortlaut des KN (Kap. 7).
+
+| Kriterium | Dim. | Indikator im Auftrag |
+|---|---|---|
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].indikator_produkt-->Der Beispielsatz der Karte erfüllt beide Zeilen der Kurskarte und nennt keinen Namen.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].indikator_produkt-->Die Erklärung begründet den gewählten Weg mit der Zeile der Kurskarte und nennt eine Folge.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].kn_kriterium-->Technologisches Prinzip<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].indikator_produkt-->Die Karte zeigt, wofür der Beispielsatz der KI taugt und welche Kontrollfrage das Kursmitglied selbst stellt.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].indikator_produkt-->Die Erklärung vertritt in Ich-Form die eigene Wahl und anerkennt den Nutzen des Gegenwegs.<!--/hko--> |
+
+### Erwartungshorizont
+
+> [!erwartungshorizont] Gemeinsamer Auftrag — beide Wege sind vertretbar
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[0]-->Der Beispielsatz der KI ist an der Kurskarte geprüft: Übungsnummer und Ergebnis fehlen, Name und Uhrzeit verlangt die Karte nicht.<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[1]-->Die Lernhinweiskarte enthält einen brauchbaren Beispielsatz ohne Namen, die Zeile der Kurskarte als Fundstelle und eine Kontrollfrage für das Kursmitglied.<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[2]-->Die mündliche Erklärung nennt das Lernziel, den eigenen Weg und den Gegenweg mit einer Folge und dauert rund eine Minute.<!--/hko-->
+> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Zum Beispiel: «Übung 4: Die Naht ist gerade und ohne Lücke.» Zeile 1 und 2 der Kurskarte; Kontrollfrage: «Steht in meinem Satz, was man auf dem Foto sieht?» Mündlich: Ich habe zuerst selbst geschrieben und dann verglichen, weil das Kursmitglied den Satz selbst schreiben soll; der Gegenweg wäre schneller, aber der Name wäre stehen geblieben.<!--/hko-->
+> - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->Den Beispielsatz der KI unverändert übernehmen oder nur «Die KI ist unzuverlässig» sagen, ohne Zeile der Kurskarte und ohne eigenen Beispielsatz.<!--/hko-->
+
+### Rückmeldung vor dem KN
+
+Plane zwischen Abgabe und KN mindestens eine Lektion Rückmeldung ein. Der Bogen lässt offen, wer die Spalte «Fremd» ausfüllt, und nennt weder Lehrperson noch Note. Im Vorschlag liest du die Lernhinweiskarten, wählst je ein Kriterium mit dem grössten Abstand zwischen «Selbst» und «Fremd» und lässt die Lernenden genau diese Stelle verbessern. Der Puffer aus Kap. 1 fängt auf, wer die Erklärung nachholen muss.
+
+### Abgrenzung zum KN
+
+| | Gemeinsamer Auftrag | KN |
+|---|---|---|
+| Zweck | Übung mit Rückmeldung | Nachweis |
+| Kriterien | dieselben vier, gleicher Wortlaut, gleiche Stufen | vier KN-Kriterien |
+| Situation | neu, verbindet A und B, überbetrieblicher Kurs | neu, verbindet A und B, anderer Lebensbereich |
+| Produkt | Lernhinweiskarte und kurze mündliche Erklärung | eine der drei KN-Formen |
+| Rückmeldung | Selbsteinschätzung und Rückmeldung nach deinem Entscheid | Note |
+
+Auftrag und KN unterscheiden sich im Lebensbereich und in der Produktform; der Fall des KN kommt im Auftrag nicht vor. Diese Gegenstände sind im Auftrag ausgeschlossen:
+
+<!--hko:set.gemeinsamer_auftrag.kontext_ausschluss|liste-->
+- Beobachtung und Deutung am Schulbeispiel (Heft A)
+- Materialrückgabe im Betrieb (Heft B)
+- Tauschregal, Abholzettel, Abholcode (KN)
 <!--/hko-->
 
-Mindmap
-<!--hko:hf_C.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Zentrum und vier Ast-Titel übernommen
-☐ Pro Ast eigene Detail-Punkte ergänzt
-☐ Verbindung zwischen Lernschritten und KI-Einsatz erkennbar
+## 7. Der Kompetenznachweis (KN)
+
+**Hybrid-Herausforderung: «<!--hko:kn.hybrid_situation.titel-->Die Einweisung am Tauschregal<!--/hko-->»**
+
+<!--hko:kn.hybrid_situation.text|quote-->
+> Ich helfe im Quartiertreff mit. Morgen zeige ich neuen Helfenden in einer kurzen Einweisung, wie wir Dinge am Tauschregal entgegennehmen. Vorher habe ich nur ein kurzes Übungsfenster. Auf dem gültigen Abholzettel steht: «Reservierte Dinge mit Abholcode kommen ins Nebenfach. Freie Dinge kommen ins offene Fach.» Eine KI hat mir eine Merkhilfe gemacht. Darin steht: «Alles kommt ins offene Fach.» Dazu bietet sie mir einen fertigen Sprechtext an. Wie entscheide ich, welche schnelle Hilfe ich verwende, was ich selbst prüfe und woran ich erkenne, dass ich die Einweisung selbst erklären kann?
 <!--/hko-->
 
-Handlungsprodukt (KI-Lernplan)
-☐ Lernplan-Tabelle mit Schritten, Zielen und KI-Entscheidung ausgefüllt
-☐ Jede KI-Entscheidung begründet
-☐ Drei einsatzfertige Übe-Prompts und Verantwortungs-Check vorhanden
+> [!hinweis] Warum der Fall neu sein muss
+> Die Persona ist dieselbe neutrale Person wie in den Heften; den Transfer trägt der Fall. Neu sind der Lebensbereich (freiwilliges Engagement im Quartier), der Gegenstand und die Unterlagen. Geprüft wird, ob die Lernenden das Prinzip übertragen: vom Ziel her entscheiden, was eine schnelle Hilfe leisten soll, und selbst zeigen oder belegen, was gilt.
 
-Reflexion
-<!--hko:hf_C.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ Konkrete Konsequenz für die eigene KN-Vorbereitung benannt
-<!--/hko-->
-
-### KI-Einsatz in dieser Herausforderung
-
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung C (KI-Lernplan)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Übe-Prompts testen lassen:** die Lernende ihre drei Übe-Prompts direkt im KI-Tool ausprobieren lassen — fragt die KI sie tatsächlich ab und gibt Feedback, oder liefert sie doch fertige Antworten? Das schärft den Unterschied «abfragen vs. abnehmen».
-> - **Abfrage-Partnerin spielen:** für die als «bewusst ohne KI» markierten Schritte die KI am Ende als Abfrage-Coach einsetzen, um zu kontrollieren, ob das selbst Geübte wirklich frei sitzt — ohne dass sie beim Lernen selbst die Arbeit übernommen hat.
-> - **Nicht:** die Mit-/Ohne-Entscheidung und die Begründungen von der KI ausfüllen lassen — die Steuerungs- und Werthaltungs-Kompetenz (SK2/SK5) zeigt sich nur, wenn die Lernende selbst abwägt.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Mini-Test «lesen, zuklappen, erklären» — die Lücke zwischen gefühlt und wirklich vorbereitet sichtbar machen.
-> 2. **LF2:** Schritt-für-Schritt-Zuordnung erzwingen, nicht «KI überall / nirgends».
-> 3. **LF4:** Übe-Prompts gemeinsam in «nimmt ab» vs. «lässt üben» sortieren.
-> **Zum Abgeben bereit:** Lernplan-Tabelle · Übe-Prompt-Muster.
-
-> [!coaching] Perspektivenwechsel
-> Lassen Sie die Lernende sich selbst im KN-Raum vorstellen — ohne KI, allein mit der Frage: «Wenn die KI jetzt nicht da wäre, was könnte ich wirklich?» Diese vorweggenommene Selbstbegegnung deckt schonungslos auf, welche Schritte nur «delegiert» statt gekonnt sind, und ist der Kern der Werthaltungs-Reflexion (SK5): KI als Hilfe, nicht als Ersatz für das eigene Können.
-
-### Mehrdeutigkeit halten
-
-> [!mehrdeutigkeit] Herausforderung C
-> Spannungsfeld: **<!--hko:hf_C.mehrdeutigkeit.trade_off-->Abkürzung nehmen vs. eigene Selbstwirksamkeit aufbauen<!--/hko-->**. Die KI für sich arbeiten zu lassen ist bei knapper Zeit verlockend und manchmal genau richtig — aber im KN sitzt die Lernende allein da. Bewertet wird, ob sie **bewusst entscheidet**, wo eine Abkürzung sinnvoll ist und wo sie eigenes Können aufbauen muss. Wenn der Plan nur «KI macht alles» lautet, fehlt die Selbstwirksamkeit; wenn er KI gar nicht nutzt, fehlt die effiziente Ressourcen-Nutzung (1.2).
-
-### Wo welche SK geübt wird
-
-| SK | Demonstration |
+| Aus Heft | zeigt sich im KN als |
 |---|---|
-| **SK2 Ziele setzen und anpassen** | LF3: setzt pro Lernschritt ein konkretes Ziel und passt den Plan an, wenn ein Weg nicht zur Selbstwirksamkeit führt |
-| **SK5 Werthaltungen reflektieren** | Verantwortungs-Check/R2: reflektiert die eigene Haltung zur verantwortungsvollen KI-Nutzung |
-| **SK11 Mehrdeutigkeit** | LF3/Lernplan: hält den Zielkonflikt Abkürzung/eigenes Können aus, statt alles oder nichts zu delegieren |
+| A (Hilfe und eigene Probe) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[0].scene_element-->Der fertige Sprechtext lädt dazu ein, die Einweisung abzulesen; wer sie selbst erklären will, braucht ein Ziel, eine begrenzte Hilfe und eine eigene Probe im kurzen Übungsfenster.<!--/hko--> |
+| B (Aussage an der Unterlage prüfen) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[1].scene_element-->Die Merkhilfe der KI weist alles dem offenen Fach zu; der gültige Zettel trennt reservierte und freie Dinge. Die Aussage muss an der Stelle im Zettel geprüft werden, bevor sie weitergegeben wird.<!--/hko--> |
 
----
+**Methodenwahl**
 
-## 6. Austausch & Transfer — das eigenständige Abschluss-Arbeitsblatt
-
-Austausch und Transfer bilden ein **eigenständiges Set-Dokument**, das die Lernenden zusätzlich zu den drei Herausforderungsblättern erhalten. Es ist zweiseitig: **Seite 1 Austausch** (die drei Lösungen im Vergleich), **Seite 2 Transfer** (Kapitel 7). Wie der Austausch konkret läuft, hängt von der Durchführungs-Variante (Kapitel 2) ab.
-
-> [!hinweis] Das Arbeitsblatt «Austausch & Transfer» — Aufbau und Wahl der Sozialform
-> Die Lernenden bekommen den Set-Abschluss als eigenes A4-Blatt (zwei Seiten):
-> - **Seite 1 — Austausch:** Oben stehen die drei Handlungsprodukte (Prompt-Protokoll, KI-Recherche-Analyse, KI-Lernplan) nebeneinander. Darunter sind **drei Sozialformen zum Ankreuzen** angeboten — **EA** (Einzelauftrag: das gemeinsame Prinzip allein in rund 5 Sätzen mit je einem Beispiel), **GA** (Austausch & Transfer, 3 Runden) und **PL** (Plenumssynthese). **Sie wählen eine** — passend zur Variante: Variante C → GA, Variante A → PL (oder EA), Variante B → EA/PL gemischt.
-> - **Seite 2 — Transfer:** Der Transfer-Auftrag mit Schreibhilfe und Selbstcheck. Das Blatt liegt fertig im ZIP-Bundle.
-
-### Bei Variante C (Austausch & Transfer) — voller Gruppenpuzzle
-
-Format: Gruppenpuzzle, **30 Minuten**. Neue Gruppen mit je einem A-, B- und C-Experten.
-
-| Runde | Auftrag | Zeit | Deine Moderation |
-|---|---|---|---|
-| **1 — Expertise teilen** | Jede/r 90 Sek: Problem, Entscheid, stärkstes Argument zur eigenen Herausforderung | ~5' | Zeit hart stoppen. «90 Sekunden, dann nächste.» Verhindert, dass A alles erzählt. |
-| **2 — Gemeinsamkeit abstrahieren** | Was haben alle drei Herausforderungen gemeinsam? Welches Grundprinzip zum KI-Einsatz steckt dahinter? | ~12' | Hier entsteht der Transfer. Frag: «Was ist in allen drei gleich — beim Prompten, beim Prüfen, beim Planen?» |
-| **3 — Transfer** | Welche Herausforderung wäre persönlich am schwierigsten — und warum? | ~10' | Persönlicher Bezug. Lass sie das Prinzip auf sich selbst beziehen, nicht abstrakt bleiben. |
-
-> [!warnung] Austausch-&-Transfer-Qualität entscheidet über den KN
-> In Runde 1 muss jeder Experte sein Drittel **wirklich** vermitteln — nicht nur «ich habe halt prompted». Geh herum und hör rein. Wenn eine Gruppe nur referiert, hak nach: «Und warum war das deine Entscheidung?» Ohne tragende Runde 1 fehlt zwei Dritteln der Klasse die KN-Grundlage.
-
-> [!coaching] Plenum-Abschluss
-> Sammle nach dem Austausch & Transfer im Plenum **einen** gemeinsamen Prinzipsatz an der Tafel («KI macht schneller, nicht automatisch kompetenter — ich entscheide, was ich ihr überlasse und was ich prüfe»). Das ist die Brücke zum Transfer (Kapitel 7).
-
-### Bei Variante A (alle drei einzeln) — verkürzter Austausch
-
-Kein Experten-Austausch & Transfer nötig (alle kennen alle Herausforderungen). Stattdessen Plenum, ~15 Min.: «Was haben die drei gemeinsam? Welches Prinzip lässt sich verallgemeinern?» Direkt weiter zum Transfer.
-
-### Bei Variante B (Auswahl 1-2) — gemischt
-
-Kurzer Austausch in Kleingruppen über die jeweils gemachten Herausforderungen, dann Plenum-Prinzipsatz. Beachte: Lernende kennen nur ihre gewählten Herausforderungen — der KN ist entsprechend zu kürzen (Kapitel 2).
-
----
-
-## 7. Transfer — vom Fall zum Prinzip
-
-Im IPERKA-Modell ist das der Schritt **Dekontextualisieren**; für die Lernenden heisst der Auftrag **Transfer**. Das ist die Phase, die R1 überhaupt nach R2/R3 trägt. Hier wird das Wissen vom konkreten KN-Fall gelöst.
-
-**Auftrag (Set):** <!--hko:set.dekontextualisierungs_aufgabe.auftrag-->Übertragen Sie das Kernprinzip aus Ihren drei Herausforderungen auf einen neuen, selbst gewählten Kontext, in dem Sie KI für Lernen oder Arbeit einsetzen.<!--/hko--> Schriftlich, **5-7 Sätze**, Fachbegriffe (Prompt, Halluzination, Quellenkritik, Selbstwirksamkeit) verwenden. Abgabe vor dem KN.
-
-**Der Anker-Satz** (gehört an die Tafel, nachdem die Klasse ihn selbst erarbeitet hat — nicht vorher vorgeben):
-
-> <!--hko:set.dekontextualisierungs_aufgabe.ziel-->KI macht mich schneller, aber nicht automatisch kompetenter. Wer KI nutzt, muss entscheiden, was er ihr überlässt und was er selbst können muss — und ihre Ergebnisse prüfen, bevor er sich darauf verlässt.<!--/hko-->
-
-> [!lernziel] So sieht guter Transfer aus
-> Ein starker Transfer nimmt das **Prinzip** (gezielt fragen → prüfen → bewusst steuern) und zeigt es in einem **fremden** Feld — z. B.: «Als ich für die Theorieprüfung des Autofahrens lernte, liess ich mir von der KI Übungsfragen stellen (gezielt prompten), prüfte aber die Verkehrsregeln, die sie nannte, im offiziellen Lehrmittel nach (Quellenkritik, weil eine Regel falsch war), und übte das Erkennen der Vortrittssituationen bewusst ohne KI (Selbstwirksamkeit), weil ich sie in der Prüfung allein sehen muss.» — drei Schritte erkennbar, Fachbegriffe drin, neuer Kontext.
-
-> [!warnung] Typischer Stolperstein
-> Schwache Transfers **wiederholen** nur den ursprünglichen KN-Fall mit anderen Namen. Wenn jemand wieder über genau denselben KN schreibt, ist das kein Transfer. Verlange einen Kontext **ausserhalb** der ursprünglichen Vorbereitung (anderes Fach, Betrieb, Hobby, Alltag).
-
----
-
-## 8. Der Kompetenznachweis (KN)
-
-Der KN nimmt eine **neue Hybrid-Herausforderung** und prüft, ob die Lernende alle drei Herausforderungen zusammenführen kann.
-
-### Hybrid-Herausforderung — „<!--hko:kn.hybrid_situation.titel-->Drei Tage vor dem KN — die fertige Zusammenfassung im Klassenchat<!--/hko-->"
-
-Persona: Lernende/r EFZ, 1. Lehrjahr — neutral, wie in allen drei Herausforderungen. **Neu ist nicht die Person, sondern der Fall** (Stufe 2): ein fremdes KI-Dokument, das bereits in der Klasse kursiert. In A, B und C arbeiten die Lernenden an eigenem Material, das sie selbst erzeugt haben — hier liegt ein fertiges Produkt von jemand anderem auf dem Tisch, und die Klasse hat es schon übernommen.
-
-> Drei Tage vor dem KN teilt jemand aus der Klasse im Gruppenchat eine KI-Zusammenfassung des ganzen Stoffs: drei Quellenlinks, zwölf «wahrscheinliche Prüfungsfragen» mit fertigen Antworten. Sechzehn Leute haben sie schon heruntergeladen. Der erste Link führt ins Leere, beim zweiten steht der zitierte Satz nirgends — der Rest klingt richtig. Im KN sitzt die Lernende ohne Hilfsmittel. Leitfrage: «<!--hko:kn.hybrid_situation.leitfrage-->Wie gehe ich mit dem fertigen Dokument aus dem Klassenchat um — was übernehme ich, was kontrolliere ich nach, und was muss ich selbst können?<!--/hko-->»
-
-So sind die drei Herausforderungen verbaut (Alignment):
-
-| Aus | zeigt sich im KN als |
-|---|---|
-| **A — Prompten** | Das Dokument stammt aus einem einzigen vagen Sammel-Prompt — brauchbar wird es erst, wenn selbst gezielt weitergefragt wird |
-| **B — Quellenprüfung** | Die drei Links — einer tot, einer mit falschem Zitat — zwingen zur Kontrolle an **fremdem** Material, das sechzehn Leute bereits für richtig halten |
-| **C — Lernplan** | Zwölf fertige Antworten gegen drei Abende Lernzeit und einen KN ohne Hilfsmittel: was darf das Dokument abnehmen, was muss selbst geübt werden? |
-
-### Methodenwahl — Entscheidungshilfe
-
-Drei Prüfformen sind angelegt, alle mit derselben Rubrik. Du wählst eine (oder kombinierst).
-
-| Methode | Format | Primär prüft | Sprachmodi | Wähle, wenn … |
+| Methode | Format | Prüft primär | Sprachmodi | Wähle, wenn |
 |---|---|---|---|---|
-| **Fachgespräch** | mündlich, 30-35' (15' Vorbereitung + 15-20' Gespräch), 5 Fragen K2→K4 | mündliche Argumentation, Werthaltung zum KI-Einsatz | Rez schriftl. + Prod mündl. + Int mündl. | du **mündliche** Kompetenz und Werthaltung sehen willst; kleine Gruppe; Zeit pro Lernende/r vorhanden |
-| **Mini Case schriftlich** | schriftlich, 45-60', 4 Aufgaben K2→K4 | schriftliche Anwendung unter Bedingungen | Rez schriftl. + Prod schriftl. | du die **ganze Klasse gleichzeitig** und vergleichbar prüfen willst |
-| **Werkschau + Transfer** | schriftlich (+ optional 5' Präs.), Werkwahl + Begründung + Reflexion 200-250 W | Reflexion und Transfer über das eigene Produkt | Prod schriftl. | du die **Selbstreflexion** und das Prinzip-Verständnis ins Zentrum stellst |
+| Fachgespräch | <!--hko:kn.kn_typen[0].format-->mündlich, 30-35 Min. total pro Lernende/r<!--/hko--> | Erklären, Abwägen und Antworten auf Rückfragen | Rezeption schriftlich, Produktion und Interaktion mündlich | du Zeit für Einzelgespräche hast oder jemand mündlich stärker ist |
+| Mini Case schriftlich | <!--hko:kn.kn_typen[1].format-->schriftlich, 45-60 Min.<!--/hko--> | Unterscheiden, Entscheiden und eine gezielte Anfrage formulieren | Rezeption und Produktion schriftlich | die ganze Klasse gleichzeitig geprüft wird |
+| Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | Übertragung des Prinzips und Grenze der Methode | Produktion schriftlich | die Produkte der Hefte gut gelungen sind |
 
-> [!coaching] Methodenwahl an Klasse + Variante koppeln
-> Nach Austausch & Transfer (Variante C) ist die **Werkschau** stimmig — jede/r reflektiert das eigene, real erstellte Produkt. Nach Variante A passt **Mini Case** oder **Fachgespräch**, weil alle drei Herausforderungen selbst durchlaufen wurden. Bei Variante B: Methode an die gemachten Herausforderungen anpassen und Fragen/Aufgaben trimmen.
+> [!coaching] Methodenwahl an die Zeit koppeln
+> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch staffelst du über mehrere Wochen (Kap. 1). Die Rubrik ist in allen drei Formen dieselbe; der Prüfbogen enthält Zettel und Merkhilfe vollständig, ein KI-Konto braucht es nicht.
 
-> [!hinweis] Ausblick — weitere Prüfformen möglich
-> Die drei hier angelegten KN-Formen (Fachgespräch, Mini Case schriftlich, Werkschau + Transfer) sind ein **Startset**, kein abschliessender Kanon. Dieselbe Hybrid-Herausforderung und dieselbe bi-dimensionale Rubrik tragen auch andere Formen — etwa einen **Critical Incident** (eine zugespitzte Entscheidungsszene mit Stopp-Punkt: «Was tust du jetzt?») oder ein **Produkt mit Präsentation** (ein vor der Klasse verteidigtes Handlungsprodukt). Diese sind bewusst noch nicht ausgearbeitet — wenn du eine brauchst, lässt sie sich auf der bestehenden Rubrik aufsetzen. Reiner Ausblick.
+**Fachgespräch — Fragen**
 
-**Fachgespräch — Fragenbogen (steigende Komplexität):**
-
-| # | Typ | K | Fokus |
+| # | Typ | K | Frage |
 |---|---|---|---|
-| 1 | Erklären | K2 | Was ist ein Prompt, warum führt die vage Sammelfrage zu oberflächlichen Antworten |
-| 2 | Anwenden | K3 | Quellenprüfung auf die drei Links anwenden + mit dem toten Link umgehen |
-| 3 | Beurteilen | K3 | Schnell fertig werden UND ohne KI bestehen — beide gleich gewichten? |
-| 4 | Transfer | K4 | Vergleich mit dem KI-Lernplan aus Herausforderung C: wo gleich, wo wegen Zeitdruck anders |
-| 5 | Werthaltung | K4 | Haltung, wenn die KI die ganze Vorbereitung abnehmen will (verantwortungsvolle Nutzung) |
+| 1 | Erklären | 2 | <!--hko:kn.kn_typen[0].fragestruktur[0].frage-->Erklären Sie, warum ein fertiger Sprechtext und Ihr eigenes Erklären-Können zwei verschiedene Dinge sind.<!--/hko--> |
+| 2 | Anwenden | 3 | <!--hko:kn.kn_typen[0].fragestruktur[1].frage-->Prüfen Sie die Aussage der KI-Merkhilfe am gültigen Zettel: Welche Stelle stützt sie, welche widerspricht ihr?<!--/hko--> |
+| 3 | Beurteilen | 3 | <!--hko:kn.kn_typen[0].fragestruktur[2].frage-->Im kurzen Übungsfenster können Sie zuerst den Sprechtext lesen und dann selbst erklären oder zuerst selbst erklären und dann um einen Hinweis bitten. Was spricht für welchen Weg?<!--/hko--> |
+| 4 | Transfer | 4 | <!--hko:kn.kn_typen[0].fragestruktur[3].frage-->Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was übernehmen Sie von dort, und was ist hier anders?<!--/hko--> |
+| 5 | Werthaltung | 4 | <!--hko:kn.kn_typen[0].fragestruktur[4].frage-->Wie bereiten Sie sich vor, und was sagen Sie den neuen Helfenden? Begründen Sie in Ich-Form, nennen Sie einen Einwand und eine Folge.<!--/hko--> |
 
-**Erwartungshorizont je Frage** — was eine Antwort auf welcher Stufe zeigt. Kein Wortlaut-Skript, sondern Orientierung für faire, konsistente Benotung ohne Musterlösung. (Bei einer Mini-Case- oder Werkschau-Wahl die analogen Aufgaben mit derselben Rubrik abgleichen.)
+Die Lernenden bereiten sich 15 Minuten mit Notizen vor; das Lehrmittel ist erlaubt, das Internet nicht. Das Gespräch dauert 15 bis 20 Minuten.
 
-> [!erwartungshorizont] Frage 1 (Erklären, K2) — vollständig vs. lückenhaft
-> **Stufe 3 zeigt:** erklärt mit eigenen Worten, was ein Prompt ist, und benennt, warum die vage Sammelfrage zu einer oberflächlichen Antwort führt (kein Ziel, keine Rolle, kein Kontext, kein Format vorgegeben).
-> **Stufe 4 zeigt zusätzlich:** benennt den Mechanismus präzise — das Modell füllt fehlende Vorgaben mit dem Wahrscheinlichsten — und überträgt das auf einen eigenen, gezielten Prompt als Gegenbeispiel.
-> **Nicht Stufe 4 (hier: lückenhaft):** «Ein Prompt ist halt die Frage an die KI.» — Begriff genannt, aber der Zusammenhang vage → präzise erklärt = warum, nicht nur was.
+> [!erwartungshorizont] Frage 1 (Erklären, K2) — Text haben ist nicht erklären können
+> 2 Punkte: Der Sprechtext ist Material; ob jemand die Einweisung kann, zeigt sich erst beim freien Erklären.
+> 3 Punkte zusätzlich: Eine eigene Probe wird genannt, etwa die Einweisung ohne Blatt einer Person erklären.
+> Nicht 3 Punkte: «Den Sprechtext lese ich einfach vor» oder «KI-Texte sind verboten».
 
-> [!erwartungshorizont] Frage 2 (Anwenden, K3) — Quellenprüfung auf die drei Links
-> **Stufe 3 zeigt:** wendet die drei Kriterien (existiert / belegt die Aussage / vertrauenswürdig) auf die Links an und behandelt den toten Link korrekt als nicht verwendbar.
-> **Stufe 4 zeigt zusätzlich:** unterscheidet die subtile Halluzination (Link existiert, belegt aber das Behauptete nicht) von der offensichtlichen (toter Link) und beschreibt, wie sie die übrigen Quellen gegenprüft.
-> **Nicht Stufe 4:** «Ein Link ist tot, also stimmt die ganze Recherche nicht.» — souverän, löst aber den Konflikt auf (pauschales Verwerfen) statt quellenweise zu differenzieren.
+> [!erwartungshorizont] Frage 2 (Anwenden, K3) — Zettel gegen Merkhilfe
+> 2 Punkte: Der Zettel trennt reservierte Dinge mit Code und freie Dinge; die Merkhilfe ist darum nicht gestützt.
+> 3 Punkte zusätzlich: Die Stelle im Zettel ist genau genannt, und die Folge für die Einweisung ist klar.
+> Nicht 3 Punkte: «Die KI hat sich geirrt» ohne Stelle.
 
-> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — beide Anliegen gleich gewichten?
-> **Stufe 3 zeigt:** benennt beide Pole (schnell fertig werden · im KN ohne KI bestehen) und entscheidet begründet, ohne einen Pol zu streichen.
-> **Stufe 4 zeigt zusätzlich:** hält den Zielkonflikt offen aus, zeigt, warum Tempo und Eigenkönnen nicht gegeneinander ausgespielt werden dürfen, und ordnet situationsabhängig zu, wann welcher Pol Vorrang hat.
-> **Nicht Stufe 4:** «Hauptsache schnell fertig, im KN improvisiere ich.» — klingt entschlossen, löst aber den Konflikt auf → verfehlt das Kompetenzversprechen.
+> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — zwei Wege im kurzen Übungsfenster
+> 2 Punkte: Beide Wege sind mit Nutzen und Nachteil verglichen.
+> 3 Punkte zusätzlich: Die Wahl ist an das Ziel gebunden, die Einweisung selbst zu erklären, und nennt eine Probe.
+> Nicht 3 Punkte: eine Antwort, die souverän klingt, aber nur einen Weg für richtig erklärt.
 
-> [!erwartungshorizont] Frage 4 (Transfer, K4) — Vergleich mit dem Lernplan aus Herausforderung C
-> **Stufe 3 zeigt:** überträgt die Mit-/Ohne-KI-Logik aus dem eigenen Lernplan auf die KN-Szene und nennt mindestens eine Entscheidung, die gleich bleibt, und eine, die wegen des Zeitdrucks anders ausfällt.
-> **Stufe 4 zeigt zusätzlich:** begründet die Abweichung am Prinzip (was unter Zeitdruck delegierbar ist, ohne die im KN nötige Selbstwirksamkeit zu opfern) und macht den Transfer explizit statt nur zu beschreiben.
-> **Nicht Stufe 4:** «Unter Zeitdruck lasse ich einfach alles von der KI machen.» — wirkt pragmatisch, hebt aber die ganze Steuerungslogik auf → kein Transfer.
+> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — Vorbereitung und Weitergabe
+> 2 Punkte: Eine Position in Ich-Form nennt, was weitergegeben wird.
+> 3 Punkte zusätzlich: Ein Einwand ist beantwortet, und die Folge für die neuen Helfenden ist genannt.
+> Nicht 3 Punkte: «Ich gebe die Merkhilfe weiter, das geht schneller» ohne Prüfung.
 
-> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — wenn die KI die ganze Vorbereitung abnehmen will
-> **Stufe 3 zeigt:** formuliert eine Haltung in Ich-Form und benennt den Zielkonflikt zwischen Effizienz und eigenem Können.
-> **Stufe 4 zeigt zusätzlich:** reflektiert verantwortungsvolle KI-Nutzung als mehr als Zeitersparnis (Verantwortung für das eigene Können, Ehrlichkeit gegenüber sich selbst) und anerkennt die Mehrdeutigkeit, statt eine Pauschalregel zu setzen.
-> **Nicht Stufe 4:** «Ich nutze KI für alles, das ist effizient und alle machen es so.» — souverän vorgetragen, löst die Werthaltungs-Mehrdeutigkeit aber auf → verfehlt das Versprechen.
+**Mini Case schriftlich — Aufgaben** (schriftlich, 45–60 Minuten, Prüfbogen mit Zettel und Merkhilfe, kein Internet)
 
-### Bi-dimensionale Bewertung — so benotest du
+1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie in eigenen Worten, was Ihr Ziel für die Einweisung ist, welche Hilfe dazu passt und wie Sie Ihr Können selbst prüfen.<!--/hko-->» (Erklären, K2)
+2. «<!--hko:kn.kn_typen[1].aufgaben[1].aufgabe-->Unterscheiden Sie: Welche Aussage wird vom gültigen Zettel getragen, und welche nicht? Nennen Sie je die Stelle.<!--/hko-->» (Unterscheiden, K3)
+3. «<!--hko:kn.kn_typen[1].aufgaben[2].aufgabe-->Entscheiden Sie, wie Sie im kurzen Übungsfenster üben und was Sie weitergeben. Begründen Sie und nennen Sie einen Einwand und eine Folge.<!--/hko-->» (Entscheiden, K3)
+4. «<!--hko:kn.kn_typen[1].aufgaben[3].aufgabe-->Formulieren Sie eine gezielte Anfrage an die KI, die nur einen Hinweis verlangt, und eine eigene Probe, die Sie danach machen.<!--/hko-->» (Forderung, K4)
 
-Die geteilte Rubrik hat **vier Kriterien auf zwei Dimensionen**. SuK und Ges ergeben **zwei getrennte, gleichgewichtete Noten** — nie zu einer verrechnen.
+**Werkschau + Transfer-Reflexion**
 
-| Kriterium | Dimension |
-|---|---|
-| Fachkorrektheit (Prompt, Halluzination, Quellenkritik, Selbstwirksamkeit korrekt) | **SuK** |
-| Argumentation (Vor-/Nachteile abgewogen, Zielkonflikte explizit) | **SuK** |
-| Technologisches Prinzip (Prompten, Prüfen, Steuern greifen ineinander) | **Ges** |
-| Position / Werthaltung (Ich-Form, Mehrdeutigkeit anerkannt, verantwortungsvolle Nutzung) | **Ges** |
+<!--hko:kn.kn_typen[2].ablauf|liste-->
+- Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (Hinweisdialog mit eigener Erklärung, Prüfnotiz zu einer KI-Auskunft).
+- Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?
+- Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten.
+<!--/hko-->
 
-**Vier Stufen pro Kriterium** (verkürzt; Volltext im KN-JSON `rubrik_shared`):
+Die drei Reflexionsfragen:
 
-| Stufe | Lesart |
-|---|---|
-| **4** | differenziert, kontextualisiert, eigenständig; Zielkonflikte/Transfer explizit |
-| **3** | korrekt und situationsangemessen; nachvollziehbar strukturiert |
-| **2** | teilweise korrekt; ungenau / nur angedeutet |
-| **1** | fehlt, falsch, oder KI-Output unkritisch übernommen bzw. pauschal abgelehnt |
+1. «<!--hko:kn.kn_typen[2].reflexionsfragen[0]-->Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.<!--/hko-->»
+2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
+3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — wann reicht eine schnelle Hilfe, und was wäre Ihr nächster Schritt?<!--/hko-->»
 
-**Niveaubänder:**
+**Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 
-| Band | Definition |
-|---|---|
-| unter 60 % | Stufen 1-2 dominant |
-| **80 %** | mehrheitlich Stufe 3 |
-| **100 %** | Stufe 4 in mindestens 3 Kriterien |
+| Kriterium | 0 Punkte | 1 Punkt | 2 Punkte | 3 Punkte |
+|---|---|---|---|---|
+| **<!--hko:kn.rubrik_shared.kriterien[0].name-->Fachkorrektheit<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[0].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[0].stufen[0]-->Die Erklärung fehlt oder ist falsch.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[1]-->Die Erklärung ist teilweise richtig.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[2]-->Die Erklärung ist richtig und passt zum Beispiel.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[3]-->Die Erklärung ist richtig und zeigt am Beispiel, wo die Grenze liegt.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[1].name-->Argumentation<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[1].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[1].stufen[0]-->Die Begründung fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[1]-->Ein Grund ist genannt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[2]-->Begründung und Beleg passen zur Entscheidung.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[3]-->Begründung und Beleg tragen die Entscheidung; Einwand und Folge sind erklärt.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[2].name-->Technologisches Prinzip<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[2].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[2].stufen[0]-->Der Umgang mit der Hilfe bleibt offen.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[1]-->Das Lernziel oder der Zweck der Hilfe ist genannt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[2]-->Lernziel, Hilfe und eigene Probe passen zusammen.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[3]-->Die Wahl der Hilfe und der eigenen Probe ist auf einen neuen Fall übertragen.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[3].name-->Position / Werthaltung<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[3].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[3].stufen[0]-->Eine eigene Position fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[1]-->Eine Position ist angedeutet.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[2]-->Die eigene Position ist in Ich-Form klar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[3]-->Die Position ist begründet und berücksichtigt beide Seiten des Spannungsfelds.<!--/hko--> |
 
-> [!coaching] Bi-dim sauber halten
-> Trag die zwei Noten **physisch getrennt** ein (zwei Spalten, nie ein Mittelwert). Eine Lernende kann sprachlich-fachlich stark (SuK 100 %) und in der Werthaltung flach (Ges 80 %) sein — das ist eine echte, nützliche Information, die ein zusammengezogener Schnitt vernichtet. Aggregiere innerhalb jeder Dimension den Mittelwert der zwei Kriterien.
+Niveaubänder: unter 60 %, wenn mindestens zwei Kriterien auf 0 oder 1 Punkt stehen · 80 %, wenn mindestens drei Kriterien 2 Punkte erreichen · 100 %, wenn mindestens drei von vier Kriterien 3 Punkte erreichen.
+
+```
+Endnote SuK = Mittel(Fachkorrektheit, Argumentation)
+Endnote Ges = Mittel(Technologisches Prinzip, Position / Werthaltung)
+→ zwei Noten: SuK und Ges bleiben getrennt und werden nicht verrechnet.
+```
+
+> [!warnung] Zwei Noten, nicht eine
+> Sprachliche Leistung und gesellschaftliches Urteil sind verschiedene Kompetenzen. Wer sauber erklärt, aber die Merkhilfe ungeprüft weitergibt, soll das in zwei Noten sehen.
 
 > [!mehrdeutigkeit] Der häufigste Bewertungsfehler
-> Verführung: die «klarste» Lösung am höchsten zu benoten. Aber wer den Zielkonflikt **auflöst** (z. B. «ich übernehme einfach alles von der KI, fertig» oder «ich nutze nie KI»), verfehlt das Kompetenzversprechen — egal wie entschlossen das klingt. Stufe 4 in «Argumentation» und «Position» verlangt, dass **beide** Pole (Vertrauen und Kontrolle) sichtbar bleiben und die Entscheidung **begründet** fällt.
+> Die klarste Lösung ist nicht automatisch die beste. «Ich nutze gar keine KI und lerne alles selbst» klingt sicher, wägt aber das kurze Übungsfenster nicht ab und erreicht darum bei Position / Werthaltung keine 3 Punkte. Volle Punkte gibt es, wenn beide Seiten des Spannungsfelds sichtbar abgewogen sind.
