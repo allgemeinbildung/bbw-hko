@@ -65,13 +65,13 @@
         {
           "nr": 2,
           "typ": "Anwenden",
-          "frage": "Prüfen Sie für die Beteiligten im Fall, wer bei welchem der zwei Wege mitmachen darf. Was folgt daraus für Ihren Vorschlag?",
+          "frage": "Prüfen Sie für die Beteiligten im Fall, unter welchen Voraussetzungen sie bei Petition oder kantonaler Initiative mitmachen dürfen und was offenbleibt. Was folgt daraus für Ihren Vorschlag?",
           "k_stufe": 3
         },
         {
           "nr": 3,
           "typ": "Beurteilen",
-          "frage": "Beurteilen Sie die zwei Vorschläge aus der Leiterrunde: Was spricht für die Petition, was für die Initiative – gemessen am Zeitpunkt des Entscheids?",
+          "frage": "Beurteilen Sie die zwei Vorschläge aus der Leiterrunde: Was spricht für die Petition, was für die kantonale Initiative – gemessen am Zeitpunkt des Entscheids und an den offenen Angaben?",
           "k_stufe": 3
         },
         {
@@ -115,7 +115,7 @@
         {
           "nr": 1,
           "typ": "Erklären",
-          "aufgabe": "Erklären Sie die zwei Wege, die in der Leiterrunde vorgeschlagen werden: Wer darf sie nutzen, und wie verbindlich ist jeder für das Kantonsparlament?",
+          "aufgabe": "Erklären Sie die zwei Wege, die in der Leiterrunde vorgeschlagen werden: Wer darf sie nutzen, wie verbindlich ist jeder für das Kantonsparlament, und welche kantonalen Regeln bleiben zu klären?",
           "k_stufe": 2
         },
         {
