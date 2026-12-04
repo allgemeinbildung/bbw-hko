@@ -203,7 +203,7 @@
           },
           {
             "label": "Gutes Zeichen",
-            "text": "Das Beispiel zeigt auf eine Stelle im Werk, nicht auf die Menschen dahinter (Setzung des Hefts; S. 396 verlangt nur einen Ton ohne Beleidigung). Die Wirkung ist als eigene benannt: «auf mich».",
+            "text": "Das Beispiel zeigt auf eine Werkstelle, nicht auf die Menschen (Heft-Setzung; S. 396 lehnt Beleidigung, Überheblichkeit, Verallgemeinerung, Floskeln ab). Wirkung als eigene benannt: «auf mich».",
             "quelle": "Kap. 17.3, S. 396"
           },
           {
@@ -236,7 +236,7 @@
       },
       {
         "label": "03 Beschreibung absichern",
-        "hint": "LF3 c): Setzen Sie die Beschreibung ohne Wertung vor das Urteil. Nennen Sie Titel, Urheberschaft und ein Werkdetail.",
+        "hint": "Setzen Sie die Beschreibung (Titel, wer es gemacht hat, Inhalt) vor das Urteil. Prüfen Sie sie mit Ihren Prüfpunkten aus LF3 c).",
         "fundstelle": "S. 6"
       },
       {
@@ -246,7 +246,7 @@
       },
       {
         "label": "05 Rezension prüfen",
-        "hint": "Empfehlen Sie das Werk. Prüfen Sie Wortzahl und Kriterien. Ihr Gegenüber kommentiert eine Stelle. Überarbeiten Sie."
+        "hint": "Schreiben Sie den Schlusssatz, prüfen Sie Wortzahl und Kriterien. Ihr Gegenüber nennt in Ich-Form eine Stelle: was klar ist oder fehlt."
       }
     ],
     "hilfe_verweis": "Hilfe: Karten auf S. 3–5, 7 und 9",
@@ -276,13 +276,13 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Rezension zum Kurzfilm «Drei Runden» (erfundenes Werk)",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst zeigen, wenn die Rezensionen geschrieben sind. Die Lernenden rezensieren ein eigenes Werk, vergleichen lässt sich darum nur der Bau: Beschreibung in drei Sätzen ohne wertendes Wort; Urteil mit zwei Argumenten (je Behauptung, Begründung und eine Stelle im Werk als Beispiel); andere Sicht mit dem, was davon gilt, dem Grund, warum der Film auf andere anders wirkt, und der Festlegung, ob das Urteil bleibt; Schlusssatz, für wen sich das Werk lohnt. Die Rezension hat 190 Wörter (gezählt ohne die vier Vermerke vor dem Doppelpunkt). Film und Filmgruppe sind erfunden. Annahmen über die Situation hinaus: Regen, Dämmerung und Morgen; die Zeitlupe; die Regenszene mit den Schritten; der Satz «Noch einmal»; der Schluss (Lauf, letzter Platz, Lächeln, keine Musik); Filmabend im Saal und Laptop; die sorgfältige Kamera. «Urteil bleibt» entspricht dem ersten Beispiel bei LF4; «Urteil wird enger» ist ebenso tragfähig. Dass Saal und Laptop die Wirkung prägen, ist eigene Übertragung, nicht aus dem Lehrmittel. Die Rückmeldung steht nicht im Bild; ein möglicher Satz: «Bei der Regenszene verstehe ich sofort, was dich stört; beim Schluss wüsste ich gern, warum er für dich wirkt.»",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst zeigen, wenn die Rezensionen geschrieben sind. Die Lernenden rezensieren ein eigenes Werk, vergleichen lässt sich darum nur der Bau: Beschreibung in drei Sätzen ohne wertendes Wort; Urteil mit zwei Argumenten (je Behauptung, Begründung und eine Stelle im Werk als Beispiel); andere Sicht mit dem, was davon gilt, dem Grund, warum der Film auf andere anders wirkt, und der Festlegung, ob das Urteil bleibt; Schlusssatz, für wen sich das Werk lohnt. Die Rezension hat 178 Wörter (gezählt ohne die vier Vermerke vor dem Doppelpunkt). Film und Filmgruppe sind erfunden. Annahmen über die Situation hinaus: Regen, Dämmerung und Morgen; die Zeitlupe; die Regenszene mit den Schritten; der Satz «Noch einmal»; der Schluss (Lauf, letzter Platz, Lächeln, keine Musik); Filmabend im Saal und Laptop; die sorgfältige Kamera. «Urteil bleibt» entspricht dem ersten Beispiel bei LF4; «Urteil wird enger» ist ebenso tragfähig. Dass Saal und Laptop die Wirkung prägen, ist eigene Übertragung, nicht aus dem Lehrmittel. Die Rückmeldung steht nicht im Bild; ein möglicher Satz: «Bei der Regenszene verstehe ich sofort, was dich stört; beim Schluss wüsste ich gern, warum er für dich wirkt.»",
       "legende": [],
       "bloecke": [
         {
           "titel": "Was das Werk zeigt",
           "text": [
-            "Beschreibung: «Drei Runden» ist ein Kurzfilm von zehn Minuten, gedreht von einer Jugendfilmgruppe aus der Region. Er zeigt eine Lernende, die dreimal dieselbe Runde durchs Quartier läuft: im Regen, in der Dämmerung und am frühen Morgen, fast ohne Worte, mit Musik und vielen Bildern in Zeitlupe. Am Schluss kommt sie bei einem Lauf als Letzte ins Ziel und lächelt."
+            "Beschreibung: «Drei Runden» ist ein zehnminütiger Kurzfilm einer regionalen Jugendfilmgruppe. Im Mittelpunkt steht eine Lernende auf drei identischen Quartierrunden: bei Regen, in der Dämmerung und frühmorgens, fast ohne Worte, mit Musik und vielen Zeitlupenbildern. Am Ende überquert sie bei einem Lauf als Letzte die Ziellinie und lächelt."
           ]
         },
         {
@@ -384,13 +384,13 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Steht in meiner Beschreibung nur, was das Werk zeigt – ohne ein wertendes Wort?",
-      "Nennt meine Kritik eine Werkstelle? Bleibt sie fair?"
+      "Zeigt meine Beschreibung das Werk – ohne Wertung?",
+      "Belegt meine Kritik Werkstellen und bleibt fair?"
     ],
     "mitnahme": [
-      "Beschreiben und Urteilen getrennt halten",
-      "Eine andere Sicht fair aufnehmen",
-      "Wo hilft die Trennung? Wo reicht sie allein nicht?"
+      "Beschreiben und Urteilen trennen",
+      "Andere Sicht fair aufnehmen",
+      "Mir noch unklar"
     ],
     "loesung": {
       "verbindungen": [
@@ -570,7 +570,7 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "S. 388: Titel, Urheberschaft, Ort und Zeit nennen; Wesentliches kurz in eigenen Worten, ohne Deutung oder Wertung. S. 389: Genau und anschaulich beobachten, geordnet und in der Gegenwart schreiben.",
+                "text": "Inhalt (S. 388): Titel, Urheberschaft, Figuren, Ort, Zeit, Haupthandlung in eigenen Worten. Grenze (S. 388): Ausschmückende Details streichen; keine Deutung, Wertung oder direkte Rede. Beobachtung (S. 389): genau, anschaulich, klar gegliedert, kurze Sätze, Gegenwart.",
                 "quelle": "Kap. 17.2, S. 388–389"
               },
               {
@@ -580,7 +580,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Nach S. 388 nenne ich Titel und Urheberschaft. Nach S. 389 beschreibe ich ein hör- oder sichtbares Detail. Wertende Wörter kommen erst ins Urteil.",
+                "text": "Nach S. 388 nenne ich Titel und wer es gemacht hat. Nach S. 389 beschreibe ich ein hör- oder sichtbares Detail. Wertende Wörter kommen erst ins Urteil.",
                 "quelle": "S. 388–389; LF2"
               },
               {
@@ -622,8 +622,8 @@
           ],
           "fragen_fertig_wenn": [
             [
-              "Inhalt, Grenze und Beobachtung mit Seiten belegt",
-              "Fundstellen notiert"
+              "Inhalt und Grenzen (S. 388) notiert",
+              "Merkmale der Beschreibung (S. 389) notiert"
             ],
             [
               "beobachtbares Detail und wertendes Wort genannt",
@@ -639,21 +639,21 @@
             "seiten": "S. 388–389",
             "thema": "Inhaltsangabe und genaue Beschreibung"
           },
-          "auftrag": "Lesen Sie Kap. 17.2, S. 388–389. Halten Sie zu a) drei Funde fest und wenden Sie sie in b) an."
+          "auftrag": "Lesen Sie Kap. 17.2, S. 388–389. Halten Sie zu a) drei Funde fest und trennen Sie in b) Beobachtung und Wertung an Ihrem Werk."
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 18.3 · eigenes Urteil ↔ andere Sicht",
           "pol_typ": "position_gegenposition",
-          "text": "Was spricht aus Sicht anderer für Ihr Werk (S. 419)? Begründen Sie zu zweit Ihr Urteil mit zwei Werkbelegen und antworten Sie auf Rückfrage und Einwand. Danach Rollenwechsel.",
+          "text": "Was ist der stärkste Grund von jemandem, der das Werk anders sieht oder gemacht hat (S. 419)? Begründen Sie zu zweit Ihr Urteil mit zwei Stellen daraus und antworten Sie auf Rückfrage und Einwand. Dann Rollentausch.",
           "liefert": "andere Sicht mit eigener Antwort darauf",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Wer zuhört, fragt nach einem Beleg. Notieren Sie, was trägt, und nennen Sie einen Einwand.",
-              "Wer spricht, antwortet und sagt, was vom Einwand gilt."
+              "Erst Denkhilfe füllen. Zuhörend: Stelle erfragen, Stichwort notieren, stärksten Einwand.",
+              "Sprechend: mit Stelle im Werk antworten und festhalten, was vom Einwand gilt."
             ],
             "satzanfaenge": [
               "«Auf andere wirkt es anders, weil …»",
@@ -688,7 +688,7 @@
         "titel": "Denkhilfe zu LF4",
         "spalten": [
           "Urteil und Grund",
-          "Grund der anderen",
+          "Stärkster Grund der anderen",
           "Meine Antwort"
         ],
         "hinweis": "Halten Sie die drei Punkte in einem Fund fest. Nutzen Sie sie für die Antwort und das Gespräch.",
@@ -709,7 +709,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für die Regeln der Beschreibung (S. 5)",
         "beispiel": [
-          "Zum Thema eine Frage stellen und Stichwort mit Seite notieren."
+          "Beispiel: Frage zum Thema stellen · Stichwort notieren (Seitenzahl)."
         ]
       },
       "scaffold_90": "Die Fundzeilen auf S. 5 helfen beim Prüfen. Das Beispiel auf S. 8 zeigt die Rezension.",
@@ -720,7 +720,8 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für die Regeln der Beschreibung"
+          "fuer": "für die Regeln der Beschreibung",
+          "kurz_beispiel": "Beispiel: Frage zum Thema stellen · Stichwort notieren (Seitenzahl)."
         },
         "lf4": {
           "ref": "lm-16-1-diskussion",
@@ -755,45 +756,45 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "07:15: Die Theaterredaktorin beschreibt Bühnenformen und Bewegungen, wertet aber schon die Kostüme. 08:09: Musik reisst mit; sie nennt die Musik als Grund. 09:00: Das Liveorchester lohnt sich. 09:16: Sie lobt das Ensemble und kritisiert die erste Hälfte.",
+                "text": "07:15 Theaterredaktorin (beschreibt + wertet): Bühnenformen/Bewegung beschrieben, Kostüme gewertet («beeindruckend»). 08:09 (begründet): Musik reisst mit, nicht Inhalt. 09:16 (wertet): erste Hälfte angespannt, Ensemble überzeugt. Auch: 08:07 Gesprächsleitung fragt nach; 09:00 Liveorchester gelobt.",
                 "quelle": "07:15–09:16"
               },
               {
                 "label": "b)",
-                "text": "Eigene Beobachtung: Was ich sehe oder höre, kann ich ohne Lob oder Kritik sagen. «Fast ohne Worte» beschreibt den Film aus der Situation, «packend» wertet ihn.",
+                "text": "Eigene Beobachtung: «Fast ohne Worte» beschreibt den Film der Situation, «packend» wertet ihn (beim eigenen Werk analog).",
                 "quelle": "07:15; eigenes Werk"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Wie bei 07:15 nenne ich ein Detail der Gestaltung. Meine Wertung und ihren Grund setze ich getrennt ins Urteil.",
+                "text": "Wie bei 07:15 nenne ich sicht- oder hörbare Details; Wertung und Grund (wie 08:09) stehen erst im Urteil.",
                 "quelle": "07:15 / 08:09; LF2"
               },
               {
                 "label": "Gut, wenn",
-                "text": "Drei Funde mit Zeitmarke; Mischformen erkannt; prüfbare Regel für die eigene Beschreibung.",
+                "text": "Drei Funde mit Rolle/Marke, Mischstelle (oder Trennung im Ersatz) erkannt, Prüfpunkte.",
                 "quelle": "07:15–09:16; LF2"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "01:21: Handlung mit Rückblicken. 02:03: Der Film gefällt; als Grund nennt die Redaktorin die Geschichte der Aussenseiter.",
-                "quelle": "01:21–02:43"
+                "text": "01:21 Filmredaktorin beschreibt (Handlung, Rückblicke); 01:56 Gesprächsleitung fragt nach Urteil; 02:03 Filmredaktorin wertet (überrascht, wie gut) und begründet (Aussenseiter-Story). Hier getrennt.",
+                "quelle": "01:21–02:03"
               },
               {
                 "label": "Hinweis",
-                "text": "Marken der ganzen Sendung aus dem Transkript, etwa ±10 Sekunden.",
+                "text": "Marken der ganzen Sendung (Transkript, ca. ±10 Sek.).",
                 "quelle": "Archivtranskripte"
               }
             ]
           },
           "anlass": "«Mich hat er nicht überzeugt.»",
           "fragen": [
-            "Notieren Sie je einen Fund für Beschreibung, Wertung und Begründung: Wer spricht, mit welcher Absicht? Wo mischt die Kritik Beschreibung und Wertung?",
+            "Notieren Sie je einen Fund für Beschreibung, Wertung und Begründung: Wer spricht, mit welcher Absicht? Trennt die Kritik Beschreibung und Wertung, oder mischt sie beides an einer Stelle?",
             "Notieren Sie zu Ihrem Werk aus LF2 eine Beobachtung und eine Wertung. Welches Wort zeigt, dass Sie werten?"
           ],
           "fragen_hilfen": [
             {
               "strategien": [
-                "Beim zweiten Hören Rollen und Zeitmarken notieren."
+                "Beim zweiten Hören Rollen, Zeitmarken und Mischstellen notieren."
               ]
             },
             {
@@ -818,8 +819,8 @@
           ],
           "fragen_fertig_wenn": [
             [
-              "Beschreibung, Wertung und Grund mit Marken belegt",
-              "Fundstellen notiert"
+              "Beschreibung, Wertung und Grund mit Marke belegt",
+              "geprüft, ob die Kritik beides mischt oder trennt"
             ],
             [
               "beobachtbares Detail und wertendes Wort genannt",
@@ -836,14 +837,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 18.3 · eigenes Urteil ↔ andere Sicht",
           "pol_typ": "position_gegenposition",
-          "text": "Was spricht aus Sicht anderer für Ihr Werk (S. 419)? Begründen Sie zu zweit Ihr Urteil mit zwei Werkbelegen und antworten Sie auf Rückfrage und Einwand. Danach Rollenwechsel.",
+          "text": "Was ist der stärkste Grund von jemandem, der das Werk anders sieht oder gemacht hat (S. 419)? Begründen Sie zu zweit Ihr Urteil mit zwei Stellen daraus und antworten Sie auf Rückfrage und Einwand. Dann Rollentausch.",
           "liefert": "andere Sicht mit eigener Antwort darauf",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Wer zuhört, fragt nach einem Beleg. Notieren Sie, was trägt, und nennen Sie einen Einwand.",
-              "08:09, 09:00: Kritik und Lob. Antworten Sie auf den Einwand."
+              "Zuhörend: nach einer Stelle fragen, stärksten Punkt notieren und stärksten Einwand nennen.",
+              "Sprechend: mit Stelle im Werk antworten und festhalten, was vom Einwand gilt."
             ],
             "satzanfaenge": [
               "«Auf andere wirkt es anders, weil …»",
@@ -885,13 +886,13 @@
         {
           "ref": "q-241b-vertiefung-1",
           "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Wo beschreibt die Kritik das Spiel, wo urteilt sie – und was schränkt ihr Lob am Schluss ein?",
+          "leitfrage_vertiefung": "Wo beschreibt die Kritik, wo urteilt sie – was schränkt das Lob ein?",
           "erwartung": "Die ersten zwei Absätze sagen, worum es geht und wie gespielt wird, im Ton aber schon wertend. Absätze 3 und 4 schildern, wie Bild und Ton wirken, und werten mit Vergleichen. Das Fazit empfiehlt das Spiel klar und schränkt ein: Beim Umfang der Geschichte liegt es hinter zwei bekannten Spielfiguren. (Kritik von 2018.)"
         },
         {
           "ref": "q-241b-vertiefung-2",
           "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Ein Mensch erwacht als Ungeziefer. Womit begründen beide ihr Urteil, und bleiben sie fair?",
+          "leitfrage_vertiefung": "Ein Mensch erwacht als Ungeziefer: Womit begründen beide, bleiben sie fair?",
           "erwartung": "Kritiker: gealtert (06:25); seine Kunstgriffe kennt man heute, und was im Zimmer geschieht, bekäme heute halb so viel Platz (06:33–06:45). Kritikerin: nicht gealtert (07:27); viele Junge lesen es freiwillig, seine Fragen bleiben (07:31–08:08). Fair (Deutung): Er würdigt zuerst die Bedeutung des Werks (05:46–06:15); beide reden in Ich-Form über das Werk, nicht übereinander. (Rollen erschlossen; Stand: Untertitel von SRF, Video nicht gegengesehen.)"
         }
       ],
@@ -902,9 +903,9 @@
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
         "fuer": "für Rollen, Aussagen und Zeitmarken (S. 5)",
-        "kurz_beispiel": "01:12 · Moderator fragt. 01:25 · Kritikerin nennt einen Grund.",
+        "kurz_beispiel": "Beispiel (Konzertkritik): Zeitmarke · Moderator fragt · Kritikerin begründet Lob.",
         "beispiel": [
-          "01:12 · Moderator fragt. 01:25 · Kritikerin nennt einen Grund."
+          "Beispiel (Konzertkritik): Zeitmarke · Moderator fragt · Kritikerin begründet Lob."
         ]
       },
       "scaffold_90": "Die Fundzeilen auf S. 5 helfen beim Prüfen. Das Beispiel auf S. 8 zeigt die Rezension.",
@@ -916,7 +917,7 @@
         "lf3": {
           "ref": "lm-17-2-stichwortnotizen",
           "fuer": "für Rollen, Aussagen und Zeitmarken",
-          "kurz_beispiel": "01:12 · Moderator fragt. 01:25 · Kritikerin nennt einen Grund."
+          "kurz_beispiel": "Beispiel (Konzertkritik): Zeitmarke · Moderator fragt · Kritikerin begründet Lob."
         },
         "lf4": {
           "ref": "lm-16-1-diskussion",
