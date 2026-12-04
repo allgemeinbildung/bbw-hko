@@ -23,7 +23,7 @@
       "ort": "eigener Wohnort"
     },
     "emotion_tag": "",
-    "text": "Ich helfe im Quartiertreff mit. Morgen zeige ich neuen Helfenden in einer kurzen Einweisung, wie wir Dinge am Tauschregal entgegennehmen. Vorher habe ich nur ein kurzes Übungsfenster. Auf dem gültigen Abholzettel steht: «Reservierte Dinge mit Abholcode kommen ins Nebenfach. Freie Dinge kommen ins offene Fach.» Eine KI hat mir eine Merkhilfe gemacht. Darin steht: «Alles kommt ins offene Fach.» Dazu bietet sie mir einen fertigen Sprechtext an. Wie entscheide ich, welche schnelle Hilfe ich verwende, was ich selbst prüfe und woran ich erkenne, dass ich die Einweisung selbst erklären kann?",
+    "text": "Ich helfe im Quartiertreff mit. Morgen zeige ich neuen Helfenden in einer kurzen Einweisung, wie wir Dinge am Tauschregal entgegennehmen. Vorher habe ich nur ein kurzes Übungsfenster. Auf dem gültigen Abholzettel steht: «Satz 1: Reservierte Dinge mit Abholcode kommen ins Nebenfach. Satz 2: Freie Dinge kommen ins offene Fach.» Eine KI hat mir eine Merkhilfe gemacht: «(1) Freie Dinge kommen ins offene Fach. (2) Alles kommt ins offene Fach, auch Dinge mit Abholcode.» Dazu bietet sie mir einen fertigen Sprechtext an. Wie entscheide ich, welche schnelle Hilfe ich verwende, was ich selbst prüfe und woran ich erkenne, dass ich die Einweisung selbst erklären kann?",
     "leitfrage": "Wie entscheide ich, welche schnelle Hilfe ich verwende, was ich selbst prüfe und woran ich erkenne, dass ich die Einweisung selbst erklären kann?",
     "aktivierte_trade_offs": [
       "Schnelle Hilfe vs. selbst zeigen, was ich kann",
@@ -40,7 +40,7 @@
         },
         {
           "hf_letter": "B",
-          "scene_element": "Die Merkhilfe der KI weist alles dem offenen Fach zu; der gültige Zettel trennt reservierte und freie Dinge. Die Aussage muss an der Stelle im Zettel geprüft werden, bevor sie weitergegeben wird."
+          "scene_element": "Die Merkhilfe der KI weist auch Reserviertes dem offenen Fach zu; der gültige Zettel trennt reservierte und freie Dinge. Jede Aussage muss an der Stelle im Zettel geprüft werden, bevor sie weitergegeben wird."
         }
       ],
       "new_dimensions": []
@@ -65,7 +65,7 @@
         {
           "nr": 2,
           "typ": "Anwenden",
-          "frage": "Prüfen Sie die Aussage der KI-Merkhilfe am gültigen Zettel: Welche Stelle stützt sie, welche widerspricht ihr?",
+          "frage": "Prüfen Sie die beiden Aussagen der KI-Merkhilfe am gültigen Zettel: Welche Stelle stützt eine Aussage, welche widerspricht einer?",
           "k_stufe": 3
         },
         {
