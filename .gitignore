@@ -4,9 +4,9 @@ node_modules/
 dist/
 .vercel/
 .astro/
-# Die Generator-Skills unter .claude/skills/ sind Projektinhalt (sie tragen den
-# nRLP-/Lehrmittel-Crosswalk und die Didaktik-Regeln) und werden versioniert.
-# Nur die maschinenlokalen Einstellungen bleiben draussen.
+# Die Generator-Skills unter .claude/skills/ liegen nur lokal (seit 04.12.2026
+# nicht mehr im oeffentlichen Repo). Auch die maschinenlokalen Einstellungen bleiben draussen.
+.claude/skills/
 .claude/settings.local.json
 CLAUDE.md
 abu-plattform-supabase-handoff.md
