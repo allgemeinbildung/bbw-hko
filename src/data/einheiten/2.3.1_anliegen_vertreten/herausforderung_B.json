@@ -1,6 +1,7 @@
 {
   "id": "2.3.1_anliegen_vertreten_hf_B",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "2.3",
   "modul_titel": "Meinungen bilden und mitgestalten — mitreden und mitgestalten",
   "lehrgang": "EFZ_3J",
@@ -56,7 +57,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Klare eigene Position vs. Verständnis für die Gegenseite",
-    "hint": "Wer fest bei der eigenen Meinung bleibt, wirkt klar. Wer auf die Gegenseite eingeht, wird eher gehört. Wie viel von beidem wollen Sie?"
+    "hint": "Sie wollen Ihre Position vertreten. Um andere zu gewinnen, müssen Sie auch ihre Gründe verstehen."
   },
   "quellen_anker": [
     {
@@ -90,7 +91,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Am Ende führen Sie eine Diskussion in der Gruppe und halten das Ergebnis fest. LF1 liefert den Aufbau eines Arguments und das Ziel der Diskussion, LF2 Ihr erstes Argument, LF3 einen belegten Befund zur Gegenseite, LF4 Ihre Position mit einer Antwort auf den stärksten Einwand.",
+  "leitfragen_intro": "LF1 klärt Argument und Ergebnis, LF2 liefert Ihr erstes Argument. In LF3 gehen Sie auf die Gegenseite ein. In LF4 legen Sie Ihre Position und die Antwort auf einen Einwand fest.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -147,7 +148,11 @@
             "quelle": "Kap. 16.1, S. 366"
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "alle drei Teile und Ergebnisse genannt",
+        "Killerphrase vom Argument unterschieden"
+      ]
     },
     {
       "nr": 2,
@@ -167,7 +172,7 @@
           "«Denn …»",
           "«Das zeigt sich zum Beispiel, wenn …»"
         ],
-        "produkt": "Behauptung, Begründung und Beispiel kommen als erstes Argument auf Ihre Diskussionskarte (S. 7)."
+        "produkt": "Behauptung, Begründung und Beispiel kommen als erstes Argument auf Ihre Diskussionskarte (S. 9)."
       },
       "loesung": {
         "kern": "Eigene Meinung nach 3B, im eigenen Alltag verankert",
@@ -194,44 +199,52 @@
             "text": "Nur eine Behauptung ohne Begründung, oder das Beispiel ist eine zweite Behauptung statt eines Belegs."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Behauptung und Grund passen zusammen",
+        "ein Beispiel aus Ihrem Alltag stützt den Grund"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Gruppendiskussion mit Diskussionskarte und Ergebnisnotiz",
     "titel": "Meine Diskussionskarte und Ergebnisnotiz",
-    "format_detail": "Sie diskutieren zu viert rund zehn Minuten über das Stimmrechtsalter 16. Auf S. 7 bereiten Sie die Diskussionskarte vor: zwei Argumente nach dem 3B-Schema, eine Regel, Wendung oder einen Grund, mit dem Sie auf die Gegenseite eingehen, Ihre Position in einem Satz, den stärksten Einwand und Ihre Antwort darauf. In der Runde eröffnet jede Person kurz (Methodenkarte Statement), dann werden Argumente vorgetragen und Einwände beantwortet; eine Person fasst am Schluss zusammen. Danach hält jede Person ihre Ergebnisnotiz fest (Konsens, Kompromiss oder Dissens und ein Punkt der Gegenseite, den sie gelten lässt) und holt aus der Gruppe eine Rückmeldung in einem Satz ein.",
-    "beschreibung": "Ich bereite meine Position mit zwei Argumenten und einer Antwort auf den stärksten Einwand vor, vertrete sie in der Gruppe und halte fest, wo wir am Ende stehen.",
+    "format_detail": "Auf S. 9 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten.",
+    "beschreibung": "Ich bereite Position, zwei Argumente und eine Antwort auf den stärksten Einwand vor, vertrete sie in der Gruppe und halte das Ergebnis fest.",
     "schritte": [
       {
         "label": "01 Argument und Ziel klären",
-        "hint": "Notieren Sie aus LF1 oben auf der Diskussionskarte die drei Teile eines Arguments und die drei möglichen Ergebnisse."
+        "hint": "Notieren Sie aus LF1 die 3B und die drei Ergebnisse.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Meine Meinung begründen",
-        "hint": "Schreiben Sie Ihr Argument aus LF2 auf die Karte. Ergänzen Sie ein zweites nach demselben Schema, aus Ihrem Alltag oder dem Raster."
+        "hint": "Ergänzen Sie LF2 um ein zweites Argument aus Alltag oder Quelle.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Auf Gegenseite eingehen",
-        "hint": "Notieren Sie aus LF3 mit Beleg, wie Sie zeigen, dass Sie die Gegenseite verstehen. Deren stärksten Einwand beantworten Sie in Schritt 04."
+        "hint": "Zeigen Sie mit LF3, wie Sie auf die Gegenseite eingehen.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Position festlegen",
-        "hint": "Tragen Sie aus LF4 Ihre Position in einem Satz, den stärksten Einwand und Ihre Antwort darauf ein."
+        "hint": "Nutzen Sie LF4: Position, stärkster Einwand und 3B-Antwort.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Diskussion führen",
-        "hint": "Zu viert, rund zehn Minuten: Eröffnung je Person (Karte 1, S. 6), Argument, Antwort; jemand fasst zusammen. Notiz und Rückmeldung: S. 7."
+        "hint": "Alle fragen, antworten, geben Rückmeldung; jemand fasst zusammen.",
+        "fundstelle": "S. 9"
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Produktkarte auf S. 9",
     "abgaben": [
-      "Karte: zwei Argumente, Bezug zur Gegenseite, Position, Einwand, Antwort",
-      "Ergebnisnotiz: Konsens, Kompromiss oder Dissens, ein Punkt der Gegenseite",
-      "Eine Rückmeldung aus der Gruppe in einem Satz"
+      "Diskussionskarte: Argumente, Bezug, Position, Einwand, Antwort",
+      "Ergebnisnotiz: Ergebnis, anerkannter Punkt, Rückmeldung"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: Familienrat – Abendessen ohne Handy?",
+      "titel": "Beispiel: Abendessen ohne Handy?",
       "legende": [],
       "bloecke": [
         {
@@ -239,7 +252,7 @@
           "wechsel": [
             {
               "wer": "Ich",
-              "text": "Ich bin dafür. Beim Essen reden wir sonst kaum: Gestern erzählte niemand vom Tag."
+              "text": "Ich bin dafür. Gestern hörte mir keiner zu."
             },
             {
               "wer": "Bruder",
@@ -251,11 +264,11 @@
             },
             {
               "wer": "Vater",
-              "text": "Ich warte abends oft auf Anrufe vom Geschäft."
+              "text": "Ich warte abends auf Anrufe vom Geschäft."
             },
             {
               "wer": "Ich",
-              "text": "Verstehe. Dann liegt dein Handy laut auf der Kommode, nicht am Tisch."
+              "text": "Verstehe. Dann liegt dein Handy laut auf der Kommode."
             }
           ]
         },
@@ -263,13 +276,13 @@
           "titel": "Ergebnisnotiz",
           "eintraege": [
             {
-              "text": "Ergebnis: Kompromiss – Handys weg vom Tisch, das des Vaters bleibt hörbar."
+              "text": "Ergebnis: Kompromiss – Handys weg, das des Vaters bleibt hörbar."
             },
             {
               "text": "Das lasse ich gelten: Wer auf einen Anruf wartet, braucht eine Ausnahme."
             },
             {
-              "text": "Rückmeldung Vater: «Du hast zugehört, bevor du geantwortet hast.»"
+              "text": "Vater: «Du bist auf meinen Grund eingegangen.»"
             }
           ]
         }
@@ -342,27 +355,27 @@
       "kn_kriterium": "Argumentation",
       "dimension": "SuK",
       "stufen": [
-        "Aussagen stehen ohne Begründung nebeneinander.",
-        "Begründungen sind angedeutet, aber lückenhaft oder ohne Beispiel.",
-        "Behauptungen sind nachvollziehbar begründet und mit einem Beispiel gestützt.",
-        "Schlüssig begründet; ein Gegenargument wird aufgenommen und beantwortet, Folgen werden genannt."
+        "Gründe fehlen.",
+        "Ein Grund oder ein Beispiel fehlt.",
+        "Grund und Beispiel stützen die Behauptung.",
+        "Die Antwort greift den Einwand begründet auf."
       ],
-      "indikator_produkt": "Die Karte trägt Begründung und Beispiel; der Einwand wird beantwortet, nicht übergangen."
+      "indikator_produkt": "Zwei 3B-Argumente und eine Antwort auf den Einwand."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
       "dimension": "Ges",
       "stufen": [
-        "Keine eigene Position erkennbar.",
-        "Eine Position ist angedeutet, bleibt aber unklar oder unbegründet.",
-        "Klare Position in Ich-Form, nachvollziehbar begründet.",
-        "Begründete Position in Ich-Form; das Spannungsfeld und berechtigte Punkte der Gegenseite werden anerkannt."
+        "Eine Position fehlt.",
+        "Die Position bleibt unklar.",
+        "Die Position in Ich-Form ist begründet.",
+        "Die Notiz würdigt einen Punkt der Gegenseite."
       ],
-      "indikator_produkt": "Karte und Notiz nennen die eigene Haltung in Ich-Form und einen Punkt der Gegenseite."
+      "indikator_produkt": "Karte und Notiz zeigen Ihre Haltung und einen anerkannten Punkt."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt eine Diskussion mit Einwand und Antwort; die Satzanfänge helfen beim Formulieren.",
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt einen Einwand und eine Antwort.",
     "scaffold_100": "Plus: Übernehmen Sie in der Runde einmal die Gegenseite und vertreten Sie deren stärkstes Argument nach dem 3B-Schema."
   },
   "methoden": [
@@ -488,7 +501,7 @@
         ]
       },
       "quercheck": [
-        "Ja, wenn die Karte eine Position in einem Satz und zwei Argumente mit Behauptung, Begründung und Beispiel trägt (LF2, Karte S. 7).",
+        "Ja, wenn die Karte eine Position in einem Satz und zwei Argumente mit Behauptung, Begründung und Beispiel trägt (LF2, Karte S. 9).",
         "Ja, wenn ich eine Killerphrase ansprechen, zurückfragen («Warum sagst du das?») und zusammenfassen kann (LF1 und Kap. 16.1, S. 367)."
       ],
       "mitnahme": [
@@ -510,9 +523,9 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster mit vier Zeilen, je mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "a) Aussagen mit Fundstellen",
+        "b) Situation in der Klasse mit dem Fund verbunden",
+        "c) Belegter Beitrag für Schritt 03"
       ]
     },
     {
@@ -541,7 +554,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster und Befund, LF4: Position und Einwand, Karte beginnen",
+      "text": "LF3: Gegenseite verstehen, LF4: Position und Einwand, Karte beginnen",
       "aktiv": false
     },
     {
@@ -563,7 +576,7 @@
   "sk_anker": [
     {
       "sk": 7,
-      "wo": "leitfragen[2] + handlungsprodukt.schritte[2] — nachvollziehen, was die Gegenseite meint und wie man auf sie eingeht, und das im Befund festhalten"
+      "wo": "LF3 und Schritt 03: nachvollziehen und belegen, wie ich auf die Gegenseite eingehe"
     },
     {
       "sk": 5,
@@ -581,97 +594,103 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 16.1 | S. 367",
-          "text": "Werten Sie Ihr Raster zu S. 367 im Lehrmittel aus: Welche Regeln und Wendungen helfen, wenn zwei Meinungen hart aufeinandertreffen? Halten Sie in zwei bis drei Sätzen fest, was Sie davon in Ihrer Runde einsetzen.",
+          "text": "Formulieren Sie für Schritt 03 eine Regel oder Wendung mit Seite. Zeigen Sie in einem Satz, wie Sie sie in Ihrer Runde nutzen.",
           "liefert": "belegter Befund zum Umgang mit der Gegenseite",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 16.1 | S. 367",
-            "auftrag": "Lesen Sie im Lehrmittel Kap. 16.1, S. 367. Die erste Zeile ist ein Beispiel. Suchen Sie drei weitere Aussagen zu Regeln, Killerphrasen oder Wendungen und ordnen Sie je einen Begriff aus LF1 oder dem Glossar (S. 8) zu.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 367, Killerphrasen",
-              "stoppt Widerspruch",
-              "«Das ist eben so!»",
-              "Killerphrase"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Suchen Sie auf S. 367 in den Regeln, bei den Reaktionen und bei den Wendungen."
+              "Greifen Sie einen konkreten Satz der Gegenseite auf."
             ],
             "satzanfaenge": [
-              "«Laut Lehrmittel hilft es, wenn …»",
-              "«In unserer Runde setze ich … ein, weil …»"
+              "«Habe ich Sie richtig verstanden: …?»"
             ],
-            "produkt": "Für Schritt 03: eine Regel oder Wendung mit Seite, mit der Sie auf die Gegenseite eingehen."
+            "produkt": "Übernehmen Sie den Beitrag in Schritt 03."
           },
           "loesung": {
             "kern": "S. 367: Killerphrasen, Reaktionen, Regeln, Wendungen",
             "quelle_ref": "Kap. 16.1 | S. 367",
-            "quelle_stand": "2026-10-02",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Killerphrasen sind Scheinargumente ohne Absicht zu überzeugen; Reaktion: sie ansprechen oder mit Fragen präzisieren lassen («Warum sagen Sie das?»). Regeln: zurückfragen, in der Ich-Form sprechen, die Sache angreifen statt die Person. Wendungen: auf Beiträge eingehen.",
-                "quelle": "Kap. 16.1, S. 367"
+                "label": "a)",
+                "text": "S. 367: Eine Killerphrase soll Widerspruch abwürgen. Man kann sie ansprechen oder nachfragen. Eine Regel ist, in Ich-Form zu sprechen. Eine Wendung zum Verständnis fasst den Beitrag in eigenen Worten zusammen. Auch andere passende Regeln oder Wendungen auf S. 367 gelten."
               },
               {
-                "label": "Auch gültig",
-                "text": "Genau zuhören, nicht unterbrechen, beim Thema bleiben; Verständnis sichern (Gesagtes in eigenen Worten wiederholen); klären, wenn es unübersichtlich wird («Ich fasse zusammen»); Wort ergreifen, behalten, abgeben.",
-                "quelle": "Kap. 16.1, S. 367"
+                "label": "b)",
+                "text": "«Das ist doch einfach so!» schliesst Widerspruch ab. Mit einer Rückfrage nach dem Grund kann ich wieder über die Sache sprechen (S. 367). Die Seite nennt keine Gründe zur Altersgrenze."
               },
               {
-                "label": "Begriffe",
-                "text": "Killerphrase steht in LF1; die Regel «Fragen Sie zurück» (→ Rückfrage) und die acht Diskussionsregeln stehen auf S. 367 und zählen als Glossarbegriffe. «denn» → Begründung ist Deutung der Lernenden; sie gilt, wenn sie erklärt ist."
+                "label": "c) Beispiel",
+                "text": "Wenn jemand sagt, das sei einfach so, frage ich: «Was spricht für dich dagegen, mit 16 abzustimmen?» Danach wiederhole ich den Grund in eigenen Worten (Rückfrage und Verständnis sichern, S. 367)."
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig, wenn er mindestens eine Regel oder Wendung mit Seite nennt und sagt, wann sie in der eigenen Runde zum Einsatz kommt, etwa bei einer Killerphrase des Gegenübers."
+                "label": "Gut, wenn",
+                "text": "a) belegt vier Funde auf S. 367. b) verbindet einen Fund mit der Pause. c) formuliert eine Regel oder Wendung, die in der eigenen Runde einsetzbar ist, mit Seite."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 367, Killerphrasen",
-                "stoppt Widerspruch",
-                "«Das ist eben so!»",
-                "Killerphrase"
+            ]
+          },
+          "anlass": "«Ich will meine Meinung so begründen, dass die anderen sie nachvollziehen können, und ich will verstehen, was mein Banknachbar wirklich meint.»",
+          "fragen": [
+            "Was ist eine Killerphrase? Finden Sie eine Reaktion darauf, eine Diskussionsregel und eine Wendung zum Verstehen. Notieren Sie jeweils die Seite.",
+            "In der Pause ruft jemand «Das ist doch einfach so!». Welcher Fund hilft Ihnen, den Grund hinter dem Ausruf zu erfahren?"
+          ],
+          "auftrag": "Lesen Sie Kap. 16.1, S. 367. Bearbeiten Sie a) und b) mit Seitenzahl.",
+          "abschnitt": {
+            "kap": "16.1",
+            "seiten": "S. 367",
+            "thema": "Diskussionsregeln und Wendungen"
+          },
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie die Abschnitte zu Regeln, Killerphrasen und Wendungen."
               ],
-              [
-                "S. 367, Reaktionen",
-                "Killerphrase ansprechen, nachfragen",
-                "«Warum sagen Sie das?»",
-                "Rückfrage"
-              ],
-              [
-                "S. 367, Regeln",
-                "Ich-Form, Sache statt Person",
-                "Regeln 5 und 8 von 8",
-                "Diskussionsregel"
-              ],
-              [
-                "S. 367, Wendungen",
-                "auf Beiträge eingehen",
-                "«leuchtet mir nicht ein, denn»",
-                "Begründung"
+              "satzanfaenge": [
+                "«Beim Klären hilft laut S. …»"
               ]
+            },
+            {
+              "strategien": [
+                "Achten Sie darauf, welche Antwort das Gespräch öffnet."
+              ],
+              "satzanfaenge": [
+                "«Ich würde …, damit …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde auf einem Blatt mit diesen Angaben.",
+              "kopf": [
+                "Fachwort",
+                "Seite",
+                "Aussage oder Beispiel"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "vier Funde mit Fundstelle",
+              "wichtigste Aussage im Heft"
             ],
-            "befund": "Laut S. 367 spreche ich eine Killerphrase an oder frage nach: «Warum sagen Sie das?» Ich spreche in der Ich-Form und greife die Sache an, nicht meinen Banknachbarn. Auf seine Beiträge gehe ich mit «… leuchtet mir nicht ein, denn» ein."
-          }
+            [
+              "ein Fund auf Ihre Situation bezogen",
+              "Folgerung kurz begründet"
+            ]
+          ],
+          "fertig_wenn": [
+            "ein Beleg mit Fundstelle",
+            "Baustein für Schritt 03 formuliert"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 17.3 · meine Position ↔ stärkster Einwand",
           "pol_typ": "position_gegenposition",
-          "text": "Halten Sie Ihre Position zum Stimmrechtsalter 16 und den stärksten Einwand dagegen fest. Entscheiden Sie, ob Sie bleiben oder anpassen, und begründen Sie Ihre Antwort auf den Einwand.",
+          "text": "Bleiben Sie trotz des stärksten Einwands bei Ihrer Position? Begründen Sie Ihre Antwort nach 3B und nennen Sie eine Folge.",
           "liefert": "Position mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -685,7 +704,7 @@
               "«Der stärkste Einwand dagegen ist …»",
               "«Darum bleibe ich dabei / passe ich an: …»"
             ],
-            "produkt": "Position, Einwand und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 7)."
+            "produkt": "Position, Einwand und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 9)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Position ↔ Einwand, Entscheid",
@@ -700,7 +719,11 @@
               "beispiel_pol_2": "Ich bin gegen das Stimmrechtsalter 16, weil für mich das Stimmrecht zur vollen Verantwortung mit 18 gehört. Der stärkste Einwand: Wer mit 16 eine Lehre macht, trägt schon Verantwortung und ist lange betroffen. Diesen Punkt lasse ich gelten und passe an: Ich trage mit, dass die Klasse beide Sichtweisen vorstellt, denn so wird auch die Sicht der 16-Jährigen gehört. Ein Beispiel: Mein Banknachbar hat seine Lehre mit 16 begonnen. Annahme: Wir einigen uns sonst nicht. (Gründe: Fallüberlegung; Voraussetzungen: Kap. 3.2, S. 95.)",
               "nicht_tragfaehig": "Eine Position ohne Einwand, oder ein Einwand, der nur abgewertet wird («Das ist doch Unsinn»), genügt nicht."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Einwand und 3B-Antwort genannt",
+            "Entscheid: bleiben oder anpassen"
+          ]
         }
       ],
       "kasten_s4": {
@@ -726,114 +749,142 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 16.1 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
         "beispiel": [
-          "Merkblatt Hausordnung, Abschnitt 2 · Velos gehören in den Unterstand · «ab 22 Uhr Ruhe» (Beispielwert) · → Hausregel"
+          "Frage: Wie beginnt die Sitzung? Notiz: Ziel nennen (S. 12)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 6 zeigt eine Diskussion mit Einwand und Antwort; im Raster auf S. 3 ist die erste Zeile schon ausgefüllt."
+      "scaffold_90": "Suchen Sie gemeinsam einen Fund im Lehrmittel. Das Produktbeispiel steht auf S. 8.",
+      "bruecke": [
+        "«Das Lehrmittel rät zu … (S. …).»",
+        "«In unserer Runde sage ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Wie beginnt die Sitzung? Notiz: Ziel nennen (S. 12)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Antwort auf den Einwand",
+          "kurz_beispiel": "Ich würde den Raum teilen. Dann können beide Gruppen arbeiten. Gestern blieb die Werkbank am Fenster frei."
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Welche Gründe nennen beide Seiten zum Stimmrechtsalter 16, und was will, wer so spricht? Halten Sie in zwei bis drei Sätzen fest, auf welchen Grund der Gegenseite Sie eingehen müssen.",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie für Schritt 03 eine Rückfrage zu diesem Grund. Notieren Sie dazu die Zeitmarke und was Sie damit klären wollen.",
           "liefert": "belegter Befund zum Umgang mit der Gegenseite",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-231b-pflicht",
-            "spalten": [
-              "Wer spricht",
-              "Kernaussage",
-              "Absicht",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst das Raster in Stichworten, dann schreiben Sie den Befund.",
-              "Notieren Sie zu jeder Zeile die Zeitmarke und wer gerade spricht."
+              "Greifen Sie einen konkreten Satz der Gegenseite auf."
             ],
             "satzanfaenge": [
-              "«Bei … sagt die Befürworter-/Gegnerseite, dass …»",
-              "«Für meine Runde heisst das: …»"
+              "«Habe ich Sie richtig verstanden: …?»"
             ],
-            "produkt": "Für Schritt 03: ein Grund der Gegenseite mit Zeitmarke, auf den Sie eingehen."
+            "produkt": "Übernehmen Sie den Beitrag in Schritt 03."
           },
           "loesung": {
             "kern": "Zwei Standpunkte, ihre Gründe und die Einwände",
             "quelle_ref": "q-231b-pflicht",
-            "quelle_stand": "2026-10-02",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "07:53 Befürworter: Wer mit 16 den Beruf wählt, soll mitentscheiden. 08:44 Gegner: volle Verantwortung erst mit 18; aktives und passives Wahlrecht gehören zusammen. 09:46 Moderator: Studie zur Reife. 10:05 Gegner: Studien uneinig, eine Grenze braucht es.",
-                "quelle": "Quelle, 07:53–10:05"
+                "label": "a)",
+                "text": "07:53 Befürworter: Wer mit 16 den Beruf wählt, soll mitreden. 08:44 Gegner: verbindet Stimmrecht mit Volljährigkeit und passivem Wahlrecht. 09:46 Moderator: prüft die Frage der Reife anhand einer Studie. 10:05 Gegner: bezweifelt den Schluss und verteidigt die Altersgrenze."
               },
               {
-                "label": "Auch gültig",
-                "text": "07:42 Moderator: mit 16 Schulpflicht vorbei. 10:40 Moderator: Glarus kenne das Alter 16 seit fast 20 Jahren, die Beteiligung Junger sei tief (Aussagen des Sprechers, nicht geprüft).",
-                "quelle": "Quelle, 07:42 und 10:40"
+                "label": "b)",
+                "text": "Für 16: auf Volljährigkeit eingehen (08:44). Gegen 16: auf die frühe Berufswahl eingehen (07:53). Der Grund des Banknachbarn steht im Fall offen."
               },
               {
-                "label": "Begriffe",
-                "text": "Gründe beider Seiten → Begründung; Studie und Beteiligung → Beispiel. Dass 10:05 auf den Einwand eingeht, ist Deutung der Lernenden."
+                "label": "c) Beispiel",
+                "text": "«Meinst du, dass beide Wahlrechte zusammengehören, weil sie Verantwortung verlangen?» (08:44). Ich kläre den Grund für Schritt 03."
               },
               {
-                "label": "Befund",
-                "text": "Nennt beide Standpunkte mit Grund und Zeitmarke, die Absicht und den schwersten Grund der Gegenseite."
+                "label": "Gut, wenn",
+                "text": "Vier Funde mit Rolle, Absicht und Zeit. Die Rückfrage greift einen Grund auf (z. B. 07:53 oder 08:44)."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Kein Ersatz auf der Karte. Bei Ausfall die Spur ohne Medien nutzen (Kap. 16.1, S. 367)."
               },
               {
                 "label": "Hinweis",
-                "text": "Studie (09:46), Abgaben (07:53), Glarus und Beteiligung (10:40): Aussagen der Sprechenden, nicht geprüft. Bündner Abstimmung vom 27.09.2026: Nein mit 67,4 % (abstimmungen.gr.ch, geprüft 05.10.2026)."
+                "text": "Studie (09:46), Abgaben (07:53), Beteiligung (10:40): Aussagen im Gespräch. Abstimmung: Nein."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "07:53 · Befürworter",
-                "Berufswahl mit 16, also mitentscheiden",
-                "Mitsprache für Betroffene",
-                "Begründung"
+            ]
+          },
+          "anlass": "«Am Ende braucht unsere Gruppe ein Ergebnis für die Klasse, auch wenn wir uns nicht einig werden.»",
+          "fragen": [
+            "Notieren Sie vier Aussagen zum Stimmrechtsalter 16 mit Rolle, Zeitmarke und Absicht. Beide Seiten müssen vorkommen.",
+            "Welcher Grund aus dem Beitrag könnte in Ihrer Gruppe gegen Ihre Meinung sprechen? Warum ist er für Ihre Runde wichtig?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Hören Sie erst auf die Positionen, dann auf die Zeitmarken."
               ],
-              [
-                "08:44 · Gegner",
-                "Volljährigkeit mit 18; aktives und passives Wahlrecht zusammen",
-                "Rechte an Pflichten binden",
-                "Begründung"
-              ],
-              [
-                "09:46 · Moderator",
-                "Studie zur Reife",
-                "prüft das Argument",
-                "Beispiel"
-              ],
-              [
-                "10:05 · Gegner",
-                "Studien uneinig, Grenze nötig",
-                "verteidigt die Altersgrenze",
-                "Begründung"
+              "satzanfaenge": [
+                "«Bei … begründet … die Haltung mit …»"
               ]
+            },
+            {
+              "strategien": [
+                "Wählen Sie einen Grund, den Ihre Gruppe ernst nehmen sollte."
+              ],
+              "satzanfaenge": [
+                "«Dieser Grund könnte bei uns zählen, weil …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde auf einem Blatt mit diesen Angaben.",
+              "kopf": [
+                "Rolle",
+                "Zeitmarke",
+                "Aussage",
+                "Absicht"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "vier Funde mit Fundstelle",
+              "wichtigste Aussage mit Zeitmarke im Heft"
             ],
-            "befund": "Der Befürworter will Mitsprache für Junge, die mit 16 ihren Beruf wählen (07:53); der Gegner bindet das Stimmrecht an Volljährigkeit und passives Wahlrecht (08:44). Auf den Einwand mit der Studie geht der Gegner ein (10:05). Ich bin für 16 und muss auf den Grund Volljährigkeit antworten."
-          }
+            [
+              "ein Fund auf Ihre Situation bezogen",
+              "Folgerung kurz begründet"
+            ]
+          ],
+          "fertig_wenn": [
+            "ein Beleg mit Fundstelle",
+            "Baustein für Schritt 03 formuliert"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 17.3 · meine Position ↔ stärkster Einwand aus der Quelle",
           "pol_typ": "position_gegenposition",
-          "text": "Wählen Sie aus Ihrem Raster den stärksten Einwand gegen Ihre Position. Entscheiden Sie, ob Sie bei Ihrer Position bleiben oder sie anpassen, und antworten Sie auf den Einwand nach dem 3B-Schema.",
+          "text": "Wie antworten Sie auf den stärksten Einwand aus Ihren Hörnotizen? Begründen Sie nach 3B, ob Sie bei Ihrer Position bleiben oder sie anpassen.",
           "liefert": "Position mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Nehmen Sie den Einwand, der Ihre Position am stärksten trifft, mit Zeitmarke.",
+              "Notieren Sie den stärksten Einwand mit Zeitmarke.",
               "Prüfen Sie, welcher Teil des Einwands berechtigt ist, bevor Sie antworten."
             ],
             "satzanfaenge": [
@@ -841,7 +892,7 @@
               "«Der stärkste Einwand (Zeitmarke) lautet …»",
               "«Darum bleibe ich dabei / passe ich an: …»"
             ],
-            "produkt": "Position, Einwand mit Zeitmarke und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 7)."
+            "produkt": "Position, Einwand mit Zeitmarke und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 9)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Position ↔ Einwand, Entscheid",
@@ -856,7 +907,11 @@
               "beispiel_pol_2": "Ich bin für das Stimmrechtsalter 16, aber nur wegen der Betroffenheit. Der stärkste Einwand (10:40): Junge beteiligen sich wenig. Den Punkt lasse ich gelten und passe an: Ich behaupte nicht mehr, das Alter 16 begeistere. Denn wer betroffen ist, soll mitreden dürfen, auch wenn nicht alle es nutzen. Ein Beispiel: Nicht alle reden am Podium, aber jede Klasse darf. Annahme: 10:40 stimmt (nicht geprüft; Gründe: Fallüberlegung).",
               "nicht_tragfaehig": "Eine Position ohne Einwand aus der Quelle, oder ein Einwand, der nur abgewertet wird, genügt nicht."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Einwand und 3B-Antwort genannt",
+            "Entscheid: bleiben oder anpassen"
+          ]
         }
       ],
       "quellen": [
@@ -867,16 +922,7 @@
             3,
             4
           ],
-          "auftrag": "Hören Sie über die QR-Seite das Streitgespräch vor der Bündner Abstimmung (Ausgang: Nein), 07:42–11:18. Vier Zeilen: vorn Zeitmarke und wer spricht, dann Kernaussage, Absicht, ein Begriff aus LF1 oder dem Glossar (S. 8).",
-          "raster": {
-            "spalten": [
-              "Wer spricht",
-              "Kernaussage",
-              "Absicht",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Hören Sie das Streitgespräch von 07:42 bis 11:18. Bearbeiten Sie a) und b). Die Abstimmung endete mit einem Nein."
         },
         {
           "ref": "q-231b-vertiefung-1",
@@ -896,13 +942,74 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für Ihren Hörauftrag (S. 5)",
         "beispiel": [
-          "02:15 · Wer spricht: Platzwart · Kernaussage: Rasen braucht zwei Ruhetage · Absicht: will den Platz schonen (Beispielwert) · → Platzordnung"
+          "Beispielzeit 08:00: Stimme aus dem Verein möchte einen zweiten Trainingsabend."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 6 zeigt eine Diskussion mit Einwand und Antwort; die erste Rasterzeile zur Quelle erarbeiten Sie gemeinsam."
+      "scaffold_90": "Hören Sie gemeinsam den Anfang und notieren Sie einen Fund. Das Produktbeispiel steht auf S. 8.",
+      "woerter_quelle": [
+        {
+          "wort": "Volljährigkeit",
+          "erklaerung": "Alter, ab dem man rechtlich erwachsen ist"
+        },
+        {
+          "wort": "passives Wahlrecht",
+          "erklaerung": "Recht, selbst gewählt zu werden"
+        },
+        {
+          "wort": "Beteiligung",
+          "erklaerung": "wie viele ihr Stimmrecht nutzen"
+        }
+      ],
+      "bruecke": [
+        "«Bei … höre ich den Grund …»",
+        "«In meiner Runde frage ich darum …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für Ihren Hörauftrag",
+          "kurz_beispiel": "Beispielzeit 08:00: Stimme aus dem Verein möchte einen zweiten Trainingsabend."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Antwort auf den Einwand",
+          "kurz_beispiel": "Ich würde den Raum teilen. Dann können beide Gruppen arbeiten. Gestern blieb die Werkbank am Fenster frei."
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Podium",
+      "erklaerung": "Runde, die vor Publikum spricht"
+    },
+    {
+      "wort": "Haltung",
+      "erklaerung": "was jemand zu einer Frage denkt"
+    },
+    {
+      "wort": "nachvollziehen",
+      "erklaerung": "verstehen, wie jemand zu etwas kommt"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe der Diskussion",
+      "kurz_beispiel": "Ein Einwand nennt einen Grund gegen einen Vorschlag."
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für Ihr erstes Argument",
+      "kurz_beispiel": "Die Werkstatt braucht mehr Platz. Zwei Teams arbeiten gleichzeitig. Gestern wartete eines auf einen freien Tisch."
+    },
+    "produkt": {
+      "ref": "lm-16-2-statement",
+      "fuer": "für Ihre Eröffnung",
+      "kurz_beispiel": "Wer wartet nach dem Kurs auf den Bus? Eine spätere Fahrt hilft. Unterstützt ihr die Anfrage an die Gemeinde?"
     }
   }
 }

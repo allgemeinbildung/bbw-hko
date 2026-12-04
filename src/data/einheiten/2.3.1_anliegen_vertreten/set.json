@@ -60,7 +60,7 @@
     },
     {
       "begriff": "politisches Recht",
-      "definition": "Recht, im Staat mitzuentscheiden; für Schweizer/innen ab 18.",
+      "definition": "Recht, im Staat mitzuentscheiden. Beim Stimmrecht gelten die Regeln der jeweiligen Ebene.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -128,7 +128,7 @@
     },
     {
       "begriff": "Vorstoss",
-      "definition": "Antrag eines Ratsmitglieds, über den der Rat entscheiden muss.",
+      "definition": "Antrag eines gewählten Ratsmitglieds, im Beitrag im Luzerner Kantonsrat.",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
@@ -282,23 +282,23 @@
     "schritte": [
       {
         "label": "01 Auswertung",
-        "hint": "Halten Sie in drei Spalten fest: was das Schreiben sagt, was es für uns heisst, wer entscheidet und wo wir ansetzen."
+        "hint": "Halten Sie auf A2 in drei Spalten fest, was im Schreiben steht, was es für Sie heisst und wer entscheidet."
       },
       {
         "label": "02 Wege prüfen",
-        "hint": "Sammeln Sie wie in Heft A (S. 7) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
+        "hint": "Sammeln Sie wie in Heft A (S. 7 und 9) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
       },
       {
         "label": "03 Position und Einwand",
-        "hint": "Notieren Sie wie in Heft B (S. 7) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
+        "hint": "Notieren Sie wie in Heft B (S. 4, 7 und 9) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
       },
       {
         "label": "04 Vorschlag festlegen",
-        "hint": "Wählen Sie einen Weg und begründen Sie, warum er mehr bewirkt und wer ihn mittragen kann."
+        "hint": "Wählen Sie auf A2 eine Option. Warum wirkt sie, und wer trägt sie mit?"
       },
       {
         "label": "05 Statement",
-        "hint": "Planen Sie das Statement in Stichworten, bis zur Bitte an die Runde, und sprechen Sie es frei."
+        "hint": "Planen Sie Ihr Statement auf A3 in Stichworten. Enden Sie mit der Bitte an die Runde und sprechen Sie frei."
       }
     ],
     "abgaben": [
@@ -331,18 +331,18 @@
         "heft": "A",
         "titel": "Mein Anliegen – auf welchem Weg bringe ich es ein?",
         "inhalte": [
-          "Wege mit Voraussetzung und Wirkung (S. 7)",
-          "Gewählter Weg mit Begründung (S. 4, S. 7)",
-          "Raster mit Fundstelle (S. 3)"
+          "Wege mit Voraussetzung und Wirkung (S. 3–4, 9)",
+          "Gewählter Weg mit Begründung (S. 7, 9)",
+          "Belege mit Fundstelle (S. 5–6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Meine Meinung in der Runde vertreten",
         "inhalte": [
-          "Argument nach dem 3B-Schema (S. 7)",
-          "Einwand und Antwort (S. 4, S. 7)",
-          "Rückfrage statt Killerphrase (S. 6)"
+          "Argument nach dem 3B-Schema (S. 4, 9)",
+          "Einwand und Antwort (S. 7, 9)",
+          "Rückfrage statt Killerphrase (S. 3, 5–6)"
         ]
       }
     ],
