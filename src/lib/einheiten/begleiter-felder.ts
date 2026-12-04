@@ -149,6 +149,8 @@ function alsQuellenStand(v: unknown): string | null {
       if (q.rolle === 'pflicht') {
         zeilen.push(zeileQuelle(`${heft} · Quelle`, q))
         if (q.ersatz) zeilen.push(zeileQuelle(`${heft} · Ersatzquelle`, q.ersatz))
+      } else if (q.rolle === 'ergaenzung') {
+        zeilen.push(zeileQuelle(`${heft} · Ergänzung zur Quelle`, q))
       } else {
         zeilen.push(zeileQuelle(`${heft} · Vertiefung ${++vertiefung}`, q))
       }

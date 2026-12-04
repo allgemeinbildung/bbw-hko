@@ -106,9 +106,9 @@
       "prompt_2": "Stützt sich einer deiner zwei Einwände auf eine Regel? Nenne die Regel und die Quelle dazu. Sag ehrlich, wenn du keine Quelle kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen."
     },
     "beispiel_dialog": {
-      "frage": "Du bist mein Lerncoach. Thema: E-Mail in der Lehre. Meine Erklärung: Bei BCC sehen die Empfänger einander nicht. Stimmt das? Antworte in kurzen, einfachen Sätzen.",
-      "antwort": "BCC heisst Blindkopie. Aber alle Empfänger sehen einander trotzdem.",
-      "pruefung": "Ich schlage im Glossar nach. «Blindkopie» stimmt. Der zweite Satz ist falsch: Bei BCC sehen die Empfänger einander nicht."
+      "frage": "Du bist mein Lerncoach. Thema: E-Mail in der Lehre. Meine Erklärung: Bei BCC sehen andere Empfänger die Adressen im BCC-Feld nicht. Stimmt das? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "BCC heisst Blindkopie. Aber alle Empfänger sehen die Adressen im BCC-Feld trotzdem.",
+      "pruefung": "Ich schlage im Glossar nach. «Blindkopie» stimmt. Der zweite Satz ist falsch: Andere Empfänger sehen die Adressen im BCC-Feld nicht."
     },
     "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
   }

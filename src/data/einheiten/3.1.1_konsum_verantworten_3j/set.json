@@ -258,15 +258,15 @@
       },
       {
         "label": "03 Entscheiden",
-        "hint": "Wählen Sie eine Variante und eine Schutzregel aus Heft B, die dazu passt."
+        "hint": "Treffen Sie Ihre Wahl und übernehmen Sie eine passende Schutzregel aus Heft B."
       },
       {
         "label": "04 Entscheidungsblatt",
-        "hint": "Ein Blatt: Bedürfnis-Check · Rechnung der drei Varianten · Entscheid mit Begründung · Schutzregel."
+        "hint": "Auf A2: Bedürfnis-Check · Rechnung der drei Varianten · Entscheid mit Begründung · Schutzregel."
       },
       {
         "label": "05 Sprachnachricht",
-        "hint": "60–90 Sekunden an die Gruppe: Entscheid, ein Grund, der für Sie zählt, und ein Satz, der zeigt, dass Sie die Gruppe verstehen."
+        "hint": "Planen Sie auf A3: 60–90 Sekunden an die Gruppe mit Entscheid, einem Grund und einem Satz, der zeigt, dass Sie die Gruppe verstehen."
       }
     ],
     "abgaben": [
@@ -279,18 +279,18 @@
         "heft": "A",
         "titel": "Marke oder echtes Bedürfnis?",
         "inhalte": [
-          "Bedürfnisarten und Maslow-Stufen (S. 2)",
-          "Ihr Massstab-Satz (S. 4 und S. 8)",
-          "Begriffe und Glossar (S. 8)"
+          "Bedürfnisarten und Maslow-Stufen (S. 3)",
+          "Ihr Massstab-Satz (S. 7 und S. 12)",
+          "Begriffe und Glossar (S. 11)"
         ]
       },
       {
         "heft": "B",
         "titel": "Am 20. ist das Konto leer",
         "inhalte": [
-          "Budget mit Saldo und Rückstellungen (S. 2, S. 7)",
-          "Ihre Schutzregeln (S. 4 und S. 8)",
-          "Begriffe und Glossar (S. 8)"
+          "Budget mit Saldo und Rückstellungen (S. 4 und S. 9)",
+          "Ihre Schutzregeln (S. 7 und S. 12)",
+          "Begriffe und Glossar (S. 11)"
         ]
       }
     ],

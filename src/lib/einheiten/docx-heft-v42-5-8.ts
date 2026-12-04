@@ -30,7 +30,7 @@ const pct = (n: number) => ({ size: n, type: WidthType.PERCENTAGE })
 const METHODEN_EBA = { intro: 20, nr: 16, name: 22, herkunft: 14, fuer: 17, label: 14, text: 21, beispiel: 17 }
 
 /** Kleiner, fester Abstand zwischen Blöcken (spacer() wäre doppelt so hoch). */
-function abstand(after = 100): Paragraph {
+export function abstand(after = 100): Paragraph {
   return new Paragraph({
     children: [new TextRun({ text: '', size: 4 })],
     spacing: { before: 0, after, line: 40, lineRule: LineRuleType.EXACT },
@@ -38,17 +38,17 @@ function abstand(after = 100): Paragraph {
 }
 
 /** Beschriftung über einem Block — Gegenstück zu `.v42-kasten-label`. */
-function label(text: string, ctx: HeftDocxKontext, farbe = ctx.akzent): Paragraph {
+export function label(text: string, ctx: HeftDocxKontext, farbe = ctx.akzent): Paragraph {
   return p(text.toUpperCase(), { run: { color: farbe, bold: true, size: gross(ctx, 14, 17) }, spacing: { after: 40 }, keepNext: true })
 }
 
 /** Arbeitsanweisung — Gegenstück zu `.v42-anweisung`. */
-function anweisung(text: string, ctx: HeftDocxKontext, eba = 20): Paragraph {
+export function anweisung(text: string, ctx: HeftDocxKontext, eba = 20): Paragraph {
   return p(text, { run: { color: COLOR.inkSoft, size: gross(ctx, 18, eba) }, spacing: { after: 60 }, keepNext: true })
 }
 
 /** «01 Karte einteilen» → Nummer und Text; Spiegel von schrittTeile() im HTML. */
-function schrittTeile(text: string, i: number): { nr: string; text: string } {
+export function schrittTeile(text: string, i: number): { nr: string; text: string } {
   const m = /^\s*(\d{1,2})\s+(.+)$/.exec(text || '')
   return m ? { nr: m[1].padStart(2, '0'), text: m[2] } : { nr: String(i + 1).padStart(2, '0'), text: text || '' }
 }
@@ -83,7 +83,7 @@ function schritteTabelle(sit: SituationJson, ctx: HeftDocxKontext): Table | null
  * Indikator), darunter die vier Stufen im Wortlaut mit ☐ in der Spalte «Selbst».
  * Name und Stufen zeichengenau aus den Daten (Invariante 8).
  */
-function kriterienBlock(sit: SituationJson, ctx: HeftDocxKontext): Block[] {
+export function kriterienBlock(sit: SituationJson, ctx: HeftDocxKontext): Block[] {
   const kriterien = (sit.feedback_kriterien || []).filter((k) => k && k.kn_kriterium)
   if (!kriterien.length) return []
   const w = worte(sit)
@@ -148,7 +148,7 @@ function kriterienBlock(sit: SituationJson, ctx: HeftDocxKontext): Block[] {
 }
 
 /** Plus — freiwillig, darum gestrichelt umrandet (Gegenstück zu `.v42-plus`). */
-function plusKasten(text: string, ctx: HeftDocxKontext, etikett = 'Plus', groesse = 19): Table {
+export function plusKasten(text: string, ctx: HeftDocxKontext, etikett = 'Plus', groesse = 19): Table {
   const strich = { style: BorderStyle.DASHED, size: 4, color: COLOR.inkMute }
   return new Table({
     width: pct(100),

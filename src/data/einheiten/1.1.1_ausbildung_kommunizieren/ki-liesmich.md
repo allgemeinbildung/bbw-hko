@@ -34,7 +34,7 @@ Alle vier liegen als **Word-Datei** im ZIP und sind frei anpassbar (siehe §3). 
 > Basis: **Der KI eine Rolle geben** und **Kontext geben**, dazu eine fertige Folge aus zwei Prompts (nachfragen). Plus: **Gegenseite verlangen** und **Quellen verlangen** mit Baukasten, um eigene Prompts zu bauen.
 
 > [!hinweis] Der Fehler im Beispiel ist Absicht
-> Auf Seite 1 des Lernprompts steht ein kurzer Beispiel-Verlauf. Die Antwort der KI enthält dort **absichtlich einen Fehler** (sie behauptet, bei BCC sähen alle Empfänger einander — im Glossar steht das Gegenteil) — die Lernenden sehen einmal, wie Prüfen aussieht. Kein Druckfehler. Im Lernbegleiter stehen kleine Notizfelder: unter den Prompts der zwei Basis-Karten «Das hat die KI gesagt · Das stimmt · Das stimmt nicht», am Schluss der KN-Seite «Mein Übungsfall · Das konnte ich · Das übe ich noch».
+> Auf Seite 1 des Lernprompts steht ein kurzer Beispiel-Verlauf. Die Antwort der KI enthält dort **absichtlich einen Fehler** (sie behauptet, bei BCC sähen alle Empfänger die Adressen im BCC-Feld — im Glossar steht das Gegenteil) — die Lernenden sehen einmal, wie Prüfen aussieht. Kein Druckfehler. Im Lernbegleiter stehen kleine Notizfelder: unter den Prompts der zwei Basis-Karten «Das hat die KI gesagt · Das stimmt · Das stimmt nicht», am Schluss der KN-Seite «Mein Übungsfall · Das konnte ich · Das übe ich noch».
 
 > [!hinweis] So heissen die KN-Formen auf dem Blatt der Lernenden
 > Die KN-Seite des Lernbegleiters hat je einen Übungs-Prompt pro KN-Form. Die Namen der Lehrperson stehen dort nicht: «Fachgespräch» bleibt, «Mini Case schriftlich» heisst «Schriftliche Aufgabe zu einem neuen Fall», «Werkschau + Transfer-Reflexion» heisst «Eigene Arbeiten zeigen und erklären».

@@ -1,6 +1,7 @@
 {
   "id": "4.2.1_risiken_absichern_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "4.2",
   "modul_titel": "Verantwortung für mich und andere übernehmen — Risiken erkennen und absichern",
   "lehrgang": "EFZ_3J",
@@ -77,7 +78,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Tiefe Prämie heute vs. tragbare Kosten im Ernstfall",
-    "hint": "Die hohe Franchise spart jeden Monat Prämie. Die tiefe schützt, wenn Sie krank werden. Beides lässt sich begründen."
+    "hint": "Die hohe Franchise spart Prämie, verlangt aber mehr Eigenverantwortung. Die tiefe schützt, wenn Sie krank werden. Beides lässt sich begründen."
   },
   "quellen_anker": [
     {
@@ -123,7 +124,7 @@
           "«Die Franchise zahle ich …; danach …»",
           "«Solidarität heisst hier, dass …»"
         ],
-        "produkt": "Prämie, Kostenbeteiligung: Zeilen der Tabelle. Police: im Entscheid (Unfalldeckung). Solidarität: Netz S. 8."
+        "produkt": "Prämie, Kostenbeteiligung: Zeilen der Tabelle. Police: im Entscheid (Unfalldeckung). Solidarität: Netz S. 11."
       },
       "loesung": {
         "kern": "Prämie, Franchise, Selbstbehalt, Police, Solidarität",
@@ -154,6 +155,27 @@
             "quelle": "Kap. 4.1, S. 126"
           }
         ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Lia",
+            "text": "Die Leistungen der Grundversicherung sind bei allen Kassen gleich.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Die Grundleistungen sind bei allen Kassen gleich, die Prämien nicht (Kap. 4.2, S. 128)."
+            }
+          },
+          {
+            "wer": "Kenan",
+            "text": "Die Prämie ist bei allen Kassen gleich hoch.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Die Prämie ist von Kasse zu Kasse verschieden, die Kassen stehen im Wettbewerb (Kap. 4.2, S. 128)."
+            }
+          }
+        ]
       }
     },
     {
@@ -174,7 +196,7 @@
           "«Bei CHF 1'500 kosten die beiden …»",
           "«Bei CHF 5'000 ist … günstiger, weil …»"
         ],
-        "produkt": "Diese zehn Zahlen füllen Ihre Tabelle auf S. 7 (Schritt 02)."
+        "produkt": "Diese zehn Zahlen füllen Ihre Tabelle auf S. 9 (Schritt 02)."
       },
       "loesung": {
         "kern": "Zehn Zahlen, drei Fälle, ein Gleichstand",
@@ -206,40 +228,65 @@
             "text": "Bei CHF 1'500 die ganze Franchise von CHF 2'500 einsetzen; Selbstbehalt von den ganzen Kosten rechnen."
           }
         ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Ravi",
+            "text": "Hohe Franchise heisst: tiefere Prämie, aber mehr eigenes Risiko.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Wer eine hohe Franchise wählt, zahlt weniger Prämie und trägt mehr selbst (Kap. 4.2, S. 129)."
+            }
+          },
+          {
+            "wer": "Nina",
+            "text": "Den Selbstbehalt zahle ich auf jede Arztrechnung.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Den Selbstbehalt gibt es nur auf dem Teil über der Franchise: 10 %, höchstens CHF 700 im Jahr (S. 129)."
+            }
+          }
+        ]
       }
     }
   ],
   "handlungsprodukt": {
     "format": "Vergleichstabelle zu zwei Franchisen mit begründetem Entscheid",
     "titel": "Zwei Franchisen im Vergleich – mein Entscheid",
-    "format_detail": "Eine Tabelle auf S. 7 (S. 7 ist Ihr Blatt, ohne Linien): zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Unter der Tabelle stehen zwei Belege aus dem Raster (LF3), je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben für sich selbst und für die Person, die zu Hause mitentscheidet.",
+    "format_detail": "Eine Tabelle auf S. 9 (S. 9 ist Ihr Blatt, ohne Linien): zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Unter der Tabelle stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben für sich selbst und für die Person, die zu Hause mitentscheidet.",
     "beschreibung": "Ich rechne zwei Franchisen in drei Fällen durch und entscheide, welche ich ankreuze, ob ich die Unfalldeckung brauche und woher das Geld kommt, wenn ich krank werde.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "Zeichnen Sie auf S. 7 eine Tabelle: links fünf Zeilennamen (LF2), daneben je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt die Begriffe."
+        "hint": "Zeichnen Sie auf S. 9 eine Tabelle: links fünf Zeilennamen (LF2), daneben je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt die Begriffe.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Franchisen durchrechnen",
-        "hint": "Tragen Sie die zehn Zahlen aus LF2 in die Zeilen 1–5 ein. Rechnen Sie mit CHF 352 und 262 – die Unfalldeckung ist darin enthalten."
+        "hint": "Tragen Sie die zehn Zahlen aus LF2 in die Zeilen 1–5 ein. Rechnen Sie mit CHF 352 und 262 – die Unfalldeckung ist darin enthalten.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Meine Lage belegen",
-        "hint": "Schreiben Sie zwei eigene Rasterzeilen (LF3) mit Fundstelle unter die Tabelle. Welche zwei, steht auf S. 3 unter «Ins Produkt»."
+        "hint": "Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle unter die Tabelle. Sie stützen Ihre Lage.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Franchise entscheiden",
-        "hint": "Entscheid (LF4), zwei bis drei Sätze: 1 Franchise mit Grund, 2 was für die andere spricht, 3 Unfalldeckung ja/nein und woher das Geld kommt."
+        "hint": "Entscheid (LF4), zwei bis drei Sätze: Franchise mit Grund · was für die andere spricht · Unfalldeckung ja/nein und woher das Geld kommt.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Tabelle prüfen",
-        "hint": "Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 7 ab. Leitfragen, Raster, Begriffsnetz bleiben im Heft."
+        "hint": "Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 9 ab. Leitfragen und Begriffsnetz bleiben im Heft."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Vergleichstabelle (S. 7): zwei Franchisen, drei Kostenfälle",
-      "Entscheid in zwei bis drei Sätzen, mit zwei Belegen aus dem Raster"
+      "Vergleichstabelle (S. 9): zwei Franchisen, drei Kostenfälle",
+      "Entscheid in zwei bis drei Sätzen, mit zwei Belegen aus LF3"
     ],
     "beispielbild": {
       "titel": "Anderer Fall: Hallenbad (Beispielwerte, nur 3 Zeilen)",
@@ -363,10 +410,10 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Fachbegriffe der Einheit fehlen oder sind falsch gebraucht.",
-        "Einige Fachbegriffe stimmen, andere sind ungenau oder verwechselt.",
-        "Fachbegriffe und Angaben sind richtig und passen zur Situation.",
-        "Fachbegriffe richtig und selbstständig verbunden; ihre Grenzen sind benannt."
+        "Prämie, Franchise und Kostenbeteiligung fehlen oder werden falsch verwendet.",
+        "Einige Begriffe stimmen, andere sind ungenau; einzelne Zahlen sind falsch.",
+        "Begriffe und Zahlen sind richtig und passen zur Situation.",
+        "Begriffe und Zahlen sind richtig und verbunden; es ist benannt, was die Rechnung nicht zeigt."
       ],
       "indikator_produkt": "Prämie, Franchise, Kostenbeteiligung richtig verwendet; alle zehn Zahlen stimmen."
     },
@@ -377,13 +424,13 @@
         "Eine eigene Position ist nicht erkennbar.",
         "Eine Position ist angedeutet, bleibt aber unklar oder ohne Grund.",
         "Die Position steht klar in Ich-Form und ist begründet.",
-        "Begründete Position in Ich-Form; was für die andere Lösung spricht, ist anerkannt."
+        "Begründete Position in Ich-Form; was für die andere Franchise spricht, ist anerkannt."
       ],
       "indikator_produkt": "Entscheid in Ich-Form mit Grund – und was für die andere Franchise spricht."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt eine fertige Tabelle mit Entscheid; die Satzanfänge auf S. 2 helfen beim Rechnen.",
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge auf S. 4 helfen beim Rechnen.",
     "scaffold_100": "Plus: Ordnen Sie Ihren Entscheid mit Kap. 4.1 (S. 122) ein: Was vermeiden oder vermindern Sie selbst, was sichern Sie ab?"
   },
   "methoden": [
@@ -528,16 +575,16 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Im Heft – Raster S. 3: alle vier Zeilen gefüllt",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): zwei Belege mit Fundstelle"
       ]
     },
     {
       "produkt": "Vergleichstabelle (Abgabe)",
       "vollstaendig_wenn": [
         "Tabelle: zwei Spalten, fünf Zeilen, zehn Zahlen",
-        "Zwei Belege aus dem Raster mit Fundstelle",
+        "Zwei Belege aus LF3 mit Fundstelle",
         "Entscheid in zwei bis drei Sätzen, Ich-Form"
       ]
     },
@@ -554,12 +601,12 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, Tabelle (S. 7) anlegen und füllen",
+      "text": "Situation, LF1, LF2: Begriffe klären, Tabelle (S. 9) anlegen und füllen",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4 entscheiden, Belege unter die Tabelle",
+      "text": "LF3 zur Quelle, LF4 entscheiden, Belege unter die Tabelle",
       "aktiv": false
     },
     {
@@ -589,7 +636,7 @@
     },
     {
       "sk": 5,
-      "wo": "Produkt (S. 7) + handlungsprodukt.schritte[4] — im Entscheid begründen, wie viel Risiko ich selbst trage"
+      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — im Entscheid begründen, wie viel Risiko ich selbst trage"
     }
   ],
   "spuren": {
@@ -599,91 +646,122 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 4.2 | S. 130-131",
-          "text": "Wer zahlt laut Kap. 4.2 (S. 130–131) bei Krankheit, wer bei Unfall – und was ist nicht gedeckt? Notieren Sie als Befund in zwei bis drei Sätzen, was Sie für Ihre Lage ableiten.",
+          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Seite (S. 130–131) und Fachbegriff: einen zu Krankheit, einen zu Unfall.",
           "liefert": "Zwei Belege zur eigenen Lage",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 4.2 | S. 130-131",
-            "auftrag": "Lesen Sie Kap. 4.2, S. 130–131. Zeile 1 ist ein Beispiel. Füllen Sie drei eigene Zeilen, zu Krankheit und zu Unfall: Absatz mit Seite, Kernaussage, Beleg und Begriff (LF1 oder Glossar).",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 131, Unfall",
-              "Betrieb versichert Unfall",
-              "ab 8 Std./Woche: Freizeit",
-              "Unfalldeckung"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "S. 130: Krankheit. S. 131: Unfall. «→ Begriff»: das Fachwort zur Zeile."
+              "Ein Beleg ist eine Aussage mit Seite, nicht der ganze Absatz.",
+              "Wählen Sie die zwei Belege, die für Ihren Entscheid am meisten zählen."
             ],
             "satzanfaenge": [
-              "«Bei einem Unfall zahlt … (S. …)»",
-              "«Bei Krankheit zahlt …; nicht gedeckt ist … (S. …)»",
-              "«Für meine Lage leite ich ab, dass …»"
+              "«Für meine Lage gilt: … (S. …)»"
             ],
-            "produkt": "Je eine eigene Zeile zu Krankheit und zu Unfall wird Ihr Beleg unter der Tabelle (Schritt 03)."
+            "produkt": "Je ein Beleg zu Krankheit und zu Unfall kommt unter Ihre Tabelle (Schritt 03)."
           },
           "loesung": {
-            "kern": "Wer zahlt bei Krankheit, wer bei Unfall, was fehlt",
+            "kern": "Krankheit, Unfall, Austritt: wer zahlt",
             "quelle_ref": "Kap. 4.2 | S. 130-131",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Unfall: Ab acht Stunden Arbeit pro Woche über den Betrieb auch in der Freizeit versichert; ohne Franchise und Selbstbehalt (S. 131). Krankheit: Grundversicherung deckt Arzt, Medikamente, Spital (S. 130). Bei Krankheit nicht gedeckt: Zahn, Brille, Transport – nur mit Zusatzversicherung (S. 130); bei Unfall zahlt die Unfallversicherung Transport und Rettung (S. 131). Gesetz: Hälfte nötiger Transporte, höchstens CHF 500 im Jahr (KLV Art. 26).",
-                "quelle": "Kap. 4.2, S. 130-131"
+                "label": "a)",
+                "text": "Krankheit: Grundversicherung zahlt Arzt, kassenpflichtige Medikamente, Spital; Brille, Zahn, Transport laut S. 130 (Auswahl) über die Zusatzversicherung. Unfall: Unfallversicherung, Arzt ohne Franchise und Selbstbehalt, auch Transport und Rettung (S. 131). Gesetz: Nötiger Transport bei Krankheit zur Hälfte, höchstens CHF 500 im Jahr (KLV Art. 26)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Lohnersatz; Deckung endet kurz nach dem Austritt (S. 131). Sparmöglichkeiten, Prämienverbilligung (S. 130).",
-                "quelle": "Kap. 4.2, S. 130-131"
+                "label": "b)",
+                "text": "Ab acht Stunden pro Woche gilt die Unfallversicherung des Betriebs auch in der Freizeit (S. 131). Nach dem Austritt erlischt sie nach 30 Tagen; dann selbst sorgen, etwa mit der Kasse (S. 131)."
               },
               {
-                "label": "Begriffe",
-                "text": "Unfalldeckung, Kostenbeteiligung (LF1, Glossar); Grundversicherung, Zusatzversicherung (Abschnitt). Franchise bei Krankheit: S. 129."
+                "label": "c) Beispiel",
+                "text": "Krankheit: Die Grundversicherung zahlt Arzt und Spital (S. 130). Unfall: Die Unfallversicherung des Betriebs gilt auch in der Freizeit (S. 131). (Beispiel; die Belege sind persönlich.)"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig: je eine Aussage zu Krankheit und Unfall mit Seite, dann der Schluss. Gesetz, nicht Lehrmittel: Die Unfalldeckung der Kasse kann ruhen (KVG Art. 8). Fallüberlegung: Sport zählt für die Franchise wenig."
+                "label": "Gut, wenn",
+                "text": "c) zwei Belege mit Seite und Fachbegriff, einen zu Krankheit, einen zu Unfall. Auch gültig: Transport und Rettung, Lohnersatz (S. 131), Prämienverbilligung (S. 130)."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 131, Unfall",
-                "Betrieb versichert Unfall",
-                "ab 8 Std./Woche: Freizeit",
-                "Unfalldeckung"
+            ]
+          },
+          "anlass": "«In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit.»",
+          "fragen": [
+            "Wer zahlt laut Lehrmittel bei Krankheit, wer bei Unfall? Was deckt die Grundversicherung bei Krankheit nicht?",
+            "Ihre Berufsbildnerin sagt, der Betrieb versichere Sie auch in der Freizeit. Ab wann gilt das, und was gilt nach dem Austritt aus dem Betrieb?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "S. 130 steht zu Krankheit, S. 131 zu Unfall. Halten Sie je die Seite fest."
               ],
-              [
-                "S. 131, Leistungen",
-                "Unfall: keine Kosten für mich",
-                "ohne Franchise, ohne Selbstbehalt",
-                "Kostenbeteiligung"
-              ],
-              [
-                "S. 130, Grundversicherung",
-                "Krankheit: Arzt, Medikamente, Spital gedeckt",
-                "Spital: allgemeine Abteilung",
-                "Grundversicherung"
-              ],
-              [
-                "S. 130, Zusatzversicherung",
-                "Krankheit: Zahn, Brille, Transport nicht gedeckt",
-                "nur mit freiwilliger Zusatzversicherung",
-                "Zusatzversicherung"
+              "satzanfaenge": [
+                "«Bei Krankheit zahlt …; nicht gedeckt ist …»"
               ]
-            ],
-            "befund": "Bei einem Unfall zahlt die Unfallversicherung meines Betriebs, auch in der Freizeit, ohne Franchise und Selbstbehalt (S. 131). Bei Krankheit zahlt die Grundversicherung Arzt, Medikamente und Spital; Zahnarzt und Brille nicht (S. 130). Fallüberlegung: Die Franchise trifft mich bei Krankheit, nicht beim Sport – die Unfalldeckung der Kasse brauche ich nicht, solange ich im Betrieb arbeite."
-          }
+            },
+            {
+              "strategien": [
+                "Lesen Sie auf S. 131 den Abschnitt zur Unfallversicherung.",
+                "Prüfen Sie: Ab wie vielen Wochenstunden gilt es, wie viele Tage nach dem Austritt?"
+              ],
+              "satzanfaenge": [
+                "«Über den Betrieb bin ich versichert, wenn …»",
+                "«Nach dem Austritt gilt …; dann sorge ich …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Fall",
+                "Wer zahlt",
+                "Nicht gedeckt",
+                "Seite"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "auftrag": "Lesen Sie in Kap. 4.2 die S. 130–131 zu Leistungen und Unfallversicherung. Bearbeiten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "4.2",
+            "seiten": "S. 130–131",
+            "thema": "Leistungen bei Krankheit und Unfall"
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Mario",
+                  "text": "Eine Zusatzversicherung ist freiwillig.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Die Grundversicherung ist Pflicht, Zusatzversicherungen sind freiwillig (Kap. 4.2, S. 128)."
+                  }
+                },
+                {
+                  "wer": "Sven",
+                  "text": "Zusatz- und Grundversicherung müssen bei derselben Kasse sein.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Zusatzversicherungen müssen nicht bei der Kasse der Grundversicherung abgeschlossen sein (S. 130)."
+                  }
+                }
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            null,
+            [
+              "Schwelle in Stunden genannt",
+              "Folgen nach dem Austritt genannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Krankheit und Unfall mit Seite (a)",
+            "Schwelle und Austritt genannt (b)",
+            "zwei Belege mit Seite und Begriff (c)"
+          ]
         },
         {
           "nr": 4,
@@ -718,6 +796,27 @@
               "beispiel_pol_2": "Ich wähle CHF 300. Die hohe spart CHF 1'080, das grösste Risiko wäre CHF 1'120 (S. 129). Die Rechnung sagt nicht, ob ich das Geld habe: Mit CHF 900 könnte ich CHF 1'500 nicht auf einmal zahlen. Höchstens CHF 1'000 decke ich mit Erspartem und Lohn. Für die hohe spricht: Bleibe ich gesund, zahle ich CHF 1'080 mehr. Ende Jahr rechne ich neu (S. 129).",
               "nicht_tragfaehig": "Entscheid ohne Zahl aus der Tabelle, «immer besser», oder ohne Angabe, woher das Geld kommt."
             }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Yara",
+                "text": "Meine Reserve zählt beim Entscheid mit.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Kostenbeteiligung muss ich im Ernstfall zahlen können, mit Erspartem und Lohn (Fall S. 1)."
+                }
+              },
+              {
+                "wer": "Tim",
+                "text": "Die hohe Franchise ist immer die günstigere.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Unter CHF 1'500 Kosten ist die hohe günstiger, bei CHF 1'500 gleich, darüber die tiefe (Rechnung LF2; Schema S. 129)."
+                }
+              }
+            ]
           }
         }
       ],
@@ -729,7 +828,7 @@
           "Was sie über mich nicht sagt",
           "Was daraus folgt"
         ],
-        "hinweis": "Je Spalte zwei bis drei Stichworte, wo möglich mit Zahl. Dritte Spalte zuletzt; dort auch: Unfalldeckung ja/nein, woher das Geld kommt.",
+        "hinweis": "Je Zeile ein bis zwei Stichworte, wo möglich mit Zahl. Dritte Zeile zuletzt; dort auch: Unfalldeckung ja/nein, woher das Geld kommt.",
         "loesung_zeilen": [
           [
             "Hohe Franchise spart CHF 1'080 Prämie (LF2)",
@@ -744,103 +843,137 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 4.2 (S. 3): zweimal lesen",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "S. 52 · Bücher vier Wochen · «einmal verlängern» · → Frist (erfunden)"
+          "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Die ausgefüllte Beispielzeile im Raster (S. 3) und das Beispiel auf S. 6 zeigen, wie eine Rasterzeile und eine fertige Tabelle mit Entscheid aussehen."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge zu LF3 (S. 5–6) helfen beim Belegen.",
+      "bruecke": [
+        "«Das Lehrmittel sagt (S. …): …»",
+        "«Bei mir heisst das: …»",
+        "«Darum schreibe ich als Beleg: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Entscheid und Begründung"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Wie verteilen sich die Versicherten laut Quelle auf die Franchisen, und für wen lohnt sich welche? Notieren Sie als Befund in zwei bis drei Sätzen, was Sie für Ihre Lage ableiten.",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Fundstelle und Fachbegriff: einen aus der Grafik, einen aus dem Text.",
           "liefert": "Zwei Belege zur eigenen Lage",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-421a-pflicht",
-            "spalten": [
-              "Was gemessen",
-              "auffälliger Wert",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Zuerst die Grafik: Titel, Jahr, grösster und kleinster Wert. Dann der Text.",
-              "«→ Begriff»: das Fachwort, mit dem Sie die Zeile im Befund benennen."
+              "Ein Beleg ist eine Aussage mit Fundstelle, nicht die ganze Grafik.",
+              "Wählen Sie die zwei Belege, die für Ihren Entscheid am meisten zählen."
             ],
             "satzanfaenge": [
-              "«Laut Grafik haben … Prozent die Franchise …»",
-              "«Laut Abs. 2 lohnt sich die hohe Franchise, wenn …»",
-              "«Für meine Lage leite ich ab, dass …»"
+              "«Für meine Lage gilt: … (Grafik / Abs. …)»"
             ],
-            "produkt": "Die Zeile zu Abs. 2 und eine zur Grafik werden Ihre Belege unter der Tabelle (Schritt 03)."
+            "produkt": "Je ein Beleg aus der Grafik und aus dem Text kommt unter Ihre Tabelle (Schritt 03)."
           },
           "loesung": {
             "kern": "Zwei Randstufen vorn; Schwelle je nach Kosten",
             "quelle_ref": "q-421a-pflicht",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Grafik (Zahlen 2023): 45 % ordentliche Franchise 300, 37 % höchste Stufe; Stufen 1000 und 2000: 3 % und 2 %; 500 und 1500: 9 % und 5 %. Abs. 2: höchste Stufe spart bis rund 1500 Franken Prämie, passt zu Gesunden; ab rund 2000 Franken Kosten ist die tiefste günstiger.",
-                "quelle": "Quelle, Abs. 2 und Grafik"
+                "label": "a)",
+                "text": "Grafik (Erwachsene ab 19, 2023): 300: 45 %, 500: 9 %, 1000: 3 %, 1500: 5 %, 2000: 2 %, 2500: 37 %. Abs. 2: Höchste Stufe für Gesunde (spart bis rund 1500 Franken); über rund 2000 Franken Kosten die tiefste.",
+                "quelle": "Quelle, Abs. 1-3 und Grafik"
               },
               {
-                "label": "Auch gültig",
-                "text": "Über 80 % auf den zwei Randstufen (Abs. 1).",
-                "quelle": "Quelle, Abs. 1"
+                "label": "b)",
+                "text": "Bei mir sind beide bei CHF 1'500 gleich teuer, darüber ist die tiefe günstiger (LF2); die Quelle nennt rund 2000 (Abs. 2). Sie zählt alle Erwachsenen, nicht mein Erspartes."
               },
               {
-                "label": "Einordnung",
-                "text": "Alle erwachsenen Versicherten, nicht eigens junge. Zahlen vom Branchenverband (Abs. 1–2): Herkunft, kein Vorwurf."
+                "label": "c) Beispiel",
+                "text": "Grafik: 45 % ordentliche Franchise, 37 % höchste Stufe (2023). Abs. 2: Die höchste passt zu Gesunden. Bei mir gleich teuer bei CHF 1'500 (LF2). (Beispiel; Vergleich = Deutung.)"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig: zwei Werte, Schwelle aus Abs. 2, Vergleich mit LF2 (gleich teuer bei CHF 1'500). Der Vergleich ist Deutung."
+                "label": "Gut, wenn",
+                "text": "c) zwei Belege mit Stelle und Fachbegriff, einen aus der Grafik, einen aus dem Text; der Vergleich mit LF2 ist Deutung."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Zahlen 2022, 19- bis 25-Jährige, Total: 47,0 % ordentliche, 41,3 % höchste Franchise, 4,6 % Stufe 1500; 19,5 % Standardmodell, 80,5 % andere Formen. Für wen sich welche Stufe lohnt, fehlt: Frageteil entfällt, Schwelle aus LF2.",
+                "text": "Grafik G 7e (19–25, 2022): 47,0 % ordentliche, 41,3 % höchste. Es fehlt ein Rat, für wen sich welche Stufe lohnt: a) nur Verteilung, b) Schwelle aus LF2.",
                 "quelle": "Ersatzquelle, Grafik G 7e"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Stand 2023; Branchenverband als Herkunft nennen."
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Grafik: ordentliche Franchise 300",
-                "45 % von 7,2 Mio. Erwachsenen",
-                "fast die Hälfte bleibt bei der tiefsten Stufe",
-                "Franchise"
+            ]
+          },
+          "anlass": "«Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262.»",
+          "fragen": [
+            "Wie verteilen sich die Erwachsenen laut Grafik auf die Franchisen? Für wen lohnt sich laut Text die höchste, für wen die tiefste Stufe? Nennen Sie drei Funde.",
+            "Ab welchen Behandlungskosten ist bei Ihnen die tiefe Franchise günstiger (LF2)? Wie weicht das von der Quelle ab, und was sagt die Quelle nicht über Sie?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Titel der Grafik zuerst, dann grössten und kleinsten Wert."
               ],
-              [
-                "Grafik: Franchise 2500",
-                "37 %",
-                "gut ein Drittel trägt das grösste eigene Risiko (Deutung; Kap. 4.2, S. 129)",
-                "Kostenbeteiligung"
-              ],
-              [
-                "Grafik: Stufen 1000 und 2000",
-                "3 % und 2 %",
-                "diese zwei werden kaum gewählt (500: 9 %, 1500: 5 %)",
-                "Zwischenstufe"
-              ],
-              [
-                "Abs. 2: wann welche Stufe",
-                "bis rund 1500 Fr. gespart; ab rund 2000 Fr. Kosten",
-                "hohe Stufe für Gesunde, tiefe bei hohen Kosten",
-                "Prämie"
+              "satzanfaenge": [
+                "«Laut Grafik haben … Prozent die Franchise …»"
               ]
+            },
+            {
+              "strategien": [
+                "Nehmen Sie Ihr Ergebnis aus LF2 und legen Sie es neben Abs. 2.",
+                "Prüfen Sie: Passt die Schwelle der Quelle zu Ihren Zahlen aus LF2?"
+              ],
+              "satzanfaenge": [
+                "«Bei mir ist die tiefe günstiger ab …, laut Quelle ab …»",
+                "«Die Quelle sagt nicht, dass …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Was gemessen",
+                "Wert",
+                "Aussage"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_stimmen": [
+            null,
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Grafik und Abs. 2 gelesen",
+              "drei Funde mit Wert notiert"
             ],
-            "befund": "Laut Quelle hatten 2023 45 % die tiefste und 37 % die höchste Franchise; die Stufen 1000 und 2000 wählt kaum jemand (3 % und 2 %; 500 und 1500: 9 % und 5 %; Grafik). Die hohe lohnt sich laut Branchenverband für Gesunde, ab rund 2000 Franken Kosten die tiefe (Abs. 2). Fallüberlegung: Bei mir sind beide schon bei CHF 1'500 gleich teuer (LF2); ich brauche einen eigenen Grund."
-          }
+            [
+              "Kosten ab denen die tiefe günstiger ist",
+              "ein Unterschied zur Quelle genannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zahlen aus Grafik und Abs. 2 (a)",
+            "Vergleich mit LF2 gerechnet (b)",
+            "zwei Belege mit Stelle und Begriff (c)"
+          ]
         },
         {
           "nr": 4,
@@ -854,7 +987,7 @@
           "scaffolding": {
             "strategien": [
               "S. 130, «Sparmöglichkeiten»: Welchen Weg lässt Ihnen die Offerte offen?",
-              "Tiefe lohnt sich über Behandlungskosten von: Quelle ca. 2'000, Sie 1'500 – andere Prämien."
+              "Unfalldeckung: S. 131 – ab wann zahlt der Betrieb, und wie lange nach dem Austritt?"
             ],
             "satzanfaenge": [
               "«Laut Kap. 4.2 kann ich … (S. …)»",
@@ -876,6 +1009,27 @@
               "beispiel_pol_2": "Ich wähle CHF 300. Sparen über die Franchise geht (S. 130), aber die Kostenbeteiligung steigt auf CHF 3'200 (S. 129). Laut Quelle bleiben 45 % bei der tiefsten Stufe; ab rund 2000 Franken Kosten ist sie günstiger (Grafik, Abs. 2; 2023). Bei mir sind beide schon bei CHF 1'500 gleich teuer, und ich habe CHF 900. Für die hohe spricht: Gesund zahle ich CHF 1'080 mehr.",
               "nicht_tragfaehig": "Entscheid, der nur der Mehrheit folgt; Zahlen ohne Stand oder Fundstelle; kein Wert aus der eigenen Tabelle."
             }
+          },
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Joel",
+                "text": "Die Zahlen der Quelle stammen aus dem Jahr 2023.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Grafik zeigt das Jahr 2023; darum immer mit Stand nennen (Grafik, Titel)."
+                }
+              },
+              {
+                "wer": "Maja",
+                "text": "Wählen viele die hohe Franchise, ist sie auch für mich richtig.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die Quelle zeigt, wie andere wählen, nicht was zu Ihrer Lage passt; Ihre Rechnung (LF2) und Ihr Erspartes entscheiden."
+                }
+              }
+            ]
           }
         }
       ],
@@ -887,16 +1041,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Quelle (QR-Seite), Text und Grafik. Füllen Sie vier eigene Zeilen; die Grafik darf mehrere füllen. «Was gemessen» heisst hier: welcher Teil der Grafik (etwa «Grafik, Franchise 300») oder welcher Absatz.",
-          "raster": {
-            "spalten": [
-              "Was gemessen",
-              "auffälliger Wert",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie Text und Grafik der Quelle (QR-Seite). Bearbeiten Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-421a-vertiefung-1",
@@ -917,12 +1062,70 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Raster zur Quelle (S. 3) – Kreisdiagramm: statt Achsen die Anteile lesen",
+        "fuer": "für das Lesen der Grafik (S. 5) – Kreisdiagramm: statt Achsen die Anteile lesen",
         "beispiel": [
-          "Grafik Schulweg (erfunden) · 34 % der Lernenden: Velo · am häufigsten · → Verkehrsmittel"
+          "Anteil mit Vereinssport: «Jede dritte Person macht mit.» (Beispielwert)"
         ]
       },
-      "scaffold_90": "Lesen Sie die Grafik gemeinsam und füllen Sie die erste Rasterzeile zusammen; das Beispiel auf S. 6 zeigt eine fertige Tabelle mit Entscheid."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge und die Brücke zu LF3 (S. 5–6) helfen beim Belegen.",
+      "woerter_quelle": [
+        {
+          "wort": "Branchenorganisation",
+          "erklaerung": "Verband, in dem sich die Krankenkassen zusammenschliessen"
+        },
+        {
+          "wort": "Statistik",
+          "erklaerung": "Zählung: wie viele Personen was gewählt haben"
+        },
+        {
+          "wort": "Anteil",
+          "erklaerung": "Teil vom Ganzen, hier in Prozent"
+        }
+      ],
+      "bruecke": [
+        "«Die Quelle sagt: …»",
+        "«Bei mir heisst das: …»",
+        "«Darum schreibe ich als Beleg: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "hko-grafik-lesen",
+          "fuer": "für die Grafik"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Entscheid und Begründung"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Offerte",
+      "erklaerung": "Angebot der Krankenkasse mit Preis"
+    },
+    {
+      "wort": "Kinderprämie",
+      "erklaerung": "Prämie für Kinder und Jugendliche"
+    },
+    {
+      "wort": "Unfalldeckung",
+      "erklaerung": "Schutz, wenn ich einen Unfall habe"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die fünf Begriffe in LF1"
+    },
+    "lf2": {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für die Jahresprämie: Monatsbetrag mal zwölf",
+      "kurz_beispiel": "Prämie CHF 100 im Monat → 12 × 100 = CHF 1'200 im Jahr"
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für den Entscheid in Ich-Form unter der Tabelle"
     }
   }
 }

@@ -80,7 +80,7 @@
     },
     {
       "begriff": "Anti-Rassismus-Strafnorm",
-      "definition": "Bestraft, wer Menschen öffentlich das gleichberechtigte Dasein abspricht.",
+      "definition": "Bestraft öffentliche Abwertung wegen geschützter Merkmale (Kap. 3.4, S. 118).",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -104,20 +104,20 @@
     },
     {
       "begriff": "Wirkung",
-      "definition": "Was eine Aussage oder ein Beitrag bei Betroffenen auslöst.",
+      "definition": "Was eine Aussage bei Betroffenen auslöst.",
       "herkunft": "heft",
       "heft": "A"
     },
     {
       "begriff": "Alltagsrassismus",
-      "definition": "Viele kleine Abwertungen im Alltag: Blicke, Flüstern, Sprüche.",
+      "definition": "Rassistische Abwertungen im Alltag, etwa durch Sprüche.",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
     },
     {
       "begriff": "Religionsfreiheit",
-      "definition": "Grundrecht, den eigenen Glauben zu haben und sichtbar zu leben.",
+      "definition": "Freiheit, den eigenen Glauben zu haben und zu leben.",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
@@ -198,7 +198,7 @@
     },
     {
       "begriff": "Kunstfreiheit",
-      "definition": "Freiheit, Kunst zu schaffen und zu zeigen, ohne dass jemand eingreift.",
+      "definition": "Schutz dafür, Kunst zu schaffen und zu zeigen; Grenzen bleiben umstritten.",
       "herkunft": "quelle",
       "heft": "B",
       "spur": "mit_medien"
@@ -246,23 +246,23 @@
     "schritte": [
       {
         "label": "01 Sprüche einordnen",
-        "hint": "Ordnen Sie oben auf A2 die drei Sprüche mit der Kette aus Heft A (S. 2) ein."
+        "hint": "Ordnen Sie oben auf A2 die drei Sprüche mit der Kette aus Heft A (S. 3) ein."
       },
       {
         "label": "02 Absicht und Wirkung trennen",
-        "hint": "Notieren Sie dazu wie in Heft B (S. 2) je Spruch, was wohl gemeint war und wie er ankam."
+        "hint": "Notieren Sie dazu wie in Heft B (S. 4) je Spruch, was wohl gemeint war und wie er ankam."
       },
       {
         "label": "03 Entwurf auswerten",
-        "hint": "Notieren Sie je Regel, was sie schützt, was sie einschränkt, ob sie klar oder vage ist. Markieren Sie: «geht zu weit», «reicht nicht»."
+        "hint": "Notieren Sie auf A2 je Regel Schutz, Einschränkung und ob sie klar ist. Markieren Sie: «geht zu weit», «reicht nicht»."
       },
       {
         "label": "04 Regeln aushandeln",
-        "hint": "Vertreten Sie zu dritt Ihre eigene Position, antworten Sie auf einen Einwand und fassen Sie gemeinsam zwei Regeln, die alle mittragen."
+        "hint": "Vertreten Sie zu dritt Ihre Position, antworten Sie auf einen Einwand und einigen Sie sich auf zwei Regeln (A3)."
       },
       {
         "label": "05 Ergebnis festhalten",
-        "hint": "Ergänzen Sie die Gesprächsnotiz und schätzen Sie sich selbst ein."
+        "hint": "Ergänzen Sie die Gesprächsnotiz (A3) und schätzen Sie sich selbst ein (A4)."
       }
     ],
     "abgaben": [
@@ -295,16 +295,16 @@
         "heft": "A",
         "titel": "Nur ein Spruch – oder schon Ausgrenzung?",
         "inhalte": [
-          "Kette vom Stereotyp zur Diskriminierung (S. 2)",
-          "Spalten des Prüfberichts (S. 7)"
+          "Kette vom Stereotyp zur Diskriminierung (S. 3)",
+          "Spalten des Prüfberichts (S. 9)"
         ]
       },
       {
         "heft": "B",
         "titel": "Das Plakat im Gang – soll es hängen bleiben?",
         "inhalte": [
-          "Absicht und Wirkung trennen (S. 2)",
-          "Standpunkt gegen den stärksten Einwand (S. 4, S. 7)"
+          "Absicht und Wirkung trennen (S. 4)",
+          "Standpunkt gegen den stärksten Einwand (S. 7, S. 9)"
         ]
       }
     ],

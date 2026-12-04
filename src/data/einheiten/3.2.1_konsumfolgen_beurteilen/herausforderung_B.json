@@ -50,7 +50,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Unsere Klasse will am Valentinstag in der Mensa 120 Rosen verkaufen; der Gewinn geht in die Klassenkasse für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir der Klasse schriftlich vor, welchen Preis wir verlangen und welche Rose wir bestellen. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.",
+  "situation_text": "Am Valentinstag verkauft unsere Klasse 120 Rosen in der Mensa. Der Gewinn ist für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir schriftlich Preis und Rose vor. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.",
   "zahlen_tabelle": [
     {
       "label": "Rosen, die wir verkaufen wollen",
@@ -72,7 +72,7 @@
   "leitfrage": "Welchen Preis verlangen wir – den, der an diesem Tag möglich ist, oder den, den alle fair finden?",
   "mehrdeutigkeit": {
     "explizit": true,
-    "trade_off": "Preis, den der Markt hergibt vs. Preis, den alle fair finden",
+    "trade_off": "Günstiger Preis oder faire Folgen für Klasse und Kundschaft?",
     "hint": "CHF 5 nutzt, was der Tag hergibt, und füllt die Kasse. CHF 3 schont die Kundschaft, bringt aber weniger ein. Beides lässt sich begründen."
   },
   "quellen_anker": [
@@ -106,7 +106,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie schreiben zu zweit eine Preisbeurteilung und beantworten eine Rückmeldung. LF1 liefert die Begriffe zu Nachfrage, Angebot und Preis, LF2 die Erklärung für den doppelten Einkaufspreis, LF3 Belege zu Herstellung und Transport, LF4 Ihren begründeten Preis mit Rose und Gewinn.",
+  "leitfragen_intro": "Sie schreiben zu zweit eine Preisbeurteilung mit Rückmeldung. LF1 liefert Marktbegriffe, LF2 die Erklärung für den doppelten Einkaufspreis, LF3 Belege zu Herstellung und Transport, LF4 Ihren begründeten Preis mit Rose und Gewinn.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -127,7 +127,7 @@
           "«Steigt der Preis, dann … die Anbieter …»",
           "«Im Marktgleichgewicht …»"
         ],
-        "produkt": "Mit diesen Begriffen schreiben Sie den Grund «Nachfrage» und Ihr Urteil im Text (S. 7)."
+        "produkt": "Mit diesen Begriffen schreiben Sie den Grund «Nachfrage» und Ihr Urteil im Text (S. 9)."
       },
       "loesung": {
         "kern": "Nachfrage, Angebot, Preisbildung, Marktgleichgewicht",
@@ -162,27 +162,31 @@
             "text": "Das Lehrmittel zeigt Nachfrage und Angebot als Kurven, ohne Definition; die Umschreibung oben ist Deutung. Die Einteilung der Güter (S. 75) ist nicht verlangt."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Angebot und Nachfrage erklärt",
+        "Preisbildung und Marktgleichgewicht erklärt"
+      ]
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 2.7 | S. 77 · eigener Fall",
-      "text": "Kap. 2.7 (S. 77) beschreibt vier Fälle, in denen sich Nachfrage oder Angebot verschiebt. Welcher Fall passt zum Valentinstag? Erklären Sie damit, warum Ihr Einkaufspreis von CHF 0.90 auf CHF 1.80 steigt.",
+      "text": "Welcher Fall auf S. 77 erklärt CHF 1.80 statt CHF 0.90 pro Rose? Vergleichen Sie auch zwei Angebote für dieselbe Zahl Tornetze: CHF 18 für eine Saison oder CHF 30 für drei. Was kostet jedes Angebot je Saison?",
       "liefert": "Erklärung für den doppelten Einkaufspreis",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Lesen Sie auf S. 77 die vier Texte unter den Grafiken: Was ändert sich, was folgt daraus?",
-          "Prüfen Sie an der Situation: Was ändert sich am Valentinstag – Nachfrage oder Angebot?"
+          "S. 77: Was ändert sich beim Angebot oder bei der Nachfrage?",
+          "Netze: Teilen Sie den Angebotspreis durch die Zahl der Saisons."
         ],
         "satzanfaenge": [
           "«Am Valentinstag verschiebt sich …, weil …»",
           "«Bei fast gleichem Angebot heisst das für den Preis: …»",
           "«Darum zahlen wir im Einkauf …»"
         ],
-        "produkt": "Ihre Erklärung wird der Grund «Nachfrage» in Ihrem Text (S. 7), mit der Seite in Klammern."
+        "produkt": "Ihre Erklärung wird der Grund «Nachfrage» in Ihrem Text (S. 9), mit der Seite in Klammern."
       },
       "loesung": {
         "kern": "Nachfrage dehnt sich aus, Angebot fast gleich",
@@ -194,7 +198,7 @@
           },
           {
             "label": "Zum Fall",
-            "text": "An diesem Tag wollen viel mehr Leute Rosen, der Grosshändler zahlt selbst das Doppelte. Darum steigt der Einkaufspreis von CHF 0.90 auf CHF 1.80, das Doppelte. Beides ist Fallangabe, nicht aus dem Lehrmittel: Zu Rosen sagt das Kapitel nichts."
+            "text": "Der Grosshändler schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Das passt zum ersten Modellfall auf S. 77, wenn das Angebot etwa gleich bleibt (Fallangabe und Modellschluss; zu Rosen sagt das Kapitel nichts)."
           },
           {
             "label": "Auch gültig",
@@ -207,84 +211,92 @@
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Den Fall mit dem kleineren Angebot wählen: Dort sinkt die verkaufte Menge, am Valentinstag steigt sie. Oder «weil Valentinstag ist», ohne das Modell."
+            "text": "Den Fall mit dem kleineren Angebot wählen: Dort sinkt die verkaufte Menge. Oder «weil Valentinstag ist», ohne das Modell."
+          },
+          {
+            "label": "Kosten je Saison",
+            "text": "CHF 18 ÷ 1 = CHF 18 je Saison. CHF 30 ÷ 3 = CHF 10 je Saison, falls das zweite Angebot wirklich drei Saisons hält. Bei gleicher Stückzahl ist es je Saison CHF 8 günstiger."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Preissprung mit dem Modell erklärt",
+        "Beide Kosten je Saison berechnet"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Gemeinsam verfasste Preisbeurteilung mit schriftlicher Rückmeldung und Antwort",
     "titel": "Preisbeurteilung zu zweit: unser Preis für die Rosen",
-    "format_detail": "Sie schreiben zu zweit (als Tandem) einen Text von sechs bis acht Sätzen an Ihre Klasse, in einem Ihrer zwei Hefte auf S. 7, mit beiden Namen. Der Text beurteilt den Preis anhand von Nachfrage, Herstellung und Transport: Satz 1 nennt die Ausgangslage; der Grund «Nachfrage» (aus LF2) erklärt, warum der Einkauf das Doppelte kostet; dann nennen Sie je eine Aussage zu Herstellung und Transport (aus dem Raster von LF3) und sagen, was Sie daraus für Ihr Urteil folgern – das ist Ihre eigene Überlegung. Jeder der drei Gründe hat Behauptung und Begründung in einem Satz und den Beleg in Klammern (Seite, Zeitmarke oder Fallangabe). Dann folgt, was gegen Ihren Preis spricht, und am Schluss Ihr Urteil mit Preis, Rose und Gewinn. Ein anderes Tandem schreibt darunter (Teil 2) zwei bis drei Sätze Rückmeldung: eine Stelle, die trägt, und eine Rückfrage. Sie antworten in Teil 3 in zwei Sätzen und sagen, was Sie am Text ändern. Ebenso schreiben Sie dem anderen Tandem eine Rückmeldung in dessen Heft.",
+    "format_detail": "Schreiben Sie zu zweit 6–8 Sätze in ein Heft auf S. 9 (beide Namen, drei Teile: 1 Text, 2 Rückmeldung, 3 Antwort). Auf die Ausgangslage folgen drei Gründe mit Beleg: Nachfrage, Herstellung, Transport. Nennen Sie einen Einwand und Ihr Urteil mit Preis, Rose und Gewinn. Tauschen Sie mit einem anderen Tandem (2–3 Sätze) und antworten Sie in 2 Sätzen (was Sie ändern oder begründet behalten).",
     "beschreibung": "Ich schreibe mit meiner Kollegin der Klasse, welchen Preis wir verlangen und warum, hole die Rückmeldung eines anderen Tandems ein und antworte darauf schriftlich.",
     "schritte": [
       {
         "label": "01 Markt klären",
-        "hint": "Sie arbeiten zu zweit (Tandem) in einem Heft. Legen Sie auf S. 7 drei Teile an: 1 unser Text, 2 Rückmeldung, 3 Antwort. LF1: die Begriffe."
+        "hint": "Legen Sie auf S. 9 in einem Heft mit beiden Namen drei Teile an: 1 Text, 2 Rückmeldung, 3 Antwort. Nutzen Sie LF1.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Modell anwenden",
-        "hint": "Schreiben Sie Satz 1 (Ausgangslage), dann aus LF2 den Grund «Nachfrage»: Behauptung und Begründung in einem Satz, die Seite in Klammern."
+        "hint": "Ausgangslage, dann ein Satz zur Nachfrage mit Grund und Seite aus LF2.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Preisfaktoren belegen",
-        "hint": "Schreiben Sie aus dem Raster (LF3) je eine Aussage zu Herstellung und Transport mit Fundstelle – und was Sie daraus für Ihr Urteil folgern."
+        "hint": "LF3 c): je ein Satz zu Herstellung und Transport mit Beleg und Folgerung.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Preis festlegen",
-        "hint": "Einigen Sie sich mit LF4 auf Preis und Rose. Schluss: was dagegen spricht, dann Ihr Urteil mit Gewinn. Unbelegtes als «Annahme» nennen."
+        "hint": "LF4: Einwand, dann Preis, Rose und Gewinn. Ohne Beleg: «Annahme».",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Rückmelden und antworten",
-        "hint": "Tauschen Sie das Heft mit einem anderen Tandem: Jedes schreibt in Teil 2, was trägt, und eine Rückfrage. Antwort in Teil 3: zwei Sätze."
+        "hint": "Heft tauschen. Je Tandem: Stärke und Rückfrage (2–3 Sätze). In 2 Sätzen antworten: Was ändern Sie oder behalten Sie begründet?",
+        "fundstelle": "S. 9"
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Hilfen und Karten stehen bei den Leitfragen und auf S. 9.",
     "abgaben": [
-      "Preisbeurteilung zu zweit (S. 7): sechs bis acht Sätze, Urteil am Schluss",
-      "Rückmeldung eines anderen Tandems und unsere Antwort in zwei Sätzen",
-      "Unsere Rückmeldung an ein Tandem (in dessen Heft): zwei bis drei Sätze"
+      "Preisbeurteilung zu zweit (6–8 Sätze) mit Urteil",
+      "Erhaltene Rückmeldung (2–3 S.) + Antwort (2 S.), gegebene im anderen Heft"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: Quartierflohmarkt – Preis für selbst gemachte Karten",
+      "titel": "Karten am Quartierflohmarkt",
       "legende": [],
       "bloecke": [
         {
-          "titel": "Entwurf, Rückmeldung, Antwort",
+          "titel": "Austausch",
           "wechsel": [
             {
               "wer": "Wir",
-              "text": "Entwurf, Schluss: «Dagegen: Für CHF 2 kauften mehr. Unser Preis: CHF 4.»"
+              "text": "Entwurf: CHF 4."
             },
             {
               "wer": "Tandem 2",
-              "text": "Das trägt: Ihr rechnet das Material genau vor. Rückfrage: Zahlt jemand CHF 4 für eine Karte?"
+              "text": "Material stimmt. Wer zahlt CHF 4?"
             },
             {
               "wer": "Wir",
-              "text": "Die Rückfrage trifft: Am Flohmarkt sind tiefe Preise üblich. Neu CHF 3; wir ändern den Schluss."
+              "text": "Tiefe Preise üblich. Neu CHF 3 – Text geändert."
             }
           ]
         },
         {
-          "titel": "Unser Preis und drei Gründe",
+          "titel": "Urteil zu 40 Karten",
           "eintraege": [
             {
-              "text": "Ausgangslage: Wir verkaufen am Quartierflohmarkt 40 selbst gemachte Karten."
+              "text": "Nachfrage: Vor Muttertag gefragt – Preis steigt (S. 76)."
             },
             {
-              "text": "Nachfrage: Vor dem Muttertag suchen viele eine Karte – Gefragtes kann mehr kosten (Kap. 2.7, S. 76)."
+              "text": "Herstellung: CHF 1.10 Material (Beleg) – darunter nicht."
             },
             {
-              "text": "Herstellung: Material CHF 1.10 je Karte (Kassenzettel) – darunter verkaufen wir nicht."
+              "text": "Transport: zu Fuss (Fall) – zählt für den Preis kaum."
             },
             {
-              "text": "Transport: zu Fuss (eigene Angabe) – das fällt bei uns kaum ins Gewicht."
-            },
-            {
-              "text": "Dagegen: CHF 4 zahlt kaum jemand (Rückfrage). Unser Preis: CHF 3; gehen alle weg: 40 × 1.90 = CHF 76.",
-              "notiz": "nach der Rückmeldung geändert"
+              "text": "CHF 3 statt 4. Alle verkauft: 40 × 1.90 = CHF 76 Gewinn."
             }
           ]
         }
@@ -292,7 +304,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: 120 Rosen für die Klassenkasse – unser Preis mit Rückmeldung",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Sie ist zugleich das Mass für den Umfang: sechs Sätze, der Beleg hier als Randnotiz (im Heft in Klammern). Den Preissprung erklärt nur die Nachfrage; Herstellung und Transport begründen das Urteil. Aus dem Lehrmittel belegt: das Modell (Kap. 2.7, S. 77), die Aussagen zu Herstellung und Transport (Kap. 11.2, S. 272–274) und der faire Handel (Kap. 1.5, S. 38). Fallangabe der Situation: Herkunft und Luftfracht der Rosen, alle Preise. Eigene Überlegung der Lernenden: was sie aus Herstellung und Transport für ihr Urteil folgern – das Lehrmittel sagt nichts zur Wahl der Rose. Annahmen: dass die Aussagen des Lehrmittels auf diese Rosen zutreffen, dass beide Rosen gleich reisen und dass die Rose für CHF 2.30 den Produzierenden mehr bringt – für Blumen kennt Fairtrade keinen Mindestpreis, aber eine Prämie von 10 % für die Beschäftigten und Regeln zu Lohn und Schutz (fairtrade.net, abgerufen 5.10.2026). Wer mit der Quelle gearbeitet hat, setzt Zeitmarken ein (06:50 Nachfrage, 05:28 Energie der Herstellung, 04:27 Transport) und nennt sie als Aussagen von 2014. Der Entscheid entspricht dem zweiten Beispiel von LF4; CHF 5 ist ebenso gültig. Rechnung zum Fall, Annahme: alle 120 Rosen verkauft – 120 × (3 − 1.80) = 144; 120 × (3 − 2.30) = 84; 120 × (5 − 1.80) = 384. Zweite Rechnung, Beispielannahme 80 verkaufte Rosen (alle 120 sind bezahlt): bei CHF 5 80 × 5 − 216 = 184, mit Fairtrade 400 − 276 = 124; bei CHF 3 240 − 216 = 24. Bei CHF 5 reichen mit der üblichen Rose 72 Stück für CHF 144.",
+      "hinweis": "Mögliche Lösung, keine Vorlage (erst nach Schritt 05 zeigen): sechs Sätze, Beleg als Randnotiz (im Heft in Klammern). Den Preissprung erklärt im Modell steigende Nachfrage (Indiz: Grosshändler, bei gleichem Angebot); Herstellung und Transport begründen das Urteil. Aus dem Lehrmittel belegt: das Modell (Kap. 2.7, S. 77), die Aussagen zu Herstellung und Transport (Kap. 11.2, S. 272–274) und der faire Handel (Kap. 1.5, S. 38). Fallangabe der Situation: Herkunft und Luftfracht der Grosshändler-Rosen, alle Preise. Eigene Überlegung der Lernenden: was sie aus Herstellung und Transport für ihr Urteil folgern – das Lehrmittel sagt nichts zur Wahl der Rose. Annahmen: dass die Aussagen des Lehrmittels auf diese Rosen zutreffen, wie Fairtrade-Rosen transportiert werden und dass die Rose für CHF 2.30 den Produzierenden mehr bringt – für Blumen kennt Fairtrade keinen Mindestpreis, aber eine Prämie von 10 % für die Beschäftigten und Regeln zu Lohn und Schutz (fairtrade.net, abgerufen 5.10.2026). Wer mit der Quelle gearbeitet hat, setzt Zeitmarken ein (06:50 Nachfrage, 05:28 Energie der Herstellung, 04:27 Transport) und nennt sie als Aussagen von 2014. Der Entscheid entspricht dem zweiten Beispiel von LF4; CHF 5 ist ebenso gültig. Rechnung zum Fall, Annahme: alle 120 Rosen verkauft – 120 × (3 − 1.80) = 144; 120 × (3 − 2.30) = 84; 120 × (5 − 1.80) = 384. Zweite Rechnung, Beispielannahme 80 verkaufte Rosen (alle 120 sind bezahlt): bei CHF 5 80 × 5 − 216 = 184, mit Fairtrade 400 − 276 = 124; bei CHF 3 240 − 216 = 24. Bei CHF 5 reichen mit der üblichen Rose 72 Stück für CHF 144.",
       "legende": [],
       "bloecke": [
         {
@@ -324,12 +336,12 @@
               "notiz": "Kap. 2.7, S. 77 · erklärt den Preissprung"
             },
             {
-              "text": "Herstellung: Produziert wird, wo es günstig ist; Löhne geraten weltweit unter Druck. Darum zählt für uns, wie die Rose entsteht.",
+              "text": "Herstellung: Produziert wird, wo es günstig ist; Löhne schlecht Ausgebildeter geraten unter Druck. Darum zählt für uns der Anbau.",
               "notiz": "Kap. 11.2, S. 273 und 274 · Folgerung: eigene Überlegung"
             },
             {
-              "text": "Transport: Unsere Rosen kommen per Luftfracht aus Übersee; das belastet die Umwelt, gilt aber für beide Rosen, entscheidet nichts.",
-              "notiz": "Fallangabe · Kap. 11.2, S. 274 · Gewichtung: eigene"
+              "text": "Transport: Die Rosen des Grosshändlers kommen per Luftfracht (belastet die Umwelt). Wie Fairtrade reist, bleibt offen (Annahme).",
+              "notiz": "Fallangabe · Kap. 11.2, S. 274 · Fairtrade: Annahme"
             },
             {
               "text": "Dagegen spricht: Fair zu den Produzierenden wäre die Fairtrade-Rose; mit ihr bleiben bei CHF 3 aber nur CHF 84 statt CHF 144.",
@@ -349,28 +361,28 @@
       "kn_kriterium": "Argumentation",
       "dimension": "SuK",
       "stufen": [
-        "Behauptungen stehen ohne Begründung da.",
-        "Eine Begründung ist angedeutet, bleibt aber lückenhaft oder ohne Beleg.",
-        "Das Urteil ist nachvollziehbar begründet und mit einem Beleg oder Beispiel gestützt.",
-        "Schlüssig begründet; ein Einwand oder eine Rückmeldung ist aufgenommen und beantwortet."
+        "Die Gründe stehen ohne Begründung da.",
+        "Einzelne Gründe sind erklärt. Belege fehlen teilweise.",
+        "Drei Gründe sind nachvollziehbar und belegt.",
+        "Drei Gründe sind belegt. Die Antwort sagt, was das Tandem ändert oder begründet behält."
       ],
-      "indikator_produkt": "Jeder Grund hat Begründung und Beleg; die Antwort geht auf die Rückfrage ein."
+      "indikator_produkt": "Je Grund eine Begründung und ein Beleg. Die Antwort klärt die Rückfrage."
     },
     {
       "kn_kriterium": "Wirtschaftliches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Nicht erkennbar, wie ein Preis entsteht und wer die Kosten eines Kaufs trägt.",
-        "Preis oder Folgen sind genannt, aber nicht mit Angebot, Nachfrage und Kosten verbunden.",
-        "Angebot, Nachfrage und Kosten sind richtig auf den Fall angewendet; der Preis ist erklärt.",
-        "Das wirtschaftliche Prinzip ist auf einen neuen Fall übertragen; Folgen für Beteiligte sind benannt."
+        "Der Text erklärt den Preissprung nicht.",
+        "Der Text nennt die Nachfrage. Herstellung und Transport bleiben unklar.",
+        "Die Nachfrage erklärt den Preissprung. Herstellung und Transport stützen das Urteil.",
+        "Das Urteil wägt Preis, Rose und Gewinn ab und geht auf den Einwand ein."
       ],
-      "indikator_produkt": "Nachfrage erklärt den Preissprung; zu Herstellung und Transport steht, was daraus folgt."
+      "indikator_produkt": "Nachfrage erklärt den Preissprung. Herstellung und Transport stützen das Urteil."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt Text, Rückmeldung und Antwort; die Satzanfänge auf S. 2 helfen beim ersten Satz.",
-    "scaffold_100": "Plus, für 3 Punkte bei «Wirtschaftliches Prinzip»: unter Ihre Antwort ein anderer Preis, der steigt, weil alle dasselbe wollen – wer trägt die Folgen?"
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt Text, Rückmeldung und Antwort.",
+    "scaffold_100": "Nennen Sie einen anderen Preis, der steigt, weil viele dasselbe wollen. Wer trägt dort die Folgen?"
   },
   "methoden": [
     {
@@ -431,8 +443,8 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Beurteilt unser Text den Preis mit den drei Fragen: Nachfrage? Herstellung? Transport?",
-      "Nennt der letzte Satz Preis, Rose und Gewinn, und geht unsere Antwort auf die Rückfrage ein?"
+      "Erklärt der Text den Preissprung und belegt er Herstellung und Transport?",
+      "Nennt das Urteil Preis, Rose und Gewinn? Klärt die Antwort, was wir ändern oder behalten?"
     ],
     "mitnahme": [
       "Drei Fragen an jeden Preis",
@@ -500,7 +512,7 @@
       },
       "quercheck": [
         "Ja, wenn die Nachfrage den Preissprung erklärt (LF2, mit Seite) und je eine Aussage zu Herstellung und Transport mit Fundstelle dasteht – samt dem, was das Tandem daraus für sein Urteil folgert (eigene Überlegung).",
-        "Ja, wenn der letzte Satz Preis, Rose und Gewinn nennt und die zwei Sätze der Antwort sagen, was an der Rückfrage stimmt und was am Text geändert wird – wie im Lösungsbild."
+        "Ja, wenn der letzte Satz Preis, Rose und Gewinn nennt und die zwei Sätze der Antwort sagen, was an der Rückfrage stimmt und was am Text geändert oder begründet behalten wird – wie im Lösungsbild."
       ],
       "mitnahme": [
         "Wie stehen Angebot und Nachfrage gerade? Wo und wie wurde es hergestellt? Wie kam es zu mir?",
@@ -514,16 +526,16 @@
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
         "LF1: Nachfrage, Angebot, Marktgleichgewicht erklärt",
-        "LF2: passender Fall genannt, Einkaufspreis erklärt",
+        "LF2: Fall genannt, Einkaufspreis erklärt, Kosten je Saison",
         "LF4: Preis, Rose und Gewinn mit Fundstelle"
       ]
     },
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster mit vier Zeilen und Fundstellen",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "Aussagen mit Fundstelle in a)",
+        "Eigener Fall und was offen bleibt in b)",
+        "Baustein mit Beleg für Schritt 03 aus c)"
       ]
     },
     {
@@ -551,7 +563,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4 entscheiden, Text zu zweit beginnen",
+      "text": "LF3: Belege und Fall, LF4 entscheiden, Text zu zweit beginnen",
       "aktiv": false
     },
     {
@@ -567,7 +579,7 @@
   "prinzip_handoff": {
     "kernkonzept": "Einen Preis anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen und begründet festlegen, was fair ist",
     "lehrmittel_anker": "Kap. 2.7 S. 74-77 (Nachfrage, Angebot, Markt, Marktgleichgewicht, vier Fälle) · Kap. 11.2 S. 272-274 (Ursachen und Folgen weltweiter Produktion) · Kap. 1.2 S. 16-17 (Anspruchsgruppen, Zielkonflikt) · Kap. 1.5 S. 38 (fairer Handel) · Kap. 9.2 S. 230 (Transport braucht Energie)",
-    "kn_aktivierung": "Der KN verlangt, den Preisanstieg kurz vor Saisonbeginn (CHF 14 statt CHF 9) mit Angebot und Nachfrage zu erklären, zwei Angebote je Saison durchzurechnen und das Urteil gegen eine andere Sicht zu begründen – genau das üben LF2, LF4 und der gemeinsame Text mit Rückmeldung.",
+    "kn_aktivierung": "LF2 übt Marktmodell und Kosten je Saison bei unterschiedlicher Haltbarkeit. LF3 trennt Preisfaktoren. LF4 und der Text mit Rückmeldung üben Urteil, Beleg und Gegensicht.",
     "transfer_check": "Kann die Lernende an einem neuen Preis sagen, was Herstellung, Transport, Angebot und Nachfrage dazu beitragen, und ihr Urteil gegen einen Einwand halten?"
   },
   "sk_anker": [
@@ -581,7 +593,7 @@
     },
     {
       "sk": 5,
-      "wo": "Produkt (S. 7) + handlungsprodukt.schritte[4] — im gemeinsamen Text und in der Antwort auf die Rückmeldung begründen, was «fair» hier heisst"
+      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — im gemeinsamen Text und in der Antwort auf die Rückmeldung begründen, was «fair» hier heisst"
     }
   ],
   "spuren": {
@@ -591,90 +603,93 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 11.2 | S. 272-274",
-          "text": "Was sagt Kap. 11.2 (S. 272–274) darüber, wo Waren hergestellt werden und wie sie zu uns kommen? Halten Sie im Befund (zwei bis drei Sätze) fest, was davon den Preissprung Ihrer Rosen erklärt und was nicht.",
+          "text": "Nutzen Sie LF2 und das Lehrmittel: Formulieren Sie je einen Satz zu Herstellung und Transport für Ihr Preisurteil, mit Seite und Folgerung.",
           "liefert": "Belege zu Herstellung und Transport",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 11.2 | S. 272-274",
-            "auftrag": "Lesen Sie Kap. 11.2, S. 272–274. Die erste Zeile ist ein Beispiel. Suchen Sie drei weitere Aussagen zu Herstellung und Transport: Absatz mit Seite, Kernaussage, Beleg / Beispiel und ein Begriff aus LF1 oder dem Glossar.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 272, Einstieg",
-              "Ein Produkt reist weit",
-              "Jeans: Weg über 8 Länder",
-              "Transport"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "S. 272: Ursachen. S. 273: wo produziert wird (Absatz zum Gütermarkt). S. 274: Folgen."
+              "Halten Sie für jeden Grund die Fundstelle fest."
             ],
             "satzanfaenge": [
-              "«Laut Kap. 11.2 wird dort hergestellt, wo … (S. …)»",
-              "«Zum Transport sagt das Kapitel, dass … (S. …)»",
-              "«Den Preissprung erklärt das (nicht), denn …»"
+              "«Für unser Preisurteil zählt …»"
             ],
-            "produkt": "In den Text: je eine Aussage zu Herstellung und Transport mit Seite – und was Sie daraus folgern."
+            "produkt": "In die zwei Begründungssätze für Schritt 03."
           },
           "loesung": {
-            "kern": "Wo hergestellt wird, wie es reist, wer die Folgen trägt",
+            "kern": "Was hinter dem Rosenpreis steckt",
             "quelle_ref": "Kap. 11.2 | S. 272-274",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Transport und Kommunikation wurden billiger und schneller (S. 272, Ursachen). Hergestellt wird, wo Produktionsfaktoren günstig sind (S. 273, Absatz zum Gütermarkt). Folgen: Produkte werden billiger, Löhne schlecht Ausgebildeter geraten unter Druck (S. 274).",
-                "quelle": "Kap. 11.2, S. 272-274"
+                "label": "a)",
+                "text": "Transport wurde schneller und günstiger (S. 272; Bsp. Jeans über 8 Länder). Standorte bieten günstige Produktionsfaktoren, Infrastruktur oder Know-how (S. 273). Folgen: billigere Waren, aber Druck auf Löhne schlecht Ausgebildeter und mehr Umweltbelastung durch Transporte (S. 274).",
+                "quelle": "Kap. 11.2, S. 272–274"
               },
               {
-                "label": "Auch gültig",
-                "text": "Mehr Warentransporte belasten die Umwelt stärker (S. 274). Zölle wurden gesenkt, Handelsschranken abgebaut (S. 273; passt zu «Angebot»). Transport braucht Energie (Kap. 9.2, S. 230).",
-                "quelle": "Kap. 11.2, S. 273-274"
+                "label": "b)",
+                "text": "Luftfracht der Grosshändler-Rosen steht im Fall; Fairtrade-Transport und Kostenanteile sind offen. Der Hinweis des Händlers passt zum LF2-Modell (mehr Nachfrage bei gleichem Angebot).",
+                "quelle": "S. 1 · Kap. 2.7, S. 77"
               },
               {
-                "label": "Begriffe",
-                "text": "Die Zuordnung zu «Herstellung» und «Transport» ist Deutung der Lernenden. Auch gültig: «Produktionsfaktoren», «Globalisierung» (Glossar)."
+                "label": "c) Beispiel",
+                "text": "Günstige Herstellung verbilligt Waren, drückt aber teils Löhne schlecht Ausgebildeter (S. 274). Luftfracht belastet die Umwelt (S. 274). Den Preissprung erklärt im Modell die Nachfrage.",
+                "quelle": "Kap. 11.2, S. 273–274"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig, wenn er je eine Aussage zu Herstellung und Transport mit Seite nennt und sagt, dass sie den Preissprung nicht erklären (das tut die Nachfrage, LF2). Jeder Schluss auf die Rosen ist Fallüberlegung: Zu Schnittblumen sagt das Lehrmittel nichts."
+                "label": "Gut, wenn",
+                "text": "Trennt Herstellung, Transport und Nachfrage; lässt Infrastruktur/Know-how (S. 273) und billigere Waren (S. 274) gelten; Schlüsse auf Rosen als eigene Überlegung.",
+                "quelle": "Kap. 11.2, S. 272–274"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 272, Einstieg",
-                "Ein Produkt reist weit",
-                "Jeans: Weg über 8 Länder",
-                "Transport"
-              ],
-              [
-                "S. 272, Ursachen",
-                "Transport und Kommunikation wurden billiger und schneller",
-                "weniger Kosten, weniger Zeit",
-                "Transport"
-              ],
-              [
-                "S. 273, Gütermarkt",
-                "Hergestellt wird, wo es günstig ist",
-                "günstige Produktionsfaktoren, gute Infrastruktur, Wissen",
-                "Herstellung"
-              ],
-              [
-                "S. 274, Folgen",
-                "Tiefe Preise, aber Druck auf Löhne",
-                "Produkte verbilligt; Löhne schlecht Ausgebildeter unter Druck",
-                "Herstellung (Deutung)"
+            ]
+          },
+          "anlass": "«Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.»",
+          "fragen": [
+            "Wie hat sich der Transport verändert? Wo wird produziert und welche Folgen nennt das Lehrmittel? Notieren Sie drei Aussagen mit Seite.",
+            "Was erklärt den Preissprung Ihrer Rosen gemäss LF2? Was erfahren Sie über ihre Herstellung und Luftfracht aus dem Fall und was bleibt offen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "S. 272: Ursachen. S. 273: Gütermarkt. S. 274: Folgen."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«Den Preissprung erklärt LF2. Zur Luftfracht weiss ich …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Seite",
+                "Stichwort",
+                "Aussage"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Funde mit Seite",
+              "Aussagen in eigenen Worten"
             ],
-            "befund": "Laut Kap. 11.2 werden Waren dort hergestellt, wo es günstig ist (S. 273), und der Transport wurde billiger und schneller (S. 272); als Folgen nennt das Kapitel verbilligte Produkte, Druck auf Löhne und mehr Umweltbelastung (S. 274). Den Sprung von CHF 0.90 auf CHF 1.80 erklärt das nicht; ihn erklärt die Nachfrage (LF2). Fallüberlegung, nicht aus dem Lehrmittel: Herstellung und Transport zählen für die Frage, welche Rose fair ist."
+            [
+              "Fallangabe genannt",
+              "Offene Angabe benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Herstellung und Transport mit Seite",
+            "Folgerung fürs Preisurteil erklärt"
+          ],
+          "auftrag": "Lesen Sie Kap. 11.2, S. 272–274. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "11.2",
+            "seiten": "S. 272–274",
+            "thema": "Weltweite Herstellung und Transporte und ihre Folgen"
           }
         },
         {
@@ -682,7 +697,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Kap. 2.7 (S. 76–77): wie Nachfrage und Preis aufeinander wirken. Kap. 1.2 (S. 16–17): wer was erwartet. Kap. 1.5 (S. 38): fairer Handel. Was, wenn bei CHF 5 weniger gekauft wird? Entscheiden Sie: CHF 5 oder CHF 3?",
+          "text": "Kap. 2.7 (S. 76–77): Nachfrage und Preis; Kap. 1.2 (S. 16–17): Ansprüche; Kap. 1.5 (S. 38): fairer Handel. Was geschieht, wenn bei CHF 5 weniger Leute kaufen? Legen Sie Preis, Rose und Gewinn fest, mit einem Einwand.",
           "liefert": "Begründeter Preis mit Rose und Gewinn",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -707,11 +722,15 @@
                 "entscheidet Preis und Rose, rechnet den Gewinn (Rechnung zum Fall) und nennt den Zielkonflikt (Kap. 1.2, S. 17) oder eine Folge für zwei Anspruchsgruppen (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38)",
                 "auch gültig: ein dritter Preis wie CHF 4 mit Rechnung (120 × 2.20 = 264); «Lernende haben wenig Geld» ist Annahme, die Situation sagt nur «Lernende wie wir»"
               ],
-              "beispiel_pol_1": "Ich schlage CHF 5 vor, mit der Fairtrade-Rose. An diesem Tag wollen viel mehr Leute Rosen, das Angebot wächst kaum, also steigt der Preis (Kap. 2.7, S. 77). Verkaufen wir alle 120, bleiben 120 × CHF 2.70 = CHF 324; bei nur 80 verkauften noch 80 × 5 − 120 × 2.30 = CHF 124 (Rechnung zum Fall, beides Annahmen). Dass bei CHF 5 weniger kaufen (S. 76), nehme ich in Kauf. Annahme: Der Aufpreis der Fairtrade-Rose kommt den Produzierenden zugute (fairer Handel, Kap. 1.5, S. 38).",
+              "beispiel_pol_1": "Ich schlage CHF 5 vor, mit der Fairtrade-Rose. An diesem Tag wollen viel mehr Leute Rosen, das Angebot wächst kaum, also steigt der Preis (Kap. 2.7, S. 77). Verkaufen wir alle 120, bleiben 120 × CHF 2.70 = CHF 324; bei nur 80 verkauften noch 80 × 5 − 120 × 2.30 = CHF 124 (Rechnung zum Fall, beides Annahmen). Dass bei CHF 5 weniger Leute kaufen (S. 76), nehme ich in Kauf. Annahme: Der Aufpreis der Fairtrade-Rose kommt den Produzierenden zugute (fairer Handel, Kap. 1.5, S. 38).",
               "beispiel_pol_2": "Ich schlage CHF 3 vor, mit der üblichen Rose. Laut Kap. 2.7 (S. 77) wäre mehr möglich; CHF 5 brächte selbst bei nur 80 verkauften Rosen 80 × 5 − 120 × 1.80 = CHF 184 (Annahme). Aber die Kundschaft erwartet ein gutes Preis-Leistungs-Verhältnis (Kap. 1.2, S. 16). Mit 120 verkauften Rosen bleiben 120 × CHF 1.20 = CHF 144 (Rechnung zum Fall, Annahme) – weniger für die Reise, das ist der Zielkonflikt (Kap. 1.2, S. 17). Dagegen spricht auch: Mit der Fairtrade-Rose blieben nur CHF 84; fair zur Kundschaft ist noch nicht fair zu den Produzierenden.",
               "nicht_tragfaehig": "Ein Preis ohne Modell und ohne Rechnung («CHF 5 ist Abzocke»); ein Entscheid, der nur eine Gruppe sieht; oder eine Aussage über Rosen als Lehrmittelwissen – zu Rosen sagt das Lehrmittel nichts."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Preis, Rose und Gewinn genannt",
+            "Einwand berücksichtigt"
+          ]
         }
       ],
       "kasten_s4": {
@@ -737,109 +756,135 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 11.2 (Heft S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Abschnitt im Lehrmittel",
+        "kurz_beispiel": "Frage: Warum sinkt die Zahl offener Stellen? · Notiert: Wandel (Seitenzahl)",
         "beispiel": [
-          "S. 120, Lehrstellen · weniger offene Stellen · «ein Drittel weniger» · → Arbeitsmarkt (erfundenes Beispiel)"
+          "Frage: Warum sinkt die Zahl offener Stellen? · Notiert: Wandel (Seitenzahl)"
         ]
       },
-      "scaffold_90": "Die ausgefüllte Beispielzeile im Raster (S. 3) und das Beispiel auf S. 6 zeigen, wie eine Rasterzeile und ein Text mit Rückmeldung und Antwort aussehen."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt Text, Rückmeldung und Antwort.",
+      "bruecke": [
+        "«Im Lehrmittel steht … (Seite)»",
+        "«Für meinen Fall heisst das …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Abschnitt im Lehrmittel",
+          "kurz_beispiel": "Frage: Warum sinkt die Zahl offener Stellen? · Notiert: Wandel (Seitenzahl)"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Urteil und Einwand"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Was sagt die Quelle über Herstellung, Transport und Nachfrage der Rosen? Halten Sie im Befund (zwei bis drei Sätze) fest, was davon den Preissprung erklärt und was nicht.",
+          "knoten_ref": "Quelle",
+          "text": "Nutzen Sie LF2 und den Beitrag: Schreiben Sie je einen Satz zu Herstellung (Anbau vs. Flug) und Transport für Ihr Preisurteil, mit Zeitmarke, Folgerung und Grenze (Stand 2014).",
           "liefert": "Belege zu Herstellung und Transport",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-321b-pflicht",
-            "spalten": [
-              "Bild",
-              "Ton",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "«Bild»: zuerst die Zeit im Player (mm:ss), dann was zu sehen ist und wer spricht.",
-              "«Ton»: was gesagt wird, in Stichworten. «Aussage»: was Sie daraus schliessen."
+              "Halten Sie für jeden Grund die Fundstelle fest."
             ],
             "satzanfaenge": [
-              "«Zur Herstellung sagt die Quelle (von 2014) … (Zeitmarke)»",
-              "«Den Preissprung erklärt …, nicht aber …»"
+              "«Für unser Preisurteil zählt …»"
             ],
-            "produkt": "In den Text: je eine Aussage zu Herstellung und Transport mit Zeitmarke – und was Sie folgern."
+            "produkt": "In die zwei Begründungssätze für Schritt 03."
           },
           "loesung": {
-            "kern": "Herstellung, Transport, Nachfrage – und der Preis",
+            "kern": "Was hinter dem Rosenpreis steckt",
             "quelle_ref": "q-321b-pflicht",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Aussagen von 2014: Preise drei- bis viermal so hoch (03:39), Produktion fast gleich (03:42, ein Produzent). Lastwagen über Nacht, aus Übersee Flugzeug (04:09–04:30). Trotz Luftfracht weniger Energie als geheizte Treibhäuser (05:28, Kommentar). Nachfrage bestimmt den Preis, Einkauf das Doppelte oder mehr (06:50).",
-                "quelle": "Quelle, 03:39-06:56"
+                "label": "a)",
+                "text": "2014: LKW aus Holland (04:11–04:14), Luftfracht Ecuador (04:27–04:30). Ecuador brauchte trotz Flug weniger Energie als geheizte Treibhäuser (05:28–05:44). Ein Betrieb in Holland steigert kaum (03:42), Ecuador stark (05:20–05:24). Nachfrage treibt Einkauf (06:50–06:57).",
+                "quelle": "04:11 · 05:20 · 05:28 · 06:50"
               },
               {
-                "label": "Auch gültig",
-                "text": "Keine normale Marge, verdient wird an der Menge (06:58–07:10). Zeile 3: auch «Herstellung».",
-                "quelle": "Quelle, 06:58-07:16"
+                "label": "b)",
+                "text": "Händler-Hinweis passt zum LF2-Modell (mehr Nachfrage). Fallpreise und Kostenanteile fehlen im Beitrag.",
+                "quelle": "S. 1 · 06:50–06:57"
               },
               {
-                "label": "Einordnung",
-                "text": "«Bild» aus dem Ton erschlossen, auch der Sprecher bei 06:50. In Übersee lässt sich für den Tag mehr produzieren (05:20) – der Preis steigt trotzdem."
+                "label": "c) Beispiel",
+                "text": "2014 brauchten Ecuador-Rosen trotz Flug (04:27) weniger Energie als Treibhäuser (05:28) – nur damaliger Vergleich. Preissprung: Nachfrage (06:50).",
+                "quelle": "04:27 · 05:28 · 06:50"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig: Die Nachfrage erklärt den Preissprung (06:50); Herstellung und Transport nicht, sie zählen für das Urteil."
+                "label": "Gut, wenn",
+                "text": "Wägt Anbau gegen Flug ab, nennt Grenze (2014), trennt Preissprung/Urteil, verallgemeinert 03:42 nicht.",
+                "quelle": "03:42 · 05:28 · 06:50"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Grosses Geschäft (00:59; «Nachfrage» ist Deutung); Rosen meist aus dem Ausland (01:23, Transport); Energie, Arbeit, Wasser (01:33–02:00, Herstellung); Kundschaft spart (02:15). Preis nicht erklärt: Schluss mit Kap. 2.7, S. 77.",
-                "quelle": "Ersatzquelle, 00:59-02:30"
+                "text": "02/2024: hohe Menge (00:12–00:18, 01:13–01:19), direkt aus Ecuador (02:03–02:09), Anbau/Arbeit/Wasser (01:33–02:01). Preissprung nur mit Fall + LF2.",
+                "quelle": "00:12 · 01:33 · 02:03"
+              },
+              {
+                "label": "Hinweis",
+                "text": "2014: kleinere Marge (06:58–07:10); Vergleich 05:28 nicht aktuell.",
+                "quelle": "05:28 · 06:58–07:10"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "03:30 · Gewächshaus, Produzent",
-                "wichtigster Tag; Preise drei- bis viermal so hoch (03:39), Produktion fast gleich (03:42)",
-                "Sein Angebot wächst kaum mit (Deutung; 2014)",
-                "Angebot"
-              ],
-              [
-                "04:09 · Lastwagen; 04:27 Flugzeug",
-                "per Lastwagen über Nacht; aus Übersee im Flugzeug, viel aufwendiger",
-                "Zwei Wege mit verschiedenem Aufwand",
-                "Transport"
-              ],
-              [
-                "05:00 · Farm in Übersee",
-                "gleichmässiges Klima; trotz Luftfracht weniger Energie als geheizte Treibhäuser (05:28, Kommentar)",
-                "Energie: Herkunft zählt mehr als der Weg (nur dieser Vergleich)",
-                "graue Energie"
-              ],
-              [
-                "06:50 · Blumenbörse, Händler",
-                "Nachfrage bestimmt den Preis; Einkauf das Doppelte oder mehr; keine normale Marge",
-                "Nachfrage erklärt den Sprung (Aussage von 2014)",
-                "Nachfrage"
+            ]
+          },
+          "anlass": "«Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.»",
+          "fragen": [
+            "Was sagt der Beitrag über Herstellung (Energievergleich, Menge), Transport (zwei Wege) und Nachfrage? Notieren Sie zu jedem Punkt eine Aussage mit Zeitmarke.",
+            "Warum kostet der Einkauf jetzt CHF 1.80? Was stützt das Modell aus LF2, und was wissen Sie über die Kosten für Anbau und Luftfracht nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Erst ansehen. Beim zweiten Mal Zeitmarke, Bild/Ton und Aussage in Stichworten notieren."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«LF2 erklärt den Preissprung mit … Im Beitrag …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Zeit",
+                "Bild und Ton",
+                "Aussage"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Funde mit Zeitmarke",
+              "Aussagen in eigenen Worten"
             ],
-            "befund": "Laut Quelle (Beitrag von 2014) bestimmt an diesem Tag die Nachfrage den Preis: Der Einkauf kostet das Doppelte oder mehr (06:50), während ein Produzent kaum mehr produziert (03:42). Herstellung und Transport erklären den Sprung nicht (mein Schluss), sagen aber, was an der Rose hängt: Flug aus Übersee (04:27), Energie der Treibhäuser (05:28). Fallüberlegung: Unser Einkaufspreis von CHF 1.80 passt dazu."
-          }
+            [
+              "Fallangabe genannt",
+              "Offene Angabe benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Herstellung und Transport mit Zeitmarke",
+            "Folgerung und Grenze (2014) benannt"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Kap. 2.7 (S. 76–77) erklärt, wie die Nachfrage den Preis bewegt, die Quelle zeigt den Rosenhandel; Kap. 1.2 (S. 16–17) nennt, wer was erwartet. Was, wenn bei CHF 5 weniger gekauft wird? Entscheiden Sie: CHF 5 oder CHF 3?",
+          "text": "Kap. 2.7 (S. 76–77): Nachfrage und Preis; Quelle: Rosenhandel; Kap. 1.2 (S. 16–17): Ansprüche. Was geschieht, wenn bei CHF 5 weniger Leute kaufen? Legen Sie Preis, Rose und Gewinn fest, mit einem Einwand.",
           "liefert": "Begründeter Preis mit Rose und Gewinn",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -862,13 +907,17 @@
                 "wendet Kap. 2.7, S. 77 an und belegt es: Nachfrage bestimmt den Preis (06:50), ein Produzent produziert kaum mehr (03:42) – Aussagen von 2014",
                 "nennt die Grenze: Ein höherer Preis senkt die nachgefragte Menge (Kap. 2.7, S. 74 und 76); rechnet mit 120 und mit einer zweiten Annahme (etwa 80 verkaufte Rosen), beide als Annahme gekennzeichnet",
                 "entscheidet Preis und Rose, rechnet den Gewinn (Rechnung zum Fall), nennt den Zielkonflikt oder eine Folge für zwei Anspruchsgruppen (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38)",
-                "mit Ersatzquelle: grosses Geschäft (00:59; «Nachfrage» ist Deutung), Kundschaft spart (02:15); Preiserklärung nur aus Kap. 2.7, S. 77"
+                "mit Ersatzquelle (Stand Feb. 2024): hohe Absatzmenge (00:12–00:18, 01:13–01:19; «Nachfrage» ist Deutung), Kundschaft spart (02:15); Preissprung nur über Fall und Kap. 2.7, S. 77"
               ],
               "beispiel_pol_1": "Ich schlage CHF 5 vor, mit der Fairtrade-Rose. Die Nachfrage bestimmt den Preis (06:50, Aussage von 2014), also steigt er (Kap. 2.7, S. 77). Verkaufen wir alle 120, bleiben 120 × CHF 2.70 = CHF 324; bei nur 80 verkauften noch 80 × 5 − 120 × 2.30 = CHF 124 (Rechnung zum Fall, beides Annahmen). Das nehme ich in Kauf. Annahme: Der Aufpreis der Fairtrade-Rose kommt den Produzierenden zugute (fairer Handel, Kap. 1.5, S. 38).",
               "beispiel_pol_2": "Ich schlage CHF 3 vor, mit der üblichen Rose. Laut Kap. 2.7 (S. 77) wäre mehr möglich; CHF 5 brächte selbst bei nur 80 verkauften Rosen 80 × 5 − 120 × 1.80 = CHF 184 (Annahme). Aber auch der Handel rechnet an diesem Tag ohne normale Marge (06:58, Aussage von 2014), und unsere Kundschaft sind Lernende wie wir. Mit 120 verkauften Rosen bleiben 120 × CHF 1.20 = CHF 144 (Rechnung zum Fall, Annahme). Dagegen spricht auch: Mit der Fairtrade-Rose blieben nur CHF 84; fair zur Kundschaft ist noch nicht fair zu den Produzierenden.",
               "nicht_tragfaehig": "Ein Preis ohne Seite, Zeitmarke und Rechnung; Mengen oder Namen von 2014 als heutige Tatsache; ein Entscheid, der nur eine Gruppe sieht."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Preis, Rose und Gewinn genannt",
+            "Einwand berücksichtigt"
+          ]
         }
       ],
       "quellen": [
@@ -879,16 +928,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie die Quelle gemäss QR-Seite zweimal an. Tragen Sie vier Aussagen zu Herstellung, Transport und Nachfrage ein: vorn Zeitmarke und Bild, dann Ton, Aussage und ein Begriff aus LF1 oder dem Glossar.",
-          "raster": {
-            "spalten": [
-              "Bild",
-              "Ton",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Sehen Sie den Ausschnitt auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Bei einer Ersatzquelle notieren Sie Absatzmenge, Herkunft, Weg und Anbau; den Preissprung erklären Sie mit Fall und LF2."
         },
         {
           "ref": "q-321b-vertiefung-1",
@@ -908,13 +948,74 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (Heft S. 3)",
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für Notizen beim Sehen und Hören",
+        "kurz_beispiel": "01:15 · Bäcker: Mehlpreis gestiegen",
         "beispiel": [
-          "05:10 Werkstatt, Lehrmeister · «uns fehlen zwei Lernende» · Lehrstellen bleiben offen · → Arbeitsmarkt (erfundenes Beispiel)"
+          "01:15 · Bäcker: Mehlpreis gestiegen"
         ]
       },
-      "scaffold_90": "Sehen Sie den Anfang gemeinsam an und füllen Sie die erste Rasterzeile zusammen; das Beispiel auf S. 6 zeigt Text, Rückmeldung und Antwort."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt Text, Rückmeldung und Antwort.",
+      "woerter_quelle": [
+        {
+          "wort": "Luftfracht",
+          "erklaerung": "Ware im Flugzeug."
+        },
+        {
+          "wort": "Grosshandel",
+          "erklaerung": "Verkauf grosser Mengen an Läden."
+        },
+        {
+          "wort": "Marge",
+          "erklaerung": "Was vom Verkaufspreis nach Abzug des Einkaufs bleibt."
+        }
+      ],
+      "bruecke": [
+        "«Im Beitrag erfahre ich … (Zeit)»",
+        "«Für meinen Fall heisst das …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für Notizen beim Sehen und Hören",
+          "kurz_beispiel": "01:15 · Bäcker: Mehlpreis gestiegen"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Urteil und Einwand"
+        }
+      }
+    }
+  },
+  "heft_form": "12",
+  "woerter_lf1": [
+    {
+      "wort": "Grosshändler",
+      "erklaerung": "Verkauft grosse Mengen an Läden."
+    },
+    {
+      "wort": "Einkaufspreis",
+      "erklaerung": "Das zahlt die Klasse pro Rose."
+    },
+    {
+      "wort": "Klassenkasse",
+      "erklaerung": "Geld, das der Klasse gehört."
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe"
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für den Preissprung",
+      "kurz_beispiel": "Vor dem Konzert steigen Ticketpreise: Viele wollen hin, die Plätze bleiben gleich."
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für jeden Grund im gemeinsamen Text (mit Beleg)",
+      "kurz_beispiel": "Wir wählen CHF 8 fürs Menü. Das deckt den Einkauf (Kassenzettel)."
     }
   }
 }

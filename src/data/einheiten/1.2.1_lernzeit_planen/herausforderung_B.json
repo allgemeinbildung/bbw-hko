@@ -1,6 +1,7 @@
 {
   "id": "1.2.1_lernzeit_planen_hf_B",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.2",
   "modul_titel": "Ins Berufsleben einsteigen — effektiv lernen und planen",
   "lehrgang": "EFZ_3J",
@@ -56,13 +57,13 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im ersten Lehrjahr, und in zehn Tagen ist mein nächster Kompetenznachweis an der Berufsfachschule: zwei Kapitel, zusammen vierzehn Seiten. Ich habe sie schon zweimal durchgelesen und mit dem Leuchtstift fast Zeile für Zeile markiert. Gestern hat mich mein Bruder abgefragt – bei der Hälfte der Fragen wusste ich keine Antwort, obwohl mir beim Lesen alles bekannt vorkam. Eine Kollegin sagt, sie lasse sich den Stoff von einem KI-Werkzeug zusammenfassen, das gehe am schnellsten. Ihre Zusammenfassung hat sie mir geschickt: zwei Seiten statt vierzehn. Ich könnte sie durchlesen und hätte den Stoff schnell durch. Oder ich fange noch einmal an und verarbeite die Kapitel selbst – das braucht mehr Abende, und ich weiss nicht, ob zehn Tage dafür reichen. Ich will klären, wie ich mich so vorbereite, dass ich den Stoff selbst erklären kann, und wofür mir ein KI-Werkzeug dabei hilft.",
+  "situation_text": "Ich bin im ersten Lehrjahr, und in zehn Tagen ist mein nächster Kompetenznachweis an der Berufsfachschule: zwei Kapitel, zusammen vierzehn Seiten. Ich habe sie schon zweimal gelesen. Danach waren fast alle Zeilen bunt. Gestern hat mich mein Bruder abgefragt. Bei der Hälfte der Fragen wusste ich keine Antwort. Beim Lesen kam mir alles bekannt vor. Eine Kollegin sagt, sie lasse sich den Stoff von einem KI-Werkzeug zusammenfassen, das gehe am schnellsten. Ihre Zusammenfassung hat sie mir geschickt: zwei Seiten statt vierzehn. Ich könnte sie durchlesen und hätte den Stoff schnell durch. Oder ich fange noch einmal an und verarbeite die Kapitel selbst – das braucht mehr Abende, und ich weiss nicht, ob zehn Tage dafür reichen. Ich will klären, wie ich mich so vorbereite, dass ich den Stoff selbst erklären kann, und wofür mir ein KI-Werkzeug dabei hilft.",
   "zahlen_tabelle": [],
   "leitfrage": "Wie bereite ich mich so vor, dass ich den Stoff selbst erklären kann – und wofür nehme ich das KI-Werkzeug zu Hilfe?",
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Stoff schnell durchgehen vs. Stoff gründlich verarbeiten",
-    "hint": "Schnell durchgehen spart Abende, gründlich verarbeiten kostet sie. Welcher Teil Ihres Stoffs braucht was – und was reicht bis zum Termin?"
+    "hint": "Ein Überblick spart Zeit. Gründliches Üben hilft beim Erklären. Welcher Stoff braucht mehr Zeit?"
   },
   "quellen_anker": [
     {
@@ -95,28 +96,27 @@
       ]
     }
   ],
-  "leitfragen_intro": "Am Ende haben Sie ein Abfrageprotokoll mit Lernstand-Notiz. LF1 liefert vier Lernstrategien mit ihrer Wirkung, LF2 Ihr Lernziel und Ihr Lesevorgehen, LF3 vier Kernaussagen in eigenen Worten, LF4 Ihren Entscheid, wofür Sie das KI-Werkzeug einsetzen.",
+  "leitfragen_intro": "Wie bleibt der Stoff bis zum Termin? Sie setzen ein Lernziel, verarbeiten den Stoff und prüfen, was Sie erklären können.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 20.6 | S. 444",
-      "text": "Kap. 20.6, S. 444 nennt Lernstrategien. Erklären Sie vier davon in eigenen Worten – verteilt lernen, mehrere Eingangskanäle, nur Verstandenes lernen, gegenseitig abfragen – und sagen Sie je, was die Strategie bewirkt.",
+      "text": "Kap. 20.6, S. 444 nennt Lernstrategien. Erklären Sie vier davon in eigenen Worten – verteilt lernen, mehrere Eingangskanäle (Sinne), nur Verstandenes lernen, gegenseitig abfragen – und sagen Sie je, was sie bewirkt.",
       "liefert": "vier Lernstrategien mit ihrer Wirkung",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Suchen Sie die vier Strategien in der Tabelle auf S. 444; die Wirkung steht dahinter.",
-          "Schreiben Sie je Strategie zwei Teile: was ich tue – was es bewirkt."
+          "Suchen Sie die vier Strategien auf S. 444.",
+          "Notieren Sie je, was Sie tun und was es bringt."
         ],
         "satzanfaenge": [
-          "«Verteilt lernen heisst, dass ich …»",
-          "«Das bewirkt, dass …»",
-          "«Mehrere Eingangskanäle nutze ich, indem ich …»"
+          "«Ich … Das hilft, weil …»",
+          "«So kann ich …»"
         ],
-        "produkt": "Die vier Strategien gehören zu den acht Punkten des Probelaufs (S. 7) und helfen im Raster auf S. 3."
+        "produkt": "Vier Strategien für den Probelauf (S. 9)."
       },
       "loesung": {
         "kern": "Vier Lernstrategien: was ich tue, was es bewirkt",
@@ -128,7 +128,7 @@
           },
           {
             "label": "Eingangskanäle",
-            "text": "Lesen, anstreichen, herausschreiben, in eigenen Worten wiederholen, jemandem erklären. Wirkung: Der Stoff ist auf mehreren Wegen gespeichert und lässt sich auf mehreren Wegen wiederfinden.",
+            "text": "Lesen, herausschreiben, in eigenen Worten wiederholen, jemandem erklären. Wirkung: Der Stoff ist auf mehreren Wegen gespeichert und lässt sich auf mehreren Wegen wiederfinden.",
             "quelle": "Kap. 20.6, S. 444"
           },
           {
@@ -151,7 +151,11 @@
             "text": "Die Wirkung fehlt; oder «nochmals durchlesen» gilt als Strategie – die Seite nennt das Wiederholen in eigenen Worten."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "vier Strategien erklärt",
+        "zu jeder Strategie eine Wirkung"
+      ]
     },
     {
       "nr": 2,
@@ -163,15 +167,14 @@
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Prüfen Sie Ihr Ziel Buchstabe für Buchstabe: S, M, A, R, T (Kap. 20.3, S. 438).",
-          "Notieren Sie zu jedem der fünf Leseschritte, an welchen Tagen Sie ihn tun."
+          "Nutzen Sie die fünf SMART-Kriterien (S. 438).",
+          "Verteilen Sie die Leseschritte von S. 380 auf zehn Tage."
         ],
         "satzanfaenge": [
-          "«Bis zum … kann ich …»",
-          "«Messen kann ich das daran, dass …»",
-          "«Den Überblick verschaffe ich mir am …»"
+          "«Bis … kann ich …»",
+          "«An Tag …»"
         ],
-        "produkt": "Das Lernziel steht zuoberst auf S. 7. Ihr Plan gilt den zwei Kapiteln; geübt wird am Text, den S. 3 nennt."
+        "produkt": "Das Lernziel steht oben auf S. 9."
       },
       "loesung": {
         "kern": "Lernziel nach SMART, fünf Leseschritte auf zehn Tage",
@@ -187,7 +190,7 @@
           },
           {
             "label": "Leseschritte",
-            "text": "Zu Beginn Überblick über beide Kapitel und Fragen an den Text; an den folgenden Tagen abschnittweise lesen mit Randnotizen und die Hauptgedanken wiederholen; an den letzten Tagen den Inhalt ohne Text in Erinnerung rufen.",
+            "text": "Zu Beginn Überblick über beide Kapitel und Fragen an den Text; an den folgenden Tagen abschnittweise lesen, Stichwörter notieren und die Hauptgedanken wiederholen; an den letzten Tagen den Inhalt ohne Text in Erinnerung rufen.",
             "quelle": "Kap. 17.1, S. 380"
           },
           {
@@ -204,57 +207,55 @@
             "quelle": "Kap. 20.3, S. 438"
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Lernziel nach SMART",
+        "alle fünf Schritte eingeplant"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Abfrageprotokoll einer Übungsrunde mit einem KI-Werkzeug mit Lernstand-Notiz",
     "titel": "Abfrageprotokoll mit Lernstand-Notiz",
-    "format_detail": "Ihr Produkt hat vier Teile auf S. 7: (1) Ihr Lernziel in einem Satz – es gilt dem Kompetenznachweis aus der Situation (zwei Kapitel); (2) Ihr Übe-Prompt – Rolle: abfragen; Regel: eine Frage, dann warten; Rückmeldung nach jeder Antwort; (3) das Protokoll von vier Fragen als Tabelle mit den Spalten Frage · Meine Antwort · Rückmeldung · Geprüft (stimmt oder stimmt nicht, mit Seite oder Absatz Ihrer Unterlage); (4) die Lernstand-Notiz: was sitzt, was noch offen ist, Ihr nächster Schritt. Die Abfragerunde ist ein Probelauf: Stoff der Runde sind genau acht Punkte – die vier Lernstrategien aus LF1 und Ihre vier Kernaussagen aus dem Raster von LF3 (S. 3). Im Prompt verlangen Sie, dass das Werkzeug daraus vier Fragen wählt. Der nächste Schritt in der Lernstand-Notiz führt zu den zwei Kapiteln aus der Situation zurück. Sie arbeiten mit einem KI-Werkzeug, das an Ihrer Schule zugelassen ist. Das Protokoll ist für Sie selbst bestimmt.",
+    "format_detail": "Ihr Produkt hat vier Teile auf S. 9: (1) Ihr Lernziel in einem Satz – es gilt dem Kompetenznachweis aus der Situation (zwei Kapitel); (2) Ihr Übe-Prompt – Rolle: abfragen; Regel: eine Frage, dann warten; Rückmeldung nach jeder Antwort; (3) das Protokoll von vier Fragen als Tabelle mit den Spalten Frage · Meine Antwort · Rückmeldung · Geprüft (stimmt oder stimmt nicht, mit Seite oder Absatz Ihrer Unterlage); (4) die Lernstand-Notiz: was sitzt, was noch offen ist, Ihr nächster Schritt. Die Abfragerunde ist ein Probelauf: Stoff der Runde sind genau acht Punkte – die vier Lernstrategien aus LF1 und Ihre vier Kernaussagen aus LF3 c) (S. 6). Im Prompt verlangen Sie, dass das Werkzeug daraus vier Fragen wählt. Der nächste Schritt in der Lernstand-Notiz führt zu den zwei Kapiteln aus der Situation zurück. Sie arbeiten mit einem KI-Werkzeug, das an Ihrer Schule zugelassen ist. Das Protokoll ist für Sie selbst bestimmt.",
     "beschreibung": "Im Probelauf fragt mich ein KI-Werkzeug, das an meiner Schule zugelassen ist, zu acht Punkten ab: vier Lernstrategien, vier Kernaussagen. Ich prüfe jede Rückmeldung und notiere, was sitzt.",
     "schritte": [
       {
         "label": "01 Lernstrategien klären",
-        "hint": "Halten Sie aus LF1 fest, was jede der vier Lernstrategien bewirkt. Das sind vier der acht Punkte Ihres Probelaufs."
+        "hint": "Vier Lernstrategien aus LF1 für den Probelauf.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Lernziel, Lesevorgehen",
-        "hint": "Übernehmen Sie Ihr Lernziel aus LF2 in einem Satz auf S. 7. Das Lesen in fünf Schritten üben Sie am Text, den S. 3 nennt."
+        "hint": "Ziel und Leseplan aus LF2 übernehmen. An der Quelle von LF3 üben.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Kernaussagen festhalten",
-        "hint": "Formulieren Sie die vier Kernaussagen aus dem Raster von LF3 je in einem eigenen Satz. Das sind die anderen vier Punkte Ihres Probelaufs."
+        "hint": "Vier eigene Sätze aus LF3 c) für den Probelauf.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Einsatz des Werkzeugs",
-        "hint": "Halten Sie Ihren Entscheid aus LF4 fest: was Sie selbst verarbeiten, was Sie nur durchgehen und wofür Sie das KI-Werkzeug nehmen."
+        "hint": "Nach LF4 festhalten: Was geht schnell, was üben Sie vertieft, wofür hilft KI?",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "05 Abfragerunde führen, prüfen",
-        "hint": "Probelauf: Übe-Prompt mit acht Punkten bauen, vier Fragen verlangen. Tabelle: Frage · Meine Antwort · Rückmeldung · Geprüft. Dann Lernstand."
+        "label": "05 Abfragerunde führen",
+        "hint": "S. 9: vier Fragen zu den acht Punkten (LF1, LF3), einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Die Karte auf S. 9 hilft beim Produkt.",
     "abgaben": [
-      "Lernziel in einem Satz und Übe-Prompt (S. 7)",
-      "Abfrageprotokoll mit vier Zeilen, jede an der Unterlage geprüft",
-      "Lernstand-Notiz mit dem nächsten Schritt"
+      "Lernziel in einem Satz und Übe-Prompt",
+      "Protokoll: vier geprüfte Rückmeldungen, Lernstand und nächster Schritt"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: die sechs Schritte eines Zopfrezepts auswendig können",
-      "legende": [
-        {
-          "key": "sitzt",
-          "text": "sitzt"
-        },
-        {
-          "key": "offen",
-          "text": "noch offen"
-        }
-      ],
+      "titel": "Zopfrezept üben",
+      "legende": [],
       "bloecke": [
         {
-          "titel": "Abfrageprotokoll",
+          "titel": "Protokoll (2 von 4 Fragen)",
           "kopf": [
             "Frage",
             "Meine Antwort",
@@ -264,69 +265,35 @@
           "zeilen": [
             {
               "zellen": [
-                "Was kommt zuerst?",
-                "Hefe in Milch lösen",
-                "richtig",
-                "stimmt, Schritt 1"
-              ],
-              "marke": "sitzt"
-            },
-            {
-              "zellen": [
-                "Wie lange ruht der Teig?",
-                "halbe Stunde",
-                "zu kurz: 1 Stunde",
-                "stimmt, Schritt 3"
-              ],
-              "marke": "offen"
-            },
-            {
-              "zellen": [
                 "Wozu das Ei?",
-                "zum Bestreichen",
+                "Bestreichen",
                 "richtig",
-                "stimmt, Schritt 5"
-              ],
-              "marke": "sitzt"
+                "Ja, Schritt 5"
+              ]
             },
             {
               "zellen": [
-                "Wie heiss der Ofen?",
-                "200 Grad",
+                "Ofen wie heiss?",
+                "200 °C",
                 "richtig",
-                "falsch, Schritt 6: 180°"
-              ],
-              "marke": "offen"
+                "Nein: 180 °C (Nr. 6)"
+              ]
             }
           ]
         },
         {
           "titel": "Ziel, Prompt, Lernstand",
-          "eintraege": [
-            {
-              "text": "Ziel: Bis Samstag sage ich alle sechs Schritte ohne Karte auf."
-            },
-            {
-              "text": "Prompt: «Frag mich die sechs Schritte ab: eine Frage, warten, Rückmeldung.»"
-            },
-            {
-              "marke": "sitzt",
-              "text": "Erster Schritt, Ei zum Bestreichen"
-            },
-            {
-              "marke": "offen",
-              "text": "Ruhezeit, Ofen"
-            },
-            {
-              "text": "Nächster Schritt: Schritt 3 und 6 auf Lernkarten, morgen neue Runde"
-            }
+          "text": [
+            "Ziel: Bis Samstag kann ich die sechs Schritte auswendig.",
+            "Prompt: «Vier Fragen, einzeln. Warte und gib Rückmeldung.»",
+            "Sitzt: Ei. Offen: Temperatur. Morgen nochmals abfragen."
           ]
         }
       ]
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Abfragerunde zehn Tage vor dem Kompetenznachweis",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst nach der eigenen Runde zeigen. Stoff des Probelaufs sind acht Punkte; hier sind vier Fragen daraus angenommen: Die Zeilen 1 und 2 fragen Lernstrategien aus LF1 ab, die Zeilen 3 und 4 Kernaussagen aus dem Raster zu Kap. 18.4; im Heft mit der Quelle stehen dort deren Kernaussagen, geprüft am Absatz. Fragen und Rückmeldungen des KI-Werkzeugs sind angenommen – was es fragt und zurückmeldet, zeigt erst die Runde der Lernenden. Zeile 4 ist ein angenommenes Beispiel dafür, wozu die Spalte «Geprüft» dient, keine Aussage darüber, wie das Werkzeug arbeitet. Auch das Lernziel (acht Fragen, sechs richtig) ist eine Annahme.",
+      "hinweis": "Beispiel ohne Medien. Mit Medien können Fragen 3 und 4 lauten: Wann mit KI vergleichen? Nach eigener Zusammenfassung (Abs. 6). Was passiert beim Abgeben der Aufgabe? Ich übe nicht selbst (Abs. 8). Jede Rückmeldung am Absatz prüfen. Fragen und Rückmeldungen sind erfunden.",
       "legende": [
         {
           "key": "sitzt",
@@ -378,7 +345,7 @@
               "zellen": [
                 "Was tun gegen Ablenker?",
                 "vor dem Lernen aufräumen",
-                "richtig; Musik hilft dabei",
+                "richtig; Musik hilft gegen Ablenker",
                 "stimmt nicht, S. 421: Musik lenkt ab"
               ],
               "marke": "offen"
@@ -421,28 +388,28 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Begriffe aus Planung und Lernen fehlen oder sind falsch verwendet.",
-        "Einzelne Begriffe sind richtig verwendet, andere ungenau oder verwechselt.",
-        "Begriffe sind korrekt und zur Situation passend verwendet; Aussagen sind geprüft.",
-        "Begriffe sind korrekt und eigenständig verknüpft; die Grenzen eines Verfahrens werden genannt."
+        "Die Prüfung fehlt.",
+        "Einzelne Rückmeldungen sind belegt.",
+        "Alle vier sind mit Seite oder Absatz geprüft.",
+        "Die Notiz zeigt, was sitzt und was offen ist."
       ],
-      "indikator_produkt": "Jede Zeile nennt in «Geprüft» die Seite oder den Absatz, an dem sie geprüft ist."
+      "indikator_produkt": "«Geprüft» nennt je Zeile eine Seite oder einen Absatz."
     },
     {
       "kn_kriterium": "Technologisches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Nicht erkennbar, wofür ein digitales Werkzeug beim Planen oder Lernen taugt.",
-        "Nutzen oder Grenze des Werkzeugs teilweise erkannt; sein Ergebnis wird ungeprüft übernommen.",
-        "Das Werkzeug ist gezielt eingesetzt: Es stützt die eigene Arbeit, sein Ergebnis ist geprüft.",
-        "Der Umgang mit dem Werkzeug wird auf einen neuen Fall übertragen und begründet."
+        "Der Übe-Prompt fehlt.",
+        "Eine Regel für die Abfrage fehlt.",
+        "Das Werkzeug fragt und wartet. Ich prüfe die Rückmeldung.",
+        "Ich begründe, wie ich beim nächsten Stoff übe und prüfe."
       ],
-      "indikator_produkt": "Der Übe-Prompt lässt das Werkzeug fragen und warten; keine Rückmeldung bleibt ungeprüft."
+      "indikator_produkt": "Das Werkzeug fragt und wartet. Ich prüfe jede Rückmeldung."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt ein ausgefülltes Protokoll an einem anderen Stoff; die Satzanfänge neben den Leitfragen und die Karte «Übe-Prompt bauen» helfen beim Einstieg.",
-    "scaffold_100": "Führen Sie eine zweite Runde mit vier neuen Fragen zu den acht Punkten. Was sitzt jetzt, was noch nicht? Ergänzen Sie Ihre Lernstand-Notiz."
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt das Protokoll. Die Satzanfänge auf S. 5–6 helfen bei LF3.",
+    "scaffold_100": "Zweite Runde mit vier neuen Fragen. Oder auf ein Blatt (200–250 Wörter): Was hilft mir? Was übertrage ich auf neuen Stoff? Wo sind Grenzen?"
   },
   "methoden": [
     {
@@ -457,18 +424,18 @@
     {
       "ref": "hko-uebe-prompt-bauen",
       "fuer": "für den Übe-Prompt der Abfragerunde",
-      "tun": "Nennen Sie im Prompt die acht Punkte: vier Lernstrategien (LF1), vier Kernaussagen (LF3). Verlangen Sie daraus vier Fragen. Geben Sie nichts Persönliches ein."
+      "tun": "Nennen Sie im Prompt die acht Punkte: vier Lernstrategien (LF1), vier Kernaussagen (LF3). Verlangen Sie daraus vier Fragen."
     },
     {
       "ref": "lm-17-1-sq3r",
-      "fuer": "für das Lesen in fünf Schritten am Text, den S. 3 nennt",
-      "tun": "Üben Sie am Text, den S. 3 nennt: Überblick, Frage aus LF3 als Lesefrage, lesen und markieren, Kernaussage ins Raster; Schritt fünf ist der Probelauf. Für die zwei Kapitel planen Sie in LF2."
+      "fuer": "für das Lesen in fünf Schritten (LF3, S. 5–6)",
+      "tun": "Überblick, Lesefrage, lesen und Fundstellen notieren, Aussagen in eigenen Worten wiederholen. Erinnern Sie sich im Probelauf ohne Unterlage."
     }
   ],
   "mindmap_zentrum": "Mehr Zeit oder die Zeit besser nutzen",
   "mindmap_aeste": [
     {
-      "titel": "Wie bleibt der Stoff?",
+      "titel": "Stoff behalten",
       "punkte": [
         "Lernstrategie",
         "Eingangskanal",
@@ -478,7 +445,7 @@
       "optional": false
     },
     {
-      "titel": "Wie gehe ich vor?",
+      "titel": "Leseplan",
       "punkte": [
         "Lernziel (SMART)",
         "Lesen in fünf Schritten"
@@ -486,7 +453,7 @@
       "optional": false
     },
     {
-      "titel": "Wie prüfe ich, was sitzt?",
+      "titel": "Lernstand prüfen",
       "punkte": [
         "abfragen",
         "Übe-Prompt",
@@ -503,12 +470,12 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Kann ich, wonach im Probelauf gefragt wurde, ohne Unterlage erklären – zeigt das «Meine Antwort»?",
-      "Habe ich in LF4 entschieden, wofür ich das KI-Werkzeug nehme und wofür nicht?"
+      "Was konnte ich ohne Unterlage erklären?",
+      "Wofür hilft das Werkzeug? Wie prüfe ich es?"
     ],
     "mitnahme": [
       "Meine vier Kernaussagen in eigenen Worten",
-      "Mein Übe-Prompt zum Abfragen",
+      "So übe und prüfe ich beim nächsten Stoff",
       "Mir noch unklar"
     ],
     "loesung": {
@@ -565,8 +532,8 @@
         "Ja – etwa: zum Abfragen nach der eigenen Arbeit, nicht anstelle der eigenen Arbeit (Fallüberlegung). Ob die fertige Zusammenfassung für einen Teil des Stoffs genügt, begründet LF4; beide Beispielantworten dort sind möglich."
       ],
       "mitnahme": [
-        "Die vier Sätze aus dem Raster von S. 3, je mit Seite oder Absatz (siehe Lösung zu LF3).",
-        "Rolle: abfragen. Regel: eine Frage, dann warten. Rückmeldung nach jeder Antwort – mit den acht Punkten im Prompt.",
+        "Die vier Sätze aus LF3 c) (S. 6), je mit Seite oder Absatz (siehe Lösung zu LF3).",
+        "Beim nächsten Kapitel erkläre ich zuerst selbst, lasse mich dann einzeln abfragen und prüfe jede Rückmeldung am Kapitel.",
         "Zum Beispiel: Wie prüfe ich eine Rückmeldung, wenn die Stelle nicht in meiner Unterlage steht?"
       ]
     }
@@ -575,17 +542,17 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: vier Lernstrategien, je mit Wirkung",
-        "LF2: Lernziel in einem Satz, fünf Leseschritte geplant",
-        "LF4: Entscheid, wofür das KI-Werkzeug dient und wofür nicht"
+        "LF1: vier Strategien mit Wirkung",
+        "LF2: Lernziel und fünf Leseschritte",
+        "LF4: Entscheid zum Lernweg und Werkzeug"
       ]
     },
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster zur Quelle: vier Zeilen, je mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "Vier Funde mit Seite oder Absatz",
+        "Vergleich mit dem bisherigen Lesen",
+        "Vier eigene Sätze und ein Lernschritt"
       ]
     },
     {
@@ -599,9 +566,8 @@
     {
       "produkt": "Abschluss",
       "vollstaendig_wenn": [
-        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
-        "Quer-Check abgehakt",
-        "«Das nehme ich mit» ausgefüllt"
+        "Fünf beschriftete Verbindungen",
+        "Quer-Check und Mitnahme ausgefüllt"
       ]
     }
   ],
@@ -614,7 +580,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "Text, den S. 3 nennt, in fünf Schritten lesen; Raster und Befund (LF3); LF4",
+      "text": "LF3: lesen, vier Aussagen belegen und übertragen. LF4: Lernwege abwägen.",
       "aktiv": false
     },
     {
@@ -636,7 +602,7 @@
   "sk_anker": [
     {
       "sk": 4,
-      "wo": "leitfragen[2] (zweite Strategie, in beiden Fassungen des Hefts) — das gefüllte Raster mit einer Lernpartnerin oder einem Lernpartner abgleichen und einander je eine Aussage erklären (Kap. 20.6, S. 444)"
+      "wo": "leitfragen[2] (zweite Strategie, in beiden Fassungen des Hefts) — mit einer Lernpartnerin oder einem Lernpartner einander je einen Fund ohne Text erklären, nachfragen und mit den Stichwörtern abgleichen (Kap. 20.6, S. 444)"
     },
     {
       "sk": 6,
@@ -654,96 +620,94 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 18.4 | S. 420-421",
-          "text": "Was treibt laut Kap. 18.4 beim Lernen an, und was stört? Werten Sie Ihr Raster aus und halten Sie in zwei bis drei Sätzen fest, was Sie daraus für Ihre Vorbereitung ableiten.",
-          "liefert": "vier Kernaussagen in eigenen Worten",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 18.4 | S. 420-421",
-            "auftrag": "Lesen Sie Kap. 18.4, S. 420–421 in fünf Schritten. Suchen Sie drei weitere Aussagen dazu, was beim Lernen antreibt und was stört. Die erste Zeile ist ein Beispiel. Hinten je ein Begriff aus LF1 oder dem Glossar.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
+          "text": "Was ändern Sie für LF2? Verbinden Sie einen Fund mit LF1. Formulieren Sie die vier Funde auf dem Blatt in eigenen Sätzen für den Probelauf.",
+          "liefert": "vier belegte Kernaussagen zum Lernen",
+          "antwortform": "fragen",
+          "anlass": "«Bei der Hälfte der Fragen wusste ich keine Antwort.»",
+          "fragen": [
+            "Was sagt das Lehrmittel zu eigenem Antrieb, aktiver Arbeit, Teilzielen und Ablenkung? Notieren Sie je einen Fund mit Seite.",
+            "Was zeigt das Abfragen durch Ihren Bruder über das bisherige Lesen? Wissen Sie, ob Ablenkung eine Rolle spielte?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "S. 420 erklärt den Antrieb. Auf S. 421 stehen Tipps.",
+                "Zu zweit: Erklären Sie einander einen Fund ohne Text; gleichen Sie danach ab."
+              ]
+            },
+            {
+              "satzanfaenge": [
+                "«Beim Abfragen zeigte sich …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
+              "kopf": [
+                "Aussage",
+                "Seite",
+                "Beispiel"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "vier Funde mit Seite",
+              "wichtigster Fund im Heft"
             ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 420, Anstrengung",
-              "Stoff aktiv aneignen",
-              "Eroberer statt Opfer",
-              "Eingangskanal"
+            [
+              "Beobachtung aus dem Fall",
+              "offenen Punkt genannt"
             ]
-          },
+          ],
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Gleichen Sie Ihr Raster zu zweit ab; erklären Sie einander je eine Aussage ohne Text."
+              "Nutzen Sie beim Wiederholen Ihre Stichwörter."
             ],
             "satzanfaenge": [
-              "«Laut Kap. 18.4 treibt beim Lernen an, dass …»",
-              "«Gestört werde ich, wenn …»",
-              "«Für meine Vorbereitung heisst das: …»"
+              "«Im Lehrmittel steht …»"
             ],
-            "produkt": "Ihre vier Kernaussagen gehören zu den acht Punkten des Probelaufs (S. 7): Sie kommen in den Übe-Prompt."
+            "produkt": "Vier Sätze für den Probelauf in Schritt 03."
           },
+          "fertig_wenn": [
+            "vier Sätze mit Fundstelle",
+            "Lernschritt mit Strategie aus LF1"
+          ],
           "loesung": {
-            "kern": "Antrieb von innen, Teilziele, Ablenker beseitigen",
+            "kern": "Antrieb, aktive Arbeit, Teilziele und Ablenkung",
             "quelle_ref": "Kap. 18.4 | S. 420-421",
-            "quelle_stand": "2026-10-03",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Antrieb: Eigener Antrieb (Neugier, Interesse, Anerkennung) trägt laut Lehrmittel weiter als Druck von aussen (S. 420); Ziele in kleine Teilziele teilen (S. 421). Störung: Ablenker erkennen und beseitigen, Lernen von anderen Aufgaben trennen (S. 421).",
-                "quelle": "Kap. 18.4, S. 420-421"
+                "label": "a)",
+                "text": "Eigener Antrieb, etwa Interesse, trägt laut Lehrmittel länger als Druck. Stoff aktiv erarbeiten (S. 420). Kleine Teilziele setzen und Ablenkungen erkennen und beseitigen (S. 421). Auch möglich: Erfolge einplanen oder sich belohnen (S. 421).",
+                "quelle": "Kap. 18.4, S. 420–421"
               },
               {
-                "label": "Auch gültig",
-                "text": "Aufgaben, die zu schaffen sind und doch fordern (S. 420); Erfolge schaffen, sich belohnen; bei Ärger zuerst zur Ruhe kommen (S. 421).",
-                "quelle": "Kap. 18.4, S. 420-421"
+                "label": "b)",
+                "text": "Bekanntes wiedererkennen und ohne Unterlage antworten sind verschieden: Die Hälfte blieb offen (Fall, S. 1). Das spricht für aktives Üben (S. 420). Ob Ablenkung dabei eine Rolle spielte, steht im Fall nicht.",
+                "quelle": "Kap. 18.4, S. 420–421"
               },
               {
-                "label": "Begriffe",
-                "text": "Aktiv aneignen → Eingangskanal oder nur Verstandenes lernen; Teilziele → Lernziel (SMART) oder verteilt lernen; Ablenker → Lernstrategie (S. 444: Lernzeiten ohne Störung). Die Zuordnung ist Deutung der Lernenden.",
-                "quelle": "Kap. 20.6, S. 444"
+                "label": "c) Beispiel",
+                "text": "Mich trägt Interesse länger als Druck (S. 420). Ich erarbeite den Stoff aktiv (S. 420). Für mein Ziel aus LF2 teile ich ihn in kleine Ziele (S. 421): Das ist «verteilt lernen» aus LF1. Ich räume Ablenker weg (S. 421).",
+                "quelle": "Kap. 18.4, S. 420–421"
               },
               {
-                "label": "Befund",
-                "text": "Verbindet je eine Aussage zu Antrieb und Störung mit einer Folgerung für die eigene Vorbereitung. Die Folgerung ist eigene Ableitung, sie steht nicht im Abschnitt."
-              },
-              {
-                "label": "Hinweis",
-                "text": "Dass der eigene Antrieb tragfähiger sei, nennt das Lehrmittel als erwiesen, ohne Beleg – es gilt als Aussage des Lehrmittels.",
-                "quelle": "Kap. 18.4, S. 420"
+                "label": "Gut, wenn",
+                "text": "Vier eigene Sätze sind belegt. Die Verbindung zu einer Lernstrategie und der nächste Schritt sind nachvollziehbar.",
+                "quelle": "Kap. 18.4, S. 420–421"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 420, Anstrengung",
-                "Stoff aktiv aneignen",
-                "Eroberer statt Opfer",
-                "Eingangskanal"
-              ],
-              [
-                "S. 420, eigener Antrieb",
-                "Motivation von innen trägt laut Lehrmittel weiter",
-                "Neugier, Interesse, Anerkennung",
-                "Lernstrategie"
-              ],
-              [
-                "S. 421, Tipps",
-                "Ziel in kleine Teilziele teilen",
-                "kleines, konkretes Ziel",
-                "Lernziel (SMART)"
-              ],
-              [
-                "S. 421, nach den Tipps",
-                "Motivationsstörung erkennen und beseitigen",
-                "Musik, TV; Hunger, etwas suchen",
-                "Lernstrategie"
-              ]
-            ],
-            "befund": "Laut Lehrmittel trägt mich der eigene Antrieb weiter als Druck von aussen, und kleine Teilziele helfen mir dranzubleiben. Gestört werde ich durch offene und versteckte Ablenker; die räume ich weg, bevor ich lerne. Für meine Vorbereitung heisst das: Ich teile die zwei Kapitel in kleine Ziele und arbeite aktiv am Stoff, statt ihn nur zu lesen."
+            ]
+          },
+          "auftrag": "Lesen Sie Kap. 18.4, S. 420–421 im Lehrmittel in fünf Schritten (Karte). Notieren Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "Kap. 18.4",
+            "seiten": "S. 420-421",
+            "thema": "Motivation beim Lernen"
           }
         },
         {
@@ -765,7 +729,7 @@
               "«Für das eigene Verarbeiten spricht, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid sagt, wofür Sie das KI-Werkzeug nehmen; er bestimmt den nächsten Schritt in der Lernstand-Notiz."
+            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 9."
           },
           "loesung": {
             "kern": "Selbst verarbeiten ↔ Zusammenfassung, Entscheid je Teil",
@@ -780,7 +744,11 @@
               "beispiel_pol_2": "Was ich beim Abfragen wusste, gehe ich mit der Zusammenfassung der Kollegin durch und spare Abende. Einwand: Ich weiss nicht, ob sie vollständig ist. Darum verarbeite ich das, was ich nicht wusste, selbst (Kap. 20.6, S. 444: nur Verstandenes lernen) und vergleiche die Zusammenfassung Abschnitt für Abschnitt mit dem Lehrmittel. Annahme: Was ich wusste, sitzt wirklich – das prüfe ich mit einer Abfragerunde am KI-Werkzeug (Fallüberlegung). Der Preis: Lücken dort entdecke ich vielleicht spät. Bei jeder fertigen Unterlage, die ich künftig bekomme, gehe ich gleich vor: erst prüfen, dann lernen.",
               "nicht_tragfaehig": "Ein Entscheid ohne Einwand («Selbst lernen ist immer besser», «Die Zusammenfassung reicht») oder einer, der Aussagen über das KI-Werkzeug als Wissen aus dem Lehrmittel ausgibt."
             }
-          }
+          },
+          "fertig_wenn": [
+            "schnell und gründlich abgewogen",
+            "Aufgabe des Werkzeugs und Einwand genannt"
+          ]
         }
       ],
       "kasten_s4": {
@@ -791,7 +759,7 @@
           "Stoff selbst verarbeiten",
           "Mein Entscheid"
         ],
-        "hinweis": "Zwei Zeilen genügen: je ein Grund pro Weg und der Teil des Stoffs, für den er gilt (gewusst, nicht gewusst). Dritte Spalte: was Sie tun.",
+        "hinweis": "Notieren Sie je einen Grund und Ihren Entscheid zum Stoff.",
         "loesung_zeilen": [
           [
             "geht schnell: zwei Seiten statt vierzehn (Fall)",
@@ -811,103 +779,128 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 18.4 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
         "beispiel": [
-          "S. 12, Absatz 2 · Veloweg am Fluss wird verlängert · «um zwei Kilometer» (Beispielwert) · → hier ein Begriff aus LF1 oder dem Glossar"
+          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 6 zeigt ein ausgefülltes Protokoll an einem anderen Stoff; im Raster auf S. 3 ist die erste Zeile als Beispiel ausgefüllt."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt das Protokoll. Die Satzanfänge auf S. 5–6 helfen bei LF3.",
+      "bruecke": [
+        "«Auf S. … steht …»",
+        "«Für mein Lernziel werde ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Wahl des Lernwegs",
+          "kurz_beispiel": "Ich übe zuerst die Wende: Sie fällt mir schwer. Gestern klappte sie nur zweimal von zehn."
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Wofür taugt ein KI-Werkzeug beim Lernen laut der Quelle, wofür nicht? Werten Sie Ihr Raster aus und halten Sie in zwei bis drei Sätzen fest, was Sie daraus für Ihre Vorbereitung ableiten.",
-          "liefert": "vier Kernaussagen in eigenen Worten",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-121b-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
+          "knoten_ref": "Quelle",
+          "text": "Was ändern Sie für LF2? Verbinden Sie einen Fund mit LF1. Formulieren Sie die vier Funde auf dem Blatt in eigenen Sätzen für den Probelauf.",
+          "liefert": "vier belegte Kernaussagen zum Lernen",
+          "antwortform": "fragen",
+          "anlass": "«Bei der Hälfte der Fragen wusste ich keine Antwort.»",
+          "fragen": [
+            "Was sagt der Artikel darüber, wie KI das Lernen unterstützen kann und wo Grenzen liegen? Notieren Sie vier Aussagen mit Absatz.",
+            "Was bringt Ihnen die Zusammenfassung der Kollegin? Was bleibt offen, und was müssen Sie selber üben?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Abs. 6 bringt Beispiele. Abs. 8 fragt nach dem Lernen.",
+                "Zu zweit: Erklären Sie einander einen Fund ohne Text; gleichen Sie danach ab."
+              ]
+            },
+            {
+              "satzanfaenge": [
+                "«Beim Abfragen zeigte sich …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
+              "kopf": [
+                "Aussage",
+                "Absatz",
+                "Beispiel"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "vier Funde mit Absatz",
+              "wichtigster Fund im Heft"
             ],
-            "zeilen": 4
-          },
+            [
+              "Beobachtung aus dem Fall",
+              "offenen Punkt genannt"
+            ]
+          ],
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie erst das Raster in Stichworten, dann schreiben Sie den Befund in Sätzen.",
-              "Gleichen Sie Ihr Raster zu zweit ab; erklären Sie einander je eine Aussage ohne Text."
+              "Nutzen Sie beim Wiederholen Ihre Stichwörter."
             ],
             "satzanfaenge": [
-              "«Laut der Quelle (Abs. …) taugt das Werkzeug für …»",
-              "«Nichts bringt es laut der Quelle, wenn …»",
-              "«Für meine Vorbereitung heisst das: …»"
+              "«Der Artikel zeigt …»"
             ],
-            "produkt": "Ihre vier Kernaussagen gehören zu den acht Punkten des Probelaufs (S. 7): Sie kommen in den Übe-Prompt."
+            "produkt": "Vier Sätze für den Probelauf in Schritt 03."
           },
+          "fertig_wenn": [
+            "vier Sätze mit Fundstelle",
+            "Lernschritt mit Strategie aus LF1"
+          ],
           "loesung": {
-            "kern": "Erst selbst, dann vergleichen; nicht lösen lassen",
+            "kern": "Selbst arbeiten und gezielt vergleichen",
             "quelle_ref": "q-121b-pflicht",
-            "quelle_stand": "2026-10-03",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Taugt: erst selbst zusammenfassen, dann mit der KI-Zusammenfassung vergleichen (Abs. 6). Taugt nicht: Lernaufgabe vom Werkzeug lösen lassen – kein Lerneffekt (Abs. 8, Vergleich mit dem Training). Wer KI beim Lernen nutzt, muss das eigene Lernen steuern können (Abs. 8).",
-                "quelle": "Quelle, Abs. 6 und 8"
+                "label": "a)",
+                "text": "Eigene Zusammenfassung zuerst, dann vergleichen (Abs. 6). Selbst steuern, selbst üben und die Wirkung von KI vorsichtig beurteilen (Abs. 8, Aussage Hasslers 2024).",
+                "quelle": "Quelle, Abs. 6, 8"
               },
               {
-                "label": "Auch gültig",
-                "text": "Text überarbeiten, Lösungsweg überprüfen lassen (Abs. 6); Wirkung von KI auf den Lerneffekt bei Kindern und Jugendlichen laut Quelle noch wenig bekannt (Abs. 8, Stand 2024).",
-                "quelle": "Quelle, Abs. 6 und 8"
+                "label": "b)",
+                "text": "Die Zusammenfassung hilft beim Überblick. Ob sie vollständig ist, bleibt offen. Sie ersetzt das eigene Erarbeiten nicht (8).",
+                "quelle": "Quelle, Abs. 8"
               },
               {
-                "label": "Begriffe",
-                "text": "Selbst zusammenfassen → Eingangskanal; kein Lerneffekt → nur Verstandenes lernen; Lernen steuern → Lernstrategie (Deutung der Lernenden).",
-                "quelle": "Kap. 20.6, S. 444"
+                "label": "c) Beispiel",
+                "text": "Zuerst selbst zusammenfassen (6). Das Lernen selbst steuern (8). Abgeben heisst laut Hassler: selbst nicht üben (8). Die Wirkung war laut ihm 2024 noch wenig bekannt (8). Für LF2 plane ich zuerst die eigene Zusammenfassung ein: «in eigenen Worten wiederholen» aus LF1.",
+                "quelle": "Quelle, Abs. 6, 8"
               },
               {
-                "label": "Befund",
-                "text": "Verbindet «taugt» und «taugt nicht» mit einer Folgerung für die Vorbereitung; das Abfragen ist als eigene Folgerung erkennbar."
+                "label": "Gut, wenn",
+                "text": "Vier eigene Sätze mit Absatz und ein begründeter Lernschritt.",
+                "quelle": "Quelle, Abs. 6, 8"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Helfer wie ein Rechner, keine Quelle für Fakten (Abs. 11); soll Wege zeigen, nicht die Lösung; irrt beim Rechnen und bei Fakten; am Schluss selbst können (Abs. 12); nicht alles stimmt (Abs. 9).",
-                "quelle": "Ersatzquelle, Abs. 9–12"
+                "text": "Wege zeigen und umformulieren (12); Fehler hinterfragen (9); Helfer wie ein Taschenrechner, nicht Quelle für Fakten (Rektorin, 11); selbst können (12). Die Zusammenfassung kann den Einstieg erleichtern (12), ihre Richtigkeit bleibt offen (9).",
+                "quelle": "Ersatzquelle, Abs. 9–14"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Der Artikel nennt das Abfragen nicht.",
+                "quelle": "Quelle, Abs. 6–8"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Abs. 6",
-                "erst selbst zusammenfassen, dann mit der KI-Zusammenfassung vergleichen",
-                "schrittweise fällt der kritische Blick leichter",
-                "Eingangskanal"
-              ],
-              [
-                "Abs. 8",
-                "wer KI beim Lernen nutzt, muss das eigene Lernen steuern können",
-                "verlangt eigene Strategien",
-                "Lernstrategie"
-              ],
-              [
-                "Abs. 8",
-                "Lernaufgabe vom Werkzeug lösen lassen: kein Lerneffekt",
-                "Vergleich: Training lässt sich nicht abgeben",
-                "nur Verstandenes lernen"
-              ],
-              [
-                "Abs. 8",
-                "Wirkung von KI auf den Lerneffekt bei Kindern und Jugendlichen noch wenig bekannt",
-                "Aussage eines Dozenten, Stand 2024",
-                "Lernstrategie"
-              ]
-            ],
-            "befund": "Laut der Quelle kann ein KI-Werkzeug helfen, wenn ich zuerst selbst arbeite und danach vergleiche oder überprüfen lasse (Abs. 6; Vorschlag eines Dozenten, Stand 2024). Lasse ich es die Lernaufgabe lösen, bleibt laut der Quelle der Lerneffekt aus (Abs. 8). Für meine Vorbereitung heisst das: Ich fasse selbst zusammen und nehme das Werkzeug erst danach; dass ich mich auch abfragen lasse, folgere ich selbst."
+            ]
           }
         },
         {
@@ -915,7 +908,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.6 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Kap. 20.6, S. 444 sagt, wie Stoff bleibt; die Quelle (Abs. 6, 8), wann ein KI-Werkzeug hilft. Entscheiden Sie getrennt für das, was Sie beim Abfragen wussten und was nicht – und wofür das Werkzeug dient.",
+          "text": "Was geht schnell, was üben Sie gründlich (Kap. 20.6, S. 444)? Wofür nutzen Sie das KI-Werkzeug (Quelle, Abs. 6 und 8)? Begründen Sie Ihre Wahl und sagen Sie, was sie kostet.",
           "liefert": "Entscheid zum Einsatz des Werkzeugs",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -929,14 +922,14 @@
               "«Die Quelle zeigt in Abs. …, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid sagt, wofür Sie das KI-Werkzeug nehmen; er bestimmt den nächsten Schritt in der Lernstand-Notiz."
+            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 9."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Kap. 20.6 ↔ Quelle, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
                 "Der Pol des Lehrmittels steht mit Fundstelle da: nur Verstandenes lernen; in eigenen Worten wiederholen und jemandem erklären (Kap. 20.6, S. 444).",
-                "Der Pol der Quelle steht mit Absatz da: erst selbst, dann vergleichen (Abs. 6); kein Lerneffekt, wenn das Werkzeug die Aufgabe löst (Abs. 8).",
+                "Der Pol der Quelle steht mit Absatz da: erst selbst, dann vergleichen (Abs. 6); kein Lerneffekt, wenn das Werkzeug die Aufgabe löst (Abs. 8). Bei Ersatzquelle statt Abs. 6 und 8: Abs. 11 (Helfer, nicht Faktenquelle) und Abs. 12 (Wege zeigen, selbst können).",
                 "Der Entscheid sagt für beide Teile des Stoffs (beim Abfragen gewusst, nicht gewusst), was damit geschieht, und wofür das Werkzeug dient und wofür nicht.",
                 "Es steht da, was der Entscheid kostet (Zeit oder das Risiko einer Lücke)."
               ],
@@ -944,7 +937,11 @@
               "beispiel_pol_2": "Was ich beim Abfragen wusste, gehe ich mit der Zusammenfassung der Kollegin durch und spare Abende; den Rest verarbeite ich selbst, weil ich dort keine Antwort wusste. Kap. 20.6, S. 444 nennt das Wiederholen in eigenen Worten; ich folgere daraus, dass eine fremde Zusammenfassung es nicht ersetzt – darum lasse ich mich auch zum ersten Teil abfragen. Das Werkzeug nehme ich erst nach der eigenen Arbeit zum Vergleichen (Quelle, Abs. 6). Annahme: Was ich wusste, sitzt wirklich. Der Preis: Lücken dort entdecke ich vielleicht spät. Künftig halte ich es mit jeder fertigen Unterlage so: erst prüfen, dann lernen.",
               "nicht_tragfaehig": "Ein Entscheid, der nur einen Pol nennt («KI ist verboten», «Die Zusammenfassung reicht») oder weder das Lehrmittel noch einen Absatz der Quelle anführt."
             }
-          }
+          },
+          "fertig_wenn": [
+            "schnell und gründlich abgewogen",
+            "Werkzeug-Aufgabe und Kosten des Entscheids genannt"
+          ]
         }
       ],
       "quellen": [
@@ -955,16 +952,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Quelle (QR-Seite) in fünf Schritten. Vier Zeilen dazu, wofür ein KI-Werkzeug beim Lernen taugt und wofür nicht. Vorn der Absatz, dann Kernaussage und Beleg, hinten ein Begriff aus LF1 oder dem Glossar.",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie Abs. 6–8 (QR-Seite) in fünf Schritten. Notieren Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-121b-vertiefung-1",
@@ -984,13 +972,73 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Artikel (S. 5)",
         "beispiel": [
-          "Absatz 4 · Hallenbad Musterwil öffnet früher · «ab 6 Uhr» (Beispielwert) · → hier ein Begriff aus LF1 oder dem Glossar"
+          "Frage: Warum wird der Teich flach? Notiz: Schlamm sammelt sich (Abs. 2)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 6 zeigt ein ausgefülltes Protokoll an einem anderen Stoff; die erste Rasterzeile zur Quelle können Sie zu zweit oder in der Klasse gemeinsam erarbeiten."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt das Protokoll. Die Satzanfänge auf S. 5–6 helfen bei LF3.",
+      "woerter_quelle": [
+        {
+          "wort": "gestaffelt",
+          "erklaerung": "in mehreren Schritten"
+        },
+        {
+          "wort": "transkribieren",
+          "erklaerung": "Gesprochenes aufschreiben"
+        },
+        {
+          "wort": "Lerneffekt",
+          "erklaerung": "was durch das Üben besser gelingt"
+        }
+      ],
+      "bruecke": [
+        "«In Abs. … steht …»",
+        "«Für mein Lernziel werde ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel",
+          "kurz_beispiel": "Frage: Warum wird der Teich flach? Notiz: Schlamm sammelt sich (Abs. 2)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Wahl des Lernwegs",
+          "kurz_beispiel": "Ich übe zuerst die Wende: Sie fällt mir schwer. Gestern klappte sie nur zweimal von zehn."
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Probelauf",
+      "erklaerung": "erste Runde zum Üben"
+    },
+    {
+      "wort": "Lernstand",
+      "erklaerung": "was Sie schon erklären können"
+    },
+    {
+      "wort": "Kompetenznachweis",
+      "erklaerung": "Aufgabe, mit der Sie Ihr Können zeigen"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Lernstrategien"
+    },
+    "lf2": {
+      "ref": "lm-17-1-sq3r",
+      "fuer": "für Ihren Leseplan"
+    },
+    "produkt": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für das Protokoll in Stichworten",
+      "kurz_beispiel": "Frage: Warum vorheizen? · Antwort: gleichmässige Hitze · Prüfung: Rezept, Schritt 1.",
+      "tun": "Prompt: vier Fragen aus acht Punkten, einzeln fragen, warten, Rückmeldung geben. Diese an der Unterlage prüfen."
     }
   }
 }

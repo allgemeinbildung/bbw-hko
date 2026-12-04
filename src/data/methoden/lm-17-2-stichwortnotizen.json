@@ -6,5 +6,13 @@
   "seiten": "S. 381–382",
   "fuer": "für das Mitschreiben beim Zuhören",
   "lesen": "Keine ganzen Sätze, nur Schlüsselwörter. Hierarchisch nach Ober- und Unterbegriffen gliedern, das Blatt einseitig beschriften, Platz für Nachträge lassen.",
-  "merk": "Wer beim Zuhören formuliert, hört nicht mehr zu."
+  "merk": "Wer beim Zuhören formuliert, hört nicht mehr zu.",
+  "kurz": {
+    "schritte": [
+      "Nur Schlüsselwörter, keine Sätze",
+      "Nach Ober- und Unterbegriffen gliedern",
+      "Platz für Nachträge lassen"
+    ],
+    "beispiel": "Trainer: Training neu 18 Uhr · Grund: Halle besetzt · Nachtrag: gilt ab März."
+  }
 }

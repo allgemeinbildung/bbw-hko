@@ -1,6 +1,7 @@
 {
   "id": "1.2.1_lernzeit_planen_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.2",
   "modul_titel": "Ins Berufsleben einsteigen — effektiv lernen und planen",
   "lehrgang": "EFZ_3J",
@@ -50,7 +51,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Seit dem Lehrbeginn gehe ich um halb sieben aus dem Haus und bin um halb sieben wieder daheim. Mir bleiben die Abende: von Montag bis Freitag je drei Stunden, zusammen fünfzehn. Am Sonntag habe ich jeden Abend durchgeplant: drei Stunden Hausaufgaben, drei Stunden Lernen für die Prüfung in Berufskunde, zwei Stunden Lerndokumentation, am Donnerstag drei Stunden Bandprobe, am Freitag drei Stunden mit meinen Freunden. Vierzehn Stunden waren vergeben, eine blieb frei. Am Dienstag hat mein Lehrbetrieb den Einsatzplan geändert: Am Mittwoch und am Freitag dauert die Arbeit je zwei Stunden länger. Vier Stunden fallen weg, und mein Plan stimmt nicht mehr. Die Hausaufgaben muss ich abgeben, die Band zählt auf mich, und meine Freunde habe ich seit zwei Wochen nicht gesehen. Ich will klären, wie ich eine Woche so plane, dass sie eine solche Änderung aushält – und was zuerst weicht, wenn es eng wird.",
+  "situation_text": "Seit Lehrbeginn bin ich von halb sieben bis halb sieben ausser Haus. Wenn ich abends heimkomme, muss ich entscheiden, was ich noch erledigen kann. Mo–Fr bleiben mir je drei Abendstunden. Am Sonntag plane ich: Hausaufgaben und Berufskunde je 3 Std., Lerndokumentation 2 Std., Bandprobe am Donnerstag und Freunde am Freitag je 3 Std. Am Dienstag ändert der Lehrbetrieb den Einsatzplan: Mi und Fr arbeite ich je 2 Std. länger. Vier Stunden fallen weg, und mein Plan stimmt nicht mehr. Die Hausaufgaben sind fällig, die Band zählt auf mich, und meine Freunde habe ich seit zwei Wochen nicht gesehen. Ich möchte für die Prüfung lernen und pünktlich abgeben. Ich will auch die Probe und das Treffen mit meinen Freunden unterbringen.",
   "zahlen_tabelle": [
     {
       "label": "Freie Abendstunden Mo–Fr (5 × 3 Std.)",
@@ -69,17 +70,17 @@
       "wert": "4 Std."
     }
   ],
-  "leitfrage": "Wie plane ich meine Woche so, dass sie hält – und wie viel lasse ich offen für das, was dazwischenkommt?",
+  "leitfrage": "Wie plane ich, damit die Woche hält? Was weicht zuerst?",
   "mehrdeutigkeit": {
     "explizit": true,
-    "trade_off": "Fester Plan vs. Spielraum für Unvorhergesehenes",
-    "hint": "Ein voller Plan bringt alles unter, solange nichts dazwischenkommt. Reserve fängt Änderungen auf, kostet aber Platz für Aufgaben. Wie viel lassen Sie offen?"
+    "trade_off": "Feste Lernzeit vs. Zeit für Unvorhergesehenes",
+    "hint": "Reserve lässt Zeit für Änderungen. Im vollen Plan ist mehr Platz für Aufgaben."
   },
   "quellen_anker": [
     {
       "ref": "Kap. 20.5",
       "titel": "Lernplanung",
-      "unterueberschrift": "Wochenplanung, ALPEN, ABC-Analyse",
+      "unterueberschrift": "ALPEN und ABC",
       "seiten": "Seite 442-443",
       "fuer_leitfrage": [
         1,
@@ -90,7 +91,7 @@
     {
       "ref": "Kap. 20.4",
       "titel": "Arbeitsplanung und Lernjournal",
-      "unterueberschrift": "Änderungen, Rückblick",
+      "unterueberschrift": "Rückblick",
       "seiten": "Seite 440-441",
       "fuer_leitfrage": [
         3
@@ -99,14 +100,14 @@
     {
       "ref": "Kap. 20.3",
       "titel": "Zielformulierung",
-      "unterueberschrift": "SMART-Kriterien",
+      "unterueberschrift": "SMART",
       "seiten": "Seite 438",
       "fuer_leitfrage": [
         4
       ]
     }
   ],
-  "leitfragen_intro": "Am Ende besprechen Sie Ihren neuen Wochenplan zu zweit und passen ihn an. LF1 liefert die Grundsätze der Planung und die drei Prioritäten, LF2 die Rechnung zu verplanter Zeit und Reserve, LF3 einen belegten Befund für den neuen Wochenplan, LF4 Ihren Entscheid zu Reserve und Prioritäten.",
+  "leitfragen_intro": "Sie rechnen, wählen Schwerpunkte und prüfen Ihren Wochenplan zu zweit.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -119,15 +120,14 @@
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Lesen Sie auf S. 442 die Grundsätze der Wochenplanung und wählen Sie drei aus.",
-          "Die ABC-Analyse steht auf S. 443 unten, der Hinweis zur Software auf S. 442."
+          "S. 442 nennt Regeln, S. 443 die Reihenfolge nach Wichtigkeit.",
+          "Wählen Sie drei Regeln, die Ihnen beim Planen helfen."
         ],
         "satzanfaenge": [
-          "«Ein Grundsatz der Wochenplanung lautet …»",
-          "«A-Aufgaben sind solche, die …»",
-          "«Am Bildschirm kann ich …»"
+          "«Eine Regel lautet … Sie hilft, weil …»",
+          "«A heisst …, B …, C …»"
         ],
-        "produkt": "Grundsätze und Prioritäten brauchen Sie für jede Zeile Ihres Wochenplans (S. 7)."
+        "produkt": "Das hilft beim Ordnen im Wochenplan (S. 9)."
       },
       "loesung": {
         "kern": "Sechs Grundsätze, drei Prioritäten, Vorteil Software",
@@ -157,96 +157,108 @@
             "text": "Was Dringlichkeit von Priorität unterscheidet, erklärt das Lehrmittel nicht; eine Erklärung dazu ist eigene Überlegung der Lernenden."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "drei Regeln und A–C erklärt",
+        "ein Vorteil der digitalen Planung"
+      ]
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 20.5 | S. 443 · eigener Fall",
-      "text": "Wenden Sie die ALPEN-Methode (S. 443) auf Ihre Woche an: Wie viele der 15 Stunden dürften nach dem Richtwert des Lehrmittels verplant sein, wie viele blieben Reserve? Vergleichen Sie mit Ihrem Plan vom Sonntag.",
-      "liefert": "Rechnung zu verplanter Zeit und Reserve",
+      "text": "Wie viel Reserve ergibt ALPEN (S. 443) bei 15 Stunden, wie viel bleibt im Sonntagsplan? Nennen Sie drei Themen Ihrer Berufskunde-Prüfung: je eines für A, B und C, mit Grund.",
+      "liefert": "Zeitrechnung und Prioritäten für Lernstoff",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Gehen Sie die fünf Buchstaben der Methode der Reihe nach durch; gerechnet wird bei P.",
-          "Zählen Sie zuerst zusammen, was der Plan vom Sonntag vergibt (Situation, S. 1)."
+          "Rechnen Sie mit den Angaben auf S. 1 und dem Richtwert auf S. 443.",
+          "Wählen Sie eigene oder angenommene Prüfungsthemen."
         ],
         "satzanfaenge": [
-          "«Nach dem Richtwert wären … Stunden verplant und …»",
-          "«In meinem Plan vom Sonntag sind es dagegen …»",
-          "«Fallen vier Stunden weg, dann …»"
+          "«Nach dem Richtwert bleiben … Stunden frei.»",
+          "«Dieses Thema ist A, weil …»"
         ],
-        "produkt": "Die zwei Zahlen (verplant, Reserve) sind der Massstab für Ihren neuen Wochenplan auf S. 7."
+        "produkt": "Rechnung und ABC-Einteilung helfen beim neuen Plan (S. 9)."
       },
       "loesung": {
-        "kern": "Richtwert 9 Std. verplant, 6 Reserve – im Plan 14 und 1",
+        "kern": "Reserve berechnen und Lernstoff ordnen",
         "zeilen": [
           {
             "label": "A und L",
-            "text": "Aufgaben mit Dauer im Plan vom Sonntag: Hausaufgaben 3, Lernen für die Prüfung 3, Lerndokumentation 2, Bandprobe 3, Abend mit Freunden 3 – zusammen 14 Std. von 15."
+            "text": "Hausaufgaben 3, Prüfung 3, Lerndokumentation 2, Bandprobe 3, Freunde 3: 14 von 15 Std."
           },
           {
             "label": "P nach Richtwert",
-            "text": "Rund 60 Prozent verplanen: 0,6 × 15 = 9 Std.; rund 40 Prozent Pufferzeit: 6 Std. Das Lehrmittel nennt den Richtwert für die tägliche Arbeitszeit; das Heft überträgt ihn auf die freien Abendstunden einer Woche.",
+            "text": "0,6 × 15 = 9 Std. verplant, 6 Std. Reserve. Der Richtwert für einen Tag wird auf die Woche übertragen.",
             "quelle": "Kap. 20.5, S. 443"
           },
           {
             "label": "Plan vom Sonntag",
-            "text": "14 von 15 Std. verplant (rund 93 Prozent), 1 Std. frei – 5 Std. weniger Reserve, als der Richtwert vorsieht (6 − 1)."
-          },
-          {
-            "label": "Die Änderung",
-            "text": "2 × 2 Std. = 4 Std. fallen weg. 1 Std. Reserve fängt das nicht auf, es fehlen 3 Std.; 6 Std. Reserve hätten gereicht."
+            "text": "14 von 15 Std. verplant (rund 93 Prozent), nur 1 Std. frei. Bei 2 × 2 Std. Ausfall fehlen 3 Std.; mit 6 Std. Reserve bleiben 2 Std."
           },
           {
             "label": "E und N",
-            "text": "Entscheidungen heisst Prioritäten vergeben (A, B, C) – das folgt in LF4. Nachkontrolle: Erledigtes streichen, Unerledigtes übertragen.",
+            "text": "Prioritäten setzen; danach prüfen, was erledigt ist und was verschoben werden muss.",
+            "quelle": "Kap. 20.5, S. 443"
+          },
+          {
+            "label": "Lernstoff A–C",
+            "text": "Beispiel: A Sicherheitsregeln, weil geprüft und noch unsicher; B Werkzeugkunde, weil schon geübt; C Zusatzbeispiele, falls Zeit bleibt. Angenommene Themen und eigene Prüfungsthemen mit Grund sind gleichermassen gültig.",
             "quelle": "Kap. 20.5, S. 443"
           },
           {
             "label": "Häufiger Fehler",
-            "text": "60 Prozent von 14 statt von 15 rechnen; oder Reserve mit Freizeit verwechseln: Der Abend mit Freunden ist eine Aufgabe im Plan, keine Reserve."
+            "text": "60 Prozent von 14 statt von 15 rechnen. Der Besuch bei Freunden belegt Zeit und zählt nicht als Reserve."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "beide Rechnungen verglichen",
+        "je ein Berufskunde-Thema für A, B und C"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Planungsgespräch zu zweit mit Wochenplan und Anpassungsnotiz",
     "titel": "Mein Wochenplan mit Anpassungsnotiz",
-    "format_detail": "Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 7 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch von je rund fünf Minuten pro Plan: Sie stellen Ihren Plan vor, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie fragen nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz.",
-    "beschreibung": "Ich plane die 15 Abendstunden meiner Woche neu, stelle den Plan meinem Gegenüber vor, nehme zwei Rückmeldungen an und halte fest, was ich ändere, was ich beibehalte und warum.",
+    "format_detail": "Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 9 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch von je rund fünf Minuten pro Plan: Sie stellen Ihren Plan vor, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie antworten auf die Rückfrage, fragen bei Bedarf nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz.",
+    "beschreibung": "Ich plane die Abendstunden, bespreche den Plan zu zweit und begründe meine Änderung.",
     "schritte": [
       {
         "label": "01 Grundsätze und ABC klären",
-        "hint": "Notieren Sie aus LF1 oben auf S. 7 drei Grundsätze, an die Sie sich halten, und was A, B und C bedeuten."
+        "hint": "Notieren Sie für den Plan auf S. 9 drei Regeln und A, B, C (aus LF1, S. 3).",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Meine Woche durchrechnen",
-        "hint": "Übernehmen Sie aus LF2 die zwei Zahlen: wie viele der 15 Stunden verplant sein dürften und wie viele Reserve blieben."
+        "hint": "Rechnung und A–C-Themen aus LF2 übernehmen. Was passt in die Lernzeit?",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "03 Befund in den Plan holen",
-        "hint": "Notieren Sie aus dem Befund von LF3 einen Punkt mit Fundstelle, den Sie in Ihrem neuen Wochenplan umsetzen."
+        "label": "03 Quellenfund umsetzen",
+        "hint": "Eine Änderung aus LF3 c) mit Fundstelle übernehmen.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Reserve und ABC festlegen",
-        "hint": "Planen Sie nach LF4 alle 15 Abendstunden neu, als wäre wieder Sonntag. Probe danach: Hält der Plan, wenn Mi und Fr je 2 Stunden wegfallen?"
+        "hint": "Alle 15 Abendstunden Mo–Fr neu planen, wie am Sonntag, mit Legende und Reserve nach LF4. Probe: Mi und Fr je 2 Std. weniger.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Plan besprechen, anpassen",
-        "hint": "Zu zweit, je rund fünf Minuten pro Plan: vorstellen, zwei Rückmeldungen erhalten, nachfragen, Anpassungsnotiz schreiben. Dann Rollentausch."
+        "hint": "Auf S. 9, zu zweit je rund 5 Min.: Plan zeigen, zwei Rückmeldungen hören, auf die Rückfrage antworten, Änderung notieren. Rollen tauschen."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Die Karte auf S. 9 hilft beim Produkt.",
     "abgaben": [
-      "Wochenplan mit Legende (fest · verschiebbar · Reserve)",
-      "Anpassungsnotiz mit zwei erhaltenen Rückmeldungen und dem eigenen Entscheid",
-      "Eine der zwei Rückmeldungen, die Sie gegeben haben, in einem Satz"
+      "Wochenplan: fest · verschiebbar · Reserve",
+      "Anpassungsnotiz: zwei erhaltene Rückmeldungen, meine Antwort, mein Entscheid",
+      "Eine selbst gegebene Rückmeldung als Satz"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: die Woche vor dem Familienfest am Samstag",
+      "titel": "Zeitplan fürs Familienfest",
       "legende": [
         {
           "key": "fest",
@@ -263,47 +275,32 @@
       ],
       "bloecke": [
         {
-          "titel": "Wochenplan mit Anpassungsnotiz",
+          "titel": "Wochenplan",
           "eintraege": [
             {
               "marke": "fest",
-              "text": "Mi: Lied proben mit Cousin, 2 Std."
+              "text": "Mi: Liedprobe, 2 Std."
             },
             {
               "marke": "verschiebbar",
-              "text": "Mo: Rede 2 Std. (A) · Fr: Fotos (B), Tischkarten (C), je 1 Std."
+              "text": "Mo: Rede (A), 2 Std."
+            },
+            {
+              "marke": "verschiebbar",
+              "text": "Fr: Fotos (B), Karten (C), je 1 Std."
             },
             {
               "marke": "reserve",
-              "text": "Di und Do: 4 von 10 Std. frei"
-            },
-            {
-              "text": "Notiz: 1) Rede früh – behalte ich. 2) Fr eng: Zuerst streiche ich die Tischkarten, darauf verzichte ich."
-            },
-            {
-              "text": "Meine Rückmeldung: «Für den Kuchen steht kein Abend.»"
+              "text": "Di/Do: 4 von 10 Std. frei"
             }
           ]
         },
         {
-          "titel": "Ausschnitt aus dem Gespräch",
-          "wechsel": [
-            {
-              "wer": "Schwester",
-              "text": "Mir fällt auf: Die Rede steht früh. Am Freitag stehen zwei Aufgaben – was, wenn die Fotos länger dauern?"
-            },
-            {
-              "wer": "Ich",
-              "text": "Meinst du, die Reserve reicht nicht?"
-            },
-            {
-              "wer": "Schwester",
-              "text": "Doch. Aber was fällt zuerst weg?"
-            },
-            {
-              "wer": "Ich",
-              "text": "Die Tischkarten. Die Rede bleibt am Montag."
-            }
+          "titel": "Gespräch und Notiz",
+          "text": [
+            "Nora: «Gut, die Rede ist früh. Was, wenn die Fotos länger dauern?»",
+            "Ich behalte die Rede am Montag und streiche dann die Karten.",
+            "Mein Tipp: «Beim Kuchen fehlt die Zeitangabe.»"
           ]
         }
       ]
@@ -392,33 +389,33 @@
       "kn_kriterium": "Argumentation",
       "dimension": "SuK",
       "stufen": [
-        "Entscheide stehen ohne Begründung da.",
-        "Begründungen sind angedeutet, bleiben aber lückenhaft oder ohne Bezug zur Situation.",
-        "Entscheide sind nachvollziehbar begründet und an der Situation belegt.",
-        "Schlüssig begründet; ein Einwand wird aufgenommen und beantwortet, die Folgen des Entscheids werden genannt."
+        "Ein Grund fehlt.",
+        "Der Grund bleibt unklar.",
+        "Der Grund passt zum Plan.",
+        "Die Notiz beantwortet die Rückfrage und zeigt die Folge."
       ],
-      "indikator_produkt": "Die Notiz nimmt eine Rückmeldung auf, begründet den Entscheid und nennt seine Folge."
+      "indikator_produkt": "Die Notiz beantwortet die Rückfrage und begründet die Änderung."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
       "dimension": "Ges",
       "stufen": [
-        "Eine eigene Position ist nicht erkennbar.",
-        "Eine Position ist angedeutet, bleibt aber unklar oder ohne Begründung.",
-        "Klare Position in Ich-Form, nachvollziehbar begründet.",
-        "Begründete Position in Ich-Form; das Spannungsfeld wird anerkannt, und es wird gesagt, was der Entscheid kostet."
+        "Ein Entscheid fehlt.",
+        "Der Entscheid bleibt unklar.",
+        "Die Notiz erklärt in Ich-Form die Änderung.",
+        "Die Notiz sagt, was bleibt, was weicht und wie viel Reserve bleibt."
       ],
-      "indikator_produkt": "Die Notiz sagt in Ich-Form, was ich ändere, was bleibt und worauf ich dafür verzichte."
+      "indikator_produkt": "In Ich-Form: was ich ändere, beibehalte und weglasse."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt einen Wochenplan mit Legende und einen Gesprächsausschnitt; die Satzanfänge helfen beim Formulieren.",
-    "scaffold_100": "Plus: Planen Sie Ihre wirkliche nächste Woche nach demselben Muster. Setzen Sie für die wichtigste Aufgabe ein Ziel nach SMART (Kap. 20.3, S. 438)."
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt den Plan und das Gespräch. Auf S. 5–6 helfen die Satzanfänge.",
+    "scaffold_100": "Planen Sie eine eigene Woche. Setzen Sie für die wichtigste Aufgabe ein Ziel nach SMART (Kap. 20.3, S. 438)."
   },
   "methoden": [
     {
       "ref": "lm-20-5-lernplanung",
-      "fuer": "für den Wochenplan auf S. 7: eintragen, Länge schätzen, Reserve lassen",
+      "fuer": "für den Wochenplan auf S. 9: eintragen, Länge schätzen, Reserve lassen",
       "tun": "Tragen Sie zuerst die festen Termine ein, schätzen Sie je Aufgabe die Dauer und lassen Sie die Reserve frei."
     },
     {
@@ -448,7 +445,7 @@
       "optional": false
     },
     {
-      "titel": "Was hält den Plan beweglich?",
+      "titel": "Was hält ihn beweglich?",
       "punkte": [
         "Priorität",
         "Pufferzeit",
@@ -457,7 +454,7 @@
       "optional": false
     },
     {
-      "titel": "Wer hilft mir beim Anpassen?",
+      "titel": "Wer hilft beim Anpassen?",
       "punkte": [
         "Rückmeldung",
         "Ich-Botschaft"
@@ -473,13 +470,13 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Hält mein neuer Plan für alle 15 Abendstunden die Probe: Mittwoch und Freitag je 2 Stunden weg (Schritt 04)?",
-      "Weiss ich, wie viele Stunden ich offen lasse und was zuerst weicht, wenn es eng wird (LF4)?"
+      "Hält der Plan, wenn Mi und Fr je 2 Stunden wegfallen?",
+      "Wie viel Reserve bleibt? Was weicht zuerst?"
     ],
     "mitnahme": [
-      "Mein Wochenplan mit Reserve",
-      "Die Rückmeldung, die ich umsetze",
-      "Mir noch unklar"
+      "Meine Reserve-Regel für eine andere Woche",
+      "Rückmeldung und Änderung",
+      "Meine Produktwahl und Gründe (2–3 Sätze)"
     ],
     "loesung": {
       "verbindungen": [
@@ -536,13 +533,13 @@
         ]
       },
       "quercheck": [
-        "Ja, wenn nach der Probe der feste Termin und alle A-Aufgaben Platz haben: mindestens vier Stunden Reserve, oder der Plan sagt, was weicht. Im Lösungsbild: 6 Std. Reserve, nach der Probe bleiben 2 (Probe: Schritt 04, S. 5; Plan: S. 7).",
+        "Ja, wenn nach der Probe der feste Termin und alle A-Aufgaben Platz haben: mindestens vier Stunden Reserve, oder der Plan sagt, was weicht. Im Lösungsbild: 6 Std. Reserve, nach der Probe bleiben 2 (Probe: Schritt 04, S. 8; Plan: S. 9).",
         "Ja, wenn der Entscheid aus LF4 Stunden und Reihenfolge nennt. Im Lösungsbild: 6 von 15 Std. offen; Lerndokumentation (B) und Abend mit Freunden (C) stehen nicht im Plan und kommen nur aus der Reserve dran – wird sie knapp, entfällt zuerst C. Fallüberlegung; Richtwert aus Kap. 20.5, S. 443, vom Tag auf die Woche übertragen."
       ],
       "mitnahme": [
-        "9 Std. verplant, 6 Std. Reserve auf vier Abende verteilt; jede Aufgabe ausser dem festen Termin mit A, B oder C (Richtwert, vom Tag auf die Woche übertragen, und ABC-Analyse: Kap. 20.5, S. 443).",
+        "Neue Woche: erst feste Termine zählen, dann eine Reserve wählen. Bei zwei zusätzlichen Abendterminen weniger Aufgaben einplanen.",
         "«Die Lerndokumentation steht nirgends – wann machst du sie?» Ich lege fest: spätestens am Samstag (Fallüberlegung).",
-        "Zum Beispiel: wie ich plane, wenn schon die A-Aufgaben mehr als 60 Prozent meiner Zeit brauchen."
+        "Ich wähle den Wochenplan. Er zeigt, wie ich vier Stunden Ausfall aufgefangen habe. Aus der Rückfrage folgt meine konkrete Änderung."
       ]
     }
   },
@@ -550,33 +547,32 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: drei Grundsätze, dazu A, B und C erklärt",
-        "LF2: verplante Stunden und Reserve gerechnet",
-        "LF4: Entscheid mit Stunden und mit dem, was zuerst weicht"
+        "LF1: drei Regeln und ABC",
+        "LF2: Zeitrechnung und A–C-Themen",
+        "LF4: Reserve und erste Kürzung"
       ]
     },
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster mit vier Zeilen, je mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "Vier Funde mit Seiten- oder Absatzangabe",
+        "Vergleich mit dem Sonntagsplan",
+        "Eine begründete Änderung für den Wochenplan"
       ]
     },
     {
       "produkt": "Wochenplan",
       "vollstaendig_wenn": [
         "Plan Montag bis Freitag mit Legende und Reserve",
-        "Anpassungsnotiz: zwei Rückmeldungen und mein Entscheid",
+        "Anpassungsnotiz: zwei Rückmeldungen, meine Antwort, mein Entscheid",
         "Eine der zwei gegebenen Rückmeldungen in einem Satz"
       ]
     },
     {
       "produkt": "Abschluss",
       "vollstaendig_wenn": [
-        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
-        "Quer-Check abgehakt",
-        "«Das nehme ich mit» ausgefüllt"
+        "Fünf beschriftete Verbindungen",
+        "Quer-Check und Mitnahme ausgefüllt"
       ]
     }
   ],
@@ -584,17 +580,17 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation lesen, LF1 und LF2: Grundsätze, Prioritäten, Woche durchrechnen",
+      "text": "LF1–2: Regeln, Prioritäten, Rechnung",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster und Befund, LF4: Reserve entscheiden, Wochenplan zeichnen",
+      "text": "LF3–4: Belege und Reserve, Planentwurf",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Plan zu zweit besprechen, Anpassungsnotiz, Kriterien prüfen, Abschluss",
+      "text": "Plangespräch, Anpassung und Rückblick",
       "aktiv": false
     }
   ],
@@ -629,94 +625,93 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 20.4 | S. 440-441",
-          "text": "Werten Sie Ihr Raster zu Kap. 20.4 im Lehrmittel aus: Wie geht ein Plan mit Änderungen um, und wie lernt man aus der eigenen Arbeitsweise? Halten Sie in zwei bis drei Sätzen fest, was Sie für Ihren Wochenplan ableiten.",
-          "liefert": "belegter Befund für den neuen Wochenplan",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 20.4 | S. 440-441",
-            "auftrag": "Lesen Sie Kap. 20.4, S. 440–441. Die erste Zeile ist ein Beispiel. Suchen Sie drei weitere Aussagen – eine zum Zeitplan (Grafik, S. 440), zwei zum Rückblick (S. 441). Hinten je ein Begriff aus LF1 oder dem Glossar.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
+          "text": "Leiten Sie aus dem Lehrmittel und LF2 eine Änderung für Ihren Wochenplan ab. Verbinden Sie sie mit einem Begriff aus LF1 oder dem Glossar.",
+          "liefert": "belegte Änderung für den Wochenplan",
+          "antwortform": "fragen",
+          "anlass": "«Vier Stunden fallen weg, und mein Plan stimmt nicht mehr.»",
+          "fragen": [
+            "Was rät das Lehrmittel zu Änderungen, Meilensteinen, Lernjournal und Rückblick? Notieren Sie je einen Fund mit Seite.",
+            "Wo zeigt LF2, dass Ihr Sonntagsplan eine Änderung braucht? Was bleibt über Ihren Rückblick offen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "S. 440: Text und Grafik. Auf S. 441: Lernjournal und Rückblick."
+              ]
+            },
+            {
+              "satzanfaenge": [
+                "«Im Plan vom Sonntag …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
+              "kopf": [
+                "Rat",
+                "Seite",
+                "Beispiel"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "vier Funde mit Seite",
+              "wichtigster Fund im Heft"
             ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 440, Arbeitsplanung",
-              "Änderungen sofort in Plan",
-              "Arbeit verzögert sich",
-              "Pufferzeit"
+            [
+              "Beobachtung aus dem Fall",
+              "offenen Punkt genannt"
             ]
-          },
+          ],
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Suchen Sie auf S. 440 im Text und in der Grafik, auf S. 441 bei Lernjournal und Reflexion."
+              "Prüfen Sie, welche Änderung in Ihren Plan passt."
             ],
             "satzanfaenge": [
-              "«Laut Lehrmittel muss ein Plan …»",
-              "«Für meinen Wochenplan leite ich daraus ab, dass …»"
+              "«Im Lehrmittel steht …»"
             ],
-            "produkt": "Für Schritt 03: eine Aussage mit Seite, die Sie in Ihrem neuen Wochenplan umsetzen."
+            "produkt": "Die Änderung geht in Schritt 03."
           },
+          "fertig_wenn": [
+            "Änderung mit Fundstelle",
+            "passender Begriff aus LF1 oder Glossar"
+          ],
           "loesung": {
-            "kern": "Kap. 20.4: Änderungen aufnehmen, Rückblick halten",
+            "kern": "Änderungen, Meilensteine und Rückblick",
             "quelle_ref": "Kap. 20.4 | S. 440-441",
-            "quelle_stand": "2026-10-03",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Ein Plan zeigt, was wann wo zu tun ist; er muss Änderungen und Verzögerungen zulassen und sofort aufnehmen (S. 440). Vom Abgabetermin rückwärts rechnen, Meilensteine setzen, Risiken beachten (S. 440, Grafik). Lernjournal: am Ende jeder Arbeitsphase über das eigene Arbeiten berichten (S. 441).",
-                "quelle": "Kap. 20.4, S. 440-441"
+                "label": "a)",
+                "text": "Änderungen sofort in den Plan eintragen; Meilensteine vom Abgabetermin her setzen und Risiken bedenken (S. 440). Nach jedem Arbeitsabschnitt ein Lernjournal führen; aus Erfolgen und Problemen nächste Schritte ableiten (S. 441).",
+                "quelle": "Kap. 20.4, S. 440–441"
               },
               {
-                "label": "Auch gültig",
-                "text": "Wer sich selbstkritisch beurteilt, findet Ansatzpunkte, um besser zu werden; Fragen der Reflexion: was gut war, welche Probleme auftraten, was folgt; das Journal ist Grundlage für Gespräche.",
-                "quelle": "Kap. 20.4, S. 441"
+                "label": "b)",
+                "text": "Am Sonntag blieben 15 − 14 = 1 Stunde frei; 4 fallen aus (Fall, S. 1 und LF2). Der Plan braucht eine Änderung (vgl. S. 440). Ob ein Rückblick geplant war, bleibt offen.",
+                "quelle": "Kap. 20.4, S. 440–441"
               },
               {
-                "label": "Begriffe",
-                "text": "Änderungen → Pufferzeit oder Wochenplan; rückwärts rechnen → Priorität; Rückblick → Nachkontrolle; Gespräche → Rückmeldung. Deutung der Lernenden.",
-                "quelle": "Kap. 20.5, S. 442-443"
+                "label": "c) Beispiel",
+                "text": "Ich trage die kürzeren Abende sofort in den Wochenplan ein (S. 440). Am Freitag blicke ich zurück, was gelang (S. 441): Das ist meine Nachkontrolle.",
+                "quelle": "Kap. 20.4, S. 440–441"
               },
               {
-                "label": "Befund",
-                "text": "Je eine Aussage zu Änderungen und zum Rückblick, mit Seite. Die Folgerung für den eigenen Plan ist Ableitung der Lernenden."
-              },
-              {
-                "label": "Übertragung",
-                "text": "Übertragen, im Lehrmittel für Projektarbeiten: Kap. 20.4 meint Projekt- und Vertiefungsarbeiten."
+                "label": "Gut, wenn",
+                "text": "Seiten stimmen und der Plan eine konkrete Anpassung erhält. Rückwärts planen und Rückblick stammen aus der Projektarbeit; die Woche ist die Übertragung.",
+                "quelle": "Kap. 20.4, S. 440–441"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 440, Arbeitsplanung",
-                "Änderungen sofort in Plan",
-                "Arbeit verzögert sich",
-                "Pufferzeit"
-              ],
-              [
-                "S. 440, Grafik",
-                "vom Abgabetermin rückwärts rechnen",
-                "Zwischentermine, Risiken beachten",
-                "Meilenstein"
-              ],
-              [
-                "S. 441, Lernjournal",
-                "Lernjournal: nach jeder Arbeitsphase berichten",
-                "selbstkritisch: Ansatzpunkte finden",
-                "Nachkontrolle"
-              ],
-              [
-                "S. 441, Reflexion",
-                "aus Problemen und Erfolgen lernen",
-                "Was war gut? Nächste Schritte?",
-                "Rückmeldung"
-              ]
-            ],
-            "befund": "Laut Kap. 20.4 muss ein Plan Änderungen zulassen und sie sofort aufnehmen (S. 440); die Grafik rechnet Meilensteine vom Abgabetermin rückwärts. Ein Rückblick nach jeder Arbeitsphase zeigt, was gut lief und was nicht (S. 441). Für meinen Wochenplan leite ich ab: Ich lasse Platz für Änderungen, trage sie sofort ein und schaue am Freitag zurück."
+            ]
+          },
+          "auftrag": "Lesen Sie Kap. 20.4, S. 440–441 im Lehrmittel. Notieren Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "Kap. 20.4",
+            "seiten": "S. 440-441",
+            "thema": "Arbeitsplanung und Lernjournal"
           }
         },
         {
@@ -724,21 +719,20 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.5 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Kap. 20.5, S. 443 nennt einen Richtwert für die Reserve; LF2 zeigt, wie Ihre Woche dazu steht. Entscheiden Sie: dem Richtwert folgen und Aufgaben zurückstellen – oder mehr verplanen und festlegen, was zuerst weicht?",
+          "text": "Richtwert (Kap. 20.5, S. 443) oder mehr verplanen? Begründen Sie mit LF2, wie viel Reserve Sie lassen und was zuerst weicht.",
           "liefert": "Entscheid zu Reserve und Prioritäten",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Rechnen Sie für beide Möglichkeiten nach, ob der Plan hält, wenn vier Stunden wegfallen."
+              "Nutzen Sie zuerst die Denkhilfe.",
+              "Rechnen Sie beide Möglichkeiten bei vier Stunden Ausfall."
             ],
             "satzanfaenge": [
-              "«Nach dem Richtwert (S. 443) würde ich …»",
-              "«In meiner Woche spricht dagegen, dass …»",
-              "«Ich lasse … Stunden offen. Zuerst weicht …, weil …»"
+              "«Für den Richtwert spricht …»",
+              "«Mehr verplanen bringt …»"
             ],
-            "produkt": "Ihr Entscheid (Stunden Reserve, Priorität je Aufgabe, was zuerst weicht) bestimmt den Wochenplan auf S. 7."
+            "produkt": "Der Entscheid bestimmt Ihren Wochenplan (S. 9)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Richtwert ↔ meine Woche, Entscheid",
@@ -753,7 +747,11 @@
               "beispiel_pol_2": "Ich verplane mehr, als der Richtwert vorsieht: 12 von 15 Stunden, 3 bleiben Reserve. Verplant sind die Bandprobe (fester Termin), Hausaufgaben und Lernen für die Prüfung (A) und der Abend mit meinen Freunden (für mich B; je 3 Std.) – ich habe sie zwei Wochen nicht gesehen. Zuerst weicht die Lerndokumentation (C): Sie geht aufs Wochenende (Annahme: das ist möglich). Danach weicht eine Stunde vom Abend mit Freunden, zuletzt die Lernzeit. Fallen 4 Stunden weg, fehlt mir 1 Stunde, und der Abend wird kürzer. Der Richtwert gäbe mehr Sicherheit; mein Entscheid kostet sie: Kommt noch etwas dazu, trifft es eine A-Aufgabe.",
               "nicht_tragfaehig": "Ein Entscheid ohne Zahl («ich lasse etwas Luft») oder ohne Aussage, was zuerst weicht, genügt nicht; ebenso wenig ein Plan, der wieder 14 von 15 Stunden vergibt."
             }
-          }
+          },
+          "fertig_wenn": [
+            "zwei Varianten gerechnet",
+            "Reserve und erste Kürzung begründet"
+          ]
         }
       ],
       "kasten_s4": {
@@ -764,7 +762,7 @@
           "Wie es in meiner Woche ist",
           "Mein Entscheid"
         ],
-        "hinweis": "Zwei Zeilen genügen: eine zur Reserve, eine zu den Prioritäten. Dritte Spalte: wie viele Stunden Sie offen lassen und was zuerst weicht.",
+        "hinweis": "Notieren Sie je einen Punkt zur Reserve und zu den Prioritäten.",
         "loesung_zeilen": [
           [
             "Rund 60 Prozent verplanen: 9 von 15 Std., 6 Std. Reserve (Kap. 20.5, S. 443; dort für den Tag, hier auf die Woche übertragen).",
@@ -779,128 +777,127 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 20.4 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
         "beispiel": [
-          "Merkblatt Gartenverein, Abschnitt 2 · Beete im Frühling zuerst jäten · «ab Mitte März» (Beispielwert) · → hier ein Begriff aus LF1 oder dem Glossar"
+          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 6 zeigt einen Wochenplan mit Legende und einen Gesprächsausschnitt; im Raster auf S. 3 ist die erste Zeile schon ausgefüllt."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt den Plan und das Gespräch. Auf S. 5–6 helfen die Satzanfänge.",
+      "bruecke": [
+        "«Auf S. … steht …»",
+        "«Für meinen Plan ändere ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Plan, Grund und Folge",
+          "kurz_beispiel": "Ich starte früh: Der Bus ist oft voll. Gestern musste ich stehen."
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster zur Quelle aus: Welche Schritte schlägt sie vor, um mit zu vielen Aufgaben umzugehen? Halten Sie in zwei bis drei Sätzen fest, welcher davon in Ihrem Plan vom Sonntag fehlt.",
-          "liefert": "belegter Befund für den neuen Wochenplan",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-121a-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "vorgabe": [
-              [
-                "Abs. 15 · Ist-Analyse",
-                "",
-                "",
-                ""
-              ],
-              [
-                "Abs. 16–19 · Ist-Analyse",
-                "Jede Aufgabe mit vier Fragen prüfen.",
-                "",
-                ""
-              ],
-              [
-                "Abs. 23 · Bewährte Ideen",
-                "",
-                "«Salami-Taktik»",
-                ""
-              ],
-              [
-                "Abs. 35 · Plane deine Zeit",
-                "",
-                "",
-                "Pufferzeit"
+          "knoten_ref": "Quelle",
+          "text": "Leiten Sie aus dem Artikel und LF2 eine Änderung für Ihren Wochenplan ab. Verbinden Sie sie mit einem Begriff aus LF1 oder dem Glossar.",
+          "liefert": "belegte Änderung für den Wochenplan",
+          "antwortform": "fragen",
+          "anlass": "«Vier Stunden fallen weg, und mein Plan stimmt nicht mehr.»",
+          "fragen": [
+            "Wählen Sie vier Wege, die der Artikel gegen zu viele Aufgaben nennt. Notieren Sie je den Weg und den Absatz.",
+            "Welcher Rat ist im Sonntagsplan zu wenig umgesetzt? Nutzen Sie LF2. Was lässt sich aus dem Fall nicht ablesen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Suchen Sie bei der Ist-Analyse, den Tipps und der Zeitplanung."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«Im Plan vom Sonntag …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde mit Fundstelle. Halten Sie hier den wichtigsten fest.",
+              "kopf": [
+                "Rat",
+                "Absatz",
+                "Beispiel"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "vier Funde mit Absatz",
+              "wichtigster Fund im Heft"
+            ],
+            [
+              "Beobachtung aus dem Fall",
+              "offenen Punkt genannt"
             ]
-          },
+          ],
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst das Raster in Stichworten, dann schreiben Sie den Befund.",
-              "Der Zwischentitel zeigt die Stelle. Ein Beleg genügt, Zahlen fehlen."
+              "Prüfen Sie, welche Änderung in Ihren Plan passt."
             ],
             "satzanfaenge": [
-              "«Die Quelle schlägt in Abs. … vor, dass …»",
-              "«In meinem Plan vom Sonntag fehlt …, denn …»"
+              "«Der Artikel zeigt …»"
             ],
-            "produkt": "Für Schritt 03: ein Schritt der Quelle mit Absatz, den Sie in Ihrem neuen Wochenplan umsetzen."
+            "produkt": "Die Änderung geht in Schritt 03."
           },
+          "fertig_wenn": [
+            "Änderung mit Fundstelle",
+            "passender Begriff aus LF1 oder Glossar"
+          ],
           "loesung": {
-            "kern": "Erfassen, prüfen, teilen, Reserve vorsehen",
+            "kern": "Zeit erfassen, Aufgaben prüfen, Reserve lassen",
             "quelle_ref": "q-121a-pflicht",
-            "quelle_stand": "2026-10-03",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Erfassen, was ich tue und wie lange (Abs. 15); jede Aufgabe mit vier Fragen prüfen (Abs. 16–19); Grosses in kleine Schritte teilen (Abs. 23); Zeit für Pausen und Unvorhergesehenes vorsehen (Abs. 35).",
+                "label": "a)",
+                "text": "Eine Woche Tätigkeiten und Dauer erfassen (15). Aufgaben nach Wichtigkeit, Verzicht, Aufwand und Abgeben prüfen (16–19). Grosses teilen (Salami-Taktik, Abs. 23). Pausen und Reserve vorsehen (35). Auch gültig: Plan ändern (20), priorisieren (26), Machbares klären (32–33).",
                 "quelle": "Quelle, Abs. 15–35"
               },
               {
-                "label": "Auch gültig",
-                "text": "Zeitplan ändern (Abs. 20); Prioritäten setzen (Abs. 26); klären, wie viel Zeit da ist und was darin machbar ist (Abs. 32–33).",
-                "quelle": "Quelle, Abs. 20–33"
+                "label": "b)",
+                "text": "1 von 15 Stunden frei, 4 Stunden fallen weg (LF2, Fall S. 1). Die Reserve reicht nicht (Abs. 35). Ob vorher Aufgaben geprüft wurden, ist offen.",
+                "quelle": "Quelle, Abs. 16–19, 35"
               },
               {
-                "label": "Begriffe",
-                "text": "Erfassen → Nachkontrolle; vier Fragen → ABC-Analyse; teilen → Wochenplan; Unvorhergesehenes → Pufferzeit; Abs. 26 → Priorität. Deutung der Lernenden.",
-                "quelle": "Kap. 20.5, S. 442-443"
+                "label": "c) Beispiel",
+                "text": "Ich plane Pufferzeit ein (Abs. 35): Für die 4 Stunden Ausfall lasse ich Zeit an mehreren Abenden frei.",
+                "quelle": "Quelle, Abs. 35"
               },
               {
-                "label": "Befund",
-                "text": "Zwei Schritte mit Absatz; belegt fehlt die Reserve (1 von 15 Std., Abs. 35). Fehlender Verzicht (Abs. 17) ist nur Annahme. Keine Zahl in der Quelle: Spalte 3 trägt den Beleg."
+                "label": "Gut, wenn",
+                "text": "Ein Fund mit Absatz stützt eine konkrete Änderung und passt zum gewählten Begriff.",
+                "quelle": "Quelle, Abs. 15–35"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Ablehnen, mit Bedenkzeit (Abs. 9–10); klären, was verlangt ist (Abs. 13–14); zerlegen (Abs. 20–21); abgeben (Abs. 26). Befund dann: Verschieben (Abs. 23–24) sah der Plan nicht vor (Annahme); Reserve belegt sie nicht. Abs. 17 (Zahl) nicht nahelegen.",
-                "quelle": "Ersatzquelle, Abs. 9–26"
+                "text": "Ablehnen (9–10), Prüfungsstoff klären (13–14), teilen (20–21), verschieben (23–24) oder abgeben (26). Für b/c etwa Lerndokumentation verschieben, falls der Termin es erlaubt.",
+                "quelle": "Ersatzquelle, Abs. 8–26"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Der Artikel gibt keinen Richtwert für die Reserve.",
+                "quelle": "Quelle, Abs. 35"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Abs. 15",
-                "erfassen, was ich tue und wie lange",
-                "eine Woche lang; Ist-Analyse",
-                "Nachkontrolle"
-              ],
-              [
-                "Abs. 16–19",
-                "jede Aufgabe mit vier Fragen prüfen",
-                "wichtig? verzichtbar? schneller? abgebbar?",
-                "ABC-Analyse"
-              ],
-              [
-                "Abs. 23",
-                "Grosses in kleine Schritte teilen",
-                "«Salami-Taktik»",
-                "Wochenplan"
-              ],
-              [
-                "Abs. 35",
-                "Zeit für Unvorhergesehenes vorsehen",
-                "notieren, was wann drankommt",
-                "Pufferzeit"
-              ]
-            ],
-            "befund": "Die Quelle schlägt vor, zuerst festzuhalten, wofür die Zeit draufgeht (Abs. 15), jede Aufgabe zu prüfen (Abs. 16–19), Grosses zu teilen (Abs. 23) und Zeit für Unvorhergesehenes vorzusehen (Abs. 35). In meinem Plan vom Sonntag fehlt der letzte Schritt: Von 15 Stunden blieb eine frei. Ob ich je gefragt habe, worauf ich verzichten kann (Abs. 17), sagt die Situation nicht – das wäre eine Annahme."
+            ]
           }
         },
         {
@@ -908,21 +905,20 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 20.5 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Kap. 20.5, S. 443 nennt einen Richtwert für die Reserve; LF2 und Ihr Raster zeigen, wo Ihre Woche steht. Entscheiden Sie: dem Richtwert folgen und Aufgaben zurückstellen – oder mehr verplanen und festlegen, was weicht?",
+          "text": "Vergleichen Sie mit LF2 und einem Fund aus LF3: dem Richtwert folgen (Kap. 20.5, S. 443) oder mehr verplanen? Begründen Sie, was zuerst weicht.",
           "liefert": "Entscheid zu Reserve und Prioritäten",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Nehmen Sie die zwei Zahlen aus LF2 und einen Beleg aus Ihrem Raster, mit Absatz.",
-              "Rechnen Sie für beide Möglichkeiten nach, ob der Plan hält, wenn vier Stunden wegfallen."
+              "Nutzen Sie LF2 und einen Artikelbeleg.",
+              "Rechnen Sie beide Möglichkeiten bei vier Stunden Ausfall."
             ],
             "satzanfaenge": [
-              "«Nach dem Richtwert (S. 443) würde ich …»",
-              "«In meiner Woche spricht dagegen, dass …»",
-              "«Ich lasse … Stunden offen. Zuerst weicht …, weil …»"
+              "«Für den Richtwert spricht …»",
+              "«Mehr verplanen bringt …»"
             ],
-            "produkt": "Ihr Entscheid (Stunden Reserve, Priorität je Aufgabe, was zuerst weicht) bestimmt den Wochenplan auf S. 7."
+            "produkt": "Der Entscheid bestimmt Ihren Wochenplan (S. 9)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Richtwert ↔ meine Woche, Entscheid",
@@ -930,14 +926,18 @@
               "gut_wenn": [
                 "Der Entscheid nennt Stunden: wie viele der 15 verplant sind, wie viele Reserve bleiben.",
                 "Der Richtwert ist mit Fundstelle genannt (rund 60 Prozent verplanen, Kap. 20.5, S. 443; dort für den Tag) und gilt als Richtwert, nicht als Gesetz.",
-                "Ein Beleg aus dem Raster stützt den Entscheid, mit Absatz: etwa Abs. 17 (verzichten), Abs. 32–33 (machbar in der Zeit) oder Abs. 35 (Unvorhergesehenes).",
+                "Ein Beleg aus LF3 stützt den Entscheid, mit Absatz: etwa Abs. 17 (verzichten), Abs. 32–33 (machbar in der Zeit) oder Abs. 35 (Unvorhergesehenes). Bei Ersatz: etwa Verschieben (Abs. 23–24).",
                 "Ich-Form: was der Entscheid kostet, was zuerst weicht, was für die andere Möglichkeit spricht."
               ],
               "beispiel_pol_1": "Ich folge dem Richtwert: Von 15 Stunden verplane ich 9 – Bandprobe, Hausaufgaben, Lernen für die Prüfung (je 3 Std.) – und lasse 6 als Reserve. Die Quelle fragt, worauf ich verzichten kann (Abs. 17): Lerndokumentation (B) und Abend mit Freunden (C) kommen nur dran, wenn Reserve bleibt. Ein voller Plan bringt mehr unter, hat aber am Dienstag nicht gehalten. Das kostet mich wohl den Abend mit Freunden; dafür fangen 6 Stunden Reserve die 4 auf, die wegfallen. (Prioritäten: Fallüberlegung.)",
               "beispiel_pol_2": "Ich verplane mehr als der Richtwert: 12 von 15 Stunden, 3 bleiben Reserve. Machbar in der verfügbaren Zeit (Abs. 32–33) sind Bandprobe (fester Termin), Hausaufgaben, Lernen für die Prüfung (A) und der Abend mit Freunden (für mich B; je 3 Std.). Zuerst weicht die Lerndokumentation (C) aufs Wochenende (Annahme: das geht), dann eine Stunde vom Abend mit Freunden, zuletzt die Lernzeit. Fallen 4 Stunden weg, fehlt mir 1 Stunde. Der Richtwert gäbe mehr Sicherheit; mein Entscheid kostet sie: Kommt noch etwas dazu, trifft es eine A-Aufgabe.",
-              "nicht_tragfaehig": "Ein Entscheid ohne Zahl, ohne Reihenfolge, was weicht, oder ohne Beleg aus dem Raster; ebenso ein Plan, der wieder 14 von 15 Stunden vergibt."
+              "nicht_tragfaehig": "Ein Entscheid ohne Zahl, ohne Reihenfolge, was weicht, oder ohne Beleg aus LF3; ebenso ein Plan, der wieder 14 von 15 Stunden vergibt."
             }
-          }
+          },
+          "fertig_wenn": [
+            "zwei Varianten gerechnet",
+            "Reserve und erste Kürzung begründet"
+          ]
         }
       ],
       "quellen": [
@@ -948,22 +948,13 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie über die QR-Seite den Ratgebertext, Abs. 12–35. Absatz und Zwischentitel stehen schon im Raster, dazu je Zeile höchstens eine Zelle. Füllen Sie den Rest: Kernaussage, Beleg, Begriff aus LF1 oder Glossar.",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie den Artikel auf der QR-Seite, Abs. 12–35. Notieren Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-121a-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Welche Sorgen hatten Lernende vor Lehrbeginn am häufigsten, und welche davon betrifft meine Zeit?",
-          "erwartung": "Am häufigsten genannt (PDF-Seite 14, Abs. 3): Überforderung bei schulischen Aufgaben (63 Prozent), lange Arbeitszeiten und weniger Ferien (63 Prozent), wenig Verständnis für Fehler (60 Prozent). Die Zeit betreffen Schulaufgaben und Arbeitszeiten (eigene Begründung). Abs. 2: worauf sich Lernende gefreut haben. Zahlen: Befragung Ende 2024."
+          "erwartung": "Am häufigsten genannt (PDF-Seite 14, Abs. 3): Überforderung bei schulischen Aufgaben (63 Prozent), lange Arbeitszeiten und weniger Ferien (63 Prozent), wenig Verständnis für Fehler oder persönliche Schwierigkeiten (60 Prozent). Die Zeit betreffen Schulaufgaben und Arbeitszeiten (eigene Begründung). Abs. 2: worauf sich Lernende gefreut haben. Zahlen: Befragung Ende 2024."
         },
         {
           "ref": "q-121a-vertiefung-2",
@@ -977,13 +968,74 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für den Artikel (S. 5)",
         "beispiel": [
-          "Absatz 2 · Beete im Frühling zuerst jäten · «ab Mitte März» (Beispielwert) · → hier ein Begriff aus LF1 oder dem Glossar"
+          "Frage: Warum wird der Teich flach? Notiz: Schlamm sammelt sich (Abs. 2)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 6 zeigt einen Wochenplan mit Legende und einen Gesprächsausschnitt; die erste Rasterzeile zur Quelle erarbeiten Sie gemeinsam."
+      "scaffold_90": "Das Beispiel auf S. 8 zeigt den Plan und das Gespräch. Auf S. 5–6 helfen die Satzanfänge.",
+      "woerter_quelle": [
+        {
+          "wort": "Ist-Analyse",
+          "erklaerung": "aufschreiben, wie es jetzt läuft"
+        },
+        {
+          "wort": "delegieren",
+          "erklaerung": "eine Aufgabe an andere abgeben"
+        },
+        {
+          "wort": "Salami-Taktik",
+          "erklaerung": "Grosses in kleine Schritte teilen"
+        }
+      ],
+      "bruecke": [
+        "«In Abs. … steht …»",
+        "«Für meinen Plan ändere ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel",
+          "kurz_beispiel": "Frage: Warum wird der Teich flach? Notiz: Schlamm sammelt sich (Abs. 2)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Plan, Grund und Folge",
+          "kurz_beispiel": "Ich starte früh: Der Bus ist oft voll. Gestern musste ich stehen."
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Lerndokumentation",
+      "erklaerung": "Notizen zum Lernen im Betrieb"
+    },
+    {
+      "wort": "Dringlichkeit",
+      "erklaerung": "wie bald etwas erledigt sein muss"
+    },
+    {
+      "wort": "Einsatzplan",
+      "erklaerung": "zeigt, wann jemand arbeitet"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Regeln und A–C"
+    },
+    "lf2": {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für Anteil und Rest in Ihrer Zeitrechnung",
+      "kurz_beispiel": "10 Std., davon 60 % verplant: Anteil 0,6 × 10 = 6 Std. Rest: 10 − 6 = 4 Std."
+    },
+    "produkt": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die Anpassungsnotiz",
+      "kurz_beispiel": "Stärke: früher Start. Frage: bei Verspätung? Notiz: Anruf verschieben.",
+      "tun": "Pro Plan rund fünf Minuten Gespräch: eine Stelle, die trägt, und eine Frage, als Ich-Botschaft. Antworten Sie, dann notieren Sie die Anpassung."
     }
   }
 }

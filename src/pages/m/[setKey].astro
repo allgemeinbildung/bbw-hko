@@ -23,12 +23,14 @@ type Heft = {
   buchstabe: 'A' | 'B'
   titel: string
   pflicht: Quelle | null
+  ergaenzung: Quelle | null
   vertiefungen: Quelle[]
 }
 
 function heftAus(sit: SituationJson | null | undefined, anker: 'a' | 'b'): Heft | null {
   if (!sit || sit.spur !== 'mit_medien' || !Array.isArray(sit.quellen) || !sit.quellen.length) return null
   const pflicht = sit.quellen.find((q) => q.rolle === 'pflicht') ?? null
+  const ergaenzung = sit.quellen.find((q) => q.rolle === 'ergaenzung') ?? null
   const vertiefungen = sit.quellen.filter((q) => q.rolle === 'vertiefung')
   if (!pflicht && !vertiefungen.length) return null
   return {
@@ -36,6 +38,7 @@ function heftAus(sit: SituationJson | null | undefined, anker: 'a' | 'b'): Heft 
     buchstabe: anker === 'a' ? 'A' : 'B',
     titel: sit.titel ?? '',
     pflicht,
+    ergaenzung,
     vertiefungen,
   }
 }
@@ -190,7 +193,7 @@ const RASTER_ZEILEN = 4
                   <details class="ersatz">
                     <summary>Falls der Link oben nicht geht</summary>
                     <div class="ersatz-inhalt">
-                      <p class="hinweis">Ersatzquelle: gleicher Auftrag, gleiches Raster.</p>
+                      <p class="hinweis">Ersatzquelle: gleicher Auftrag.</p>
                       <p class="etikett">
                         <span>{typLabel(h.pflicht.ersatz.typ)}{laengeText(h.pflicht.ersatz) && ` · ${laengeText(h.pflicht.ersatz)}`}</span>
                       </p>
@@ -212,6 +215,30 @@ const RASTER_ZEILEN = 4
                     </div>
                   </details>
                 )}
+              </article>
+            )}
+
+            {h.ergaenzung && (
+              <article class="karte pflicht" aria-labelledby={`ergaenzung-${h.anker}`}>
+                <p class="etikett">
+                  <span class="rolle">Ergänzung zur Quelle</span>
+                  <span>{typLabel(h.ergaenzung.typ)}{laengeText(h.ergaenzung) && ` · ${laengeText(h.ergaenzung)}`}</span>
+                </p>
+                <h3 id={`ergaenzung-${h.anker}`}>{h.ergaenzung.titel}</h3>
+                <p class="meta">{h.ergaenzung.herausgeber} · {datumText(h.ergaenzung.datum)}</p>
+                {verortungText(h.ergaenzung) && (
+                  <p class="verortung"><span>{verortungVerb(h.ergaenzung.typ)}:</span> {verortungText(h.ergaenzung)}</p>
+                )}
+                <p class="kurz">{h.ergaenzung.kurzbeschrieb}</p>
+                {embedSrc(h.ergaenzung) && (
+                  <div class={`player ${h.ergaenzung.typ}`}>
+                    <iframe src={embedSrc(h.ergaenzung)} title={`${typLabel(h.ergaenzung.typ)}: ${h.ergaenzung.titel}`} loading="lazy"
+                      allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                  </div>
+                )}
+                <a class="knopf gross" href={h.ergaenzung.url} target="_blank" rel="noopener noreferrer">
+                  Ergänzung öffnen <span aria-hidden="true">↗</span><span class="sr"> (neuer Tab)</span>
+                </a>
               </article>
             )}
 

@@ -116,6 +116,13 @@
       "spur": "ohne_medien"
     },
     {
+      "begriff": "Trendprodukt",
+      "definition": "Neues Produkt, das plötzlich viele kaufen wollen; die Nachfrage steigt.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
       "begriff": "Influencer-Marketing",
       "definition": "Werbung, bei der Firmen Personen mit vielen Followern bezahlen oder beschenken.",
       "herkunft": "quelle",
@@ -197,8 +204,22 @@
       "spur": "ohne_medien"
     },
     {
+      "begriff": "Zahlungsrückstand",
+      "definition": "Rechnung, die nach Ablauf der Zahlungsfrist noch nicht bezahlt ist.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
       "begriff": "Überschuldung",
       "definition": "Schulden, die sich aus dem Einkommen nicht mehr in absehbarer Zeit abzahlen lassen.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Geldplanung",
+      "definition": "Planen, wofür ich mein Geld ausgebe, bevor ich es ausgebe.",
       "herkunft": "quelle",
       "heft": "B",
       "spur": "mit_medien"
@@ -265,15 +286,15 @@
       },
       {
         "label": "03 Entscheiden",
-        "hint": "Wählen Sie eine Variante und eine Schutzregel aus Heft B, die dazu passt."
+        "hint": "Wählen Sie eine der drei Varianten und eine Schutzregel aus Heft B, die dazu passt."
       },
       {
         "label": "04 Entscheidungsblatt",
-        "hint": "Ein Blatt: Bedürfnis-Check · Rechnung der drei Varianten · Entscheid mit Begründung · Schutzregel."
+        "hint": "Ein Blatt auf A2: Bedürfnis-Check · Rechnung der drei Varianten · Entscheid mit Begründung · Schutzregel."
       },
       {
         "label": "05 Sprachnachricht",
-        "hint": "60–90 Sekunden an die Gruppe: Entscheid, ein Grund, der für Sie zählt, und ein Satz, der zeigt, dass Sie die Gruppe verstehen."
+        "hint": "Planen Sie auf A3, dann 60–90 Sekunden an die Gruppe: Entscheid, ein Grund, der für Sie zählt, ein Satz für die Gruppe."
       }
     ],
     "abgaben": [
@@ -286,18 +307,18 @@
         "heft": "A",
         "titel": "Marke oder echtes Bedürfnis?",
         "inhalte": [
-          "Bedürfnisarten und Maslow-Stufen (S. 2)",
-          "Ihr Massstab-Satz (S. 4 und S. 8)",
-          "Begriffe und Glossar (S. 8)"
+          "Bedürfnisarten und Maslow-Stufen (S. 3)",
+          "Ihr Massstab-Satz (S. 7 und S. 9)",
+          "Begriffe und Glossar (S. 11)"
         ]
       },
       {
         "heft": "B",
         "titel": "Am 20. ist das Konto leer",
         "inhalte": [
-          "Budget mit Saldo und Rückstellungen (S. 2, S. 7)",
-          "Ihre Schutzregeln (S. 4 und S. 8)",
-          "Begriffe und Glossar (S. 8)"
+          "Budget mit Saldo und Rückstellungen (S. 3–4, S. 9)",
+          "Ihre Schutzregeln (S. 7 und S. 9)",
+          "Begriffe und Glossar (S. 11)"
         ]
       }
     ],

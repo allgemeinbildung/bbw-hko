@@ -12,5 +12,26 @@
     "art": "fehler",
     "beleg": "archiv_ref zeigte seit e400163 auf den Archivordner der anderen Karte; Ordner umbenannt, archiv_ref nachgezogen und Tausch-Hinweis aus lizenz_hinweis entfernt. Zeitmarken unveraendert und NICHT auf 3 Sekunden nachgerechnet: Im Archiv liegt nur ein Transkript in Absaetzen von 5 bis 31 Sekunden; sie stehen auf der Gegenhoer-Liste (NACHTRAG §11).",
     "verbraucher": ["2.2.1_ausgrenzung_analysieren"]
+  },
+  {
+    "karte": "q-211b-pflicht",
+    "datum": "2026-12-03",
+    "art": "fehler",
+    "beleg": "kurzbeschrieb gekuerzt (gleicher Inhalt), damit Heft 12 Seite 5 nach der neuen Zeile «Dazu: Studie 2026» (rolle ergaenzung) nicht ueberlaeuft (messen-v42 17 px).",
+    "verbraucher": ["2.1.1_informationen_hinterfragen"]
+  },
+  {
+    "karte": "q-321a-vertiefung-1",
+    "datum": "2026-12-04",
+    "art": "fehler",
+    "beleg": "woerter 256 -> 272 (check-zeiger zaehlt Abs. 3-10 im Archiv mit 272; Abnahme 3.2.1 P11).",
+    "verbraucher": ["3.2.1_konsumfolgen_beurteilen"]
+  },
+  {
+    "karte": "q-231b-pflicht",
+    "datum": "2026-12-04",
+    "art": "fehler",
+    "beleg": "kurzbeschrieb gekuerzt (gleicher Inhalt), damit Heft 12 Seite 5 in Word (Heft B mit Medien) die Karte «Stichwortnotizen» noch aufnimmt (13 -> 12 Seiten).",
+    "verbraucher": ["2.3.1_anliegen_vertreten"]
   }
 ]

@@ -72,7 +72,7 @@
     },
     {
       "begriff": "Lobby",
-      "definition": "Gruppe, die auf Ratsmitglieder einwirkt, damit Entscheide ihren Interessen dienen.",
+      "definition": "Interessengruppierung: Ratsmitglieder, die im Parlament für einen Verband eintreten.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -151,26 +151,26 @@
       "heft": "B"
     },
     {
+      "begriff": "Algorithmus",
+      "definition": "Programm mit festen Regeln; es wählt im Feed aus, was ich zu sehen bekomme.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Filterblase",
+      "definition": "Ich sehe fast nur, was zu meinen Ansichten passt, und merke es kaum.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
       "begriff": "Fake News",
       "definition": "Absichtlich verbreitete Falschmeldungen, die oft schwer zu durchschauen sind.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
-      "begriff": "Quellen-Check",
-      "definition": "Prüfen, wer hinter einer Information steht und wie vertrauenswürdig das ist.",
-      "herkunft": "lehrmittel",
-      "heft": "B"
-    },
-    {
-      "begriff": "Fakten-Check",
-      "definition": "Eine Behauptung bei der betroffenen Stelle, etwa einer Behörde, direkt nachprüfen.",
-      "herkunft": "lehrmittel",
-      "heft": "B"
-    },
-    {
-      "begriff": "Google-Check",
-      "definition": "Mit einer Suchmaschine prüfen, ob seriöse Portale es melden; Bilder rückwärts suchen.",
+      "begriff": "Drei Checks",
+      "definition": "Quellen-, Fakten- und Google-Check: drei schnelle Prüfwege für eine Behauptung.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
@@ -272,11 +272,11 @@
       },
       {
         "label": "03 Statement",
-        "hint": "Notieren Sie Ihren Rat als Station 3 (S. 2) und sprechen Sie alle drei Stationen frei."
+        "hint": "Sprechen Sie frei (Station 3: Ihr Rat, S. 2). Hören Sie zu und notieren Sie je einen Einwand."
       },
       {
         "label": "04 Diskussion",
-        "hint": "Vertreten Sie Ihre eigene Position, antworten Sie auf einen Einwand, suchen Sie eine Einigung."
+        "hint": "Bringen Sie Ihren Einwand ein, vertreten Sie Ihre Position, antworten Sie, einigen Sie sich. Notiz: S. 3."
       },
       {
         "label": "05 Ergebnis festhalten",
@@ -320,16 +320,16 @@
         "heft": "A",
         "titel": "Wer will hier was – und wem glaube ich?",
         "inhalte": [
-          "Interessen-Übersicht: Person, Interesse, Wert (S. 7)",
-          "Interessengruppen und Grundhaltungen (S. 2)"
+          "Interessengruppen und Grundhaltungen (S. 3–4)",
+          "Interessen-Übersicht: Person, Interesse, Wert (S. 9)"
         ]
       },
       {
         "heft": "B",
         "titel": "Dreimal im Feed – und jetzt weiterleiten?",
         "inhalte": [
-          "Merkmale von Manipulation und drei Checks (S. 2)",
-          "Ihre Regel für zweifelhafte Inhalte (S. 4 und S. 7)"
+          "Merkmale von Manipulation und drei Checks (S. 3–4)",
+          "Ihre Regel für zweifelhafte Inhalte (S. 7 und S. 9)"
         ]
       }
     ],

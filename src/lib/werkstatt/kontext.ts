@@ -87,6 +87,8 @@ export const POL_TYP_LABEL: Record<string, string> = {
 
 /** Was ein Heft v4.2 über die gemeinsamen Felder von {@link WerkstattHf} hinaus trägt. */
 export interface WerkstattHeftV42 {
+  /** Seitenverweise dieses Hefts: 8-Seiten-Heft oder Heft 12 (`heft_form`, v42-profil `heftSeite`). */
+  heft: { lehrgang?: string | null; heft_form?: string | null }
   /** Die Spur, in der dieses Heft aufgelöst ist — kann von der Spur der Einheit abweichen. */
   spur: SpurKey
   spurenVerfuegbar: SpurKey[]
@@ -230,6 +232,7 @@ function toHeftV42(sit: SituationJson, prinzip: PrinzipJson | null): WerkstattHe
   const kasten = sit.kasten_s4
   const verfuegbar = a(sit.spuren_verfuegbar)
   return {
+    heft: { lehrgang: sit.lehrgang ?? null, heft_form: sit.heft_form ?? null },
     spur: (sit.spur ?? verfuegbar[0] ?? 'ohne_medien') as SpurKey,
     spurenVerfuegbar: verfuegbar,
     konfliktart: s(ph?.konfliktart),

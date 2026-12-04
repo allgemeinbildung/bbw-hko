@@ -254,11 +254,11 @@
       },
       {
         "label": "03 Befundblatt zum Protokoll",
-        "hint": "Unter den Stichworten aus 01 und 02: was belegt ist, was strittig ist, was fehlt – je mit Stelle im Protokoll und Folge für die Empfehlung."
+        "hint": "Unter den Stichworten auf A2: Was ist belegt, was strittig, was fehlt? Je mit Stelle im Protokoll und Folge für die Empfehlung."
       },
       {
         "label": "04 Schlichtungsgespräch",
-        "hint": "Jede Person vertritt ihre Position und antwortet auf einen Einwand; dann einigen Sie sich."
+        "hint": "Nutzen Sie Ihre Notizen auf A3: Jede Person vertritt ihre Position und antwortet auf einen Einwand; dann einigen Sie sich."
       },
       {
         "label": "05 Ergebnis festhalten",
@@ -295,16 +295,16 @@
         "heft": "A",
         "titel": "Was am Pausentisch gesagt werden darf",
         "inhalte": [
-          "Die vier Prüffragen (S. 5 und S. 7)",
-          "Meinungsfreiheit und Schranken (S. 2)"
+          "Die vier Prüffragen (S. 8 und S. 9)",
+          "Meinungsfreiheit und Schranken (S. 4 und S. 7)"
         ]
       },
       {
         "heft": "B",
         "titel": "Wer gehört dazu – und wer bestimmt mit?",
         "inhalte": [
-          "Sichtweisen mit Wert und Interesse (S. 2)",
-          "Standpunkt gegen den Einwand (S. 4, S. 7)"
+          "Sichtweisen mit Wert und Interesse (S. 4)",
+          "Standpunkt gegen den Einwand (S. 7 und S. 9)"
         ]
       }
     ],

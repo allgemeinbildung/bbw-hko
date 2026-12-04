@@ -54,19 +54,19 @@
   "glossar": [
     {
       "begriff": "Ferienanspruch",
-      "definition": "Bezahlte Ferien, die Lernenden zustehen: bis 20 mindestens fünf Wochen im Jahr",
+      "definition": "Bezahlte Ferien, die der Betrieb gewähren muss",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "schulfreie Zeit",
-      "definition": "Zeit ohne Unterricht an der Berufsfachschule; dort sollen die Ferien liegen",
+      "definition": "Zeit ohne Unterricht an der Berufsfachschule",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "Rücksichtnahme",
-      "definition": "Der Betrieb bestimmt die Ferien, beachtet aber Wünsche, soweit es für ihn geht",
+      "definition": "Wünsche bei der Planung berücksichtigen",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -121,21 +121,21 @@
     },
     {
       "begriff": "Erholung",
-      "definition": "Zweck der Ferien; darum gehören zwei Ferienwochen an ein Stück",
+      "definition": "Zweck der Ferien und Grund für zwei Wochen am Stück",
       "herkunft": "lehrmittel",
       "heft": "A",
       "spur": "ohne_medien"
     },
     {
       "begriff": "Lehrjahr",
-      "definition": "Zeitraum, nach dem der Ferienanspruch gerechnet wird, nicht das Kalenderjahr",
+      "definition": "Ausbildungsjahr, nach dem die Ferien zählen",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
     },
     {
       "begriff": "Pflichtunterricht",
-      "definition": "Unterricht an der Berufsfachschule, der auch bei Ferien in der Schulzeit gilt",
+      "definition": "Unterricht, den ich auch während Ferien in der Schulzeit besuche",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
@@ -178,7 +178,7 @@
     },
     {
       "begriff": "BCC",
-      "definition": "Blindkopie; die Empfänger sehen einander nicht, ihre Adressen bleiben geschützt",
+      "definition": "Blindkopie; andere Empfänger sehen Adressen im BCC-Feld nicht – schützt Privatsphäre",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
@@ -265,23 +265,23 @@
     "schritte": [
       {
         "label": "01 Lage ordnen",
-        "hint": "Übertragen Sie Ihre Notizen zu den vier Botschaften (Heft A, S. 2) auf den Fall: Was ist die Sache, was hört jede Seite heraus?"
+        "hint": "Übertragen Sie Ihre Notizen zu den vier Botschaften (Heft A, S. 4) auf den Fall: Was ist die Sache, was hört jede Seite heraus?"
       },
       {
         "label": "02 Kanäle prüfen",
-        "hint": "Übertragen Sie Ihre Ordnung der Kanäle (Heft B, S. 2) auf den Teamchat: Welcher Kanal wofür, was gehört nicht hinein?"
+        "hint": "Übertragen Sie Ihre Ordnung der Kanäle (Heft B, S. 4) auf den Teamchat: Welcher Kanal wofür, was gehört nicht hinein?"
       },
       {
         "label": "03 Regeln festlegen",
-        "hint": "Vier bis sechs Regeln: wer was bis wann über welchen Kanal meldet. Notizen zu 01–03 auf ein Notizblatt (keine Abgabe)."
+        "hint": "Notieren Sie auf einem eigenen Blatt vier bis sechs Regeln: Wer meldet was bis wann und über welchen Kanal? Notizen behalten."
       },
       {
         "label": "04 Merkblatt",
-        "hint": "Eine Seite: je Regel Kanal, Frist und ein Satz, warum sie allen hilft. Darunter zu einer Regel: Kapitel und Seite im Lehrmittel als Beleg."
+        "hint": "Auf A2 je Regel Kanal, Frist und einen Grund nennen. Ergänzen Sie unter dem Blatt den Beleg mit Kapitel und Seite."
       },
       {
         "label": "05 Erklärung",
-        "hint": "Frei sprechen: was war, was gilt, warum es allen hilft, worum Sie bitten. Bei «Warum das allen hilft» einen Einwand der Eltern beantworten."
+        "hint": "Auf A3 frei erklären: Was war, was gilt, was hilft allen, worum bitten Sie? Antworten Sie auf einen Einwand der Eltern."
       }
     ],
     "abgaben": [
@@ -314,16 +314,16 @@
         "heft": "A",
         "titel": "Ferien gestrichen – wie sage ich es im Betrieb?",
         "inhalte": [
-          "Ihre Notizen zu den vier Botschaften (S. 2)",
-          "Ihr Gesprächsplan: Ich-Botschaft statt Vorwurf (S. 7)"
+          "Ihre Notizen zu den vier Botschaften (S. 4)",
+          "Ihr Gesprächsplan: Ich-Botschaft statt Vorwurf (S. 9)"
         ]
       },
       {
         "heft": "B",
         "titel": "Schnell geteilt – aber sicher und im richtigen Ton?",
         "inhalte": [
-          "Ihre Ordnung der Kanäle: wofür, für wen (S. 2)",
-          "Ihre zwei Nachrichten: Ton und Form je Adressat (S. 7)"
+          "Ihre Ordnung der Kanäle: wofür, für wen (S. 4)",
+          "Ihre zwei Nachrichten: Ton und Form je Adressat (S. 9)"
         ]
       }
     ],

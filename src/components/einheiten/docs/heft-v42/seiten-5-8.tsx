@@ -28,12 +28,12 @@ import { fm } from '../../../../lib/fork/feld'
  * heftNs(). Wer in der Spur «ohne Medien» die Arbeitsfläche füllt und dann die
  * Spur wechselt, findet sein Produkt dort wieder.
  */
-function kernNs(sit: SituationJson): string {
+export function kernNs(sit: SituationJson): string {
   return `hf${sit.buchstabe || '?'}_`
 }
 
 /** Fill-Modus: Wert lesen und schreiben; Info-Modus: nur lesen (kein Setter). */
-function eingabe(props: HeftSeiteProps, key: string): [string, ((v: string) => void) | undefined] {
+export function eingabe(props: HeftSeiteProps, key: string): [string, ((v: string) => void) | undefined] {
   const k = kernNs(props.sit) + key
   return [props.edits[k] || '', props.mode === 'fill' ? (v) => props.onEdit(k, v) : undefined]
 }
@@ -43,7 +43,7 @@ function eingabe(props: HeftSeiteProps, key: string): [string, ((v: string) => v
  * ein Knopf, der zwischen ☐ und ☒ wechselt. Im eigenständigen HTML bleibt es ein
  * ☐ zum Ankreuzen auf Papier — die Shell speichert nur Schreibfelder.
  */
-function Kaestchen({ an, onToggle, label }: { an: boolean; onToggle?: () => void; label: string }) {
+export function Kaestchen({ an, onToggle, label }: { an: boolean; onToggle?: () => void; label: string }) {
   if (!onToggle) return <span className="v42-box" aria-hidden="true">☐</span>
   return (
     <button type="button" className={an ? 'v42-box an' : 'v42-box'} role="checkbox" aria-checked={an} aria-label={label} onClick={onToggle}>
@@ -57,7 +57,7 @@ function Kaestchen({ an, onToggle, label }: { an: boolean; onToggle?: () => void
  * Standalone-Shell sie wie jedes Schreibfeld speichert; heft-5-8.css macht aus dem
  * Karokasten eine einzelne Linie. Muster: Schreibfeld in chrome.tsx.
  */
-function Zeile({ value, onChange }: { value: string; onChange?: (v: string) => void }) {
+export function Zeile({ value, onChange }: { value: string; onChange?: (v: string) => void }) {
   const ref = useRef<HTMLDivElement>(null)
   useEffect(() => {
     if (ref.current && ref.current.innerText !== value) ref.current.innerText = value || ''
@@ -75,7 +75,7 @@ function Zeile({ value, onChange }: { value: string; onChange?: (v: string) => v
 }
 
 /** «01 Karte einteilen» → Nummer und Text getrennt; ohne Nummer im Label zählt der Index. */
-function schrittTeile(label: string, i: number): { nr: string; text: string } {
+export function schrittTeile(label: string, i: number): { nr: string; text: string } {
   const m = /^\s*(\d{1,2})\s+(.+)$/.exec(label || '')
   return m ? { nr: m[1].padStart(2, '0'), text: m[2] } : { nr: String(i + 1).padStart(2, '0'), text: label || '' }
 }
@@ -90,7 +90,7 @@ function schrittTeile(label: string, i: number): { nr: string; text: string } {
  * zeichengenau wie in den Daten (Invariante 8) — nie kürzen, nie umformulieren.
  * Stufenbeschriftung aus rubrik-skala.ts: dieselbe 0–3-Skala wie im KN.
  */
-function FeedbackKriterien(props: HeftSeiteProps) {
+export function FeedbackKriterien(props: HeftSeiteProps & { ohneIndikator?: boolean }) {
   const kriterien = (props.sit.feedback_kriterien || []).filter((k) => k && k.kn_kriterium)
   if (!kriterien.length) return null
   const w = worte(props.sit)
@@ -124,7 +124,7 @@ function FeedbackKriterien(props: HeftSeiteProps) {
                 <th colSpan={3}>
                   <span className="v42-krit-name" {...(eba && k.name_lernende ? fm(props.sit, `feedback_kriterien[kn_kriterium=${k.kn_kriterium}].name_lernende`) : {})}>{name}</span>
                   {k.dimension && <span className="v42-krit-dim">{w.dimension(k.dimension)}</span>}
-                  {k.indikator_produkt && (
+                  {k.indikator_produkt && !props.ohneIndikator && (
                     <span className="v42-krit-indikator" {...fm(props.sit, `feedback_kriterien[kn_kriterium=${k.kn_kriterium}].indikator_produkt`)}>
                       <span className="v42-krit-frage">Woran sehe ich das in meinem Produkt?</span> {k.indikator_produkt}
                     </span>

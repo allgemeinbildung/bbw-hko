@@ -17,7 +17,7 @@ import { heftPalette } from './docx-heft-v42-gemeinsam'
 import { produktBildDocx } from './docx-produkt-bild-v42'
 import {
   LOESUNG_ERKLAERUNG, loesungenModell,
-  type LoesungenModell, type LsAbschluss, type LsBeurteilen, type LsLeitfrage, type LsProdukt, type LsRaster, type LsZeile,
+  type LoesungenModell, type LsAbschluss, type LsBeurteilen, type LsLeitfrage, type LsProdukt, type LsRaster, type LsStimmen, type LsStimmenGruppe, type LsZeile,
 } from './loesungen-v42'
 import type { SituationJson } from './types'
 
@@ -136,6 +136,24 @@ function liste(items: TextRun[][]): Paragraph[] {
   return items.map((runs) => absatz([run('–\t'), ...runs], { after: 40, indent: { left: 280, hanging: 280 } }))
 }
 
+/** Heft 12: Lösung zu «Stimmen aus der Klasse» — Name, Aussage in Guillemets, darunter Urteil und Grund (grün). */
+function stimmenDocx(s: LsStimmen): Block[] {
+  const rand = { top: 20, bottom: 50, left: 0, right: 120 }
+  return [label(s.titel), new Table({
+    width: pct(100),
+    rows: s.aussagen.map((a) => new TableRow({
+      cantSplit: true,
+      children: [
+        tcell(absatz([run(a.wer, { bold: true })], { after: 0 }), { width: pct(22), borders: OHNE, margins: rand }),
+        tcell([
+          absatz([run(`«${a.text}»`, { color: COLOR.inkSoft, italics: true })], { after: 20 }),
+          absatz([new TextRun({ text: a.stimmt ? 'Stimmt. ' : 'Stimmt nicht. ', color: BBW_GRUEN, size: TEXT, bold: true }), gruen(a.warum)], { after: 0 }),
+        ], { width: pct(78), borders: OHNE, margins: { ...rand, right: 0 } }),
+      ],
+    })),
+  })]
+}
+
 // ── Abschnitte ────────────────────────────────────────────────────────────
 
 function kopfDocx(m: LoesungenModell): Block[] {
@@ -159,7 +177,10 @@ function kopfDocx(m: LoesungenModell): Block[] {
 
 function s2Docx(lfs: LsLeitfrage[], titel: string, akzent: string, neueSeite: boolean): Block[] {
   const out: Block[] = abschnittKopf('02', `Wissensecke I · ${titel}`, akzent, neueSeite)
-  for (const lf of lfs) out.push(frage(lf.nr, lf.text, akzent), zeilenDocx(lf.zeilen))
+  for (const lf of lfs) {
+    out.push(frage(lf.nr, lf.text, akzent))
+    if (lf.zeilen.length) out.push(zeilenDocx(lf.zeilen))
+  }
   return out
 }
 
@@ -174,6 +195,13 @@ function s3Docx(r: LsRaster, akzent: string, neueSeite: boolean): Block[] {
   }
   if (r.befund) out.push(label('Befund'), absatz([gruen(r.befund)]))
   if (r.hinweise.length) out.push(label('Hinweise für die Lehrperson'), zeilenDocx(r.hinweise, true))
+  return out
+}
+
+/** Heft 12: alle Kästen «Stimmen aus der Klasse» auf eigener Seite — Gegenstück zu `SeiteStimmen` der HTML-Lösungen. */
+function stimmenSeiteDocx(gruppen: LsStimmenGruppe[], akzent: string, neueSeite: boolean): Block[] {
+  const out: Block[] = abschnittKopf('05', 'Stimmen aus der Klasse', akzent, neueSeite)
+  for (const g of gruppen) out.push(...stimmenDocx({ ...g.s, titel: g.titel }), new Paragraph({ children: [], spacing: { after: 80 } }))
   return out
 }
 
@@ -251,6 +279,7 @@ export function buildLoesungen({ sit, abteilung, logoPng = null }: BuildLoesunge
   if (m.s2.length) teile.push((n) => s2Docx(m.s2, m.s2Titel, akzent, n))
   if (m.s3) teile.push((n) => s3Docx(m.s3!, akzent, n))
   if (m.s4) teile.push((n) => s4Docx(m.s4!, akzent, n))
+  if (m.stimmen.length) teile.push((n) => stimmenSeiteDocx(m.stimmen, akzent, n))
   if (m.produkt) teile.push((n) => produktDocx(m.produkt!, akzent, n))
   if (m.abschluss) teile.push((n) => abschlussDocx(m.abschluss!, akzent, n))
   return new Document({

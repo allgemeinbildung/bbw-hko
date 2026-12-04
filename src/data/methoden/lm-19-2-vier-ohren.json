@@ -6,5 +6,14 @@
   "seiten": "S. 427–429",
   "fuer": "für das Zuhören auf mehreren Ebenen",
   "lesen": "Jede Nachricht hat vier Seiten — Sachinhalt, Selbstkundgabe, Beziehung, Appell — und wird auf vier Ohren gehört.",
-  "merk": "Das Selbstkundgabe-Ohr hört, was jemand über sich sagt, ohne es zu sagen."
+  "merk": "Das Selbstkundgabe-Ohr hört, was jemand über sich sagt, ohne es zu sagen.",
+  "kurz": {
+    "schritte": [
+      "Sache: Worum geht es?",
+      "Selbstkundgabe: Was zeigt die Person von sich?",
+      "Beziehung: Was sagt sie über uns?",
+      "Appell: Was soll ich tun?"
+    ],
+    "beispiel": "«Schon wieder du?» Sache: wer dran ist. Beziehung: genervt von mir."
+  }
 }

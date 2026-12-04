@@ -1,6 +1,7 @@
 {
   "id": "1.1.1_ausbildung_kommunizieren_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.1",
   "modul_titel": "Ins Berufsleben einsteigen — in der Ausbildung kommunizieren",
   "lehrgang": "EFZ_3J",
@@ -60,7 +61,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Seit August bin ich im ersten Lehrjahr. Schon im Mai hat meine Familie für die zweite Woche der Herbstferien eine Reise gebucht. In meinen ersten Tagen im Betrieb habe ich das erwähnt; man hat genickt, eingetragen wurde nichts. Heute hängt der neue Ferienplan im Pausenraum: Wegen eines Grossauftrags gilt im ganzen Oktober eine Feriensperre. Mir ist stattdessen die dritte Novemberwoche eingetragen – mitten in der Schulzeit, mit einem Schultag darin. Meine Eltern fragen, ob sie die Reise absagen müssen. Ein Kollege im dritten Lehrjahr meint, da könne man nichts machen. Ich bin verärgert, aber ich will es mir im Betrieb nicht verderben. Am Freitag kann ich mit meiner Berufsbildnerin oder meinem Berufsbildner darüber reden. Bis dahin will ich klären, was für meine Ferien gilt, was ich erreichen will und wie ich es sage.",
+  "situation_text": "Seit August bin ich im ersten Lehrjahr. Schon im Mai hat meine Familie für die zweite Woche der Herbstferien eine Reise gebucht. In den ersten Tagen erwähnte ich die Reise. Man nickte, trug aber nichts ein. Heute hängt der neue Ferienplan im Pausenraum: Wegen eines Grossauftrags gilt im ganzen Oktober eine Feriensperre. Mir ist stattdessen die dritte Novemberwoche eingetragen – mitten in der Schulzeit, mit einem Schultag darin. Meine Eltern fragen, ob sie die Reise absagen müssen. Ein Kollege im dritten Lehrjahr meint, da könne man nichts machen. Ich bin verärgert, aber ich will es mir im Betrieb nicht verderben. Am Freitag kann ich mit der Person reden, die mich ausbildet. Bis dahin kläre ich, was für meine Ferien gilt und wie ich mein Ziel anspreche.",
   "zahlen_tabelle": [
     {
       "label": "Reise mit der Familie gebucht",
@@ -83,14 +84,14 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Auf dem Anspruch bestehen vs. eine Lösung für beide suchen",
-    "hint": "Wer auf der Woche besteht, riskiert Streit; wer sofort nachgibt, verliert die Reise. Für beides gibt es Gründe – welche wiegen in Ihrem Fall schwerer?"
+    "hint": "Sagen Sie klar, was Sie erreichen wollen, und nehmen Sie Rücksicht auf den Betrieb. Welche Lösung trägt für beide?"
   },
   "quellen_anker": [
     {
       "ref": "Kap. 1.4",
       "titel": "Der Lehrvertrag",
       "unterueberschrift": "Rechte, Ferien, Konflikte im Betrieb",
-      "seiten": "Seite 32-36",
+      "seiten": "Seite 31-36",
       "fuer_leitfrage": [
         1,
         2,
@@ -118,7 +119,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Am Ende führen Sie ein Klärungsgespräch mit Plan und Notiz. LF1 liefert die Begriffe für Zuhören und Strategie, LF2 die strittigen Punkte und die Ziele beider Seiten, LF3 die Belege dafür, was für Ferien gilt, LF4 Ihren Entscheid mit Ziel und Mindestziel.",
+  "leitfragen_intro": "Am Ende führen Sie ein Gespräch mit Plan und Notiz. LF1 liefert Begriffe für Zuhören und Strategie, LF2 Streitpunkt und Ziele, LF3 zwei Belege zur Ferienregel, LF4 Entscheid, Ziel und Mindestziel.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -132,14 +133,14 @@
       "scaffolding": {
         "strategien": [
           "Vier Arten zu reagieren: Kap. 1.4, S. 35 – nicht die vier Strategien in Kap. 19.2, S. 426.",
-          "Erklären Sie jeden Begriff in einem kurzen eigenen Satz, ohne abzuschreiben."
+          "Notieren Sie je Begriff ein kurzes Stichwort in eigenen Worten, ohne abzuschreiben."
         ],
         "satzanfaenge": [
           "«Jede Äusserung sagt etwas zur Sache und …»",
           "«Auf einen Konflikt kann ich reagieren, indem ich …»",
           "«Eine Aussprache gelingt, wenn …»"
         ],
-        "produkt": "Die vier Botschaften brauchen Sie beim Zuhören im Gespräch, Ich-Botschaft und offene Fragen im Plan (S. 7)."
+        "produkt": "Die vier Botschaften brauchen Sie beim Zuhören im Gespräch, Ich-Botschaft und offene Fragen im Plan (S. 9)."
       },
       "loesung": {
         "kern": "Vier Botschaften, vier Reaktionen, Aussprache",
@@ -155,8 +156,8 @@
             "quelle": "Kap. 1.4, S. 35"
           },
           {
-            "label": "Auch gültig",
-            "text": "Die vier Strategien nach Gewinner und Verlierer: Dauerhaft ist nur eine Lösung, bei der beide gewinnen.",
+            "label": "Abgrenzung (Vergleich)",
+            "text": "Gefragt sind die vier Reaktionen (S. 35). Zum Vergleich nennt Kap. 19.2 vier Strategien (Gewinner/Verlierer): Erfahrungsgemäss sind nur Lösungen dauerhaft, bei denen beide gewinnen.",
             "quelle": "Kap. 19.2, S. 426"
           },
           {
@@ -170,7 +171,11 @@
             "quelle": "Kap. 1.4, S. 35"
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Vier Botschaften und vier Reaktionen erklärt",
+        "Drei Punkte für die Aussprache genannt"
+      ]
     },
     {
       "nr": 2,
@@ -220,68 +225,75 @@
             "text": "Nur die eigene Sicht; eine Deutung gilt als Tatsache («Der will mich kleinhalten»)."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Streitpunkt und beide Ziele notiert",
+        "Vier Botschaften als Deutungen geprüft"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Klärungsgespräch zu zweit mit Gesprächsplan und Vereinbarungsnotiz",
     "titel": "Mein Gesprächsplan und unsere Vereinbarung",
-    "format_detail": "Sie führen mit einer Partnerin oder einem Partner ein Gespräch von rund fünf Minuten. Ihr Gegenüber spielt die Berufsbildnerin oder den Berufsbildner und bringt mindestens einen Einwand, auf den Sie antworten. Auf S. 7 steht Ihr Gesprächsplan: Ihr Ziel und Ihr Mindestziel, zwei Belege mit Fundstelle, Ihr erster Satz als Ich-Botschaft, zwei offene Fragen und Ihr Vorschlag. Nach dem Gespräch notieren Sie dort die Vereinbarung in zwei Sätzen und die Rückmeldung Ihres Gegenübers in einem Satz.",
+    "format_detail": "Führen Sie zu zweit ein Gespräch von rund fünf Minuten. Ihr Gegenüber spielt den Betrieb, widerspricht und fragt nach. Antworten Sie mit Bezug auf Ihre Belege. Plan auf S. 9: Ziel, Mindestziel, zwei Belege mit Fundstelle, Ich-Botschaft, zwei offene Fragen, Vorschlag. Notieren Sie zwei Sätze zur Vereinbarung und einen zur Rückmeldung.",
     "beschreibung": "Ich plane das Gespräch über meine Ferienwoche, führe es mit einem Gegenüber, das den Betrieb spielt und Einwände bringt, und halte fest, was wir vereinbart haben.",
     "schritte": [
       {
         "label": "01 Konflikt, Strategie klären",
-        "hint": "Vorarbeit mit LF1: Welche der vier Arten zu reagieren streben Sie an? Halten Sie die vier Botschaften für das Zuhören bereit."
+        "hint": "LF1: Reaktion wählen, mit vier Ohren zuhören.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Meinen Fall ordnen",
-        "hint": "Vorarbeit mit LF2: Was ist strittig, was wollen beide Seiten? Daraus wird in Schritt 04 Ihr Ziel."
+        "hint": "LF2: Streitpunkt und beide Ziele notieren.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Rechtslage belegen",
-        "hint": "Schreiben Sie aus Raster und Befund von LF3 zwei Belege mit Fundstelle auf S. 7: einen für Ihren Wunsch, einen für den Betrieb."
+        "hint": "Aus LF3 c) je ein Beleg mit Fundstelle für Wunsch und Betrieb.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Vorgehen entscheiden",
-        "hint": "Auf S. 7: Ziel und Mindestziel (LF4), erster Satz als Ich-Botschaft, zwei offene Fragen (S. 6), Vorschlag – was bringt er beiden?"
+        "hint": "Aus LF4 Ziel, Mindestziel und Vorschlag ableiten; für den Plan auf S. 9 Ich-Botschaft und zwei offene Fragen ergänzen.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Gespräch führen, notieren",
-        "hint": "Partnerin oder Partner liest S. 1, spielt den Betrieb, bringt einen Einwand. Rund fünf Minuten; dann Vereinbarung und Rückmeldung notieren."
+        "hint": "Rund fünf Minuten zu zweit. Der Betrieb widerspricht, fragt nach und meldet zurück. Antworten Sie mit Beleg.",
+        "fundstelle": "S. 9"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Gesprächsplan auf S. 7",
-      "Vereinbarungsnotiz in zwei Sätzen, auf S. 7 unter dem Plan",
-      "Rückmeldung des Gegenübers in einem Satz, auf S. 7 unter dem Plan"
+      "Auf S. 9: Plan, Vereinbarung (zwei Sätze), Rückmeldung (ein Satz)."
     ],
     "beispielbild": {
-      "titel": "Wer hütet den Bruder? Gespräch und Vereinbarung – Ihr Plan entsteht auf S. 7 (Liste S. 5)",
+      "titel": "Wer hütet den Bruder?",
       "legende": [],
       "bloecke": [
         {
-          "titel": "Ausschnitt aus dem Gespräch",
+          "titel": "Gespräch",
           "wechsel": [
             {
               "wer": "Ich",
-              "text": "Ich bin enttäuscht: Am Samstag ist mein Konzert, und im Plan stehe ich zum Hüten."
+              "text": "Ich will ans Konzert."
             },
             {
               "wer": "Mutter",
-              "text": "Ich muss arbeiten, sonst ist niemand da."
+              "text": "Ich arbeite bis vier."
             },
             {
               "wer": "Ich",
-              "text": "Wie lange dauert deine Schicht?"
+              "text": "Wer hütet ab vier?"
             },
             {
               "wer": "Mutter",
-              "text": "Bis vier."
+              "text": "Dein Onkel."
             },
             {
               "wer": "Ich",
-              "text": "Dann hüte ich bis vier und gehe danach. Am Sonntag koche ich dafür."
+              "text": "Dann hüte ich bis vier."
             }
           ]
         },
@@ -289,11 +301,11 @@
           "titel": "Vereinbarung",
           "eintraege": [
             {
-              "text": "Ich hüte am Samstag bis 16 Uhr, danach gehe ich ans Konzert."
+              "text": "Ich hüte bis vier."
             },
             {
-              "text": "Am Sonntag koche ich dafür für alle.",
-              "notiz": "Rückmeldung: «Du hast zuerst gefragt, das half.»"
+              "text": "Dann übernimmt mein Onkel.",
+              "notiz": "Rückmeldung: Gut nachgefragt."
             }
           ]
         }
@@ -353,12 +365,12 @@
       "kn_kriterium": "Argumentation",
       "dimension": "SuK",
       "stufen": [
-        "Keine Begründung; die Aussagen stehen unverbunden nebeneinander.",
-        "Begründung in Ansätzen; ein Einwand der Gegenseite bleibt ohne Antwort.",
-        "Nachvollziehbar begründet; ein Einwand der Gegenseite wird beantwortet.",
-        "Schlüssig begründet; Einwand beantwortet, Folgen für beide Seiten bedacht."
+        "Die Antwort auf den Einwand fehlt.",
+        "Der eigene Vorschlag ist genannt. Ein Grund oder die Antwort auf den Einwand fehlt.",
+        "Der Vorschlag ist begründet und der Einwand beantwortet.",
+        "Der Vorschlag und die Antwort zeigen, was die Lösung beiden Seiten bringt."
       ],
-      "indikator_produkt": "Im Gespräch wird ein Einwand des Betriebs beantwortet und der eigene Vorschlag begründet."
+      "indikator_produkt": "Einwand des Betriebs beantworten, Vorschlag begründen."
     },
     {
       "kn_kriterium": "Rechtliches Prinzip",
@@ -367,13 +379,13 @@
         "Was gilt, wird nicht genannt oder falsch wiedergegeben.",
         "Eine Regel oder Pflicht ist genannt, aber nicht auf den Fall bezogen.",
         "Regel oder Pflicht korrekt auf den Fall angewendet, mit Fundstelle.",
-        "Korrekt angewendet und auf eine neue Lage übertragen; die Grenze der Regel ist benannt."
+        "Beide Belege passen zur Ferienwoche. Der Plan zeigt, was die Ferienregel im Fall offenlässt."
       ],
-      "indikator_produkt": "Der Plan nennt zwei Belege mit Fundstelle und wendet sie richtig auf die Ferienwoche an."
+      "indikator_produkt": "Zwei Belege mit Fundstelle auf die Ferienwoche beziehen."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Nutzen Sie das Beispiel auf S. 6, die Satzanfänge bei den Leitfragen und die Methodenkarten.",
+    "scaffold_90": "Nutzen Sie das Beispiel auf S. 8 und die Hilfen bei den Leitfragen.",
     "scaffold_100": "Führen Sie das Gespräch ein zweites Mal mit getauschten Rollen. Notieren Sie, welcher Satz Sie in der Rolle des Betriebs überzeugt hat."
   },
   "methoden": [
@@ -436,13 +448,13 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Weiss ich, was für meine Ferien gilt, und kann ich es mit einer Fundstelle belegen (S. 3)?",
-      "Habe ich entschieden, ob ich auf meiner Woche bestehe oder eine Lösung für beide suche (LF4)?"
+      "Habe ich einen Beleg dafür, was für meine Ferien gilt (S. 5–6)?",
+      "Habe ich Ziel, Mindestziel und einen Vorschlag?"
     ],
     "mitnahme": [
       "Mein erster Satz als Ich-Botschaft",
       "Erst klären, was gilt – dann reden",
-      "Mir noch unklar"
+      "Nachlesen (Kap. 1.4, S. 31/34): Kursleitung/Kosten"
     ],
     "loesung": {
       "verbindungen": [
@@ -494,13 +506,13 @@
         ]
       },
       "quercheck": [
-        "Ja: mindestens fünf Wochen, Bezug in der schulfreien Zeit, der Betrieb bestimmt den Zeitpunkt und nimmt Rücksicht (Kap. 1.4, S. 33). Mit Medien dazu aus der Quelle: Anspruch, Bestimmungsrecht, Unterricht bleibt Pflicht (Abs. 1–3); das Soll «schulfreie Zeit» steht nur im Lehrmittel.",
+        "Ja: mindestens fünf Wochen, Bezug in der schulfreien Zeit, der Betrieb bestimmt den Zeitpunkt und nimmt Rücksicht (Kap. 1.4, S. 33). Mit Medien aus der Hauptquelle: Anspruch, Bestimmungsrecht, Unterricht bleibt Pflicht (Abs. 1–3; das Soll «schulfreie Zeit» steht dort nicht direkt, sondern im Lehrmittel). Mit Ersatzquelle: Bezug in den Unterrichtsferien und Betriebsbedarf (Abs. 8); Bestätigung/Änderung (Abs. 10) bleibt im Fall offen.",
         "Ja. Im Lösungsbild: auf der Woche bestehen, mit Angebot und Mindestziel. Ebenso gültig: auf die Woche verzichten und eine andere Woche aushandeln (LF4)."
       ],
       "mitnahme": [
         "«Ich bin erschrocken, als ich den Plan sah …» – Ich-Form statt «Sie haben …»",
         "Zuerst nachlesen und belegen, dann das Gespräch planen",
-        "Gilt eine nur erwähnte Ferienwoche als abgemacht? (offene Frage des Falls)"
+        "Anordnungen der Kursleitung befolgen (Kap. 1.4, S. 31). Für den überbetrieblichen Kurs entstehen den Lernenden keine zusätzlichen Kosten (Kap. 1.4, S. 34)."
       ]
     }
   },
@@ -516,9 +528,9 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster mit vier Zeilen, je mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "a) Vier Funde mit Stelle und Fachwort",
+        "b) Fall und offene Frage geklärt",
+        "c) Zwei Belege für Schritt 03"
       ]
     },
     {
@@ -532,9 +544,8 @@
     {
       "produkt": "Abschluss",
       "vollstaendig_wenn": [
-        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
-        "Quer-Check abgehakt",
-        "«Das nehme ich mit» ausgefüllt"
+        "Fünf Verbindungen im Netz",
+        "Quer-Check und Rückblick fertig"
       ]
     }
   ],
@@ -547,7 +558,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "Raster zur Quelle füllen (LF3), Vorgehen entscheiden (LF4), Plan beginnen",
+      "text": "Quelle auswerten (LF3), Vorgehen entscheiden (LF4), Plan beginnen",
       "aktiv": false
     },
     {
@@ -563,7 +574,7 @@
   "prinzip_handoff": {
     "kernkonzept": "Erst klären, was gilt, dann im Gespräch mit Ich-Botschaft, offenen Fragen und einem Vorschlag eine Lösung für beide Seiten suchen",
     "lehrmittel_anker": "Kap. 1.4 S. 32-34 (Rechte der Lernenden, Ferien, Pflichten der Berufsbildenden) · Kap. 1.4 S. 35-36 (Konflikte im Lehrbetrieb, Aussprache) · Kap. 19.2 S. 426-429 (Strategien, vier Botschaften, Aussprache) · Kap. 19.1 S. 425 (Regeln für Rückmeldungen) · Kap. 18.1 S. 412 (Rollen und Identität, Hintergrund)",
-    "kn_aktivierung": "Der KN verlangt aus diesem Heft, zuerst zu klären, was gilt (Kosten für den überbetrieblichen Kurs, Anordnungen der Kursleitung — Kap. 1.4, S. 31 und S. 34), und das Materialgeld im Gespräch mit Ich-Botschaft, offener Frage und begründetem Vorschlag anzusprechen.",
+    "kn_aktivierung": "Der Plan und das Gespräch üben belegtes Nachfragen, Ziel, Mindestziel und Vorschlag. Der Rückblick übt die zwei Lehrmittelregeln zum überbetrieblichen Kurs.",
     "transfer_check": "Kann die oder der Lernende in einer neuen Lage zuerst nennen, was gilt, und daraus ein Ziel, ein Mindestziel und einen ersten Satz für das Gespräch ableiten?"
   },
   "sk_anker": [
@@ -577,7 +588,7 @@
     },
     {
       "sk": 2,
-      "wo": "Produkt (S. 7) + handlungsprodukt.schritte[4] — Ziel und Mindestziel im Gesprächsplan festlegen und im Gespräch anpassen"
+      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — Ziel und Mindestziel im Gesprächsplan festlegen und im Gespräch anpassen"
     }
   ],
   "spuren": {
@@ -587,90 +598,94 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 1.4 | S. 32-34",
-          "text": "Was legt Kap. 1.4 zu Anspruch und Zeitpunkt der Ferien fest? Werten Sie Ihr Raster aus: Was spricht für Ihren Wunsch, was für den Betrieb? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "text": "Formulieren Sie zwei Belege für Ihren Plan: einen für Ihren Wunsch, einen für den Betrieb. Je mit Fachwort und Seite.",
           "liefert": "Belege mit Fundstelle zur Ferienregel",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 1.4 | S. 32-34",
-            "auftrag": "Lesen Sie im Lehrmittel Kap. 1.4, S. 32–34. Die erste Zeile ist ein Beispiel. Suchen Sie drei weitere Aussagen dazu, was für Ferien und Schultage gilt. Ordnen Sie je einen Begriff aus LF1 oder dem Glossar (S. 8) zu.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 33, Ferien",
-              "fünf Wochen bis 20",
-              "bezahlt, pro Jahr",
-              "Ferienanspruch"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "Suchen Sie auf S. 32–34 die Absätze zu Ferien, Arbeitszeit und Unterricht."
+              "Nehmen Sie zwei Funde, die zum Fall passen."
             ],
             "satzanfaenge": [
-              "«Laut Kap. 1.4, S. … gilt für Ferien, dass …»",
-              "«Für meinen Wunsch spricht …; für den Betrieb spricht …»"
+              "«Mein Beleg zeigt, dass …»"
             ],
-            "produkt": "Zwei Zeilen mit Seite werden Ihre Belege im Gesprächsplan: eine für Ihren Wunsch, eine für den Betrieb."
+            "produkt": "Die zwei Belege brauchen Sie für Schritt 03."
           },
           "loesung": {
-            "kern": "Raster zu Kap. 1.4: Anspruch, Zeitpunkt, Rücksicht",
+            "kern": "Ferienanspruch und Zeitpunkt",
             "quelle_ref": "Kap. 1.4 | S. 32-34",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Mindestens fünf Wochen bezahlte Ferien bis 20; Ferien sollen in der schulfreien Zeit liegen und werden nicht mit Geld abgegolten; den Zeitpunkt bestimmt der Betrieb und nimmt auf Wünsche Rücksicht, soweit sie zu seinen Interessen passen.",
+                "label": "a)",
+                "text": "Bis 20 mind. fünf bezahlte Wochen pro Jahr (S. 33, Ferienanspruch); möglichst schulfreie Zeit, kein Geldersatz (S. 33, schulfreie Zeit); Betrieb plant mit Rücksicht (S. 33, Rücksichtnahme); Unterricht = Arbeitszeit (S. 32, Arbeitszeit); zwei Wochen am Stück (S. 34, Erholung), Freigabe ohne Abzug (S. 34).",
+                "quelle": "Kap. 1.4, S. 32–34"
+              },
+              {
+                "label": "b)",
+                "text": "Für mich: Soll «schulfreie Zeit» (S. 33) spricht gegen November. Für Betrieb: Grossauftrag (S. 33, Fallüberlegung). Offen: S. 32–34 klären den Schultag in einer Ferienwoche nicht; ob die erwähnte Woche zugesagt war, bleibt offen.",
+                "quelle": "Kap. 1.4, S. 32–34"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Beispiel: Schulfreie Zeit (S. 33): Die Herbstwoche liegt in Schulferien – das stützt meinen Wunsch. Rücksichtnahme (S. 33): Der Betrieb darf den Grossauftrag werten (Fallüberlegung), muss meinen Wunsch aber abwägen.",
                 "quelle": "Kap. 1.4, S. 33"
               },
               {
-                "label": "Auch gültig",
-                "text": "Der Pflichtunterricht zählt als Arbeitszeit (S. 32); zwei Ferienwochen am Stück für die Erholung (S. 34); Freigabe für den Unterricht ohne Lohnabzug (S. 34).",
-                "quelle": "Kap. 1.4, S. 32 und S. 34"
-              },
-              {
-                "label": "Begriffe",
-                "text": "Ferienanspruch, schulfreie Zeit, Rücksichtnahme: Glossar. Arbeitszeit kommt aus dem Raster, Erholung von S. 34. Die Zuordnung ist Deutung; sie muss zur Kernaussage passen."
-              },
-              {
-                "label": "Befund",
-                "text": "Verbindet Anspruch, Soll (schulfreie Zeit) und Bestimmungsrecht: Für den Wunsch spricht das Soll, für den Betrieb das Bestimmungsrecht. Nicht aus dem Lehrmittel: ob eine nur erwähnte Woche als abgemacht gilt (offene Frage des Falls) und was mit dem Schultag in den Ferien geschieht."
+                "label": "Gut, wenn",
+                "text": "Vier Funde mit Seite und Fachwort. Zwei ganze Belegsätze (Wunsch/Betrieb); Grenze zu Schultag und Zusage erkannt.",
+                "quelle": "Kap. 1.4, S. 32–34"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 33, Ferien",
-                "fünf Wochen bis 20",
-                "bezahlt, pro Jahr",
-                "Ferienanspruch"
-              ],
-              [
-                "S. 33, Ferien",
-                "Bezug in der schulfreien Zeit",
-                "kein Ersatz durch Geld",
-                "schulfreie Zeit"
-              ],
-              [
-                "S. 33, Ferien",
-                "Betrieb bestimmt den Zeitpunkt",
-                "Rücksicht, soweit für Betrieb möglich",
-                "Rücksichtnahme"
-              ],
-              [
-                "S. 32, Arbeitszeit",
-                "Pflichtunterricht ist Arbeitszeit",
-                "gilt für die Berufsfachschule",
-                "Arbeitszeit"
+            ]
+          },
+          "anlass": "«Meine Eltern fragen, ob sie die Reise absagen müssen.»",
+          "fragen": [
+            "Notieren Sie vier Regeln zu Dauer, Zeitpunkt und Pflichtunterricht – je mit Seite und Fachwort.",
+            "Was spricht im Fall für Ihren Wunsch, was für den Betrieb? Was lässt der Abschnitt für Ihren Fall offen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Suchen Sie die Absätze zu Ferien und Arbeitszeit."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«Für meinen Wunsch spricht …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "kopf": [
+                "Aussage",
+                "Seite",
+                "Fachwort"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Blatt: 4 Funde (Seite, Fachwort)",
+              "Dauer, Zeitpunkt, Schule dabei"
             ],
-            "befund": "Mir stehen fünf Wochen Ferien zu, und sie sollen in der schulfreien Zeit liegen (S. 33) – die eingetragene Novemberwoche liegt in der Schulzeit. Den Zeitpunkt bestimmt aber mein Betrieb; auf meinen Wunsch nimmt er nur so weit Rücksicht, wie es zu seinen Interessen passt (S. 33). Ein festes Recht auf meine Woche habe ich nicht, aber einen guten Grund für eine andere Lösung."
-          }
+            [
+              "Wunsch und Betrieb am Fall abgewogen",
+              "Beide offenen Punkte benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei Belege mit Stelle in ganzen Sätzen",
+            "Je Beleg ein Fachwort passend verwendet"
+          ],
+          "abschnitt": {
+            "kap": "1.4",
+            "seiten": "S. 32–34",
+            "thema": "Ferienanspruch und Zeitpunkt"
+          },
+          "auftrag": "Lesen Sie Kap. 1.4, S. 32–34, und lösen Sie a) und b)."
         },
         {
           "nr": 4,
@@ -691,32 +706,36 @@
               "«In meinem Fall läuft es anders, denn …»",
               "«Ich entscheide mich für …, weil …»"
             ],
-            "produkt": "Ihr Entscheid wird im Gesprächsplan zu Ziel, Mindestziel und Vorschlag (S. 7)."
+            "produkt": "Ihr Entscheid wird im Gesprächsplan zu Ziel, Mindestziel und Vorschlag (S. 9)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Regel ↔ Praxis im Fall, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
                 "nennt die Regel mit Seite (Kap. 1.4, S. 33)",
-                "benennt die Abweichung im Fall und die Grenze der Regel",
+                "benennt die Abweichung im Fall und die Grenzen des Abschnitts (Betrieb bestimmt; Schultag in Ferienwoche nicht geregelt)",
                 "entscheidet und nennt Ziel und Mindestziel"
               ],
               "beispiel_pol_1": "Ich bestehe auf meiner Woche: Ferien sollen in der schulfreien Zeit liegen (Kap. 1.4, S. 33), der November liegt in der Schulzeit. Die Grenze: Den Zeitpunkt bestimmt der Betrieb. Darum biete ich Ersatz an; mein Mindestziel sind drei freie Tage.",
               "beispiel_pol_2": "Ich verzichte auf die Woche und verhandle: Der Betrieb bestimmt den Zeitpunkt (Kap. 1.4, S. 33), der Grossauftrag geht vor. Die Regel nutze ich trotzdem: Statt der Novemberwoche will ich eine schulfreie Woche. Der Preis: Die Reise findet ohne mich statt.",
               "nicht_tragfaehig": "Nur «Ich habe ein Recht auf meine Woche» oder nur «Der Betrieb bestimmt» – ohne Seite, ohne die andere Seite des Konflikts, ohne Mindestziel."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Entscheid mit Grund notiert",
+            "Ziel und Mindestziel genannt"
+          ]
         }
       ],
       "kasten_s4": {
         "typ": "denkhilfe",
         "titel": "Denkhilfe zu LF4",
         "spalten": [
-          "Was die Regel vorsieht",
-          "Wie es im Fall läuft",
-          "Was ich daraus mache"
+          "Regel mit Fundstelle",
+          "Anwendung im Fall",
+          "Meine Folgerung"
         ],
-        "hinweis": "Zwei Zeilen genügen. Notieren Sie links die Regel mit Seite, in der Mitte die Abweichung im Fall, rechts, was Sie daraus folgern.",
+        "hinweis": "Notieren Sie zu zwei Funden jeweils die Regel, den Fall und Ihre Folgerung.",
         "loesung_zeilen": [
           [
             "Ferien sollen in schulfreier Zeit liegen (S. 33)",
@@ -736,102 +755,122 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 1.4 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen auf S. 5",
         "beispiel": [
-          "Hausordnung, Abschnitt 4 · Velos gehören in den Veloraum · Treppenhaus bleibt frei · Fluchtweg"
+          "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (S. 2)."
         ]
       },
-      "scaffold_90": "Nutzen Sie das Beispiel auf S. 6 und die ausgefüllte Beispielzeile im Raster (S. 3)."
+      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 8.",
+      "bruecke": [
+        "«Das Lehrmittel sagt (S. …): …»",
+        "«In meinem Fall heisst das: …»",
+        "«Darum schlage ich vor: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid mit Grund"
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Was legt die Quelle zu Anspruch und Zeitpunkt der Ferien fest? Werten Sie Ihr Raster aus: Was spricht für Ihren Wunsch, was für den Betrieb? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "knoten_ref": "Quelle · Artikel",
+          "text": "Formulieren Sie zwei Belege für Ihren Plan: einen für Ihren Wunsch, einen für den Betrieb. Je mit Fachwort und Absatz.",
           "liefert": "Belege mit Fundstelle zur Ferienregel",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-111a-pflicht",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst das Raster, schreiben Sie dann den Befund.",
-              "Notieren Sie Stichworte und den Absatz, keine ganzen Sätze."
+              "Nehmen Sie zwei Funde, die zum Fall passen."
             ],
             "satzanfaenge": [
-              "«Die Quelle legt in Abs. … fest, dass …»",
-              "«Für meinen Wunsch spricht …; für den Betrieb spricht …»"
+              "«Mein Beleg zeigt, dass …»"
             ],
-            "produkt": "Zwei Zeilen mit Absatz werden Ihre Belege im Gesprächsplan: eine für Ihren Wunsch, eine für den Betrieb."
+            "produkt": "Die zwei Belege brauchen Sie für Schritt 03."
           },
           "loesung": {
-            "kern": "Raster zur Quelle: Anspruch, Zeitpunkt, zwei Grenzen",
+            "kern": "Ferienanspruch und Zeitpunkt",
             "quelle_ref": "q-111a-pflicht",
-            "quelle_stand": "2026-10-04",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Mindestens fünf Wochen bezahlte Ferien bis 20, danach vier (Abs. 1); der Betrieb bestimmt den Zeitpunkt, Rücksicht nimmt er, soweit seine Interessen und der Schulbesuch es zulassen (Abs. 2); bei Ferien in der Schulzeit bleibt der Unterricht Pflicht (Abs. 3).",
-                "quelle": "Quelle, Abs. 1–3"
+                "label": "a)",
+                "text": "Bis 20 mind. 5 Wo., danach gesetzlich mind. 4 (Vertrag evtl. mehr), je Lehrjahr (Abs. 1: Ferienanspruch, Lehrjahr). Betrieb plant mit Rücksicht auf Betrieb/Schule; 2 Wo. am Stück (Abs. 2: Rücksichtnahme). Unterricht bleibt Pflicht, ist Arbeitszeit (Abs. 3: Pflichtunterricht).",
+                "quelle": "Abs. 1–3"
               },
               {
-                "label": "Auch gültig",
-                "text": "Je Lehrjahr (Abs. 1); zwei Wochen am Stück (Abs. 2); Schultage in den Ferien sind Arbeitszeit (Abs. 3).",
-                "quelle": "Quelle, Abs. 1–3"
+                "label": "b)",
+                "text": "Wunsch: Schultag im November bleibt Pflicht (3). Betrieb: Grossauftrag als Interesse (2, Fallüberlegung). Offen: ob Woche zugesagt war.",
+                "quelle": "Abs. 2–3"
               },
               {
-                "label": "Begriffe",
-                "text": "Ferienanspruch, Rücksichtnahme: Glossar. Lehrjahr, Pflichtunterricht: aus dem Raster."
+                "label": "c) Beispiel",
+                "text": "Beispiel: Pflichtunterricht (Abs. 3): Im November muss ich zur Schule – das spricht für den Herbst. Rücksichtnahme (Abs. 2): Betrieb darf den Grossauftrag werten (Fallüberlegung).",
+                "quelle": "Abs. 2–3"
               },
               {
-                "label": "Befund",
-                "text": "Für den Wunsch: Rücksicht (Abs. 2), Schultag im November (Abs. 3). Für den Betrieb: Er bestimmt, seine Interessen zählen (Abs. 2). Offen: ob die erwähnte Woche abgemacht war."
+                "label": "Gut, wenn",
+                "text": "Vier Funde mit Absatz und Fachwort; zwei ganze Belegsätze.",
+                "quelle": "Abs. 1–3"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Fünf Wochen bis 20 (Abs. 4); Ferien gehören in die Unterrichtsferien, der Betrieb plant und beachtet Wünsche (Abs. 8). Zur Unterrichtspflicht steht nichts da; dafür trägt Abs. 8: Der November liegt nicht in den Unterrichtsferien. Abs. 10: Bestätigtes ändert keine Seite allein.",
+                "text": "Funde: 5 Wo. (4), Schulpausen ≠ Ferien (6), Ferien in Unterrichtsferien + Bedarf/Rücksicht (8), Änderung nach Zustimmung (10). b/c: November ausserhalb Unterrichtsferien vs. Bedarf (8); Bestätigung offen (10), keine Schultagsregel.",
                 "quelle": "Ersatzquelle, Abs. 4–10"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "Abs. 1",
-                "fünf Wochen bezahlte Ferien bis 20",
-                "danach vier Wochen",
-                "Ferienanspruch"
-              ],
-              [
-                "Abs. 1",
-                "Anspruch je Lehrjahr gerechnet",
-                "nicht je Kalenderjahr",
-                "Lehrjahr"
-              ],
-              [
-                "Abs. 2",
-                "Betrieb bestimmt, nimmt Rücksicht",
-                "zwei Grenzen: Betrieb, Schulbesuch",
-                "Rücksichtnahme"
-              ],
-              [
-                "Abs. 3",
-                "Ferien ausserhalb der Schulferien",
-                "Unterricht bleibt Pflicht",
-                "Pflichtunterricht"
+            ]
+          },
+          "anlass": "«Meine Eltern fragen, ob sie die Reise absagen müssen.»",
+          "fragen": [
+            "Notieren Sie vier Regeln zu Dauer, Planung und Schule (Ersatz: auch Änderung), je mit Absatz und Fachwort.",
+            "Was spricht im Fall für Ihren Wunsch, was für den Betrieb? Was bleibt über die erwähnte Woche offen?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie je Absatz mit einer Frage im Kopf."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«Für meinen Wunsch spricht …»"
+              ]
+            }
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "kopf": [
+                "Aussage",
+                "Absatz",
+                "Fachwort"
+              ]
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Blatt: 4 Funde (Absatz, Fachwort)",
+              "Dauer, Planung, Schule dabei"
             ],
-            "befund": "Mir stehen fünf Wochen Ferien zu, den Zeitpunkt bestimmt aber mein Betrieb (Abs. 1–2). Auf meinen Wunsch muss er so weit Rücksicht nehmen, wie es seine Interessen und der Schulbesuch zulassen. Für mich spricht, dass die Novemberwoche einen Schultag hat, den ich trotzdem besuchen müsste (Abs. 3); für den Betrieb spricht der Grossauftrag."
-          }
+            [
+              "Wunsch und Betrieb am Fall abgewogen",
+              "Die offene Frage benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei Belege mit Absatz in ganzen Sätzen",
+            "Je Beleg ein Fachwort passend verwendet"
+          ]
         },
         {
           "nr": 4,
@@ -844,7 +883,7 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Legen Sie Kap. 1.4, S. 33 neben Ihr Raster: Wo sagt die Quelle mehr oder anderes?",
+              "Vergleichen Sie Kap. 1.4, S. 33 mit Ihren Belegen aus LF3.",
               "Nennen Sie zum Entscheid ein Mindestziel: Was wollen Sie auf jeden Fall erreichen?"
             ],
             "satzanfaenge": [
@@ -852,21 +891,25 @@
               "«Die Quelle ergänzt, dass …»",
               "«Ich entscheide mich für …, weil …»"
             ],
-            "produkt": "Ihr Entscheid wird im Gesprächsplan zu Ziel, Mindestziel und Vorschlag (S. 7)."
+            "produkt": "Ihr Entscheid wird im Gesprächsplan zu Ziel, Mindestziel und Vorschlag (S. 9)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
-                "nennt beide Pole mit Fundstelle (Kap. 1.4, S. 33; Quelle)",
+                "nennt beide Pole mit Fundstelle (Kap. 1.4, S. 33; Quelle Abs. 2–3 bzw. Ersatzquelle Abs. 8/10)",
                 "benennt die Grenze der Regel: Der Betrieb bestimmt",
                 "entscheidet und nennt Ziel und Mindestziel"
               ],
-              "beispiel_pol_1": "Ich bestehe auf meiner Woche: Kap. 1.4, S. 33 will Ferien in der schulfreien Zeit, und laut Quelle (Abs. 3) müsste ich im November trotzdem zur Schule. Die Grenze: Der Betrieb bestimmt (Abs. 2). Darum biete ich Ersatz an; Mindestziel: drei freie Tage.",
-              "beispiel_pol_2": "Ich verzichte auf die Woche und verhandle: Laut Quelle (Abs. 2) zählen die Interessen des Betriebs, der Grossauftrag geht vor. Kap. 1.4, S. 33 nutze ich trotzdem: Statt der Novemberwoche will ich eine schulfreie Woche. Der Preis: Die Reise findet ohne mich statt.",
+              "beispiel_pol_1": "Ich bestehe auf meiner Woche: Kap. 1.4, S. 33 will Ferien in der schulfreien Zeit, und laut Quelle (Abs. 3) müsste ich im November trotzdem zur Schule (Ersatzquelle: Ferien gehören in die Unterrichtsferien, Abs. 8). Die Grenze: Der Betrieb bestimmt (Abs. 2 bzw. Ersatz Abs. 8; Zusage offen, Abs. 10). Darum biete ich Ersatz an; Mindestziel: drei freie Tage.",
+              "beispiel_pol_2": "Ich verzichte auf die Woche und verhandle: Laut Quelle (Abs. 2; Ersatz: betriebliche Erfordernisse, Abs. 8) zählen die Interessen des Betriebs, der Grossauftrag geht vor. Kap. 1.4, S. 33 nutze ich trotzdem: Statt der Novemberwoche will ich eine schulfreie Woche. Der Preis: Die Reise findet ohne mich statt.",
               "nicht_tragfaehig": "Nur «Ich habe ein Recht auf meine Woche» oder nur «Der Betrieb bestimmt» – ohne Fundstelle, ohne die andere Seite, ohne Mindestziel."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Entscheid mit Grund notiert",
+            "Ziel und Mindestziel genannt"
+          ]
         }
       ],
       "quellen": [
@@ -877,16 +920,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie über die QR-Seite den Ausschnitt der Quelle. Füllen Sie vier Zeilen dazu, was für Anspruch und Zeitpunkt der Ferien gilt: vorn der Absatz, dann Kernaussage, Beleg und ein Begriff aus LF1 oder dem Glossar.",
-          "raster": {
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Zahl",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Lesen Sie über die QR-Seite Abs. 1–3 (Ersatz: Abs. 3–10) und lösen Sie a) und b)."
         },
         {
           "ref": "q-111a-vertiefung-1",
@@ -906,13 +940,70 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen auf S. 5",
         "beispiel": [
-          "Absatz 4 · Velos gehören in den Veloraum · «höchstens zwei pro Wohnung» · Hausordnung"
+          "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (Abs. 2)."
         ]
       },
-      "scaffold_90": "Nutzen Sie das Beispiel auf S. 6; die erste Rasterzeile (S. 3) können Sie gemeinsam erarbeiten."
+      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 8.",
+      "woerter_quelle": [
+        {
+          "wort": "vollendet",
+          "erklaerung": "den Geburtstag erreicht haben"
+        },
+        {
+          "wort": "vereinbar",
+          "erklaerung": "passt zusammen, geht gleichzeitig"
+        },
+        {
+          "wort": "beeinträchtigen",
+          "erklaerung": "stören oder erschweren"
+        }
+      ],
+      "bruecke": [
+        "«Der Artikel sagt (Abs. …): …»",
+        "«In meinem Fall heisst das: …»",
+        "«Darum schlage ich vor: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Ihren Entscheid mit Grund"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Feriensperre",
+      "erklaerung": "Zeit, in der der Betrieb keine Ferien einplant"
+    },
+    {
+      "wort": "Grossauftrag",
+      "erklaerung": "ein wichtiger Auftrag mit viel Arbeit"
+    },
+    {
+      "wort": "erwähnt",
+      "erklaerung": "kurz davon gesprochen"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe in LF1"
+    },
+    "lf2": {
+      "ref": "lm-19-2-vier-ohren",
+      "fuer": "für die vier Botschaften des Kollegen"
+    },
+    "produkt": {
+      "ref": "lm-16-1-diskussion",
+      "fuer": "für Rückfrage und Antwort im Gespräch"
     }
   }
 }

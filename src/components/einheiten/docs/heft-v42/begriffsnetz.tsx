@@ -106,8 +106,8 @@ export function Begriffsnetz({ sit }: { sit: SituationJson }) {
         ]
       })}
       {/* Zwei leere Knoten für eigene Begriffe aus dem Raster (S. 3). */}
-      <div className="v42-bn-knoten v42-bn-leer" style={pos(25, MITTE_Y)}><span>aus meinem Raster</span></div>
-      <div className="v42-bn-knoten v42-bn-leer" style={pos(NETZ_MM.breite - 25, MITTE_Y)}><span>aus meinem Raster</span></div>
+      <div className="v42-bn-knoten v42-bn-leer" style={pos(25, MITTE_Y)}><span>{sit.heft_form === '12' ? 'aus LF3' : 'aus meinem Raster'}</span></div>
+      <div className="v42-bn-knoten v42-bn-leer" style={pos(NETZ_MM.breite - 25, MITTE_Y)}><span>{sit.heft_form === '12' ? 'aus LF3' : 'aus meinem Raster'}</span></div>
       <div className="v42-bn-transfer">
         <div className="v42-bn-transfer-titel">{transfer?.titel || 'gilt auch bei …'}</div>
         <div className="v42-bn-transfer-zeilen" aria-hidden="true"><span /><span /><span /></div>
@@ -144,12 +144,12 @@ export function checklistenZeilen(b: NonNullable<SituationJson['bewertungsraster
  * Checkliste Vollständigkeit für v4.2: dieselben Daten und Texte wie die Bestands-
  * komponente (✔ … ☐), aber die Gruppen im 2×2-Raster statt einer Tabellenzeile je Produkt.
  */
-export function ChecklisteZweispaltig({ sit }: { sit: SituationJson }) {
-  const raster = sit.bewertungsraster || []
+export function ChecklisteZweispaltig({ sit, filter, label }: { sit: SituationJson; /** Heft 12: nur diese Gruppen (S. 10 ohne, S. 12 nur «Abschluss»). */ filter?: (produkt: string) => boolean; label?: string }) {
+  const raster = (sit.bewertungsraster || []).filter((b) => !filter || filter(b.produkt))
   if (!raster.length) return null
   return (
     <section className="v42-bn-check" {...fm(sit, 'bewertungsraster')}>
-      <div className="v42-kasten-label">Checkliste Vollständigkeit</div>
+      <div className="v42-kasten-label">{label || 'Checkliste Vollständigkeit'}</div>
       <div className="v42-bn-check-raster">
         {raster.map((b, i) => (
           <div className="v42-bn-check-gruppe" key={i}>

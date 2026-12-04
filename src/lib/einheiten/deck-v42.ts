@@ -31,7 +31,8 @@ import { landingUrl, qrSvg } from './qr'
 import { quelleEmbedSrc } from './quelle-embed'
 import { RUBRIK_PUNKTE_MAX, RUBRIK_ZIELPUNKTZAHL, punkteLabel } from './rubrik-skala'
 import { SPUR_KEYS } from './spuren'
-import { ankerZu, beurteilenLeitfrage, kernLeitfragen, kernTitel, rasterLeitfrage, worte } from './v42-profil'
+import { balkenSaldo, betragText } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
+import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istHeft12, kernLeitfragen, kernTitel, rasterLeitfrage, worte } from './v42-profil'
 import type {
   EinheitFullSet,
   Erwartungshorizont,
@@ -259,12 +260,32 @@ function blockInhalt(bild: ProduktBild, b: ProduktBildBlock): string {
     )
   }
   if (b.text?.length) return b.text.map((p) => `<p class="v-pb-p">${esc(p)}</p>`).join('')
+  // Grafische Blockarten (02.12.2026): auf der Folie als Liste — die Grafik gehört ins Heft.
+  const grafik = grafikAlsListe(b)
+  if (grafik.length) {
+    return `<ul class="v-pb-ul">${grafik.map((e) => `<li>${markeHtml(bild, e.marke)}<span>${esc(e.text)}</span></li>`).join('')}</ul>`
+  }
   if (b.wechsel?.length) {
     return `<div class="v-pb-w">${b.wechsel
       .map((w) => `<div class="v-pb-wz"><span class="v-pb-wer">${markeHtml(bild, w.marke)}${esc(w.wer)}</span><span>${esc(w.text)}</span></div>`)
       .join('')}</div>`
   }
   return ''
+}
+
+/** Netz, Balken, Waage, Ablauf als Listeneinträge (Folie). Leer für alle anderen Arten. */
+function grafikAlsListe(b: ProduktBildBlock): { text: string; marke?: string }[] {
+  if (b.netz) return [{ text: b.netz.zentrum }, ...(b.netz.knoten || []).map((k) => ({ text: k.kante ? `${k.text} → ${k.kante}` : k.text, marke: k.marke }))]
+  if (b.balken) {
+    const s = balkenSaldo(b.balken)
+    return [...(b.balken.posten || []).map((p) => ({ text: `${p.text}: ${betragText(p.betrag, true)}`, marke: p.marke })), { text: `${b.balken.saldo || 'Saldo'}: ${betragText(s.jetzt, true)}` }]
+  }
+  if (b.waage) {
+    const seite = (x: { titel: string; punkte: { text: string; marke?: string }[] }) => (x?.punkte || []).map((p) => ({ text: `${x.titel}: ${p.text}`, marke: p.marke }))
+    return [...seite(b.waage.links), ...seite(b.waage.rechts), { text: `Entscheid: ${b.waage.entscheid}` }]
+  }
+  if (b.ablauf?.length) return b.ablauf.map((s, i) => ({ text: `${s.zeit || i + 1 + '.'} ${s.text}`, marke: s.marke }))
+  return []
 }
 
 /** Schriftgrössen des Blatts, von gross nach klein — gewählt wird die grösste, die passt. */
@@ -498,6 +519,9 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
     const nurEine = heftSpur !== spur
     // Welche Leitfrage wo steht und wie sie heisst, sagt das Profil (EFZ: 1+2 · 3 · 4, EBA: 1 · 2 · 3).
     const w = worte(hf)
+    // Seitenverweise: 8-Seiten-Heft wie bisher, Heft 12 nach dem Seitenplan Fassung 4 (v42-profil).
+    const zwoelf = istHeft12(hf)
+    const hs = (alt: number) => heftSeite(alt, hf)
     const lf12 = kernLeitfragen(hf)
     const kernT = kernTitel(hf)
     const lf3 = rasterLeitfrage(hf)
@@ -546,7 +570,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
     /* LF1 und LF2 */
     if (lf12.length) {
       sub('leitfragen', kernT, {
-        src: 'Wissensecke I · Heft S. 2',
+        src: `Wissensecke I · Heft S. ${hs(2)}`,
         headline: lf12.length > 1 ? `${kernT} — ${lf12.map((x) => x.bloom).filter(Boolean).join(' und ')}.` : `${kernT}.`,
         small: true,
         body: [
@@ -613,7 +637,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
         )}</div>${anker ? `<div class="v-q-h">${esc([anker.titel, anker.unterueberschrift].filter(Boolean).join(' · '))}</div>` : ''}</div></div>`
       }
       sub('quelle', 'Quelle', {
-        src: `Spur ${SPUR_NAME_LS[heftSpur]} · Heft S. 3`,
+        src: `Spur ${SPUR_NAME_LS[heftSpur]} · Heft S. ${hs(3)}`,
         headline: pflicht ? 'Die Quelle zu diesem Heft.' : w.deckAbschnittTitel,
         small: true,
         body: [
@@ -623,7 +647,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
         ],
         notes: notesFrom(`Heft ${L} — Quelle (Spur ${SPUR_NAME_LS[heftSpur]}).`, [
           spurSatz || null,
-          pflicht ? `Die Lernenden erreichen die Quelle über den QR-Code im Heft (S. 3) oder die Kurzadresse ${landingUrl(ordnerVon(hf, src.id), L).replace(/^https?:\/\//, '')}.` : null,
+          pflicht ? `Die Lernenden erreichen die Quelle über den QR-Code im Heft (S. ${zwoelf ? S12.quelle : 3}) oder die Kurzadresse ${landingUrl(ordnerVon(hf, src.id), L).replace(/^https?:\/\//, '')}.` : null,
           pflicht?.ersatz?.titel ? `ERSATZQUELLE (gleicher Auftrag, gleiches Raster)\n${pflicht.ersatz.titel} — ${herkunft(pflicht.ersatz as Quelle)}` : null,
           pflicht?.sachlage_geprueft ? `Sachlage geprüft am ${datumCh(pflicht.sachlage_geprueft)}.` : null,
           ...co(sekSpuren, ['warnung'], () => !!pflicht),
@@ -637,7 +661,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
       const beispiel = !pflicht && raster?.beispielzeile?.length ? raster.beispielzeile : undefined
       const leer = Math.max(0, (raster?.zeilen ?? 4) - (beispiel ? 1 : 0))
       sub('raster', `LF ${lf3.nr}${lf3.bloom ? ` · ${lf3.bloom}` : ''} · Raster`, {
-        src: beispiel ? 'Die erste Zeile ist ein Beispiel' : 'Heft S. 3',
+        src: beispiel ? 'Die erste Zeile ist ein Beispiel' : `Heft S. ${hs(3)}`,
         headline: 'Raster füllen, dann den Befund festhalten.',
         small: true,
         body: [
@@ -689,7 +713,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
     if (lf4) {
       const pol = lf4.pol_typ ? POL_TYP_LABEL[lf4.pol_typ] ?? lf4.pol_typ : ''
       sub('lf4', `LF ${lf4.nr}${lf4.bloom ? ` · ${lf4.bloom}` : ''}`, {
-        src: 'Wissensecke II · Heft S. 4',
+        src: `Wissensecke II · Heft S. ${hs(4)}`,
         headline: 'Zwei Pole abwägen — und entscheiden.',
         small: true,
         center: true,
@@ -736,7 +760,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
       const sp = k.spalten!.filter(Boolean)
       const loes = m?.s4?.denkhilfe
       sub('kasten', k.titel || 'Denkhilfe', {
-        src: 'Vor dem Schreiben füllen · Heft S. 4',
+        src: `Vor dem Schreiben füllen · Heft S. ${hs(4)}`,
         headline: 'Erst die Denkhilfe, dann die Antwort.',
         small: true,
         body: [
@@ -763,7 +787,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
           })
           .join('')
         sub('kasten', k.titel || 'Vertiefung', {
-          src: 'Links auf der QR-Seite · Heft S. 4',
+          src: `Links auf der QR-Seite · Heft S. ${hs(4)}`,
           headline: 'Wer weitergehen will: zwei weitere Quellen.',
           small: true,
           body: [
@@ -796,7 +820,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
         abgaben.length ? `<div class="v-abg"><div class="k">Das geben Sie ab</div><ul>${abgaben.map((a) => `<li>☐ ${esc(a)}</li>`).join('')}</ul></div>` : ''
       }</div>`
       sub('produkt', 'Produkt', {
-        src: 'Heft S. 5',
+        src: `Heft S. ${hs(5)}`,
         headline: `Ihr Produkt: ${hp.titel ?? hp.format ?? ''}`,
         small: true,
         body: [raw(schritteHtml)],
@@ -854,7 +878,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
     /* Begriffsnetz — EBA: keines (Entscheid Pietro 02.11.2026) */
     if (worte(hf).begriffsnetz && hf.mindmap_zentrum && (hf.mindmap_aeste ?? []).length) {
       sub('begriffsnetz', 'Begriffsnetz', {
-        src: 'Knoten verbinden und beschriften · Heft S. 8',
+        src: `Knoten verbinden und beschriften · Heft S. ${zwoelf ? S12.netz : 8}`,
         headline: 'Ihr Begriffsnetz: Zentrum, Äste, Knoten.',
         small: true,
         center: true,
@@ -903,7 +927,7 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
     const mit = (hf.abschluss?.mitnahme ?? []).filter(voll)
     if (quer.length || mit.length) {
       sub('abschluss', 'Abschluss', {
-        src: 'Quer-Check und «Das nehme ich mit» · Heft S. 8',
+        src: `Quer-Check und «Das nehme ich mit» · Heft S. ${hs(8)}`,
         headline: 'Zum Schluss: zurück zur Situation.',
         small: true,
         center: true,

@@ -1,6 +1,7 @@
 {
   "id": "2.4.1_haltung_zeigen_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "2.4",
   "modul_titel": "Meinungen bilden und mitgestalten — mit Kunst Haltung zeigen",
   "lehrgang": "EFZ_4J",
@@ -50,7 +51,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. In drei Wochen ist Kulturtag an meiner Berufsfachschule. Jede Klasse hängt Plakate zum Motto «Das bewegt mich» in den Gang, und alle Lernenden und Lehrpersonen gehen daran vorbei. Jedes Plakat ist A3 hoch. Es hat ein Bild und eine Schlagzeile: Das ist ein kurzer Satz in grosser Schrift, höchstens acht Wörter. Dazu schreiben wir einen Werkkommentar. Das sind vier Sätze, die erklären, was wir zeigen wollen. Mein Thema habe ich schon: Mich stört, dass in unserer Pause kaum noch jemand redet, weil alle aufs Handy schauen. Ich weiss nicht, wie ich das zeige. Sage ich es klar, mit einem Satz, den alle sofort verstehen? Dann fühlen sich vielleicht einige angegriffen. Oder zeige ich ein Bild, das zum Nachdenken bringt? Dann versteht vielleicht niemand, was ich meine. Ich will herausfinden, womit ein Plakat eine Haltung zeigt, und entscheiden, wie deutlich meines wird.",
+  "situation_text": "In drei Wochen ist Kulturtag an meiner Berufsfachschule. Jede Klasse hängt Plakate zum Motto «Das bewegt mich» in den Gang, und alle Lernenden und Lehrpersonen gehen daran vorbei. Jedes Plakat ist A3 hoch. Es hat ein Bild und eine Schlagzeile: Das ist ein kurzer Satz in grosser Schrift, höchstens acht Wörter. Dazu schreiben wir einen Werkkommentar. Das sind vier Sätze, die erklären, was wir zeigen wollen. Mich stört, dass in unserer Pause kaum noch jemand redet, weil alle aufs Handy schauen. Ich weiss nicht, wie ich das zeige. Sage ich es klar, mit einem Satz, den alle sofort verstehen? Dann fühlen sich vielleicht einige angegriffen. Oder zeige ich ein Bild, das zum Nachdenken bringt? Dann versteht vielleicht niemand, was ich meine. Ich will herausfinden, womit ein Plakat eine Haltung zeigt, und entscheiden, wie deutlich meines wird.",
   "zahlen_tabelle": [
     {
       "label": "Kulturtag in",
@@ -69,7 +70,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Deutlich Stellung beziehen vs. Raum für eigene Deutung lassen",
-    "hint": "Ein klarer Satz wird sofort verstanden, kann aber anecken. Ein offenes Bild regt zum Nachdenken an, kann aber missverstanden werden. Wo stehen Sie?"
+    "hint": "Wie wirkt Ihr Plakat? Ein klarer Satz kann anecken. Ein offenes Bild regt zum Nachdenken an und kann missverstanden werden."
   },
   "quellen_anker": [
     {
@@ -102,7 +103,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie entwerfen ein Plakat zu Ihrer Haltung und schreiben einen Werkkommentar dazu. LF1 liefert drei Mittel und zwei Werte, LF2 Ihre Haltung als Ich-Satz und die Bildidee, LF3 belegte Mittel und ihre Wirkung, LF4 den Entscheid, wie deutlich Ihr Plakat wird.",
+  "leitfragen_intro": "Sie entwerfen ein Plakat mit Werkkommentar. LF1 liefert Mittel und Werte, LF2 Haltung und Bildidee, LF3 belegte Mittel und Wirkung, LF4 den Entscheid zur Deutlichkeit.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -116,14 +117,14 @@
       "scaffolding": {
         "strategien": [
           "Bildaufbau = Anordnung der Teile im Bild. Symbol = Zeichen, das für etwas steht.",
-          "S. 292 handelt von Partnerschaft. Für Sie zählt: Hinter jeder Haltung steht ein Wert."
+          "S. 292 meint Partnerschaft. Überlegen Sie fürs Plakat, welcher Wert Ihnen wichtig ist."
         ],
         "satzanfaenge": [
           "«Ein Wort ergreift Partei, wenn …»",
           "«Der Bildaufbau zeigt, was wichtig ist, indem …»",
           "«Innere Werte sind zum Beispiel …»"
         ],
-        "produkt": "Vorarbeit: Die drei Namen brauchen Sie für die drei markierten Stellen (S. 7), die Werte für LF2."
+        "produkt": "Die drei Mittel brauchen Sie auf S. 9; die Werte für LF2."
       },
       "loesung": {
         "kern": "Drei Mittel fürs Plakat und zwei innere Werte",
@@ -140,7 +141,7 @@
           },
           {
             "label": "Bildaufbau, Symbol",
-            "text": "Das Lehrmittel nennt Bildaufbau, Symbolisierung und Retusche als Arten der Bildmanipulation in Medien und erklärt nur die Retusche. Was Bildaufbau und Symbol heissen, erklärt das Heft (S. 2, Glossar). Dass sie auf einem Plakat erlaubte Mittel sind, ist eigene Übertragung, nicht aus dem Lehrmittel.",
+            "text": "Das Lehrmittel nennt Bildaufbau, Symbolisierung und Retusche als Arten der Bildmanipulation in Medien und erklärt nur die Retusche. Was Bildaufbau und Symbol heissen, erklärt das Heft (S. 11, Glossar). Dass sie auf einem Plakat erlaubte Mittel sind, ist eigene Übertragung, nicht aus dem Lehrmittel.",
             "quelle": "Kap. 7.1, S. 188"
           },
           {
@@ -149,7 +150,11 @@
             "quelle": "Kap. 12.1, S. 292"
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "drei Gestaltungsmittel erklärt",
+        "zwei innere Werte aus S. 292 notiert"
+      ]
     },
     {
       "nr": 2,
@@ -192,43 +197,51 @@
             "text": "Nur ein Thema nennen («Handys») statt einer Haltung; oder Einfälle aufzählen, ohne zu sagen, was vorn und was hinten steht."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Haltung und Wert im Ich-Satz verknüpft",
+        "Bildidee in einer klaren Reihenfolge beschrieben"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Plakat-Entwurf zur eigenen Haltung mit Schlagzeile, Bildskizze und Werkkommentar",
     "titel": "Plakat-Entwurf mit Werkkommentar: meine Haltung",
-    "format_detail": "Eine Seite (S. 7, leere Fläche) mit drei Teilen: Bildskizze mit Motiv und Aufbau · Schlagzeile (höchstens acht Wörter) · Werkkommentar in vier Sätzen (Satz 1 meine Haltung · Satz 2 meine Mittel · Satz 3 die Wirkung, die ich will · Satz 4 was ich offen lasse). Markieren Sie im Entwurf drei Stellen mit einem Kreis wie im Beispiel auf S. 6: voll = Bildaufbau, leer = Symbol, halb = Wortwahl. Sie gestalten für Lernende und Lehrpersonen, die im Gang am Plakat vorbeigehen. Das Thema der Situation ist ein Beispiel; ein eigenes Thema ist erlaubt.",
-    "beschreibung": "Ich entwerfe auf S. 7 mein Plakat: Bildskizze, Schlagzeile (höchstens 8 Wörter), Werkkommentar in vier Sätzen. Satz 2: was meine Mittel im Bild leisten. Satz 3: was das Plakat bei den Leuten auslöst.",
+    "format_detail": "Skizzieren Sie auf S. 9 ein Hochformat wie für A3: Bild, Schlagzeile (höchstens acht Wörter) und vier Sätze Werkkommentar. Gestalten Sie für Menschen im Schulgang. Ihr Thema ist frei.",
+    "beschreibung": "Ich zeige meine Haltung in einer Bildskizze mit Schlagzeile und erkläre in vier Sätzen, wie sie wirken soll.",
     "schritte": [
       {
         "label": "01 Mittel klären",
-        "hint": "Vorarbeit, keine Abgabe: Halten Sie aus LF1 die drei Mittel bereit: Bildaufbau, Symbol, Wortwahl. Sie brauchen sie in Schritt 05."
+        "hint": "Halten Sie Bildaufbau, Symbol und Wortwahl aus LF1 bereit.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Haltung und Bildidee",
-        "hint": "Zeichnen Sie auf S. 7 die Bildskizze mit Motiv und Aufbau. Darunter Satz 1 des Werkkommentars (meine Haltung): Ihr Ich-Satz aus LF2."
+        "hint": "Skizzieren Sie Motiv und Aufbau. Satz 1: Ihre Haltung mit Grund aus LF2.",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Mittel belegen",
-        "hint": "Satz 2 (meine Mittel): Schreiben Sie mit dem Befund aus LF3, welche Mittel Sie einsetzen. Für 3 Punkte: auch, was jedes bewirkt."
+        "hint": "LF3 c) startet Satz 2. Ergänzen Sie dort alle drei Mittel (Bildaufbau, Symbol, Wortwahl) und sagen Sie, was jedes bewirkt.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Deutlichkeit entscheiden",
-        "hint": "Nach LF4: Schlagzeile, dann Satz 3 (die Wirkung, die ich will) und Satz 4 (was ich offen lasse; für 3 Punkte auch, was andere anders sehen)."
+        "hint": "LF4: Schlagzeile wählen. Satz 3: gewollte Wirkung. Satz 4: was offen bleibt und was andere anders sehen.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Plakat-Entwurf prüfen",
-        "hint": "Markieren Sie drei Stellen mit einem Kreis (Beispiel S. 6): voll = Bildaufbau, leer = Symbol, halb = Wortwahl. Prüfen Sie mit den Kriterien."
+        "hint": "Drei Kreise wie auf S. 8: voll = Bildaufbau, leer = Symbol, halb = Wortwahl. Prüfen Sie mit den Kriterien und verbessern Sie eine Stelle."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "hilfe_verweis": "Hilfe: Karten auf S. 3–5, 7 und 9",
     "abgaben": [
-      "Plakat-Entwurf (S. 7): Bildskizze, Schlagzeile, drei markierte Stellen",
-      "Werkkommentar in vier Sätzen (S. 7)"
+      "Bildskizze mit Schlagzeile (max. 8 Wörter) und drei markierten Stellen",
+      "Werkkommentar in vier Sätzen"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: Plakat für den Hauseingang – Nachbarn kennen sich kaum",
+      "titel": "Plakat für den Hauseingang (Beispiel)",
       "legende": [
         {
           "key": "aufbau",
@@ -245,33 +258,19 @@
       ],
       "bloecke": [
         {
-          "titel": "Meine Haltung",
-          "eintraege": [
-            {
-              "text": "Thema: In unserem Wohnblock kennt man sich kaum."
-            },
-            {
-              "text": "Wert dahinter: einander helfen."
-            }
-          ]
-        },
-        {
           "titel": "Bild und Schlagzeile",
           "eintraege": [
             {
               "marke": "symbol",
-              "text": "Motiv: zehn Briefkästen, an einem klebt ein Zettel «Hallo, ich bin neu».",
-              "notiz": "Briefkasten steht für die Menschen dahinter"
+              "text": "Briefkästen stehen für die Nachbarn."
             },
             {
               "marke": "aufbau",
-              "text": "Aufbau: Briefkästen klein in einer Reihe, der Zettel gross vorn.",
-              "notiz": "gross und vorn: das zählt für mich"
+              "text": "Reihe kleiner Kästen, grosser Zettel vorn."
             },
             {
               "marke": "wort",
-              "text": "Schlagzeile: «Wer wohnt eigentlich neben dir?»",
-              "notiz": "Frage statt Vorwurf"
+              "text": "«Wer wohnt eigentlich neben dir?»"
             }
           ]
         },
@@ -279,16 +278,16 @@
           "titel": "Werkkommentar",
           "eintraege": [
             {
-              "text": "1 Meine Haltung: Ich finde, Nachbarn sollten sich kennen, weil man sich dann hilft."
+              "text": "1 Ich finde, Nachbarn sollten sich kennen, weil man sich dann hilft."
             },
             {
-              "text": "2 Meine Mittel: Der Briefkasten steht für die Nachbarn, der Zettel vorn fällt auf, die Schlagzeile fragt."
+              "text": "2 Die Kästen stehen für die Nachbarn, der Zettel fällt auf, die Frage lädt ein."
             },
             {
-              "text": "3 Die Wirkung, die ich will: Wer vorbeigeht, überlegt, wen er im Haus kennt."
+              "text": "3 Wer vorbeigeht, denkt an die Menschen im Haus."
             },
             {
-              "text": "4 Was ich offen lasse: was man tun soll, denn wer seine Ruhe will, hat auch recht."
+              "text": "4 Offen bleibt, was man tut. Manche brauchen Ruhe."
             }
           ]
         }
@@ -350,7 +349,7 @@
               "text": "1 Meine Haltung: Ich finde, in der Pause sollten wir miteinander reden, weil mir Gemeinschaft wichtig ist."
             },
             {
-              "text": "2 Meine Mittel: Der leere Stuhl als Symbol zeigt, wer fehlt; gross vorn fällt er zuerst auf, und die Schlagzeile fragt nur."
+              "text": "2 Meine Mittel: Der leere Stuhl als Symbol zeigt, wer fehlt; gross vorn fällt er zuerst auf; die Frage regt zum Nachdenken an."
             },
             {
               "text": "3 Die Wirkung, die ich will: Wer vorbeigeht, soll kurz stehen bleiben und sich fragen, mit wem er heute geredet hat."
@@ -368,27 +367,27 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Begriffe der Einheit fehlen oder sind falsch gebraucht.",
-        "Einzelne Begriffe stimmen, andere sind ungenau oder verwechselt.",
-        "Die Begriffe der Einheit sind richtig gebraucht und passen zum Werk oder Beitrag.",
-        "Begriffe sind richtig und passend; gesagt ist auch, welches Mittel was bewirkt."
+        "Die drei Mittel fehlen oder sind falsch benannt.",
+        "Einige Mittel sind richtig benannt.",
+        "Drei Kreise zeigen Bildaufbau, Symbol und Wortwahl.",
+        "Satz 2 erklärt auch die Wirkung jedes Mittels."
       ],
-      "indikator_produkt": "Markierte Stellen: Begriffe richtig, passend (2). Satz 2: welches Mittel was bewirkt (3)."
+      "indikator_produkt": "Drei Kreise zeigen die Mittel. Satz 2 erklärt ihre Wirkung."
     },
     {
       "kn_kriterium": "Position / Werthaltung",
       "dimension": "Ges",
       "stufen": [
-        "Eine eigene Haltung ist nicht erkennbar.",
-        "Eine Haltung ist angedeutet, bleibt aber unklar oder unbegründet.",
-        "Die eigene Haltung ist klar erkennbar und in Ich-Form benannt.",
-        "Begründete Haltung in Ich-Form; das Spannungsfeld ist anerkannt, ebenso, was andere zu Recht anders sehen."
+        "Auf dem Plakat ist keine Haltung erkennbar.",
+        "Die Haltung bleibt unklar oder ohne Grund.",
+        "Satz 1 nennt die Haltung in Ich-Form.",
+        "Satz 1 gibt den Grund. Satz 4 zeigt, was offen bleibt und was andere anders sehen."
       ],
-      "indikator_produkt": "Satz 1: Haltung in Ich-Form (2), mit Grund (3). Satz 4: auch, was andere anders sehen (3)."
+      "indikator_produkt": "Satz 1 nennt Haltung und Grund, Satz 4 lässt eine andere Sicht zu."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 6 zeigt einen fertigen Plakat-Entwurf mit Werkkommentar; die Satzanfänge auf S. 2 helfen beim Ich-Satz.",
+    "scaffold_90": "Das Beispiel auf S. 8 zeigt Bild und Kommentar. Nutzen Sie den Ich-Satz aus LF2 (S. 4).",
     "scaffold_100": "Setzen Sie Ihren Entwurf digital um oder beschreiben Sie Ihr Bild einer Bild-KI. Prüfen Sie: Zeigt das Ergebnis noch Ihre Haltung?"
   },
   "methoden": [
@@ -450,12 +449,12 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Sind drei Stellen markiert, und nennt Satz 2 meine Mittel?",
-      "Habe ich entschieden, wie deutlich mein Plakat wird, und sagt Satz 4, was ich offen lasse?"
+      "Zeigen drei Kreise die Mittel? Erklärt Satz 2 ihre Wirkung?",
+      "Passt die Schlagzeile? Sagt Satz 4, was offen bleibt?"
     ],
     "mitnahme": [
-      "Mittel, die eine Haltung sichtbar machen",
-      "Wie deutlich ich etwas zeige – und warum",
+      "Mittel für meine Haltung",
+      "Wie deutlich ich werde – und warum",
       "Mir noch unklar"
     ],
     "loesung": {
@@ -527,25 +526,25 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: drei Mittel erklärt, zwei Werte notiert",
-        "LF2: Haltung als Ich-Satz, Bildidee geordnet",
-        "LF4: Entscheid zur Deutlichkeit begründet"
+        "LF1: drei Mittel und zwei Werte",
+        "LF2: Ich-Satz und geordnete Bildidee",
+        "LF4: Deutlichkeit begründet"
       ]
     },
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster S. 3: alle leeren Zeilen gefüllt, mit Fundstelle",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "a) Funde zu Plakaten oder Wandbildern belegt",
+        "b) auf mein Plakat übertragen",
+        "c) Mittel und Wirkung für Satz 2 notiert"
       ]
     },
     {
       "produkt": "Plakat-Entwurf (Abgabe)",
       "vollstaendig_wenn": [
-        "Bildskizze und Schlagzeile (höchstens 8 Wörter)",
-        "Drei Stellen markiert: Bildaufbau, Symbol, Wortwahl",
-        "Werkkommentar in vier Sätzen"
+        "Skizze und Schlagzeile (höchstens 8 Wörter)",
+        "Drei Kreise für die drei Mittel",
+        "Vier Sätze Werkkommentar"
       ]
     },
     {
@@ -566,7 +565,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4 entscheiden, Plakat-Entwurf beginnen",
+      "text": "LF3: Beispiele auswerten; LF4: Deutlichkeit wählen; Entwurf beginnen",
       "aktiv": false
     },
     {
@@ -596,7 +595,7 @@
     },
     {
       "sk": 12,
-      "wo": "Produkt (S. 7) + handlungsprodukt.schritte[4] — mit einem gestalteten Beitrag an einem Ort mitreden, an dem viele vorbeigehen"
+      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — mit einem gestalteten Beitrag an einem Ort mitreden, an dem viele vorbeigehen"
     }
   ],
   "spuren": {
@@ -606,95 +605,97 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 12.1 | S. 293-294",
-          "text": "Welche Haltung zeigen die zwei Plakate (im Buch, S. 293), und was sagt der Text (S. 293–294) über ihre Zeit? Befund in zwei bis drei Sätzen: Mit welchen Mitteln arbeiten die Plakate, und was leiten Sie für Ihr Plakat ab?",
+          "text": "Schreiben Sie zu LF2 zwei Sätze: Welches Mittel übernehmen Sie aus einem Beispiel im Lehrmittel (S. 293), und was soll es bei Ihrem Publikum bewirken?",
           "liefert": "Belegte Mittel und ihre Wirkung",
-          "antwortform": "raster",
-          "raster": {
-            "knoten_ref": "Kap. 12.1 | S. 293-294",
-            "auftrag": "Lesen Sie Kap. 12.1, S. 293–294; die Plakate stehen auf S. 293. Zeile 1 ist ein Beispiel. Füllen Sie drei Zeilen: Plakat rechts, zwei Aussagen aus dem Text. «Absatz» = Seite und Stelle. «→ Begriff»: LF1 oder Glossar.",
-            "spalten": [
-              "Absatz",
-              "Kernaussage",
-              "Beleg / Beispiel",
-              "→ Begriff"
-            ],
-            "zeilen": 4,
-            "beispielzeile": [
-              "S. 293, Plakat links",
-              "ist gegen das Stimmrecht",
-              "Plakat von 1946",
-              "Haltung"
-            ]
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Die Beispielzeile zeigt, wie eine Zeile aussieht — füllen Sie drei weitere.",
-              "S. 293: zwei Plakate und der Text darüber. S. 294, oben: Rollen früher, Artikel von 1981."
+              "Nutzen Sie einen Fund aus a) und Ihre Bildidee aus LF2."
             ],
             "satzanfaenge": [
-              "«Das Plakat von … zeigt die Haltung, dass …»",
-              "«Als Mittel sehe ich auf dem Plakat im Buch …»",
-              "«Für mein Plakat übernehme ich …, weil …»"
+              "«Für mein Plakat nutze ich …, damit …»"
             ],
-            "produkt": "Der Befund sagt, welche Mittel Sie einsetzen: Daraus wird Satz 2 des Werkkommentars (Schritt 03)."
+            "produkt": "Start für Satz 2 im Werkkommentar; die übrigen Mittel ergänzen Sie in Schritt 03."
           },
           "loesung": {
-            "kern": "Zwei Plakate, zwei Haltungen, geprägt von ihrer Zeit",
+            "kern": "Plakate und Rollenbilder im Vergleich",
             "quelle_ref": "Kap. 12.1 | S. 293-294",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-04",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Zwei Abstimmungsplakate zum Frauenstimmrecht; die Bildlegende nennt nur die Jahre (links 1946, rechts 1953). Laut Bildbeschreibung lehnt das linke ab, das rechte wirbt dafür: am Buch prüfen. Text: Stimmrecht im Bund erst 1971, im letzten Kanton 1990.",
-                "quelle": "Kap. 12.1, S. 293"
+                "label": "a)",
+                "text": "S. 293: 1946 gegen Stimmrecht (z. B. verschränkte Arme, «NEIN!»), 1953 dafür (z. B. erhobene Hand, «Ja» – Bilddetails laut Bildbeschreibung, am Original prüfen). Stimmrecht Bund 1971, letzter Kanton 1990 (S. 293). S. 294: Rollenbild früher (Mann verdient, Frau Haushalt/Mutter), Gleichstellungsartikel 1981. Deutung: 1946 stützt das alte Rollenbild, 1953 stellt es infrage.",
+                "quelle": "Kap. 12.1, S. 293–294"
               },
               {
-                "label": "Auch gültig",
-                "text": "Früher: Mann als Oberhaupt und Verdiener, Frau als Hausfrau und Mutter. Im 20. Jahrhundert infrage gestellt; seit 1981 steht der Gleichstellungsartikel in der Bundesverfassung.",
-                "quelle": "Kap. 12.1, S. 294"
+                "label": "b)",
+                "text": "Eigene Beobachtung: Ein kurzer Satz fällt beim Vorbeigehen eher auf. In der Pause könnten sich andere durch einen Vorwurf angegriffen fühlen.",
+                "quelle": "Situation; S. 293"
               },
               {
-                "label": "Begriffe",
-                "text": "Haltung: LF2. Rollenbild, Gleichstellung: Glossar. Mittel der Plakate (etwa Figur als Symbol, wenige Wörter als Wortwahl): eigene Beobachtung am Buch; gilt, wenn die Stelle gezeigt wird."
+                "label": "c) Beispiel",
+                "text": "Wie auf S. 293 setze ich eine Figur und wenige Wörter ein. Ein leerer Stuhl steht bei mir für das Gespräch, das fehlt.",
+                "quelle": "LF2; S. 293"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig, wenn er beide Haltungen nennt, sie mit ihrer Zeit verbindet (Deutung), ein Mittel nennt und eine Folge fürs eigene Plakat zieht (eigene Übertragung)."
-              },
-              {
-                "label": "Am Buch prüfen",
-                "text": "Bildbeschreibung der Kapiteldatei maschinell erzeugt; darum kein Plakattext. Zahlen von S. 294 nicht ins Raster."
+                "label": "Gut, wenn",
+                "text": "Beide Haltungen mit einem Bilddetail belegt, Rollenbild als Kontext gedeutet, ein Mittel und seine Wirkung aufs eigene Plakat übertragen.",
+                "quelle": "S. 293–294; LF2"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "S. 293, Plakat links",
-                "ist gegen das Stimmrecht",
-                "Plakat von 1946",
-                "Haltung"
-              ],
-              [
-                "S. 293, Plakat rechts",
-                "wirbt für das Stimmrecht (laut Bildbeschreibung, am Buch prüfen)",
-                "Plakat von 1953 (Bildlegende)",
-                "Haltung; Mittel nach eigener Beobachtung am Buch"
-              ],
-              [
-                "S. 293, Text über den Plakaten",
-                "Stimmrecht für Frauen kam spät",
-                "im Bund 1971, im letzten Kanton 1990",
-                "Gleichstellung"
-              ],
-              [
-                "S. 294, oben",
-                "früher feste Rollen für Mann und Frau",
-                "Mann verdient, Frau führt den Haushalt",
-                "Rollenbild"
+            ]
+          },
+          "anlass": "«Ich weiss nicht, wie ich das zeige.»",
+          "fragen": [
+            "Welche Haltung zeigen die zwei Plakate (S. 293, je Jahr und Detail)? Wie passt das zum damaligen Rollenbild und zum Stimmrecht (S. 293–294)?",
+            "Wer sieht Ihr Plakat im Gang? Welches Detail Ihrer Bildidee könnte diesen Menschen auffallen, und warum?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "S. 293 nennt die Jahre. S. 294 oben erklärt frühere Rollen."
               ]
+            },
+            {
+              "strategien": [
+                "Denken Sie daran, wie lange jemand im Gang hinschaut."
+              ],
+              "satzanfaenge": [
+                "«Im Schulgang könnte … auffallen, weil …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Fundstelle (Seite)",
+                "Haltung oder Kontext",
+                "Detail oder Deutung"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "beide Plakate (Jahr, Detail) erfasst",
+              "Rollenbild und Stimmrecht mit Seite verknüpft"
             ],
-            "befund": "Laut Bildbeschreibung (am Buch prüfen) zeigen die Plakate zwei Haltungen zur selben Frage: 1946 dagegen, 1953 dafür. Deutung: Hinter beiden steht ein Rollenbild ihrer Zeit, das sich geändert hat (S. 294). Eigene Beobachtung am Buch: Beide arbeiten mit einer Figur und wenigen Wörtern. Eigene Übertragung: Für mein Plakat wähle ich ein Symbol, das Lernende und Lehrpersonen heute sofort lesen können."
-          }
+            [
+              "Publikum und ein Detail der Bildidee genannt",
+              "Wirkung begründet"
+            ]
+          ],
+          "fertig_wenn": [
+            "ein Mittel aus dem Lehrmittel benannt",
+            "Bezug zum eigenen Plakat hergestellt"
+          ],
+          "abschnitt": {
+            "kap": "12.1",
+            "seiten": "S. 293–294",
+            "thema": "Abstimmungsplakate und Rollenbilder"
+          },
+          "auftrag": "Lesen Sie Kap. 12.1, S. 293–294 (oben), und betrachten Sie die Plakate. Notieren Sie Stichwörter zu a) und b)."
         },
         {
           "nr": 4,
@@ -708,12 +709,11 @@
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Karte «Auswählen, was ich zeige» (S. 6): Ihr Gegenüber ist, wer im Gang vorbeigeht."
+              "Denken Sie an die Menschen, die im Gang vorbeigehen."
             ],
             "satzanfaenge": [
-              "«Das Lehrmittel sagt über die Mittel, dass …»",
-              "«Bei meinem Plakat passt das nicht ganz, weil …»",
-              "«Ich entscheide mich für …, weil …; offen lasse ich …»"
+              "«Eine klare Schlagzeile kann …, eine Frage kann …»",
+              "«Ich wähle …, weil … Offen bleibt …»"
             ],
             "produkt": "Der Entscheid bestimmt die Schlagzeile und wird zu Satz 3 und 4 des Werkkommentars (Schritt 04)."
           },
@@ -730,7 +730,11 @@
               "beispiel_pol_2": "Ich finde, in der Pause sollten wir miteinander reden, weil mir Gemeinschaft wichtig ist. Kap. 7.1 (S. 188) nennt Bildaufbau und Symbolisierung als Arten der Bildmanipulation in Medien. Das passt nur halb: Mein Bild täuscht nicht; dass beides auf einem Plakat erlaubte Mittel sind, ist eigene Übertragung. Ich entscheide mich für eine Schlagzeile, die fragt und die Antwort offen lässt: «Wer sitzt hier eigentlich noch?», dazu ein leerer Stuhl am Pausentisch. So greife ich niemanden an. Der Preis: Wer rasch vorbeigeht, versteht es vielleicht nicht. Wer in der Pause Ruhe braucht, hat auch recht. Annahme: Im Gang bleiben einige vor den Plakaten stehen.",
               "nicht_tragfaehig": "Ein Entscheid ohne Bezug auf ein Mittel aus Kap. 7.1, ohne Grenze des Modells oder ohne einen Satz dazu, was für die andere Möglichkeit spricht."
             }
-          }
+          },
+          "fertig_wenn": [
+            "beide Möglichkeiten mit je einer Wirkung verglichen",
+            "Schlagzeile gewählt und Entscheid begründet"
+          ]
         }
       ],
       "kasten_s4": {
@@ -738,10 +742,10 @@
         "titel": "Denkhilfe zu LF4",
         "spalten": [
           "Was Kap. 7.1 sagt",
-          "Wo es bei mir nicht passt",
-          "Mein Entscheid und warum"
+          "Grenze des Modells",
+          "Entscheid und Grund"
         ],
-        "hinweis": "Füllen Sie mindestens zwei Zeilen; die dritte ist frei. Aus Spalte 1 und 2 muss folgen, was Sie in Spalte 3 entscheiden.",
+        "hinweis": "Notieren Sie eine Möglichkeit je Fund. Wählen Sie danach und begründen Sie Ihren Entscheid.",
         "loesung_zeilen": [
           [
             "Ein Wort kann Partei ergreifen (S. 188)",
@@ -756,126 +760,149 @@
         ]
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zu Kap. 12.1 (S. 3)",
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für Plakate und Kapiteltext (S. 5)",
         "beispiel": [
-          "Erfunden: S. 12, Abs. 2 · Verein wählt neues Logo · altes Logo von 1980 · → Symbol"
+          "Beispiel: Frage zum Thema stellen · Stichwort notieren (Seitenzahl)."
         ]
       },
-      "scaffold_90": "Die ausgefüllte Beispielzeile im Raster (S. 3) und das Beispiel auf S. 6 zeigen, wie eine Zeile und ein Plakat-Entwurf aussehen."
+      "scaffold_90": "Nutzen Sie die Fundzeilen auf S. 5 und das Plakatbeispiel auf S. 8.",
+      "bruecke": [
+        "«Im Lehrmittel (S. …) sehe oder lese ich …»",
+        "«Für mein Plakat nutze ich deshalb …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für Plakate und Kapiteltext",
+          "kurz_beispiel": "Beispiel: Frage zum Thema stellen · Stichwort notieren (Seitenzahl)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für den Entscheid zur Schlagzeile",
+          "kurz_beispiel": "Ich wähle eine Frage. Sie macht neugierig. Am Aushang bleiben Leute stehen."
+        }
+      }
     },
     "mit_medien": {
       "leitfragen": [
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Mit welchen Mitteln zeigen die Werke in der Quelle eine Haltung, und was lösen sie bei den Menschen vor Ort aus? Halten Sie im Befund in zwei bis drei Sätzen fest, was Sie daraus für Ihr Plakat ableiten.",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie zu LF2 zwei Sätze: Welches Mittel aus dem Beitrag übernehmen Sie für Ihr Plakat, und was soll es bei Ihrem Publikum bewirken?",
           "liefert": "Belegte Mittel und ihre Wirkung",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-241a-pflicht",
-            "spalten": [
-              "Bild",
-              "Ton",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Vier Zeilen: je ein Werk oder eine Aussage über ein Werk.",
-              "Begriff: auch Wirkung, Ort, Raum für Deutung. Wortwahl: nicht im Video."
+              "Nutzen Sie einen Fund aus a) und Ihre Bildidee aus LF2."
             ],
             "satzanfaenge": [
-              "«Das Werk bei … (Zeitmarke) zeigt seine Haltung durch …»",
-              "«Die Menschen vor Ort sagen dazu, dass …»",
-              "«Für mein Plakat übernehme ich …, weil …»"
+              "«Für mein Plakat nutze ich …, damit …»"
             ],
-            "produkt": "Der Befund sagt, welche Mittel Sie einsetzen: Daraus wird Satz 2 des Werkkommentars (Schritt 03)."
+            "produkt": "Start für Satz 2 im Werkkommentar; die übrigen Mittel ergänzen Sie in Schritt 03."
           },
           "loesung": {
-            "kern": "Symbol, Ort und Motiv – und was sie auslösen",
+            "kern": "Motiv, Symbol und Ort wirken mit",
             "quelle_ref": "q-241a-pflicht",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-04",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "Symbol: Wandbild, im Ort nach einem ungleichen Zweikampf benannt (00:33); eine Stimme vor Ort sagt, alle verstünden das Zeichen (00:50–00:53). Ort: Standort gehört zur Aussage (01:28). Motiv: Menschen, die weiterleben (01:56–02:05).",
-                "quelle": "Quelle, 00:33–02:05"
+                "label": "a)",
+                "text": "00:33–00:53: Werk an Ruine, Kulturleiterin: alle verstehen Symbolik (→ Symbol). 01:18–01:33: Stimmen streiten über Museum vs. Ruine; eine nennt Standort Teil der Botschaft (→ Ort/Wirkung). 01:56–02:05: Reporter: Motive zeigen Weiterleben trotz Zerstörung (→ Auswahl, Deutung).",
+                "quelle": "00:33–02:05"
               },
               {
-                "label": "Auch gültig",
-                "text": "Deutung: Wirkung hängt am Ort; der Bürgermeister plant, ein Bild auf einem Platz aufzustellen (02:38–02:43). Den Sinn eines Werks nennt der Reporter (03:21–03:35).",
-                "quelle": "Quelle, 02:17–03:35"
+                "label": "b)",
+                "text": "Eigene Übertragung: Auch der Schulgang zählt. Wer vorbeigeht, sieht das Bild kurz und kennt die Pause.",
+                "quelle": "01:23–01:33; Situation"
               },
               {
-                "label": "Begriffe",
-                "text": "Symbol: Wort der Quelle (00:50). Auswahl, Bildaufbau, Raum für Deutung: Deutung. Ort, Wandbild: Glossar. Wortwahl: kein Beispiel."
+                "label": "c) Beispiel",
+                "text": "Wie beim Symbol um 00:50 steht ein Gegenstand für etwas: Mein leerer Stuhl zeigt fehlende Gespräche.",
+                "quelle": "00:50–00:53; LF2"
               },
               {
-                "label": "Befund",
-                "text": "Tragfähig: zwei Mittel mit Zeitmarke, ihre Wirkung, eine Folge fürs eigene Plakat."
+                "label": "Gut, wenn",
+                "text": "Drei Funde mit Rolle, Marke und Begriff; Deutung benannt; Mittel + Wirkung fürs Plakat. Auch Reporter-Deutung (03:21–03:35) gilt.",
+                "quelle": "LF2; 00:33–03:35"
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Gorilla hält scheinbar einen Rollladen hoch, Tiere entkommen (00:39). Zoo-Mitarbeiterin freut sich (01:08). Orte: Hauswand, Brücke, Imbiss (01:23–01:48). Alle rätseln (03:01–03:07).",
-                "quelle": "Ersatzquelle, 00:39–03:07"
+                "text": "00:39–00:49: Tiere am Zootor (→ Symbol); 01:08: Zoo-Mitarbeiterin erfreut (→ Wirkung); 01:23–01:48: Orte (→ Ort); 03:01–03:07: Botschaft offen (→ Raum für Deutung).",
+                "quelle": "00:39–03:07"
               },
               {
-                "label": "Stand",
-                "text": "Quelle 09.05.2023, Ersatz 13.08.2024. «Bild» aus dem Ton erschlossen, nicht gesehen."
+                "label": "Hinweis",
+                "text": "Untertitel belegen den Ton. Bilddetails beim Ansehen prüfen.",
+                "quelle": "Archivuntertitel"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "00:33 · Wandbild an einer Ruine",
-                "00:50 Stimme vor Ort (Kulturleiterin): Alle verstünden das Zeichen",
-                "klare Haltung: der Kleine steht für das eigene Land",
-                "Symbol"
-              ],
-              [
-                "01:05 · Werk zwischen Ruinen",
-                "01:28 Stimme vor Ort: Der Standort gehört dazu",
-                "der Ort trägt die Aussage mit",
-                "Ort; Bildaufbau (Deutung)"
-              ],
-              [
-                "01:56 · mehrere Werke in der Region",
-                "Reporter: Jedes erzählt von Menschen, die weiterleben",
-                "die Haltung liegt in der Wahl des Motivs",
-                "Auswahl (Deutung)"
-              ],
-              [
-                "03:21 · Werk auf dem zentralen Platz (Bild nicht gesehen)",
-                "Reporter sagt, woran es erinnern soll",
-                "den Sinn nennt der Bericht (Deutung durch den Reporter)",
-                "Raum für Deutung (Deutung)"
+            ]
+          },
+          "anlass": "«Ich weiss nicht, wie ich das zeige.»",
+          "fragen": [
+            "Notieren Sie drei Funde mit Zeitmarke und Rolle: Was zeigt ein Wandbild, was wird gesagt, und was bewirken Motiv oder Ort? Ordnen Sie je einen Begriff zu.",
+            "Wer sieht Ihr Plakat im Gang? Was kann der Ort für seine Wirkung ändern? Nutzen Sie einen Fund aus dem Beitrag."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Beim zweiten Sehen die Zeitmarken notieren."
               ]
+            },
+            {
+              "strategien": [
+                "Unterscheiden Sie die Wirkung im Beitrag und im Schulgang."
+              ],
+              "satzanfaenge": [
+                "«Im Schulgang könnte … auffallen, weil …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Zeitmarke und Rolle",
+                "Bild und Aussage",
+                "Wirkung und Begriff"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "drei Funde mit Zeitmarke und Rolle notiert",
+              "je Bild/Aussage mit Wirkung und Begriff verknüpft"
             ],
-            "befund": "Die Quelle nennt drei Mittel: ein Symbol, das laut einer Stimme vor Ort alle verstehen (00:50–00:53), den Ort (01:28) und die Wahl des Motivs (01:56). Die Menschen vor Ort lesen das erste Werk als Zeichen für ihr Land und sind uneins, ob es am Ort bleiben soll (01:18–01:33). Eigene Übertragung: Für mein Plakat wähle ich ein Symbol, das im Gang alle sofort verstehen."
-          }
+            [
+              "einen Fund auf Ort und Publikum übertragen",
+              "Wirkung begründet"
+            ]
+          ],
+          "fertig_wenn": [
+            "ein Mittel und seine Wirkung benannt",
+            "Bezug zum eigenen Plakat hergestellt"
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 7.1 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Kap. 7.1: Mittel, die lenken. Quelle: ein Zeichen, das laut einer Frau dort alle verstehen, und Werke, die der Bericht erklärt. Sagt Ihre Schlagzeile klar, was Sie denken – oder lässt Ihr Plakat Raum für eigene Deutung?",
+          "text": "Kap. 7.1 (S. 188) nennt Mittel, die lenken. Die Quelle zeigt Werke, deren Botschaft klar oder offen gelesen wird. Sagt Ihre Schlagzeile klar, was Sie denken – oder lässt Ihr Plakat Raum für eigene Deutung?",
           "liefert": "Entscheid zur Deutlichkeit mit Begründung",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
               "Notieren Sie je einen Satz mit Fundstelle: zum Lehrmittel (Seite), zur Quelle (Zeitmarke).",
-              "Karte «Auswählen, was ich zeige» (S. 6): Ihr Gegenüber ist, wer im Gang vorbeigeht."
+              "Denken Sie an die Menschen, die im Gang vorbeigehen."
             ],
             "satzanfaenge": [
-              "«Laut Lehrmittel lenkt ein Beitrag durch …»",
-              "«Die Quelle zeigt bei … (Zeitmarke), dass …»",
-              "«Ich entscheide mich für …, weil …; offen lasse ich …»"
+              "«Eine klare Schlagzeile kann …, eine Frage kann …»",
+              "«Ich wähle …, weil … Offen bleibt …»"
             ],
             "produkt": "Der Entscheid bestimmt die Schlagzeile und wird zu Satz 3 und 4 des Werkkommentars (Schritt 04)."
           },
@@ -884,15 +911,19 @@
             "erwartungshorizont": {
               "gut_wenn": [
                 "nennt aus Kap. 7.1, S. 188 ein Mittel und was es bewirkt (etwa: ein Wort ergreift Partei)",
-                "nennt aus der Quelle mit Zeitmarke das Werk, dessen Zeichen laut einer Stimme vor Ort alle verstehen (00:50–00:53), oder ein Werk, dessen Sinn der Reporter benennt (03:21–03:35)",
+                "nennt aus der Quelle mit Zeitmarke die Lesart der Kulturleiterin zum für sie klaren Zeichen (00:45–00:53) oder die Deutung des Reporters am Majdan (03:21–03:35; unterscheidet, was am Werk sichtbar ist und was die Reportage deutet) – mit Ersatzquelle: offene Frage zur Botschaft (03:01–03:07), klarer Pol über Kap. 7.1 oder Rückblick (02:24–02:41)",
                 "entscheidet in Ich-Form für eine der zwei Möglichkeiten (klare Aussage oder Frage) und begründet mit Ort und Gegenüber",
                 "anerkennt, was für die andere Möglichkeit spricht und was andere zu Recht anders sehen"
               ],
-              "beispiel_pol_1": "Ich finde, in der Pause sollten wir miteinander reden, weil mir Gemeinschaft wichtig ist. Nach Kap. 7.1 (S. 188) ergreift schon ein Wort Partei. Die Quelle nennt ein Werk, dessen Zeichen laut einer Stimme vor Ort alle verstehen (00:50). So klar soll mein Plakat sein: Meine Schlagzeile sagt, was ich denke: «Schau auf, wir sind auch noch da.» Im Gang gehen alle rasch vorbei. Einige fühlen sich vielleicht angegriffen; sie haben recht damit, dass das Handy auch Erholung ist. Darum zeigt mein Bild niemanden aus der Klasse.",
-              "beispiel_pol_2": "Ich finde, in der Pause sollten wir miteinander reden, weil mir Gemeinschaft wichtig ist. Kap. 7.1 (S. 188) nennt Bildaufbau und Symbolisierung als Arten der Bildmanipulation in Medien; auf einem Plakat sind es erlaubte Mittel (eigene Übertragung). In der Quelle nennt bei einem Werk erst der Reporter den Sinn (03:21–03:35; Deutung durch den Reporter, Bild nicht gesehen). Meine Schlagzeile fragt und lässt die Antwort offen: «Wer sitzt hier eigentlich noch?», dazu ein leerer Stuhl am Pausentisch. So greife ich niemanden an. Der Preis: Wer rasch vorbeigeht, versteht es vielleicht nicht. Wer Ruhe braucht, hat auch recht.",
+              "beispiel_pol_1": "Ich finde, in der Pause sollten wir miteinander reden, weil mir Gemeinschaft wichtig ist. Nach Kap. 7.1 (S. 188) ergreift schon ein Wort Partei. Die Quelle nennt ein Werk, dessen Zeichen laut Kulturleiterin alle verstehen (00:45–00:53). So klar soll mein Plakat sein: Meine Schlagzeile sagt, was ich denke: «Schau auf, wir sind auch noch da.» Im Gang gehen alle rasch vorbei. Einige fühlen sich vielleicht angegriffen; sie haben recht damit, dass das Handy auch Erholung ist. Darum zeigt mein Bild niemanden aus der Klasse.",
+              "beispiel_pol_2": "Ich finde, in der Pause sollten wir miteinander reden, weil mir Gemeinschaft wichtig ist. Kap. 7.1 (S. 188) nennt Bildaufbau und Symbolisierung als Arten der Bildmanipulation in Medien; auf einem Plakat sind es erlaubte Mittel (eigene Übertragung). In der Quelle deutet der Reporter das Werk am Majdan selbst, ohne eine Stimme aus dem Publikum (03:21–03:35; Deutung durch den Reporter, Bild nicht gesehen). Meine Schlagzeile fragt und lässt die Antwort offen: «Wer sitzt hier eigentlich noch?», dazu ein leerer Stuhl am Pausentisch. So greife ich niemanden an. Der Preis: Wer rasch vorbeigeht, versteht es vielleicht nicht. Wer Ruhe braucht, hat auch recht.",
               "nicht_tragfaehig": "Ein Entscheid, der nur eine Seite nennt, ohne Fundstelle (Seite oder Zeitmarke) auskommt oder nicht sagt, was für die andere Möglichkeit spricht."
             }
-          }
+          },
+          "fertig_wenn": [
+            "beide Möglichkeiten mit je einer Wirkung verglichen",
+            "Schlagzeile gewählt und Entscheid begründet"
+          ]
         }
       ],
       "quellen": [
@@ -903,16 +934,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie das Video an (QR-Seite = Seite hinter dem QR-Code). Vier Zeilen: Bild (vorn Zeitmarke mm:ss, dann was zu sehen ist), Ton (wer spricht und was), Aussage (was das Werk damit zeigt), Begriff (LF1 oder Glossar).",
-          "raster": {
-            "spalten": [
-              "Bild",
-              "Ton",
-              "Aussage",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Sehen Sie den Beitrag auf der QR-Seite. Halten Sie zu a) drei Funde fest. Übertragen Sie einen davon in b) auf Ihr Plakat."
         },
         {
           "ref": "q-241a-vertiefung-1",
@@ -932,13 +954,75 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für Bild, Ton und Zeitmarke (S. 5)",
+        "kurz_beispiel": "Beispiel (Skulptur im Park): Zeitmarke · Besucherin · Motiv und Wirkung · Deutung.",
         "beispiel": [
-          "Erfunden: 00:40 Trikot am Zaun · Trainerin: «Für Lena» · Team hält zusammen · → Symbol"
+          "Beispiel (Skulptur im Park): Zeitmarke · Besucherin · Motiv und Wirkung · Deutung."
         ]
       },
-      "scaffold_90": "Sehen Sie den Anfang gemeinsam an und füllen Sie die erste Rasterzeile zusammen; das Beispiel auf S. 6 zeigt einen fertigen Plakat-Entwurf."
+      "scaffold_90": "Nutzen Sie die Fundzeilen auf S. 5 und das Plakatbeispiel auf S. 8.",
+      "bruecke": [
+        "«Bei … (Zeitmarke) zeigt sich …»",
+        "«Für mein Plakat nutze ich deshalb …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für Bild, Ton und Zeitmarke",
+          "kurz_beispiel": "Beispiel (Skulptur im Park): Zeitmarke · Besucherin · Motiv und Wirkung · Deutung."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für den Entscheid zur Schlagzeile",
+          "kurz_beispiel": "Ich wähle eine Frage. Sie macht neugierig. Am Aushang bleiben Leute stehen."
+        }
+      },
+      "woerter_quelle": [
+        {
+          "wort": "anonym",
+          "erklaerung": "der Name ist unbekannt"
+        },
+        {
+          "wort": "Symbolik",
+          "erklaerung": "was ein Bildzeichen bedeutet"
+        },
+        {
+          "wort": "Pavillon",
+          "erklaerung": "kleiner Bau als Schutz"
+        }
+      ]
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Kulturtag",
+      "erklaerung": "Tag mit Kunst und Kultur"
+    },
+    {
+      "wort": "Schlagzeile",
+      "erklaerung": "kurzer Satz in grosser Schrift"
+    },
+    {
+      "wort": "anecken",
+      "erklaerung": "bei anderen schlecht ankommen"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Mittel auf dem Plakat",
+      "kurz_beispiel": "Ein Symbol ist ein Zeichen: Ein Schlüssel kann für Zugang stehen."
+    },
+    "lf2": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Motiv und Anordnung",
+      "kurz_beispiel": "Oben: Fenster. Vorn: Schlüssel. Hinten: Tür."
+    },
+    "produkt": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die Bildskizze und den Werkkommentar",
+      "kurz_beispiel": "Bildidee: Schlüssel vorn. Wirkung: Neugier. Offen: Welche Tür?"
     }
   }
 }

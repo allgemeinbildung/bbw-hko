@@ -54,25 +54,25 @@
   "glossar": [
     {
       "begriff": "Menschenrecht",
-      "definition": "Recht, das allen Menschen zusteht, gleich welcher Herkunft.",
+      "definition": "Recht, das allen Menschen zusteht.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "politisches Recht",
-      "definition": "Recht, im Staat mitzuentscheiden; für Schweizer/innen ab 18.",
+      "definition": "Recht, im Staat mitzuentscheiden (Regeln je Ebene).",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "Stimmrecht",
-      "definition": "Recht, über eine Sachfrage mit Ja oder Nein abzustimmen.",
+      "definition": "Recht, über Sachfragen mit Ja oder Nein abzustimmen.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "Wahlrecht",
-      "definition": "Recht, Personen zu wählen (aktiv) oder gewählt zu werden (passiv).",
+      "definition": "Recht, zu wählen (aktiv) oder gewählt zu werden (passiv).",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -96,13 +96,13 @@
     },
     {
       "begriff": "Anliegen",
-      "definition": "Was sich ändern soll und für wen – in einem Satz formuliert.",
+      "definition": "Was sich ändern soll und für wen, in einem Satz.",
       "herkunft": "heft",
       "heft": "A"
     },
     {
       "begriff": "Kenntnisnahme",
-      "definition": "Behörde muss eine Petition zur Kenntnis nehmen, nicht beantworten.",
+      "definition": "Behörde muss eine Petition beachten, nicht beantworten.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -128,39 +128,39 @@
     },
     {
       "begriff": "Vorstoss",
-      "definition": "Antrag eines Ratsmitglieds, über den der Rat entscheiden muss.",
+      "definition": "Antrag eines gewählten Ratsmitglieds (z. B. im Kantonsrat).",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
     },
     {
       "begriff": "Interessengruppe",
-      "definition": "Gruppe, die gemeinsame Interessen vertritt, ohne gewählt zu sein.",
+      "definition": "Gruppe, die gemeinsame Interessen in der Politik vertritt.",
       "herkunft": "quelle",
       "heft": "A",
       "spur": "mit_medien"
     },
     {
       "begriff": "Position",
-      "definition": "Die eigene Haltung zu einer strittigen Frage, in Ich-Form.",
+      "definition": "Eigene Haltung zu einer Streitfrage, in Ich-Form.",
       "herkunft": "heft",
       "heft": "B"
     },
     {
       "begriff": "Behauptung",
-      "definition": "Erster Teil im 3B-Schema: der Satz, der sagt, was ich vertrete.",
+      "definition": "1. Teil im 3B-Schema: der Satz, den ich vertrete.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Begründung",
-      "definition": "Zweiter Teil im 3B-Schema: warum die Behauptung zutrifft.",
+      "definition": "2. Teil im 3B-Schema: warum die Behauptung stimmt.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Beispiel",
-      "definition": "Dritter Teil im 3B-Schema: ein Fall, der die Begründung stützt.",
+      "definition": "3. Teil im 3B-Schema: ein Fall, der den Grund stützt.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
@@ -172,13 +172,13 @@
     },
     {
       "begriff": "Killerphrase",
-      "definition": "Scheinargument, das Widerspruch abwürgen soll, statt zu überzeugen.",
+      "definition": "Scheinargument, das Widerspruch abwürgt statt überzeugt.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Diskussionsregel",
-      "definition": "Abmachung für faires Diskutieren, z. B. zuhören und zurückfragen.",
+      "definition": "Abmachung für faires Diskutieren (z. B. zurückfragen).",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
@@ -282,23 +282,23 @@
     "schritte": [
       {
         "label": "01 Auswertung",
-        "hint": "Halten Sie in drei Spalten fest: was das Schreiben sagt, was es für uns heisst, wer entscheidet und wo wir ansetzen."
+        "hint": "Halten Sie auf A2 in drei Spalten fest, was im Schreiben steht, was es für Sie heisst und wer entscheidet."
       },
       {
         "label": "02 Wege prüfen",
-        "hint": "Sammeln Sie wie in Heft A (S. 7) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
+        "hint": "Sammeln Sie wie in Heft A (S. 7 und 9) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
       },
       {
         "label": "03 Position und Einwand",
-        "hint": "Notieren Sie wie in Heft B (S. 7) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
+        "hint": "Notieren Sie wie in Heft B (S. 4, 7 und 9) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
       },
       {
         "label": "04 Vorschlag festlegen",
-        "hint": "Wählen Sie einen Weg und begründen Sie, warum er mehr bewirkt und wer ihn mittragen kann."
+        "hint": "Wählen Sie auf A2 eine Option. Warum wirkt sie, und wer trägt sie mit?"
       },
       {
         "label": "05 Statement",
-        "hint": "Planen Sie das Statement in Stichworten, bis zur Bitte an die Runde, und sprechen Sie es frei."
+        "hint": "Planen Sie Ihr Statement auf A3 in Stichworten. Enden Sie mit der Bitte an die Runde und sprechen Sie frei."
       }
     ],
     "abgaben": [
@@ -331,18 +331,18 @@
         "heft": "A",
         "titel": "Mein Anliegen – auf welchem Weg bringe ich es ein?",
         "inhalte": [
-          "Wege mit Voraussetzung und Wirkung (S. 7)",
-          "Gewählter Weg mit Begründung (S. 4, S. 7)",
-          "Raster mit Fundstelle (S. 3)"
+          "Wege mit Voraussetzung und Wirkung (S. 3–4, 9)",
+          "Gewählter Weg mit Begründung (S. 7, 9)",
+          "Belege mit Fundstelle (S. 5–6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Meine Meinung in der Runde vertreten",
         "inhalte": [
-          "Argument nach dem 3B-Schema (S. 7)",
-          "Einwand und Antwort (S. 4, S. 7)",
-          "Rückfrage statt Killerphrase (S. 6)"
+          "Argument nach dem 3B-Schema (S. 4, 9)",
+          "Einwand und Antwort (S. 7, 9)",
+          "Rückfrage statt Killerphrase (S. 3, 5–6)"
         ]
       }
     ],

@@ -91,3 +91,7 @@
 /* Produkt (S. 7): Hinweis grau, Blatt in natürlicher Höhe. */
 .v42-ls-produkt-hinweis { color: var(--ink-soft); }
 .v42-ls-seite > .v42-pb-blatt { flex: 0 0 auto; }
+
+/* Heft 12: Lösung zu «Stimmen aus der Klasse» — Aussage kursiv grau, darunter Urteil und Grund grün. */
+.v42-ls-stimmen .v42-ls-zeile { grid-template-columns: 18mm 1fr; }
+.v42-ls-st-text { display: block; font-style: italic; color: var(--ink-soft); }

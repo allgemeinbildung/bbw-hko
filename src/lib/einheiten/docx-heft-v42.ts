@@ -12,7 +12,8 @@ import { STILE_EINHEIT, sectionProps } from './docx-primitives'
 import { heftPalette, type HeftDocxKontext, type HeftSeiteDocx } from './docx-heft-v42-gemeinsam'
 import { seite1Docx, seite2Docx, seite3Docx, seite4Docx } from './docx-heft-v42-1-4'
 import { seite5Docx, seite6Docx, seite7Docx, seite8Docx } from './docx-heft-v42-5-8'
-import { heftDocCode } from './v42-profil'
+import { SEITEN_12_DOCX } from './docx-heft-12'
+import { heftDocCode, istEba } from './v42-profil'
 
 /** Feste Seitenfolge, Index + 1 = Seitenzahl. */
 const SEITEN: HeftSeiteDocx[] = [seite1Docx, seite2Docx, seite3Docx, seite4Docx, seite5Docx, seite6Docx, seite7Docx, seite8Docx]
@@ -29,7 +30,8 @@ export function buildHeftV42({ sit, set, abteilung, mode, logoPng = null }: Buil
     // Ein Abschnitt je Seite statt Seitenumbrüchen: eine Seite, die überläuft, schiebt
     // so nie die Folgeseite mit — und die Seitenfolge bleibt im Paket abzählbar.
     // Farbbalken, Logo (rund 25 mm breit) und Kopfrand wie im HTML — der Platz geht an die Schrift.
-    sections: SEITEN.map((seite) => ({
+    // Heft 12 (`heft_form: "12"`): Seitenplan Fassung 4; EBA bleibt bei acht Seiten.
+    sections: (sit.heft_form === '12' && !istEba(sit) ? SEITEN_12_DOCX : SEITEN).map((seite) => ({
       ...sectionProps(docCode, docTitel, abteilung, logoPng, { logo: [96, 37], randOben: 24, balken: ctx.akzent }),
       children: seite(ctx),
     })),

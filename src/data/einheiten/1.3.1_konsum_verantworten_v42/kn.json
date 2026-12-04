@@ -23,7 +23,7 @@
       "ort": "eigener Wohnort"
     },
     "emotion_tag": "",
-    "text": "Ich bin im 1. Lehrjahr. Vor mir liegt ein Angebotsblatt aus einem Velogeschäft: E-Bike, Katalogpreis 3900 Franken, in grosser Schrift «0 Prozent Zins», darunter 48 Monatsraten zu 89 Franken. Klein gedruckt stehen 250 Franken Bearbeitungsgebühr, und das Velo gehört bis zur letzten Rate der Leasinggeberin. Der Verkäufer hat mir das Blatt gestern in die Hand gedrückt — gültig bis Samstag. Zwei aus meinem Team fahren dasselbe Modell zur Arbeit. Gleichzeitig wird mein Konto seit dem teureren Handy-Abo schon vor dem 20. eng. Die Zahlen auf dem Blatt und die in meinem Kopf gehen nicht zusammen. Wie gehe ich vor — und warum?",
+    "text": "Ich bin im 1. Lehrjahr und seit Kurzem volljährig. Vor mir liegt ein Angebotsblatt aus einem Velogeschäft: E-Bike, Katalogpreis 4270 Franken, in grosser Schrift «0 Prozent Zins», darunter 48 Monatsraten zu 89 Franken. Klein gedruckt stehen 250 Franken Bearbeitungsgebühr, und das Velo bleibt Eigentum der Leasinggeberin. Der Verkäufer hat mir das Blatt gestern in die Hand gedrückt — gültig bis Samstag. Zwei aus meinem Team fahren dasselbe Modell zur Arbeit. Gleichzeitig wird mein Konto seit dem teureren Handy-Abo schon vor dem 20. eng. Die Zahlen auf dem Blatt und die in meinem Kopf gehen nicht zusammen. Wie gehe ich vor — und warum?",
     "leitfrage": "Wie gehe ich vor — und warum?",
     "aktivierte_trade_offs": [
       "Eigener Massstab vs. sozialer Konsumdruck",
@@ -116,7 +116,7 @@
         {
           "nr": 1,
           "typ": "Erklären",
-          "aufgabe": "Rechnen Sie aus, was das Angebot über die ganze Laufzeit kostet, und erklären Sie, warum die Monatsrate allein nicht aussagt, ob es tragbar ist.",
+          "aufgabe": "Rechnen Sie aus, was das Angebot über die ganze Laufzeit kostet (Lehrmittel Kap. 8.1, S. 194–196), und erklären Sie, warum die Monatsrate allein nicht aussagt, ob es tragbar ist.",
           "k_stufe": 2
         },
         {
@@ -165,7 +165,7 @@
       ],
       "reflexionsfragen": [
         "Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.",
-        "Erklären Sie, wie dieses Prinzip im Leasingangebot der Hybrid-Herausforderung sichtbar wird. Was ist gleich, was ist anders?",
+        "Erklären Sie, wie dieses Prinzip im Leasingangebot der Hybrid-Herausforderung sichtbar wird (Lehrmittel Kap. 8.1, S. 194–196). Was ist gleich, was ist anders?",
         "Wann versagt das Prinzip — und was haben Sie durch die beiden Herausforderungen insgesamt über überlegte Konsumentscheidungen gelernt?"
       ],
       "optional_praesentation": "Kurzpräsentation 5 Min., LP stellt eine Anschlussfrage aus dem Fragepool von Typ 1.",

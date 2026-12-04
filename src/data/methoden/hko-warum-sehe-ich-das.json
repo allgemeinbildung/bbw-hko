@@ -1,0 +1,27 @@
+{
+  "id": "hko-warum-sehe-ich-das",
+  "name": "Warum sehe ich das?",
+  "quelle": "hko",
+  "fuer": "für die Frage, warum mir ein Inhalt im Feed oder Chat angezeigt wird",
+  "schritte": [
+    "Herkunft klären: Konto, dem ich folge, Kontakt, Werbung oder Vorschlag?",
+    "Früheres prüfen: Was habe ich vorher angeschaut, geliked oder gesucht?",
+    "Häufigkeit einordnen: Wie oft und von wem sehe ich ihn?",
+    "Fehlendes suchen: Was zeigt mir der Feed nicht?"
+  ],
+  "ankommt": "Dass mir etwas oft angezeigt wird, sagt nichts darüber, ob es stimmt.",
+  "beispiel": [
+    "Ich habe Velovideos geschaut, jetzt kommen fast nur noch Velovideos.",
+    "Grund: Der Algorithmus wählt nach früher Gesehenem aus. Fehlt: Videos zu anderen Themen."
+  ],
+  "fehler": "Aus der Häufigkeit auf die Wahrheit schliessen. Abhilfe: Erst «Warum sehe ich das?» fragen, dann «Stimmt es?».",
+  "merk": "Erst fragen, warum ich es sehe, dann, ob es stimmt.",
+  "kurz": {
+    "schritte": [
+      "Woher: Konto, Kontakt oder Werbung?",
+      "Was habe ich vorher geschaut oder geliked?",
+      "Oft gezeigt heisst nicht: wahr"
+    ],
+    "beispiel": "Velovideos geschaut, jetzt nur noch Velovideos: Der Algorithmus zeigt mehr vom Gleichen."
+  }
+}

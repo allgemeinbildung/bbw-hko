@@ -106,5 +106,20 @@ export function resolveSpur<T extends SituationJson | null | undefined>(sit: T, 
     out.lernfortschritt = { ...(sit.lernfortschritt ?? {}), scaffold_90: s.scaffold_90 }
   }
 
+  // Heft 12: Spur-Karten über die Kern-Zuteilung legen; Wörter, Brücke und Fundstellen
+  // der Spur einsetzen. Alles nur, wenn die Spur es führt — 8-Seiten-Hefte bleiben gleich.
+  if (s.karten) {
+    out.karten = { ...(sit.karten ?? {}), ...s.karten } as unknown as SituationJson['karten']
+  }
+  if (Array.isArray(s.woerter_quelle)) out.woerter_quelle = s.woerter_quelle
+  if (Array.isArray(s.bruecke)) out.bruecke = s.bruecke
+  const schritte = sit.handlungsprodukt?.schritte
+  if (Array.isArray(s.fundstellen) && Array.isArray(schritte)) {
+    out.handlungsprodukt = {
+      ...sit.handlungsprodukt,
+      schritte: schritte.map((st, i) => (s.fundstellen![i] != null ? { ...st, fundstelle: s.fundstellen![i]! } : st)),
+    }
+  }
+
   return out as T
 }

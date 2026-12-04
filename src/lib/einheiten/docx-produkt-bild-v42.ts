@@ -13,8 +13,10 @@ import {
   AlignmentType, BorderStyle, LineRuleType, TabStopType, VerticalAlign, WidthType,
 } from 'docx'
 import { COLOR, p, tcell } from './docx-primitives'
-import { blockArt, blockGewichte, istZahl, markeForm, tabellenBonus, type MarkeForm } from '../../components/einheiten/docs/heft-v42/produkt-bild'
+import { blockArt, blockGewichte, istZahl, istZahlSpalte, markeForm, tabellenBonus, tabellenSpaltenBreiten, type MarkeForm } from '../../components/einheiten/docs/heft-v42/produkt-bild'
 import type { ProduktBild, ProduktBildBlock } from './types'
+import { grafikDocx } from './docx-produkt-grafik-v42'
+import { grafikArt } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
 
 type Block = Paragraph | Table
 type Groesse = 'klein' | 'gross'
@@ -147,12 +149,10 @@ function tabelleDocx(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, tinte: 
   const zeilen = (b.zeilen || []).filter((z) => z && z.zellen?.length)
   const spalten = Math.max(b.kopf?.length || 0, ...zeilen.map((z) => z.zellen.length))
   const mitMarke = zeilen.some((z) => markeForm(bild, z.marke))
-  // Breiten: Markenspalte schmal, erste Textspalte breit, Zahlenspalten gleich.
   const marke = mitMarke ? 6 : 0
-  const rest = 100 - marke
-  const zahl = spalten > 1 ? Math.round((rest * 0.34) / (spalten - 1)) : 0
-  const erste = rest - zahl * (spalten - 1)
-  const breite = (i: number) => (i === 0 ? erste : zahl)
+  const zahlSpalte = Array.from({ length: spalten }, (_, i) => istZahlSpalte(zeilen, i))
+  const breiten = tabellenSpaltenBreiten(b, spalten, mitMarke)
+  const breite = (i: number) => breiten[i] ?? 0
   const rand = { top: 0, bottom: 0, left: 0, right: 50 }
   const punktiert = { ...OHNE, bottom: { style: BorderStyle.DOTTED, size: 4, color: COLOR.inkMute } }
   const rows: TableRow[] = []
@@ -163,7 +163,7 @@ function tabelleDocx(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, tinte: 
       children: [
         ...(mitMarke ? [tcell(zeile([hand('', m.text)], g, { tab: true }), { width: pct(marke), borders: linie, margins: rand })] : []),
         ...Array.from({ length: spalten }, (_, i) => tcell(
-          zeile([hand(b.kopf![i] ?? '', m.text, { bold: true, color: COLOR.inkSoft })], g, { tab: true, align: i > 0 ? AlignmentType.RIGHT : undefined }),
+          zeile([hand(b.kopf![i] ?? '', m.text, { bold: true, color: COLOR.inkSoft })], g, { tab: true, align: zahlSpalte[i] ? AlignmentType.RIGHT : undefined }),
           { width: pct(breite(i)), borders: linie, margins: i === spalten - 1 ? { ...rand, right: 0 } : rand },
         )),
       ],
@@ -198,7 +198,9 @@ function blockZelle(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, akzent: 
     keepNext: true,
   })
   const art = blockArt(b)
-  const inhalt: Block[] = art === 'tabelle' ? [tabelleDocx(bild, b, g, tinte), p('', { spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } })]
+  const grafik = grafikArt(b) ? grafikDocx(bild, b, g, markeForm, tinte) : null
+  const inhalt: Block[] = grafik ? [grafik]
+    : art === 'tabelle' ? [tabelleDocx(bild, b, g, tinte), p('', { spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } })]
     : art === 'wechsel' ? wechselDocx(bild, b, g, tinte)
     : art === 'text' ? textDocx(b, g, tinte)
     : listeDocx(bild, b, g, tinte)
@@ -213,6 +215,7 @@ function blockZelle(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, akzent: 
 function bloeckeDocx(bild: ProduktBild, g: Groesse, akzent: string, tinte: string): Table | null {
   const bloecke = (bild.bloecke || []).filter(Boolean)
   if (!bloecke.length) return null
+  if (bloecke.some((b) => grafikArt(b))) return bloeckeMitGrafikDocx(bild, bloecke, g, akzent, tinte)
   const rows: TableRow[] = []
   for (let i = 0; i < bloecke.length; i += 3) {
     const teil = bloecke.slice(i, i + 3)
@@ -225,12 +228,33 @@ function bloeckeDocx(bild: ProduktBild, g: Groesse, akzent: string, tinte: strin
 }
 
 /**
+ * Blatt mit grafischen Blöcken (02.12.2026): jede Grafik in einer eigenen Zeile über die
+ * ganze Breite, die übrigen Blöcke nebeneinander in einer Zeile davor oder danach — wie im
+ * HTML (BlattMitGrafik). Eine Tabelle mit einer Spalte, die Textblöcke als innere Tabelle.
+ */
+function bloeckeMitGrafikDocx(bild: ProduktBild, bloecke: ProduktBildBlock[], g: Groesse, akzent: string, tinte: string): Table {
+  const grafik = bloecke.filter((b) => grafikArt(b))
+  const rest = bloecke.filter((b) => !grafikArt(b))
+  const luft = g === 'klein' ? 80 : 200
+  const grafikZeilen = grafik.map((b) => new TableRow({ children: [tcell([new Table({ width: pct(100), rows: [new TableRow({ children: [blockZelle(bild, b, g, akzent, tinte, 100, true)] })] })], { borders: OHNE, margins: { top: 0, bottom: luft, left: 0, right: 0 } })] }))
+  const restZeilen: TableRow[] = []
+  if (rest.length) {
+    const gew = rest.length > 3 ? rest.map(() => 1) : blockGewichte(rest, tabellenBonus(g))
+    const summe = gew.reduce((a, b) => a + b, 0)
+    const innen = new Table({ width: pct(100), rows: [new TableRow({ children: rest.slice(0, 3).map((b, j) => blockZelle(bild, b, g, akzent, tinte, Math.round((gew[j] / summe) * 100), j === Math.min(rest.length, 3) - 1)) })] })
+    restZeilen.push(new TableRow({ children: [tcell([innen, p('', { spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } })], { borders: OHNE, margins: { top: 0, bottom: luft, left: 0, right: 0 } })] }))
+  }
+  const rows = grafikArt(bloecke[0]) ? [...grafikZeilen, ...restZeilen] : [...restZeilen, ...grafikZeilen]
+  return new Table({ width: pct(100), rows })
+}
+
+/**
  * Das Blatt als eine umrandete Tabellenzelle: Kopfzeile, darunter die Blöcke.
  * Gegenstück zu <ProduktBildBlatt>; `hinweis` wird nie gesetzt. `tinte`: Farbe der
  * Einträge (Text, Notizen, Zellen, Markierungen) — Standard Tinte; das Dokument «Lösungen»
  * gibt Lösungsgrün (wie `loesung` im HTML). Titel, Legende, Köpfe bleiben.
  */
-export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: string, tinte: string = COLOR.ink): Table {
+export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: string, tinte: string = COLOR.ink, mindesthoeheTwips?: number): Table {
   const kante = { style: BorderStyle.SINGLE, size: 6, color: COLOR.inkMute }
   const bloecke = bloeckeDocx(bild, groesse, akzent, tinte)
   const zwischen = p('', { spacing: { before: 0, after: 0, line: groesse === 'klein' ? 60 : 160, lineRule: LineRuleType.EXACT } })
@@ -238,7 +262,7 @@ export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: str
   const rand = groesse === 'klein' ? { top: 50, bottom: 50, left: 130, right: 130 } : { top: 200, bottom: 220, left: 260, right: 260 }
   return new Table({
     width: pct(100),
-    rows: [new TableRow({ children: [tcell(inhalt, { borders: { top: kante, bottom: kante, left: kante, right: kante }, margins: rand })] })],
+    rows: [new TableRow({ ...(mindesthoeheTwips ? { height: { value: mindesthoeheTwips, rule: 'atLeast' as any } } : {}), children: [tcell(inhalt, { borders: { top: kante, bottom: kante, left: kante, right: kante }, margins: rand })] })],
   })
 }
 
@@ -250,7 +274,7 @@ export function produktBildDocx(bild: ProduktBild, groesse: Groesse, akzent: str
 export function beispielBandDocx(
   bild: ProduktBild,
   akzent: string,
-  opt: { unterzeile?: string; groesse?: Groesse } = {},
+  opt: { unterzeile?: string; groesse?: Groesse; /** Heft 12, S. 8: Zeile mindestens so hoch (Twips), das Band reicht bis zum Seitenfuss. */ mindesthoeheTwips?: number } = {},
 ): Block[] {
   const { unterzeile, groesse = 'klein' } = opt
   const kopf = new TextRun({ text: 'SO KANN IHR PRODUKT AUSSEHEN', color: akzent, bold: true, size: 14, font: 'Consolas' })
@@ -269,6 +293,6 @@ export function beispielBandDocx(
         spacing: { before: 120, after: 40 },
         keepNext: true,
       }),
-    produktBildDocx(bild, groesse, akzent),
+    produktBildDocx(bild, groesse, akzent, COLOR.ink, opt.mindesthoeheTwips),
   ]
 }

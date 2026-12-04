@@ -13,5 +13,14 @@
     "Wort abgeben — «Mein drittes und letztes Argument: Alle dürfen mitspielen.»"
   ],
   "fehler": "Auf eine Killerphrase («Das ist doch allgemein bekannt!») mit einer eigenen Behauptung geantwortet. Stattdessen nachfragen: «Warum sagen Sie das?» — dann liegt der Beleg auf dem Tisch oder fehlt sichtbar.",
-  "merk": "Wer eine Killerphrase hört, fragt nach: «Was genau hat das mit dem Thema zu tun?»"
+  "merk": "Wer eine Killerphrase hört, fragt nach: «Was genau hat das mit dem Thema zu tun?»",
+  "kurz": {
+    "schritte": [
+      "Zuhören, nicht unterbrechen",
+      "Zurückfragen: «Habe ich richtig verstanden …?»",
+      "In der Ich-Form begründen",
+      "Die Sache angreifen, nicht die Person"
+    ],
+    "beispiel": "«Sie meinen, der Platz ist zu klein? Ich sehe es anders, weil …»"
+  }
 }

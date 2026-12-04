@@ -1,6 +1,7 @@
 {
   "id": "2.2.1_ausgrenzung_analysieren_hf_A",
   "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "2.2",
   "modul_titel": "Meinungen bilden und mitgestalten — Ausgrenzung analysieren",
   "lehrgang": "EFZ_3J",
@@ -79,13 +80,12 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Rechtlich erlaubt vs. menschlich verletzend",
-    "hint": "Ein Satz kann erlaubt sein und trotzdem Menschen treffen. Wer widerspricht, riskiert die gute Stimmung. Wo liegt für Sie die Grenze?"
+    "hint": "Was wir sagen dürfen, kann andere ausgrenzen. Wo liegt für Sie die Grenze?"
   },
   "quellen_anker": [
     {
       "ref": "Kap. 3.4",
       "titel": "Migration, Integration und Rassismus",
-      "unterueberschrift": "Stereotyp bis Rassismus",
       "seiten": "Seite 116-117",
       "fuer_leitfrage": [
         1,
@@ -95,7 +95,6 @@
     {
       "ref": "Kap. 3.4",
       "titel": "Migration, Integration und Rassismus",
-      "unterueberschrift": "Strafnorm, Grundrechte",
       "seiten": "Seite 117-119",
       "fuer_leitfrage": [
         2,
@@ -105,14 +104,13 @@
     {
       "ref": "Kap. 18.3",
       "titel": "Perspektivenwechsel",
-      "unterueberschrift": "Vorurteil, Ausgrenzung",
       "seiten": "Seite 418",
       "fuer_leitfrage": [
         1
       ]
     }
   ],
-  "leitfragen_intro": "Sie bauen einen Prüfbericht zu drei Aussagen auf: LF1 liefert die drei Stufen der Kette, LF2 das Schema für «gesagt» und «gepostet», LF3 drei Aussagen mit Stufe und Beleg, LF4 Ihre eigene Grenze und was Sie das nächste Mal tun.",
+  "leitfragen_intro": "LF1 klärt die Kette, LF2 prüft den Spruch. LF3 liefert drei Belege, LF4 Ihre Grenze und Handlung.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -125,7 +123,7 @@
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Lesen Sie Kap. 3.4, S. 116, und unterstreichen Sie die drei Stufen der Kette.",
+          "Notieren Sie die drei Stufen aus Kap. 3.4, S. 116.",
           "Fragen Sie je Stufe: Ist es ein Bild im Kopf, ein Urteil oder eine Handlung?"
         ],
         "satzanfaenge": [
@@ -168,7 +166,11 @@
             "text": "Stereotyp und Diskriminierung gleichsetzen. Ein Bild im Kopf ist noch keine Handlung; die Kette sagt, was daraus werden kann, nicht, was daraus werden muss."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Drei Stufen in eigenen Worten",
+        "Rassismus und Ausgrenzung zugeordnet"
+      ]
     },
     {
       "nr": 2,
@@ -180,8 +182,8 @@
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Prüfen Sie je Lage: öffentlich? Wird jemandem das gleichberechtigte Dasein abgesprochen?",
-          "Annahme: Der Spruch drückt ein Vorurteil aus, spricht aber niemandem das Dasein ab."
+          "Prüfen Sie je Lage: öffentlich? Wird das gleiche Lebensrecht (Dasein) abgesprochen?",
+          "Annahme: Der Spruch enthält ein Vorurteil, spricht aber niemandem das Lebensrecht ab."
         ],
         "satzanfaenge": [
           "«Im Freundeskreis gesagt, ist der Satz …, weil …»",
@@ -191,7 +193,7 @@
         "produkt": "Das Ergebnis wird Satz 1 unter der Tabelle: was nach dem Schema erlaubt ist."
       },
       "loesung": {
-        "kern": "Privat keine Straftat; öffentlich zählt der Inhalt",
+        "kern": "Strafnorm: privat straffrei; öffentlich zählt Inhalt",
         "zeilen": [
           {
             "label": "Zweck der Norm",
@@ -222,79 +224,68 @@
             "text": "Erlaubt heisst nicht: in Ordnung. Ob der Satz Menschen abwertet, sagt das Schema nicht. Fehler: öffentlich = strafbar."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Privat und öffentlich geprüft",
+        "Grenze des Schemas benannt"
+      ]
     }
   ],
   "handlungsprodukt": {
     "format": "Prüfbericht zu drei Aussagen aus der Quelle (1 Seite: Tabelle mit Einordnung und Beleg, darunter drei Sätze zur eigenen Grenze)",
     "titel": "Mein Prüfbericht zu drei Aussagen",
     "format_detail": "Eine Seite mit einer Tabelle von drei Zeilen und fünf Spalten: Aussage in Stichworten · über wen · Stufe (Stereotyp, Vorurteil oder Diskriminierung) · wie es ankommt · Beleg (Zeitmarke). Darunter schreiben Sie drei Sätze: was nach dem Schema aus LF2 erlaubt ist, wo für Sie die Grenze liegt und was Sie das nächste Mal tun. Sie schreiben für die Person aus dem Freundeskreis, die den Satz gesagt hat.",
-    "beschreibung": "Ich prüfe drei Aussagen aus der Quelle: über wen sie gehen, auf welcher Stufe sie stehen und wie sie ankommen. Darunter halte ich fest, wo für mich die Grenze liegt und was ich tue.",
+    "beschreibung": "Ich ordne drei Aussagen ein und belege ihre Wirkung. Ich begründe meine Grenze und sage, was ich tue.",
     "schritte": [
       {
         "label": "01 Kette klären",
-        "hint": "Zeichnen Sie auf S. 7 eine Tabelle (5 Spalten, 3 Zeilen). Darüber die drei Stufen aus LF1 mit Merkwort: Bild, Urteil, Handlung."
+        "hint": "Zeichnen Sie auf S. 9 eine Tabelle (5 Spalten, 3 Zeilen). Setzen Sie die Stufen aus LF1 darüber.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "02 Schema anwenden",
-        "hint": "Schreiben Sie unter die Tabelle Satz 1: was nach dem Schema aus LF2 gilt, wenn der Satz gesagt und wenn er gepostet wird."
+        "hint": "Satz 1 unter der Tabelle: Was gilt nach LF2 privat gesagt und öffentlich gepostet?",
+        "fundstelle": "S. 4"
       },
       {
         "label": "03 Aussagen einordnen",
-        "hint": "Übernehmen Sie aus dem Raster von LF3 drei Zeilen: Aussage, Stufe, Beleg. Ergänzen Sie selbst «über wen» und «wie es ankommt»."
+        "hint": "Tragen Sie drei Funde aus LF3 ein: Aussage, über wen, Stufe, Wirkung, Zeitmarke.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "04 Grenze festlegen",
-        "hint": "Schreiben Sie aus LF4 die Sätze 2 und 3 dazu: wo für Sie die Grenze liegt und was Sie das nächste Mal tun."
+        "hint": "Aus LF4: Satz 2 nennt Ihre Grenze, Satz 3 sagt der Person aus dem Freundeskreis, was Sie nächstes Mal tun.",
+        "fundstelle": "S. 7"
       },
       {
         "label": "05 Prüfen",
-        "hint": "Schätzen Sie sich mit den zwei Feedback-Kriterien ein und verbessern Sie eine Stelle des Prüfberichts."
+        "hint": "Prüfen Sie Ihren Bericht mit den Kriterien. Verbessern Sie eine Stelle."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Prüfbericht (1 Seite): 3 Aussagen mit Stufe, Wirkung und Beleg",
-      "3 Sätze: wo für mich die Grenze liegt und was ich nächstes Mal tue"
+      "Prüfbericht (1 Seite): 3 belegte Aussagen in der Tabelle und 3 Sätze darunter"
     ],
     "beispielbild": {
-      "titel": "Beispiel an einem anderen Fall: Radiogespräch über Jugendliche, gehört am Familientisch",
+      "titel": "Radiogespräch über Jugendliche · 1 von 3 Zeilen",
       "legende": [],
       "bloecke": [
         {
-          "titel": "Drei Aussagen geprüft",
+          "titel": "Einordnung",
           "kopf": [
             "Aussage",
-            "über wen",
+            "Gruppe",
             "Stufe",
-            "wie es ankommt",
+            "Wirkung",
             "Beleg"
           ],
           "zeilen": [
             {
               "zellen": [
-                "hängen nur am Handy",
-                "Jugendliche",
-                "Stereotyp",
-                "nervt, trifft kaum",
-                "00:40"
-              ]
-            },
-            {
-              "zellen": [
-                "nicht ernst zu nehmen",
-                "Jugendliche",
-                "Vorurteil",
-                "ich zähle nicht",
-                "01:25"
-              ]
-            },
-            {
-              "zellen": [
-                "Wirt bedient Gruppen nicht",
+                "Wirt weist sie ab",
                 "Jugendliche",
                 "Diskriminierung",
-                "ausgeschlossen",
+                "Ausschluss",
                 "02:10"
               ]
             }
@@ -303,16 +294,16 @@
         {
           "titel": "Meine drei Sätze",
           "text": [
-            "Am Tisch gesagt oder öffentlich: Strafbar ist keine der Aussagen, die Strafnorm schützt das Alter nicht.",
-            "Meine Grenze liegt bei Aussage 3: Dort wird aus einem Urteil eine Handlung, die Menschen ausschliesst.",
-            "Nächstes Mal sage ich am Tisch, dass mich Aussage 2 trifft, statt nur die Augen zu verdrehen."
+            "Die Strafnorm aus LF2 nennt das Alter nicht.",
+            "Meine Grenze ist erreicht, wenn der Wirt Jugendliche ausschliesst.",
+            "Nächstes Mal widerspreche ich."
           ]
         }
       ]
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: drei Aussagen aus der Quelle und der Spruch vom Samstag",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: Mit der Ersatzquelle stehen andere Aussagen in der Tabelle (LF3, Zeile «Mit Ersatzquelle»), und der Entscheid darf auch «stehen lassen» heissen (LF4; dann als Fallüberlegung). Erst zeigen, wenn der eigene Prüfbericht steht. Die Zeitmarken sind aus dem Transkript berechnet, nicht gehört. Annahme: Der Spruch drückt ein Vorurteil aus und spricht niemandem das gleichberechtigte Dasein ab; den Wortlaut nennt die Situation nicht. Stufe und «wie es ankommt» sind Deutung der Lernenden, gestützt auf 00:57, 01:17 und 02:23.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: Mit der Ersatzquelle gelten angepasste Fragen (Begleiter §2; LF3 «Mit Ersatzquelle») und begründete Grenzfälle, und der Entscheid darf auch «stehen lassen» heissen (LF4; dann als Fallüberlegung). Erst zeigen, wenn der eigene Prüfbericht steht. Die Zeitmarken sind aus dem Transkript berechnet, nicht gehört. Annahme: Der Spruch drückt ein Vorurteil aus und spricht niemandem das gleichberechtigte Dasein ab; den Wortlaut nennt die Situation nicht. Stufe und «wie es ankommt» sind Deutung der Lernenden, gestützt auf ca. 00:57, 01:17 und 02:23.",
       "legende": [],
       "bloecke": [
         {
@@ -357,7 +348,7 @@
         {
           "titel": "Meine drei Sätze",
           "text": [
-            "Nach dem Schema aus LF2 war der Spruch am Samstag im Freundeskreis keine Straftat; öffentlich wäre er es nach der Anti-Rassismus-Strafnorm nur, wenn er Menschen das gleichberechtigte Dasein abspricht.",
+            "Nach der Anti-Rassismus-Strafnorm (LF2) war der Spruch am Samstag im Freundeskreis nicht strafbar; öffentlich wäre er es nach der Kurzprüfung nur, wenn er Menschen wegen geschützter Merkmale das gleichberechtigte Dasein abspricht.",
             "Meine Grenze liegt früher: dort, wo ein Satz Menschen wegen Herkunft oder Religion abwertet. Die Quelle zeigt, dass schon Blicke und feste Bilder prägen, lange bevor etwas strafbar ist.",
             "Dir sage ich: Das nächste Mal lache ich nicht mit, und deinen Kommentar sehe ich heute anders als am Samstag."
           ]
@@ -370,28 +361,28 @@
       "kn_kriterium": "Fachkorrektheit",
       "dimension": "SuK",
       "stufen": [
-        "Fachbegriffe der Einheit fehlen oder werden falsch gebraucht.",
-        "Einige Fachbegriffe stimmen, andere sind ungenau oder vertauscht.",
-        "Die Fachbegriffe der Einheit sind richtig gebraucht und passen zum Fall.",
-        "Fachbegriffe sind richtig, passend und selbstständig verbunden; auch ihre Grenzen sind benannt."
+        "Die Stufen fehlen oder passen nicht.",
+        "Einige Stufen passen. Belege fehlen.",
+        "Drei passende Stufen sind mit Zeitmarken belegt.",
+        "Drei Stufen sind belegt. Die Einordnung ist begründet."
       ],
-      "indikator_produkt": "Jede Aussage ist der richtigen Stufe zugeordnet und mit Zeitmarke belegt."
+      "indikator_produkt": "Je Aussage: passende Stufe und Zeitmarke."
     },
     {
       "kn_kriterium": "Ethisches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Nicht erkennbar, wen eine Aussage oder ein Beitrag trifft und wessen Würde berührt ist.",
-        "Die Wirkung auf Betroffene ist erwähnt, aber nicht vom Erlaubten oder Gemeinten getrennt.",
-        "Erlaubtes, Gemeintes und Wirkung sind getrennt; Massstab ist die Würde der Betroffenen.",
-        "Das ethische Prinzip ist auf einen neuen Fall übertragen; Folgen für Betroffene und Zusammenleben sind benannt."
+        "Es bleibt offen, wen der Satz trifft.",
+        "Die Wirkung ist genannt. Die Grenze bleibt unklar.",
+        "Die Sätze trennen Erlaubtes und Wirkung. Die eigene Grenze ist genannt.",
+        "Die Grenze ist mit der Wirkung auf Betroffene begründet. Die Handlung ist klar."
       ],
-      "indikator_produkt": "Die drei Sätze trennen, was erlaubt ist, von dem, was Menschen abwertet."
+      "indikator_produkt": "Erlaubtes und Wirkung sind getrennt. Die eigene Grenze ist begründet."
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel eines Prüfberichts an einem anderen Fall (S. 6) und eine gemeinsam erarbeitete erste Rasterzeile.",
-    "scaffold_100": "Ordnen Sie eine vierte Aussage ein, etwa aus einer Vertiefung, falls Ihr Heft eine nennt, und zeigen Sie, wo die Kette an ihre Grenze kommt."
+    "scaffold_90": "Das Beispiel (S. 8) und die Satzanfänge auf S. 6 helfen beim Prüfbericht.",
+    "scaffold_100": "Ordnen Sie eine vierte Aussage ein (z. B. aus einer Vertiefung) und zeigen Sie, wo die Kette an ihre Grenze kommt."
   },
   "methoden": [
     {
@@ -410,7 +401,7 @@
     {
       "ref": "lm-17-2-stichwortnotizen",
       "fuer": "für das Mitschreiben beim Hören",
-      "tun": "Schreiben Sie beim zweiten Hören nur Schlüsselwörter ins Raster und lassen Sie Platz für Nachträge."
+      "tun": "Notieren Sie beim zweiten Hören Schlüsselwörter und lassen Sie Platz für Nachträge."
     },
     {
       "ref": "lm-19-2-vier-ohren",
@@ -457,8 +448,8 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Weiss ich, was sich ändert, wenn derselbe Satz öffentlich steht statt unter uns fällt?",
-      "Steht in meinen drei Sätzen, wo für mich die Grenze liegt und was ich das nächste Mal tue?"
+      "Was ändert sich öffentlich? Wo hilft das Schema allein nicht weiter?",
+      "Zeigt mein Prüfbericht Grenze und Handlung – was daran ist am stärksten?"
     ],
     "mitnahme": [
       "Kette: Stereotyp, Vorurteil, Diskriminierung",
@@ -516,12 +507,12 @@
         ]
       },
       "quercheck": [
-        "Ja: Im Freundeskreis ist der Satz keine Straftat; öffentlich kommt es darauf an, ob er Menschen das gleichberechtigte Dasein abspricht (LF2). Ob er in Ordnung ist, sagt das Schema nicht.",
-        "Ja, wenn Satz 2 die Grenze nennt (erlaubt, aber abwertend) und Satz 3 den nächsten Schritt: etwas sagen oder stehen lassen, mit Grund (LF4)."
+        "Öffentlich kommt eine Prüfung nach der Anti-Rassismus-Strafnorm in Frage (LF2, Kap. 3.4, S. 117–118). Allein hilft das Schema nicht weiter, wenn eine Aussage nicht unter diese Norm fällt und trotzdem Menschen abwertet; dann braucht es eine eigene ethische Grenze.",
+        "Ja, wenn Satz 2 die Grenze nennt (erlaubt, aber abwertend) und Satz 3 die nächste Handlung mit Grund (LF4). Als stärkste Stelle lässt sich z. B. eine sauber belegte Einordnung mit Zeitmarke oder die begründete eigene Grenze wählen."
       ],
       "mitnahme": [
         "Bild im Kopf, Urteil, Handlung: Ich frage zuerst, auf welcher Stufe eine Aussage steht.",
-        "Das Schema sagt, was strafbar ist; ob ein Satz Menschen abwertet, muss ich selbst beurteilen.",
+        "Die Strafnorm zeigt eine rechtliche Grenze; ob ein Satz Menschen abwertet, muss ich selbst beurteilen.",
         "Wie ich widerspreche, ohne dass die anderen mich für humorlos halten."
       ]
     }
@@ -538,9 +529,9 @@
     {
       "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Raster zur Quelle mit vier Zeilen und Zeitmarke",
-        "Jede Zeile hat einen Begriff (LF1 oder Glossar)",
-        "Befund in zwei bis drei Sätzen"
+        "Vier Hörfunde mit Zeitmarke",
+        "Spruch mit einem Fund verglichen",
+        "Drei Einordnungen für den Prüfbericht"
       ]
     },
     {
@@ -564,17 +555,17 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation lesen, LF1 und LF2",
+      "text": "Situation, LF1 und LF2",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit Raster zur Quelle, LF4, Prüfbericht beginnen",
+      "text": "LF3, Grenze (LF4), Prüfbericht beginnen",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Prüfbericht fertigstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "text": "Prüfbericht, Prüfung und Rückblick",
       "aktiv": false
     }
   ],
@@ -584,14 +575,14 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Aussagen über Menschen auf der Kette vom Stereotyp zur Diskriminierung einordnen und Erlaubtes von Abwertendem trennen",
-    "lehrmittel_anker": "Kap. 3.4 S. 116-117 (Stereotyp, Vorurteil, Diskriminierung, Rassismus und weitere Formen); Kap. 3.4 S. 117-119 (Anti-Rassismus-Strafnorm, keine Straftat im Privaten, Grundrechte im Glossar); Kap. 18.3 S. 418 (Vorurteil, Ausgrenzung).",
+    "lehrmittel_anker": "Kap. 3.4 S. 116-117 (Stereotyp, Vorurteil, Diskriminierung, Rassismus und weitere Formen); Kap. 3.4 S. 117-119 (Anti-Rassismus-Strafnorm, kein Verstoss gegen die Norm im Privaten, Grundrechte im Glossar); Kap. 18.3 S. 418 (Vorurteil, Ausgrenzung).",
     "kn_aktivierung": "Im KN ordnet die Lernende die Szene mit dem neuen Kollegen einer Stufe der Kette zu und zeigt, was sich ändert, wenn ein Beitrag aus dem kleinen Kreis an die Öffentlichkeit geht.",
     "transfer_check": "Kann die Lernende eine neue Aussage über Menschen einer Stufe zuordnen, belegen und sagen, ob sie erlaubt und ob sie in Ordnung ist?"
   },
   "sk_anker": [
     {
       "sk": 1,
-      "wo": "leitfragen[2] + Raster (S. 3) — Aussagen, die ein Beispiel von Ausgrenzung sind, von Einordnung und Nebensache trennen und mit Zeitmarke belegen"
+      "wo": "LF3 a)–c) (S. 5–6): Aussagen von Nebensachen trennen und mit Zeitmarke belegen"
     },
     {
       "sk": 5,
@@ -608,98 +599,102 @@
         {
           "nr": 3,
           "bloom": "Analysieren",
-          "knoten_ref": "Quelle · Raster",
-          "text": "Werten Sie Ihr Raster aus: Welche Aussagen über die Gruppe nennt die Quelle – und auf welcher Stufe der Kette stehen sie? Halten Sie den Befund in zwei bis drei Sätzen fest.",
+          "knoten_ref": "Quelle",
+          "text": "Ordnen Sie mit LF1 drei Funde aus dem Beitrag ein. Begründen Sie je kurz die Stufe und nennen Sie die Zeitmarke.",
           "liefert": "drei Aussagen mit Stufe und Beleg",
-          "antwortform": "raster",
-          "raster": {
-            "quelle_ref": "q-221a-pflicht",
-            "spalten": [
-              "Wer spricht",
-              "Kernaussage",
-              "Wozu gesagt",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          },
+          "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Erst das Raster füllen, dann den Befund schreiben. Stichworte, keine ganzen Sätze.",
-              "Fragen Sie je Zeile: Bild im Kopf, Urteil oder Handlung? Das ergibt die Stufe."
+              "Fragen Sie: Bild im Kopf, Urteil oder Handlung?"
             ],
             "satzanfaenge": [
-              "«In der Quelle sagt … über die Gruppe, dass …»",
-              "«Auf der Stufe … steht das, weil …»",
-              "«Für den Spruch vom Samstag heisst das: …»"
+              "«Das ist …, weil … (Zeitmarke …).»"
             ],
-            "produkt": "Drei Zeilen Ihrer Wahl: Kernaussage → Aussage, Zeitmarke → Beleg. Stufe: Ihr Begriff oder mit LF1 bestimmen."
+            "produkt": "Die drei Funde kommen in den Prüfbericht (Schritt 03)."
           },
           "loesung": {
-            "kern": "Bilder, Urteile, Handlungen, die Betroffene schildern",
+            "kern": "Vier Funde, drei Einordnungen",
             "quelle_ref": "q-221a-pflicht",
-            "quelle_stand": "2026-10-05",
+            "quelle_stand": "2026-12-03",
             "zeilen": [
               {
-                "label": "Erwartet",
-                "text": "00:57 schiefe Blicke, Flüstern im Bus · 01:17 was eine tut, gilt für alle Frauen mit Kopftuch · 02:12 feste Bilder von Männern und Frauen, Verdacht der Nähe zu Extremismus · 02:42 in der Debatte nicht einbezogen.",
-                "quelle": "Quelle, 00:57–02:42"
+                "label": "a)",
+                "text": "Jüngere Frau: Blicke/Flüstern (ca. 00:57, Alltag), Tun steht für alle (ca. 01:17, Vorsicht), Debatte ohne sie (ca. 02:42, fehlende Mitsprache, gedeutet). Reporter: Vorurteile/Islamismus-Verdacht (ca. 02:12, benennt Vorurteile)."
               },
               {
-                "label": "Auch gültig",
-                "text": "Kopftuch genügt für negative Reaktionen (00:29) · oft Erlebnisse mit Rassismus (01:56) · mit Gewalt in Verbindung gebracht (02:23) · gehören zur Schweiz (03:19).",
-                "quelle": "Quelle, 00:29–03:19"
+                "label": "b)",
+                "text": "Wie bei ca. 01:17 kann ein Spruch ein Gruppenbild weitertragen. Absicht des Freundes und Wirkung bleiben im Fall offen.",
+                "quelle": "Quelle, ca. 01:17"
               },
               {
-                "label": "Begriffe",
-                "text": "«Vorurteile» fällt wörtlich (00:00, 02:12), «Stereotyp» und «Ausgrenzung» nicht. Stereotyp (01:17), Diskriminierung (00:57) und Ausgrenzung (02:42) sind Deutung.",
-                "quelle": "Kap. 3.4, S. 116"
+                "label": "c) Beispiel",
+                "text": "Gruppenbild (ca. 01:17): Stereotyp. Verdacht (ca. 02:12): Vorurteil. Flüstern (ca. 00:57) kann als Diskriminierung wirken (Andersbehandlung)."
               },
               {
-                "label": "Befund",
-                "text": "Mind. zwei Aussagen mit Stufe und Zeitmarke. Der Spruch vom Samstag: eigene Übertragung."
+                "label": "Gut, wenn",
+                "text": "Drei Stufen mit Grund und Marke. Auch gültig: Gewaltverdacht (ca. 02:23), Zugehörigkeit (ca. 03:19), fehlende Mitsprache (ca. 02:42)."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "01:17 meist sesshaft (Stereotyp, erschlossen) · 01:59 Dachverbände der Nachbarländer meiden die Bezeichnung (Vorurteil) · 02:28 Beschimpfung oder eigener Name · 03:31 bis 1973 Kinder weggenommen (Diskriminierung). Alles Deutung.",
-                "quelle": "Ersatzquelle, 01:17–03:31"
+                "text": "Eigener Auftrag (Begleiter §2): 01:12 Selbstname (keine Stufe), 01:59 Vorbehalte (Grenzfall), 02:28 zit. Beschimpfung, 03:31 Kinderwegnahme (Diskriminierung)."
+              },
+              {
+                "label": "Hinweis",
+                "text": "Zeitmarken ca. (±10 s, nicht gegengehört). Stufen sind Deutung.",
+                "quelle": "Kap. 3.4, S. 116"
               }
-            ],
-            "raster_zeilen": [
-              [
-                "00:57 · jüngere Betroffene",
-                "schiefe Blicke, Flüstern im Bus",
-                "zeigt, was sie im Alltag erlebt",
-                "Diskriminierung · Rassismus"
-              ],
-              [
-                "01:17 · jüngere Betroffene",
-                "was sie tut, gilt für alle Frauen mit Kopftuch",
-                "erklärt, warum sie vorsichtig ist",
-                "Stereotyp"
-              ],
-              [
-                "02:12 · Reporter",
-                "feste Bilder: herrschende Männer, unterdrückte Frauen, Nähe zu Extremismus",
-                "benennt, womit sie leben",
-                "Vorurteil"
-              ],
-              [
-                "02:42 · jüngere Betroffene",
-                "Debatte läuft über sie, sie werden nicht einbezogen",
-                "kritisiert, wer mitreden darf",
-                "Ausgrenzung"
+            ]
+          },
+          "anlass": "«Und wie kommt der Satz bei denen an, über die er redet?»",
+          "fragen": [
+            "Nennen Sie vier Bilder, Urteile oder Erlebnisse aus dem Beitrag. Notieren Sie je, wer davon erzählt und wozu.",
+            "Wo trägt der Spruch vom Samstag vielleicht ein Bild über die Gruppe weiter? Was wissen Sie über die Wirkung noch nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Hören Sie zuerst ganz. Notieren Sie beim zweiten Hören."
               ]
+            },
+            {
+              "satzanfaenge": [
+                "«Am Samstag könnte der Satz …»"
+              ]
+            }
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Vier Funde: Zeitmarke, Stimme, Zweck",
+              "Abwertendes nur als Stichwort"
             ],
-            "befund": "Die Quelle nennt keine Sprüche im Wortlaut, sondern was zwei Frauen erleben: Was eine tut, wird allen Frauen mit Kopftuch zugeschrieben (01:17, Stereotyp); über Musliminnen und Muslime gibt es feste Urteile bis zum Verdacht der Nähe zu Gewalt (02:12, 02:23, Vorurteil). Blicke und Flüstern im Bus (00:57) deute ich als Diskriminierung im Kleinen. Für den Spruch vom Samstag schliesse ich: Auch ein Satz, der nur ein Bild wiederholt, trifft Menschen, die solche Sätze täglich hören."
-          }
+            [
+              "Spruch mit einem Fund verglichen",
+              "Offene Wirkung benannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Drei Stufen begründet",
+            "Zeitmarken notiert"
+          ],
+          "fragen_separat": [
+            {
+              "anweisung": "Notieren Sie vier Funde mit diesen Angaben.",
+              "kopf": [
+                "Zeitmarke und Stimme",
+                "Was sie schildert",
+                "Wozu sie es sagt"
+              ]
+            },
+            null
+          ]
         },
         {
           "nr": 4,
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Das Schema aus LF2 sagt, was strafbar ist (Kap. 3.4, S. 117–118); die Quelle zeigt, wie Aussagen bei Betroffenen ankommen. Wo liegt Ihre Grenze: Lassen Sie den Satz als Meinung stehen – oder sagen Sie etwas?",
+          "text": "Das Schema (LF2) prüft die Strafnorm (Kap. 3.4, S. 117–118); die Quelle zeigt, wie Aussagen bei Betroffenen ankommen. Wo liegt Ihre Grenze: Lassen Sie den Satz als Meinung stehen – oder sagen Sie etwas?",
           "liefert": "eigene Grenze und nächster Schritt",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -719,16 +714,20 @@
             "kern": "Erwartungshorizont: Regel ↔ Praxis, Entscheid",
             "erwartungshorizont": {
               "gut_wenn": [
-                "Regel mit Fundstelle: privat keine Straftat; öffentlich nach der Anti-Rassismus-Strafnorm, wenn das gleichberechtigte Dasein abgesprochen wird (S. 117–118).",
-                "Praxis mit Zeitmarke, als Sicht Betroffener: Blicke und Flüstern (00:57) prägen ihr Handeln (01:13); ihr Tun wird allen zugeschrieben (01:17); mit Gewalt in Verbindung gebracht (02:23).",
+                "Regel mit Fundstelle: Nach der Anti-Rassismus-Strafnorm kein Verstoss im Privaten; öffentlich greift sie bei geschützten Merkmalen, wenn das gleichberechtigte Dasein abgesprochen wird (S. 117–118).",
+                "Praxis mit Zeitmarke, als Sicht Betroffener: Blicke und Flüstern (ca. 00:57) prägen ihr Handeln (ca. 01:13); ihr Tun wird allen zugeschrieben (ca. 01:17); mit Gewalt in Verbindung gebracht (ca. 02:23).",
                 "Grenze in Ich-Form; erlaubt, gemeint und Wirkung getrennt; Entscheid genannt.",
-                "«Stehen lassen» ist zulässig, hat in der Quelle aber keinen Beleg: als Fallüberlegung kennzeichnen. Mit der Ersatzquelle: 02:28 (wie ein Wort gebraucht wird), 02:47 (Verbot wäre falsch)."
+                "«Stehen lassen» ist zulässig, hat in der Quelle aber keinen Beleg: als Fallüberlegung kennzeichnen. Mit der Ersatzquelle: ca. 02:28 (wie ein Wort gebraucht wird), ca. 02:47 (Verbot wäre falsch)."
               ],
-              "beispiel_pol_1": "Etwas sagen: «Am Samstag war der Satz privat und keine Straftat; öffentlich wäre er es, wenn er Menschen das gleichberechtigte Dasein abspricht (S. 117–118). In der Quelle lebt eine Betroffene vorsichtiger, weil ihr Tun allen Frauen mit Kopftuch zugeschrieben wird (01:17). Meine Grenze: wo ein Satz Menschen abwertet, auch wenn er erlaubt ist. Ich sage ihm, dass ich es heute anders sehe; solche Sätze treffen Menschen, die sie täglich hören.»",
-              "beispiel_pol_2": "Stehen lassen (Fallüberlegung, kein Beleg aus der Quelle; Annahme wie bei LF2): «Der Satz ist nach dem Schema erlaubt (S. 117–118), und eine Meinung darf stehen bleiben, auch wenn sie mir nicht gefällt. Die Quelle zeigt mir aber, was solche Sätze auslösen (00:57, 01:17). Meine Grenze: Wird daraus eine Beschimpfung oder trifft er eine bestimmte Person, sage ich etwas.»",
+              "beispiel_pol_1": "Etwas sagen: «Nach der Anti-Rassismus-Strafnorm war der Satz am Samstag im Privaten nicht strafbar; öffentlich wäre er es nur, wenn er Menschen wegen geschützter Merkmale das gleichberechtigte Dasein abspricht (S. 117–118). In der Quelle lebt eine Betroffene vorsichtiger, weil ihr Tun allen Frauen mit Kopftuch zugeschrieben wird (ca. 01:17). Meine Grenze: wo ein Satz Menschen abwertet, auch wenn diese Norm nicht greift. Ich sage ihm, dass ich es heute anders sehe; solche Sätze treffen Menschen, die sie täglich hören.»",
+              "beispiel_pol_2": "Stehen lassen (Fallüberlegung, kein Beleg aus der Quelle; Annahme wie bei LF2): «Nach der Kurzprüfung zur Anti-Rassismus-Strafnorm und unserer Annahme ist der Satz nicht strafbar (S. 117–118), und eine Meinung darf stehen bleiben, auch wenn sie mir nicht gefällt. Die Quelle zeigt mir aber, was solche Sätze auslösen (ca. 00:57, 01:17). Meine Grenze: Wird daraus eine Beschimpfung oder trifft er eine bestimmte Person, sage ich etwas.»",
               "nicht_tragfaehig": "Nur «ist erlaubt» oder nur «ist verletzend» ohne die andere Seite; eine Grenze ohne Beleg; ein rechtliches Urteil über den Kollegen."
             }
-          }
+          },
+          "fertig_wenn": [
+            "Regel und Wirkung belegt",
+            "Eigene Grenze und Handlung genannt"
+          ]
         }
       ],
       "quellen": [
@@ -739,27 +738,18 @@
             3,
             4
           ],
-          "auftrag": "Hören Sie die Quelle zweimal. Je Zeile: was die Gruppe trifft (Bild, Urteil, Verhalten), Abwertendes als Stichwort. Vier Zeilen: wer spricht, Kernaussage, wozu gesagt. Vorn Zeitmarke, hinten Begriff (Stufe oder Glossar).",
-          "raster": {
-            "spalten": [
-              "Wer spricht",
-              "Kernaussage",
-              "Wozu gesagt",
-              "→ Begriff"
-            ],
-            "zeilen": 4
-          }
+          "auftrag": "Hören Sie den Ausschnitt bei der QR-Quelle zweimal. Beantworten Sie a) und b) in Stichworten."
         },
         {
           "ref": "q-221a-vertiefung-1",
           "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Welche Sätze hört der Pflegefachmann im Spital – und was lösen sie bei ihm aus?",
-          "erwartung": "Bemerkungen zu seiner Hautfarbe hört er täglich (02:22–02:29). Ein Kollege «beruhigt» Patienten mit Sätzen über ihn; das stört ihn, weil sie dann an seinem Können zweifeln (02:34–02:56). Er spricht es an, es hört kurz auf und beginnt wieder (03:09–03:15). Seine Betreuerin verallgemeinert auf alle Menschen seiner Herkunft; das trifft ihn schwer (04:44–04:57). Die Stufe der Kette ist Deutung. (Bild nicht gesichtet.)"
+          "leitfrage_vertiefung": "Welche Sätze hört der Pflegefachmann – und was lösen sie aus?",
+          "erwartung": "Bemerkungen zu seiner Hautfarbe hört er täglich (02:22–02:29). Ein Kollege «beruhigt» Patienten mit Sätzen über ihn; das stört ihn, weil Patienten aus seiner Sicht dann an seinem Können zweifeln könnten (02:34–02:56). Er spricht es an, es hört kurz auf und beginnt wieder (03:09–03:15). Seine Betreuerin verallgemeinert auf alle Menschen seiner Herkunft; das trifft ihn schwer (04:44–04:57). Die Stufe der Kette ist Deutung. (Bild nicht gesichtet.)"
         },
         {
           "ref": "q-221a-vertiefung-2",
           "rolle": "vertiefung",
-          "leitfrage_vertiefung": "Warum gilt die Meinungsfreiheit laut der Kommission nicht ohne Grenze – und was schützt die Norm?",
+          "leitfrage_vertiefung": "Warum hat Meinungsfreiheit laut Kommission Grenzen – was schützt die Norm?",
           "erwartung": "Sicht der Kommission, keine neutrale Rechtsauskunft: Die Meinungsfreiheit lässt sich einschränken, wenn ein öffentliches Interesse überwiegt oder Grundrechte anderer zu schützen sind (Abs. 5); im Einzelfall wägt ein Gericht ab (Abs. 6). Die Norm will nicht Meinungen verhindern, sondern Würde und öffentlichen Frieden schützen (Abs. 2); die Menschenwürde gilt als Kern aller Grundrechte (Abs. 8, 10). Abs. 3 erwähnt die Gegner der Norm."
         }
       ],
@@ -768,13 +758,73 @@
         "titel": "Vertiefung (freiwillig)"
       },
       "methoden_ref_rezeption": {
-        "ref": "hko-quelle-raster",
-        "fuer": "für das Raster zur Quelle (S. 3)",
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für das zweite Hören (S. 5)",
         "beispiel": [
-          "00:50 (Beispielwert) · Hauswartin · Velos versperren den Eingang · will einen Unterstand · → hier ein Begriff aus LF1"
+          "01:20, Hauswart: Saal belegt. Er erklärt so den Wechsel des Raums."
         ]
       },
-      "scaffold_90": "Beispiel eines Prüfberichts an einem anderen Fall (S. 6) und eine gemeinsam erarbeitete erste Rasterzeile."
+      "scaffold_90": "Das Beispiel (S. 8) und die Satzanfänge auf S. 6 helfen beim Prüfbericht.",
+      "woerter_quelle": [
+        {
+          "wort": "antimuslimisch",
+          "erklaerung": "gegen muslimische Menschen gerichtet"
+        },
+        {
+          "wort": "Aushängeschild",
+          "erklaerung": "jemand, der hier für eine ganze Gruppe stehen soll"
+        },
+        {
+          "wort": "Debatte",
+          "erklaerung": "öffentliche Diskussion"
+        }
+      ],
+      "bruecke": [
+        "«Im Beitrag wird geschildert: …»",
+        "«Beim Spruch vom Samstag könnte …»",
+        "«Das ordne ich als … ein.»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für das zweite Hören",
+          "kurz_beispiel": "01:20, Hauswart: Saal belegt. Er erklärt so den Wechsel des Raums."
+        },
+        "lf4": {
+          "ref": "lm-19-2-vier-ohren",
+          "fuer": "für die Wirkung auf andere",
+          "kurz_beispiel": "«Typisch du!» Auf dem Beziehungs-Ohr frage ich: Wie sieht mich die Person?"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "öffentlich",
+      "erklaerung": "ausserhalb des privaten Kreises sichtbar oder hörbar"
+    },
+    {
+      "wort": "Spruch",
+      "erklaerung": "kurzer Satz, oft als Witz gemeint"
+    },
+    {
+      "wort": "unwohl",
+      "erklaerung": "mit einem unguten Gefühl"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für die Begriffe der Kette"
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für das begründete Urteil zu beiden Lagen",
+      "kurz_beispiel": "Die Turnhalle ist geschlossen (Behauptung). Sie wird gereinigt (Begründung). Am Eingang hängt der Hinweis (Beleg)."
+    },
+    "produkt": {
+      "ref": "lm-19-2-vier-ohren",
+      "fuer": "für die Spalte zur Wirkung"
     }
   }
 }

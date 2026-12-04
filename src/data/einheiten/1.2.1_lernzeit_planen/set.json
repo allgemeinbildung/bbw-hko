@@ -78,7 +78,7 @@
     },
     {
       "begriff": "Pufferzeit",
-      "definition": "Zeit, die im Plan frei bleibt – für Unvorhergesehenes, Störungen und was länger dauert.",
+      "definition": "Freie Zeit für Änderungen, Störungen oder längere Aufgaben.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -264,23 +264,23 @@
     "schritte": [
       {
         "label": "01 Themen gewichten",
-        "hint": "Ordnen Sie die sechs Themen mit der ABC-Analyse (Heft A, S. 2): muss, soll oder kann?"
+        "hint": "Ordnen Sie die sechs Themen nach muss, soll und kann (ABC-Analyse, Heft A, S. 3–4)."
       },
       {
         "label": "02 Lernweg wählen",
-        "hint": "Legen Sie je Thema fest: Lernstrategie und wofür ein KI-Werkzeug hilft (Heft B, S. 2 und 4)."
+        "hint": "Legen Sie je Thema Lernstrategie und Einsatz des KI-Werkzeugs fest (Heft B, S. 3 und 7)."
       },
       {
         "label": "03 Ablaufplan",
-        "hint": "Planen Sie vom Termin rückwärts: je Abend Thema, Lernweg, Ziel; zwei Meilensteine (Zwischenziele), mind. ein Reserveabend."
+        "hint": "Planen Sie auf A2 rückwärts: je Abend Thema, Lernweg, Ziel. Setzen Sie zwei Zwischenziele und lassen Sie mindestens einen Abend frei."
       },
       {
         "label": "04 Vorschlag prüfen",
-        "hint": "Prüfen Sie: Wie viel Gewicht decken Sie ab? Markieren Sie im Plan, was wegfällt – mit dem Risiko."
+        "hint": "Rechnen Sie auf A2 das Gewicht nach. Markieren Sie im Plan, was wegfällt, und nennen Sie das Risiko."
       },
       {
         "label": "05 Erklärung",
-        "hint": "Erklären Sie den Vorschlag frei: Schwerpunkte, Weggelassenes, Risiko – und was Sie brauchen."
+        "hint": "Nutzen Sie die Sprechspur auf A3: Schwerpunkte, Weggelassenes, Risiko und was Sie brauchen. Erklären Sie frei."
       }
     ],
     "abgaben": [
@@ -313,16 +313,16 @@
         "heft": "A",
         "titel": "Meine Woche planen – und umplanen, wenn sie kippt",
         "inhalte": [
-          "ABC-Analyse und Reserve (S. 2)",
-          "Wochenplan mit Legende (S. 7)"
+          "ABC-Analyse und Reserve (S. 3–4)",
+          "Wochenplan mit Legende (S. 9)"
         ]
       },
       {
         "heft": "B",
         "titel": "Vor dem Kompetenznachweis: lesen, verarbeiten, abfragen",
         "inhalte": [
-          "Lernstrategien, Lesen in fünf Schritten (S. 2)",
-          "Kernaussagen im Raster (S. 3)"
+          "Lernstrategien und Lesen in fünf Schritten (S. 3–4)",
+          "Kernaussagen und Lernschritt (S. 5–6)"
         ]
       }
     ],

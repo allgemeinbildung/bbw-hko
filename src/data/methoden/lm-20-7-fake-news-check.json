@@ -14,5 +14,13 @@
     "Urteil: nicht verwenden, bis eine nachprüfbare Studie auftaucht."
   ],
   "fehler": "Eine Quelle für geprüft halten, nur weil die Seite seriös aussieht. Aussehen ist kein Check: Den Namen der Quelle in eine zweite Suche eingeben und nachsehen, ob sie dort überhaupt existiert.",
-  "merk": "Eine Behauptung, die nur an einer einzigen Stelle steht, ist noch nicht geprüft."
+  "merk": "Eine Behauptung, die nur an einer einzigen Stelle steht, ist noch nicht geprüft.",
+  "kurz": {
+    "schritte": [
+      "Quellen-Check: Wer steht dahinter?",
+      "Fakten-Check: bei der Stelle nachfragen",
+      "Google-Check: Melden es seriöse Portale?"
+    ],
+    "beispiel": "«Schokolade macht klüger»: Blog ohne Autor, keine Studie, nur Werbeseiten. Nicht verwenden."
+  }
 }

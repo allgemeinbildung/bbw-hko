@@ -1,7 +1,7 @@
 {
   "id": "4.3.1_vielfalt_untersuchen_set",
   "modul": "4.3",
-  "modul_titel": "Verantwortung für mich und andere übernehmen — vielfalt und migration untersuchen",
+  "modul_titel": "Verantwortung für mich und andere übernehmen — Vielfalt und Migration untersuchen",
   "einheit_titel": "Vielfalt untersuchen",
   "lehrgang": "EFZ_3J",
   "lehrgaenge": [
@@ -223,7 +223,7 @@
     },
     {
       "begriff": "ständige Wohnbevölkerung",
-      "definition": "In der Quelle: wer mit Ausweis B, C oder L (ab 12 Monaten) hier wohnt; ohne N und F.",
+      "definition": "Ausländer mit Ausweis B, C oder L ab 12 Monaten; ohne N und F.",
       "herkunft": "quelle",
       "heft": "B",
       "spur": "mit_medien"
@@ -281,15 +281,15 @@
     "schritte": [
       {
         "label": "01 Gründe",
-        "hint": "Push- und Pull-Faktoren der Cousine (Heft B, S. 2): Stichworte auf A2, Station 1."
+        "hint": "Push- und Pull-Faktoren der Cousine (Heft B, S. 3): Stichworte auf A2, Station 1."
       },
       {
         "label": "02 Folgen",
-        "hint": "Kette der Folgen für die Familie, die bleibt (Heft B, S. 2): auf A2, Station 2."
+        "hint": "Eine Folge für die Angehörigen, die bleiben (Heft B, S. 4): auf A2, Station 2."
       },
       {
         "label": "03 Blickwechsel",
-        "hint": "Dort ist sie die Neue: anpassen oder Eigenes bewahren (Heft A, S. 2)? Zwei offene Fragen an sie: A2, Station 3."
+        "hint": "Dort ist sie die Neue: anpassen oder Eigenes bewahren (Heft A, S. 4)? Zwei offene Fragen an sie: A2, Station 3."
       },
       {
         "label": "04 Kurzrede",
@@ -337,16 +337,16 @@
         "heft": "A",
         "titel": "Unser Team im Porträt – was frage ich, was lasse ich?",
         "inhalte": [
-          "Assimilation und Integration: anpassen, Eigenes (S. 2)",
-          "Offene Fragen stellen (Karte S. 6, Leitfaden S. 7)"
+          "Assimilation und Integration: anpassen, Eigenes (S. 4)",
+          "Offene Fragen stellen (Leitfaden und Kartenhinweis, S. 9)"
         ]
       },
       {
         "heft": "B",
         "titel": "Wer kommt, wer bleibt? Mein Leserbrief zur Zuwanderung",
         "inhalte": [
-          "Push- und Pull-Faktoren (S. 2)",
-          "Kette vom Grund zur Folge (S. 2, Karte S. 6)"
+          "Push- und Pull-Faktoren (S. 3)",
+          "Grund und Folge je Person (S. 4)"
         ]
       }
     ],
