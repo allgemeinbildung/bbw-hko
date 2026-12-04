@@ -108,6 +108,11 @@
         "ref": "Kap. 20.7",
         "titel": "Medienkompetenz — Chancen und Gefahren digitaler Medien",
         "seiten": "Seite 446-447"
+      },
+      {
+        "ref": "Kap. 20.8",
+        "titel": "Recherchieren — Suche mit Schlüsselbegriffen",
+        "seiten": "Seite 450"
       }
     ],
     "konzepte": [
@@ -130,7 +135,8 @@
       "CC",
       "BCC",
       "Medienkompetenz",
-      "Missbrauch von Daten"
+      "Missbrauch von Daten",
+      "Schlüsselbegriffe"
     ]
   },
   "hybrid_situation_spec": {
