@@ -704,7 +704,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 6.5 | S. 171",
-          "text": "Schreiben Sie 2–3 Sätze für die Wegskizze: Wo ändert sich Ihre Forderung, wer handelt dort? Belegen Sie zwei Stationen mit Fachbegriff und Seite (S. 171).",
+          "text": "Schreiben Sie zwei bis drei Sätze für die Wegskizze: Wo ändert sich Ihre Forderung, wer handelt dort? Belegen Sie zwei Stationen mit Fachbegriff und Seite (S. 171).",
           "liefert": "Belege, wo ein Anliegen sich verändert",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -760,7 +760,7 @@
             },
             {
               "strategien": [
-                "Prüfen Sie je Station: Änderung von Betrag/Geltung oder Ja/Nein?"
+                "Prüfen Sie je Station: Ändert sich Betrag oder Geltung, oder heisst es Ja oder Nein?"
               ],
               "satzanfaenge": [
                 "«Betroffen wäre …; offen bleibt, wer …»"
@@ -838,7 +838,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 6.5 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Wählen Sie für CHF 900 Weg und Fassung: unverändert (Petition S. 170 / Initiative S. 169) oder angepasst über ein Ratsmitglied (S. 171). Vergleichen Sie Empfänger, Entscheid, Verbindlichkeit und Preis.",
+          "text": "Wählen Sie für CHF 900 Weg und Fassung: unverändert über Petition (S. 170) oder Initiative (S. 169) oder angepasst über ein Ratsmitglied (S. 171). Vergleichen Sie Empfänger, Entscheid, Verbindlichkeit und Preis.",
           "liefert": "Entscheid zu Weg und Fassung",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -951,7 +951,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie 2–3 Sätze für die Wegskizze: Wo ändert sich Ihre Forderung, wer handelt? Belegen Sie zwei Stationen (Zeitmarken, oder Zeitmarke + S. 171) mit Fachbegriff.",
+          "text": "Schreiben Sie zwei bis drei Sätze für die Wegskizze: Wo ändert sich Ihre Forderung, wer handelt? Belegen Sie zwei Stationen (Zeitmarken, oder Zeitmarke + S. 171) mit Fachbegriff.",
           "liefert": "Belege, wo ein Anliegen sich verändert",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -1076,7 +1076,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 6.5 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Wählen Sie für CHF 900: unverändert (Petition S. 170 / Initiative S. 169) oder angepasst via Ratsmitglied (S. 171; Quelle zeigt Nachgeben). Vergleichen Sie Empfänger, Entscheid, Verbindlichkeit und Preis.",
+          "text": "Wählen Sie für CHF 900: unverändert über Petition (S. 170) oder Initiative (S. 169) oder angepasst über ein Ratsmitglied (S. 171; die Quelle gibt nach). Vergleichen Sie Empfänger, Entscheid, Verbindlichkeit und Preis.",
           "liefert": "Entscheid zu Weg und Fassung",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,

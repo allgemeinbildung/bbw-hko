@@ -116,13 +116,13 @@
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 3.1 | S. 91 · Kap. 1.3 | S. 22-24",
-      "text": "Erklären Sie die drei Staatsgewalten (Bund, Kanton, Gemeinde) und wozu sie getrennt sind (Kap. 3.1, S. 91). Notieren Sie, was eine Verordnung braucht und was Rechtsgleichheit heisst (Kap. 1.3, S. 22, 24).",
+      "text": "Erklären Sie die drei Staatsgewalten auf den Ebenen Bund, Kanton und Gemeinde und wozu sie getrennt sind (Kap. 3.1, S. 91). Notieren Sie, was eine Verordnung braucht und was Rechtsgleichheit heisst (Kap. 1.3, S. 22, 24).",
       "liefert": "Begriffe für alle drei Teile",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "S. 91: je Gewalt Aufgabe und Behörde. Diktatur = «Unrechtsstaat» im Heft.",
+          "S. 91 nennt zu jeder Gewalt Aufgabe und Behörde. Das Gegenteil: «Unrechtsstaat».",
           "S. 22: Stufen des Rechts. S. 24: erster Rechtsgrundsatz."
         ],
         "satzanfaenge": [
@@ -157,7 +157,7 @@
           },
           {
             "label": "Verordnung",
-            "text": "Stufen: Verfassung, Gesetz, Verordnung, Reglement. Nichts widerspricht der Verfassung; Verordnung braucht ein Gesetz (Ausnahme Notverordnung: nicht im Lehrmittel).",
+            "text": "Stufen: Verfassung, Gesetz, Verordnung, Reglement. Nichts darf der Verfassung widersprechen; Verordnung braucht ein Gesetz (Ausnahme Notverordnung: nicht im Lehrmittel).",
             "quelle": "Kap. 1.3, S. 22"
           },
           {
@@ -1041,7 +1041,7 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Antworten zu LF3: Wer handelte, wer kontrollierte, wie weit?",
+              "Nutzen Sie Ihre Antworten zu LF3: Wer handelte, wer kontrollierte, wie weit?",
               "3B-Schema (unten): Behauptung, Grund (Seite/Zeitmarke), Beispiel."
             ],
             "satzanfaenge": [

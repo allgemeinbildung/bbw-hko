@@ -19,5 +19,12 @@
     "art": "fehler",
     "beleg": "kurzbeschrieb gekuerzt (gleicher Inhalt), damit Heft 12 Seite 5 nach der neuen Zeile «Dazu: Studie 2026» (rolle ergaenzung) nicht ueberlaeuft (messen-v42 17 px).",
     "verbraucher": ["2.1.1_informationen_hinterfragen"]
+  },
+  {
+    "karte": "q-321a-vertiefung-1",
+    "datum": "2026-12-04",
+    "art": "fehler",
+    "beleg": "woerter 256 -> 272 (check-zeiger zaehlt Abs. 3-10 im Archiv mit 272; Abnahme 3.2.1 P11).",
+    "verbraucher": ["3.2.1_konsumfolgen_beurteilen"]
   }
 ]

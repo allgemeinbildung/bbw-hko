@@ -192,17 +192,17 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 3.4 | S. 111, 113-114 · eigener Fall",
-      "text": "Ordnen Sie die drei Menschen (S. 1) ein: Grund (S. 106, 111), Weg, Ausweis (soweit aus Fall und S. 113–114 bestimmbar) und eine Folge. Erklären Sie am Nachbarn den Unterschied zwischen offenem Asylgesuch (N) und F.",
+      "text": "Ordnen Sie die drei Menschen (S. 1) ein: Grund (S. 106, 111), Weg zum Bleiben, Ausweis (soweit bestimmbar, S. 113–114) und eine Folge. Erklären Sie am Nachbarn den Unterschied zwischen N und F.",
       "liefert": "Drei Beispiele mit Grund und Folge",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "EU/EFTA-Freizügigkeit: Stelle genügt (S. 111, 113). Vertragsdauer offen → B oder L.",
+          "EU/EFTA: Eine Stelle genügt (S. 111, 113). Ist die Vertragsdauer offen, gilt B oder L.",
           "S. 113–114: Ausweis N = Asylgesuch offen; Ausweis F = vorläufig aufgenommen."
         ],
         "satzanfaenge": [
-          "«… kam wegen … (…-Faktor); Weg/Ausweis: …»",
+          "«… kam wegen …; Weg zum Bleiben: …; Ausweis: …»",
           "«Eine Folge ist … (S. 111 / Überlegung).»",
           "«Offenes Gesuch (N) heisst …, F heisst …»"
         ],
@@ -915,7 +915,7 @@
             },
             {
               "strategien": [
-                "Gezählt sind nur Ausweis B, C oder L ab 12 Monaten; N und F fehlen (S. 16 / 2024: S. 15)."
+                "Nur B, C und L ab 12 Monaten sind gezählt; N und F fehlen (Seite 16 der Quelle)."
               ],
               "satzanfaenge": [
                 "«Die Grafik zählt nicht, wer …»"
@@ -953,7 +953,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 und Quelle · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Asyl nur bei Verfolgung (S. 114). Fall: Nachbar bleibt (F); Quelle zählt Übertritte. Fordern Sie: Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld für das Zusammenleben (anpassen/Eigenes)?",
+          "text": "Asylgrund ist nur Verfolgung (S. 114). Der Nachbar bleibt trotz Krieg (F). Die Quelle zählt Übertritte. Soll die Regel eng bleiben oder sich öffnen? Was erwarten Betroffene und Umfeld im Zusammenleben (anpassen/Eigenes)?",
           "liefert": "Forderung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -1052,7 +1052,7 @@
         },
         {
           "wort": "ständige ausländische Wohnbevölkerung",
-          "erklaerung": "Ausweis B, C oder L ab 12 Monaten; ohne N und F (S. 16)"
+          "erklaerung": "Wer mit Ausweis B, C oder L ab 12 Monaten hier wohnt; ohne N und F (Quelle, S. 16)"
         }
       ],
       "bruecke": [

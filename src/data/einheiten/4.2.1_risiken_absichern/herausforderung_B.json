@@ -321,9 +321,9 @@
           "titel": "Vier Situationen",
           "eintraege": [
             {
-              "marke": "gedeckt",
+              "marke": "selbst",
               "text": "Handy umgestossen.",
-              "notiz": "Verschulden · Privathaftpflicht · nichts"
+              "notiz": "Verschulden · Privathaftpflicht · Selbstbehalt"
             },
             {
               "marke": "luecke",
@@ -396,7 +396,7 @@
             {
               "marke": "gedeckt",
               "text": "Velo: Beim Abbiegen streife ich ein parkiertes Auto.",
-              "notiz": "Verschulden · Privathaftpflicht (Annahme) · nichts"
+              "notiz": "Verschulden · Haftpflicht, 0 Selbstbehalt (Annahme) · nichts"
             },
             {
               "marke": "luecke",
@@ -996,7 +996,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 5.2 und Quelle · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Das Gesetz erlaubt den Regress (Abs. 9). Praxis: Beispiele für grobe Fahrlässigkeit (Abs. 12–15), Höhe je nach Fall (Abs. 20–22). War es Ihr Blick aufs Handy? Was zuerst: absichern oder anders fahren?",
+          "text": "Das Gesetz erlaubt den Regress (Abs. 9). Beispiele für grobe Fahrlässigkeit: Abs. 12–15; Höhe je nach Fall: Abs. 20–22. War Ihr Blick aufs Handy grob fahrlässig? Was zuerst: absichern oder anders fahren?",
           "liefert": "Entscheid für drei begründete Massnahmen",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -1057,7 +1057,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie die Quelle (QR-Seite) bis «Wie läuft ein Rückgriff … ab?». Bearbeiten Sie a) und b). Stelle: Absatznummer (Titel = 1; Zwischentitel und Aufzählungspunkte zählen mit) oder Zwischentitel."
+          "auftrag": "Lesen Sie die Quelle (QR-Seite) bis und mit dem Abschnitt «Wie läuft ein Rückgriff … ab?». Bearbeiten Sie a) und b). Stelle: Absatznummer (Titel = 1; Zwischentitel und Aufzählungspunkte zählen mit) oder Zwischentitel."
         },
         {
           "ref": "q-421b-vertiefung-1",

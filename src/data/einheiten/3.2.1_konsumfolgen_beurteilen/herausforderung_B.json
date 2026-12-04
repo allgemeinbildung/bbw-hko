@@ -210,6 +210,10 @@
             "text": "Die Antwort trennt Einkaufspreis (zahlen wir) und Verkaufspreis (legen wir fest) und folgert: Auch unsere Kundschaft will an diesem Tag Rosen."
           },
           {
+            "label": "Häufiger Fehler",
+            "text": "Den Fall mit dem kleineren Angebot wählen: Dort sinkt die verkaufte Menge. Oder «weil Valentinstag ist», ohne das Modell."
+          },
+          {
             "label": "Kosten je Saison",
             "text": "CHF 18 ÷ 1 = CHF 18 je Saison. CHF 30 ÷ 3 = CHF 10 je Saison, falls das zweite Angebot wirklich drei Saisons hält. Bei gleicher Stückzahl ist es je Saison CHF 8 günstiger."
           }
@@ -693,7 +697,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Kap. 2.7 (S. 76–77): Nachfrage und Preis; Kap. 1.2 (S. 16–17): Ansprüche; Kap. 1.5 (S. 38): fairer Handel. Was, wenn bei CHF 5 weniger kaufen? Legen Sie Preis (CHF 5 oder 3), Rose und Gewinn fest – mit Einwand.",
+          "text": "Kap. 2.7 (S. 76–77): Nachfrage und Preis; Kap. 1.2 (S. 16–17): Ansprüche; Kap. 1.5 (S. 38): fairer Handel. Was geschieht, wenn bei CHF 5 weniger Leute kaufen? Legen Sie Preis, Rose und Gewinn fest, mit einem Einwand.",
           "liefert": "Begründeter Preis mit Rose und Gewinn",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -718,7 +722,7 @@
                 "entscheidet Preis und Rose, rechnet den Gewinn (Rechnung zum Fall) und nennt den Zielkonflikt (Kap. 1.2, S. 17) oder eine Folge für zwei Anspruchsgruppen (Kap. 1.2, S. 16–17; Kap. 1.5, S. 38)",
                 "auch gültig: ein dritter Preis wie CHF 4 mit Rechnung (120 × 2.20 = 264); «Lernende haben wenig Geld» ist Annahme, die Situation sagt nur «Lernende wie wir»"
               ],
-              "beispiel_pol_1": "Ich schlage CHF 5 vor, mit der Fairtrade-Rose. An diesem Tag wollen viel mehr Leute Rosen, das Angebot wächst kaum, also steigt der Preis (Kap. 2.7, S. 77). Verkaufen wir alle 120, bleiben 120 × CHF 2.70 = CHF 324; bei nur 80 verkauften noch 80 × 5 − 120 × 2.30 = CHF 124 (Rechnung zum Fall, beides Annahmen). Dass bei CHF 5 weniger kaufen (S. 76), nehme ich in Kauf. Annahme: Der Aufpreis der Fairtrade-Rose kommt den Produzierenden zugute (fairer Handel, Kap. 1.5, S. 38).",
+              "beispiel_pol_1": "Ich schlage CHF 5 vor, mit der Fairtrade-Rose. An diesem Tag wollen viel mehr Leute Rosen, das Angebot wächst kaum, also steigt der Preis (Kap. 2.7, S. 77). Verkaufen wir alle 120, bleiben 120 × CHF 2.70 = CHF 324; bei nur 80 verkauften noch 80 × 5 − 120 × 2.30 = CHF 124 (Rechnung zum Fall, beides Annahmen). Dass bei CHF 5 weniger Leute kaufen (S. 76), nehme ich in Kauf. Annahme: Der Aufpreis der Fairtrade-Rose kommt den Produzierenden zugute (fairer Handel, Kap. 1.5, S. 38).",
               "beispiel_pol_2": "Ich schlage CHF 3 vor, mit der üblichen Rose. Laut Kap. 2.7 (S. 77) wäre mehr möglich; CHF 5 brächte selbst bei nur 80 verkauften Rosen 80 × 5 − 120 × 1.80 = CHF 184 (Annahme). Aber die Kundschaft erwartet ein gutes Preis-Leistungs-Verhältnis (Kap. 1.2, S. 16). Mit 120 verkauften Rosen bleiben 120 × CHF 1.20 = CHF 144 (Rechnung zum Fall, Annahme) – weniger für die Reise, das ist der Zielkonflikt (Kap. 1.2, S. 17). Dagegen spricht auch: Mit der Fairtrade-Rose blieben nur CHF 84; fair zur Kundschaft ist noch nicht fair zu den Produzierenden.",
               "nicht_tragfaehig": "Ein Preis ohne Modell und ohne Rechnung («CHF 5 ist Abzocke»); ein Entscheid, der nur eine Gruppe sieht; oder eine Aussage über Rosen als Lehrmittelwissen – zu Rosen sagt das Lehrmittel nichts."
             }
@@ -880,7 +884,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Kap. 2.7 (S. 76–77): Nachfrage und Preis; Quelle: Rosenhandel; Kap. 1.2 (S. 16–17): Ansprüche. Was, wenn bei CHF 5 weniger kaufen? Legen Sie Preis (CHF 5 oder 3), Rose und Gewinn fest – mit Einwand.",
+          "text": "Kap. 2.7 (S. 76–77): Nachfrage und Preis; Quelle: Rosenhandel; Kap. 1.2 (S. 16–17): Ansprüche. Was geschieht, wenn bei CHF 5 weniger Leute kaufen? Legen Sie Preis, Rose und Gewinn fest, mit einem Einwand.",
           "liefert": "Begründeter Preis mit Rose und Gewinn",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -924,7 +928,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie den Ausschnitt auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Bei der Ersatzquelle: Absatzmenge, Herkunft/Weg und Anbau mit Zeitmarken; Preissprung mit Fall und LF2 erklären."
+          "auftrag": "Sehen Sie den Ausschnitt auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Bei einer Ersatzquelle notieren Sie Absatzmenge, Herkunft, Weg und Anbau; den Preissprung erklären Sie mit Fall und LF2."
         },
         {
           "ref": "q-321b-vertiefung-1",

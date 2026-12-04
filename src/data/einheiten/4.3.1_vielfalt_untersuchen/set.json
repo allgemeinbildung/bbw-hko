@@ -223,7 +223,7 @@
     },
     {
       "begriff": "ständige Wohnbevölkerung",
-      "definition": "Quelle: ständige ausländ. Wohnbevölkerung (Ausweis B, C, L ab 12 Mon.; ohne N und F).",
+      "definition": "Ausländer mit Ausweis B, C oder L ab 12 Monaten; ohne N und F.",
       "herkunft": "quelle",
       "heft": "B",
       "spur": "mit_medien"
@@ -285,7 +285,7 @@
       },
       {
         "label": "02 Folgen",
-        "hint": "Kette der Folgen für die Familie, die bleibt (Heft B, S. 4): auf A2, Station 2."
+        "hint": "Eine Folge für die Angehörigen, die bleiben (Heft B, S. 4): auf A2, Station 2."
       },
       {
         "label": "03 Blickwechsel",
@@ -346,7 +346,7 @@
         "titel": "Wer kommt, wer bleibt? Mein Leserbrief zur Zuwanderung",
         "inhalte": [
           "Push- und Pull-Faktoren (S. 3)",
-          "Kette vom Grund zur Folge (S. 4)"
+          "Grund und Folge je Person (S. 4)"
         ]
       }
     ],

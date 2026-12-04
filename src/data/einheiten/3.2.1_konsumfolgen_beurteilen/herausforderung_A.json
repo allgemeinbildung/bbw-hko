@@ -826,7 +826,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie aus LF2 und dem Beitrag (Ersatz: Kap. 9.2, S. 230 für Umwelt) je einen Sprechsatz zu zwei Folgen: Dimension, Zeitmarke und ob Fakt, Sorge oder Erwartung.",
+          "text": "Schreiben Sie aus LF2 und dem Beitrag (Ersatz: Kap. 9.2, S. 230 für Umwelt) je einen Sprechsatz zu zwei Folgen: Dimension, Zeitmarke und Status (wie in a).",
           "liefert": "Belege zu Gewohnheit und Folgen",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -968,7 +968,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie den Beitrag auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Bei der Ersatzquelle: Preis und zwei Folgen; Umweltfolge für c) aus Kap. 9.2, S. 230."
+          "auftrag": "Sehen Sie den Beitrag auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Wenn Sie die Ersatzquelle sehen: Notieren Sie Preis und zwei Folgen; die Umweltfolge für c) finden Sie in Kap. 9.2, S. 230."
         },
         {
           "ref": "q-321a-vertiefung-1",
