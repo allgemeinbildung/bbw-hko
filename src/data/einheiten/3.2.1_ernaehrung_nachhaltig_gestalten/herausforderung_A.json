@@ -665,7 +665,7 @@
           "anlass": "«Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so.»",
           "fragen": [
             "Welche Ressourcen braucht die Herstellung von Lebensmitteln laut Lehrmittel? Notieren Sie zwei Angaben mit Seite, darunter den Wasserwert für Schweinefleisch.",
-            "Wie viel Wasser steckt nach S. 229 im Fleisch einer Grillsaison Ihres Vereins (20 Abende zu 4 kg)? Was sagt das Lehrmittel dazu nicht?"
+            "Wie viel Wasser steckt nach S. 229 im Fleisch einer Grillsaison im Verein auf S. 1 (20 Abende zu 4 kg)? Was sagt das Lehrmittel dazu nicht?"
           ],
           "fragen_hilfen": [
             {
@@ -763,7 +763,7 @@
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Rechnen Sie mit S. 229: Wie viel Wasser spart die Möglichkeit pro Saison?"
+              "Nehmen Sie eine Menge an und rechnen Sie mit S. 229: Wie viel Wasser spart das pro Saison?"
             ],
             "satzanfaenge": [
               "«Ökologisch spart diese Möglichkeit …»",
@@ -786,8 +786,8 @@
                 "Eine Grenze des Modells ist gezeigt: Die drei Dimensionen sagen nicht, was der Verein mitträgt, und gewichten nicht.",
                 "Die Empfehlung folgt aus der Abwägung; alle drei Möglichkeiten sind begründbar."
               ],
-              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Ökologisch halbiert das die Fleischmenge und nach S. 229 auch das Wasser für die Herstellung, von 384’000 auf 192’000 Liter pro Saison. Sozial können die zwei, die kein Schweinefleisch essen, ganz mitessen. Das Modell sagt aber nicht, ob der Verein mitzieht; einige wollen ihre Wurst. Darum schlage ich fünf Abende zur Probe vor. Dasselbe Abwägen gilt für die Getränke am Turnier.»",
-              "beispiel_pol_2": "Weniger Fleisch mit Label aus der Region (Annahme: 3 statt 4 kg pro Abend): «Tierhaltung und Transportweg werden besser (Kap. 1.5, S. 37), und das Wasser sinkt nach S. 229 auf 288’000 Liter pro Saison. Labelfleisch kostet wohl mehr, die 90 Franken reichen knapp. Das Modell sagt nicht, was dem Team schmeckt: Die Wurst bleibt, darum trägt der Verein es eher mit. Beim Einkauf fürs Turnier würde ich gleich prüfen.»",
+              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Ökologisch halbiert das die Fleischmenge und nach S. 229 auch das Wasser für die Herstellung, von 384’000 auf 192’000 Liter pro Saison. Sozial können die zwei, die kein Schweinefleisch essen, ganz mitessen. Das Modell sagt aber nicht, ob der Verein mitzieht; einige wollen ihre Wurst. Darum schlage ich fünf Abende zur Probe vor.»",
+              "beispiel_pol_2": "Weniger Fleisch mit Label aus der Region (Annahme: 3 statt 4 kg pro Abend): «Tierhaltung und Transportweg werden besser (Kap. 1.5, S. 37), und das Wasser sinkt nach S. 229 auf 288’000 Liter pro Saison. Labelfleisch kostet wohl mehr, die 90 Franken reichen knapp. Das Modell sagt nicht, was dem Team schmeckt: Die Wurst bleibt, darum trägt der Verein es eher mit.»",
               "nicht_tragfaehig": "Eine Möglichkeit ohne Wirkung mit Fundstelle oder ohne Nachteil, oder ein Urteil über das Essen einzelner Mitglieder."
             }
           },
@@ -921,7 +921,7 @@
           "anlass": "«Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so.»",
           "fragen": [
             "Welche Essgewohnheit beschreibt der Artikel als verbreitet, und welche zwei Möglichkeiten nennt er, anders zu essen? Notieren Sie je den Absatz und, wo es eines gibt, das Jahr.",
-            "Passt der Grillabend Ihres Vereins zu dieser Gewohnheit? Welche Möglichkeit aus dem Artikel passt zum Verein, und was sagt der Artikel dazu nicht?"
+            "Passt der Grillabend im Verein auf S. 1 zu dieser Gewohnheit? Welche Möglichkeit aus dem Artikel passt zum Verein, und was sagt der Artikel dazu nicht?"
           ],
           "fragen_hilfen": [
             {
@@ -1016,8 +1016,8 @@
                 "Eine Aussage mit Eigeninteresse ist erkannt: Dass Ersatzprodukte nachhaltiger sind, sagt der Hersteller selbst (Abs. 8).",
                 "Mit der Ersatzquelle stützt sich die Gewohnheit auf Abs. 9 (zu wenig Pflanzliches), die Möglichkeit auf Abs. 3."
               ],
-              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Nach S. 229 sinkt das Wasser für die Herstellung von 384’000 auf 192’000 Liter pro Saison. Laut Artikel sitzen Essgewohnheiten tief, eine Umstellung braucht Zeit (Abs. 10). Darum starten wir mit fünf Abenden zur Probe, mit Gemüse und Maiskolben. Nachteil: Einige wollen ihre Wurst. Dasselbe Abwägen gilt für die Getränke am Turnier.»",
-              "beispiel_pol_2": "Ersatzprodukte neben der Wurst (Annahme: sie passen in die 90 Franken): «So bleibt das Grillieren ein Lebensgefühl, wie es der Grillmeister beschreibt (Abs. 2), und wer will, isst weniger Fleisch. Dass Ersatzprodukte nachhaltiger sind, sagt aber der Hersteller (Abs. 8); einen Wasserwert dafür nennt S. 229 nicht. Ich empfehle es, weil der Verein so eher mitzieht. Beim Turnier würde ich gleich prüfen.»",
+              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Nach S. 229 sinkt das Wasser für die Herstellung von 384’000 auf 192’000 Liter pro Saison. Laut Artikel sitzen Essgewohnheiten tief, eine Umstellung braucht Zeit (Abs. 10). Darum starten wir mit fünf Abenden zur Probe, mit Gemüse und Maiskolben. Nachteil: Einige wollen ihre Wurst.»",
+              "beispiel_pol_2": "Ersatzprodukte neben der Wurst (Annahme: sie passen in die 90 Franken): «So bleibt das Grillieren ein Lebensgefühl, wie es der Grillmeister beschreibt (Abs. 2), und wer will, isst weniger Fleisch. Dass Ersatzprodukte nachhaltiger sind, sagt aber der Hersteller (Abs. 8); einen Wasserwert dafür nennt S. 229 nicht. Ich empfehle es, weil der Verein so eher mitzieht.»",
               "nicht_tragfaehig": "Ein Entscheid ohne Fundstelle auf einer der beiden Seiten oder ohne Nachteil, oder ein Urteil über das Essen einzelner Mitglieder."
             }
           },
@@ -1052,7 +1052,7 @@
             3,
             4
           ],
-          "auftrag": "Lesen Sie den Artikel (QR-Seite) vom Anfang bis und mit «Cervelat aus Erbsen» (Abs. 1–10). Beantworten Sie danach a) und b) in Stichworten."
+          "auftrag": "Lesen Sie den Artikel (QR-Seite) bis zum Ende des Abschnitts «Cervelat aus Erbsen» (Abs. 1–10; Lead und Zwischentitel zählen mit). Beantworten Sie danach a) und b) in Stichworten."
         },
         {
           "ref": "q-321.2a-vertiefung-1",

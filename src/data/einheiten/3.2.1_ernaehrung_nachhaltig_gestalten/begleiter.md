@@ -314,7 +314,7 @@ Die fünf Schritte auf S. 8:
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation, dass niemand fragt, was hinter dem Fleisch steckt. Frage a) steht auf S. 5 in Fundzeilen, b) und c) auf S. 6; c) liefert den Fakt mit Fundstelle für Folie 2 (Schritt 03).
 
 - *Spur ohne Medien:* Kap. 9.2, S. 229–230. a) verlangt zwei Angaben mit Seite, darunter den Wasserwert für Schweinefleisch (Fundzeilen Ressource · Seite · Angabe); dazu graue Energie und Ökobilanz auf S. 230. b) rechnet die Saison durch: 80 kg × 4800 Liter = 384’000 Liter Wasser für die Herstellung (S. 229), und fragt, was das Lehrmittel nicht sagt: keine Werte für Gemüse oder Ersatzprodukte, keine Klimawerte für Fleisch, nichts zu Labels. Karte: «Lesen in fünf Schritten (SQ3R)». Graue Energie und Ökobilanz sind hier Lesestoff und mögliche leere Knoten im Begriffsnetz, kein Kernbegriff des Hefts.
-- *Spur mit Medien:* Artikel von SRF News (2022), Abs. 1–10, rund 415 Wörter, ein Text zu einer Debatte am Grill mit Stimmen aus Tierschutz, Landwirtschaft und einem Start-up. a) fragt nach der verbreiteten Gewohnheit und zwei Möglichkeiten, je mit Absatz und Jahr (Fundzeilen Gewohnheit/Möglichkeit · Absatz · Aussage, drei Zeilen); b) nach dem Bezug zum Verein (80 kg : 18 Personen ≈ 4,4 kg pro Person und Saison, eine Deutung) und nach dem, was fehlt (Kosten, Zustimmung im Verein). Die Box «Wörter zur Quelle» erklärt pro Kopf, Treibhausgasemissionen und Ersatzprodukt. Karte: ebenfalls SQ3R.
+- *Spur mit Medien:* Artikel von SRF News (2022), Abs. 1–10, rund 415 Wörter (der Lead und die Zwischentitel zählen als Absatz mit; die QR-Seite nummeriert nicht, der Auftrag sagt es), ein Text zu einer Debatte am Grill mit Stimmen aus Tierschutz, Landwirtschaft und einem Start-up. a) fragt nach der verbreiteten Gewohnheit und zwei Möglichkeiten, je mit Absatz und Jahr (Fundzeilen Gewohnheit/Möglichkeit · Absatz · Aussage, drei Zeilen); b) nach dem Bezug zum Verein (80 kg : 18 Personen ≈ 4,4 kg pro Person und Saison, eine Deutung) und nach dem, was fehlt (Kosten, Zustimmung im Verein). Die Box «Wörter zur Quelle» erklärt pro Kopf, Treibhausgasemissionen und Ersatzprodukt. Karte: ebenfalls SQ3R.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt eine Möglichkeit für Folie 3 mit Wirkung samt Fundstelle, einem Nachteil und einer Bedingung, unter der der Verein mitzieht. Alle Möglichkeiten sind begründbar; die Stimmen klären vorher, dass das Wasser für die Herstellung anfällt, nicht beim Grillieren.
 
@@ -453,10 +453,10 @@ Die fünf Schritte auf S. 8:
 
 Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Preis und Kosten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1, wie der Preis entsteht und welche Kosten einer Portion zur Herstellung und welche zum Transport gehören.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Restenverkauf rechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was fehlt, wenn Gäste warten. Das wird Ihr Grund mit Zahl.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Massnahme belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Nehmen Sie Ihre Antwort c) aus LF3: ein Modell oder eine Massnahme mit Fundstelle und ihre Wirkung auf Kosten oder Abfall.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Empfehlung abwägen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Entscheiden Sie mit LF4: Restenpreis oder kleinere Kochmenge? Halten Sie den stärksten Einwand und Ihre Antwort fest.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Preis und Kosten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Restenverkauf rechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was bei wartenden Gästen fehlt.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Massnahme belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Nehmen Sie Ihre Antwort c) aus LF3: Modell oder Massnahme mit Fundstelle und Wirkung.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Empfehlung abwägen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Entscheiden Sie mit LF4 und halten Sie den stärksten Einwand samt Antwort fest.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Schreiben und prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Schreiben Sie E-Mail und Antworten (LF4). Prüfen Sie mit den Kriterien, holen Sie Rückmeldung eines anderen Teams, ändern Sie eine Stelle.<!--/hko-->
 
 **Abgaben**
@@ -466,6 +466,12 @@ Die fünf Schritte auf S. 8:
 - Je Person eine Antwort auf die Rückfrage, 3–4 Sätze
 - Rückmeldung eines anderen Teams und eine überarbeitete Stelle
 <!--/hko-->
+
+### Rollenkarten
+
+- **Wann verteilen:** bei LF4 (S. 7), sobald Person 1 ihre Empfehlung mit einer Zahl notiert hat — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Küchenleitung» und «Empfehlende Person». Jede Person liest nur ihre Karte. Nach der ersten Rückfrage und Antwort tauschen beide Karte und Rolle.
+- **Beobachten:** Zielt die Rückfrage der Küchenleitung auf die schwächste Stelle der Empfehlung, und nimmt die Antwort sie auf, statt auszuweichen? Die Karten nennen weder den Einwand der wartenden Gäste noch eine Bedingung für die Empfehlung; beides finden die Lernenden selbst.
 
 ### Hinweise zu jeder Seite
 

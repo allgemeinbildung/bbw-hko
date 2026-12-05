@@ -52,7 +52,8 @@
       "begriff": "Nachhaltigkeit",
       "definition": "Nicht mehr verbrauchen, als auf Dauer wieder bereitsteht.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Nachhaltigkeit heisst für den Verein, heute zu grillieren und künftigen Generationen ihre Möglichkeiten zu lassen."
     },
     {
       "begriff": "Drei Dimensionen",
@@ -76,7 +77,8 @@
       "begriff": "Ressourcenverbrauch",
       "definition": "Wie viel von den natürlichen Ressourcen wir nutzen und aufbrauchen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Ressourcenverbrauch des Grillabends zeigt sich im Wasser und im Futter, die für das Schweinefleisch nötig sind."
     },
     {
       "begriff": "Food Waste",
@@ -88,19 +90,22 @@
       "begriff": "Konsumgewohnheit",
       "definition": "Was viele immer wieder gleich kaufen oder essen, ohne neu zu entscheiden.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Grillabend nach dem Freitagstraining ist eine Konsumgewohnheit im Verein: Fast jedes Mal kommen Würste und Steaks auf den Rost."
     },
     {
       "begriff": "Label",
       "definition": "Zeichen auf einem Produkt: Es verspricht Regeln zu Umwelt, Tierhaltung oder Arbeit.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Verein kauft für den Grillabend Fleisch mit einem Label, das bessere Tierhaltung verspricht."
     },
     {
       "begriff": "Transportweg",
       "definition": "Strecke, die ein Produkt von der Herstellung bis zu uns zurücklegt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Beim Grillfleisch des Vereins spielt der Transportweg eine Rolle: Je kürzer er ist, desto weniger Energie braucht der Transport."
     },
     {
       "begriff": "Graue Energie",
@@ -134,7 +139,8 @@
       "begriff": "Herstellungskosten",
       "definition": "Was Zutaten, Arbeit und Energie in der Küche kosten.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Zu den Herstellungskosten einer Portion im Personalrestaurant zählen die Zutaten und die Arbeit und Energie in der Küche."
     },
     {
       "begriff": "Transportkosten",
@@ -158,7 +164,8 @@
       "begriff": "Nachfrage",
       "definition": "Menge, die Käuferinnen und Käufer zu einem Preis kaufen wollen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Am Mittag ist die Nachfrage nach dem Menü gross; später kaufen weniger Gäste eines."
     },
     {
       "begriff": "Marktpreis",
@@ -170,7 +177,8 @@
       "begriff": "Wirtschaftlichkeit",
       "definition": "Ein Angebot ist wirtschaftlich, wenn die Einnahmen die Kosten decken.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Im Personalrestaurant zeigt die Wirtschaftlichkeit eines Menüs, ob der Preis die Kosten der Portion deckt."
     },
     {
       "begriff": "Food Waste",

@@ -265,22 +265,22 @@
     "schritte": [
       {
         "label": "01 Preis und Kosten klären",
-        "hint": "Notieren Sie aus LF1, wie der Preis entsteht und welche Kosten einer Portion zur Herstellung und welche zum Transport gehören.",
+        "hint": "Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.",
         "fundstelle": "S. 3"
       },
       {
         "label": "02 Restenverkauf rechnen",
-        "hint": "Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was fehlt, wenn Gäste warten. Das wird Ihr Grund mit Zahl.",
+        "hint": "Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was bei wartenden Gästen fehlt.",
         "fundstelle": "S. 4"
       },
       {
         "label": "03 Massnahme belegen",
-        "hint": "Nehmen Sie Ihre Antwort c) aus LF3: ein Modell oder eine Massnahme mit Fundstelle und ihre Wirkung auf Kosten oder Abfall.",
+        "hint": "Nehmen Sie Ihre Antwort c) aus LF3: Modell oder Massnahme mit Fundstelle und Wirkung.",
         "fundstelle": "S. 6"
       },
       {
         "label": "04 Empfehlung abwägen",
-        "hint": "Entscheiden Sie mit LF4: Restenpreis oder kleinere Kochmenge? Halten Sie den stärksten Einwand und Ihre Antwort fest.",
+        "hint": "Entscheiden Sie mit LF4 und halten Sie den stärksten Einwand samt Antwort fest.",
         "fundstelle": "S. 7"
       },
       {
@@ -301,7 +301,7 @@
           "titel": "E-Mail (Ausschnitt)",
           "text": [
             "Guten Tag Frau Keller",
-            "Wir empfehlen, Salat vom Vortag bis 10 Uhr für 2 statt 4 Franken zu verkaufen. 8 Stück bringen 16 Franken statt nichts; die Kosten von 2.50 pro Salat sind schon da.",
+            "Wir empfehlen, Salat vom Vortag bis 10 Uhr für 2 statt 4 Franken zu verkaufen. 8 Stück bringen 16 Franken statt nichts.",
             "Freundliche Grüsse, Ana und Nils"
           ]
         },
@@ -352,7 +352,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Küchenleitung",
+        "wer_bin_ich": "Sie leiten die Küche im Personalrestaurant und haben die Lernenden um eine Empfehlung zum Restenpreis gebeten.",
+        "was_weiss_ich": "Sie möchten die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen. Eine Portion kostet 7 Franken, rund 15 bleiben täglich übrig. Eine Köchin ist dagegen.",
+        "was_will_ich": "Sie wollen wissen, ob sich der Restenpreis lohnt und weniger Essen im Abfall landet. Sie fragen dort nach, wo die Empfehlung am schwächsten ist.",
+        "wann_gebe_ich_nach": "Wenn die Antwort Ihre Rückfrage aufnimmt, eine Zahl nennt und sagt, unter welcher Bedingung die Empfehlung gilt.",
+        "satzanfaenge": [
+          "Und wenn …, was dann?",
+          "Woher haben Sie die Zahl für …?"
+        ],
+        "haltung": "Sie sind freundlich und sachlich, aber Sie fragen genau nach.",
+        "stolpersteine": [
+          "Sie stellen eine Rückfrage, nicht mehrere auf einmal.",
+          "Sie sagen nicht vorher, was Sie selbst für richtig halten."
+        ]
+      },
+      {
+        "rolle": "Empfehlende Person",
+        "wer_bin_ich": "Sie sind Lernende oder Lernender im Betrieb und vertreten Ihre Empfehlung zum Restenpreis gegenüber der Küchenleitung.",
+        "was_weiss_ich": "Sie kennen die Zahlen von S. 1 und Ihre Rechnung aus LF2. Sie haben Ihre Position mit einer Zahl aus LF2 notiert.",
+        "was_will_ich": "Sie wollen die Küchenleitung überzeugen, ohne Kosten oder Abfall zu übergehen. Beides soll in Ihrer Antwort vorkommen.",
+        "wann_gebe_ich_nach": "Wenn die Rückfrage eine Lücke zeigt: Dann ergänzen Sie Ihre Empfehlung, statt auf ihr zu beharren.",
+        "satzanfaenge": [
+          "Ich empfehle …, weil …",
+          "Das gilt, solange …"
+        ],
+        "haltung": "Sie bleiben ruhig, nehmen die Rückfrage ernst und antworten mit einer Zahl.",
+        "stolpersteine": [
+          "Sie übergehen die Rückfrage nicht und weichen nicht aus.",
+          "Sie sagen nicht einfach «beides ist gut»."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
