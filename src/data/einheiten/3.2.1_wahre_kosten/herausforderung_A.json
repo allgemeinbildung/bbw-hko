@@ -868,8 +868,8 @@
           },
           "anlass": "«In meiner Klasse wechseln die meisten alle zwei Jahre auf ein neues Gerät.»",
           "fragen": [
-            "Welche Folgen hat der Abbau der Rohstoffe für ein Handy laut Beitrag für Menschen und für die Umwelt? Notieren Sie drei Folgen je mit Ort und Zeitmarke.",
-            "Wer trägt diese Kosten beim Handy auf S. 1, und welche Möglichkeit auf S. 1 verringert sie? Was sagt der Beitrag nicht?"
+            "Welche Folgen hat der Rohstoffabbau laut Beitrag? Notieren Sie je eine für Menschen und Umwelt, mit Ort und Zeitmarke.",
+            "Wer trägt diese Kosten, und welche Möglichkeit auf S. 1 verringert sie? Was sagt der Beitrag nicht?"
           ],
           "fragen_hilfen": [
             {
@@ -896,13 +896,13 @@
                 "Ort",
                 "Zeitmarke"
               ],
-              "zeilen": 3
+              "zeilen": 2
             },
             null
           ],
           "fragen_fertig_wenn": [
             [
-              "drei Folgen mit Ort",
+              "je eine Folge mit Ort",
               "je eine Zeitmarke"
             ],
             [
