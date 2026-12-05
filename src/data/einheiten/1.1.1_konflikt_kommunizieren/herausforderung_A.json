@@ -678,12 +678,12 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Nehmen Sie den Fund aus a), der zum offenen Punkt aus b) passt."
+              "Wählen Sie den Fund passend zu b)."
             ],
             "satzanfaenge": [
               "«Laut Lehrmittel (S. …) …; darum bitte ich …»"
             ],
-            "produkt": "Ihre Antwort c) kommt als Beleg mit Bitte in die Gesprächsnotiz (Schritt 03)."
+            "produkt": "Ihre Antwort c) kommt in Schritt 03."
           },
           "loesung": {
             "kern": "Konfliktgrund und Vorbereitung, am offenen Termin",
@@ -753,7 +753,7 @@
           "fertig_wenn": [
             "zwei Funde mit Seite (a)",
             "Belegtes und Offenes getrennt (b)",
-            "Bitte mit Fundstelle, ohne Vorwurf (c)"
+            "Bitte mit Beleg, ohne Vorwurf (c)"
           ],
           "fragen_stimmen": [
             {
@@ -784,7 +784,7 @@
             "aussagen": [
               {
                 "wer": "Lina",
-                "text": "Eine Bitte darf ruhig wie eine Forderung klingen.",
+                "text": "Bitte oder Forderung: egal.",
                 "loesung": {
                   "stimmt": false,
                   "warum": "Eine Bitte bleibt offen und ohne Schuldzuweisung, damit die Gegenseite antworten kann; nicht Schuldige, sondern Lösungen suchen (Kap. 1.4, S. 36)."
@@ -929,12 +929,12 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Leiten Sie aus dem Fund einen Schritt für Ihr Gespräch ab, nicht eine Klage."
+              "Leiten Sie daraus einen Schritt ab."
             ],
             "satzanfaenge": [
               "«Im Text zeigt sich …; darum bitte ich …»"
             ],
-            "produkt": "Ihre Antwort c) kommt als Beleg mit Bitte in die Gesprächsnotiz (Schritt 03)."
+            "produkt": "Ihre Antwort c) kommt in Schritt 03."
           },
           "loesung": {
             "kern": "Was das Ansprechen schwer macht, am offenen Termin",
@@ -1005,7 +1005,7 @@
             null
           ],
           "fertig_wenn": [
-            "zwei Funde mit Absatz oder Frage (a)",
+            "zwei Funde mit Absatz/Frage (a)",
             "Belegtes und Offenes getrennt (b)",
             "Bitte mit Fund, ohne Vorwurf (c)"
           ],
@@ -1014,7 +1014,7 @@
             "aussagen": [
               {
                 "wer": "Lina",
-                "text": "Eine Bitte darf ruhig wie eine Forderung klingen.",
+                "text": "Bitte oder Forderung: egal.",
                 "loesung": {
                   "stimmt": false,
                   "warum": "Eine Bitte bleibt offen und ohne Schuldzuweisung, damit die Gegenseite antworten kann; nicht Schuldige, sondern Lösungen suchen (Kap. 1.4, S. 36)."

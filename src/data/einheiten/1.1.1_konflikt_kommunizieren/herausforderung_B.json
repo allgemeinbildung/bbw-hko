@@ -54,7 +54,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. An der Berufsfachschule bereiten wir zu viert eine Präsentation vor und teilen die Folien im Übungswerkzeug der Schule. Gestern Abend schreibt jemand im Gruppenkanal: «Deine Folien sind immer noch nicht da. Dann halt ohne dich.» Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe für die Übung lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich ärgere mich und möchte sofort antworten. Gleichzeitig will ich die Gruppe nicht gegen mich haben. Bevor ich schreibe, kläre ich, was in den Gruppenkanal gehört, was zu zweit, und wie ich sicher bin, dass im Zweierbereich nur wir beide mitlesen.",
+  "situation_text": "Ich bin im 1. Lehrjahr. An der Berufsfachschule teilen wir zu viert die Folien für eine Präsentation im Übungswerkzeug. Gestern Abend schreibt jemand im Gruppenkanal: «Deine Folien sind immer noch nicht da. Dann halt ohne dich.» Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich will die Gruppe nicht gegen mich haben. Vorher kläre ich, was in den Gruppenkanal gehört und ob im Zweierbereich nur wir beide mitlesen.",
   "zahlen_tabelle": [
     {
       "label": "Mitglieder im Gruppenkanal",
@@ -112,7 +112,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie führen einen digitalen Klärungswechsel mit Vermerk: LF1 klärt Kanal, Empfängerkreis und Zugriffsrecht, LF2 wendet sie auf den Gruppenkanal an, LF3 liefert einen Klärungssatz mit Grund, LF4 Ihre Wahl des Kanals.",
+  "leitfragen_intro": "Sie führen einen Klärungswechsel: LF1 klärt Kanal und Empfängerkreis, LF2 prüft den Gruppenkanal, LF3 liefert den Klärungssatz, LF4 Ihre Kanalwahl.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -266,7 +266,7 @@
     "format": "Klärungswechsel zu zweit auf dem Übungsblatt, mit Vermerk",
     "titel": "Mein Klärungswechsel und mein Vermerk",
     "format_detail": "Ein Wechsel von vier bis sechs kurzen Chat-Beiträgen zu zweit auf dem Übungsblatt, der Arbeitsfläche S. 8. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Darunter der Vermerk: Empfängerkreis, die zwei geprüften Punkte, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.",
-    "beschreibung": "Ich prüfe, wer mitliest, stelle den Arbeitsstand sachlich richtig und kläre die persönliche Rückmeldung zu zweit, so dass die Gegenseite antworten kann.",
+    "beschreibung": "Ich prüfe, wer mitliest, stelle den Arbeitsstand richtig und kläre die Rückmeldung zu zweit, so dass die Gegenseite antworten kann.",
     "schritte": [
       {
         "label": "01 Kanäle unterscheiden",
@@ -715,12 +715,12 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Nehmen Sie einen Hinweis aus a), der laut b) auch im Kanal gilt."
+              "Wählen Sie, was auch im Kanal gilt."
             ],
             "satzanfaenge": [
               "«Im … schreibe ich: … Grund: …»"
             ],
-            "produkt": "Ihre Antwort c) ist der Klärungssatz für Ihren Wechsel (Schritt 03)."
+            "produkt": "c) ist Ihr Klärungssatz (Schritt 03)."
           },
           "loesung": {
             "kern": "E-Mail-Hinweise, auf Kanal und Zweierbereich übertragen",
@@ -789,8 +789,8 @@
           },
           "fertig_wenn": [
             "zwei Hinweise mit Seite (a)",
-            "Übertragbares und Grenze genannt (b)",
-            "Satz mit Empfängerkreis und Grund (c)"
+            "Übertragung und Grenze genannt (b)",
+            "Satz mit Empfängerkreis, Grund (c)"
           ],
           "fragen_stimmen": [
             {
@@ -821,10 +821,10 @@
             "aussagen": [
               {
                 "wer": "Rea",
-                "text": "Ein Klärungssatz darf den Vorwurf wiederholen.",
+                "text": "Vorwurf wiederholen ist ok.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Er macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
+                  "warum": "Ein Klärungssatz macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
                 }
               },
               {
@@ -965,12 +965,12 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Binden Sie den Satz an den Auslöser und an die Schulvorgabe."
+              "Beziehen Sie sich auf die Vorgabe."
             ],
             "satzanfaenge": [
               "«Im … schreibe ich: … Grund: …»"
             ],
-            "produkt": "Ihre Antwort c) ist der Klärungssatz für Ihren Wechsel (Schritt 03)."
+            "produkt": "c) ist Ihr Klärungssatz (Schritt 03)."
           },
           "loesung": {
             "kern": "Wie Wortwahl und Vorgehen eine Klärung prägen",
@@ -1042,18 +1042,18 @@
           ],
           "fertig_wenn": [
             "zwei Funde mit Stelle (a)",
-            "Beobachtung und Deutung getrennt (b)",
-            "Satz mit Empfängerkreis und Grund (c)"
+            "Beobachtung, Deutung getrennt (b)",
+            "Satz mit Empfängerkreis, Grund (c)"
           ],
           "stimmen": {
             "form": "sprechblasen",
             "aussagen": [
               {
                 "wer": "Rea",
-                "text": "Ein Klärungssatz darf den Vorwurf wiederholen.",
+                "text": "Vorwurf wiederholen ist ok.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Er macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
+                  "warum": "Ein Klärungssatz macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
                 }
               },
               {

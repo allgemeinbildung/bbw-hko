@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-111.3{a,b}-pflicht{,-ersatz}.json (4 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten, jedes in der Spur ohne Medien oder mit Medien, dazu den Auftragsbogen und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je elf Seiten, jedes in der Spur ohne Medien oder mit Medien, dazu den Auftragsbogen und das KN-Blatt.
 > Zu jedem Heft und jeder Spur gibt es ein eigenes Dokument «Lösungen», nur für dich.
 > Hier findest du den Zeitplan als Vorschlag, die Spuren, Hinweise zu jeder Seite, die Stolpersteine und den Kompetenznachweis.
 > Die Einheit verbindet zwei Konfliktarten aus dem Ausbildungsalltag: eine Abmachung im Betrieb und eine Kritik im digitalen Schulkanal.
@@ -38,8 +38,8 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3 (2–4) | 12 Seiten | Abmachung, Beobachtung und Deutung trennen, die Abmachung aus dem Fall als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
-| Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3 (2–4) | 12 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, am Gruppenkanal prüfen, wer mitliest und was in den Zweierbereich gehört, einen Klärungssatz begründen und den Wechsel zu zweit führen |
+| Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3 (2–4) | 11 Seiten | Abmachung, Beobachtung und Deutung trennen, die Abmachung aus dem Fall als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
+| Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3 (2–4) | 11 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, am Gruppenkanal prüfen, wer mitliest und was in den Zweierbereich gehört, einen Klärungssatz begründen und den Wechsel zu zweit führen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Einkauf am Samstag – wer übernimmt was?<!--/hko-->» | 3 | 3 | 4 Seiten | eine neue Abmachung im Haushalt prüfen, eine Lösungsskizze schreiben, ein kurzes Votum halten, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -156,22 +156,21 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie das Begriffsnetz
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat drei Bogen A3, also zwölf Seiten A4 nach dem Seitenplan Fassung 4. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | den Fall lesen, die erste Antwort in einem Satz notieren | — | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt und Weg durch die Leitfragen ansehen | mit: Kurzeintrag der Quelle | |
-| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 mit Karte; in B Empfängerkreis und zwei Prüfpunkte am Gruppenkanal | — | |
-| 5 | Analysieren I | Abschnitt bzw. Artikel lesen, Frage a) mit zwei Fundzeilen | mit: Quelle mit QR und Wörtern zur Quelle · ohne: Kasten «Lehrmittel-Abschnitt» | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — | |
-| 7 | Beurteilen | LF4: zwei Wege bzw. Kanäle vergleichen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Gesprächsnotiz (A) bzw. Wechsel und Vermerk (B), Probe zu zweit | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Formulierung überarbeiten, Rückmeldung | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Spur | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, Das nehme ich mit | — | |
+| 1 | Situation | den Fall lesen, die erste Antwort in einem Satz notieren, Produkt und Weg durch die Leitfragen ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte; in B Empfängerkreis und zwei Prüfpunkte am Gruppenkanal | — |  |
+| 4 | Analysieren I | Abschnitt bzw. Artikel lesen, Frage a) mit zwei Fundzeilen | mit: Quelle mit QR und Wörtern zur Quelle · ohne: Kasten «Lehrmittel-Abschnitt» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — |  |
+| 6 | Beurteilen | LF4: zwei Wege bzw. Kanäle vergleichen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Gesprächsnotiz (A) bzw. Wechsel und Vermerk (B), Probe zu zweit | — |  |
+| 9 | Prüfen und überarbeiten | Punkteskala, eine Formulierung überarbeiten, Rückmeldung | — |  |
+| 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Spur | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, Das nehme ich mit | — |  |
 
 Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock S. 7–9, weil dort zu zweit gesprochen bzw. geschrieben und die Rolle getauscht wird.
 
@@ -186,7 +185,7 @@ Beide Hefte haben beide Spuren. Die Spuren teilen Situation, LF1, LF2, Produkt u
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage und erste Antwort (S. 1) | Kurzeintrag der Quelle auf S. 1 (nur mit Medien) |
+| Situation, Leitfrage, erste Antwort, Produkt und Weg (S. 1) | Lehrmittel-Abschnitt (ohne) oder Quelle mit QR (mit) auf S. 4 |
 | LF1 und LF2 mit Karten (S. 2–3) | LF3 a): Lehrmittel-Abschnitt oder Artikel (S. 4) |
 | Produkt, Schritte, Indikatoren und Beispielbild (S. 7–8) | Wörter zur Quelle (nur mit Medien) |
 | Feedback-Kriterien und Punkteskala (S. 9) | LF4: Denkhilfe (ohne) oder Fund aus LF3 (mit) |
@@ -307,7 +306,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen den Fall und die zwei Sätze aus dem Plan. Lass sie die Uhrzeiten in der Tabelle mit dem Text vergleichen: Die Übung und die Lieferung fallen auf denselben Nachmittag. «Meine erste Antwort» hält den spontanen Impuls fest; S. 11 greift sie wieder auf.
 
-**S. 1 — Mein Ziel (Block S. 1).** Die Seite zeigt das Produkt (Gesprächsnotiz und Gespräch) und den Weg über die vier Leitfragen; in der Spur mit Medien steht dort auch der Kurzeintrag der Quelle.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Gesprächsnotiz und Gespräch) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 trennt Abmachung, Beobachtung und Deutung. Dass der Vertrag bei Unklarheiten die erste Stelle zum Nachschlagen ist, steht in Kap. 1.4, S. 28; im Fall ist es der Ausbildungsplan. Strittige Fakten und eigene Sichtweisen auseinanderhalten: Kap. 1.4, S. 36. Das wertfreie Schildern und die Rückfrage: Kap. 19.2, S. 428–429; eine Deutung kann danebenliegen, weil Kommunikation nur gelingt, wenn die Nachricht so verstanden wird, wie sie gemeint ist. Die Wörterbox erklärt drei Wörter aus der Situation; die Karte «Einen Begriff erklären» hilft mit Beispiel und Gegenbeispiel.
 
@@ -316,7 +315,7 @@ Die fünf Schritte auf S. 7:
 > [!coaching] LF1 und LF2: Deutung erkennen
 > Bestehe darauf, dass «Ihr ist meine Übung egal» als Deutung gekennzeichnet wird, nicht als Beobachtung. Frage zurück: «Woran hast du das gesehen?» Wer nur sagen kann, was er vermutet, hat eine Deutung. Beim Einstieg auf S. 3 hilft die offene Frage mit «Wie …?» aus Kap. 1.4, S. 36.
 
-**S. 5–6 — Analysieren (Block: 20–30 (25) Min.).**
+**S. 4–5 — Analysieren (Block: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 1.4, S. 35–36. a) verlangt einen möglichen Konfliktgrund (S. 35) und einen Hinweis zur Vorbereitung der Aussprache (S. 36), je mit Seite. b) fragt, was davon zum offenen Termin passt und was noch zu fragen ist. Warum der Ersatztermin fehlt, steht nicht im Lehrmittel. Die Karte SQ3R ist gewählt, weil eine klare Lesefrage zu zwei Funden führt.
 - *Spur mit Medien:* Artikel von SRF Dialog, rund 230 Wörter bis vor «Berufsbildner ohne Zeit». a) fragt, was im Text das Ansprechen eines Anliegens erschwert oder erleichtert; b) trennt, was in der eigenen Abmachung belegt ist und was der Text nicht klären kann. Die Box erklärt «Diplomübergabe», «zurechtweisen» und «asymmetrisch». Es gilt dieselbe Karte SQ3R.
@@ -438,7 +437,7 @@ Heft B trägt zwei Kompetenzen. So verteilen sich ihre Verben auf das Heft:
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. An der Berufsfachschule bereiten wir zu viert eine Präsentation vor und teilen die Folien im Übungswerkzeug der Schule. Gestern Abend schreibt jemand im Gruppenkanal: «Deine Folien sind immer noch nicht da. Dann halt ohne dich.» Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe für die Übung lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich ärgere mich und möchte sofort antworten. Gleichzeitig will ich die Gruppe nicht gegen mich haben. Bevor ich schreibe, kläre ich, was in den Gruppenkanal gehört, was zu zweit, und wie ich sicher bin, dass im Zweierbereich nur wir beide mitlesen.
+> Ich bin im 1. Lehrjahr. An der Berufsfachschule teilen wir zu viert die Folien für eine Präsentation im Übungswerkzeug. Gestern Abend schreibt jemand im Gruppenkanal: «Deine Folien sind immer noch nicht da. Dann halt ohne dich.» Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich will die Gruppe nicht gegen mich haben. Vorher kläre ich, was in den Gruppenkanal gehört und ob im Zweierbereich nur wir beide mitlesen.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Wie korrigiere ich den Arbeitsstand so, dass die Gruppe Klarheit hat und die Rückmeldung persönlich geklärt werden kann?<!--/hko-->»
@@ -482,7 +481,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen den Fall mit der Schulvorgabe. Lass sie die Vorgabe in eigenen Worten wiederholen, bevor sie die erste Antwort schreiben; S. 11 greift diese Antwort auf.
 
-**S. 1 — Mein Ziel (Block S. 1).** Die Seite zeigt den Klärungswechsel mit Vermerk und den Weg über die vier Leitfragen; in der Spur mit Medien den Kurzeintrag des Interviews.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Klärungswechsel mit Vermerk) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Kanal, Empfängerkreis und Zugriffsrecht. Für den Empfängerkreis hilft Kap. 17.4, S. 400–401 (Hinweise zur E-Mail, CC und BCC), für den Schutz von Daten Kap. 20.7, S. 447. «Zugriffsrecht» ist kein Begriff des Lehrmittels; die Lösung sagt das. Die Karte «Einen Begriff erklären» hilft.
 
