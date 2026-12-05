@@ -103,6 +103,7 @@ function istAngabeDerLehrperson(f, a) {
 // zusätzlich zu den Kennzeichen der Fallüberlegung (RE_FALLKENNZEICHEN, sprache.md §7.4). Die Zahl steht dann als Aussage der Quelle da.
 const RE_QUELLENAUSSAGE = /\blaut\s+(?:dem\s+|der\s+)?(?:Lehrmittel|Beitrag|Artikel|Video|Text|Coach|Studie|Firma|Direktion|Bericht)\b|\bSchätzung(?:en)?\s+(?:im|des|der)\s+(?:Beitrag|Artikel|Video|Text|Coach|Studie)\b|\bAussagen?\s+(?:der\s+Quelle|des\s+(?:Beitrags|Artikels|Videos|Textes))\b/i
 const istGekennzeichnet = (text) => RE_FALLKENNZEICHEN.test(text) || RE_QUELLENAUSSAGE.test(text)
+const RE_MEDIENZUSCHREIBUNG = /\blaut\s+(?:SRF|Medien|Beitrag|Artikel|Video)\b|\bSRF\b|Tagesschau|10 vor 10|Kassensturz/i
 const NICHT_AMTLICH = /(^|\.)(wikipedia\.org|srf\.ch|nzz\.ch|tagesanzeiger\.ch|20min\.ch|blick\.ch|watson\.ch|beobachter\.ch|comparis\.ch|moneyland\.ch)$/
 
 /** Alle Aussagen einer Einheit: [{ feld, datei, traeger, art, treffer, umfeld, text }]. */
@@ -210,7 +211,10 @@ for (const ordner of A.ordner) {
     if (abruf && heute - abruf > 366 * 86400000) B.warnung('WARN_FAKT_ABRUF_ALT', wo, `Zeile ${i + 1}: Abruf ${z.abgerufen_am} ist älter als zwölf Monate`)
     let host = ''
     try { host = z.primaerquelle ? new URL(z.primaerquelle).hostname.replace(/^www\./, '') : '' } catch { /* Schema meldet es */ }
-    if (host && NICHT_AMTLICH.test(host)) B.warnung('WARN_FAKT_QUELLE_NICHT_AMTLICH', wo, `Zeile ${i + 1}: Primärquelle ${host} ist keine amtliche Stelle`)
+    // Ausnahme (Pietro 05.12.2026): Stand-/Datumsangaben von SRF und anderen Medien brauchen keine amtliche Quelle,
+    // wenn das Feld sie dem Medium zuschreibt («laut SRF», «laut Medien», «laut Beitrag», Sendungsname).
+    const medienDatum = (z.art === 'stand' || z.art === 'datum' || z.art === 'frist') && [...o].some((name) => RE_MEDIENZUSCHREIBUNG.test(felder.get(name)?.text ?? ''))
+    if (host && NICHT_AMTLICH.test(host) && !medienDatum) B.warnung('WARN_FAKT_QUELLE_NICHT_AMTLICH', wo, `Zeile ${i + 1}: Primärquelle ${host} ist keine amtliche Stelle`)
   }
 
   // Jede gefundene Aussage braucht eine Zeile, deren Wortlaut im selben Feld steht und den Treffer enthält.

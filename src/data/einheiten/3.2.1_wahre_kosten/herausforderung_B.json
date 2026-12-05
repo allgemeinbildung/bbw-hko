@@ -1015,7 +1015,7 @@
                 "text": "Wenn die Tafel mehr kostet, erhalten die Bauern sicher mehr.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Laut Beitrag bleibt ein Preis hoch, obwohl Kakao billiger wird; der Hersteller macht mehr Gewinn (00:35–02:03, Stand 2026)."
+                  "warum": "Laut Beitrag bleibt ein Preis hoch, obwohl Kakao billiger wird; der Hersteller macht mehr Gewinn (00:35–02:03, Stand 2026, laut SRF)."
                 }
               }
             ]
@@ -1029,7 +1029,7 @@
                 "Gesagt ist, wer bei der gewählten Tafel Kosten ausserhalb des Preises trägt und wer sie tragen soll; eine Stelle des Beitrags stützt das.",
                 "Beide Personen haben geschrieben, die Rollen wurden getauscht."
               ],
-              "beispiel_pol_1": "Höherer Preis: «Wir empfehlen 125 Tafeln zu 3.60 mit Mindestpreis, genau 450 Franken. Laut Beitrag hängt das Einkommen der Bauern am Kakaopreis (02:33–02:43, Stand 2026). Einwand: 25 Kundinnen erhalten nichts. Antwort: Sie erhalten eine Karte (Annahme). Tragen soll die Kosten beim Anbau, wer kauft. Das gilt auch beim Kaffee für die Pausenecke.»",
+              "beispiel_pol_1": "Höherer Preis: «Wir empfehlen 125 Tafeln zu 3.60 mit Mindestpreis, genau 450 Franken. Laut Beitrag hängt das Einkommen der Bauern am Kakaopreis (02:33–02:43, Stand 2026, laut SRF). Einwand: 25 Kundinnen erhalten nichts. Antwort: Sie erhalten eine Karte (Annahme). Tragen soll die Kosten beim Anbau, wer kauft. Das gilt auch beim Kaffee für die Pausenecke.»",
               "beispiel_pol_2": "Günstigste Tafel (Annahme: Der Onlineanbieter kann die Herkunft belegen): «Wir empfehlen 150 Tafeln zu 2.40, total 360 Franken. Laut Beitrag bleibt ein Preis hoch, auch wenn Kakao billiger wird (01:41–02:03); teuer heisst nicht fair. Einwand: Wer trägt die Kosten beim Anbau? Antwort: Fehlt der Beleg, nehmen wir 140 zu 3.20. Dieselbe Frage stellen wir beim Kaffee für die Pausenecke.»",
               "nicht_tragfaehig": "Eine Empfehlung ohne Zahl, eine Antwort, die den Einwand übergeht, oder kein Wort dazu, wer die Kosten trägt."
             }
@@ -1050,13 +1050,13 @@
           "ref": "q-321.3b-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Wer profitierte laut Artikel 2023/24 vom teuren Kakao, und warum kaum die Bauern?",
-          "erwartung": "Hersteller: Lager gefüllt, gegen steigende Preise abgesichert, Preise weltweit um 10.1 % erhöht, höherer Gewinn (Abs. 2–5). Detailhandel: Regalpreise im Schnitt +5.3 % laut Branchenverband (Abs. 6). Bauern in Ghana und der Elfenbeinküste: staatlich festgelegter Preis vom Herbst, laut Fachperson ein Drittel unter dem Weltmarktpreis (Abs. 7); der Staat sichert sich so Einnahmen (Abs. 8). Zahlen Stand 2023/24, Aussagen der Quelle."
+          "erwartung": "Hersteller: Lager gefüllt, gegen steigende Preise abgesichert, Preise weltweit um 10.1 % erhöht, höherer Gewinn (Abs. 2–5). Detailhandel: Regalpreise im Schnitt +5.3 % laut Branchenverband (Abs. 6). Bauern in Ghana und der Elfenbeinküste: staatlich festgelegter Preis vom Herbst, laut Fachperson ein Drittel unter dem Weltmarktpreis (Abs. 7); der Staat sichert sich so Einnahmen (Abs. 8). Zahlen Stand 2023/24 laut SRF, Aussagen der Quelle."
         },
         {
           "ref": "q-321.3b-vertiefung-2",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Was bringt ein Label laut Beitrag den Kakaobauern (2019), und wo hat es Grenzen?",
-          "erwartung": "Das Label garantiert einen Mindestpreis und eine Prämie (00:59); die Prämie geht an die Kooperative, Bauern wissen oft nicht, wofür (01:03–01:13); laut Beitrag erhielt ein Bauer 35 Fr. Prämie (01:16). Auch bei einem zweiten Label hilft die Prämie nicht aus der Armut (01:26–01:40). Laut Fachleuten verbessern Zertifikate vor allem das Image der Industrie (01:51–01:58). Stand 2019."
+          "erwartung": "Das Label garantiert einen Mindestpreis und eine Prämie (00:59); die Prämie geht an die Kooperative, Bauern wissen oft nicht, wofür (01:03–01:13); laut Beitrag erhielt ein Bauer 35 Fr. Prämie (01:16). Auch bei einem zweiten Label hilft die Prämie nicht aus der Armut (01:26–01:40). Laut Fachleuten verbessern Zertifikate vor allem das Image der Industrie (01:51–01:58). Stand 2019, laut SRF."
         }
       ],
       "kasten_s4": {
