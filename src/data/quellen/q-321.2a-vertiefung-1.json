@@ -1,0 +1,21 @@
+{
+  "id": "q-321.2a-vertiefung-1",
+  "typ": "video",
+  "titel": "Welt ohne Fleisch? – Die Ernährung der Zukunft",
+  "herausgeber": "SRF school",
+  "datum": "2025-02-22",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:7be6e30b-63c8-46c3-8801-e076e763b92b&subdivisions=false",
+  "urn": "urn:srf:video:7be6e30b-63c8-46c3-8801-e076e763b92b",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "05:13",
+    "bis": "09:05"
+  },
+  "dauer_sek": 232,
+  "kurzbeschrieb": "Ausschnitt aus einer Dokumentation über Fleisch und Ernährung bis 2050: Folgen der Tierhaltung für Klima, Wasser und Natur.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.2a-vertiefung-1/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegen die VTT-Untertitel. Online bis 14.12.2027. Zahlen weltweit und EU, nicht Schweiz.",
+  "konstruiert": false
+}
