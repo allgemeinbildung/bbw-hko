@@ -39,11 +39,11 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
 | Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3 (2–4) | 12 Seiten | Abmachung, Beobachtung und Deutung trennen, die Stelle im Plan als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
-| Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3 (2–4) | 12 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, den Zugriff im Zweierbereich prüfen, einen Klärungssatz begründen und den Wechsel zu zweit führen |
+| Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3 (2–4) | 12 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, am Gruppenkanal prüfen, wer mitliest und was in den Zweierbereich gehört, einen Klärungssatz begründen und den Wechsel zu zweit führen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Einkauf am Samstag – wer übernimmt was?<!--/hko-->» | 3 | 3 | 4 Seiten | eine neue Abmachung im Haushalt prüfen, eine Lösungsskizze schreiben, ein kurzes Votum halten, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
-Alle Lernenden bearbeiten beide Hefte nacheinander, je in der Spur, die du wählst. Der Auftrag führt die zwei Werkzeuge vor dem KN zusammen.
+Alle Lernenden bearbeiten beide Hefte nacheinander, je in der Spur, die du wählst. Der Auftrag führt die zwei Werkzeuge vor dem KN zusammen. Rechte und Pflichten aus dem Lehrvertrag sind hier nur Hintergrund (Heft A: Kap. 1.4, S. 28 in LF1, S. 31 und 34 in LF4); sie trägt die Schwester-Einheit 1.1.1 «Rechte verstehen und nutzen».
 
 **Die Kompetenzen (nRLP EFZ 3J und EFZ 4J, Lebensbezug 1.1)**
 
@@ -128,7 +128,7 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan unten ist ein 
 | 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe trennen, Stelle im Plan, Einstieg)<!--/hko--> | Heft A, S. 1–4 |
 | 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Entscheid, Gespräch erproben<!--/hko--> | Heft A, S. 5–9 |
 | 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Gesprächsnotiz überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 9–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe, Hilfe finden, Zugriff prüfen)<!--/hko--> | Heft B, S. 1–4, Werkzeughilfe |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe, Empfängerkreis, Zugriff prüfen)<!--/hko--> | Heft B, S. 1–4 |
 | 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Kanalwahl, Wechsel führen<!--/hko--> | Heft B, S. 5–9 |
 | 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Nachricht überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft B, S. 9–12 |
 | 3 | 1 | Situation lesen, Abmachung und Kanal klären, Lösungsskizze schreiben | Auftragsbogen A1–A2, Hefte A und B |
@@ -152,7 +152,7 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie das Begriffsnetz
 > Ohne Puffer fällt zuerst die Rückmeldung zum Auftrag weg, und gerade sie bereitet den KN vor. Verplane ihn darum nicht mit neuem Stoff, sondern mit Nachholen und einer zweiten Probe.
 
 > [!warnung] Gespräche und Fachgespräch brauchen Zeit
-> Das Klärungsgespräch in Heft A dauert rund drei Minuten je Durchgang, mit Rollenwechsel sechs Minuten je Paar; alle Paare sprechen gleichzeitig. Der digitale Wechsel in Heft B braucht etwa gleich lang, dazu die Kontrolle des Zugriffs. Das Fachgespräch im KN dauert 30–35 Minuten je Person: Bei 20 Lernenden passt es nicht in zwei Lektionen. Staffle es über mehrere Halbtage oder wähle für die Klasse den Mini Case und für einzelne das Fachgespräch.
+> Das Klärungsgespräch in Heft A dauert rund drei Minuten je Durchgang, mit Rollenwechsel sechs Minuten je Paar; alle Paare sprechen gleichzeitig. Der schriftliche Wechsel in Heft B braucht etwa gleich lang. Das Fachgespräch im KN dauert 30–35 Minuten je Person: Bei 20 Lernenden passt es nicht in zwei Lektionen. Staffle es über mehrere Halbtage oder wähle für die Klasse den Mini Case und für einzelne das Fachgespräch.
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
@@ -163,7 +163,7 @@ Jedes Heft hat drei Bogen A3, also zwölf Seiten A4 nach dem Seitenplan Fassung 
 | 1 | Situation | den Fall lesen, die erste Antwort in einem Satz notieren | — | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Produkt und Weg durch die Leitfragen ansehen | mit: Kurzeintrag der Quelle | |
 | 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 3–4: 15–25 (20) |
-| 4 | Anwenden | LF2 mit Karte; in B Werkzeughilfe und Zugriffstest | — | |
+| 4 | Anwenden | LF2 mit Karte; in B Empfängerkreis und zwei Prüfpunkte am Gruppenkanal | — | |
 | 5 | Analysieren I | Abschnitt bzw. Artikel lesen, Frage a) mit zwei Fundzeilen | mit: Quelle mit QR und Wörtern zur Quelle · ohne: Kasten «Lehrmittel-Abschnitt» | S. 5–6: 20–30 (25) |
 | 6 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — | |
 | 7 | Beurteilen | LF4: zwei Wege bzw. Kanäle vergleichen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
@@ -377,8 +377,8 @@ Die fünf Schritte auf S. 8:
 
 **<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ LF1: drei Begriffe mit Beispiel aus dem Fall
-☐ LF2: zwei Sätze aus dem Plan, Abweichung, Einstieg
+☐ LF1: drei Begriffe mit Beispiel
+☐ LF2: Planstelle, Abweichung, Einstieg
 ☐ LF4: zwei Wege verglichen, Entscheid mit Zugeständnis
 <!--/hko-->
 
@@ -386,14 +386,14 @@ Die fünf Schritte auf S. 8:
 <!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
 ☐ LF3: Fragen a) bis c) beantwortet
 ☐ LF3 b): Bezug zur Situation auf S. 1
-☐ LF3 c): Beleg mit Bitte, in ganzen Sätzen
+☐ LF3 c): Beleg mit Bitte
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[2].produkt-->Gesprächsnotiz und Gespräch<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ Notiz: Fundstelle, Einstieg, Bitte, nächster Schritt
 ☐ Gespräch geführt, Rollen getauscht
-☐ Vereinbarung in einem Satz notiert
+☐ Vereinbarung notiert
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
@@ -418,52 +418,52 @@ Die fünf Schritte auf S. 8:
 | Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->6<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->2<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->4<!--/hko--> |
 | Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Klarheit schaffen vs. Beziehung schützen<!--/hko--> |
 | KN-Kriterien | Argumentation (SuK), Position / Werthaltung (Ges) |
-| Lehrmittel | Kap. 17.4, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 400-401<!--/hko--> · Kap. 20.8, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 450<!--/hko--> · Kap. 19.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 427-428<!--/hko--> |
+| Lehrmittel | Kap. 17.4, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 400-401<!--/hko--> · Kap. 20.7, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 447<!--/hko--> · Kap. 19.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 427-428<!--/hko--> |
 
 Heft B trägt zwei Kompetenzen. So verteilen sich ihre Verben auf das Heft:
 
 | Verb aus dem nRLP | Wo im Heft |
 |---|---|
-| einrichten (1.1.2) | LF2, S. 4: Zweierbereich nach der Werkzeughilfe einrichten oder am Bild prüfen; Schritt 02 |
-| sicher nutzen (1.1.2) | LF2, S. 4: Mitglieder kontrollieren, Testnachricht ohne persönliche Daten; Vermerk S. 9 |
+| einrichten (1.1.2) | im Heft nur vorbereitet: LF2 c), S. 4 nennt, was ein Zweierbereich erfüllen muss (nur zwei Mitglieder, kein Zugriff für andere); wirklich eingerichtet wird er nur im optionalen Zusatz unter S. 4 |
+| sicher nutzen (1.1.2) | LF2, S. 4: Empfängerkreis am Gruppenkanal bestimmen, zwei Punkte vor dem Antworten prüfen; Schritt 02 und Vermerk S. 9 |
 | verantwortungsvoll einsetzen (1.1.3) | LF1, S. 3 und LF4, S. 7: was in den Gruppenkanal gehört und was zu zweit |
 | zielgruppengerecht einsetzen (1.1.3) | LF3 c), S. 6 und Wechsel auf S. 9: Klärungssatz für den Empfängerkreis |
 
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. An der Berufsfachschule bereiten wir zu viert eine Präsentation vor und teilen die Folien im Übungswerkzeug der Schule. Gestern Abend schreibt jemand im Gruppenkanal, meine Folien seien immer noch nicht da, dann mache man es halt ohne mich. Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe für die Übung lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich ärgere mich und möchte sofort antworten. Gleichzeitig will ich die Gruppe nicht gegen mich haben. Bevor ich schreibe, kläre ich, was in den Gruppenkanal gehört, was zu zweit, und wie ich sicher bin, dass im Zweierbereich nur wir beide mitlesen.
+> Ich bin im 1. Lehrjahr. An der Berufsfachschule bereiten wir zu viert eine Präsentation vor und teilen die Folien im Übungswerkzeug der Schule. Gestern Abend schreibt jemand im Gruppenkanal: «Deine Folien sind immer noch nicht da. Dann halt ohne dich.» Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe für die Übung lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich ärgere mich und möchte sofort antworten. Gleichzeitig will ich die Gruppe nicht gegen mich haben. Bevor ich schreibe, kläre ich, was in den Gruppenkanal gehört, was zu zweit, und wie ich sicher bin, dass im Zweierbereich nur wir beide mitlesen.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Wie korrigiere ich den Arbeitsstand so, dass die Gruppe Klarheit hat und die Rückmeldung persönlich geklärt werden kann?<!--/hko-->»
 
 | Zahl | Wert |
 |---|---|
-| <!--hko:hf_B.zahlen_tabelle[0].label-->Personen im Gruppenkanal<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[0].wert-->4<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[0].label-->Mitglieder im Gruppenkanal<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[0].wert-->4 + Lehrperson<!--/hko--> |
 | <!--hko:hf_B.zahlen_tabelle[1].label-->Entwurf im eigenen Ordner seit<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[1].wert-->Montag<!--/hko--> |
-| <!--hko:hf_B.zahlen_tabelle[2].label-->Daumen-Zeichen unter der Nachricht<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[2].wert-->2<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[2].label-->Daumen-Zeichen darunter<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[2].wert-->2<!--/hko--> |
 | <!--hko:hf_B.zahlen_tabelle[3].label-->Abgabe der Präsentation<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->in 3 Tagen<!--/hko--> |
 
 > [!hinweis] Was die Situation trägt
-> Die Schulvorgabe steht als fiktive Regel vollständig im Fall: Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen gehören in den Zweierbereich. Damit lässt sich die Kanalwahl begründen, ohne eine echte Plattformregel zu kennen. Reibung entsteht, weil der falsche Stand vor allen steht und die Kritik persönlich ist. Offen bleibt, ob die anderen den Ordner überhaupt sehen konnten.
+> Die Schulvorgabe steht als fiktive Regel vollständig im Fall: Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen gehören in den Zweierbereich. Damit lässt sich die Kanalwahl begründen, ohne eine echte Plattformregel zu kennen. Reibung entsteht, weil der falsche Stand vor allen steht und die Kritik persönlich ist. Offen bleibt, ob die anderen den Ordner überhaupt sehen konnten. Die Mitgliederliste (Zahlenkasten) zeigt: Auch die Lehrperson liest im Gruppenkanal mit; LF2 a) baut darauf.
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Mein Klärungswechsel und mein Vermerk<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Ein Wechsel von vier bis sechs kurzen Beiträgen zu zweit, im Übungswerkzeug oder auf dem Übungsblatt. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Auf S. 9 der Vermerk: Empfängerkreis, Hilfestelle, Ergebnis der Kontrolle, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Ein Wechsel von vier bis sechs kurzen Chat-Beiträgen zu zweit auf dem Übungsblatt, der Arbeitsfläche S. 9. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Darunter der Vermerk: Empfängerkreis, die zwei geprüften Punkte, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Information zuordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was in den Gruppenkanal gehört und was in den Zweierbereich.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Zugriff prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 die Hilfestelle und die zwei Kontrollen in den Vermerk.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Kanäle unterscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, welche Kanäle es im Fall gibt und wer in jedem mitliest.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Empfängerkreis prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 den Empfängerkreis und aus c) die zwei geprüften Punkte in den Vermerk.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Klärungssatz übernehmen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Übernehmen Sie Ihre Antwort c) aus LF3: einen Klärungssatz mit Grund für den Kanal.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Wechsel führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Mit Ihrer Wahl aus LF4: Die betroffene Person nennt den Stand, fragt und schlägt vor. Die andere prüft, spiegelt und klärt. Dann tauschen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Wechsel führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Mit Ihrer Wahl aus LF4: 1. neutrale Statuszeile im Kanal (sofort oder nach der Klärung), 2. Klärung zu zweit. Dann Rollen tauschen.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Überarbeiten Sie nach der Rückmeldung eine Nachricht gezielt. Zeigen Sie, was nun klarer ist.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - Klärungswechsel mit 4–6 Beiträgen, Übungsrollen statt Namen
-- Vermerk auf S. 9: Empfängerkreis, Hilfestelle, Kontrolle, Grund, Einwand, Folge
+- Vermerk auf S. 9: Empfängerkreis, zwei geprüfte Punkte, Grund, Einwand, Folge
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
@@ -474,13 +474,13 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt Kanal, Empfängerkreis und Zugriffsrecht. Für den Empfängerkreis hilft Kap. 17.4, S. 400–401 (Hinweise zur E-Mail, CC und BCC), für den Schutz von Daten Kap. 20.7, S. 447. «Zugriffsrecht» ist kein Begriff des Lehrmittels; die Lösung sagt das. Die Karte «Einen Begriff erklären» hilft.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt, in der Werkzeughilfe den Weg zum Zweierbereich zu finden und zwei Dinge zu prüfen: die Mitglieder und eine Testnachricht. Die Suche mit wenigen Schlüsselbegriffen stützt Kap. 20.8, S. 450. Die Karte «Stichwortnotizen» hilft, die Hilfestelle und das Ergebnis der zwei Kontrollen kurz festzuhalten.
-
-> [!hinweis] Die Werkzeughilfe bereitest du vor
-> Das Lehrmittel liefert keine Bedienanleitung. Gib eine kurze, bebilderte Werkzeughilfe ab: Weg zum Zweierbereich, Bild der Mitgliederanzeige mit genau zwei Übungsrollen und ungefährlichen Beispieldaten, dazu das Bild einer neutralen Testnachricht mit Leseanzeige («gesehen von»). Mit eingerichtetem Übungswerkzeug richten die Paare den Bereich selbst ein und senden die Testnachricht. Ohne Werkzeug prüfen sie dieselben zwei Punkte an den beiden Bildern; baue dafür je eine kleine Abweichung ein, etwa eine dritte Person in der Anzeige und eine Leseanzeige, auf der eine Rolle fehlt. Beides deckt das Lesen der Anleitung und das Prüfen der Einstellungen ab; das Einrichten selbst nur der Weg mit Werkzeug.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 bleibt im Fall und wendet LF1 an. Grundlage ist der Ausschnitt des Gruppenkanals auf S. 1: die Kritik-Nachricht im Wortlaut und die Mitgliederliste im Zahlenkasten (vier aus der Gruppe und die Lehrperson). a) fragt, wer die Nachricht liest; b) ordnet mit der Schulvorgabe zu, was in den Gruppenkanal und was in den Zweierbereich gehört; c) verlangt zwei Punkte, die man vor einer Antwort im Zweierbereich prüft: wer Mitglied ist und ob die Nachricht dort bei den zwei Personen bleibt. Für a) hilft der Vergleich mit dem Verteiler bei CC (Kap. 17.4, S. 401), für c) der Hinweis auf den Missbrauch von Daten (Kap. 20.7, S. 447). Ein echtes Werkzeug braucht es nicht. Die Karte «Stichwortnotizen» hilft, die drei Antworten kurz festzuhalten.
 
 > [!coaching] LF1 und LF2: erst prüfen, dann schreiben
-> Bestehe darauf, dass vor dem ersten Beitrag die Mitglieder kontrolliert sind. Frage: «Wer liest im Zweierbereich mit, und woher weisst du das?» Die Testnachricht ist neutral; persönliche Rückmeldungen gehören erst in den Wechsel.
+> Viele zählen nur die Gruppe und übersehen die Lehrperson auf der Liste. Frage: «Wer liest im Gruppenkanal mit, und woher weisst du das?» Bestehe darauf, dass vor dem ersten Beitrag im Zweierbereich die zwei Punkte aus c) geprüft sind; persönliche Rückmeldungen gehören erst in den Wechsel.
+
+> [!hinweis] Optionaler Zusatz: den Zweierbereich wirklich einrichten
+> Nur für Klassen, in denen ein Klassenwerkzeug schon eingerichtet ist. Die Paare legen dort einen Zweierbereich an, sehen in der Mitgliederliste nach, dass nur sie beide drin sind, und schicken eine neutrale Testnachricht ohne persönliche Daten («Test, bitte kurz bestätigen»). Danach führen sie den Wechsel von S. 9 dort statt auf dem Übungsblatt. Das Heft setzt den Zusatz nicht voraus; Vermerk und Abgabe bleiben gleich.
 
 **S. 5–6 — Analysieren (Block: 20–30 (25) Min.).**
 
@@ -492,9 +492,9 @@ Die fünf Schritte auf S. 8:
 - *Spur ohne Medien:* Modell und eigener Fall: eine Deutung der Nachricht mit den vier Ohren und einer Rückfrage prüfen, dann wählen: nur zu zweit klären oder zusätzlich den Stand im Kanal nennen. Verlangt sind Einwand, Folge und eine Grenze des Modells; die Denkhilfe hat die Etiketten «Kanal», «Vorteil» und «Einwand».
 - *Spur mit Medien:* Position und Gegenposition: sofort im Gruppenkanal korrigieren oder zuerst zu zweit klären, mit einem Fund aus LF3, Einwand und Folge; die vier Ohren prüfen, wie die Korrektur gehört wird; kein Kasten «Vertiefung».
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen, «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einem Eintrag in einer Turnierliste, eine Wechselrede mit Übungsrollen und einen kurzen Vermerk; es zeigt die Form, nicht die Lösung. Die mögliche Lösung steht im Dokument «Lösungen».
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen, «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einem Eintrag in einer Turnierliste, die ganze Form des Produkts: erst eine neutrale Statuszeile im Gruppenkanal, dann die Wechselrede im Zweierbereich mit Übungsrollen, dann einen kurzen Vermerk; es zeigt die Form, nicht die Lösung. Die mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entstehen der Wechsel und der Vermerk. Zwei Lernende schreiben vier bis sechs kurze Beiträge im Übungswerkzeug oder auf dem Übungsblatt: Die betroffene Person nennt den Stand, fragt und schlägt vor; die Person mit Rückfrage prüft den Stand, spiegelt das Anliegen und klärt eine offene Frage. Danach tauschen sie die Rollen. Übungsrollen statt Namen; abgegeben werden der Wechsel und der Vermerk.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entstehen der Wechsel und der Vermerk. Zwei Lernende schreiben vier bis sechs kurze Chat-Beiträge auf dem Übungsblatt (mit dem optionalen Zusatz unter S. 4 im Klassenwerkzeug): Die betroffene Person nennt den Stand, fragt und schlägt vor; die Person mit Rückfrage prüft den Stand, spiegelt das Anliegen und klärt eine offene Frage. Dazu schreibt die betroffene Person eine neutrale Statuszeile für den Gruppenkanal, sofort oder nach der Klärung, je nach Wahl in LF4. Danach tauschen sie die Rollen. Die Arbeitsfläche ist leer: keine Vorlage, keine vorgedruckten Zeilen, keine Rollenkarte. Übungsrollen statt Namen; abgegeben werden der Wechsel und der Vermerk.
 
 > [!coaching] Spiegeln im Chat
 > Gib der Person mit Rückfrage einen festen Satzanfang: «Du meinst, …?» So wird Spiegeln auch schriftlich sichtbar. Achte darauf, dass im Gruppenkanal höchstens eine neutrale Zeile zum Stand steht und die Klärung im Zweierbereich bleibt.
@@ -511,7 +511,7 @@ Die fünf Schritte auf S. 8:
 > Wer verletzt ist, schreibt eine lange Antwort mit Vorwurf in den Gruppenkanal. Frage: «Was davon braucht die ganze Gruppe zu wissen?» Meist bleibt eine Zeile zum Stand.
 
 > [!warnung] Zweierbereich ohne Kontrolle
-> Viele halten einen Bereich für privat, weil er so heisst. Lass die Mitgliederanzeige zeigen und die Testnachricht bestätigen.
+> Viele halten einen Bereich für privat, weil er so heisst. Frag nach den zwei Prüfpunkten aus LF2 c): Wer ist Mitglied, und kann sonst jemand den Bereich öffnen?
 
 > [!warnung] Lesart als Tatsache
 > «Die findet mich unzuverlässig» ist eine Lesart auf dem Beziehungsohr. Verlange eine Rückfrage, die sie prüft (Kap. 19.2, S. 428).
@@ -546,8 +546,8 @@ Die fünf Schritte auf S. 8:
 
 **<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ LF1: drei Begriffe, Zuordnung mit Grund
-☐ LF2: Hilfestelle und zwei Kontrollen
+☐ LF1: drei Begriffe mit Beispiel
+☐ LF2: Empfängerkreis, Zuordnung, Prüfpunkte
 ☐ LF4: Kanal gewählt, mit Grund und Folge
 <!--/hko-->
 
@@ -555,14 +555,13 @@ Die fünf Schritte auf S. 8:
 <!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
 ☐ LF3: Fragen a) bis c) beantwortet
 ☐ LF3 b): Bezug zur Situation auf S. 1
-☐ LF3 c): Klärungssatz mit Grund für den Kanal
+☐ LF3 c): Klärungssatz mit Grund
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[2].produkt-->Klärungswechsel und Vermerk<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ 4–6 Beiträge, Rollen getauscht, ohne Namen
-☐ Vermerk: Empfängerkreis, Kontrolle, Grund, Einwand, Folge
-☐ Grund für den Kanal in einem Satz
+☐ Vermerk: Empfängerkreis, Prüfpunkte, Grund, Einwand, Folge
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
@@ -573,7 +572,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** ein Wechsel mit vier bis sechs Beiträgen in beiden Rollen und ein Vermerk mit Empfängerkreis, Hilfestelle, Kontrolle und Grund; Stützen sind das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** die erste Nachricht ein zweites Mal für eine Person schreiben, die man nicht gut kennt, und begründen, was sich ändert.
+> **80 % (alle):** ein Wechsel mit vier bis sechs Beiträgen in beiden Rollen und ein Vermerk mit Empfängerkreis, zwei geprüften Punkten und Grund; Stützen sind das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** die erste Nachricht ein zweites Mal für eine Person schreiben, die man nicht gut kennt, und begründen, was sich ändert.
 
 ## 5. Quellen-Stand
 

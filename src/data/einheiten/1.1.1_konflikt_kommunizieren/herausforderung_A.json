@@ -554,8 +554,8 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: drei Begriffe mit Beispiel aus dem Fall",
-        "LF2: zwei Sätze aus dem Plan, Abweichung, Einstieg",
+        "LF1: drei Begriffe mit Beispiel",
+        "LF2: Planstelle, Abweichung, Einstieg",
         "LF4: zwei Wege verglichen, Entscheid mit Zugeständnis"
       ]
     },
@@ -564,7 +564,7 @@
       "vollstaendig_wenn": [
         "LF3: Fragen a) bis c) beantwortet",
         "LF3 b): Bezug zur Situation auf S. 1",
-        "LF3 c): Beleg mit Bitte, in ganzen Sätzen"
+        "LF3 c): Beleg mit Bitte"
       ]
     },
     {
@@ -572,7 +572,7 @@
       "vollstaendig_wenn": [
         "Notiz: Fundstelle, Einstieg, Bitte, nächster Schritt",
         "Gespräch geführt, Rollen getauscht",
-        "Vereinbarung in einem Satz notiert"
+        "Vereinbarung notiert"
       ]
     },
     {

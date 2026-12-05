@@ -26,7 +26,7 @@
     "B": {
       "herausforderung": "Einen digitalen Klärungswechsel führen",
       "konfliktart": "Klarheit schaffen vs. Beziehung schützen",
-      "handlungsprodukt_typ": "Digitaler Klärungswechsel mit vier bis sechs kurzen Beiträgen zu zweit im Übungswerkzeug oder auf dem Übungsblatt, dazu ein Vermerk mit gewähltem Empfängerkreis, Hilfestelle und Ergebnis der Zugriffskontrolle",
+      "handlungsprodukt_typ": "Klärungswechsel mit vier bis sechs kurzen Chat-Beiträgen zu zweit auf dem Übungsblatt, dazu ein Vermerk mit Empfängerkreis, den zwei geprüften Punkten und dem Grund für den Kanal",
       "kompetenzen": [
         "1.1.2",
         "1.1.3"
@@ -108,11 +108,6 @@
         "ref": "Kap. 20.7",
         "titel": "Medienkompetenz — Chancen und Gefahren digitaler Medien",
         "seiten": "Seite 446-447"
-      },
-      {
-        "ref": "Kap. 20.8",
-        "titel": "Recherchieren — Suche mit Schlüsselbegriffen",
-        "seiten": "Seite 450"
       }
     ],
     "konzepte": [
