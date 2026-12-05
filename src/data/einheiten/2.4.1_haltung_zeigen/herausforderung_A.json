@@ -89,7 +89,6 @@
       "unterueberschrift": "Werte, Rollen, zwei Plakate",
       "seiten": "Seite 292-294",
       "fuer_leitfrage": [
-        1,
         3
       ]
     },
@@ -103,31 +102,31 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie entwerfen ein Plakat mit Werkkommentar. LF1 liefert Mittel und Werte, LF2 Haltung und Bildidee, LF3 belegte Mittel und Wirkung, LF4 den Entscheid zur Deutlichkeit.",
+  "leitfragen_intro": "Sie entwerfen ein Plakat mit Werkkommentar. LF1 klärt drei Mittel, LF2 liefert Haltung, Wert und Bildidee, LF3 belegte Mittel und Wirkung, LF4 den Entscheid zur Deutlichkeit.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 7.1 | S. 187-188 · Kap. 12.1 | S. 292",
-      "text": "Kap. 7.1 (S. 188) nennt vier Mittel, darunter die Sprache und das Bild. Erklären Sie für Ihr Plakat: Wortwahl (Zeile «Sprache»), Bildaufbau und Symbol (Zeile zum Bild). Dazu aus Kap. 12.1 (S. 292): zwei innere Werte.",
-      "liefert": "Drei Mittel und zwei Werte",
+      "knoten_ref": "Kap. 7.1 | S. 187-188",
+      "text": "Kap. 7.1 (S. 188) nennt vier Mittel, darunter die Sprache und das Bild. Erklären Sie für Ihr Plakat: Wortwahl (Zeile «Sprache»), Bildaufbau und Symbol (Zeile zum Bild).",
+      "liefert": "Drei Mittel fürs Plakat",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
           "Bildaufbau = Anordnung der Teile im Bild. Symbol = Zeichen, das für etwas steht.",
-          "S. 292 meint Partnerschaft. Überlegen Sie fürs Plakat, welcher Wert Ihnen wichtig ist."
+          "Beide Wörter stehen auch im Glossar auf S. 11. Schauen Sie dort nach."
         ],
         "satzanfaenge": [
           "«Ein Wort ergreift Partei, wenn …»",
           "«Der Bildaufbau zeigt, was wichtig ist, indem …»",
-          "«Innere Werte sind zum Beispiel …»"
+          "«Ein Symbol auf dem Plakat steht für …»"
         ],
-        "produkt": "Die drei Mittel brauchen Sie auf S. 9; die Werte für LF2."
+        "produkt": "Die drei Mittel brauchen Sie für Ihr Plakat auf S. 9."
       },
       "loesung": {
-        "kern": "Drei Mittel fürs Plakat und zwei innere Werte",
+        "kern": "Drei Mittel fürs Plakat",
         "zeilen": [
           {
             "label": "Vier Mittel",
@@ -143,17 +142,12 @@
             "label": "Bildaufbau, Symbol",
             "text": "Das Lehrmittel nennt Bildaufbau, Symbolisierung und Retusche als Arten der Bildmanipulation in Medien und erklärt nur die Retusche. Was Bildaufbau und Symbol heissen, erklärt das Heft (S. 11, Glossar). Dass sie auf einem Plakat erlaubte Mittel sind, ist eigene Übertragung, nicht aus dem Lehrmittel.",
             "quelle": "Kap. 7.1, S. 188"
-          },
-          {
-            "label": "Innere Werte",
-            "text": "Genannt sind Treue und Vertrauen, dort als Erwartung an eine Partnerin oder einen Partner. Dass ein Wert hinter einer Haltung steht, ist eigene Übertragung, nicht aus dem Lehrmittel.",
-            "quelle": "Kap. 12.1, S. 292"
           }
         ]
       },
       "fertig_wenn": [
         "drei Gestaltungsmittel erklärt",
-        "zwei innere Werte aus S. 292 notiert"
+        "Bildaufbau, Symbol mit Glossar S. 11 geprüft"
       ]
     },
     {
@@ -166,7 +160,7 @@
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Sie dürfen ein eigenes Thema wählen. Das Handy in der Pause ist nur ein Beispiel.",
+          "Ihr Thema ist frei. Wert = was Ihnen wichtig ist, zum Beispiel Treue (Glossar S. 11).",
           "Motiv = was Ihr Bild zeigt. S. 389 nennt die Reihenfolge für das Beschreiben von Bildern."
         ],
         "satzanfaenge": [
@@ -526,8 +520,8 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: drei Mittel und zwei Werte",
-        "LF2: Ich-Satz und geordnete Bildidee",
+        "LF1: drei Mittel erklärt",
+        "LF2: Ich-Satz mit Wert und geordnete Bildidee",
         "LF4: Deutlichkeit begründet"
       ]
     },
@@ -560,7 +554,7 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation lesen, LF1 und LF2: Mittel, Werte, meine Haltung und Bildidee",
+      "text": "Situation lesen, LF1 und LF2: drei Mittel, meine Haltung und Bildidee",
       "aktiv": true
     },
     {
