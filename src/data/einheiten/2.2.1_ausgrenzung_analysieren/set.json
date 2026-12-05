@@ -51,18 +51,21 @@
     {
       "begriff": "Stereotyp",
       "definition": "Festes Bild von einer Gruppe: Allen wird dieselbe Eigenschaft zugeschrieben.",
+      "beispielsatz": "Der Spruch im Chat beruht auf einem Stereotyp: Allen Menschen einer Gruppe wird dieselbe Eigenschaft zugeschrieben.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "Vorurteil",
       "definition": "Urteil über Menschen, bevor man sie kennt, wegen eines Merkmals ihrer Gruppe.",
+      "beispielsatz": "Der Kollege urteilt über die Menschen im Radiobeitrag, ohne sie zu kennen: Das ist ein Vorurteil.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "Diskriminierung",
       "definition": "Menschen wegen eines Merkmals schlechter behandeln oder ausschliessen.",
+      "beispielsatz": "Wird jemand wegen seiner Herkunft schlechter behandelt, spricht man von Diskriminierung.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -87,12 +90,14 @@
     {
       "begriff": "Öffentlichkeit",
       "definition": "Alle, die etwas mitbekommen können; Gegenteil zum Familien- und Freundeskreis.",
+      "beispielsatz": "Der Spruch in der Kommentarspalte erreicht die Öffentlichkeit, im Freundeskreis hört ihn nur eine kleine Runde.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
     {
       "begriff": "Meinungsfreiheit",
       "definition": "Grundrecht, die Meinung frei zu äussern; die Strafnorm zeigt eine Grenze.",
+      "beispielsatz": "Die Meinungsfreiheit erlaubt dem Kollegen, seine Meinung zum Radiobeitrag zu schreiben.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -143,12 +148,14 @@
     {
       "begriff": "Wertekonflikt",
       "definition": "Zwei Werte stehen gegeneinander; das Lehrmittel nennt das Dilemma.",
+      "beispielsatz": "Beim Plakat entsteht ein Wertekonflikt: Offenheit steht gegen Rücksicht auf die Betroffenen.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
     {
       "begriff": "Haltung",
       "definition": "Wie jemand zu einer Sache steht; in einem Beitrag oft nur indirekt zu erkennen.",
+      "beispielsatz": "Die Haltung des Plakats zeigt sich daran, dass es den verletzenden Satz gross im Gang ausstellt.",
       "herkunft": "heft",
       "heft": "B"
     },
@@ -167,6 +174,7 @@
     {
       "begriff": "Empathie",
       "definition": "Sich in die Gedanken und Gefühle anderer Menschen hineinversetzen.",
+      "beispielsatz": "Mit Empathie fragt sich die Lernende, wie der Satz bei Betroffenen im Betrieb ankommt.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },

@@ -184,7 +184,7 @@ Mit S. 9 bereits in der zweiten Lektion beginnen. Für LF3 a) in allen Spuren Le
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | entfällt — 2.2.1 verlangt Rezeption mündlich und audiovisuell | Lehrmittel Kap. 12.1, S. 293–294, vier Funde aus dem Fliesstext |
+| LF3, Spur ohne Medien | entfällt — 2.2.1 verlangt Rezeption mündlich und audiovisuell | Lehrmittel Kap. 12.1, S. 293–294, vier Funde bis und mit «Ausbildungsniveau» |
 | LF3, Spur mit Medien | Quelle: Radiobeitrag, SRF Echo der Zeit, Ausschnitt 00:00–03:37 | Quelle: Artikel, SRF Kultur, Absätze 1–10 (355 Wörter) |
 | LF4, Pol-Typ ohne Medien | entfällt | Position ↔ Gegenposition (beide Haltungen stehen in der Situation) |
 | LF4, Pol-Typ mit Medien | Regel ↔ Praxis (das Schema der Strafnorm gegenüber dem, wie Aussagen ankommen) | Position ↔ Gegenposition; der Einwand darf auch aus LF3 kommen |
@@ -195,7 +195,7 @@ In Heft B hat LF4 in beiden Spuren denselben Pol-Typ und denselben Entscheid; de
 
 ### Spur ohne Medien
 
-- **Nur Heft B.** LF3 arbeitet mit Kap. 12.1, S. 293–294. Die Lernenden halten zwei rechtliche Änderungen, eine frühere Rollenerwartung und einen Befund zur Berufswahl mit Seitenzahl fest. Grundlage ist der Fliesstext zur Gleichstellung. Als Rezeptionskarte auf S. 5 hilft SQ3R, weil eigene Vorfragen zu Rechten, Rollen und Ausbildung die Suche über die zwei Lehrmittelseiten leiten.
+- **Nur Heft B.** LF3 arbeitet mit Kap. 12.1, S. 293–294. Die Lernenden halten zwei rechtliche Änderungen, eine frühere Rollenerwartung und einen Befund zur Berufswahl mit Seitenzahl fest. Grundlage ist der Text von S. 293–294 bis und mit «Ausbildungsniveau» (die Übersicht «Aspekte der Gleichstellung» gehört bis dahin dazu; der Befund zur Berufswahl steht dort). Als Rezeptionskarte auf S. 5 hilft SQ3R, weil eigene Vorfragen zu Rechten, Rollen und Ausbildung die Suche über die zwei Lehrmittelseiten leiten.
 - **LF4** stellt die eigene Position gegen den stärksten Einwand der Seite, die man nicht teilt; eine **Denkhilfe** mit Fundzeilen auf S. 7 wird vor dem Schreiben ausgefüllt.
 - **Warum:** Die Spur ist Differenzierung, kein Notbehelf — mehr Gerüst, weniger Material, kein Gerät nötig.
 - **Heft A hat diese Spur nicht.** Ein Lehrmittel-Abschnitt kann das Hören eines Beitrags nicht ersetzen, und genau das verlangt 2.2.1.
@@ -454,7 +454,7 @@ Die fünf Schritte (01–04 auf S. 8, Schritt 05 auf S. 10):
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: Notieren Sie Ihre zwei Werte zum Plakat auf S. 9.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Plakat beschreiben<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Beschreiben Sie das Plakat und seine Haltung in ein bis zwei Sätzen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Argumente belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3: Schreiben Sie zwei Argumente — je einen Satz mit Behauptung und Grund sowie ein belegtes Beispiel.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Argumente belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3: Schreiben Sie zwei Argumente für Ihre vorläufige Seite — je Behauptung und Grund in einem Satz, dazu ein belegtes Beispiel.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Standpunkt festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Nennen Sie zuerst Ihren Standpunkt. Beantworten Sie den Einwand im zweiten Argument. Schluss: Wertung und Wirkung auf Sie.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Redebeitrag halten, prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Stichwortzettel (S. 9) schreiben, eine Minute sprechen. Gegenüber fragt; antworten, Antwort notieren, tauschen. Dann mit Kriterien prüfen.<!--/hko-->
 
@@ -474,7 +474,7 @@ Die fünf Schritte (01–04 auf S. 8, Schritt 05 auf S. 10):
 > [!coaching] LF1 und LF2
 > Bei LF1 bestehst du auf der Trennung: Der Wert ist das Ziel, die Norm die Regel dazu. Bei LF2 heisst die Regel «erst beschreiben, dann urteilen» — und zwar in zwei Durchgängen: die fünf Fragen zuerst für den Satz, dann für das ganze Plakat. Der Satz drückt ein Vorurteil aus; das Plakat stellt ihn aus. Wer beides trennt, hat die Einleitung des Kommentars schon fast geschrieben. Hilfreiche Rückfrage: «Woran am Plakat erkennst du, dass es den Satz kritisiert — und was sieht jemand, der nur vorbeigeht?»
 
-**S. 5–6 — LF3.** Beide Spuren halten die Funde von a) auf einem separaten Blatt fest. Auf S. 6 vergleichen die Lernenden die Funde mit dem Plakat. Für c) wählen sie zwei Belege und verbinden sie mit ihren Argumenten.
+**S. 5–6 — LF3.** Beide Spuren halten die Funde von a) auf einem separaten Blatt fest. Auf S. 6 vergleichen die Lernenden die Funde mit dem Plakat. Für c) entscheiden sie sich vorläufig, ob das Plakat bleibt oder weg soll, wählen zwei Belege und verbinden sie mit ihren zwei Argumenten für diese Seite; den endgültigen Standpunkt legt LF4 fest.
 
 - *Ohne Medien:* Kap. 12.1, S. 293–294. Stimmrecht und Gleichstellungsartikel zeigen rechtlichen Wandel. Frühere Rollenerwartungen und die geschlechterspezifische Berufswahl zeigen, welche Unterschiede neben den neuen Rechten fortbestehen. Aus dem Abschnitt leiten die Lernenden Belege für ihre zwei Argumente zum Plakat ab.
 - *Mit Medien:* SRF Kultur, Abs. 1–10. Das Urteil der Hochschulangehörigen betrifft das Gedicht (Abs. 3), das des Dichters die Entfernung (Abs. 8). Entscheid und Anlass der Anbringung stehen in Abs. 4–5. Vorspann ist Abs. 1. Die Zwischentitel werden übersprungen.

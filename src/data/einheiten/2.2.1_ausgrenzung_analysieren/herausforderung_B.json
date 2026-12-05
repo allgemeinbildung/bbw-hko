@@ -252,7 +252,7 @@
       },
       {
         "label": "03 Argumente belegen",
-        "hint": "LF3: Schreiben Sie zwei Argumente — je einen Satz mit Behauptung und Grund sowie ein belegtes Beispiel.",
+        "hint": "LF3: Schreiben Sie zwei Argumente für Ihre vorläufige Seite — je Behauptung und Grund in einem Satz, dazu ein belegtes Beispiel.",
         "fundstelle": "S. 6"
       },
       {
@@ -578,7 +578,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Bei einem gestalteten Beitrag Absicht und Wirkung trennen und dazu einen begründeten Standpunkt vertreten",
-    "lehrmittel_anker": "Kap. 18.2 S. 413-415 (Wert, Wertewandel, Norm, Moral, Dilemma); Kap. 18.3 S. 418 (fünf Leitfragen zur Prüfung von Vorurteilen) und S. 419 (Empathie); Kap. 12.1 S. 293-294 (Gleichstellung, Geschlechterrollen; nur Fliesstext); Methoden: Kap. 17.3 S. 394 und 396 (3B-Schema, Aufbau des Kommentars), Kap. 16.1 S. 366-367 (Diskussion). Zu künstlerischen Beiträgen und ihrer Wirkung gibt es keinen Lehrmittelbeleg.",
+    "lehrmittel_anker": "Kap. 18.2 S. 413-415 (Wert, Wertewandel, Norm, Moral, Dilemma); Kap. 18.3 S. 418 (fünf Leitfragen zur Prüfung von Vorurteilen) und S. 419 (Empathie); Kap. 12.1 S. 293-294 (Gleichstellung, Geschlechterrollen; bis und mit «Ausbildungsniveau»); Methoden: Kap. 17.3 S. 394 und 396 (3B-Schema, Aufbau des Kommentars), Kap. 16.1 S. 366-367 (Diskussion). Zu künstlerischen Beiträgen und ihrer Wirkung gibt es keinen Lehrmittelbeleg.",
     "kn_aktivierung": "Im KN trennt die Lernende beim Film aus dem Team, was die zwei zeigen wollten, von dem, wie die Szene beim neuen Kollegen ankommt, und vertritt in Ich-Form einen Standpunkt mit zwei Argumenten und einem Satz dazu, was die andere Seite richtig sieht.",
     "transfer_check": "Kann die Lernende bei einem neuen Beitrag Absicht und Wirkung getrennt beschreiben und ihren Standpunkt gegen den stärksten Einwand begründen?"
   },
@@ -603,7 +603,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 12.1 | S. 293-294",
-          "text": "Wählen Sie einen Beleg zum rechtlichen Wandel und einen zu Rollen oder Berufswahl, je mit Begriff (LF1/Glossar). Erklären Sie, wie beide Ihre zwei Argumente stützen.",
+          "text": "Plakat vorläufig behalten oder abhängen? Wählen Sie einen Beleg zum rechtlichen Wandel und einen zu Rollen oder Berufswahl, je mit Begriff (LF1/Glossar). Erklären Sie, wie beide Ihre zwei Argumente dafür stützen.",
           "liefert": "zwei Belege für die Argumente",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -614,7 +614,7 @@
             "satzanfaenge": [
               "«Diese Stelle stützt mein Argument, weil …»"
             ],
-            "produkt": "Die zwei Belege mit Seite stützen Ihre zwei Argumente (Schritt 03)."
+            "produkt": "Die zwei Belege mit Seite stützen Ihre zwei Argumente für die vorläufige Seite (Schritt 03)."
           },
           "loesung": {
             "kern": "Gleichstellung im Recht und im Berufsalltag",
@@ -631,7 +631,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Wertewandel: Gleiche Rechte sind seit 1981 als Norm verankert (S. 294) – Deutung für Argument 1: Das Plakat zeigt den Fortschritt. Berufswahl: Frauen bleiben in technischen Berufen untervertreten (S. 294) – Deutung für Argument 2: Der Spruch kann alte Rollen verstärken."
+                "text": "Beispiel für «behalten»: Wertewandel: Gleiche Rechte sind seit 1981 als Norm verankert (S. 294) – Deutung für Argument 1: Das Plakat zeigt, dass der Satz dazu nicht passt. Berufswahl: Frauen bleiben in technischen Berufen untervertreten (S. 294) – Deutung für Argument 2: Der Satz bleibt im Betrieb, auch ohne Plakat."
               },
               {
                 "label": "Gut, wenn",
@@ -687,7 +687,7 @@
             "seiten": "S. 293–294",
             "thema": "Gleichstellung und Geschlechterrollen"
           },
-          "auftrag": "Lesen Sie in Kap. 12.1, S. 293–294, nur den Fliesstext zur Gleichstellung. Beantworten Sie a) und b)."
+          "auftrag": "Lesen Sie in Kap. 12.1, S. 293–294, bis und mit «Ausbildungsniveau». Beantworten Sie a) und b)."
         },
         {
           "nr": 4,
@@ -790,7 +790,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Wählen Sie zwei verschiedene Funde aus dem Artikel (z. B. Urteil und Gegenurteil oder Entscheid), je mit Begriff (LF1/Glossar). Erklären Sie, wie beide Ihre zwei Argumente stützen.",
+          "text": "Plakat vorläufig behalten oder abhängen? Wählen Sie zwei verschiedene Funde aus dem Artikel (z. B. Urteil und Entscheid), je mit Begriff (LF1/Glossar). Erklären Sie, wie beide Ihre zwei Argumente dafür stützen.",
           "liefert": "zwei Belege für die Argumente",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -801,7 +801,7 @@
             "satzanfaenge": [
               "«Das stützt mein Argument, weil …»"
             ],
-            "produkt": "Die zwei Funde mit Absatz stützen Ihre zwei Argumente (Schritt 03)."
+            "produkt": "Die zwei Funde mit Absatz stützen Ihre zwei Argumente für die vorläufige Seite (Schritt 03)."
           },
           "loesung": {
             "kern": "Urteile, Absicht und Entscheid unterscheiden",
@@ -819,7 +819,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Rücksicht (Wert): Ein Werk kann verletzend wirken (Abs. 3) – Deutung für ein Argument gegen das Plakat. Kunstfreiheit: Der Dichter sieht sie bedroht (Abs. 8) – Deutung für ein Argument dafür."
+                "text": "Für «behalten»: Kunstfreiheit: Der Dichter sieht sie bedroht (Abs. 8) – Deutung für Argument 1: Abhängen engt ein. Rücksicht (Wert): Ein Werk kann verletzend wirken (Abs. 3) – Deutung für Argument 2: Der Einwand gilt, also eine Erklärung."
               },
               {
                 "label": "Gut, wenn",
