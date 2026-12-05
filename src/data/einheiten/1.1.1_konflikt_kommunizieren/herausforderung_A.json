@@ -117,7 +117,7 @@
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 1.4 | S. 28, 36 · Kap. 19.2 | S. 428-429",
-      "text": "Erklären Sie, was eine Abmachung, eine Beobachtung und eine Deutung ist. Ordnen Sie je ein Beispiel aus Ihrem Fall zu. Warum hilft diese Trennung, bevor Sie etwas ansprechen?",
+      "text": "Erklären Sie, was eine Abmachung, eine Beobachtung und eine Deutung ist. Ordnen Sie je ein Beispiel aus dem Fall zu. Warum hilft diese Trennung, bevor Sie etwas ansprechen?",
       "liefert": "Abmachung, Beobachtung und Deutung getrennt",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
@@ -192,7 +192,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 1.4 | S. 36 · Situation S. 1",
-      "text": "Trennen Sie im Fall auf S. 1: Was ist abgemacht (mit Fundstelle)? Was hat sich geändert? Was vermuten Sie nur? Prüfen Sie mit S. 36, ob die Abmachung gilt. Notieren Sie einen ersten Satz ohne Vorwurf.",
+      "text": "Trennen Sie im Fall auf S. 1: Was ist abgemacht (mit Fundstelle)? Was hat sich geändert? Was vermuten Sie nur? Nennen Sie den strittigen Fakt (S. 36). Notieren Sie einen ersten Satz ohne Vorwurf.",
       "liefert": "Abmachung, Änderung und Einstieg",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -226,9 +226,9 @@
             "text": "Etwa: «Meine Übung ist ihnen egal.» Das steht nirgends; es ist eine Deutung. Dass die Lieferung dringend ist, bestreitet die Abmachung nicht."
           },
           {
-            "label": "Gilt die Abmachung?",
-            "text": "Ja: Was im Ausbildungsplan steht, ist abgemacht; Änderungen bespricht man gemeinsam und sucht Lösungen statt Schuldige.",
-            "quelle": "Kap. 1.4, S. 36"
+            "label": "Strittiger Fakt",
+            "text": "Die Lieferung ist für Donnerstag geplant, obwohl der Plan die Übung vorsieht und Änderungen gemeinsame Besprechung verlangen. Die Sichtweise dazu halte ich getrennt; ich suche eine Lösung statt Schuldige.",
+            "quelle": "Kap. 1.4, S. 36; Fall"
           },
           {
             "label": "Einstieg",
@@ -467,7 +467,7 @@
     {
       "ref": "hko-begriff-erklaeren",
       "fuer": "für Abmachung, Beobachtung und Deutung (LF1)",
-      "tun": "Erklären Sie jeden Begriff mit einem Beispiel aus Ihrem Fall und einem Gegenbeispiel."
+      "tun": "Erklären Sie jeden Begriff mit einem Beispiel aus dem Fall und einem Gegenbeispiel."
     },
     {
       "ref": "__spur__",
@@ -713,7 +713,7 @@
           "anlass": "«Am Donnerstag soll ich stattdessen eine dringende Lieferung fertig machen, und der Übungstermin bleibt offen.»",
           "fragen": [
             "Welchen möglichen Grund für Konflikte im Lehrbetrieb und welchen Hinweis zur Vorbereitung einer Aussprache nennt das Lehrmittel? Notieren Sie je ein Stichwort mit Seite.",
-            "Was davon passt zu Ihrem offenen Übungstermin? Was ist in Ihrem Fall belegt, und was müssen Sie noch fragen?"
+            "Was davon passt zum offenen Übungstermin im Fall? Was ist im Plan belegt, und was müssen Sie noch fragen?"
           ],
           "fragen_hilfen": [
             {
@@ -973,7 +973,7 @@
           "anlass": "«Am Donnerstag soll ich stattdessen eine dringende Lieferung fertig machen, und der Übungstermin bleibt offen.»",
           "fragen": [
             "Was erschwert oder erleichtert im Text das Ansprechen eines Anliegens? Notieren Sie zwei Stellen mit Absatz oder Frage und was sie zeigen.",
-            "Was ist an Ihrer Abmachung belegt, und was müssen Sie noch fragen? Was kann der Text für Ihren Fall nicht klären?"
+            "Was ist an der Abmachung im Fall belegt, und was müssen Sie noch fragen? Was kann der Text für den Fall nicht klären?"
           ],
           "fragen_hilfen": [
             {
@@ -986,7 +986,7 @@
             },
             {
               "strategien": [
-                "Massgeblich für Ihre Abmachung bleibt der Plan, nicht der Text."
+                "Massgeblich für die Abmachung bleibt der Plan, nicht der Text."
               ],
               "satzanfaenge": [
                 "«Belegt ist …; fragen muss ich …»"
@@ -1068,8 +1068,8 @@
                 "Der Entscheid ist begründet und enthält ein Zugeständnis an den Betrieb (z. B. Hilfe bei der Lieferung).",
                 "Ein nächster Schritt ist konkret: Ersatztermin erfragen oder ein Gespräch am selben Tag fest abmachen."
               ],
-              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht unter vier Augen an. Im Artikel wird deutlich, wie schwer es ist, vor anderen etwas zu sagen (Abs. 3, 6); am Morgen sind wir allein. So ist die Änderung besprochen, wie es im Plan steht; offen bleibt, wann ich die Übung nachhole. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin.»",
-              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger. Im Plan steht, dass wir Änderungen gemeinsam besprechen; wann, steht dort nicht. Ich bitte nur kurz um fünf Minuten um 17 Uhr, dann ist Ruhe und niemand hört mit. Dort schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
+              "beispiel_pol_1": "Sofort ansprechen: «Ich spreche es am Donnerstag um halb acht unter vier Augen an. Im Artikel wird deutlich, wie schwer es ist, vor anderen etwas zu sagen (Abs. 3, 6). Annahme: Am Morgen sind wir allein. So ist die Änderung besprochen, wie es im Plan steht; offen bleibt, wann ich die Übung nachhole. Ich sage zuerst, dass ich bei der Lieferung helfe, und bitte dann um einen Ersatztermin.»",
+              "beispiel_pol_2": "Nach der Lieferung nachfragen: «Am Morgen ist die Lieferung wichtiger. Im Plan steht, dass wir Änderungen gemeinsam besprechen; wann, steht dort nicht. Ich bitte nur kurz um fünf Minuten um 17 Uhr. Annahme: Dann ist die Lieferung fertig und es ist ruhig. Dann schlage ich einen Ersatztermin vor. Ich sichere zu, dass die Lieferung zuerst fertig wird.»",
               "nicht_tragfaehig": "Nur «Wie im Artikel: Man kann eh nichts sagen» oder «Die Übung steht im Plan, also mache ich keine Lieferung» – ohne Bezug zur Abmachung und ohne Zugeständnis."
             }
           },
