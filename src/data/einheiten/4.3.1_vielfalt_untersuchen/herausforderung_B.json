@@ -96,10 +96,11 @@
     {
       "ref": "Kap. 3.4",
       "titel": "Migration, Integration und Rassismus",
-      "unterueberschrift": "Einwanderungsland",
-      "seiten": "Seite 111",
+      "unterueberschrift": "Einwanderung, Anpassung",
+      "seiten": "Seite 111-112",
       "fuer_leitfrage": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -343,7 +344,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Leserbrief «Wer soll bleiben dürfen?»",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Der Brief fordert, mehr Gründe gelten zu lassen (zweites Beispiel bei LF4); ein Brief, der die enge Regel verteidigt, erreicht ebenso die volle Punktzahl, wenn er begründet und belegt ist. Nicht tragfähig ist ein Brief, der Gruppen abwertet. 147 Wörter (mit Titel 151); jedes Argument und der Schluss haben drei Sätze (3B-Schema mit Beleg). Die im Heft verlangten Unterstreichungen im Fliesstext betreffen die zwei Belege aus «Meine Belege» (im Druck ohne Unterstreichung dargestellt). Er zeigt die Fassung ohne Medien: Beleg 1 trennt Grössenordnung (Tabelle S. 109, vier Werte addiert) und Motiv Wohlstand (Text nach Tabelle, S. 109); Beleg 2 ist eine Regel aus LF2. Mit der Grafik ersetzt ein Balken das erste Argument, begrenzt auf die erfasste Gruppe: «In die ständige ausländische Wohnbevölkerung kamen 2025 am häufigsten Menschen für die Arbeit: 88 355 (95 % EU/EFTA; Balken ‹Erwerbstätigkeit›)». Vorsicht: «Etwa 2,4 Prozent» (S. 114) ist ein Bestandesanteil ohne Jahr; «die wenigsten seien verfolgt» ist nicht prüfbar. Nicht empfehlen: «mehr als die Hälfte aus wirtschaftlichen Gründen» (S. 107) und Branchenanteile (S. 111, ohne Jahr). Fallüberlegungen: Personalmangel; Unzumutbarkeit im Einzelfall. Der Zeitungsbrief ist erfunden.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Der Brief fordert, mehr Gründe gelten zu lassen (zweites Beispiel bei LF4); ein Brief, der die enge Regel verteidigt, erreicht ebenso die volle Punktzahl, wenn er begründet und belegt ist. Nicht tragfähig ist ein Brief, der Gruppen abwertet. 147 Wörter (mit Titel 151); jedes Argument und der Schluss haben drei Sätze (3B-Schema mit Beleg). Die im Heft verlangten Unterstreichungen im Fliesstext betreffen die zwei Belege aus «Meine Belege» (im Druck ohne Unterstreichung dargestellt). Er zeigt die Fassung ohne Medien: Beleg 1 trennt Grössenordnung (Tabelle S. 109, vier Werte addiert) und Motiv Wohlstand (Text nach Tabelle, S. 109); Beleg 2 ist eine Regel aus LF2. Mit der Grafik ersetzt ein Balken das erste Argument, begrenzt auf die erfasste Gruppe: «In die ständige ausländische Wohnbevölkerung kamen 2025 am häufigsten Menschen für die Arbeit: 88 355 (95 % EU/EFTA; Balken ‹Erwerbstätigkeit›)». Vorsicht: «Etwa 2,4 Prozent» (S. 114) ist ein Bestandesanteil ohne Jahr; «die wenigsten seien verfolgt» ist nicht prüfbar. Auch gültig, aber schwächer als die Tabelle: «mehr als die Hälfte aus wirtschaftlichen Gründen» (S. 107) und Branchenanteile (S. 111), je mit «laut Lehrmittel, ohne Jahr». Fallüberlegungen: Personalmangel; Unzumutbarkeit im Einzelfall. Der Zeitungsbrief ist erfunden.",
       "legende": [
         {
           "key": "beleg",
@@ -638,7 +639,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 3.4 | S. 107-109",
-          "text": "Wählen Sie aus Kap. 3.4 eine Zahl mit Seite als Beleg 1 für den Brief. Prüfen Sie damit den Satz zum «besseren Leben» – fürs Motiv nennen Sie den Text nach der Tabelle (S. 109).",
+          "text": "Wählen Sie aus Kap. 3.4 eine Zahl mit Seite als Beleg 1 für den Brief. Prüfen Sie damit den Satz zum «besseren Leben» – fürs Motiv nennen Sie den Text (S. 107 oder S. 109).",
           "liefert": "Belege mit Zahl und Fundstelle",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -658,19 +659,19 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Weltweit (S. 107): Verfolgung/Vertreibung (rund 120 Mio., Stand Mai 2024; Push-Faktor, Deutung), Staaten mit Landsleuten (über 280 Mio.); Prozent zu Wirtschaft nicht belegbar. Schweiz (S. 109): Emigration aus dem Auswanderungsland erst aus Not/Hungersnöten (Push, Deutung), später Wohlstand (Pull, Deutung). Tabelle: 50 000 + 70 000 + 90 000 + 180 000 = rund 390 000 (1850–1930)."
+                "text": "Weltweit (S. 107): über 280 Mio. fern der Heimat; mehr als die Hälfte aus wirtschaftlichen Gründen (Pull, Deutung; ohne Jahr); rund 120 Mio. vertrieben (Stand Mai 2024; Push, Deutung). Schweiz (S. 109): erst Not (Push), später Wohlstand (Pull). Tabelle: 50 000 + 70 000 + 90 000 + 180 000 = rund 390 000 (1850–1930)."
               },
               {
                 "label": "b)",
-                "text": "Deutung: S. 107 zeigt, dass viele vor Verfolgung fliehen; S. 109 zeigt, dass Menschen auch aus dem Auswanderungsland Schweiz für Wohlstand gingen. Recht zu bleiben: erst S. 113–114."
+                "text": "Deutung: S. 107: Mehr als die Hälfte ging aus wirtschaftlichen Gründen; S. 109: auch Schweizer gingen für Wohlstand. Ein besseres Leben zu suchen ist häufig. Recht zu bleiben: erst S. 113–114."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Beleg 1: 1850–1930 wanderten rund 390 000 nach Übersee aus (S. 109, Tabelle, addiert); laut Text danach (S. 109) auch für Wohlstand. Besser leben zu wollen ist also kein Vorwurf. (Beispiel.)"
+                "text": "Beleg 1: 1850–1930 wanderten rund 390 000 nach Übersee aus (S. 109, Tabelle, addiert); laut Text danach (S. 109) auch für Wohlstand. Besser leben zu wollen ist also kein Vorwurf. (Beispiel.) Auch gültig: «> Hälfte» (S. 107, laut Lehrmittel, ohne Jahr)."
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) Zahl/Stelle nennt, Tabelle (Menge) und Text (Motiv) trennt und a) Fachwörter zuordnet. Nicht: Karte, Diagramm, «> Hälfte» (S. 107)."
+                "text": "c) Zahl und Stelle nennt (Tabelle S. 109 oder «> Hälfte» S. 107), Motiv aus dem Text; a) Fachwörter zuordnet. Nicht: Karte, Diagramm."
               }
             ]
           },
@@ -747,14 +748,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Asylgrund ist nur Verfolgung (S. 114). Praxis: Der Nachbar bleibt trotz Krieg (F, S. 114). Fordern Sie: Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld für das Zusammenleben (anpassen/Eigenes)?",
+          "text": "Regel: Asylgrund ist nur Verfolgung (S. 114). Praxis: Der Nachbar bleibt trotz Krieg (F). Fordern Sie: Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld im Zusammenleben (S. 112: anpassen/Eigenes)?",
           "liefert": "Forderung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Trennen Sie Bleiberecht (S. 114) und Erwartungen im Zusammenleben (anpassen/Eigenes)."
+              "Denkhilfe zuerst ausfüllen. Bleiberecht (S. 114) und Zusammenleben (S. 112) trennen.",
+              "S. 112: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
             ],
             "satzanfaenge": [
               "«Die Regel sagt: … (S. …). Im Fall geschieht: …»",
@@ -769,11 +770,11 @@
               "gut_wenn": [
                 "nennt die Regel mit Seite: Als Asylgrund gilt laut Lehrmittel nur Verfolgung; Krieg und Hunger geben kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114)",
                 "nennt die tatsächliche Lage im Fall: Der Nachbar bleibt als vorläufig Aufgenommener, weil die Rückkehr wegen des Kriegs unzumutbar ist (S. 114, Kasten; Ausweis F, S. 113)",
-                "entscheidet sich für eine Forderung in Ich-Form, begründet sie, nennt was für die andere Haltung spricht und benennt – getrennt vom Rechtsstatus – Erwartungen im Zusammenleben (anpassen und Eigenes bewahren)",
+                "entscheidet sich für eine Forderung in Ich-Form, begründet sie, nennt was für die andere Haltung spricht und benennt – getrennt vom Rechtsstatus – Erwartungen im Zusammenleben mit S. 112: Integration (anpassen, Eigenes behalten) oder Assimilation (ganz anpassen)",
                 "wertet keine Gruppe ab und behauptet nichts über den heutigen Stand der Politik; der Rechtsstand heisst «laut Lehrmittel»"
               ],
-              "beispiel_pol_1": "Ich bin dafür, dass die Regel beim Asyl eng bleibt. Laut Lehrmittel gilt nur Verfolgung als Asylgrund (Kap. 3.4, S. 114); Asyl soll gezielt Verfolgte schützen. Unser Nachbar bleibt über die vorläufige Aufnahme, weil die Rückkehr in den Krieg unzumutbar ist (S. 114). Für die andere Haltung spricht: Wer nur vorläufig hier lebt, kann schlecht planen (Fallüberlegung). Vom Rechtsstatus getrennt gilt im Zusammenleben: Wer hier lebt, lernt die Spielregeln und die Sprache, darf aber Eigenes behalten; das Umfeld begegnet ihm respektvoll (Fallüberlegung). Ich fordere: Die Asylregel bleibt eng, niemand wird in einen Krieg zurückgeschickt.",
-              "beispiel_pol_2": "Ich fordere, dass auch Krieg als Grund gilt, um bleiben zu dürfen. Die Regel sagt: Asyl erhält nur, wer verfolgt wird; Krieg gibt laut Lehrmittel kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114). Unser Nachbar bleibt trotzdem vorläufig (S. 114; Ausweis F, S. 113), lebt aber auf Zeit (Fallüberlegung). Für die enge Regel spricht: Sie ist klar. Mir ist wichtiger, dass ein Mensch, der nicht zurückkann, sich etwas aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich von beiden Seiten Offenheit – sich an gemeinsame Regeln anpassen, ohne alles Eigene aufzugeben (Fallüberlegung).",
+              "beispiel_pol_1": "Ich bin dafür, dass die Regel beim Asyl eng bleibt. Laut Lehrmittel gilt nur Verfolgung als Asylgrund (Kap. 3.4, S. 114); Asyl soll gezielt Verfolgte schützen. Unser Nachbar bleibt über die vorläufige Aufnahme, weil die Rückkehr in den Krieg unzumutbar ist (S. 114). Für die andere Haltung spricht: Wer nur vorläufig hier lebt, kann schlecht planen (Fallüberlegung). Vom Rechtsstatus getrennt gilt im Zusammenleben: Wer hier lebt, lernt die Spielregeln und die Sprache, darf aber Eigenes behalten (Integration, S. 112); das Umfeld begegnet ihm respektvoll (Fallüberlegung). Ich fordere: Die Asylregel bleibt eng, niemand wird in einen Krieg zurückgeschickt.",
+              "beispiel_pol_2": "Ich fordere, dass auch Krieg als Grund gilt, um bleiben zu dürfen. Die Regel sagt: Asyl erhält nur, wer verfolgt wird; Krieg gibt laut Lehrmittel kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114). Unser Nachbar bleibt trotzdem vorläufig (S. 114; Ausweis F, S. 113), lebt aber auf Zeit (Fallüberlegung). Für die enge Regel spricht: Sie ist klar. Mir ist wichtiger, dass ein Mensch, der nicht zurückkann, sich etwas aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich von beiden Seiten Offenheit – sich an gemeinsame Regeln anpassen, ohne alles Eigene aufzugeben (Integration, S. 112; Fallüberlegung).",
               "nicht_tragfaehig": "Eine Forderung ohne Regel und ohne Seite; «Krieg ist ein Asylgrund» als Tatsache (laut S. 114 nicht); Rechtsstatus mit kultureller Assimilation vermischen; eine Antwort, die Gruppen abwertet."
             }
           },
@@ -953,14 +954,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 und Quelle · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Asylgrund ist nur Verfolgung (S. 114). Der Nachbar bleibt trotz Krieg (F). Die Quelle zählt Übertritte. Soll die Regel eng bleiben oder sich öffnen? Was erwarten Betroffene und Umfeld im Zusammenleben (anpassen/Eigenes)?",
+          "text": "Asylgrund ist nur Verfolgung (S. 114). Der Nachbar bleibt trotz Krieg (F). Die Quelle zählt Übertritte. Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld im Zusammenleben (S. 112: anpassen/Eigenes)?",
           "liefert": "Forderung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
               "S. 114, Kasten: Rückschaffung bei Krieg ist «unzumutbar» (Ausweis F).",
-              "Achtung: Bei «Gefährdung» weicht S. 114 von der SEM-Seite (S. 12) ab."
+              "S. 112: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
             ],
             "satzanfaenge": [
               "«Regel (S. …): … Im Fall geschieht: …»",
@@ -976,10 +977,10 @@
                 "Regel mit Seite: Asylgrund ist laut Lehrmittel nur Verfolgung (Kap. 3.4, S. 114)",
                 "Fall und Grafik: Nachbar vorläufig aufgenommen (S. 114); 2025: 8119 Übertritte (2024: 11 433)",
                 "Zahl begrenzt: Wer übertritt, bleibt offen; «2,4 %» (S. 114) ist Bestandesanteil ohne Jahr",
-                "Forderung in Ich-Form, Einwand anerkannt; Rechtsstatus getrennt von Zusammenleben (anpassen/Eigenes)"
+                "Forderung in Ich-Form, Einwand anerkannt; Rechtsstatus getrennt von Zusammenleben (S. 112: Integration oder Assimilation)"
               ],
-              "beispiel_pol_1": "Ich bin für die enge Asylregel: Laut Lehrmittel gilt nur Verfolgung (S. 114), so bleiben Verfolgte gezielt geschützt. Der Nachbar ist vorläufig aufgenommen (S. 114). 2025 zählte die Grafik 8119 Übertritte (Balken; wer das ist, bleibt offen). Gegen meine Wahl spricht: Vorläufig leben erschwert Planung (Überlegung). Getrennt vom Status gilt im Zusammenleben: gemeinsame Regeln einhalten, Eigenes behalten, Respekt von beiden Seiten (Überlegung). Ich fordere: Regel bleibt, niemand zurück in den Krieg.",
-              "beispiel_pol_2": "Ich fordere, dass auch Krieg zum Bleiben berechtigt. Laut Regel gilt nur Verfolgung (S. 114); der Nachbar bleibt nur vorläufig (S. 114). Die Grafik zeigt 2025 8119 Übertritte neben 88 355 für Arbeit (Balken; Gesuche fehlen). Für die enge Regel spricht Klarheit. Mir ist wichtiger, dass man ein Leben aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich beidseitige Offenheit: gemeinsame Regeln, ohne alles Eigene aufzugeben (Überlegung).",
+              "beispiel_pol_1": "Ich bin für die enge Asylregel: Laut Lehrmittel gilt nur Verfolgung (S. 114), so bleiben Verfolgte gezielt geschützt. Der Nachbar ist vorläufig aufgenommen (S. 114). 2025 zählte die Grafik 8119 Übertritte (Balken; wer das ist, bleibt offen). Gegen meine Wahl spricht: Vorläufig leben erschwert Planung (Überlegung). Getrennt vom Status gilt im Zusammenleben: gemeinsame Regeln einhalten, Eigenes behalten (Integration, S. 112), Respekt von beiden Seiten (Überlegung). Ich fordere: Regel bleibt, niemand zurück in den Krieg.",
+              "beispiel_pol_2": "Ich fordere, dass auch Krieg zum Bleiben berechtigt. Laut Regel gilt nur Verfolgung (S. 114); der Nachbar bleibt nur vorläufig (S. 114). Die Grafik zeigt 2025 8119 Übertritte neben 88 355 für Arbeit (Balken; Gesuche fehlen). Für die enge Regel spricht Klarheit. Mir ist wichtiger, dass man ein Leben aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich beidseitige Offenheit: gemeinsame Regeln, ohne alles Eigene aufzugeben (Integration, S. 112; Überlegung).",
               "nicht_tragfaehig": "Ohne Regel/Fundstelle; «nur 5 % wegen Asyl» (keine Gesuche); «Krieg ist Asylgrund»; Status mit Anpassung vermischen; Abwertung."
             }
           },

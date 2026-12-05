@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region, am meisten Apfelsaft. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.",
+  "situation_text": "Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region, am meisten Apfelsaft. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Viele aus der Kundschaft möchten mehr Auswahl und tiefere Preise. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.",
   "zahlen_tabelle": [],
   "leitfrage": "Welche Änderung würde ich beim Einkauf begrüssen, und wessen Interesse nehme ich damit weniger stark auf?",
   "mehrdeutigkeit": {
@@ -156,7 +156,7 @@
           },
           {
             "label": "Wer will was",
-            "text": "Kundschaft: Auswahl und tragbare Preise. Mosterei: sichere Nachfrage und Planung. Laden: ein Angebot, das sich verkauft (Fallüberlegung).",
+            "text": "Kundschaft: Auswahl und tiefere Preise. Mosterei: sichere Nachfrage und Planung. Laden: ein Angebot, das sich verkauft (Fallüberlegung).",
             "quelle": "Fallangabe S. 1"
           }
         ]
@@ -312,7 +312,7 @@
               "text": "Beteiligte: Regierungen (Abgaben) · Laden (Sortiment) · Kundschaft · Mosterei"
             },
             {
-              "text": "Kundschaft will Auswahl und tragbare Preise → Folge: mehr Sorten im Regal"
+              "text": "Kundschaft will Auswahl und tiefere Preise → Folge: mehr Sorten im Regal"
             },
             {
               "text": "Mosterei will planbare Nachfrage → Folge: weniger Bestellungen, schwerer zu planen"
@@ -596,7 +596,7 @@
               },
               {
                 "label": "b)",
-                "text": "Kundschaft: Auswahl und tragbare Preise; Mosterei: planbare Nachfrage (Fallangabe). Das Lehrmittel nennt nur Gruppen und Wege; dass auch Landwirtschaft oder Konsumenten Verbände haben, steht auf S. 177. Was die Kundschaft im Quartier will, steht nur im Fall."
+                "text": "Kundschaft: Auswahl und tiefere Preise; Mosterei: sichere Bestellungen (Fall S. 1). Das Lehrmittel nennt nur Gruppen und Wege; dass auch Landwirtschaft oder Konsumenten Verbände haben, steht auf S. 177. Was Kundschaft und Mosterei wollen, steht nur im Fall."
               },
               {
                 "label": "c) Beispiel",
@@ -826,7 +826,7 @@
               },
               {
                 "label": "b)",
-                "text": "Leichteren Zugang wünschen Laden und Kundschaft, Schutz oder Zeit braucht die Mosterei (Fallangabe). Wie im Beitrag bleiben nach einer Absichtserklärung die Details offen (03:16–03:30); für Apfelsaft gilt noch nichts Neues.",
+                "text": "Leichteren Zugang wollen Laden und Kundschaft, Schutz oder Zeit braucht die Mosterei (Fall S. 1). Wie im Beitrag bleiben nach einer Absichtserklärung die Details offen (03:16–03:30); für Apfelsaft gilt noch nichts Neues.",
                 "quelle": "Quelle, 03:16–03:30; Fall S. 1"
               },
               {

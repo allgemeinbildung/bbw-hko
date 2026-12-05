@@ -57,7 +57,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. Morgen zeige ich bei einer Übergabe einer neuen Person, wie wir ausgeliehenes Material im Betrieb zurückgeben. Im Ordner liegen zwei kurze Notizen. Notiz 1, «gilt jetzt»: «Satz 1: Ausgeliehenes Material kommt zurück in den Schrank M. Satz 2: Beschädigtes Material nicht zurücklegen, sondern der zuständigen Person bringen.» Notiz 2, «früher»: «Alles Material kommt in die Kiste beim Eingang.» Eine KI hat mir aus beiden Notizen eine Merkhilfe gemacht: «(1) Ausgeliehenes Material kommt in den Schrank M. (2) Alles kann an denselben Ort, auch Beschädigtes.» Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.",
+  "situation_text": "Ich bin im 1. Lehrjahr. Morgen zeige ich bei einer Übergabe einer neuen Person, wie wir ausgeliehenes Material im Betrieb zurückgeben. Im Ordner liegen zwei kurze Notizen. Notiz 1, «gilt jetzt»: «Satz 1: Ausgeliehenes Material kommt zurück in den Schrank M. Satz 2: Beschädigtes Material nicht zurücklegen, sondern der zuständigen Person bringen.» Notiz 2, «früher»: «Alles Material kommt in die Kiste beim Eingang.» Eine KI hat mir aus beiden Notizen eine Merkhilfe gemacht: «(1) Ausgeliehenes Material kommt in den Schrank M. (2) Alles kann an denselben Ort, auch Beschädigtes.» Meine Kollegin hat die KI gefragt, woher Aussage (2) stammt. Die KI schrieb: «Das steht in der Notiz mit der Kiste beim Eingang.» Die Merkhilfe ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.",
   "zahlen_tabelle": [],
   "leitfrage": "Welche Auskunft kann ich nach der Prüfung selbst vertreten, wenn es schnell gehen soll?",
   "mehrdeutigkeit": {
@@ -169,14 +169,14 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 20.6 | S. 445 · eigener Fall",
-      "text": "Vergleichen Sie beide Aussagen der Merkhilfe mit den Notizen: Welche Stelle stützt sie, welche nicht? Schreiben Sie eine Rückfrage an die KI, die nach der genauen Stelle fragt.",
+      "text": "Vergleichen Sie beide Aussagen der Merkhilfe mit den Notizen: Welche Stelle stützt sie, welche nicht? Prüfen Sie die Antwort auf S. 1 und schreiben Sie eine Rückfrage an die KI nach der genauen Stelle.",
       "liefert": "Vergleich mit Notiz und Rückfrage",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
           "Lesen Sie zuerst die gültige Notiz. Die alte zeigt, woher ein Fehler stammen kann.",
-          "Fragen Sie die KI nach Notiz und Satz. Prüfen Sie die Antwort selbst nach."
+          "Prüfen Sie die Antwort auf S. 1 selbst. Die Rückfrage nennt Notiz und Satz."
         ],
         "satzanfaenge": [
           "«Aussage (1) stützt …, weil …»",
@@ -200,12 +200,12 @@
           },
           {
             "label": "Ursache",
-            "text": "Fallüberlegung: Die KI hat die Ausnahme übersehen oder die alte Notiz übernommen. Den Fehler genau benennen und seine Ursache suchen (S. 445).",
-            "quelle": "Kap. 20.6, S. 445"
+            "text": "Die Antwort auf S. 1 nennt die Notiz mit der Kiste: Das ist Notiz 2 (früher). Die KI hat die alte Notiz übernommen oder die Ausnahme übersehen (S. 445).",
+            "quelle": "Fall, S. 1; Kap. 20.6, S. 445"
           },
           {
             "label": "Rückfrage",
-            "text": "Etwa: «In welcher Notiz und in welchem Satz steht, dass auch Beschädigtes an denselben Ort kommt?» Die Antwort prüfe ich selbst an Notiz 1."
+            "text": "Etwa: «In welcher Notiz und in welchem Satz steht, dass auch Beschädigtes an denselben Ort kommt?» Mit zugelassenem Werkzeug: echte Antwort kürzen und selbst an Notiz 1 prüfen; sonst gilt die Antwort auf S. 1."
           },
           {
             "label": "Häufiger Fehler",
@@ -243,7 +243,7 @@
   "handlungsprodukt": {
     "format": "Schriftliche Prüfnotiz zu einer KI-Auskunft, 200–250 Wörter",
     "titel": "Meine Prüfnotiz zur Merkhilfe",
-    "format_detail": "Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die massgebliche Antwort gekürzt), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.",
+    "format_detail": "Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die Antwort gekürzt: die Antwort von S. 1 oder, mit einem an Ihrer Schule zugelassenen KI-Werkzeug, die Antwort auf Ihre Rückfrage), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.",
     "beschreibung": "Ich prüfe zwei Aussagen einer KI-Merkhilfe an der gültigen Notiz, frage die KI gezielt nach der Stelle und schreibe, was ich bei der Übergabe weitergebe.",
     "schritte": [
       {
@@ -274,7 +274,7 @@
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Prüfnotiz, 200–250 Wörter: Prüfung, Entscheidung, Grenze",
-      "Rückfrage an die KI und massgebliche Antwort, gekürzt",
+      "Rückfrage an die KI und die Antwort, gekürzt",
       "Eine Änderung nach dem Gegenlesen, mit Grund"
     ],
     "beispielbild": {
@@ -326,7 +326,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Merkhilfe zur Materialrückgabe",
-      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Notizen geschrieben sind. Die Antwort der KI auf die Rückfrage ist eine Annahme. Achten Sie auf zwei getrennte Status, die genaue Stelle in Notiz 1 und eine konkrete Weitergabe.",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Notizen geschrieben sind. Die Antwort auf S. 1 steht im Heft; ein zugelassenes Werkzeug antwortet auf die Rückfrage anders. Achten Sie auf zwei getrennte Status, die genaue Stelle in Notiz 1 und eine konkrete Weitergabe.",
       "legende": [],
       "bloecke": [
         {
@@ -357,7 +357,7 @@
           "titel": "Aus meiner Prüfnotiz",
           "eintraege": [
             {
-              "text": "Rückfrage: «In welcher Notiz und welchem Satz steht Aussage (2)?» KI (gekürzt): nennt nur Notiz 2."
+              "text": "Rückfrage: «In welcher Notiz und welchem Satz steht Aussage (2)?» Antwort von S. 1: nur die Notiz mit der Kiste, also Notiz 2."
             },
             {
               "text": "Entscheidung: Ich gebe Satz 1 weiter und sage die Ausnahme dazu: Beschädigtes zur zuständigen Person."

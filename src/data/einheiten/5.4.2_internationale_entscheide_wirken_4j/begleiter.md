@@ -412,13 +412,13 @@ Die fünf Schritte auf S. 8:
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region, am meisten Apfelsaft. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.
+> Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region, am meisten Apfelsaft. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Viele aus der Kundschaft möchten mehr Auswahl und tiefere Preise. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Welche Änderung würde ich beim Einkauf begrüssen, und wessen Interesse nehme ich damit weniger stark auf?<!--/hko-->»
 
 > [!hinweis] Was die Situation trägt
-> Der Fall ist erfunden und ohne Zahlen. Die zwei Meldungen am Eingang sind die Unterlage für LF2: Meldung 1 ist eine gemeinsame Absichtserklärung ohne Termin, Meldung 2 eine geltende Regel für eine bestimmte Ware (Orangensaft) mit Frist. Für Apfelsaft gilt damit noch nichts Neues. Der Reibungspunkt: Derselbe leichtere Zugang zum Markt bringt der Kundschaft Auswahl und der Mosterei Konkurrenz. Der Fall ist austauschbar; er hängt an keinem realen Zollsatz.
+> Der Fall ist erfunden und ohne Zahlen. Er nennt die Anliegen aller vier Seiten: Laden (mehr importierte Sorten), Kundschaft (mehr Auswahl, tiefere Preise), Mosterei (Bestellungen sichern) und die Regierungen (Abgaben). Die zwei Meldungen am Eingang sind die Unterlage für LF2: Meldung 1 ist eine gemeinsame Absichtserklärung ohne Termin, Meldung 2 eine geltende Regel für eine bestimmte Ware (Orangensaft) mit Frist. Für Apfelsaft gilt damit noch nichts Neues. Der Reibungspunkt: Derselbe leichtere Zugang zum Markt bringt der Kundschaft Auswahl und der Mosterei Konkurrenz. Der Fall ist austauschbar; er hängt an keinem realen Zollsatz.
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Empfehlung: Stichwortkarte<!--/hko-->
 
@@ -455,7 +455,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-- *Spur ohne Medien:* Kap. 6.6, S. 177–179. a) verlangt, wen Arbeitgeber- und Arbeitnehmerverbände vertreten (S. 177) und auf welchen Wegen Verbände Einfluss nehmen (Vernehmlassung, Initiativen und Referenden, Parolen, Lobby; S. 179). b) überträgt auf die Anliegen von Kundschaft und Mosterei. Das Lehrmittel nennt Rollen und Wege; die Anliegen im Quartier stehen nur im Fall. Rezeptionskarte ist SQ3R.
+- *Spur ohne Medien:* Kap. 6.6, S. 177–179. a) verlangt, wen Arbeitgeber- und Arbeitnehmerverbände vertreten (S. 177) und auf welchen Wegen Verbände Einfluss nehmen (Vernehmlassung, Initiativen und Referenden, Parolen, Lobby; S. 179). b) überträgt auf die Anliegen von Kundschaft und Mosterei. Das Lehrmittel nennt Rollen und Wege; die Anliegen im Quartier stehen nur im Fall auf S. 1 (Kundschaft: Auswahl, tiefere Preise; Mosterei: Bestellungen). Rezeptionskarte ist SQ3R.
 - *Spur mit Medien:* Video, 210 Sekunden, ab 00:00. a) fragt, was die Schweiz (stabiler Zugang zum US-Markt) und die USA (Öffnung des Schweizer Markts für Industrieprodukte, Fisch, Kontingente für Fleisch) wollten und was offen war (nur Absichtserklärung, Details unbekannt). b) überträgt auf den Saftfall. Die Wörterbox erklärt «Zugeständnis», «Kontingent» und «Durchbruch». Die Karte «Stichwortnotizen» hilft beim Mitschreiben.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: die Auswahl rasch erweitern oder die regionalen Säfte vorerst im gleichen Umfang führen. Person 1 empfiehlt und nennt ihren Vorrang, Person 2 vertritt das andere Interesse, fragt nach der Folge für eine Betroffene und prüft die Antwort an Fall oder Fund; dann tauschen sie. Die Karte «Eine Diskussion führen» gibt die Regeln für Einwand und Rückfrage.

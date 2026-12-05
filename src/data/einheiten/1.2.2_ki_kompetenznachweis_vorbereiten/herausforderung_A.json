@@ -57,7 +57,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. In der Schule soll ich bald an einem neuen Beispiel erklären, woran ich eine Beobachtung von einer Deutung unterscheide. In meiner Kursnotiz steht: «Beobachtung: was man sehen oder hören kann. Deutung: was man daraus schliesst. Grenzfall: ‹Sie lacht› ist eine Beobachtung, ‹Sie freut sich› schon eine Deutung.» Gestern habe ich eine KI gefragt. Sie hat mir sofort eine fertige Erklärung mit Beispiel geschrieben, und beim Lesen war alles klar. Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten. Bis zur Prüfung habe ich zwei freie Abende. Ich will die KI weiter nutzen, aber so, dass ich am Schluss selbst erklären kann, was ich gelernt habe.",
+  "situation_text": "Ich bin im 1. Lehrjahr. In der Schule soll ich bald an einem neuen Beispiel erklären, woran ich eine Beobachtung von einer Deutung unterscheide. In meiner Kursnotiz steht: «Beobachtung: was man sehen oder hören kann. Deutung: was man daraus schliesst. Grenzfall: ‹Sie lacht› ist eine Beobachtung, ‹Sie freut sich› schon eine Deutung.» Gestern hat mir eine KI sofort eine fertige Erklärung mit Beispiel geschrieben, und beim Lesen war alles klar. Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten. Meine Kollegin zeigt mir, wie eine KI auf einen eigenen Versuch mit der Bitte um einen Hinweis antwortet: «Hinweis: Kann man das sehen oder hören?» Bis zur Prüfung habe ich zwei freie Abende. Ich will die KI weiter nutzen, aber so, dass ich am Schluss selbst erklären kann, was ich gelernt habe.",
   "zahlen_tabelle": [],
   "leitfrage": "Wie nutze ich die schnelle Hilfe, damit ich den Unterschied selbst erklären kann?",
   "mehrdeutigkeit": {
@@ -165,14 +165,14 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 20.6 | S. 444 · eigener Fall",
-      "text": "Schreiben Sie zwei Eingaben (Prompts) an die KI: Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite, die auf die Antwort eingeht. Probieren Sie beide aus.",
+      "text": "Schreiben Sie zwei Eingaben (Prompts) an eine KI: Ziel, eigener Versuch und Bitte um genau einen Hinweis, dann eine zweite, die auf die Antwort von S. 1 eingeht.",
       "liefert": "Zwei Eingaben an die KI",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
           "Eingabe 1: Ziel, Ihr Versuch und die Stelle, wo Sie unsicher sind.",
-          "Kommt eine ganze Lösung: Bitten Sie um genau einen Hinweis."
+          "Antwort 2: aus einem zugelassenen KI-Werkzeug, sonst selbst schreiben («erwartet»)."
         ],
         "satzanfaenge": [
           "«Mein Ziel: … Mein Versuch: …»",
@@ -189,11 +189,15 @@
           },
           {
             "label": "Antwort prüfen",
-            "text": "Schreibt die KI eine ganze Erklärung, ist das Material, kein Nachweis meines Könnens. Der Abgleich mit der Kursnotiz zeigt, ob die Antwort stimmt."
+            "text": "Die Antwort auf S. 1 ist ein Hinweis, keine fertige Lösung. Ob er stimmt, zeigt die Kursnotiz: Was man sehen oder hören kann, ist eine Beobachtung."
           },
           {
             "label": "Eingabe 2",
-            "text": "Geht auf die Antwort ein und schärft: genau eine Stelle, genau ein Hinweis, kein fertiger Text; danach folgt die eigene Probe."
+            "text": "Geht auf die Antwort von S. 1 ein und schärft: genau eine Stelle, genau ein Hinweis, kein fertiger Text; danach folgt die eigene Probe."
+          },
+          {
+            "label": "Antwort 2",
+            "text": "Mit einem Werkzeug, das Ihre Schule zulässt: echte Antwort kürzen. Sonst in einem Satz schreiben, was die KI wohl antwortet, und mit «erwartet» kennzeichnen."
           },
           {
             "label": "Lernstrategie",
@@ -236,7 +240,7 @@
   "handlungsprodukt": {
     "format": "Hinweisdialog mit einer KI und eigene Erklärung mit Beispiel",
     "titel": "Mein Hinweisdialog mit eigener Erklärung",
-    "format_detail": "Ein Dialog mit einer KI in vier Beiträgen: Ihre zwei Eingaben und zwei gekürzte Antworten, in Stichworten oder kurzen Sätzen. Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.",
+    "format_detail": "Ein Dialog in vier Beiträgen: Ihre zwei Eingaben, die Antwort von S. 1 und eine zweite Antwort, in Stichworten oder kurzen Sätzen. Die zweite Antwort stammt aus einem KI-Werkzeug, das an Ihrer Schule zugelassen ist, oder Sie schreiben sie selbst und kennzeichnen sie mit «erwartet». Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.",
     "beschreibung": "Ich bitte eine KI um einen gezielten Hinweis statt einer fertigen Erklärung und prüfe mein Können an einem eigenen Beispiel.",
     "schritte": [
       {
@@ -246,7 +250,7 @@
       },
       {
         "label": "02 Zwei Eingaben erproben",
-        "hint": "Übernehmen Sie aus LF2 Ihre zwei Eingaben und kürzen Sie die Antworten der KI auf Stichworte.",
+        "hint": "Übernehmen Sie aus LF2 Ihre zwei Eingaben. Notieren Sie beide Antworten in Stichworten.",
         "fundstelle": "S. 4"
       },
       {
@@ -266,7 +270,7 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Hinweisdialog: zwei Eingaben, zwei gekürzte Antworten",
+      "Hinweisdialog: zwei Eingaben, zwei Antworten in Stichworten",
       "Eigene Erklärung, neues Beispiel mit Grenzfall, Stelle in der Kursnotiz",
       "2–3 Sätze zur Wahl, eine Rückfrage mit Ihrer Antwort"
     ],
@@ -313,7 +317,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Beobachtung und Deutung erklären",
-      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Dialoge geschrieben sind. Die Antworten der KI sind Annahmen, echte Antworten fallen anders aus. Achten Sie auf Lernziel, Bitte um einen Hinweis, Abgleich mit der Kursnotiz und eigene Probe.",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Dialoge geschrieben sind. Antwort 1 steht auf S. 1, Antwort 2 ist erwartet; ein zugelassenes Werkzeug antwortet anders. Achten Sie auf Lernziel, Bitte um einen Hinweis, Abgleich mit der Kursnotiz und eigene Probe.",
       "legende": [],
       "bloecke": [
         {
@@ -324,15 +328,15 @@
               "text": "Ziel: Beobachtung und Deutung selbst trennen. Versuch: «Er rennt zum Bus» ist eine Deutung. Gib mir nur einen Hinweis zu diesem Satz."
             },
             {
-              "wer": "KI (gekürzt)",
-              "text": "Kann man das Rennen sehen?"
+              "wer": "KI (S. 1)",
+              "text": "Hinweis: Kann man das sehen oder hören?"
             },
             {
               "wer": "Ich",
-              "text": "Dann ist es eine Beobachtung. Ist «Er hat Angst, den Bus zu verpassen» eine Deutung? Nur ja oder nein mit Grund."
+              "text": "Rennen kann man sehen, also eine Beobachtung. Ist «Er hat Angst, den Bus zu verpassen» eine Deutung? Nur ja oder nein mit Grund."
             },
             {
-              "wer": "KI (gekürzt)",
+              "wer": "KI erwartet",
               "text": "Ja: Das schliesst man daraus, sehen kann man es nicht."
             }
           ]

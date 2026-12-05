@@ -923,8 +923,8 @@
               },
               {
                 "label": "b)",
-                "text": "Geholfen hätten Absender prüfen (37 %, R. 6) oder seriöse Medien (51 %); der Chat fehlt in der Grafik. Seit 2018 (Studie 2026, Abb. 37/38): KI 66 % (2024: 22 %), Suchmaschinen 86 %, Messenger 76 %; Wikipedia 31 → 20 %. KI-Antworten klingen überzeugend, können aber falsch sein (S. 79).",
-                "quelle": "Quelle; Studie 2026, S. 44–45"
+                "text": "Geholfen hätten Absender prüfen (37 %, R. 6) oder seriöse Medien (51 %); der Chat fehlt in der Grafik. Studie 2026 (Abb. 37): Messenger 76 %, KI-Anwendungen 66 %; viele erreicht ein weitergeleiteter Clip also im Chat.",
+                "quelle": "Quelle; Studie 2026, Abb. 37"
               },
               {
                 "label": "c) Beispiel",
@@ -948,7 +948,7 @@
           "anlass": "«Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet.»",
           "fragen": [
             "Wie prüfen die Befragten laut Grafik (Stand 2018), ob eine Nachricht stimmt? Nennen Sie zwei häufige und zwei seltene Prüfwege, je mit Wert.",
-            "Im Chat haben zwei den Clip weitergeleitet: Welcher Prüfweg hätte geholfen? Was hat sich seit 2018 verändert (Studie 2026, QR-Seite): Wo informieren sich Jugendliche heute, und warum muss man KI-Antworten prüfen?"
+            "Im Chat haben zwei den Clip weitergeleitet: Welcher Prüfweg hätte geholfen? Wie viele Jugendliche informieren sich laut Studie 2026 (QR-Seite) über Messenger, wie viele über KI-Anwendungen?"
           ],
           "fragen_hilfen": [
             {
@@ -963,10 +963,10 @@
             },
             {
               "strategien": [
-                "Vergleichen Sie die Werte 2018 und 2026: Welche Wege sind neu oder wichtiger?"
+                "Suchen Sie in der Studie 2026 die Zeilen «Messenger» und «KI-Anwendungen»."
               ],
               "satzanfaenge": [
-                "«2026 nutzen … %; neu ist …»"
+                "«2026: … % Messenger, … % KI-Anwendungen.»"
               ]
             }
           ],
@@ -977,10 +977,10 @@
               "aussagen": [
                 {
                   "wer": "Aylin",
-                  "text": "Wenn eine KI-Antwort überzeugend klingt, stimmt sie auch.",
+                  "text": "KI-Anwendungen nutzt kaum jemand, um sich zu informieren.",
                   "loesung": {
                     "stimmt": false,
-                    "warum": "Nein. Sie kann überzeugend klingen und trotzdem falsch sein (JAMES 2026, S. 79)."
+                    "warum": "Nein. 66 % nutzen sie täglich oder mehrmals pro Woche (Abb. 37)."
                   }
                 },
                 {

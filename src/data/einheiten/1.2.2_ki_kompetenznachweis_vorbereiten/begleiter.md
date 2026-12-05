@@ -254,22 +254,22 @@ Die Bausteine c) von LF3 sind in beiden Spuren eines Hefts wortgleich, damit Sch
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. In der Schule soll ich bald an einem neuen Beispiel erklären, woran ich eine Beobachtung von einer Deutung unterscheide. In meiner Kursnotiz steht: «Beobachtung: was man sehen oder hören kann. Deutung: was man daraus schliesst. Grenzfall: ‹Sie lacht› ist eine Beobachtung, ‹Sie freut sich› schon eine Deutung.» Gestern habe ich eine KI gefragt. Sie hat mir sofort eine fertige Erklärung mit Beispiel geschrieben, und beim Lesen war alles klar. Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten. Bis zur Prüfung habe ich zwei freie Abende. Ich will die KI weiter nutzen, aber so, dass ich am Schluss selbst erklären kann, was ich gelernt habe.
+> Ich bin im 1. Lehrjahr. In der Schule soll ich bald an einem neuen Beispiel erklären, woran ich eine Beobachtung von einer Deutung unterscheide. In meiner Kursnotiz steht: «Beobachtung: was man sehen oder hören kann. Deutung: was man daraus schliesst. Grenzfall: ‹Sie lacht› ist eine Beobachtung, ‹Sie freut sich› schon eine Deutung.» Gestern hat mir eine KI sofort eine fertige Erklärung mit Beispiel geschrieben, und beim Lesen war alles klar. Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten. Meine Kollegin zeigt mir, wie eine KI auf einen eigenen Versuch mit der Bitte um einen Hinweis antwortet: «Hinweis: Kann man das sehen oder hören?» Bis zur Prüfung habe ich zwei freie Abende. Ich will die KI weiter nutzen, aber so, dass ich am Schluss selbst erklären kann, was ich gelernt habe.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Wie nutze ich die schnelle Hilfe, damit ich den Unterschied selbst erklären kann?<!--/hko-->»
 
 > [!hinweis] Was die Situation trägt
-> Die Situation ist voraussetzungsfrei: Die Kursnotiz mit Definition und Grenzfall steht im Text, darum können alle Lernenden eine KI-Antwort selbst prüfen, auch wenn die KI anders antwortet als erwartet. Der Reibungspunkt ist das Stocken ohne Bildschirm: Wer die fertige Erklärung gelesen hat, hat sie noch nicht selbst. Das Lernziel ist bewusst klein, damit die Lernenden die Strategie üben und nicht den Stoff.
+> Die Situation ist voraussetzungsfrei: Die Kursnotiz mit Definition und Grenzfall steht im Text, darum können alle Lernenden eine KI-Antwort selbst prüfen. Auch die erste Antwort der KI ist abgedruckt; LF2 ist also ohne KI-Zugang lösbar. Der Reibungspunkt ist das Stocken ohne Bildschirm: Wer die fertige Erklärung gelesen hat, hat sie noch nicht selbst. Das Lernziel ist bewusst klein, damit die Lernenden die Strategie üben und nicht den Stoff.
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Mein Hinweisdialog mit eigener Erklärung<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Dialog mit einer KI in vier Beiträgen: Ihre zwei Eingaben und zwei gekürzte Antworten, in Stichworten oder kurzen Sätzen. Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Dialog in vier Beiträgen: Ihre zwei Eingaben, die Antwort von S. 1 und eine zweite Antwort, in Stichworten oder kurzen Sätzen. Die zweite Antwort stammt aus einem KI-Werkzeug, das an Ihrer Schule zugelassen ist, oder Sie schreiben sie selbst und kennzeichnen sie mit «erwartet». Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Lernziel festhalten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was Sie danach selbst zeigen können und was die KI dafür leisten soll.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Zwei Eingaben erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre zwei Eingaben und kürzen Sie die Antworten der KI auf Stichworte.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Zwei Eingaben erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre zwei Eingaben. Notieren Sie beide Antworten in Stichworten.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Grenze und Probe einsetzen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Setzen Sie Ihre Antwort c) aus LF3 ein: eine Grenze für die Hilfe und Ihre Eigenprobe an einem neuen Beispiel.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Wahl begründen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Begründen Sie mit LF4 Ihre Wahl in 2–3 Sätzen. Ihr Gegenüber stellt eine Rückfrage, Sie antworten.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie Erklärung und Dialog mit den Kriterien. Halten Sie eine Änderung mit Grund fest.<!--/hko-->
@@ -277,7 +277,7 @@ Die fünf Schritte auf S. 8:
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Hinweisdialog: zwei Eingaben, zwei gekürzte Antworten
+- Hinweisdialog: zwei Eingaben, zwei Antworten in Stichworten
 - Eigene Erklärung, neues Beispiel mit Grenzfall, Stelle in der Kursnotiz
 - 2–3 Sätze zur Wahl, eine Rückfrage mit Ihrer Antwort
 <!--/hko-->
@@ -290,7 +290,10 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt ein Lernziel, also ein Können, das man beobachten kann, vom Auftrag an die KI. Gute Ziele sind klar und konkret (Kap. 20.3, S. 438); den Stoff mit eigenen Worten erklären ist ein Lerntipp (Kap. 20.6, S. 444). Die Wörterbox erklärt «ins Stocken geraten», «ohne Bildschirm» und «Grenzfall»; die Karte «Einen Begriff erklären» hilft.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt zwei Eingaben: zuerst Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite Eingabe, die auf die Antwort eingeht. Die Karte «Stichwortnotizen» zeigt, wie sich die Antworten der KI auf Schlüsselwörter kürzen lassen; sie notieren sie gekürzt. Die zweite Eingabe geht auf die Antwort ein, wie ein Zurückfragen («Habe ich richtig verstanden …?», Karte «Eine Diskussion führen» auf S. 7).
+**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt zwei Eingaben: zuerst Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite Eingabe, die auf die Antwort eingeht. Die Karte «Stichwortnotizen» zeigt, wie sich die Antworten der KI auf Schlüsselwörter kürzen lassen; sie notieren sie gekürzt. Die zweite Eingabe geht auf die abgedruckte Antwort von S. 1 ein, wie ein Zurückfragen («Habe ich richtig verstanden …?», Karte «Eine Diskussion führen» auf S. 7).
+
+> [!hinweis] KI im Heft: zugelassenes Werkzeug oder «erwartet»
+> Das Heft verlangt keine echte KI. Antwort 1 steht auf S. 1. Antwort 2 holen Lernende aus einem KI-Werkzeug, das an eurer Schule zugelassen ist; wer keinen Zugang hat, schreibt in einem Satz auf, was die KI wohl antwortet, und kennzeichnet ihn mit «erwartet». Prüfe beides gleich: Stimmt der Hinweis mit der Kursnotiz überein? Echte KI-Nutzung mit Protokoll üben die Lernenden in der KI-Toolbox dieser Einheit, nicht im Heft.
 
 > [!coaching] Ein Hinweis, keine Lösung
 > Bestehe darauf, dass die erste Eingabe einen eigenen Versuch enthält; ohne Versuch kann die KI nur eine fertige Lösung liefern. Frage zurück: «Woran merkst du, dass die Antwort zu deinem zweiten Satz passt?» Liefert die KI trotzdem eine ganze Erklärung, ist das kein Fehler der Lernenden, sondern der Anlass für die zweite Eingabe.
@@ -311,7 +314,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Dialog zu Brutto- und Nettolohn als Wechselrede mit einer kurzen Probe daneben: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Hinweisdialog: zwei Eingaben, zwei gekürzte Antworten, die eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz und 2–3 Sätze zur Wahl. Die Karte «3B-Schema» hilft bei der Begründung.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Hinweisdialog: zwei Eingaben, zwei Antworten in Stichworten, die eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz und 2–3 Sätze zur Wahl. Die Karte «3B-Schema» hilft bei der Begründung.
 
 **S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Punkteskala mit den zwei Kriterien, eine Überarbeitung mit Grund, Rückmeldung einer anderen Person, Checkliste und Plus. Schritt 05 ist in diesem Heft ein Prüfschritt.
 
@@ -409,17 +412,17 @@ Die fünf Schritte auf S. 8:
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. Morgen zeige ich bei einer Übergabe einer neuen Person, wie wir ausgeliehenes Material im Betrieb zurückgeben. Im Ordner liegen zwei kurze Notizen. Notiz 1, «gilt jetzt»: «Satz 1: Ausgeliehenes Material kommt zurück in den Schrank M. Satz 2: Beschädigtes Material nicht zurücklegen, sondern der zuständigen Person bringen.» Notiz 2, «früher»: «Alles Material kommt in die Kiste beim Eingang.» Eine KI hat mir aus beiden Notizen eine Merkhilfe gemacht: «(1) Ausgeliehenes Material kommt in den Schrank M. (2) Alles kann an denselben Ort, auch Beschädigtes.» Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.
+> Ich bin im 1. Lehrjahr. Morgen zeige ich bei einer Übergabe einer neuen Person, wie wir ausgeliehenes Material im Betrieb zurückgeben. Im Ordner liegen zwei kurze Notizen. Notiz 1, «gilt jetzt»: «Satz 1: Ausgeliehenes Material kommt zurück in den Schrank M. Satz 2: Beschädigtes Material nicht zurücklegen, sondern der zuständigen Person bringen.» Notiz 2, «früher»: «Alles Material kommt in die Kiste beim Eingang.» Eine KI hat mir aus beiden Notizen eine Merkhilfe gemacht: «(1) Ausgeliehenes Material kommt in den Schrank M. (2) Alles kann an denselben Ort, auch Beschädigtes.» Meine Kollegin hat die KI gefragt, woher Aussage (2) stammt. Die KI schrieb: «Das steht in der Notiz mit der Kiste beim Eingang.» Die Merkhilfe ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Welche Auskunft kann ich nach der Prüfung selbst vertreten, wenn es schnell gehen soll?<!--/hko-->»
 
 > [!hinweis] Was die Situation trägt
-> Die drei Unterlagen stehen vollständig in der Situation: eine gültige Notiz mit Ausnahme, eine frühere Notiz und die Merkhilfe der KI mit einer gestützten und einer pauschalen Aussage. So ist der Prüfweg nachvollziehbar, auch wenn eine echte KI anders antwortet. Der Reibungspunkt ist der Zeitdruck vor der Übergabe: Die Merkhilfe ist praktisch, aber nur zur Hälfte gedeckt.
+> Die Unterlagen stehen vollständig in der Situation: eine gültige Notiz mit Ausnahme, eine frühere Notiz, die Merkhilfe der KI mit einer gestützten und einer pauschalen Aussage und eine abgedruckte Antwort der KI zur Stelle von Aussage (2). So ist der Prüfweg nachvollziehbar und LF2 ohne KI-Zugang lösbar, auch wenn eine echte KI anders antwortet. Der Reibungspunkt ist der Zeitdruck vor der Übergabe: Die Merkhilfe ist praktisch, aber nur zur Hälfte gedeckt.
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Prüfnotiz zur Merkhilfe<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die massgebliche Antwort gekürzt), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die Antwort gekürzt: die Antwort von S. 1 oder, mit einem an Ihrer Schule zugelassenen KI-Werkzeug, die Antwort auf Ihre Rückfrage), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
@@ -433,7 +436,7 @@ Die fünf Schritte auf S. 8:
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - Prüfnotiz, 200–250 Wörter: Prüfung, Entscheidung, Grenze
-- Rückfrage an die KI und massgebliche Antwort, gekürzt
+- Rückfrage an die KI und die Antwort, gekürzt
 - Eine Änderung nach dem Gegenlesen, mit Grund
 <!--/hko-->
 
@@ -445,10 +448,13 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Aussage, Quelle und Beleg am eigenen Fall: Eine Notiz kann vorliegen und die Aussage trotzdem nicht stützen. Vor dem Lesen Fragen stellen, ist der zweite Schritt der SQ3R-Methode (Kap. 17.1, S. 380). Die Wörterbox erklärt «Übergabe», «Merkhilfe» und «ausgeliehen».
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 vergleicht beide Aussagen der Merkhilfe mit den Notizen und verlangt eine Rückfrage an die KI nach Notiz und Satz. Die Karte «Fake News im Netz erkennen» ist auf die Notiz zugeschnitten: Woher stammt die Aussage, steht sie an der Stelle, gilt die Notiz noch? Sie nennt auch einen Google-Check und, auf S. 9, die umgekehrte Bildersuche; beides entfällt im Betriebsfall, es gibt dort kein Netz und keine Bilder. An dessen Stelle prüfen die Lernenden an der gültigen Notiz. Der Merksatz der Karte, eine Behauptung an nur einer Stelle sei noch nicht geprüft, gilt hier nur halb: Aussage (1) ist mit der einen gültigen Notiz belegt, und das reicht für diesen Fall.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 vergleicht beide Aussagen der Merkhilfe mit den Notizen und verlangt eine Rückfrage an die KI nach Notiz und Satz. Die Karte «Fake News im Netz erkennen» ist auf die Notiz zugeschnitten: Woher stammt die Aussage, steht sie an der Stelle, gilt die Notiz noch? Sie nennt auch einen Google-Check und, auf S. 9, die umgekehrte Bildersuche; beides entfällt im Betriebsfall, es gibt dort kein Netz und keine Bilder. An dessen Stelle prüfen die Lernenden an der gültigen Notiz. Die Antwort der KI auf S. 1 ist die Fallgrundlage; die Rückfrage schreiben alle, auch ohne KI-Zugang. Der Merksatz der Karte, eine Behauptung an nur einer Stelle sei noch nicht geprüft, gilt hier nur halb: Aussage (1) ist mit der einen gültigen Notiz belegt, und das reicht für diesen Fall.
+
+> [!hinweis] KI im Heft: zugelassenes Werkzeug oder Antwort von S. 1
+> Das Heft verlangt keine echte KI. Wer an eurer Schule ein zugelassenes KI-Werkzeug nutzen darf, stellt die Rückfrage dort und kürzt die echte Antwort; alle anderen arbeiten mit der Antwort auf S. 1. Beides prüfen die Lernenden gleich an Notiz 1. Echte KI-Nutzung mit Protokoll gehört in die KI-Toolbox dieser Einheit, nicht ins Heft.
 
 > [!coaching] Die Antwort der KI selbst nachlesen
-> Bestehe darauf, dass die Lernenden die Antwort der KI auf die Rückfrage selbst an Notiz 1 prüfen. Frage: «Welcher Satz welcher Notiz sagt das?» Eine KI, die die frühere Notiz nennt, liefert gerade den Hinweis auf die Ursache des Fehlers.
+> Bestehe darauf, dass die Lernenden die Antwort der KI (auf S. 1 oder auf ihre Rückfrage) selbst an Notiz 1 prüfen. Frage: «Welcher Satz welcher Notiz sagt das?» Eine KI, die die frühere Notiz nennt, liefert gerade den Hinweis auf die Ursache des Fehlers.
 
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 

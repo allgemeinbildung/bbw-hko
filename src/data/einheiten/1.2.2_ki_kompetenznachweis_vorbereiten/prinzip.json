@@ -17,7 +17,7 @@
     "A": {
       "herausforderung": "Einen KI-Hinweis erproben",
       "konfliktart": "Schnelle Hilfe vs. selbst zeigen, was ich kann",
-      "handlungsprodukt_typ": "Zweistufiger Hinweisdialog mit einer KI: zwei eigene Eingaben und zwei gekürzte Antworten in Stichworten, eigene Erklärung mit Beispiel als Abschluss, dazu 2–3 Sätze zur Wahl des Dialogschritts",
+      "handlungsprodukt_typ": "Zweistufiger Hinweisdialog mit einer KI: zwei eigene Eingaben und zwei Antworten in Stichworten (die erste im Heft abgedruckt, die zweite aus zugelassenem Werkzeug oder als erwartet gekennzeichnet), eigene Erklärung mit Beispiel als Abschluss, dazu 2–3 Sätze zur Wahl des Dialogschritts",
       "kompetenzen": [
         "1.2.2"
       ],
@@ -26,7 +26,7 @@
     "B": {
       "herausforderung": "Eine KI-Auskunft prüfen",
       "konfliktart": "Schnelle Orientierung vs. Aussagen selbst prüfen",
-      "handlungsprodukt_typ": "Schriftliche Prüfnotiz von 200–250 Wörtern für eine Person aus dem Team: zwei geprüfte Aussagen mit Fundstelle und Status, die gezielte Rückfrage an die KI, Entscheid und Grenze der Prüfung",
+      "handlungsprodukt_typ": "Schriftliche Prüfnotiz von 200–250 Wörtern für eine Person aus dem Team: zwei geprüfte Aussagen mit Fundstelle und Status, die gezielte Rückfrage an die KI (Antwort im Heft abgedruckt oder aus zugelassenem Werkzeug), Entscheid und Grenze der Prüfung",
       "kompetenzen": [
         "1.2.2"
       ],
