@@ -88,7 +88,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie schreiben eine Prüfnotiz zur Merkhilfe der KI: LF1 trennt Aussage, Quelle und Beleg, LF2 liefert den Vergleich mit den Notizen und Ihre Rückfrage an die KI, LF3 einen Prüfsatz, LF4 Ihren Entscheid mit Folge.",
+  "leitfragen_intro": "Sie schreiben eine Prüfnotiz zur Merkhilfe der KI: LF1 trennt Aussage, Quelle und Beleg, LF2 liefert den Vergleich mit den Notizen und Ihre Rückfrage an die KI (Antwort auf S. 1), LF3 einen Prüfsatz, LF4 Ihren Entscheid mit Folge.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -605,7 +605,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 20.6 | S. 445",
-          "text": "Schreiben Sie für Schritt 03 einen Prüfsatz: Aussage, Fundstelle in der gültigen Notiz und Folge für die Übergabe. Stützen Sie sich auf a) und b).",
+          "text": "Schreiben Sie für Schritt 03 einen Prüfsatz: Aussage, Fundstelle in der gültigen Notiz und Folge für die Übergabe. Benennen Sie darin den Fehler so genau wie in a).",
           "liefert": "Prüfsatz mit Fundstelle und Folge",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -630,12 +630,12 @@
               },
               {
                 "label": "b)",
-                "text": "Aussage (1) steht in Notiz 1, Satz 1. Aussage (2) widerspricht Notiz 1, Satz 2 (Beschädigtes zur zuständigen Person). Mögliche Ursache, Fallüberlegung: Ausnahme übersehen oder frühere Notiz 2 übernommen. Wer zuhört, bestätigt nur eine Stelle, die genau diese Aussage betrifft.",
+                "text": "Aussage (1) steht in Notiz 1, Satz 1. Aussage (2) widerspricht Notiz 1, Satz 2 (Beschädigtes zur zuständigen Person). Wer zuhört, bestätigt nur eine Stelle, die genau diese Aussage betrifft.",
                 "quelle": "Fall; Kap. 20.6, S. 445"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Die Merkhilfe sagt, alles komme an denselben Ort. Laut Notiz 1, Satz 2 gehört Beschädigtes zur zuständigen Person. Darum gebe ich nur Satz 1 weiter und nenne die Ausnahme."
+                "text": "Die Merkhilfe sagt, alles komme an denselben Ort. Falsch ist das, weil sie die Ausnahme in Notiz 1, Satz 2 übersieht (Beschädigtes zur zuständigen Person); sie stammt wohl aus der früheren Notiz 2. Darum gebe ich nur Satz 1 weiter und nenne die Ausnahme."
               },
               {
                 "label": "Gut, wenn",
@@ -646,7 +646,7 @@
           "anlass": "«Sie ist praktisch, und es soll schnell gehen, aber ich weiss nicht, ob ich sie so weitergeben soll.»",
           "fragen": [
             "Was soll man nach einem Fehler klären, damit der nächste Versuch besser wird? Notieren Sie zwei Hinweise mit Seite und was sie bedeuten.",
-            "Zu zweit: Person 1 nennt Aussage (1) und ihre Stelle, Person 2 liest nach und meldet, ob der Beleg passt. Tauschen: Person 2 nennt Aussage (2), die Gegenstelle und eine mögliche Ursache."
+            "Zu zweit: Person 1 nennt Aussage (1) und ihre Stelle, Person 2 liest nach und meldet, ob der Beleg passt. Tauschen: Person 2 nennt Aussage (2) und die Gegenstelle."
           ],
           "fragen_hilfen": [
             {
@@ -683,7 +683,7 @@
               "Zu jedem Hinweis steht die Seite"
             ],
             [
-              "Gegenstelle und Ursache genannt",
+              "Gegenstelle genannt",
               "Rollen getauscht, Beleg bestätigt"
             ]
           ],
@@ -695,7 +695,7 @@
           },
           "fertig_wenn": [
             "Aussage und Fundstelle genannt",
-            "Fundstelle stützt oder widerlegt die Aussage",
+            "Fundstelle stützt oder widerlegt; Fehler genau benannt",
             "Folge für die Übergabe genannt"
           ],
           "fragen_stimmen": [
@@ -838,7 +838,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie für Schritt 03 einen Prüfsatz: Aussage, Fundstelle in der gültigen Notiz und Folge für die Übergabe. Stützen Sie sich auf a) und b).",
+          "text": "Schreiben Sie für Schritt 03 einen Prüfsatz: Aussage, Fundstelle in der gültigen Notiz und Folge für die Übergabe. Nutzen Sie darin einen Fund aus a).",
           "liefert": "Prüfsatz mit Fundstelle und Folge",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -863,25 +863,25 @@
               },
               {
                 "label": "b)",
-                "text": "Aussage (1): Notiz 1, Satz 1; Aussage (2) widerspricht Notiz 1, Satz 2. Parallele, eigene Übertragung: Wie im Artikel steckt in der Zusammenfassung ein früherer Stand (Notiz 2).",
+                "text": "Aussage (1): Notiz 1, Satz 1; Aussage (2) widerspricht Notiz 1, Satz 2. Parallele (eigene Übertragung): wie im Artikel ein früherer Stand (Notiz 2).",
                 "quelle": "Fall; Quelle, Abs. 5"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Die Merkhilfe sagt, alles komme an denselben Ort. Laut Notiz 1, Satz 2 gehört Beschädigtes zur zuständigen Person. Darum gebe ich nur Satz 1 weiter und nenne die Ausnahme."
+                "text": "Die Merkhilfe sagt, alles komme an denselben Ort. Laut Notiz 1, Satz 2 gehört Beschädigtes zur zuständigen Person; wie im Artikel (Abs. 5) steckt ein früherer Stand drin. Darum gebe ich nur Satz 1 weiter und nenne die Ausnahme."
               },
               {
                 "label": "Gut, wenn",
-                "text": "Rückschluss aus dem Artikel und eigene Prüfung an der Notiz getrennt sind."
+                "text": "Rückschluss aus dem Artikel und eigene Prüfung an Notiz 1 getrennt sind."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Chatbots schreiben oder fassen zusammen, doch nicht alles stimmt, manches ist erfunden (Abschnitt «KI: Eine Hilfe im Alltag»). Parallele in b): stimmt nicht in allem.",
+                "text": "Chatbots schreiben oder fassen zusammen, doch nicht alles stimmt, manches ist erfunden (Abschnitt «KI: Eine Hilfe im Alltag»). Parallele in b): nicht alles stimmt.",
                 "quelle": "Ersatzquelle, Abs. 2"
               },
               {
                 "label": "Hinweis",
-                "text": "Test von 2023, kein Urteil über heutige Werkzeuge; der Artikel stützt nicht die Regel im Betrieb."
+                "text": "Test von 2023, kein Urteil über heutige Werkzeuge und keine Regel für den Betrieb."
               }
             ]
           },
@@ -931,7 +931,7 @@
           ],
           "fertig_wenn": [
             "Aussage und Fundstelle genannt",
-            "Fundstelle stützt oder widerlegt die Aussage",
+            "Fundstelle stützt oder widerlegt; Fund aus a) genutzt",
             "Folge für die Übergabe genannt"
           ]
         },

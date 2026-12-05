@@ -196,8 +196,8 @@ Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spu
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, Spur ohne Medien | Kap. 20.6, S. 444: Lerntipps; a) zwei Tipps fürs Erklären, b) erste Erklärung prüfen, zwei Gelegenheiten planen | Kap. 20.6, S. 445: aus Fehlern lernen; a) was nach einem Fehler zu klären ist, b) Gegenstelle und Ursache zu zweit |
-| LF3, Spur mit Medien | Video SRF Einstein, 31:49–35:45; a) Hilfe und Grenze mit Zeitmarke, b) wie ohne Medien mit Bezug zu a) | Artikel SRF News (2023), Abs. 4–6; a) Hilfe und Vorsicht, b) Aussagen (1) und (2) mit Gegenstelle und Parallele zu zweit |
+| LF3, Spur ohne Medien | Kap. 20.6, S. 444: Lerntipps; a) zwei Tipps fürs Erklären, b) erste Erklärung prüfen, zwei Gelegenheiten planen | Kap. 20.6, S. 445: aus Fehlern lernen; a) was nach einem Fehler zu klären ist, b) Gegenstelle zu zweit, c) Prüfsatz mit genau benanntem Fehler |
+| LF3, Spur mit Medien | Video SRF Einstein, 31:49–35:45; a) was man abgibt und was man behält, mit Zeitmarke, b) wie ohne Medien mit Bezug zu a) | Artikel SRF News (2023), Abs. 4–6; a) Hilfe und Vorsicht, b) Aussagen (1) und (2) mit Gegenstelle und Parallele zu zweit |
 | LF4, Pol-Typ ohne Medien | Modell aus dem Lehrmittel gegen den eigenen Dialog | Position gegen Gegenposition |
 | LF4, Pol-Typ mit Medien | Fazit des Videos gegen den eigenen Dialog | Position gegen Gegenposition, mit Befund des Artikels |
 | Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: keine Vertiefung | ohne: Denkhilfe · mit: keine Vertiefung |
@@ -301,7 +301,7 @@ Die fünf Schritte auf S. 8:
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 20.6, S. 444. a) verlangt zwei Lerntipps, die beim Erklären helfen, etwa den Stoff mit eigenen Worten erklären, verteilt lernen oder sich gegenseitig abfragen. b) prüft die erste Erklärung an der Kursnotiz und plant zwei Gelegenheiten für einen neuen Versuch. Zum Umgang mit einer KI sagt das Lehrmittel nichts; die Übertragung leisten die Lernenden. Rezeptionskarte ist SQ3R, weil sie das Lesen mit einer Frage vor dem Lesen verbindet.
-- *Spur mit Medien:* Video, 236 Sekunden, ab 31:49. a) fragt nach der Hilfe der KI im Versuch und nach einer Grenze, mit Zeitmarke; b) wie ohne Medien, mit Bezug zu a). Die Wörterbox erklärt «Merkfähigkeit», «prompten» und «Denkleistung». Die Karte «Wörtlich festhalten» hilft, Aussagen mit Zeitmarke zu notieren.
+- *Spur mit Medien:* Video, 236 Sekunden, ab 31:49. a) fragt, was man laut Sendung an die KI abgibt und was man selbst behält (34:48–34:57), mit Zeitmarke; der Versuch (31:57–32:38) zeigt, warum; b) wie ohne Medien, mit Bezug zu a). Die Wörterbox erklärt «Merkfähigkeit», «prompten» und «Denkleistung». Die Karte «Wörtlich festhalten» hilft, Aussagen mit Zeitmarke zu notieren.
 - *Hintergrund für b), beide Spuren (Kap. 20.5, S. 442–443, kein Leseauftrag):* Grössere Arbeiten zeitlich aufteilen und bewusst Pausen einplanen (S. 442), nur einen Teil der Arbeitszeit verplanen und Pufferzeit lassen (S. 443). Das stützt die zwei Gelegenheiten bis zur Prüfung.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: zuerst die fertige Erklärung lesen und dann selbst erklären, oder zuerst selbst versuchen und dann einen Hinweis holen; verlangt ist auch eine Grenze des Modells im eigenen Fall. Danach erklärt Person 1 Wahl und Probe, Person 2 notiert eine Rückfrage und stellt sie, Person 1 antwortet und präzisiert; dann tauschen sie. Im Heft steht der Ablauf bei den Hilfen als «Zu zweit …».
@@ -458,8 +458,8 @@ Die fünf Schritte auf S. 8:
 
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-- *Spur ohne Medien:* Kap. 20.6, S. 445, Tipp «Lernen Sie aus den Fehlern». a) verlangt, was nach einem Fehler zu klären ist: was genau falsch war und eine ehrliche Erklärung statt einer Ausrede. b) zu zweit: Person 1 nennt Aussage (1) mit ihrer Stelle, Person 2 liest nach und meldet, ob der Beleg passt; dann tauschen, und Person 2 nennt Aussage (2), die Gegenstelle und eine Ursache. Das Lehrmittel spricht von Prüfungen, nicht von KI; die Übertragung auf die Merkhilfe leisten die Lernenden. Rezeptionskarte ist SQ3R.
-- *Spur mit Medien:* Artikel SRF News von 2023, Abs. 4–6, 221 Wörter. a) fragt nach der Hilfe, die der Artikel für KI nennt, und nach dem Grund zur Vorsicht; b) wie ohne Medien, mit einer Parallele zu a). Die Wörterbox erklärt «Sprachmodell», «unvollständig» und «vertrauenswürdig».
+- *Spur ohne Medien:* Kap. 20.6, S. 445, Tipp «Lernen Sie aus den Fehlern». a) verlangt, was nach einem Fehler zu klären ist: was genau falsch war und eine ehrliche Erklärung statt einer Ausrede. b) zu zweit: Person 1 nennt Aussage (1) mit ihrer Stelle, Person 2 liest nach und meldet, ob der Beleg passt; dann tauschen, und Person 2 nennt Aussage (2) und die Gegenstelle. Die Ursache steckt erst im Prüfsatz c): Er benennt den Fehler so genau wie in a). Das Lehrmittel spricht von Prüfungen, nicht von KI; die Übertragung auf die Merkhilfe leisten die Lernenden. Rezeptionskarte ist SQ3R.
+- *Spur mit Medien:* Artikel SRF News von 2023, Abs. 4–6, 221 Wörter. a) fragt nach der Hilfe, die der Artikel für KI nennt, und nach dem Grund zur Vorsicht; b) wie ohne Medien, mit einer Parallele zu a); der Prüfsatz c) nutzt einen Fund aus a). Die Wörterbox erklärt «Sprachmodell», «unvollständig» und «vertrauenswürdig».
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 stellt zwei Haltungen gegenüber: sofort eine belegte Kurzfassung weitergeben oder zuerst die ganze Merkhilfe überarbeiten. Verlangt sind eine Position in Ich-Form, ein Einwand und die Folge für die neue Person.
 
