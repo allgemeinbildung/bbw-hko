@@ -410,6 +410,12 @@
         "satzanfaenge": [
           "Im Ausbildungsplan steht, dass …",
           "Wann können wir …?"
+        ],
+        "haltung": "Sie bleiben freundlich und ruhig, aber Sie bestehen auf der Abmachung.",
+        "start_satz": "Ich möchte kurz über den Donnerstagnachmittag sprechen. Passt es gerade?",
+        "stolpersteine": [
+          "Sie machen keinen Vorwurf wie «Du hältst dich nie an den Plan».",
+          "Sie sagen nicht gleich «Dann halt nicht»."
         ]
       },
       {
@@ -421,6 +427,12 @@
         "satzanfaenge": [
           "Die Kundschaft wartet, darum …",
           "Warum ist dir das gerade jetzt …?"
+        ],
+        "haltung": "Sie stehen unter Zeitdruck und sind etwas knapp, aber Sie hören zu.",
+        "start_satz": "Die Lieferung muss heute noch raus, im Lager ist viel los.",
+        "stolpersteine": [
+          "Sie geben nicht gleich nach. Zuerst wollen Sie den Grund hören.",
+          "Sie werden nicht laut und nicht verletzend."
         ]
       }
     ]

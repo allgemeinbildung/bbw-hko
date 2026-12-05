@@ -56,13 +56,15 @@
       "begriff": "Ausbildungsabmachung",
       "definition": "Was Lernende und Betrieb für die Ausbildung vereinbart haben, etwa im Ausbildungsplan.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Wer im Betrieb lernt, kann sich auf eine Ausbildungsabmachung berufen, wenn sie schriftlich festgehalten ist."
     },
     {
       "begriff": "Fundstelle",
       "definition": "Die Stelle, an der eine Abmachung steht und die ich als Beleg nennen kann.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Im Gespräch nenne ich die Fundstelle, damit mein Gegenüber im Plan nachlesen kann."
     },
     {
       "begriff": "Beobachtung",
@@ -86,19 +88,22 @@
       "begriff": "Ich-Botschaft",
       "definition": "Eine Aussage aus eigener Sicht («Ich …») statt eines Vorwurfs («Du …»).",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Mit einer Ich-Botschaft sage ich, wie es mir geht, und mache meinem Gegenüber keinen Vorwurf."
     },
     {
       "begriff": "Rückfrage",
       "definition": "Eine Frage, mit der ich prüfe, ob ich mein Gegenüber richtig verstanden habe.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Mit einer kurzen Rückfrage prüfe ich, ob ich die Nachricht richtig verstanden habe."
     },
     {
       "begriff": "Aussprache",
       "definition": "Ein vereinbartes Gespräch, in dem beide Seiten einen Konflikt klären.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Nach dem Streit vereinbaren die beiden eine Aussprache für den nächsten Morgen."
     },
     {
       "begriff": "Konfliktursache",
@@ -138,13 +143,15 @@
       "begriff": "Empfängerkreis",
       "definition": "Alle Personen, die eine Nachricht bekommen oder mitlesen können.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Vor dem Senden überlege ich, wie gross der Empfängerkreis meiner Nachricht ist."
     },
     {
       "begriff": "Zugriffsrecht",
       "definition": "Wer einen digitalen Bereich oder Ordner öffnen und lesen kann.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer das Zugriffsrecht hat, kann den Ordner öffnen und die Dateien lesen."
     },
     {
       "begriff": "Beobachtung",
@@ -188,7 +195,8 @@
       "begriff": "Tonfall",
       "definition": "Wie eine Nachricht klingt, etwa ruhig oder anklagend; er soll zum Gegenüber passen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Ein ruhiger Tonfall hilft, damit sich niemand angegriffen fühlt."
     },
     {
       "begriff": "Interpretieren",

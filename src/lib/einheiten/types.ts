@@ -228,6 +228,12 @@ export interface Leitfrage {
    */
   liefert?: string
   /**
+   * Optional (R-INVENTAR, 05.12.2026): woraus die Antwort entsteht. Werte:
+   * "S. 1" · "LM S. n" · "Quelle Abs. n" / "Quelle 1:20–2:05" · "Glossar[: Begriff]" · "LF n".
+   * Nur für Bauplan und Prüfung (check-v42 WARN_LF_BRAUCHT_FORM); wird nicht gerendert.
+   */
+  braucht?: string[]
+  /**
    * Optional: Schreibhilfe für genau diese Leitfrage, gerendert als schmale
    * rechte Spalte neben Frage und Schreibfeld (HTML wie DOCX, in beiden Modi).
    * Bewusst dasselbe Vokabular wie `handlungsprodukt.scaffolding` — dort für
@@ -595,6 +601,12 @@ export interface Rollenkarte {
   wann_gebe_ich_nach: string
   /** Genau zwei Satzanfänge. */
   satzanfaenge: string[]
+  /** Optional (05.12.2026, «So spielen Sie Ihre Rolle»): wie trete ich auf — ein Satz. */
+  haltung?: string
+  /** Optional: der erste Satz, mit dem die Rolle beginnt (ohne Anführungszeichen). */
+  start_satz?: string
+  /** Optional: 1–2 typische Fehler in dieser Rolle («Sie geben nicht sofort nach …»). */
+  stolpersteine?: string[]
 }
 
 /**

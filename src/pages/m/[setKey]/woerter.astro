@@ -38,6 +38,9 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
       )}
       <p class="ws-text">Wählen Sie ein Spiel. Am Ende sehen Sie, welche Wörter Sie schon sicher können.</p>
       <div class="ws-modi">
+        <button type="button" class="ws-btn ws-modus ws-modus-haupt" data-modus="mio">
+          <strong>Millionenfrage</strong><span>12 Fragen, jede eine Stufe höher. Zwei Joker 50:50. Eine falsche Antwort beendet das Spiel.</span>
+        </button>
         <button type="button" class="ws-btn ws-modus" data-modus="zuordnen">
           <strong>Zuordnen</strong><span>Sie lesen eine Erklärung und wählen das passende Wort.</span>
         </button>
@@ -57,6 +60,12 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
         <span id="ws-punkte"></span>
       </div>
       <div class="ws-balken" aria-hidden="true"><div id="ws-balken-fuell"></div></div>
+      <ol id="ws-leiter" class="ws-leiter" aria-label="Punkteleiter" hidden></ol>
+      <div id="ws-joker" class="ws-joker" hidden>
+        <button type="button" class="ws-btn ws-joker-btn" data-joker="0" aria-label="Joker 50:50, erster">50:50</button>
+        <button type="button" class="ws-btn ws-joker-btn" data-joker="1" aria-label="Joker 50:50, zweiter">50:50</button>
+        <span class="ws-joker-text">Joker: zwei falsche Antworten weg</span>
+      </div>
       <p id="ws-aufgabe-titel" class="ws-ueber"></p>
       <p id="ws-frage" class="ws-frage" tabindex="-1"></p>
       <div id="ws-optionen" class="ws-optionen" role="group" aria-labelledby="ws-aufgabe-titel"></div>
@@ -95,6 +104,10 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
     var BEST_KEY = 'hko-woerter-best:' + D.slug
     var modus = null, fragen = [], idx = 0, punkte = 0, serie = 0, besteSerie = 0
     var stats = {}, timer = null, endeZeit = 0, gesperrt = false
+    // Millionenfrage: Leiter, Sicherheitsstufen nach Frage 4 und 8, zwei Joker 50:50 je Spiel
+    var LEITER = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 125000, 1000000]
+    var SICHER = [3, 7]
+    var joker = [false, false], mioVorbei = false, mioErgebnis = ''
 
     function liesBest() { try { return parseInt(localStorage.getItem(BEST_KEY) || '0', 10) || 0 } catch (e) { return 0 } }
     function schreibBest(n) { try { localStorage.setItem(BEST_KEY, String(n)) } catch (e) {} }
@@ -105,27 +118,67 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
     function spur() { var r = document.querySelector('input[name="spur"]:checked'); return r ? r.value : null }
     function pool() { var s = spur(); return D.begriffe.filter(function (b) { return !b.spur || b.spur === s }) }
     function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') }
+    function zahl(n) { return n >= 1000000 ? '1 Million' : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') }
+    function zahlKurz(n) { return n >= 1000000 ? '1 Mio.' : n >= 1000 ? (n / 1000) + 'k' : String(n) }
 
     function lueckeAus(satz, begriff) {
       var re = new RegExp('(^|[^\\p{L}])' + esc(begriff) + '(?=[^\\p{L}]|$)', 'iu')
       return satz.replace(re, '$1_____')
     }
 
+    // Ablenker: andere Begriffe, bevorzugt aus derselben Spur und mit ähnlicher Länge des
+    // angezeigten Felds (Begriff oder Erklärung) — damit die Länge die Antwort nicht verrät.
+    function ablenker(b, p, feld) {
+      var lb = b[feld].length || 1
+      var kand = p.filter(function (x) {
+        return x !== b && x.begriff.toLowerCase() !== b.begriff.toLowerCase() && x.definition !== b.definition
+      }).map(function (x) {
+        var d = Math.abs(x[feld].length - lb) / lb + (x.spur === b.spur ? 0 : 0.35) + Math.random() * 0.3
+        return { x: x, d: d }
+      })
+      kand.sort(function (a, c) { return a.d - c.d })
+      return kand.slice(0, 3).map(function (k) { return k.x })
+    }
+    function optionen(b, p, feld) {
+      feld = feld || 'begriff'
+      var andere = modus === 'mio' ? ablenker(b, p, feld) : mische(p.filter(function (x) { return x.begriff.toLowerCase() !== b.begriff.toLowerCase() })).slice(0, 3)
+      return mische([b].concat(andere)).map(function (x) { return { b: x, text: x[feld] } })
+    }
+
     function frageZuordnen(b, p) {
-      return { b: b, art: 'zuordnen', titel: 'Welches Wort passt zu dieser Erklärung?', text: b.definition, optionen: optionen(b, p) }
+      return { b: b, art: 'zuordnen', titel: 'Welches Wort passt zu dieser Erklärung?', text: b.definition, optionen: optionen(b, p, 'begriff') }
+    }
+    function frageErklaeren(b, p) {
+      return { b: b, art: 'erklaeren', titel: 'Was bedeutet dieses Wort?', text: '«' + b.begriff + '»', optionen: optionen(b, p, 'definition') }
     }
     function frageLuecke(b, p) {
       var satz = b.saetze.length ? b.saetze[Math.floor(Math.random() * b.saetze.length)] : null
       var text = satz ? lueckeAus(satz, b.begriff) : '_____ heisst: ' + b.definition
-      return { b: b, art: 'luecke', titel: 'Welches Wort gehört in die Lücke?', text: text, optionen: optionen(b, p) }
+      return { b: b, art: 'luecke', titel: 'Welches Wort gehört in die Lücke?', text: text, optionen: optionen(b, p, 'begriff') }
     }
-    function optionen(b, p) {
-      var andere = mische(p.filter(function (x) { return x.begriff.toLowerCase() !== b.begriff.toLowerCase() })).slice(0, 3)
-      return mische([b].concat(andere))
+
+    // 12 Stufen, Fragetypen gemischt: a = Erklärung → Wort, b = Wort → Erklärung, c = Lückensatz
+    var PLAN = ['a', 'a', 'b', 'a', 'c', 'b', 'a', 'c', 'b', 'c', 'b', 'c']
+    function baueMio(p) {
+      var frei = mische(p), liste = []
+      function nimm(test) {
+        for (var i = 0; i < frei.length; i++) if (test(frei[i])) return frei.splice(i, 1)[0]
+        return null
+      }
+      PLAN.forEach(function (t) {
+        var b = t === 'c' ? nimm(function (x) { return x.saetze.length > 0 }) : null
+        if (t === 'c' && !b) t = 'b'
+        if (!b) b = nimm(function () { return true })
+        // Weniger als 12 Begriffe: ein Begriff kommt in einer anderen Frageart noch einmal
+        if (!b) b = p[Math.floor(Math.random() * p.length)]
+        liste.push(t === 'a' ? frageZuordnen(b, p) : t === 'b' ? frageErklaeren(b, p) : (b.saetze.length ? frageLuecke(b, p) : frageErklaeren(b, p)))
+      })
+      return liste
     }
 
     function baueFragen() {
       var p = pool()
+      if (modus === 'mio') return baueMio(p)
       if (modus === 'zuordnen') return mische(p).slice(0, 12).map(function (b) { return frageZuordnen(b, p) })
       if (modus === 'luecke') {
         var mitSatz = p.filter(function (b) { return b.saetze.length })
@@ -138,9 +191,44 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
       return liste
     }
 
+    function zeichneLeiter() {
+      var ol = $('ws-leiter'); ol.innerHTML = ''
+      LEITER.forEach(function (n, i) {
+        var li = document.createElement('li')
+        var k = 'ws-stufe'
+        if (i < idx || (i === idx && mioVorbei && mioErgebnis === 'sieg')) k += ' ist-geschafft'
+        if (i === idx && !(mioVorbei && mioErgebnis === 'sieg')) k += ' ist-jetzt'
+        if (SICHER.indexOf(i) > -1) k += ' ist-sicher'
+        li.className = k
+        if (i === idx) li.setAttribute('aria-current', 'step')
+        li.innerHTML = '<span class="ws-stufe-nr"></span><span class="ws-stufe-p"></span>'
+        li.firstChild.textContent = String(i + 1)
+        li.lastChild.textContent = zahlKurz(n)
+        li.title = 'Frage ' + (i + 1) + ': ' + zahl(n) + ' Punkte' + (SICHER.indexOf(i) > -1 ? ' (gesichert)' : '')
+        ol.appendChild(li)
+      })
+    }
+    function zeichneJoker() {
+      Array.prototype.forEach.call(document.querySelectorAll('.ws-joker-btn'), function (btn) {
+        var i = +btn.getAttribute('data-joker')
+        btn.disabled = joker[i] || gesperrt
+        btn.classList.toggle('ist-verbraucht', joker[i])
+        btn.setAttribute('aria-label', 'Joker 50:50' + (joker[i] ? ', verbraucht' : ', noch frei'))
+      })
+    }
+    function gesichert(bisIdx) {
+      var g = 0
+      SICHER.forEach(function (s) { if (s < bisIdx) g = LEITER[s] })
+      return g
+    }
+
     function starte(m) {
-      modus = m; fragen = baueFragen(); idx = 0; punkte = 0; serie = 0; besteSerie = 0; stats = {}
+      modus = m; idx = 0; punkte = 0; serie = 0; besteSerie = 0; stats = {}
+      joker = [false, false]; mioVorbei = false; mioErgebnis = ''
+      fragen = baueFragen()
       $('ws-start').hidden = true; $('ws-ende').hidden = true; $('ws-spiel').hidden = false
+      $('ws-leiter').hidden = modus !== 'mio'; $('ws-joker').hidden = modus !== 'mio'
+      document.querySelector('.ws-balken').hidden = modus === 'mio'
       if (modus === 'zeit') {
         endeZeit = Date.now() + 60000
         timer = setInterval(tick, 250); tick()
@@ -157,7 +245,10 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
 
     function statusZeile() {
       if (modus === 'zeit') { $('ws-punkte').textContent = punkte + ' Punkte' + (serie > 1 ? ' · Serie ' + serie : '') }
-      else {
+      else if (modus === 'mio') {
+        $('ws-fortschritt').textContent = 'Frage ' + (idx + 1) + ' von ' + fragen.length
+        $('ws-punkte').textContent = 'um ' + zahl(LEITER[idx]) + ' Punkte'
+      } else {
         $('ws-fortschritt').textContent = 'Frage ' + (idx + 1) + ' von ' + fragen.length
         $('ws-balken-fuell').style.width = (idx / fragen.length * 100) + '%'
         $('ws-punkte').textContent = serie > 1 ? 'Serie ' + serie : ''
@@ -168,33 +259,75 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
       if (idx >= fragen.length) return beende()
       var f = fragen[idx]; gesperrt = false
       statusZeile()
+      if (modus === 'mio') { zeichneLeiter(); zeichneJoker() }
       $('ws-aufgabe-titel').textContent = f.titel
       $('ws-frage').textContent = f.text
       $('ws-feedback').textContent = ''; $('ws-feedback').className = 'ws-feedback'
-      $('ws-weiter').hidden = true
+      $('ws-weiter').hidden = true; $('ws-weiter').textContent = 'Weiter'
       var box = $('ws-optionen'); box.innerHTML = ''
+      box.classList.toggle('ws-optionen-lang', f.art === 'erklaeren')
       f.optionen.forEach(function (o, i) {
         var btn = document.createElement('button')
         btn.type = 'button'; btn.className = 'ws-btn ws-option'
-        btn.textContent = o.begriff
+        if (modus === 'mio') {
+          var m = document.createElement('span'); m.className = 'ws-marke'; m.setAttribute('aria-hidden', 'true'); m.textContent = 'ABCD'.charAt(i)
+          btn.appendChild(m)
+        }
+        var t = document.createElement('span'); t.textContent = o.text; btn.appendChild(t)
+        btn.setAttribute('data-richtig', o.b === f.b ? '1' : '0')
         btn.addEventListener('click', function () { antwort(o, btn) })
         box.appendChild(btn)
         if (i === 0) setTimeout(function () { btn.focus({ preventScroll: true }) }, 0)
       })
     }
 
+    function fuenfzig(i) {
+      if (modus !== 'mio' || joker[i] || gesperrt) return
+      joker[i] = true
+      var falsche = mische(Array.prototype.filter.call($('ws-optionen').children, function (el) { return el.getAttribute('data-richtig') === '0' && !el.disabled }))
+      falsche.slice(0, 2).forEach(function (el) { el.disabled = true; el.classList.add('ist-weg'); el.setAttribute('aria-label', 'weggenommen') })
+      zeichneJoker()
+      $('ws-feedback').className = 'ws-feedback'
+      $('ws-feedback').textContent = 'Joker 50:50: Zwei falsche Antworten sind weg. ' + (joker[0] && joker[1] ? 'Keine Joker mehr.' : 'Noch ein Joker.')
+      var rest = Array.prototype.filter.call($('ws-optionen').children, function (el) { return !el.disabled })
+      if (rest[0]) rest[0].focus({ preventScroll: true })
+    }
+
     function antwort(o, btn) {
       if (gesperrt) return
       gesperrt = true
-      var f = fragen[idx], ok = o === f.b
+      var f = fragen[idx], ok = o.b === f.b
       var s = stats[f.b.id] || (stats[f.b.id] = { b: f.b, richtig: 0, versuche: 0 })
       s.versuche++; if (ok) s.richtig++
       Array.prototype.forEach.call($('ws-optionen').children, function (el) {
         el.disabled = true
-        if (el.textContent === f.b.begriff) el.classList.add('ist-richtig')
+        if (el.getAttribute('data-richtig') === '1') el.classList.add('ist-richtig')
       })
       if (!ok) btn.classList.add('ist-falsch')
       var fb = $('ws-feedback')
+      if (modus === 'mio') {
+        zeichneJoker()
+        if (ok) {
+          fb.className = 'ws-feedback ok'
+          if (idx === fragen.length - 1) {
+            mioVorbei = true; mioErgebnis = 'sieg'; punkte = LEITER[idx]
+            fb.textContent = 'Richtig! Sie haben alle 12 Fragen gelöst: ' + zahl(punkte) + ' Punkte.'
+            $('ws-weiter').textContent = 'Zur Auswertung'
+          } else {
+            punkte = LEITER[idx]
+            fb.textContent = 'Richtig! «' + f.b.begriff + '» · ' + zahl(punkte) + ' Punkte' + (SICHER.indexOf(idx) > -1 ? ' – gesichert.' : '.')
+            $('ws-weiter').textContent = 'Nächste Frage'
+          }
+          zeichneLeiter()
+        } else {
+          mioVorbei = true; mioErgebnis = 'falsch'; punkte = gesichert(idx)
+          fb.className = 'ws-feedback falsch'
+          fb.textContent = 'Leider falsch. Richtig ist «' + f.b.begriff + '»: ' + f.b.definition + ' Gesichert: ' + zahl(punkte) + ' Punkte.'
+          $('ws-weiter').textContent = 'Zur Auswertung'
+        }
+        $('ws-weiter').hidden = false; $('ws-weiter').focus()
+        return
+      }
       if (ok) {
         serie++; besteSerie = Math.max(besteSerie, serie)
         punkte += 10 + Math.min(serie - 1, 5) * 2
@@ -223,6 +356,10 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
         zt = punkte + ' Punkte, längste Serie ' + besteSerie + '.'
         if (punkte > best) { schreibBest(punkte); zt += ' Neuer Bestwert!' }
         else if (best) zt += ' Ihr Bestwert: ' + best + ' Punkte.'
+      } else if (modus === 'mio') {
+        if (mioErgebnis === 'sieg') zt = 'Millionenfrage: alle 12 Fragen richtig – ' + zahl(punkte) + ' Punkte!'
+        else if (mioErgebnis === 'falsch') zt = 'Millionenfrage: ' + idx + ' von 12 Fragen richtig. Gesichert: ' + zahl(punkte) + ' Punkte.'
+        else zt = 'Millionenfrage beendet nach ' + idx + ' von 12 Fragen: ' + zahl(idx ? LEITER[idx - 1] : 0) + ' Punkte.'
       }
       $('ws-zeit-ergebnis').textContent = zt
       liste.sort(function (a, b) { return a.richtig / a.versuche - b.richtig / b.versuche })
@@ -248,7 +385,13 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
     Array.prototype.forEach.call(document.querySelectorAll('.ws-modus'), function (b) {
       b.addEventListener('click', function () { starte(b.getAttribute('data-modus')) })
     })
-    $('ws-weiter').addEventListener('click', function () { idx++; zeige() })
+    Array.prototype.forEach.call(document.querySelectorAll('.ws-joker-btn'), function (b) {
+      b.addEventListener('click', function () { fuenfzig(+b.getAttribute('data-joker')) })
+    })
+    $('ws-weiter').addEventListener('click', function () {
+      if (modus === 'mio' && mioVorbei) return beende()
+      idx++; zeige()
+    })
     $('ws-abbrechen').addEventListener('click', beende)
     $('ws-nochmal').addEventListener('click', function () { starte(modus) })
     $('ws-zurueck').addEventListener('click', function () { $('ws-ende').hidden = true; $('ws-start').hidden = false })
@@ -306,4 +449,24 @@ const json = JSON.stringify(daten).replace(/</g, '\\u003c')
   .ws-q.gut { color: #166534; } .ws-q.offen { color: #b45309; }
   .ws-ueben-eintrag { flex-direction: column; justify-content: flex-start !important; }
   .ws-ueben-eintrag span { font-size: .92rem; color: #334155; }
+  .ws-modus-haupt { border-color: var(--brand); background: var(--brand-tint); }
+  .ws-modus-haupt strong { font-size: 1.15rem; }
+  .ws-leiter { list-style: none; padding: 0; margin: .5rem 0 .9rem; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .3rem; }
+  .ws-stufe { display: flex; flex-direction: column; align-items: center; padding: .2rem 0; border: 1.5px solid #cbd5e1; border-radius: .4rem; font-size: .72rem; line-height: 1.2; color: #475569; background: #fff; min-width: 0; }
+  .ws-stufe-nr { font-weight: 700; }
+  .ws-stufe.ist-sicher { border-color: var(--brand-dark); border-width: 2.5px; }
+  .ws-stufe.ist-geschafft { background: var(--brand-tint); color: var(--brand-dark); }
+  .ws-stufe.ist-jetzt { background: var(--brand); color: #fff; border-color: var(--brand); }
+  @media (min-width: 640px) { .ws-leiter { grid-template-columns: repeat(12, minmax(0, 1fr)); } }
+  .ws-joker { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin: 0 0 .6rem; }
+  .ws-joker-btn { min-width: 64px; min-height: 44px; padding: .3rem .7rem; text-align: center; font-weight: 700; border-color: var(--brand); color: var(--brand-dark); }
+  .ws-joker-btn.ist-verbraucht { text-decoration: line-through; border-style: dashed; border-color: #94a3b8; color: #94a3b8; background: #f1f5f9; }
+  .ws-joker-btn:disabled { cursor: default; }
+  .ws-joker-text { font-size: .8rem; color: #475569; }
+  .ws-option { display: flex; align-items: center; gap: .6rem; min-height: 48px; }
+  .ws-marke { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: #e2e8f0; font-size: .85rem; font-weight: 700; }
+  .ws-option.ist-weg { display: none; }
+  @media (min-width: 640px) { .ws-optionen.ws-optionen-lang { grid-template-columns: 1fr; } }
+  .ws-optionen-lang .ws-option { font-weight: 500; }
+  [hidden] { display: none !important; }
 </style>

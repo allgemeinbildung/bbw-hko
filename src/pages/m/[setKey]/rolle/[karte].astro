@@ -1,0 +1,121 @@
+---
+// Rollenseite (Feedback Pietro 05.12.2026): genau EINE Rollenkarte, erreichbar über den Knopf
+// «Ich spiele: …» auf der QR-Seite /m/<ordner>. Adresse /m/<ordner>/rolle/<heft>-<n> (z. B. b-1).
+// Absichtlich ohne Link zur anderen Karte — nur «zurück». Wie die QR-Seite: ohne Base.astro,
+// kein Login, kein Tracking, keine Cookies, kein Status-Check (gedruckte Hefte müssen gehen).
+// Daten: handlungsprodukt.rollen[] (gilt in beiden Spuren) — src/lib/einheiten/rollen.ts.
+import { loadEinheit } from '../../../../lib/einheiten'
+import { ROLLEN_FELDER, ROLLEN_REGELN, ROLLEN_SATZANFAENGE, ROLLEN_SPIELHILFE, rolleAusSchluessel, rollenHilfe, rollenVon } from '../../../../lib/einheiten/rollen'
+import type { Rollenkarte } from '../../../../lib/einheiten/types'
+
+const setKey = Astro.params.setKey ?? ''
+const schluessel = rolleAusSchluessel(Astro.params.karte ?? '')
+
+let karte: Rollenkarte | null = null
+let heftTitel = ''
+let einheitTitel = ''
+if (schluessel) {
+  for (const spur of ['mit_medien', 'ohne_medien'] as const) {
+    const e = loadEinheit(setKey, { spur })
+    const sit = e ? (schluessel.anker === 'a' ? e.hf_A : e.hf_B) : null
+    const k = rollenVon(sit)[schluessel.index]
+    if (k) {
+      karte = k
+      heftTitel = sit?.titel ?? ''
+      einheitTitel = (e?.set?.einheit_titel ?? e?.hf_A?.modul_titel ?? '').replace(/\s*\(v\d+(?:\.\d+)*\)\s*$/, '').trim()
+      break
+    }
+  }
+}
+if (!karte) {
+  Astro.response.status = 404
+  // Siehe /m/[setKey].astro: ohne diesen Header ersetzt Astro 4 die 404 durch eine leere Fehlerseite.
+  Astro.response.headers.set('X-Astro-Reroute', 'no')
+}
+const buchstabe = schluessel?.anker.toUpperCase() ?? ''
+const zurueck = `/m/${setKey}${schluessel ? `#${schluessel.anker}` : ''}`
+const hilfe = karte ? rollenHilfe(karte) : null
+const satz = (karte?.satzanfaenge ?? []).filter(Boolean).slice(0, 2)
+---
+
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#0E6E3A" />
+    <title>{karte ? `Ihre Rolle · ${karte.rolle}` : 'Seite nicht gefunden'}</title>
+    <link rel="icon" href="/favicon.svg" />
+  </head>
+  <body>
+    <div class="seite">
+      <a class="zurueck" href={zurueck}><span aria-hidden="true">←</span> zurück</a>
+      {karte && hilfe ? (
+        <>
+          <header class="kopf">
+            <p class="kick">Ihre Rolle · Heft {buchstabe}{heftTitel && ` · ${heftTitel}`}</p>
+            <h1>{karte.rolle}</h1>
+            <p>Diese Karte ist nur für Sie. Zeigen Sie sie Ihrem Gegenüber nicht.</p>
+          </header>
+          <main>
+            <section class="karte" aria-label="Rollenkarte">
+              {ROLLEN_FELDER.map((f) => (
+                <div class="feld"><h2>{f.frage}</h2><p>{karte![f.key]}</p></div>
+              ))}
+            </section>
+
+            <section class="hilfe" aria-labelledby="hilfe-titel">
+              <h2 id="hilfe-titel">{ROLLEN_SPIELHILFE}</h2>
+              {hilfe.haltung && <div class="feld"><h3>So trete ich auf</h3><p>{hilfe.haltung}</p></div>}
+              {hilfe.start && <div class="feld"><h3>Mein erster Satz</h3><p class="zitat">«{hilfe.start}»</p></div>}
+              {satz.length > 0 && (
+                <div class="feld"><h3>{ROLLEN_SATZANFAENGE}</h3>{satz.map((s) => <p class="zitat">«{s}»</p>)}</div>
+              )}
+              {hilfe.stolpersteine.length > 0 && (
+                <div class="feld"><h3>Passen Sie auf</h3><ul>{hilfe.stolpersteine.map((s) => <li>{s}</li>)}</ul></div>
+              )}
+              <div class="feld immer"><h3>Für jede Rolle</h3><ol>{ROLLEN_REGELN.map((r) => <li>{r}</li>)}</ol></div>
+            </section>
+          </main>
+          <a class="knopf" href={zurueck}><span aria-hidden="true">←</span> zurück zu den Quellen</a>
+        </>
+      ) : (
+        <header class="kopf">
+          <p class="kick">Ihre Rolle</p>
+          <h1>Diese Rollenkarte gibt es nicht.</h1>
+          <p>Gehen Sie zurück und wählen Sie Ihre Rolle noch einmal.</p>
+        </header>
+      )}
+      <footer class="fuss">{einheitTitel && `${einheitTitel} · `}Diese Seite braucht kein Konto und speichert nichts.</footer>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  :root { --brand: #0E6E3A; --brand-dark: #094d28; --brand-tint: #e8f3ec; --ink: #111; --mute: #444; --linie: #c8c8c8; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 17px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; overflow-wrap: anywhere; }
+  .seite { max-width: 600px; margin: 0 auto; padding-bottom: 32px; }
+  a:focus-visible { outline: 3px solid var(--brand-dark); outline-offset: 2px; }
+  .zurueck { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 16px; color: var(--brand-dark); font-weight: 700; text-decoration: none; }
+  .kopf { background: var(--brand); color: #fff; padding: 18px 16px 20px; }
+  .kopf .kick { margin: 0; font-size: 14px; font-weight: 600; }
+  .kopf h1 { margin: 4px 0 8px; font-size: 26px; line-height: 1.2; }
+  .kopf p { margin: 0; font-size: 16px; }
+  main { padding: 0 16px; }
+  .karte, .hilfe { border: 2px solid var(--brand); border-radius: 12px; padding: 14px 16px; margin: 16px 0 0; }
+  .hilfe { border-style: dashed; background: var(--brand-tint); }
+  .hilfe > h2 { margin: 0 0 8px; font-size: 20px; color: var(--brand-dark); }
+  .feld + .feld { margin-top: 12px; }
+  .feld h2, .feld h3 { margin: 0; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--brand-dark); }
+  .feld p { margin: 2px 0 0; }
+  .zitat { font-style: italic; }
+  .feld ul, .feld ol { margin: 4px 0 0; padding-left: 22px; }
+  .feld li + li { margin-top: 4px; }
+  .immer { border-top: 1px solid var(--linie); padding-top: 10px; }
+  .knopf { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; margin: 18px 16px 0; border: 2px solid var(--brand); border-radius: 10px; color: var(--brand-dark); font-weight: 700; text-decoration: none; }
+  .fuss { padding: 18px 16px 0; font-size: 14px; color: var(--mute); }
+</style>

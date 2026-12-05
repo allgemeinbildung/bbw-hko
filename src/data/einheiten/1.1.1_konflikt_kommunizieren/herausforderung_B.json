@@ -448,6 +448,12 @@
         "satzanfaenge": [
           "Ich möchte kurz klären, …",
           "Hast du gesehen, dass …?"
+        ],
+        "haltung": "Sie sind verärgert, bleiben aber sachlich und wollen die Sache klären.",
+        "start_satz": "Ich habe die Nachricht im Gruppenkanal gelesen und möchte etwas richtigstellen.",
+        "stolpersteine": [
+          "Sie antworten nicht mit einem Gegenvorwurf.",
+          "Sie hören nicht auf, bevor der Stand geklärt ist."
         ]
       },
       {
@@ -459,6 +465,12 @@
         "satzanfaenge": [
           "Ich habe nachgeschaut und …",
           "Bis wann …?"
+        ],
+        "haltung": "Sie sind wegen des Termins gestresst, meinen es aber nicht böse.",
+        "start_satz": "Ich habe gestern nach den Folien gesucht und nichts gefunden.",
+        "stolpersteine": [
+          "Sie sagen nicht sofort «Alles gut». Zuerst wollen Sie wissen, wo der Entwurf liegt.",
+          "Sie greifen die Person nicht persönlich an."
         ]
       }
     ]

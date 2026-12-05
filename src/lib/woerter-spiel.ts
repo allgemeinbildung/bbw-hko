@@ -11,7 +11,8 @@ export type SpielBegriff = {
   definition: string
   /** null = Kern (gilt in beiden Spuren) */
   spur: SpielSpur | null
-  /** Sätze aus dem Heft, in denen der Begriff vorkommt (Lücke = Begriff). */
+  /** Lückensätze (Lücke = Begriff): `glossar[].beispielsatz`, falls vorhanden (Vorrang, dann nur
+   *  dieser), sonst Sätze aus dem Heft, in denen der Begriff vorkommt. */
   saetze: string[]
 }
 
@@ -23,16 +24,24 @@ export type SpielDaten = {
   begriffe: SpielBegriff[]
 }
 
-type GlossarRoh = { begriff?: string; definition?: string; spur?: string; heft?: string }
+type GlossarRoh = { begriff?: string; definition?: string; spur?: string; heft?: string; beispielsatz?: string }
+
+/**
+ * Teilbäume, die keine Satzquelle sind: das Glossar selbst (sonst wäre die Lücke = Definition) und
+ * Aufgaben, die Aussagen auf richtig/falsch prüfen (`stimmen`, `fragen_stimmen`, `aussagen`) — dort
+ * stehen absichtlich Fehlvorstellungen («Ich sehe: Sie findet mich lästig.»).
+ */
+const KEINE_SATZQUELLE = new Set(['glossar', 'stimmen', 'fragen_stimmen', 'aussagen'])
 
 /** Alle Texte eines geladenen Hefts einsammeln (rekursiv, nur Strings). */
 function texte(x: unknown, out: string[] = []): string[] {
   if (typeof x === 'string') out.push(x)
   else if (Array.isArray(x)) x.forEach((v) => texte(v, out))
   else if (x && typeof x === 'object') {
+    // Eine als falsch markierte Aussage («stimmt: false») ist nie ein Lückensatz.
+    if ((x as any).stimmt === false || (x as any).loesung?.stimmt === false) return out
     for (const [k, v] of Object.entries(x)) {
-      // Glossar selbst nicht als Satzquelle nehmen (sonst wäre die Lücke = Definition)
-      if (k === 'glossar') continue
+      if (KEINE_SATZQUELLE.has(k)) continue
       texte(v, out)
     }
   }
@@ -43,8 +52,22 @@ function escapeRe(s: string) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }
 
+/** Begriff als ganzes Wort (Unicode-Buchstabengrenzen, ohne Gross/Klein). */
+function ganzesWort(begriff: string): RegExp {
+  return new RegExp(`(^|[^\\p{L}])${escapeRe(begriff)}(?=[^\\p{L}]|$)`, 'iu')
+}
+
 function saetzeFuer(begriff: string, pool: string[], andere: string[]): string[] {
-  const re = new RegExp(`(^|[^\\p{L}])${escapeRe(begriff)}(?=[^\\p{L}]|$)`, 'iu')
+  const b = escapeRe(begriff)
+  const re = ganzesWort(begriff)
+  // Verneinter Begriff, auch mit bis zu fünf Wörtern dazwischen («keinen Anspruch auf Umtausch»,
+  // «statt einer Rückfrage», «Deutung ist nicht …»):
+  // als Lückensatz irreführend — das gesuchte Wort wäre gerade das Gegenbeispiel.
+  const verneint = new RegExp(
+    `(^|[^\\p{L}])(kein\\p{L}*|nicht|statt|anstatt|ohne|nie|niemals|weder)(\\s+[\\p{L}-]+,?){0,4}\\s+${b}(?=[^\\p{L}]|$)` +
+      `|${b}\\s+(ist|sind|war|wäre)\\s+(nicht|kein\\p{L}*)(?=[^\\p{L}]|$)`,
+    'iu',
+  )
   const gefunden = new Set<string>()
   for (const t of pool) {
     const clean = t.replace(/[*_#>`]/g, '').replace(/\s+/g, ' ').trim()
@@ -55,6 +78,12 @@ function saetzeFuer(begriff: string, pool: string[], andere: string[]): string[]
       // Verweise, Abkürzungen, Klammern: kein guter Lückensatz
       if (/http|\(|\bLF\d|\bKN\b|\b(S|Abs|Nr|vgl|Kap|z\. B)\.$|\?|\bBild \d|…/.test(s)) continue
       if (!re.test(s)) continue
+      if (verneint.test(s)) continue
+      // Direkte Rede einer Figur kann eine Fehlvorstellung sein
+      if (s.startsWith('«')) continue
+      // «Begriff: …», «Ratgeber: …» — Etikette in einer Liste, kein Satz über den Begriff;
+      // «a)», «b)» — Verweis auf eine Teilaufgabe
+      if (/^[\p{L}-]+:/u.test(s) || /(^|\s)[a-e]\)/.test(s)) continue
       // Ein zweiter Glossarbegriff im Satz macht die Lücke mehrdeutig
       if (andere.some((a) => a.toLowerCase() !== begriff.toLowerCase() && s.toLowerCase().includes(a.toLowerCase()))) continue
       gefunden.add(s)
@@ -90,12 +119,16 @@ export function woerterSpielDaten(slug: string): SpielDaten | null {
     const key = `${begriff.toLowerCase()}|${spur ?? ''}`
     if (gesehen.has(key)) return
     gesehen.add(key)
+    // `beispielsatz` (optional, set.glossar) hat Vorrang vor der Suche im Heft — nur, wenn der
+    // Begriff darin als ganzes Wort vorkommt (sonst gäbe es keine Lücke).
+    const beispiel = (g.beispielsatz ?? '').trim()
+    const beispielOk = !!beispiel && ganzesWort(begriff).test(beispiel)
     begriffe.push({
       id: `b${i}`,
       begriff,
       definition,
       spur,
-      saetze: saetzeFuer(begriff, spur ? pools[spur] : alle, alleBegriffe),
+      saetze: beispielOk ? [beispiel] : saetzeFuer(begriff, spur ? pools[spur] : alle, alleBegriffe),
     })
   })
 

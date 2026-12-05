@@ -18,7 +18,9 @@ export function interaktivTreffer(hp) {
 
 export const ROLLEN_TEXTFELDER = ['rolle', 'wer_bin_ich', 'was_weiss_ich', 'was_will_ich', 'wann_gebe_ich_nach']
 /** Höchstlängen in Zeichen: die Karte ist 108 mm hoch, zwei je A4-Seite. */
-export const ROLLEN_MAX = { rolle: 32, wer_bin_ich: 160, was_weiss_ich: 220, was_will_ich: 160, wann_gebe_ich_nach: 140, satzanfang: 60 }
+export const ROLLEN_MAX = { rolle: 32, wer_bin_ich: 160, was_weiss_ich: 220, was_will_ich: 160, wann_gebe_ich_nach: 140, satzanfang: 60, haltung: 110, start_satz: 110, stolperstein: 110 }
+/** Optionale Spielhilfe (05.12.2026, «So spielen Sie Ihre Rolle»): `haltung`, `start_satz` (Text), `stolpersteine` (1–2 Texte). */
+export const ROLLEN_OPTIONAL = ['haltung', 'start_satz', 'stolpersteine']
 
 /** Formfehler als Liste `{ pfad, ist, soll }`; leer = in Ordnung. Fehlt das Feld, gibt es keinen Fehler. */
 export function rollenFormfehler(rollen) {
@@ -34,7 +36,11 @@ export function rollenFormfehler(rollen) {
     if (!Array.isArray(k.satzanfaenge) || k.satzanfaenge.length !== 2 || !k.satzanfaenge.every(istText)) {
       fehler.push({ pfad: `${p}.satzanfaenge`, ist: JSON.stringify(k.satzanfaenge ?? 'fehlt'), soll: 'genau 2 Satzanfänge (Text)' })
     }
-    const erlaubt = new Set([...ROLLEN_TEXTFELDER, 'satzanfaenge'])
+    for (const f of ['haltung', 'start_satz']) if (k[f] !== undefined && !istText(k[f])) fehler.push({ pfad: `${p}.${f}`, ist: JSON.stringify(k[f]), soll: 'Text (optional)' })
+    if (k.stolpersteine !== undefined && (!Array.isArray(k.stolpersteine) || k.stolpersteine.length < 1 || k.stolpersteine.length > 2 || !k.stolpersteine.every(istText))) {
+      fehler.push({ pfad: `${p}.stolpersteine`, ist: JSON.stringify(k.stolpersteine), soll: '1–2 Texte (optional)' })
+    }
+    const erlaubt = new Set([...ROLLEN_TEXTFELDER, 'satzanfaenge', ...ROLLEN_OPTIONAL])
     for (const f of Object.keys(k)) if (!erlaubt.has(f)) fehler.push({ pfad: `${p}.${f}`, ist: 'unbekanntes Feld', soll: [...erlaubt].join(' · ') })
   })
   return fehler

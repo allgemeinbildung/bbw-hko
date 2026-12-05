@@ -341,6 +341,12 @@
         "satzanfaenge": [
           "Ich fordere …, weil …",
           "Ich schlage vor, dass …"
+        ],
+        "haltung": "Sie sind höflich, aber bestimmt. Sie lassen sich nicht abwimmeln.",
+        "start_satz": "Guten Tag. Ich habe dieses Smartphone vor fünf Monaten bei Ihnen gekauft.",
+        "stolpersteine": [
+          "Sie drohen nicht und werden nicht laut.",
+          "Sie nehmen nicht gleich das erste Angebot an."
         ]
       },
       {
@@ -352,6 +358,12 @@
         "satzanfaenge": [
           "Laut unserem Garantieschein …",
           "Können Sie belegen, dass …?"
+        ],
+        "haltung": "Sie sind freundlich, halten sich aber an Ihren Garantieschein.",
+        "start_satz": "Guten Tag. Worum geht es?",
+        "stolpersteine": [
+          "Sie geben nicht nach, nur weil die Person drängt. Sie wollen eine Begründung.",
+          "Sie bleiben höflich: Die Kundschaft soll wiederkommen."
         ]
       }
     ]
