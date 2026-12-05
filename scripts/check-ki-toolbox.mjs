@@ -54,6 +54,7 @@ const SPERRWOERTER = ['retrieval', 'feynman', 'stacking', 'mock', 'chain of thou
 const SPERRWORT_AUSNAHMEN = {
   '1.2.2_ki_kompetenznachweis_vorbereiten': ['halluzin'],
   '3.2.1_konsumfolgen_beurteilen': ['dimension'],
+  '3.2.1_ernaehrung_nachhaltig_gestalten': ['dimension'], // E45 analog, Pietro 05.12.2026
 }
 // SKILL.md «v4.2-Regeln» Nr. 3.
 const V42_WOERTER = ['herausforderung', 'austausch & transfer', 'trade-off', 'pflichtquelle', 'stufe', 'niveau', 'lektion']
