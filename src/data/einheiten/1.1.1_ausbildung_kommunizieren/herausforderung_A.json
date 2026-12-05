@@ -181,7 +181,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 1.4 | S. 36 · Kap. 19.2 | S. 427-428 · eigener Fall",
-      "text": "Ordnen Sie Ihren Fall: Was ist strittig, was wollen Sie, was will vermutlich Ihr Betrieb? Notieren Sie dann die vier Botschaften, die Sie im Satz des Kollegen hören: «Da kann man nichts machen.»",
+      "text": "Ordnen Sie den Fall auf S. 1: Was ist strittig, was wollen Sie, was will vermutlich der Betrieb? Notieren Sie dann die vier Botschaften, die Sie im Satz des Kollegen hören: «Da kann man nichts machen.»",
       "liefert": "strittige Punkte und Ziele beider Seiten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -216,11 +216,6 @@
             "quelle": "Kap. 19.2, S. 427-428"
           },
           {
-            "label": "Rolle",
-            "text": "S. 412: Rollen, die man übernimmt, prägen die Identität. Folgerung (nicht aus dem Lehrmittel): Als Lernende/r rede ich mit der Person, die mich ausbildet und den Plan macht. Gutes Zeichen, wenn die Antwort das sieht.",
-            "quelle": "Kap. 18.1, S. 412"
-          },
-          {
             "label": "Häufiger Fehler",
             "text": "Nur die eigene Sicht; eine Deutung gilt als Tatsache («Der will mich kleinhalten»)."
           }
@@ -240,7 +235,7 @@
     "schritte": [
       {
         "label": "01 Konflikt, Strategie klären",
-        "hint": "LF1: Reaktion wählen, mit vier Ohren zuhören.",
+        "hint": "LF1: vier Reaktionen und vier Botschaften; für das Gespräch gilt: verhandeln.",
         "fundstelle": "S. 3"
       },
       {
@@ -358,7 +353,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Lernende Person",
+        "wer_bin_ich": "Sie sind im 1. Lehrjahr und sprechen mit der Person, die Sie im Betrieb ausbildet.",
+        "was_weiss_ich": "Ihre Familie hat im Mai eine Reise in die zweite Herbstferienwoche gebucht. Im neuen Ferienplan steht für Sie die dritte Novemberwoche, mit einem Schultag.",
+        "was_will_ich": "Sie wollen Ihre Ferienwoche. Sie wollen es sich im Betrieb aber nicht verderben.",
+        "wann_gebe_ich_nach": "Wenn Sie Ihr Mindestziel aus dem Gesprächsplan erreichen.",
+        "satzanfaenge": [
+          "Ich war überrascht, als …",
+          "Wie könnten wir …?"
+        ],
+        "haltung": "Sie bleiben freundlich und klar. Sie sagen, was Sie wollen, und hören dem Betrieb zu.",
+        "stolpersteine": [
+          "Sie machen keinen Vorwurf wie «Ihr plant immer schlecht».",
+          "Sie sagen nicht nur «Das ist unfair», sondern nennen einen Beleg."
+        ]
+      },
+      {
+        "rolle": "Ausbildende Person",
+        "wer_bin_ich": "Sie bilden die lernende Person aus und haben den neuen Ferienplan gemacht.",
+        "was_weiss_ich": "Wegen eines Grossauftrags gilt im ganzen Oktober eine Feriensperre. Von der Reise haben Sie nur beiläufig gehört, eingetragen haben Sie nichts.",
+        "was_will_ich": "Der Grossauftrag soll im Oktober gelingen. Sie wollen hören, warum es gerade diese Ferienwoche sein muss.",
+        "wann_gebe_ich_nach": "Wenn die lernende Person Ihre Lage ernst nimmt, ihren Wunsch begründet und etwas anbietet.",
+        "satzanfaenge": [
+          "Im Oktober brauche ich alle, weil …",
+          "Warum gerade diese Ferienwoche …?"
+        ],
+        "haltung": "Sie sind sachlich und etwas knapp, hören aber zu.",
+        "stolpersteine": [
+          "Sie sagen nicht einfach «Das geht nicht». Fragen Sie nach dem Grund.",
+          "Sie machen nicht von sich aus ein Angebot; das soll von der lernenden Person kommen."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -598,7 +627,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 1.4 | S. 32-34",
-          "text": "Formulieren Sie zwei Belege für Ihren Plan: einen für Ihren Wunsch, einen für den Betrieb. Je mit Fachwort und Seite.",
+          "text": "Formulieren Sie zwei Belege für Ihren Gesprächsplan (S. 9): einen für den Wunsch im Fall, einen für den Betrieb. Je mit Fachwort und Seite.",
           "liefert": "Belege mit Fundstelle zur Ferienregel",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -641,7 +670,7 @@
           "anlass": "«Meine Eltern fragen, ob sie die Reise absagen müssen.»",
           "fragen": [
             "Notieren Sie vier Regeln zu Dauer, Zeitpunkt und Pflichtunterricht – je mit Seite und Fachwort.",
-            "Was spricht im Fall für Ihren Wunsch, was für den Betrieb? Was lässt der Abschnitt für Ihren Fall offen?"
+            "Was spricht im Fall für den Wunsch, was für den Betrieb? Was lässt der Abschnitt für den Fall offen?"
           ],
           "fragen_hilfen": [
             {
@@ -784,7 +813,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle · Artikel",
-          "text": "Formulieren Sie zwei Belege für Ihren Plan: einen für Ihren Wunsch, einen für den Betrieb. Je mit Fachwort und Absatz.",
+          "text": "Formulieren Sie zwei Belege für Ihren Gesprächsplan (S. 9): einen für den Wunsch im Fall, einen für den Betrieb. Je mit Fachwort und Absatz.",
           "liefert": "Belege mit Fundstelle zur Ferienregel",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -832,7 +861,7 @@
           "anlass": "«Meine Eltern fragen, ob sie die Reise absagen müssen.»",
           "fragen": [
             "Notieren Sie vier Regeln zu Dauer, Planung und Schule (Ersatz: auch Änderung), je mit Absatz und Fachwort.",
-            "Was spricht im Fall für Ihren Wunsch, was für den Betrieb? Was bleibt über die erwähnte Woche offen?"
+            "Was spricht im Fall für den Wunsch, was für den Betrieb? Was bleibt über die erwähnte Woche offen?"
           ],
           "fragen_hilfen": [
             {

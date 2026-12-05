@@ -152,7 +152,7 @@ Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
 | 1 | Situation | Den Fall lesen und den ersten Entscheid notieren. | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Das persönliche Ziel festhalten und die Leitfragen überblicken. | |
 | 3 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | S. 3–4: 15–25 (20) |
-| 4 | LF2 · Anwenden | A: Streit und Rollen ordnen. B: Kanäle ordnen. | |
+| 4 | LF2 · Anwenden | A: Streit und Ziele ordnen. B: Kanäle ordnen. | |
 | 5 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz und Fachwort auf einem separaten Blatt notieren; das Wichtigste im Heft festhalten. | S. 5–6: 20–30 (25) |
 | 6 | LF3 b) und c) · Fall und Baustein | Funde auf den Fall beziehen und zwei Belege für Schritt 03 formulieren. | |
 | 7 | LF4 · Beurteilen | Vorgehen begründen. Ohne Medien die Denkhilfe nutzen. | S. 7: 10–20 (15) |
@@ -264,7 +264,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 
 Die fünf Schritte auf S. 8:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Konflikt, Strategie klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Reaktion wählen, mit vier Ohren zuhören.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Konflikt, Strategie klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: vier Reaktionen und vier Botschaften; für das Gespräch gilt: verhandeln.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Streitpunkt und beide Ziele notieren.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Aus LF3 c) je ein Beleg mit Fundstelle für Wunsch und Betrieb.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Vorgehen entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Aus LF4 Ziel, Mindestziel und Vorschlag ableiten; für den Plan auf S. 9 Ich-Botschaft und zwei offene Fragen ergänzen.<!--/hko-->
@@ -276,6 +276,12 @@ Die fünf Schritte auf S. 8:
 - Auf S. 9: Plan, Vereinbarung (zwei Sätze), Rückmeldung (ein Satz).
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (S. 9), wenn der Gesprächsplan steht — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wie tauschen:** Zwei Karten, «Lernende Person» und «Ausbildende Person». Jede Person liest nur ihre Karte. Nach rund fünf Minuten tauschen beide Karte und Rolle, sodass jede Person ihr eigenes Gespräch einmal führt.
+- **Beobachten:** Hält die ausbildende Person ihre Grenze («Wann gebe ich nach?») ein, bis ein Wunsch begründet ist und ein Angebot kommt? Fragt die lernende Person nach, statt nur zu klagen? Die Karten nennen weder eine Einigung noch einen Ersatztermin und lassen offen, ob die erwähnte Woche als abgemacht galt; eine Lösung finden die beiden im Gespräch.
+
 ### Hinweise zu jeder Seite
 
 **S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. In der Spur mit Medien steht auf S. 2 der Kurzeintrag der Quelle; der QR-Code kommt auf S. 5.
@@ -284,7 +290,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — LF1.** LF1 holt drei Dinge aus dem Lehrmittel: die vier Botschaften einer Äusserung (Kap. 19.2, S. 427–428), die vier Arten, auf einen Konflikt zu reagieren (Kap. 1.4, S. 35), und drei Punkte, die eine Aussprache gelingen lassen (Kap. 1.4, S. 36; Kap. 19.2, S. 429).
 
-**S. 4 — LF2.** LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass man als Lernende/r mit der Person spricht, die den Plan macht, gehört dazu; das ist eine Folgerung, das Lehrmittel sagt nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412).
+**S. 4 — LF2.** LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass das Gespräch mit der Person stattfindet, die den Plan macht, steht schon auf S. 1 und ist keine Aufgabe von LF2; das Lehrmittel sagt zur Rolle nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412) — Hintergrund, nicht Teil der Antwort.
 
 > [!coaching] LF1 und LF2
 > Zwei Dinge lohnt es sich einzufordern. Strittig ist der Zeitpunkt, nicht der Anspruch auf Ferien — wer das trennt, hat das Gespräch schon halb geplant. Und von den vier Botschaften im Satz des Kollegen lässt sich nur der Sachinhalt nachprüfen — ob er stimmt, klärt erst LF3; alles andere ist Deutung. Liest du «Der will mich kleinhalten», frag zurück: «Woran machst du das fest — und was könnte er sonst noch gemeint haben?» Bei den Zielen des Betriebs gehört «vermutlich» dazu; ob es stimmt, zeigt erst das Gespräch.
@@ -422,7 +428,7 @@ Der Aspekt Recht steht in der Tabelle oben, obwohl ihn weder 1.1.2 noch 1.1.3 im
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen, die jemand gefunden hat – mit einem einzigen Konto für alle. Im Klassenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Dazu kommt: Wir werden nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein kurzer Satz im Chat reiche dafür. Ich will klären, welchen Weg ich für die Fotos vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.
+> An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen, die jemand gefunden hat – mit einem einzigen Konto für alle. Im Gruppenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Dazu kommt: Wir werden nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein kurzer Satz im Chat reiche dafür. Ich will klären, welchen Weg ich für die Fotos vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Mache ich es so schnell und bequem, wie die Gruppe es will, oder so sicher und korrekt, wie es meine Kanäle und meine Pflichten verlangen?<!--/hko-->»
@@ -449,9 +455,15 @@ Die fünf Schritte auf S. 8:
 - Je ein Antwortsatz aus der Rolle, eine Stelle überarbeitet und gekennzeichnet.
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (S. 9), erst wenn beide Nachrichten geschrieben sind — die Karte der Lehrperson nennt, worauf sie achtet, und würde sonst die E-Mail vorwegnehmen. Blatt «Rollenkarten» (ZIP, `rollenkarten`); in der Spur mit Medien auch auf der QR-Seite unter «Ihre Rolle».
+- **Wie tauschen:** Zwei Karten, «Gruppenmitglied» und «Lehrperson». Nur die antwortende Person liest die Karte der Rolle, in der sie gerade antwortet. Nach den zwei Antworten tauschen Schreibende und Antwortende.
+- **Beobachten:** Kommt aus der Gruppenrolle ein Einwand, den die Nachricht wirklich auslöst (Aufwand, Zeit), und aus der Rolle der Lehrperson eine Rückfrage zur Begründung statt nur «Gut geschrieben»? Die Karten verraten weder den Weg für die Fotos noch, ob die Lehrperson den Tag gewährt; das zeigt erst die Antwort auf die Nachricht.
+
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Klassenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. In der Spur mit Medien steht der Kurzeintrag der Quelle auf S. 2.
+**S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Gruppenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. In der Spur mit Medien steht der Kurzeintrag der Quelle auf S. 2.
 
 **S. 2 — Mein Ziel.** Die Lernenden halten fest, was sie erreichen möchten.
 
@@ -474,7 +486,7 @@ Die fünf Schritte auf S. 8:
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, Abs. 1–7) — gefälschte Aufforderung zum Einloggen
 > Erwartet: Als Absender wird eine Bank, eine Kartenfirma oder ein Telefonanbieter vorgegeben; der Vorwand ist eine doppelte Zahlung, ein gesperrtes Konto oder eine Aktualisierung. Seriöse Anbieter fragen Zugangsdaten nie per Nachricht oder Anruf ab (Abs. 4). Über einen Link gibt man weder Passwort noch Kartennummer ein (Abs. 6).
-> Grenze: Der Text duzt, und seine Beispiele kommen aus dem privaten Alltag, nicht aus Lehre oder Schule; die Übertragung auf den Klassenchat ist eigene Leistung. Die Seite zeigt einen Cookie-Hinweis.
+> Grenze: Der Text duzt, und seine Beispiele kommen aus dem privaten Alltag, nicht aus Lehre oder Schule; die Übertragung auf den Gruppenchat ist eigene Leistung. Die Seite zeigt einen Cookie-Hinweis.
 
 > [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Artikel, Abs. 1–8 ohne Boxen) — was ein Passwortmanager abnimmt
 > Erwartet: Er erzeugt starke Passwörter, behält sie und füllt sie ein (Abs. 4); so hat jedes Konto ein eigenes (Abs. 5). Die Schwachstelle ist das eine Hauptpasswort: lang, zufällig, mit zweitem Faktor (Abs. 6). Im Browser speichern geht, ein eigenes Programm ist meist besser (Abs. 8).
