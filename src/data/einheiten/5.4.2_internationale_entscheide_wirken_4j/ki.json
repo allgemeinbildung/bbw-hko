@@ -1,0 +1,130 @@
+{
+  "id": "5.4.2_internationale_entscheide_wirken_4j_ki",
+  "set_ref": "5.4.2_internationale_entscheide_wirken_4j_set",
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
+  "kn_ref": "5.4.2_internationale_entscheide_wirken_4j_kn",
+  "anchored_situations": [
+    "5.4.2_internationale_entscheide_wirken_4j_hf_A",
+    "5.4.2_internationale_entscheide_wirken_4j_hf_B"
+  ],
+  "modul": "5.4",
+  "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",
+  "thema": "T5",
+  "lehrgang": "EFZ_4J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
+  "nrlp_anker": {
+    "thema_text": "Mich im Staat orientieren: Ich ordne Nachrichten über Entscheide im Ausland ein und erkläre, was sie für die Schweiz und mein Leben bedeuten.",
+    "gesellschaft_details": [
+      {
+        "aspekt": "Wirtschaft",
+        "detail": "Wirtschaftsakteure",
+        "kompetenz_anker": "5.4.2"
+      },
+      {
+        "aspekt": "Wirtschaft",
+        "detail": "Staatliches Handeln, globale Abhängigkeiten",
+        "kompetenz_anker": "5.4.2"
+      },
+      {
+        "aspekt": "Politik",
+        "detail": "Interessen verschiedener Akteure",
+        "kompetenz_anker": "5.4.2"
+      }
+    ],
+    "schluesselkompetenzen_texte": [
+      "SK6 — Standpunkte begründen",
+      "SK9 — Nachhaltig handeln",
+      "SK11 — Mit Mehrdeutigkeiten umgehen"
+    ]
+  },
+  "ki_leitfragen": {
+    "offen": "Wobei hilft mir die KI, wenn ich die Folgen eines Entscheids im Ausland erkläre?",
+    "kritisch": "Woran merke ich, dass die KI eine Absicht wie eine geltende Regel darstellt?"
+  },
+  "assignments": [
+    {
+      "key": "ki_1",
+      "pattern": "ai_lernassistent",
+      "titel": "Hält meine Wirkungskette? Die KI fragt",
+      "ziel": "Sie lassen die KI Fragen stellen und prüfen so, ob die Wirkungskette auf Ihrem Stichwortzettel hält.",
+      "bezug": "In Heft A geht es um die Folgen eines Zolls, in Heft B um Interessen bei tieferen Abgaben. In beiden zeigen Sie, wie ein Entscheid im Ausland über Reaktionen bis in den Alltag wirkt.",
+      "auftrag": "Nehmen Sie den Stichwortzettel aus Heft A mit den vier Stationen Ihrer Wirkungskette. Die KI (künstliche Intelligenz) fragt, Sie antworten und prüfen, ob jeder Pfeil hält. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist mein Lerncoach. Thema: Entscheide im Ausland und ihre Folgen. Meine Wirkungskette: [meine vier Stationen]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Bei welcher meiner drei Antworten war der Grund am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 11). Steht er dort nicht, übernehmen Sie ihn nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie die vier Stationen mit je einem «weil» zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie die vier Stationen mit je einem «weil» ohne KI auf.",
+        "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
+        "Entscheiden Sie nach Prompt 2, ob ein Pfeil bleibt oder sich ändert."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Die vier Stationen standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben bestimmt, ob ein Pfeil bleibt oder sich ändert."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jeden Begriff der KI haben Sie nachgeschlagen. Fragt die KI nur, gilt das als erfüllt."
+        }
+      ],
+      "reflexion": [
+        "Welche Frage der KI hat einen Pfeil am stärksten geprüft?",
+        "Im Kompetenznachweis erklären Sie selbst, wie ein Entscheid im Ausland wirkt. Welche Frage nehmen Sie mit?"
+      ]
+    },
+    {
+      "key": "ki_2",
+      "pattern": "ai_gegenpositionen",
+      "titel": "Plus: Die andere Seite hält dagegen",
+      "ziel": "Sie prüfen Ihre Empfehlung an zwei Einwänden der KI und wählen selbst den stärkeren.",
+      "bezug": "In Heft A erklären Sie, wie ein Zoll über Reaktionen wirkt, in Heft B wägen Sie Interessen ab. Dahinter steht: Ein Entscheid im Ausland hilft den einen und belastet andere.",
+      "auftrag": "Nehmen Sie die Empfehlung von Ihrer Stichwortkarte aus Heft B. Die KI (künstliche Intelligenz) spricht für die Seite, die Ihre Empfehlung weniger stark berücksichtigt. Ein Einwand ist, was diese Seite dagegen sagt. Sie wählen den stärkeren von zwei Einwänden und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du sprichst für die Seite, die meine Empfehlung weniger stark berücksichtigt. Thema: Entscheide im Ausland und ihre Folgen. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Frag mich, unter welcher Bedingung meine Empfehlung trotzdem gilt. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 11). Steht er dort nicht, übernehmen Sie ihn nicht.",
+        "Sagt ein Einwand, etwas gelte schon, prüfen Sie wie in Heft B: geltende Regel oder Absichtserklärung?"
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihre Empfehlung, einen Grund und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Empfehlung, Grund und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Schlagen Sie jeden Begriff der KI in Ihren Heften nach.",
+        "Beantworten Sie mit Prompt 2 den Einwand, der für Sie stärker ist.",
+        "Notieren Sie, ob die Empfehlung bleibt und unter welcher Bedingung sie gilt."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Empfehlung, Grund und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jeden Begriff der KI haben Sie in Ihren Heften nachgeschlagen. Nennt die KI keinen, gilt das als erfüllt."
+        },
+        {
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst den stärkeren Einwand gewählt und darauf geantwortet."
+        },
+        {
+          "kriterium": "Bedingung genannt",
+          "indikator": "Sie haben notiert, ob die Empfehlung bleibt und unter welcher Bedingung sie gilt."
+        }
+      ],
+      "reflexion": [
+        "Welcher Einwand hat Ihre Empfehlung am stärksten geprüft, und warum?",
+        "Woran haben Sie gemerkt, ob ein Einwand der KI zu den Beteiligten in Heft B passt?",
+        "Im Kompetenznachweis begründen Sie selbst eine mögliche Reaktion. Welchen Einwand denken Sie dort mit?"
+      ]
+    }
+  ]
+}
