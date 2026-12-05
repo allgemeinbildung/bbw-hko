@@ -622,7 +622,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Bei «Das ist doch einfach so!» frage ich: «Was spricht für dich gegen 16?» Dann fasse ich den Grund in eigenen Worten zusammen (Rückfrage, Verständnis sichern, S. 367)."
+                "text": "Bei «Das ist doch einfach so!» frage ich: «Was spricht aus deiner Sicht dafür oder dagegen?» Dann fasse ich den Grund in eigenen Worten zusammen (Rückfrage, Verständnis sichern, S. 367)."
               },
               {
                 "label": "Gut, wenn",
@@ -691,7 +691,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 17.3 · meine Position ↔ stärkster Einwand",
           "pol_typ": "position_gegenposition",
-          "text": "Bleiben Sie trotz des stärksten Einwands bei Ihrer Position? Begründen Sie Ihre Antwort nach 3B und nennen Sie eine Folge.",
+          "text": "Bleiben Sie trotz des stärksten Einwands bei Ihrer Position? Begründen Sie Ihre Antwort nach 3B.",
           "liefert": "Position mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
