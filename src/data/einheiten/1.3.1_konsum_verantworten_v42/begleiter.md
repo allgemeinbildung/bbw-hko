@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden.
-> Die Lernenden erhalten Heft A und Heft B (je zwölf Seiten, Seitenplan Fassung 4, in der
+> Die Lernenden erhalten Heft A und Heft B (je elf Seiten, in der
 > Spur ohne oder mit Medien), den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»** (nur für dich): eine mögliche Lösung zu jedem Feld des Hefts, in Grün — Leitfragen samt LF3 a) bis c), Denkhilfe bzw. Vertiefungen, Produkt und Rückblick.
 > Hier steht, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der zwei Spuren,
@@ -41,8 +41,8 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3–5 | 12 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
-| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3–5 | 12 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
+| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3–5 | 11 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
+| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3–5 | 11 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Alle kommen ans Openair<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall, Entscheidungsblatt und Sprachnachricht, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -135,7 +135,7 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–3 |
+| 1 | Situation, «Meine erste Antwort», Produkt und Weg, LF1 und LF2 | S. 1–3 |
 | 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 4–6 |
 | 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
 | 4 | Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–11 |
@@ -153,24 +153,23 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
+Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 4) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse» | — | |
-| 5 | Analysieren I | LF3: lesen, Frage a) mit Fundzeilen oder separatem Blatt und eigener Hilfe | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | LF3 b) am eigenen Fall mit eigener Hilfe, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Produkt herstellen (Heft B: dazu das Budgetgespräch zu zweit) | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort»; unten Produkt, Weg durch die Leitfragen und Lehrmittel ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse» | — | |
+| 4 | Analysieren I | LF3: lesen, Frage a) mit Fundzeilen oder separatem Blatt und eigener Hilfe | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | LF3 b) am eigenen Fall mit eigener Hilfe, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 6 | Beurteilen | LF4 mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Produkt herstellen (Heft B: dazu das Budgetgespräch zu zweit) | — | |
+| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten sind LF3 (S. 4–5) und das Produkt: Mit dem Richtwert bleiben für Lesen und drei Fragen 25 Minuten, für Auftrag, Arbeitsfläche und Prüfen 45. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten sind LF3 (S. 4–5) und das Produkt: Mit dem Richtwert bleiben für Lesen und drei Fragen 25 Minuten, für Auftrag, Arbeitsfläche und Prüfen 45. Im Heft steht keine Übersicht mit Wochen oder Zeitangaben.
 
 > [!hinweis] Wo drei Lektionen eng werden
 > Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 8–11). Wird LF3 länger, fällt zuerst der Abschluss (S. 10–11) weg — oder du gibst dem Heft eine vierte Lektion.
@@ -183,7 +182,7 @@ Jedes Heft gibt es in zwei Spuren. Beide führen über denselben Kern zum selben
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld, Persona, Zahlen | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke, Lösung |
+| Situation, Leitfrage, Spannungsfeld, Zahlen | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke, Lösung |
 | LF1 und LF2 mit Wörtern, Karten und Lösungen | LF4: Pol-Typ, Text, Hilfen, Lösung |
 | Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 7 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
 | Karten zu LF1, LF2, LF4 und zum Produkt | Karte zu LF3 (in Heft B: Text oder Grafik) |
@@ -217,7 +216,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Erwartungshorizont; di
 
 ### Spur mit Medien
 
-- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 1, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5.
+- **LF3** arbeitet mit einer **Quelle**: Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5.
 - **LF4** darf die Quelle einbeziehen (Heft A: Lehrmittel gegen Quelle).
 - **S. 11** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu hören, zu sehen oder zu lesen ist, stellt eine Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
 
@@ -238,7 +237,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Erwartungshorizont; di
 - **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»).
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt die **Quelle** aus, tritt die **Ersatzquelle** an ihre Stelle: gleicher Auftrag, gleiche Fragen (Kap. 5). In Heft B ist das die BFS-Grafik «Steuerrückstand 2024»; sie zeigt, wer im Rückstand ist, nicht wie man in Schulden gerät. Die Musterlösung zu LF3 der Medien-Spur nennt dafür eine eigene Zeile «Mit Ersatzquelle». Fällt eine **Vertiefung** aus, entfällt sie — sie ist freiwillig. Geht gar nichts, bleibt die Spur ohne Medien: Ihre Seiten 5–7 brauchen nur das Lehrmittel, Kern, Produkt und Kriterien sind gleich. Halte dafür einige Exemplare bereit.
+> Fällt die **Quelle** aus, tritt die **Ersatzquelle** an ihre Stelle: gleicher Auftrag, gleiche Fragen (Kap. 5). In Heft B ist das die BFS-Grafik «Steuerrückstand 2024»; sie zeigt, wer im Rückstand ist, nicht wie man in Schulden gerät. Die Musterlösung zu LF3 der Medien-Spur nennt dafür eine eigene Zeile «Mit Ersatzquelle». Fällt eine **Vertiefung** aus, entfällt sie — sie ist freiwillig. Geht gar nichts, bleibt die Spur ohne Medien: Ihre Seiten 4–6 brauchen nur das Lehrmittel, Kern, Produkt und Kriterien sind gleich. Halte dafür einige Exemplare bereit.
 
 ## 3. Herausforderung A — Bedürfnisse ordnen
 
@@ -295,7 +294,7 @@ Die fünf Schritte — 01 bis 04 auf S. 7, Schritt 05 auf S. 9:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, was offen ist, und halten «Meine erste Antwort» fest. Genau diese Fragen hakt der Quer-Check auf S. 11 wieder ab, und dort vergleichen sie ihre erste Antwort mit dem, was sie jetzt wissen — lass beides darum nicht überspringen.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen (LF1 liefert die Kategorien, LF2 die Einträge, LF3 die Einflüsse, LF4 Massstab und Entscheid), Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Medien-Spur steht hier der Kurzeintrag der Quelle; der QR-Code steht auf S. 4, wo sie gebraucht wird.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt, der Weg durch die Leitfragen (LF1 liefert die Kategorien, LF2 die Einträge, LF3 die Einflüsse, LF4 Massstab und Entscheid) und die Lehrmittel-Kapitel. Eine Übersicht in drei Teilen und einen Hinweis auf die Quelle gibt es auf S. 1 nicht; in der Medien-Spur steht die Quelle mit QR-Code auf S. 4, wo sie gebraucht wird.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 liefert die Kategorien der Landkarte: Existenz- und Wahlbedürfnis, die fünf Stufen nach Maslow und den Unterschied zwischen Bedürfnis und Gut (Kap. 2.7, S. 73–75), in eigenen Worten. Die Box «Wörter für diese Seite» erklärt Mangel, befriedigen und lebensnotwendig; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» zeigt zwei Aussagen von Gleichaltrigen; die Lernenden kreuzen «stimmt» oder «stimmt nicht» an und begründen kurz. Eine Aussage verwechselt Handy und Existenzbedürfnis, die andere stimmt. Die Auflösung steht im Dokument «Lösungen» beim LF1 — besprich sie erst, wenn alle entschieden haben.
 
@@ -432,7 +431,7 @@ Die fünf Schritte — 01 bis 04 auf S. 7, Schritt 05 auf S. 9:
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. Mein Lohn kommt einmal im Monat, und rund um den 20. ist das Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und das Fitness, das ich im Januar für ein Jahr unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt. Heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau; ich schreibe nichts auf. Eine Kollegin aus dem Betrieb kommt mit weniger Lohn über die Runden und bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.
+> Ich bin im 1. Lehrjahr. Mein Lohn kommt monatlich, und rund um den 20. ist das Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und das Fitness, das ich im Januar für ein Jahr unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt; heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau. Eine Kollegin aus dem Betrieb, die mit weniger Lohn auskommt, bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, einen Weg aus der Rechnung finden und meine Anpassungen begründen.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Wie plane ich mein Geld so, dass es bis Monatsende reicht und ich nicht in Schulden rutsche — und wie begründe ich meine Anpassungen?<!--/hko-->»
@@ -477,7 +476,7 @@ Die fünf Schritte auf S. 7 (Schritt 05 ist hier das Gespräch, kein Prüfschrit
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Zahlen sind nachrechenbar: Die Abos ergeben 45 + 20 + 65 = 130 Franken, die offene Rechnung 180 Franken plus 20 Franken Mahngebühr = 200 Franken. Diese Zahlen sind der Fall: LF1 zeigt daran die Schuldenspirale, und die Lösungen rechnen damit als **Beispielrechnung**. Ab LF2 arbeiten die Lernenden mit ihren **eigenen** Zahlen, nicht mit denen der Situation. Offene Fragen notieren und «Meine erste Antwort» festhalten lassen — der Rückblick auf S. 11 nimmt beides wieder auf.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen (LF1 Gliederung und Risikobegriffe, LF2 Zahlen und Saldo, LF3 Schuldenwege, LF4 Anpassungen, Schutzregeln und Antwort auf den Einwand), Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Medien-Spur steht hier der Kurzeintrag der Quelle (die Statistik 2025 der Schuldenberatung Schweiz, Seite 7); der QR-Code steht auf S. 4.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt, der Weg durch die Leitfragen (LF1 Gliederung und Risikobegriffe, LF2 Zahlen und Saldo, LF3 Schuldenwege, LF4 Anpassungen, Schutzregeln und Antwort auf den Einwand) und die Lehrmittel-Kapitel. Eine Übersicht in drei Teilen und einen Hinweis auf die Quelle gibt es auf S. 1 nicht; in der Medien-Spur steht die Quelle (die Statistik 2025 der Schuldenberatung Schweiz, Seite 7) mit QR-Code auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt die drei Kostenarten (fix, variabel, Rückstellungen) und den Begriff Schuldenspirale (Kap. 2.2, S. 48) und zeigt an der offenen Rechnung der Situation, wie eine Spirale beginnen kann. Die Box «Wörter für diese Seite» erklärt Posten, Saldo und Nettolohn; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» (Klassenchat) zeigt zwei Aussagen: Das Fitness-Jahresabo gehört zu den fixen Kosten, und Rückstellungen braucht man nur bei hohem Lohn — Letzteres ist die Fehlvorstellung. Auflösung in den «Lösungen» beim LF1.
 
@@ -486,7 +485,7 @@ Die fünf Schritte auf S. 7 (Schritt 05 ist hier das Gespräch, kein Prüfschrit
 > [!coaching] LF1 und LF2
 > Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — LF2 erlaubt das («wo nötig realistisch geschätzt»). Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 8 verlangt die Karte «Ein Budget aufstellen», Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
 
-**S. 5–6 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist der letzte Satz der Situation: bis Freitag ein realistisches Budget, ein Weg aus der Rechnung, begründete Anpassungen. Frage a) steht auf S. 4, b) und c) auf S. 5; c) verlangt zwei Posten aus dem **eigenen** Budget (LF2), die zu Schulden führen könnten, je mit Beleg.
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist der letzte Satz der Situation: bis Freitag ein realistisches Budget, ein Weg aus der Rechnung, begründete Anpassungen. Frage a) steht auf S. 4, b) und c) auf S. 5; c) verlangt zwei Posten aus dem **eigenen** Budget (LF2), die zu Schulden führen könnten, je mit Beleg.
 
 - *Spur ohne Medien:* Kasten «Lehrmittel-Abschnitt» Kap. 8.2, S. 199–200, Schulden und Betreibung; zu lesen sind S. 199 und S. 200 bis und mit dem ersten Absatz zur Betreibung. a) fragt, wie Jugendliche in Schulden geraten und was einer unbezahlten Rechnung folgen kann (Lesetabelle: Weg oder Folge · Seite · Was steht dort?), b) was das Lehrmittel rät, wenn das Geld vor Monatsende aufgebraucht ist — und was das für die offene Rechnung heisst. Zu a) und b) steht je eine eigene Hilfe neben der Frage; die Hilfe neben c) gilt nur für c). Die Mahnung selbst kommt in Kap. 8.2 nicht vor; sie steht beim Zahlungsverzug (Kap. 2.4, S. 62). Karte: «Lesen in fünf Schritten (SQ3R)».
 - *Spur mit Medien:* Quelle ist die Statistik 2025 der Schuldenberatung Schweiz, **Seite 7**: «Gründe für die Überschuldung» und «Dauer der Verschuldung» (114 Wörter). a) verlangt drei Gründe mit Prozentwert, die auch Menschen im Alter der Lernenden treffen können (drei Fundzeilen: Grund · Wert (Prozent) · Trifft auf mich zu; das dritte Feld ist eine eigene Einschätzung), b) den Grund, der sich in der Situation zeigt, und wen die Statistik zählt. Zu a) und b) steht je eine eigene Hilfe neben der Frage; die Hilfe neben c) gilt nur für c). Die Box «Wörter zur Quelle» erklärt Überschuldung, Mehrfachnennung und Workingpoor. Karte: «Eine Grafik lesen» — lass zuerst Titel und Jahr genau lesen. Die Seiten 8–9 desselben PDF behandeln Gläubigerarten und gehören nicht zum Auftrag.
