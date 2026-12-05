@@ -85,7 +85,7 @@
       "definition": "Unverarbeitetes Material, aus dem etwas hergestellt wird.",
       "herkunft": "lehrmittel",
       "heft": "A",
-      "beispielsatz": "Für jedes neue Handy braucht es Rohstoffe wie Kupfer und Kobalt."
+      "beispielsatz": "Für jedes neue Handy braucht es Rohstoffe, die irgendwo abgebaut werden."
     },
     {
       "begriff": "Verursacherprinzip",
@@ -197,26 +197,26 @@
       "beispielsatz": "Erhalten die Bauern zu wenig für den Kakao, tragen sie externe Kosten der billigen Tafel."
     },
     {
-      "begriff": "Verursacherprinzip",
-      "definition": "Wer Kosten verursacht, soll sie bezahlen.",
-      "herkunft": "lehrmittel",
-      "heft": "B",
-      "beispielsatz": "Nach dem Verursacherprinzip zahlt die Abfallgebühr, wer Abfall verursacht."
-    },
-    {
-      "begriff": "Fairer Handel",
-      "definition": "Handel, der Produzierenden stabile, faire Preise sichern will.",
-      "herkunft": "lehrmittel",
+      "begriff": "Mindestpreis",
+      "definition": "Preis, der nie unterschritten wird, damit Produzierende mindestens diesen Betrag erhalten.",
+      "herkunft": "heft",
       "heft": "B",
       "beispielsatz": "Der Anbieter zu 3.60 verspricht den Bauern einen festen Mindestpreis."
     },
     {
-      "begriff": "Marktversagen",
-      "definition": "Der Markt allein bringt ein schlechtes Ergebnis, etwa Umweltverschmutzung.",
+      "begriff": "Wirtschaftlichkeit",
+      "definition": "Ein Angebot lohnt sich, wenn es ins Budget passt und den Preis wert ist.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "150 Tafeln zu 3.60 sprengen das Budget; wirtschaftlich passen 125 Tafeln."
+    },
+    {
+      "begriff": "Verursacherprinzip",
+      "definition": "Wer Kosten verursacht, soll sie bezahlen.",
       "herkunft": "lehrmittel",
       "heft": "B",
       "spur": "ohne_medien",
-      "beispielsatz": "Laut Lehrmittel ist Umweltverschmutzung eine Form von Marktversagen."
+      "beispielsatz": "Nach dem Verursacherprinzip zahlt die Abfallgebühr, wer Abfall verursacht."
     },
     {
       "begriff": "Lenkungsabgabe",
@@ -290,9 +290,9 @@
         "partner",
         "gruppe"
       ],
-      "empfehlung": "Vergleichen Sie zu zweit Ihre Rechnung pro Jahr. Die Nachricht an Ihre Eltern schreiben Sie selbst."
+      "empfehlung": "Vergleichen Sie zu zweit Ihre Rechnung pro Jahr. Die Nachricht an die Eltern schreiben Sie selbst."
     },
-    "auftrag": "Werten Sie das Offertenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie Ihren Eltern eine Nachricht mit Ihrem Vorschlag.",
+    "auftrag": "Werten Sie das Offertenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie den Eltern eine Nachricht mit Ihrem Vorschlag.",
     "schritte": [
       {
         "label": "01 Preis pro Jahr rechnen",
@@ -308,7 +308,7 @@
       },
       {
         "label": "04 Nachricht",
-        "hint": "Schreiben Sie auf A3 Ihren Eltern 80–120 Wörter: Vorschlag, zwei Gründe mit Zahl, ein Einwand, was mit der alten Maschine geschieht."
+        "hint": "Schreiben Sie auf A3 den Eltern 80–120 Wörter: Vorschlag, zwei Gründe mit Zahl, Einwand mit Antwort, wer welche Kosten trägt, alte Maschine."
       },
       {
         "label": "05 Prüfen und einschätzen",
@@ -407,7 +407,7 @@
         "Der Preisunterschied ist mit Fachbegriffen erklärt: Herstellungskosten aus den Produktionsfaktoren (Kap. 2.7, S. 81), Transport als Teil des Lebenszyklus (Kap. 9.2, S. 230), Angebot und Nachfrage (Kap. 2.7, S. 76). Dass Gerät 1 weniger kostet, weil es in Asien hergestellt wird, ist eine Vermutung und als solche gekennzeichnet.",
         "Die Nachricht nennt einen Vorschlag, zwei Gründe mit Zahl aus der Auswertung, einen Einwand (Vater oder Schwester) mit Antwort und sagt, wer welche Kosten trägt und was mit der alten Maschine geschieht (Rücknahme = Verwerten, Kap. 1.5, S. 41). Die Position steht in Ich-Form."
       ],
-      "tragfaehig": "Zum Beispiel: Ich schlage Gerät 2 vor. Es kostet jetzt am meisten, pro Jahr mit Strom aber am wenigsten (rund 108.70 Fr. gegen 162.70 Fr. für die Reparatur), und es hält rund 15 Jahre, sodass seltener ein neues Gerät hergestellt werden muss. Papa hat recht, dass die Reparatur heute am billigsten ist, aber sie braucht am meisten Strom. Die alte Maschine nimmt das Geschäft zurück. Ebenso tragfähig: die Reparatur, wenn das Budget jetzt knapp ist und die Rohstoffe für ein neues Gerät gespart werden sollen — mit der Rechnung pro Jahr und dem höheren Stromverbrauch als Einwand.",
+      "tragfaehig": "Zum Beispiel: Ich schlage Gerät 2 vor. Es kostet jetzt am meisten, pro Jahr mit Strom aber am wenigsten (rund 108.70 Fr. gegen 162.70 Fr. für die Reparatur), und es hält rund 15 Jahre, sodass seltener ein neues Gerät hergestellt werden muss. Papa hat recht, dass die Reparatur heute am billigsten ist, aber sie braucht am meisten Strom. Die Kosten der Herstellung, die nicht im Preis stehen, tragen sonst die Menschen und die Umwelt dort; ich finde, das soll tragen, wer das Gerät kauft, also wir. Die alte Maschine nimmt das Geschäft zurück. Ebenso tragfähig: die Reparatur, wenn das Budget jetzt knapp ist und die Rohstoffe für ein neues Gerät gespart werden sollen — mit der Rechnung pro Jahr und dem höheren Stromverbrauch als Einwand.",
       "nicht_tragfaehig": "Eine Empfehlung nur nach dem Preis heute ohne Rechnung pro Jahr; Rechnungen ohne Strom oder mit falscher Lebensdauer; keine Kostenart, die nicht im Preis steht; Behauptungen über Arbeitsbedingungen oder Umweltschäden eines bestimmten Herstellers, die das Offertenblatt nicht hergibt; keine Antwort auf den Einwand."
     },
     "bogen": [

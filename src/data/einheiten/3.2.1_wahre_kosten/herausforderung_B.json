@@ -122,6 +122,11 @@
       "liefert": "Preisbildung und Kosten einer Tafel",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
+      "braucht": [
+        "LM S. 76–77",
+        "LM S. 81",
+        "LM S. 230"
+      ],
       "scaffolding": {
         "strategien": [
           "Lesen Sie S. 76 (Markt) und auf S. 77 das Beispiel Erdöl.",
@@ -194,10 +199,14 @@
       "liefert": "Rechnung zu den drei Angeboten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
+      "braucht": [
+        "S. 1",
+        "LF1"
+      ],
       "scaffolding": {
         "strategien": [
           "Summe = Menge × Preis. Stückzahl = Budget : Preis, auf ganze Tafeln abrunden.",
-          "Vergleichen Sie jede Summe mit dem Budget von 450 Franken und mit dem Vorjahr."
+          "Wirtschaftlichkeit: passt ins Budget. Vergleichen Sie jede Summe mit 450 Franken."
         ],
         "satzanfaenge": [
           "«150 Tafeln zu … kosten …, also … über/unter dem Budget.»",
@@ -235,7 +244,11 @@
           },
           {
             "label": "Stückzahlen",
-            "text": "450 : 3.20 = 140,6, also 140 Tafeln (448 Fr.); 450 : 3.60 = 125 Tafeln (450 Fr.)."
+            "text": "450 : 3.20 = 140.6, also 140 Tafeln (448 Fr.); 450 : 3.60 = 125 Tafeln (450 Fr.)."
+          },
+          {
+            "label": "Wirtschaftlichkeit",
+            "text": "Heftdefinition: Ein Angebot lohnt sich, wenn es ins Budget passt und den Preis wert ist. Alle 150 Tafeln gehen nur zu 2.40 ins Budget; zu 3.20 oder 3.60 reichen 450 Fr. für 140 bzw. 125 Tafeln."
           },
           {
             "label": "Preisgrund",
@@ -408,7 +421,7 @@
   ],
   "lernfortschritt": {
     "scaffold_90": "Beispiel der Empfehlung an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
-    "scaffold_100": "Schlagen Sie der Geschäftsleitung eine Regel für künftige Einkäufe vor, etwa für den Kaffee in der Pausenecke, und begründen Sie sie."
+    "scaffold_100": "Schlagen Sie der Geschäftsleitung eine Regel für künftige Einkäufe vor, etwa für den Kaffee, und sagen Sie, wer die Kosten tragen soll."
   },
   "methoden": [
     {
@@ -445,7 +458,8 @@
       "titel": "Was eine Tafel kostet",
       "punkte": [
         "Produktionsfaktoren",
-        "Lebenszyklus"
+        "Lebenszyklus",
+        "Wirtschaftlichkeit"
       ],
       "optional": false
     },
@@ -453,8 +467,7 @@
       "titel": "Wer die Kosten trägt",
       "punkte": [
         "Externe Kosten",
-        "Verursacherprinzip",
-        "Fairer Handel"
+        "Mindestpreis"
       ],
       "optional": false
     },
@@ -488,17 +501,22 @@
           "text": "werden sie teurer, verschiebt sich das"
         },
         {
+          "von": "Produktionsfaktoren",
+          "nach": "Wirtschaftlichkeit",
+          "text": "bestimmen die Kosten und damit die"
+        },
+        {
           "von": "Lebenszyklus",
           "nach": "Externe Kosten",
           "text": "zeigt, wo entstehen"
         },
         {
-          "von": "Verursacherprinzip",
+          "von": "Mindestpreis",
           "nach": "Externe Kosten",
-          "text": "verlangt, dass Verursachende tragen"
+          "text": "senkt beim Anbau die"
         },
         {
-          "von": "Fairer Handel",
+          "von": "Mindestpreis",
           "nach": "Marktpreis",
           "text": "sichert einen stabilen Preis statt nur den"
         },
@@ -511,7 +529,7 @@
       "transfer": "Kaffee für die Pausenecke, Fast Fashion, Gratislieferung im Onlinehandel",
       "eigene_knoten": {
         "ohne_medien": [
-          "Marktversagen",
+          "Verursacherprinzip",
           "Lenkungsabgabe"
         ],
         "mit_medien": [
@@ -588,7 +606,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Einen Preis aus Angebot, Nachfrage, Herstellung und Transport beurteilen und begründen, wer die Kosten tragen soll, die nicht im Preis stehen",
-    "lehrmittel_anker": "Kap. 2.7 S. 76-77 (Markt, Preisbildung, Verschiebung des Angebots), S. 80-81 (externe Kosten als Frage, Produktionsfaktoren); Kap. 9.2 S. 230 (Lebenszyklus); Kap. 9.3 S. 233 (Marktversagen, Verursacherprinzip); Kap. 1.5 S. 38 (fairer Handel, nur Lösung).",
+    "lehrmittel_anker": "Kap. 2.7 S. 76-77 (Markt, Preisbildung, Verschiebung des Angebots), S. 80-81 (externe Kosten als Frage, Produktionsfaktoren); Kap. 9.2 S. 230 (Lebenszyklus); Kap. 9.3 S. 233 (Instrumente des Staates, Verursacherprinzip; nur ohne Medien).",
     "kn_aktivierung": "Im KN erklärt die Lernende den Preisanstieg der Shirts mit knapper Baumwolle, rechnet beide Angebote gegen die Klassenkasse und begründet, wer die Kosten trägt, die auf keinem Preisschild stehen.",
     "transfer_check": "Kann die Lernende bei einem neuen Einkauf einen Preis mit Angebot und Kosten beurteilen und schriftlich begründen, wer die fehlenden Kosten tragen soll?"
   },
@@ -628,7 +646,7 @@
     "lf2": {
       "ref": "hko-betraege-schaetzen",
       "fuer": "für Summen und Stückzahlen im Budget",
-      "kurz_beispiel": "Vereinsfest: 40 Becher × CHF 1.50 = CHF 60. Kasse CHF 50 → 50 : 1.50 = 33,3 → 33 Becher (CHF 49.50)."
+      "kurz_beispiel": "Vereinsfest: 40 Becher × CHF 1.50 = CHF 60. Kasse CHF 50 → 50 : 1.50 = 33.3 → 33 Becher (CHF 49.50)."
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",
@@ -642,10 +660,16 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 9.3 | S. 233",
-          "text": "Verbinden Sie S. 233 mit Ihrer Rechnung aus LF2: Wer trägt bei der billigsten Tafel die Kosten, die nicht im Preis stehen, und wer soll sie tragen? Schreiben Sie zwei bis drei Sätze mit Seite.",
+          "text": "Kosten, die nicht im Preis stehen und andere tragen, heissen externe Kosten. Verbinden Sie S. 233 mit Ihrer Rechnung aus LF2: Wer trägt sie bei der Tafel zu 2.40, und wer soll sie tragen? Zwei bis drei Sätze mit Seite.",
           "liefert": "Preisgrund und wer die Kosten trägt",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
+          "braucht": [
+            "LM S. 233",
+            "S. 1",
+            "LF1",
+            "LF2"
+          ],
           "scaffolding": {
             "strategien": [
               "Nehmen Sie eine Zahl aus LF2 dazu: Was spart die billigste Tafel, und wer zahlt dafür?"
@@ -667,7 +691,7 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Umweltverschmutzung ist eine Form von Marktversagen. Instrumente: Appelle ohne Pflicht; Anreize, u. a. Lenkungsabgaben nach dem Verursacherprinzip (Abfallgebühr, CO₂-Abgabe, LSVA); Verbote (FCKW, Glühlampen); Nachsorge mit Steuergeld (ARA, KVA). Rückerstattung nennt S. 233 nur bei der CO₂-Abgabe.",
+                "text": "Vier Instrumente gegen Umweltverschmutzung: Appelle ohne Pflicht; Anreize, u. a. Lenkungsabgaben nach dem Verursacherprinzip (Abfallgebühr, CO₂-Abgabe, LSVA); Verbote (FCKW, Glühlampen); Nachsorge mit Steuergeld (ARA, KVA). Rückerstattung nennt S. 233 nur bei der CO₂-Abgabe.",
                 "quelle": "Kap. 9.3, S. 233"
               },
               {
@@ -677,7 +701,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Nach S. 233 sollen Verursachende die Kosten tragen. Bei 2.40 sparen wir 90 Franken, wissen aber nicht, ob die Bauern genug erhalten. Sonst tragen sie Kosten, die wir zahlen sollten. (Beispiel.)"
+                "text": "Nach S. 233 sollen Verursachende die Kosten tragen. Bei 2.40 sparen wir 90 Franken, wissen aber nicht, ob die Bauern genug erhalten. Sonst tragen sie externe Kosten, die wir zahlen sollten. (Beispiel.)"
               },
               {
                 "label": "Gut, wenn",
@@ -687,7 +711,7 @@
           },
           "anlass": "«Ein Onlineanbieter liefert für 2.40 Franken, sagt aber nichts darüber, woher der Kakao kommt und wer ihn anbaut.»",
           "fragen": [
-            "Warum nennt das Lehrmittel Umweltverschmutzung ein Marktversagen? Wie sorgt der Staat dafür, dass Verursachende die Kosten tragen? Notieren Sie zwei Instrumente mit Beispiel und Seite.",
+            "Mit welchen Instrumenten greift der Staat laut S. 233 gegen Umweltverschmutzung ein? Notieren Sie zwei, je mit Beispiel und Seite; eines davon setzt das Verursacherprinzip um.",
             "Welche Kosten der Tafel zu 2.40 auf S. 1 zahlen die Käufer vielleicht nicht? Wer trägt sie, wer sollte sie tragen? Was sagt das Lehrmittel zu Kakao nicht?"
           ],
           "fragen_hilfen": [
@@ -696,7 +720,7 @@
                 "Lesen Sie zuerst den Satz über dem Kasten, dann im Kasten die Zeile «Anreize»."
               ],
               "satzanfaenge": [
-                "«Laut Lehrmittel (S. 233) ist …»"
+                "«Laut S. 233 setzt … das Verursacherprinzip um.»"
               ]
             },
             {
@@ -718,8 +742,8 @@
           ],
           "fragen_fertig_wenn": [
             [
-              "Marktversagen in eigenen Worten",
-              "zwei Instrumente, je mit Beispiel und Seite"
+              "zwei Instrumente, je mit Beispiel und Seite",
+              "eines setzt das Verursacherprinzip um"
             ],
             [
               "Kosten und wer sie trägt genannt",
@@ -730,7 +754,7 @@
           "abschnitt": {
             "kap": "9.3",
             "seiten": "S. 233",
-            "thema": "Politische Instrumente gegen Marktversagen"
+            "thema": "Politische Instrumente gegen Umweltverschmutzung"
           }
         },
         {
@@ -742,6 +766,11 @@
           "liefert": "Empfehlung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
+          "braucht": [
+            "S. 1",
+            "LF2",
+            "LF3"
+          ],
           "scaffolding": {
             "strategien": [
               "Person 1 schreibt die Empfehlung, Person 2 den Einwand, Person 1 antwortet. Dann tauschen.",
@@ -849,10 +878,15 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Verbinden Sie den Beitrag mit Ihrer Rechnung aus LF2: Ist der höhere Preis gerechtfertigt, und wer trägt die Kosten, die nicht im Preis stehen? Schreiben Sie zwei bis drei Sätze mit Zeitmarke.",
+          "text": "Kosten, die nicht im Preis stehen und andere tragen, heissen externe Kosten. Ist der höhere Preis gerechtfertigt? Wer trägt sie bei 2.40, wer soll sie tragen? Nutzen Sie LF2. Zwei bis drei Sätze mit Zeitmarke.",
           "liefert": "Preisgrund und wer die Kosten trägt",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
+          "braucht": [
+            "Quelle 00:35–02:58",
+            "S. 1",
+            "LF2"
+          ],
           "scaffolding": {
             "strategien": [
               "Prüfen Sie den Preisgrund des Lieferanten an einer Stelle im Beitrag."
@@ -874,21 +908,21 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Laut Beitrag (2026): Gewinn +10 %, Osterhase +20 % trotz tieferem Kakaopreis (00:35–00:57); Chef: Kakao vervielfacht (01:22–01:34). Ernteausfall, seit Mai billiger, Einkauf ein Jahr fest (01:35–02:03). Handel teils teurer, teils tiefer (02:09–02:25). Bauern: hoher Preis sichert Einkommen; Weltmarkt (02:33–02:58).",
+                "text": "Laut Beitrag (2026): Gewinn +10 %, Osterhase +20 % trotz tieferem Kakaopreis (00:35–00:57); Chef: Kakao vervielfacht (01:22–01:34); Ernteausfall, seit Mai billiger, Preis ein Jahr fest (01:35–02:03); Handel uneinheitlich (02:09–02:25); Bauern: hoher Preis sichert Einkommen (02:33–02:58).",
                 "quelle": "Quelle, 00:35–02:58"
               },
               {
                 "label": "b)",
-                "text": "Passt halb: knapper Kakao, höherer Preis (01:35; LM 2.7 S. 76); doch der Preis bleibt trotz billigerem Kakao hoch (01:41–02:03). Bei 2.40 tragen eher die Anbauenden Kosten (Deutung). Nicht genannt: Kakaoanteil, Transport.",
+                "text": "Passt halb: knapper Kakao, höherer Preis (01:35; LM 2.7 S. 76); doch er bleibt trotz billigerem Kakao hoch (01:41–02:03). Bei 2.40 tragen eher die Anbauenden Kosten (Deutung). Nicht genannt: Kakaoanteil, Transport.",
                 "quelle": "Quelle, 01:35–02:03"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Laut Beitrag (01:41, 2026) bleibt der Preis trotz billigerem Kakao hoch: 3.20 ist nicht sicher gerechtfertigt. Bei 2.40 zahlen vielleicht die Bauern drauf. (Beispiel.)"
+                "text": "Laut Beitrag (01:41, 2026) bleibt der Preis trotz billigerem Kakao hoch. Bei 2.40 sparen wir 90 Franken; vielleicht tragen Bauern externe Kosten. Zahlen soll, wer kauft. (Beispiel.)"
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) prüft den Preisgrund mit Zeitmarke und nennt, wer die Kosten trägt."
+                "text": "c) prüft den Preisgrund mit Zeitmarke, sagt, wer die Kosten trägt und tragen soll, und nutzt LF2."
               },
               {
                 "label": "Mit Ersatzquelle",
@@ -947,6 +981,12 @@
           "liefert": "Empfehlung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
+          "braucht": [
+            "S. 1",
+            "LF2",
+            "LF3",
+            "Quelle 01:41–02:03"
+          ],
           "scaffolding": {
             "strategien": [
               "Person 1 schreibt die Empfehlung, Person 2 den Einwand, Person 1 antwortet. Dann tauschen.",
@@ -1010,7 +1050,7 @@
           "ref": "q-321.3b-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Wer profitierte laut Artikel 2023/24 vom teuren Kakao, und warum kaum die Bauern?",
-          "erwartung": "Hersteller: Lager gefüllt, gegen steigende Preise abgesichert, Preise weltweit um 10,1 % erhöht, höherer Gewinn (Abs. 2–5). Detailhandel: Regalpreise im Schnitt +5,3 % laut Branchenverband (Abs. 6). Bauern in Ghana und der Elfenbeinküste: staatlich festgelegter Preis vom Herbst, laut Fachperson ein Drittel unter dem Weltmarktpreis (Abs. 7); der Staat sichert sich so Einnahmen (Abs. 8). Zahlen Stand 2023/24, Aussagen der Quelle."
+          "erwartung": "Hersteller: Lager gefüllt, gegen steigende Preise abgesichert, Preise weltweit um 10.1 % erhöht, höherer Gewinn (Abs. 2–5). Detailhandel: Regalpreise im Schnitt +5.3 % laut Branchenverband (Abs. 6). Bauern in Ghana und der Elfenbeinküste: staatlich festgelegter Preis vom Herbst, laut Fachperson ein Drittel unter dem Weltmarktpreis (Abs. 7); der Staat sichert sich so Einnahmen (Abs. 8). Zahlen Stand 2023/24, Aussagen der Quelle."
         },
         {
           "ref": "q-321.3b-vertiefung-2",
@@ -1053,7 +1093,8 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-2-stichwortnotizen",
-          "fuer": "für das Ansehen des Beitrags"
+          "fuer": "für das Ansehen des Beitrags",
+          "kurz_beispiel": "Velowerkstatt: Wer: Chefin · hat davon: mehr Aufträge · Zeitmarke 01:20."
         },
         "lf4": {
           "ref": "hko-akteurskarte",
