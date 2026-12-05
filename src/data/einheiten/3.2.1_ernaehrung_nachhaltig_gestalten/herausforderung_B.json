@@ -891,17 +891,17 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Gründe: hohe Kaufkraft, Überfluss (00:54); volles Sortiment gewünscht (01:07). Massnahmen: Coaching mit Messung, im Schnitt 35 % weniger Abfall (01:56–02:10); Hotel rund 30 % weniger, spart Geld (02:20); Tellerrückläufe gewogen, Stärkebeilagen kleiner (02:35).",
+                "text": "Gründe: hohe Kaufkraft, Überfluss (00:54); volles Sortiment gewünscht (01:07). Massnahmen laut Beitrag: Coaching mit Messung, im Schnitt 35 % weniger Abfall (01:56–02:10); Hotel rund 30 % weniger, spart Geld (02:20); Tellerrückläufe gewogen, Stärkebeilagen kleiner (02:35).",
                 "quelle": "Quelle, 00:54–02:45"
               },
               {
                 "label": "b)",
-                "text": "Messen und kleinere Portionen passen zum Personalrestaurant; Fallüberlegung: Sie senken Kosten vor dem Abfall (vgl. 02:35). Zu Restenpreis und wartenden Gästen sagt der Beitrag nichts.",
+                "text": "Messen und kleinere Portionen passen zum Personalrestaurant; Fallüberlegung: Sie senken Kosten vor dem Abfall (vgl. 02:35). Restenpreis und wartende Gäste: nichts im Beitrag.",
                 "quelle": "Quelle, 02:35–02:45"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Ein Hotel wiegt die Tellerrückläufe und serviert kleinere Stärkebeilagen (02:35). Bei uns bleiben täglich 15 Portionen für 105 Franken übrig. Messen wir eine Woche, sehen wir, wo wir kleiner kochen können. (Beispiel.)"
+                "text": "Ein Hotel wiegt die Tellerrückläufe und serviert kleinere Stärkebeilagen (02:35). Bei uns bleiben täglich 15 Portionen für 105 Franken übrig. Eine Woche messen zeigt, wo wir kleiner kochen können. (Beispiel.)"
               },
               {
                 "label": "Gut, wenn",
@@ -909,7 +909,7 @@
               },
               {
                 "label": "Hinweis",
-                "text": "Zeitmarken aus den Untertiteln (± Sekunden). UNO-Zahl (00:34): Stand 2024; Ländervergleich laut Fachleuten unsicher (02:48)."
+                "text": "Zeitmarken aus Untertiteln (± Sekunden). UNO-Zahl laut Video (00:34): Stand 2024; Ländervergleich laut Fachleuten unsicher (02:48)."
               }
             ]
           },
@@ -1021,7 +1021,7 @@
                 "text": "Wer weniger kocht, hat danach gar keinen Abfall mehr.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Weniger kochen senkt die Resten, verhindert sie aber nicht ganz. Auch im Beitrag sinkt der Abfall um rund 30 bis 35 %, nicht auf null (02:07–02:20)."
+                  "warum": "Weniger kochen senkt die Resten, verhindert sie aber nicht ganz. Auch laut Beitrag sinkt der Abfall um rund 30 bis 35 %, nicht auf null (02:07–02:20)."
                 }
               }
             ]
@@ -1030,7 +1030,7 @@
             "kern": "Erwartungshorizont: Restenpreis ↔ kleinere Menge",
             "erwartungshorizont": {
               "gut_wenn": [
-                "Position in Ich- oder Wir-Form mit einer Zahl aus LF2 oder dem Beitrag (90 Franken statt 0; im Schnitt 35 % weniger, 02:07).",
+                "Position in Ich- oder Wir-Form mit einer Zahl aus LF2 oder dem Beitrag (90 Franken statt 0; laut Beitrag im Schnitt 35 % weniger, 02:07).",
                 "Die Rückfrage trifft eine schwache Stelle; die Antwort nimmt sie auf und nennt eine Bedingung.",
                 "Tiefer Preis und Ressourcen im Abfall sind beide genannt: Der Konflikt ist anerkannt.",
                 "Beide Personen haben geschrieben, die Rollen wurden getauscht."
@@ -1056,7 +1056,7 @@
           "ref": "q-321.2b-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Was kostet weggeworfenes Essen einen Gastrobetrieb, und wo kann er laut Text ansetzen?",
-          "erwartung": "Laut einer Studie von 2018 kostet ein Kilogramm Food Waste in der Gastronomie rund 24 Franken, heute geschätzt 30 bis 40 Franken Vollkosten (Abs. 3–4). Ansetzen: Überproduktion vermeiden (Abs. 6), Angebot offener formulieren (Abs. 7), Abfall messen, Personal einbeziehen, Produktionsplan und Portionen anpassen, Service und Gäste fragen (Abs. 11–15); im Schnitt rund 35 % weniger (Abs. 8). Zahlen sind Aussagen der Quelle mit Jahr."
+          "erwartung": "Laut einer Studie von 2018 kostet ein Kilogramm Food Waste in der Gastronomie rund 24 Franken, heute laut Coach geschätzt 30 bis 40 Franken Vollkosten (Abs. 3–4). Ansetzen: Überproduktion vermeiden (Abs. 6), Angebot offener formulieren (Abs. 7), Abfall messen, Personal einbeziehen, Produktionsplan und Portionen anpassen, Service und Gäste fragen (Abs. 11–15); im Schnitt rund 35 % weniger (Abs. 8). Zahlen sind Aussagen der Quelle mit Jahr."
         },
         {
           "ref": "q-321.2b-vertiefung-2",

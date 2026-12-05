@@ -426,6 +426,13 @@ Gegenleser finden Bearbeitbarkeit, nicht Wahrheit. [Rb §4]
 2. `abweichend` → Korrektur im Feld (Executor der Datei). `nicht_belegbar` →
    als Fallüberlegung kennzeichnen (`sprache.md` §7.4) oder streichen; was
    stehen bleibt, kommt in die Vorlage zur Freigabe.
+   Eine Zahl, die nur Lehrmittel, Beitrag oder Artikel tragen und die Pietro stehen lässt,
+   wird im Feld als Aussage der Quelle gekennzeichnet («laut Lehrmittel S. 229», «laut Beitrag»,
+   «laut Artikel, Abs. 7», «laut Video»); die Zeile in `fakten.json` trägt dann `nicht_belegbar`
+   (bei vorher `abweichend` nennt die Bemerkung, was die amtliche Stelle sagt). Angaben der Lehrperson
+   im Begleiter (Niveaustufen 60/80/100 %, Unterrichtszeit, Summe aus Fallzahlen) und die Fristen in
+   den Anleitungsfeldern einer Methodenkarte braucht das Audit nicht: `check-fakten` nimmt sie aus
+   (`istAngabeDerLehrperson`, 05.12.2026).
 3. Widerspricht das Lehrmittel dem Gesetz: in den Bericht (Kürzel S) und in die
    Vorlage zur Freigabe — nie still entscheiden.
    [B `2026-10-06-4.3.1_vielfalt_untersuchen` §10]

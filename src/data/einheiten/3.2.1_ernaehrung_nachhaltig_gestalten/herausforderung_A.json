@@ -359,7 +359,7 @@
           "titel": "Folie 2: Zwei Folgen",
           "eintraege": [
             {
-              "text": "ökologisch: 384’000 l Wasser für die Herstellung von 80 kg Schweinefleisch (Lehrmittel S. 229)"
+              "text": "ökologisch: 384’000 l Wasser für die Herstellung von 80 kg Schweinefleisch (laut Lehrmittel S. 229)"
             },
             {
               "text": "ökonomisch: CHF 1800 pro Saison aus der Vereinskasse (20 × CHF 90)"
@@ -531,11 +531,11 @@
         ]
       },
       "quercheck": [
-        "Ja: 90 Franken pro Abend zeigen nicht die 384’000 Liter Wasser, die eine Saison Grillfleisch in der Herstellung braucht (S. 229).",
+        "Ja: 90 Franken pro Abend zeigen nicht die 384’000 Liter Wasser, die eine Saison Grillfleisch in der Herstellung braucht (laut Lehrmittel S. 229).",
         "Ja: Kleiner einkaufen senkt den Abfall, ändert an der Herstellung wenig; ein Label ändert die Menge nicht (LF4)."
       ],
       "mitnahme": [
-        "384’000 Liter Wasser pro Saison für die Herstellung (S. 229): ökologische Folge",
+        "384’000 Liter Wasser pro Saison für die Herstellung (laut Lehrmittel S. 229): ökologische Folge",
         "Jeder zweite Abend ohne Fleisch: halb so viel Wasser, aber Widerstand; Label: bessere Tierhaltung, gleiche Menge",
         "Wie ich Klimawerte für Fleisch belege, die das Lehrmittel nicht nennt."
       ]
@@ -644,17 +644,17 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Wasser für die Herstellung: 1 Ei 200 l, 1 kg Rind 15’455 l, Schwein 4800 l, Huhn 3900 l (S. 229). Graue Energie: steckt in Herstellung, Transport und Entsorgung, über den ganzen Lebenszyklus; 1 kg Schokolade 2,5 kWh (S. 230). Ökobilanzen gibt es auch für Lebensmittel (S. 230).",
+                "text": "Wasser für die Herstellung: 1 Ei 200 l, 1 kg Rind 15’455 l, Schwein 4800 l, Huhn 3900 l (laut Lehrmittel S. 229). Graue Energie: steckt in Herstellung, Transport und Entsorgung, über den ganzen Lebenszyklus; 1 kg Schokolade 2,5 kWh (laut Lehrmittel S. 230). Ökobilanzen gibt es auch für Lebensmittel (S. 230).",
                 "quelle": "Kap. 9.2, S. 229–230"
               },
               {
                 "label": "b)",
-                "text": "20 × 4 kg = 80 kg pro Saison; 80 × 4800 l = 384’000 l Wasser für die Herstellung (S. 229). Nicht im Lehrmittel: Werte für Gemüse oder Ersatzprodukte, Klimawerte für Fleisch, Labels.",
+                "text": "20 × 4 kg = 80 kg pro Saison; 80 × 4800 l = 384’000 l Wasser für die Herstellung (laut Lehrmittel S. 229). Nicht im Lehrmittel: Werte für Gemüse oder Ersatzprodukte, Klimawerte für Fleisch, Labels.",
                 "quelle": "Kap. 9.2, S. 229"
               },
               {
                 "label": "c) Beispiel",
-                "text": "Für eine Saison Grillfleisch braucht es nach S. 229 rund 384’000 Liter Wasser. Das ist eine ökologische Folge unserer Gewohnheit; im Preis von 90 Franken sieht man sie nicht (Fallüberlegung). (Beispiel)"
+                "text": "Für eine Saison Grillfleisch braucht es laut Lehrmittel S. 229 rund 384’000 Liter Wasser. Das ist eine ökologische Folge unserer Gewohnheit; im Preis von 90 Franken sieht man sie nicht (Fallüberlegung). (Beispiel)"
               },
               {
                 "label": "Gut, wenn",
@@ -786,8 +786,8 @@
                 "Eine Grenze des Modells ist gezeigt: Die drei Dimensionen sagen nicht, was der Verein mitträgt, und gewichten nicht.",
                 "Die Empfehlung folgt aus der Abwägung; alle drei Möglichkeiten sind begründbar."
               ],
-              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Ökologisch halbiert das die Fleischmenge und nach S. 229 auch das Wasser für die Herstellung, von 384’000 auf 192’000 Liter pro Saison. Sozial können die zwei, die kein Schweinefleisch essen, ganz mitessen. Das Modell sagt aber nicht, ob der Verein mitzieht; einige wollen ihre Wurst. Darum schlage ich fünf Abende zur Probe vor.»",
-              "beispiel_pol_2": "Weniger Fleisch mit Label aus der Region (Annahme: 3 statt 4 kg pro Abend): «Tierhaltung und Transportweg werden besser (Kap. 1.5, S. 37), und das Wasser sinkt nach S. 229 auf 288’000 Liter pro Saison. Labelfleisch kostet wohl mehr, die 90 Franken reichen knapp. Das Modell sagt nicht, was dem Team schmeckt: Die Wurst bleibt, darum trägt der Verein es eher mit.»",
+              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Ökologisch halbiert das die Fleischmenge und laut Lehrmittel S. 229 auch das Wasser für die Herstellung, von 384’000 auf 192’000 Liter pro Saison. Sozial können die zwei, die kein Schweinefleisch essen, ganz mitessen. Das Modell sagt aber nicht, ob der Verein mitzieht; einige wollen ihre Wurst. Darum schlage ich fünf Abende zur Probe vor.»",
+              "beispiel_pol_2": "Weniger Fleisch mit Label aus der Region (Annahme: 3 statt 4 kg pro Abend): «Tierhaltung und Transportweg werden besser (Kap. 1.5, S. 37), und das Wasser sinkt laut Lehrmittel S. 229 auf 288’000 Liter pro Saison. Labelfleisch kostet wohl mehr, die 90 Franken reichen knapp. Das Modell sagt nicht, was dem Team schmeckt: Die Wurst bleibt, darum trägt der Verein es eher mit.»",
               "nicht_tragfaehig": "Eine Möglichkeit ohne Wirkung mit Fundstelle oder ohne Nachteil, oder ein Urteil über das Essen einzelner Mitglieder."
             }
           },
@@ -892,7 +892,7 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Gewohnheit: 2021 52 kg Fleisch pro Kopf, 94 % essen oft Fleisch, am liebsten Schwein (Abs. 4). Möglichkeiten: weniger Fleisch (Rat der Ernährungskommission, Abs. 4), vegane Grillabende (Abs. 5), Ersatzprodukte aus Erbsen (Abs. 7–8). Folge: bis 30 % der Treibhausgase (Abs. 7).",
+                "text": "Laut Artikel – Gewohnheit: 2021 52 kg Fleisch pro Kopf, 94 % essen oft Fleisch, am liebsten Schwein (Abs. 4). Möglichkeiten: weniger Fleisch (Ernährungskommission, Abs. 4), vegane Grillabende (Abs. 5), Ersatzprodukte aus Erbsen (Abs. 7–8). Folge: bis 30 % der Treibhausgase (Abs. 7).",
                 "quelle": "Quelle, Abs. 4–8"
               },
               {
@@ -1016,7 +1016,7 @@
                 "Eine Aussage mit Eigeninteresse ist erkannt: Dass Ersatzprodukte nachhaltiger sind, sagt der Hersteller selbst (Abs. 8).",
                 "Mit der Ersatzquelle stützt sich die Gewohnheit auf Abs. 9 (zu wenig Pflanzliches), die Möglichkeit auf Abs. 3."
               ],
-              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Nach S. 229 sinkt das Wasser für die Herstellung von 384’000 auf 192’000 Liter pro Saison. Laut Artikel sitzen Essgewohnheiten tief, eine Umstellung braucht Zeit (Abs. 10). Darum starten wir mit fünf Abenden zur Probe, mit Gemüse und Maiskolben. Nachteil: Einige wollen ihre Wurst.»",
+              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Laut Lehrmittel S. 229 sinkt das Wasser für die Herstellung von 384’000 auf 192’000 Liter pro Saison. Laut Artikel sitzen Essgewohnheiten tief, eine Umstellung braucht Zeit (Abs. 10). Darum starten wir mit fünf Abenden zur Probe, mit Gemüse und Maiskolben. Nachteil: Einige wollen ihre Wurst.»",
               "beispiel_pol_2": "Ersatzprodukte neben der Wurst (Annahme: sie passen in die 90 Franken): «So bleibt das Grillieren ein Lebensgefühl, wie es der Grillmeister beschreibt (Abs. 2), und wer will, isst weniger Fleisch. Dass Ersatzprodukte nachhaltiger sind, sagt aber der Hersteller (Abs. 8); einen Wasserwert dafür nennt S. 229 nicht. Ich empfehle es, weil der Verein so eher mitzieht.»",
               "nicht_tragfaehig": "Ein Entscheid ohne Fundstelle auf einer der beiden Seiten oder ohne Nachteil, oder ein Urteil über das Essen einzelner Mitglieder."
             }

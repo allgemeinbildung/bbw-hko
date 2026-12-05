@@ -160,6 +160,12 @@ Liste ist die Abschrift von `RE_FALLKENNZEICHEN` in
 Einheiten). Wer ein Kennzeichen ergänzen will, ändert das Skript und führt
 diese Tabelle nach — nie nur die Tabelle.
 
+**Nur für `check-fakten` (Urteil `nicht_belegbar`)** gilt zusätzlich die Zuschreibung an die Quelle
+(`RE_QUELLENAUSSAGE` in `scripts/check-fakten.mjs`, Stand 05.12.2026): «laut Lehrmittel S. 229», «laut Beitrag»,
+«laut Artikel, Abs. 7», «laut Video», «laut Coach», «laut Studie», «Schätzung im Beitrag», «Aussage der Quelle».
+Die Zahl bleibt, wie die Quelle sie sagt, und steht ausdrücklich als Aussage der Quelle da (Entscheid Pietro
+05.12.2026). Für `ableitung` im Lösungs-Audit (`check-belege`) gilt sie **nicht**.
+
 So schreiben: «Fallüberlegung: …», «(Annahme: 14 Tage ab Erhalt)», «Deutung,
 nicht Aussage der Quelle: …», «nicht aus dem Lehrmittel: …». Die Kennzeichnung
 steht in der Lösung, nie im Text für Lernende. Sie macht eine Ableitung
