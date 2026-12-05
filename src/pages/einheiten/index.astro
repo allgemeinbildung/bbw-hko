@@ -258,7 +258,7 @@ const auch = (e: E, lg: string) => {
   {archiv.length > 0 && (
     <details class="mt-8 bg-slate-50 border border-slate-200 rounded-lg">
       <summary class="px-4 py-3 cursor-pointer text-sm font-semibold text-slate-700">
-        Archiv <span class="font-normal text-slate-500">· {archiv.length} abgelöste {archiv.length === 1 ? 'Einheit' : 'Einheiten'} · nur für KT1 sichtbar</span>
+        Archiv <span class="font-normal text-slate-500">· {archiv.length} abgelöste {archiv.length === 1 ? 'Einheit' : 'Einheiten'} · nur für KT1 sichtbar · <a href="/einheiten/archiv" class="underline">Archivseite mit ZIP-Paketen →</a></span>
       </summary>
       <div class="px-4 pb-4 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
         {archiv.map((e) => (
@@ -268,6 +268,12 @@ const auch = (e: E, lg: string) => {
         ))}
       </div>
     </details>
+  )}
+
+  {role !== 'gast' && (
+    <p class="mt-6 text-sm">
+      <a href="/einheiten/archiv" class="text-slate-600 hover:text-slate-900 hover:underline">Archiv: frühere Fassungen →</a>
+    </p>
   )}
 
   <div class="mt-8">
