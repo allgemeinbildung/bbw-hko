@@ -172,6 +172,58 @@ Kapiteltext geprüft sind**; das Prinzip nennt das ganze Kapitel, der Anker den 
 das Heft braucht. `ref` muss so geschrieben sein, wie die `knoten_ref` der Leitfragen beginnen
 (der Renderer sucht den Anker darüber).
 
+## 4.1 Fallbezug und Inventar — R-FALL, R-INVENTAR (Entscheid Pietro 05.12.2026)
+
+Herkunft: Audit `D:\OS\_betrieb\dispatch\heft12udit-leitfragen-situation.md` (64 Befunde,
+Leitfragen passen nicht zur Situation S. 1). Gilt für neue Einheiten **und** für jede Anpassung
+einer bestehenden; betrifft Kern (hier) und Spuren (`phase-5-spuren.md` §5, §7).
+
+**Begriff «eigener Fall».** «Eigener Fall» (auch `knoten_ref` «· eigener Fall», Pol-Typ
+`modell_eigener_fall`, Fragen «b) am eigenen Fall») heisst in dieser Skill immer **der Fall von
+S. 1** — die erfundene Ich-Figur mit ihren Personen, Dokumenten und Zahlen. Ein Beispiel aus dem
+echten Leben der Lernenden ist nur gemeint, wenn der Text es **ausdrücklich** sagt («ein Beispiel
+aus Ihrem Alltag», «aus Ihrem Leben»).
+
+**R-FALL — Fallbezug sprachlich eindeutig.**
+
+- Was nur S. 1 kennt (Personen, Dokumente, Zahlen, Orte, Gegenstände, Ereignisse), heisst im
+  Lerntext «… auf S. 1», «im Fall» oder «die Person im Fall» — **nie** «Ihr/Ihre/Ihren/Ihrem/Ihres/
+  Ihrer <Fall-Ding>». Also «der Bruder im Fall», «die Offerte auf S. 1», «der Unfall im Fall»,
+  nicht «Ihr Bruder», «Ihre Offerte», «Ihr Unfall».
+- «Ihr/Ihre» nur für das, was die Lernenden selbst schreiben oder entscheiden: Notiz, Antwort
+  a)/b)/c), Tabelle, Brief, Urteil, Produkt, Position.
+- Echte eigene Beispiele stehen mit fester Marke: «aus Ihrem Alltag», «aus Ihrem Leben».
+  Ohne Marke liest der Gegenleser die Stelle als Fallbezug.
+- Ich-Form bleibt auf S. 1 und in den Anlass-Kästen (`anlass`, Stimme der Ich-Figur).
+- Prüfung: `check-v42` meldet `WARN_FALL_POSSESSIV` (Personen aus dem Umfeld, ein Ding, das S. 1
+  nennt, oder ein Nomen, zu dem S. 1 «mein …» sagt). Warnung, kein Befund — aber vor der
+  Abgabe bereinigen oder im Bericht begründen.
+
+**R-INVENTAR — die Antwort braucht nur, was es gibt.**
+
+- Zahlen, Eigennamen und Dokument-/Werkzeug-Nomen in **Frage und Lösung** stehen in S. 1
+  (`situation_text`, `zahlen_tabelle`), im genannten Lehrmittel-Abschnitt, im Quellenausschnitt
+  oder in der Lösung einer **früheren** LF. Was nirgends steht, wird gestrichen oder auf S. 1
+  ergänzt (dann auch in `fall.<A|B>.json`).
+- Lösungen kennzeichnen Annahmen mit «Annahme: …». Eine Beispielantwort (`beispiel_pol_*`,
+  Lösungsbild) bringt keine Fakten, die S. 1 nicht nennt (kein Turnier, kein altes Handy, keine
+  Händlerin, die S. 1 nicht kennt).
+- Optional je Leitfrage `braucht[]` (Datenvertrag §2.3): `"S. 1"`, `"LM S. n"`,
+  `"Quelle Abs. n"` bzw. `"Quelle 1:20–2:05"`, `"Glossar"` / `"Glossar: Begriff"`, `"LF n"`.
+  Der Bauplan führt dieselbe Liste in der Spalte «Erwartung» (`phase-1-bauplan.md` §3.4).
+- Kein Verweis auf ein Dokument, das das Heft nicht druckt («Falldokument», «Werkzeughilfe»,
+  «die Anleitung», «die Liste»). Material ausserhalb der 12 Seiten nur über die vorgesehenen
+  Wege: Rollenkarten (`handlungsprodukt.rollen[]`), Quellenkarte/QR-Seite, Begleiter.
+- Ein echtes Werkzeug (KI, App, Website, geteiltes Dokument) nur mit Zulassungs- und
+  Ersatzhinweis im selben Feld oder in derselben LF: «mit einem an Ihrer Schule zugelassenen
+  KI-Werkzeug; ohne Zugang: die Antwort auf S. 1 nehmen».
+- Jede Hälfte der `leitfrage` (zwei Pole, zwei Teilfragen) wird von mindestens einer LF bedient;
+  der Gegenleser prüft es (`gegenleser.md` §4.6).
+- Prüfung: `WARN_FALL_ZAHL_FREMD` (Zahl ab 13 oder Betrag/Prozent in der Frage, Betrag/Prozent in
+  der Lösung, nicht im Inventar; einfache Rechnungen daraus gelten als belegt),
+  `WARN_FALL_DOKUMENT_FEHLT`, `WARN_LF_WERKZEUG`, `WARN_LF_BRAUCHT_FORM`. Liste über alle
+  Heft-12-Einheiten: `node scripts/fallbezug-warnungen.mjs` → `docs/heft-12/warnungen-fallbezug.md`.
+
 ## 5. `leitfragen_intro`, LF1, LF2 (Heft 12: S. 2–4; Bestand: S. 2) — mit Lösung
 
 **`leitfragen_intro`** — ≤ 300, Sie-Form: ein Satz, was entsteht, dann je Leitfrage ihr Baustein
@@ -184,7 +236,7 @@ von LF3 und LF4 stehen hier so, dass sie in **beiden** Spuren stimmen; Phase 5 �
 | Feld | LF1 | LF2 |
 |---|---|---|
 | `nr` / `bloom` | `1` / `"Verstehen"` | `2` / `"Anwenden"` |
-| Funktion | Begriffe und Kategorien aus dem Lehrmittel | diese auf den eigenen Fall anwenden |
+| Funktion | Begriffe und Kategorien aus dem Lehrmittel | diese auf den eigenen Fall (= Fall von S. 1, §4.1) anwenden |
 | `knoten_ref` | «Kap. X.Y \| S. aa-bb» | «Kap. X.Y \| S. aa-bb · eigener Fall»; stützt sich LF2 auf zwei Kapitel: «Kap. X.Y \| S. NN · Kap. A.B \| S. NN · eigener Fall» (kein Skript erzwingt ein Muster; der Wert beginnt mit dem `ref` eines `quellen_anker`) |
 | `antwortform` | `"schreibfeld"` | `"schreibfeld"` |
 | `feld_hoehe_mm` | `35` | `45` |
@@ -202,8 +254,10 @@ von LF3 und LF4 stehen hier so, dass sie in **beiden** Spuren stimmen; Phase 5 �
 - LF1: jede Zeile ein Begriff oder eine Kategorie, `text` in eigenen Worten, `quelle` = Kapitel
   und Seite («Kap. X.Y, S. aa»). Steht etwas nicht im Kapitel, sagt die Zeile das
   («Fallüberlegung, nicht aus dem Lehrmittel»).
-- LF2: Die Antwort ist persönlich — die Zeilen beschreiben, was eine vollständige Antwort enthält,
-  ein gutes Zeichen und den häufigen Fehler; `quelle` nur dort, wo eine Fundstelle gilt.
+- LF2: Die Antwort hängt am Fall von S. 1 (oder, nur wenn die Frage es markiert, am eigenen
+  Alltag) — die Zeilen beschreiben, was eine vollständige Antwort enthält, ein gutes Zeichen und
+  den häufigen Fehler; `quelle` nur dort, wo eine Fundstelle gilt. Fakten in der Lösung stehen auf
+  S. 1 oder sind als «Annahme:» gekennzeichnet (R-INVENTAR, §4.1).
 - Keine Lösung mit Fundstelle möglich: Frage umformulieren, nie die Lösung weglassen.
 - **LF2 steht vor der Quelle** (S. 4 vor S. 5; Bestand: S. 2 vor S. 3) und gehört zum Kern (§10). Sie verlangt darum
   nichts über Personen oder Stimmen, die die Lernenden erst bei LF3 kennenlernen. Stützt sie sich

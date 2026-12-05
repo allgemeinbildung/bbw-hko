@@ -24,6 +24,7 @@ und ein Blick aufs Papier; Zeiten sind Schätzungen. Der Bericht sagt das.
 | **Lernende/r am Auftragsbogen**, Profil a | 1 je Einheit | Seitentext des Auftragsbogens, dazu die Seiten beider Hefte, die `heft_bezug` nennt (Heft 12 meist S. 7, 9, 11–12; Bestand: S. 4 und 8) | Schritte ohne Abgabe, Kriterien ohne Auftrag, Fall passt nicht zu den Heften |
 | **Sweep** | 1 je Einheit | alle Dateien der Einheit | «ß», Platzhalter, Fall-Begriffe, Anrede; im Heft 12 Rasterbegriffe in Folgetexten (O9) |
 | **Kohärenz-Leser** (Heft 12) | 1 je Einheit | `herausforderung_A/B.json`, `prinzip.json`, `kn.json`, Bauplan-Tabelle «KN-Anforderung → Ort in A/B» | die festen Fragen R-KN1, R-KN2, R-INT, R-SPF (Abschnitt 4.5) |
+| **Fragen-Probe** (R-PROBE-FRAGE, seit 05.12.2026) | je Heft und vorhandener Spur | dasselbe Paket wie die Lernenden (Abschnitt 3: Heft und Quelle bzw. genannte Lehrmittelseiten), **ohne Lösungen** (ausser Lösungszeile a) für O3); dazu S. 1 eines anderen Hefts (Transplantationstest) | Fragen, die Zusatzmaterial brauchen oder den Fall nicht brauchen; Leitfrage-Hälften ohne LF; «Ihr/Ihre» für Fall-Dinge; a) nicht aus dem Ausschnitt lösbar (O3) — Abschnitt 4.6 |
 
 Modell: Sonnet. Jede/r Lernende — auch am Auftragsbogen — gibt neben dem
 Lesebericht **das eigene Produkt als Datei** ab (Abschnitt 4.1); daran hängt
@@ -44,7 +45,8 @@ Wahrheit; die Audits geben je eine Datei ab, die ein Skript prüft:
 | **Lösbarkeitsprobe** | Sonnet | je Produkt eines Lernenden-Gegenlesers | ob ein sorgfältiges Produkt die höchste Stufe erreichen kann, der Form des Lösungsbilds entspricht und LF4 eine echte Wahl lässt | `probe.json` |
 
 **Zahl der Agenten je Lauf**, bei zwei Heften mit je zwei Spuren: vier Lernende,
-ein Bogen-Leser, ein Sweep, im Heft 12 ein Kohärenz-Leser (sieben, Sonnet) · fünf Lösungs-Audits (Opus) · ein
+ein Bogen-Leser, ein Sweep, im Heft 12 ein Kohärenz-Leser (sieben, Sonnet), dazu seit
+05.12.2026 vier Fragen-Proben (Sonnet, Abschnitt 4.6; in der Summe unten nicht mitgezählt) · fünf Lösungs-Audits (Opus) · ein
 Fakten-Audit (Opus) · fünf Lösbarkeitsproben (Sonnet) — **achtzehn** (ohne Kohärenz-Leser siebzehn). Bis
 07.10.2026 waren es elf: Das Lösungs-Audit lief mit vier Agenten auf Sonnet,
 las die Lösung zuerst und gab Prosa ab; die Lösbarkeitsprobe gab es nicht. Wer
@@ -246,6 +248,41 @@ Rückgabe: eine Tabelle «Frage · A · B» mit Schwere (hoch, mittel, gering) j
 Befund. Jeder Befund geht durch die Nachprüfung (Abschnitt 5); ein bestätigter
 Befund zu R-KN1 oder R-KN2 ist Kürzel E und wird im Heft (Leitfrage, Schritt)
 oder im KN behoben, nie durch eine Behauptung in `kn_aktivierung`.
+
+### 4.6 Fragen-Probe: R-PROBE-FRAGE und O3 je Spur (Entscheid Pietro 05.12.2026)
+
+Herkunft: Audit `audit-leitfragen-situation.md` im Dispatch-Ordner heft12 (05.12.2026) — kein Skript und kein bisheriger Gegenleser prüfte die **Frage** gegen
+S. 1. Feste Aufgabe in jedem Lauf und bei jeder Anpassung einer bestehenden Einheit, je Heft und
+vorhandener Spur, Sonnet, nur lesend. Regeln dahinter: R-FALL, R-INVENTAR
+(`references/phase-4-heft-kern.md` §4.1). Vorlage wörtlich:
+
+> Du bist Lernende/r im ersten Lehrjahr und bekommst nur das Heft `<ordner>` Heft `<A|B>`, Spur
+> `<ohne|mit> Medien` (Seitentext) und die Quelle bzw. die genannten Lehrmittelseiten — keine
+> Lösungen ausser der Lösungszeile a) von LF3. Dazu Seite 1 eines anderen Hefts
+> (`<anderer ordner>`). Nur lesen, nichts ändern, keine Subagenten.
+> 1. **Je Frage** (LF1, LF2, LF3 a/b/c, LF4, Schritte 01–05) ein Urteil:
+>    **lösbar** (mit Heft und Quelle) · **braucht Zusatz** (was fehlt: Zahl, Dokument, Werkzeug,
+>    Stelle) · **Fall fehlt** (die Frage verlangt einen Fakt über die Person von S. 1, den S. 1
+>    nicht nennt). Zitiere das Fehlende in «…» (höchstens zwölf Wörter).
+> 2. **Transplantationstest** je Frage: Bleibt sie lösbar, wenn S. 1 durch die fremde Seite 1
+>    ersetzt wird? «ja» heisst: Der Fallbezug fehlt (die Frage braucht den eigenen Fall nicht).
+>    Ausnahme: LF1 (Begriffe) darf «ja» sein.
+> 3. **Leitfrage in Hälften:** Teile die Leitfrage auf S. 1 in ihre Hälften (Pole, Teilfragen).
+>    Nenne je Hälfte die LF, die sie bedient — oder «keine».
+> 4. **Wem gehört was?** Jede Stelle mit «Ihr/Ihre …» für eine Person oder ein Ding, das nur S. 1
+>    kennt (R-FALL), und jedes Dokument oder Werkzeug, auf das eine Frage zeigt und das weder im
+>    Heft noch in der Quelle steht (R-INVENTAR).
+> 5. **O3 (LF3 a)):** Lege a) Satz für Satz neben die Lösungszeile a) und den Ausschnitt bzw. die
+>    genannten Seiten. Steht jeder verlangte Punkt im Ausschnitt? Sonst Zeile und fehlende
+>    Fundstelle.
+> Rückgabe: Tabelle «Frage · Urteil · Transplantation · Zitat», darunter die Hälften der Leitfrage
+> und die Listen aus 4 und 5. Was du nicht sicher prüfen konntest, heisst «(unsicher)».
+
+**Auswertung:** «braucht Zusatz», «Fall fehlt», ein «ja» im Transplantationstest ausser LF1, eine
+Hälfte ohne LF und jede Stelle aus 4 und 5 gehen durch die Nachprüfung (Abschnitt 5). Bestätigt
+heisst Kürzel E (Frage oder S. 1 ändern), nie eine Erklärung im Begleiter. Die Warnungen
+`WARN_FALL_*` und `WARN_LF_WERKZEUG` aus `check-v42` gehen der Fragen-Probe als Hinweisliste mit;
+sie ersetzen sie nicht.
 
 ## 5. Nachprüfung — jeder Befund, bevor er zum Auftrag wird
 

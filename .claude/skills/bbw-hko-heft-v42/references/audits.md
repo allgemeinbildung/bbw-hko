@@ -26,6 +26,12 @@ Die Abschnitte 2 bis 4 sind **Auftragsvorlagen**: Der Orchestrator ersetzt die
 Platzhalter und gibt den Text unter «Auftrag» fast wörtlich an einen Subagenten.
 Die Vorlage genügt allein — der Subagent liest diese Skill nicht.
 
+**Abgrenzung zur Fragen-Probe** (seit 05.12.2026): Die Audits prüfen die **Lösung** (Lösungs-Audit,
+Fakten-Audit) und das **Produkt** (Lösbarkeitsprobe). Ob die **Frage** zu S. 1 passt und mit Heft und
+Quelle lösbar ist (R-FALL, R-INVENTAR, Transplantationstest, O3 je Spur), prüft die Fragen-Probe der
+Gegenleser (`references/gegenleser.md` §4.6). Das Lösungs-Audit meldet zusätzlich jede Lösungszeile,
+die einen Fakt über den Fall bringt, den S. 1 nicht nennt, ohne «Annahme:» (Urteil «nicht belegt»).
+
 ## 1. Was für alle drei gilt
 
 ### 1.1 Platzhalter

@@ -34,7 +34,7 @@ Grundlagen: `docs/heft-12/PROJEKT.md` (§1 Seitenplan, §2 O1–O10, §7),
 | welche Spuren das Heft hat | Phase 0: Rezeptionsmodi des Hefts (`nrlp.sprachmodi`, `prinzip.modi_pro_heft`) | verlangt das Heft «Rezeption mündlich» oder «Rezeption audiovisuell», gibt es `ohne_medien` nicht (`ERR_V42_R4`) |
 | Typ der Quelle | `typ` und `sprachmodus` der Karte (in Phase Q hergeleitet: Rezeptionsmodus der Kompetenz, sonst des Themas) | **nur wenn das Heft einen Rezeptionsmodus führt:** der `sprachmodus` der Karte ist dieser geführte Modus. Führt das Heft keinen (die Rezeption auf S. 5 ist «geübt, nicht geführt», ENTSCHEIDE E27), muss die Karte keinen geführten Modus tragen |
 | Lehrmittel-Abschnitt (ohne Medien) | Kapitel des Bauplans, am Text der Kapiteldatei geprüft | die genannten Seiten beantworten a) ganz (O3); `ohne_medien` deckt nur «Rezeption schriftlich und bildlich» |
-| Fragen a) und b) | Gelesenes der Spur und Situation | a) aus der Quelle bzw. den Seiten, b) am eigenen Fall; c) liefert den Baustein für Schritt 03 |
+| Fragen a) und b) | Gelesenes der Spur und Situation | a) aus der Quelle bzw. den Seiten, b) am eigenen Fall (= Fall von S. 1, R-FALL `phase-4-heft-kern.md` §4.1); c) liefert den Baustein für Schritt 03 |
 | Pol-Typ von LF4 | `prinzip.pol_typ_verteilung` (je Heft und Spur) | Abschnitt 7 |
 | Karten zu LF3 und LF4 | Abschnitt 10, nach Typ der Grundlage; ohne Medien je Einheit gewählt (O8) | Karte existiert in `src/data/methoden/` und trägt `kurz` |
 
@@ -141,6 +141,15 @@ Anlass-Satz, mit Medien die Wörter zur Quelle, Frage a), Karte) und S. 6
 | `scaffolding.satzanfaenge` | 2–3, je ≤ 60; einer zum Lehrmittel («Im Lehrmittel steht dazu, dass … (S. …)»), einer zum eigenen Fall | einer zur Quelle, einer zum eigenen Fall |
 | `scaffolding.produkt` | ≤ 110; wie c) ins Produkt geht (Schritt 03) | dasselbe |
 
+**R-FALL und R-INVENTAR in LF3** (`phase-4-heft-kern.md` §4.1): b) fragt nach dem Fall von S. 1
+und nennt dessen Personen und Dinge «auf S. 1», «im Fall», «die Person im Fall» — nicht «Ihr Bruder»,
+«Ihre Berufsbildnerin», «Ihr Unfall». Der Satzanfang «zum eigenen Fall» lautet entsprechend «Im Fall
+auf S. 1 …» oder «Für die Person im Fall …». Ein echtes Beispiel aus dem Leben der Lernenden steht
+nur mit Marke («aus Ihrem Alltag»). Zahlen in a), b), c) und der Lösung stehen auf S. 1, im
+gelesenen Abschnitt bzw. Quellenausschnitt oder in einer früheren Lösung; was a) verlangt, steht
+**im Ausschnitt** (nicht nur irgendwo in der Quelle, nicht nur im Lehrmittel). Probe O3 (a) neben
+die Lösungszeile legen) macht der Gegenleser je Spur (`gegenleser.md` §4.6).
+
 Wortwahl ohne Medien: **«Lehrmittel», nie «Buch»** (O4). Kein Wort «Raster»,
 «Beispielzeile», «Spalte» oder «→ Begriff» in einem LF3-Text, im Auftrag und in
 `scaffold_90` (`ERR_V42_RASTERREST`). Der `text` trägt höchstens zwei Aufträge
@@ -166,9 +175,14 @@ hier nicht neu gewählt. `ERR_V42_R5`: einer der fünf Werte; A ≠ B je Spur;
 |---|---|---|---|
 | `lehrmittel_quelle` | was das Lehrmittel ordnet ↔ was die Quelle zeigt | Frage stellt Modell oder Regel aus LF1 neben die Antworten aus LF3 und verlangt einen Entscheid im eigenen Fall | nur Medien |
 | `position_gegenposition` | eigene Position ↔ stärkster Einwand | Frage verlangt Position, Einwand und eine Antwort darauf (bleiben oder ändern) | beide |
-| `modell_eigener_fall` | was das Modell sagt ↔ wo es im eigenen Fall nicht ganz passt | Frage verlangt Anwendung, eine Grenze des Modells und einen Entscheid | beide |
+| `modell_eigener_fall` | was das Modell sagt ↔ wo es im eigenen Fall (= Fall von S. 1) nicht ganz passt | Frage verlangt Anwendung auf den Fall von S. 1, eine Grenze des Modells und einen Entscheid; Fakten nur aus S. 1 (R-INVENTAR) | beide |
 | `recht_praxis` | was die Regel vorsieht ↔ wie es im Fall tatsächlich läuft | Frage verlangt die Regel mit Fundstelle, die Abweichung im Fall und einen begründeten Umgang damit | beide |
 | `quelle_quelle` | Aussage der Quelle ↔ Aussage einer zweiten Quelle | Frage stellt zwei Quellen des Hefts gegeneinander; die zweite ist die Ersatzquelle oder eine Vertiefung und muss dann für LF4 gelesen werden | nur Medien |
+
+**LF4 und R-INVENTAR:** `beispiel_pol_*` und Erwartungshorizont bringen keine Fakten, die S. 1,
+Abschnitt/Quelle oder eine frühere Lösung nicht nennen (kein Turnier, kein «altes Handy», das S. 1
+nicht kennt); Begriffe kommen aus diesem Heft, nicht aus dem anderen. Annahmen stehen als
+«Annahme: …».
 
 Passt der Pol-Typ nicht zur gelesenen Grundlage (etwa `recht_praxis` ohne
 Regel im Abschnitt), ist das ein Entscheid des Bauplans: zurück in den

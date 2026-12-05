@@ -140,6 +140,14 @@ Seiten nennen, steht der Plan von Heft 12 vorn und der Bestand in Klammern.
 | R-INT Rollen | Jede Interaktion mündlich gibt beiden Rollen einen Auftrag | `phase-4-heft-kern.md` §6, `phase-5-spuren.md` §14, Gegenleser §4.5 |
 | R-SPF Spannungsfeld | Spannungsfeld auf `prinzip.mindmap_zentrum_kurz` zurückführbar und im Heft sichtbar verbunden; Stufen bewerten nur, was das Produkt verlangt | `phase-1-bauplan.md` §3.16, `phase-4-heft-kern.md` §4, Tor: `ERR_KOH_SPF`, Gegenleser §4.5 (Sinn) |
 
+**Drei Regeln zum Fallbezug** (Entscheid Pietro 05.12.2026, Audit «Leitfragen gegen Situation»), für neue Einheiten **und** jede Anpassung:
+
+| Regel | Inhalt | Wo |
+|---|---|---|
+| R-FALL Fallbezug | «Eigener Fall» = Fall von S. 1 (sofern nicht ausdrücklich «aus Ihrem Alltag»). Was nur S. 1 kennt, heisst «auf S. 1», «im Fall», «die Person im Fall» — nie «Ihr/Ihre <Fall-Ding>»; echte eigene Beispiele tragen eine Marke | `phase-4-heft-kern.md` §4.1, `phase-5-spuren.md` §5/§7, Warnung `WARN_FALL_POSSESSIV` |
+| R-INVENTAR Inventar | Zahlen, Namen, Dokumente und Werkzeuge in Frage und Lösung stehen in S. 1, Lehrmittel-Abschnitt, Quellenausschnitt oder früherer LF; Annahmen «Annahme:»; kein Dokument, das das Heft nicht druckt; Werkzeug nur mit Zulassungs-/Ersatzhinweis; optional `braucht[]` je LF | `phase-1-bauplan.md` §3.17, `phase-4-heft-kern.md` §4.1, `datenvertrag.md` §2.3, Warnungen `WARN_FALL_ZAHL_FREMD`, `WARN_FALL_DOKUMENT_FEHLT`, `WARN_LF_WERKZEUG`, `WARN_LF_BRAUCHT_FORM` (`scripts/lib/fallbezug.mjs`; Liste `node scripts/fallbezug-warnungen.mjs`) |
+| R-PROBE-FRAGE Probe | Fragen-Probe je Heft und Spur: «lösbar / braucht Zusatz / Fall fehlt», Transplantationstest, jede Hälfte der Leitfrage hat eine LF, O3 (a) neben die Lösungszeile) | `gegenleser.md` §4.6, `phase-9-tor.md` §0 |
+
 ## EBA-Profil — vor Phase 0 lesen
 
 Bei `EBA_2J` gilt [references/eba-profil.md](references/eba-profil.md) für

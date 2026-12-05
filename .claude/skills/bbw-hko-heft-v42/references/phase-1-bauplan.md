@@ -368,6 +368,29 @@ Spannungsfeld das Zentrum berührt, und das Spannungsfeld oder sein Hinweis
 teilt mindestens ein Inhaltswort mit dem Zentrum (`ERR_KOH_SPF`). Die Stufen
 der Feedback-Kriterien bewerten nur, was das Produkt des Hefts verlangt.
 
+### 3.17 Leitfragen am Fall — R-FALL, R-INVENTAR (Entscheid Pietro 05.12.2026)
+
+Regeltext: `references/phase-4-heft-kern.md` §4.1. Für den Bauplan heisst das:
+
+- **«Eigener Fall» = Fall von S. 1.** Wo eine LF ein echtes Beispiel aus dem Leben der
+  Lernenden will, sagt der Bauplan es ausdrücklich («Beispiel aus Ihrem Alltag») — sonst
+  arbeiten alle Fragen am Fall von S. 1. Personen und Dinge des Falls heissen im Bauplan schon
+  so, wie sie im Heft stehen werden: «der Bruder im Fall», «die Offerte auf S. 1».
+- **«Erwartung, Fundstellen» nur mit belegbaren Inhalten.** Jede Erwartung einer LF nennt nur,
+  was in S. 1 (Situation, Fallzahlen), im Lehrmittel-Abschnitt (Seite), im Quellenausschnitt
+  (Absatz bzw. Zeitmarke), im Glossar oder in einer früheren LF steht — dahinter in Klammern
+  die Liste `braucht` (`S. 1` · `LM S. n` · `Quelle Abs. n` · `Glossar` · `LF n`). Eine Zahl, ein
+  Name oder ein Dokument, das dort nirgends steht, kommt auf S. 1 (dann in die Fallzahlen) oder
+  aus der Frage heraus. Annahmen stehen als «Annahme: …».
+- **Keine erfundenen Dokumente.** Der Bauplan verlangt nie ein «Falldokument», eine
+  «Werkzeughilfe», «die Anleitung» oder «die Liste», die das Heft nicht druckt. Material
+  ausserhalb der 12 Seiten nur über die vorgesehenen Wege: Rollenkarten
+  (`handlungsprodukt.rollen[]`), Quellenkarte/QR-Seite, Begleiter
+  (`references/datenvertrag.md` §2.3, «Material ausserhalb der 12 Seiten»). Ein echtes Werkzeug
+  (KI, App, geteiltes Dokument) steht im Bauplan nur mit Zulassungs- und Ersatzweg.
+- **Leitfrage in Hälften.** Hat die `leitfrage` zwei Hälften (zwei Pole, «und»), nennt der
+  Bauplan je Hälfte die LF, die sie bedient.
+
 ## 4. Abdeckungsprüfung vor dem Stopp
 
 Tabelle im Bauplan §8. Die Zeilen A1–A14 und ihr Soll stehen **nur** in
@@ -379,7 +402,8 @@ Scheitert eine harte Zeile (A8–A13: Produkttyp, Lebensbereich, Kriterien,
 Pol-Typ, Spuren, Fall-Begriffe), wird der Entscheid geändert, bevor gestoppt
 wird. Dasselbe gilt für jede «Lücke» der Tabelle «KN-Anforderung → Ort in
 A/B» (Abschnitt 3.15) und für ein Spannungsfeld ohne Bezug zum Zentrum
-(Abschnitt 3.16).
+(Abschnitt 3.16), für eine Erwartung ohne Fundstelle und für eine Hälfte der Leitfrage
+ohne LF (Abschnitt 3.17).
 
 ## 5. Der Stopp
 

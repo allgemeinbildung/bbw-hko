@@ -29,6 +29,7 @@ import { readFileSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { ROLLEN_MAX, ROLLEN_TEXTFELDER, interaktivTreffer, rollenFormfehler } from './lib/rollen.mjs'
+import { fallbezugWarnungen } from './lib/fallbezug.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const EINHEITEN = join(ROOT, 'src/data/einheiten')
@@ -201,6 +202,8 @@ const NACHGETRAGEN = {
   auftragWert: { soll: 30, hart: false, gemessen: '4.2.1_risiken_absichern: 30 Zeichen, Bogen A1 mit 4 px Reserve' },
 }
 const warnungen = []
+/** R-FALL / R-INVENTAR (scripts/lib/fallbezug.mjs) */
+const fallWarnungen = []
 /** Nachgetragenes Budget pruefen — siehe Kommentar oben. `ist` ist eine Zahl. */
 function nachgetragen(key, datei, pfad, ist, was = 'Zeichen') {
   const b = NACHGETRAGEN[key]
@@ -1547,6 +1550,8 @@ for (const [L, sit] of Object.entries(hefte)) {
 
   budgetKern(datei, sit)
   fallAusschluss(datei, sit, '', FALL_BEGRIFFE, FALL_AUSNAHME)
+  // R-FALL / R-INVENTAR (Entscheid 05.12.2026): nur Warnungen, Bestand bleibt grün.
+  fallWarnungen.push(...fallbezugWarnungen(sit, datei, ROOT))
 }
 
 // Ersatzketten: jede Karte mit ersatz_ref -> Ersatzkarte existiert, gleicher Typ ODER gleicher Sprachmodus.
@@ -1658,6 +1663,12 @@ if (stimmenWarnungen.length) {
   console.log(`
 Warnungen («Stimmen aus der Klasse», Heft 12 — kein Befund, Exit unveraendert) — ${stimmenWarnungen.length}`)
   for (const w of stimmenWarnungen) console.log(`  ${w.code}  ${w.datei} › ${w.pfad}  — ${w.text}`)
+}
+
+if (fallWarnungen.length) {
+  console.log(`
+Warnungen (Fallbezug und Inventar der Leitfragen, R-FALL / R-INVENTAR — kein Befund, Exit unveraendert) — ${fallWarnungen.length}`)
+  for (const w of fallWarnungen) console.log(`  ${w.code}  ${w.datei} › ${w.pfad}  — ${w.text}`)
 }
 
 if (rollenWarnungen.length) {

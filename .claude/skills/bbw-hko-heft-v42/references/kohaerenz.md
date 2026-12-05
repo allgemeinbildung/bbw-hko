@@ -20,7 +20,7 @@ Abdeckungstabelle) und **am Schluss** (Phase 9, der Vergleich).
 | F1 | Aufbau: Prinzip, zwei Hefte A/B, gemeinsamer Auftrag, KN, Begleiter, Lösungen | sechs Dateien im Ordner; `check-all` STRUKTUR |
 | F2 | Heft: **zwölf Seiten** in fester Folge nach Seitenplan Fassung 4 (`heft_form: "12"`, in A und B gleich), Template `heft_8page_v42`; EBA und Bestand: acht Seiten | `template`, `heft_form`; `ERR_V42_HEFTFORM`; `messen-v42` |
 | F3 | Kern einmal, Spuren nur das Abweichende; eine Spur fehlt, wenn der Modus sie nicht trägt | `leitfragen` = LF1, LF2; `spuren.*` = LF3, LF4, Quellen, Kasten, Rezeptionskarte, `scaffold_90`; `regel1`, `regel4` |
-| F4 | Vier Leitfragen mit fester Funktion: LF1 verstehen (K2) · LF2 anwenden (K3) · LF3 analysieren, Fragen a) Quelle · b) eigener Fall · c) Baustein (K4; Bestand: Raster + Befund) · LF4 beurteilen und entscheiden, Pol-Typ (K4) | `bloom`, `antwortform`, `pol_typ`; `prinzip.bloom_zielprofil` |
+| F4 | Vier Leitfragen mit fester Funktion: LF1 verstehen (K2) · LF2 anwenden (K3) · LF3 analysieren, Fragen a) Quelle · b) eigener Fall (= Fall von S. 1, R-FALL) · c) Baustein (K4; Bestand: Raster + Befund) · LF4 beurteilen und entscheiden, Pol-Typ (K4) | `bloom`, `antwortform`, `pol_typ`; `prinzip.bloom_zielprofil` |
 | F5 | Fünf Schritte zum Produkt, die sagen, welche Leitfrage was liefert | `handlungsprodukt.schritte`, `liefert`; `check-einheiten` |
 | F6 | Feedback-Kriterien im Wortlaut des KN, 0–3 Punkte; Hefte je 2 (1 SuK + 1 Ges), zusammen alle 4; Auftrag alle 4 | `regel6` |
 | F7 | Begriffsnetz aus dem Glossar des Hefts, gleiches Zentrum in A und B, ein Transfer-Ast | `regel7`, `regelGlossar` |

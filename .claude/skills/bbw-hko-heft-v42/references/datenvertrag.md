@@ -111,14 +111,22 @@ unter `spuren` (Abschnitte 3 und 4).
 | `leitfragen` | object[2] | LF1 und LF2. | — | `ERR_V42_R1`: genau `nr` 1 und 2 |
 | `leitfragen[].nr` | number | Nummer der Leitfrage. | KONSTANT `1`, `2` | `ERR_V42_R1` |
 | `leitfragen[].bloom` | string | Denkstufe als Wort. | KONSTANT LF1 `Verstehen`, LF2 `Anwenden` | — |
-| `leitfragen[].knoten_ref` | string `Kap. X.Y \| S. aa-bb` | Fundstelle im Lehrmittel; bei LF2 mit Zusatz «· eigener Fall». Stützt sich LF2 auf zwei Kapitel: «Kap. X.Y \| S. NN · Kap. A.B \| S. NN · eigener Fall» (kein Skript erzwingt ein Muster). Bindestrich zwischen den Seiten. | GENERIERT Phase 4 ← Verortung Phase 0 | — |
+| `leitfragen[].knoten_ref` | string `Kap. X.Y \| S. aa-bb` | Fundstelle im Lehrmittel; bei LF2 mit Zusatz «· eigener Fall» (= Fall von S. 1, nie das Leben der Lernenden; R-FALL `phase-4-heft-kern.md` §4.1). Stützt sich LF2 auf zwei Kapitel: «Kap. X.Y \| S. NN · Kap. A.B \| S. NN · eigener Fall» (kein Skript erzwingt ein Muster). Bindestrich zwischen den Seiten. | GENERIERT Phase 4 ← Verortung Phase 0 | — |
 | `leitfragen[].text` | string | Die Frage, Sie-Form. LF1: Begriffe und Kategorien. LF2: auf den eigenen Fall anwenden. | GENERIERT Phase 4 | `ERR_V42_BUDGET` ≤ 220 · `WARN_LF_MEHRFACHAUFTRAG`: höchstens zwei Aufträge der Form «Verb Sie» |
 | `leitfragen[].liefert` | string | Baustein des Produkts, den die Antwort liefert. Nominal, ohne «Sie» und ohne «Ihr/Ihre». | GENERIERT Phase 4 | `ERR_V42_BUDGET` ≤ 50 und 3–7 Wörter · `ERR_LF_LIEFERT_MISSING` · `WARN_LIEFERT_LAENGE` · `WARN_LIEFERT_VERBFORM` |
+| `leitfragen[].braucht` (auch `spuren.*.leitfragen[].braucht`) | string[] (optional) | **R-INVENTAR** (Entscheid Pietro 05.12.2026): woraus die Antwort entsteht — `"S. 1"`, `"LM S. n"`, `"Quelle Abs. n"` / `"Quelle 1:20–2:05"`, `"Glossar"` / `"Glossar: Begriff"`, `"LF n"`. Jede Zahl, jeder Eigenname und jedes Dokument-/Werkzeug-Nomen in Frage und Lösung steht an einer dieser Stellen; Annahmen in der Lösung mit «Annahme:». Nicht gerendert; fehlt das Feld, gilt die Regel trotzdem. Typ: `Leitfrage.braucht` in `types.ts`. | ABGELEITET Phase 1 (Spalte «Erwartung») | `WARN_LF_BRAUCHT_FORM` (Form) · `WARN_FALL_ZAHL_FREMD` · `WARN_FALL_DOKUMENT_FEHLT` · `WARN_LF_WERKZEUG` · `WARN_FALL_POSSESSIV` (R-FALL), alle `scripts/lib/fallbezug.mjs`, nur Warnung |
 | `leitfragen[].antwortform` | string | Art des Antwortfelds. | KONSTANT `schreibfeld` | — |
 | `leitfragen[].feld_hoehe_mm` | number | Mindesthöhe des Schreibfelds (E16); der Renderer gibt freien Platz dazu. | KONSTANT LF1 `35`, LF2 `45` | `ERR_V42_BUDGET` exakt |
 | `leitfragen[].scaffolding` · `leitfragen[].scaffolding.strategien` · `leitfragen[].scaffolding.satzanfaenge` · `leitfragen[].scaffolding.produkt` | object · string[2] · string[2–3] · string | Schreibhilfe neben der Frage: «So gehen Sie vor», Satzanfänge in Guillemets, «Ins Produkt». | GENERIERT Phase 4 | `ERR_V42_BUDGET` genau 2 × ≤ 90 · 2–3 × ≤ 60 · ≤ 110 |
 | `leitfragen[].loesung` · `leitfragen[].loesung.kern` | object · string | Lösung, nur LP. `kern` ist die Kurzzeile. | GENERIERT Phase 4, zusammen mit der Frage | `WARN_LF_LOESUNG_ZU_LANG` kern ≤ 55 · `ERR_LF_LOESUNG_MISSING` |
 | `leitfragen[].loesung.zeilen` · `leitfragen[].loesung.zeilen[].label` · `leitfragen[].loesung.zeilen[].text` · `leitfragen[].loesung.zeilen[].quelle` | object[3–6] · string · string · string | Der Massstab in Zeilen. `quelle` = Fundstelle «Kap. X.Y, S. aa»; fehlt, wo die Zeile vom eigenen Fall der Lernenden handelt. Eigene Worte, kein Lehrmittelsatz. | GENERIERT Phase 4 ← Kapiteltext | `WARN_LF_LOESUNG_ZU_LANG`: 3–6 Zeilen · alle `text` zusammen ≤ 900 · `label` ≤ 24 · `quelle` ≤ 30 · `ERR_ESZETT_FOUND` |
+
+**Material ausserhalb der 12 Seiten** (R-INVENTAR): Eine Frage zeigt nur auf Material, das es
+gibt. Ausserhalb des Hefts gibt es genau drei Wege — Rollenkarten (`handlungsprodukt.rollen[]`),
+Quellenkarte mit QR-Seite (`/m/<ordner>`, Ausschnitt, Ersatzquelle) und Begleiter (Hinweis für die
+Lehrperson, z. B. Zugang zu einem Werkzeug). Ein «Falldokument», eine «Werkzeughilfe», «die
+Anleitung» oder «die Liste», die keiner dieser Wege liefert, gibt es nicht; was die Frage braucht,
+steht auf S. 1 (Text oder `zahlen_tabelle`).
 
 ### 2.4 Seite 5 — Auftrag und Feedback-Kriterien
 

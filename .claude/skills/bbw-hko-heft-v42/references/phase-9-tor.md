@@ -34,6 +34,13 @@ in Schritt 6–7 unten.
 | Fundstellen | «→ S. n» der Schritte zeigt auf die Seite, die den Baustein trägt; 12 Seiten; der Schritt mit «Kriterien» braucht keine | `check-zeiger` |
 | Seiten | 12 Seiten je Heft und Spur, kein Überlauf | `messen-v42` |
 
+**R-FALL und R-INVENTAR** (`references/phase-4-heft-kern.md` §4.1) laufen in `check-v42`
+als Warnungen mit (`WARN_FALL_POSSESSIV`, `WARN_FALL_ZAHL_FREMD`, `WARN_FALL_DOKUMENT_FEHLT`,
+`WARN_LF_WERKZEUG`, `WARN_LF_BRAUCHT_FORM`): kein Befund, das Tor bleibt grün — aber jede Warnung
+wird vor dem Bericht bereinigt oder im Bericht unter «Offen» begründet. **R-PROBE-FRAGE** und die
+Probe O3 je Spur sind feste Gegenleser-Aufgaben (`references/gegenleser.md` §4.6); ein bestätigter
+Befund dort hält das Tor wie R-KN1.
+
 **R-KN1, R-KN2 und R-INT** prüft kein Skript; sie sind feste Fragen des
 Gegenlesers (`references/gegenleser.md` §4.5). Ein offener Befund dort lässt
 das Tor nicht grün werden: Die Einheit bleibt «freigabereif: nein», bis er
