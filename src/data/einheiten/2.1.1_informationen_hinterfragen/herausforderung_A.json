@@ -51,7 +51,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr und wohne noch zu Hause. Meine ältere Schwester will im Sommer heiraten, und seither wird am Familientisch gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Mein Vater und meine Schwester werden dabei laut, meine Mutter hört meist nur zu. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere will den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Am nächsten Sonntag essen wir wieder zusammen. Bis dann will ich ordnen, wer im Beitrag welches Interesse vertritt und welcher Wert dahinter steht, und meinen eigenen Standpunkt finden.",
+  "situation_text": "Ich bin im 1. Lehrjahr. Meine Schwester will im Sommer heiraten, und am Familientisch wird gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Bis zum nächsten Familienessen am Sonntag will ich ordnen, wer im Beitrag welches Interesse und welchen Wert vertritt, und meinen Standpunkt finden.",
   "zahlen_tabelle": [
     {
       "label": "Abstimmung über die Individualbesteuerung",
@@ -94,7 +94,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bauen eine Übersicht der Beteiligten auf: LF1 liefert die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung der zwei Stimmen, LF3 Aussage, Interesse und Beleg je Person, LF4 den Zielkonflikt und Ihren eigenen Standpunkt.",
+  "leitfragen_intro": "Sie bauen eine Übersicht der Beteiligten auf: LF1 liefert die Begriffe, LF2 die vermutete Grundhaltung, LF3 Aussage, Interesse und Beleg, LF4 Zielkonflikt und Standpunkt.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
