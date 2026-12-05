@@ -137,7 +137,7 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Mittel, Werte, meine Haltung und Bildidee<!--/hko--> | Heft A, S. 1–4; Lehrmittel Kap. 7.1, Kap. 12.1 und Kap. 17.2 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: drei Mittel, meine Haltung und Bildidee<!--/hko--> | Heft A, S. 1–4; Lehrmittel Kap. 7.1, Kap. 12.1 und Kap. 17.2 |
 | 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Beispiele auswerten; LF4: Deutlichkeit wählen; Entwurf beginnen<!--/hko--> | Heft A, S. 5–9; ohne Medien: Lehrmittel (Kap. 12.1, Plakate auf S. 293); mit Medien: Gerät mit Bildschirm und Kopfhörer |
 | 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Plakat-Entwurf fertigstellen, mit den Feedback-Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 9–12; Stifte zum Zeichnen |
 | 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, eigenes Werk wählen, Begriffe (LF1), Urteil begründen (LF2)<!--/hko--> | Heft B, S. 1–4; Lehrmittel Kap. 17.3 und Kap. 18.3 |
@@ -163,7 +163,7 @@ Jedes Heft hat zwölf Seiten A4. Beide Spuren folgen derselben Seitenfolge.
 |---|---|---|---|
 | 1 | Situation | Fall lesen und Spannungsfeld benennen | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Produkt und Lernweg überblicken | |
-| 3 | LF1 Verstehen | Mittel und Werte (A) oder Begriffe für das Urteil (B) klären | S. 3–4: 15–25 (20) |
+| 3 | LF1 Verstehen | Drei Mittel (A) oder Begriffe für das Urteil (B) klären | S. 3–4: 15–25 (20) |
 | 4 | LF2 Anwenden | Haltung und Bildidee festhalten (A) oder Werk und zwei Argumente wählen (B) | |
 | 5 | LF3 Analysieren, a) | Lehrmittel lesen oder den Beitrag über die QR-Seite öffnen. Drei Funde notieren | S. 5–6: 20–30 (25) |
 | 6 | LF3 Analysieren, b) und c) | Funde auf den eigenen Fall übertragen und Baustein für Schritt 03 schreiben | |
@@ -284,7 +284,7 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 **S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und sagen in einem Satz, worin das Dilemma der Ich-Person liegt. Klär gleich hier, wer beim Thema der Situation bleibt und wer ein eigenes nimmt; wer wechselt, braucht in LF2 etwas mehr Zeit. Mit Medien steht der Kurzeintrag auf S. 2. Die Klasse sieht den Beitrag auf S. 5.
 
-**S. 2–4 — Mein Ziel, LF1 und LF2.** Kap. 7.1 (S. 188) nennt vier Mittel, die lenken, wie ein Thema wirkt: Auswahl, Gewichtung, Sprache und Bild. LF1 lässt **drei** davon für das Plakat erklären — Wortwahl, Bildaufbau und Symbol; es sind dieselben drei, die später markiert werden. Auswahl und Gewichtung sind die zwei weiteren des Lehrmittels; sie stehen im Begriffsnetz, werden aber nicht verlangt. Dazu kommen aus Kap. 12.1 (S. 292) zwei innere Werte; die Seite handelt von Partnerschaft, gebraucht wird nur der Gedanke, dass hinter einer Haltung ein Wert steht. LF2 verlangt die eigene Haltung als Ich-Satz mit «weil» und eine geordnet beschriebene Bildidee; die Ordnung (von oben nach unten oder von vorn nach hinten) kommt aus Kap. 17.2, S. 389. Drei Dinge stehen so nicht im Lehrmittel: was «Bildaufbau» und «Symbol» heissen (das Lehrmittel führt sie unter Bildmanipulation in Medien und erklärt nur die Retusche), dass sie auf einem Plakat erlaubte Mittel sind, und dass hinter einer Haltung ein Wert steht. Das erste erklärt das Heft, die zwei anderen sind Übertragungen der Einheit — die Lösung sagt es.
+**S. 2–4 — Mein Ziel, LF1 und LF2.** Kap. 7.1 (S. 188) nennt vier Mittel, die lenken, wie ein Thema wirkt: Auswahl, Gewichtung, Sprache und Bild. LF1 lässt **drei** davon für das Plakat erklären — Wortwahl, Bildaufbau und Symbol; es sind dieselben drei, die später markiert werden. Auswahl und Gewichtung sind die zwei weiteren des Lehrmittels; sie stehen im Begriffsnetz, werden aber nicht verlangt. Bildaufbau und Symbol stehen auch im Glossar (S. 11). Der Wert, der hinter der Haltung steht, kommt erst in LF2: Kap. 12.1 (S. 292) nennt Treue und Vertrauen nur als Erwartungen an eine Partnerin oder einen Partner und erklärt «Wert» nicht; das Glossar (S. 11) erklärt «Wert», und LF2 fragt nach dem eigenen. LF2 verlangt die eigene Haltung als Ich-Satz mit «weil» und eine geordnet beschriebene Bildidee; die Ordnung (von oben nach unten oder von vorn nach hinten) kommt aus Kap. 17.2, S. 389. Drei Dinge stehen so nicht im Lehrmittel: was «Bildaufbau» und «Symbol» heissen (das Lehrmittel führt sie unter Bildmanipulation in Medien und erklärt nur die Retusche), dass sie auf einem Plakat erlaubte Mittel sind, und dass hinter einer Haltung ein Wert steht. Das erste erklärt das Heft, die zwei anderen sind Übertragungen der Einheit; LF1 sagt es in der Lösung, LF2 beim Wert («muss nicht im Lehrmittel stehen»).
 
 > [!coaching] LF1 und LF2: vom Thema zur Haltung
 > Bei LF1 genügt, dass die drei Namen sitzen; sie wandern später als drei Kreise in den Entwurf. Bei LF2 hilft eine einzige Rückfrage: «Das ist dein Thema — und wie stehst du dazu?» Wer «Handys in der Pause» schreibt, hat ein Thema; wer sagt, was er sich wünscht und warum ihm das wichtig ist, hat eine Haltung. Besteh auf dem «weil» — die Frage verlangt es, und ohne Grund gibt es bei «Position / Werthaltung» keine 3 Punkte. Der Wert dahinter ist ein eigener Wert der Lernenden und muss nicht aus dem Lehrmittel stammen.
@@ -353,8 +353,8 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 **<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ LF1: drei Mittel und zwei Werte
-☐ LF2: Ich-Satz und geordnete Bildidee
+☐ LF1: drei Mittel erklärt
+☐ LF2: Ich-Satz mit Wert und geordnete Bildidee
 ☐ LF4: Deutlichkeit begründet
 <!--/hko-->
 
