@@ -167,7 +167,7 @@
       "heft": "B"
     },
     {
-      "begriff": "Verbindliche Regel",
+      "begriff": "Geltende Regel",
       "definition": "Eine Vorgabe, die für bestimmte Fälle ab einem Zeitpunkt gilt.",
       "herkunft": "heft",
       "heft": "B"
@@ -215,7 +215,7 @@
     "leitfrage": "Wo buchen wir die Technik, wenn der Anlass bezahlbar bleiben und der örtliche Verleih nicht übergangen werden soll?",
     "mehrdeutigkeit": {
       "trade_off": "Anlass bezahlbar halten vs. örtlichen Verleih berücksichtigen",
-      "hint": "Beide Wege sind vertretbar: auswärts buchen nach einem Vergleich aller Kosten oder örtlich, wenn der Unterschied klein ist."
+      "hint": "Beide Wege sind vertretbar: auswärts nach einem Kostenvergleich oder örtlich bei kleinem Unterschied."
     },
     "aktivierte_trade_offs": [
       "Zugang zum Markt vs. Kosten auffangen",

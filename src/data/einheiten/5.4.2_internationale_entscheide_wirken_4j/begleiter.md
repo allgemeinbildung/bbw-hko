@@ -38,8 +38,8 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Warum unser Betrieb anders plant<!--/hko-->» | 1 | 3–4 | 12 Seiten | Rollen klären, Wirkungskette ordnen, eine Station belegen, den unsichersten Pfeil mit Bedingung prüfen, die Kette einer neuen Lernenden mündlich erklären |
-| Heft B «<!--hko:hf_B.titel-->Wem hilft ein Handelsentscheid?<!--/hko-->» | 2 | 3–4 | 12 Seiten | Beteiligte und Interessen klären, Absicht und geltende Regel trennen, Interessen vergleichen, eine Empfehlung mit Vorrang und Einwand mündlich vortragen |
+| Heft A «<!--hko:hf_A.titel-->Warum unser Betrieb anders plant<!--/hko-->» | 1 | 2–4 | 12 Seiten | Rollen klären, Wirkungskette ordnen, eine Station belegen, den unsichersten Pfeil mit Bedingung prüfen, die Kette einer neuen Lernenden mündlich erklären |
+| Heft B «<!--hko:hf_B.titel-->Wem hilft ein Handelsentscheid?<!--/hko-->» | 2 | 2–4 | 12 Seiten | Beteiligte und Interessen klären, Absicht und geltende Regel trennen, Interessen vergleichen, eine Empfehlung mit Vorrang und Einwand mündlich vortragen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Ein Jugendfilmfestival plant neu<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: zwei Mitteilungen auswerten, ein Entscheidungsmemo an die Projektleitung schreiben, Selbsteinschätzung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -87,12 +87,12 @@ Die Indikatoren stehen im Heft unter «Woran sehe ich das?» auf S. 8, die Punkt
 
 Heft A übt die Fachkorrektheit an den Rollen (wer beschliesst, wer führt aus, wer führt ein) und an der Fundstelle, das wirtschaftliche Prinzip an der Kette mit Bedingung. Heft B übt die Argumentation am Grund und am Einwand der Empfehlung, die Position am ausgesprochenen Vorrang.
 
-- Die Kriterien tragen Name und Dimension des KN, mit vier Stufen von 0 bis 3 Punkten, in beiden Spuren gleich. Die Stufen lauten in Heft, Auftrag und KN gleich; jeder Begriff darin wird im Heft geübt.
+- Die Kriterien tragen Name und Dimension des KN, mit vier Stufen von 0 bis 3 Punkten, in beiden Spuren gleich. Den Text der Stufen formuliert das Heft mit Begriffen, die es übt; Auftrag und KN führen den Wortlaut der KN-Rubrik. Heft A weicht nur bei den 3 Punkten von «Wirtschaftliches Prinzip» vom KN ab (siehe unten).
 - Die Lernenden füllen die Spalte «Selbst» vor der Abgabe aus; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
 > [!coaching] Die höchste Stufe beim wirtschaftlichen Prinzip
-> Für 3 Punkte verlangt das Kriterium, dass die Kette mit einer Bedingung auf einen anderen Fall übertragen wird. Im Heft üben die Lernenden das am Ast «gilt auch bei …» auf S. 11 und im Beispielbild auf S. 8 (Velolampen); am eigenen Produkt reicht für 2 Punkte eine verbundene Kette.
+> Für 3 Punkte verlangt das Kriterium im KN, dass die Kette mit einer Bedingung auf einen anderen Fall übertragen wird. Heft A bewertet nur, was sein Produkt verlangt: 3 Punkte gibt es dort, wenn der unsicherste Pfeil eine Bedingung mit «wenn» trägt; 2 Punkte gibt eine verbundene Kette. Die Übertragung auf einen anderen Fall üben die Lernenden am Ast «gilt auch bei …» auf S. 11, im Beispielbild auf S. 8 (Velolampen) und im gemeinsamen Auftrag, dessen Stufen den KN-Wortlaut führen.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Ausserhalb des KN gibt es keine Note. Willst du den Auftrag gewichten, ist das dein eigener Entscheid; der Bogen nennt weder Note noch Gewicht.
@@ -107,7 +107,7 @@ Heft A übt die Fachkorrektheit an den Rollen (wer beschliesst, wer führt aus, 
 > [!mehrdeutigkeit] Der Grundsatz
 > «<!--hko:kn.mehrdeutigkeits_pflicht-->Ein leichterer Zugang zum Markt kann einer Gruppe helfen und eine andere belasten. Beide Interessen sind zu prüfen, bevor eine Reaktion begründet wird.<!--/hko-->» Aufgelöst statt gehalten ist das Spannungsfeld, wenn eine Antwort nur «Zölle sind schlecht», «Freihandel ist immer gut» oder «regional ist immer besser» sagt.
 
-## 1. Zeitplan: ein Vorschlag für zwölf Lektionen
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
 <!-- Entscheid Pietro 02.12.2026: keine Minuten je Einzelseite. Spannen und Richtwert 04.12.2026: Blöcke 95–175 Min., Richtwert 135 = 3 Lektionen je Heft (= set.wochenplan), höchstens vier Lektionen; Abschluss ist Puffer. -->
 
@@ -255,7 +255,7 @@ Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwe
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Das Einfuhrland erhebt neu einen Zusatzzoll auf solche Waren. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.
+> Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Das Einfuhrland erhebt neu einen Zusatzzoll auf solche Waren; bezahlen muss ihn, wer sie einführt. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Wie kann der Entscheid im Ausland meine Arbeit und den Alltag anderer verändern, wenn der Betrieb den Preis senkt oder weniger verkauft?<!--/hko-->»
@@ -298,7 +298,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-- *Spur ohne Medien:* Kap. 11.2, S. 273–274. a) verlangt, was den Handel wachsen liess (Abbau von Handelsschranken, gesenkte Zölle) und welche Folgen das Lehrmittel nennt (Arbeitsteilung, Verlust von Arbeitsplätzen durch Auslagerung, Druck auf kleinere Unternehmen und tiefe Löhne). b) prüft, welcher Pfeil der Kette dadurch gestützt wird. Das Lehrmittel beschreibt den Abbau von Schranken; dass eine neue Schranke den Handel bremsen kann, ist eine Deutung, die die Lernenden selbst ziehen. Rezeptionskarte ist SQ3R, weil die Lesefrage vor dem Lesen das Auswählen weniger Funde vorbereitet.
+- *Spur ohne Medien:* Kap. 11.2, S. 273–274. a) verlangt, was den Handel wachsen liess (Abbau von Handelsschranken, gesenkte Zölle) und welche Folgen das Lehrmittel nennt (Arbeitsteilung, Verlust von Arbeitsplätzen durch Auslagerung, Druck auf kleinere Unternehmen und auf die Löhne schlecht ausgebildeter Arbeitskräfte). b) prüft, welcher Pfeil der Kette dadurch gestützt wird. Das Lehrmittel beschreibt den Abbau von Schranken; dass eine neue Schranke den Handel bremsen kann, ist eine Deutung, die die Lernenden selbst ziehen. Rezeptionskarte ist SQ3R, weil die Lesefrage vor dem Lesen das Auswählen weniger Funde vorbereitet.
 - *Spur mit Medien:* Video, 180 Sekunden, ab 03:10. a) fragt nach dem Vorhaben des Betriebs (Verkauf über eine grosse US-Warenhauskette nach langer Vorbereitung) und nach der geprüften Reaktion (Lieferung über ein EU-Land, noch in Abklärung). b) vergleicht mit dem Heftfall. Die Wörterbox erklärt «abwälzen», «Abklärung» und «Detailhändler». Die Karte «Stichwortnotizen» hilft beim Mitschreiben.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 fragt nach dem unsichersten Pfeil und vergleicht die zwei Wege des Betriebs: Lieferpreis senken (Bestellung bleibt eher, Ertrag je Stück sinkt) oder weniger verkaufen (Planung ändert sich). Danach nennt Person 1 Pfeil und Beleg, Person 2 fragt nach einer fehlenden Bedingung und sagt, ob sie den Pfeil nachvollziehen kann; dann tauschen sie. Im Heft steht der Ablauf bei den Hilfen als «Zu zweit …».
@@ -309,7 +309,7 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Bedingung statt Prognose
 > Eine gute Antwort sagt nicht, was sicher passiert, sondern unter welcher Bedingung eine Folge eintritt: «Weniger Produktion folgt nur, wenn der Betrieb den Preis nicht senkt.» Achte darauf, dass Person 2 wirklich nach der Bedingung fragt und nicht nur zustimmt.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Stichwortzettel zu Velolampen mit vier Stationen, Bedingung und Beleg und dazu Anfang und Schluss der Erklärung: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Stichwortzettel zu Velolampen mit vier Stationen, Bedingung und Beleg und dazu den Einstieg der Erklärung («So beginne ich»): die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
 
 **S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Stichwortzettel: Rollen, vier Stationen mit «weil», eine Fundstelle, der unsicherste Pfeil mit Bedingung. Die Karte «Statement» gibt den Aufbau: Einstieg mit einer Frage, Hauptteil mit den Stationen, Schluss mit der Bedingung (Kap. 16.2, S. 368). Die Erklärung dauert etwa 75 Sekunden; lass sie einmal halblaut proben.
 
@@ -320,7 +320,7 @@ Die fünf Schritte auf S. 8:
 **S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Wirkung in vier Stationen», «Eine Folge mit Bedingung erklären» und «Mir noch unklar». Stelle im Plenum die Grenzfrage: «Wann reisst ein Pfeil, obwohl der Entscheid gilt?»
 
 > [!coaching] Zusatzblatt: Kurzfall in vier Aufgaben (Plus auf S. 10, freiwillig, nicht benotet)
-> Das Plus auf S. 10 verweist auf einen Kurzfall auf einem separaten Blatt. Er übt die Schreibform des Mini Case (vier kurze Fallaufgaben), die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt).
+> Das Plus auf S. 10 verweist auf einen Kurzfall auf einem separaten Blatt. Er übt die Schreibform des Mini Case (vier kurze Fallaufgaben), die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt). Wählst du für die Klasse den Mini Case als KN-Form, mach das Blatt für alle verbindlich (Lektion 4 oder Hausaufgabe); sonst bleibt es freiwillig.
 >
 > **Fallinfos (auf das Blatt schreiben):** «Im Zielland gilt neu für Einfuhren von Arbeitskleidung eine zusätzliche Sichtprüfung an der Grenze. Der Händler, der die Arbeitskleidung unseres Betriebs verkauft, will deshalb seltener bestellen. Eine kürzere Prüfung für bekannte Lieferanten wird erst diskutiert.»
 >
@@ -412,13 +412,13 @@ Die fünf Schritte auf S. 8:
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.
+> Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region, am meisten Apfelsaft. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Welche Änderung würde ich beim Einkauf begrüssen, und wessen Interesse nehme ich damit weniger stark auf?<!--/hko-->»
 
 > [!hinweis] Was die Situation trägt
-> Der Fall ist erfunden und ohne Zahlen. Die zwei Meldungen am Eingang sind die Unterlage für LF2: Meldung 1 ist eine gemeinsame Absichtserklärung ohne Termin, Meldung 2 eine geltende Regel für eine bestimmte Ware (Orangensaft) mit Frist. Für Apfelsaft aus der Region gilt damit noch nichts Neues. Der Reibungspunkt: Derselbe leichtere Zugang zum Markt bringt der Kundschaft Auswahl und der Mosterei Konkurrenz. Der Fall ist austauschbar; er hängt an keinem realen Zollsatz.
+> Der Fall ist erfunden und ohne Zahlen. Die zwei Meldungen am Eingang sind die Unterlage für LF2: Meldung 1 ist eine gemeinsame Absichtserklärung ohne Termin, Meldung 2 eine geltende Regel für eine bestimmte Ware (Orangensaft) mit Frist. Für Apfelsaft gilt damit noch nichts Neues. Der Reibungspunkt: Derselbe leichtere Zugang zum Markt bringt der Kundschaft Auswahl und der Mosterei Konkurrenz. Der Fall ist austauschbar; er hängt an keinem realen Zollsatz.
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Empfehlung: Stichwortkarte<!--/hko-->
 
@@ -446,7 +446,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt «Interesse» (Kap. 6.6, S. 172) und «Verband» (S. 177) und trennt im Fall, wer entscheidet (Regierungen über Abgaben, Laden übers Sortiment) und wer betroffen ist (Kundschaft, Mosterei). Die Wörterbox erklärt «Sortiment», «Einfuhrabgabe» und «Mosterei».
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt «Interesse» (Kap. 6.6, S. 172) und «Verband» (S. 177) und trennt im Fall, wer entscheidet (Regierungen über Abgaben, Laden übers Sortiment) und wer betroffen ist (Kundschaft, Mosterei). Die Wörterbox erklärt «erwägen», «Einfuhrabgabe» und «Mosterei».
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 unterscheidet die zwei Meldungen. Kap. 11.1, S. 267 zeigt, was ein Abkommen konkret regelt (etwa gegenseitig anerkannte Zulassungsprüfungen); daran sehen die Lernenden, dass eine Regel Ware, Geltung und Zeitpunkt nennt. Die Karte «Akteurskarte» hilft, Entscheidende und Betroffene zu trennen.
 
@@ -466,7 +466,7 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Beide Wege sind begründbar
 > Ein kleines Testangebot bei überprüfbarer Nachfrage ist ebenso tragfähig wie regionale Planung, solange die Senkung für Apfelsaft nur angekündigt ist. Gelungen ist eine Empfehlung, die den eigenen Vorrang offen sagt und eine Bedingung nennt. Schwach ist eine Empfehlung, die das andere Interesse nicht erwähnt.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt eine Stichwortkarte zur Frage, ob ein Laden mehr Pasta aus dem Ausland führen soll, dazu Anfang und Schluss des Statements: die Form, nicht die Lösung.
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt eine Stichwortkarte zur Frage, ob ein Laden mehr Pasta aus dem Ausland führen soll, dazu den Einstieg des Statements («So beginne ich»): die Form, nicht die Lösung.
 
 **S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Stichwortkarte: Beteiligte, zwei Interessen mit je einer Folge, was gilt und was offen ist, Empfehlung, Vorrang, Einwand, Bedingung. Die Karte «Statement» gibt den Aufbau (Kap. 16.2, S. 368): Ausgangslage, Grund und Einwand, Empfehlung als Schluss.
 
@@ -477,7 +477,7 @@ Die fünf Schritte auf S. 8:
 **S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Zwei Interessen mit ihren Folgen», «Eine Empfehlung mit Bedingung» und «Mir noch unklar». Grenzfrage im Plenum: «Wann gewinnt eine Ankündigung praktische Wirkung?»
 
 > [!coaching] Zusatzblatt: Werkwahl und Reflexion (Plus auf S. 10, freiwillig, nicht benotet)
-> Das Plus auf S. 10 verweist auf eine Schreibübung auf einem separaten Blatt. Sie übt die Form der Werkschau, die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt).
+> Das Plus auf S. 10 verweist auf eine Schreibübung auf einem separaten Blatt. Sie übt die Form der Werkschau, die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt). Wählst du für die Klasse die Werkschau als KN-Form, mach das Blatt für alle verbindlich (Lektion 4 oder Hausaufgabe); sonst bleibt es freiwillig.
 >
 > **Auftrag:** Zuerst 2–3 Sätze: Welches der zwei Heftprodukte (Stichwortzettel aus Heft A oder Stichwortkarte aus Heft B) zeigt Ihr Können besser, und warum? Dann 200–250 Wörter zu dieser Ausgangslage: «Tiefere Einfuhrabgaben für Reis ermöglichen dem Lädeli im Quartier ein breiteres Sortiment. Ob es die Ersparnis an die Kundschaft weitergibt, entscheidet es selbst.» Formulieren Sie das Prinzip in einem Satz, übertragen Sie es auf den Reis (mindestens zwei Betroffene) und erklären Sie, wann die erwartete Wirkung ausbleibt.
 >
@@ -509,13 +509,13 @@ Die fünf Schritte auf S. 8:
 > **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
 > - «<!--hko:hf_B.mindmap_aeste[0].titel-->Beteiligte<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Beteiligte<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Verband<!--/hko-->
 > - «<!--hko:hf_B.mindmap_aeste[1].titel-->Interesse und Zielkonflikt<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Interesse<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Zielkonflikt<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[2]-->Konkurrenz<!--/hko-->
-> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Absichtserklärung und Regel<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Absichtserklärung<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Verbindliche Regel<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Absichtserklärung und Regel<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Absichtserklärung<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Geltende Regel<!--/hko-->
 > - Zwei leere Knoten: ohne Medien etwa «Arbeitgeberverband», «Gewerkschaft»; mit Medien etwa «Zugeständnis», «Kontingent».
 > - «gilt auch bei …»: neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen.
 >
-> **Tragfähige Verbindungen, zum Beispiel:** Verband → Interesse («vertritt») · Interesse → Zielkonflikt («führt bei Gegensatz zu») · Konkurrenz → Zielkonflikt («verschärft») · Absichtserklärung → Verbindliche Regel («kann später werden zu»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+> **Tragfähige Verbindungen, zum Beispiel:** Verband → Interesse («vertritt») · Interesse → Zielkonflikt («führt bei Gegensatz zu») · Konkurrenz → Zielkonflikt («verschärft») · Absichtserklärung → Geltende Regel («kann später werden zu»). Es zählt die Beschriftung, nicht die Wahl der Linien.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Schreiben Sie auf einem separaten Blatt 200–250 Wörter: Ihr Prinzip in einem Satz, die Übertragung auf den Fall Ihrer Lehrperson, eine Grenze.<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Wählen Sie auf einem separaten Blatt ein Produkt (2–3 Sätze Grund). Dann 200–250 Wörter: Prinzip, Übertragung auf den Fall Ihrer Lehrperson, Grenze.<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -740,6 +740,11 @@ Die Lernenden bereiten sich 15 Minuten mit Notizen vor; das Lehrmittel ist erlau
 > 3 Punkte zusätzlich: Die Wahl ist an die Bedingung gebunden, dass die Fahrten verlässlich und die Kosten tragbar bleiben, etwa ein Mindestangebot während des Aufschubs.
 > Nicht 3 Punkte: eine Antwort, die nur einen Weg für richtig erklärt.
 
+> [!erwartungshorizont] Frage 4 (Transfer, K4) — der Fall im Vergleich mit einem Heft
+> 2 Punkte: Der Fall wird mit einem der beiden Hefte verglichen. Gleich ist, dass ein Entscheid den Zugang zum Markt verändert und Beteiligte unterschiedlich reagieren oder betroffen sind; anders sind Gegenstand, Beteiligte und Regel (hier gilt die Regel bereits, die Übergangsfrist ist nur diskutiert).
+> 3 Punkte zusätzlich: Eine Grenze des Vergleichs ist genannt, etwa dass im Heft A der Betrieb seine Reaktion frei wählte, der Verkehrsbetrieb hier aber an eine geltende Regel gebunden ist, oder dass im Heft B für Apfelsaft nur eine Ankündigung vorlag, hier aber die Regel bereits gilt.
+> Nicht 3 Punkte: «Es ist ähnlich» ohne Gleiches, Anderes und Grenze.
+
 > [!erwartungshorizont] Frage 5 (Werthaltung, K4) — Empfehlung an die zuständige Stelle
 > 2 Punkte: Eine Empfehlung in Ich-Form nennt den eigenen Vorrang und richtet sich an den Verkehrsbetrieb.
 > 3 Punkte zusätzlich: Ein Einwand (etwa Schutz der Anbieter mit Nachweis oder Mehrkosten) ist mit Folge aufgenommen, und eine Bedingung begrenzt die Empfehlung.
@@ -768,6 +773,13 @@ Die drei Reflexionsfragen:
 1. «<!--hko:kn.kn_typen[2].reflexionsfragen[0]-->Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.<!--/hko-->»
 2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
 3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — wann bleibt die erwartete Wirkung aus? Beziehen Sie beide Hefte ein.<!--/hko-->»
+
+> [!erwartungshorizont] Werkschau + Transfer-Reflexion — Werkwahl und drei Fragen
+> Werkwahl (2–3 Sätze): 2 Punkte, wenn ein Produkt gewählt und mit einer Eigenschaft begründet ist (etwa «Mein Stichwortzettel zeigt die Kette, weil jede Station ein «weil» hat»); 3 Punkte zusätzlich, wenn auch genannt ist, was am anderen Produkt weniger gelungen ist.
+> Frage 1 (Prinzip): ein Satz wie «Ein Entscheid im Ausland verändert den Zugang zum Markt; die Folgen hängen davon ab, wie Beteiligte reagieren und welchen Spielraum Regeln lassen.»
+> Frage 2 (Übertragung): Gleich ist die Kette vom Entscheid über Lieferant und Verkehrsbetrieb bis zu den Fahrgästen, je mit «weil», und dass Beteiligte unterschiedlich betroffen sind; anders ist, dass die Regel im Fall bereits gilt und nur die Übergangsfrist offen ist. Mindestens zwei Betroffene sind genannt.
+> Frage 3 (Grenze): Die Wirkung bleibt aus, wenn ein Beteiligter die Mehrkosten selbst trägt, wenn eine Regel nur angekündigt ist oder wenn eine Ausnahme oder Übergangsfrist gilt; beide Hefte sind einbezogen (Bedingung in A, Absicht und Regel in B).
+> Nicht 3 Punkte: Das Prinzip wird nur wiederholt, ohne Übertragung auf den Fall und ohne Grenze.
 
 **Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 

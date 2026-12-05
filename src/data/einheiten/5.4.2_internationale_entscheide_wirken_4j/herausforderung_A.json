@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Das Einfuhrland erhebt neu einen Zusatzzoll auf solche Waren. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.",
+  "situation_text": "Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Das Einfuhrland erhebt neu einen Zusatzzoll auf solche Waren; bezahlen muss ihn, wer sie einführt. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.",
   "zahlen_tabelle": [],
   "leitfrage": "Wie kann der Entscheid im Ausland meine Arbeit und den Alltag anderer verändern, wenn der Betrieb den Preis senkt oder weniger verkauft?",
   "mehrdeutigkeit": {
@@ -352,7 +352,7 @@
         "Ein Zusammenhang zwischen Entscheid und Folge fehlt.",
         "Einzelne Wirkungen sind genannt, aber nicht verbunden.",
         "Entscheid, Reaktion und Folge sind zu einer Kette verbunden.",
-        "Die Kette ist mit einer Bedingung auf einen anderen Fall übertragen."
+        "Für den unsichersten Pfeil nennt die Kette eine Bedingung mit «wenn»."
       ],
       "indikator_produkt": "Jeder Pfeil hat ein «weil»; der unsicherste Pfeil hat eine Bedingung mit «wenn»."
     }
@@ -591,7 +591,7 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Wachstum: Abbau von Handelsschranken, gesenkte Zölle, günstigerer Transport (S. 273). Folgen: Arbeitsteilung kann Arbeitsplätze kosten (Auslagerung, S. 273); kleinere Unternehmen und tiefe Löhne unter Druck (S. 274)."
+                "text": "Wachstum: Abbau von Handelsschranken, gesenkte Zölle, günstigerer Transport (S. 273). Folgen: Arbeitsteilung kann Arbeitsplätze kosten (Auslagerung, S. 273); kleinere Unternehmen und Löhne schlecht ausgebildeter Arbeitskräfte unter Druck (S. 274)."
               },
               {
                 "label": "b)",
@@ -666,19 +666,19 @@
               "form": "sprechblasen",
               "aussagen": [
                 {
+                  "wer": "Tim",
+                  "text": "Waren entstehen oft dort, wo es günstig ist.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Produziert wird dort, wo die Faktoren günstig sind, die Infrastruktur gut ist oder Know-how vorhanden ist (Kap. 11.2, S. 273)."
+                  }
+                },
+                {
                   "wer": "Rahel",
                   "text": "Globalisierung betrifft nur Waren.",
                   "loesung": {
                     "stimmt": false,
-                    "warum": "Gemeint ist die weltweite Verflechtung in Wirtschaft, Politik, Kultur, Umwelt und Kommunikation (Kap. 11.2, S. 272)."
-                  }
-                },
-                {
-                  "wer": "Tim",
-                  "text": "Die Schweiz lebt stark vom Handel.",
-                  "loesung": {
-                    "stimmt": true,
-                    "warum": "Rund die Hälfte des BIP stammt aus dem grenzüberschreitenden Wirtschaftsverkehr (Kap. 11.2, S. 275)."
+                    "warum": "Auch Kredite, Devisen und Aktien werden weltweit gehandelt (Kap. 11.2, S. 273)."
                   }
                 }
               ]
@@ -774,7 +774,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "Frage: Was bremst den Handel? · Notiert: Zoll als Handelsschranke (S. 273)"
+          "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Beispielwert, Seite 40)"
         ]
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
@@ -786,8 +786,7 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für den Lehrmittel-Abschnitt",
-          "kurz_beispiel": "Frage: Was bremst den Handel? Notiert: «Zoll als Handelsschranke» (S. 273)."
+          "fuer": "für den Lehrmittel-Abschnitt"
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -854,7 +853,7 @@
                 "Schauen Sie den Ausschnitt zweimal: zuerst ganz, dann mit Pausen für die Zeitmarken."
               ],
               "satzanfaenge": [
-                "«Bei … sagt der Chef, dass …»"
+                "«Bei … heisst es im Beitrag, dass …»"
               ]
             },
             {
@@ -962,14 +961,14 @@
             3,
             4
           ],
-          "auftrag": "Schauen Sie das Video (QR-Seite) von 03:10 bis 06:10. Beantworten Sie a) und b) in Stichworten."
+          "auftrag": "Schauen Sie das Video (QR-Seite) von 03:10 bis 06:10 zweimal. Beantworten Sie a) mit Zeitmarke und b) in Stichworten."
         }
       ],
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
         "fuer": "für Aussagen aus dem Video (S. 5)",
         "beispiel": [
-          "Notiert bei 04:10: Chef · Kosten · Lösung offen (Beispielwert)"
+          "Notiert bei 12:30: Trainer · Training neu 18 Uhr · Grund: Halle besetzt (Beispielwert)"
         ]
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
@@ -995,8 +994,7 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-2-stichwortnotizen",
-          "fuer": "für Aussagen aus dem Video",
-          "kurz_beispiel": "Notiert bei 04:10: Chef · Kosten · Lösung offen."
+          "fuer": "für Aussagen aus dem Video"
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -1026,13 +1024,12 @@
     },
     "lf2": {
       "ref": "lm-17-3-3b-schema",
-      "fuer": "für das «weil» an jedem Pfeil",
-      "kurz_beispiel": "Der Händler bestellt weniger. Grund: Die Einfuhr wird teurer. Beispiel: Er verkauft die Leuchten schlechter."
+      "fuer": "für das «weil» an jedem Pfeil"
     },
     "produkt": {
       "ref": "lm-16-2-statement",
       "fuer": "für den Aufbau Ihrer Erklärung",
-      "kurz_beispiel": "«Warum planen wir weniger? Im Ausland gilt ein neuer Zoll … Das gilt nur, wenn der Preis bleibt.»"
+      "tun": "Einstieg mit einer Frage, Hauptteil mit den vier Stationen, Schluss mit der Bedingung."
     }
   }
 }
