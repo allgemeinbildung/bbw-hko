@@ -1,0 +1,115 @@
+{
+  "id": "3.2.1_wahre_kosten_lernprompt",
+  "set_ref": "3.2.1_wahre_kosten_set",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Der Preis sagt nicht die Wahrheit». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Am Anfang des Prompts sagen Sie, wer die KI sein soll. Dann passen ihre Fragen zu dem, was Sie üben.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus beiden Heften ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Frag mich ab: Externe Kosten, Verursacherprinzip, Marktpreis, Lebenszyklus. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die KI vom Glossar in Ihren Heften ab, gilt das Glossar."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und woran Sie arbeiten. Dann passen ihre Fragen zu Ihrem Heft.",
+        "thema_bezug": "Ihre Möglichkeit mit Grund steht unten auf Ihrem Preisschild in Heft A.",
+        "beispiel_basis": "Ich bin in der Lehre und lerne, was im Preis eines Handys fehlt. Meine Möglichkeit: [meine Möglichkeit mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Möglichkeit nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie lassen die KI für die Seite sprechen, die Ihre Sicht nicht teilt. Ein Einwand ist, was diese Seite dagegen sagt. Ob ein Einwand zählt, entscheiden Sie.",
+        "thema_bezug": "In Heft A wechseln die meisten in Ihrer Klasse alle zwei Jahre das Handy. Hier hören Sie die Seite, die neu kaufen will.",
+        "beispiel_basis": "Thema: versteckte Kosten im Preis. Meine Möglichkeit: [meine Möglichkeit mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Schreib meine Möglichkeit nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du sprichst für Leute, die immer das neuste Gerät wollen. Thema: versteckte Kosten im Preis. Meine Möglichkeit: [meine Möglichkeit mit Grund]. Nenne mir zwei Einwände: einen zum Preis, einen zur Gewohnheit. Schreib meine Möglichkeit nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt Ihre Klasse und Ihren Lehrbetrieb nicht. Ein Einwand, der gut klingt, passt nicht immer zu den Angaben in Ihrem Heft.",
+        "baukasten": {
+          "rolle": [
+            "jemand, der immer das neuste Gerät will",
+            "ein Betrieb, der sein Budget einhalten muss",
+            "eine Kundin, die wenig zahlen will"
+          ],
+          "kontext": [
+            "meine Möglichkeit vom Preisschild aus Heft A",
+            "unsere Empfehlung aus Heft B",
+            "mein eigener Einwand"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zum Preis nennen",
+            "einen Einwand zur Gewohnheit nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "quellen_anfordern",
+        "titel": "Quellen verlangen",
+        "erklaerung": "Sie fragen die KI, welche Angabe in Ihrem Text einen Beleg braucht. Den Beleg suchen Sie selbst. So sehen Sie, wo noch eine Fundstelle fehlt.",
+        "thema_bezug": "Auf Ihrem Preisschild braucht jede Kostenzeile eine Fundstelle. Ihre Kostenzeilen stehen dort.",
+        "beispiel_basis": "Thema: versteckte Kosten im Preis. Meine Kostenzeile: [meine Kostenzeile mit Fundstelle]. Sag mir, welcher Teil einen Beleg braucht. Schreib meine Kostenzeile nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Meine drei Kostenzeilen: [meine drei Kostenzeilen]. Sag mir je Zeile, ob eine Zahl, ein Begriff oder eine Fundstelle fehlt. Nenne selbst keine Zahl. Schreib meine Zeilen nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Nennt die KI trotzdem eine Zahl oder eine Quelle, suchen Sie sie im Lehrmittel. Steht sie dort nicht, übernehmen Sie sie nicht.",
+        "baukasten": {
+          "rolle": [
+            "ein Lerncoach",
+            "eine Person, die genau nachfragt",
+            "eine Kollegin, die zuhört"
+          ],
+          "kontext": [
+            "meine Kostenzeilen vom Preisschild aus Heft A",
+            "unser Grund mit Zahl aus Heft B",
+            "meine Antwort auf einen Einwand"
+          ],
+          "aufgabe": [
+            "zeigen, was einen Beleg braucht",
+            "fragen, woher eine Zahl kommt",
+            "keine eigene Zahl nennen"
+          ],
+          "format": [
+            "je Zeile ein Satz",
+            "als Frage an mich",
+            "kurze, einfache Sätze"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt fragt die KI zu Ihrer Möglichkeit. Im zweiten Prompt, im selben Chat, fragt sie dort nach, wo Ihre Antwort schwächer war.",
+      "prompt_1": "Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Meine Möglichkeit: [meine Möglichkeit mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Möglichkeit nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Quellen verlangen"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihre Empfehlung. Dann antworten Sie auf einen davon, und die KI sagt, welcher Teil Ihrer Antwort einen Beleg braucht.",
+      "prompt_1": "Thema: versteckte Kosten im Preis. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Sag mir, welcher Teil meiner Antwort einen Beleg braucht. Nenne selbst keine Zahl. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Ein neuer Akku kostet 89 Franken und hält zwei Jahre. Wie hoch ist der Preis pro Nutzungsjahr? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Sie teilen den Kaufpreis durch die Jahre. 89 Franken durch zwei Jahre ergibt 45.50 Franken pro Nutzungsjahr.",
+      "pruefung": "Ich rechne nach: 89 durch 2 ergibt 44.50 Franken. Der Weg stimmt: Kaufpreis geteilt durch die Jahre, wie im Glossar."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}
