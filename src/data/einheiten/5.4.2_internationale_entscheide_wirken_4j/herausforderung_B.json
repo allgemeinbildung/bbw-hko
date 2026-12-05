@@ -178,7 +178,7 @@
       "scaffolding": {
         "strategien": [
           "Suchen Sie in jeder Meldung: Welche Ware? Ab wann? Wer muss sich daran halten?",
-          "Kap. 11.1 S. 267 zeigt, was ein Abkommen konkret regelt."
+          "Suchen Sie Apfelsaft in beiden Meldungen: Steht dort ein Termin?"
         ],
         "satzanfaenge": [
           "«Meldung … ist eine Absicht, weil …»",
@@ -194,7 +194,7 @@
             "text": "Eine Regel nennt meist, für welche Ware und ab wann sie gilt.",
             "loesung": {
               "stimmt": true,
-              "warum": "So regeln Abkommen konkrete Dinge, etwa dass ein Gut nach einer Zulassungsprüfung keine zweite braucht (Kap. 11.1, S. 267)."
+              "warum": "Meldung 2 nennt Ware und Frist. Auch Abkommen regeln Konkretes, etwa Güter, die nach einer Zulassungsprüfung keine zweite brauchen (Ware: Kap. 11.1, S. 267; Frist: Meldung 2)."
             }
           },
           {
@@ -216,7 +216,7 @@
           },
           {
             "label": "Gutes Zeichen",
-            "text": "Verbindet mit Kap. 11.1, S. 267: Ein Abkommen regelt etwas Bestimmtes; eine Erklärung allein ändert im Laden noch keinen Preis (Deutung)."
+            "text": "Sagt, dass eine Erklärung allein im Laden noch keinen Preis ändert; erst eine Regel mit Ware und Frist gilt (Deutung; Beispiel für Konkretes: Kap. 11.1, S. 267)."
           },
           {
             "label": "Wem nützt Planung",
@@ -339,7 +339,57 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Empfehlende Person",
+        "wer_bin_ich": "Sie sind die Person auf S. 1. Sie sprechen etwa 90 Sekunden zur Filialleiterin und empfehlen einen Weg für das Saftsortiment.",
+        "was_weiss_ich": "Auf Ihrer Stichwortkarte (S. 9) stehen die Beteiligten, zwei Interessen, Ihre Empfehlung mit Vorrang, ein Einwand und eine Bedingung. Was schon gilt und was offen ist, steht auch dort.",
+        "was_will_ich": "Sie wollen klar empfehlen, Ihren Vorrang nennen und den Einwand der Gegenseite ernst nehmen.",
+        "wann_gebe_ich_nach": "Wenn die Rückfrage eine Folge trifft, die Sie übersehen haben. Dann ergänzen Sie Ihre Bedingung oder ändern einen Satz.",
+        "satzanfaenge": [
+          "Ich empfehle …, weil mir … wichtiger ist.",
+          "Der Einwand trifft, deshalb …"
+        ],
+        "haltung": "Sie sprechen frei und klar und hören die Rückfrage ganz an.",
+        "stolpersteine": [
+          "Sie lesen nicht von der Karte ab, sondern sprechen frei.",
+          "Sie sagen nicht nur «Beides ist wichtig», sondern nennen Ihren Vorrang."
+        ]
+      },
+      {
+        "rolle": "Gegenseite: Mosterei",
+        "wer_bin_ich": "Sie vertreten die regionale Mosterei. Sie hören die Empfehlung an die Filialleiterin mit und fragen danach zurück.",
+        "was_weiss_ich": "Ihre Mosterei liefert regionalen Fruchtsaft in den Laden. Sie müssen Ernte und Pressen früh planen. Sie fürchten um Ihre Bestellungen, wenn der Laden mehr importierte Sorten führt.",
+        "was_will_ich": "Sie wollen sichere Bestellungen und fragen nach der Folge der Empfehlung für die Mosterei.",
+        "wann_gebe_ich_nach": "Wenn die Empfehlung Ihre Bestellungen mit einer Bedingung schützt und Ihren Einwand beantwortet.",
+        "satzanfaenge": [
+          "Was heisst das für unsere Bestellungen?",
+          "Wie plane ich, wenn …?"
+        ],
+        "haltung": "Sie sind freundlich, aber hartnäckig, weil es um Ihre Bestellungen geht.",
+        "stolpersteine": [
+          "Sie greifen den Laden nicht an, sondern fragen nach der Folge.",
+          "Sie fragen höchstens zweimal nach."
+        ]
+      },
+      {
+        "rolle": "Gegenseite: Kundschaft",
+        "wer_bin_ich": "Sie gehören zur Stammkundschaft des Quartierladens. Die Filialleiterin hat nach Ihrer Meinung gefragt.",
+        "was_weiss_ich": "Sie kaufen im Laden oft Saft ein. Viele aus der Kundschaft möchten mehr Auswahl und tiefere Preise.",
+        "was_will_ich": "Sie wollen mehr Auswahl zu tieferen Preisen und fragen nach der Folge der Empfehlung für die Kundschaft.",
+        "wann_gebe_ich_nach": "Wenn die Empfehlung Auswahl oder Preise berücksichtigt und Ihre Rückfrage beantwortet.",
+        "satzanfaenge": [
+          "Was bringt mir das beim Einkauf?",
+          "Wann sehe ich neue Sorten im Regal?"
+        ],
+        "haltung": "Sie sind offen und wünschen sich Auswahl, ohne die Mosterei schlechtzumachen.",
+        "stolpersteine": [
+          "Sie werten die Mosterei nicht ab.",
+          "Sie fragen nach der Folge, nicht nach einer Person."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -470,8 +520,8 @@
       "transfer": "Neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen",
       "eigene_knoten": {
         "ohne_medien": [
-          "Arbeitgeberverband",
-          "Gewerkschaft"
+          "Bauernverband",
+          "Vernehmlassung"
         ],
         "mit_medien": [
           "Zugeständnis",
@@ -578,7 +628,7 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Prüfen Sie: Steht es im Lehrmittel oder nur in Ihrem Fall?"
+              "Prüfen Sie: Steht es im Lehrmittel oder nur im Fall auf S. 1?"
             ],
             "satzanfaenge": [
               "«… braucht …, … möchte … Offen bleibt …»"
@@ -592,11 +642,11 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Arbeitgeberverbände vertreten Unternehmen und Gewerbe, Arbeitnehmerverbände (Gewerkschaften) die Beschäftigten (S. 177). Wege: Stellungnahme in der Vernehmlassung, Initiativen und Referenden, Abstimmungsparolen, Lobby in den Räten (S. 179)."
+                "text": "Verbände vertreten die Interessen ihrer Mitglieder: Wirtschaftszweige wie die Landwirtschaft (z. B. Bauernverband) oder Wirtschaftsteilnehmer wie die Konsumenten (S. 177). Wege: Stellungnahme in der Vernehmlassung, Initiativen und Referenden, Abstimmungsparolen, Lobby in den Räten (S. 179)."
               },
               {
                 "label": "b)",
-                "text": "Kundschaft: Auswahl und tiefere Preise; Mosterei: sichere Bestellungen (Fall S. 1). Das Lehrmittel nennt nur Gruppen und Wege; dass auch Landwirtschaft oder Konsumenten Verbände haben, steht auf S. 177. Was Kundschaft und Mosterei wollen, steht nur im Fall."
+                "text": "Kundschaft: Auswahl und tiefere Preise; Mosterei: sichere Bestellungen (Fall S. 1). Das Lehrmittel nennt Gruppen und Wege (S. 177, 179), aber nicht, was Kundschaft und Mosterei im Saftfall wollen. Das steht nur im Fall."
               },
               {
                 "label": "c) Beispiel",
@@ -610,7 +660,7 @@
           },
           "anlass": "«Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen.»",
           "fragen": [
-            "Wen vertreten Arbeitgeber- und Arbeitnehmerverbände, und auf welchen Wegen nehmen Verbände Einfluss? Notieren Sie zwei Stichworte mit Seite.",
+            "Wen vertreten Verbände der Landwirtschaft und der Konsumenten, und auf welchen Wegen nehmen Verbände Einfluss? Notieren Sie zwei Stichworte mit Seite.",
             "Welche Anliegen haben die Kundschaft und die Mosterei im Saftfall? Was steht dazu nur im Fall auf S. 1, nicht im Lehrmittel?"
           ],
           "fragen_hilfen": [
