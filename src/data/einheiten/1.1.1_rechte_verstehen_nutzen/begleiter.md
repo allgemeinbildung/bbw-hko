@@ -284,7 +284,7 @@ Die fünf Schritte auf S. 8:
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Anspruch und Wunsch<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was Ihnen zusteht und was Sie sich wünschen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Umfang, Datum, Bitte<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 die Prüfung von Umfang und Datum und Ihre Bitte auf den Merkzettel.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Regelsatz übernehmen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Übernehmen Sie Ihre Antwort c) aus LF3: Regel mit Fundstelle und offener Frage.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Gespräch erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Zu zweit mit Ihrem Vorschlag aus LF4: Sie bitten mit Beleg, Ihr Gegenüber nennt den Betriebsgrund und fragt zurück. Dann tauschen.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Gespräch erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Zu zweit mit Ihrem Vorschlag aus LF4: Sie bitten mit Beleg, Ihr Gegenüber fragt zurück. Dann tauschen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Nehmen Sie die Rückmeldung Ihres Gegenübers auf und überarbeiten Sie eine Stelle des Merkzettels.<!--/hko-->
 
 **Abgaben**
@@ -294,6 +294,12 @@ Die fünf Schritte auf S. 8:
 - Gespräch zu zweit mit Rollenwechsel, Abmachung in einem Satz
 - Rückmeldung des Gegenübers zu einer Stelle, in einem Satz
 <!--/hko-->
+
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 04 (S. 8), wenn LF4 entschieden ist — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Lernende Person» und «Berufsbildende Person». Jede Person liest nur ihre Karte. Nach rund vier Minuten tauschen beide Karte und Rolle.
+- **Beobachten:** Nimmt die berufsbildende Person den Wunsch ernst, ohne die Woche sofort zu geben? Nennt die lernende Person den Engpass im Lager selbst und bietet etwas an, statt den Juli zu fordern? Die Karten nennen weder die Woche noch das Angebot; das finden die beiden im Gespräch.
 
 ### Hinweise zu jeder Seite
 
@@ -310,8 +316,8 @@ Die fünf Schritte auf S. 8:
 
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-- *Spur ohne Medien:* Kap. 1.4, S. 28–29. a) verlangt je eine Aussage mit Seite: dass die Ferien zu den Pflichtangaben des Vertrags gehören (S. 29) und dass das kantonale Amt den Vertrag vor Lehrbeginn prüft und genehmigt (S. 28). b) trennt Bekanntes und Offenes und benennt die Grenze der Seiten: Sie nennen die Ferien als Vertragspunkt, aber kein Datum. Wer das Datum bestimmt, steht nicht auf diesen Seiten, sondern auf S. 33 (Heft S. 4). Gelesen wird mit der Karte SQ3R; die Lesefrage aus dem Fall führt über die Zwischentitel zu den zwei Funden.
-- *Spur mit Medien:* Amtliche Seite des Kantons Zürich, Abschnitt «Lehrvertrag», rund 50 Wörter in zwei Absätzen. a) fragt, wie die Ferien geregelt werden, und verlangt zwei Aussagen mit Absatz (Ferien in der Liste, Genehmigung durch das Amt); mit der Ersatzquelle sind es der Zeitpunkt beim Betrieb und die Rücksicht auf Wünsche. b) fragt, was die Quelle zur Wunschwoche nicht sagt. Die Box erklärt «befristet», «genehmigt» und «Probezeit». Es gilt dieselbe Karte SQ3R.
+- *Spur ohne Medien:* Kap. 1.4, S. 28–29. a) verlangt je eine Aussage mit Seite: dass die Ferien zu den Pflichtangaben des Vertrags gehören (S. 29) und dass das kantonale Amt den Vertrag vor Lehrbeginn prüft und genehmigt (S. 28). b) trennt Bekanntes und Offenes und benennt die Grenze der Seiten: Sie nennen die Ferien als Vertragspunkt, aber kein Datum. Wer das Datum bestimmt, steht nicht auf diesen Seiten, sondern auf S. 33 (Heft S. 4). Der Anlass ist der Satz des Kollegen aus S. 1: c) soll festhalten, dass er teilweise stimmt (Ferien stehen im Vertrag) und das Datum offen bleibt. Gelesen wird mit der Karte SQ3R; die Lesefrage aus dem Fall führt über die Zwischentitel zu den zwei Funden.
+- *Spur mit Medien:* Amtliche Seite des Kantons Zürich, Abschnitt «Lehrvertrag», rund 50 Wörter in zwei Absätzen. a) fragt, was die Quelle zum Lehrvertrag sagt und wo die Ferien darin vorkommen, und verlangt zwei Aussagen mit Absatz (Ferien in der Liste, Genehmigung durch das Amt); mit der Ersatzquelle sind es der Zeitpunkt beim Betrieb und die Rücksicht auf Wünsche. Der Anlass ist der Satz des Kollegen aus S. 1: c) soll festhalten, dass er teilweise stimmt (Ferien stehen im Vertrag) und das Datum offen bleibt. b) fragt, was die Quelle zur Wunschwoche nicht sagt. Die Box erklärt «befristet», «genehmigt» und «Probezeit». Es gilt dieselbe Karte SQ3R.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 stellt zwei Wege gegeneinander: die Juliwoche halten oder eine andere Woche vorschlagen. Beide sind vertretbar, wenn der Ferienanspruch unberührt bleibt und der Vorschlag dem Betrieb etwas anbietet.
 
@@ -323,12 +329,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen im Heft (S. 3, 4, 6, 7), «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einer Abmeldung vom Turnier wegen eines Familienfests, eine kurze Wechselrede und einen Merkzettel mit Anliegen, Beleg, Rückfrage und Abmachung; es zeigt die Form, nicht die Lösung. Das Lösungsbild zum Fall steht im Dokument «Lösungen»; es arbeitet mit einer Annahme (eine Übergabe entlastet das Lager), die im Fall nicht steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Merkzettel mit Anliegen, Beleg, Rückfrage und Abmachung. Danach sprechen die Paare gleichzeitig rund vier Minuten und tauschen dann die Rollen. Abgegeben werden der Merkzettel, die Abmachung in einem Satz und die Rückmeldung des Gegenübers zu einer Stelle; die Karte zur Diskussion steht darunter. Gib jeder Rolle eine kleine Rollenkarte mit einem Frage- und einem Antwortauftrag:
-
-| Rolle | Frageauftrag | Antwortauftrag |
-|---|---|---|
-| Lernende Person | nach dem Grund des Betriebs fragen («Was bräuchte das Lager?») | Anspruch mit Fundstelle nennen, Wunsch begründen, einen Vorschlag mit Angebot machen |
-| Berufsbildnerin oder Berufsbildner | eine Rückfrage zum Vorschlag stellen («Wer übernimmt deine Bestellungen?») | den Engpass als Betriebsgrund nennen, eine Bedingung stellen, die Abmachung zum Schluss wiederholen |
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Merkzettel mit Anliegen, Beleg, Rückfrage und Abmachung. Danach sprechen die Paare gleichzeitig rund vier Minuten und tauschen dann die Rollen. Abgegeben werden der Merkzettel, die Abmachung in einem Satz und die Rückmeldung des Gegenübers zu einer Stelle; die Karte zur Diskussion steht darunter. Die Rollen verteilst du mit den Rollenkarten (siehe «Rollenkarten» oben). Die lernende Person fragt nach dem Grund des Betriebs («Was bräuchte das Lager?»), nennt den Anspruch mit Fundstelle, begründet den Wunsch und macht einen Vorschlag mit Angebot. Die berufsbildende Person stellt eine Rückfrage zum Vorschlag («Wer übernimmt deine Bestellungen?»), nennt den Engpass als Betriebsgrund, stellt eine Bedingung und wiederholt die Abmachung zum Schluss.
 
 > [!coaching] Das Gegenüber verhandelt mit
 > Achte darauf, dass die Rolle der Berufsbildnerin nicht nur Nein sagt, sondern einen Grund und eine Bedingung nennt; so entsteht eine Verhandlung im Spielraum. Die lernende Person fragt zuerst zurück und antwortet erst dann, wie es die Karte zur Diskussion vorschlägt. Beobachtende Personen oder das Gegenüber schreiben die Rückmeldung als Beobachtung («Ich habe gehört, dass du …») und nennen eine Stelle, die geändert werden soll.
@@ -428,7 +429,7 @@ Die fünf Schritte auf S. 8:
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> In der Pause an der Berufsfachschule zeigt mir Noor ihren Einsatzplan für den Laden und fragt mich, was sie tun soll. Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist. Wir sind beide im 1. Lehrjahr. Oben auf dem Plan steht «vorläufig», aber er hängt schon im Pausenraum. Noor fragt: «Soll ich einfach mitmachen oder gleich jemanden um Hilfe bitten?» Ich will ihr helfen, kenne aber nur ihre Schilderung. Rate ich zu schnell, macht sie vielleicht einen Schritt, der nicht nötig ist; sage ich nichts, arbeitet sie womöglich zu lange. Die Pause dauert noch zwanzig Minuten. Bis dahin kläre ich mit ihr, was wir wissen, welche Regel gilt und welchen nächsten Schritt sie selbst wählen kann.
+> In der Pause an der Berufsfachschule zeigt mir Noor ihren Einsatzplan für den Laden und fragt mich, was sie tun soll. Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist. Wir sind beide im 1. Lehrjahr. Oben auf dem Plan steht «vorläufig», aber er hängt schon im Pausenraum. Gemacht hat ihn Noors Berufsbildnerin. Noor fragt: «Soll ich einfach mitmachen oder gleich jemanden um Hilfe bitten?» Ich will ihr helfen, kenne aber nur ihre Schilderung. Rate ich zu schnell, macht sie vielleicht einen Schritt, der nicht nötig ist; sage ich nichts, arbeitet sie womöglich zu lange. Die Pause dauert noch zwanzig Minuten. Bis dahin kläre ich mit ihr, was wir wissen, welche Regel gilt und welchen nächsten Schritt sie selbst wählen kann.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Wie helfe ich Noor jetzt, wenn ich noch nicht weiss, ob der Plan gilt?<!--/hko-->»
@@ -450,9 +451,9 @@ Die fünf Schritte auf S. 8:
 Die fünf Schritte auf S. 8:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Fallprüfung klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was Sachverhalt, Rechtslage und Rechtsfolge sind, und sagen Sie Noors Frage in eigenen Worten.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Fall prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Angaben, offene Frage, Regel und Folge auf den Interviewbogen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Fall prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Angaben, offene Frage, Regel, Folge und Noors Bitte an die Berufsbildnerin.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Rat belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Übernehmen Sie Ihre Antwort c) aus LF3: Rat mit Fundstelle und Wenn-Satz.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Beratung erproben<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Zu zweit mit Ihrer Position aus LF4: Die beratende Person fragt nach und spiegelt, die ratsuchende fragt zum Rat zurück. Dann tauschen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Beratung erproben<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Zu zweit mit Ihrer Position aus LF4: Die beratende Person fragt nach und spiegelt, die ratsuchende fragt zurück. Dann tauschen.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Nehmen Sie die Rückmeldung auf und überarbeiten Sie eine Frage oder eine Antwort auf dem Bogen.<!--/hko-->
 
 **Abgaben**
@@ -463,6 +464,12 @@ Die fünf Schritte auf S. 8:
 - Rückmeldung des Gegenübers zu einer Stelle, in einem Satz
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 04 (S. 8), wenn LF4 entschieden ist — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Beratende Person» und «Ratsuchende Person (Noor)». Jede Person liest nur ihre Karte. Nach rund vier Minuten tauschen beide Karte und Rolle.
+- **Beobachten:** Fragt die beratende Person nach und spiegelt, bevor sie rät, und lässt sie Noor entscheiden? Bleibt Noor bei ihrer Grenze («Wann gebe ich nach?») und nimmt den ersten Rat nicht einfach an? Die Karten nennen weder die Grenze von neun Stunden noch den Rat; die Karte der ratsuchenden Person legt auch nicht fest, ob Noor sich traut.
+
 ### Hinweise zu jeder Seite
 
 **S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen Noors Schilderung und die Zahlen. Lass sie im Einstieg prüfen, was hier abgemacht ist (der Plan, aber als «vorläufig» markiert), was Noor sich wünscht (einen Rat) und wo eine gesetzliche Grenze liegt (die Höchstarbeitszeit bis 18). «Meine erste Antwort» ist oft ein schneller Rat; S. 12 vergleicht ihn mit dem Rat nach der Fallprüfung.
@@ -471,7 +478,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 erklärt die drei Arbeitsschritte zum Lösen von Rechtsfällen aus Kap. 1.3, S. 27. Das Lehrmittel nennt den ersten Schritt «Tatbestand»; das Heft sagt «Sachverhalt» und erklärt das im Glossar. Die Karte «Einen Begriff erklären» hilft, für alle drei Begriffe dasselbe kleine Beispiel zu nehmen. Der Kasten mit den Stimmen aus der Klasse zeigt zwei Aussagen: Mira sagt, im Lehrmittel-Beispiel (S. 27) gehöre zum Sachverhalt, dass der Sohn nichts abgeben will (trägt), Jan zählt Vermutungen zum Sachverhalt (trägt nicht: Der Sachverhalt hält fest, was vorliegt; eine Vermutung ist noch offen und wird zuerst geklärt, das ist eine Überlegung zum Fall, kein Satz des Lehrmittels). Lass die zwei Aussagen kurz begründen; sie bereiten die Trennung von Bekanntem und Offenem in LF2 vor.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 prüft Noors Plan in vier kurzen Antworten: Angaben und offene Frage, Regel mit Fundstelle (höchstens neun Stunden pro Tag bis 18, Überstunden eingeschlossen, Kap. 1.4, S. 32), Folge und eine Bitte um Klärung. Gerechnet wird nur die reine Arbeitszeit; die Pausen kommen dazu. Die Karte zu Stichwortnotizen hält die vier Antworten knapp.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 prüft Noors Plan in vier kurzen Antworten: Angaben und offene Frage, Regel mit Fundstelle (höchstens neun Stunden pro Tag bis 18, Überstunden eingeschlossen, Kap. 1.4, S. 32), Folge und eine Bitte, die Noor an ihre Berufsbildnerin richten könnte. Gerechnet wird nur die reine Arbeitszeit; die Pausen kommen dazu. Die Karte zu Stichwortnotizen hält die vier Antworten knapp.
 
 > [!coaching] LF1 und LF2: erst die Angaben, dann der Schluss
 > Bestehe auf der Reihenfolge: Angaben, Regel, Folge. Wer mit «Der Plan ist verboten» beginnt, hat die offene Frage übersprungen. Frage zurück: «Was weisst du sicher, und was hat Noor nur gehört oder gelesen?» Die Folge ist bedingt: Gilt der Plan so, ist er nicht zulässig; ist er vorläufig, kann er noch angepasst werden. Die Lösung arbeitet mit der Annahme, dass der Laden dem Arbeitsgesetz untersteht; bringt jemand das auf, ist es eine gute Rückfrage.
@@ -481,7 +488,7 @@ Die fünf Schritte auf S. 8:
 - *Spur ohne Medien:* Kap. 1.4, S. 35–36. a) verlangt je eine Aussage mit Seite: wer vor einer Aussprache helfen kann (eine Vertrauensperson, S. 35) und an wen man sich wendet, wenn keine Einigung gelingt (das Amt für Berufsbildung, das vermittelt, S. 35). S. 36 ergänzt, wie man eine Aussprache vorbereitet: früh, mit Termin und Notizen. b) trennt Bekanntes und Offenes und verlangt die erste Frage («Gilt der Plan schon?») und eine Bedingung für Unterstützung. Die Grenze von neun Stunden steht nicht auf diesen Seiten, sondern auf S. 32 (Heft S. 4). Gelesen wird mit der Karte SQ3R; die Lesefrage «Wer hilft wann?» führt zu den zwei Funden.
 - *Spur mit Medien:* Interview von SRF Espresso, eine Frage mit Antwort, rund 92 Wörter. a) fragt nach den Schritten oder Forderungen der Quelle in ihrer Reihenfolge, je eine Aussage mit Absatz; hier sind es die drei Kontakte (direktes Gespräch, Vertrauensperson, Lehraufsicht); beim Ersatz die Forderungen der Unia. b) fragt, was der Text über Noors Plan nicht sagt. Die Box erklärt «schuften», «Vertrauensperson» und «Lehraufsicht». Es gilt dieselbe Karte SQ3R.
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt eine Position: Noor sofort zu einer Vertrauensperson raten oder sie zuerst selbst klären lassen, ob der Plan gilt. Die Antwort nennt den stärksten Einwand und antwortet darauf; die Rolle als Beraterin oder Berater wird mitgedacht (Kap. 18.1, S. 412: Rollen prägen, wie wir handeln und gesehen werden).
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt eine Position: Noor sofort zu einer Vertrauensperson raten oder sie zuerst selbst klären lassen, ob der Plan gilt. Die Antwort nennt den stärksten Einwand und antwortet darauf; die Rolle als Beraterin oder Berater wird mitgedacht (Folgerung aus S. 1: Sie beraten, Noor entscheidet; Kap. 18.1, S. 412 spricht nur allgemein davon, dass Rollen prägen).
 
 - *Spur ohne Medien:* Position und Gegenposition; die Denkhilfe hat die Spalten «Handlung», «Vorteil» und «Wann sinnvoll».
 - *Spur mit Medien:* Position und Gegenposition mit dem Fund aus LF3 (beim Espresso-Interview die Reihenfolge der Kontakte); es gibt keinen Kasten «Vertiefung».
@@ -491,12 +498,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen im Heft (S. 3, 4, 6, 7), «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einer Kündigung eines Fitnessabos, eine Beratung als Wechselrede und einen Interviewbogen mit Sachverhalt, Regel, Folge, offener Frage und nächstem Schritt; es zeigt die Form, nicht die Lösung. Das Lösungsbild zum Fall steht im Dokument «Lösungen».
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Interviewbogen. Danach führen die Paare gleichzeitig ein Beratungsinterview von rund vier Minuten und tauschen dann die Rollen. Abgegeben werden der Bogen, der Entscheid der ratsuchenden Person in einem Satz und die Rückmeldung des Gegenübers zu einer Stelle. Gib jeder Rolle eine Rollenkarte mit Frage- und Antwortauftrag:
-
-| Rolle | Frageauftrag | Antwortauftrag |
-|---|---|---|
-| Beratende Person | nach den Angaben fragen und eine Aussage spiegeln («Du sagst, auf dem Plan steht …?»), die offene Frage stellen | den Rat mit Regel, Seite und Folge begründen, mit einem «Wenn …»-Satz weiterführen |
-| Ratsuchende Person (Noor) | zum Rat nachfragen («Und wenn ich mich nicht traue?») | den Fall schildern, eine neue Angabe auf Nachfrage nennen, am Schluss selbst entscheiden |
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Interviewbogen. Danach führen die Paare gleichzeitig ein Beratungsinterview von rund vier Minuten und tauschen dann die Rollen. Abgegeben werden der Bogen, der Entscheid der ratsuchenden Person in einem Satz und die Rückmeldung des Gegenübers zu einer Stelle. Die Rollen verteilst du mit den Rollenkarten (siehe «Rollenkarten» oben). Die beratende Person fragt nach den Angaben, spiegelt eine Aussage («Du sagst, auf dem Plan steht …?»), stellt die offene Frage, begründet den Rat mit Regel, Seite und Folge und führt mit einem «Wenn …»-Satz weiter. Die ratsuchende Person schildert den Fall, fragt zum Rat nach, nennt auf Nachfrage eine neue Angabe und entscheidet am Schluss selbst.
 
 > [!coaching] Beraten heisst nachfragen, nicht übernehmen
 > Achte darauf, dass die beratende Person zuerst fragt und spiegelt, bevor sie rät. Die ratsuchende Person braucht einen echten Auftrag: eine Rückfrage zum Rat stellen und am Schluss sagen, was sie tut. Wer berät, entscheidet nicht für Noor. Die Rückmeldung des Gegenübers nennt eine Beobachtung («Du hast gefragt, ob …») und eine Stelle, die auf dem Bogen geändert wird.

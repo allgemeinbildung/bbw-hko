@@ -116,7 +116,7 @@
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 1.4 | S. 32-33 · Kap. 1.3 | S. 21",
-      "text": "Erklären Sie, was ein Anspruch und was ein Wunsch ist. Ordnen Sie je ein Beispiel aus Ihrem Ferienplan zu.",
+      "text": "Erklären Sie, was ein Anspruch und was ein Wunsch ist. Ordnen Sie je ein Beispiel aus dem Ferienplan auf S. 1 zu.",
       "liefert": "Anspruch und Wunsch getrennt",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
@@ -164,7 +164,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 1.4 | S. 33-34 · eigener Fall",
-      "text": "Prüfen Sie Ihren Ferienplan getrennt: Stimmt der Umfang, und wer entscheidet über das Datum? Schreiben Sie dann eine Bitte an die Berufsbildnerin mit Grund und Rückfrage.",
+      "text": "Prüfen Sie den Ferienplan auf S. 1 getrennt: Stimmt der Umfang, und wer entscheidet über das Datum? Schreiben Sie dann eine Bitte an die Berufsbildnerin mit Grund und Rückfrage.",
       "liefert": "Umfang, Datum und Bitte",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -258,7 +258,7 @@
       },
       {
         "label": "04 Gespräch erproben",
-        "hint": "Zu zweit mit Ihrem Vorschlag aus LF4: Sie bitten mit Beleg, Ihr Gegenüber nennt den Betriebsgrund und fragt zurück. Dann tauschen.",
+        "hint": "Zu zweit mit Ihrem Vorschlag aus LF4: Sie bitten mit Beleg, Ihr Gegenüber fragt zurück. Dann tauschen.",
         "fundstelle": "S. 7"
       },
       {
@@ -271,6 +271,40 @@
       "Merkzettel auf S. 9: Anliegen, Beleg, Rückfrage, Abmachung",
       "Gespräch zu zweit mit Rollenwechsel, Abmachung in einem Satz",
       "Rückmeldung des Gegenübers zu einer Stelle, in einem Satz"
+    ],
+    "rollen": [
+      {
+        "rolle": "Lernende Person",
+        "wer_bin_ich": "Sie sind im 1. Lehrjahr und sprechen mit Ihrer Berufsbildnerin über den Ferienplan.",
+        "was_weiss_ich": "Im Plan stehen fünf Ferienwochen, vier haben einen Eintrag. Für die fünfte wünschen Sie sich den Juli, weil Ihre Familie dann zu den Grosseltern fährt.",
+        "was_will_ich": "Sie wollen die Woche im Juli. Mit Ihrer Berufsbildnerin wollen Sie im Gespräch bleiben.",
+        "wann_gebe_ich_nach": "Wenn Sie den Grund des Betriebs verstanden haben und eine Lösung finden, die für beide passt.",
+        "satzanfaenge": [
+          "Ich wünsche mir …, weil …",
+          "Wie könnten wir …?"
+        ],
+        "haltung": "Sie sind freundlich und klar: Sie sagen, was Sie sich wünschen, und hören dann zu.",
+        "stolpersteine": [
+          "Sie fordern den Juli nicht als Recht.",
+          "Sie verzichten nicht gleich, wenn der Betrieb zögert."
+        ]
+      },
+      {
+        "rolle": "Berufsbildende Person",
+        "wer_bin_ich": "Sie bilden die lernende Person aus und planen die Einsätze. Den Ferienplan schliessen Sie bis Freitag ab.",
+        "was_weiss_ich": "Vier Ferienwochen der lernenden Person sind eingetragen. Im Juli fehlen im Lager schon zwei Kolleginnen, weil sie frei haben.",
+        "was_will_ich": "Das Lager soll im Juli besetzt sein. Sie wollen zuerst hören, warum der Juli für die lernende Person wichtig ist.",
+        "wann_gebe_ich_nach": "Wenn die lernende Person den Engpass ernst nimmt und einen Weg zeigt.",
+        "satzanfaenge": [
+          "Im Juli fehlen im Lager schon …",
+          "Was schlagen Sie vor, damit …?"
+        ],
+        "haltung": "Sie hören zu und sind sachlich, aber Sie müssen den Plan bis Freitag abschliessen.",
+        "stolpersteine": [
+          "Sie sagen nicht gleich Ja oder Nein. Zuerst fragen Sie nach dem Grund.",
+          "Sie bleiben ruhig und werden nicht laut."
+        ]
+      }
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Turnier am Familienfest",
@@ -285,7 +319,7 @@
             },
             {
               "wer": "Trainer",
-              "text": "Dann fehlt mir am Turnier jemand."
+              "text": "Dann fehlt mir jemand."
             },
             {
               "wer": "Ich",
@@ -411,7 +445,7 @@
     {
       "ref": "lm-17-3-3b-schema",
       "fuer": "für Ihre Bitte mit Grund (LF2)",
-      "tun": "Bauen Sie die Bitte als Behauptung, Begründung und Beispiel aus Ihrem Ferienplan."
+      "tun": "Bauen Sie die Bitte als Behauptung, Begründung und Beispiel aus dem Ferienplan auf S. 1."
     },
     {
       "ref": "lm-16-1-diskussion",
@@ -636,15 +670,15 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Laut Lehrmittel gehören die Ferien in den genehmigten Lehrvertrag (S. 28–29); fünf Wochen sind im Plan. Offen ist, ob ich die Woche im Juli bekomme – das frage ich am Donnerstag."
+                "text": "Laut Lehrmittel gehören die Ferien in den genehmigten Lehrvertrag (S. 28–29). Der Kollege hat recht, dass sie im Vertrag stehen; ein Datum nennen die Seiten nicht. Offen ist die Woche im Juli – das frage ich am Donnerstag."
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) eine Regel mit Seite nennt, Umfang und Datum trennt und mit einer offenen Frage endet."
+                "text": "c) eine Regel mit Seite nennt, den Vertragspunkt Ferien vom Datum trennt und mit einer offenen Frage endet."
               }
             ]
           },
-          "anlass": "«Im Ferienplan für das nächste Jahr stehen fünf Ferienwochen, doch meine gewünschte Woche ist wegen der Stellvertretung noch offen.»",
+          "anlass": "«Ferien stehen im Lehrvertrag, die kannst du einfach verlangen.»",
           "fragen": [
             "Was muss der Lehrvertrag zu den Ferien enthalten, und wer prüft und genehmigt ihn? Notieren Sie je eine Aussage mit Seite.",
             "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagen die Seiten nicht zum Datum? Für die Wahl der Woche hilft S. 4."
@@ -822,11 +856,11 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Laut Kanton Zürich stehen die Ferien im genehmigten Lehrvertrag (Abs. 5–6); fünf Wochen sind im Plan. Offen ist die Woche im Juli – das frage ich am Donnerstag."
+                "text": "Laut Kanton Zürich stehen die Ferien im genehmigten Lehrvertrag (Abs. 5–6). Der Kollege hat recht, dass sie im Vertrag stehen; ein Datum fehlt dort. Offen ist die Woche im Juli – das frage ich am Donnerstag."
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) eine Regel mit Absatz nennt, Umfang und Datum trennt und mit einer offenen Frage endet."
+                "text": "c) eine Regel mit Absatz nennt, den Vertragspunkt Ferien vom Datum trennt und mit einer offenen Frage endet."
               },
               {
                 "label": "Mit Ersatzquelle",
@@ -839,10 +873,10 @@
               }
             ]
           },
-          "anlass": "«Im Ferienplan für das nächste Jahr stehen fünf Ferienwochen, doch meine gewünschte Woche ist wegen der Stellvertretung noch offen.»",
+          "anlass": "«Ferien stehen im Lehrvertrag, die kannst du einfach verlangen.»",
           "fragen": [
-            "Was sagt die Quelle darüber, wie die Ferien geregelt werden? Notieren Sie zwei Aussagen mit Absatz.",
-            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagt die Quelle nicht zu Ihrer Wunschwoche? Für die Wahl der Woche hilft S. 4."
+            "Was sagt die Quelle zum Lehrvertrag, und wo kommen die Ferien darin vor? Notieren Sie zwei Aussagen mit Absatz.",
+            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagt die Quelle nicht zur Wunschwoche auf S. 1? Für die Wahl der Woche hilft S. 4."
           ],
           "fragen_hilfen": [
             {
@@ -876,7 +910,7 @@
           "fragen_fertig_wenn": [
             [
               "zwei Aussagen mit Absatz",
-              "Regelung der Ferien beschrieben"
+              "Ferien als Vertragspunkt genannt"
             ],
             [
               "Bekanntes und Offenes getrennt",

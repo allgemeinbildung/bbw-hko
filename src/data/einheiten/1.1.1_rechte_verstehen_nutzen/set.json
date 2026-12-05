@@ -56,13 +56,15 @@
       "begriff": "Anspruch",
       "definition": "Was einer Person nach einer Regel zusteht und was sie einfordern kann.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Mit 17 habe ich Anspruch auf fünf Wochen bezahlte Ferien pro Jahr."
     },
     {
       "begriff": "Ferienanspruch",
       "definition": "Mindestzahl Ferienwochen, die Lernenden pro Jahr zusteht.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Mein Ferienanspruch beträgt fünf Wochen pro Jahr, solange ich unter 20 bin."
     },
     {
       "begriff": "Lehrvertrag",
@@ -74,13 +76,15 @@
       "begriff": "Fundstelle",
       "definition": "Genauer Ort, an dem eine Aussage steht, etwa Seite oder Absatz.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Im Gespräch nenne ich die Fundstelle, damit die Berufsbildnerin die Regel nachlesen kann."
     },
     {
       "begriff": "Spielraum",
       "definition": "Was innerhalb einer Regel noch ausgehandelt werden kann.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Beim Datum der Ferienwoche gibt es einen Spielraum, den die Berufsbildnerin und ich im Gespräch ausloten."
     },
     {
       "begriff": "Rückfrage",
@@ -92,7 +96,8 @@
       "begriff": "Abmachung",
       "definition": "Was beide Seiten im Gespräch vereinbaren.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Nach dem Gespräch schreibt die Berufsbildnerin die Abmachung zum Ferienplan auf."
     },
     {
       "begriff": "Genehmigung",
@@ -126,7 +131,8 @@
       "begriff": "Sachverhalt",
       "definition": "Angaben dazu, was geschah oder geplant ist; im Lehrmittel «Tatbestand».",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Zum Sachverhalt gehört, dass Noors Einsatzplan an einem Werktag zehn Stunden reine Arbeitszeit enthält."
     },
     {
       "begriff": "Rechtslage",
@@ -138,7 +144,8 @@
       "begriff": "Rechtsfolge",
       "definition": "Was die Regel für diese Angaben bedeutet.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Rechtsfolge zeigt, was die Höchstarbeitszeit für Noors Einsatzplan bedeutet."
     },
     {
       "begriff": "Anspruch",
@@ -162,7 +169,8 @@
       "begriff": "Vertrauensperson",
       "definition": "Person, der man vertraut und die bei einem Problem zuhört und hilft.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Noor kann eine Vertrauensperson an der Schule um Hilfe bitten."
     },
     {
       "begriff": "Kantonale Stelle",
