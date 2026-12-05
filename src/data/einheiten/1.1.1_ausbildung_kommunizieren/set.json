@@ -273,11 +273,11 @@
     "schritte": [
       {
         "label": "01 Lage ordnen",
-        "hint": "Übertragen Sie Ihre Notizen zu den vier Botschaften (Heft A, S. 4) auf den Fall: Was ist die Sache, was hört jede Seite heraus?"
+        "hint": "Übertragen Sie Ihre Notizen zu den vier Botschaften (Heft A, S. 3) auf den Fall: Was ist die Sache, was hört jede Seite heraus?"
       },
       {
         "label": "02 Kanäle prüfen",
-        "hint": "Übertragen Sie Ihre Ordnung der Kanäle (Heft B, S. 4) auf den Teamchat: Welcher Kanal wofür, was gehört nicht hinein?"
+        "hint": "Übertragen Sie Ihre Ordnung der Kanäle (Heft B, S. 3) auf den Teamchat: Welcher Kanal wofür, was gehört nicht hinein?"
       },
       {
         "label": "03 Regeln festlegen",
@@ -322,16 +322,16 @@
         "heft": "A",
         "titel": "Ferien gestrichen – wie sage ich es im Betrieb?",
         "inhalte": [
-          "Ihre Notizen zu den vier Botschaften (S. 4)",
-          "Ihr Gesprächsplan: Ich-Botschaft statt Vorwurf (S. 9)"
+          "Ihre Notizen zu den vier Botschaften (S. 3)",
+          "Ihr Gesprächsplan: Ich-Botschaft statt Vorwurf (S. 8)"
         ]
       },
       {
         "heft": "B",
         "titel": "Schnell geteilt – aber sicher und im richtigen Ton?",
         "inhalte": [
-          "Ihre Ordnung der Kanäle: wofür, für wen (S. 4)",
-          "Ihre zwei Nachrichten: Ton und Form je Adressat (S. 9)"
+          "Ihre Ordnung der Kanäle: wofür, für wen (S. 3)",
+          "Ihre zwei Nachrichten: Ton und Form je Adressat (S. 8)"
         ]
       }
     ],

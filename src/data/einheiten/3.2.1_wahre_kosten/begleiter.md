@@ -65,7 +65,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich konsumiere täglich, was
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK1, SK9 (aus A), SK5 (aus A und B) | Auswertung des Offertenblatts (Rezeption) · Nachricht an die Eltern (Produktion) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->5<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->9<!--/hko--> | Fachgespräch, Mini Case schriftlich oder Werkschau mit Transfer-Reflexion |
 
-Die schriftlichen KN-Modi (Rezeption und Produktion schriftlich und bildlich) bereitet der Auftrag auf A2 und A3 vor. Produktion mündlich und Interaktion mündlich führt kein Baustein formal; das Prinzip-Dokument weist diese Lücke aus. Geübt werden beide trotzdem: im Probevortrag zu zweit auf S. 10 von Heft A, mit einer Rückfrage zur Fundstelle einer Kostenzeile. Alle vier SK des Themas T3 kommen vor; SK3 nur in Heft B (eine eigene Lösung für die Geschäftsleitung, etwa weniger Tafeln zum höheren Preis).
+Die schriftlichen KN-Modi (Rezeption und Produktion schriftlich und bildlich) bereitet der Auftrag auf A2 und A3 vor. Produktion mündlich und Interaktion mündlich führt kein Baustein formal; das Prinzip-Dokument weist diese Lücke aus. Geübt werden beide trotzdem: im Probevortrag zu zweit auf S. 9 von Heft A, mit einer Rückfrage zur Fundstelle einer Kostenzeile. Alle vier SK des Themas T3 kommen vor; SK3 nur in Heft B (eine eigene Lösung für die Geschäftsleitung, etwa weniger Tafeln zum höheren Preis).
 
 ### Bewertung: Note nur im KN
 
@@ -78,7 +78,7 @@ Die KN-Rubrik ist der Ausgangspunkt: Jedes Heft übt zwei der vier KN-Kriterien,
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen in jedem Heft auf S. 8 im Kasten «Woran sehe ich das?», die Punkteskala auf S. 10:
+Die Indikatoren stehen in jedem Heft auf S. 7 im Kasten «Woran sehe ich das?», die Punkteskala auf S. 9:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Warum diese Verteilung: Die Kostenzeilen auf dem Preisschild in Heft A zeigen am
 - Bewertet wird nur im KN, und zwar **bi-dimensional**: SuK und Ges als zwei getrennte Noten (Kap. 7).
 
 > [!coaching] KN-Wortlaut im Heft lesen
-> Die Punktebeschreibungen im Heft sind wörtlich die des KN. Darum verlangen sie manchmal mehr, als das Heftprodukt zeigen kann: Beim «Ethischen Prinzip» gibt es 3 Punkte erst, wenn die Frage, wer die Kosten tragen soll, auf einen neuen Fall übertragen wird. Heft B übt diese Übertragung nicht im Kern der Empfehlung, sondern mit einem einzelnen Satz (im Lösungsbild: dieselbe Frage beim Kaffee für die Pausenecke) und über die Plus-Aufgabe auf S. 10. Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile: Sagt die Empfehlung, wer bei der gewählten Tafel draufzahlt und wer das tragen soll, sind 2 Punkte erreicht; 3 Punkte gibt es erst mit dem Schritt auf einen zweiten Fall.
+> Die Punktebeschreibungen im Heft sind wörtlich die des KN. Darum verlangen sie manchmal mehr, als das Heftprodukt zeigen kann: Beim «Ethischen Prinzip» gibt es 3 Punkte erst, wenn die Frage, wer die Kosten tragen soll, auf einen neuen Fall übertragen wird. Heft B übt diese Übertragung nicht im Kern der Empfehlung, sondern mit einem einzelnen Satz (im Lösungsbild: dieselbe Frage beim Kaffee für die Pausenecke) und über die Plus-Aufgabe auf S. 9. Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile: Sagt die Empfehlung, wer bei der gewählten Tafel draufzahlt und wer das tragen soll, sind 2 Punkte erreicht; 3 Punkte gibt es erst mit dem Schritt auf einen zweiten Fall.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Weder die Hefte noch der gemeinsame Auftrag ergeben eine Note; die Note entsteht nur im KN. Eine Gewichtung des Auftrags wäre ein eigener Entscheid, für diese Einheit ist keiner getroffen.
@@ -130,12 +130,12 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–4 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4, Preisschild beginnen<!--/hko--> | Heft A, S. 5–8 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Preisschild und Sprechtext fertig, Probevortrag zu zweit, Kriterien, Abschluss<!--/hko--> | Heft A, S. 9–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Preis und Rechnung)<!--/hko--> | Heft B, S. 1–4 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit, Empfehlung beginnen<!--/hko--> | Heft B, S. 5–8 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Empfehlung fertig, Rückmeldung, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 9–12 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–3 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4, Preisschild beginnen<!--/hko--> | Heft A, S. 4–7 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Preisschild und Sprechtext fertig, Probevortrag zu zweit, Kriterien, Abschluss<!--/hko--> | Heft A, S. 8–11 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Preis und Rechnung)<!--/hko--> | Heft B, S. 1–3 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit, Empfehlung beginnen<!--/hko--> | Heft B, S. 4–7 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Empfehlung fertig, Rückmeldung, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 8–11 |
 | 3 | 1 | Situation lesen, Preis pro Jahr mit Strom rechnen, Offertenblatt auswerten, Preisunterschied erklären (Schritte 01–03) | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Nachricht an die Eltern, Selbsteinschätzung (Schritte 04–05) | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -146,12 +146,12 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–4 |
-| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 5–7 |
-| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 8–9 |
-| 4 | Prüfen und überarbeiten (Heft A mit Probevortrag, Heft B mit Rückmeldung an ein anderes Tandem), Begriffsnetz, Rückblick | S. 10–12 |
+| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–3 |
+| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 4–6 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
+| 4 | Prüfen und überarbeiten (Heft A mit Probevortrag, Heft B mit Rückmeldung an ein anderes Tandem), Begriffsnetz, Rückblick | S. 9–11 |
 
-Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Abschluss (S. 11–12) zuerst weg, und das Begriffsnetz wird zur Hausaufgabe.
+Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Abschluss (S. 10–11) zuerst weg, und das Begriffsnetz wird zur Hausaufgabe.
 
 > [!hinweis] Wozu der Puffer da ist
 > Der Puffer fängt Absenzen, Nachholarbeit und gestaffelte Fachgespräche auf. Fehlt er, fällt zuerst die Rückmeldelektion des Auftrags weg — genau die Lektion, die den Auftrag zur Generalprobe macht. Plane ihn darum nicht im Voraus mit Stoff.
@@ -160,7 +160,7 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der A
 > Ein Fachgespräch dauert laut KN-Blatt 30–35 Minuten pro Person, davon 15 Minuten Vorbereitung, die mehrere Lernende gleichzeitig machen können. Das Gespräch selbst (15–20 Minuten) führst du einzeln: Bei 20 Lernenden sind das fünf bis knapp sieben Stunden — das passt nicht in zwei Lektionen. Wählst du das Fachgespräch, staffle die Gespräche ab der Rückmeldelektion des Auftrags und in den KN-Lektionen samt Puffer, während die übrigen Lernenden am Auftrag oder an ihrer Verbesserung arbeiten. Mini Case (45–60 Minuten) und Werkschau passen in die zwei KN-Lektionen.
 
 > [!warnung] Probevortrag (Heft A) und Schreiben zu zweit (Heft B) brauchen Zeit im Zimmer
-> **Heft A:** Ein Durchgang dauert rund drei Minuten (60–90 Sekunden Sprechtext, eine Rückfrage mit Antwort, kurze Notiz), mit Rollenwechsel rund sechs Minuten je Paar. Alle Paare sprechen gleichzeitig, das passt in den Block S. 8–10. Lässt du alle vor der Klasse vortragen, brauchen 20 Lernende rund eine Stunde — dann nur drei, vier Freiwillige im Plenum, die übrigen zu zweit. **Heft B:** Der schriftliche Rollentausch in LF4 hat vier Schreibgänge (Empfehlung, Einwand, Antwort, dann getauscht) und füllt den Block S. 7 ganz. Empfehlung zu zweit, Rückmeldung an ein anderes Tandem und Überarbeitung brauchen den ganzen Block S. 8–10; die Rückmeldung setzt voraus, dass zwei Tandems gleichzeitig fertig sind. Lass früh fertige Tandems sich gegenseitig zurückmelden, oder verlege die Rückmeldung an den Anfang der nächsten Lektion.
+> **Heft A:** Ein Durchgang dauert rund drei Minuten (60–90 Sekunden Sprechtext, eine Rückfrage mit Antwort, kurze Notiz), mit Rollenwechsel rund sechs Minuten je Paar. Alle Paare sprechen gleichzeitig, das passt in den Block S. 7–9. Lässt du alle vor der Klasse vortragen, brauchen 20 Lernende rund eine Stunde — dann nur drei, vier Freiwillige im Plenum, die übrigen zu zweit. **Heft B:** Der schriftliche Rollentausch in LF4 hat vier Schreibgänge (Empfehlung, Einwand, Antwort, dann getauscht) und füllt den Block S. 6 ganz. Empfehlung zu zweit, Rückmeldung an ein anderes Tandem und Überarbeitung brauchen den ganzen Block S. 7–9; die Rückmeldung setzt voraus, dass zwei Tandems gleichzeitig fertig sind. Lass früh fertige Tandems sich gegenseitig zurückmelden, oder verlege die Rückmeldung an den Anfang der nächsten Lektion.
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
@@ -168,23 +168,23 @@ Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz | — | S. 1–2: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel-Kapitel ansehen | mit: Kurzeintrag der Quelle (QR auf S. 5) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte; Heft B mit «Stimmen aus der Klasse» | — | S. 3–4: 15–25 (20) |
+| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz | — | S. 1: 5–15 (10) |
+| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel-Kapitel ansehen | mit: Kurzeintrag der Quelle (QR auf S. 4) | |
+| 3 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte; Heft B mit «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
 | 4 | Anwenden | LF2 mit Karte; Heft A: Preis pro Nutzungsjahr · Heft B: Summen, Stückzahlen, «Stimmen aus der Klasse» | — | |
-| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 20–30 (25) |
+| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
 | 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4; Heft B: schriftlicher Rollentausch zu zweit mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–10: 30–60 (45) |
+| 7 | Beurteilen | LF4; Heft B: schriftlicher Rollentausch zu zweit mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
 | 9 | Arbeitsfläche | Heft A: Preisschild und Sprechtext skizzieren · Heft B: Empfehlung zu zweit, Feld für die Rückmeldung | — | |
 | 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit · Heft B: Rückmeldung an ein anderes Tandem | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 11–12: 15–25 (20) |
+| 11 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 10–11: 15–25 (20) |
 | 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Preisschild, Sprechtext und Probevortrag, in Heft B Empfehlung, Rückmeldung an ein anderes Tandem und Überarbeitung in denselben 45 Minuten. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Preisschild, Sprechtext und Probevortrag, in Heft B Empfehlung, Rückmeldung an ein anderes Tandem und Überarbeitung in denselben 45 Minuten. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 5 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 8, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. Die Teile auf S. 2 der Hefte schneiden erst nach LF2; beginne darum, wo es geht, schon in Lektion 1 mit dem Lehrmittel-Abschnitt oder dem ersten Ansehen der Quelle. Läuft der Produktblock in Lektion 3 über — in Heft B eher als in Heft A —, fällt der Abschluss weg, oder du gibst dem Heft eine vierte Lektion.
+> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. Die Teile auf S. 1 der Hefte schneiden erst nach LF2; beginne darum, wo es geht, schon in Lektion 1 mit dem Lehrmittel-Abschnitt oder dem ersten Ansehen der Quelle. Läuft der Produktblock in Lektion 3 über — in Heft B eher als in Heft A —, fällt der Abschluss weg, oder du gibst dem Heft eine vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -196,9 +196,9 @@ Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selbe
 |---|---|
 | Situation, Leitfrage, Spannungsfeld, Persona, Zahlen | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Fundzeilen, Brücke, Lösung |
 | LF1 und LF2 mit Wörtern, Karten, Stimmen und Lösungen | LF4: Pol-Typ, Text (in Heft A), Hilfen, Stimmen, Lösung |
-| Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 8 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
+| Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 7 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
 | Karten zu LF1, LF2, LF4 und zum Produkt | Karte zu LF3 (ohne: SQ3R · mit: Stichwortnotizen) |
-| Begriffsnetz mit drei Ästen, Glossar-Kern, Rückblick, Checkliste | Denkhilfe auf S. 7 (ohne) bzw. Vertiefung auf S. 12 (mit) · zwei leere Knoten und Glossarbegriffe je Spur |
+| Begriffsnetz mit drei Ästen, Glossar-Kern, Rückblick, Checkliste | Denkhilfe auf S. 6 (ohne) bzw. Vertiefung auf S. 11 (mit) · zwei leere Knoten und Glossarbegriffe je Spur |
 | Gemeinsamer Auftrag, KN | die Stütze für die Grundanforderung (80 %): Brücke und Satzanfänge je Spur |
 
 ### Die Spuren in dieser Einheit
@@ -209,22 +209,22 @@ Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selbe
 | LF3, Spur mit Medien | Quelle: Erklärclip von SRF Kids «Clip und klar!» (2023), 00:23–03:59; a) je eine Folge des Rohstoffabbaus für Menschen und für die Umwelt, mit Ort und Zeitmarke, b) wer sie trägt, welche Möglichkeit von S. 1 sie verringert, was der Beitrag nicht sagt | Quelle: Beitrag der Tagesschau (März 2026), 00:27–03:12; a) drei Beteiligte mit Zeitmarke und was sie vom Preis haben, b) passt der Preisgrund des Lieferanten, wer trägt bei 2.40 die fehlenden Kosten, was fehlt |
 | LF4, Pol-Typ ohne Medien | Modell ↔ eigener Fall (Vermeiden, Vermindern, Verwerten nach S. 41 gegen das Handy auf S. 1) | Position ↔ Gegenposition (höherer Preis mit weniger Tafeln gegen die günstigste Tafel für alle) |
 | LF4, Pol-Typ mit Medien | Lehrmittel ↔ Quelle (S. 41 setzt beim Abfall an, der Beitrag beim Abbau) | Position ↔ Gegenposition (wie ohne Medien) |
-| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten (Videos) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten (Artikel und Video) |
+| Kasten (Denkhilfe S. 6 · Vertiefung S. 11) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten (Videos) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten (Artikel und Video) |
 | Karte zu LF3 | ohne: «Lesen in fünf Schritten (SQ3R)» — eine dichte Lehrmittelseite wird überflogen, befragt und gezielt gelesen · mit: «Stichwortnotizen» — beim Video wird angehalten und notiert | ohne: «Lesen in fünf Schritten (SQ3R)» · mit: «Stichwortnotizen» |
 
 In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spuren unterscheiden sich dort nur in den Hilfen, in einer Stimme, im Erwartungshorizont (mit Medien stützt eine Stelle des Beitrags die Empfehlung) und im Kasten. In Heft A unterscheiden sich die zwei LF4 im Text: Ohne Medien prüfen die Lernenden die drei Möglichkeiten mit dem Modell von S. 41 und zeigen seine Grenze, mit Medien stellen sie S. 41 gegen die Folgen des Abbaus aus dem Beitrag.
 
 ### Spur ohne Medien
 
-- **LF3** arbeitet mit einem Lehrmittel-Abschnitt: Der Kasten «Lehrmittel-Abschnitt» auf S. 5 nennt Kapitel, Seite und Thema, der Auftrag darunter sagt, welcher Abschnitt zu lesen ist (Heft A: «Globalisierung der Umwelt», S. 279; Heft B: «Politische Instrumente», S. 233). Frage a) wird in Fundzeilen aus dieser Seite beantwortet, b) am eigenen Fall; c) auf S. 6 verbindet beides mit der Brücke (Satzanfänge mit Seitenzahl).
-- **LF4** stellt zwei Pole ohne Medium gegenüber; auf S. 7 hilft eine **Denkhilfe** in Fundzeilen (Heft A: Möglichkeit · Vermeidet welche Kosten · Nachteil für mich; Heft B: Tafel · Wer zahlt mehr · Wer trägt Kosten).
+- **LF3** arbeitet mit einem Lehrmittel-Abschnitt: Der Kasten «Lehrmittel-Abschnitt» auf S. 4 nennt Kapitel, Seite und Thema, der Auftrag darunter sagt, welcher Abschnitt zu lesen ist (Heft A: «Globalisierung der Umwelt», S. 279; Heft B: «Politische Instrumente», S. 233). Frage a) wird in Fundzeilen aus dieser Seite beantwortet, b) am eigenen Fall; c) auf S. 5 verbindet beides mit der Brücke (Satzanfänge mit Seitenzahl).
+- **LF4** stellt zwei Pole ohne Medium gegenüber; auf S. 6 hilft eine **Denkhilfe** in Fundzeilen (Heft A: Möglichkeit · Vermeidet welche Kosten · Nachteil für mich; Heft B: Tafel · Wer zahlt mehr · Wer trägt Kosten).
 - **Warum:** Die Spur ist kein Notbehelf, sondern Differenzierung — mehr Struktur, weniger Material, alle Fachaussagen aus dem Lehrmittel. Sie eignet sich für Klassen ohne Geräte und für Lernende, die mehr Gerüst brauchen. Zugeständnis: Das Lehrmittel nennt keine Handy-Rohstoffe und nichts zu Kakao; die Lernenden übertragen eine allgemeine Aussage auf den Fall und kennzeichnen das als Deutung.
 
 ### Spur mit Medien
 
-- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 2, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 5, b) und c) auf S. 6. In beiden Heften ist die Quelle ein Video; die Lernenden notieren zu jedem Fund die Zeitmarke, in den Antworten dazu das Jahr.
+- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 1, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5. In beiden Heften ist die Quelle ein Video; die Lernenden notieren zu jedem Fund die Zeitmarke, in den Antworten dazu das Jahr.
 - **LF4** bezieht die Quelle ein: In Heft A steht S. 41 gegen die Folgen des Abbaus laut Beitrag, in Heft B darf eine Stelle des Beitrags die Empfehlung stützen.
-- **S. 12** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu sehen oder zu lesen ist, stellt eine eigene Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
+- **S. 11** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu sehen oder zu lesen ist, stellt eine eigene Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
 
 ### Welche Spur wann
 
@@ -281,7 +281,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spur
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Preisschild, auf Papier skizziert oder digital: oben der sichtbare Preis, darunter drei Zeilen mit Kosten, die nicht im Preis stehen (je mit Fundstelle und wer sie trägt), eine Zeile «Preis pro Nutzungsjahr», unten die Möglichkeit, die Sie empfehlen. Dazu ein Sprechtext von 60–90 Sekunden mit Einstieg, drei Aussagen und Ihrer Position in Ich-Form, die auch die andere Seite nennt. Eine Aufnahme mit dem eigenen Gerät ist freiwillig; ohne Aufnahme tragen Sie den Sprechtext vor. Im Probevortrag zu zweit beantworten Sie eine Rückfrage.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie die Fachbegriffe für die Kostenzeilen: Nachhaltigkeit, drei Aspekte (LF1).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Preis pro Jahr rechnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Setzen Sie den Preis pro Nutzungsjahr aufs Preisschild; ordnen Sie die Möglichkeiten (LF2).<!--/hko-->
@@ -292,39 +292,39 @@ Die fünf Schritte auf S. 8:
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Zweites Preisschild mit drei Kostenzeilen (Skizze S. 9 oder digital)
+- Zweites Preisschild mit drei Kostenzeilen (Skizze S. 8 oder digital)
 - Sprechtext von 60–90 Sekunden, aufgenommen oder vorgetragen
 - Notiz des Gegenübers: Rückfrage und ob die Antwort trägt
 <!--/hko-->
 
 ### Rollenkarten
 
-- **Wann verteilen:** beim Probevortrag (Schritt 05, S. 10), sobald das Preisschild und der Sprechtext stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** beim Probevortrag (Schritt 05, S. 9), sobald das Preisschild und der Sprechtext stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
 - **Zwei Karten:** «Vortragende Person» und «Zuhörende Person». Jede Person liest nur ihre Karte; nach dem ersten Durchgang tauschen die zwei Personen Karte und Rolle.
 - **Beobachten:** Stellt die zuhörende Person genau eine Rückfrage zur Herkunft einer Angabe und notiert sie, ob die Antwort trägt? Antwortet die vortragende Person mit Seite oder Zeitmarke statt mit «Das weiss man doch»? Die Karten nennen bewusst weder eine richtige Möglichkeit noch eine fertige Rückfrage.
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in einem Satz fest: Welche Möglichkeit nehme ich? Die meisten wählen hier aus dem Bauch heraus — das neue Gerät, weil es üblich ist, oder den Akku, weil er am billigsten aussieht. Die erste Antwort kommt auf S. 12 zurück; darum nicht überspringen.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in einem Satz fest: Welche Möglichkeit nehme ich? Die meisten wählen hier aus dem Bauch heraus — das neue Gerät, weil es üblich ist, oder den Akku, weil er am billigsten aussieht. Die erste Antwort kommt auf S. 11 zurück; darum nicht überspringen.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt (zweites Preisschild mit Sprechtext), Weg durch die Leitfragen (LF1 Fachbegriffe, LF2 Preis pro Nutzungsjahr und Möglichkeiten, LF3 Kostenzeile mit Fundstelle, LF4 Möglichkeit fürs Preisschild), Übersicht in drei Teilen und die Kapitel 9.3, 1.5 und 11.2. In der Medien-Spur steht hier der Kurzeintrag der Quelle.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt (zweites Preisschild mit Sprechtext), Weg durch die Leitfragen (LF1 Fachbegriffe, LF2 Preis pro Nutzungsjahr und Möglichkeiten, LF3 Kostenzeile mit Fundstelle, LF4 Möglichkeit fürs Preisschild), Übersicht in drei Teilen und die Kapitel 9.3, 1.5 und 11.2. In der Medien-Spur steht hier der Kurzeintrag der Quelle.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt, was Nachhaltigkeit heisst und welche drei Aspekte sie hat (Kap. 9.3, S. 231), und worauf nachhaltiger Konsum achtet: Produktion, Arbeitsbedingungen im Herkunftsland, Transportwege (Kap. 1.5, S. 37); je Aspekt ein Beispiel vom Handy auf S. 1. Die Box «Wörter für diese Seite» erklärt Akku, generalüberholt, Abo und Jugendtreff; die Karte «Einen Begriff erklären» hilft beim Formulieren. Statt «Stimmen aus der Klasse» steht hier «Fertig, wenn …».
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, was Nachhaltigkeit heisst und welche drei Aspekte sie hat (Kap. 9.3, S. 231), und worauf nachhaltiger Konsum achtet: Produktion, Arbeitsbedingungen im Herkunftsland, Transportwege (Kap. 1.5, S. 37); je Aspekt ein Beispiel vom Handy auf S. 1. Die Box «Wörter für diese Seite» erklärt Akku, generalüberholt, Abo und Jugendtreff; die Karte «Einen Begriff erklären» hilft beim Formulieren. Statt «Stimmen aus der Klasse» steht hier «Fertig, wenn …».
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt drei Rechnungen (Preis pro Nutzungsjahr), die Zuordnung der drei Möglichkeiten und der zwei alten Handys zu Vermeiden, Vermindern und Verwerten und die Frage, wer nach S. 41 die Entsorgung zahlt (Verursacherprinzip, Kap. 1.5, S. 41; Elektroschrott wird gesammelt und recycelt, S. 39). Die Karte «Beträge schätzen und umrechnen» zeigt die Teilung an einem anderen Fall.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 verlangt drei Rechnungen (Preis pro Nutzungsjahr), die Zuordnung der drei Möglichkeiten und der zwei alten Handys zu Vermeiden, Vermindern und Verwerten und die Frage, wer nach S. 41 die Entsorgung zahlt (Verursacherprinzip, Kap. 1.5, S. 41; Elektroschrott wird gesammelt und recycelt, S. 39). Die Karte «Beträge schätzen und umrechnen» zeigt die Teilung an einem anderen Fall.
 
 > [!coaching] LF1 und LF2
 > Bestehe in LF1 auf allen drei Aspekten: Viele nennen nur den ökologischen und halten «nachhaltig» für «gut für die Umwelt». Frag zurück: «Wer verdient an deinem Handy, und wer arbeitet dafür?» — damit kommen der ökonomische und der soziale Aspekt. In LF2 hilft die Frage: «Was ist bei jeder Möglichkeit schon bezahlt, was kommt neu dazu?» Der Akku verlängert ein Gerät, das schon da ist; die 44.50 Franken sind darum Kosten pro **zusätzliches** Jahr, die 63 Franken beim generalüberholten Gerät eine Obergrenze, weil es mindestens drei Jahre hält.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation, dass die meisten in der Klasse alle zwei Jahre wechseln. Die Leitfrage von LF3 führt den Begriff «externe Kosten» ein — eine Heftdefinition, gestützt auf die Frage in Kap. 2.7, S. 80, keine Definition des Lehrmittels. Frage a) steht auf S. 5 in Fundzeilen, b) und c) auf S. 6; c) liefert die Kostenzeile mit Fundstelle und Träger für das Preisschild (Schritt 03).
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation, dass die meisten in der Klasse alle zwei Jahre wechseln. Die Leitfrage von LF3 führt den Begriff «externe Kosten» ein — eine Heftdefinition, gestützt auf die Frage in Kap. 2.7, S. 80, keine Definition des Lehrmittels. Frage a) steht auf S. 4 in Fundzeilen, b) und c) auf S. 5; c) liefert die Kostenzeile mit Fundstelle und Träger für das Preisschild (Schritt 03).
 
 - *Spur ohne Medien:* Kap. 11.2, S. 279, Abschnitt «Globalisierung der Umwelt». a) verlangt zwei Folgen unseres Konsums in anderen Ländern mit Seite (Umweltbelastung neben Ressourcenverbrauch; Schäden an Wald und Boden in Schwellenländern, deren Gründe oft in unserem Konsum liegen) und den Grund, warum ein Land das schwer allein löst (Wettbewerbsnachteil bei strengeren Gesetzen); Fundzeilen Folge · Wo · Seite. b) überträgt das auf das neue Gerät: Rohstoffe aus anderen Ländern, Schäden dort, nicht von der Käuferin bezahlt (Deutung). Im Lehrmittel steht **nicht**: welche Rohstoffe in einem Handy stecken, aus welchen Ländern, unter welchen Arbeitsbedingungen. Karte: «Lesen in fünf Schritten (SQ3R)», weil eine dichte Seite überflogen, befragt und gezielt gelesen wird.
 - *Spur mit Medien:* Erklärclip von SRF Kids «Clip und klar!» (2023), Ausschnitt 00:23–03:59, zweimal ansehen. a) verlangt je eine Folge für Menschen und für die Umwelt, mit Ort und Zeitmarke (zwei Fundzeilen Folge · Ort · Zeitmarke), etwa Krater und vergiftete Böden beim Kupfer in Chile (01:10–01:39), einsturzgefährdete Gruben und Kinderarbeit beim Kobalt im Kongo (01:40–02:06), schlecht geschützte, schlecht bezahlte Arbeit (02:18–02:32), Fabriken in Asien mit giftigen Stoffen (03:04–03:27). b) fragt, wer diese Kosten trägt, welche Möglichkeit von S. 1 sie verringert und was der Beitrag nicht sagt (keine Preise, keine Entsorgung). Die Box «Wörter zur Quelle» erklärt Kobalt, Grube, Krater und Chemikalien. Karte: «Stichwortnotizen», weil beim Video angehalten und notiert wird.
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt die Möglichkeit fürs Preisschild — Akku tauschen, generalüberholtes Gerät oder neues Gerät — mit Zuordnung nach S. 41, einem Nachteil und einem Entscheid. Alle drei sind begründbar; die Lösung zeigt zwei gleichwertige Beispiele. Karte: «3B-Schema» für die Begründung.
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 verlangt die Möglichkeit fürs Preisschild — Akku tauschen, generalüberholtes Gerät oder neues Gerät — mit Zuordnung nach S. 41, einem Nachteil und einem Entscheid. Alle drei sind begründbar; die Lösung zeigt zwei gleichwertige Beispiele. Karte: «3B-Schema» für die Begründung.
 
 - *Spur ohne Medien:* Modell gegen eigenen Fall — die Lernenden prüfen jede Möglichkeit mit Vermeiden, Vermindern, Verwerten (S. 41) und zeigen, wo das Modell nicht reicht (es ordnet Abfall, sagt aber nichts zu den Rohstoffen eines neuen Akkus oder zur Qualität eines gebrauchten Geräts). Die Denkhilfe (Möglichkeit · Vermeidet welche Kosten · Nachteil für mich) wird vor dem Schreiben ausgefüllt, mindestens zwei Zeilen.
-- *Spur mit Medien:* Lehrmittel gegen Quelle — S. 41 setzt beim Abfall an, der Beitrag beim Abbau; wer weniger neue Geräte braucht, verringert beides. Erwartet ist, dass das Kobalt im Akku (01:40–01:46) als Nachteil des Akkutauschs auftaucht. Der Kasten «Vertiefung» steht auf S. 12 und ist freiwillig.
+- *Spur mit Medien:* Lehrmittel gegen Quelle — S. 41 setzt beim Abfall an, der Beitrag beim Abbau; wer weniger neue Geräte braucht, verringert beides. Erwartet ist, dass das Kobalt im Akku (01:40–01:46) als Nachteil des Akkutauschs auftaucht. Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video 00:04–04:33) — wer das Recycling bezahlt
 > Erwartet: Laut Beitrag (2024) steckt der vorgezogene Recyclingbeitrag schon im Kaufpreis (00:17–00:21), bei einem Handy 10 Rappen (01:59); er bezahlt Firmen, die den Elektroschrott zerlegen (00:23–00:26), und deckt Sammeln und Transport (01:54–01:57). Bei Geräten, die über Online-Plattformen ohne diesen Beitrag kommen, trägt die Recycling-Organisation die Kosten (03:13–03:22); am Ende dürften alle Kundinnen und Kunden mehr bezahlen (04:29–04:31). Das passt zum Verursacherprinzip (Kap. 1.5, S. 41) — und zeigt, dass ein Teil der Entsorgung **doch** im Preis steht.
@@ -337,18 +337,18 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Kostenzeile mit Träger und Fundstelle
 > Eine gute Kostenzeile hat drei Teile: was fehlt (eine Folge von Herstellung oder Entsorgung), wo das steht (Seite oder Zeitmarke mit Jahr) und wer es trägt (Arbeitende, Umwelt dort, spätere Generationen). Schwach: «+ Umwelt kaputt» — kein Ort, kein Beleg, kein Träger. Gelungen: «+ Kobalt für den Akku aus Gruben im Kongo, teils mit Kinderarbeit (Beitrag, 01:40–02:06, 2023) – tragen die Arbeitenden dort.» In LF4 bestehst du darauf, dass auch die Möglichkeit, die am billigsten ist, einen Nachteil hat.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7), Schritt 05 ist der Probevortrag. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (ein Wasserkocher für 19 Franken): Es zeigt die Form — sichtbarer Preis, Preis pro Jahr mit Annahme, drei Kostenzeilen mit Platzhalter für die Fundstelle und Träger, darunter Möglichkeit und zwei Sätze Sprechtext —, nicht die Lösung und keine Weltzahl. Die mögliche Lösung zum Handy steht im Dokument **«Lösungen»**; zeig sie erst, wenn das eigene Preisschild steht.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6), Schritt 05 ist der Probevortrag. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (ein Wasserkocher für 19 Franken): Es zeigt die Form — sichtbarer Preis, Preis pro Jahr mit Annahme, drei Kostenzeilen mit Platzhalter für die Fundstelle und Träger, darunter Möglichkeit und zwei Sätze Sprechtext —, nicht die Lösung und keine Weltzahl. Die mögliche Lösung zum Handy steht im Dokument **«Lösungen»**; zeig sie erst, wenn das eigene Preisschild steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht das Preisschild als Skizze (oder digital): oben der sichtbare Preis, drei Kostenzeilen mit Fundstelle und Träger, eine Zeile «Preis pro Nutzungsjahr», unten die empfohlene Möglichkeit; darunter Linien für den Sprechtext. Die Karte darunter ist «Aufbau eines Statements»: mit einer Frage ans Publikum einsteigen, drei Kosten mit Fundstelle nennen, mit der Empfehlung schliessen. Organisation: Jede Person gestaltet ihr eigenes Preisschild; der Probevortrag auf S. 10 läuft zu zweit. Eine Aufnahme mit dem eigenen Gerät ist freiwillig und geht direkt an dich, **nichts wird auf eine Plattform geladen**; ohne Aufnahme wird der Sprechtext vorgetragen.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht das Preisschild als Skizze (oder digital): oben der sichtbare Preis, drei Kostenzeilen mit Fundstelle und Träger, eine Zeile «Preis pro Nutzungsjahr», unten die empfohlene Möglichkeit; darunter Linien für den Sprechtext. Die Karte darunter ist «Aufbau eines Statements»: mit einer Frage ans Publikum einsteigen, drei Kosten mit Fundstelle nennen, mit der Empfehlung schliessen. Organisation: Jede Person gestaltet ihr eigenes Preisschild; der Probevortrag auf S. 9 läuft zu zweit. Eine Aufnahme mit dem eigenen Gerät ist freiwillig und geht direkt an dich, **nichts wird auf eine Plattform geladen**; ohne Aufnahme wird der Sprechtext vorgetragen.
 
 > [!coaching] Probevortrag zu zweit
 > Gib die Struktur vor: Person 1 trägt den Sprechtext vor (60–90 Sekunden), Person 2 hört mit einem Auftrag zu — sie stellt genau eine Rückfrage, woher eine Angabe auf dem Preisschild stammt, und notiert, ob die Antwort trägt. Dann wechseln die Rollen. Zuhören heisst hier: die Kostenzeile finden, an der Fundstelle oder Träger fehlen. Die vortragende Person antwortet in Ich-Form mit Seite oder Zeitmarke; «Das weiss man doch» trägt nicht. Die Notiz des Gegenübers ist Teil der Abgabe; einen eigenen Bewertungsbogen für den Vortrag gibt es nicht, die Rückmeldung läuft über die zwei Kriterien.
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05: Probevortrag zu zweit, danach schätzen sich die Lernenden auf der Punkteskala der zwei Kriterien ein (Spalte «Selbst»), überarbeiten eine Stelle und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (ein zweites Schild für die Möglichkeit, die sie nicht empfehlen).
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Probevortrag zu zweit, danach schätzen sich die Lernenden auf der Punkteskala der zwei Kriterien ein (Spalte «Selbst»), überarbeiten eine Stelle und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (ein zweites Schild für die Möglichkeit, die sie nicht empfehlen).
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Jeder Begriff des Hefts ist ein Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Ast «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff ihrer Spur ein. Darunter erklärt das Glossar dieselben Begriffe, dazu die Begriffe der Spur.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Jeder Begriff des Hefts ist ein Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Ast «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff ihrer Spur ein. Darunter erklärt das Glossar dieselben Begriffe, dazu die Begriffe der Spur.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check mit zwei Fragen (was der Preis eines neuen Handys nicht zeigt und wer diese Kosten trägt; wann länger nutzen wenig spart), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Kosten zeigen, die nicht im Preis stehen · Preis pro Nutzungsjahr rechnen · Mir noch unklar*. Der gemeinsame Auftrag greift auf S. 3, 4 und 6 zurück (Kasten auf A1); das Heft bleibt darum bei den Lernenden.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check mit zwei Fragen (was der Preis eines neuen Handys nicht zeigt und wer diese Kosten trägt; wann länger nutzen wenig spart), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Kosten zeigen, die nicht im Preis stehen · Preis pro Nutzungsjahr rechnen · Mir noch unklar*. Der gemeinsame Auftrag greift auf S. 2, 3 und 5 zurück (Kasten auf A1); das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -421,7 +421,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein Preisschild mit sichtbarem Preis, drei Kostenzeilen mit Fundstelle und Träger, Preis pro Nutzungsjahr und Möglichkeit, dazu ein Sprechtext von 60–90 Sekunden in Ich-Form, der die andere Seite nennt, und der Probevortrag mit einer beantworteten Rückfrage. Als Stütze dienen das Beispiel auf S. 8 (Preisschild für einen Wasserkocher), die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** Die Lernenden gestalten ein zweites Schild für die Möglichkeit, die sie nicht empfehlen, und vergleichen die zwei Preise pro Jahr — so wird sichtbar, dass sie die Gegenseite kennen, und genau das verlangt «Position / Werthaltung» für 3 Punkte.
+> **80 % (alle):** ein Preisschild mit sichtbarem Preis, drei Kostenzeilen mit Fundstelle und Träger, Preis pro Nutzungsjahr und Möglichkeit, dazu ein Sprechtext von 60–90 Sekunden in Ich-Form, der die andere Seite nennt, und der Probevortrag mit einer beantworteten Rückfrage. Als Stütze dienen das Beispiel auf S. 7 (Preisschild für einen Wasserkocher), die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** Die Lernenden gestalten ein zweites Schild für die Möglichkeit, die sie nicht empfehlen, und vergleichen die zwei Preise pro Jahr — so wird sichtbar, dass sie die Gegenseite kennen, und genau das verlangt «Position / Werthaltung» für 3 Punkte.
 
 ## 4. Herausforderung B — Einen Preis anhand seiner Kosten beurteilen
 
@@ -459,7 +459,7 @@ Die fünf Schritte auf S. 8:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Zu zweit schreiben Sie eine Empfehlung von 120–160 Wörtern: Anrede, Empfehlung, Beurteilung des Preises mit zwei Grössen (Herstellung, Transport, Angebot und Nachfrage) und einer Zahl aus LF2, wer die Kosten trägt, die nicht im Preis stehen, ein Einwand mit Antwort, eine eigene Lösung, beide Namen. Dann schreiben Sie einem anderen Tandem eine Rückmeldung in 3–4 Sätzen und überarbeiten eine Stelle Ihrer Empfehlung.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Preis und Kosten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Angebote durchrechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Summen, Stückzahlen und den Preisgrund des Lieferanten.<!--/hko-->
@@ -477,32 +477,32 @@ Die fünf Schritte auf S. 8:
 
 ### Rollenkarten
 
-- **Wann verteilen:** bei LF4 (S. 7) die Karten «Empfehlende Person» und «Person mit dem Einwand», sobald Person 1 ihre Empfehlung mit einer Zahl notiert hat — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Die dritte Karte, «Rückmeldendes Tandem», erst bei Schritt 05 (S. 10), wenn zwei Tandems ihre Empfehlung fertig haben. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** bei LF4 (S. 6) die Karten «Empfehlende Person» und «Person mit dem Einwand», sobald Person 1 ihre Empfehlung mit einer Zahl notiert hat — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Die dritte Karte, «Rückmeldendes Tandem», erst bei Schritt 05 (S. 9), wenn zwei Tandems ihre Empfehlung fertig haben. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
 - **Drei Karten:** Jede Person liest nur ihre Karte. Nach dem ersten Durchgang (Empfehlung, Einwand, Antwort) tauschen die zwei Personen Karte und Rolle. Die Karte des rückmeldenden Tandems gilt für beide Personen dieses Tandems.
 - **Beobachten:** Trifft der Einwand die schwächste Stelle (Budget oder die Frage, wer die Kosten trägt), und nimmt die Antwort ihn auf, statt auszuweichen? Hält die Person mit dem Einwand ihre Grenze — ein Einwand, nicht mehrere, und sie verrät nicht, welche Tafel sie selbst wählen würde? Schreibt das rückmeldende Tandem nach, statt umzuschreiben? Die Karten nennen bewusst weder eine richtige Tafel noch einen fertigen Einwand.
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» fest: Ist 3.20 gerechtfertigt, ja oder nein, mit einem Grund. Viele antworten hier «nein, der Lieferant will mehr verdienen» oder «ja, Kakao ist teuer» — beides prüft das Heft später (S. 4 und LF3), und S. 12 vergleicht.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» fest: Ist 3.20 gerechtfertigt, ja oder nein, mit einem Grund. Viele antworten hier «nein, der Lieferant will mehr verdienen» oder «ja, Kakao ist teuer» — beides prüft das Heft später (S. 3 und LF3), und S. 11 vergleicht.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt (Empfehlung zu zweit mit Rückmeldung an ein anderes Tandem), Weg durch die Leitfragen (LF1 Preisbildung und Kosten, LF2 Rechnung, LF3 Preisgrund und wer die Kosten trägt, LF4 Empfehlung mit Einwand), Kapitel 2.7, 9.2 und 9.3, in der Medien-Spur der Kurzeintrag der Quelle.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt (Empfehlung zu zweit mit Rückmeldung an ein anderes Tandem), Weg durch die Leitfragen (LF1 Preisbildung und Kosten, LF2 Rechnung, LF3 Preisgrund und wer die Kosten trägt, LF4 Empfehlung mit Einwand), Kapitel 2.7, 9.2 und 9.3, in der Medien-Spur der Kurzeintrag der Quelle.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Marktpreis bilden und was geschieht, wenn ein Rohstoff knapp wird (Kap. 2.7, S. 76, Beispiel Erdöl auf S. 77), ordnet die Kosten einer Tafel den Produktionsfaktoren zu (S. 81) und den Transport dem Lebenszyklus (Kap. 9.2, S. 230). Die Box erklärt Kundengeschenk, Lieferant und Mindestpreis; die Karte «Einen Begriff erklären» hilft. In den «Stimmen aus der Klasse» stimmt, dass die Schweiz Rohstoffe wie Kakao einführt (S. 80); falsch ist, dass der Ladenpreis zeige, was die Herstellung wirklich kostet.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Marktpreis bilden und was geschieht, wenn ein Rohstoff knapp wird (Kap. 2.7, S. 76, Beispiel Erdöl auf S. 77), ordnet die Kosten einer Tafel den Produktionsfaktoren zu (S. 81) und den Transport dem Lebenszyklus (Kap. 9.2, S. 230). Die Box erklärt Kundengeschenk, Lieferant und Mindestpreis; die Karte «Einen Begriff erklären» hilft. In den «Stimmen aus der Klasse» stimmt, dass die Schweiz Rohstoffe wie Kakao einführt (S. 80); falsch ist, dass der Ladenpreis zeige, was die Herstellung wirklich kostet.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 ist die Rechnung: drei Summen für 150 Tafeln, zwei Stückzahlen im Budget, dazu die Frage, welchen Grund aus LF1 der Lieferant nennt und welche Kosten nicht. «Wirtschaftlichkeit» ist eine Heftdefinition (ein Angebot lohnt sich, wenn es ins Budget passt und den Preis wert ist; das Lehrmittel führt keine Definition): Der Hinweis steht in der zweiten Strategie, der Begriff auf S. 11. Die Karte «Beträge schätzen und umrechnen» gibt ein Rechenbeispiel an einem anderen Fall. In den Stimmen stimmt, dass weniger Tafeln einen höheren Preis je Tafel erlauben; falsch ist «teurer heisst einfach mehr Gewinn» als allgemeine Regel.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 ist die Rechnung: drei Summen für 150 Tafeln, zwei Stückzahlen im Budget, dazu die Frage, welchen Grund aus LF1 der Lieferant nennt und welche Kosten nicht. «Wirtschaftlichkeit» ist eine Heftdefinition (ein Angebot lohnt sich, wenn es ins Budget passt und den Preis wert ist; das Lehrmittel führt keine Definition): Der Hinweis steht in der zweiten Strategie, der Begriff auf S. 10. Die Karte «Beträge schätzen und umrechnen» gibt ein Rechenbeispiel an einem anderen Fall. In den Stimmen stimmt, dass weniger Tafeln einen höheren Preis je Tafel erlauben; falsch ist «teurer heisst einfach mehr Gewinn» als allgemeine Regel.
 
 > [!coaching] Preisgrund und Kosten auseinanderhalten
 > Der Kern von LF1 und LF2 ist die Unterscheidung zwischen dem **Grund**, den der Lieferant nennt (knapper Rohstoff, also ein kleineres Angebot, Kap. 2.7, S. 76), und den **Kosten**, die er nicht aufschlüsselt (Anbau, Arbeit, Maschinen, Transport, Gewinn). Die Rückfrage, die weiterhilft: «Was müsste der Lieferant dir zeigen, damit du ihm glaubst?» Bei der Stückzahl bestehst du auf dem Abrunden: 450 : 3.20 ergibt 140 Tafeln, nicht 141 — die 141. Tafel sprengt das Budget.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist in der Spur ohne Medien der Satz über den Onlineanbieter ohne Herkunftsangabe, in der Spur mit Medien der Preisgrund des Lieferanten. Die Leitfrage von LF3 führt in beiden Spuren den Begriff «externe Kosten» ein (eine Heftdefinition, gestützt auf die Frage in Kap. 2.7, S. 80, keine Definition des Lehrmittels) und verbindet die Quelle mit der Rechnung aus LF2: Wer trägt die externen Kosten, und wer soll sie tragen? Frage a) steht auf S. 5 in Fundzeilen, b) und c) auf S. 6; c) liefert den Satz für Schritt 03.
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist in der Spur ohne Medien der Satz über den Onlineanbieter ohne Herkunftsangabe, in der Spur mit Medien der Preisgrund des Lieferanten. Die Leitfrage von LF3 führt in beiden Spuren den Begriff «externe Kosten» ein (eine Heftdefinition, gestützt auf die Frage in Kap. 2.7, S. 80, keine Definition des Lehrmittels) und verbindet die Quelle mit der Rechnung aus LF2: Wer trägt die externen Kosten, und wer soll sie tragen? Frage a) steht auf S. 4 in Fundzeilen, b) und c) auf S. 5; c) liefert den Satz für Schritt 03.
 
 - *Spur ohne Medien:* Kap. 9.3, S. 233, Abschnitt «Politische Instrumente». a) fragt, mit welchen Instrumenten der Staat gegen Umweltverschmutzung eingreift, und welches davon das Verursacherprinzip umsetzt (Fundzeilen Instrument · Beispiel · Seite): Appelle, Anreize mit Lenkungsabgaben nach dem Verursacherprinzip (Abfallgebühr, CO₂-Abgabe, LSVA), Verbote, Nachsorge mit Steuergeld. Das Lehrmittel nennt Umweltverschmutzung eine Form von Marktversagen, begründet das aber nicht; darum fragt a) nicht danach. b) fragt, welche Kosten der Tafel zu 2.40 vielleicht niemand bezahlt, wer sie trägt und wer sie tragen sollte; zu Kakao und Lieferketten im Ausland sagt S. 233 nichts. Karte: «Lesen in fünf Schritten (SQ3R)».
 - *Spur mit Medien:* Beitrag der Tagesschau vom 10.03.2026, Ausschnitt 00:27–03:12, zweimal ansehen. a) verlangt drei Beteiligte mit Zeitmarke und was sie vom Preis haben (Fundzeilen Wer · Was er vom Preis hat · Zeitmarke): der Hersteller mit mehr Gewinn und teureren Osterhasen trotz gesunkenem Kakaopreis (00:35–00:57), sein Chef mit der Begründung (01:22–01:34), die Erklärung laut Beitrag mit Ernteausfall, Preissturz seit Mai und Verträgen für ein Jahr (01:35–02:03), der Detailhandel teils teurer, teils gleich oder billiger (02:09–02:25), die Bauern, denen ein hoher Preis Einkommen bringt, und der Weltmarkt (02:33–02:58). b) prüft den Preisgrund des Lieferanten am Beitrag. Die Box «Wörter zur Quelle» erklärt Ernteausfall, Betriebsgewinn und Weltmarkt. Karte: «Stichwortnotizen».
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 ist in beiden Spuren gleich: höherer Preis mit weniger Tafeln oder die günstigste Tafel für alle 150? Die Arbeit ist ein **schriftlicher Rollentausch zu zweit**: Person 1 notiert die Empfehlung mit einer Zahl aus LF2, Person 2 antwortet schriftlich mit dem stärksten Einwand, Person 1 antwortet; dann tauschen sie. Beide Rollen haben einen Auftrag (Rollenkarten oben). In den Stimmen stimmt, dass ein Einwand die Empfehlung genauer macht; falsch ist, dass bei einer teureren Tafel die Bauern sicher mehr erhalten. Die Karte «Akteurskarte bauen» hilft zu sehen, wer bei jeder Tafel zahlt und wer Kosten trägt (Lieferant, Anbauende, Geschäftsleitung, Kundschaft).
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 ist in beiden Spuren gleich: höherer Preis mit weniger Tafeln oder die günstigste Tafel für alle 150? Die Arbeit ist ein **schriftlicher Rollentausch zu zweit**: Person 1 notiert die Empfehlung mit einer Zahl aus LF2, Person 2 antwortet schriftlich mit dem stärksten Einwand, Person 1 antwortet; dann tauschen sie. Beide Rollen haben einen Auftrag (Rollenkarten oben). In den Stimmen stimmt, dass ein Einwand die Empfehlung genauer macht; falsch ist, dass bei einer teureren Tafel die Bauern sicher mehr erhalten. Die Karte «Akteurskarte bauen» hilft zu sehen, wer bei jeder Tafel zahlt und wer Kosten trägt (Lieferant, Anbauende, Geschäftsleitung, Kundschaft).
 
 - *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe (Tafel · Wer zahlt mehr · Wer trägt Kosten) wird vor dem Schreiben ausgefüllt, mindestens zwei Zeilen. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Spalte.
-- *Spur mit Medien:* Position gegen Gegenposition; eine Stelle des Beitrags stützt die Empfehlung (etwa: ein Preis kann hoch bleiben, obwohl der Kakao billiger wird, 01:41–02:03). Der Kasten «Vertiefung» steht auf S. 12 und ist freiwillig.
+- *Spur mit Medien:* Position gegen Gegenposition; eine Stelle des Beitrags stützt die Empfehlung (etwa: ein Preis kann hoch bleiben, obwohl der Kakao billiger wird, 01:41–02:03). Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel Abs. 2–8) — wer vom teuren Kakao etwas hatte
 > Erwartet: Laut Artikel (2024) hat sich der Kakaopreis nach Ernteausfällen mehr als verdoppelt (Abs. 2). Der Hersteller hatte volle Lager und war gegen steigende Preise abgesichert (Abs. 3), erhöhte seine Preise weltweit um 10.1 % und machte mehr Gewinn (Abs. 5); die Regalpreise im Detailhandel stiegen im Schnitt um 5.3 % (Abs. 6, laut Branchenverband). Die meisten Bäuerinnen und Bauern in Ghana und der Elfenbeinküste erhielten den Preis, den der Staat im Herbst festgelegt hatte — laut einer Fachperson ein Drittel unter dem Weltmarktpreis (Abs. 7); der Staat sichert sich so Einnahmen (Abs. 8).
@@ -515,18 +515,18 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Empfehlung mit Zahl, Einwand mit Antwort, Träger mit Urteil
 > Eine starke Empfehlung nennt die Tafel im ersten Satz und stützt sie mit zwei Gründen, einer davon mit einer Zahl aus LF2. Die Karte «3B-Schema» gibt jedem Grund drei Teile: Behauptung, Begründung mit Zahl, Beispiel aus dem Fall. Dazu gehört ein Satz, der sagt, wer bei der gewählten Tafel draufzahlt **und wer das tragen soll**. Schwach: «Wir nehmen die faire Tafel, weil das besser ist» — keine Zahl, kein Einwand, kein Träger. Gelungen: Wer 125 Tafeln zu 3.60 empfiehlt, rechnet die 450 Franken, nimmt die 25 Kundinnen ohne Tafel als Einwand auf, schlägt eine Lösung vor und begründet, warum die Kosten beim Anbau der Betrieb tragen soll und nicht die Bauern.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7); Schritt 05 ist Schreiben und Prüfen. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Bananen für den Trainingstag im Sportverein) zeigt die Form als Fliesstext: eine kurze Empfehlung mit Zahl, Einwand und Antwort und zwei Namen, darunter die Rückmeldung eines Tandems mit einer Stelle, die trägt, und einer Nachfrage. Die mögliche Lösung zum Kundengeschenk steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene Empfehlung steht.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6); Schritt 05 ist Schreiben und Prüfen. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Bananen für den Trainingstag im Sportverein) zeigt die Form als Fliesstext: eine kurze Empfehlung mit Zahl, Einwand und Antwort und zwei Namen, darunter die Rückmeldung eines Tandems mit einer Stelle, die trägt, und einer Nachfrage. Die mögliche Lösung zum Kundengeschenk steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene Empfehlung steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Empfehlung zu zweit, 120–160 Wörter mit Anrede, Empfehlung, Preisbeurteilung mit zwei Grössen und einer Zahl aus LF2, dem Satz zu den fehlenden Kosten, einem Einwand mit Antwort, einer eigenen Lösung und beiden Namen; darunter das Feld für die Rückmeldung an ein anderes Tandem. Organisation: Die Paare aus LF4 bleiben zusammen; eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, dann tauschen sie für die Überarbeitung, damit beide einen Anteil haben. Die Karte darunter ist das «3B-Schema». Das Heft druckt keine Karte für die Rückmeldung: Sie läuft über die Rollenkarte «Rückmeldendes Tandem» (eine Stelle, die trägt, eine Nachfrage) und das Rückmeldemuster im Beispiel auf S. 8.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die Empfehlung zu zweit, 120–160 Wörter mit Anrede, Empfehlung, Preisbeurteilung mit zwei Grössen und einer Zahl aus LF2, dem Satz zu den fehlenden Kosten, einem Einwand mit Antwort, einer eigenen Lösung und beiden Namen; darunter das Feld für die Rückmeldung an ein anderes Tandem. Organisation: Die Paare aus LF4 bleiben zusammen; eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, dann tauschen sie für die Überarbeitung, damit beide einen Anteil haben. Die Karte darunter ist das «3B-Schema». Das Heft druckt keine Karte für die Rückmeldung: Sie läuft über die Rollenkarte «Rückmeldendes Tandem» (eine Stelle, die trägt, eine Nachfrage) und das Rückmeldemuster im Beispiel auf S. 7.
 
 > [!coaching] Rückmeldung an ein anderes Tandem
 > Gib die Form vor: eine Stelle, die trägt, mit Grund; eine Stelle, bei der das Tandem nachfragt, als Frage formuliert; 3–4 Sätze, schriftlich, sachlich. Das rückmeldende Tandem schreibt nichts um. Die beste Nachfrage zielt auf eine Behauptung ohne Beleg — etwa: «Woher wisst ihr, dass die Bauern bei 2.40 zu wenig erhalten?» Daraus entsteht die Überarbeitung, die als dritte Abgabe zählt («vielleicht» einfügen oder eine Fundstelle nennen).
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05: Das Tandem prüft mit der Punkteskala der zwei Kriterien (Spalte «Selbst»), liest die Rückmeldung des anderen Tandems und ändert eine Stelle. Dazu die Checkliste und das Plus (eine Regel für künftige Einkäufe, etwa den Kaffee in der Pausenecke).
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Das Tandem prüft mit der Punkteskala der zwei Kriterien (Spalte «Selbst»), liest die Rückmeldung des anderen Tandems und ändert eine Stelle. Dazu die Checkliste und das Plus (eine Regel für künftige Einkäufe, etwa den Kaffee in der Pausenecke).
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Linien, eine davon zum Ast «gilt auch bei …», und zwei leeren Knoten je Spur. Der Ast «Wer die Kosten trägt» verbindet externe Kosten und Mindestpreis — hier liegt der ethische Kern des Hefts; das Verursacherprinzip kommt in der Spur ohne Medien als eigener Knoten dazu. Darunter das Glossar.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Linien, eine davon zum Ast «gilt auch bei …», und zwei leeren Knoten je Spur. Der Ast «Wer die Kosten trägt» verbindet externe Kosten und Mindestpreis — hier liegt der ethische Kern des Hefts; das Verursacherprinzip kommt in der Spur ohne Medien als eigener Knoten dazu. Darunter das Glossar.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check mit zwei Fragen (warum ein höherer Preis trotz knappem Budget gerechtfertigt sein kann; wann ein tiefer Preis verschweigt, wer die Kosten der Herstellung trägt), die erste Antwort im Vergleich und «Das nehme ich mit» — *Einen Preis aus Angebot und Kosten erklären · Sagen, wer Kosten ausserhalb des Preises trägt · Mir noch unklar*. Der Auftragsbogen greift auf S. 3 und S. 7 zurück.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check mit zwei Fragen (warum ein höherer Preis trotz knappem Budget gerechtfertigt sein kann; wann ein tiefer Preis verschweigt, wer die Kosten der Herstellung trägt), die erste Antwort im Vergleich und «Das nehme ich mit» — *Einen Preis aus Angebot und Kosten erklären · Sagen, wer Kosten ausserhalb des Preises trägt · Mir noch unklar*. Der Auftragsbogen greift auf S. 2 und S. 6 zurück.
 
 ### Typische Stolpersteine
 
@@ -596,7 +596,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** eine Empfehlung zu zweit mit zwei Gründen, einer Zahl aus LF2, einem Einwand mit Antwort, einem Satz, wer bei der gewählten Tafel draufzahlt und wer das tragen soll, und beiden Namen; dazu die Rückmeldung an ein anderes Tandem und eine überarbeitete Stelle. Als Stütze dienen das Beispiel auf S. 8 (Bananen für den Trainingstag), die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** Die Lernenden schlagen der Geschäftsleitung eine Regel für künftige Einkäufe vor, etwa für den Kaffee, und sagen, wer die Kosten tragen soll — genau die Übertragung auf einen neuen Fall, die das «Ethische Prinzip» für 3 Punkte verlangt.
+> **80 % (alle):** eine Empfehlung zu zweit mit zwei Gründen, einer Zahl aus LF2, einem Einwand mit Antwort, einem Satz, wer bei der gewählten Tafel draufzahlt und wer das tragen soll, und beiden Namen; dazu die Rückmeldung an ein anderes Tandem und eine überarbeitete Stelle. Als Stütze dienen das Beispiel auf S. 7 (Bananen für den Trainingstag), die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** Die Lernenden schlagen der Geschäftsleitung eine Regel für künftige Einkäufe vor, etwa für den Kaffee, und sagen, wer die Kosten tragen soll — genau die Übertragung auf einen neuen Fall, die das «Ethische Prinzip» für 3 Punkte verlangt.
 
 ## 5. Quellen-Stand
 
@@ -630,7 +630,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Stand, an de
 > Alle Quellenzahlen gelten mit ihrem Jahr und als Aussage der Quelle: Handy-Rohstoffe (2023), Kobalt und Kinder in Minen (2016), Recyclingbeitrag 10 Rappen je Handy (2024), Anteile Kreislaufwirtschaft (2026), Gewinn und Osterhasenpreis (März 2026), Kakaopreis +70 % (Dezember 2023), Kakaopreis mehr als verdoppelt und Bauernpreis ein Drittel unter dem Weltmarkt (2023/24), Labelprämie (2019). Keine dieser Zahlen steht in einer Pflichtantwort ohne Jahr. Bestehe darauf, dass die Lernenden das Jahr mitschreiben («laut Beitrag, Stand 2026»).
 
 > [!hinweis] Austauschregel: Fall zeitlos, Aktuelles austauschbar
-> Situationen, Fallzahlen, LF1, LF2, LF4, Produkte, Auftrag und KN hängen an keiner Quelle und nennen kein Jahr; sie bleiben bei einem Wechsel gleich. Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, die Fundstelle von Schritt 03, die Quellenzeile auf S. 2 und der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A eine Kostenzeile mit Fundstelle und Träger, in Heft B ein geprüfter Preisgrund und wer davon etwas hat oder nicht. Steigt oder fällt der Kakaopreis künftig anders, bleibt Fall B gültig, weil «Kakao knapp und teuer» nur die Begründung des Lieferanten ist.
+> Situationen, Fallzahlen, LF1, LF2, LF4, Produkte, Auftrag und KN hängen an keiner Quelle und nennen kein Jahr; sie bleiben bei einem Wechsel gleich. Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, die Fundstelle von Schritt 03, die Quellenzeile auf S. 1 und der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A eine Kostenzeile mit Fundstelle und Träger, in Heft B ein geprüfter Preisgrund und wer davon etwas hat oder nicht. Steigt oder fällt der Kakaopreis künftig anders, bleibt Fall B gültig, weil «Kakao knapp und teuer» nur die Begründung des Lieferanten ist.
 
 > [!hinweis] Links pflegen
 > Prüfe die Links **halbjährlich** und vor jedem Einsatz der Medien-Spur; eine automatische Prüfung gibt es nicht. Alle Videos laufen über SRF Play; die Karten nennen kein Ablaufdatum. Fällt eine Quelle dauerhaft aus, wird sie nach der Austauschregel ersetzt, und die Tabelle oben zieht beim nächsten Laden von selbst nach. Bis dahin läuft das betroffene Heft mit der Ersatzquelle oder in der Spur ohne Medien.
@@ -643,7 +643,7 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 - **Gleiche Anforderung, anderer Fall:** Der Auftrag verbindet A und B auf dem Niveau des KN (K3–K4), mit eigenem Fall, eigenen Zahlen und eigener Produktform.
 - **In allen Spuren identisch:** Hier laufen die Spuren zusammen; alle Angaben, auch das Offertenblatt mit drei Zeilen und der Strompreis, stehen auf dem Bogen. Ein Medium braucht es nicht.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt je Heft, was der Auftrag braucht — Heft A S. 4 (Preis pro Nutzungsjahr) und S. 3, 6 (Kosten, die nicht im Preis stehen), Heft B S. 3 (Preis aus Angebot, Nachfrage und Kosten) und S. 7 (wer trägt die Kosten, Einwand prüfen).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt je Heft, was der Auftrag braucht — Heft A S. 3 (Preis pro Nutzungsjahr) und S. 2, 5 (Kosten, die nicht im Preis stehen), Heft B S. 2 (Preis aus Angebot, Nachfrage und Kosten) und S. 6 (wer trägt die Kosten, Einwand prüfen).
 - **Sprachmodi:** Keiner der vier KN-Modi wird von einem Heft geführt; der Auftrag nimmt darum die zwei Modi, die mehr KN-Formen tragen: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->.
 
 ### Die Situation
@@ -663,9 +663,9 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie das Offertenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie den Eltern eine Nachricht mit Ihrem Vorschlag.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Preis pro Jahr rechnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Rechnen Sie wie in Heft A (S. 4) für jede Zeile den Preis pro Nutzungsjahr, dazu den Strom pro Jahr.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Preis pro Jahr rechnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Rechnen Sie wie in Heft A (S. 3) für jede Zeile den Preis pro Nutzungsjahr, dazu den Strom pro Jahr.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie auf A2 je Zeile: Preis pro Jahr, Lebensdauer, Herkunft und eine Kostenart, die nicht im Preis steht.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Preisunterschied erklären<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Erklären Sie wie in Heft B (S. 3) mit Herstellung, Transport, Angebot und Nachfrage, warum die Preise so verschieden sind.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Preisunterschied erklären<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Erklären Sie wie in Heft B (S. 2) mit Herstellung, Transport, Angebot und Nachfrage, warum die Preise so verschieden sind.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Nachricht<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Schreiben Sie auf A3 den Eltern 80–120 Wörter: Vorschlag, zwei Gründe mit Zahl, Einwand mit Antwort, wer welche Kosten trägt, alte Maschine.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Prüfen und einschätzen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie mit den vier Kriterien (A4) und notieren Sie Ihre wichtigste Änderung.<!--/hko-->
 
@@ -829,7 +829,7 @@ Die drei Reflexionsfragen:
 2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
 3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — und was zeigen Ihnen die beiden Herausforderungen zusammen darüber, wann ein tiefer Preis Kosten auf andere abwälzt und wann nicht?<!--/hko-->»
 
-Die Werkwahl in Kurzform üben die Hefte auf S. 12 («Das nehme ich mit», Quer-Check); die Langform von 200–250 Wörtern übt kein Heft vollständig. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
+Die Werkwahl in Kurzform üben die Hefte auf S. 11 («Das nehme ich mit», Quer-Check); die Langform von 200–250 Wörtern übt kein Heft vollständig. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
 
 **Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 

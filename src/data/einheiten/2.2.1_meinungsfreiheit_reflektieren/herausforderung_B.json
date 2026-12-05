@@ -259,29 +259,29 @@
       {
         "label": "01 Begriffe klären",
         "hint": "Titel als Frage. LF1: Ein Satz zur Sachlage als Einleitung.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Sichtweisen beschreiben",
         "hint": "LF2: Beide Stimmen mit Wert und Interesse als Behauptungen für den Hauptteil.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Hauptteil belegen",
         "hint": "LF3: Je Sicht 2–3 Sätze: Behauptung, Grund, Beispiel mit Beleg aus c). Stärkere Sicht zuletzt.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Standpunkt festlegen",
         "hint": "LF4: Schluss in Ich-Form: Standpunkt, Antwort auf den stärksten Einwand, Satz zur anderen Seite.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Votum halten und prüfen",
-        "hint": "Votum mit Zettel (S. 9): Eine Person fragt nach. Wer zuhört, notiert Frage und Antwort. Die Kriterien gelten für den Text."
+        "hint": "Votum mit Zettel (S. 8): Eine Person fragt nach. Wer zuhört, notiert Frage und Antwort. Die Kriterien gelten für den Text."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methode auf S. 9",
+    "hilfe_verweis": "Hilfe: Methode auf S. 8",
     "abgaben": [
       "Stellungnahme (110–130 Wörter): Frage, 2 Sichtweisen, eigener Standpunkt",
       "Votum von 1 Minute in der Runde, mit Antwort auf eine Rückfrage"
@@ -470,7 +470,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine gekürzte Stellungnahme mit Stichwortzettel; die Satzanfänge bei den Leitfragen (S. 3–7) helfen beim Formulieren.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt eine gekürzte Stellungnahme mit Stichwortzettel; die Satzanfänge bei den Leitfragen (S. 2–6) helfen beim Formulieren.",
     "scaffold_100": "Halten Sie Ihr Votum ein zweites Mal vom Standpunkt der Gegenseite aus – so überzeugend, dass diese zustimmen würde."
   },
   "methoden": [
@@ -627,7 +627,7 @@
       "produkt": "Stellungnahme und Votum",
       "vollstaendig_wenn": [
         "Stellungnahme, 110–130 Wörter, 2 Sichtweisen",
-        "Stichwortzettel fürs Votum (S. 9)",
+        "Stichwortzettel fürs Votum (S. 8)",
         "Votum von 1 Minute, Rückfrage beantwortet"
       ]
     },
@@ -858,12 +858,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Was kostet ein Probetraining? · Stichwort notiert: «gratis» (Beispielwert, Absatz 1)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine gekürzte Stellungnahme mit Stichwortzettel; die Satzanfänge zu LF3 und die Brücke (S. 5–6) helfen beim Verbinden.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt eine gekürzte Stellungnahme mit Stichwortzettel; die Satzanfänge zu LF3 und die Brücke (S. 4–5) helfen beim Verbinden.",
       "bruecke": [
         "«Auf S. 115 steht: …»",
         "«Beim Kollegen auf S. 1 heisst das: …»",
@@ -1068,12 +1068,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für das Ansehen der Quelle (S. 5)",
+        "fuer": "für das Ansehen der Quelle (S. 4)",
         "beispiel": [
           "Hauswartin (Beispiel) · Eingang bleibt nachts zu · will weniger Lärm · 00:35"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine gekürzte Stellungnahme mit Stichwortzettel; die Satzanfänge zu LF3 und die Brücke (S. 5–6) helfen beim Verbinden.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt eine gekürzte Stellungnahme mit Stichwortzettel; die Satzanfänge zu LF3 und die Brücke (S. 4–5) helfen beim Verbinden.",
       "woerter_quelle": [
         {
           "wort": "Initiative",

@@ -272,11 +272,11 @@
     "schritte": [
       {
         "label": "01 Themen gewichten",
-        "hint": "Ordnen Sie die sechs Themen nach muss, soll und kann (ABC-Analyse, Heft A, S. 3–4)."
+        "hint": "Ordnen Sie die sechs Themen nach muss, soll und kann (ABC-Analyse, Heft A, S. 2–3)."
       },
       {
         "label": "02 Lernweg wählen",
-        "hint": "Legen Sie je Thema Lernstrategie und Einsatz des KI-Werkzeugs fest (Heft B, S. 3 und 7)."
+        "hint": "Legen Sie je Thema Lernstrategie und Einsatz des KI-Werkzeugs fest (Heft B, S. 2 und 6)."
       },
       {
         "label": "03 Ablaufplan",
@@ -321,16 +321,16 @@
         "heft": "A",
         "titel": "Meine Woche planen – und umplanen, wenn sie kippt",
         "inhalte": [
-          "ABC-Analyse und Reserve (S. 3–4)",
-          "Wochenplan mit Legende (S. 9)"
+          "ABC-Analyse und Reserve (S. 2–3)",
+          "Wochenplan mit Legende (S. 8)"
         ]
       },
       {
         "heft": "B",
         "titel": "Vor dem Kompetenznachweis: lesen, verarbeiten, abfragen",
         "inhalte": [
-          "Lernstrategien und Lesen in fünf Schritten (S. 3–4)",
-          "Kernaussagen und Lernschritt (S. 5–6)"
+          "Lernstrategien und Lesen in fünf Schritten (S. 2–3)",
+          "Kernaussagen und Lernschritt (S. 4–5)"
         ]
       }
     ],

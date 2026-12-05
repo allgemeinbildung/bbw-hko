@@ -208,33 +208,33 @@
       {
         "label": "01 Karte einteilen",
         "hint": "Teilen Sie das Blatt in Felder ein, zum Beispiel nach Existenz- und Wahlbedürfnissen oder nach den Maslow-Stufen (LF1).",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Einträge verdichten",
         "hint": "Tragen Sie mindestens acht Einträge ein (fünf haben Sie aus LF2), je Gut → Bedürfnis, als Stichwort.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Einflüsse belegen",
         "hint": "Nutzen Sie LF3: Einträge als echt, geweckt oder geweckt, aber berechtigt kennzeichnen. Bei geweckten den Einfluss notieren.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Massstab entscheiden",
         "hint": "Schreiben Sie Ihren Massstab-Satz aus LF4 an den Rand und darunter Ihren Entscheid zum Handy.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Prüfen",
         "hint": "Schätzen Sie sich mit den zwei Feedback-Kriterien ein und verbessern Sie eine Stelle."
       }
     ],
-    "hilfe_verweis": "Die Karten zu den Leitfragen und auf S. 9 unterstützen Sie.",
+    "hilfe_verweis": "Die Karten zu den Leitfragen und auf S. 8 unterstützen Sie.",
     "abgaben": [
       "Bedürfnis-Landkarte A4 (mind. 8 Einträge, Legende mit drei Markierungen)",
       "Massstab-Satz und Entscheid zum Handy am Kartenrand",
-      "Quellennotizen und Antworten zu LF3 (S. 5–6)"
+      "Quellennotizen und Antworten zu LF3 (S. 4–5)"
     ],
     "beispielbild": {
       "titel": "Spielkonsole für CHF 450? Ausschnitt",
@@ -390,8 +390,8 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Produktbeispiel auf S. 8 und gemeinsam einen Fund mit Zeitmarke auf S. 5 notieren.",
-    "scaffold_100": "Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung im Rückblick, S. 12) und als vierte Farbe auf der Karte zeigen."
+    "scaffold_90": "Produktbeispiel auf S. 7 und gemeinsam einen Fund mit Zeitmarke auf S. 4 notieren.",
+    "scaffold_100": "Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung im Rückblick, S. 11) und als vierte Farbe auf der Karte zeigen."
   },
   "methoden": [
     {
@@ -632,7 +632,7 @@
               {
                 "label": "Gut, wenn",
                 "text": "Der Begriff passt zum beobachteten Einfluss. Zeitmarke und eigene Deutung sind erkennbar.",
-                "quelle": "S. 5–6"
+                "quelle": "S. 4–5"
               },
               {
                 "label": "Mit Ersatzquelle",
@@ -763,7 +763,7 @@
           "00:32 (Beispiel) · Training neu um 18 Uhr · Halle vorher belegt."
         ]
       },
-      "scaffold_90": "Produktbeispiel auf S. 8 und gemeinsam einen Fund mit Zeitmarke auf S. 5 notieren.",
+      "scaffold_90": "Produktbeispiel auf S. 7 und gemeinsam einen Fund mit Zeitmarke auf S. 4 notieren.",
       "woerter_quelle": [
         {
           "wort": "Stückzahl",

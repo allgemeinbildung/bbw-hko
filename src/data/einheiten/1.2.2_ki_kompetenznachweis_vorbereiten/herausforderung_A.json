@@ -246,22 +246,22 @@
       {
         "label": "01 Lernziel festhalten",
         "hint": "Halten Sie mit LF1 fest, was Sie danach selbst zeigen können und was die KI dafür leisten soll.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Zwei Eingaben erproben",
         "hint": "Übernehmen Sie aus LF2 Ihre zwei Eingaben. Notieren Sie beide Antworten in Stichworten.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Grenze und Probe einsetzen",
         "hint": "Setzen Sie Ihre Antwort c) aus LF3 ein: eine Grenze für die Hilfe und Ihre Eigenprobe an einem neuen Beispiel.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Wahl begründen",
         "hint": "Begründen Sie mit LF4 Ihre Wahl in 2–3 Sätzen. Ihr Gegenüber stellt eine Rückfrage, Sie antworten.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Mit Kriterien prüfen",
@@ -389,7 +389,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
     "scaffold_100": "Machen Sie eine zweite Probe mit einem schwierigeren Beispiel. Notieren Sie, ob Sie dafür noch einen Hinweis brauchten."
   },
   "methoden": [
@@ -797,12 +797,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Das Lehrmittel (S. 444) zeigt mir …»",
         "«Für meine Erklärung übernehme ich …»",
@@ -992,12 +992,12 @@
       ],
       "methoden_ref_rezeption": {
         "ref": "hko-woertlich-zitieren",
-        "fuer": "für Aussagen aus dem Video (S. 5)",
+        "fuer": "für Aussagen aus dem Video (S. 4)",
         "beispiel": [
           "Notiert bei 12:05: «Das übe ich jeden Tag.» Nicht: «Er übt viel.» (Beispielwert)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Merkfähigkeit",

@@ -268,22 +268,22 @@
       {
         "label": "01 Merkmale klären",
         "hint": "Halten Sie mit LF1 die vier Mittel fest. In «Merkmal» steht eines davon oder was ein Check zeigt, etwa «kein Absender».",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Fünf Inhalte eintragen",
         "hint": "Tragen Sie den Clip und die vier Inhalte aus LF2 ein, mit «Woher», «Fakt/Meinung» und «Warum?» (Anzeige). Chat ohne Namen.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Mit der Quelle vergleichen",
         "hint": "Vergleichen Sie Ihre Antwort c) aus LF3 mit Ihrem Protokoll: Was zeigt sich auch bei Ihnen? Ergänzen Sie «Was ich tue» – auch beim Clip.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Regel entscheiden",
         "hint": "Schreiben Sie Ihre Regel aus LF4 unter die Tabelle: 3–4 Sätze, Ich-Form, mit Begründung, Gegenargument und dem, was sie kostet.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Mit Kriterien prüfen",
@@ -438,7 +438,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
     "scaffold_100": "Prüfen Sie einen Inhalt aus Ihrem Protokoll ganz mit allen drei Checks und notieren Sie, ob Ihre Regel danach noch passt."
   },
   "methoden": [
@@ -870,12 +870,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: bis 20 Uhr (Beispielwert, Absatz 2)"
         ]
       },
-      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«Bei meinen Inhalten zeigt sich das bei …»",
@@ -1089,12 +1089,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Lesen der Grafik (S. 5)",
+        "fuer": "für das Lesen der Grafik (S. 4)",
         "beispiel": [
           "Was gemessen: Anteil, der täglich ein Buch liest · Wert: «jede vierte Person» (Beispielwert) · Aussage: Lesen ist eher selten"
         ]
       },
-      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Mehrfachnennung",

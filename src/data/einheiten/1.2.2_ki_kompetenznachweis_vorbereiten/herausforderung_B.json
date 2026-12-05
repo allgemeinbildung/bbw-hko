@@ -249,22 +249,22 @@
       {
         "label": "01 Aussagen herauslösen",
         "hint": "Lösen Sie mit LF1 die zwei Aussagen der Merkhilfe heraus und trennen Sie Aussage, Quelle und Beleg.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Stelle erfragen und prüfen",
         "hint": "Übernehmen Sie aus LF2 Ihre Rückfrage an die KI und den Vergleich mit der gültigen Notiz.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Prüfsatz einsetzen",
         "hint": "Setzen Sie Ihre Antwort c) aus LF3 ein: einen Prüfsatz aus Aussage, Fundstelle und Folge.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Entscheidung ergänzen",
         "hint": "Ergänzen Sie mit LF4 Ihren Entscheid, einen Einwand (Gegenargument) und die Folge für die neue Person.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Mit Kriterien prüfen",
@@ -401,7 +401,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
     "scaffold_100": "Prüfen Sie eine dritte Aussage, die Sie selbst der Merkhilfe hinzufügen. Notieren Sie Fundstelle und Status."
   },
   "methoden": [
@@ -810,12 +810,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Das Lehrmittel (S. 445) nennt …»",
         "«In meiner Unterlage steht …»",
@@ -1011,12 +1011,12 @@
       ],
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Artikels (S. 5)",
+        "fuer": "für das Lesen des Artikels (S. 4)",
         "beispiel": [
           "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Sprachmodell",

@@ -172,7 +172,7 @@
           "«Denn …»",
           "«Das zeigt sich zum Beispiel, wenn …»"
         ],
-        "produkt": "Behauptung, Begründung und Beispiel kommen als erstes Argument auf Ihre Diskussionskarte (S. 9)."
+        "produkt": "Behauptung, Begründung und Beispiel kommen als erstes Argument auf Ihre Diskussionskarte (S. 8)."
       },
       "loesung": {
         "kern": "Eigene Meinung nach 3B, im eigenen Alltag verankert",
@@ -209,36 +209,36 @@
   "handlungsprodukt": {
     "format": "Gruppendiskussion mit Diskussionskarte und Ergebnisnotiz",
     "titel": "Meine Diskussionskarte und Ergebnisnotiz",
-    "format_detail": "Auf S. 9 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.",
+    "format_detail": "Auf S. 8 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.",
     "beschreibung": "Ich bereite Position, zwei Argumente und eine Antwort auf den stärksten Einwand vor, vertrete sie in der Gruppe und halte das Ergebnis fest.",
     "schritte": [
       {
         "label": "01 Argument und Ziel klären",
         "hint": "Notieren Sie aus LF1 die 3B und die drei Ergebnisse.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Meine Meinung begründen",
         "hint": "Ergänzen Sie LF2 um ein zweites Argument (Alltag/Quelle).",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Auf Gegenseite eingehen",
         "hint": "Zeigen Sie mit LF3, wie Sie auf die Gegenseite eingehen.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Position festlegen",
         "hint": "Nutzen Sie LF4: Position, stärkster Einwand, 3B-Antwort.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Diskussion führen",
         "hint": "Zu viert, zehn Minuten: Alle eröffnen und antworten. Zuhörende notieren einen Punkt, fragen nach, geben Rückmeldung; jemand fasst zusammen.",
-        "fundstelle": "S. 9"
+        "fundstelle": "S. 8"
       }
     ],
-    "hilfe_verweis": "Produktkarte auf S. 9",
+    "hilfe_verweis": "Produktkarte auf S. 8",
     "abgaben": [
       "Diskussionskarte: Argumente, Bezug, Position, Einwand, Antwort",
       "Ergebnisnotiz: Ergebnis, anerkannter Punkt, Rückmeldung"
@@ -375,7 +375,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt einen Einwand und eine Antwort.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt einen Einwand und eine Antwort.",
     "scaffold_100": "Übernehmen Sie in der Runde einmal die Gegenseite und vertreten Sie deren stärkstes Argument nach dem 3B-Schema."
   },
   "methoden": [
@@ -501,7 +501,7 @@
         ]
       },
       "quercheck": [
-        "Ja, wenn die Karte eine Position in einem Satz und zwei Argumente mit Behauptung, Begründung und Beispiel trägt (LF2, Karte S. 9).",
+        "Ja, wenn die Karte eine Position in einem Satz und zwei Argumente mit Behauptung, Begründung und Beispiel trägt (LF2, Karte S. 8).",
         "Ja, wenn ich eine Killerphrase ansprechen, zurückfragen («Warum sagst du das?») und zusammenfassen kann (LF1 und Kap. 16.1, S. 367)."
       ],
       "mitnahme": [
@@ -705,7 +705,7 @@
               "«Der stärkste Einwand dagegen ist …»",
               "«Darum bleibe ich dabei / passe ich an: …»"
             ],
-            "produkt": "Position, Einwand und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 9)."
+            "produkt": "Position, Einwand und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Position ↔ Einwand, Entscheid",
@@ -751,12 +751,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
+        "fuer": "für den Lehrmittel-Abschnitt (S. 4)",
         "beispiel": [
           "Frage: Wie beginnt die Sitzung? Notiz: Ziel zuerst nennen (Mustertext, Beispielseite)."
         ]
       },
-      "scaffold_90": "Suchen Sie gemeinsam einen Fund im Lehrmittel. Das Produktbeispiel steht auf S. 8.",
+      "scaffold_90": "Suchen Sie gemeinsam einen Fund im Lehrmittel. Das Produktbeispiel steht auf S. 7.",
       "bruecke": [
         "«Das Lehrmittel rät zu … (S. …).»",
         "«In unserer Runde sage ich …»"
@@ -895,7 +895,7 @@
               "«Der stärkste Einwand (Zeitmarke) lautet …»",
               "«Darum bleibe ich dabei / passe ich an: …»"
             ],
-            "produkt": "Position, Einwand mit Zeitmarke und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 9)."
+            "produkt": "Position, Einwand mit Zeitmarke und Ihre Antwort kommen in Schritt 04 auf die Diskussionskarte (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Position ↔ Einwand, Entscheid",
@@ -946,12 +946,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für Ihren Hörauftrag (S. 5)",
+        "fuer": "für Ihren Hörauftrag (S. 4)",
         "beispiel": [
           "Beispielzeit 08:00: Stimme aus dem Verein möchte einen zweiten Trainingsabend."
         ]
       },
-      "scaffold_90": "Hören Sie gemeinsam den Anfang und notieren Sie einen Fund. Das Produktbeispiel steht auf S. 8.",
+      "scaffold_90": "Hören Sie gemeinsam den Anfang und notieren Sie einen Fund. Das Produktbeispiel steht auf S. 7.",
       "woerter_quelle": [
         {
           "wort": "Volljährigkeit",

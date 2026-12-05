@@ -116,7 +116,7 @@
           "«Ich … Das hilft, weil …»",
           "«So kann ich …»"
         ],
-        "produkt": "Vier Strategien für den Probelauf (S. 9)."
+        "produkt": "Vier Strategien für den Probelauf (S. 8)."
       },
       "loesung": {
         "kern": "Vier Lernstrategien: was ich tue, was es bewirkt",
@@ -174,7 +174,7 @@
           "«Bis … kann ich …»",
           "«An Tag …»"
         ],
-        "produkt": "Das Lernziel steht oben auf S. 9."
+        "produkt": "Das Lernziel steht oben auf S. 8."
       },
       "loesung": {
         "kern": "Lernziel nach SMART, fünf Leseschritte auf zehn Tage",
@@ -217,35 +217,35 @@
   "handlungsprodukt": {
     "format": "Abfrageprotokoll einer Übungsrunde mit einem KI-Werkzeug mit Lernstand-Notiz",
     "titel": "Abfrageprotokoll mit Lernstand-Notiz",
-    "format_detail": "Ihr Produkt hat vier Teile auf S. 9: (1) Ihr Lernziel in einem Satz – es gilt dem Kompetenznachweis aus der Situation (zwei Kapitel); (2) Ihr Übe-Prompt – Rolle: abfragen; Regel: eine Frage, dann warten; Rückmeldung nach jeder Antwort; (3) das Protokoll von vier Fragen als Tabelle mit den Spalten Frage · Meine Antwort · Rückmeldung · Geprüft (stimmt oder stimmt nicht, mit Seite oder Absatz Ihrer Unterlage); (4) die Lernstand-Notiz: was sitzt, was noch offen ist, Ihr nächster Schritt. Die Abfragerunde ist ein Probelauf: Stoff der Runde sind genau acht Punkte – die vier Lernstrategien aus LF1 und Ihre vier Kernaussagen aus LF3 c) (S. 6). Im Prompt verlangen Sie, dass das Werkzeug daraus vier Fragen wählt. Der nächste Schritt in der Lernstand-Notiz führt zu den zwei Kapiteln aus der Situation zurück. Sie arbeiten mit einem KI-Werkzeug, das an Ihrer Schule zugelassen ist. Das Protokoll ist für Sie selbst bestimmt.",
+    "format_detail": "Ihr Produkt hat vier Teile auf S. 8: (1) Ihr Lernziel in einem Satz – es gilt dem Kompetenznachweis aus der Situation (zwei Kapitel); (2) Ihr Übe-Prompt – Rolle: abfragen; Regel: eine Frage, dann warten; Rückmeldung nach jeder Antwort; (3) das Protokoll von vier Fragen als Tabelle mit den Spalten Frage · Meine Antwort · Rückmeldung · Geprüft (stimmt oder stimmt nicht, mit Seite oder Absatz Ihrer Unterlage); (4) die Lernstand-Notiz: was sitzt, was noch offen ist, Ihr nächster Schritt. Die Abfragerunde ist ein Probelauf: Stoff der Runde sind genau acht Punkte – die vier Lernstrategien aus LF1 und Ihre vier Kernaussagen aus LF3 c) (S. 5). Im Prompt verlangen Sie, dass das Werkzeug daraus vier Fragen wählt. Der nächste Schritt in der Lernstand-Notiz führt zu den zwei Kapiteln aus der Situation zurück. Sie arbeiten mit einem KI-Werkzeug, das an Ihrer Schule zugelassen ist. Das Protokoll ist für Sie selbst bestimmt.",
     "beschreibung": "Im Probelauf fragt mich ein KI-Werkzeug, das an meiner Schule zugelassen ist, zu acht Punkten ab: vier Lernstrategien, vier Kernaussagen. Ich prüfe jede Rückmeldung und notiere, was sitzt.",
     "schritte": [
       {
         "label": "01 Lernstrategien klären",
         "hint": "Vier Lernstrategien aus LF1 für den Probelauf.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Lernziel, Lesevorgehen",
         "hint": "Ziel und Leseplan aus LF2 übernehmen. An der Quelle von LF3 üben.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Kernaussagen festhalten",
         "hint": "Vier eigene Sätze aus LF3 c) für den Probelauf.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Einsatz des Werkzeugs",
         "hint": "Nach LF4 festhalten: Was geht schnell, was üben Sie vertieft, wofür hilft KI?",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Abfragerunde führen",
-        "hint": "S. 9: vier Fragen zu den acht Punkten (LF1, LF3), einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren."
+        "hint": "S. 8: vier Fragen zu den acht Punkten (LF1, LF3), einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren."
       }
     ],
-    "hilfe_verweis": "Die Karte auf S. 9 hilft beim Produkt.",
+    "hilfe_verweis": "Die Karte auf S. 8 hilft beim Produkt.",
     "abgaben": [
       "Lernziel in einem Satz und Übe-Prompt",
       "Protokoll: vier geprüfte Rückmeldungen, Lernstand und nächster Schritt"
@@ -408,7 +408,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt das Protokoll. Die Satzanfänge auf S. 5–6 helfen bei LF3.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 4–5 helfen bei LF3.",
     "scaffold_100": "Zweite Runde mit vier neuen Fragen. Oder auf ein Blatt (200–250 Wörter): Was hilft mir? Was übertrage ich auf neuen Stoff? Wo sind Grenzen?"
   },
   "methoden": [
@@ -428,7 +428,7 @@
     },
     {
       "ref": "lm-17-1-sq3r",
-      "fuer": "für das Lesen in fünf Schritten (LF3, S. 5–6)",
+      "fuer": "für das Lesen in fünf Schritten (LF3, S. 4–5)",
       "tun": "Überblick, Lesefrage, lesen und Fundstellen notieren, Aussagen in eigenen Worten wiederholen. Erinnern Sie sich im Probelauf ohne Unterlage."
     }
   ],
@@ -532,7 +532,7 @@
         "Ja – etwa: zum Abfragen nach der eigenen Arbeit, nicht anstelle der eigenen Arbeit (Fallüberlegung). Ob die fertige Zusammenfassung für einen Teil des Stoffs genügt, begründet LF4; beide Beispielantworten dort sind möglich."
       ],
       "mitnahme": [
-        "Die vier Sätze aus LF3 c) (S. 6), je mit Seite oder Absatz (siehe Lösung zu LF3).",
+        "Die vier Sätze aus LF3 c) (S. 5), je mit Seite oder Absatz (siehe Lösung zu LF3).",
         "Beim nächsten Kapitel erkläre ich zuerst selbst, lasse mich dann einzeln abfragen und prüfe jede Rückmeldung am Kapitel.",
         "Zum Beispiel: Wie prüfe ich eine Rückmeldung, wenn die Stelle nicht in meiner Unterlage steht?"
       ]
@@ -729,7 +729,7 @@
               "«Für das eigene Verarbeiten spricht, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 9."
+            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 8."
           },
           "loesung": {
             "kern": "Selbst verarbeiten ↔ Zusammenfassung, Entscheid je Teil",
@@ -780,12 +780,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
+        "fuer": "für den Lehrmittel-Abschnitt (S. 4)",
         "beispiel": [
-          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
+          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 11)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt das Protokoll. Die Satzanfänge auf S. 5–6 helfen bei LF3.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 4–5 helfen bei LF3.",
       "bruecke": [
         "«Auf S. … steht …»",
         "«Für mein Lernziel werde ich …»"
@@ -794,7 +794,7 @@
         "lf3": {
           "ref": "lm-17-1-sq3r",
           "fuer": "für den Lehrmittel-Abschnitt",
-          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
+          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 11)."
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -922,7 +922,7 @@
               "«Die Quelle zeigt in Abs. …, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 9."
+            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 8."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Kap. 20.6 ↔ Quelle, Entscheid",
@@ -973,12 +973,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für den Artikel (S. 5)",
+        "fuer": "für den Artikel (S. 4)",
         "beispiel": [
           "Frage: Warum wird der Teich flach? Notiz: Schlamm sammelt sich (Abs. 2)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt das Protokoll. Die Satzanfänge auf S. 5–6 helfen bei LF3.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 4–5 helfen bei LF3.",
       "woerter_quelle": [
         {
           "wort": "gestaffelt",

@@ -49,7 +49,7 @@ Alle vier Dokumente folgen demselben Prinzip — die KI **fragt, wendet ein und 
 > Die Fälle spielen im Lehrbetrieb und in einer Schulgruppe; echte Konflikte der Lernenden liegen nahe. Der Satz «Schreiben Sie keine Namen in den Prompt.» steht im Basis- und im Plus-Auftrag beim Schritt «ohne KI», im Lernprompt in der Warnung zu **Kontext geben** und im Lernbegleiter in der Warnung der Karte **Rückmeldung holen** (Plus-Seite).
 
 > [!warnung] Regeln und Begriffe: immer nachschlagen
-> KI-Systeme erfinden bei Rechten und Pflichten in der Lehre gern Artikel und Regeln, die plausibel klingen. In dieser Einheit gilt: Im Basis-Auftrag schlagen die Lernenden jeden Begriff der KI in ihren Heften nach (Glossar, S. 11), im Plus-Auftrag jede Regel oder Pflicht im Lehrmittel (Kap. 1.4). Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; es gilt als erfüllt, wenn die KI nur gefragt bzw. keine Regel genannt hat. Auf den zwei Basis-Karten des Lernbegleiters gilt bei einem Unterschied das Glossar, nicht die KI.
+> KI-Systeme erfinden bei Rechten und Pflichten in der Lehre gern Artikel und Regeln, die plausibel klingen. In dieser Einheit gilt: Im Basis-Auftrag schlagen die Lernenden jeden Begriff der KI in ihren Heften nach (Glossar, S. 10), im Plus-Auftrag jede Regel oder Pflicht im Lehrmittel (Kap. 1.4). Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; es gilt als erfüllt, wenn die KI nur gefragt bzw. keine Regel genannt hat. Auf den zwei Basis-Karten des Lernbegleiters gilt bei einem Unterschied das Glossar, nicht die KI.
 
 ---
 

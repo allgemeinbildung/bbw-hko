@@ -263,37 +263,37 @@
   "handlungsprodukt": {
     "format": "Strukturierte Notiz nach einem Gespräch zu zweit über Erwartungen",
     "titel": "Meine Notiz nach dem Gespräch über Erwartungen",
-    "format_detail": "Sie führen zuerst ein Gespräch zu zweit (je rund fünf Minuten pro Person) über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Person 1 erläutert ihre Deutung des Falls; Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück und stellt eine Rückfrage zum Entscheid, die Person 1 begründet beantwortet. Danach tauschen Sie die Rollen. Anschliessend schreiben Sie auf S. 9 eine Notiz in Stichworten mit drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Punkte), «Wirkung auf das Selbstbild – mit Beleg aus LF3» (zwei Wirkungen) und «Erkenntnis und Entscheid» (eine Erkenntnis, dazu der Entscheid). Alle mindestens sechs Einträge sind markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», notieren Sie eine Aussage Ihres Gegenübers in eigenen Worten sowie eine Rückfrage mit Antwort.",
+    "format_detail": "Sie führen zuerst ein Gespräch zu zweit (je rund fünf Minuten pro Person) über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Person 1 erläutert ihre Deutung des Falls; Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück und stellt eine Rückfrage zum Entscheid, die Person 1 begründet beantwortet. Danach tauschen Sie die Rollen. Anschliessend schreiben Sie auf S. 8 eine Notiz in Stichworten mit drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Punkte), «Wirkung auf das Selbstbild – mit Beleg aus LF3» (zwei Wirkungen) und «Erkenntnis und Entscheid» (eine Erkenntnis, dazu der Entscheid). Alle mindestens sechs Einträge sind markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», notieren Sie eine Aussage Ihres Gegenübers in eigenen Worten sowie eine Rückfrage mit Antwort.",
     "beschreibung": "Zu zweit sprechen wir über die Erwartungen im Fall und solche, die viele in der Lehre kennen. Eigenes muss niemand erzählen. Danach schreibe ich die Notiz zum Fall.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Begriffe für die Notiz (S. 9).",
-        "fundstelle": "S. 3"
+        "hint": "LF1: Begriffe für die Notiz (S. 8).",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Erwartungen ordnen",
-        "hint": "LF2: Rubrik 1 (S. 9): mind. 3 Punkte mit «von wem» und «woran erkennbar».",
-        "fundstelle": "S. 4"
+        "hint": "LF2: Rubrik 1 (S. 8): mind. 3 Punkte mit «von wem» und «woran erkennbar».",
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Wirkung belegen",
-        "hint": "LF3: Rubrik 2 (S. 9): 2 Wirkungen auf das Selbstbild mit Beleg und Begriff.",
-        "fundstelle": "S. 6"
+        "hint": "LF3: Rubrik 2 (S. 8): 2 Wirkungen auf das Selbstbild mit Beleg und Begriff.",
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Entscheid treffen",
-        "hint": "LF4: Rubrik 3 (S. 9): eine Erkenntnis und den Entscheid in Ich-Form.",
-        "fundstelle": "S. 7"
+        "hint": "LF4: Rubrik 3 (S. 8): eine Erkenntnis und den Entscheid in Ich-Form.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Gespräch, dann Notiz",
-        "hint": "Zu zweit, je 5 Min. (S. 9): Sie deuten. Ihr Gegenüber fasst zusammen und fragt nach. Dann Tausch."
+        "hint": "Zu zweit, je 5 Min. (S. 8): Sie deuten. Ihr Gegenüber fasst zusammen und fragt nach. Dann Tausch."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Notiz (S. 9): 3 Rubriken, mind. 6 markierte Einträge (Beispiel S. 8)",
+      "Notiz (S. 8): 3 Rubriken, mind. 6 markierte Einträge (Beispiel S. 7)",
       "Unten: Aussage des Gegenübers, Rückfrage und Antwort",
       "Entscheid in einem Satz, Ich-Form der Person im Fall"
     ],
@@ -455,14 +455,14 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 8 steht eine gekürzte Notiz mit Gesprächsausschnitt zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Rubrik.",
+    "scaffold_90": "Auf S. 7 steht eine gekürzte Notiz mit Gesprächsausschnitt zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Rubrik.",
     "scaffold_100": "Nennen Sie in Rubrik 3 eine andere Gruppe mit ähnlicher Regel und die Sanktion dort."
   },
   "methoden": [
     {
       "ref": "lm-19-2-vier-ohren",
       "fuer": "für das Zuhören im Gespräch (Schritt 05)",
-      "tun": "Erst am Schluss: eine Aussage des Gegenübers in eigenen Worten wiedergeben («Du meinst: …?») und unten auf S. 9 notieren."
+      "tun": "Erst am Schluss: eine Aussage des Gegenübers in eigenen Worten wiedergeben («Du meinst: …?») und unten auf S. 8 notieren."
     },
     {
       "ref": "__spur__",
@@ -481,7 +481,7 @@
     },
     {
       "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Notiz auf S. 9",
+      "fuer": "für die Notiz auf S. 8",
       "tun": "Die Rubriken sind Ihre Oberbegriffe; darunter Stichworte, nur der Entscheid ist ein Satz. Markieren Sie jeden Eintrag: von aussen, eigener Massstab oder noch offen."
     }
   ],
@@ -703,7 +703,7 @@
             {
               "strategien": [
                 "Notieren Sie zu jeder Aussage sofort die Seite (S. 413 oder 414).",
-                "Begriff: aus LF1 oder dem Glossar (S. 11)."
+                "Begriff: aus LF1 oder dem Glossar (S. 10)."
               ],
               "satzanfaenge": [
                 "«Laut Lehrmittel … (S. …)»"
@@ -907,12 +907,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wie entstehen Regeln im Verein? · Stichwort notiert: aus gemeinsamen Zielen (S. 88)"
         ]
       },
-      "scaffold_90": "Beispiel der Notiz an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Notiz an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "bruecke": [
         "«Laut S. … gilt: …»",
         "«Im Fall zeigt sich das bei …»",
@@ -1133,12 +1133,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen der Quelle (S. 5)",
+        "fuer": "für das Lesen der Quelle (S. 4)",
         "beispiel": [
           "Frage: Warum trainieren viele abends? · Stichwort notiert: Zeit nach der Arbeit (Antwort 3)"
         ]
       },
-      "scaffold_90": "Beispiel der Notiz an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Notiz an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "nahbar",

@@ -130,7 +130,7 @@
           "«Getrennt sind sie, damit …»",
           "«Eine Verordnung braucht …; Rechtsgleichheit heisst …»"
         ],
-        "produkt": "Die Begriffe brauchen Sie im Dokument und im Netz (S. 11)."
+        "produkt": "Die Begriffe brauchen Sie im Dokument und im Netz (S. 10)."
       },
       "loesung": {
         "kern": "Drei Gewalten, ihr Zweck, zwei Regeln für das Recht",
@@ -207,7 +207,7 @@
           "«Gilt (nicht) für alle gleich, denn …»",
           "«Offen bleibt, worauf … und wer …»"
         ],
-        "produkt": "Die Notizen kommen in den Plan (S. 9) und in Teil 1 (Schritt 02)."
+        "produkt": "Die Notizen kommen in den Plan (S. 8) und in Teil 1 (Schritt 02)."
       },
       "loesung": {
         "kern": "Exekutive der Gemeinde; Grundlage und Kontrolle offen",
@@ -269,39 +269,39 @@
   "handlungsprodukt": {
     "format": "Gemeinsam geführtes Online-Dokument zu zweit: Rechtsstaat-Check zu einem Fall aus dem Alltag, mit Gegenbild, Urteil, Kommentaren und Antworten",
     "titel": "Rechtsstaat-Check zu zweit: Plan und geteiltes Dokument",
-    "format_detail": "Sie schreiben zu zweit in einem geteilten Dokument mit Kommentarfunktion, das Ihre Lehrperson bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt, steht auf S. 6 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen (fremden Text nicht ändern), beantwortet die zwei erhaltenen und passt den eigenen Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 9 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.",
+    "format_detail": "Sie schreiben zu zweit in einem geteilten Dokument mit Kommentarfunktion, das Ihre Lehrperson bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt, steht auf S. 5 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen (fremden Text nicht ändern), beantwortet die zwei erhaltenen und passt den eigenen Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 8 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.",
     "beschreibung": "Ich prüfe zu zweit in einem geteilten Dokument, ob Macht geteilt und kontrolliert ist, stelle das Gegenbild daneben und kommentiere den anderen Teil.",
     "schritte": [
       {
         "label": "01 Gewalten klären",
-        "hint": "LF1 klärt die Begriffe. Auf S. 9 drei Felder zeichnen: Aufteilung, Stichworte, Kommentare. Wer schreibt welchen Teil?",
-        "fundstelle": "S. 3"
+        "hint": "LF1 klärt die Begriffe. Auf S. 8 drei Felder zeichnen: Aufteilung, Stichworte, Kommentare. Wer schreibt welchen Teil?",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Fall zuordnen",
         "hint": "«Stichworte»: je Prüfpunkt eine Notiz. Teil 1: der Fall (LF2). Teil 2: Gegenbild ohne geteilte Macht.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Merkmale belegen",
-        "hint": "LF3 liefert die Belege. Schreiben Sie Ihren Teil (1 oder 2) ins Dokument; Details zu Teil 2 stehen auf S. 6 bei c).",
-        "fundstelle": "S. 6"
+        "hint": "LF3 liefert die Belege. Schreiben Sie Ihren Teil (1 oder 2) ins Dokument; Details zu Teil 2 stehen auf S. 5 bei c).",
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Urteil fällen",
         "hint": "Teil 3 «Unser Urteil» gemeinsam (3–4 Sätze): Entscheid aus LF4 und verlangte Kontrolle. Uneins? Beide Sichtweisen nennen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Kommentieren und anpassen",
-        "hint": "Plan (S. 9): zwei Kommentare entwerfen, ins Dokument setzen (fremden Text nicht ändern). Antworten Sie und passen Sie Ihren Teil an."
+        "hint": "Plan (S. 8): zwei Kommentare entwerfen, ins Dokument setzen (fremden Text nicht ändern). Antworten Sie und passen Sie Ihren Teil an."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Geteiltes Dokument: Teil 1 und 2 mit vier Kommentaren, vier Antworten",
       "Teil 3 «Unser Urteil» in drei bis vier Sätzen",
-      "Plan (S. 9): Aufteilung, Stichworte, zwei Kommentare im Entwurf"
+      "Plan (S. 8): Aufteilung, Stichworte, zwei Kommentare im Entwurf"
     ],
     "beispielbild": {
       "titel": "Bibliothek ab 16 Jahren: Teil 1, Kommentare",
@@ -346,7 +346,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: unter 18 ab 22 Uhr nicht mehr auf dem Bahnhofplatz",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. «Unser Check» zeigt alle drei Teile, das Beispiel auf S. 8 nur Teil 1; Teil 3 steht knapp da, ausformuliert im ersten Beispiel von LF4 (das zweite gilt ebenso). Weder Lehrmittel noch Heft sagen, ob ein solches Aufenthaltsverbot rechtens wäre: «offen» ist bei Prüfpunkt 1 (Grundlage) und 2 (ob zulässig) richtig. Annahmen: keine Grundlage genannt; die Gemeinde hat eine Gemeindeversammlung (sonst: Gemeindeparlament). Prüfpunkt 3 ist Fallüberlegung (siehe LF2), keine Aussage über den Rechtsweg. Teil 2: Die Gegenbilder deuten Kap. 3.1, S. 91 (Diktatur: Gewalten nicht getrennt) für die drei Prüfpunkte, ohne Medien dazu die Diktatur-Spalte von S. 162; unabhängige Gerichte nennt keine der zwei Seiten (S. 162: wer herrscht, verurteilt selbst), ungleiche Regeln auch nicht. Mit Medien stehen in Teil 2 zusätzlich zwei Belege aus LF3 als Vergleich: «00:01–00:07 · sechs Wochen ‹mehr oder minder allein›, per Notrecht – die Regierung handelt (Exekutive)», «00:18–00:24 · Parlament kann korrigieren, teils abhängig – die Kontrolle hat Grenzen (Legislative)». Plan (S. 9): drei Felder – Aufteilung, Stichworte je Prüfpunkt wie in Teil 1, zwei Kommentare im Entwurf wie die ersten zwei unten. Plus (S. 10): erwartet «Parlament, also Legislative» – das Referendum zielt auf Beschlüsse des Parlaments (Kap. 6.4, S. 168; «Legislative» ist Ableitung). Falle: Das Gesetz auf der Liste (S. 169) handelt von Verordnungen der Regierung und verleitet zu «Exekutive».",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. «Unser Check» zeigt alle drei Teile, das Beispiel auf S. 7 nur Teil 1; Teil 3 steht knapp da, ausformuliert im ersten Beispiel von LF4 (das zweite gilt ebenso). Weder Lehrmittel noch Heft sagen, ob ein solches Aufenthaltsverbot rechtens wäre: «offen» ist bei Prüfpunkt 1 (Grundlage) und 2 (ob zulässig) richtig. Annahmen: keine Grundlage genannt; die Gemeinde hat eine Gemeindeversammlung (sonst: Gemeindeparlament). Prüfpunkt 3 ist Fallüberlegung (siehe LF2), keine Aussage über den Rechtsweg. Teil 2: Die Gegenbilder deuten Kap. 3.1, S. 91 (Diktatur: Gewalten nicht getrennt) für die drei Prüfpunkte, ohne Medien dazu die Diktatur-Spalte von S. 162; unabhängige Gerichte nennt keine der zwei Seiten (S. 162: wer herrscht, verurteilt selbst), ungleiche Regeln auch nicht. Mit Medien stehen in Teil 2 zusätzlich zwei Belege aus LF3 als Vergleich: «00:01–00:07 · sechs Wochen ‹mehr oder minder allein›, per Notrecht – die Regierung handelt (Exekutive)», «00:18–00:24 · Parlament kann korrigieren, teils abhängig – die Kontrolle hat Grenzen (Legislative)». Plan (S. 8): drei Felder – Aufteilung, Stichworte je Prüfpunkt wie in Teil 1, zwei Kommentare im Entwurf wie die ersten zwei unten. Plus (S. 9): erwartet «Parlament, also Legislative» – das Referendum zielt auf Beschlüsse des Parlaments (Kap. 6.4, S. 168; «Legislative» ist Ableitung). Falle: Das Gesetz auf der Liste (S. 169) handelt von Verordnungen der Regierung und verleitet zu «Exekutive».",
       "legende": [],
       "bloecke": [
         {
@@ -445,7 +445,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt drei Prüfpunkte und einen Wechsel von Kommentar und Antwort; die Satzanfänge zu LF2 (S. 4) helfen beim Zuordnen.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt drei Prüfpunkte und einen Wechsel von Kommentar und Antwort; die Satzanfänge zu LF2 (S. 3) helfen beim Zuordnen.",
     "scaffold_100": "Kap. 6.4 (S. 168–169) – Unterschriftenliste eines Referendums. Wessen Beschluss kommt so vors Volk, und welche Gewalt ist das?"
   },
   "methoden": [
@@ -607,7 +607,7 @@
       "vollstaendig_wenn": [
         "Teil 1, 2 und 3 stehen; in Teil 2 zwei Belege aus LF3",
         "Vier Kommentare und vier Antworten sind sichtbar",
-        "Plan (S. 9): Aufteilung, Stichworte, zwei Kommentare"
+        "Plan (S. 8): Aufteilung, Stichworte, zwei Kommentare"
       ]
     },
     {
@@ -623,7 +623,7 @@
   "wochen_plan": [
     {
       "label": "Etappe 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, Fall zuordnen, Plan (S. 9) anlegen",
+      "text": "Situation, LF1, LF2: Begriffe klären, Fall zuordnen, Plan (S. 8) anlegen",
       "aktiv": true
     },
     {
@@ -658,7 +658,7 @@
     },
     {
       "sk": 2,
-      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — Aufteilung und Ziel im Plan festlegen, nach den Kommentaren den eigenen Teil prüfen und anpassen"
+      "wo": "Produkt (S. 8) + handlungsprodukt.schritte[4] — Aufteilung und Ziel im Plan festlegen, nach den Kommentaren den eigenen Teil prüfen und anpassen"
     }
   ],
   "spuren": {
@@ -825,7 +825,7 @@
                 "nennt eine Regel mit Seite: gegenseitige Kontrolle (Kap. 3.1, S. 91), Verordnung nur mit Gesetz (Kap. 1.3, S. 22), Rechtsgleichheit (S. 24) – für «vertretbar»: Aufgabe der Exekutive (S. 91), Allgemeininteresse (S. 23)",
                 "stellt den Fall daneben: Die Situation nennt nur den Gemeinderat, die Regel trifft nur eine Altersgruppe; worauf sie sich stützt, ist offen",
                 "urteilt in Ich-Form (vertretbar oder nicht), sagt, was für die andere Seite spricht, und nennt die Kontrolle, die verlangt wird",
-                "kein Rechtsurteil («erlaubt», «verboten») – beide Urteile gelten. Der Transfer auf neue Lagen entsteht erst im Netz beim Knoten «gilt auch bei …» (S. 11)"
+                "kein Rechtsurteil («erlaubt», «verboten») – beide Urteile gelten. Der Transfer auf neue Lagen entsteht erst im Netz beim Knoten «gilt auch bei …» (S. 10)"
               ],
               "beispiel_pol_1": "Ich halte das Durchgreifen für vertretbar. Für Ruhe am Bahnhofplatz zu sorgen, lese ich als Aufgabe der Exekutive: Sie führt aus und verwaltet (Kap. 3.1, S. 91), und im öffentlichen Recht geht das Allgemeininteresse vor (Kap. 1.3, S. 23) – das ist meine Deutung, kein Rechtsurteil. Dagegen spricht: Die Regel trifft nur unter 18-Jährige (Rechtsgleichheit, S. 24), und worauf sie sich stützt, weiss ich nicht (S. 22). Darum verlange ich diese Kontrolle: Der Gemeinderat nennt die Grundlage, und die Legislative der Gemeinde überprüft die Regel. Annahme: Die Schäden hören sonst nicht auf.",
               "beispiel_pol_2": "Ich halte das Durchgreifen so nicht für vertretbar. Die Situation nennt nur den Gemeinderat; dass eine andere Gewalt mitentschieden oder geprüft hat, sehe ich nicht. Die Regel trifft nur eine Altersgruppe – auch mich, obwohl ich nur auf den Zug wartete (Rechtsgleichheit, Kap. 1.3, S. 24). Die Gewalten sollen einander kontrollieren, damit Macht nicht missbraucht wird (Kap. 3.1, S. 91). Für die andere Seite spricht: Die Schäden sind echt, und der längere Weg hilft den Anwohnern heute nicht. Ich verlange darum diese Kontrolle: Zuerst entscheidet die Legislative der Gemeinde mit, und der Gemeinderat nennt die Grundlage.",
@@ -888,12 +888,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wann öffnet das Hallenbad? · Stichwort notiert: ab 7 Uhr (Absatz 1, erfunden)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt einen Check mit Kommentar und Antwort; die Satzanfänge zu LF3 (S. 5–6) helfen beim Gegenbild.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt einen Check mit Kommentar und Antwort; die Satzanfänge zu LF3 (S. 4–5) helfen beim Gegenbild.",
       "bruecke": [
         "«Das Lehrmittel sagt (S. 162): …»",
         "«In meinem Fall hiesse das: …»",
@@ -1121,12 +1121,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für das Ansehen der Quelle (S. 5)",
+        "fuer": "für das Ansehen der Quelle (S. 4)",
         "beispiel": [
           "Bademeisterin (Beispiel) · Becken zu voll · will weniger Eintritte · 00:20"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt einen Check mit Kommentar und Antwort; die Satzanfänge zu LF3 (S. 5–6) helfen beim Gegenbild.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt einen Check mit Kommentar und Antwort; die Satzanfänge zu LF3 (S. 4–5) helfen beim Gegenbild.",
       "woerter_quelle": [
         {
           "wort": "Notrecht",

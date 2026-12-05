@@ -229,36 +229,36 @@
   "handlungsprodukt": {
     "format": "Faktenorientierte Bildfolge mit Sprechtext: sechs Bilder, 60 bis 90 Sekunden",
     "titel": "Storyboard zur Bildfolge: Was an meinem Kauf hängt",
-    "format_detail": "Planen Sie auf S. 9 sechs Bilder mit je einem Sprechsatz, 60–90 Sekunden. Bilder 1–2 zeigen den Kauf, 3–4 je eine Folge mit Dimension, 5 zwei Alternativen, 6 Ihren Entscheid mit Grund und Einwand. Darunter stehen zwei bis drei Fakten mit Fundstelle. Geben Sie die Bildfolge ab oder zeigen Sie sie.",
+    "format_detail": "Planen Sie auf S. 8 sechs Bilder mit je einem Sprechsatz, 60–90 Sekunden. Bilder 1–2 zeigen den Kauf, 3–4 je eine Folge mit Dimension, 5 zwei Alternativen, 6 Ihren Entscheid mit Grund und Einwand. Darunter stehen zwei bis drei Fakten mit Fundstelle. Geben Sie die Bildfolge ab oder zeigen Sie sie.",
     "beschreibung": "Ich zeige meiner Klasse in sechs Bildern (Foto, Zeichnung oder Folie) mit je einem gesprochenen Satz, was an einer Billigbestellung hängt, welche zwei Möglichkeiten es gibt und wie ich entscheide.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Dimensionen. S. 9: sechs Bildideen mit Sprechsatz, Faktenliste.",
-        "fundstelle": "S. 3"
+        "hint": "LF1: Dimensionen. S. 8: sechs Bildideen mit Sprechsatz, Faktenliste.",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Weg meines Kaufs zeichnen",
         "hint": "LF2: Bild 1 zum Kauf, Bild 5 mit zwei Alternativen.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Folgen belegen",
         "hint": "Bild 2: Gewohnheit. Bilder 3–4: Umweltfolge und soziale oder ökonomische Folge (LF3 c).",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Haltung festlegen",
         "hint": "Bild 6: Ich-Entscheid aus LF4 mit Grund und Einwand.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Aufnehmen oder zeigen",
         "hint": "● für Fakten, sonst ○. Gegenüber notiert eine Rückfrage (Grund, Beleg oder Einwand) am Rand, fragt nach; Sie antworten. Dann wechseln.",
-        "fundstelle": "S. 9"
+        "fundstelle": "S. 8"
       }
     ],
-    "hilfe_verweis": "Hilfen und Karten stehen bei den Leitfragen und auf S. 9.",
+    "hilfe_verweis": "Hilfen und Karten stehen bei den Leitfragen und auf S. 8.",
     "abgaben": [
       "Sechs Bildideen mit Sprechsatz und ●/○, dazu 2–3 Fakten mit Beleg",
       "Bildfolge (60–90 Sek.) als Datei oder vor der Klasse"
@@ -321,7 +321,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Sammelbestellung für CHF 19 – was an meinem Kauf hängt",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Sie ist für die Fassung ohne Medien geschrieben: Belege sind Seiten des Lehrmittels, Zahlen Stand Lehrmittel (2025). In der Fassung mit Medien stehen dort Zeitmarken der Quelle (Stand Oktober 2025): etwa 00:12 (Schweizer Bevölkerung im Vorjahr) in Bild 2, 02:49–02:55 (bedingte Erwartung bei häufigerer Nutzung) in Bild 3, 01:38 (Strassenstimme: Sorge um Kinderarbeit/Fairness) oder 02:25–02:38 (Strassenstimme: Befürchtung zu Läden) in Bild 4 – jeweils mit Status benannt, weil die Zeitmarke allein keine Folge belegt; mit der Ersatzquelle kommt Bild 3 aus Kap. 9.2, S. 230 (graue Energie). Bild 4 zeigt hier die ökonomische Folge, weil S. 39–41 eine soziale kaum belegt. Der Entscheid in Bild 6 entspricht einem der zwei Beispiele von LF4; «mitbestellen» ist ebenso gültig, wenn es begründet ist und die andere Seite anerkennt. Grenze, die Lernende nennen können: Zum Onlinehandel sagt das Lehrmittel nichts; dass die eigene Bestellung zu dieser Gewohnheit gehört, ist Fallüberlegung. Die Bildideen sind Vorschläge. Markiert ist nach der Regel von Schritt 05: ● nur, wo der Satz einen Fakt aus der Liste enthält. Das Beispiel auf S. 8 des Hefts (Standby) belegt mit energieschweiz.ch, abgerufen am 5.10.2026: vernetzte Geräte 25 bis 70 kWh, 5 bis 14 Franken pro Jahr.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Sie ist für die Fassung ohne Medien geschrieben: Belege sind Seiten des Lehrmittels, Zahlen Stand Lehrmittel (2025). In der Fassung mit Medien stehen dort Zeitmarken der Quelle (Stand Oktober 2025): etwa 00:12 (Schweizer Bevölkerung im Vorjahr) in Bild 2, 02:49–02:55 (bedingte Erwartung bei häufigerer Nutzung) in Bild 3, 01:38 (Strassenstimme: Sorge um Kinderarbeit/Fairness) oder 02:25–02:38 (Strassenstimme: Befürchtung zu Läden) in Bild 4 – jeweils mit Status benannt, weil die Zeitmarke allein keine Folge belegt; mit der Ersatzquelle kommt Bild 3 aus Kap. 9.2, S. 230 (graue Energie). Bild 4 zeigt hier die ökonomische Folge, weil S. 39–41 eine soziale kaum belegt. Der Entscheid in Bild 6 entspricht einem der zwei Beispiele von LF4; «mitbestellen» ist ebenso gültig, wenn es begründet ist und die andere Seite anerkennt. Grenze, die Lernende nennen können: Zum Onlinehandel sagt das Lehrmittel nichts; dass die eigene Bestellung zu dieser Gewohnheit gehört, ist Fallüberlegung. Die Bildideen sind Vorschläge. Markiert ist nach der Regel von Schritt 05: ● nur, wo der Satz einen Fakt aus der Liste enthält. Das Beispiel auf S. 7 des Hefts (Standby) belegt mit energieschweiz.ch, abgerufen am 5.10.2026: vernetzte Geräte 25 bis 70 kWh, 5 bis 14 Franken pro Jahr.",
       "legende": [
         {
           "key": "fakt",
@@ -421,7 +421,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt die Bildfolge. Nutzen Sie LF3 c) für die Belege.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt die Bildfolge. Nutzen Sie LF3 c) für die Belege.",
     "scaffold_100": "Auf einem Blatt (200–250 Wörter): Was zeigt Ihre Bildfolge? Was gilt auch für einen anderen Kauf? Was bleibt bei diesem Vergleich unbelegt?"
   },
   "methoden": [
@@ -436,7 +436,7 @@
     },
     {
       "ref": "hko-storyboard",
-      "fuer": "für die Planung – hier gilt: sechs Bilder, 60 bis 90 Sekunden, auf S. 9"
+      "fuer": "für die Planung – hier gilt: sechs Bilder, 60 bis 90 Sekunden, auf S. 8"
     },
     {
       "ref": "lm-16-3-gestaltung",
@@ -632,7 +632,7 @@
     },
     {
       "sk": 9,
-      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — Folgen mit ihrer Dimension benennen und belegen und zwei nachhaltigere Möglichkeiten beschreiben"
+      "wo": "Produkt (S. 8) + handlungsprodukt.schritte[4] — Folgen mit ihrer Dimension benennen und belegen und zwei nachhaltigere Möglichkeiten beschreiben"
     }
   ],
   "spuren": {
@@ -803,7 +803,7 @@
           "Frage: Warum fällt der Bus aus? · Notiert: Personalmangel (Seitenzahl)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt die Bildfolge. Nutzen Sie LF3 c) für die Belege.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt die Bildfolge. Nutzen Sie LF3 c) für die Belege.",
       "bruecke": [
         "«Im Lehrmittel steht … (Seite)»",
         "«Für meinen Fall heisst das …»"
@@ -995,7 +995,7 @@
           "00:45 · Reporterin: Buslinie wird gekürzt"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt die Bildfolge. Nutzen Sie LF3 c) für die Belege.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt die Bildfolge. Nutzen Sie LF3 c) für die Belege.",
       "woerter_quelle": [
         {
           "wort": "Schnäppchen",

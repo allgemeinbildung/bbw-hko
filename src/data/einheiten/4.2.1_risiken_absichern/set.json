@@ -274,11 +274,11 @@
     "schritte": [
       {
         "label": "01 Risiken ordnen",
-        "hint": "Eigenes Blatt (nicht abgeben): Wer zahlt bei Krankheit, bei Unfall, was bleibt bei den Neuen? Werkzeug: Heft A, S. 3–4, 11."
+        "hint": "Eigenes Blatt (nicht abgeben): Wer zahlt bei Krankheit, bei Unfall, was bleibt bei den Neuen? Werkzeug: Heft A, S. 2–3, 10."
       },
       {
         "label": "02 Haftung prüfen",
-        "hint": "Eigenes Blatt: Wer haftet für kaputtes Material der Kundschaft (Kap. 5.2, S. 151)? Was offen bleibt: als Frage notieren. Heft B, S. 3–4, 12."
+        "hint": "Eigenes Blatt: Wer haftet für kaputtes Material der Kundschaft (Kap. 5.2, S. 151)? Was offen bleibt: als Frage notieren. Heft B, S. 2–3, 11."
       },
       {
         "label": "03 Auswahl treffen",
@@ -323,16 +323,16 @@
         "heft": "A",
         "titel": "Meine erste eigene Police – welche Franchise wähle ich?",
         "inhalte": [
-          "Kostenbeteiligung; was ich selbst trage (S. 3, 4)",
-          "Begriffsnetz: Unfalldeckung, Police, Reserve (S. 11)"
+          "Kostenbeteiligung; was ich selbst trage (S. 2, 3)",
+          "Begriffsnetz: Unfalldeckung, Police, Reserve (S. 10)"
         ]
       },
       {
         "heft": "B",
         "titel": "Ich bin doch versichert – wofür hafte ich trotzdem?",
         "inhalte": [
-          "Haftung; was an mir hängen bleibt (S. 3, 4)",
-          "Prüffragen zu Haftung und Deckung (S. 12)"
+          "Haftung; was an mir hängen bleibt (S. 2, 3)",
+          "Prüffragen zu Haftung und Deckung (S. 11)"
         ]
       }
     ],

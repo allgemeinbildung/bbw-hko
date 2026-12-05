@@ -246,22 +246,22 @@
       {
         "label": "01 Begriffe klären",
         "hint": "Notieren Sie die Fachbegriffe für die Kostenzeilen: Nachhaltigkeit, drei Aspekte (LF1).",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Preis pro Jahr rechnen",
         "hint": "Setzen Sie den Preis pro Nutzungsjahr aufs Preisschild; ordnen Sie die Möglichkeiten (LF2).",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Kostenzeile belegen",
         "hint": "Setzen Sie Ihre Kostenzeile aus LF3 c) aufs Preisschild, mit Träger und Fundstelle.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Möglichkeit wählen",
         "hint": "Setzen Sie die Möglichkeit aus LF4 aufs Preisschild; im Sprechtext Ihre Position und die andere Seite.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Probevortrag halten",
@@ -303,7 +303,7 @@
       }
     ],
     "abgaben": [
-      "Zweites Preisschild mit drei Kostenzeilen (Skizze S. 9 oder digital)",
+      "Zweites Preisschild mit drei Kostenzeilen (Skizze S. 8 oder digital)",
       "Sprechtext von 60–90 Sekunden, aufgenommen oder vorgetragen",
       "Notiz des Gegenübers: Rückfrage und ob die Antwort trägt"
     ],
@@ -398,7 +398,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+    "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
     "scaffold_100": "Gestalten Sie ein zweites Schild für die Möglichkeit, die Sie nicht empfehlen, und vergleichen Sie beide Preise pro Jahr."
   },
   "methoden": [
@@ -412,7 +412,7 @@
     },
     {
       "ref": "hko-betraege-schaetzen",
-      "fuer": "für den Preis pro Nutzungsjahr (S. 4)"
+      "fuer": "für den Preis pro Nutzungsjahr (S. 3)"
     },
     {
       "ref": "lm-16-2-statement",
@@ -786,12 +786,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Warum ist der Bus am Morgen so voll? · Notiert: «Schulbeginn um acht» (Seite 12)"
         ]
       },
-      "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "bruecke": [
         "«Laut Lehrmittel (S. …) …»",
         "«Beim Handy auf S. 1 …»",
@@ -989,12 +989,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für das Ansehen des Beitrags (S. 5)",
+        "fuer": "für das Ansehen des Beitrags (S. 4)",
         "beispiel": [
           "Wetterbericht: Regen ab Mittag · Grund: Kaltfront · Zeitmarke 00:40"
         ]
       },
-      "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Kobalt",

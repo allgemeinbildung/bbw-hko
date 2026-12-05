@@ -294,11 +294,11 @@
     "schritte": [
       {
         "label": "01 Fall prüfen",
-        "hint": "Prüfen Sie mit Heft A (S. 9): Tatbestand, Rechtslage, Rechtsfolge. Das wird Station 1 und 2 (A3)."
+        "hint": "Prüfen Sie mit Heft A (S. 8): Tatbestand, Rechtslage, Rechtsfolge. Das wird Station 1 und 2 (A3)."
       },
       {
         "label": "02 Forderung und Ton klären",
-        "hint": "Wie in Heft B (S. 9): Was verlangen Sie von der Firma, mit welchem Beleg? Das kommt in den Plan (A2), der Ton in die Erklärung (A3)."
+        "hint": "Wie in Heft B (S. 8): Was verlangen Sie von der Firma, mit welchem Beleg? Das kommt in den Plan (A2), der Ton in die Erklärung (A3)."
       },
       {
         "label": "03 Weg entscheiden",
@@ -343,17 +343,17 @@
         "heft": "A",
         "titel": "Geklickt und bereut – bin ich an den Kauf gebunden?",
         "inhalte": [
-          "Prüfschema: Tatbestand, Rechtslage, Rechtsfolge (S. 9)",
-          "Widerruf: wann er gilt (S. 3; Kap. 2.4, S. 60)"
+          "Prüfschema: Tatbestand, Rechtslage, Rechtsfolge (S. 8)",
+          "Widerruf: wann er gilt (S. 2; Kap. 2.4, S. 60)"
         ]
       },
       {
         "heft": "B",
         "titel": "Nach fünf Monaten defekt – was fordere ich, und wie?",
         "inhalte": [
-          "Forderung mit Frist und Beleg (S. 9)",
-          "Forderung und Ton entscheiden (S. 7)",
-          "Regeln für eine Aussprache (S. 3)"
+          "Forderung mit Frist und Beleg (S. 8)",
+          "Forderung und Ton entscheiden (S. 6)",
+          "Regeln für eine Aussprache (S. 2)"
         ]
       }
     ],

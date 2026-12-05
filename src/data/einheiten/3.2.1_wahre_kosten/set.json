@@ -296,7 +296,7 @@
     "schritte": [
       {
         "label": "01 Preis pro Jahr rechnen",
-        "hint": "Rechnen Sie wie in Heft A (S. 4) für jede Zeile den Preis pro Nutzungsjahr, dazu den Strom pro Jahr."
+        "hint": "Rechnen Sie wie in Heft A (S. 3) für jede Zeile den Preis pro Nutzungsjahr, dazu den Strom pro Jahr."
       },
       {
         "label": "02 Auswertung",
@@ -304,7 +304,7 @@
       },
       {
         "label": "03 Preisunterschied erklären",
-        "hint": "Erklären Sie wie in Heft B (S. 3) mit Herstellung, Transport, Angebot und Nachfrage, warum die Preise so verschieden sind."
+        "hint": "Erklären Sie wie in Heft B (S. 2) mit Herstellung, Transport, Angebot und Nachfrage, warum die Preise so verschieden sind."
       },
       {
         "label": "04 Nachricht",
@@ -337,16 +337,16 @@
         "heft": "A",
         "titel": "Das zweite Preisschild: Was kostet mein Handy wirklich?",
         "inhalte": [
-          "Preis pro Nutzungsjahr rechnen (S. 4)",
-          "Kosten, die nicht im Preis stehen (S. 3, 6)"
+          "Preis pro Nutzungsjahr rechnen (S. 3)",
+          "Kosten, die nicht im Preis stehen (S. 2, 5)"
         ]
       },
       {
         "heft": "B",
         "titel": "Warum die Schokolade teurer wird",
         "inhalte": [
-          "Preis aus Angebot, Nachfrage und Kosten (S. 3)",
-          "Wer trägt die Kosten? Einwand prüfen (S. 7)"
+          "Preis aus Angebot, Nachfrage und Kosten (S. 2)",
+          "Wer trägt die Kosten? Einwand prüfen (S. 6)"
         ]
       }
     ],

@@ -225,11 +225,11 @@
     "schritte": [
       {
         "label": "01 Ziel und Probe bestimmen",
-        "hint": "Bestimmen Sie wie in Heft A (S. 3–6), was das Kursmitglied danach kann und woran es das prüft."
+        "hint": "Bestimmen Sie wie in Heft A (S. 2–5), was das Kursmitglied danach kann und woran es das prüft."
       },
       {
         "label": "02 Beispielsatz prüfen",
-        "hint": "Prüfen Sie wie in Heft B (S. 4–6) den Beispielsatz an der Kurskarte: Was ist gestützt, was fehlt?"
+        "hint": "Prüfen Sie wie in Heft B (S. 3–5) den Beispielsatz an der Kurskarte: Was ist gestützt, was fehlt?"
       },
       {
         "label": "03 Lernhinweiskarte",
@@ -274,18 +274,18 @@
         "heft": "A",
         "titel": "Die KI erklärt es sofort – kann ich es selbst?",
         "inhalte": [
-          "Lernziel und Auftrag an die KI (S. 3)",
-          "Grenze der Hilfe und eigene Probe (S. 6)",
-          "Wahl mit Nachweis (S. 7)"
+          "Lernziel und Auftrag an die KI (S. 2)",
+          "Grenze der Hilfe und eigene Probe (S. 5)",
+          "Wahl mit Nachweis (S. 6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Die KI fasst zusammen – darf ich das weitergeben?",
         "inhalte": [
-          "Aussage, Quelle und Beleg (S. 3)",
-          "Vergleich mit der Unterlage (S. 4)",
-          "Prüfsatz und Entscheid mit Folge (S. 6–7)"
+          "Aussage, Quelle und Beleg (S. 2)",
+          "Vergleich mit der Unterlage (S. 3)",
+          "Prüfsatz und Entscheid mit Folge (S. 5–6)"
         ]
       }
     ],

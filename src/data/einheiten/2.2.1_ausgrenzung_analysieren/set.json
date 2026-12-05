@@ -254,11 +254,11 @@
     "schritte": [
       {
         "label": "01 Sprüche einordnen",
-        "hint": "Ordnen Sie oben auf A2 die drei Sprüche mit der Kette aus Heft A (S. 3) ein."
+        "hint": "Ordnen Sie oben auf A2 die drei Sprüche mit der Kette aus Heft A (S. 2) ein."
       },
       {
         "label": "02 Absicht und Wirkung trennen",
-        "hint": "Notieren Sie dazu wie in Heft B (S. 4) je Spruch, was wohl gemeint war und wie er ankam."
+        "hint": "Notieren Sie dazu wie in Heft B (S. 3) je Spruch, was wohl gemeint war und wie er ankam."
       },
       {
         "label": "03 Entwurf auswerten",
@@ -303,16 +303,16 @@
         "heft": "A",
         "titel": "Nur ein Spruch – oder schon Ausgrenzung?",
         "inhalte": [
-          "Kette vom Stereotyp zur Diskriminierung (S. 3)",
-          "Spalten des Prüfberichts (S. 9)"
+          "Kette vom Stereotyp zur Diskriminierung (S. 2)",
+          "Spalten des Prüfberichts (S. 8)"
         ]
       },
       {
         "heft": "B",
         "titel": "Das Plakat im Gang – soll es hängen bleiben?",
         "inhalte": [
-          "Absicht und Wirkung trennen (S. 4)",
-          "Standpunkt gegen den stärksten Einwand (S. 7, S. 9)"
+          "Absicht und Wirkung trennen (S. 3)",
+          "Standpunkt gegen den stärksten Einwand (S. 6, S. 8)"
         ]
       }
     ],

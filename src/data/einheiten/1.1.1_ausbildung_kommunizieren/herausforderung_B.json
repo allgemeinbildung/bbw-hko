@@ -221,38 +221,38 @@
   "handlungsprodukt": {
     "format": "Zwei Nachrichten zum selben Anlass für zwei Adressaten mit Antwort aus der Gegenrolle",
     "titel": "Zwei Nachrichten: an die Gruppe und an die Lehrperson",
-    "format_detail": "Schreiben Sie auf S. 9 in Ich-Form: Chat an die Gruppe (höchstens 40 Wörter) mit Weg und Schutz der Fotos; E-Mail an die Lehrperson (50–70 Wörter, Betreff, Anrede, Gruss) mit Bitte um einen Tag mehr. Ihre Partnerin oder Ihr Partner antwortet je in der Rolle mit einem Satz. Überarbeiten und kennzeichnen Sie eine Stelle. Notieren Sie zwei Belege neben den Nachrichten.",
+    "format_detail": "Schreiben Sie auf S. 8 in Ich-Form: Chat an die Gruppe (höchstens 40 Wörter) mit Weg und Schutz der Fotos; E-Mail an die Lehrperson (50–70 Wörter, Betreff, Anrede, Gruss) mit Bitte um einen Tag mehr. Ihre Partnerin oder Ihr Partner antwortet je in der Rolle mit einem Satz. Überarbeiten und kennzeichnen Sie eine Stelle. Notieren Sie zwei Belege neben den Nachrichten.",
     "beschreibung": "Ich schreibe der Gruppe im Chat und der Lehrperson per E-Mail, lasse mir aus beiden Rollen antworten und überarbeite danach eine Stelle – so sehe ich, ob Kanal und Ton ankommen.",
     "schritte": [
       {
         "label": "01 Kanäle und Pflichten klären",
         "hint": "LF1: E-Mail-Regeln und zwei Pflichten festhalten.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Meine Kanäle ordnen",
         "hint": "LF2: Zweck, Adressat und Grenze der Kanäle notieren.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Sicherheit belegen",
         "hint": "Zwei Belege mit Fundstelle aus LF3 c). Im Chat höchstens ein Grund in eigenen Worten.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Weg und Ton entscheiden",
         "hint": "LF4: Fotoweg, Schutz der Fotos und Ton für Gruppe und Lehrperson wählen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Schreiben und überarbeiten",
         "hint": "In Ich-Form schreiben: Chat (Weg/Schutz) und E-Mail (Bitte um einen Tag mehr). Gegenüber antwortet je Rolle; Änderung kennzeichnen.",
-        "fundstelle": "S. 9"
+        "fundstelle": "S. 8"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Auf S. 9: Gruppenchat (max. 40 Wörter), E-Mail (50–70 Wörter), zwei Belege.",
+      "Auf S. 8: Gruppenchat (max. 40 Wörter), E-Mail (50–70 Wörter), zwei Belege.",
       "Je ein Antwortsatz aus der Rolle, eine Stelle überarbeitet und gekennzeichnet."
     ],
     "beispielbild": {
@@ -367,7 +367,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Nutzen Sie das Beispiel auf S. 8 und die Hilfen bei den Leitfragen.",
+    "scaffold_90": "Nutzen Sie das Beispiel auf S. 7 und die Hilfen bei den Leitfragen.",
     "scaffold_100": "Senden Sie beide Nachrichten nach dem Überarbeiten über den echten Kanal an Ihre Partnerin oder Ihren Partner und lassen Sie sich dort antworten."
   },
   "methoden": [
@@ -529,7 +529,7 @@
       "vollstaendig_wenn": [
         "Chat (höchstens 40 Wörter) und E-Mail (50–70 Wörter)",
         "Zwei Antworten (je ein Satz), Änderung gekennzeichnet",
-        "Zwei Belege mit Fundstelle neben den Nachrichten (S. 9)"
+        "Zwei Belege mit Fundstelle neben den Nachrichten (S. 8)"
       ]
     },
     {
@@ -648,7 +648,7 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 10).",
               "kopf": [
                 "Aussage",
                 "Seite",
@@ -747,12 +747,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen auf S. 5",
+        "fuer": "für das Lesen auf S. 4",
         "beispiel": [
-          "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (S. 2)."
+          "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (S. 1)."
         ]
       },
-      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 8.",
+      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 7.",
       "bruecke": [
         "«Das Lehrmittel fragt (S. …): …»",
         "«In meinem Fall heisst das: …»",
@@ -839,7 +839,7 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 10).",
               "kopf": [
                 "Aussage",
                 "Absatz",
@@ -932,12 +932,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen auf S. 5",
+        "fuer": "für das Lesen auf S. 4",
         "beispiel": [
           "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (Abs. 2)."
         ]
       },
-      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 8.",
+      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 7.",
       "woerter_quelle": [
         {
           "wort": "Zugriff",

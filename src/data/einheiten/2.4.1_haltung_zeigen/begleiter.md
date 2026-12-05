@@ -34,7 +34,7 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Ein Werk zeigt etwas, und es löst etwas aus — wer gestaltet oder urteilt, entscheidet, wie deutlich er wird, legt offen, was Beschreibung und was eigene Sicht ist, und rechnet damit, dass andere es anders sehen.<!--/hko-->»
 
-Beide Hefte bündeln auf S. 11 das Gelernte in einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Was es zeigt oder wie es wirkt<!--/hko-->». Heft A kommt von der Seite des Gestaltens dorthin (ich zeige etwas und rechne mit der Wirkung), Heft B von der Seite des Urteilens (ich beschreibe, was ein Werk zeigt, und sage getrennt davon, wie es auf mich wirkt). Der gemeinsame Auftrag trägt die Frage in den Lehrbetrieb, der KN in einen Lebensbereich ausserhalb von Schule und Betrieb.
+Beide Hefte bündeln auf S. 10 das Gelernte in einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Was es zeigt oder wie es wirkt<!--/hko-->». Heft A kommt von der Seite des Gestaltens dorthin (ich zeige etwas und rechne mit der Wirkung), Heft B von der Seite des Urteilens (ich beschreibe, was ein Werk zeigt, und sage getrennt davon, wie es auf mich wirkt). Der gemeinsame Auftrag trägt die Frage in den Lehrbetrieb, der KN in einen Lebensbereich ausserhalb von Schule und Betrieb.
 
 **Die Bausteine**
 
@@ -65,7 +65,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich entdecke, wie in verschi
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Interaktion und Kollaboration mündlich<!--/hko--> | SK6 · SK7 | Jury-Übersicht zu drei Kurzbeschrieben (Rezeption schriftlich und bildlich) · Jury-Gespräch zu dritt mit Ergebnisnotiz (Interaktion und Kollaboration mündlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->7<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->5<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->6<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Beide Hefte bereiten das Schreiben und Gestalten vor. Der gemeinsame Auftrag verbindet Lesen, Auswerten und das Jury-Gespräch. Auf S. 5 wird in beiden Heften rezipiert (ohne Medien ein Lehrmittel-Abschnitt, mit Medien ein Video in Heft A und ein Radiobeitrag in Heft B); das ist dort geübt, aber kein Modus, den die Kompetenzen 2.4.1 und 2.4.2 nennen. Heft B übt auf S. 7 zudem Rückfragen zum eigenen Urteil. Die fünf SK des Themas (1, 5, 6, 7, 12) kommen alle vor.
+Beide Hefte bereiten das Schreiben und Gestalten vor. Der gemeinsame Auftrag verbindet Lesen, Auswerten und das Jury-Gespräch. Auf S. 4 wird in beiden Heften rezipiert (ohne Medien ein Lehrmittel-Abschnitt, mit Medien ein Video in Heft A und ein Radiobeitrag in Heft B); das ist dort geübt, aber kein Modus, den die Kompetenzen 2.4.1 und 2.4.2 nennen. Heft B übt auf S. 6 zudem Rückfragen zum eigenen Urteil. Die fünf SK des Themas (1, 5, 6, 7, 12) kommen alle vor.
 
 **Eine Lücke und eine Ausnahme, die du kennen solltest.** Die Lücke: **«Produktion mündlich»** verlangt das Fachgespräch des KN, aber weder ein Heft noch der Auftrag führt diesen Modus. Geübt wird er nur an einer Stelle — in der ersten Station des Jury-Gesprächs, wenn jede Person ihre Empfehlung zusammenhängend vorträgt, bevor die Runde reagiert. Wählst du im KN das Fachgespräch, lohnt es sich, diese Station ernst zu nehmen (Kap. 6). Die Ausnahme: Nach der Regel der Einheiten hätte der Auftrag einen Kurzvortrag bekommen; hier ist es bewusst ein Gespräch zu dritt. Der Grund: Die Hefte liefern Einzelprodukte (Heft B übt in LF4 nur kurze Rückfragen zu zweit), und das Jury-Gespräch verlangt erstmals eine gemeinsame Einigung — passend zu 2.4.2, andere Perspektiven einzubeziehen und respektvoll zu kommentieren.
 
@@ -91,7 +91,7 @@ Der KN hat vier Kriterien: Jedes Heft übt zwei davon, der gemeinsame Auftrag al
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen beim Auftrag auf S. 8. Auf S. 10 stehen die Stufen für die Überarbeitung.
+Die Indikatoren stehen beim Auftrag auf S. 7. Auf S. 9 stehen die Stufen für die Überarbeitung.
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Die Indikatoren stehen beim Auftrag auf S. 8. Auf S. 10 stehen die Stufen für d
 Die Verteilung folgt den Produkten. Am Plakat-Entwurf von Heft A sieht man am deutlichsten, ob die Begriffe für die Mittel stimmen (die drei markierten Stellen) und ob gesagt ist, was jedes Mittel bewirkt (Satz 2 des Werkkommentars), ebenso, ob jemand eine eigene Haltung mit Grund zeigt (Satz 1) und sagt, was offen bleibt und was andere anders sehen (Satz 4). An der Rezension von Heft B sieht man, ob ein Urteil begründet und eine andere Sicht beantwortet ist, ob getrennt ist, was das Werk zeigt und wie es wirkt, und ob gesagt ist, warum es auf andere anders wirkt.
 
 - Die vier Stufen beschreiben das jeweilige Heftprodukt. Beide Spuren verwenden dieselben Stufen von 0 bis 3.
-- Die Lernenden schätzen sich vor der Abgabe auf S. 10 ein. Deine Rückmeldung nutzt dieselbe Skala.
+- Die Lernenden schätzen sich vor der Abgabe auf S. 9 ein. Deine Rückmeldung nutzt dieselbe Skala.
 - Im KN gibt es **zwei getrennte Noten**, eine für Sprache und Kommunikation (SuK) und eine für Gesellschaft (Ges) — siehe Kap. 7.
 
 > [!coaching] Feedback am Heftprodukt
@@ -137,12 +137,12 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: drei Mittel, meine Haltung und Bildidee<!--/hko--> | Heft A, S. 1–4; Lehrmittel Kap. 7.1, Kap. 12.1 und Kap. 17.2 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Beispiele auswerten; LF4: Deutlichkeit wählen; Entwurf beginnen<!--/hko--> | Heft A, S. 5–9; ohne Medien: Lehrmittel (Kap. 12.1, Plakate auf S. 293); mit Medien: Gerät mit Bildschirm und Kopfhörer |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Plakat-Entwurf fertigstellen, mit den Feedback-Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 9–12; Stifte zum Zeichnen |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, eigenes Werk wählen, Begriffe (LF1), Urteil begründen (LF2)<!--/hko--> | Heft B, S. 1–4; Lehrmittel Kap. 17.3 und Kap. 18.3 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Funde auswerten; LF4: andere Sicht und Rückfragen; Rezension beginnen<!--/hko--> | Heft B, S. 5–9; ohne Medien: Lehrmittel Kap. 17.2; mit Medien: Abspielgerät und Kopfhörer |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Rezension fertig schreiben, Kriterien prüfen, Rückmeldung holen, Abschluss<!--/hko--> | Heft B, S. 9–12; jemand aus der Klasse für die Rückmeldung |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: drei Mittel, meine Haltung und Bildidee<!--/hko--> | Heft A, S. 1–3; Lehrmittel Kap. 7.1, Kap. 12.1 und Kap. 17.2 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Beispiele auswerten; LF4: Deutlichkeit wählen; Entwurf beginnen<!--/hko--> | Heft A, S. 4–8; ohne Medien: Lehrmittel (Kap. 12.1, Plakate auf S. 293); mit Medien: Gerät mit Bildschirm und Kopfhörer |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Plakat-Entwurf fertigstellen, mit den Feedback-Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 8–11; Stifte zum Zeichnen |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, eigenes Werk wählen, Begriffe (LF1), Urteil begründen (LF2)<!--/hko--> | Heft B, S. 1–3; Lehrmittel Kap. 17.3 und Kap. 18.3 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Funde auswerten; LF4: andere Sicht und Rückfragen; Rezension beginnen<!--/hko--> | Heft B, S. 4–8; ohne Medien: Lehrmittel Kap. 17.2; mit Medien: Abspielgerät und Kopfhörer |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Rezension fertig schreiben, Kriterien prüfen, Rückmeldung holen, Abschluss<!--/hko--> | Heft B, S. 8–11; jemand aus der Klasse für die Rückmeldung |
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, die drei Kurzbeschriebe in der Jury-Übersicht auswerten: was jeder Entwurf zeigt, welche Haltung und welches Mittel (mit Heft A), wie er auf zwei Gruppen wirken kann und welche Frage offen bleibt (fair wie in Heft B, noch ohne Urteil) | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Eigenes Urteil allein festlegen: Empfehlung, Argument, erwarteter Einwand, Antwort (Stationen 1 bis 3); Jury-Gespräch zu dritt, Ergebnisnotiz, Selbsteinschätzung auf den vier Kriterien | Auftragsbogen A3–A4; Sitzordnung für Dreiergruppen |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -161,20 +161,20 @@ Jedes Heft hat zwölf Seiten A4. Beide Spuren folgen derselben Seitenfolge.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und Spannungsfeld benennen | S. 1–2: 5–15 (10) |
+| 1 | Situation | Fall lesen und Spannungsfeld benennen | S. 1: 5–15 (10) |
 | 2 | Mein Ziel | Produkt und Lernweg überblicken | |
-| 3 | LF1 Verstehen | Drei Mittel (A) oder Begriffe für das Urteil (B) klären | S. 3–4: 15–25 (20) |
+| 3 | LF1 Verstehen | Drei Mittel (A) oder Begriffe für das Urteil (B) klären | S. 2–3: 15–25 (20) |
 | 4 | LF2 Anwenden | Haltung und Bildidee festhalten (A) oder Werk und zwei Argumente wählen (B) | |
-| 5 | LF3 Analysieren, a) | Lehrmittel lesen oder den Beitrag über die QR-Seite öffnen. Drei Funde notieren | S. 5–6: 20–30 (25) |
+| 5 | LF3 Analysieren, a) | Lehrmittel lesen oder den Beitrag über die QR-Seite öffnen. Drei Funde notieren | S. 4–5: 20–30 (25) |
 | 6 | LF3 Analysieren, b) und c) | Funde auf den eigenen Fall übertragen und Baustein für Schritt 03 schreiben | |
-| 7 | LF4 Beurteilen | Deutlichkeit begründen (A) oder andere Sicht und Rückfragen üben (B) | S. 7: 10–20 (15) |
-| 8 | Auftrag und Beispiel | Schritte, Abgaben, Indikatoren und Beispiel lesen | S. 8–10: 30–60 (45) |
+| 7 | LF4 Beurteilen | Deutlichkeit begründen (A) oder andere Sicht und Rückfragen üben (B) | S. 6: 10–20 (15) |
+| 8 | Auftrag und Beispiel | Schritte, Abgaben, Indikatoren und Beispiel lesen | S. 7–9: 30–60 (45) |
 | 9 | Arbeitsfläche | Plakat und Werkkommentar (A) oder Rezension (B) ausarbeiten | |
 | 10 | Prüfen und überarbeiten | Kriterien anwenden und Rückmeldung nutzen | |
-| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und zwei eigene Begriffe ergänzen | S. 11–12: 15–25 (20) |
+| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und zwei eigene Begriffe ergänzen | S. 10–11: 15–25 (20) |
 | 12 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen | |
 
-Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg.
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
 Für die Medien-Spur in LF3 zweimaliges Sehen oder Hören einplanen. Die kurzen Rezeptionseinheiten bleiben so zusammenhängend. Beginnt die Arbeitsfläche am Ende der zweiten Lektion, bleibt in der dritten Zeit für die Rückmeldung. Bei Bedarf Begriffsnetz und Rückblick in die nächste Lektion verschieben.
 
@@ -191,14 +191,14 @@ Beide Hefte führen über denselben Kern zum selben Produkt. Die Spuren untersch
 | LF3 mit Medien | SRF-Video, 00:00–03:38. Bild, Stimmen, Ort und Wirkung | SRF-Radiokritik, 06:19–09:59 der Sendung. Beschreibung, Wertung und Grund |
 | LF4 ohne Medien | Mittel aus Kap. 7.1 auf das eigene Plakat übertragen und die Grenze des Modells erklären | Eigenes Urteil und stärkste andere Sicht vergleichen, auf Rückfragen antworten |
 | LF4 mit Medien | Lehrmittel und Wirkung im Beitrag für den Entscheid zur Schlagzeile nutzen | Dieselbe Gesprächsübung. Als Muster für Kritik und Lob kann die Pflichtquelle (ab 08:09 und 09:00) dienen |
-| Rezeptionskarte S. 5 | SQ3R beim Lesen, Stichwortnotizen beim Sehen und Hören | SQ3R beim Lesen, Stichwortnotizen beim Hören |
+| Rezeptionskarte S. 4 | SQ3R beim Lesen, Stichwortnotizen beim Sehen und Hören | SQ3R beim Lesen, Stichwortnotizen beim Hören |
 
-Auf S. 5 sichern alle drei Funde mit Seiten- oder Zeitangabe. Bei Bedarf erarbeitet ihr den ersten Fund gemeinsam. S. 6 führt die Funde über b) zum eigenen Werk und über c) zu Schritt 03. Für Heft A ohne Medien muss die Klasse die beiden Plakate im Lehrmittel sehen können.
+Auf S. 4 sichern alle drei Funde mit Seiten- oder Zeitangabe. Bei Bedarf erarbeitet ihr den ersten Fund gemeinsam. S. 5 führt die Funde über b) zum eigenen Werk und über c) zu Schritt 03. Für Heft A ohne Medien muss die Klasse die beiden Plakate im Lehrmittel sehen können.
 
 ### Welche Spur wann
 
 - **Wahl:** Du wählst pro Klasse oder pro Person. Kern, Produkt, Kriterien und Auftrag sind gleich, darum können beide Spuren im selben Zimmer laufen.
-- **Prüfregel:** Verlangt die Kompetenz eines Hefts Rezeption mündlich oder audiovisuell, gibt es nur die Spur mit Medien. Das trifft hier auf kein Heft zu: 2.4.1 und 2.4.2 nennen beide nur «Produktion schriftlich und bildlich». Die Rezeption auf S. 5 ist in beiden Spuren geübt, nicht vom Lehrplan verlangt.
+- **Prüfregel:** Verlangt die Kompetenz eines Hefts Rezeption mündlich oder audiovisuell, gibt es nur die Spur mit Medien. Das trifft hier auf kein Heft zu: 2.4.1 und 2.4.2 nennen beide nur «Produktion schriftlich und bildlich». Die Rezeption auf S. 4 ist in beiden Spuren geübt, nicht vom Lehrplan verlangt.
 - **Heft A, Schauplatz der Quelle:** Die Quelle zeigt Werke in einem Kriegsgebiet. Ob das für deine Klasse passt, entscheidest du vor der Lektion (Kap. 3, Stolpersteine); die Ersatzquelle darf gleichwertig an ihre Stelle treten, und die Spur ohne Medien bleibt immer offen.
 - **Differenzierung:** Die Spur ohne Medien ist die mit mehr Gerüst. Für Lernende, die sprachlich mehr Zeit brauchen (Kap. 1), ist sie die erste Wahl.
 - Die Plattform zeigt zuerst die Spur ohne Medien; im Export stehen beide Hefte in beiden Spuren.
@@ -209,7 +209,7 @@ Auf S. 5 sichern alle drei Funde mit Seiten- oder Zeitangabe. Bei Bedarf erarbei
 ### Vorbereitung der Spur mit Medien
 
 - **QR-Seite:** Die QR-Codes führen auf `https://bbw-hko.ch/m/2.4.1_haltung_zeigen`, Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst — auf einem Handy, ohne angemeldet zu sein.
-- **Geräte:** **Heft A** braucht für alle ein Gerät mit Bildschirm, Ton und Internetzugang für das Video auf S. 5 (gut dreieinhalb Minuten, vom Anfang an). Die Vertiefungen sind ein Artikel zum Lesen und ein Radiobeitrag. **Heft B** braucht ein Abspielgerät mit Internetzugang für den Radiobeitrag auf S. 5. Achtung: Der Link öffnet die **ganze Sendung**; die Lernenden springen zur Startmarke 06:19 und hören bis 09:59. Die Vertiefungen sind ein Artikel und ein Video, das ebenfalls an einer Startmarke beginnt (05:42).
+- **Geräte:** **Heft A** braucht für alle ein Gerät mit Bildschirm, Ton und Internetzugang für das Video auf S. 4 (gut dreieinhalb Minuten, vom Anfang an). Die Vertiefungen sind ein Artikel zum Lesen und ein Radiobeitrag. **Heft B** braucht ein Abspielgerät mit Internetzugang für den Radiobeitrag auf S. 4. Achtung: Der Link öffnet die **ganze Sendung**; die Lernenden springen zur Startmarke 06:19 und hören bis 09:59. Die Vertiefungen sind ein Artikel und ein Video, das ebenfalls an einer Startmarke beginnt (05:42).
 - **Kopfhörer:** für alle, in beiden Heften. Die drei Videos (Quelle und Ersatzquelle von Heft A, Vertiefung 2 von Heft B) haben Untertitel von SRF; die Radiobeiträge haben keine. In welcher Sprache die Stimmen vor Ort im Video von Heft A zu hören sind und wie sie übersetzt werden, ist nicht am Ton geprüft.
 - **Links:** Prüfe vor jedem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»). Eine automatische Link-Prüfung gibt es nicht. Ob ein Beitrag auf SRF Play bleibt, ist nicht garantiert — öffne die SRF-Links kurz vor dem Einsatz nochmals.
 
@@ -263,15 +263,15 @@ Auf S. 5 sichern alle drei Funde mit Seiten- oder Zeitangabe. Bei Bedarf erarbei
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Plakat-Entwurf mit Werkkommentar: meine Haltung<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Skizzieren Sie auf S. 9 ein Hochformat wie für A3: Bild, Schlagzeile (höchstens acht Wörter) und vier Sätze Werkkommentar. Gestalten Sie für Menschen im Schulgang. Ihr Thema ist frei.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Skizzieren Sie auf S. 8 ein Hochformat wie für A3: Bild, Schlagzeile (höchstens acht Wörter) und vier Sätze Werkkommentar. Gestalten Sie für Menschen im Schulgang. Ihr Thema ist frei.<!--/hko-->
 
-Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
+Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Mittel klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie Bildaufbau, Symbol und Wortwahl aus LF1 bereit.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Haltung und Bildidee<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Skizzieren Sie Motiv und Aufbau. Satz 1: Ihre Haltung mit Grund aus LF2.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Mittel belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->LF3 c) startet Satz 2. Ergänzen Sie dort alle drei Mittel (Bildaufbau, Symbol, Wortwahl) und sagen Sie, was jedes bewirkt.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Deutlichkeit entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Schlagzeile wählen. Satz 3: gewollte Wirkung. Satz 4: was offen bleibt und was andere anders sehen.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Plakat-Entwurf prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Drei Kreise wie auf S. 8: voll = Bildaufbau, leer = Symbol, halb = Wortwahl. Prüfen Sie mit den Kriterien und verbessern Sie eine Stelle.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Plakat-Entwurf prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Drei Kreise wie auf S. 7: voll = Bildaufbau, leer = Symbol, halb = Wortwahl. Prüfen Sie mit den Kriterien und verbessern Sie eine Stelle.<!--/hko-->
 
 **Abgaben**
 
@@ -282,16 +282,16 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und sagen in einem Satz, worin das Dilemma der Ich-Person liegt. Klär gleich hier, wer beim Thema der Situation bleibt und wer ein eigenes nimmt; wer wechselt, braucht in LF2 etwas mehr Zeit. Mit Medien steht der Kurzeintrag auf S. 2. Die Klasse sieht den Beitrag auf S. 5.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und sagen in einem Satz, worin das Dilemma der Ich-Person liegt. Klär gleich hier, wer beim Thema der Situation bleibt und wer ein eigenes nimmt; wer wechselt, braucht in LF2 etwas mehr Zeit. Mit Medien steht der Kurzeintrag auf S. 1. Die Klasse sieht den Beitrag auf S. 4.
 
-**S. 2–4 — Mein Ziel, LF1 und LF2.** Kap. 7.1 (S. 188) nennt vier Mittel, die lenken, wie ein Thema wirkt: Auswahl, Gewichtung, Sprache und Bild. LF1 lässt **drei** davon für das Plakat erklären — Wortwahl, Bildaufbau und Symbol; es sind dieselben drei, die später markiert werden. Auswahl und Gewichtung sind die zwei weiteren des Lehrmittels; sie stehen im Begriffsnetz, werden aber nicht verlangt. Bildaufbau und Symbol stehen auch im Glossar (S. 11). Der Wert, der hinter der Haltung steht, kommt erst in LF2: Kap. 12.1 (S. 292) nennt Treue und Vertrauen nur als Erwartungen an eine Partnerin oder einen Partner und erklärt «Wert» nicht; das Glossar (S. 11) erklärt «Wert», und LF2 fragt nach dem eigenen. LF2 verlangt die eigene Haltung als Ich-Satz mit «weil» und eine geordnet beschriebene Bildidee; die Ordnung (von oben nach unten oder von vorn nach hinten) kommt aus Kap. 17.2, S. 389. Drei Dinge stehen so nicht im Lehrmittel: was «Bildaufbau» und «Symbol» heissen (das Lehrmittel führt sie unter Bildmanipulation in Medien und erklärt nur die Retusche), dass sie auf einem Plakat erlaubte Mittel sind, und dass hinter einer Haltung ein Wert steht. Das erste erklärt das Heft, die zwei anderen sind Übertragungen der Einheit; LF1 sagt es in der Lösung, LF2 beim Wert («muss nicht im Lehrmittel stehen»).
+**S. 1–3 — Mein Ziel, LF1 und LF2.** Kap. 7.1 (S. 188) nennt vier Mittel, die lenken, wie ein Thema wirkt: Auswahl, Gewichtung, Sprache und Bild. LF1 lässt **drei** davon für das Plakat erklären — Wortwahl, Bildaufbau und Symbol; es sind dieselben drei, die später markiert werden. Auswahl und Gewichtung sind die zwei weiteren des Lehrmittels; sie stehen im Begriffsnetz, werden aber nicht verlangt. Bildaufbau und Symbol stehen auch im Glossar (S. 10). Der Wert, der hinter der Haltung steht, kommt erst in LF2: Kap. 12.1 (S. 292) nennt Treue und Vertrauen nur als Erwartungen an eine Partnerin oder einen Partner und erklärt «Wert» nicht; das Glossar (S. 10) erklärt «Wert», und LF2 fragt nach dem eigenen. LF2 verlangt die eigene Haltung als Ich-Satz mit «weil» und eine geordnet beschriebene Bildidee; die Ordnung (von oben nach unten oder von vorn nach hinten) kommt aus Kap. 17.2, S. 389. Drei Dinge stehen so nicht im Lehrmittel: was «Bildaufbau» und «Symbol» heissen (das Lehrmittel führt sie unter Bildmanipulation in Medien und erklärt nur die Retusche), dass sie auf einem Plakat erlaubte Mittel sind, und dass hinter einer Haltung ein Wert steht. Das erste erklärt das Heft, die zwei anderen sind Übertragungen der Einheit; LF1 sagt es in der Lösung, LF2 beim Wert («muss nicht im Lehrmittel stehen»).
 
 > [!coaching] LF1 und LF2: vom Thema zur Haltung
 > Bei LF1 genügt, dass die drei Namen sitzen; sie wandern später als drei Kreise in den Entwurf. Bei LF2 hilft eine einzige Rückfrage: «Das ist dein Thema — und wie stehst du dazu?» Wer «Handys in der Pause» schreibt, hat ein Thema; wer sagt, was er sich wünscht und warum ihm das wichtig ist, hat eine Haltung. Besteh auf dem «weil» — die Frage verlangt es, und ohne Grund gibt es bei «Position / Werthaltung» keine 3 Punkte. Der Wert dahinter ist ein eigener Wert der Lernenden und muss nicht aus dem Lehrmittel stammen.
 
-**S. 5–6 — LF3.** Ohne Medien stehen die beiden Abstimmungsplakate und der Text auf S. 293–294 des Lehrmittels im Zentrum. Die Klasse belegt beide Haltungen an einem Detail und verbindet sie mit dem damaligen Rollenbild. Mit Medien helfen drei Fundzeilen, Aussagen zum Symbol, zum Ort und zur Motivwahl festzuhalten. Die Wortwahl fürs eigene Plakat kommt aus LF1. In b) denken die Lernenden an ihr Publikum im Gang. In c) erklären sie, welches Mittel sie übernehmen und wie es wirken soll. Das ergibt Satz 2 des Werkkommentars.
+**S. 4–5 — LF3.** Ohne Medien stehen die beiden Abstimmungsplakate und der Text auf S. 293–294 des Lehrmittels im Zentrum. Die Klasse belegt beide Haltungen an einem Detail und verbindet sie mit dem damaligen Rollenbild. Mit Medien helfen drei Fundzeilen, Aussagen zum Symbol, zum Ort und zur Motivwahl festzuhalten. Die Wortwahl fürs eigene Plakat kommt aus LF1. In b) denken die Lernenden an ihr Publikum im Gang. In c) erklären sie, welches Mittel sie übernehmen und wie es wirken soll. Das ergibt Satz 2 des Werkkommentars.
 
-**S. 7 — LF4.** Ohne Medien vergleichen die Lernenden das Modell aus Kap. 7.1 mit dem eigenen Plakat und erklären eine Grenze des Modells. Mit Medien vergleichen sie die Wirkung von Werken, deren Zeichen laut Kulturleiterin alle verstehen oder die der Reporter deutet (mit Ersatzquelle: offene Botschaft bei 03:01–03:07 neben Kap. 7.1). Beide Spuren wägen eine klare Schlagzeile gegen Raum für Deutung ab.
+**S. 6 — LF4.** Ohne Medien vergleichen die Lernenden das Modell aus Kap. 7.1 mit dem eigenen Plakat und erklären eine Grenze des Modells. Mit Medien vergleichen sie die Wirkung von Werken, deren Zeichen laut Kulturleiterin alle verstehen oder die der Reporter deutet (mit Ersatzquelle: offene Botschaft bei 03:01–03:07 neben Kap. 7.1). Beide Spuren wägen eine klare Schlagzeile gegen Raum für Deutung ab.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, erste Antwort und Abschnitt zu einem Ausstellungsplakat) — Zurücknehmen als Mittel
 > Erwartet (als Einschätzung des Befragten): Am besprochenen Plakat steht der Name des Künstlers nicht gross im Vordergrund, sondern ist ins Bild eingepasst; die nötigen Angaben stehen geordnet unten, alles Weitere fehlt. Diese Zurückhaltung ist selbst das Mittel und zeigt eine Haltung: Es geht um das Werk, nicht um die Person. Vom Schluss der ersten Antwort: Auch ein Plakat mit sehr wenig Mitteln kann eine starke Aussage machen.
@@ -302,15 +302,15 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 > Grenze: Der Beitrag trägt nur den Pol «offen lassen», kein Zuspitzen. Er ist **nicht gegengehört**, und das Transkript stammt aus einer anderen Ausgabe desselben Tages; die Zeitmarken sind Näherungen (Kap. 2). Die Ausstellung läuft bis Ende November 2026 — danach ist der Beitrag ein Rückblick.
 
 > [!coaching] LF4: ein Entscheid mit Preis
-> Eine gute Antwort hat drei Teile: ein Mittel aus Kap. 7.1 mit Seite, den Entscheid in Ich-Form mit dem Grund (der Gang, das Gegenüber) und einen Satz dazu, was für die andere Möglichkeit spricht. Die Karte zum 3B-Schema auf S. 7 hilft beim Begründen. Schwach: «Ich mache es klar, dann verstehen es alle.» Gelungen: eine Antwort, die den Preis nennt — wer klar aussagt, greift vielleicht jemanden an; wer Raum für Deutung lässt, wird vielleicht nicht verstanden — und sich trotzdem festlegt.
+> Eine gute Antwort hat drei Teile: ein Mittel aus Kap. 7.1 mit Seite, den Entscheid in Ich-Form mit dem Grund (der Gang, das Gegenüber) und einen Satz dazu, was für die andere Möglichkeit spricht. Die Karte zum 3B-Schema auf S. 6 hilft beim Begründen. Schwach: «Ich mache es klar, dann verstehen es alle.» Gelungen: eine Antwort, die den Preis nennt — wer klar aussagt, greift vielleicht jemanden an; wer Raum für Deutung lässt, wird vielleicht nicht verstanden — und sich trotzdem festlegt.
 
-**S. 8 — Auftrag und Beispiel.** Die Lernenden schauen, wie sich Haltung, Bild und Kommentar am Beispiel eines Hauseingangs verbinden. Die drei Kreise bezeichnen Bildaufbau, Symbol und Wortwahl. Die Indikatoren zeigen, wo man die Mittel, ihre Wirkung und die begründete Haltung im eigenen Entwurf findet.
+**S. 7 — Auftrag und Beispiel.** Die Lernenden schauen, wie sich Haltung, Bild und Kommentar am Beispiel eines Hauseingangs verbinden. Die drei Kreise bezeichnen Bildaufbau, Symbol und Wortwahl. Die Indikatoren zeigen, wo man die Mittel, ihre Wirkung und die begründete Haltung im eigenen Entwurf findet.
 
-**S. 9 — Arbeitsfläche.** Bildskizze, Schlagzeile mit höchstens acht Wörtern und vier Sätze Werkkommentar. Der Kommentar nennt Haltung mit Grund, Mittel und Wirkung, gewollte Wirkung beim Publikum sowie das, was offen bleibt. Kästchen und Strichfiguren genügen.
+**S. 8 — Arbeitsfläche.** Bildskizze, Schlagzeile mit höchstens acht Wörtern und vier Sätze Werkkommentar. Der Kommentar nennt Haltung mit Grund, Mittel und Wirkung, gewollte Wirkung beim Publikum sowie das, was offen bleibt. Kästchen und Strichfiguren genügen.
 
-**S. 10 — Prüfen und überarbeiten.** Die Lernenden nutzen die beiden Kriterien und verbessern eine Stelle. Vor der Abgabe zeigen die Kreise auf Bildaufbau, Symbol und Wortwahl.
+**S. 9 — Prüfen und überarbeiten.** Die Lernenden nutzen die beiden Kriterien und verbessern eine Stelle. Vor der Abgabe zeigen die Kreise auf Bildaufbau, Symbol und Wortwahl.
 
-**S. 11–12 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen. Bei «gilt auch bei …» ein Beispiel aus einem anderen Bereich notieren. Zum Schluss Quer-Check und drei Rückblickzeilen ausfüllen.
+**S. 10–11 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen. Bei «gilt auch bei …» ein Beispiel aus einem anderen Bereich notieren. Zum Schluss Quer-Check und drei Rückblickzeilen ausfüllen.
 
 ### Typische Stolpersteine
 
@@ -327,7 +327,7 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 > Die Quelle zeigt Wandbilder an zerstörten Häusern in einem Kriegsgebiet. Im Ton kommt keine Gewalt vor, aber Ruinen sind der Schauplatz, und der Bericht ist von 2023. Lernende mit Fluchterfahrung oder mit Familie in einem Kriegsgebiet kann das treffen. Sieh das Video an und entscheide vor der Lektion. Die **Ersatzquelle darf gleichwertig eingesetzt werden** — für die ganze Klasse oder für einzelne. Du zahlst dafür einen Preis: Sie lässt die Haltung der Werke bewusst offen, der Pol «deutlich» fehlt fast (Kap. 2). Die dritte Möglichkeit ist die Spur ohne Medien.
 
 > [!troubleshooting] Herausforderung A — «Ich kann nicht zeichnen»
-> Erklär nicht, dass es darauf nicht ankommt — frag: «Was soll gross und vorn stehen, und was klein am Rand?» Wer das sagen kann, hat den Bildaufbau schon entschieden und muss ihn nur noch mit Kästchen und Wörtern festhalten. Das Beispiel auf S. 8 kommt ganz ohne Zeichnung aus.
+> Erklär nicht, dass es darauf nicht ankommt — frag: «Was soll gross und vorn stehen, und was klein am Rand?» Wer das sagen kann, hat den Bildaufbau schon entschieden und muss ihn nur noch mit Kästchen und Wörtern festhalten. Das Beispiel auf S. 7 kommt ganz ohne Zeichnung aus.
 
 > [!mehrdeutigkeit] Herausforderung A
 > Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Wie wirkt Ihr Plakat? Ein klarer Satz kann anecken. Ein offenes Bild regt zum Nachdenken an und kann missverstanden werden.<!--/hko-->»
@@ -416,11 +416,11 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Rezension für das Jugendmagazin<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Schreiben Sie auf S. 9 für Menschen, die das Werk nicht kennen: Beschreibung in zwei bis drei Sätzen, Urteil, andere Sicht und Schlusssatz. 150 bis 200 Wörter, ohne Titel und Rückmeldung.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Schreiben Sie auf S. 8 für Menschen, die das Werk nicht kennen: Beschreibung in zwei bis drei Sätzen, Urteil, andere Sicht und Schlusssatz. 150 bis 200 Wörter, ohne Titel und Rückmeldung.<!--/hko-->
 
-Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
+Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Bausteine klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: Teilen Sie S. 9 ein: Beschreibung, Urteil, andere Sicht, Schlusssatz. Titel: Name des Werks.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Bausteine klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: Teilen Sie S. 8 ein: Beschreibung, Urteil, andere Sicht, Schlusssatz. Titel: Name des Werks.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Urteil begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Schreiben Sie das Urteil zuerst. Je Argument: Behauptung, Begründung und Beispiel aus dem Werk.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Beschreibung absichern<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Setzen Sie die Beschreibung (Titel, wer es gemacht hat, Inhalt) vor das Urteil. Prüfen Sie sie mit Ihren Prüfpunkten aus LF3 c).<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Andere Sicht einbauen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Schreiben Sie, warum das Werk anders wirken kann und was Sie davon gelten lassen.<!--/hko-->
@@ -438,16 +438,16 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und die vier Abschnitte, die das Magazin verlangt: Beschreibung, Urteil, andere Sicht, Schlusssatz. Lass sie bis zum Ende der Seite zwei, drei Werke notieren, die in Frage kommen; entschieden wird in LF2. Mit Medien steht der Kurzeintrag auf S. 2. Die Klasse hört den Beitrag auf S. 5.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und die vier Abschnitte, die das Magazin verlangt: Beschreibung, Urteil, andere Sicht, Schlusssatz. Lass sie bis zum Ende der Seite zwei, drei Werke notieren, die in Frage kommen; entschieden wird in LF2. Mit Medien steht der Kurzeintrag auf S. 1. Die Klasse hört den Beitrag auf S. 4.
 
-**S. 2–4 — Mein Ziel, LF1 und LF2.** LF1 holt die Bausteine aus dem Lehrmittel: womit eine Stellungnahme beginnt und endet (Kap. 17.3, S. 393), woraus ein Argument besteht (S. 394), was ein Kommentar vermeiden soll (S. 396) und was Vorurteil und Empathie heissen (Kap. 18.3, S. 418–419). Das Lehrmittel sagt S. 396 zum Kommentar; dass es auch für den Ton einer Rezension gilt, ist die Übertragung des Hefts. Auf S. 418 brauchen die Lernenden nur den Teil zum Vorurteil; die Beispiele dort nennen Herkunftsgruppen und gehören nicht zur Einheit. LF2 verlangt das eigene Urteil mit zwei Argumenten nach dem 3B-Schema, je mit einer Stelle aus dem Werk als Beispiel — auch das eine Übertragung des Hefts; im Lehrmittel ist das Beispiel ein Beleg. Das Musterbeispiel zum 3B-Schema im Lehrmittel (S. 394) hat ein anderes Thema; die Lernenden übernehmen den Bau, nicht den Inhalt.
+**S. 1–3 — Mein Ziel, LF1 und LF2.** LF1 holt die Bausteine aus dem Lehrmittel: womit eine Stellungnahme beginnt und endet (Kap. 17.3, S. 393), woraus ein Argument besteht (S. 394), was ein Kommentar vermeiden soll (S. 396) und was Vorurteil und Empathie heissen (Kap. 18.3, S. 418–419). Das Lehrmittel sagt S. 396 zum Kommentar; dass es auch für den Ton einer Rezension gilt, ist die Übertragung des Hefts. Auf S. 418 brauchen die Lernenden nur den Teil zum Vorurteil; die Beispiele dort nennen Herkunftsgruppen und gehören nicht zur Einheit. LF2 verlangt das eigene Urteil mit zwei Argumenten nach dem 3B-Schema, je mit einer Stelle aus dem Werk als Beispiel — auch das eine Übertragung des Hefts; im Lehrmittel ist das Beispiel ein Beleg. Das Musterbeispiel zum 3B-Schema im Lehrmittel (S. 394) hat ein anderes Thema; die Lernenden übernehmen den Bau, nicht den Inhalt.
 
 > [!coaching] LF1 und LF2: an einer Stelle festmachen
 > Bei LF1 zählt, dass die drei Teile eines Arguments auseinandergehalten sind. Bei LF2 hilft die Rückfrage: «An welcher Stelle des Werks hast du das gemerkt?» Wer keine Stelle nennen kann, hat ein Gefühl, aber noch kein Argument — oder ein Werk gewählt, das er zu wenig kennt. Achte auf die zwei Wörter «auf mich»: Wer die Wirkung als eigene benennt, hat den Schritt zum zweiten Kriterium schon gemacht.
 
-**S. 5–6 — LF3.** Ohne Medien: S. 388 des Lehrmittels klärt Inhalt und Grenzen der Inhaltsangabe. S. 389 erklärt anschauliche Beschreibung und genaue Beobachtung. Mit Medien: Drei Fundzeilen sichern Rolle, Zeitmarke und Absicht. Bei 07:15 mischt die Theaterredaktorin Beschreibung und Wertung. 08:09 und 09:00 liefern Beispiele für Begründung und Urteil. In b) trennen die Lernenden Beobachtung und Wertung am gewählten Werk. In c) schreiben sie die Prüfpunkte für ihre Beschreibung.
+**S. 4–5 — LF3.** Ohne Medien: S. 388 des Lehrmittels klärt Inhalt und Grenzen der Inhaltsangabe. S. 389 erklärt anschauliche Beschreibung und genaue Beobachtung. Mit Medien: Drei Fundzeilen sichern Rolle, Zeitmarke und Absicht. Bei 07:15 mischt die Theaterredaktorin Beschreibung und Wertung. 08:09 und 09:00 liefern Beispiele für Begründung und Urteil. In b) trennen die Lernenden Beobachtung und Wertung am gewählten Werk. In c) schreiben sie die Prüfpunkte für ihre Beschreibung.
 
-**S. 7 — LF4.** Die sprechende Person vertritt ihr Urteil mit zwei Werkbelegen und beantwortet Rückfrage und Einwand. Die andere Person fragt nach einer Werkstelle, notiert, welcher Beleg trägt, und bringt einen Einwand ein. Dann tauschen beide. In Schritt 04 halten sie die andere Sicht und ihre Antwort fest. Ohne Medien hilft die Denkhilfe. Mit Medien können Kritik und Anerkennung im Beitrag als Muster dienen.
+**S. 6 — LF4.** Die sprechende Person vertritt ihr Urteil mit zwei Werkbelegen und beantwortet Rückfrage und Einwand. Die andere Person fragt nach einer Werkstelle, notiert, welcher Beleg trägt, und bringt einen Einwand ein. Dann tauschen beide. In Schritt 04 halten sie die andere Sicht und ihre Antwort fest. Ohne Medien hilft die Denkhilfe. Mit Medien können Kritik und Anerkennung im Beitrag als Muster dienen.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, Absätze 1–4 und Fazit) — Beschreiben, werten, einschränken
 > Erwartet: Die ersten zwei Absätze sagen, worum es im Spiel geht und wie man es spielt — im Ton aber schon wertend. Der dritte und vierte schildern, wie Bild und Ton wirken, und werten über Vergleiche. Das Fazit empfiehlt das Spiel deutlich und schränkt zugleich ein: Beim Umfang der Geschichte liegt es hinter zwei bekannten Spielfiguren.
@@ -457,13 +457,13 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 > Erwartet: Der Kritiker findet das Werk gealtert (06:25): Seine Kunstgriffe seien heute bekannt, und was im Zimmer geschieht, bekäme heute halb so viel Platz (06:33–06:45). Die Kritikerin widerspricht (07:27): Viele Junge läsen es aus eigenem Antrieb, und seine Fragen blieben (07:31–08:08). Fair bleiben beide — das ist eine Deutung, kein Wortlaut —, weil er zuerst würdigt, was das Werk bedeutet (05:46–06:15), und weil beide in Ich-Form über das Werk reden, nicht übereinander.
 > Grenze: Nur Untertitel gelesen, das Video ist **nicht gegengesehen**; wer Kritiker und wer Kritikerin ist, ist aus den Untertiteln erschlossen; bei 06:56–07:02 fallen zwei heikle Wörter (Kap. 2). Die Moderatorin ergreift am Schluss selbst Partei (08:26–08:37) — das ist kein Beispiel für «fair». Das besprochene Werk ist von 1912; wer es nicht kennt, bekommt in der Leitfrage einen Halbsatz dazu, mehr nicht.
 
-**S. 8 — Auftrag und Beispiel.** Die gekürzte Hörspielrezension zeigt die vier Abschnitte und ein Argument mit einer Stelle im Werk. Für die Abgabe gelten zwei Argumente. Die Kriterien unterscheiden die Qualität der Argumentation und die Trennung von Werkbeschreibung und Wirkung.
+**S. 7 — Auftrag und Beispiel.** Die gekürzte Hörspielrezension zeigt die vier Abschnitte und ein Argument mit einer Stelle im Werk. Für die Abgabe gelten zwei Argumente. Die Kriterien unterscheiden die Qualität der Argumentation und die Trennung von Werkbeschreibung und Wirkung.
 
-**S. 9 — Arbeitsfläche.** Die Rezension umfasst 150 bis 200 Wörter. Zuerst das Urteil entwerfen, dann seine Beschreibung davor setzen. Es folgen die andere Sicht und der Schlusssatz mit Empfehlung. Unten eine Zeile für die Rückmeldung frei lassen. Die Karte zum 3B-Schema hilft bei den zwei Argumenten.
+**S. 8 — Arbeitsfläche.** Die Rezension umfasst 150 bis 200 Wörter. Zuerst das Urteil entwerfen, dann seine Beschreibung davor setzen. Es folgen die andere Sicht und der Schlusssatz mit Empfehlung. Unten eine Zeile für die Rückmeldung frei lassen. Die Karte zum 3B-Schema hilft bei den zwei Argumenten.
 
-**S. 10 — Prüfen und überarbeiten.** Die andere Person schreibt einen Satz dazu, was an einer konkreten Stelle klar ist oder was sie noch wissen möchte. Die schreibende Person prüft Wortzahl und Kriterien und überarbeitet danach eine Stelle. Titel und Rückmeldung zählen nicht zur Wortzahl.
+**S. 9 — Prüfen und überarbeiten.** Die andere Person schreibt einen Satz dazu, was an einer konkreten Stelle klar ist oder was sie noch wissen möchte. Die schreibende Person prüft Wortzahl und Kriterien und überarbeitet danach eine Stelle. Titel und Rückmeldung zählen nicht zur Wortzahl.
 
-**S. 11–12 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen; bei «gilt auch bei …» einen anderen Fall nennen. Im Rückblick Quer-Check abhaken und «Das nehme ich mit» ausfüllen.
+**S. 10–11 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen; bei «gilt auch bei …» einen anderen Fall nennen. Im Rückblick Quer-Check abhaken und «Das nehme ich mit» ausfüllen.
 
 ### Typische Stolpersteine
 
@@ -477,7 +477,7 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 > «Die finden halt alles gut» ist keine andere Sicht, sondern eine Abwertung. Verlangt ist der stärkste Grund, den jemand wirklich vertreten kann. Ebenso wenig trägt ein Satz über die Leute, die das Werk gemacht haben oder mögen. Frag: «Würde jemand, der das Werk liebt, diesen Satz unterschreiben?» und: «Steht hier etwas über das Werk oder über die Person?»
 
 > [!warnung] Die Theaterkritik wird nacherzählt statt genutzt (Spur mit Medien)
-> Die Quelle zeigt Beispiele für die eigene Arbeit. Lass auf S. 5 Fundstellen nennen. In b) und c) geht es um das eigene Werk und den Baustein für Schritt 03.
+> Die Quelle zeigt Beispiele für die eigene Arbeit. Lass auf S. 4 Fundstellen nennen. In b) und c) geht es um das eigene Werk und den Baustein für Schritt 03.
 
 > [!troubleshooting] Herausforderung B — «Ich finde das Werk einfach gut, es gibt nichts zu kritisieren»
 > Das Heft verlangt kein negatives Urteil, nur ein klares. Frag: «Wer aus deinem Umfeld sieht es anders, und was würde diese Person sagen?» Findet sich niemand, passt das Werk nicht zur Aufgabe, und ein anderes ist die bessere Wahl. Findet sich jemand, ist der Abschnitt andere Sicht schon halb geschrieben — und die Frage, wie man lobt, ohne nur zu schwärmen, ist ein guter Eintrag bei «Mir noch unklar».
@@ -520,7 +520,7 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 
 **<!--hko:hf_B.bewertungsraster[2].produkt-->Rezension<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ 150–200 Wörter, vier Abschnitte (S. 9)
+☐ 150–200 Wörter, vier Abschnitte (S. 8)
 ☐ Zwei Argumente und eine faire Antwort
 ☐ Ein Satz Rückmeldung darunter
 <!--/hko-->
@@ -533,7 +533,7 @@ Die Schritte 01–04 auf S. 8, Prüfschritt 05 auf S. 10:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** Rezension mit 150 bis 200 Wörtern, vier Abschnitten und einem Satz Rückmeldung. Nutze das gekürzte Beispiel auf S. 8 und die Satzanfänge. **100 % (Vertiefung):** Die andere Sicht aus der Perspektive einer beteiligten Person erneut formulieren.
+> **80 % (alle):** Rezension mit 150 bis 200 Wörtern, vier Abschnitten und einem Satz Rückmeldung. Nutze das gekürzte Beispiel auf S. 7 und die Satzanfänge. **100 % (Vertiefung):** Die andere Sicht aus der Perspektive einer beteiligten Person erneut formulieren.
 
 ## 5. Quellen-Stand
 
@@ -575,7 +575,7 @@ Der Auftrag ist die Generalprobe mit Rückmeldung: ein neuer Fall in einem ander
 
 - **Gleiche Anforderung, anderer Fall:** Mit dem Werkzeug aus Heft A prüfen die Lernenden, welche Haltung ein **Entwurf** zeigt — was er über das Arbeiten im Betrieb sagt, wie deutlich und mit welchem Mittel; das Glossar erklärt «Haltung» darum so, dass das Wort auch für ein Werk gilt. Mit dem Werkzeug aus Heft B halten sie fair fest, wie ein Entwurf auf wen wirken kann, begründen danach ein Urteil und beantworten einen Einwand. Neu ist, dass sie nicht selbst gestalten, sondern über fremde Entwürfe befinden — und sich einigen müssen.
 - **In allen Spuren identisch:** Der Auftrag braucht kein Medium und zeigt kein Bild; die drei Entwürfe stehen als Kurzbeschriebe in der Situation.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 verweist auf Heft A (S. 3, 7 und 9) und Heft B (S. 4, 7 und 9).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 verweist auf Heft A (S. 2, 6 und 8) und Heft B (S. 3, 6 und 8).
 - **Schlüsselkompetenzen:** Der Auftrag nimmt SK 6 (die eigene Empfehlung begründen) und SK 7 (den Einwand aus der Runde ernst nehmen und beantworten) wieder auf.
 - **Sprachmodi:** Die Hefte führen Schreiben und Gestalten und üben Rezeption. Heft B übt mündliche Rückfragen. Der Auftrag verbindet diese Modi im Jury-Gespräch: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Interaktion und Kollaboration mündlich<!--/hko-->
 - **Ausnahme und Lücke:** Die Regel der Einheiten hätte bei Gleichstand der zwei mündlichen Modi den Vortrag gewählt. Hier steht bewusst das Gespräch zu dritt (Entscheid im Bauplan): Die Hefte liefern Einzelprodukte (Heft B übt in LF4 nur kurze Rückfragen zu zweit), und ein Juryurteil ist die Form, in der über Werke wirklich entschieden wird. Der Preis: **«Produktion mündlich» wird nicht geführt**, nur in Station 1 geübt (Kap. 0).
@@ -598,8 +598,8 @@ Der Auftrag ist die Generalprobe mit Rückmeldung: ein neuer Fall in einem ander
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie die drei Kurzbeschriebe aus, prüfen Sie die Entwürfe mit den Werkzeugen aus Heft A und Heft B und einigen Sie sich im Jury-Gespräch auf eine Empfehlung.<!--/hko-->
 
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Jury-Übersicht<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Tabelle (A2), je Entwurf: was er zeigt · welche Haltung · welches Mittel · wie er auf wen wirken kann · offene Frage. Zuerst: was er zeigt.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Haltung und Mittel prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 3, 7 und 9)? Haltung unklar? Dann «offen».<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Urteil und andere Sicht<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Vorarbeit fürs Urteil, fair wie in Heft B (S. 7 und 9): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Haltung und Mittel prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 2, 6 und 8)? Haltung unklar? Dann «offen».<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Urteil und andere Sicht<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Vorarbeit fürs Urteil, fair wie in Heft B (S. 6 und 8): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Eigene Empfehlung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Allein, vorher: welcher Entwurf; Grund nach 3B (Behauptung, Begründung, Beispiel aus dem Entwurf); Einwand, Antwort. Stationen 1–3 (A3).<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Jury-Gespräch<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Zu dritt. Station 4 (A3) entsteht im Gespräch: zwei Sätze, bei allen gleich. Ohne Einigung steht dort, woran es liegt. Danach A4.<!--/hko-->
 

@@ -272,28 +272,28 @@
   "handlungsprodukt": {
     "format": "Klärungsgespräch zu zweit mit Gesprächsnotiz",
     "titel": "Meine Gesprächsnotiz und unser Klärungsgespräch",
-    "format_detail": "Ein Gespräch zu zweit von rund drei Minuten. Sie sprechen als lernende Person, Ihr Gegenüber als ausbildende Person, danach tauschen Sie die Rollen. Vorher notieren Sie auf S. 9 Fundstelle, Einstieg, Bitte und nächsten Schritt, nachher die Vereinbarung in einem Satz.",
+    "format_detail": "Ein Gespräch zu zweit von rund drei Minuten. Sie sprechen als lernende Person, Ihr Gegenüber als ausbildende Person, danach tauschen Sie die Rollen. Vorher notieren Sie auf S. 8 Fundstelle, Einstieg, Bitte und nächsten Schritt, nachher die Vereinbarung in einem Satz.",
     "beschreibung": "Ich prüfe, was im Ausbildungsplan abgemacht ist, bereite mit einem Beleg eine Bitte vor und kläre meinen Übungstermin im Gespräch mit der ausbildenden Person.",
     "schritte": [
       {
         "label": "01 Abmachung trennen",
         "hint": "Halten Sie mit LF1 auseinander, was abgemacht ist, was Sie beobachten und was Sie deuten.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Abmachung, Einstieg",
         "hint": "Übernehmen Sie aus LF2 die Abmachung mit Fundstelle S. 1 und Ihren ersten Satz in die Notiz.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Beleg und Bitte übernehmen",
         "hint": "Übernehmen Sie Ihre Antwort c) aus LF3: einen Beleg mit Rückfrage oder Bitte.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Gespräch erproben",
         "hint": "Zu zweit mit Ihrem Entscheid aus LF4: Sie bitten mit Fundstelle, Ihr Gegenüber nennt den Grund des Betriebs und fragt zurück. Dann tauschen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Mit Kriterien prüfen",
@@ -302,7 +302,7 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Gesprächsnotiz auf S. 9: Fundstelle, Einstieg, Bitte, nächster Schritt",
+      "Gesprächsnotiz auf S. 8: Fundstelle, Einstieg, Bitte, nächster Schritt",
       "Gespräch zu zweit mit Rollenwechsel, Vereinbarung in einem Satz"
     ],
     "beispielbild": {
@@ -460,7 +460,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
     "scaffold_100": "Führen Sie das Gespräch ein zweites Mal mit einer schwierigeren Rückfrage. Notieren Sie, welche Antwort getragen hat."
   },
   "methoden": [
@@ -895,12 +895,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wann fährt der letzte Bus? · Stichwort notiert: 23.40 Uhr (Beispielwert, Abschnitt 2)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Im Lehrmittel steht (S. …), dass …»",
         "«Bei meinem Termin weiss ich …»",
@@ -1114,12 +1114,12 @@
       ],
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Textes (S. 5)",
+        "fuer": "für das Lesen des Textes (S. 4)",
         "beispiel": [
           "Frage: Wann fährt der letzte Bus? · Stichwort notiert: 23.40 Uhr (Beispielwert, Abschnitt 2)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Diplomübergabe",

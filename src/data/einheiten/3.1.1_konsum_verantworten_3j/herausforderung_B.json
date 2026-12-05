@@ -192,7 +192,7 @@
           "«Knapp wird es bei …»",
           "«Beim Angebot (S. 194) gehört es …, beim Kreditkauf …»"
         ],
-        "produkt": "Erstellen Sie auf S. 9 Ihr eigenes Budget. Das Tablet ist ein Rechenbeispiel."
+        "produkt": "Erstellen Sie auf S. 8 Ihr eigenes Budget. Das Tablet ist ein Rechenbeispiel."
       },
       "loesung": {
         "kern": "Realistisches Budget mit Saldo",
@@ -233,29 +233,29 @@
       {
         "label": "01 Budget aufstellen",
         "hint": "Gliedern Sie Ihr Budget aus LF2 nach den drei Kostenarten aus LF1 und schreiben Sie den Saldo darunter.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Engpass markieren",
         "hint": "Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Risiken belegen",
         "hint": "Kennzeichnen Sie Schuldenrisiken in Ihrem Budget. Begründen Sie mindestens einen Posten mit Ihrem Satz aus LF3.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Anpassen und Regeln setzen",
         "hint": "Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Budgetgespräch",
         "hint": "Zu zweit, je 4 Min.: Sie nennen 3 Argumente. Ihr Gegenüber fragt nach einer Folge und bringt einen Einwand. Sie antworten. Dann Tausch."
       }
     ],
-    "hilfe_verweis": "Die Karten zu den Leitfragen und auf S. 9 unterstützen Sie.",
+    "hilfe_verweis": "Die Karten zu den Leitfragen und auf S. 8 unterstützen Sie.",
     "abgaben": [
       "Monatsbudget mit Saldo vor und nach den Anpassungen",
       "2–3 Anpassungen (offene Rechnung zuerst, falls vorhanden) und 2 Schutzregeln",
@@ -464,7 +464,7 @@
       {
         "rolle": "Person mit dem Budget",
         "wer_bin_ich": "Sie sind im 1. Lehrjahr und zeigen einer Kollegin aus dem Betrieb Ihr Budget mit den Anpassungen.",
-        "was_weiss_ich": "Sie kennen Ihre Zahlen aus LF2, Ihren Saldo vor und nach den Anpassungen und Ihre zwei Schutzregeln. Ihre drei Argumente stehen auf S. 9.",
+        "was_weiss_ich": "Sie kennen Ihre Zahlen aus LF2, Ihren Saldo vor und nach den Anpassungen und Ihre zwei Schutzregeln. Ihre drei Argumente stehen auf S. 8.",
         "was_will_ich": "Sie wollen Ihre Anpassungen begründen und zeigen, dass Ihr Budget bis Monatsende trägt.",
         "wann_gebe_ich_nach": "Wenn die Kollegin eine Folge nennt, die Sie übersehen haben, und Sie eine Anpassung ändern können.",
         "satzanfaenge": [
@@ -520,7 +520,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Produktbeispiel auf S. 8 und gemeinsam einen Fund mit Zeitmarke auf S. 5 notieren.",
+    "scaffold_90": "Produktbeispiel auf S. 7 und gemeinsam einen Fund mit Zeitmarke auf S. 4 notieren.",
     "scaffold_100": "Ein zweites Szenario einbauen (unerwartete Optikerrechnung CHF 250) und das Budget mit Rückstellungen anpassen."
   },
   "methoden": [
@@ -720,7 +720,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie in zwei bis drei Sätzen, wie beim gewählten Budgetposten Schulden entstehen oder wachsen könnten. Verknüpfen Sie einen Fund (Zeitmarke) mit einem passenden Begriff aus LF1 oder S. 11.",
+          "text": "Schreiben Sie in zwei bis drei Sätzen, wie beim gewählten Budgetposten Schulden entstehen oder wachsen könnten. Verknüpfen Sie einen Fund (Zeitmarke) mit einem passenden Begriff aus LF1 oder S. 10.",
           "liefert": "Schuldenwege mit Beleg",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -756,7 +756,7 @@
               {
                 "label": "Gut, wenn",
                 "text": "Ein Begriff erklärt ein konkretes Risiko für einen Budgetposten. Der Beleg passt.",
-                "quelle": "S. 5–6"
+                "quelle": "S. 4–5"
               },
               {
                 "label": "Mit Ersatzquelle",
@@ -888,7 +888,7 @@
           "00:32 (Beispiel) · Training neu um 18 Uhr · Halle vorher belegt."
         ]
       },
-      "scaffold_90": "Produktbeispiel auf S. 8 und gemeinsam einen Fund mit Zeitmarke auf S. 5 notieren.",
+      "scaffold_90": "Produktbeispiel auf S. 7 und gemeinsam einen Fund mit Zeitmarke auf S. 4 notieren.",
       "woerter_quelle": [
         {
           "wort": "volljährig",

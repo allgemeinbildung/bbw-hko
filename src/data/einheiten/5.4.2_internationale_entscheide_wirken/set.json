@@ -244,11 +244,11 @@
     "schritte": [
       {
         "label": "01 Wirkungskette anwenden",
-        "hint": "Verfolgen Sie wie in Heft A (S. 4 und 6), wie die neue Regel bis zu Ihrem Festival wirkt."
+        "hint": "Verfolgen Sie wie in Heft A (S. 3 und 5), wie die neue Regel bis zu Ihrem Festival wirkt."
       },
       {
         "label": "02 Interessen prüfen",
-        "hint": "Bestimmen Sie wie in Heft B (S. 4 und 7), wer was will und was schon gilt."
+        "hint": "Bestimmen Sie wie in Heft B (S. 3 und 6), wer was will und was schon gilt."
       },
       {
         "label": "03 Mitteilungen auswerten",
@@ -285,18 +285,18 @@
         "heft": "A",
         "titel": "Warum unser Betrieb anders plant",
         "inhalte": [
-          "Wirkungskette mit vier Stationen (S. 4)",
-          "Folgen für zwei Personen mit Beleg (S. 6)",
-          "Unsicherster Pfeil mit Bedingung (S. 7)"
+          "Wirkungskette mit vier Stationen (S. 3)",
+          "Folgen für zwei Personen mit Beleg (S. 5)",
+          "Unsicherster Pfeil mit Bedingung (S. 6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Wem hilft ein Handelsentscheid?",
         "inhalte": [
-          "Beteiligte und Interessen (S. 3)",
-          "Absicht oder geltende Regel (S. 4)",
-          "Empfehlung mit Vorrang und Einwand (S. 7)"
+          "Beteiligte und Interessen (S. 2)",
+          "Absicht oder geltende Regel (S. 3)",
+          "Empfehlung mit Vorrang und Einwand (S. 6)"
         ]
       }
     ],

@@ -127,7 +127,7 @@
           "«Eine Regel lautet … Sie hilft, weil …»",
           "«A heisst …, B …, C …»"
         ],
-        "produkt": "Das hilft beim Ordnen im Wochenplan (S. 9)."
+        "produkt": "Das hilft beim Ordnen im Wochenplan (S. 8)."
       },
       "loesung": {
         "kern": "Sechs Grundsätze, drei Prioritäten, Vorteil Software",
@@ -180,7 +180,7 @@
           "«Nach dem Richtwert bleiben … Stunden frei.»",
           "«Dieses Thema ist A, weil …»"
         ],
-        "produkt": "Rechnung und ABC-Einteilung helfen beim neuen Plan (S. 9)."
+        "produkt": "Rechnung und ABC-Einteilung helfen beim neuen Plan (S. 8)."
       },
       "loesung": {
         "kern": "Reserve berechnen und Lernstoff ordnen",
@@ -223,35 +223,35 @@
   "handlungsprodukt": {
     "format": "Planungsgespräch zu zweit mit Wochenplan und Anpassungsnotiz",
     "titel": "Mein Wochenplan mit Anpassungsnotiz",
-    "format_detail": "Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 9 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch von je rund fünf Minuten pro Plan: Sie zeigen Ihren Wochenplan, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie antworten auf die Rückfrage, fragen bei Bedarf nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz.",
+    "format_detail": "Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 8 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch von je rund fünf Minuten pro Plan: Sie zeigen Ihren Wochenplan, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie antworten auf die Rückfrage, fragen bei Bedarf nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz.",
     "beschreibung": "Ich plane die Abendstunden, bespreche den Plan zu zweit und begründe meine Änderung.",
     "schritte": [
       {
         "label": "01 Grundsätze und ABC klären",
-        "hint": "Notieren Sie für den Plan auf S. 9 drei Regeln und A, B, C (aus LF1, S. 3).",
-        "fundstelle": "S. 3"
+        "hint": "Notieren Sie für den Plan auf S. 8 drei Regeln und A, B, C (aus LF1, S. 2).",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Meine Woche durchrechnen",
         "hint": "Rechnung und A–C-Themen aus LF2 übernehmen. Was passt in die Lernzeit?",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Quellenfund umsetzen",
         "hint": "Eine Änderung aus LF3 c) mit Fundstelle übernehmen.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Reserve und ABC festlegen",
         "hint": "Alle 15 Abendstunden Mo–Fr neu planen, wie am Sonntag, mit Legende und Reserve nach LF4. Probe: Mi und Fr je 2 Std. weniger.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Plan besprechen, anpassen",
-        "hint": "Auf S. 9, zu zweit je rund 5 Min.: Plan zeigen, zwei Rückmeldungen hören, auf die Rückfrage antworten, Änderung notieren. Rollen tauschen."
+        "hint": "Auf S. 8, zu zweit je rund 5 Min.: Plan zeigen, zwei Rückmeldungen hören, auf die Rückfrage antworten, Änderung notieren. Rollen tauschen."
       }
     ],
-    "hilfe_verweis": "Die Karte auf S. 9 hilft beim Produkt.",
+    "hilfe_verweis": "Die Karte auf S. 8 hilft beim Produkt.",
     "abgaben": [
       "Wochenplan: fest · verschiebbar · Reserve",
       "Anpassungsnotiz: zwei erhaltene Rückmeldungen, meine Antwort, mein Entscheid",
@@ -386,7 +386,7 @@
     "rollen": [
       {
         "rolle": "Planende Person",
-        "wer_bin_ich": "Sie haben die 15 Abendstunden der Woche neu geplant und stellen Ihrem Gegenüber den Wochenplan von S. 9 vor.",
+        "wer_bin_ich": "Sie haben die 15 Abendstunden der Woche neu geplant und stellen Ihrem Gegenüber den Wochenplan von S. 8 vor.",
         "was_weiss_ich": "Sie kennen Ihre Gründe: was fest ist, was sich verschieben lässt und wie viel Reserve Sie gelassen haben. Mittwoch und Freitag fallen je 2 Stunden weg.",
         "was_will_ich": "Sie wollen zeigen, dass Ihr Plan auch mit weniger Zeit hält, und Ihre Entscheide begründen.",
         "wann_gebe_ich_nach": "Wenn die Rückfrage eine Stelle trifft, die Sie selbst nicht begründen können. Dann ändern Sie diese Stelle.",
@@ -443,13 +443,13 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt den Plan und das Gespräch. Auf S. 5–6 helfen die Satzanfänge.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt den Plan und das Gespräch. Auf S. 4–5 helfen die Satzanfänge.",
     "scaffold_100": "Planen Sie eine eigene Woche. Setzen Sie für die wichtigste Aufgabe ein Ziel nach SMART (Kap. 20.3, S. 438)."
   },
   "methoden": [
     {
       "ref": "lm-20-5-lernplanung",
-      "fuer": "für den Wochenplan auf S. 9: eintragen, Länge schätzen, Reserve lassen",
+      "fuer": "für den Wochenplan auf S. 8: eintragen, Länge schätzen, Reserve lassen",
       "tun": "Tragen Sie zuerst die festen Termine ein, schätzen Sie je Aufgabe die Dauer und lassen Sie die Reserve frei."
     },
     {
@@ -567,7 +567,7 @@
         ]
       },
       "quercheck": [
-        "Ja, wenn nach der Probe der feste Termin und alle A-Aufgaben Platz haben: mindestens vier Stunden Reserve, oder der Plan sagt, was weicht. Im Lösungsbild: 6 Std. Reserve, nach der Probe bleiben 2 (Probe: Schritt 04, S. 8; Plan: S. 9).",
+        "Ja, wenn nach der Probe der feste Termin und alle A-Aufgaben Platz haben: mindestens vier Stunden Reserve, oder der Plan sagt, was weicht. Im Lösungsbild: 6 Std. Reserve, nach der Probe bleiben 2 (Probe: Schritt 04, S. 7; Plan: S. 8).",
         "Ja, wenn der Entscheid aus LF4 Stunden und Reihenfolge nennt. Im Lösungsbild: 6 von 15 Std. offen; Lerndokumentation (B) und Abend mit Freunden (C) stehen nicht im Plan und kommen nur aus der Reserve dran – wird sie knapp, entfällt zuerst C. Fallüberlegung; Richtwert aus Kap. 20.5, S. 443, vom Tag auf die Woche übertragen."
       ],
       "mitnahme": [
@@ -703,7 +703,7 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Prüfen Sie, welche Änderung in den Wochenplan auf S. 9 passt."
+              "Prüfen Sie, welche Änderung in den Wochenplan auf S. 8 passt."
             ],
             "satzanfaenge": [
               "«Im Lehrmittel steht …»"
@@ -766,7 +766,7 @@
               "«Für den Richtwert spricht …»",
               "«Mehr verplanen bringt …»"
             ],
-            "produkt": "Der Entscheid bestimmt Ihren Wochenplan (S. 9)."
+            "produkt": "Der Entscheid bestimmt Ihren Wochenplan (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Richtwert ↔ meine Woche, Entscheid",
@@ -812,12 +812,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für den Lehrmittel-Abschnitt (S. 5)",
+        "fuer": "für den Lehrmittel-Abschnitt (S. 4)",
         "beispiel": [
-          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
+          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 11)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt den Plan und das Gespräch. Auf S. 5–6 helfen die Satzanfänge.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt den Plan und das Gespräch. Auf S. 4–5 helfen die Satzanfänge.",
       "bruecke": [
         "«Auf S. … steht …»",
         "«Für meinen Plan ändere ich …»"
@@ -826,7 +826,7 @@
         "lf3": {
           "ref": "lm-17-1-sq3r",
           "fuer": "für den Lehrmittel-Abschnitt",
-          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
+          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 11)."
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -885,7 +885,7 @@
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Prüfen Sie, welche Änderung in den Wochenplan auf S. 9 passt."
+              "Prüfen Sie, welche Änderung in den Wochenplan auf S. 8 passt."
             ],
             "satzanfaenge": [
               "«Der Artikel zeigt …»"
@@ -952,7 +952,7 @@
               "«Für den Richtwert spricht …»",
               "«Mehr verplanen bringt …»"
             ],
-            "produkt": "Der Entscheid bestimmt Ihren Wochenplan (S. 9)."
+            "produkt": "Der Entscheid bestimmt Ihren Wochenplan (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Richtwert ↔ meine Woche, Entscheid",
@@ -1003,12 +1003,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für den Artikel (S. 5)",
+        "fuer": "für den Artikel (S. 4)",
         "beispiel": [
           "Frage: Warum wird der Teich flach? Notiz: Schlamm sammelt sich (Abs. 2)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt den Plan und das Gespräch. Auf S. 5–6 helfen die Satzanfänge.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt den Plan und das Gespräch. Auf S. 4–5 helfen die Satzanfänge.",
       "woerter_quelle": [
         {
           "wort": "Ist-Analyse",

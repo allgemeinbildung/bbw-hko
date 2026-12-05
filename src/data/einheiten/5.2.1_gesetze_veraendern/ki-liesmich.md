@@ -49,7 +49,7 @@ Alle vier Dokumente folgen demselben Prinzip — die KI **fragt, wendet ein und 
 > Der Satz «Schreiben Sie keine Namen in den Prompt.» steht im Basis- und im Plus-Auftrag beim Schritt «ohne KI», im Lernprompt in der Warnung zu **Kontext geben** und im Lernbegleiter in der Warnung der Karte **Rückmeldung holen** (Plus-Seite).
 
 > [!warnung] Behörden und Begriffe: immer nachschlagen
-> KI-Systeme verwechseln gern Gewalten, Ebenen und Volksrechte und erfinden Gesetzesartikel. Im Basis-Auftrag suchen die Lernenden jeden Begriff der KI im Glossar ihrer Hefte (S. 11); im Plus-Auftrag schlagen sie jede Behörde und jeden Begriff der KI im Lehrmittel nach (Kap. 3.1, 6.2 bis 6.5). Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat.
+> KI-Systeme verwechseln gern Gewalten, Ebenen und Volksrechte und erfinden Gesetzesartikel. Im Basis-Auftrag suchen die Lernenden jeden Begriff der KI im Glossar ihrer Hefte (S. 10); im Plus-Auftrag schlagen sie jede Behörde und jeden Begriff der KI im Lehrmittel nach (Kap. 3.1, 6.2 bis 6.5). Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat.
 
 ---
 

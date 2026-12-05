@@ -65,7 +65,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich konsumiere täglich, was
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK1, SK9 (aus A und B), SK5 (aus B) | Auswertung des Wochenblatts (Rezeption) · Wochenplan mit Einkaufsliste und Regeln (Produktion) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->9<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->5<!--/hko--> | Fachgespräch, Mini Case schriftlich oder Werkschau mit Transfer-Reflexion |
 
-Die schriftlichen KN-Modi (Rezeption und Produktion schriftlich und bildlich) bereitet der Auftrag vor, auf A2 und A3. Produktion mündlich und Interaktion mündlich führt kein Baustein formal; das Prinzip-Dokument weist diese Lücke aus. Geübt werden beide trotzdem: im Probevortrag zu zweit auf S. 10 von Heft A, mit einer Rückfrage zu Zahl oder Fundstelle. Alle vier SK des Themas T3 kommen vor; SK3 nur in Heft A (zwei eigene Möglichkeiten auf Folie 3).
+Die schriftlichen KN-Modi (Rezeption und Produktion schriftlich und bildlich) bereitet der Auftrag vor, auf A2 und A3. Produktion mündlich und Interaktion mündlich führt kein Baustein formal; das Prinzip-Dokument weist diese Lücke aus. Geübt werden beide trotzdem: im Probevortrag zu zweit auf S. 9 von Heft A, mit einer Rückfrage zu Zahl oder Fundstelle. Alle vier SK des Themas T3 kommen vor; SK3 nur in Heft A (zwei eigene Möglichkeiten auf Folie 3).
 
 ### Bewertung: Note nur im KN
 
@@ -78,7 +78,7 @@ Die KN-Rubrik ist der Ausgangspunkt: Jedes Heft übt zwei der vier KN-Kriterien,
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen in jedem Heft auf S. 8 im Kasten «Woran sehe ich das?», die Punkteskala auf S. 10:
+Die Indikatoren stehen in jedem Heft auf S. 7 im Kasten «Woran sehe ich das?», die Punkteskala auf S. 9:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -94,7 +94,7 @@ Warum diese Verteilung: Folie 2 in Heft A zeigt am deutlichsten, ob Dimension, R
 - Bewertet wird nur im KN, und zwar **bi-dimensional**: SuK und Ges als zwei getrennte Noten (Kap. 7).
 
 > [!coaching] KN-Wortlaut im Heft lesen
-> Die Punktebeschreibungen im Heft sind wörtlich die des KN. Darum verlangen sie manchmal mehr, als das Heftprodukt zeigen kann: Beim «Ökologischen Prinzip» heisst es für 3 Punkte, der Zusammenhang werde auf einen neuen Fall übertragen. Heft A übt diese Übertragung nicht im Folienprodukt, sondern nur über den Ast «gilt auch bei …» im Begriffsnetz auf S. 11 und über die Plus-Aufgabe (vierte Folie, siehe Tafelbild in Kap. 3). Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile: Führen die Folien von der Gewohnheit über Wasser oder Energie zu den Folgen, sind 2 Punkte erreicht; 3 Punkte gibt es erst, wenn jemand den Zusammenhang tatsächlich auf einen zweiten Fall überträgt.
+> Die Punktebeschreibungen im Heft sind wörtlich die des KN. Darum verlangen sie manchmal mehr, als das Heftprodukt zeigen kann: Beim «Ökologischen Prinzip» heisst es für 3 Punkte, der Zusammenhang werde auf einen neuen Fall übertragen. Heft A übt diese Übertragung nicht im Folienprodukt, sondern nur über den Ast «gilt auch bei …» im Begriffsnetz auf S. 10 und über die Plus-Aufgabe (vierte Folie, siehe Tafelbild in Kap. 3). Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile: Führen die Folien von der Gewohnheit über Wasser oder Energie zu den Folgen, sind 2 Punkte erreicht; 3 Punkte gibt es erst, wenn jemand den Zusammenhang tatsächlich auf einen zweiten Fall überträgt.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Weder die Hefte noch der gemeinsame Auftrag ergeben eine Note; die Note entsteht nur im KN. Eine Gewichtung des Auftrags wäre ein eigener Entscheid, für diese Einheit ist keiner getroffen.
@@ -128,12 +128,12 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–4 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4, Folien beginnen<!--/hko--> | Heft A, S. 5–8 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Folien fertigstellen, Probevortrag zu zweit, Kriterien, Abschluss<!--/hko--> | Heft A, S. 9–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Preis und Rechnung)<!--/hko--> | Heft B, S. 1–4 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft B, S. 5–7 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->E-Mail und Antworten schreiben, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 8–12 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–3 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4, Folien beginnen<!--/hko--> | Heft A, S. 4–7 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Folien fertigstellen, Probevortrag zu zweit, Kriterien, Abschluss<!--/hko--> | Heft A, S. 8–11 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Preis und Rechnung)<!--/hko--> | Heft B, S. 1–3 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft B, S. 4–6 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->E-Mail und Antworten schreiben, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 7–11 |
 | 3 | 1 | Situation lesen, Ressourcen einordnen, Wochenblatt auswerten, Kasse durchrechnen (Schritte 01–03) | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Wochenplan mit Einkaufsliste und drei Regeln, Selbsteinschätzung (Schritte 04–05) | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -144,12 +144,12 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–4 |
-| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 5–7 |
-| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 8–9 |
-| 4 | Prüfen und überarbeiten (Heft A mit Probevortrag), Begriffsnetz, Rückblick | S. 10–12 |
+| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–3 |
+| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 4–6 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
+| 4 | Prüfen und überarbeiten (Heft A mit Probevortrag), Begriffsnetz, Rückblick | S. 9–11 |
 
-Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Abschluss (S. 11–12) zuerst weg, und das Begriffsnetz wird zur Hausaufgabe.
+Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Abschluss (S. 10–11) zuerst weg, und das Begriffsnetz wird zur Hausaufgabe.
 
 > [!hinweis] Wozu der Puffer da ist
 > Der Puffer fängt Absenzen, Nachholarbeit und gestaffelte Fachgespräche auf. Fehlt er, fällt zuerst die Rückmeldelektion des Auftrags weg — genau die Lektion, die den Auftrag zur Generalprobe macht. Plane ihn darum nicht im Voraus mit Stoff.
@@ -158,7 +158,7 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der A
 > Ein Fachgespräch dauert laut KN-Blatt 30–35 Minuten pro Person, davon 15 Minuten Vorbereitung, die mehrere Lernende gleichzeitig machen können. Das Gespräch selbst (15–20 Minuten) führst du einzeln: Bei 20 Lernenden sind das gut fünf Stunden — das passt nicht in zwei Lektionen. Wählst du das Fachgespräch, staffle die Gespräche ab der Rückmeldelektion des Auftrags und in den KN-Lektionen samt Puffer, während die übrigen Lernenden am Auftrag oder an ihrer Verbesserung arbeiten. Mini Case (45–60 Minuten) und Werkschau passen in die zwei KN-Lektionen.
 
 > [!warnung] Probevortrag (Heft A) und Schreiben zu zweit (Heft B) brauchen Zeit im Zimmer
-> **Heft A:** Ein Durchgang dauert gut drei Minuten (zwei Minuten Vortrag, eine Rückfrage mit Antwort, kurze Notiz), mit Rollenwechsel rund sieben Minuten je Paar. Alle Paare sprechen gleichzeitig, also passt das in den Block S. 8–10. Lässt du stattdessen alle vor der Klasse vortragen, brauchen 20 Lernende rund eine Stunde — dann nur drei, vier Freiwillige im Plenum, die übrigen zu zweit. **Heft B:** Der schriftliche Rollentausch in LF4 hat vier Schreibgänge (Empfehlung, Rückfrage, Antwort, dann getauscht) und füllt den Block S. 7 (10–20 Minuten) ganz. Die E-Mail zu zweit, die zwei Antworten auf die Rückfrage und die Rückmeldung eines anderen Teams brauchen den ganzen Block S. 8–10; die Rückmeldung setzt voraus, dass zwei Teams gleichzeitig fertig sind. Lass Teams, die früh fertig sind, sich gegenseitig zurückmelden, oder verlege die Rückmeldung an den Anfang der nächsten Lektion.
+> **Heft A:** Ein Durchgang dauert gut drei Minuten (zwei Minuten Vortrag, eine Rückfrage mit Antwort, kurze Notiz), mit Rollenwechsel rund sieben Minuten je Paar. Alle Paare sprechen gleichzeitig, also passt das in den Block S. 7–9. Lässt du stattdessen alle vor der Klasse vortragen, brauchen 20 Lernende rund eine Stunde — dann nur drei, vier Freiwillige im Plenum, die übrigen zu zweit. **Heft B:** Der schriftliche Rollentausch in LF4 hat vier Schreibgänge (Empfehlung, Rückfrage, Antwort, dann getauscht) und füllt den Block S. 6 (10–20 Minuten) ganz. Die E-Mail zu zweit, die zwei Antworten auf die Rückfrage und die Rückmeldung eines anderen Teams brauchen den ganzen Block S. 7–9; die Rückmeldung setzt voraus, dass zwei Teams gleichzeitig fertig sind. Lass Teams, die früh fertig sind, sich gegenseitig zurückmelden, oder verlege die Rückmeldung an den Anfang der nächsten Lektion.
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
@@ -166,23 +166,23 @@ Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz | — | S. 1–2: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel-Kapitel ansehen | mit: Kurzeintrag der Quelle (QR auf S. 5) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 3–4: 15–25 (20) |
+| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz | — | S. 1: 5–15 (10) |
+| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel-Kapitel ansehen | mit: Kurzeintrag der Quelle (QR auf S. 4) | |
+| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
 | 4 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse»; Heft B: Rechnung pro Tag | — | |
-| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 20–30 (25) |
+| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
 | 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–10: 30–60 (45) |
+| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
 | 9 | Arbeitsfläche | Heft A: drei Folien skizzieren · Heft B: E-Mail zu zweit und Antworten auf die Rückfrage | — | |
 | 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 11–12: 15–25 (20) |
+| 11 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 10–11: 15–25 (20) |
 | 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Folien und Probevortrag, in Heft B E-Mail, zwei Antworten und eine Team-Rückmeldung in denselben 45 Minuten. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Folien und Probevortrag, in Heft B E-Mail, zwei Antworten und eine Team-Rückmeldung in denselben 45 Minuten. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 5 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 8, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. In Heft A beginnen die Folien darum schon in Lektion 2 (so steht es im Heft); in Heft B beginnt die E-Mail erst in Lektion 3 und wird dort eng. Läuft der Produktblock über, fällt der Abschluss weg — oder du gibst dem Heft eine vierte Lektion.
+> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. In Heft A beginnen die Folien darum schon in Lektion 2 (so steht es im Heft); in Heft B beginnt die E-Mail erst in Lektion 3 und wird dort eng. Läuft der Produktblock über, fällt der Abschluss weg — oder du gibst dem Heft eine vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -194,9 +194,9 @@ Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selbe
 |---|---|
 | Situation, Leitfrage, Spannungsfeld, Persona, Zahlen | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Fundzeilen, Brücke, Lösung |
 | LF1 und LF2 mit Wörtern, Karten, Stimmen und Lösungen | LF4: Pol-Typ, Text (in Heft A), Hilfen, Stimmen, Lösung |
-| Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 8 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
+| Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 7 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
 | Karten zu LF1, LF2 und zum Produkt | Karte zu LF3 (Heft B mit Medien: Stichwortnotizen zum Video) |
-| Begriffsnetz mit drei Ästen, Glossar-Kern, Rückblick, Checkliste | Denkhilfe auf S. 7 (ohne) bzw. Vertiefung auf S. 12 (mit) · zwei leere Knoten und Glossarbegriffe je Spur |
+| Begriffsnetz mit drei Ästen, Glossar-Kern, Rückblick, Checkliste | Denkhilfe auf S. 6 (ohne) bzw. Vertiefung auf S. 11 (mit) · zwei leere Knoten und Glossarbegriffe je Spur |
 | Gemeinsamer Auftrag, KN | die Stütze für die Grundanforderung (80 %): Brücke und Satzanfänge je Spur |
 
 ### Die Spuren in dieser Einheit
@@ -207,7 +207,7 @@ Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selbe
 | LF3, Spur mit Medien | Quelle: Artikel von SRF News (2022), Abs. 1–10; a) verbreitete Gewohnheit und zwei Möglichkeiten mit Absatz und Jahr, b) passt der Verein dazu, was fehlt | Quelle: Beitrag von SRF «10 vor 10» (2024), Video 00:00–03:31; a) drei Gründe oder Massnahmen mit Zeitmarke, b) welche Massnahme zum Personalrestaurant passt, was fehlt |
 | LF4, Pol-Typ ohne Medien | Modell ↔ eigener Fall (drei Dimensionen gegen den Grillabend) | Position ↔ Gegenposition (Restenpreis gegen kleinere Kochmenge) |
 | LF4, Pol-Typ mit Medien | Lehrmittel ↔ Quelle (S. 229 gegen den Artikel) | Position ↔ Gegenposition (wie ohne Medien) |
-| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten | ohne: Denkhilfe · mit: Vertiefung, zwei Karten |
+| Kasten (Denkhilfe S. 6 · Vertiefung S. 11) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten | ohne: Denkhilfe · mit: Vertiefung, zwei Karten |
 | Karte zu LF3 | ohne und mit: «Lesen in fünf Schritten (SQ3R)» — in beiden Spuren wird ein Text gelesen | ohne: «Lesen in fünf Schritten (SQ3R)» · mit: «Stichwortnotizen» — beim Video wird angehalten und notiert |
 
 In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spuren unterscheiden sich dort nur in den Hilfen, im Erwartungshorizont (mit Medien darf eine Zahl aus dem Beitrag stehen) und im Kasten. In Heft A unterscheiden sich die zwei LF4: Ohne Medien stehen drei Möglichkeiten zur Wahl, mit Medien zwei.
@@ -217,15 +217,15 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spur
 
 ### Spur ohne Medien
 
-- **LF3** arbeitet mit einem Lehrmittel-Abschnitt: Der Kasten «Lehrmittel-Abschnitt» auf S. 5 nennt Kapitel, Seiten und Thema, der Auftrag darunter sagt, welche Stellen zu lesen sind (Heft A: S. 229 unten, auf S. 230 graue Energie und Ökobilanz; Heft B: S. 76 der Markt, S. 77 nur das Beispiel zum Angebot). Frage a) wird in Fundzeilen aus diesen Seiten beantwortet, b) am eigenen Fall; c) auf S. 6 verbindet beides mit der Brücke (Satzanfänge mit Seitenzahl).
-- **LF4** stellt zwei Pole ohne Medium gegenüber; auf S. 7 hilft eine **Denkhilfe** in Fundzeilen (Heft A: Möglichkeit · Was sie spart · Wer dagegen sein könnte; Heft B: Weg · Wirkung auf Kosten · Wirkung auf Abfall).
+- **LF3** arbeitet mit einem Lehrmittel-Abschnitt: Der Kasten «Lehrmittel-Abschnitt» auf S. 4 nennt Kapitel, Seiten und Thema, der Auftrag darunter sagt, welche Stellen zu lesen sind (Heft A: S. 229 unten, auf S. 230 graue Energie und Ökobilanz; Heft B: S. 76 der Markt, S. 77 nur das Beispiel zum Angebot). Frage a) wird in Fundzeilen aus diesen Seiten beantwortet, b) am eigenen Fall; c) auf S. 5 verbindet beides mit der Brücke (Satzanfänge mit Seitenzahl).
+- **LF4** stellt zwei Pole ohne Medium gegenüber; auf S. 6 hilft eine **Denkhilfe** in Fundzeilen (Heft A: Möglichkeit · Was sie spart · Wer dagegen sein könnte; Heft B: Weg · Wirkung auf Kosten · Wirkung auf Abfall).
 - **Warum:** Die Spur ist kein Notbehelf, sondern Differenzierung — mehr Struktur, weniger Material, alle Zahlen aus dem Lehrmittel. Sie eignet sich für Klassen ohne Geräte und für Lernende, die mehr Gerüst brauchen. Die Rezeptionskarte ist in beiden Heften SQ3R, weil zwei zusammenhängende Lehrmittelseiten gezielt gelesen werden.
 
 ### Spur mit Medien
 
-- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 2, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 5, b) und c) auf S. 6. In Heft A notieren die Lernenden zu jedem Fund Absatz und Jahr, in Heft B die Zeitmarke.
+- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 1, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5. In Heft A notieren die Lernenden zu jedem Fund Absatz und Jahr, in Heft B die Zeitmarke.
 - **LF4** bezieht die Quelle ein: In Heft A steht S. 229 gegen den Artikel, in Heft B darf die Position eine Zahl aus dem Beitrag tragen.
-- **S. 12** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu lesen oder zu sehen ist, stellt eine eigene Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
+- **S. 11** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu lesen oder zu sehen ist, stellt eine eigene Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
 
 ### Welche Spur wann
 
@@ -282,7 +282,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spur
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Drei Folien, auf Papier skizziert oder digital, mit je höchstens acht Stichwörtern und zwei bis drei Sätzen Sprechtext: Folie 1 die Gewohnheit mit einer Fallzahl, Folie 2 zwei Folgen mit Dimension und Fundstelle, Folie 3 zwei Möglichkeiten mit Vor- und Nachteil und Ihre Empfehlung. Vortrag von zwei Minuten vor den Vereinsmitgliedern; im Probevortrag zu zweit beantworten Sie eine Rückfrage.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie die Fachbegriffe für Folie 2: was nachhaltig heisst und die drei Dimensionen (LF1).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Gewohnheit ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Skizzieren Sie Folie 1: die Gewohnheit mit einer Fallzahl, dazu Ihre Angaben nach Dimension (LF2).<!--/hko-->
@@ -293,33 +293,33 @@ Die fünf Schritte auf S. 8:
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Drei Folien mit Stichwörtern und Sprechtext (Skizze S. 9 oder digital)
+- Drei Folien mit Stichwörtern und Sprechtext (Skizze S. 8 oder digital)
 - Probevortrag von zwei Minuten mit einer beantworteten Rückfrage
 - Notiz des Gegenübers: Rückfrage und ob die Antwort trägt
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in einem Satz fest: Was bewirkt der Grillabend? Lass sie die Saisonmenge schon hier überschlagen (80 kg); die Rechnung braucht LF3 b). Die erste Antwort kommt auf S. 12 zurück — darum nicht überspringen.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in einem Satz fest: Was bewirkt der Grillabend? Lass sie die Saisonmenge schon hier überschlagen (80 kg); die Rechnung braucht LF3 b). Die erste Antwort kommt auf S. 11 zurück — darum nicht überspringen.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt (drei Folien), Weg durch die Leitfragen (LF1 Begriffe, LF2 Fallangaben, LF3 Fakt für Folie 2, LF4 Möglichkeit für Folie 3), Übersicht in drei Teilen und die Kapitel 9.3, 1.5 und 9.2. In der Medien-Spur steht hier der Kurzeintrag der Quelle.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt (drei Folien), Weg durch die Leitfragen (LF1 Begriffe, LF2 Fallangaben, LF3 Fakt für Folie 2, LF4 Möglichkeit für Folie 3), Übersicht in drei Teilen und die Kapitel 9.3, 1.5 und 9.2. In der Medien-Spur steht hier der Kurzeintrag der Quelle.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt Nachhaltigkeit und ihre drei Dimensionen (Kap. 9.3, S. 231) und worauf nachhaltiger Konsum achtet (Kap. 1.5, S. 37); je Dimension ein Beispiel vom Grillabend. Die Box «Wörter für diese Seite» erklärt Vorstand, Saison und Gewohnheit; die Karte «Einen Begriff erklären» hilft beim Formulieren. In den «Stimmen aus der Klasse» ist die Aussage falsch, nachhaltig heisse einfach gut für die Umwelt.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Nachhaltigkeit und ihre drei Dimensionen (Kap. 9.3, S. 231) und worauf nachhaltiger Konsum achtet (Kap. 1.5, S. 37); je Dimension ein Beispiel vom Grillabend. Die Box «Wörter für diese Seite» erklärt Vorstand, Saison und Gewohnheit; die Karte «Einen Begriff erklären» hilft beim Formulieren. In den «Stimmen aus der Klasse» ist die Aussage falsch, nachhaltig heisse einfach gut für die Umwelt.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt, fünf Fallangaben den drei Dimensionen zuzuordnen und bei drei Angaben die Ressource dahinter zu nennen (natürliche Ressourcen nach Kap. 1.5, S. 42). Die Karte «Stichwortnotizen» hält die Zuordnung knapp. Die Stimmen prüfen zwei typische Fragen: Eine Angabe darf zwei Dimensionen tragen (stimmt), Geld sei eine natürliche Ressource (stimmt nicht).
+**S. 3 — Anwenden (Block S. 2–3).** LF2 verlangt, fünf Fallangaben den drei Dimensionen zuzuordnen und bei drei Angaben die Ressource dahinter zu nennen (natürliche Ressourcen nach Kap. 1.5, S. 42). Die Karte «Stichwortnotizen» hält die Zuordnung knapp. Die Stimmen prüfen zwei typische Fragen: Eine Angabe darf zwei Dimensionen tragen (stimmt), Geld sei eine natürliche Ressource (stimmt nicht).
 
 > [!coaching] LF1 und LF2
 > Bestehe in LF2 auf der Begründung, nicht auf der «richtigen» Spalte: «Würste vom Grossverteiler» sind ökonomisch (günstig) und ökologisch (Tierhaltung, Transport) — wer beides begründet, hat die Dimensionen verstanden. Frag bei jeder Ressource zurück: «Ist das ein Teil der Natur, den wir nutzen?» Damit fällt das Geld der Kasse von selbst heraus, und Wasser, Boden und Futter bleiben.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation, dass niemand fragt, was hinter dem Fleisch steckt. Frage a) steht auf S. 5 in Fundzeilen, b) und c) auf S. 6; c) liefert den Fakt mit Fundstelle für Folie 2 (Schritt 03).
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation, dass niemand fragt, was hinter dem Fleisch steckt. Frage a) steht auf S. 4 in Fundzeilen, b) und c) auf S. 5; c) liefert den Fakt mit Fundstelle für Folie 2 (Schritt 03).
 
 - *Spur ohne Medien:* Kap. 9.2, S. 229–230. a) verlangt zwei Angaben mit Seite, darunter den Wasserwert für Schweinefleisch (Fundzeilen Ressource · Seite · Angabe); dazu graue Energie und Ökobilanz auf S. 230. b) rechnet die Saison durch: 80 kg × 4800 Liter = 384’000 Liter Wasser für die Herstellung (laut Lehrmittel S. 229), und fragt, was das Lehrmittel nicht sagt: keine Werte für Gemüse oder Ersatzprodukte, keine Klimawerte für Fleisch, nichts zu Labels. Karte: «Lesen in fünf Schritten (SQ3R)». Graue Energie und Ökobilanz sind hier Lesestoff und mögliche leere Knoten im Begriffsnetz, kein Kernbegriff des Hefts.
 - *Spur mit Medien:* Artikel von SRF News (2022), Abs. 1–10, rund 415 Wörter (der Lead und die Zwischentitel zählen als Absatz mit; die QR-Seite nummeriert nicht, der Auftrag sagt es), ein Text zu einer Debatte am Grill mit Stimmen aus Tierschutz, Landwirtschaft und einem Start-up. a) fragt nach der verbreiteten Gewohnheit und zwei Möglichkeiten, je mit Absatz und Jahr (Fundzeilen Gewohnheit/Möglichkeit · Absatz · Aussage, drei Zeilen); b) nach dem Bezug zum Verein (80 kg : 18 Personen ≈ 4,4 kg pro Person und Saison, eine Deutung) und nach dem, was fehlt (Kosten, Zustimmung im Verein). Die Box «Wörter zur Quelle» erklärt pro Kopf, Treibhausgasemissionen und Ersatzprodukt. Karte: ebenfalls SQ3R.
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt eine Möglichkeit für Folie 3 mit Wirkung samt Fundstelle, einem Nachteil und einer Bedingung, unter der der Verein mitzieht. Alle Möglichkeiten sind begründbar; die Stimmen klären vorher, dass das Wasser für die Herstellung anfällt, nicht beim Grillieren.
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 verlangt eine Möglichkeit für Folie 3 mit Wirkung samt Fundstelle, einem Nachteil und einer Bedingung, unter der der Verein mitzieht. Alle Möglichkeiten sind begründbar; die Stimmen klären vorher, dass das Wasser für die Herstellung anfällt, nicht beim Grillieren.
 
 - *Spur ohne Medien:* Modell gegen eigenen Fall — drei Möglichkeiten (jeder zweite Abend ohne Fleisch, weniger Fleisch mit Label aus der Region, kleiner einkaufen), geprüft mit den drei Dimensionen (S. 231); gezeigt wird auch, wo das Modell nicht reicht. Die Denkhilfe (Möglichkeit · Was sie spart · Wer dagegen sein könnte) wird vor dem Schreiben ausgefüllt, eine Zeile je Möglichkeit.
-- *Spur mit Medien:* Lehrmittel gegen Quelle — S. 229 nennt das Wasser, der Artikel Hürden und Möglichkeiten beim Umstellen; zwei Möglichkeiten (jeder zweite Abend ohne Fleisch oder pflanzliche Alternativen neben der Wurst). Der Kasten «Vertiefung» steht auf S. 12 und ist freiwillig.
+- *Spur mit Medien:* Lehrmittel gegen Quelle — S. 229 nennt das Wasser, der Artikel Hürden und Möglichkeiten beim Umstellen; zwei Möglichkeiten (jeder zweite Abend ohne Fleisch oder pflanzliche Alternativen neben der Wurst). Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video 06:30–06:45) — Wasserwerte im Vergleich
 > Erwartet: Laut Video sind es je kg Rind 15’000 Liter, Schwein 6000 Liter, Geflügel 4000 Liter (06:40–06:45); laut Lehrmittel S. 229 sind es 15’455, 4800 und 3900 Liter. Rind und Huhn liegen nah beieinander, Schwein liegt im Video deutlich höher — die Werte sind gerundet und stammen aus anderen Quellen, darum zählt die Fundstelle. Wer mehr notiert: Die Landwirtschaft braucht laut Video 70 % des Süsswassers weltweit (06:30).
@@ -332,18 +332,18 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Wirkung, Nachteil, Bedingung
 > Eine gute Antwort in LF4 hat drei Teile: was die Möglichkeit spart (mit Seite), was sie kostet oder wer dagegen ist, und unter welcher Bedingung der Verein mitzieht. Die Karte «3B-Schema» hilft, die Empfehlung als Behauptung mit Begründung und Beispiel zu schreiben. Schwach: «Wir sollten weniger Fleisch essen, das ist besser für die Umwelt» — ohne Zahl, ohne Nachteil. Gelungen: Wer jeden zweiten Abend ohne Fleisch vorschlägt, rechnet die halbe Wassermenge aus, nennt den Widerstand im Team und schlägt fünf Abende zur Probe vor.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7), Schritt 05 ist der Probevortrag. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (Orangensaft zum Sonntagszmorge einer Familie): Es zeigt die Form — drei Folien mit Titel, Stichwörtern und einem Sprechsatz, Folge mit Dimension und Seite, Möglichkeit mit Plus und Minus —, nicht die Lösung. Die mögliche Lösung zum Grillabend steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigenen Folien stehen.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6), Schritt 05 ist der Probevortrag. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (Orangensaft zum Sonntagszmorge einer Familie): Es zeigt die Form — drei Folien mit Titel, Stichwörtern und einem Sprechsatz, Folge mit Dimension und Seite, Möglichkeit mit Plus und Minus —, nicht die Lösung. Die mögliche Lösung zum Grillabend steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigenen Folien stehen.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entstehen die drei Folien als Skizze (oder digital), je höchstens acht Stichwörter und zwei bis drei Sätze Sprechtext. Darunter steht die Karte «Aufbau eines Statements» für Aufbau und Sprechtext. Die Folien sind die Grundlage für den Probevortrag auf S. 10; wer digital arbeitet, gibt einen Ausdruck oder die Datei direkt dir ab.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entstehen die drei Folien als Skizze (oder digital), je höchstens acht Stichwörter und zwei bis drei Sätze Sprechtext. Darunter steht die Karte «Aufbau eines Statements» für Aufbau und Sprechtext. Die Folien sind die Grundlage für den Probevortrag auf S. 9; wer digital arbeitet, gibt einen Ausdruck oder die Datei direkt dir ab.
 
 > [!coaching] Probevortrag zu zweit
 > Gib die Struktur vor: Person 1 trägt zwei Minuten vor, Person 2 hört mit einem Auftrag zu — sie stellt genau eine Rückfrage zu einer Zahl oder einer Fundstelle («Woher stammt die Zahl?») und notiert, ob die Antwort trägt. Dann wechseln die Rollen. Die Karte «Eine Diskussion führen» gibt der vortragenden Person den Zug vor: zuerst sichern, ob die Frage richtig verstanden ist, dann in der Ich-Form mit Zahl oder Seite antworten. Zuhören heisst hier: die Stelle finden, an der der Beleg fehlt. Die Notiz des Gegenübers ist Teil der Abgabe; einen eigenen Bewertungsbogen für den Vortrag gibt es nicht, die Rückmeldung läuft über die zwei Kriterien.
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05: Probevortrag zu zweit, danach schätzen sich die Lernenden auf der Punkteskala der zwei Kriterien ein (Spalte «Selbst»), überarbeiten eine Stelle und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (vierte Folie zu den Getränken am Turnier).
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Probevortrag zu zweit, danach schätzen sich die Lernenden auf der Punkteskala der zwei Kriterien ein (Spalte «Selbst»), überarbeiten eine Stelle und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (vierte Folie zu den Getränken am Turnier).
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Jeder Begriff des Hefts ist ein Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Ast «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff ihrer Spur ein. Darunter erklärt das Glossar dieselben Begriffe, dazu die Begriffe der Spur.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Jeder Begriff des Hefts ist ein Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Ast «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff ihrer Spur ein. Darunter erklärt das Glossar dieselben Begriffe, dazu die Begriffe der Spur.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check mit zwei Fragen (warum der Preis der Wurst die Ressourcen nicht zeigt; wann eine Möglichkeit wenig spart), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Folgen einer Gewohnheit mit Fundstelle · Zwei Möglichkeiten mit Vor- und Nachteil · Mir noch unklar*. Der gemeinsame Auftrag greift auf S. 3–4 und S. 7 zurück (Kasten auf A1); das Heft bleibt darum bei den Lernenden.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check mit zwei Fragen (warum der Preis der Wurst die Ressourcen nicht zeigt; wann eine Möglichkeit wenig spart), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Folgen einer Gewohnheit mit Fundstelle · Zwei Möglichkeiten mit Vor- und Nachteil · Mir noch unklar*. Der gemeinsame Auftrag greift auf S. 2–3 und S. 6 zurück (Kasten auf A1); das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -413,7 +413,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** drei Folien mit Fallzahl, zwei Folgen mit Dimension und Fundstelle, zwei Möglichkeiten mit Vor- und Nachteil und einer Empfehlung, dazu der Probevortrag mit einer beantworteten Rückfrage. Als Stütze dienen das Beispiel auf S. 8 (drei Folien zum Orangensaft am Sonntagszmorge), die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** Die Lernenden prüfen dieselbe Frage an einem zweiten Fall, den Getränken am Turnier, und zeigen das Ergebnis auf einer vierten Folie — genau die Übertragung, die das Kriterium «Ökologisches Prinzip» für 3 Punkte verlangt.
+> **80 % (alle):** drei Folien mit Fallzahl, zwei Folgen mit Dimension und Fundstelle, zwei Möglichkeiten mit Vor- und Nachteil und einer Empfehlung, dazu der Probevortrag mit einer beantworteten Rückfrage. Als Stütze dienen das Beispiel auf S. 7 (drei Folien zum Orangensaft am Sonntagszmorge), die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** Die Lernenden prüfen dieselbe Frage an einem zweiten Fall, den Getränken am Turnier, und zeigen das Ergebnis auf einer vierten Folie — genau die Übertragung, die das Kriterium «Ökologisches Prinzip» für 3 Punkte verlangt.
 
 ## 4. Herausforderung B — Preis eines Menüs beurteilen
 
@@ -451,7 +451,7 @@ Die fünf Schritte auf S. 8:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Zu zweit schreiben Sie eine E-Mail von 120–150 Wörtern: Anrede, Empfehlung, zwei Gründe mit Zahl (Kosten von Herstellung oder Transport, Angebot und Nachfrage), ein Einwand mit Antwort, Gruss, beide Namen. Dazu beantwortet jede Person die Rückfrage aus LF4 schriftlich in 3–4 Sätzen.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Preis und Kosten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Restenverkauf rechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was bei wartenden Gästen fehlt.<!--/hko-->
@@ -469,32 +469,32 @@ Die fünf Schritte auf S. 8:
 
 ### Rollenkarten
 
-- **Wann verteilen:** bei LF4 (S. 7), sobald Person 1 ihre Empfehlung mit einer Zahl notiert hat — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** bei LF4 (S. 6), sobald Person 1 ihre Empfehlung mit einer Zahl notiert hat — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
 - **Zwei Karten:** «Küchenleitung» und «Empfehlende Person». Jede Person liest nur ihre Karte. Nach der ersten Rückfrage und Antwort tauschen beide Karte und Rolle.
 - **Beobachten:** Zielt die Rückfrage der Küchenleitung auf die schwächste Stelle der Empfehlung, und nimmt die Antwort sie auf, statt auszuweichen? Die Karten nennen weder den Einwand der wartenden Gäste noch eine Bedingung für die Empfehlung; beides finden die Lernenden selbst.
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» fest: Lohnt sich der Restenpreis, ja oder nein, mit einem Grund. Die meisten antworten hier mit «nein, unter den Kosten» — gut so, denn S. 4 stellt genau das auf die Probe, und S. 12 vergleicht.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» fest: Lohnt sich der Restenpreis, ja oder nein, mit einem Grund. Die meisten antworten hier mit «nein, unter den Kosten» — gut so, denn S. 3 stellt genau das auf die Probe, und S. 11 vergleicht.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt (E-Mail zu zweit und Antworten auf eine Rückfrage), Weg durch die Leitfragen (LF1 Preis und Kosten, LF2 Rechnung, LF3 Massnahme oder Modell, LF4 Empfehlung mit Einwand), Kapitel 2.7 und 9.2, in der Medien-Spur der Kurzeintrag der Quelle.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt (E-Mail zu zweit und Antworten auf eine Rückfrage), Weg durch die Leitfragen (LF1 Preis und Kosten, LF2 Rechnung, LF3 Massnahme oder Modell, LF4 Empfehlung mit Einwand), Kapitel 2.7 und 9.2, in der Medien-Spur der Kurzeintrag der Quelle.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Preis bilden (Kap. 2.7, S. 76), ordnet Zutaten und Küche der Herstellung (Produktionsfaktoren, S. 81) und die Lieferung dem Transport zu (graue Energie, Kap. 9.2, S. 230) und fragt, wann ein Angebot wirtschaftlich ist. Diese Definition stammt aus dem Heft, nicht aus dem Lehrmittel. Die Box erklärt Personalrestaurant, Küchenleitung und Resten; die Karte «Einen Begriff erklären» hilft. Falsch ist in den Stimmen die Aussage, was billig sei, sei auch billig hergestellt.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Preis bilden (Kap. 2.7, S. 76), ordnet Zutaten und Küche der Herstellung (Produktionsfaktoren, S. 81) und die Lieferung dem Transport zu (graue Energie, Kap. 9.2, S. 230) und fragt, wann ein Angebot wirtschaftlich ist. Diese Definition stammt aus dem Heft, nicht aus dem Lehrmittel. Die Box erklärt Personalrestaurant, Küchenleitung und Resten; die Karte «Einen Begriff erklären» hilft. Falsch ist in den Stimmen die Aussage, was billig sei, sei auch billig hergestellt.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 ist die Rechnung pro Tag: Einnahmen aus 15 Resten, Fehlbetrag mit und ohne Verkauf, was fehlt, wenn 10 Gäste bis 13.15 Uhr warten, und was das über die Nachfrage am Mittag zeigt. Die Karte «Beträge schätzen und umrechnen» gibt ein Rechenbeispiel an einem anderen Fall. Im Klassenchat der Stimmen ist die Aussage falsch, Resten zum halben Preis brächten nur Verlust.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 ist die Rechnung pro Tag: Einnahmen aus 15 Resten, Fehlbetrag mit und ohne Verkauf, was fehlt, wenn 10 Gäste bis 13.15 Uhr warten, und was das über die Nachfrage am Mittag zeigt. Die Karte «Beträge schätzen und umrechnen» gibt ein Rechenbeispiel an einem anderen Fall. Im Klassenchat der Stimmen ist die Aussage falsch, Resten zum halben Preis brächten nur Verlust.
 
 > [!coaching] Was schon bezahlt ist
 > Der Kern von LF2 ist die Unterscheidung zwischen Kosten, die schon angefallen sind, und Einnahmen, die dazukommen. Lass die Lernenden zuerst die Lage ohne Verkauf rechnen (105 Franken fehlen), dann mit Verkauf (15 Franken fehlen). Die Rückfrage, die weiterhilft: «Was hat die Küche um 13.15 Uhr schon bezahlt — und was ändert der Verkauf daran?» Erst danach kommen die wartenden Gäste (10 × 5 = 50 Franken weniger) als Einwand dazu.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist in der Spur ohne Medien der Plan der Küchenleitung, in der Spur mit Medien der Satz über die Resten im Abfall. Frage a) steht auf S. 5 in Fundzeilen, b) und c) auf S. 6; c) liefert den Baustein für Schritt 03.
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist in der Spur ohne Medien der Plan der Küchenleitung, in der Spur mit Medien der Satz über die Resten im Abfall. Frage a) steht auf S. 4 in Fundzeilen, b) und c) auf S. 5; c) liefert den Baustein für Schritt 03.
 
 - *Spur ohne Medien:* Kap. 2.7, S. 76–77. a) fragt, wie sich laut Lehrmittel ein Preis bildet und was mit Preis und Menge geschieht, wenn das Angebot bei gleicher Nachfrage wächst — das Beispiel der grossen Ernte auf S. 77 (Fundzeilen Was ändert sich · Seite · Folge für den Preis). b) fragt, was bei den Resten nach 13.15 Uhr ähnlich ist (mehr Angebot als Nachfrage, tieferer Preis) und was anders (die Küche setzt den Preis selbst, Gäste können warten); zu weggeworfenem Essen sagen die Seiten nichts. Karte: «Lesen in fünf Schritten (SQ3R)».
 - *Spur mit Medien:* Video von SRF «10 vor 10» (2024), 3:31 Minuten, zweimal ansehen. a) verlangt drei Funde mit Zeitmarke: Gründe (Kaufkraft 00:54, volles Sortiment 01:07) und Massnahmen mit Wirkung (Coaching mit Messung 01:51–02:10, Hotel 02:15–02:28, Tellerrückläufe gewogen und Stärkebeilagen kleiner 02:35–02:45). b) fragt, welche Massnahme zum Personalrestaurant passt (messen, kleinere Portionen) und was der Beitrag nicht sagt (nichts zu Restenpreis und wartenden Gästen). Die Box erklärt Food Waste, Kaufkraft, Sortiment und Stärkebeilage. Karte: «Stichwortnotizen», weil beim Video angehalten und notiert wird.
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 ist in beiden Spuren gleich: Restenpreis ab 13.15 Uhr oder kleinere Kochmenge mit Vorbestellung bis 10 Uhr? Die Arbeit ist ein **schriftlicher Rollentausch zu zweit**: Person 1 notiert die Empfehlung mit einer Zahl aus LF2, Person 2 schreibt als Küchenleitung eine Rückfrage, Person 1 antwortet schriftlich; dann tauschen sie. Beide Rollen haben einen Auftrag; die Stimmen klären, dass eine gute Rückfrage auf die schwächste Stelle zielt. Die Karte «Akteurskarte bauen» hilft zu sehen, wer bei jedem Weg gewinnt und verliert (Küche, Gäste, Köchin).
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 ist in beiden Spuren gleich: Restenpreis ab 13.15 Uhr oder kleinere Kochmenge mit Vorbestellung bis 10 Uhr? Die Arbeit ist ein **schriftlicher Rollentausch zu zweit**: Person 1 notiert die Empfehlung mit einer Zahl aus LF2, Person 2 schreibt als Küchenleitung eine Rückfrage, Person 1 antwortet schriftlich; dann tauschen sie. Beide Rollen haben einen Auftrag; die Stimmen klären, dass eine gute Rückfrage auf die schwächste Stelle zielt. Die Karte «Akteurskarte bauen» hilft zu sehen, wer bei jedem Weg gewinnt und verliert (Küche, Gäste, Köchin).
 
 - *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe (Weg · Wirkung auf Kosten · Wirkung auf Abfall) wird vor dem Schreiben ausgefüllt, eine Zeile je Weg. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Spalte.
-- *Spur mit Medien:* Position gegen Gegenposition; die Position darf eine Zahl aus dem Beitrag tragen (laut Beitrag im Schnitt 35 % weniger Abfall, 02:07). Der Kasten «Vertiefung» steht auf S. 12 und ist freiwillig.
+- *Spur mit Medien:* Position gegen Gegenposition; die Position darf eine Zahl aus dem Beitrag tragen (laut Beitrag im Schnitt 35 % weniger Abfall, 02:07). Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel Abs. 3–8 und 11–15) — was Food Waste einen Betrieb kostet
 > Erwartet: Laut einer Studie von 2018 kostet ein Kilogramm Food Waste in der Schweizer Gastronomie rund 24 Franken; ein Coach schätzt die Vollkosten heute auf 30 bis 40 Franken (Abs. 3–4). Ansetzen kann ein Betrieb bei der Überproduktion (Abs. 6), bei einem offener formulierten Angebot (Abs. 7) und mit einfachen Massnahmen: Abfall messen, Personal einbeziehen, Produktionsplan und Portionen anpassen, Service und Gäste fragen (Abs. 11–15); im Schnitt rund 35 % weniger (Abs. 8).
@@ -507,15 +507,15 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Empfehlung mit Zahl, Einwand mit Antwort
 > Eine starke E-Mail nennt die Empfehlung im ersten Satz und stützt sie mit zwei Gründen mit Zahl, je aus einem anderen Bereich (Kosten der Herstellung oder des Transports; Angebot und Nachfrage). Die Karte «3B-Schema» gibt jedem Grund drei Teile: Empfehlung, Begründung mit Zahl, Beispiel aus dem Personalrestaurant. Schwach: «Wir finden den Restenpreis gut, weil weniger weggeworfen wird» — keine Zahl, kein Einwand. Gelungen: Wer den Restenpreis empfiehlt, rechnet die 90 Franken, nimmt die wartenden Gäste als Einwand auf und nennt eine Bedingung (den Preis am Mittag nicht ankündigen).
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7); Schritt 05 ist Schreiben und Prüfen. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Salat vom Vortag im Hofladen) zeigt die Form als Wechselrede: ein Ausschnitt der E-Mail mit Empfehlung und einer Zahl, darunter Rückfrage und Antwort in Ich-Form. Die mögliche Lösung zum Personalrestaurant steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene E-Mail steht.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6); Schritt 05 ist Schreiben und Prüfen. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Salat vom Vortag im Hofladen) zeigt die Form als Wechselrede: ein Ausschnitt der E-Mail mit Empfehlung und einer Zahl, darunter Rückfrage und Antwort in Ich-Form. Die mögliche Lösung zum Personalrestaurant steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene E-Mail steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die E-Mail zu zweit, 120–150 Wörter mit Anrede, Empfehlung, zwei Gründen mit Zahl, Einwand mit Antwort, Gruss und beiden Namen. Darunter beantwortet **jede Person** die Rückfrage aus LF4 schriftlich in 3–4 Sätzen, in Ich-Form. Organisation: Die Paare aus LF4 bleiben zusammen; eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, dann tauschen sie für die Überarbeitung, damit beide einen Anteil haben. Die Karte darunter ist das «3B-Schema».
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die E-Mail zu zweit, 120–150 Wörter mit Anrede, Empfehlung, zwei Gründen mit Zahl, Einwand mit Antwort, Gruss und beiden Namen. Darunter beantwortet **jede Person** die Rückfrage aus LF4 schriftlich in 3–4 Sätzen, in Ich-Form. Organisation: Die Paare aus LF4 bleiben zusammen; eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, dann tauschen sie für die Überarbeitung, damit beide einen Anteil haben. Die Karte darunter ist das «3B-Schema».
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05: Das Paar prüft mit der Punkteskala der zwei Kriterien (Spalte «Selbst»), holt die Rückmeldung eines anderen Teams ein und ändert eine Stelle. Dazu die Checkliste und das Plus (ein dritter Weg mit Rechnung).
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Das Paar prüft mit der Punkteskala der zwei Kriterien (Spalte «Selbst»), holt die Rückmeldung eines anderen Teams ein und ändert eine Stelle. Dazu die Checkliste und das Plus (ein dritter Weg mit Rechnung).
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Linien, eine davon zum Ast «gilt auch bei …», und zwei leeren Knoten je Spur. Graue Energie ist in Heft B ein vorgegebener Knoten, weil LF1 die Lieferung über S. 230 dem Transport zuordnet. Darunter das Glossar.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Linien, eine davon zum Ast «gilt auch bei …», und zwei leeren Knoten je Spur. Graue Energie ist in Heft B ein vorgegebener Knoten, weil LF1 die Lieferung über S. 230 dem Transport zuordnet. Darunter das Glossar.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check mit zwei Fragen (warum ein tieferer Preis sinnvoll sein kann, der die Kosten nicht deckt; wann er nur die Nachfrage verschiebt), die erste Antwort im Vergleich und «Das nehme ich mit» — *Preis aus Kosten, Angebot und Nachfrage erklären · Eine Empfehlung schriftlich verteidigen · Mir noch unklar*. Der Auftragsbogen greift auf S. 3 und S. 4 zurück.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check mit zwei Fragen (warum ein tieferer Preis sinnvoll sein kann, der die Kosten nicht deckt; wann er nur die Nachfrage verschiebt), die erste Antwort im Vergleich und «Das nehme ich mit» — *Preis aus Kosten, Angebot und Nachfrage erklären · Eine Empfehlung schriftlich verteidigen · Mir noch unklar*. Der Auftragsbogen greift auf S. 2 und S. 3 zurück.
 
 ### Typische Stolpersteine
 
@@ -585,7 +585,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** E-Mail mit Empfehlung, zwei Gründen mit Zahl, einem Einwand mit Antwort und beiden Namen; je Person eine Antwort auf die Rückfrage in Ich-Form. Als Stütze dienen das Beispiel auf S. 8 (E-Mail und Rückfrage zum Salat im Hofladen), die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** Die Lernenden schlagen in der E-Mail einen dritten Weg vor, etwa Resten zum Mitnehmen am Abend, und rechnen ihn mit den Zahlen von S. 1 durch.
+> **80 % (alle):** E-Mail mit Empfehlung, zwei Gründen mit Zahl, einem Einwand mit Antwort und beiden Namen; je Person eine Antwort auf die Rückfrage in Ich-Form. Als Stütze dienen das Beispiel auf S. 7 (E-Mail und Rückfrage zum Salat im Hofladen), die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** Die Lernenden schlagen in der E-Mail einen dritten Weg vor, etwa Resten zum Mitnehmen am Abend, und rechnen ihn mit den Zahlen von S. 1 durch.
 
 ## 5. Quellen-Stand
 
@@ -617,7 +617,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Stand, an de
 > Laut Bilanz des Bundesrats vom 06.05.2026 sanken die Lebensmittelverluste in der Schweiz 2017–2024 um rund 5 %, statt der angestrebten 25 % bis 2025; die nächste Überprüfung ist für 2028 angekündigt (Vertiefung B2). Diese Zahl steht in keiner Pflichtantwort. Alle übrigen Quellenzahlen tragen ihr eigenes Jahr: 52 kg Fleisch pro Kopf (2021), rund 24 Franken pro kg Food Waste in der Gastronomie (laut Studie 2018, heute laut Coach geschätzt 30 bis 40 Franken), 170 kg pro Person und Jahr (laut Video: UNO, Stand 2024), Mangos (2018). Bestehe darauf, dass die Lernenden diese Jahre mitschreiben.
 
 > [!hinweis] Austauschweg für Fall und Quelle
-> Situationen, Fallzahlen, LF1, LF2, LF4, Produkt, Auftrag und KN hängen an keiner Quelle und bleiben bei einem Wechsel gleich. Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, die Fundstelle von Schritt 03, die Quellenzeile auf S. 2 und der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A ein Fakt mit Fundstelle und eine Möglichkeit für Folie 2 und 3, in Heft B eine Massnahme mit Wirkung auf Kosten oder Abfall. Aktuelle Zahlen kommen nur in eine Vertiefung und in den datierten Standkasten, nie in eine Pflichtantwort.
+> Situationen, Fallzahlen, LF1, LF2, LF4, Produkt, Auftrag und KN hängen an keiner Quelle und bleiben bei einem Wechsel gleich. Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, die Fundstelle von Schritt 03, die Quellenzeile auf S. 1 und der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A ein Fakt mit Fundstelle und eine Möglichkeit für Folie 2 und 3, in Heft B eine Massnahme mit Wirkung auf Kosten oder Abfall. Aktuelle Zahlen kommen nur in eine Vertiefung und in den datierten Standkasten, nie in eine Pflichtantwort.
 
 > [!hinweis] Links pflegen
 > Prüfe die Links **halbjährlich** und vor jedem Einsatz der Medien-Spur; eine automatische Prüfung gibt es nicht. Fällt eine Quelle dauerhaft aus, wird sie nach dem Austauschweg ersetzt, und die Tabelle oben zieht beim nächsten Laden von selbst nach. Bis dahin läuft das betroffene Heft in der Spur ohne Medien.
@@ -630,7 +630,7 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 - **Gleiche Anforderung, anderer Fall:** Der Auftrag verbindet A und B auf dem Niveau des KN (K3–K4), mit eigenem Fall, eigenen Zahlen und eigener Produktform.
 - **In allen Spuren identisch:** Hier laufen die Spuren zusammen; alle Angaben, auch das Wochenblatt mit acht Zeilen, stehen auf dem Bogen. Ein Medium braucht es nicht.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt je Heft, was der Auftrag braucht — Heft A S. 3–4 (Dimensionen und Ressourcen) und S. 7 (Möglichkeit mit Wirkung und Nachteil), Heft B S. 3 (Preis aus Kosten, Angebot und Nachfrage) und S. 4 (Preis × Menge).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt je Heft, was der Auftrag braucht — Heft A S. 2–3 (Dimensionen und Ressourcen) und S. 6 (Möglichkeit mit Wirkung und Nachteil), Heft B S. 2 (Preis aus Kosten, Angebot und Nachfrage) und S. 3 (Preis × Menge).
 - **Sprachmodi:** Keiner der vier KN-Modi wird von einem Heft geführt; der Auftrag nimmt darum die zwei Modi, die mehr KN-Formen tragen: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->.
 
 ### Die Situation
@@ -650,9 +650,9 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie das Wochenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie einen Wochenplan für die WG.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Ressourcen einordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Wählen Sie drei Produkte. Welche Ressourcen stecken darin, welche Dimension ist betroffen? Werkzeug aus Heft A (S. 3–4).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Ressourcen einordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Wählen Sie drei Produkte. Welche Ressourcen stecken darin, welche Dimension ist betroffen? Werkzeug aus Heft A (S. 2–3).<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie auf A2 je Produkt die Zeilennummer, Preis, Herkunft oder Saison und eine Angabe zu den Ressourcen.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Kasse durchrechnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Rechnen Sie wie in Heft B (S. 4): Was kostet Fleisch an jedem Abend, was bleibt übrig?<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Kasse durchrechnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Rechnen Sie wie in Heft B (S. 3): Was kostet Fleisch an jedem Abend, was bleibt übrig?<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Wochenplan<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Schreiben Sie auf A3 vier Abende mit Einkaufsliste und Summe (höchstens 60 Franken) und drei begründete Regeln für die WG.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Prüfen und einschätzen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie mit den vier Kriterien (A4) und notieren Sie Ihre wichtigste Änderung.<!--/hko-->
 
@@ -816,7 +816,7 @@ Die drei Reflexionsfragen:
 2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
 3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — und was zeigen Ihnen die beiden Herausforderungen zusammen darüber, wann günstiges Essen und das Schonen von Ressourcen zusammengehen?<!--/hko-->»
 
-Die Werkwahl in Kurzform üben die Hefte auf S. 12 («Das nehme ich mit», Quer-Check); die Langform von 200–250 Wörtern übt kein Heft vollständig. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
+Die Werkwahl in Kurzform üben die Hefte auf S. 11 («Das nehme ich mit», Quer-Check); die Langform von 200–250 Wörtern übt kein Heft vollständig. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
 
 **Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 

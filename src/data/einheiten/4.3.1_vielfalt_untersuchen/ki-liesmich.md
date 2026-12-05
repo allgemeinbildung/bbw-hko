@@ -49,7 +49,7 @@ Alle vier Dokumente folgen demselben Prinzip — die KI **fragt, wendet ein und 
 > Das Interview in Heft A berührt Menschen aus dem eigenen Lehrbetrieb. Der Satz «Schreiben Sie keine Namen in den Prompt.» steht im Basis- und im Plus-Auftrag beim Schritt «ohne KI», im Lernprompt in der Warnung zu **Kontext geben** und im Lernbegleiter in der Warnung der Karte **Rückmeldung holen** (Plus-Seite). Das Fazit ist ohnehin ohne Namen geschrieben.
 
 > [!warnung] Begriffe und Regeln: immer nachschlagen
-> KI-Systeme beschreiben Ausweise, Asylregeln und Gruppen von Menschen gern plausibel und falsch. Im Basis-Auftrag suchen die Lernenden jeden Begriff der KI im Glossar ihrer Hefte (S. 11); im Plus-Auftrag schlagen sie jede Regel und jeden Begriff der KI im Lehrmittel nach (Kap. 3.4). Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat.
+> KI-Systeme beschreiben Ausweise, Asylregeln und Gruppen von Menschen gern plausibel und falsch. Im Basis-Auftrag suchen die Lernenden jeden Begriff der KI im Glossar ihrer Hefte (S. 10); im Plus-Auftrag schlagen sie jede Regel und jeden Begriff der KI im Lehrmittel nach (Kap. 3.4). Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat.
 
 ---
 

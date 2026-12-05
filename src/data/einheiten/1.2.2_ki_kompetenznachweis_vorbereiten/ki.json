@@ -49,7 +49,7 @@
       "prompt_strategie": [
         "Prompt 1: «Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Meine Wahl und mein Grund: [meine Wahl mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
         "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn im Glossar Ihrer Hefte nach (S. 11). Steht er dort nicht, übernehmen Sie ihn nicht."
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn im Glossar Ihrer Hefte nach (S. 10). Steht er dort nicht, übernehmen Sie ihn nicht."
       ],
       "ki_frei_vorher": "Schreiben Sie Ihre Wahl und einen Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
       "schritte": [

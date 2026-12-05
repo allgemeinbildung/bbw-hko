@@ -49,7 +49,7 @@ Alle vier Dokumente folgen demselben Prinzip — die KI **fragt, wendet ein und 
 > In den zwei KI-Aufträgen geben die Lernenden eigenen Text ein. Der Satz «Schreiben Sie keine Namen in den Prompt.» steht im Basis- und im Plus-Auftrag beim Schritt «ohne KI», im Lernprompt in der Warnung zu **Kontext geben** und im Lernbegleiter in der Warnung der Karte **Rückmeldung holen** (Plus-Seite).
 
 > [!warnung] Begriffe: immer nachschlagen
-> KI-Systeme nennen bei Geldfragen gern Faustregeln, Zahlen und Fachbegriffe, die plausibel klingen und nicht zum Heft passen. In dieser Einheit gilt: Nennt die KI einen Begriff, schlagen die Lernenden ihn in ihren Heften nach (Glossar, S. 11) — in beiden Aufträgen jeden. Steht er dort nicht, übernehmen sie ihn nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat. Auf den zwei Basis-Karten des Lernbegleiters gilt bei einem Unterschied das Glossar, nicht die KI.
+> KI-Systeme nennen bei Geldfragen gern Faustregeln, Zahlen und Fachbegriffe, die plausibel klingen und nicht zum Heft passen. In dieser Einheit gilt: Nennt die KI einen Begriff, schlagen die Lernenden ihn in ihren Heften nach (Glossar, S. 10) — in beiden Aufträgen jeden. Steht er dort nicht, übernehmen sie ihn nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat. Auf den zwei Basis-Karten des Lernbegleiters gilt bei einem Unterschied das Glossar, nicht die KI.
 
 ---
 

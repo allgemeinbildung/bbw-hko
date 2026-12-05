@@ -269,29 +269,29 @@
       {
         "label": "01 Begriffe klären",
         "hint": "LF1: Kette vom Stereotyp zur Diskriminierung und Begriff Ausgrenzung.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Aussage vom Tisch prüfen",
         "hint": "LF2: Eine Aussage im Wortlaut. Über wen? Verallgemeinert? Kritik oder Herabsetzung?",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Aussagen der Quelle prüfen",
         "hint": "LF3 c): Zwei Aussagen mit Zeitmarke. Wortlaut nachhören, dieselben drei Fragen.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Urteilen und entscheiden",
         "hint": "LF4: «Gedeckt?» Ja, nein oder Grenzfall? Mit Beleg. Was bleibt beim Grenzfall offen?",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Drei Sätze, dann prüfen",
-        "hint": "Schreiben Sie die drei Sätze auf S. 9 unter die Tabelle. Prüfen Sie Ihr Produkt mit den zwei Kriterien."
+        "hint": "Schreiben Sie die drei Sätze auf S. 8 unter die Tabelle. Prüfen Sie Ihr Produkt mit den zwei Kriterien."
       }
     ],
-    "hilfe_verweis": "Hilfe: Methode auf S. 9",
+    "hilfe_verweis": "Hilfe: Methode auf S. 8",
     "abgaben": [
       "Vergleichstabelle: 3 Aussagen, je 4 Prüffragen, mit Beleg",
       "3 Sätze: Schutz, eigene Grenze mit Grund, was ich tue"
@@ -435,7 +435,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel der Tabelle an einem anderen Fall (S. 8) und die Satzanfänge bei den Leitfragen (S. 3–7).",
+    "scaffold_90": "Beispiel der Tabelle an einem anderen Fall (S. 7) und die Satzanfänge bei den Leitfragen (S. 2–6).",
     "scaffold_100": "Prüfen Sie eine vierte Aussage mit denselben vier Fragen, etwa aus einer Vertiefung. Ändert sie Ihr Urteil?"
   },
   "methoden": [
@@ -631,7 +631,7 @@
   "sk_anker": [
     {
       "sk": 1,
-      "wo": "leitfragen[2] (LF3 a), S. 5) — die Aussagen der Quelle, die für die Frage zählen, von Anmoderation und Nebensache trennen"
+      "wo": "leitfragen[2] (LF3 a), S. 4) — die Aussagen der Quelle, die für die Frage zählen, von Anmoderation und Nebensache trennen"
     },
     {
       "sk": 5,
@@ -639,7 +639,7 @@
     },
     {
       "sk": 6,
-      "wo": "Produkt (drei Sätze unter der Tabelle, S. 9) — begründen, was ich am Tisch tue"
+      "wo": "Produkt (drei Sätze unter der Tabelle, S. 8) — begründen, was ich am Tisch tue"
     }
   ],
   "spuren": {
@@ -831,12 +831,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für das Ansehen der Quelle (S. 5)",
+        "fuer": "für das Ansehen der Quelle (S. 4)",
         "beispiel": [
           "Bademeisterin (Beispiel) · Becken gestern zu kalt · will Heizung prüfen lassen · 00:35"
         ]
       },
-      "scaffold_90": "Beispiel der Tabelle an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 samt Brücke (S. 5–6).",
+      "scaffold_90": "Beispiel der Tabelle an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 samt Brücke (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Strafnorm",

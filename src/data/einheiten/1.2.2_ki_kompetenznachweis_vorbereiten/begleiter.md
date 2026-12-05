@@ -63,7 +63,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich lerne effektiv und setze
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Produktion schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion mündlich<!--/hko--> | SK 2, 6, 8 | Lernhinweiskarte (schriftlich) · Erklärung von rund einer Minute (mündlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->2<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->8<!--/hko--> | Fachgespräch · Mini Case · Werkschau mit Transfer |
 
-Die schriftliche Rezeption üben beide Hefte auf S. 5–6: in der Spur ohne Medien am Lehrmittel, in Heft B mit Medien am Artikel. In Heft A mit Medien steht an dieser Stelle ein Video; schriftlich gelesen wird dort nur die Kursnotiz auf S. 1. Wer die schriftliche Rezeption an einer Quelle üben soll, wählt in Heft A die Spur ohne Medien. Die digitale Interaktion mit der KI üben beide Hefte auf S. 4 und im Produkt. Schriftliche und mündliche Produktion bereitet der Auftrag vor. Die mündliche Interaktion des Fachgesprächs hat im Auftrag keinen eigenen Platz; sie wird in Heft A auf S. 7 verbindlich geübt (Person 1 erklärt, Person 2 fragt zurück) und in Heft B auf S. 6 (zwei Rollen prüfen dieselbe Stelle). Alle vier SK des Themas kommen vor: SK 4 nur in Heft B.
+Die schriftliche Rezeption üben beide Hefte auf S. 4–5: in der Spur ohne Medien am Lehrmittel, in Heft B mit Medien am Artikel. In Heft A mit Medien steht an dieser Stelle ein Video; schriftlich gelesen wird dort nur die Kursnotiz auf S. 1. Wer die schriftliche Rezeption an einer Quelle üben soll, wählt in Heft A die Spur ohne Medien. Die digitale Interaktion mit der KI üben beide Hefte auf S. 3 und im Produkt. Schriftliche und mündliche Produktion bereitet der Auftrag vor. Die mündliche Interaktion des Fachgesprächs hat im Auftrag keinen eigenen Platz; sie wird in Heft A auf S. 6 verbindlich geübt (Person 1 erklärt, Person 2 fragt zurück) und in Heft B auf S. 5 (zwei Rollen prüfen dieselbe Stelle). Alle vier SK des Themas kommen vor: SK 4 nur in Heft B.
 
 ### Bewertung: Note nur im KN
 
@@ -76,7 +76,7 @@ Ausgangspunkt ist die Rubrik des KN: Jedes Heft übt zwei ihrer Kriterien, der A
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen im Heft unter «Woran sehe ich das?» auf S. 8, die Punkteskala auf S. 10.
+Die Indikatoren stehen im Heft unter «Woran sehe ich das?» auf S. 7, die Punkteskala auf S. 9.
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -92,7 +92,7 @@ Heft A übt die Fachkorrektheit an der eigenen Erklärung, die an der Kursnotiz 
 - Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
 > [!coaching] Stufen im Heft und im KN
-> Die Stufen im Heft bewerten nur, was das Produkt des Hefts verlangt. Beim technologischen Prinzip in Heft A lautet die höchste Stufe: Lernziel, Hilfe, Grenze der Hilfe und eigene Probe passen zusammen, und die Wahl ist begründet. Die Übertragung auf einen neuen Fall verlangen erst der Auftrag und der KN; im Heft üben die Lernenden sie am Ast «gilt auch bei …» auf S. 11. Für die Rückmeldung zum Heft zählt die Zeile «Woran sehe ich das?».
+> Die Stufen im Heft bewerten nur, was das Produkt des Hefts verlangt. Beim technologischen Prinzip in Heft A lautet die höchste Stufe: Lernziel, Hilfe, Grenze der Hilfe und eigene Probe passen zusammen, und die Wahl ist begründet. Die Übertragung auf einen neuen Fall verlangen erst der Auftrag und der KN; im Heft üben die Lernenden sie am Ast «gilt auch bei …» auf S. 10. Für die Rückmeldung zum Heft zählt die Zeile «Woran sehe ich das?».
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Ausserhalb des KN gibt es keine Note. Willst du den Auftrag gewichten, ist das dein eigener Entscheid; der Bogen nennt weder Note noch Gewicht.
@@ -124,12 +124,12 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorsch
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1 und LF2 (Lernziel, zwei Eingaben)<!--/hko--> | Heft A, S. 1–4 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Rückfrage<!--/hko--> | Heft A, S. 5–8 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Dialog prüfen und überarbeiten, Begriffsnetz, Rückblick<!--/hko--> | Heft A, S. 9–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation und Notizen lesen, LF1 und LF2 (Begriffe, Vergleich, Rückfrage)<!--/hko--> | Heft B, S. 1–4 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel zu zweit, LF4 mit Entscheid<!--/hko--> | Heft B, S. 5–8 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Prüfnotiz schreiben und überarbeiten, Begriffsnetz, Rückblick<!--/hko--> | Heft B, S. 9–12 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1 und LF2 (Lernziel, zwei Eingaben)<!--/hko--> | Heft A, S. 1–3 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Rückfrage<!--/hko--> | Heft A, S. 4–7 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Dialog prüfen und überarbeiten, Begriffsnetz, Rückblick<!--/hko--> | Heft A, S. 8–11 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation und Notizen lesen, LF1 und LF2 (Begriffe, Vergleich, Rückfrage)<!--/hko--> | Heft B, S. 1–3 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel zu zweit, LF4 mit Entscheid<!--/hko--> | Heft B, S. 4–7 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Prüfnotiz schreiben und überarbeiten, Begriffsnetz, Rückblick<!--/hko--> | Heft B, S. 8–11 |
 | 3 | 1 | Situation lesen, Beispielsatz an der Kurskarte prüfen, Lernhinweiskarte schreiben | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Erklärung planen und einer Person vortragen, Selbsteinschätzung | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -140,12 +140,12 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorsch
 
 | Lektion | Seiten | Schwerpunkt |
 |---|---|---|
-| 1 | S. 1–4 | Situation, LF1, LF2 mit den zwei Eingaben bzw. dem Vergleich |
-| 2 | S. 5–7 | LF3 mit Quelle oder Lehrmittel, LF4 mit Rückfrage |
-| 3 | S. 8–9 | Auftrag und Arbeitsfläche |
-| 4 | S. 10–12 | Prüfen und überarbeiten, Begriffsnetz, Rückblick |
+| 1 | S. 1–3 | Situation, LF1, LF2 mit den zwei Eingaben bzw. dem Vergleich |
+| 2 | S. 4–6 | LF3 mit Quelle oder Lehrmittel, LF4 mit Rückfrage |
+| 3 | S. 7–8 | Auftrag und Arbeitsfläche |
+| 4 | S. 9–11 | Prüfen und überarbeiten, Begriffsnetz, Rückblick |
 
-Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 11–12 als Hausaufgabe abschliesst.
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 10–11 als Hausaufgabe abschliesst.
 
 > [!hinweis] Wozu der Puffer da ist
 > Ohne Puffer fällt zuerst die Rückmeldung zum Auftrag weg, und gerade sie bereitet auf den KN vor. Verplane ihn darum nicht mit Stoff, sondern für Nachzügler, für einen Ausfall des KI-Werkzeugs oder für ein gestaffeltes Fachgespräch.
@@ -159,36 +159,36 @@ Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 nach Seitenplan Fass
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation mit Kursnotiz bzw. Notizen und KI-Merkhilfe lesen, «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
+| 1 | Situation | Situation mit Kursnotiz bzw. Notizen und KI-Merkhilfe lesen, «Meine erste Antwort» | — | S. 1: 5–15 (10) |
 | 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle ansehen | Quelle nur in der Spur mit Medien |  |
-| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 3–4: 15–25 (20) |
+| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 2–3: 15–25 (20) |
 | 4 | Anwenden | LF2: in A zwei Eingaben an die KI, in B Vergleich mit den Notizen und Rückfrage | — |  |
-| 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video sehen (A) oder Artikel lesen (B), Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 5–6: 20–30 (25) |
+| 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video sehen (A) oder Artikel lesen (B), Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 4–5: 20–30 (25) |
 | 6 | Analysieren II | b) am eigenen Fall (in B zu zweit), c) mit der Brücke «Von der Quelle zu mir» | — |  |
-| 7 | Beurteilen | LF4: zwei Wege abwägen und entscheiden; in A mit Rückfrage zu zweit | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
-| 8 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 8–10: 30–60 (45) |
+| 7 | Beurteilen | LF4: zwei Wege abwägen und entscheiden; in A mit Rückfrage zu zweit | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 8 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
 | 9 | Arbeitsfläche | Hinweisdialog mit eigener Erklärung (A) bzw. Prüfnotiz (B) | — |  |
 | 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste | — |  |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 11–12: 15–25 (20) |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 10–11: 15–25 (20) |
 | 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | — |  |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 3–4, weil die zwei Eingaben an die KI Wartezeit am Gerät brauchen, und in Heft B das Produkt mit 200–250 Wörtern.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 2–3, weil die zwei Eingaben an die KI Wartezeit am Gerät brauchen, und in Heft B das Produkt mit 200–250 Wörtern.
 
 > [!hinweis] Welche Lektion überläuft
-> Mit dem Richtwert gehen drei Lektionen auf: L1 S. 1–4, L2 S. 5–8, L3 S. 9–12. In Heft B wird L3 eng, weil die Prüfnotiz länger ist; lass die Lernenden auf einem Zusatzblatt mit Seite und Name weiterschreiben und verschiebe den Rückblick, wenn nötig, in den Auftrag.
+> Mit dem Richtwert gehen drei Lektionen auf: L1 S. 1–3, L2 S. 4–7, L3 S. 8–11. In Heft B wird L3 eng, weil die Prüfnotiz länger ist; lass die Lernenden auf einem Zusatzblatt mit Seite und Name weiterschreiben und verschiebe den Rückblick, wenn nötig, in den Auftrag.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich nur auf S. 5–7, beim Glossar und bei der Stütze.
+Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich nur auf S. 4–6, beim Glossar und bei der Stütze.
 
 ### Was gleich ist, was abweicht
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
 | Situation mit Fallunterlagen, Leitfrage, Spannungsfeld | LF3: Lehrmittel-Abschnitt oder Quelle mit QR-Code |
-| LF1 und LF2 mit Karten | Fragen a) und b) von LF3, Brücke auf S. 6 |
+| LF1 und LF2 mit Karten | Fragen a) und b) von LF3, Brücke auf S. 5 |
 | Produkt, fünf Schritte, Abgaben | LF4: Bezug auf das Lehrmittel oder auf die Quelle |
-| Feedback-Kriterien und Punkteskala | ohne Medien Denkhilfe auf S. 7 |
+| Feedback-Kriterien und Punkteskala | ohne Medien Denkhilfe auf S. 6 |
 | Begriffsnetz mit Zentrum und drei Ästen | zwei Glossarbegriffe aus LF3 der Spur |
 | Rückblick und Checkliste | Stütze (Satzanfänge zu LF3, Wörter zur Quelle) |
 
@@ -200,22 +200,22 @@ Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spu
 | LF3, Spur mit Medien | Video SRF Einstein, 31:49–35:45; a) was man abgibt und was man behält, mit Zeitmarke, b) wie ohne Medien mit Bezug zu a) | Artikel SRF News (2023), Abs. 4–6; a) Hilfe und Vorsicht, b) Aussagen (1) und (2) mit Gegenstelle und Parallele zu zweit |
 | LF4, Pol-Typ ohne Medien | Modell aus dem Lehrmittel gegen den eigenen Dialog | Position gegen Gegenposition |
 | LF4, Pol-Typ mit Medien | Fazit des Videos gegen den eigenen Dialog | Position gegen Gegenposition, mit Befund des Artikels |
-| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: keine Vertiefung | ohne: Denkhilfe · mit: keine Vertiefung |
+| Kasten (Denkhilfe S. 6 · Vertiefung S. 11) | ohne: Denkhilfe · mit: keine Vertiefung | ohne: Denkhilfe · mit: keine Vertiefung |
 | Karte zu LF3 | ohne: SQ3R (Lesen mit Fragen); mit: «Wörtlich festhalten», weil Aussagen aus dem Video mit Zeitmarke notiert werden | SQ3R in beiden Spuren, weil Lehrmittel und Artikel Texte sind |
 
 Die Bausteine c) von LF3 sind in beiden Spuren eines Hefts wortgleich, damit Schritt 03 in beiden Spuren dasselbe verlangt.
 
 ### Spur ohne Medien
 
-- LF3: Kasten «Lehrmittel-Abschnitt» auf S. 5 mit Kapitel, Seite und Thema; a) aus dieser Seite, b) am eigenen Fall, c) mit der Brücke auf S. 6.
-- LF4: zwei Wege ohne Medium; die Denkhilfe auf S. 7 ordnet sie in Fundzeilen.
+- LF3: Kasten «Lehrmittel-Abschnitt» auf S. 4 mit Kapitel, Seite und Thema; a) aus dieser Seite, b) am eigenen Fall, c) mit der Brücke auf S. 5.
+- LF4: zwei Wege ohne Medium; die Denkhilfe auf S. 6 ordnet sie in Fundzeilen.
 - Die Spur ist Differenzierung, kein Notbehelf: Sie übt den geführten Modus «Rezeption schriftlich» direkt am Lehrmittel.
 
 ### Spur mit Medien
 
-- LF3: Quelle mit QR-Code, Auftrag, Wörter zur Quelle und a) auf S. 5, b) und c) auf S. 6.
+- LF3: Quelle mit QR-Code, Auftrag, Wörter zur Quelle und a) auf S. 4, b) und c) auf S. 5.
 - LF4: In A zieht die Frage das Fazit des Videos bei, in B den Befund des Artikels zu veralteten Angaben.
-- S. 12: Es gibt keine Vertiefung; der Rückblick hat dafür mehr Platz.
+- S. 11: Es gibt keine Vertiefung; der Rückblick hat dafür mehr Platz.
 
 ### Welche Spur wann
 
@@ -235,7 +235,7 @@ Die Bausteine c) von LF3 sind in beiden Spuren eines Hefts wortgleich, damit Sch
 - **KI-Werkzeug (beide Spuren):** Kläre vor Heft A, welches KI-Werkzeug die Klasse an der Schule nutzen darf, und lass die Anmeldung vorher testen. Das Material für alle Eingaben ist erfunden und steht im Heft; persönliche Daten gehören nicht in die Eingaben. Fällt das Werkzeug aus, spielt eine Lernperson die KI nach den Lösungen von LF2; das bleibt eine Übung der Strategie und ersetzt den digitalen Modus nicht.
 
 > [!warnung] Wenn ein Link nicht geht
-> Fällt der Artikel in Heft B aus, nimmst du die Ersatzquelle mit demselben Auftrag und denselben Fragen. Sie zeigt nur, dass Chatbots Texte schreiben und zusammenfassen und dass nicht alles stimmt, aber keinen veralteten Stand; es ist ein einziger Absatz, darum stehen beide Stellen zu a) im selben Absatz, und die Lernenden notieren ihn als «Absatz unter dem Zwischentitel». Was sich für dich ändert: Statt «Sprachmodell», «unvollständig» und «vertrauenswürdig» erklärst du die Wörter «Chatbot» (KI-Programm, mit dem man schreibt), «Innovation» (etwas Neues, das etwas verändert) und «Tücken» (versteckte Schwierigkeiten). In LF3 b) lautet die Parallele «stimmt nicht in allem» statt «früherer Stand», in LF4 ersetzt «nicht alles stimmt» den Befund zu veralteten Angaben. Das Glossar auf S. 11 führt dann «Veraltet» und «Sprachmodell» ohne Bezug zum Text; die Lernenden schreiben in die leeren Knoten «erfunden» (nicht wahr, ausgedacht) und «Chatbot» und erklären sie mit deinen Worten. Für das Video in Heft A gibt es keine Ersatzquelle; geht es nicht, arbeiten die Lernenden in der Spur ohne Medien. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien, die beide Hefte haben.
+> Fällt der Artikel in Heft B aus, nimmst du die Ersatzquelle mit demselben Auftrag und denselben Fragen. Sie zeigt nur, dass Chatbots Texte schreiben und zusammenfassen und dass nicht alles stimmt, aber keinen veralteten Stand; es ist ein einziger Absatz, darum stehen beide Stellen zu a) im selben Absatz, und die Lernenden notieren ihn als «Absatz unter dem Zwischentitel». Was sich für dich ändert: Statt «Sprachmodell», «unvollständig» und «vertrauenswürdig» erklärst du die Wörter «Chatbot» (KI-Programm, mit dem man schreibt), «Innovation» (etwas Neues, das etwas verändert) und «Tücken» (versteckte Schwierigkeiten). In LF3 b) lautet die Parallele «stimmt nicht in allem» statt «früherer Stand», in LF4 ersetzt «nicht alles stimmt» den Befund zu veralteten Angaben. Das Glossar auf S. 10 führt dann «Veraltet» und «Sprachmodell» ohne Bezug zum Text; die Lernenden schreiben in die leeren Knoten «erfunden» (nicht wahr, ausgedacht) und «Chatbot» und erklären sie mit deinen Worten. Für das Video in Heft A gibt es keine Ersatzquelle; geht es nicht, arbeiten die Lernenden in der Spur ohne Medien. Geht gar nichts, wechselt die Klasse in die Spur ohne Medien, die beide Hefte haben.
 
 ## 3. Herausforderung A — Einen KI-Hinweis erproben
 
@@ -266,7 +266,7 @@ Die Bausteine c) von LF3 sind in beiden Spuren eines Hefts wortgleich, damit Sch
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Dialog in vier Beiträgen: Ihre zwei Eingaben, die Antwort von S. 1 und eine zweite Antwort, in Stichworten oder kurzen Sätzen. Die zweite Antwort stammt aus einem KI-Werkzeug, das an Ihrer Schule zugelassen ist, oder Sie schreiben sie selbst und kennzeichnen sie mit «erwartet». Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Lernziel festhalten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was Sie danach selbst zeigen können und was die KI dafür leisten soll.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Zwei Eingaben erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre zwei Eingaben. Notieren Sie beide Antworten in Stichworten.<!--/hko-->
@@ -284,13 +284,13 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit der Kursnotiz und schreiben ihre erste Antwort spontan. Lass die Kursnotiz laut lesen: Definition, Grenzfall und Beispiel sind der Massstab für alles Weitere. «Meine erste Antwort» kommt auf S. 12 zurück. Hintergrund für dich (Kap. 18.4, S. 420–421, kein Leseauftrag): Hinter jedem Lernziel steht ein Grund, und kleine, konkrete Teilziele mit Erfolgserlebnissen halten die Motivation; darum ist das Lernziel in diesem Heft bewusst klein.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit der Kursnotiz und schreiben ihre erste Antwort spontan. Lass die Kursnotiz laut lesen: Definition, Grenzfall und Beispiel sind der Massstab für alles Weitere. «Meine erste Antwort» kommt auf S. 11 zurück. Hintergrund für dich (Kap. 18.4, S. 420–421, kein Leseauftrag): Hinter jedem Lernziel steht ein Grund, und kleine, konkrete Teilziele mit Erfolgserlebnissen halten die Motivation; darum ist das Lernziel in diesem Heft bewusst klein.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt ein Lernziel, also ein Können, das man beobachten kann, vom Auftrag an die KI. Gute Ziele sind klar und konkret (Kap. 20.3, S. 438); den Stoff mit eigenen Worten erklären ist ein Lerntipp (Kap. 20.6, S. 444). Die Wörterbox erklärt «ins Stocken geraten», «ohne Bildschirm» und «Grenzfall»; die Karte «Einen Begriff erklären» hilft.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 trennt ein Lernziel, also ein Können, das man beobachten kann, vom Auftrag an die KI. Gute Ziele sind klar und konkret (Kap. 20.3, S. 438); den Stoff mit eigenen Worten erklären ist ein Lerntipp (Kap. 20.6, S. 444). Die Wörterbox erklärt «ins Stocken geraten», «ohne Bildschirm» und «Grenzfall»; die Karte «Einen Begriff erklären» hilft.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt zwei Eingaben: zuerst Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite Eingabe, die auf die Antwort eingeht. Die Karte «Stichwortnotizen» zeigt, wie sich die Antworten der KI auf Schlüsselwörter kürzen lassen; sie notieren sie gekürzt. Die zweite Eingabe geht auf die abgedruckte Antwort von S. 1 ein, wie ein Zurückfragen («Habe ich richtig verstanden …?», Karte «Eine Diskussion führen» auf S. 7).
+**S. 3 — Anwenden (Block S. 2–3).** LF2 verlangt zwei Eingaben: zuerst Ziel und eigener Versuch mit der Bitte um genau einen Hinweis, dann eine zweite Eingabe, die auf die Antwort eingeht. Die Karte «Stichwortnotizen» zeigt, wie sich die Antworten der KI auf Schlüsselwörter kürzen lassen; sie notieren sie gekürzt. Die zweite Eingabe geht auf die abgedruckte Antwort von S. 1 ein, wie ein Zurückfragen («Habe ich richtig verstanden …?», Karte «Eine Diskussion führen» auf S. 6).
 
 > [!hinweis] KI im Heft: zugelassenes Werkzeug oder «erwartet»
 > Das Heft verlangt keine echte KI. Antwort 1 steht auf S. 1. Antwort 2 holen Lernende aus einem KI-Werkzeug, das an eurer Schule zugelassen ist; wer keinen Zugang hat, schreibt in einem Satz auf, was die KI wohl antwortet, und kennzeichnet ihn mit «erwartet». Prüfe beides gleich: Stimmt der Hinweis mit der Kursnotiz überein? Echte KI-Nutzung mit Protokoll üben die Lernenden in der KI-Toolbox dieser Einheit, nicht im Heft.
@@ -298,13 +298,13 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Ein Hinweis, keine Lösung
 > Bestehe darauf, dass die erste Eingabe einen eigenen Versuch enthält; ohne Versuch kann die KI nur eine fertige Lösung liefern. Frage zurück: «Woran merkst du, dass die Antwort zu deinem zweiten Satz passt?» Liefert die KI trotzdem eine ganze Erklärung, ist das kein Fehler der Lernenden, sondern der Anlass für die zweite Eingabe.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 20.6, S. 444. a) verlangt zwei Lerntipps, die beim Erklären helfen, etwa den Stoff mit eigenen Worten erklären, verteilt lernen oder sich gegenseitig abfragen. b) prüft die erste Erklärung an der Kursnotiz und plant zwei Gelegenheiten für einen neuen Versuch. Zum Umgang mit einer KI sagt das Lehrmittel nichts; die Übertragung leisten die Lernenden. Rezeptionskarte ist SQ3R, weil sie das Lesen mit einer Frage vor dem Lesen verbindet.
 - *Spur mit Medien:* Video, 236 Sekunden, ab 31:49. a) fragt, was man laut Sendung an die KI abgibt und was man selbst behält (34:48–34:57), mit Zeitmarke; der Versuch (31:57–32:38) zeigt, warum; b) wie ohne Medien, mit Bezug zu a). Die Wörterbox erklärt «Merkfähigkeit», «prompten» und «Denkleistung». Die Karte «Wörtlich festhalten» hilft, Aussagen mit Zeitmarke zu notieren.
 - *Hintergrund für b), beide Spuren (Kap. 20.5, S. 442–443, kein Leseauftrag):* Grössere Arbeiten zeitlich aufteilen und bewusst Pausen einplanen (S. 442), nur einen Teil der Arbeitszeit verplanen und Pufferzeit lassen (S. 443). Das stützt die zwei Gelegenheiten bis zur Prüfung.
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: zuerst die fertige Erklärung lesen und dann selbst erklären, oder zuerst selbst versuchen und dann einen Hinweis holen; verlangt ist auch eine Grenze des Modells im eigenen Fall. Danach erklärt Person 1 Wahl und Probe, Person 2 notiert eine Rückfrage und stellt sie, Person 1 antwortet und präzisiert; dann tauschen sie. Im Heft steht der Ablauf bei den Hilfen als «Zu zweit …».
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: zuerst die fertige Erklärung lesen und dann selbst erklären, oder zuerst selbst versuchen und dann einen Hinweis holen; verlangt ist auch eine Grenze des Modells im eigenen Fall. Danach erklärt Person 1 Wahl und Probe, Person 2 notiert eine Rückfrage und stellt sie, Person 1 antwortet und präzisiert; dann tauschen sie. Im Heft steht der Ablauf bei den Hilfen als «Zu zweit …».
 
 - *Spur ohne Medien:* Modell aus dem Lehrmittel gegen den eigenen Dialog; die Denkhilfe hat die Etiketten «Weg», «Nutzen», «Eigenprobe».
 - *Spur mit Medien:* Fazit des Videos gegen den eigenen Dialog; es gibt keine Vertiefung.
@@ -312,18 +312,18 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Beide Wege sind möglich
 > Eine gute Antwort wählt einen Weg und nennt einen Nachweis: ein neues Beispiel ohne Vorlage erklären. Schwach ist «Ich lese einfach die Erklärung», weil dort kein Nachweis steht. Gelungen ist «Ich lese einmal zur Orientierung, lege es weg und trenne dann ein neues Beispiel selbst». Achte darauf, dass Person 2 wirklich eine Rückfrage stellt und nicht nur zustimmt.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Dialog zu Brutto- und Nettolohn als Wechselrede mit einer kurzen Probe daneben: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Dialog zu Brutto- und Nettolohn als Wechselrede mit einer kurzen Probe daneben: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Hinweisdialog: zwei Eingaben, zwei Antworten in Stichworten, die eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz und 2–3 Sätze zur Wahl. Die Karte «3B-Schema» hilft bei der Begründung.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht der Hinweisdialog: zwei Eingaben, zwei Antworten in Stichworten, die eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz und 2–3 Sätze zur Wahl. Die Karte «3B-Schema» hilft bei der Begründung.
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Punkteskala mit den zwei Kriterien, eine Überarbeitung mit Grund, Rückmeldung einer anderen Person, Checkliste und Plus. Schritt 05 ist in diesem Heft ein Prüfschritt.
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Punkteskala mit den zwei Kriterien, eine Überarbeitung mit Grund, Rückmeldung einer anderen Person, Checkliste und Plus. Schritt 05 ist in diesem Heft ein Prüfschritt.
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die sechs Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Die Lernenden verbinden die sechs Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Hilfe passend zum Lernziel wählen», «Mein Können mit einem Beispiel prüfen» und «Mir noch unklar». Der Quer-Check fragt nicht nach einer Grenze des Prinzips; stelle sie im Plenum: «Wo reicht eine schnelle Hilfe aus, und wo nicht?»
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Hilfe passend zum Lernziel wählen», «Mein Können mit einem Beispiel prüfen» und «Mir noch unklar». Der Quer-Check fragt nicht nach einer Grenze des Prinzips; stelle sie im Plenum: «Wo reicht eine schnelle Hilfe aus, und wo nicht?»
 
 > [!coaching] Zusatzblatt zur KN-Vorbereitung (freiwillig, nicht benotet)
-> Auf S. 10–12 hat das Heft keinen Platz für längere Schreibaufträge, die der KN verlangt (Mini Case, Werkschau). Wenn Zeit bleibt, lösen die Lernenden nach S. 12 auf einem separaten Blatt (mit Seite und Name) zwei kurze Aufgaben am Fall dieses Hefts: **1. Werkwahl** (Abgabe 3 auf S. 8–9): In 2–3 Sätzen begründen, welchen der zwei Dialogschritte sie für die Erklärung wählen würden. **2. Vier Kurzantworten** (S. 3, 4 und 7): Was ist mein Ziel, welche Hilfe passt, wie prüfe ich mich? Welcher Satz der KI stimmt mit der Kursnotiz, welcher nicht? Wie entscheide ich im Übungsfenster, und was ist ein Einwand? Welche Eingabe verlangt nur einen Hinweis? Ein Satz je Antwort genügt; die Lösungen stehen in den Lösungen zu LF1, LF2 und LF4.
+> Auf S. 9–11 hat das Heft keinen Platz für längere Schreibaufträge, die der KN verlangt (Mini Case, Werkschau). Wenn Zeit bleibt, lösen die Lernenden nach S. 11 auf einem separaten Blatt (mit Seite und Name) zwei kurze Aufgaben am Fall dieses Hefts: **1. Werkwahl** (Abgabe 3 auf S. 7–8): In 2–3 Sätzen begründen, welchen der zwei Dialogschritte sie für die Erklärung wählen würden. **2. Vier Kurzantworten** (S. 2, 3 und 6): Was ist mein Ziel, welche Hilfe passt, wie prüfe ich mich? Welcher Satz der KI stimmt mit der Kursnotiz, welcher nicht? Wie entscheide ich im Übungsfenster, und was ist ein Einwand? Welche Eingabe verlangt nur einen Hinweis? Ein Satz je Antwort genügt; die Lösungen stehen in den Lösungen zu LF1, LF2 und LF4.
 
 ### Typische Stolpersteine
 
@@ -393,7 +393,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein Hinweisdialog mit zwei Eingaben, einer eigenen Erklärung an einem neuen Beispiel und 2–3 Sätzen zur Wahl; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** eine zweite Probe mit einem schwierigeren Beispiel, mit der Notiz, ob dafür noch ein Hinweis nötig war.
+> **80 % (alle):** ein Hinweisdialog mit zwei Eingaben, einer eigenen Erklärung an einem neuen Beispiel und 2–3 Sätzen zur Wahl; als Stütze das Beispielbild auf S. 7 und die Satzanfänge zu LF3 auf S. 4–5. **100 % (Vertiefung):** eine zweite Probe mit einem schwierigeren Beispiel, mit der Notiz, ob dafür noch ein Hinweis nötig war.
 
 ## 4. Herausforderung B — Eine KI-Auskunft prüfen
 
@@ -424,7 +424,7 @@ Die fünf Schritte auf S. 8:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die Antwort gekürzt: die Antwort von S. 1 oder, mit einem an Ihrer Schule zugelassenen KI-Werkzeug, die Antwort auf Ihre Rückfrage), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Aussagen herauslösen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Lösen Sie mit LF1 die zwei Aussagen der Merkhilfe heraus und trennen Sie Aussage, Quelle und Beleg.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Stelle erfragen und prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre Rückfrage an die KI und den Vergleich mit der gültigen Notiz.<!--/hko-->
@@ -442,13 +442,13 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die zwei Notizen und die Merkhilfe und schreiben ihre erste Antwort. Lass sie zuerst nur sagen, welche Notiz «gilt jetzt» heisst; daran hängt die ganze Prüfung. «Meine erste Antwort» kommt auf S. 12 zurück.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die zwei Notizen und die Merkhilfe und schreiben ihre erste Antwort. Lass sie zuerst nur sagen, welche Notiz «gilt jetzt» heisst; daran hängt die ganze Prüfung. «Meine erste Antwort» kommt auf S. 11 zurück.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur der Artikel in der Übersicht.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur der Artikel in der Übersicht.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Aussage, Quelle und Beleg am eigenen Fall: Eine Notiz kann vorliegen und die Aussage trotzdem nicht stützen. Vor dem Lesen Fragen stellen, ist der zweite Schritt der SQ3R-Methode (Kap. 17.1, S. 380). Die Wörterbox erklärt «Übergabe», «Merkhilfe» und «ausgeliehen».
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 trennt Aussage, Quelle und Beleg am eigenen Fall: Eine Notiz kann vorliegen und die Aussage trotzdem nicht stützen. Vor dem Lesen Fragen stellen, ist der zweite Schritt der SQ3R-Methode (Kap. 17.1, S. 380). Die Wörterbox erklärt «Übergabe», «Merkhilfe» und «ausgeliehen».
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 vergleicht beide Aussagen der Merkhilfe mit den Notizen und verlangt eine Rückfrage an die KI nach Notiz und Satz. Die Karte «Fake News im Netz erkennen» ist auf die Notiz zugeschnitten: Woher stammt die Aussage, steht sie an der Stelle, gilt die Notiz noch? Sie nennt auch einen Google-Check und, auf S. 9, die umgekehrte Bildersuche; beides entfällt im Betriebsfall, es gibt dort kein Netz und keine Bilder. An dessen Stelle prüfen die Lernenden an der gültigen Notiz. Die Antwort der KI auf S. 1 ist die Fallgrundlage; die Rückfrage schreiben alle, auch ohne KI-Zugang. Der Merksatz der Karte, eine Behauptung an nur einer Stelle sei noch nicht geprüft, gilt hier nur halb: Aussage (1) ist mit der einen gültigen Notiz belegt, und das reicht für diesen Fall.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 vergleicht beide Aussagen der Merkhilfe mit den Notizen und verlangt eine Rückfrage an die KI nach Notiz und Satz. Die Karte «Fake News im Netz erkennen» ist auf die Notiz zugeschnitten: Woher stammt die Aussage, steht sie an der Stelle, gilt die Notiz noch? Sie nennt auch einen Google-Check und, auf S. 8, die umgekehrte Bildersuche; beides entfällt im Betriebsfall, es gibt dort kein Netz und keine Bilder. An dessen Stelle prüfen die Lernenden an der gültigen Notiz. Die Antwort der KI auf S. 1 ist die Fallgrundlage; die Rückfrage schreiben alle, auch ohne KI-Zugang. Der Merksatz der Karte, eine Behauptung an nur einer Stelle sei noch nicht geprüft, gilt hier nur halb: Aussage (1) ist mit der einen gültigen Notiz belegt, und das reicht für diesen Fall.
 
 > [!hinweis] KI im Heft: zugelassenes Werkzeug oder Antwort von S. 1
 > Das Heft verlangt keine echte KI. Wer an eurer Schule ein zugelassenes KI-Werkzeug nutzen darf, stellt die Rückfrage dort und kürzt die echte Antwort; alle anderen arbeiten mit der Antwort auf S. 1. Beides prüfen die Lernenden gleich an Notiz 1. Echte KI-Nutzung mit Protokoll gehört in die KI-Toolbox dieser Einheit, nicht ins Heft.
@@ -456,31 +456,31 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Die Antwort der KI selbst nachlesen
 > Bestehe darauf, dass die Lernenden die Antwort der KI (auf S. 1 oder auf ihre Rückfrage) selbst an Notiz 1 prüfen. Frage: «Welcher Satz welcher Notiz sagt das?» Eine KI, die die frühere Notiz nennt, liefert gerade den Hinweis auf die Ursache des Fehlers.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 20.6, S. 445, Tipp «Lernen Sie aus den Fehlern». a) verlangt, was nach einem Fehler zu klären ist: was genau falsch war und eine ehrliche Erklärung statt einer Ausrede. b) zu zweit: Person 1 nennt Aussage (1) mit ihrer Stelle, Person 2 liest nach und meldet, ob der Beleg passt; dann tauschen, und Person 2 nennt Aussage (2) und die Gegenstelle. Die Ursache steckt erst im Prüfsatz c): Er benennt den Fehler so genau wie in a). Das Lehrmittel spricht von Prüfungen, nicht von KI; die Übertragung auf die Merkhilfe leisten die Lernenden. Rezeptionskarte ist SQ3R.
 - *Spur mit Medien:* Artikel SRF News von 2023, Abs. 4–6, 221 Wörter. a) fragt nach der Hilfe, die der Artikel für KI nennt, und nach dem Grund zur Vorsicht; b) wie ohne Medien, mit einer Parallele zu a); der Prüfsatz c) nutzt einen Fund aus a). Die Wörterbox erklärt «Sprachmodell», «unvollständig» und «vertrauenswürdig».
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 stellt zwei Haltungen gegenüber: sofort eine belegte Kurzfassung weitergeben oder zuerst die ganze Merkhilfe überarbeiten. Verlangt sind eine Position in Ich-Form, ein Einwand und die Folge für die neue Person.
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 stellt zwei Haltungen gegenüber: sofort eine belegte Kurzfassung weitergeben oder zuerst die ganze Merkhilfe überarbeiten. Verlangt sind eine Position in Ich-Form, ein Einwand und die Folge für die neue Person.
 
 - *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe hat die Etiketten «Haltung», «Grund», «Folge».
 - *Spur mit Medien:* Position gegen Gegenposition mit dem Befund des Artikels zu veralteten Angaben; es gibt keine Vertiefung.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter «Woran sehe ich das?». Das Beispielbild zeigt eine Prüfung zum Aushang eines Hallenbads: eine Tabelle mit zwei Aussagen, Fundstelle und Status und daneben Rückfrage, Entscheid, Einwand, Folge und Grenze. Eine mögliche Lösung steht im Dokument «Lösungen».
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter «Woran sehe ich das?». Das Beispielbild zeigt eine Prüfung zum Aushang eines Hallenbads: eine Tabelle mit zwei Aussagen, Fundstelle und Status und daneben Rückfrage, Entscheid, Einwand, Folge und Grenze. Eine mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Prüfnotiz mit 200–250 Wörtern in drei Abschnitten: Prüfung, Entscheidung, Grenze. Die Lernenden bauen den Vergleich selbst. Halte Zusatzblätter bereit; wer mehr Platz braucht, schreibt mit Seite und Name weiter und legt das Blatt ins Heft.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die Prüfnotiz mit 200–250 Wörtern in drei Abschnitten: Prüfung, Entscheidung, Grenze. Die Lernenden bauen den Vergleich selbst. Halte Zusatzblätter bereit; wer mehr Platz braucht, schreibt mit Seite und Name weiter und legt das Blatt ins Heft.
 
 > [!coaching] Status zuerst, Text danach
 > Lass die Lernenden zuerst je Aussage nur drei Wörter notieren: Aussage, Stelle, Status. Erst dann schreiben sie den Text. So bleibt die Prüfung sichtbar und geht nicht in einem langen Absatz unter.
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Punkteskala mit den zwei Kriterien, eine Überarbeitung von Fundstelle, Aussage oder Entscheidung, Rückmeldung, Checkliste und Plus. Schritt 05 hält eine Änderung fest und schliesst die Notiz mit der Grenze der Prüfung ab. Hintergrund für dich (Kap. 20.4, S. 441, kein Leseauftrag): Im Lernjournal fragt man sich nach jeder Arbeitsphase, welche Probleme sich ergaben, wie man sie löste und was der nächste Schritt ist; dieselben Fragen helfen bei der Änderung nach dem Gegenlesen.
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Punkteskala mit den zwei Kriterien, eine Überarbeitung von Fundstelle, Aussage oder Entscheidung, Rückmeldung, Checkliste und Plus. Schritt 05 hält eine Änderung fest und schliesst die Notiz mit der Grenze der Prüfung ab. Hintergrund für dich (Kap. 20.4, S. 441, kein Leseauftrag): Im Lernjournal fragt man sich nach jeder Arbeitsphase, welche Probleme sich ergaben, wie man sie löste und was der nächste Schritt ist; dieselben Fragen helfen bei der Änderung nach dem Gegenlesen.
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit sechs Begriffen, zwei Begriffen aus LF3 und dem Ast «gilt auch bei …», daneben das Glossar.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Begriffsnetz mit sechs Begriffen, zwei Begriffen aus LF3 und dem Ast «gilt auch bei …», daneben das Glossar.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Für eine Aussage den passenden Beleg suchen», «Offene Aussagen beim Weitergeben benennen» und «Mir noch unklar». Der Quer-Check fragt nicht nach der Grenze des Prinzips; stelle sie im Plenum: «Was klärt meine Prüfung nicht?»
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Für eine Aussage den passenden Beleg suchen», «Offene Aussagen beim Weitergeben benennen» und «Mir noch unklar». Der Quer-Check fragt nicht nach der Grenze des Prinzips; stelle sie im Plenum: «Was klärt meine Prüfung nicht?»
 
 > [!coaching] Zusatzblatt zur KN-Vorbereitung (freiwillig, nicht benotet)
-> Die Prüfnotiz übt 200–250 Wörter, aber als Prüfung einer Merkhilfe, nicht als Reflexion über das Prinzip, wie sie der KN in der Werkschau verlangt. Wenn Zeit bleibt, schreiben die Lernenden nach S. 12 auf einem separaten Blatt (mit Seite und Name) 200–250 Wörter in drei Teilen: **Prinzip** in einem Satz (was sie aus Heft A oder B mitnehmen), **Vergleich** (was gilt im Fall von S. 11, «gilt auch bei …», gleich wie im Heft, was ist anders) und **Grenze** (wo reicht eine schnelle Hilfe aus, und was wäre der nächste Schritt). Ein Fall des KN kommt dabei nicht vor.
+> Die Prüfnotiz übt 200–250 Wörter, aber als Prüfung einer Merkhilfe, nicht als Reflexion über das Prinzip, wie sie der KN in der Werkschau verlangt. Wenn Zeit bleibt, schreiben die Lernenden nach S. 11 auf einem separaten Blatt (mit Seite und Name) 200–250 Wörter in drei Teilen: **Prinzip** in einem Satz (was sie aus Heft A oder B mitnehmen), **Vergleich** (was gilt im Fall von S. 10, «gilt auch bei …», gleich wie im Heft, was ist anders) und **Grenze** (wo reicht eine schnelle Hilfe aus, und was wäre der nächste Schritt). Ein Fall des KN kommt dabei nicht vor.
 
 ### Typische Stolpersteine
 
@@ -553,7 +553,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** eine Prüfnotiz mit zwei Aussagen, Fundstelle und Status, einer Entscheidung mit Einwand und Folge und der Grenze der Prüfung; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** eine selbst ergänzte dritte Aussage mit Fundstelle und Status prüfen.
+> **80 % (alle):** eine Prüfnotiz mit zwei Aussagen, Fundstelle und Status, einer Entscheidung mit Einwand und Folge und der Grenze der Prüfung; als Stütze das Beispielbild auf S. 7 und die Satzanfänge zu LF3 auf S. 4–5. **100 % (Vertiefung):** eine selbst ergänzte dritte Aussage mit Fundstelle und Status prüfen.
 
 ## 5. Quellen-Stand
 
@@ -604,8 +604,8 @@ Der Auftrag ist eine Generalprobe mit Rückmeldung: ein neuer Fall im Lebensbere
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Bereiten Sie mit Heft A und Heft B eine Lernhinweiskarte vor und erklären Sie Ihre Wahl mündlich.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Ziel und Probe bestimmen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Bestimmen Sie wie in Heft A (S. 3–6), was das Kursmitglied danach kann und woran es das prüft.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Beispielsatz prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Prüfen Sie wie in Heft B (S. 4–6) den Beispielsatz an der Kurskarte: Was ist gestützt, was fehlt?<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Ziel und Probe bestimmen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Bestimmen Sie wie in Heft A (S. 2–5), was das Kursmitglied danach kann und woran es das prüft.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Beispielsatz prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Prüfen Sie wie in Heft B (S. 3–5) den Beispielsatz an der Kurskarte: Was ist gestützt, was fehlt?<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Lernhinweiskarte<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Schreiben Sie auf A2 Ihre Karte: Beispielsatz, Zeile der Kurskarte, Kontrollfrage.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Erklärung geben<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Planen Sie auf A3 und erklären Sie frei in rund einer Minute Ihren Weg, den Gegenweg und eine Folge.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Selbsteinschätzung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie auf A4 beide Produkte mit den vier Kriterien. Halten Sie eine Änderung fest.<!--/hko-->

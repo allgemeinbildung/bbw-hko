@@ -210,7 +210,7 @@
           "«Mein Saldo am Monatsende beträgt …»",
           "«Knapp wird es bei …, weil …»"
         ],
-        "produkt": "Hier sammeln Sie die Zahlen; das saubere Budget entsteht auf S. 9."
+        "produkt": "Hier sammeln Sie die Zahlen; das saubere Budget entsteht auf S. 8."
       },
       "stimmen": {
         "form": "chat",
@@ -266,27 +266,27 @@
       {
         "label": "01 Budget aufstellen",
         "hint": "Gliedern Sie Ihr Budget aus LF2 nach den drei Kostenarten aus LF1 und schreiben Sie den Saldo darunter.",
-        "fundstelle": "S. 3 und 4"
+        "fundstelle": "S. 2 und 3"
       },
       {
         "label": "02 Engpass markieren",
         "hint": "Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Risiken belegen",
         "hint": "Markieren Sie die Posten, die zu Schulden führen können — Ihre Antwort c) auf LF3 zeigt, worauf Sie achten.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Anpassen und Regeln setzen",
         "hint": "Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Gespräch führen",
         "hint": "Zu zweit: Sie bringen drei Argumente und antworten auf den Einwand. Ihr Gegenüber fragt einmal nach und bringt den Einwand. Dann tauschen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -649,7 +649,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 8) und die Satzanfänge zu LF3.",
+    "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 7) und die Satzanfänge zu LF3.",
     "scaffold_100": "Ein zweites Szenario einbauen (unerwartete Optikerrechnung CHF 250) und das Budget mit Rückstellungen anpassen."
   },
   "methoden": [
@@ -1071,7 +1071,7 @@
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Das Lehrmittel nennt (S. …): …»",
         "«In meinem Budget passt dazu der Posten …»",
@@ -1293,12 +1293,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Lesen der Statistik (S. 5)",
+        "fuer": "für das Lesen der Statistik (S. 4)",
         "beispiel": [
           "Titel: Anteil mit Vereinssport · Wert: «jede dritte Person» (Beispielwert) · Aussage: Vereine erreichen viele"
         ]
       },
-      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Budgets an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Überschuldung",

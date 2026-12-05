@@ -274,22 +274,22 @@
       {
         "label": "01 Begriffe klären",
         "hint": "Notieren Sie die Fachbegriffe für Folie 2: was nachhaltig heisst und die drei Dimensionen (LF1).",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Gewohnheit ordnen",
         "hint": "Skizzieren Sie Folie 1: die Gewohnheit mit einer Fallzahl, dazu Ihre Angaben nach Dimension (LF2).",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Folgen belegen",
         "hint": "Setzen Sie Ihren Fakt mit Fundstelle und die Folge aus LF3 auf Folie 2, je mit Dimension.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Möglichkeit wählen",
         "hint": "Bauen Sie Folie 3: zwei Möglichkeiten mit Vor- und Nachteil, dann Ihre Empfehlung aus LF4.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Probevortrag halten",
@@ -298,7 +298,7 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Drei Folien mit Stichwörtern und Sprechtext (Skizze S. 9 oder digital)",
+      "Drei Folien mit Stichwörtern und Sprechtext (Skizze S. 8 oder digital)",
       "Probevortrag von zwei Minuten mit einer beantworteten Rückfrage",
       "Notiz des Gegenübers: Rückfrage und ob die Antwort trägt"
     ],
@@ -412,7 +412,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 8) und die Satzanfänge zu LF3.",
+    "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 7) und die Satzanfänge zu LF3.",
     "scaffold_100": "Ergänzen Sie eine vierte Folie: Was zeigt dieselbe Prüfung bei den Getränken am Turnier?"
   },
   "methoden": [
@@ -843,12 +843,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Warum fahren viele mit dem Velo zur Arbeit? · Notiert: «kein Stau» (Seite 12)"
         ]
       },
-      "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "bruecke": [
         "«Laut Lehrmittel (S. …) …»",
         "«Bei unserem Grillabend …»",
@@ -1073,12 +1073,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen der Quelle (S. 5)",
+        "fuer": "für das Lesen der Quelle (S. 4)",
         "beispiel": [
           "Frage: Warum fahren viele mit dem Velo zur Arbeit? · Notiert: «kein Stau» (Absatz 3)"
         ]
       },
-      "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "pro Kopf",

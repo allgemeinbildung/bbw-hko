@@ -65,7 +65,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich möchte mitreden, mitges
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion mündlich<!--/hko--> | SK6 · SK12 · SK7 | Auswertung des Schreibens als Tabelle (Rezeption schriftlich und bildlich) · Statement von zwei Minuten (Produktion mündlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->12<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->7<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Jeder Modus des KN hat vorher seinen Ort: Produktion schriftlich und bildlich im Factsheet von Heft A, Interaktion mündlich in der Gruppendiskussion von Heft B, die zwei übrigen im Auftrag. Keine der zwei Kompetenzen nennt einen Rezeptionsmodus; die Quelle auf S. 5 übt Rezeption darum nur, ohne sie zu führen (Audio in der Spur mit Medien, Lehrmittel-Abschnitt in der Spur ohne Medien). Alle fünf SK des Themas kommen vor. Eine Lücke bleibt: Das Detail zu 2.3.1 nennt ein digitales Produkt, das Heft entwirft das Factsheet auf Papier; die digitale Fassung ist die Plus-Aufgabe.
+Jeder Modus des KN hat vorher seinen Ort: Produktion schriftlich und bildlich im Factsheet von Heft A, Interaktion mündlich in der Gruppendiskussion von Heft B, die zwei übrigen im Auftrag. Keine der zwei Kompetenzen nennt einen Rezeptionsmodus; die Quelle auf S. 4 übt Rezeption darum nur, ohne sie zu führen (Audio in der Spur mit Medien, Lehrmittel-Abschnitt in der Spur ohne Medien). Alle fünf SK des Themas kommen vor. Eine Lücke bleibt: Das Detail zu 2.3.1 nennt ein digitales Produkt, das Heft entwirft das Factsheet auf Papier; die digitale Fassung ist die Plus-Aufgabe.
 
 ### Bewertung: Note nur im KN
 
@@ -78,7 +78,7 @@ Rückwärts geplant vom KN-Kriterien aus: Jedes Heft übt zwei der vier Kriterie
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Woran das Kriterium am Heftprodukt sichtbar wird, steht auf S. 8 jedes Hefts:
+Woran das Kriterium am Heftprodukt sichtbar wird, steht auf S. 7 jedes Hefts:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -89,12 +89,12 @@ Woran das Kriterium am Heftprodukt sichtbar wird, steht auf S. 8 jedes Hefts:
 
 Warum so verteilt: Ein Factsheet über Wege der Mitwirkung ist nur brauchbar, wenn Voraussetzungen und Wirkung stimmen und klar ist, wer entscheidet — darum Fachkorrektheit und Politisches Prinzip in Heft A. In der Diskussion von Heft B hört man am deutlichsten, ob ein Einwand beantwortet wird und ob jemand eine eigene Haltung hat, ohne die Gegenseite abzuwerten.
 
-- Die Kriterien tragen in den Heften dieselben Namen, Dimensionen und die 0–3-Punkte-Skala wie im KN; die **Stufentexte formuliert jedes Heft für sein eigenes Produkt** (S. 10, Indikator auf S. 8, kein Vorgriff auf den KN). Der wörtliche KN-Text steht auf dem Auftragsbogen (A4) und im KN-Dokument.
+- Die Kriterien tragen in den Heften dieselben Namen, Dimensionen und die 0–3-Punkte-Skala wie im KN; die **Stufentexte formuliert jedes Heft für sein eigenes Produkt** (S. 9, Indikator auf S. 7, kein Vorgriff auf den KN). Der wörtliche KN-Text steht auf dem Auftragsbogen (A4) und im KN-Dokument.
 - Vor der Abgabe kreuzen die Lernenden in der Spalte «Selbst» an; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN wird **bi-dimensional** bewertet: SuK und Ges ergeben zwei getrennte Noten (Kap. 7).
 
 > [!coaching] Heftstufen und KN-Wortlaut unterscheiden
-> Die Hefte A und B messen jeweils das eigene Produkt mit eigenen Stufentexten (S. 10): 3 Punkte sind direkt am Factsheet bzw. an Diskussion und Notiz erreichbar, ohne Transfer auf einen neuen Fall. Für die Rückmeldung im Heft zählen darum die Stufentexte auf S. 10 und der Indikator auf S. 8. Erst der Auftragsbogen (A4) und das KN-Dokument nutzen den wörtlichen KN-Text (inkl. Transfer bei «Politisches Prinzip» für 3 Punkte).
+> Die Hefte A und B messen jeweils das eigene Produkt mit eigenen Stufentexten (S. 9): 3 Punkte sind direkt am Factsheet bzw. an Diskussion und Notiz erreichbar, ohne Transfer auf einen neuen Fall. Für die Rückmeldung im Heft zählen darum die Stufentexte auf S. 9 und der Indikator auf S. 7. Erst der Auftragsbogen (A4) und das KN-Dokument nutzen den wörtlichen KN-Text (inkl. Transfer bei «Politisches Prinzip» für 3 Punkte).
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Weder die Hefte noch der Auftrag ergeben eine Note. Willst du den Auftrag gewichten, ist das ein eigener Entscheid; für diese Einheit ist keiner getroffen.
@@ -124,12 +124,12 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, Rechte und Anliegen (LF1–2)<!--/hko--> | Heft A, S. 1–5 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->Wege belegen und wählen (LF3–4)<!--/hko--> | Heft A, S. 5–9 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Factsheet schreiben, prüfen, abschliessen<!--/hko--> | Heft A, S. 9–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Aufbau eines Arguments, eigene Meinung<!--/hko--> | Heft B, S. 1–5 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Gegenseite verstehen, LF4: Position und Einwand, Karte beginnen<!--/hko--> | Heft B, S. 5–9 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Diskussion in der Gruppe, Ergebnisnotiz, Kriterien prüfen, Abschluss<!--/hko--> | Heft B, S. 9–12 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, Rechte und Anliegen (LF1–2)<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->Wege belegen und wählen (LF3–4)<!--/hko--> | Heft A, S. 4–8 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Factsheet schreiben, prüfen, abschliessen<!--/hko--> | Heft A, S. 8–11 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Aufbau eines Arguments, eigene Meinung<!--/hko--> | Heft B, S. 1–4 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Gegenseite verstehen, LF4: Position und Einwand, Karte beginnen<!--/hko--> | Heft B, S. 4–8 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Diskussion in der Gruppe, Ergebnisnotiz, Kriterien prüfen, Abschluss<!--/hko--> | Heft B, S. 8–11 |
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, Schreiben auswerten, Wege und Position aus den Heften holen | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Statement planen und vor zwei bis drei Personen halten, Selbsteinschätzung | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -140,32 +140,32 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 > Fehlt der Puffer, fällt bei der ersten Absenz meist die Rückmeldung zum Auftrag weg — die Lektion, die dem Auftrag seinen Sinn gibt. Verplane den Puffer darum nicht mit Stoff; er nimmt Nachholarbeit, den Abschluss von Heft B oder gestaffelte Fachgespräche auf.
 
 > [!warnung] Fachgespräch und Gruppendiskussion brauchen Zeit
-> Das Fachgespräch dauert 30–35 Minuten pro Person; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du es, staffle die Gespräche über Woche 3 (Lektion 3) und Woche 4 samt Puffer, während die anderen am Auftrag weiterarbeiten. Mini Case und Werkschau passen in die zwei Lektionen. In Heft B diskutieren die Gruppen rund zehn Minuten parallel; mit Ergebnisnotiz und Rückmeldung rechne mit 15–20 Minuten der 45 Minuten des Produktblocks (S. 8–10). Die Karte muss dafür vorher stehen.
+> Das Fachgespräch dauert 30–35 Minuten pro Person; für eine ganze Klasse reichen zwei Lektionen nicht. Wählst du es, staffle die Gespräche über Woche 3 (Lektion 3) und Woche 4 samt Puffer, während die anderen am Auftrag weiterarbeiten. Mini Case und Werkschau passen in die zwei Lektionen. In Heft B diskutieren die Gruppen rund zehn Minuten parallel; mit Ergebnisnotiz und Rückmeldung rechne mit 15–20 Minuten der 45 Minuten des Produktblocks (S. 7–9). Die Karte muss dafür vorher stehen.
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Lesen und erste Antwort notieren | S. 1–2: 5–15 (10) |
+| 1 | Situation | Lesen und erste Antwort notieren | S. 1: 5–15 (10) |
 | 2 | Mein Ziel | Produkt, Schritte und Materialien überblicken | |
-| 3 | Verstehen | LF1 bearbeiten, Wörter und Karte nutzen | S. 3–4: 15–25 (20) |
+| 3 | Verstehen | LF1 bearbeiten, Wörter und Karte nutzen | S. 2–3: 15–25 (20) |
 | 4 | Anwenden | LF2 am eigenen Fall bearbeiten | |
-| 5 | Analysieren I | Audio hören oder Lehrmittel lesen, Funde auf einem separaten Blatt notieren | S. 5–6: 20–30 (25) |
+| 5 | Analysieren I | Audio hören oder Lehrmittel lesen, Funde auf einem separaten Blatt notieren | S. 4–5: 20–30 (25) |
 | 6 | Analysieren II | Funde auf den Fall beziehen und Schritt 03 vorbereiten | |
-| 7 | Beurteilen | LF4 vorbereiten und begründen; Denkhilfe ohne Medien | S. 7: 10–20 (15) |
-| 8 | Auftrag | Schritte, Abgabe und Beispiel ansehen | S. 8–10: 30–60 (45) |
+| 7 | Beurteilen | LF4 vorbereiten und begründen; Denkhilfe ohne Medien | S. 6: 10–20 (15) |
+| 8 | Auftrag | Schritte, Abgabe und Beispiel ansehen | S. 7–9: 30–60 (45) |
 | 9 | Arbeitsfläche | Factsheet schreiben oder Diskussion vorbereiten, führen und auswerten | |
 | 10 | Prüfen und überarbeiten | Sich einschätzen, Feedback nutzen, eine Stelle verbessern | |
-| 11 | Begriffe vernetzen | Netz und Glossar ergänzen | S. 11–12: 15–25 (20) |
+| 11 | Begriffe vernetzen | Netz und Glossar ergänzen | S. 10–11: 15–25 (20) |
 | 12 | Rückblick | Erste Antwort prüfen, Mitnahme notieren, freiwillige Vertiefung | |
 
-Halte für LF3 a) in beiden Spuren Leerblätter bereit. Name und Heftseite stehen oben; das Blatt kommt ins Heft oder mit zur Abgabe. Die Lernenden halten das Wichtigste im Heft fest, damit sie auf S. 6 weiterarbeiten können.
+Halte für LF3 a) in beiden Spuren Leerblätter bereit. Name und Heftseite stehen oben; das Blatt kommt ins Heft oder mit zur Abgabe. Die Lernenden halten das Wichtigste im Heft fest, damit sie auf S. 5 weiterarbeiten können.
 
-Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Beginne S. 5 in Lektion 1 und S. 9 noch in Lektion 2. In Heft B kann Lektion 3 mit der Diskussion beginnen, wenn die Karten schon stehen.
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Beginne S. 4 in Lektion 1 und S. 8 noch in Lektion 2. In Heft B kann Lektion 3 mit der Diskussion beginnen, wenn die Karten schon stehen.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Beide Hefte gibt es in beiden Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich darin, ob die Lernenden auf S. 5 einen Lehrmittel-Abschnitt mit mehr Gerüst lesen oder einen Radiobeitrag in Mundart hören.
+Beide Hefte gibt es in beiden Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich darin, ob die Lernenden auf S. 4 einen Lehrmittel-Abschnitt mit mehr Gerüst lesen oder einen Radiobeitrag in Mundart hören.
 
 ### Was gleich ist, was abweicht
 
@@ -173,14 +173,14 @@ Situation, LF1 und LF2, Produkt, Feedback und Begriffsnetz sind gemeinsam. Die Q
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| S. 5 ohne Medien | Kap. 6.6, S. 177–179: Mittel und Einfluss der Verbände | Kap. 16.1, S. 367: Regeln, Rückfragen und Wendungen |
-| S. 5 mit Medien | SRF Zentralschweiz, 00:13 bis ca. 03:25: Petition und Vorstoss | SRF Graubünden, 07:42–11:18: Gründe zum Stimmrechtsalter |
-| S. 6 | Fund auf das Freibad beziehen, zwei Belege für das Factsheet | Fund auf die Klasse beziehen, einen Beitrag für die Runde belegen |
-| S. 7 ohne Medien | Regel und Praxis bei der Petition | Eigene Position und stärkster Einwand |
-| S. 7 mit Medien | Lehrmittel und Bericht über den Luzerner Kantonsrat | Eigene Position und stärkster Einwand mit Zeitmarke |
+| S. 4 ohne Medien | Kap. 6.6, S. 177–179: Mittel und Einfluss der Verbände | Kap. 16.1, S. 367: Regeln, Rückfragen und Wendungen |
+| S. 4 mit Medien | SRF Zentralschweiz, 00:13 bis ca. 03:25: Petition und Vorstoss | SRF Graubünden, 07:42–11:18: Gründe zum Stimmrechtsalter |
+| S. 5 | Fund auf das Freibad beziehen, zwei Belege für das Factsheet | Fund auf die Klasse beziehen, einen Beitrag für die Runde belegen |
+| S. 6 ohne Medien | Regel und Praxis bei der Petition | Eigene Position und stärkster Einwand |
+| S. 6 mit Medien | Lehrmittel und Bericht über den Luzerner Kantonsrat | Eigene Position und stärkster Einwand mit Zeitmarke |
 | Karte bei LF3 | Ohne Medien SQ3R; mit Medien Stichwortnotizen | Ohne Medien SQ3R; mit Medien Stichwortnotizen |
 
-Die Lernenden belegen die Funde mit Lehrmittelseiten oder Zeitmarken. Auf S. 7 werden ohne Medien die Fundzeilen der Denkhilfe ausgefüllt. Die Spur mit Medien bietet zwei freiwillige Vertiefungen auf S. 12. **Kartenwahl ohne Medien (SQ3R):** In Heft A hilft SQ3R, vor der Suche nach vier Mitteln den Abschnitt über Verbände (Kap. 6.6, S. 177–179) zu überblicken; in Heft B trennt es auf S. 367 rasch Regeln, Killerphrasen und Wendungen.
+Die Lernenden belegen die Funde mit Lehrmittelseiten oder Zeitmarken. Auf S. 6 werden ohne Medien die Fundzeilen der Denkhilfe ausgefüllt. Die Spur mit Medien bietet zwei freiwillige Vertiefungen auf S. 11. **Kartenwahl ohne Medien (SQ3R):** In Heft A hilft SQ3R, vor der Suche nach vier Mitteln den Abschnitt über Verbände (Kap. 6.6, S. 177–179) zu überblicken; in Heft B trennt es auf S. 367 rasch Regeln, Killerphrasen und Wendungen.
 
 ### Welche Spur wann
 
@@ -193,14 +193,14 @@ Die Lernenden belegen die Funde mit Lehrmittelseiten oder Zeitmarken. Auf S. 7 w
 
 ### Vorbereitung der Spur mit Medien
 
-- **QR-Seite:** Die QR-Codes auf S. 5 führen auf `https://bbw-hko.ch/m/2.3.1_anliegen_vertreten`, Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst.
+- **QR-Seite:** Die QR-Codes auf S. 4 führen auf `https://bbw-hko.ch/m/2.3.1_anliegen_vertreten`, Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst.
 - **Geräte:** ein Gerät mit Ton und Internet je Person. In Heft A beginnt der Beitrag bei 00:13; in Heft B liegt der Ausschnitt mitten in einer Sendung von rund 24 Minuten — die Lernenden springen zur Zeitmarke 07:42 und hören bis 11:18. Zeig einmal vor, wie man im Player springt.
 - **Kopfhörer:** für beide Quellen und für die zwei Videos der Vertiefung. Die zwei Quellen sind in Mundart; Lernende, die Mundart schlecht verstehen, arbeiten besser in der Spur ohne Medien.
 - **Gegenhören:** Beide Transkripte sind maschinell und ohne Sprecherkennung. Hör die zwei Ausschnitte vor dem ersten Einsatz selbst: Stimmen die Zeitmarken im Player auf die Sekunde, und sprechen an den Stellen der Lösung wirklich die genannten Rollen? Das Ende in Heft A (ca. 03:25) ist geschätzt.
 - **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»).
 
 > [!warnung] Wenn ein Link nicht geht
-> Für keine der zwei Quellen gibt es eine Ersatzquelle. Fällt die Quelle von Heft A oder Heft B aus, wechseln die Betroffenen in die **Spur ohne Medien**: Deren S. 5–7 brauchen nur das Lehrmittel, Kern, Produkt und Kriterien bleiben gleich. Halte dafür einige Exemplare beider Hefte in dieser Spur bereit. Fällt eine Vertiefung aus, entfällt sie — sie ist freiwillig. Stimmt eine Zeitmarke nicht mit dem Player überein, gilt die Stelle, die du beim Gegenhören gefunden hast; sag sie der Klasse an.
+> Für keine der zwei Quellen gibt es eine Ersatzquelle. Fällt die Quelle von Heft A oder Heft B aus, wechseln die Betroffenen in die **Spur ohne Medien**: Deren S. 4–6 brauchen nur das Lehrmittel, Kern, Produkt und Kriterien bleiben gleich. Halte dafür einige Exemplare beider Hefte in dieser Spur bereit. Fällt eine Vertiefung aus, entfällt sie — sie ist freiwillig. Stimmt eine Zeitmarke nicht mit dem Player überein, gilt die Stelle, die du beim Gegenhören gefunden hast; sag sie der Klasse an.
 
 ## 3. Herausforderung A — Anliegen formulieren und einbringen
 
@@ -235,15 +235,15 @@ Die Lernenden belegen die Funde mit Lehrmittelseiten oder Zeitmarken. Auf S. 7 w
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Factsheet: mein Anliegen und mein Weg<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Factsheet (S. 9) für Behörde und Unterstützende mit Anliegen, zwei bis drei Wegen, gewähltem Weg und nächstem Schritt.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Factsheet (S. 8) für Behörde und Unterstützende mit Anliegen, zwei bis drei Wegen, gewähltem Weg und nächstem Schritt.<!--/hko-->
 
-Schritte auf S. 8; der Prüfschritt steht auf S. 10:
+Schritte auf S. 7; der Prüfschritt steht auf S. 9:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Rechte und Wege klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Nutzen Sie LF1: zwei bis drei Wege mit Voraussetzung.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meine Lage einordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Begründen Sie Ihr Anliegen aus LF2 nach 3B. Kennzeichnen Sie offene Wege.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Mittel belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Belegen Sie mit LF3 zwei Wege und erklären Sie ihr Gewicht.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Weg entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Nutzen Sie LF4: Wahl, Grund, Grenze und nächster Schritt.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Factsheet prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie auf S. 10 mit den Kriterien: Wege, Voraussetzungen und entscheidende Stelle.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Factsheet prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie auf S. 9 mit den Kriterien: Wege, Voraussetzungen und entscheidende Stelle.<!--/hko-->
 
 **Abgaben**
 
@@ -253,37 +253,37 @@ Schritte auf S. 8; der Prüfschritt steht auf S. 10:
 
 ### Hinweise zu jeder Seite
 
-**S. 1–2 — Situation und Ziel.** Lass die Lernenden ihre erste Antwort festhalten. Zwischen Feierabend und neuer Schliesszeit bleibt eine halbe Stunde. Auf S. 2 sehen sie die vier Teile des Factsheets.
+**S. 1 — Situation und Ziel.** Lass die Lernenden ihre erste Antwort festhalten. Zwischen Feierabend und neuer Schliesszeit bleibt eine halbe Stunde. Auf S. 1 sehen sie die vier Teile des Factsheets.
 
-**S. 3–4 — Verstehen und anwenden.** LF1 klärt Rechte, Voraussetzungen und Folgen. Kap. 3.2, S. 93–95, unterscheidet die Rechte; Kap. 6.4, S. 168–170, behandelt die drei Wege. Auf S. 170 stehen auch kantonale Gesetzesinitiativen. Kläre mit der Klasse, welche Angaben auf Bundesebene gelten und was man beim Kanton nachschlagen müsste. LF2 überträgt die Wege auf das Freibad. Frag bei jedem Weg nach: Wer darf ihn nutzen, und was geschieht danach? Ein Anliegen nennt Ziel und Betroffene.
+**S. 2–3 — Verstehen und anwenden.** LF1 klärt Rechte, Voraussetzungen und Folgen. Kap. 3.2, S. 93–95, unterscheidet die Rechte; Kap. 6.4, S. 168–170, behandelt die drei Wege. Auf S. 170 stehen auch kantonale Gesetzesinitiativen. Kläre mit der Klasse, welche Angaben auf Bundesebene gelten und was man beim Kanton nachschlagen müsste. LF2 überträgt die Wege auf das Freibad. Frag bei jedem Weg nach: Wer darf ihn nutzen, und was geschieht danach? Ein Anliegen nennt Ziel und Betroffene.
 
-**S. 5–6 — Analysieren.** Vier Funde stehen auf einem separaten Blatt. Auf S. 6 prüfen die Lernenden, welche Mittel ihnen selbst offenstehen und wofür sie Unterstützung brauchen.
+**S. 4–5 — Analysieren.** Vier Funde stehen auf einem separaten Blatt. Auf S. 5 prüfen die Lernenden, welche Mittel ihnen selbst offenstehen und wofür sie Unterstützung brauchen.
 
 - *Ohne Medien:* Belege liefern auf S. 178 Brief- und Unterschriftenaktionen, auf S. 179 etwa Initiativen, Abstimmungsparolen, Stellungnahmen und Lobbyarbeit. Viele Mitglieder und Geld erklären das Gewicht (S. 179). Was im Freibadfall wirkt, leiten die Lernenden daraus ab.
 - *Mit Medien:* 00:44 Kenntnisnahme der Petition; 01:19 und 01:29 Forderung nach stärkerer Mitsprache; 01:40 und 02:41 Vorbehalte; 02:59 Entscheid des Kantonsrats. Rollen genügen. Lass die Lernenden klar sagen, was der Bericht über Luzern belegt und was sie für ihre Gemeinde vermuten.
 
-**S. 7 — Beurteilen.** Reicht die Petition, oder lohnt es sich, weitere Personen zu gewinnen? Im Lehrmittel steht die Pflicht zur Kenntnisnahme (S. 170). Eine Antwort vor dem Entscheid ist offen. Die Denkhilfe der Spur ohne Medien verbindet Regel, Fall und gewählten Weg. In der Medien-Spur hilft der Bericht beim Vergleich; die freiwillige Vertiefung steht auf S. 12. LF4 fragt dort nach einem Mitglied des Gemeinderats, das Vorstossrecht im Bericht gilt aber im Luzerner Kantonsrat: Die Übertragung auf den Gemeinderat ist eine Annahme, und der Hinweis dazu steht in der Hilfe zu LF4.
+**S. 6 — Beurteilen.** Reicht die Petition, oder lohnt es sich, weitere Personen zu gewinnen? Im Lehrmittel steht die Pflicht zur Kenntnisnahme (S. 170). Eine Antwort vor dem Entscheid ist offen. Die Denkhilfe der Spur ohne Medien verbindet Regel, Fall und gewählten Weg. In der Medien-Spur hilft der Bericht beim Vergleich; die freiwillige Vertiefung steht auf S. 11. LF4 fragt dort nach einem Mitglied des Gemeinderats, das Vorstossrecht im Bericht gilt aber im Luzerner Kantonsrat: Die Übertragung auf den Gemeinderat ist eine Annahme, und der Hinweis dazu steht in der Hilfe zu LF4.
 
-> [!erwartungshorizont] S. 12, Vertiefung 1 (Spur mit Medien, Webseite, Abs. 2–11) — Petition: wer darf, was muss die Behörde?
+> [!erwartungshorizont] S. 11, Vertiefung 1 (Spur mit Medien, Webseite, Abs. 2–11) — Petition: wer darf, was muss die Behörde?
 > Erwartet: Jede Person darf eine Petition starten und unterschreiben, unabhängig von Alter und Staatsangehörigkeit (Abs. 2); sie geht an Gemeinde, Kanton oder Bund (Abs. 6); es gibt weder Frist noch Mindestzahl an Unterschriften (Abs. 9). Die Behörde muss sie zur Kenntnis nehmen, aber weder behandeln noch beantworten; in der Praxis tut sie es fast immer (Abs. 11).
 > Grenze: Die Seite trägt kein Datum, es zählt der Abruftag. Wie schnell eine Antwort kommt, sagt sie nicht — für die sechs Wochen im Fall bleibt das offen.
 
-> [!erwartungshorizont] S. 12, Vertiefung 2 (Spur mit Medien, Video 00:14–03:04) — was die Jugendsession erreicht
+> [!erwartungshorizont] S. 11, Vertiefung 2 (Spur mit Medien, Video 00:14–03:04) — was die Jugendsession erreicht
 > Erwartet: Die Jugendlichen beraten ihre Forderungen und übergeben sie dem Präsidium des Nationalrats (00:14–00:18); was eine Mehrheit findet, geht als Forderung an die Politik, ohne Verbindlichkeit (01:31–01:35); eine teilnehmende Person fühlt sich ernst genommen (02:49); was daraus wird, entscheiden die gewählten Ratsmitglieder (02:58–03:04).
 > Grenze: Bericht von 2021 auf Hochdeutsch; die Themen der Forderungen sind Beispiele, kein Stoff des Hefts. Was aus ihnen wurde, ist nicht recherchiert.
 
 > [!coaching] Ein Weg mit Begründung, nicht ein Lieblingsweg
 > Eine gute Antwort zu LF4 nennt die Regel mit Fundstelle, sagt, was das bis zum Entscheid in sechs Wochen heisst, und zieht daraus den Weg. Die Akteurskarte hilft, wenn jemand nicht sieht, wer entscheidet und wer das Anliegen hineintragen könnte. Schwach: «Ich mache eine Petition, weil das alle dürfen.» Gelungen: «Ich starte die Petition sofort, weil alle Badegäste unterschreiben dürfen; weil der Gemeinderat nicht antworten muss, gewinne ich zusätzlich Stimmberechtigte.»
 
-**S. 8 — Auftrag und Beispiel.** Die Schritte führen von LF1 bis LF4 zum Factsheet. Das Beispiel zu Tempo 30 zeigt, wie ein Factsheet gegliedert sein kann. Die Lösung zum Freibad nimmt eine Wunschzeit und Unterstützung an. Eine Petition allein ist mit begründeter Grenze ebenfalls tragfähig.
+**S. 7 — Auftrag und Beispiel.** Die Schritte führen von LF1 bis LF4 zum Factsheet. Das Beispiel zu Tempo 30 zeigt, wie ein Factsheet gegliedert sein kann. Die Lösung zum Freibad nimmt eine Wunschzeit und Unterstützung an. Eine Petition allein ist mit begründeter Grenze ebenfalls tragfähig.
 
-**S. 9 — Arbeitsfläche.** Das Factsheet enthält das Anliegen nach 3B, zwei bis drei Wege mit Voraussetzungen und Belegen, die begründete Wahl mit Grenze und den nächsten Schritt. Die Karte hilft beim 3B-Aufbau. Die Wege können in Stichworten stehen.
+**S. 8 — Arbeitsfläche.** Das Factsheet enthält das Anliegen nach 3B, zwei bis drei Wege mit Voraussetzungen und Belegen, die begründete Wahl mit Grenze und den nächsten Schritt. Die Karte hilft beim 3B-Aufbau. Die Wege können in Stichworten stehen.
 
-**S. 10 — Prüfen und überarbeiten.** Stimmen Voraussetzungen und Fundstellen? Ist klar, wer entscheidet und warum der gewählte Weg dort wirken kann? Danach eine Stelle verbessern.
+**S. 9 — Prüfen und überarbeiten.** Stimmen Voraussetzungen und Fundstellen? Ist klar, wer entscheidet und warum der gewählte Weg dort wirken kann? Danach eine Stelle verbessern.
 
-**S. 11 — Begriffe vernetzen.** Mindestens fünf beschriftete Linien, eine davon zum Feld «gilt auch bei …». Zwei Begriffe kommen aus LF3: etwa Verband und Abstimmungsparole (ohne Medien) oder Vorstoss und Interessengruppe (mit Medien).
+**S. 10 — Begriffe vernetzen.** Mindestens fünf beschriftete Linien, eine davon zum Feld «gilt auch bei …». Zwei Begriffe kommen aus LF3: etwa Verband und Abstimmungsparole (ohne Medien) oder Vorstoss und Interessengruppe (mit Medien).
 
-**S. 12 — Rückblick.** Den Quer-Check und die erste Antwort vergleichen. Für den Auftragsbogen bleiben Anliegen, Weg und nächster Schritt sowie die offene Frage im Heft.
+**S. 11 — Rückblick.** Den Quer-Check und die erste Antwort vergleichen. Für den Auftragsbogen bleiben Anliegen, Weg und nächster Schritt sowie die offene Frage im Heft.
 
 ### Typische Stolpersteine
 
@@ -356,7 +356,7 @@ Schritte auf S. 8; der Prüfschritt steht auf S. 10:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein Factsheet mit allen vier Teilen — Anliegen mit Begründung, zwei bis drei Wege mit Voraussetzung und Beleg, gewählter Weg, nächster Schritt. Als Stütze dienen das Beispiel auf S. 8 und ein gemeinsam erarbeiteter Fund zu LF3. **100 % (Vertiefung):** das Factsheet digital umsetzen, nach den Gestaltungsregeln (Kap. 16.3, S. 371: kurze Stichworte, klare Gliederung, viel freie Fläche, sparsam mit Farben) — damit ist auch das digitale Produkt erreicht, das der Lehrplan zu 2.3.1 nennt.
+> **80 % (alle):** ein Factsheet mit allen vier Teilen — Anliegen mit Begründung, zwei bis drei Wege mit Voraussetzung und Beleg, gewählter Weg, nächster Schritt. Als Stütze dienen das Beispiel auf S. 7 und ein gemeinsam erarbeiteter Fund zu LF3. **100 % (Vertiefung):** das Factsheet digital umsetzen, nach den Gestaltungsregeln (Kap. 16.3, S. 371: kurze Stichworte, klare Gliederung, viel freie Fläche, sparsam mit Farben) — damit ist auch das digitale Produkt erreicht, das der Lehrplan zu 2.3.1 nennt.
 
 ## 4. Herausforderung B — Meinung begründen und vertreten
 
@@ -385,9 +385,9 @@ Schritte auf S. 8; der Prüfschritt steht auf S. 10:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Diskussionskarte und Ergebnisnotiz<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Auf S. 9 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Auf S. 8 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Argument und Ziel klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1 die 3B und die drei Ergebnisse.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Meinung begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ergänzen Sie LF2 um ein zweites Argument (Alltag/Quelle).<!--/hko-->
@@ -404,40 +404,40 @@ Die fünf Schritte auf S. 8:
 
 ### Hinweise zu jeder Seite
 
-**S. 1–2 — Situation und Ziel.** Die Lernenden halten ihre erste Meinung fest und schauen sich Diskussionskarte und Ergebnisnotiz an. Der Ausruf aus der Pause führt in LF1 zur Killerphrase.
+**S. 1 — Situation und Ziel.** Die Lernenden halten ihre erste Meinung fest und schauen sich Diskussionskarte und Ergebnisnotiz an. Der Ausruf aus der Pause führt in LF1 zur Killerphrase.
 
-**S. 3–4 — Verstehen und anwenden.** LF1 klärt die 3B (Kap. 17.3, S. 394), das Ziel der Diskussion und die Killerphrasen (Kap. 16.1, S. 366–367). LF2 verlangt eine eigene Position mit Beispiel. Prüf, ob dieses Beispiel den Grund stützt. Kap. 3.2, S. 95, nennt Voraussetzungen, aber keine Gründe für oder gegen das Stimmrechtsalter 16.
+**S. 2–3 — Verstehen und anwenden.** LF1 klärt die 3B (Kap. 17.3, S. 394), das Ziel der Diskussion und die Killerphrasen (Kap. 16.1, S. 366–367). LF2 verlangt eine eigene Position mit Beispiel. Prüf, ob dieses Beispiel den Grund stützt. Kap. 3.2, S. 95, nennt Voraussetzungen, aber keine Gründe für oder gegen das Stimmrechtsalter 16.
 
-**S. 5–6 — Analysieren.** Vier Funde stehen auf einem separaten Blatt. Auf S. 6 beziehen die Lernenden einen Fund auf die Klasse und formulieren ihren Beitrag für Schritt 03.
+**S. 4–5 — Analysieren.** Vier Funde stehen auf einem separaten Blatt. Auf S. 5 beziehen die Lernenden einen Fund auf die Klasse und formulieren ihren Beitrag für Schritt 03.
 
 - *Ohne Medien:* Auf S. 367 stehen die Diskussionsregeln, Reaktionen auf Killerphrasen und Wendungen zum Klären. Eine konkrete Rückfrage hilft, den Grund hinter dem Ausruf aus der Pause zu erfahren.
 - *Mit Medien:* 07:53 begründet der Befürworter seine Haltung, 08:44 der Gegner. Der Moderator hakt bei 09:46 und 10:40 nach, und bei 10:05 antwortet der Gegner. Die Antwort auf die letzte Frage liegt ausserhalb des Ausschnitts.
 
-**S. 7 — Beurteilen.** Die Lernenden entscheiden, ob sie ihre Position ändern, und beantworten den stärksten Einwand nach 3B. Ohne Medien formulieren sie den Einwand aus eigener Überlegung mithilfe der Denkhilfe; mit Medien belegen sie ihn mit einer Zeitmarke. Die Vertiefung auf S. 12 ist freiwillig.
+**S. 6 — Beurteilen.** Die Lernenden entscheiden, ob sie ihre Position ändern, und beantworten den stärksten Einwand nach 3B. Ohne Medien formulieren sie den Einwand aus eigener Überlegung mithilfe der Denkhilfe; mit Medien belegen sie ihn mit einer Zeitmarke. Die Vertiefung auf S. 11 ist freiwillig.
 
-> [!erwartungshorizont] S. 12, Vertiefung 1 (Spur mit Medien, Artikel, Abs. 5–10) — Gründe im Nationalrat
+> [!erwartungshorizont] S. 11, Vertiefung 1 (Spur mit Medien, Artikel, Abs. 5–10) — Gründe im Nationalrat
 > Erwartet: dagegen — eine Mehrheit der Kantone lehnte in der Vernehmlassung ab (Abs. 7), das Stimmrecht soll an die Mündigkeit gebunden und aktives und passives Wahlrecht sollen nicht getrennt werden (Abs. 8); dafür — Jugendliche nicht abhängen, ein Nachbarland kennt das Alter 16, hohes Medianalter der Abstimmenden (Mitte der Altersverteilung: 57 Jahre, Abs. 9), das Engagement Junger sei gestiegen und sie seien lange betroffen (Abs. 10). Welcher Grund am schwersten zu entkräften ist, begründen die Lernenden selbst, mit Absatz.
 > Grenze: Ausschnitt einer Agenturmeldung vom 28.02.2024; die Zahlen sind Angaben aus dieser Debatte. Was seither geschah, sagt der Text nicht.
 
-> [!erwartungshorizont] S. 12, Vertiefung 2 (Spur mit Medien, Video 06:21–09:02) — eingehen oder übergehen
+> [!erwartungshorizont] S. 11, Vertiefung 2 (Spur mit Medien, Video 06:21–09:02) — eingehen oder übergehen
 > Erwartet: zwei Stellen, eine von jeder Art. Eingegangen wird bei 06:39–07:17 (ein Einwand wird aufgenommen und für das tiefere Alter gewendet) und bei 08:28–09:02 (ein Bild der Gegenseite wird aufgegriffen und umgedreht). Ausgewichen wird bei 06:21–06:34 (Gegnerin verneint die Frage, geht aber nicht auf Wissenschaft/Statistik ein, sondern wechselt zur Wahlbeteiligung) und bei 07:20–07:30 (auf eine Frage folgt ein Wechsel zu Grundsätzen).
 > Grenze: Sendung von 2020 zu einem Vorstoss, der seither erledigt ist; Zahlen und Studien im Ausschnitt sind nicht geprüft. Es zählt die Art des Diskutierens, nicht der Stand.
 
 > [!coaching] Den stärksten Einwand wählen, nicht den bequemsten
 > Eine gute Antwort zu LF4 nimmt den Einwand, der die eigene Position wirklich trifft, gibt ihm in einem Punkt recht und antwortet dann mit Begründung und Beispiel. Die Karte «3B-Schema» gilt auch für die Antwort. Schwach: «Manche sagen, mit 16 sei man zu jung, aber das stimmt nicht.» Gelungen: Der Einwand mit der Volljährigkeit wird anerkannt, und die Antwort begründet, warum die eigene Position trotzdem bleibt oder wo sie sich verschiebt.
 
-**S. 8 — Auftrag und Beispiel.** Schritt 03 hält den Bezug zur Gegenseite fest; Schritt 04 bringt Einwand und Antwort zusammen. Im Beispiel aus dem Familienrat folgt auf die Rückfrage eine Ergebnisnotiz. Die Lösung zum Stimmrechtsalter erst nach der Diskussion zeigen. Ein Dissens mit nachvollziehbarer Notiz ist ebenso tragfähig.
+**S. 7 — Auftrag und Beispiel.** Schritt 03 hält den Bezug zur Gegenseite fest; Schritt 04 bringt Einwand und Antwort zusammen. Im Beispiel aus dem Familienrat folgt auf die Rückfrage eine Ergebnisnotiz. Die Lösung zum Stimmrechtsalter erst nach der Diskussion zeigen. Ein Dissens mit nachvollziehbarer Notiz ist ebenso tragfähig.
 
-**S. 9 — Arbeitsfläche.** Die Diskussionskarte enthält zwei 3B-Argumente, den Bezug zur Gegenseite, die Position, den stärksten Einwand und die Antwort. Die Karte zur Eröffnung hilft beim ersten Beitrag. Gruppen zu viert diskutieren rund zehn Minuten. Jede Person vertritt die eigene Meinung; Rollenkarten gibt es bewusst nicht, denn die Kriterien prüfen die eigene Position. Frag vorab per Handzeichen, wer für und wer gegen das Stimmrechtsalter 16 ist, und mische die Gruppen so, dass beide Seiten vorkommen. Denken alle gleich, übernimmt eine Person den stärksten Einwand (Heft B, S. 7). Jede Person eröffnet, stellt eine Rückfrage und beantwortet eine. Eine Person fasst zusammen. Alle notieren Konsens, Kompromiss oder Dissens und einen Punkt der Gegenseite. Alle geben und erhalten eine kurze Rückmeldung.
+**S. 8 — Arbeitsfläche.** Die Diskussionskarte enthält zwei 3B-Argumente, den Bezug zur Gegenseite, die Position, den stärksten Einwand und die Antwort. Die Karte zur Eröffnung hilft beim ersten Beitrag. Gruppen zu viert diskutieren rund zehn Minuten. Jede Person vertritt die eigene Meinung; Rollenkarten gibt es bewusst nicht, denn die Kriterien prüfen die eigene Position. Frag vorab per Handzeichen, wer für und wer gegen das Stimmrechtsalter 16 ist, und mische die Gruppen so, dass beide Seiten vorkommen. Denken alle gleich, übernimmt eine Person den stärksten Einwand (Heft B, S. 6). Jede Person eröffnet, stellt eine Rückfrage und beantwortet eine. Eine Person fasst zusammen. Alle notieren Konsens, Kompromiss oder Dissens und einen Punkt der Gegenseite. Alle geben und erhalten eine kurze Rückmeldung.
 
 > [!coaching] Die Diskussion beobachten
 > Bestimme vorab, wer auf die Zeit achtet und zusammenfasst. Beobachte pro Gruppe beispielsweise, wie eine Person nachfragt und wie die andere darauf antwortet. Lass Lernende den Satz Rückmeldung als Beleg für ihre Überarbeitung mitnehmen.
 
-**S. 10 — Prüfen und überarbeiten.** Die Lernenden prüfen Karte und Notiz mit den Kriterien und verbessern eine Stelle anhand der Rückmeldung.
+**S. 9 — Prüfen und überarbeiten.** Die Lernenden prüfen Karte und Notiz mit den Kriterien und verbessern eine Stelle anhand der Rückmeldung.
 
-**S. 11 — Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, eine davon zum Feld «gilt auch bei …». In zwei leere Knoten kommen Begriffe aus LF3, etwa Ich-Form und Rückfrage (ohne Medien) oder Volljährigkeit und passives Wahlrecht (mit Medien).
+**S. 10 — Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, eine davon zum Feld «gilt auch bei …». In zwei leere Knoten kommen Begriffe aus LF3, etwa Ich-Form und Rückfrage (ohne Medien) oder Volljährigkeit und passives Wahlrecht (mit Medien).
 
-**S. 12 — Rückblick.** Erste Antwort und heutige Position vergleichen. Für den Auftragsbogen bleiben das stärkste Argument, die Antwort auf den Einwand und die offene Frage im Heft.
+**S. 11 — Rückblick.** Erste Antwort und heutige Position vergleichen. Für den Auftragsbogen bleiben das stärkste Argument, die Antwort auf den Einwand und die offene Frage im Heft.
 
 ### Typische Stolpersteine
 
@@ -451,7 +451,7 @@ Die fünf Schritte auf S. 8:
 > Manche nehmen als Einwand einen, den sie leicht widerlegen können, oder wischen ihn mit «Das ist doch Unsinn» weg — genau das, was in der Pause schiefging. Für 3 Punkte in Argumentation muss die Antwort den Einwand begründet aufgreifen.
 
 > [!warnung] Aussagen aus dem Gespräch als geprüfte Tatsachen (Spur mit Medien)
-> Die Studie (09:46), die Abgaben (07:53) und die tiefe Beteiligung in Glarus (10:40) sind Aussagen der Sprechenden, nicht geprüft. Zudem ist die Abstimmung, um die es geht, vorbei: Graubünden hat am 27.09.2026 mit 67,4 % Nein gesagt, in allen 100 Gemeinden (amtliches Ergebnis). Wer so tut, als stehe sie noch aus, hat den Auftrag auf S. 5 überlesen.
+> Die Studie (09:46), die Abgaben (07:53) und die tiefe Beteiligung in Glarus (10:40) sind Aussagen der Sprechenden, nicht geprüft. Zudem ist die Abstimmung, um die es geht, vorbei: Graubünden hat am 27.09.2026 mit 67,4 % Nein gesagt, in allen 100 Gemeinden (amtliches Ergebnis). Wer so tut, als stehe sie noch aus, hat den Auftrag auf S. 4 überlesen.
 
 > [!troubleshooting] Herausforderung B — «Er hört ja eh nicht zu»
 > Spiegeln statt schlichten: «Was müsste er sagen, damit du ihm in einem Punkt recht gibst?» Die Antwort zeigt meist, welchen Einwand die Person schon kennt — und damit den Anfang ihrer Antwort.
@@ -507,7 +507,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** eine vollständige Diskussionskarte, die Diskussion geführt, eine Ergebnisnotiz mit Konsens, Kompromiss oder Dissens und einem Punkt der Gegenseite, dazu die Rückmeldung aus der Gruppe. Als Stütze dienen das Beispiel auf S. 8 und ein gemeinsam erarbeiteter Fund zu LF3. **100 % (Vertiefung):** in der Runde einmal die Gegenseite übernehmen und deren stärkstes Argument nach dem 3B-Schema vertreten.
+> **80 % (alle):** eine vollständige Diskussionskarte, die Diskussion geführt, eine Ergebnisnotiz mit Konsens, Kompromiss oder Dissens und einem Punkt der Gegenseite, dazu die Rückmeldung aus der Gruppe. Als Stütze dienen das Beispiel auf S. 7 und ein gemeinsam erarbeiteter Fund zu LF3. **100 % (Vertiefung):** in der Runde einmal die Gegenseite übernehmen und deren stärkstes Argument nach dem 3B-Schema vertreten.
 
 ## 5. Quellen-Stand
 
@@ -545,7 +545,7 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 - **Gleiche Anforderung, anderer Fall:** Der Auftrag verbindet A und B auf dem Niveau des KN; er ist weder ein leichterer noch ein vorweggenommener KN.
 - **In allen Spuren identisch:** Hier laufen die Spuren zusammen. Der Auftrag braucht kein Medium — das Schreiben des Verbands steht mit seinen Zahlen in der Situation.
-- **Hefte erlaubt und erwünscht:** A1 verweist in Heft A auf die Wege (S. 3–4, 9), Belege (S. 5–6) und den Entscheid (S. 7, 9). In Heft B verweist A1 auf 3B (S. 4, 9), Rückfragen (S. 3, 5–6) und die Antwort auf einen Einwand (S. 7, 9).
+- **Hefte erlaubt und erwünscht:** A1 verweist in Heft A auf die Wege (S. 2–3, 8), Belege (S. 4–5) und den Entscheid (S. 6, 8). In Heft B verweist A1 auf 3B (S. 3, 8), Rückfragen (S. 2, 4–5) und die Antwort auf einen Einwand (S. 6, 8).
 - **Sprachmodi:** Der Auftrag trägt die zwei KN-Modi, die keines der Hefte führt: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion mündlich<!--/hko-->. Er nimmt SK6 (begründen), SK12 (einen Weg der Mitwirkung vorschlagen) und SK7 (die anderen Lernenden verstehen) wieder auf.
 
 ### Die Situation
@@ -566,8 +566,8 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie das Schreiben aus, prüfen Sie Wege und Position mit Heft A und Heft B, und halten Sie ein Statement.<!--/hko-->
 
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Halten Sie auf A2 in drei Spalten fest, was im Schreiben steht, was es für Sie heisst und wer entscheidet.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Wege prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Sammeln Sie wie in Heft A (S. 7 und 9) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Position und Einwand<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Notieren Sie wie in Heft B (S. 4, 7 und 9) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Wege prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Sammeln Sie wie in Heft A (S. 6 und 8) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Position und Einwand<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Notieren Sie wie in Heft B (S. 3, 6 und 8) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Vorschlag festlegen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Wählen Sie auf A2 eine Option. Warum wirkt sie, und wer trägt sie mit?<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Statement<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Planen Sie Ihr Statement auf A3 in Stichworten. Enden Sie mit der Bitte an die Runde und sprechen Sie frei.<!--/hko-->
 

@@ -272,29 +272,29 @@
     "schritte": [
       {
         "label": "01 Beteiligte ordnen",
-        "hint": "Ordnen Sie die drei Stimmen wie in der Interessen-Übersicht aus Heft A: wer, welches Interesse, welcher Wert? Stichworte: Station 1 (S. 2)."
+        "hint": "Ordnen Sie die drei Stimmen wie in der Interessen-Übersicht aus Heft A: wer, welches Interesse, welcher Wert? Stichworte: Station 1 (S. 1)."
       },
       {
         "label": "02 Flugblatt prüfen",
-        "hint": "Prüfen Sie das Flugblatt mit den drei Checks aus Heft B (Quellen-, Fakten-, Google-Check). Stichworte: Station 2 (S. 2)."
+        "hint": "Prüfen Sie das Flugblatt mit den drei Checks aus Heft B (Quellen-, Fakten-, Google-Check). Stichworte: Station 2 (S. 1)."
       },
       {
         "label": "03 Statement",
-        "hint": "Sprechen Sie frei (Station 3: Ihr Rat, S. 2). Hören Sie zu und notieren Sie je einen Einwand."
+        "hint": "Sprechen Sie frei (Station 3: Ihr Rat, S. 1). Hören Sie zu und notieren Sie je einen Einwand."
       },
       {
         "label": "04 Diskussion",
-        "hint": "Bringen Sie Ihren Einwand ein, vertreten Sie Ihre Position, antworten Sie, einigen Sie sich. Notiz: S. 3."
+        "hint": "Bringen Sie Ihren Einwand ein, vertreten Sie Ihre Position, antworten Sie, einigen Sie sich. Notiz: S. 2."
       },
       {
         "label": "05 Ergebnis festhalten",
-        "hint": "Notieren Sie auf S. 3, worauf sich die Gruppe einigt und was offen bleibt; schätzen Sie sich selbst ein (S. 4)."
+        "hint": "Notieren Sie auf S. 2, worauf sich die Gruppe einigt und was offen bleibt; schätzen Sie sich selbst ein (S. 3)."
       }
     ],
     "abgaben": [
-      "Stichwortkarte zum Statement (S. 2; 60–90 Sekunden, frei gesprochen)",
-      "Notiz zur Diskussion (S. 3): Einwand, Antwort, Ergebnis der Gruppe",
-      "Selbsteinschätzung auf den vier Kriterien (S. 4)"
+      "Stichwortkarte zum Statement (S. 1; 60–90 Sekunden, frei gesprochen)",
+      "Notiz zur Diskussion (S. 2): Einwand, Antwort, Ergebnis der Gruppe",
+      "Selbsteinschätzung auf den vier Kriterien (S. 3)"
     ],
     "produkte": [
       {
@@ -328,16 +328,16 @@
         "heft": "A",
         "titel": "Wer will hier was – und wem glaube ich?",
         "inhalte": [
-          "Interessengruppen und Grundhaltungen (S. 3–4)",
-          "Interessen-Übersicht: Person, Interesse, Wert (S. 9)"
+          "Interessengruppen und Grundhaltungen (S. 2–3)",
+          "Interessen-Übersicht: Person, Interesse, Wert (S. 8)"
         ]
       },
       {
         "heft": "B",
         "titel": "Dreimal im Feed – und jetzt weiterleiten?",
         "inhalte": [
-          "Merkmale von Manipulation und drei Checks (S. 3–4)",
-          "Ihre Regel für zweifelhafte Inhalte (S. 7 und S. 9)"
+          "Merkmale von Manipulation und drei Checks (S. 2–3)",
+          "Ihre Regel für zweifelhafte Inhalte (S. 6 und S. 8)"
         ]
       }
     ],

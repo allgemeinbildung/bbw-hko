@@ -260,7 +260,7 @@
     "schritte": [
       {
         "label": "01 Ressourcen einordnen",
-        "hint": "Wählen Sie drei Produkte. Welche Ressourcen stecken darin, welche Dimension ist betroffen? Werkzeug aus Heft A (S. 3–4)."
+        "hint": "Wählen Sie drei Produkte. Welche Ressourcen stecken darin, welche Dimension ist betroffen? Werkzeug aus Heft A (S. 2–3)."
       },
       {
         "label": "02 Auswertung",
@@ -268,7 +268,7 @@
       },
       {
         "label": "03 Kasse durchrechnen",
-        "hint": "Rechnen Sie wie in Heft B (S. 4): Was kostet Fleisch an jedem Abend, was bleibt übrig?"
+        "hint": "Rechnen Sie wie in Heft B (S. 3): Was kostet Fleisch an jedem Abend, was bleibt übrig?"
       },
       {
         "label": "04 Wochenplan",
@@ -301,16 +301,16 @@
         "heft": "A",
         "titel": "Grillabend im Verein: Was steckt auf dem Rost?",
         "inhalte": [
-          "Drei Dimensionen und Ressourcen im Essen (S. 3–4)",
-          "Möglichkeit wählen: Wirkung und Nachteil (S. 7)"
+          "Drei Dimensionen und Ressourcen im Essen (S. 2–3)",
+          "Möglichkeit wählen: Wirkung und Nachteil (S. 6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Resten zum halben Preis: Lohnt sich das?",
         "inhalte": [
-          "Preis aus Kosten, Angebot und Nachfrage (S. 3)",
-          "Rechnen mit Preis × Menge (S. 4)"
+          "Preis aus Kosten, Angebot und Nachfrage (S. 2)",
+          "Rechnen mit Preis × Menge (S. 3)"
         ]
       }
     ],

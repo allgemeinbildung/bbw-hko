@@ -229,39 +229,39 @@
   "handlungsprodukt": {
     "format": "Mündliche Wirkungserklärung von etwa 75 Sekunden für eine neue Lernende mit Stichwortzettel (vier Stationen, Fundstelle, Bedingung)",
     "titel": "Meine Wirkungserklärung: Stichwortzettel",
-    "format_detail": "Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 9 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.",
+    "format_detail": "Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 8 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.",
     "beschreibung": "Ich erkläre in vier Stationen, wie ein Zoll im Ausland bis zu meiner Arbeit wirkt, belege eine Station und nenne die Bedingung für den unsichersten Pfeil.",
     "schritte": [
       {
         "label": "01 Rollen klären",
-        "hint": "Aus LF1: Schreiben Sie oben auf S. 9, wer den Zoll beschliesst, wer ausführt und wer einführt.",
-        "fundstelle": "S. 3"
+        "hint": "Aus LF1: Schreiben Sie oben auf S. 8, wer den Zoll beschliesst, wer ausführt und wer einführt.",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Kette ordnen",
         "hint": "Aus LF2: Notieren Sie die vier Stationen untereinander, je mit einem «weil».",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Beleg einbauen",
         "hint": "Aus LF3: Setzen Sie Ihre Antworten a) bis c) mit Fundstelle neben eine Station.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Bedingung nennen",
         "hint": "Aus LF4: Schreiben Sie zum unsichersten Pfeil die Bedingung und den anderen Weg.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Erklären und verbessern",
-        "hint": "Erklären Sie frei, etwa 75 Sekunden. Die zuhörende Person fragt zurück; Sie antworten und ändern auf S. 10 einen Satz."
+        "hint": "Erklären Sie frei, etwa 75 Sekunden. Die zuhörende Person fragt zurück; Sie antworten und ändern auf S. 9 einen Satz."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Stichwortzettel (S. 9): Rollen, vier Stationen, Fundstelle, Bedingung",
+      "Stichwortzettel (S. 8): Rollen, vier Stationen, Fundstelle, Bedingung",
       "Mündliche Erklärung, etwa 75 Sekunden, frei gesprochen",
-      "Rückfrage, Ihre Antwort und der geänderte Satz (S. 10)"
+      "Rückfrage, Ihre Antwort und der geänderte Satz (S. 9)"
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Velolampen und eine neue Abgabe",
@@ -358,7 +358,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel an einem anderen Fall (S. 8), die Satzanfänge zu LF2 und LF3 und die Karte unter der Arbeitsfläche.",
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7), die Satzanfänge zu LF2 und LF3 und die Karte unter der Arbeitsfläche.",
     "scaffold_100": "Bearbeiten Sie auf einem separaten Blatt den Kurzfall Ihrer Lehrperson: Kette erklären, Angaben unterscheiden, Lösung begründen, Forderung stellen."
   },
   "methoden": [
@@ -557,7 +557,7 @@
     },
     {
       "sk": 2,
-      "wo": "leitfragen[3] und S. 10 — eine Annahme prüfen und die Erklärung anpassen"
+      "wo": "leitfragen[3] und S. 9 — eine Annahme prüfen und die Erklärung anpassen"
     },
     {
       "sk": 6,
@@ -772,12 +772,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Beispielwert, Seite 40)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«In unserem Betrieb heisst das: …»",
@@ -966,12 +966,12 @@
       ],
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für Aussagen aus dem Video (S. 5)",
+        "fuer": "für Aussagen aus dem Video (S. 4)",
         "beispiel": [
           "Notiert bei 12:30: Trainer · Training neu 18 Uhr · Grund: Halle besetzt (Beispielwert)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "abwälzen",

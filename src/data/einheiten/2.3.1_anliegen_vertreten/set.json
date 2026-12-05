@@ -294,11 +294,11 @@
       },
       {
         "label": "02 Wege prüfen",
-        "hint": "Sammeln Sie wie in Heft A (S. 7 und 9) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
+        "hint": "Sammeln Sie wie in Heft A (S. 6 und 8) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
       },
       {
         "label": "03 Position und Einwand",
-        "hint": "Notieren Sie wie in Heft B (S. 4, 7 und 9) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
+        "hint": "Notieren Sie wie in Heft B (S. 3, 6 und 8) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
       },
       {
         "label": "04 Vorschlag festlegen",
@@ -339,18 +339,18 @@
         "heft": "A",
         "titel": "Mein Anliegen – auf welchem Weg bringe ich es ein?",
         "inhalte": [
-          "Wege mit Voraussetzung und Wirkung (S. 3–4, 9)",
-          "Gewählter Weg mit Begründung (S. 7, 9)",
-          "Belege mit Fundstelle (S. 5–6)"
+          "Wege mit Voraussetzung und Wirkung (S. 2–3, 8)",
+          "Gewählter Weg mit Begründung (S. 6, 8)",
+          "Belege mit Fundstelle (S. 4–5)"
         ]
       },
       {
         "heft": "B",
         "titel": "Meine Meinung in der Runde vertreten",
         "inhalte": [
-          "Argument nach dem 3B-Schema (S. 4, 9)",
-          "Einwand und Antwort (S. 7, 9)",
-          "Rückfrage statt Killerphrase (S. 3, 5–6)"
+          "Argument nach dem 3B-Schema (S. 3, 8)",
+          "Einwand und Antwort (S. 6, 8)",
+          "Rückfrage statt Killerphrase (S. 2, 4–5)"
         ]
       }
     ],

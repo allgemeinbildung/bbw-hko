@@ -129,7 +129,7 @@
           "«In der Vernehmlassung dürfen … Stellung nehmen.»",
           "«Referendum: …; Volksinitiative: …; Petition: …»"
         ],
-        "produkt": "Für die Wegskizze (S. 9) wählen Sie daraus vier bis sechs Stationen, die Ihr Anliegen betreffen."
+        "produkt": "Für die Wegskizze (S. 8) wählen Sie daraus vier bis sechs Stationen, die Ihr Anliegen betreffen."
       },
       "loesung": {
         "kern": "Acht Stationen, viele reden mit; zwei Volksrechte",
@@ -206,7 +206,7 @@
           "«Als Stufe passt …, weil S. 22 sagt …»",
           "«Ich fordere, dass … festlegt: …»"
         ],
-        "produkt": "Ebene, Stufe und Ihr Satz kommen auf S. 9 in die Präsentationskarte, Zeile «Anliegen»."
+        "produkt": "Ebene, Stufe und Ihr Satz kommen auf S. 8 in die Präsentationskarte, Zeile «Anliegen»."
       },
       "loesung": {
         "kern": "Abgeleitet: Bund, Stufe Gesetz; ein Satz",
@@ -265,37 +265,37 @@
   "handlungsprodukt": {
     "format": "Kurzvortrag von drei Minuten zum eigenen Anliegen mit Präsentationskarte und Wegskizze",
     "titel": "Mein Anliegen: Präsentationskarte und Wegskizze",
-    "format_detail": "Sie halten einen Kurzvortrag von drei Minuten, frei gesprochen vor drei bis vier Personen, die Ihr Anliegen mittragen sollen (Aufbau: Einstieg mit dem Problem, Hauptteil mit Anliegen, Weg, «Fest» und «Offen», Schluss mit der Bitte). Auf S. 9 bereiten Sie ihn vor. Oben steht die Präsentationskarte mit fünf Zeilen in Stichworten: «Problem» · «Anliegen» (ein Satz in Ich-Form, darunter klein die zuständige Ebene und die Stufe) · «Fest» (was Sie nicht preisgeben) · «Offen» (wo Sie nachgeben – oder, wenn Sie unverändert einbringen, was Sie dafür in Kauf nehmen; dazu ein Einwand, auf den Sie antworten) · «Bitte» (was die Zuhörenden für Ihr Anliegen tun sollen). Vor die Zeile «Fest» setzen Sie einen vollen Kreis, vor die Zeile «Offen» einen leeren. Darunter zeichnen Sie selbst die Tabelle «Wegskizze» mit drei Spalten: Station · Wer entscheidet · Was sich ändern kann. Sie hat vier bis sechs Zeilen; in zwei Zeilen steht in Spalte 3 ein Beleg aus Ihren Antworten zu LF3 (S. 5–6) mit Fundstelle – er zeigt, dass sich ein Anliegen an dieser Station ändern kann. Beim Vortrag notieren die Zuhörenden «Fest» und «Offen» und stellen Ihnen eine Rückfrage; Sie antworten. Unter der Wegskizze notieren Sie nach dem Vortrag die gestoppte Dauer, die Rückfrage und Ihre Antwort.",
+    "format_detail": "Sie halten einen Kurzvortrag von drei Minuten, frei gesprochen vor drei bis vier Personen, die Ihr Anliegen mittragen sollen (Aufbau: Einstieg mit dem Problem, Hauptteil mit Anliegen, Weg, «Fest» und «Offen», Schluss mit der Bitte). Auf S. 8 bereiten Sie ihn vor. Oben steht die Präsentationskarte mit fünf Zeilen in Stichworten: «Problem» · «Anliegen» (ein Satz in Ich-Form, darunter klein die zuständige Ebene und die Stufe) · «Fest» (was Sie nicht preisgeben) · «Offen» (wo Sie nachgeben – oder, wenn Sie unverändert einbringen, was Sie dafür in Kauf nehmen; dazu ein Einwand, auf den Sie antworten) · «Bitte» (was die Zuhörenden für Ihr Anliegen tun sollen). Vor die Zeile «Fest» setzen Sie einen vollen Kreis, vor die Zeile «Offen» einen leeren. Darunter zeichnen Sie selbst die Tabelle «Wegskizze» mit drei Spalten: Station · Wer entscheidet · Was sich ändern kann. Sie hat vier bis sechs Zeilen; in zwei Zeilen steht in Spalte 3 ein Beleg aus Ihren Antworten zu LF3 (S. 4–5) mit Fundstelle – er zeigt, dass sich ein Anliegen an dieser Station ändern kann. Beim Vortrag notieren die Zuhörenden «Fest» und «Offen» und stellen Ihnen eine Rückfrage; Sie antworten. Unter der Wegskizze notieren Sie nach dem Vortrag die gestoppte Dauer, die Rückfrage und Ihre Antwort.",
     "beschreibung": "Mit Karte und Wegskizze spreche ich frei: erst Problem, dann Anliegen, Weg, «Fest» (voller Kreis) und «Offen» (leerer Kreis), zuletzt die Bitte.",
     "schritte": [
       {
         "label": "01 Stationen klären",
-        "hint": "Aus LF1: S. 9: oben Platz für die Karte lassen, darunter die Tabelle «Wegskizze» zeichnen: Station · Wer entscheidet · Was sich ändern kann.",
-        "fundstelle": "S. 3"
+        "hint": "Aus LF1: S. 8: oben Platz für die Karte lassen, darunter die Tabelle «Wegskizze» zeichnen: Station · Wer entscheidet · Was sich ändern kann.",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Ebene und Stufe",
-        "hint": "Aus LF2: S. 9 oben, Präsentationskarte (fünf Zeilen): «Problem» in Stichworten, «Anliegen» als Satz, darunter Ebene und Stufe.",
-        "fundstelle": "S. 4"
+        "hint": "Aus LF2: S. 8 oben, Präsentationskarte (fünf Zeilen): «Problem» in Stichworten, «Anliegen» als Satz, darunter Ebene und Stufe.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Belege finden",
-        "hint": "Aus LF3: Bei zwei Stationen der Wegskizze steht in Spalte 3 ein Beleg aus Ihren Antworten (S. 5–6), mit Fundstelle.",
-        "fundstelle": "S. 6"
+        "hint": "Aus LF3: Bei zwei Stationen der Wegskizze steht in Spalte 3 ein Beleg aus Ihren Antworten (S. 4–5), mit Fundstelle.",
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Entscheiden",
         "hint": "Aus LF4: Wegskizze: vier bis sechs Stationen. Karte: «Fest»; «Offen»: wo Sie nachgeben oder was Sie in Kauf nehmen. Dazu ein Einwand.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Kurzvortrag halten",
-        "hint": "Karte: «Bitte» schreiben (S. 9). Frei vortragen, drei Minuten. Zuhörende notieren «Fest» und «Offen» und fragen zurück; Sie antworten."
+        "hint": "Karte: «Bitte» schreiben (S. 8). Frei vortragen, drei Minuten. Zuhörende notieren «Fest» und «Offen» und fragen zurück; Sie antworten."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Präsentationskarte, darunter die Wegskizze (S. 9)",
+      "Präsentationskarte, darunter die Wegskizze (S. 8)",
       "Unter der Wegskizze: gestoppte Dauer, eine Rückfrage und Ihre Antwort"
     ],
     "beispielbild": {
@@ -377,7 +377,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Mindestlohn von CHF 900 – Karte und Wegskizze",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach dem Kurzvortrag zeigen. Sie folgt Beispiel 2 von LF4 (angepasst, über ein Ratsmitglied ins Parlament). Ebenso gültig ist unverändert per Volksinitiative: andere Stationen (Unterschriften, Empfehlung/Gegenvorschlag, Rückzug oder Abstimmung – Kap. 6.4, S. 169–170), Stufe «Verfassung» (S. 169); in «Offen» steht der Preis (langer Weg, Ausgang offen). Petition (S. 170): allen Urteilsfähigen offen, Behörde nimmt sie nur zur Kenntnis – als erster Schritt gültig (dass allein keine Regel entsteht, ist Deutung). Belege: ohne Medien mit Seite; mit Medien beim Bundesgesetz-Weg bei «Behandlung in den Räten» eine Zeitmarke (00:11–00:14) plus eine Seite (z. B. Vernehmlassung, S. 171), beim Initiativweg zwei Zeitmarken (Gegenvorschlag/Räte 00:11–00:14 und Rückzug 00:18–00:20, 00:32; Zuordnung ist Deutung). Fallüberlegung: Brief ans Ratsmitglied, Beginn 2. Lehrjahr, Übergangszeit, «Stimmberechtigte» bei Referendumsfrist (vgl. S. 168), «Ja oder Nein zum ganzen Gesetz» und Folgerungen in Spalte 3. Ebene/Stufe sind Ableitung aus S. 159 und S. 22 – keine Aussage über geltende Lohnregeln. Beispiel S. 8: ganz erfunden (Kehricht: S. 159; Gemeinde: Kap. 3.1, S. 91). Auf S. 9 folgen unter der Wegskizze Dauer, Rückfrage und Antwort.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach dem Kurzvortrag zeigen. Sie folgt Beispiel 2 von LF4 (angepasst, über ein Ratsmitglied ins Parlament). Ebenso gültig ist unverändert per Volksinitiative: andere Stationen (Unterschriften, Empfehlung/Gegenvorschlag, Rückzug oder Abstimmung – Kap. 6.4, S. 169–170), Stufe «Verfassung» (S. 169); in «Offen» steht der Preis (langer Weg, Ausgang offen). Petition (S. 170): allen Urteilsfähigen offen, Behörde nimmt sie nur zur Kenntnis – als erster Schritt gültig (dass allein keine Regel entsteht, ist Deutung). Belege: ohne Medien mit Seite; mit Medien beim Bundesgesetz-Weg bei «Behandlung in den Räten» eine Zeitmarke (00:11–00:14) plus eine Seite (z. B. Vernehmlassung, S. 171), beim Initiativweg zwei Zeitmarken (Gegenvorschlag/Räte 00:11–00:14 und Rückzug 00:18–00:20, 00:32; Zuordnung ist Deutung). Fallüberlegung: Brief ans Ratsmitglied, Beginn 2. Lehrjahr, Übergangszeit, «Stimmberechtigte» bei Referendumsfrist (vgl. S. 168), «Ja oder Nein zum ganzen Gesetz» und Folgerungen in Spalte 3. Ebene/Stufe sind Ableitung aus S. 159 und S. 22 – keine Aussage über geltende Lohnregeln. Beispiel S. 7: ganz erfunden (Kehricht: S. 159; Gemeinde: Kap. 3.1, S. 91). Auf S. 9 folgen unter der Wegskizze Dauer, Rückfrage und Antwort.",
       "legende": [
         {
           "key": "fest",
@@ -486,7 +486,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Präsentationskarte mit Wegskizze an einem anderen Fall; die Satzanfänge zu LF2 (S. 4) helfen beim Einstieg.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt eine fertige Präsentationskarte mit Wegskizze an einem anderen Fall; die Satzanfänge zu LF2 (S. 3) helfen beim Einstieg.",
     "scaffold_100": "Nehmen Sie statt des Mindestlohns ein eigenes Problem aus Ihrem Alltag: Was stört Sie, was fordern Sie, wer ist zuständig?"
   },
   "methoden": [
@@ -501,7 +501,7 @@
     },
     {
       "ref": "hko-wegskizze",
-      "fuer": "für die Wegskizze (S. 9): vier bis sechs Zeilen, zwei mit Beleg"
+      "fuer": "für die Wegskizze (S. 8): vier bis sechs Zeilen, zwei mit Beleg"
     },
     {
       "ref": "lm-17-3-3b-schema",
@@ -548,7 +548,7 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Steht auf S. 9, wer zuständig ist und welchen Weg mein Anliegen geht?",
+      "Steht auf S. 8, wer zuständig ist und welchen Weg mein Anliegen geht?",
       "Zeigen «Fest» und «Offen», was von den CHF 900 bleibt und was mich das kostet?"
     ],
     "mitnahme": [
@@ -639,7 +639,7 @@
       ]
     },
     {
-      "produkt": "Abgabe: Karte und Wegskizze (S. 9)",
+      "produkt": "Abgabe: Karte und Wegskizze (S. 8)",
       "vollstaendig_wenn": [
         "Karte: fünf Zeilen; Anliegen mit Ebene und Stufe",
         "Wegskizze: vier bis sechs Stationen, zwei mit Beleg (LF3)",
@@ -664,7 +664,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4, Karte und Wegskizze auf S. 9 beginnen",
+      "text": "LF3 mit der Quelle, LF4, Karte und Wegskizze auf S. 8 beginnen",
       "aktiv": false
     },
     {
@@ -715,7 +715,7 @@
             "satzanfaenge": [
               "«Für CHF 900 leite ich ab: …»"
             ],
-            "produkt": "Wegskizze (S. 9): zwei Zeilen mit Beleg und Seite."
+            "produkt": "Wegskizze (S. 8): zwei Zeilen mit Beleg und Seite."
           },
           "loesung": {
             "kern": "Drei Stellen: Vernehmlassung, Räte, Volk",
@@ -852,7 +852,7 @@
               "«Mir bleibt wichtig …, weil …»",
               "«Ich wähle …; das kostet mich …»"
             ],
-            "produkt": "Ihr Entscheid wird zu «Fest» und «Offen»; Ihr Weg füllt die Wegskizze (S. 9)."
+            "produkt": "Ihr Entscheid wird zu «Fest» und «Offen»; Ihr Weg füllt die Wegskizze (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
@@ -923,12 +923,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Bis wann gilt der Fahrplan? · Stichwort notiert: bis Dezember (Absatz 2, erfunden)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Karte mit Wegskizze; die Satzanfänge zu LF3 (S. 5–6) helfen bei den Belegen.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt eine fertige Karte mit Wegskizze; die Satzanfänge zu LF3 (S. 4–5) helfen bei den Belegen.",
       "bruecke": [
         "«Laut Lehrmittel kann … ein Gesetz ändern (S. 171).»",
         "«Bei meinen CHF 900 hiesse das: …»",
@@ -962,7 +962,7 @@
             "satzanfaenge": [
               "«Für CHF 900 leite ich ab: …»"
             ],
-            "produkt": "Wegskizze (S. 9): zwei Zeitmarken (Initiativweg) oder Zeitmarke + S. 171 (Gesetzesweg)."
+            "produkt": "Wegskizze (S. 8): zwei Zeitmarken (Initiativweg) oder Zeitmarke + S. 171 (Gesetzesweg)."
           },
           "loesung": {
             "kern": "Parlament bietet zwei statt vier, Rückzug",
@@ -1090,7 +1090,7 @@
               "«Mir bleibt wichtig …, weil …»",
               "«Ich wähle …; das kostet mich …»"
             ],
-            "produkt": "Entscheid wird zu «Fest» und «Offen», Weg füllt die Wegskizze (S. 9)."
+            "produkt": "Entscheid wird zu «Fest» und «Offen», Weg füllt die Wegskizze (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
@@ -1161,12 +1161,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für das Ansehen der Quelle (S. 5)",
+        "fuer": "für das Ansehen der Quelle (S. 4)",
         "beispiel": [
           "Revisorin (Beispiel) · Kasse stimmt nicht · will Prüfung · 00:35"
         ]
       },
-      "scaffold_90": "Sehen Sie den Anfang der Quelle bis 00:32 gemeinsam an und halten Sie die erste Aussage zusammen fest; das Beispiel auf S. 8 zeigt eine fertige Karte mit Wegskizze.",
+      "scaffold_90": "Sehen Sie den Anfang der Quelle bis 00:32 gemeinsam an und halten Sie die erste Aussage zusammen fest; das Beispiel auf S. 7 zeigt eine fertige Karte mit Wegskizze.",
       "woerter_quelle": [
         {
           "wort": "Initianten",

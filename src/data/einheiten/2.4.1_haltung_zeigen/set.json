@@ -289,11 +289,11 @@
       },
       {
         "label": "02 Haltung und Mittel prüfen",
-        "hint": "Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 3, 7 und 9)? Haltung unklar? Dann «offen»."
+        "hint": "Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 2, 6 und 8)? Haltung unklar? Dann «offen»."
       },
       {
         "label": "03 Urteil und andere Sicht",
-        "hint": "Vorarbeit fürs Urteil, fair wie in Heft B (S. 7 und 9): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt."
+        "hint": "Vorarbeit fürs Urteil, fair wie in Heft B (S. 6 und 8): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt."
       },
       {
         "label": "04 Eigene Empfehlung",
@@ -334,16 +334,16 @@
         "heft": "A",
         "titel": "Mein Plakat – wie deutlich zeige ich meine Haltung?",
         "inhalte": [
-          "Werkkommentar: Haltung, Mittel, Wirkung (S. 9)",
-          "Mittel und wie deutlich: LF1, LF4 (S. 3 und 7)"
+          "Werkkommentar: Haltung, Mittel, Wirkung (S. 8)",
+          "Mittel und wie deutlich: LF1, LF4 (S. 2 und 6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Meine Rezension – klar urteilen und fair bleiben",
         "inhalte": [
-          "Rezension: beschreiben, andere Sicht (S. 9)",
-          "Argument nach 3B, fairer Ton (S. 4 und 7)"
+          "Rezension: beschreiben, andere Sicht (S. 8)",
+          "Argument nach 3B, fairer Ton (S. 3 und 6)"
         ]
       }
     ],

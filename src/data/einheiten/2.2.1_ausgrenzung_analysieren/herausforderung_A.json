@@ -239,23 +239,23 @@
     "schritte": [
       {
         "label": "01 Kette klären",
-        "hint": "Zeichnen Sie auf S. 9 eine Tabelle (5 Spalten, 3 Zeilen). Setzen Sie die Stufen aus LF1 darüber.",
-        "fundstelle": "S. 3"
+        "hint": "Zeichnen Sie auf S. 8 eine Tabelle (5 Spalten, 3 Zeilen). Setzen Sie die Stufen aus LF1 darüber.",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Schema anwenden",
         "hint": "Satz 1 unter der Tabelle: Was gilt nach LF2 privat gesagt und öffentlich gepostet?",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Aussagen einordnen",
         "hint": "Tragen Sie drei Funde aus LF3 ein: Aussage, über wen, Stufe, Wirkung, Zeitmarke.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Grenze festlegen",
         "hint": "Aus LF4: Satz 2 nennt Ihre Grenze, Satz 3 sagt der Person aus dem Freundeskreis, was Sie nächstes Mal tun.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Prüfen",
@@ -381,7 +381,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel (S. 8) und die Satzanfänge auf S. 6 helfen beim Prüfbericht.",
+    "scaffold_90": "Das Beispiel (S. 7) und die Satzanfänge auf S. 5 helfen beim Prüfbericht.",
     "scaffold_100": "Ordnen Sie eine vierte Aussage ein (z. B. aus einer Vertiefung) und zeigen Sie, wo die Kette an ihre Grenze kommt."
   },
   "methoden": [
@@ -582,7 +582,7 @@
   "sk_anker": [
     {
       "sk": 1,
-      "wo": "LF3 a)–c) (S. 5–6): Aussagen von Nebensachen trennen und mit Zeitmarke belegen"
+      "wo": "LF3 a)–c) (S. 4–5): Aussagen von Nebensachen trennen und mit Zeitmarke belegen"
     },
     {
       "sk": 5,
@@ -759,12 +759,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für das zweite Hören (S. 5)",
+        "fuer": "für das zweite Hören (S. 4)",
         "beispiel": [
           "01:20, Hauswart: Saal belegt. Er erklärt so den Wechsel des Raums."
         ]
       },
-      "scaffold_90": "Das Beispiel (S. 8) und die Satzanfänge auf S. 6 helfen beim Prüfbericht.",
+      "scaffold_90": "Das Beispiel (S. 7) und die Satzanfänge auf S. 5 helfen beim Prüfbericht.",
       "woerter_quelle": [
         {
           "wort": "antimuslimisch",

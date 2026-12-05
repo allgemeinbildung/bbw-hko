@@ -265,11 +265,11 @@
     "schritte": [
       {
         "label": "01 Abmachung herausziehen",
-        "hint": "Notieren Sie wie in Heft A (S. 4), was auf dem Wochenzettel abgemacht ist und was diesen Samstag davon abweicht."
+        "hint": "Notieren Sie wie in Heft A (S. 3), was auf dem Wochenzettel abgemacht ist und was diesen Samstag davon abweicht."
       },
       {
         "label": "02 Adressaten und Kanal",
-        "hint": "Wählen Sie wie in Heft B (S. 7) begründet, wem Sie was sagen: im Familienchat oder direkt mit der Schwester?"
+        "hint": "Wählen Sie wie in Heft B (S. 6) begründet, wem Sie was sagen: im Familienchat oder direkt mit der Schwester?"
       },
       {
         "label": "03 Lösungsskizze",
@@ -314,16 +314,16 @@
         "heft": "A",
         "titel": "Übung gestrichen – wie spreche ich es an?",
         "inhalte": [
-          "Abmachung, Beobachtung, Deutung (S. 3)",
-          "Abmachung mit Fundstelle und Einstieg (S. 4)"
+          "Abmachung, Beobachtung, Deutung (S. 2)",
+          "Abmachung mit Fundstelle und Einstieg (S. 3)"
         ]
       },
       {
         "heft": "B",
         "titel": "Kritik im Gruppenkanal – wo stelle ich es richtig?",
         "inhalte": [
-          "Kanal und Empfängerkreis (S. 3)",
-          "Kanalwahl mit Grund und Folge (S. 7)"
+          "Kanal und Empfängerkreis (S. 2)",
+          "Kanalwahl mit Grund und Folge (S. 6)"
         ]
       }
     ],

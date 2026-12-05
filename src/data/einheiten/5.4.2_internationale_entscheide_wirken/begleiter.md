@@ -63,7 +63,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich werde mit Nachrichten ü
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK 6, 9, 11 (SK 12 als adressierte Forderung) | Auswertungsnotiz (A2) · Entscheidungsmemo (A3) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->9<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->11<!--/hko--> | Fachgespräch · Mini Case · Werkschau mit Transfer |
 
-Die Kompetenz 5.4.2 führt den Modus «Produktion mündlich» (Detail: fakten- und meinungsorientiert kommunizieren). Beide Hefte führen ihn am Produkt auf S. 8–10: Heft A mit einer faktenorientierten Erklärung, Heft B mit einer meinungsorientierten Empfehlung. Die Rezeption üben beide Hefte auf S. 5–6, ohne dass sie geführt ist: am Lehrmittel schriftlich, mit Medien audiovisuell am Video. Schriftliche Rezeption und Produktion des KN bereitet der Auftrag vor. Die mündliche Interaktion des Fachgesprächs hat im Auftrag keinen eigenen Platz (die Formel lässt nur zwei Auftragsmodi zu); sie wird in beiden Heften auf S. 7 geübt (Person 1 nennt, Person 2 fragt zurück, dann Rollenwechsel) und in den Rückfragen nach der Erklärung bzw. dem Statement. Von den sechs SK des Themas führen Hefte und KN SK 2, 5, 6, 9 und 11; SK 12 (Partizipation) üben die Lernenden im Auftrag mit dem Memo an die Projektleitung, ohne dass sie formal geführt ist.
+Die Kompetenz 5.4.2 führt den Modus «Produktion mündlich» (Detail: fakten- und meinungsorientiert kommunizieren). Beide Hefte führen ihn am Produkt auf S. 7–9: Heft A mit einer faktenorientierten Erklärung, Heft B mit einer meinungsorientierten Empfehlung. Die Rezeption üben beide Hefte auf S. 4–5, ohne dass sie geführt ist: am Lehrmittel schriftlich, mit Medien audiovisuell am Video. Schriftliche Rezeption und Produktion des KN bereitet der Auftrag vor. Die mündliche Interaktion des Fachgesprächs hat im Auftrag keinen eigenen Platz (die Formel lässt nur zwei Auftragsmodi zu); sie wird in beiden Heften auf S. 6 geübt (Person 1 nennt, Person 2 fragt zurück, dann Rollenwechsel) und in den Rückfragen nach der Erklärung bzw. dem Statement. Von den sechs SK des Themas führen Hefte und KN SK 2, 5, 6, 9 und 11; SK 12 (Partizipation) üben die Lernenden im Auftrag mit dem Memo an die Projektleitung, ohne dass sie formal geführt ist.
 
 ### Bewertung: Note nur im KN
 
@@ -76,7 +76,7 @@ Ausgangspunkt ist die Rubrik des KN: Jedes Heft übt zwei ihrer Kriterien, der A
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen im Heft unter «Woran sehe ich das?» auf S. 8, die Punkteskala auf S. 10.
+Die Indikatoren stehen im Heft unter «Woran sehe ich das?» auf S. 7, die Punkteskala auf S. 9.
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -92,7 +92,7 @@ Heft A übt die Fachkorrektheit an den Rollen (wer beschliesst, wer führt aus, 
 - Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
 > [!coaching] Die höchste Stufe beim wirtschaftlichen Prinzip
-> Für 3 Punkte verlangt das Kriterium im KN, dass die Kette mit einer Bedingung auf einen anderen Fall übertragen wird. Heft A bewertet nur, was sein Produkt verlangt: 3 Punkte gibt es dort, wenn der unsicherste Pfeil eine Bedingung mit «wenn» trägt; 2 Punkte gibt eine verbundene Kette. Die Übertragung auf einen anderen Fall üben die Lernenden am Ast «gilt auch bei …» auf S. 11, im Beispielbild auf S. 8 (Velolampen) und im gemeinsamen Auftrag, dessen Stufen den KN-Wortlaut führen.
+> Für 3 Punkte verlangt das Kriterium im KN, dass die Kette mit einer Bedingung auf einen anderen Fall übertragen wird. Heft A bewertet nur, was sein Produkt verlangt: 3 Punkte gibt es dort, wenn der unsicherste Pfeil eine Bedingung mit «wenn» trägt; 2 Punkte gibt eine verbundene Kette. Die Übertragung auf einen anderen Fall üben die Lernenden am Ast «gilt auch bei …» auf S. 10, im Beispielbild auf S. 7 (Velolampen) und im gemeinsamen Auftrag, dessen Stufen den KN-Wortlaut führen.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Ausserhalb des KN gibt es keine Note. Willst du den Auftrag gewichten, ist das dein eigener Entscheid; der Bogen nennt weder Note noch Gewicht.
@@ -124,12 +124,12 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorsch
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–4 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft A, S. 5–7 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Stichwortzettel, Erklärung, Prüfen, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 8–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft B, S. 1–4 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft B, S. 5–7 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Stichwortkarte, Statement, Prüfen, Abschluss mit Begriffsnetz<!--/hko--> | Heft B, S. 8–12 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–3 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft A, S. 4–6 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Stichwortzettel, Erklärung, Prüfen, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 7–11 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft B, S. 1–3 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft B, S. 4–6 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Stichwortkarte, Statement, Prüfen, Abschluss mit Begriffsnetz<!--/hko--> | Heft B, S. 7–11 |
 | 3 | 1 | Situation lesen, Wirkungskette und Interessencheck anwenden, Auswertungsnotiz | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Entscheidungsmemo schreiben, Selbsteinschätzung | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -140,12 +140,12 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorsch
 
 | Lektion | Seiten | Schwerpunkt |
 |---|---|---|
-| 1 | S. 1–4 | Situation, LF1, LF2 |
-| 2 | S. 5–7 | LF3 mit Lehrmittel oder Video, LF4 zu zweit |
-| 3 | S. 8–10 | Stichwortzettel bzw. Stichwortkarte, Sprechprobe, Vortrag mit Rückfrage, Überarbeitung |
-| 4 | S. 10–12 | Zusatzblatt zur Schreibform (Kap. 3 und 4), Begriffsnetz, Rückblick |
+| 1 | S. 1–3 | Situation, LF1, LF2 |
+| 2 | S. 4–6 | LF3 mit Lehrmittel oder Video, LF4 zu zweit |
+| 3 | S. 7–9 | Stichwortzettel bzw. Stichwortkarte, Sprechprobe, Vortrag mit Rückfrage, Überarbeitung |
+| 4 | S. 9–11 | Zusatzblatt zur Schreibform (Kap. 3 und 4), Begriffsnetz, Rückblick |
 
-Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 11–12 als Hausaufgabe abschliesst.
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 10–11 als Hausaufgabe abschliesst.
 
 > [!hinweis] Wozu der Puffer da ist
 > Ohne Puffer fällt zuerst die Rückmeldung zum Auftrag weg, und gerade sie bereitet auf den KN vor. Verplane ihn darum nicht mit Stoff, sondern für Nachzügler, für einen Ausfall eines Videos oder für ein gestaffeltes Fachgespräch.
@@ -159,36 +159,36 @@ Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 nach Seitenplan Fass
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen (in B mit den zwei Meldungen), «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
+| 1 | Situation | Situation lesen (in B mit den zwei Meldungen), «Meine erste Antwort» | — | S. 1: 5–15 (10) |
 | 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle ansehen | Quelle nur in der Spur mit Medien |  |
-| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 3–4: 15–25 (20) |
+| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 2–3: 15–25 (20) |
 | 4 | Anwenden | LF2: in A drei Stationen ordnen und die vierte ergänzen, in B zwei Meldungen unterscheiden | — |  |
-| 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video zweimal sehen, Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 5–6: 20–30 (25) |
+| 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video zweimal sehen, Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 4–5: 20–30 (25) |
 | 6 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — |  |
-| 7 | Beurteilen | LF4: in A den unsichersten Pfeil mit Bedingung, in B zwei Wege abwägen; zu zweit mit Rückfrage | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
-| 8 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 8–10: 30–60 (45) |
+| 7 | Beurteilen | LF4: in A den unsichersten Pfeil mit Bedingung, in B zwei Wege abwägen; zu zweit mit Rückfrage | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 8 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
 | 9 | Arbeitsfläche | Stichwortzettel (A) bzw. Stichwortkarte (B), Sprechprobe | — |  |
 | 10 | Prüfen und überarbeiten | Vortrag mit Rückfrage, Punkteskala, ein geänderter Satz, Checkliste, Plus | — |  |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 11–12: 15–25 (20) |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 10–11: 15–25 (20) |
 | 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | — |  |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg; die Rückfrage nach der Erklärung und die Schreibform auf dem Zusatzblatt (Kap. 3 und 4) sicherst du dagegen im Produktblock. Bei vier Lektionen vertiefst du Sprechprobe und Überarbeitung, ohne eine Aufgabe zu streichen.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg; die Rückfrage nach der Erklärung und die Schreibform auf dem Zusatzblatt (Kap. 3 und 4) sicherst du dagegen im Produktblock. Bei vier Lektionen vertiefst du Sprechprobe und Überarbeitung, ohne eine Aufgabe zu streichen.
 
 > [!hinweis] Welche Lektion überläuft
-> Mit dem Richtwert gehen drei Lektionen auf: L1 S. 1–4, L2 S. 5–7, L3 S. 8–12. Eng wird L3, weil alle sprechen sollen: Lass in Vierergruppen vortragen (zwei Paare hören einander zu), dann reicht eine halbe Lektion für alle Vorträge.
+> Mit dem Richtwert gehen drei Lektionen auf: L1 S. 1–3, L2 S. 4–6, L3 S. 7–11. Eng wird L3, weil alle sprechen sollen: Lass in Vierergruppen vortragen (zwei Paare hören einander zu), dann reicht eine halbe Lektion für alle Vorträge.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich nur auf S. 5–7, beim Glossar und bei der Stütze.
+Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich nur auf S. 4–6, beim Glossar und bei der Stütze.
 
 ### Was gleich ist, was abweicht
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
 | Situation, Leitfrage, Spannungsfeld | LF3: Lehrmittel-Abschnitt oder Video mit QR-Code |
-| LF1 und LF2 mit Karten | Fragen a) und b) von LF3, Brücke auf S. 6 |
+| LF1 und LF2 mit Karten | Fragen a) und b) von LF3, Brücke auf S. 5 |
 | Produkt, fünf Schritte, Abgaben | LF4: Bezug auf das Lehrmittel oder auf das Video |
-| Feedback-Kriterien und Punkteskala | ohne Medien Denkhilfe auf S. 7 |
+| Feedback-Kriterien und Punkteskala | ohne Medien Denkhilfe auf S. 6 |
 | Begriffsnetz mit Zentrum und drei Ästen | zwei Glossarbegriffe aus LF3 der Spur |
 | Rückblick und Checkliste | Stütze (Satzanfänge zu LF3, Wörter zur Quelle) |
 
@@ -200,7 +200,7 @@ Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spu
 | LF3, Spur mit Medien | Video SRF Schweiz aktuell, 03:10–06:10: a) Vorhaben und geprüfte Reaktion des Betriebs mit Zeitmarke, b) Vergleich mit dem Heftfall | Video SRF Tagesschau, 00:00–03:30: a) was beide Seiten wollten und was offen war, b) wer im Saftfall Öffnung oder Schutz braucht |
 | LF4, Pol-Typ ohne Medien | Modell aus dem Lehrmittel gegen den eigenen Fall | Position gegen Gegenposition |
 | LF4, Pol-Typ mit Medien | Lehrmittel gegen Quelle | Position gegen Gegenposition, mit Beleg aus dem Video |
-| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe «Reaktion · Folge · Bedingung» · mit: keine Vertiefung | ohne: Denkhilfe «Weg · Vorteil · Grenze» · mit: keine Vertiefung |
+| Kasten (Denkhilfe S. 6 · Vertiefung S. 11) | ohne: Denkhilfe «Reaktion · Folge · Bedingung» · mit: keine Vertiefung | ohne: Denkhilfe «Weg · Vorteil · Grenze» · mit: keine Vertiefung |
 | Karte zu LF3 | ohne: SQ3R (Lesen mit Fragen); mit: Stichwortnotizen, weil beim Sehen nur Schlüsselwörter Platz haben | ebenso |
 | Karte zu LF4 | 3B-Schema (Behauptung, Grund, Beispiel) für Pfeil und Bedingung | «Eine Diskussion führen» für Einwand, Rückfrage und Antwort |
 
@@ -208,15 +208,15 @@ Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwe
 
 ### Spur ohne Medien
 
-- LF3: Kasten «Lehrmittel-Abschnitt» auf S. 5 mit Kapitel, Seite und Thema; a) aus diesen Seiten, b) am eigenen Fall, c) mit der Brücke auf S. 6.
-- LF4: zwei Wege ohne Medium; die Denkhilfe auf S. 7 ordnet sie in Fundzeilen.
+- LF3: Kasten «Lehrmittel-Abschnitt» auf S. 4 mit Kapitel, Seite und Thema; a) aus diesen Seiten, b) am eigenen Fall, c) mit der Brücke auf S. 5.
+- LF4: zwei Wege ohne Medium; die Denkhilfe auf S. 6 ordnet sie in Fundzeilen.
 - Die Spur ist Differenzierung, kein Notbehelf: Sie verbindet den Fall direkt mit dem Wirtschaftsmodell bzw. mit der Interessenvertretung im Lehrmittel.
 
 ### Spur mit Medien
 
-- LF3: Video mit QR-Code, Auftrag, Wörter zur Quelle und a) auf S. 5, b) und c) auf S. 6.
+- LF3: Video mit QR-Code, Auftrag, Wörter zur Quelle und a) auf S. 4, b) und c) auf S. 5.
 - LF4: In A verbindet die Frage das Modell aus Kap. 11.2 mit der Reaktion im Video, in B stützt eine Zeitmarke die Empfehlung.
-- S. 12: Es gibt keine Vertiefung; der Rückblick hat dafür mehr Platz.
+- S. 11: Es gibt keine Vertiefung; der Rückblick hat dafür mehr Platz.
 
 ### Welche Spur wann
 
@@ -265,43 +265,43 @@ Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwe
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Meine Wirkungserklärung: Stichwortzettel<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 9 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 8 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Rollen klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Aus LF1: Schreiben Sie oben auf S. 9, wer den Zoll beschliesst, wer ausführt und wer einführt.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Rollen klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Aus LF1: Schreiben Sie oben auf S. 8, wer den Zoll beschliesst, wer ausführt und wer einführt.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Kette ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Aus LF2: Notieren Sie die vier Stationen untereinander, je mit einem «weil».<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Beleg einbauen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Aus LF3: Setzen Sie Ihre Antworten a) bis c) mit Fundstelle neben eine Station.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Bedingung nennen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Aus LF4: Schreiben Sie zum unsichersten Pfeil die Bedingung und den anderen Weg.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Erklären und verbessern<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Erklären Sie frei, etwa 75 Sekunden. Die zuhörende Person fragt zurück; Sie antworten und ändern auf S. 10 einen Satz.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Erklären und verbessern<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Erklären Sie frei, etwa 75 Sekunden. Die zuhörende Person fragt zurück; Sie antworten und ändern auf S. 9 einen Satz.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Stichwortzettel (S. 9): Rollen, vier Stationen, Fundstelle, Bedingung
+- Stichwortzettel (S. 8): Rollen, vier Stationen, Fundstelle, Bedingung
 - Mündliche Erklärung, etwa 75 Sekunden, frei gesprochen
-- Rückfrage, Ihre Antwort und der geänderte Satz (S. 10)
+- Rückfrage, Ihre Antwort und der geänderte Satz (S. 9)
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und schreiben ihre erste Antwort spontan. Frage nach dem Lesen: «Wer hat den Zoll beschlossen, und wer spürt ihn zuerst?» «Meine erste Antwort» kommt auf S. 12 zurück.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und schreiben ihre erste Antwort spontan. Frage nach dem Lesen: «Wer hat den Zoll beschlossen, und wer spürt ihn zuerst?» «Meine erste Antwort» kommt auf S. 11 zurück.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt Handelsschranke, Ausfuhr und Einfuhr und die Rollen im Fall (Kap. 11.2, S. 273 und 275). Die Wörterbox erklärt «Lieferpreis», «Einfuhrland» und «Berufsbildnerin»; die Karte «Einen Begriff erklären» hilft. Wichtig: Der Zoll fällt bei der Einfuhr an, also beim Händler im Einfuhrland; der Betrieb in der Schweiz spürt ihn über Bestellung und Preis.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Handelsschranke, Ausfuhr und Einfuhr und die Rollen im Fall (Kap. 11.2, S. 273 und 275). Die Wörterbox erklärt «Lieferpreis», «Einfuhrland» und «Berufsbildnerin»; die Karte «Einen Begriff erklären» hilft. Wichtig: Der Zoll fällt bei der Einfuhr an, also beim Händler im Einfuhrland; der Betrieb in der Schweiz spürt ihn über Bestellung und Preis.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 gibt drei Stationen in falscher Reihenfolge vor; die Lernenden ordnen sie, ergänzen die vierte («Einfuhr wird teurer») und begründen jeden Pfeil mit «weil», den ersten mit der Handelsschranke (Kap. 11.2, S. 273). Die Karte «3B-Schema» zeigt, wie aus einem Pfeil eine Behauptung mit Grund und Beispiel wird.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 gibt drei Stationen in falscher Reihenfolge vor; die Lernenden ordnen sie, ergänzen die vierte («Einfuhr wird teurer») und begründen jeden Pfeil mit «weil», den ersten mit der Handelsschranke (Kap. 11.2, S. 273). Die Karte «3B-Schema» zeigt, wie aus einem Pfeil eine Behauptung mit Grund und Beispiel wird.
 
 > [!coaching] Jeder Pfeil braucht eine handelnde Person
 > Frage bei jedem Pfeil: «Wer entscheidet hier etwas?» Der Zoll bewirkt nichts von selbst; der Händler entscheidet über die Bestellung, der Betrieb über Preis und Planung. So wird sichtbar, dass die Folge für die eigene Arbeit nicht feststeht.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 11.2, S. 273–274. a) verlangt, was den Handel wachsen liess (Abbau von Handelsschranken, gesenkte Zölle) und welche Folgen das Lehrmittel nennt (Arbeitsteilung, Verlust von Arbeitsplätzen durch Auslagerung, Druck auf kleinere Unternehmen und auf die Löhne schlecht ausgebildeter Arbeitskräfte). b) prüft, welcher Pfeil der Kette dadurch gestützt wird. Das Lehrmittel beschreibt den Abbau von Schranken; dass eine neue Schranke den Handel bremsen kann, ist eine Deutung, die die Lernenden selbst ziehen. Rezeptionskarte ist SQ3R, weil die Lesefrage vor dem Lesen das Auswählen weniger Funde vorbereitet.
 - *Spur mit Medien:* Video, 180 Sekunden, ab 03:10. a) fragt nach dem Vorhaben des Betriebs (Verkauf über eine grosse US-Warenhauskette nach langer Vorbereitung) und nach der geprüften Reaktion (Lieferung über ein EU-Land, noch in Abklärung). b) vergleicht mit dem Heftfall. Die Wörterbox erklärt «abwälzen», «Abklärung» und «Detailhändler». Die Karte «Stichwortnotizen» hilft beim Mitschreiben.
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 fragt nach dem unsichersten Pfeil und vergleicht die zwei Wege des Betriebs: Lieferpreis senken (Bestellung bleibt eher, Ertrag je Stück sinkt) oder weniger verkaufen (Planung ändert sich). Danach nennt Person 1 Pfeil und Beleg, Person 2 fragt nach einer fehlenden Bedingung und sagt, ob sie den Pfeil nachvollziehen kann; dann tauschen sie. Im Heft steht der Ablauf bei den Hilfen als «Zu zweit …».
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 fragt nach dem unsichersten Pfeil und vergleicht die zwei Wege des Betriebs: Lieferpreis senken (Bestellung bleibt eher, Ertrag je Stück sinkt) oder weniger verkaufen (Planung ändert sich). Danach nennt Person 1 Pfeil und Beleg, Person 2 fragt nach einer fehlenden Bedingung und sagt, ob sie den Pfeil nachvollziehen kann; dann tauschen sie. Im Heft steht der Ablauf bei den Hilfen als «Zu zweit …».
 
 - *Spur ohne Medien:* Modell aus dem Lehrmittel gegen den eigenen Fall; die Denkhilfe hat die Etiketten «Reaktion», «Folge», «Bedingung».
 - *Spur mit Medien:* Lehrmittel gegen Quelle: Das Modell sagt, dass Schranken Handel bremsen; der Betrieb im Video sucht einen anderen Weg. Es gibt keine Vertiefung.
@@ -309,18 +309,18 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Bedingung statt Prognose
 > Eine gute Antwort sagt nicht, was sicher passiert, sondern unter welcher Bedingung eine Folge eintritt: «Weniger Produktion folgt nur, wenn der Betrieb den Preis nicht senkt.» Achte darauf, dass Person 2 wirklich nach der Bedingung fragt und nicht nur zustimmt.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Stichwortzettel zu Velolampen mit vier Stationen, Bedingung und Beleg und dazu den Einstieg der Erklärung («So beginne ich»): die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Stichwortzettel zu Velolampen mit vier Stationen, Bedingung und Beleg und dazu den Einstieg der Erklärung («So beginne ich»): die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Stichwortzettel: Rollen, vier Stationen mit «weil», eine Fundstelle, der unsicherste Pfeil mit Bedingung. Die Karte «Statement» gibt den Aufbau: Einstieg mit einer Frage, Hauptteil mit den Stationen, Schluss mit der Bedingung (Kap. 16.2, S. 368). Die Erklärung dauert etwa 75 Sekunden; lass sie einmal halblaut proben.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht der Stichwortzettel: Rollen, vier Stationen mit «weil», eine Fundstelle, der unsicherste Pfeil mit Bedingung. Die Karte «Statement» gibt den Aufbau: Einstieg mit einer Frage, Hauptteil mit den Stationen, Schluss mit der Bedingung (Kap. 16.2, S. 368). Die Erklärung dauert etwa 75 Sekunden; lass sie einmal halblaut proben.
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Lernenden erklären frei einer zweiten Person. Diese stellt eine Rückfrage und sagt, welcher Pfeil unklar blieb; die erklärende Person antwortet und ändert danach einen Satz auf dem Zettel. Dann Punkteskala mit den zwei Kriterien, Checkliste und Plus.
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Die Lernenden erklären frei einer zweiten Person. Diese stellt eine Rückfrage und sagt, welcher Pfeil unklar blieb; die erklärende Person antwortet und ändert danach einen Satz auf dem Zettel. Dann Punkteskala mit den zwei Kriterien, Checkliste und Plus.
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die neun Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Die Lernenden verbinden die neun Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Wirkung in vier Stationen», «Eine Folge mit Bedingung erklären» und «Mir noch unklar». Stelle im Plenum die Grenzfrage: «Wann reisst ein Pfeil, obwohl der Entscheid gilt?»
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Wirkung in vier Stationen», «Eine Folge mit Bedingung erklären» und «Mir noch unklar». Stelle im Plenum die Grenzfrage: «Wann reisst ein Pfeil, obwohl der Entscheid gilt?»
 
-> [!coaching] Zusatzblatt: Kurzfall in vier Aufgaben (Plus auf S. 10, freiwillig, nicht benotet)
-> Das Plus auf S. 10 verweist auf einen Kurzfall auf einem separaten Blatt. Er übt die Schreibform des Mini Case (vier kurze Fallaufgaben), die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt). Wählst du für die Klasse den Mini Case als KN-Form, mach das Blatt für alle verbindlich (Lektion 4 oder Hausaufgabe); sonst bleibt es freiwillig.
+> [!coaching] Zusatzblatt: Kurzfall in vier Aufgaben (Plus auf S. 9, freiwillig, nicht benotet)
+> Das Plus auf S. 9 verweist auf einen Kurzfall auf einem separaten Blatt. Er übt die Schreibform des Mini Case (vier kurze Fallaufgaben), die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt). Wählst du für die Klasse den Mini Case als KN-Form, mach das Blatt für alle verbindlich (Lektion 4 oder Hausaufgabe); sonst bleibt es freiwillig.
 >
 > **Fallinfos (auf das Blatt schreiben):** «Im Zielland gilt neu für Einfuhren von Arbeitskleidung eine zusätzliche Sichtprüfung an der Grenze. Der Händler, der die Arbeitskleidung unseres Betriebs verkauft, will deshalb seltener bestellen. Eine kürzere Prüfung für bekannte Lieferanten wird erst diskutiert.»
 >
@@ -393,7 +393,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein Stichwortzettel mit Rollen, vier Stationen, einer Fundstelle und einer Bedingung und eine freie Erklärung mit Rückfrage; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** der Kurzfall auf dem Zusatzblatt (Plus auf S. 10).
+> **80 % (alle):** ein Stichwortzettel mit Rollen, vier Stationen, einer Fundstelle und einer Bedingung und eine freie Erklärung mit Rückfrage; als Stütze das Beispielbild auf S. 7 und die Satzanfänge zu LF3 auf S. 4–5. **100 % (Vertiefung):** der Kurzfall auf dem Zusatzblatt (Plus auf S. 9).
 
 ## 4. Herausforderung B — Interessen abwägen und Empfehlung begründen
 
@@ -422,49 +422,49 @@ Die fünf Schritte auf S. 8:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Empfehlung: Stichwortkarte<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie geben der Filialleiterin in etwa 90 Sekunden frei eine Empfehlung zum Saftsortiment. Auf S. 9 steht Ihre Stichwortkarte: oben die Beteiligten, darunter zwei Interessen mit je einer Folge, was schon gilt und was offen ist, Ihre Empfehlung mit Ihrem Vorrang, ein Einwand und eine Bedingung. Aufbau wie beim Statement: Einstieg mit der Ausgangslage, Hauptteil mit Grund und Einwand, Schluss mit der Empfehlung. Eine zweite Person vertritt das andere Interesse und fragt zurück. Danach ändern Sie einen Satz.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie geben der Filialleiterin in etwa 90 Sekunden frei eine Empfehlung zum Saftsortiment. Auf S. 8 steht Ihre Stichwortkarte: oben die Beteiligten, darunter zwei Interessen mit je einer Folge, was schon gilt und was offen ist, Ihre Empfehlung mit Ihrem Vorrang, ein Einwand und eine Bedingung. Aufbau wie beim Statement: Einstieg mit der Ausgangslage, Hauptteil mit Grund und Einwand, Schluss mit der Empfehlung. Eine zweite Person vertritt das andere Interesse und fragt zurück. Danach ändern Sie einen Satz.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die fünf Schritte auf S. 7:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Beteiligte klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: Notieren Sie oben auf S. 9 die Beteiligten und je ihr Interesse in Stichworten.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Beteiligte klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: Notieren Sie oben auf S. 8 die Beteiligten und je ihr Interesse in Stichworten.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Geltung prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: Halten Sie fest, was im Fall schon gilt und was erst angekündigt ist.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Interessen belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3: Setzen Sie Ihren Vergleich aus a) bis c) mit Fundstelle und der offenen Frage auf die Karte.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Empfehlung wählen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: Schreiben Sie Empfehlung, Vorrang, einen Einwand mit Folge und eine Bedingung auf die Karte.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Statement halten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie frei, etwa 90 Sekunden. Die zuhörende Person vertritt die Gegenseite und fragt zurück; Sie ändern auf S. 10 einen Satz.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Statement halten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie frei, etwa 90 Sekunden. Die zuhörende Person vertritt die Gegenseite und fragt zurück; Sie ändern auf S. 9 einen Satz.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Stichwortkarte (S. 9): zwei Interessen, Folgen, Empfehlung, Bedingung
+- Stichwortkarte (S. 8): zwei Interessen, Folgen, Empfehlung, Bedingung
 - Statement, etwa 90 Sekunden, frei gesprochen
-- Rückfrage, Ihre Antwort und der geänderte Satz (S. 10)
+- Rückfrage, Ihre Antwort und der geänderte Satz (S. 9)
 <!--/hko-->
 
 ### Rollenkarten
 
-- **Wann verteilen:** vor Schritt 05 (S. 8), wenn die Stichwortkarte (Schritt 04) steht — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** vor Schritt 05 (S. 7), wenn die Stichwortkarte (Schritt 04) steht — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
 - **Drei Karten:** «Empfehlende Person», «Gegenseite: Mosterei» und «Gegenseite: Kundschaft». Person 1 liest «Empfehlende Person»; Person 2 nimmt die Gegenseite, die dem Vorrang von Person 1 widerspricht. Jede Person liest nur ihre Karte. Nach dem ersten Durchgang tauschen beide Karte und Rolle.
 - **Beobachten:** Fragt die Gegenseite nach der Folge für ihre Seite, statt nur zu widersprechen? Nimmt die empfehlende Person den Einwand auf und ergänzt ihre Bedingung? Die Karten nennen weder einen Vorrang noch eine Lösung für den Laden; den Mittelweg finden die beiden im Gespräch.
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit den zwei Meldungen und schreiben ihre erste Antwort spontan. Lass die Meldungen laut lesen und frage noch nicht nach dem Unterschied; den klärt LF2.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit den zwei Meldungen und schreiben ihre erste Antwort spontan. Lass die Meldungen laut lesen und frage noch nicht nach dem Unterschied; den klärt LF2.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
+**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt «Interesse» (Kap. 6.6, S. 172) und «Verband» (S. 177) und trennt im Fall, wer entscheidet (Regierungen über Abgaben, Laden übers Sortiment) und wer betroffen ist (Kundschaft, Mosterei). Die Wörterbox erklärt «erwägen», «Einfuhrabgabe» und «Mosterei».
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt «Interesse» (Kap. 6.6, S. 172) und «Verband» (S. 177) und trennt im Fall, wer entscheidet (Regierungen über Abgaben, Laden übers Sortiment) und wer betroffen ist (Kundschaft, Mosterei). Die Wörterbox erklärt «erwägen», «Einfuhrabgabe» und «Mosterei».
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 unterscheidet die zwei Meldungen. Die Aufgabe ist aus den zwei Meldungen auf S. 1 lösbar. Kap. 11.1, S. 267 dient nur als Beispiel dafür, dass ein Abkommen Konkretes regelt (etwa gegenseitig anerkannte Zulassungsprüfungen); die Lernenden sehen, dass eine Regel Ware, Geltung und Zeitpunkt nennt. Die Karte «Akteurskarte» hilft, Entscheidende und Betroffene zu trennen.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 unterscheidet die zwei Meldungen. Die Aufgabe ist aus den zwei Meldungen auf S. 1 lösbar. Kap. 11.1, S. 267 dient nur als Beispiel dafür, dass ein Abkommen Konkretes regelt (etwa gegenseitig anerkannte Zulassungsprüfungen); die Lernenden sehen, dass eine Regel Ware, Geltung und Zeitpunkt nennt. Die Karte «Akteurskarte» hilft, Entscheidende und Betroffene zu trennen.
 
 > [!coaching] Absicht ist nicht Regel
 > Frage bei jeder Meldung: «Muss sich heute jemand daran halten? Für welche Ware? Ab wann?» Meldung 1 beantwortet keine dieser Fragen. Das ist der Kern der Unterscheidung, die auch der KN verlangt.
 
-**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).**
 
 - *Spur ohne Medien:* Kap. 6.6, S. 177–179. a) verlangt, wen Verbände der Landwirtschaft und der Konsumenten vertreten (S. 177) und auf welchen Wegen Verbände Einfluss nehmen (Vernehmlassung, Initiativen und Referenden, Parolen, Lobby; S. 179). b) überträgt auf die Anliegen von Kundschaft und Mosterei. Das Lehrmittel nennt Gruppen und Wege; die Anliegen im Quartier stehen nur im Fall auf S. 1 (Kundschaft: Auswahl, tiefere Preise; Mosterei: Bestellungen). Rezeptionskarte ist SQ3R.
 - *Spur mit Medien:* Video, 210 Sekunden, ab 00:00. a) fragt, was die Schweiz (stabiler Zugang zum US-Markt) und die USA (Öffnung des Schweizer Markts für Industrieprodukte, Fisch, Kontingente für Fleisch) wollten und was offen war (nur Absichtserklärung, Details unbekannt). b) überträgt auf den Saftfall. Die Wörterbox erklärt «Zugeständnis», «Kontingent» und «Durchbruch». Die Karte «Stichwortnotizen» hilft beim Mitschreiben.
 
-**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: die Auswahl rasch erweitern oder die regionalen Säfte vorerst im gleichen Umfang führen. Person 1 empfiehlt und nennt ihren Vorrang, Person 2 vertritt das andere Interesse, fragt nach der Folge für eine Betroffene und prüft die Antwort an Fall oder Fund; dann tauschen sie. Die Karte «Eine Diskussion führen» gibt die Regeln für Einwand und Rückfrage.
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: die Auswahl rasch erweitern oder die regionalen Säfte vorerst im gleichen Umfang führen. Person 1 empfiehlt und nennt ihren Vorrang, Person 2 vertritt das andere Interesse, fragt nach der Folge für eine Betroffene und prüft die Antwort an Fall oder Fund; dann tauschen sie. Die Karte «Eine Diskussion führen» gibt die Regeln für Einwand und Rückfrage.
 
 - *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe hat die Etiketten «Weg», «Vorteil», «Grenze».
 - *Spur mit Medien:* Position gegen Gegenposition, mit einer Zeitmarke aus LF3; es gibt keine Vertiefung.
@@ -472,18 +472,18 @@ Die fünf Schritte auf S. 8:
 > [!coaching] Beide Wege sind begründbar
 > Ein kleines Testangebot bei überprüfbarer Nachfrage ist ebenso tragfähig wie regionale Planung, solange die Senkung für Apfelsaft nur angekündigt ist. Gelungen ist eine Empfehlung, die den eigenen Vorrang offen sagt und eine Bedingung nennt. Schwach ist eine Empfehlung, die das andere Interesse nicht erwähnt.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt eine Stichwortkarte zur Frage, ob ein Laden mehr Pasta aus dem Ausland führen soll, dazu den Einstieg des Statements («So beginne ich»): die Form, nicht die Lösung.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt eine Stichwortkarte zur Frage, ob ein Laden mehr Pasta aus dem Ausland führen soll, dazu den Einstieg des Statements («So beginne ich»): die Form, nicht die Lösung.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Stichwortkarte: Beteiligte, zwei Interessen mit je einer Folge, was gilt und was offen ist, Empfehlung, Vorrang, Einwand, Bedingung. Die Karte «Statement» gibt den Aufbau (Kap. 16.2, S. 368): Ausgangslage, Grund und Einwand, Empfehlung als Schluss.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die Stichwortkarte: Beteiligte, zwei Interessen mit je einer Folge, was gilt und was offen ist, Empfehlung, Vorrang, Einwand, Bedingung. Die Karte «Statement» gibt den Aufbau (Kap. 16.2, S. 368): Ausgangslage, Grund und Einwand, Empfehlung als Schluss.
 
-**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Das Statement dauert etwa 90 Sekunden und richtet sich an die Filialleiterin. Die zuhörende Person vertritt die Gegenseite und stellt eine Rückfrage; danach prüft sie, ob Grund, Einwand und Bedingung hörbar waren. Die sprechende Person ändert einen Satz. Dann Punkteskala, Checkliste und Plus.
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Das Statement dauert etwa 90 Sekunden und richtet sich an die Filialleiterin. Die zuhörende Person vertritt die Gegenseite und stellt eine Rückfrage; danach prüft sie, ob Grund, Einwand und Bedingung hörbar waren. Die sprechende Person ändert einen Satz. Dann Punkteskala, Checkliste und Plus.
 
-**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die sieben Begriffe, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Die WTO kommt im Heft nicht vor; wenn eine Klasse fragt, wer Handelsstreitigkeiten zwischen Ländern regelt, nutze den Hintergrund in Kap. 5.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Die Lernenden verbinden die sieben Begriffe, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Die WTO kommt im Heft nicht vor; wenn eine Klasse fragt, wer Handelsstreitigkeiten zwischen Ländern regelt, nutze den Hintergrund in Kap. 5.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Zwei Interessen mit ihren Folgen», «Eine Empfehlung mit Bedingung» und «Mir noch unklar». Grenzfrage im Plenum: «Wann gewinnt eine Ankündigung praktische Wirkung?»
+**S. 12 — Rückblick (Block S. 10–11).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Zwei Interessen mit ihren Folgen», «Eine Empfehlung mit Bedingung» und «Mir noch unklar». Grenzfrage im Plenum: «Wann gewinnt eine Ankündigung praktische Wirkung?»
 
-> [!coaching] Zusatzblatt: Werkwahl und Reflexion (Plus auf S. 10, freiwillig, nicht benotet)
-> Das Plus auf S. 10 verweist auf eine Schreibübung auf einem separaten Blatt. Sie übt die Form der Werkschau, die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt). Wählst du für die Klasse die Werkschau als KN-Form, mach das Blatt für alle verbindlich (Lektion 4 oder Hausaufgabe); sonst bleibt es freiwillig.
+> [!coaching] Zusatzblatt: Werkwahl und Reflexion (Plus auf S. 9, freiwillig, nicht benotet)
+> Das Plus auf S. 9 verweist auf eine Schreibübung auf einem separaten Blatt. Sie übt die Form der Werkschau, die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt). Wählst du für die Klasse die Werkschau als KN-Form, mach das Blatt für alle verbindlich (Lektion 4 oder Hausaufgabe); sonst bleibt es freiwillig.
 >
 > **Auftrag:** Zuerst 2–3 Sätze: Welches der zwei Heftprodukte (Stichwortzettel aus Heft A oder Stichwortkarte aus Heft B) zeigt Ihr Können besser, und warum? Dann 200–250 Wörter zu dieser Ausgangslage: «Tiefere Einfuhrabgaben für Reis ermöglichen dem Lädeli im Quartier ein breiteres Sortiment. Ob es die Ersparnis an die Kundschaft weitergibt, entscheidet es selbst.» Formulieren Sie das Prinzip in einem Satz, übertragen Sie es auf den Reis (mindestens zwei Betroffene) und erklären Sie, wann die erwartete Wirkung ausbleibt.
 >
@@ -554,7 +554,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** eine Stichwortkarte mit zwei Interessen, Folgen, Empfehlung, Vorrang, Einwand und Bedingung und ein freies Statement mit Rückfrage; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** Werkwahl und Reflexion auf dem Zusatzblatt (Plus auf S. 10).
+> **80 % (alle):** eine Stichwortkarte mit zwei Interessen, Folgen, Empfehlung, Vorrang, Einwand und Bedingung und ein freies Statement mit Rückfrage; als Stütze das Beispielbild auf S. 7 und die Satzanfänge zu LF3 auf S. 4–5. **100 % (Vertiefung):** Werkwahl und Reflexion auf dem Zusatzblatt (Plus auf S. 9).
 
 ## 5. Quellen-Stand
 
@@ -583,7 +583,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand. 
 > Die Welthandelsorganisation WTO hat das Ziel eines freien Welthandels mit fairen Spielregeln und ist für die Streitschlichtung bei Handelskonflikten zuständig (Kap. 11.1, S. 271). Mitglieder können Handelsstreitigkeiten in einem geregelten Verfahren behandeln lassen; daneben stützen sich die Schweizer Handelsbeziehungen auf bilaterale Abkommen (SECO). Nutze das, wenn eine Klasse in Heft B fragt, wer Regeln zwischen Ländern durchsetzt; im Heft steht es nicht.
 
 > [!warnung] Wenn der Zollfall ausgetauscht wird
-> Der Zollfall ist volatil. Die Hefte sind so gebaut, dass S. 1–4 und S. 7–12 an den erfundenen Fällen hängen und nur die Spur mit Medien den realen Fall zeigt. Wird ein Video ersetzt, ändern sich: Quellenkarte und Ausschnitt, Zeitmarken in Auftrag und Lösung, Wörter zur Quelle, LF3 a) und b) mit Lösung, die Zeitmarken in LF4 und in den Stimmen zu LF4, die zwei Glossarbegriffe der Spur und dieser Abschnitt. Gleich bleiben müssen der Ertrag: in A eine belegte Reaktion eines Betriebs, in B ein belegter Interessenvergleich mit offener Frage.
+> Der Zollfall ist volatil. Die Hefte sind so gebaut, dass S. 1–3 und S. 6–11 an den erfundenen Fällen hängen und nur die Spur mit Medien den realen Fall zeigt. Wird ein Video ersetzt, ändern sich: Quellenkarte und Ausschnitt, Zeitmarken in Auftrag und Lösung, Wörter zur Quelle, LF3 a) und b) mit Lösung, die Zeitmarken in LF4 und in den Stimmen zu LF4, die zwei Glossarbegriffe der Spur und dieser Abschnitt. Gleich bleiben müssen der Ertrag: in A eine belegte Reaktion eines Betriebs, in B ein belegter Interessenvergleich mit offener Frage.
 
 > [!hinweis] Links pflegen
 > Prüfe die Links vor jedem Einsatz der Spur mit Medien und halbjährlich. Fällt eine Quelle dauerhaft aus, arbeitet die Klasse in der Spur ohne Medien, bis eine neue Karte vorliegt.
@@ -616,8 +616,8 @@ Der Auftrag ist eine Generalprobe mit Rückmeldung: ein neuer Fall im Lebensbere
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie mit Heft A und Heft B die zwei Mitteilungen aus und empfehlen Sie der Projektleitung schriftlich eine Buchung.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Wirkungskette anwenden<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Verfolgen Sie wie in Heft A (S. 4 und 6), wie die neue Regel bis zu Ihrem Festival wirkt.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Interessen prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Bestimmen Sie wie in Heft B (S. 4 und 7), wer was will und was schon gilt.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Wirkungskette anwenden<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Verfolgen Sie wie in Heft A (S. 3 und 5), wie die neue Regel bis zu Ihrem Festival wirkt.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Interessen prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Bestimmen Sie wie in Heft B (S. 3 und 6), wer was will und was schon gilt.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Mitteilungen auswerten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Notieren Sie auf A2 zwei Angaben aus den Mitteilungen mit Fundstelle und je eine mögliche Folge.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Memo schreiben<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Empfehlen Sie der Projektleitung auf A3 in 5–7 Sätzen eine Buchung mit Grund, Einwand und einer Bedingung.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Selbsteinschätzung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie auf A4 beide Produkte mit den vier Kriterien. Halten Sie Ihre wichtigste Änderung fest.<!--/hko-->
