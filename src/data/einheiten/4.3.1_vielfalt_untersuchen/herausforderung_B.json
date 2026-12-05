@@ -268,7 +268,7 @@
   "handlungsprodukt": {
     "format": "Leserbrief mit Bezug, zwei belegten Argumenten und Forderung",
     "titel": "Mein Leserbrief: Wer soll bleiben dürfen?",
-    "format_detail": "Sie schreiben auf S. 9 einen Leserbrief von 120 bis 150 Wörtern an die Zeitung Ihrer Wohngemeinde, als Antwort auf den Brief aus der Situation. Er hat vier Teile: Titel · Einleitung mit Bezug auf den Brief (ein bis zwei Sätze) · zwei Argumente, je in drei Sätzen: Behauptung, Begründung, Beleg · Schluss in drei Sätzen: was für die andere Haltung spricht (der Einwand), Ihre Antwort darauf, Ihre Forderung in Ich-Form. Einwand und Antwort gehören zum Schluss; sie sind kein drittes Argument. Ein Beleg ist eine Zahl oder eine Regel. Beleg 1 kommt aus LF3 c) (S. 6), Beleg 2 aus LF3 oder aus LF1 und LF2. Unterstreichen Sie die zwei Belege im Brief. Unter den Brief schreiben Sie die Liste «Meine Belege»: zu jedem Beleg die Fundstelle, dazu Ihre Wertung in einem Satz («Mir ist wichtig, dass …»). Beispiele nennen Sie ohne Namen und so, dass niemand erkennbar ist; niemand wird abgewertet.",
+    "format_detail": "Sie schreiben auf S. 9 einen Leserbrief von 120 bis 150 Wörtern an die Zeitung auf S. 1, als Antwort auf den dortigen Brief. Er hat vier Teile: Titel · Einleitung mit Bezug auf den Brief (ein bis zwei Sätze) · zwei Argumente, je in drei Sätzen: Behauptung, Begründung, Beleg · Schluss in drei Sätzen: was für die andere Haltung spricht (der Einwand), Ihre Antwort darauf, Ihre Forderung in Ich-Form. Einwand und Antwort gehören zum Schluss; sie sind kein drittes Argument. Ein Beleg ist eine Zahl oder eine Regel. Beleg 1 kommt aus LF3 c) (S. 6), Beleg 2 aus LF3 oder aus LF1 und LF2. Unterstreichen Sie die zwei Belege im Brief. Unter den Brief schreiben Sie die Liste «Meine Belege»: zu jedem Beleg die Fundstelle, dazu Ihre Wertung in einem Satz («Mir ist wichtig, dass …»). Beispiele nennen Sie ohne Namen und so, dass niemand erkennbar ist; niemand wird abgewertet.",
     "beschreibung": "Ich antworte auf den Brief in der Zeitung: Titel, Einleitung, zwei Argumente (Behauptung, Begründung, Beleg), Schluss mit Einwand, Antwort und meiner Forderung. 120 bis 150 Wörter.",
     "schritte": [
       {
@@ -896,7 +896,7 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "2024 (EU/EFTA): Erwerb 89 410 (95 %), Familie 42 433 (51 %), Bildung 17 652 (49 %), Übertritte 11 433 (0 %); Ohne Erw. 4655 (90 %), Übrige 5024 (20 %); Total 170 607 (Def. S. 15).",
+                "text": "Grafik 2024 (EU/EFTA): Erwerb 89 410 (95 %), Familie 42 433 (51 %), Bildung 17 652 (49 %), Übertritte 11 433 (0 %); Ohne Erw. 4655 (90 %), Übrige 5024 (20 %); Total 170 607 (Def. S. 15).",
                 "quelle": "Ersatzquelle, S. 11"
               },
               {
@@ -981,7 +981,7 @@
               "gut_wenn": [
                 "Regel mit Seite: Asylgrund ist laut Lehrmittel nur Verfolgung (Kap. 3.4, S. 114)",
                 "Fall und Grafik: Nachbar vorläufig aufgenommen (S. 114); 2025: 8119 Übertritte (2024: 11 433)",
-                "Zahl begrenzt: Wer übertritt, bleibt offen; «2,4 %» (S. 114) ist Bestandesanteil ohne Jahr",
+                "Zahl begrenzt: Wer übertritt, bleibt offen; laut Lehrmittel ist «2,4 %» (S. 114) ein Bestandesanteil ohne Jahr",
                 "Forderung in Ich-Form, Einwand anerkannt; Rechtsstatus getrennt von Zusammenleben (S. 112: Integration oder Assimilation)"
               ],
               "beispiel_pol_1": "Ich bin für die enge Asylregel: Laut Lehrmittel gilt nur Verfolgung (S. 114), so bleiben Verfolgte gezielt geschützt. Der Nachbar ist vorläufig aufgenommen (S. 114). 2025 zählte die Grafik 8119 Übertritte (Balken; wer das ist, bleibt offen). Gegen meine Wahl spricht: Vorläufig leben erschwert Planung (Überlegung). Getrennt vom Status gilt im Zusammenleben: gemeinsame Regeln einhalten, Eigenes behalten (Integration, S. 112), Respekt von beiden Seiten (Überlegung). Ich fordere: Regel bleibt, niemand zurück in den Krieg.",
