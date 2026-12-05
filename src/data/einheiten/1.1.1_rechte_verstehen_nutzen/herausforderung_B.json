@@ -61,7 +61,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "In der Pause an der Berufsfachschule zeigt mir Noor ihren Einsatzplan für den Laden und fragt mich, was sie tun soll. Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist. Wir sind beide im 1. Lehrjahr. Oben auf dem Plan steht «vorläufig», aber er hängt schon im Pausenraum. Noor fragt: «Soll ich einfach mitmachen oder gleich jemanden um Hilfe bitten?» Ich will ihr helfen, kenne aber nur ihre Schilderung. Rate ich zu schnell, macht sie vielleicht einen Schritt, der nicht nötig ist; sage ich nichts, arbeitet sie womöglich zu lange. Die Pause dauert noch zwanzig Minuten. Bis dahin kläre ich mit ihr, was wir wissen, welche Regel gilt und welchen nächsten Schritt sie selbst wählen kann.",
+  "situation_text": "In der Pause an der Berufsfachschule zeigt mir Noor ihren Einsatzplan für den Laden und fragt mich, was sie tun soll. Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist. Wir sind beide im 1. Lehrjahr. Oben auf dem Plan steht «vorläufig», aber er hängt schon im Pausenraum. Gemacht hat ihn Noors Berufsbildnerin. Noor fragt: «Soll ich einfach mitmachen oder gleich jemanden um Hilfe bitten?» Ich will ihr helfen, kenne aber nur ihre Schilderung. Rate ich zu schnell, macht sie vielleicht einen Schritt, der nicht nötig ist; sage ich nichts, arbeitet sie womöglich zu lange. Die Pause dauert noch zwanzig Minuten. Bis dahin kläre ich mit ihr, was wir wissen, welche Regel gilt und welchen nächsten Schritt sie selbst wählen kann.",
   "zahlen_tabelle": [
     {
       "label": "Alter von Noor",
@@ -199,7 +199,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 1.4 | S. 32 · eigener Fall",
-      "text": "Prüfen Sie Noors Plan in vier kurzen Antworten: Angaben und offene Frage, Regel mit Fundstelle, Folge sowie eine Bitte um Klärung mit Rückfrage.",
+      "text": "Prüfen Sie Noors Plan in vier kurzen Antworten: Angaben und offene Frage, Regel mit Fundstelle, Folge sowie eine Bitte, die Noor an ihre Berufsbildnerin richten könnte, mit Rückfrage.",
       "liefert": "Angaben, Regel, Folge und Bitte",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -234,7 +234,7 @@
           },
           {
             "label": "Bitte",
-            "text": "Etwa: «Gilt der Plan für diesen Tag schon? Bis 18 sind höchstens neun Stunden erlaubt. Könnten wir den Tag anpassen?»"
+            "text": "Etwa an die Berufsbildnerin: «Gilt der Plan für diesen Tag schon? Bis 18 sind höchstens neun Stunden erlaubt. Könnten wir den Tag anpassen?»"
           },
           {
             "label": "Häufiger Fehler",
@@ -261,7 +261,7 @@
       },
       {
         "label": "02 Fall prüfen",
-        "hint": "Übernehmen Sie aus LF2 Angaben, offene Frage, Regel und Folge auf den Interviewbogen.",
+        "hint": "Übernehmen Sie aus LF2 Angaben, offene Frage, Regel, Folge und Noors Bitte an die Berufsbildnerin.",
         "fundstelle": "S. 4"
       },
       {
@@ -271,7 +271,7 @@
       },
       {
         "label": "04 Beratung erproben",
-        "hint": "Zu zweit mit Ihrer Position aus LF4: Die beratende Person fragt nach und spiegelt, die ratsuchende fragt zum Rat zurück. Dann tauschen.",
+        "hint": "Zu zweit mit Ihrer Position aus LF4: Die beratende Person fragt nach und spiegelt, die ratsuchende fragt zurück. Dann tauschen.",
         "fundstelle": "S. 7"
       },
       {
@@ -285,6 +285,40 @@
       "Beratung zu zweit mit Rollenwechsel, Entscheid in einem Satz",
       "Rückmeldung des Gegenübers zu einer Stelle, in einem Satz"
     ],
+    "rollen": [
+      {
+        "rolle": "Beratende Person",
+        "wer_bin_ich": "Sie sind im 1. Lehrjahr an der Berufsfachschule und beraten Noor in der Pause.",
+        "was_weiss_ich": "Noor hat Ihnen ihren Einsatzplan gezeigt und erzählt, was darauf steht. Mehr wissen Sie nicht. Die Pause dauert noch eine Weile.",
+        "was_will_ich": "Sie wollen Noor helfen, ohne ihr den Entscheid abzunehmen. Dazu fragen Sie zuerst nach.",
+        "wann_gebe_ich_nach": "Wenn Noor eine neue Angabe nennt, die Ihren Rat ändert.",
+        "satzanfaenge": [
+          "Du sagst, dass …, richtig?",
+          "Weisst du, ob …?"
+        ],
+        "haltung": "Sie hören zuerst zu, fragen nach und raten erst dann.",
+        "stolpersteine": [
+          "Sie sagen nicht gleich «Das ist verboten».",
+          "Sie entscheiden nicht für Noor."
+        ]
+      },
+      {
+        "rolle": "Ratsuchende Person (Noor)",
+        "wer_bin_ich": "Sie sind Noor, 17, im 1. Lehrjahr und arbeiten im Laden. Ihre Berufsbildnerin hat den Plan gemacht.",
+        "was_weiss_ich": "Auf dem Plan stehen zehn Stunden reine Arbeitszeit an einem Werktag, Pausen extra. Oben steht «vorläufig», er hängt aber schon im Pausenraum. Ob er gilt, wissen Sie nicht.",
+        "was_will_ich": "Sie wollen wissen, ob Sie mitmachen oder Hilfe holen sollen. Entscheiden möchten Sie am Ende selbst.",
+        "wann_gebe_ich_nach": "Wenn der Rat zu Ihrer Lage passt und Sie ihn sich zutrauen.",
+        "satzanfaenge": [
+          "Soll ich …, oder besser …?",
+          "Und wenn …?"
+        ],
+        "haltung": "Sie sind unsicher, aber offen, und sagen ehrlich, was Sie nicht wissen.",
+        "stolpersteine": [
+          "Sie nehmen den ersten Rat nicht einfach an.",
+          "Sie sagen am Schluss, was Sie tun wollen."
+        ]
+      }
+    ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Lina und ihr Fitnessabo",
       "legende": [],
@@ -294,7 +328,7 @@
           "wechsel": [
             {
               "wer": "Ich",
-              "text": "Du sagst, dein Abo läuft weiter, obwohl du gekündigt hast?"
+              "text": "Du sagst, dein Abo läuft trotz Kündigung weiter?"
             },
             {
               "wer": "Lina",
@@ -738,7 +772,7 @@
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus: Handlung, Vorteil, wann sinnvoll.",
-              "Denken Sie an Ihre Rolle: Sie beraten, Noor entscheidet (Kap. 18.1, S. 412)."
+              "Denken Sie an Ihre Rolle: Sie beraten, Noor entscheidet (Folgerung aus S. 1)."
             ],
             "satzanfaenge": [
               "«Sofort Hilfe holen spricht dafür, dass …»",
@@ -754,9 +788,9 @@
                 "Die Regel ist genannt: höchstens neun Stunden pro Tag bis 18 (Kap. 1.4, S. 32); offen bleibt, ob der Plan gilt.",
                 "Eine Position ist in Ich-Form vertreten, der stärkste Einwand genannt und beantwortet.",
                 "Die Folge des Rats für Noor ist genannt (Gespräch, Plan angepasst oder Vertrauensperson).",
-                "Noor entscheidet selbst; die beratende Person bleibt in ihrer Rolle (Kap. 18.1, S. 412)."
+                "Noor entscheidet selbst; die beratende Person bleibt in ihrer Rolle (Folgerung aus S. 1, nicht aus dem Lehrmittel)."
               ],
-              "beispiel_pol_1": "Sofort Unterstützung: «Ich rate Noor, heute noch eine Vertrauensperson einzubeziehen, etwa eine Lehrperson hier an der Schule. Zehn Stunden liegen über der Grenze von neun Stunden, und allein fällt ihr das Gespräch schwer. Der stärkste Einwand: Vielleicht ist der Plan nur vorläufig. Darum bereitet die Vertrauensperson mit ihr zuerst diese Frage vor. Ob sie das will, entscheidet Noor.»",
+              "beispiel_pol_1": "Sofort Unterstützung: «Ich rate Noor, heute noch eine Vertrauensperson einzubeziehen, etwa eine Lehrperson hier an der Schule. Zehn Stunden liegen über der Grenze von neun Stunden, und falls sie sich nicht traut, fällt ihr das Gespräch allein schwer. Der stärkste Einwand: Vielleicht ist der Plan nur vorläufig. Darum bereitet die Vertrauensperson mit ihr zuerst diese Frage vor. Ob sie das will, entscheidet Noor.»",
               "beispiel_pol_2": "Zuerst klären: «Ich rate Noor, zuerst die Berufsbildnerin zu fragen, ob der Plan gilt, und dabei die Grenze von neun Stunden zu nennen. Der Einwand, dass sie allein zu wenig Gewicht hat, stimmt teilweise. Darum vereinbaren wir: Wenn der Plan gilt und sich nichts ändert, holt sie eine Vertrauensperson. So entscheidet Noor selbst und weiss, wie es weitergeht.»",
               "nicht_tragfaehig": "«Geh sofort zum Amt» oder «Mach einfach mit» – ohne Regel, ohne offene Frage und ohne Noors Sicht."
             }
@@ -927,7 +961,7 @@
           "scaffolding": {
             "strategien": [
               "Nutzen Sie Ihren Fund aus LF3: Wann passt welcher Schritt?",
-              "Denken Sie an Ihre Rolle: Sie beraten, Noor entscheidet (Kap. 18.1, S. 412)."
+              "Denken Sie an Ihre Rolle: Sie beraten, Noor entscheidet (Folgerung aus S. 1)."
             ],
             "satzanfaenge": [
               "«Sofort Hilfe holen spricht dafür, dass …»",
@@ -943,9 +977,9 @@
                 "Die Regel ist genannt: höchstens neun Stunden pro Tag bis 18 (Kap. 1.4, S. 32); offen bleibt, ob der Plan gilt.",
                 "Eine Position ist in Ich-Form vertreten, der stärkste Einwand genannt und beantwortet; der Fund aus LF3 ist einbezogen (Reihenfolge, Abs. 9–10).",
                 "Die Folge des Rats für Noor ist genannt (Gespräch, Plan angepasst oder Vertrauensperson).",
-                "Noor entscheidet selbst; die beratende Person bleibt in ihrer Rolle (Kap. 18.1, S. 412)."
+                "Noor entscheidet selbst; die beratende Person bleibt in ihrer Rolle (Folgerung aus S. 1, nicht aus dem Lehrmittel)."
               ],
-              "beispiel_pol_1": "Sofort Unterstützung: «Ich rate Noor, heute noch eine Vertrauensperson einzubeziehen, etwa eine Lehrperson hier an der Schule. Die Fachperson nennt diesen Schritt, wenn das Gespräch allein nichts bringt (Abs. 9), und Noor traut sich kaum. Der stärkste Einwand: Vielleicht ist der Plan nur vorläufig. Darum bereitet die Vertrauensperson mit ihr zuerst diese Frage vor. Ob sie das will, entscheidet Noor.»",
+              "beispiel_pol_1": "Sofort Unterstützung: «Ich rate Noor, heute noch eine Vertrauensperson einzubeziehen, etwa eine Lehrperson hier an der Schule. Die Fachperson nennt diesen Schritt, wenn das Gespräch allein nichts bringt (Abs. 9), und falls Noor sich nicht traut, braucht sie Rückhalt. Der stärkste Einwand: Vielleicht ist der Plan nur vorläufig. Darum bereitet die Vertrauensperson mit ihr zuerst diese Frage vor. Ob sie das will, entscheidet Noor.»",
               "beispiel_pol_2": "Zuerst klären: «Ich rate Noor, zuerst die Berufsbildnerin zu fragen, ob der Plan gilt, und die Grenze von neun Stunden zu nennen – so empfiehlt es auch die Fachperson (Abs. 9). Der Einwand, dass sie allein zu wenig Gewicht hat, stimmt teilweise. Darum vereinbaren wir: Wenn sich nichts ändert, holt sie eine Vertrauensperson. So entscheidet Noor selbst.»",
               "nicht_tragfaehig": "«Geh sofort zur Lehraufsicht» oder «Mach einfach mit» – ohne Regel, ohne offene Frage und ohne Noors Sicht."
             }
