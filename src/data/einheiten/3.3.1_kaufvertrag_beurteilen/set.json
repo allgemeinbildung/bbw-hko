@@ -56,13 +56,15 @@
       "begriff": "Kaufvertrag",
       "definition": "Abmachung: Eine Seite liefert die Ware, die andere zahlt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Beim Kaufvertrag über das Snowboard-Set liefert der Shop die Ware, und die kaufende Person zahlt CHF 590."
     },
     {
       "begriff": "Bestellung",
       "definition": "Verbindliche Erklärung, eine Ware zum genannten Preis zu kaufen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Bestellung des Snowboard-Sets im Onlineshop ist eine Erklärung, die Ware zum genannten Preis zu kaufen."
     },
     {
       "begriff": "Handlungsfähigkeit",
@@ -75,7 +77,8 @@
       "begriff": "Internetkauf",
       "definition": "Kauf im Onlineshop: formfrei, meist ohne Recht auf Rücktritt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Internetkauf des Snowboard-Sets ist formfrei: Die Bestellung per Klick im Onlineshop reicht."
     },
     {
       "begriff": "Widerrufsrecht",
@@ -88,7 +91,8 @@
       "begriff": "anfechtbarer Vertrag",
       "definition": "Vertrag, den man etwa bei Täuschung innert eines Jahres anfechten kann.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Ein anfechtbarer Vertrag gilt zuerst und lässt sich bei Täuschung innert eines Jahres anfechten, zum Beispiel bei falscher Beschreibung des Snowboard-Sets."
     },
     {
       "begriff": "Geschäftsbedingungen",
@@ -116,21 +120,23 @@
       "definition": "Was aus der Regel für den Fall folgt.",
       "herkunft": "lehrmittel",
       "heft": "A",
-      "beispielsatz": "Die Rechtsfolge zeigt, was aus der Regel für das Smartphone folgt, zum Beispiel eine Reparatur oder das Geld zurück."
+      "beispielsatz": "Die Rechtsfolge zeigt, was aus der Regel für den Fall folgt, zum Beispiel ein Gutschein statt des Geldes für das zurückgegebene Snowboard-Set."
     },
     {
       "begriff": "Annahme",
       "definition": "Zustimmung zur Bestellung, etwa durch Versand.",
       "herkunft": "lehrmittel",
       "heft": "A",
-      "spur": "ohne_medien"
+      "spur": "ohne_medien",
+      "beispielsatz": "Die Annahme der Bestellung kann zum Beispiel durch den Versand des Snowboard-Sets erfolgen."
     },
     {
       "begriff": "Bestellbestätigung",
       "definition": "Pflichtmeldung des Shops: Die Bestellung ist eingegangen.",
       "herkunft": "lehrmittel",
       "heft": "A",
-      "spur": "ohne_medien"
+      "spur": "ohne_medien",
+      "beispielsatz": "Die Bestellbestätigung per E-Mail zeigt, dass die Bestellung des Snowboard-Sets im Shop eingegangen ist."
     },
     {
       "begriff": "Haustürgeschäft",
