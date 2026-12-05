@@ -1,6 +1,6 @@
 ---
 titel: "Begleit-Dokument — Mit KI üben und Antworten prüfen (1.2)"
-untertitel: "Zwei Hefte mit je zwölf Seiten, beide mit Spur ohne Medien und Spur mit Medien, ein gemeinsamer Auftrag und der Kompetenznachweis"
+untertitel: "Zwei Hefte mit je elf Seiten, beide mit Spur ohne Medien und Spur mit Medien, ein gemeinsamer Auftrag und der Kompetenznachweis"
 kompetenz: "1.2 — Ich kann mich gezielt vorbereiten, indem ich eine KI um passende Hilfe bitte, ihre Aussagen prüfe und mein Können selbst zeige."
 autor: "Kernteam 1 — BBW Winterthur"
 stand: "2026-12-04"
@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-122*.json (3 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten Heft A und Heft B mit je zwölf Seiten, jedes in der Spur ohne Medien und in der Spur mit Medien, dazu den Auftragsbogen und am Schluss ein KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten Heft A und Heft B mit je elf Seiten, jedes in der Spur ohne Medien und in der Spur mit Medien, dazu den Auftragsbogen und am Schluss ein KN-Blatt.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen» nur für dich.
 > Hier findest du den Zeitplan als Vorschlag, die Spuren, Hinweise zu jeder Seite, Stolpersteine, den Quellen-Stand, den Auftrag und den Kompetenznachweis.
 > Beide Hefte verlangen ein KI-Werkzeug, das die Lernenden an der Schule nutzen dürfen; das Material für jede Eingabe ist erfunden und steht im Heft.
@@ -38,8 +38,8 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Die KI erklärt es sofort – kann ich es selbst?<!--/hko-->» | 1 | 3–4 | 12 Seiten | Lernziel klären, zwei Eingaben an die KI erproben, Hilfe begrenzen, eigenes Können an einem neuen Beispiel zeigen, Wahl begründen |
-| Heft B «<!--hko:hf_B.titel-->Die KI fasst zusammen – darf ich das weitergeben?<!--/hko-->» | 2 | 3–4 | 12 Seiten | Aussagen einer KI-Merkhilfe herauslösen, an der gültigen Notiz prüfen, gezielt zurückfragen, Prüfnotiz mit Entscheid schreiben |
+| Heft A «<!--hko:hf_A.titel-->Die KI erklärt es sofort – kann ich es selbst?<!--/hko-->» | 1 | 3–4 | 11 Seiten | Lernziel klären, zwei Eingaben an die KI erproben, Hilfe begrenzen, eigenes Können an einem neuen Beispiel zeigen, Wahl begründen |
+| Heft B «<!--hko:hf_B.titel-->Die KI fasst zusammen – darf ich das weitergeben?<!--/hko-->» | 2 | 3–4 | 11 Seiten | Aussagen einer KI-Merkhilfe herauslösen, an der gültigen Notiz prüfen, gezielt zurückfragen, Prüfnotiz mit Entscheid schreiben |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Eine kurze Einführung vorbereiten<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im ÜK: Lernhinweiskarte schreiben, die eigene Wahl mündlich erklären, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -155,22 +155,21 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 10–11 als H
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 nach Seitenplan Fassung 4. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation mit Kursnotiz bzw. Notizen und KI-Merkhilfe lesen, «Meine erste Antwort» | — | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle ansehen | Quelle nur in der Spur mit Medien |  |
-| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2: in A zwei Eingaben an die KI, in B Vergleich mit den Notizen und Rückfrage | — |  |
-| 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video sehen (A) oder Artikel lesen (B), Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | b) am eigenen Fall (in B zu zweit), c) mit der Brücke «Von der Quelle zu mir» | — |  |
-| 7 | Beurteilen | LF4: zwei Wege abwägen und entscheiden; in A mit Rückfrage zu zweit | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 8 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Hinweisdialog mit eigener Erklärung (A) bzw. Prüfnotiz (B) | — |  |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste | — |  |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | — |  |
+| 1 | Situation | Situation mit Kursnotiz bzw. Notizen und KI-Merkhilfe lesen, «Meine erste Antwort», Produkt und Weg durch die Leitfragen, Lehrmittel ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2: in A zwei Eingaben an die KI, in B Vergleich mit den Notizen und Rückfrage | — |  |
+| 4 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video sehen (A) oder Artikel lesen (B), Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | b) am eigenen Fall (in B zu zweit), c) mit der Brücke «Von der Quelle zu mir» | — |  |
+| 6 | Beurteilen | LF4: zwei Wege abwägen und entscheiden; in A mit Rückfrage zu zweit | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Hinweisdialog mit eigener Erklärung (A) bzw. Prüfnotiz (B) | — |  |
+| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste | — |  |
+| 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | — |  |
 
 Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 2–3, weil die zwei Eingaben an die KI Wartezeit am Gerät brauchen, und in Heft B das Produkt mit 200–250 Wörtern.
 
@@ -286,7 +285,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit der Kursnotiz und schreiben ihre erste Antwort spontan. Lass die Kursnotiz laut lesen: Definition, Grenzfall und Beispiel sind der Massstab für alles Weitere. «Meine erste Antwort» kommt auf S. 11 zurück. Hintergrund für dich (Kap. 18.4, S. 420–421, kein Leseauftrag): Hinter jedem Lernziel steht ein Grund, und kleine, konkrete Teilziele mit Erfolgserlebnissen halten die Motivation; darum ist das Lernziel in diesem Heft bewusst klein.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Hinweisdialog mit eigener Erklärung) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel. Das Video der Medien-Spur erscheint erst auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 trennt ein Lernziel, also ein Können, das man beobachten kann, vom Auftrag an die KI. Gute Ziele sind klar und konkret (Kap. 20.3, S. 438); den Stoff mit eigenen Worten erklären ist ein Lerntipp (Kap. 20.6, S. 444). Die Wörterbox erklärt «ins Stocken geraten», «ohne Bildschirm» und «Grenzfall»; die Karte «Einen Begriff erklären» hilft.
 
@@ -444,7 +443,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die zwei Notizen und die Merkhilfe und schreiben ihre erste Antwort. Lass sie zuerst nur sagen, welche Notiz «gilt jetzt» heisst; daran hängt die ganze Prüfung. «Meine erste Antwort» kommt auf S. 11 zurück.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur der Artikel in der Übersicht.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Prüfnotiz zur Merkhilfe) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel. Der Artikel der Medien-Spur erscheint erst auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 trennt Aussage, Quelle und Beleg am eigenen Fall: Eine Notiz kann vorliegen und die Aussage trotzdem nicht stützen. Vor dem Lesen Fragen stellen, ist der zweite Schritt der SQ3R-Methode (Kap. 17.1, S. 380). Die Wörterbox erklärt «Übergabe», «Merkhilfe» und «ausgeliehen».
 

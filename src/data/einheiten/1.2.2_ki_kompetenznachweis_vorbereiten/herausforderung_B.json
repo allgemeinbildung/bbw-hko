@@ -175,15 +175,15 @@
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Lesen Sie zuerst die gültige Notiz. Die alte zeigt, woher ein Fehler stammen kann.",
-          "Prüfen Sie die Antwort auf S. 1 selbst. Die Rückfrage nennt Notiz und Satz."
+          "Lesen Sie zuerst die gültige, dann die alte Notiz.",
+          "Prüfen Sie die Antwort auf S. 1 selbst."
         ],
         "satzanfaenge": [
           "«Aussage (1) stützt …, weil …»",
           "«Aussage (2) widerspricht …»",
           "«In welcher Notiz und welchem Satz steht …?»"
         ],
-        "produkt": "Vergleich und Rückfrage kommen in den Abschnitt «Prüfung» Ihrer Notiz (Schritt 02)."
+        "produkt": "Beides gehört in den Abschnitt «Prüfung» (Schritt 02)."
       },
       "loesung": {
         "kern": "Aussage (1) gestützt, Aussage (2) nicht",
