@@ -1,0 +1,21 @@
+{
+  "id": "q-321.2b-pflicht",
+  "typ": "video",
+  "titel": "Schweiz beim Foodwaste an der Spitze Europas",
+  "herausgeber": "SRF 10 vor 10",
+  "datum": "2024-03-28",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:1ec156a6-6b67-4f7c-aa33-cac296eb5910&subdivisions=false",
+  "urn": "urn:srf:video:1ec156a6-6b67-4f7c-aa33-cac296eb5910",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "00:00",
+    "bis": "03:31"
+  },
+  "dauer_sek": 211,
+  "kurzbeschrieb": "Nachrichtenbeitrag über weggeworfene Lebensmittel in der Schweiz: Gründe, ein Beispiel aus einem Hotel und was Fachleute vorschlagen.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.2b-pflicht/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegen die VTT-Untertitel, auf Segmentzeit umgerechnet. Teil zu Frankreich und Aktionsplan (ab 03:31) gehört nicht zum Ausschnitt.",
+  "konstruiert": false
+}
