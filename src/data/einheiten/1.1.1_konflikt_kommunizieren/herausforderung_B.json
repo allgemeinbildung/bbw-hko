@@ -54,18 +54,18 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. An der Berufsfachschule bereiten wir zu viert eine Präsentation vor und teilen die Folien im Übungswerkzeug der Schule. Gestern Abend schreibt jemand im Gruppenkanal, meine Folien seien immer noch nicht da, dann mache man es halt ohne mich. Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe für die Übung lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich ärgere mich und möchte sofort antworten. Gleichzeitig will ich die Gruppe nicht gegen mich haben. Bevor ich schreibe, kläre ich, was in den Gruppenkanal gehört, was zu zweit, und wie ich sicher bin, dass im Zweierbereich nur wir beide mitlesen.",
+  "situation_text": "Ich bin im 1. Lehrjahr. An der Berufsfachschule bereiten wir zu viert eine Präsentation vor und teilen die Folien im Übungswerkzeug der Schule. Gestern Abend schreibt jemand im Gruppenkanal: «Deine Folien sind immer noch nicht da. Dann halt ohne dich.» Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe für die Übung lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich ärgere mich und möchte sofort antworten. Gleichzeitig will ich die Gruppe nicht gegen mich haben. Bevor ich schreibe, kläre ich, was in den Gruppenkanal gehört, was zu zweit, und wie ich sicher bin, dass im Zweierbereich nur wir beide mitlesen.",
   "zahlen_tabelle": [
     {
-      "label": "Personen im Gruppenkanal",
-      "wert": "4"
+      "label": "Mitglieder im Gruppenkanal",
+      "wert": "4 + Lehrperson"
     },
     {
       "label": "Entwurf im eigenen Ordner seit",
       "wert": "Montag"
     },
     {
-      "label": "Daumen-Zeichen unter der Nachricht",
+      "label": "Daumen-Zeichen darunter",
       "wert": "2"
     },
     {
@@ -87,16 +87,18 @@
       "seiten": "Seite 400-401",
       "fuer_leitfrage": [
         1,
+        2,
         3,
         4
       ]
     },
     {
-      "ref": "Kap. 20.8",
-      "titel": "Recherchieren",
-      "unterueberschrift": "Suche mit Schlüsselbegriffen",
-      "seiten": "Seite 450",
+      "ref": "Kap. 20.7",
+      "titel": "Medienkompetenz",
+      "unterueberschrift": "Missbrauch von Daten",
+      "seiten": "Seite 447",
       "fuer_leitfrage": [
+        1,
         2
       ]
     },
@@ -110,14 +112,14 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie führen einen digitalen Klärungswechsel mit Vermerk: LF1 klärt Kanal, Empfängerkreis und Zugriffsrecht, LF2 prüft den Zugriff im Zweierbereich, LF3 liefert einen Klärungssatz mit Grund, LF4 Ihre Wahl des Kanals.",
+  "leitfragen_intro": "Sie führen einen digitalen Klärungswechsel mit Vermerk: LF1 klärt Kanal, Empfängerkreis und Zugriffsrecht, LF2 wendet sie auf den Gruppenkanal an, LF3 liefert einen Klärungssatz mit Grund, LF4 Ihre Wahl des Kanals.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 17.4 | S. 400-401 · Kap. 20.7 | S. 447 · Schulvorgabe",
-      "text": "Erklären Sie die Begriffe Kanal, Empfängerkreis und Zugriffsrecht. Ordnen Sie mit der Schulvorgabe zu: Welche Information gehört in den Gruppenkanal, welche in den Zweierbereich, und warum?",
+      "knoten_ref": "Kap. 17.4 | S. 400-401 · Kap. 20.7 | S. 447",
+      "text": "Erklären Sie die Begriffe Kanal, Empfängerkreis und Zugriffsrecht. Geben Sie zu jedem Begriff ein Beispiel aus dem Fall.",
       "liefert": "Kanal, Empfängerkreis und Zugriffsrecht",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
@@ -129,9 +131,9 @@
         "satzanfaenge": [
           "«Ein Kanal ist …»",
           "«Zum Empfängerkreis gehört …»",
-          "«In den Gruppenkanal gehört …, weil …»"
+          "«Im Fall ist das …»"
         ],
-        "produkt": "Kanal und Empfängerkreis brauchen Sie für den Vermerk und den Wechsel (S. 9)."
+        "produkt": "Die Kanäle aus dem Fall brauchen Sie für Schritt 01 und den Vermerk (S. 9)."
       },
       "loesung": {
         "kern": "Kanal, Empfängerkreis, Zugriffsrecht am Fall",
@@ -143,7 +145,7 @@
           },
           {
             "label": "Empfängerkreis",
-            "text": "Alle, die eine Nachricht bekommen. Bei CC sehen alle den Verteiler, CC sparsam einsetzen; BCC schützt die Empfänger (S. 401). Übertragen: Im Gruppenkanal lesen alle vier mit.",
+            "text": "Alle, die eine Nachricht bekommen. Bei CC sehen alle den Verteiler, CC sparsam einsetzen; BCC schützt die Empfänger (S. 401). Übertragen: Im Gruppenkanal lesen alle Mitglieder mit.",
             "quelle": "Kap. 17.4, S. 401"
           },
           {
@@ -152,19 +154,19 @@
             "quelle": "Kap. 20.7, S. 447 (Deutung)"
           },
           {
-            "label": "Zuordnung",
-            "text": "Gruppenkanal: der neutrale Arbeitsstand («Entwurf liegt im Ordner, ich gebe ihn frei»). Zweierbereich: die persönliche Rückmeldung. Grund: Schulvorgabe im Fall.",
-            "quelle": "Fall"
+            "label": "Beispiele aus dem Fall",
+            "text": "Kanal: Gruppenkanal und Zweierbereich. Empfängerkreis: alle Mitglieder des Gruppenkanals. Zugriffsrecht: wer meinen Ordner öffnen kann; vielleicht nur ich.",
+            "quelle": "Fall, S. 1"
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Kanal und Empfängerkreis gleichsetzen; die persönliche Klärung vor allen führen."
+            "text": "Kanal und Empfängerkreis gleichsetzen; das Zugriffsrecht am Namen des Bereichs ablesen."
           }
         ]
       },
       "fertig_wenn": [
         "drei Begriffe in eigenen Worten erklärt",
-        "je eine Information zugeordnet, mit Grund"
+        "zu jedem Begriff ein Beispiel aus dem Fall"
       ],
       "stimmen": {
         "form": "sprechblasen",
@@ -182,7 +184,7 @@
             "text": "Im Gruppenkanal lesen alle Mitglieder mit.",
             "loesung": {
               "stimmt": true,
-              "warum": "Dort ist der Empfängerkreis die ganze Gruppe; im Fall sind es vier Personen."
+              "warum": "Dort ist der Empfängerkreis der ganze Kanal: alle, die auf der Mitgliederliste stehen."
             }
           }
         ]
@@ -191,65 +193,61 @@
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 20.8 | S. 450 · Werkzeughilfe",
-      "text": "Suchen Sie in der Werkzeughilfe, wie man einen Zweierbereich einrichtet und die Mitglieder anzeigt, und notieren Sie die Stelle. Prüfen Sie dann zwei Dinge: Wer ist Mitglied? Erreicht eine Testnachricht beide?",
-      "liefert": "Hilfestelle und geprüfter Zugriff",
+      "knoten_ref": "Kap. 17.4 | S. 401 · Kap. 20.7 | S. 447 · Fall",
+      "text": "Die Kritik steht im Gruppenkanal (S. 1). a) Wer liest sie alles? b) Was gehört in den Gruppenkanal, was in den Zweierbereich, und warum? c) Welche zwei Dinge prüfen Sie, bevor Sie im Zweierbereich antworten?",
+      "liefert": "Empfängerkreis, Zuordnung und zwei Prüfpunkte",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Suchen Sie gezielt: Menü «Hilfe» oder Suche mit 2–4 Begriffen (Kap. 20.8, S. 450).",
-          "Ohne Werkzeug: Prüfen Sie beide Punkte an den zwei Bildern der Werkzeughilfe."
+          "a) Mitglieder im Kasten auf S. 1 nachsehen. Wie bei CC sehen alle den Verteiler (S. 401).",
+          "b) Schulvorgabe im Fall nehmen. c) An das Zugriffsrecht aus LF1 denken."
         ],
         "satzanfaenge": [
-          "«Die Hilfe steht unter …»",
-          "«Mitglieder sind: …»",
-          "«Die Testnachricht …»"
+          "«Die Nachricht lesen …»",
+          "«In den Zweierbereich gehört …, weil …»",
+          "«Vor dem Antworten prüfe ich …»"
         ],
-        "produkt": "Hilfestelle und Ergebnis der Kontrolle kommen in Ihren Vermerk (Schritt 02)."
+        "produkt": "a) und c) kommen in Ihren Vermerk (Schritt 02)."
       },
       "loesung": {
-        "kern": "Hilfe finden, Mitglieder und Zugang prüfen",
+        "kern": "Empfängerkreis, Zuordnung und zwei Prüfpunkte am Fall",
         "zeilen": [
           {
-            "label": "Hilfe finden",
-            "text": "Über das Menü «Hilfe» oder die Suche mit wenigen Schlüsselbegriffen, etwa «Zweierbereich Mitglied» (Substantive in Einzahl, 2–4 Begriffe, S. 450). Ort notieren: Seite der Anleitung oder Menüweg.",
-            "quelle": "Kap. 20.8, S. 450"
+            "label": "a) Wer liest",
+            "text": "Alle Mitglieder des Kanals: wir vier aus der Gruppe und die Lehrperson. Wie beim Verteiler mit CC sehen alle die Kritik und die zwei Daumen-Zeichen (S. 401).",
+            "quelle": "Fall, S. 1; Kap. 17.4, S. 401"
           },
           {
-            "label": "Kontrolle 1",
-            "text": "Mitgliederanzeige: genau die zwei vorgesehenen Rollen, niemand sonst. Steht eine dritte Person drin, vor dem Wechsel korrigieren.",
-            "quelle": "Werkzeughilfe der Lehrperson"
+            "label": "b) Zuordnung",
+            "text": "Gruppenkanal: nur der neutrale Arbeitsstand («Entwurf liegt im Ordner, ich gebe ihn frei»). Zweierbereich: die persönliche Rückmeldung zur Kritik. Grund: die Schulvorgabe; Persönliches nicht vor alle, auch nicht vor die Lehrperson.",
+            "quelle": "Fall (Schulvorgabe)"
           },
           {
-            "label": "Kontrolle 2",
-            "text": "Neutrale Testnachricht («Test, bitte kurz bestätigen»): Beide sehen sie und können antworten. Keine persönlichen Daten im Test (Missbrauch von Daten, S. 447).",
-            "quelle": "Werkzeughilfe; 20.7, S. 447"
-          },
-          {
-            "label": "Ohne Werkzeug",
-            "text": "An den bebilderten Seiten der Werkzeughilfe (Mitgliederanzeige und Testnachricht) dieselben zwei Kontrollen; eine Abweichung im Bild benennen und sagen, wie man sie behebt.",
-            "quelle": "Werkzeughilfe der Lehrperson"
+            "label": "c) Zwei Prüfpunkte",
+            "text": "1. Wer ist Mitglied im Zweierbereich? Genau wir zwei, niemand sonst. 2. Bleibt die Nachricht dort? Nur wir zwei können den Bereich öffnen, niemand kommt später dazu. Solange das offen ist: keine persönlichen Daten (Missbrauch von Daten, S. 447).",
+            "quelle": "Kap. 20.7, S. 447 (Deutung)"
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Den Bereich für privat halten, ohne die Mitglieder zu prüfen; im Test schon die Rückmeldung schreiben."
+            "text": "Nur die Gruppe zählen und die Lehrperson übersehen; den Zweierbereich für privat halten, ohne die Mitglieder zu prüfen."
           }
         ]
       },
       "fertig_wenn": [
-        "Ort der Hilfe notiert",
-        "zwei Kontrollen mit Ergebnis notiert"
+        "a) mit den Mitgliedern von S. 1 beantwortet",
+        "je eine Information zugeordnet, mit Grund",
+        "zwei Prüfpunkte notiert"
       ],
       "stimmen": {
         "form": "sprechblasen",
         "aussagen": [
           {
             "wer": "Nina",
-            "text": "Die Testnachricht darf schon die Kritik enthalten.",
+            "text": "Eine Antwort im Kanal sehen nur die, die gerade online sind.",
             "loesung": {
               "stimmt": false,
-              "warum": "Der Test ist neutral und ohne persönliche Daten (Missbrauch von Daten, Kap. 20.7, S. 447). Persönliches gehört erst in den Wechsel."
+              "warum": "Alle Mitglieder sehen sie, auch später. Der Empfängerkreis ist der ganze Kanal, wie der Verteiler bei CC (Kap. 17.4, S. 401)."
             }
           },
           {
@@ -265,19 +263,19 @@
     }
   ],
   "handlungsprodukt": {
-    "format": "Digitaler Klärungswechsel zu zweit mit Vermerk",
+    "format": "Klärungswechsel zu zweit auf dem Übungsblatt, mit Vermerk",
     "titel": "Mein Klärungswechsel und mein Vermerk",
-    "format_detail": "Ein Wechsel von vier bis sechs kurzen Beiträgen zu zweit, im Übungswerkzeug oder auf dem Übungsblatt. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Auf S. 9 der Vermerk: Empfängerkreis, Hilfestelle, Ergebnis der Kontrolle, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.",
+    "format_detail": "Ein Wechsel von vier bis sechs kurzen Chat-Beiträgen zu zweit auf dem Übungsblatt, der Arbeitsfläche S. 9. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Darunter der Vermerk: Empfängerkreis, die zwei geprüften Punkte, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.",
     "beschreibung": "Ich prüfe, wer mitliest, stelle den Arbeitsstand sachlich richtig und kläre die persönliche Rückmeldung zu zweit, so dass die Gegenseite antworten kann.",
     "schritte": [
       {
-        "label": "01 Information zuordnen",
-        "hint": "Halten Sie mit LF1 fest, was in den Gruppenkanal gehört und was in den Zweierbereich.",
+        "label": "01 Kanäle unterscheiden",
+        "hint": "Halten Sie mit LF1 fest, welche Kanäle es im Fall gibt und wer in jedem mitliest.",
         "fundstelle": "S. 3"
       },
       {
-        "label": "02 Zugriff prüfen",
-        "hint": "Übernehmen Sie aus LF2 die Hilfestelle und die zwei Kontrollen in den Vermerk.",
+        "label": "02 Empfängerkreis prüfen",
+        "hint": "Übernehmen Sie aus LF2 den Empfängerkreis und aus c) die zwei geprüften Punkte in den Vermerk.",
         "fundstelle": "S. 4"
       },
       {
@@ -287,7 +285,7 @@
       },
       {
         "label": "04 Wechsel führen",
-        "hint": "Mit Ihrer Wahl aus LF4: Die betroffene Person nennt den Stand, fragt und schlägt vor. Die andere prüft, spiegelt und klärt. Dann tauschen.",
+        "hint": "Mit Ihrer Wahl aus LF4: 1. neutrale Statuszeile im Kanal (sofort oder nach der Klärung), 2. Klärung zu zweit. Dann Rollen tauschen.",
         "fundstelle": "S. 7"
       },
       {
@@ -298,30 +296,34 @@
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Klärungswechsel mit 4–6 Beiträgen, Übungsrollen statt Namen",
-      "Vermerk auf S. 9: Empfängerkreis, Hilfestelle, Kontrolle, Grund, Einwand, Folge"
+      "Vermerk auf S. 9: Empfängerkreis, zwei geprüfte Punkte, Grund, Einwand, Folge"
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Eintrag in der Turnierliste",
       "legende": [],
       "bloecke": [
         {
-          "titel": "Im Zweierbereich",
+          "titel": "Erst Kanal, dann Zweierbereich",
           "wechsel": [
             {
-              "wer": "Betroffen",
-              "text": "Im Kanal stand, ich sei nicht eingetragen. Ich stehe auf Blatt 2. Siehst du nach?"
-            },
-            {
-              "wer": "Rückfrage",
-              "text": "Ich sah nur Blatt 1. Du meinst Blatt 2?"
+              "wer": "Im Kanal",
+              "text": "Stand: Ich stehe auf Blatt 2 der Liste."
             },
             {
               "wer": "Betroffen",
-              "text": "Ja. Schreibst du im Kanal, dass die Liste stimmt?"
+              "text": "Das hat mich geärgert. Hast du Blatt 2 gesehen?"
             },
             {
               "wer": "Rückfrage",
-              "text": "Mache ich. Sorry für die Verwirrung."
+              "text": "Nein, nur Blatt 1. Du meinst, du stehst drauf?"
+            },
+            {
+              "wer": "Betroffen",
+              "text": "Ja. Schaust du nach?"
+            },
+            {
+              "wer": "Rückfrage",
+              "text": "Stimmt. Sorry."
             }
           ]
         },
@@ -329,16 +331,16 @@
           "titel": "Vermerk",
           "eintraege": [
             {
-              "text": "Empfängerkreis: Zweierbereich"
+              "text": "Empfängerkreis: Kanal alle, Zweierbereich 2"
             },
             {
-              "text": "Geprüft: Mitglieder, Testnachricht"
+              "text": "Geprüft: Mitglieder, Zugang"
             },
             {
-              "text": "Warum: persönliche Klärung"
+              "text": "Warum: Stand an alle, Klärung zu zweit"
             },
             {
-              "text": "Einwand: Fehler bleibt kurz stehen. Folge: Liste stimmt danach."
+              "text": "Einwand: wirkt wie Rechtfertigung. Folge: Stand klar."
             }
           ]
         }
@@ -350,23 +352,25 @@
       "legende": [],
       "bloecke": [
         {
-          "titel": "Kanal und Zweierbereich",
+          "titel": "Im Gruppenkanal",
+          "text": [
+            "Ich: «Stand: Mein Entwurf liegt seit Montag in meinem Ordner, ich gebe ihn jetzt frei.»"
+          ]
+        },
+        {
+          "titel": "Im Zweierbereich",
           "wechsel": [
             {
-              "wer": "Ich, Kanal",
-              "text": "Stand: Mein Entwurf liegt seit Montag in meinem Ordner, ich gebe ihn jetzt frei."
-            },
-            {
-              "wer": "Ich, zu 2",
-              "text": "Deine Nachricht hat mich getroffen. Konntest du meinen Entwurf im Ordner sehen?"
+              "wer": "Ich",
+              "text": "Deine Nachricht hat mich getroffen. Konntest du meinen Entwurf sehen?"
             },
             {
               "wer": "Rückfrage",
               "text": "Nein, der Ordner war für mich gesperrt. Du meinst, er war fertig?"
             },
             {
-              "wer": "Ich, zu 2",
-              "text": "Ja. Er ist jetzt freigegeben. Schaust du ihn bis morgen an?"
+              "wer": "Ich",
+              "text": "Ja. Jetzt ist er frei. Schaust du ihn bis morgen an?"
             },
             {
               "wer": "Rückfrage",
@@ -381,10 +385,10 @@
               "text": "Empfängerkreis: Zweierbereich, genau 2 Rollen"
             },
             {
-              "text": "Hilfe: Werkzeughilfe, Abschnitt Mitglieder"
+              "text": "Im Kanal lesen mit: Gruppe und Lehrperson"
             },
             {
-              "text": "Kontrolle: Mitglieder stimmen, Test von beiden gesehen"
+              "text": "Geprüft: nur wir zwei Mitglied, niemand sonst kann öffnen"
             },
             {
               "text": "Grund: Stand für alle, Rückmeldung persönlich"
@@ -437,8 +441,8 @@
     },
     {
       "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für Hilfestelle und Kontrollen (LF2)",
-      "tun": "Halten Sie in Stichworten fest, wo die Hilfe steht und was jede Kontrolle ergibt."
+      "fuer": "für Empfängerkreis, Zuordnung und Prüfpunkte (LF2)",
+      "tun": "Halten Sie in Stichworten fest, wer mitliest, was wohin gehört und was Sie prüfen."
     },
     {
       "ref": "lm-17-3-3b-schema",
@@ -542,7 +546,7 @@
       },
       "quercheck": [
         "Ja: Im Kanal steht nur «Entwurf liegt im Ordner, ich gebe ihn frei»; die Rückmeldung kläre ich im Zweierbereich.",
-        "Ja: Die Mitgliederanzeige zeigt genau zwei Rollen, und die Testnachricht haben beide gesehen."
+        "Ja: Im Zweierbereich sind nur wir zwei Mitglied, und niemand sonst kann ihn öffnen."
       ],
       "mitnahme": [
         "Vor dem Senden prüfen, wer mitliest, und die Mitglieder kontrollieren.",
@@ -555,8 +559,8 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: drei Begriffe, Zuordnung mit Grund",
-        "LF2: Hilfestelle und zwei Kontrollen",
+        "LF1: drei Begriffe mit Beispiel",
+        "LF2: Empfängerkreis, Zuordnung, Prüfpunkte",
         "LF4: Kanal gewählt, mit Grund und Folge"
       ]
     },
@@ -565,15 +569,14 @@
       "vollstaendig_wenn": [
         "LF3: Fragen a) bis c) beantwortet",
         "LF3 b): Bezug zur Situation auf S. 1",
-        "LF3 c): Klärungssatz mit Grund für den Kanal"
+        "LF3 c): Klärungssatz mit Grund"
       ]
     },
     {
       "produkt": "Klärungswechsel und Vermerk",
       "vollstaendig_wenn": [
         "4–6 Beiträge, Rollen getauscht, ohne Namen",
-        "Vermerk: Empfängerkreis, Kontrolle, Grund, Einwand, Folge",
-        "Grund für den Kanal in einem Satz"
+        "Vermerk: Empfängerkreis, Prüfpunkte, Grund, Einwand, Folge"
       ]
     },
     {
@@ -589,7 +592,7 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation lesen, LF1 und LF2 (Begriffe, Hilfe finden, Zugriff prüfen)",
+      "text": "Situation lesen, LF1 und LF2 (Begriffe, Empfängerkreis, Zugriff prüfen)",
       "aktiv": true
     },
     {
@@ -609,7 +612,7 @@
   },
   "prinzip_handoff": {
     "kernkonzept": "Kanal und Empfängerkreis bewusst wählen, den Zugriff prüfen, einen Klärungswechsel mit Rückfrage führen",
-    "lehrmittel_anker": "Kap. 17.4 S. 400-401 (E-Mail, Adressaten, CC und BCC), Kap. 20.7 S. 447 (Gefahren digitaler Medien), Kap. 20.8 S. 450 (Suchbegriffe), Kap. 19.2 S. 427-428 (vier Ohren, Rückfrage).",
+    "lehrmittel_anker": "Kap. 17.4 S. 400-401 (E-Mail, Adressaten, CC und BCC), Kap. 20.7 S. 447 (Gefahren digitaler Medien), Kap. 19.2 S. 427-428 (vier Ohren, Rückfrage).",
     "kn_aktivierung": "Im KN wählt die Lernende für die Nachfrage im Gruppenkanal des Kurses einen Kanal und Empfängerkreis und begründet, was alle erfahren und was sie mit der Kursleitung persönlich klärt.",
     "transfer_check": "Kann die Lernende in einem neuen Fall Kanal und Empfängerkreis begründet wählen, den Zugriff prüfen und eine Klärung so führen, dass das Anliegen der Gegenseite Platz hat?"
   },
@@ -659,7 +662,7 @@
               },
               {
                 "label": "b)",
-                "text": "Übertragbar: bewusst wählen, wer mitliest, Persönliches nicht an alle; klar und ohne Vorwurf schreiben. Deutung, nicht im Lehrmittel: der Schluss auf Gruppenkanal und Zweierbereich. Die Freigabe bestimmen Schulvorgabe und Werkzeughilfe.",
+                "text": "Übertragbar: bewusst wählen, wer mitliest, Persönliches nicht an alle; klar und ohne Vorwurf schreiben. Deutung, nicht im Lehrmittel: der Schluss auf Gruppenkanal und Zweierbereich. Was wohin gehört, bestimmt die Schulvorgabe.",
                 "quelle": "Kap. 17.4, S. 400-401; Fall"
               },
               {
@@ -1136,8 +1139,8 @@
     },
     "lf2": {
       "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für Hilfestelle und Ergebnis der zwei Kontrollen",
-      "kurz_beispiel": "Hilfe: Menü, Abschnitt «Drucken» · Prüfung: Seitenzahl stimmt · Ergebnis: Vorschau ok."
+      "fuer": "für Empfängerkreis, Zuordnung und Prüfpunkte",
+      "kurz_beispiel": "Vereinschat: 30 Mitglieder, Trainerin auch · Probezeit: an alle · Absage wegen Krankheit: zu zweit."
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",
