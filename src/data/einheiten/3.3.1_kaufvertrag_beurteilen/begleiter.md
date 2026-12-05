@@ -243,7 +243,7 @@ Die zwei freiwilligen Vertiefungen stehen im Heft 12 auf S. 12.
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Prüfbericht zu meinem Kauf<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Tabelle auf S. 9: vier Prüffragen (S. 2), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und Ihren Kollegen.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Tabelle auf S. 9: vier Prüffragen (S. 2), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und den Kollegen im Fall.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
@@ -251,7 +251,7 @@ Die fünf Schritte auf S. 8:
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Tatbestand ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Je ein Stichwort zum Tatbestand. Bei «offen» den Grund nennen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Regeln mit Fundstelle: Fragen 1–2 aus LF1, Fragen 3–4 aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Rechtsfolge beurteilen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Rechtsfolge eintragen. Darunter in zwei Sätzen: Ihr Weg und der nächste Schritt.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Bericht fertigstellen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie mit den zwei Kriterien: Stimmen die Regeln? Sind sie auf Ihren Kauf angewendet? Bessern Sie nach.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Bericht fertigstellen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie mit den zwei Kriterien: Stimmen die Regeln? Sind sie auf den Kauf im Fall angewendet? Bessern Sie nach.<!--/hko-->
 
 **Abgaben**
 
@@ -264,7 +264,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 1–2 — Situation und Ziel.** Preis und Lohn vergleichen, die zwei Behauptungen des Kollegen notieren. Beide werden im Prüfbericht geprüft.
 
-**S. 3–4 — LF1 und LF2.** LF1 holt vier Regeln aus dem Lehrmittel: wie ein Kaufvertrag entsteht und wer ihn schliessen darf (Kap. 2.4, S. 55; zum Alter auch Kap. 1.3, S. 25–27), wann ein Vertrag anfechtbar ist (S. 56–57) und für welche Geschäfte ein Widerruf gilt (S. 60). LF2 verlangt nur den ersten der drei Arbeitsschritte aus Kap. 1.3, S. 27: festhalten, was geschehen ist — noch kein Urteil. Dazu ordnen die Lernenden ihren Kauf in den Ablauf von Kap. 2.4, S. 58 ein.
+**S. 3–4 — LF1 und LF2.** LF1 holt vier Regeln aus dem Lehrmittel: wie ein Kaufvertrag entsteht und wer ihn schliessen darf (Kap. 2.4, S. 55; zum Alter auch Kap. 1.3, S. 25–27), wann ein Vertrag anfechtbar ist (S. 56–57) und für welche Geschäfte ein Widerruf gilt (S. 60). LF2 verlangt nur den ersten der drei Arbeitsschritte aus Kap. 1.3, S. 27: festhalten, was geschehen ist — noch kein Urteil. Dazu trennen die Lernenden, was feststeht, von den Behauptungen des Kollegen, und ordnen den Kauf in den Ablauf von Kap. 2.4, S. 58 ein.
 
 > [!coaching] LF1 und LF2: erst die Regel mit Seite, dann der Sachverhalt ohne Urteil
 > Besteh bei LF1 auf der Seitenzahl hinter jeder Regel; sie wandert später in die Spalte «Rechtslage». Bei LF2 hilft eine einzige Rückfrage: «Steht das so in deiner Situation, oder ist das schon dein Schluss?» Wer «Der Kauf gilt nicht» schreibt, urteilt; wer «bestellt und bezahlt, Bestätigung per E-Mail» schreibt, hält den Tatbestand fest. Was der Kollege sagt, gehört als Behauptung in den Tatbestand, nicht als Tatsache.

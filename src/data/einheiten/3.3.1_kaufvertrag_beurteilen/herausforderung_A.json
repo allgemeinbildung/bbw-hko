@@ -169,18 +169,18 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 1.3 | S. 27 · Kap. 2.4 | S. 58 · eigener Fall",
-      "text": "Ordnen Sie Ihren Kauf mit dem ersten Arbeitsschritt aus Kap. 1.3 (S. 27), dem Tatbestand: Wer ist beteiligt, was liegt vor, wer will was? Wo steht Ihr Kauf im Ablauf von Kap. 2.4 (S. 58)?",
+      "text": "Halten Sie den Tatbestand des Kaufs auf S. 1 fest (Kap. 1.3, S. 27): Wer ist beteiligt, was liegt vor, wer will was? Was steht fest, was behauptet nur der Kollege? Wo steht der Kauf im Ablauf (Kap. 2.4, S. 58)?",
       "liefert": "Tatbestand des eigenen Kaufs",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Schreiben Sie nur auf, was geschehen ist – noch kein Urteil.",
+          "Schreiben Sie auf, was feststeht – noch kein Urteil. Trennen Sie davon die Behauptungen.",
           "Gehen Sie das Schema auf S. 58 durch: Welche Stationen sind schon vorbei?"
         ],
         "satzanfaenge": [
           "«Beteiligt sind … und …»",
-          "«Geschehen ist bisher: bestellt am …, bezahlt …»",
+          "«Fest steht: bestellt, bezahlt …; behauptet wird …»",
           "«Ich will …; der Shop will vermutlich …»"
         ],
         "produkt": "Daraus füllen Sie auf S. 9 die Spalte «Tatbestand»: je Prüffrage ein Stichwort."
@@ -189,12 +189,12 @@
         "kern": "Tatbestand: wer, was, wer will was",
         "zeilen": [
           {
-            "label": "Beteiligte",
-            "text": "Ich (17, in der Lehre, Lohn CHF 780) und ein Schweizer Onlineshop."
+            "label": "Beteiligte, Lage",
+            "text": "Ich (17, in der Lehre, Lohn CHF 780) und ein Schweizer Onlineshop. Vorgestern online ein Snowboard-Set für CHF 590 bestellt und sofort bezahlt; Bestätigung per E-Mail; Lieferung in einer Woche. Geschäftsbedingungen: Rückgabe innert 14 Tagen, ungeöffnet, gegen Gutschein. Alles Angaben des Falls."
           },
           {
-            "label": "Was vorliegt",
-            "text": "Vorgestern online ein Snowboard-Set für CHF 590 bestellt und sofort bezahlt; Bestätigung per E-Mail; Lieferung in einer Woche. Geschäftsbedingungen: Rückgabe innert 14 Tagen, ungeöffnet, gegen Gutschein. Alles Angaben des Falls."
+            "label": "Nur behauptet",
+            "text": "Der Kollege sagt: «Mit 17 gilt so ein Kauf sowieso nicht» und «14 Tage Rückgabe hast du immer». Beides ist Behauptung, noch nicht geprüft (LF1, LF3)."
           },
           {
             "label": "Wer will was",
@@ -207,7 +207,7 @@
           },
           {
             "label": "Gutes Zeichen",
-            "text": "Die drei Fragen des Tatbestands sind beantwortet; was der Kollege sagt, steht als Behauptung da, nicht als Tatsache.",
+            "text": "Die drei Fragen des Tatbestands sind beantwortet; was feststeht und was der Kollege nur behauptet, ist getrennt.",
             "quelle": "Kap. 1.3, S. 27"
           },
           {
@@ -218,6 +218,7 @@
       },
       "fertig_wenn": [
         "wer, was und wer will was notiert",
+        "Behauptungen des Kollegen getrennt",
         "Stand im Ablauf bestimmt"
       ]
     }
@@ -225,7 +226,7 @@
   "handlungsprodukt": {
     "format": "Prüfbericht zum eigenen Kauf als Tabelle mit Tatbestand, Rechtslage und Rechtsfolge und einem Entscheid",
     "titel": "Prüfbericht zu meinem Kauf",
-    "format_detail": "Tabelle auf S. 9: vier Prüffragen (S. 2), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und Ihren Kollegen.",
+    "format_detail": "Tabelle auf S. 9: vier Prüffragen (S. 2), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und den Kollegen im Fall.",
     "beschreibung": "Vier Prüffragen zu meinem Kauf: 1) Vertrag? 2) Alter? 3) Widerruf, Rücktritt oder Anfechtung? 4) Geschäftsbedingungen? Darunter: mein Entscheid.",
     "schritte": [
       {
@@ -250,7 +251,7 @@
       },
       {
         "label": "05 Bericht fertigstellen",
-        "hint": "Prüfen Sie mit den zwei Kriterien: Stimmen die Regeln? Sind sie auf Ihren Kauf angewendet? Bessern Sie nach."
+        "hint": "Prüfen Sie mit den zwei Kriterien: Stimmen die Regeln? Sind sie auf den Kauf im Fall angewendet? Bessern Sie nach."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -700,7 +701,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 1.3 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Was ergibt das Prüfschema (Kap. 1.3, S. 27) für Ihren Kauf? Was bleibt offen? Wählen und begründen Sie Ihren Weg: zum Kauf stehen oder Ausweg suchen.",
+          "text": "Was ergibt das Prüfschema (Kap. 1.3, S. 27) für den Kauf auf S. 1? Was bleibt offen? Wählen und begründen Sie Ihren Weg: zum Kauf stehen oder Ausweg suchen.",
           "liefert": "Rechtsfolge und begründeter Weg",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -835,7 +836,7 @@
           "anlass": "«Bevor es kommt, will ich klären, ob der Kauf gilt, was das Gesetz mir erlaubt, was der Shop von sich aus anbietet und was ich jetzt tue.»",
           "fragen": [
             "Was sagt der Artikel zu Rückgabe oder Umtausch, freiwilligen Rückgaberegeln und zum gesetzlichen Widerruf? Notieren Sie je eine Aussage mit Absatz.",
-            "Was gilt davon für Ihren Schweizer Onlinekauf? Was sagen die Geschäftsbedingungen Ihres Shops? Wo finden Sie die Regel zum Alter?"
+            "Was gilt davon für den Onlinekauf auf S. 1? Was sagen die Geschäftsbedingungen des Shops im Fall? Wo finden Sie die Regel zum Alter?"
           ],
           "fragen_hilfen": [
             {
@@ -881,7 +882,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.4 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Was folgt für Ihren Kauf aus Kap. 2.4 (S. 60, 63) und der Quelle? Wählen Sie: zum Kauf stehen oder beim Shop einen Ausweg suchen. Begründen Sie.",
+          "text": "Was folgt für den Kauf auf S. 1 aus Kap. 2.4 (S. 60, 63) und der Quelle? Wählen Sie: zum Kauf stehen oder beim Shop einen Ausweg suchen. Begründen Sie.",
           "liefert": "Rechtsfolge und begründeter Weg",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
