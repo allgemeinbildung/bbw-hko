@@ -30,7 +30,7 @@ Alle vier liegen als **Word-Datei** im ZIP und sind frei anpassbar (siehe §3). 
 | **P** | KI-Lernprompt | **Prompten lernen** — zwei Techniken mit fertigen Prompts; zwei weitere als Plus | vor den KI-Aufträgen |
 | **L** | KI-Lernbegleiter | **KN-Vorbereitung** — Selbsteinschätzung, Begriffe zum Abhaken, Lernstrategien, Üben an neuen Fällen | am Schluss, vor dem KN |
 
-Beide KI-Aufträge arbeiten mit der Regel aus Heft B. Heft A steht im Basis-Auftrag nur im Bezug; im Plus-Auftrag kommt aus Heft A die Frage nach dem Interesse hinter dem Einwand. Im Lernprompt fragt die erste Basis-Karte drei Begriffe aus Heft A ab (Interesse, Wert, Zielkonflikt); der Standort aus Heft A ist nur im Plus des Lernprompts Gegenstand (Technik «Gegenseite verlangen»).
+Beide KI-Aufträge arbeiten mit der Regel aus Heft B. Heft A steht im Basis-Auftrag nur im Bezug; im Plus-Auftrag kommt aus Heft A die Frage nach dem Interesse hinter dem Einwand. Im Lernprompt fragt die erste Basis-Karte drei Begriffe aus Heft A ab (Interesse, Wert, Zielkonflikt); der Standpunkt aus Heft A ist nur im Plus des Lernprompts Gegenstand (Technik «Gegenseite verlangen»).
 
 > [!hinweis] Die vier Prompt-Techniken (Dokument P)
 > Basis: **Der KI eine Rolle geben** und **Kontext geben**, dazu eine fertige Folge aus zwei Prompts (nachfragen). Plus: **Gegenseite verlangen** und **Quellen verlangen** mit Baukasten, um eigene Prompts zu bauen. Dass keine Namen in den Prompt gehören, steht auf jedem Blatt: in beiden KI-Aufträgen beim Schritt ohne KI, im Lernprompt in der Warnung zu «Kontext geben», im Lernbegleiter in der Warnung der Karte «Rückmeldung holen».

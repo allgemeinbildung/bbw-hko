@@ -28,9 +28,9 @@
         "key": "gegenposition_fordern",
         "titel": "Gegenseite verlangen",
         "erklaerung": "Sie nennen der KI Ihre Meinung und verlangen Argumente dagegen. So sehen Sie, was die Gegenseite sagen würde. Welches Argument zählt, entscheiden Sie selbst.",
-        "thema_bezug": "Zu Ihrem Standort aus Heft A (Ihre Meinung zur Streitfrage) und Ihrer Regel aus Heft B gibt es eine Gegenseite. Deren stärkstes Argument heisst Einwand.",
+        "thema_bezug": "Zu Ihrem Standpunkt aus Heft A (Ihre Meinung zur Streitfrage) und Ihrer Regel aus Heft B gibt es eine Gegenseite. Deren stärkstes Argument heisst Einwand.",
         "beispiel_basis": "Thema: Informationen hinterfragen. Meine Regel für zweifelhafte Inhalte: [meine Regel mit Grund]. Nenne zwei Argumente dagegen, je in einem Satz. Sag nicht, welches Argument stärker ist. Antworte in kurzen, einfachen Sätzen.",
-        "beispiel_fortgeschritten": "Du vertrittst die Gegenseite. Thema: Informationen hinterfragen. Mein Standort zu einer Streitfrage: [mein Standort mit Grund]. Nenne drei Argumente dagegen aus drei Sichtweisen, je in einem Satz. Sag nicht, wer so reden würde. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du vertrittst die Gegenseite. Thema: Informationen hinterfragen. Mein Standpunkt zu einer Streitfrage: [mein Standpunkt mit Grund]. Nenne drei Argumente dagegen aus drei Sichtweisen, je in einem Satz. Sag nicht, wer so reden würde. Antworte in kurzen, einfachen Sätzen.",
         "warnung": "Der Prompt verlangt nur Argumente, kein Abwägen. Wer so reden würde und welches Interesse dahinter steht, klären Sie selbst.",
         "baukasten": {
           "rolle": [
@@ -40,7 +40,7 @@
           "kontext": [
             "Thema: Informationen hinterfragen.",
             "Meine Regel für zweifelhafte Inhalte: [meine Regel mit Grund].",
-            "Mein Standort: [mein Standort mit Grund]."
+            "Mein Standpunkt: [mein Standpunkt mit Grund]."
           ],
           "aufgabe": [
             "Nenne zwei Argumente dagegen.",

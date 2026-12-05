@@ -51,7 +51,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr und wohne noch zu Hause. Meine ältere Schwester will im Sommer heiraten, und seither wird am Familientisch gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Mein Vater und meine Schwester werden dabei laut, meine Mutter hört meist nur zu. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere will den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Am nächsten Sonntag essen wir wieder zusammen. Bis dann will ich ordnen, wer im Beitrag welches Interesse vertritt und welcher Wert dahinter steht, und meinen eigenen Standort finden.",
+  "situation_text": "Ich bin im 1. Lehrjahr und wohne noch zu Hause. Meine ältere Schwester will im Sommer heiraten, und seither wird am Familientisch gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Mein Vater und meine Schwester werden dabei laut, meine Mutter hört meist nur zu. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere will den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Am nächsten Sonntag essen wir wieder zusammen. Bis dann will ich ordnen, wer im Beitrag welches Interesse vertritt und welcher Wert dahinter steht, und meinen eigenen Standpunkt finden.",
   "zahlen_tabelle": [
     {
       "label": "Abstimmung über die Individualbesteuerung",
@@ -94,7 +94,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bauen eine Übersicht der Beteiligten auf: LF1 liefert die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung der zwei Stimmen, LF3 Aussage, Interesse und Beleg je Person, LF4 den Zielkonflikt und Ihren eigenen Standort.",
+  "leitfragen_intro": "Sie bauen eine Übersicht der Beteiligten auf: LF1 liefert die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung der zwei Stimmen, LF3 Aussage, Interesse und Beleg je Person, LF4 den Zielkonflikt und Ihren eigenen Standpunkt.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -240,8 +240,8 @@
   "handlungsprodukt": {
     "format": "Kommentierte Übersicht der Beteiligten (Interessen-Übersicht), eine Seite",
     "titel": "Meine Interessen-Übersicht",
-    "format_detail": "Eine Seite, auf der Sie drei bis vier Beteiligte aus der Quelle ordnen: je die Aussage in Stichworten, das Interesse, den Wert dahinter und den Beleg. Sie markieren den Zielkonflikt, halten in zwei Sätzen «Mein Standort» fest und vertreten ihn zu zweit gegen Rückfragen.",
-    "beschreibung": "Ich ordne, wer im Beitrag was sagt und welches Interesse und welcher Wert dahinter steht, markiere den Zielkonflikt und halte meinen eigenen Standort fest.",
+    "format_detail": "Eine Seite, auf der Sie drei bis vier Beteiligte aus der Quelle ordnen: je die Aussage in Stichworten, das Interesse, den Wert dahinter und den Beleg. Sie markieren den Zielkonflikt, halten in zwei Sätzen «Mein Standpunkt» fest und vertreten ihn zu zweit gegen Rückfragen.",
+    "beschreibung": "Ich ordne, wer im Beitrag was sagt und welches Interesse und welcher Wert dahinter steht, markiere den Zielkonflikt und halte meinen eigenen Standpunkt fest.",
     "schritte": [
       {
         "label": "01 Interessengruppen klären",
@@ -259,8 +259,8 @@
         "fundstelle": "S. 6"
       },
       {
-        "label": "04 Standort festlegen",
-        "hint": "Schreiben Sie den Zielkonflikt als Zeile «… vs. …», markieren Sie ihn und setzen Sie Ihren Standort aus LF4 in zwei Sätzen darunter.",
+        "label": "04 Standpunkt festlegen",
+        "hint": "Zielkonflikt als Zeile «… vs. …» notieren und markieren; darunter Ihr Standpunkt aus LF4 in zwei Sätzen.",
         "fundstelle": "S. 7"
       },
       {
@@ -272,7 +272,7 @@
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Interessen-Übersicht (1 Seite): 3–4 Beteiligte, bei mind. 2 mit Wert und Beleg",
-      "Zielkonflikt markiert und 2 Sätze «Mein Standort»",
+      "Zielkonflikt markiert und 2 Sätze «Mein Standpunkt»",
       "Gesprächsnotiz (Rückseite der Übersicht): 2 Rückfragen, Einwand, Antworten"
     ],
     "beispielbild": {
@@ -335,14 +335,14 @@
           }
         },
         {
-          "titel": "Zielkonflikt und Standort",
+          "titel": "Zielkonflikt und Standpunkt",
           "eintraege": [
             {
               "marke": "konflikt",
               "text": "Mehr Umsatz für die Läden vs. freie Sonntage für das Personal"
             },
             {
-              "text": "Mein Standort: wenige offene Sonntage im Jahr, nicht jeden."
+              "text": "Mein Standpunkt: wenige offene Sonntage im Jahr, nicht jeden."
             },
             {
               "text": "Rückfrage: «Wer trägt den Preis?» – Das Personal, darum Zuschlag und freiwillige Arbeit."
@@ -353,7 +353,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Wem glaube ich im Streit um die Individualbesteuerung?",
-      "hinweis": "Eine mögliche Übersicht, keine Vorlage: Der Standort darf ebenso auf der Seite der Mitte liegen (siehe LF4). Erst zeigen, wenn die eigene Übersicht steht. Die Zeitmarken sind aus dem Transkript berechnet; die Werte der zwei betroffenen Gruppen nennt der Beitrag nicht.",
+      "hinweis": "Eine mögliche Übersicht, keine Vorlage: Der Standpunkt darf ebenso auf der Seite der Mitte liegen (siehe LF4). Erst zeigen, wenn die eigene Übersicht steht. Die Zeitmarken sind aus dem Transkript berechnet; die Werte der zwei betroffenen Gruppen nennt der Beitrag nicht.",
       "legende": [
         {
           "key": "organisiert",
@@ -414,14 +414,14 @@
           ]
         },
         {
-          "titel": "Zielkonflikt und Standort",
+          "titel": "Zielkonflikt und Standpunkt",
           "eintraege": [
             {
               "marke": "konflikt",
               "text": "Paare mit einem Einkommen schonen (Folgerung aus 01:26, 02:07) vs. Eigenständigkeit der Frauen"
             },
             {
-              "text": "Mein Standort: Ich folge eher der GLP, weil jede Person für ihr eigenes Einkommen einstehen soll."
+              "text": "Mein Standpunkt: Ich folge eher der GLP, weil jede Person für ihr eigenes Einkommen einstehen soll."
             },
             {
               "text": "Zum Einwand der Mitte: Paare mit einem Einkommen zahlen eher mehr. Ich nehme das in Kauf: Beide wählen, wie viel sie arbeiten."
@@ -435,11 +435,11 @@
     },
     "rollen": [
       {
-        "rolle": "Person mit Standort",
+        "rolle": "Person mit Standpunkt",
         "wer_bin_ich": "Sie sind die Person auf S. 1. Am Familientisch sagen Sie, wem Sie glauben und warum.",
-        "was_weiss_ich": "Sie haben Ihre Übersicht mit Zielkonflikt und «Mein Standort» vor sich. Den stärksten Einwand der Gegenseite haben Sie in LF4 notiert.",
-        "was_will_ich": "Sie wollen zeigen, dass Ihr Standort begründet ist: mit Interesse, Wert und einer Zeitmarke.",
-        "wann_gebe_ich_nach": "Wenn der Einwand Sie überzeugt, ändern Sie Ihren Standort und sagen, was Sie umstimmt.",
+        "was_weiss_ich": "Sie haben Ihre Übersicht mit Zielkonflikt und «Mein Standpunkt» vor sich. Den stärksten Einwand der Gegenseite haben Sie in LF4 notiert.",
+        "was_will_ich": "Sie wollen zeigen, dass Ihr Standpunkt begründet ist: mit Interesse, Wert und einer Zeitmarke.",
+        "wann_gebe_ich_nach": "Wenn der Einwand Sie überzeugt, ändern Sie Ihren Standpunkt und sagen, was Sie umstimmt.",
         "satzanfaenge": [
           "Ich folge eher …, weil …",
           "Das höre ich bei Zeitmarke …"
@@ -519,8 +519,8 @@
     },
     {
       "ref": "lm-17-3-3b-schema",
-      "fuer": "für Ihren Standort und die Antwort auf den Einwand",
-      "tun": "Standort als Behauptung, Begründung in einem Satz, Beispiel aus der Situation; die Antwort auf den Einwand gleich."
+      "fuer": "für Ihren Standpunkt und die Antwort auf den Einwand",
+      "tun": "Standpunkt als Behauptung, Begründung in einem Satz, Beispiel aus der Situation; die Antwort auf den Einwand gleich."
     }
   ],
   "mindmap_zentrum": "Aussage oder Absicht dahinter",
@@ -546,7 +546,7 @@
       "optional": false
     },
     {
-      "titel": "Mein Standort",
+      "titel": "Mein Standpunkt",
       "punkte": [
         "Zielkonflikt",
         "Einwand"
@@ -622,7 +622,7 @@
       },
       "quercheck": [
         "Ja: Die Mitte will die Ehe als Wirtschaftsgemeinschaft erhalten (daraus: Paare mit einem Einkommen schonen), die GLP den Wechsel (Wert: Eigenständigkeit der Frauen).",
-        "Ja, wenn mein Standort den stärksten Einwand der Gegenseite nennt und beantwortet (LF4)."
+        "Ja, wenn mein Standpunkt den stärksten Einwand der Gegenseite nennt und beantwortet (LF4)."
       ],
       "mitnahme": [
         "Bevor ich glaube, frage ich: Wer spricht, für wen und mit welchem Ziel?",
@@ -637,7 +637,7 @@
       "vollstaendig_wenn": [
         "LF1 erklärt Partei, Verband, NGO und Lobby",
         "LF2: je Stimme eine vermutete Grundhaltung",
-        "LF4 nennt Neigung, Einwand und Standort"
+        "LF4 nennt Neigung, Einwand und Standpunkt"
       ]
     },
     {
@@ -652,7 +652,7 @@
       "produkt": "Interessen-Übersicht",
       "vollstaendig_wenn": [
         "3–4 Beteiligte, bei mind. 2 mit Wert und Beleg",
-        "Zielkonflikt markiert, 2 Sätze «Mein Standort»",
+        "Zielkonflikt markiert, 2 Sätze «Mein Standpunkt»",
         "Gespräch geführt, Rückfragen beantwortet"
       ]
     },
@@ -700,11 +700,11 @@
     },
     {
       "sk": 6,
-      "wo": "leitfragen[3] + Schritt 05 — den eigenen Standort gegen den stärksten Einwand begründen und im Gespräch auf Rückfragen antworten"
+      "wo": "leitfragen[3] + Schritt 05 — den eigenen Standpunkt gegen den stärksten Einwand begründen und im Gespräch auf Rückfragen antworten"
     },
     {
       "sk": 5,
-      "wo": "Produkt (Block «Wert dahinter», «Mein Standort») — zu jedem Interesse den Wert benennen und den eigenen Standort dazu klären"
+      "wo": "Produkt (Block «Wert dahinter», «Mein Standpunkt») — zu jedem Interesse den Wert benennen und den eigenen Standpunkt dazu klären"
     }
   ],
   "spuren": {
@@ -813,36 +813,36 @@
         {
           "nr": 4,
           "bloom": "Beurteilen",
-          "knoten_ref": "Kap. 6.6 · mein Standort ↔ stärkster Einwand der Gegenseite",
+          "knoten_ref": "Kap. 6.6 · mein Standpunkt ↔ stärkster Einwand der Gegenseite",
           "pol_typ": "position_gegenposition",
-          "text": "Welcher Stimme neigen Sie zu? Notieren Sie Ihre Neigung, dann den stärksten Einwand der Gegenseite. Legen Sie danach Ihren Standort fest: bleiben Sie dabei oder ändern Sie ihn?",
-          "liefert": "Zielkonflikt und eigener Standort",
+          "text": "Welcher Stimme neigen Sie zu? Notieren Sie Ihre Neigung, dann den stärksten Einwand der Gegenseite. Legen Sie danach Ihren Standpunkt fest: bleiben Sie dabei oder ändern Sie ihn?",
+          "liefert": "Zielkonflikt und eigener Standpunkt",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
               "Hören Sie die Stelle mit dem Einwand nochmals und notieren Sie ihn in einem Satz.",
-              "Zielkonflikt: Welche zwei Ziele gehen nicht zugleich? Wer trägt den Preis Ihres Standorts?"
+              "Zielkonflikt: Welche Ziele gehen nicht zugleich? Wer trägt den Preis Ihres Standpunkts?"
             ],
             "satzanfaenge": [
               "«Ich neige zu …, weil mir … wichtig ist.»",
               "«Dagegen spricht, dass … (Zeitmarke …).»",
-              "«Mein Standort: Ich bleibe bei … / ändere zu …, weil …»"
+              "«Mein Standpunkt: Ich bleibe bei … / ändere zu …, weil …»"
             ],
-            "produkt": "Den Zielkonflikt markieren Sie in der Übersicht; Ihr Standort steht darunter als «Mein Standort»."
+            "produkt": "Markieren Sie den Zielkonflikt in der Übersicht; darunter steht «Mein Standpunkt»."
           },
           "loesung": {
-            "kern": "Erwartungshorizont: Neigung ↔ Einwand, Standort",
+            "kern": "Erwartungshorizont: Neigung ↔ Einwand, Standpunkt",
             "erwartungshorizont": {
               "gut_wenn": [
                 "Neigung in Ich-Form, einer Stimme und ihrem Interesse zugeordnet.",
                 "Stärkster Einwand mit Zeitmarke: Mitte 02:07 (Folge laut Redaktor 01:26) bzw. GLP 01:10, 03:15.",
-                "Antwort nennt, wer den Preis trägt, und endet mit dem Standort: bleiben oder ändern.",
+                "Antwort nennt, wer den Preis trägt, und endet mit dem Standpunkt: bleiben oder ändern.",
                 "Mit der Ersatzquelle (dort nur Befürworterinnen) kommt der Einwand aus Vertiefung 2: S. 59, Abs. 2, Argument der Komitees."
               ],
-              "beispiel_pol_1": "Bleiben: «Ich neige zur GLP: Mir ist wichtig, dass Frauen wirtschaftlich eigenständig sind (03:15). Laut Redaktor zahlen Paare mit einem Einkommen eher mehr (01:26); die Mitte kritisiert, dass Steuern so das Lebensmodell vorgeben (02:07). Mein Standort: Ich bleibe dabei, weil jede Person wählen kann, wie viel sie arbeitet. Beide berufen sich auf «liberal»; ich schaue auf das Interesse dahinter.»",
-              "beispiel_pol_2": "Ändern (Annahme: meine Schwester will nach der Heirat Teilzeit arbeiten): «Zuerst neigte ich zur GLP (03:15). Laut Redaktor zahlt ein Paar mit einem Einkommen eher mehr (01:26); die Mitte sagt, so lenken Steuern das Lebensmodell (02:07). Mein Standort: jetzt eher Mitte. Ich halte fest, dass sie zugleich für ihre eigene Initiative wirbt (02:30).»",
-              "nicht_tragfaehig": "Ein Standort ohne Einwand, ein Einwand ohne Beleg oder «beide haben ein bisschen recht» ohne Entscheid."
+              "beispiel_pol_1": "Bleiben: «Ich neige zur GLP: Mir ist wichtig, dass Frauen wirtschaftlich eigenständig sind (03:15). Laut Redaktor zahlen Paare mit einem Einkommen eher mehr (01:26); die Mitte kritisiert, dass Steuern so das Lebensmodell vorgeben (02:07). Mein Standpunkt: Ich bleibe dabei, weil jede Person wählen kann, wie viel sie arbeitet. Beide berufen sich auf «liberal»; ich schaue auf das Interesse dahinter.»",
+              "beispiel_pol_2": "Ändern (Annahme: meine Schwester will nach der Heirat Teilzeit arbeiten): «Zuerst neigte ich zur GLP (03:15). Laut Redaktor zahlt ein Paar mit einem Einkommen eher mehr (01:26); die Mitte sagt, so lenken Steuern das Lebensmodell (02:07). Mein Standpunkt: jetzt eher Mitte. Ich halte fest, dass sie zugleich für ihre eigene Initiative wirbt (02:30).»",
+              "nicht_tragfaehig": "Ein Standpunkt ohne Einwand, ein Einwand ohne Beleg oder «beide haben ein bisschen recht» ohne Entscheid."
             }
           },
           "stimmen": {
@@ -850,7 +850,7 @@
             "aussagen": [
               {
                 "wer": "Selin",
-                "text": "Ich darf meinen Standort auch ändern.",
+                "text": "Ich darf meinen Standpunkt auch ändern.",
                 "loesung": {
                   "stimmt": true,
                   "warum": "Die Aufgabe heisst: bleiben oder ändern. Beides ist gültig, wenn Sie es begründen."
@@ -937,7 +937,7 @@
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
-          "fuer": "für Standort und Antwort auf den Einwand"
+          "fuer": "für Standpunkt und Antwort auf den Einwand"
         }
       }
     }

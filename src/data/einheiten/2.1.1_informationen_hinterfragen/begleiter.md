@@ -40,7 +40,7 @@ Heft A und Heft B schliessen mit einem Begriffsnetz, das um dasselbe Zentrum kre
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Wer will hier was – und wem glaube ich?<!--/hko-->» | 1 | 3–5 | 12 Seiten | Interessengruppen klären, zwei Stimmen einer Grundhaltung zuordnen, einen Radiobeitrag hören und befragen, Beteiligte ordnen, einen eigenen Standort festlegen und ihn zu zweit gegen Rückfragen vertreten |
+| Heft A «<!--hko:hf_A.titel-->Wer will hier was – und wem glaube ich?<!--/hko-->» | 1 | 3–5 | 12 Seiten | Interessengruppen klären, zwei Stimmen einer Grundhaltung zuordnen, einen Radiobeitrag hören und befragen, Beteiligte ordnen, einen eigenen Standpunkt festlegen und ihn zu zweit gegen Rückfragen vertreten |
 | Heft B «<!--hko:hf_B.titel-->Dreimal im Feed – und jetzt weiterleiten?<!--/hko-->» | 2 | 3–5 | 12 Seiten | Merkmale von Manipulation klären, Inhalte mit drei Checks prüfen, eine Grafik oder einen Lehrmittel-Abschnitt befragen, das eigene Protokoll führen und eine Regel mit Gegenargument begründen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Der Jugendtreff soll früher schliessen<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im Quartier: Stimmen ordnen, ein Flugblatt prüfen, ein Statement halten und in der Gruppe diskutieren, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
@@ -65,7 +65,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich hinterfrage Informatione
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Interaktion und Kollaboration mündlich<!--/hko--> | SK7 · SK1 · SK6 | Statement vor der Gruppe (Produktion mündlich) · Diskussion in der Gruppe mit Notiz (Interaktion und Kollaboration mündlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->5<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->1<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Jeder Modus des KN hat vorher eine Stelle: Das Lesen eines Dokuments und das Schreiben übt Heft B (S. 5–6 und Produkt), das Sprechen und das Diskutieren der gemeinsame Auftrag mit seinen zwei Produkten. Das Antworten auf Rückfragen, das im Fachgespräch zählt, übt Heft A schon vorher: In Schritt 05 vertreten die Lernenden ihren Standort zu zweit, das Gegenüber fragt zweimal nach und bringt den Einwand. Eine Lücke weist das Prinzip-Dokument nur in Heft A aus: **Rezeption audiovisuell** gehört zur Kompetenz 2.1.1 und wird geführt, geübt wird sie aber nur freiwillig an Vertiefung 1 (ein Fernsehbeitrag); die verpflichtende Quelle auf S. 5 ist ein Radiobeitrag. Im Auftrag tauchen SK7 (die Stimmen nachvollziehen), SK1 (das Flugblatt als Quelle einschätzen) und SK6 (den eigenen Rat begründen) wieder auf. Von den fünf SK des Themas T2 bleibt keine unberührt: SK12 trägt Heft B, alle übrigen kommen in mindestens zwei Bausteinen vor.
+Jeder Modus des KN hat vorher eine Stelle: Das Lesen eines Dokuments und das Schreiben übt Heft B (S. 5–6 und Produkt), das Sprechen und das Diskutieren der gemeinsame Auftrag mit seinen zwei Produkten. Das Antworten auf Rückfragen, das im Fachgespräch zählt, übt Heft A schon vorher: In Schritt 05 vertreten die Lernenden ihren Standpunkt zu zweit, das Gegenüber fragt zweimal nach und bringt den Einwand. Eine Lücke weist das Prinzip-Dokument nur in Heft A aus: **Rezeption audiovisuell** gehört zur Kompetenz 2.1.1 und wird geführt, geübt wird sie aber nur freiwillig an Vertiefung 1 (ein Fernsehbeitrag); die verpflichtende Quelle auf S. 5 ist ein Radiobeitrag. Im Auftrag tauchen SK7 (die Stimmen nachvollziehen), SK1 (das Flugblatt als Quelle einschätzen) und SK6 (den eigenen Rat begründen) wieder auf. Von den fünf SK des Themas T2 bleibt keine unberührt: SK12 trägt Heft B, alle übrigen kommen in mindestens zwei Bausteinen vor.
 
 ### Bewertung: Note nur im KN
 
@@ -265,7 +265,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso ihr Erwartungshorizont; di
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 1. Lehrjahr und wohne noch zu Hause. Meine ältere Schwester will im Sommer heiraten, und seither wird am Familientisch gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Mein Vater und meine Schwester werden dabei laut, meine Mutter hört meist nur zu. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere will den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Am nächsten Sonntag essen wir wieder zusammen. Bis dann will ich ordnen, wer im Beitrag welches Interesse vertritt und welcher Wert dahinter steht, und meinen eigenen Standort finden.
+> Ich bin im 1. Lehrjahr und wohne noch zu Hause. Meine ältere Schwester will im Sommer heiraten, und seither wird am Familientisch gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Mein Vater und meine Schwester werden dabei laut, meine Mutter hört meist nur zu. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere will den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Am nächsten Sonntag essen wir wieder zusammen. Bis dann will ich ordnen, wer im Beitrag welches Interesse vertritt und welcher Wert dahinter steht, und meinen eigenen Standpunkt finden.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Wem glaube ich, wenn zwei Personen zur selben Frage das Gegenteil sagen?<!--/hko-->»
@@ -281,35 +281,35 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso ihr Erwartungshorizont; di
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Meine Interessen-Übersicht<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Eine Seite, auf der Sie drei bis vier Beteiligte aus der Quelle ordnen: je die Aussage in Stichworten, das Interesse, den Wert dahinter und den Beleg. Sie markieren den Zielkonflikt, halten in zwei Sätzen «Mein Standort» fest und vertreten ihn zu zweit gegen Rückfragen.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Eine Seite, auf der Sie drei bis vier Beteiligte aus der Quelle ordnen: je die Aussage in Stichworten, das Interesse, den Wert dahinter und den Beleg. Sie markieren den Zielkonflikt, halten in zwei Sätzen «Mein Standpunkt» fest und vertreten ihn zu zweit gegen Rückfragen.<!--/hko-->
 
 Die fünf Schritte auf S. 8, je mit Fundstelle:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Interessengruppen klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie oben auf der Arbeitsfläche die Begriffe aus LF1 – und welche Art von Beteiligten im Beitrag nicht zu Wort kommt.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Grundhaltungen zuordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Tragen Sie die zwei Stimmen der Situation ein (sie zählen zu den 3–4 Beteiligten), je mit der Grundhaltung aus LF2, an LF3 geprüft.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Beteiligte übernehmen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Ergänzen Sie aus LF3 b) und c) auf 3–4 Beteiligte. Wer nicht selbst spricht: Interesse folgern, Wert «nicht genannt».<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Standort festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Schreiben Sie den Zielkonflikt als Zeile «… vs. …», markieren Sie ihn und setzen Sie Ihren Standort aus LF4 in zwei Sätzen darunter.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Standpunkt festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Schreiben Sie den Zielkonflikt als Zeile «… vs. …», markieren Sie ihn und setzen Sie Ihren Standpunkt aus LF4 in zwei Sätzen darunter.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Im Gespräch vertreten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Zu zweit: Das Gegenüber fragt zweimal nach («Woran hörst du das?», «Wer zahlt?»), bringt den Einwand aus LF4 und notiert, was überzeugte.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
 - Interessen-Übersicht (1 Seite): 3–4 Beteiligte, bei mind. 2 mit Wert und Beleg
-- Zielkonflikt markiert und 2 Sätze «Mein Standort»
+- Zielkonflikt markiert und 2 Sätze «Mein Standpunkt»
 - Gesprächsnotiz (Rückseite der Übersicht): 2 Rückfragen, Einwand, Antworten
 <!--/hko-->
 
 ### Rollenkarten
 
-- **Wann verteilen:** vor Schritt 05 (S. 8), wenn die Übersicht und «Mein Standort» stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
-- **Zwei Karten:** «Person mit Standort» und «Mutter am Familientisch». Jede Person liest nur ihre Karte. Nach dem ersten Durchgang tauschen beide Karte und Rolle.
-- **Beobachten:** Nennt die Person mit Standort bei jeder Antwort eine Zeitmarke und entscheidet sie, ob sie bleibt oder ändert? Fragt die Mutter zweimal nach und bringt dann den Einwand aus ihrer LF4? Die Karten nennen weder einen Standort noch einen Einwand; beides kommt aus der eigenen Übersicht.
+- **Wann verteilen:** vor Schritt 05 (S. 8), wenn die Übersicht und «Mein Standpunkt» stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Person mit Standpunkt» und «Mutter am Familientisch». Jede Person liest nur ihre Karte. Nach dem ersten Durchgang tauschen beide Karte und Rolle.
+- **Beobachten:** Nennt die Person mit Standpunkt bei jeder Antwort eine Zeitmarke und entscheidet sie, ob sie bleibt oder ändert? Fragt die Mutter zweimal nach und bringt dann den Einwand aus ihrer LF4? Die Karten nennen weder einen Standpunkt noch einen Einwand; beides kommt aus der eigenen Übersicht.
 
 ### Hinweise zu jeder Seite
 
 **S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, was offen bleibt — etwa, wer die zwei Politikerinnen sind und was die Vorlage überhaupt ändert — und halten «Meine erste Antwort» fest. Der Quer-Check auf S. 12 nimmt beides wieder auf.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen (LF1 die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung, LF3 Aussage, Interesse und Beleg, LF4 Zielkonflikt und Standort), Übersicht in drei Teilen und die Lehrmittel-Kapitel. Hier steht der Kurzeintrag des Radiobeitrags; der QR-Code folgt auf S. 5.
+**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen (LF1 die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung, LF3 Aussage, Interesse und Beleg, LF4 Zielkonflikt und Standpunkt), Übersicht in drei Teilen und die Lehrmittel-Kapitel. Hier steht der Kurzeintrag des Radiobeitrags; der QR-Code folgt auf S. 5.
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt, warum in der Politik dauernd um Einfluss gerungen wird und wer Interessen vertritt: Parteien, Verbände mit Gewerkschaften, NGO, dazu die Lobby (Kap. 6.6, S. 172 und 177–179). Die Box «Wörter für diese Seite» erklärt Parole, Stimmberechtigte und Parlament; die Karte «Einen Begriff erklären» hilft beim Formulieren. Verbände und NGO kommen im Radiobeitrag nicht vor — LF1 braucht sie trotzdem, damit die Lernenden sehen, welche Art von Beteiligten **fehlt**. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse» (Pilot): zwei Aussagen Gleichaltriger, genau eine davon ist eine Fehlvorstellung (wer nur betroffen ist, vertritt keine Gruppe). Die Auflösung steht in den Lösungen.
 
@@ -330,15 +330,15 @@ Die fünf Schritte auf S. 8, je mit Fundstelle:
 > Erwartet: Laut den Komitees müssten Familien, Alleinstehende und der Mittelstand mehr tragen, besonders Ehepaare mit nur einem oder mit sehr ungleichen Einkommen (S. 59, Abs. 2). Laut Bundesrat und Parlament zahlen die meisten danach gleich viel oder weniger Bundessteuer; entlastet würden vor allem Ehepaare mit zwei Einkommen und viele Ehepaare im Rentenalter (S. 60, Abs. 4).
 > Grenze: Die Seite 59 haben die Komitees selbst geschrieben, das steht auf der Seite — ein guter Anlass, nach dem Absender zu fragen. Einzelne Parteien oder Verbände nennt der Ausschnitt nicht. Mit der Ersatzquelle liefert genau diese Seite den Einwand für LF4.
 
-> [!coaching] Standort gegen Einwand
+> [!coaching] Standpunkt gegen Einwand
 > Eine gute Antwort auf LF4 hat drei Teile: wem ich folge und warum, den stärksten Einwand der anderen Seite **mit Zeitmarke** und meinen Entscheid, ob ich bleibe oder wechsle. Nicht tragfähig: «Beide haben ein bisschen recht» — das klingt ausgewogen, entscheidet aber nichts. Gelungen ist etwa: «Ich folge eher der einen Seite; der Einwand, wer dabei mehr zahlt, trifft mich, aber ich bleibe, weil …» — und wer wechselt, darf das genauso begründen.
 
-**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–05 tragen je eine Fundstelle (S. 3, 4, 6, 7, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte nennen nur Begriffe, die das Heft übt. Darunter steht ein Beispiel **an einem anderen Fall** (offene Läden am Sonntag), als Netz gezeichnet: Beteiligte links dafür, rechts dagegen, je mit Interesse, Zeitmarke und Wert an der Linie, die Legende unterscheidet Organisation und Betroffene ohne Organisation; daneben Zielkonflikt, Standort und eine beantwortete Rückfrage. Es zeigt die Form, nicht die Lösung. Die mögliche Lösung zum Radiobeitrag steht im Dokument **«Lösungen»** — zeig sie erst, wenn die eigene Übersicht steht.
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–05 tragen je eine Fundstelle (S. 3, 4, 6, 7, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte nennen nur Begriffe, die das Heft übt. Darunter steht ein Beispiel **an einem anderen Fall** (offene Läden am Sonntag), als Netz gezeichnet: Beteiligte links dafür, rechts dagegen, je mit Interesse, Zeitmarke und Wert an der Linie, die Legende unterscheidet Organisation und Betroffene ohne Organisation; daneben Zielkonflikt, Standpunkt und eine beantwortete Rückfrage. Es zeigt die Form, nicht die Lösung. Die mögliche Lösung zum Radiobeitrag steht im Dokument **«Lösungen»** — zeig sie erst, wenn die eigene Übersicht steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Interessen-Übersicht: drei bis vier Beteiligte aus dem Beitrag, mit Aussage in Stichworten, Interesse, Wert und Zeitmarke als Beleg (Wert und Beleg verlangt das Heft bei mindestens zwei Personen), dazu der markierte Zielkonflikt und zwei Sätze «Mein Standort». Zu den Beteiligten zählen auch die zwei Gruppen von Ehepaaren, die der Redaktor als Betroffene nennt; sie sprechen nicht selbst. Für sie gilt: Interesse als Folgerung (Beleg 01:26), Wert «nicht genannt». Darunter steht die Karte «Akteurskarte bauen».
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Interessen-Übersicht: drei bis vier Beteiligte aus dem Beitrag, mit Aussage in Stichworten, Interesse, Wert und Zeitmarke als Beleg (Wert und Beleg verlangt das Heft bei mindestens zwei Personen), dazu der markierte Zielkonflikt und zwei Sätze «Mein Standpunkt». Zu den Beteiligten zählen auch die zwei Gruppen von Ehepaaren, die der Redaktor als Betroffene nennt; sie sprechen nicht selbst. Für sie gilt: Interesse als Folgerung (Beleg 01:26), Wert «nicht genannt». Darunter steht die Karte «Akteurskarte bauen».
 
 > [!coaching] Das Gespräch zu zweit (Schritt 05)
-> Das Gespräch übt, was das Fachgespräch im KN verlangt: auf Rückfragen antworten. Beide Rollen haben einen Auftrag. **Wer spricht**, legt den Standort in einer Minute dar und antwortet auf zwei Rückfragen und den Einwand. **Das Gegenüber** stellt zwei Rückfragen, etwa «Woran hörst du das?» und «Wer zahlt?», bringt den Einwand aus LF4 (den stärksten der Gegenseite) und notiert, welche Antwort überzeugt hat. Dann tauschen. Die Gesprächsnotiz (zwei Rückfragen, Einwand, Antworten) steht auf der Rückseite der Übersicht und gehört zu den Abgaben.
+> Das Gespräch übt, was das Fachgespräch im KN verlangt: auf Rückfragen antworten. Beide Rollen haben einen Auftrag. **Wer spricht**, legt den Standpunkt in einer Minute dar und antwortet auf zwei Rückfragen und den Einwand. **Das Gegenüber** stellt zwei Rückfragen, etwa «Woran hörst du das?» und «Wer zahlt?», bringt den Einwand aus LF4 (den stärksten der Gegenseite) und notiert, welche Antwort überzeugt hat. Dann tauschen. Die Gesprächsnotiz (zwei Rückfragen, Einwand, Antworten) steht auf der Rückseite der Übersicht und gehört zu den Abgaben.
 
 **S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle — fehlt bei einer Person mit eigener Stimme Wert oder Beleg, ergänzen sie ihn — und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (eine weitere Stimme, etwa die Kantone).
 
@@ -358,14 +358,14 @@ Die fünf Schritte auf S. 8, je mit Fundstelle:
 > In LF3 a) und c) steht als Interesse dasselbe wie die Aussage, nur anders gesagt. Das Interesse ist, was die Person **erreichen** will — etwa eine Änderung verhindern oder Bedenken entkräften. Lass die Lernenden den Satz mit «… will erreichen, dass …» zu Ende sprechen.
 
 > [!warnung] Das Ergebnis als Schiedsrichter (Spur mit Medien)
-> Weil die Vorlage angenommen ist, erklären manche die Befürworterin zur Siegerin und die Frage für erledigt. Die Aufgabe fragt nicht, wer gewonnen hat, sondern wer was will und warum. Ein Standort auf der Seite der Mitte ist genauso zulässig, wenn er den Einwand beantwortet. Die Zeitmarken in den Lösungen sind aus dem Transkript berechnet und können um einige Sekunden abweichen — ein Beleg zählt auch dann, wenn er nicht auf die Sekunde stimmt.
+> Weil die Vorlage angenommen ist, erklären manche die Befürworterin zur Siegerin und die Frage für erledigt. Die Aufgabe fragt nicht, wer gewonnen hat, sondern wer was will und warum. Ein Standpunkt auf der Seite der Mitte ist genauso zulässig, wenn er den Einwand beantwortet. Die Zeitmarken in den Lösungen sind aus dem Transkript berechnet und können um einige Sekunden abweichen — ein Beleg zählt auch dann, wenn er nicht auf die Sekunde stimmt.
 
 > [!troubleshooting] Herausforderung A — «Die klingen beide richtig, ich weiss nicht, wem ich glauben soll»
 > Spiegeln statt erklären: «Was würde jede der beiden verlieren, wenn die andere sich durchsetzt?» Die Antwort führt vom Glauben zum Interesse, und daraus wird die erste Zeile der Übersicht.
 
 > [!mehrdeutigkeit] Herausforderung A
 > Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Hinter jeder Aussage steht eine Absicht. Auch wer für die eigene Gruppe spricht, kann gute Gründe haben. Wer zahlt den Preis?<!--/hko-->»
-> Wer eine Seite als eigennützig abtut, hat das Spannungsfeld aufgelöst. Frag nach, wer den Preis trägt, wenn der eigene Standort gilt — und ob man diesen Preis aussprechen und trotzdem dabei bleiben kann.
+> Wer eine Seite als eigennützig abtut, hat das Spannungsfeld aufgelöst. Frag nach, wer den Preis trägt, wenn der eigene Standpunkt gilt — und ob man diesen Preis aussprechen und trotzdem dabei bleiben kann.
 
 Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» sagen, heisst das für dieses Heft «in dieser Spur»; einen Abschnitt für die Spur ohne Medien gibt es hier nicht.
 
@@ -377,7 +377,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 > **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
 > - «<!--hko:hf_A.mindmap_aeste[0].titel-->Wer Interessen vertritt<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Partei<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->Verband<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[2]-->NGO<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[3]-->Lobby<!--/hko-->
 > - «<!--hko:hf_A.mindmap_aeste[1].titel-->Was hinter einer Aussage steht<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[1].punkte[0]-->Interessenkonflikt<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[1]-->Grundhaltung<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[2]-->Interesse<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[3]-->Wert<!--/hko-->
-> - «<!--hko:hf_A.mindmap_aeste[2].titel-->Mein Standort<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Zielkonflikt<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Einwand<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[2].titel-->Mein Standpunkt<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Zielkonflikt<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Einwand<!--/hko-->
 > - Zwei leere Knoten: Begriffe aus LF3, etwa Individualbesteuerung oder Systemwechsel.
 > - «gilt auch bei …» (offenes Feld): eigene Beispiele, etwa ein Wahlplakat, Werbung einer Firma oder eine Abstimmung im Sportverein
 >
@@ -391,7 +391,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 <!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
 ☐ LF1 erklärt Partei, Verband, NGO und Lobby
 ☐ LF2: je Stimme eine vermutete Grundhaltung
-☐ LF4 nennt Neigung, Einwand und Standort
+☐ LF4 nennt Neigung, Einwand und Standpunkt
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
@@ -404,7 +404,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 **<!--hko:hf_A.bewertungsraster[2].produkt-->Interessen-Übersicht<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ 3–4 Beteiligte, bei mind. 2 mit Wert und Beleg
-☐ Zielkonflikt markiert, 2 Sätze «Mein Standort»
+☐ Zielkonflikt markiert, 2 Sätze «Mein Standpunkt»
 ☐ Gespräch geführt, Rückfragen beantwortet
 <!--/hko-->
 
@@ -416,7 +416,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** eine Übersicht mit drei Beteiligten (bei mindestens zwei mit Interesse, Wert und Zeitmarke; bei Betroffenen ohne eigene Stimme das Interesse als Folgerung und der Wert «nicht genannt»), der markierte Zielkonflikt und zwei Sätze Standort. Dazu das Gespräch zu zweit mit zwei beantworteten Rückfragen. Als Stützen dienen das Beispiel auf S. 8 (offene Läden am Sonntag), die Satzanfänge und die Brücke zu LF3 (S. 5–6) und, wenn nötig, eine erste Aussage, die du mit der Klasse gemeinsam notierst. **100 % (Vertiefung):** eine weitere Stimme aus einer Vertiefung einordnen — etwa die Kantone — und zeigen, wie sie den Zielkonflikt verschiebt.
+> **80 % (alle):** eine Übersicht mit drei Beteiligten (bei mindestens zwei mit Interesse, Wert und Zeitmarke; bei Betroffenen ohne eigene Stimme das Interesse als Folgerung und der Wert «nicht genannt»), der markierte Zielkonflikt und zwei Sätze Standpunkt. Dazu das Gespräch zu zweit mit zwei beantworteten Rückfragen. Als Stützen dienen das Beispiel auf S. 8 (offene Läden am Sonntag), die Satzanfänge und die Brücke zu LF3 (S. 5–6) und, wenn nötig, eine erste Aussage, die du mit der Klasse gemeinsam notierst. **100 % (Vertiefung):** eine weitere Stimme aus einer Vertiefung einordnen — etwa die Kantone — und zeigen, wie sie den Zielkonflikt verschiebt.
 
 ## 4. Herausforderung B — Inhalte vor dem Weiterleiten prüfen
 
