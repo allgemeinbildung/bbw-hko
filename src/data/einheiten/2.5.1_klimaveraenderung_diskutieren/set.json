@@ -64,7 +64,8 @@
       "begriff": "Temperaturanstieg",
       "definition": "Die gemessene Temperatur steigt über Jahre.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Gemessen ist in der Schweiz ein Temperaturanstieg von zwei Grad seit 1864; die neun Tage mit Hitzeplan im Fall sind nur eine Fallangabe."
     },
     {
       "begriff": "Wetterextreme",
@@ -76,7 +77,8 @@
       "begriff": "Hitzeperiode",
       "definition": "Mehrere sehr heisse Tage nacheinander.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Im Fall gilt der Hitzeplan an heissen Tagen, in einer Hitzeperiode gleich an mehreren Tagen nacheinander."
     },
     {
       "begriff": "Pollensaison",
@@ -100,13 +102,15 @@
       "begriff": "Messreihe",
       "definition": "Messungen derselben Grösse über Jahre.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Eine Messreihe über viele Sommer zeigt, ob sich die Tage mit Hitzeplan im Fall häufen."
     },
     {
       "begriff": "Vermutung",
       "definition": "Aussage, für die noch ein Beleg fehlt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Dass der Hitzeplan im Fall künftig öfter gilt, ist eine Vermutung, denn dafür fehlen Angaben über mehrere Sommer."
     },
     {
       "begriff": "Trockenperiode",
@@ -152,19 +156,22 @@
       "begriff": "Graue Energie",
       "definition": "Energie für Herstellung, Transport und Entsorgung eines Produkts.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Beim Kauf neuer Geräte, den die Kaufpause im Fall stoppen soll, fällt Graue Energie für Herstellung und Transport an."
     },
     {
       "begriff": "Verzicht",
       "definition": "Etwas bewusst nicht kaufen oder nutzen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer bei der Kaufpause im Fall Verzicht übt, nutzt ein Jahr lang Geräte und Kleider weiter, solange sie noch gehen."
     },
     {
       "begriff": "Regel für alle",
       "definition": "Vorgabe, an die sich alle halten müssen.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Schwester im Fall verlangt eine Regel für alle, denn sonst würde nur die Familie verzichten."
     },
     {
       "begriff": "Verursacherprinzip",
@@ -182,7 +189,8 @@
       "begriff": "Einwand",
       "definition": "Grund, der gegen eine Position spricht.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Schwester im Fall bringt den Einwand, dass nur die Familie verzichten würde, während alle anderen weiterkaufen."
     },
     {
       "begriff": "Killerphrase",
