@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden sehen es nicht.
-> Sie erhalten Heft A und Heft B (je zwölf Seiten, jedes in der Spur ohne Medien oder mit Medien),
+> Sie erhalten Heft A und Heft B (je elf Seiten, jedes in der Spur ohne Medien oder mit Medien),
 > den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»**, nur für dich: eine mögliche Lösung zu jedem Feld, von den Leitfragen über die Analysefragen, Denkhilfe und Vertiefungen bis zum Produkt und zum Abschluss.
 > Hier findest du, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der Spuren, Hinweise zu jeder Heftseite,
@@ -40,8 +40,8 @@ Beide Hefte laufen auf ein Begriffsnetz mit demselben Zentrum hinaus: «<!--hko:
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Mein Anliegen – auf welchem Weg bringe ich es ein?<!--/hko-->» | 1 | 3 | 12 Seiten | Rechte und Wege klären, das eigene Anliegen formulieren, Mittel belegen, einen Weg wählen, ein Factsheet schreiben |
-| Heft B «<!--hko:hf_B.titel-->Meine Meinung in der Runde vertreten<!--/hko-->» | 2 | 3 | 12 Seiten | ein Argument nach dem 3B-Schema bauen, die Gegenseite belegen, die Position festlegen, in der Gruppe diskutieren |
+| Heft A «<!--hko:hf_A.titel-->Mein Anliegen – auf welchem Weg bringe ich es ein?<!--/hko-->» | 1 | 3 | 11 Seiten | Rechte und Wege klären, das eigene Anliegen formulieren, Mittel belegen, einen Weg wählen, ein Factsheet schreiben |
+| Heft B «<!--hko:hf_B.titel-->Meine Meinung in der Runde vertreten<!--/hko-->» | 2 | 3 | 11 Seiten | ein Argument nach dem 3B-Schema bauen, die Gegenseite belegen, die Position festlegen, in der Gruppe diskutieren |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Mehr Kurstage – was sage ich an der Sitzung?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: ein Schreiben auswerten, ein Statement von zwei Minuten halten, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -146,18 +146,19 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Lesen und erste Antwort notieren | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Schritte und Materialien überblicken | |
-| 3 | Verstehen | LF1 bearbeiten, Wörter und Karte nutzen | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 am eigenen Fall bearbeiten | |
-| 5 | Analysieren I | Audio hören oder Lehrmittel lesen, Funde auf einem separaten Blatt notieren | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | Funde auf den Fall beziehen und Schritt 03 vorbereiten | |
-| 7 | Beurteilen | LF4 vorbereiten und begründen; Denkhilfe ohne Medien | S. 6: 10–20 (15) |
-| 8 | Auftrag | Schritte, Abgabe und Beispiel ansehen | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Factsheet schreiben oder Diskussion vorbereiten, führen und auswerten | |
-| 10 | Prüfen und überarbeiten | Sich einschätzen, Feedback nutzen, eine Stelle verbessern | |
-| 11 | Begriffe vernetzen | Netz und Glossar ergänzen | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Erste Antwort prüfen, Mitnahme notieren, freiwillige Vertiefung | |
+| 1 | Situation | Lesen, erste Antwort notieren, Produkt, Weg durch die Leitfragen und Materialien überblicken | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 bearbeiten, Wörter und Karte nutzen | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 am eigenen Fall bearbeiten | |
+| 4 | Analysieren I | Audio hören oder Lehrmittel lesen, Funde auf einem separaten Blatt notieren | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | Funde auf den Fall beziehen und Schritt 03 vorbereiten | |
+| 6 | Beurteilen | LF4 vorbereiten und begründen; Denkhilfe ohne Medien | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte, Abgabe und Beispiel ansehen | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Factsheet schreiben oder Diskussion vorbereiten, führen und auswerten | |
+| 9 | Prüfen und überarbeiten | Sich einschätzen, Feedback nutzen, eine Stelle verbessern | |
+| 10 | Begriffe vernetzen | Netz und Glossar ergänzen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Erste Antwort prüfen, Mitnahme notieren, freiwillige Vertiefung | |
+
+Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer.
 
 Halte für LF3 a) in beiden Spuren Leerblätter bereit. Name und Heftseite stehen oben; das Blatt kommt ins Heft oder mit zur Abgabe. Die Lernenden halten das Wichtigste im Heft fest, damit sie auf S. 5 weiterarbeiten können.
 
@@ -253,7 +254,7 @@ Schritte auf S. 7; der Prüfschritt steht auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation und Ziel.** Lass die Lernenden ihre erste Antwort festhalten. Zwischen Feierabend und neuer Schliesszeit bleibt eine halbe Stunde. Auf S. 1 sehen sie die vier Teile des Factsheets.
+**S. 1 — Situation und Ziel.** Lass die Lernenden ihre erste Antwort festhalten. Zwischen Feierabend und neuer Schliesszeit bleibt eine halbe Stunde. Unten auf S. 1 sehen sie die vier Teile des Factsheets.
 
 **S. 2–3 — Verstehen und anwenden.** LF1 klärt Rechte, Voraussetzungen und Folgen. Kap. 3.2, S. 93–95, unterscheidet die Rechte; Kap. 6.4, S. 168–170, behandelt die drei Wege. Auf S. 170 stehen auch kantonale Gesetzesinitiativen. Kläre mit der Klasse, welche Angaben auf Bundesebene gelten und was man beim Kanton nachschlagen müsste. LF2 überträgt die Wege auf das Freibad. Frag bei jedem Weg nach: Wer darf ihn nutzen, und was geschieht danach? Ein Anliegen nennt Ziel und Betroffene.
 
