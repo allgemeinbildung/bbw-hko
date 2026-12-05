@@ -250,7 +250,7 @@ Die Schritte 01–04 stehen auf S. 8, Schritt 05 steht auf S. 10:
 
 **S. 1–2 · Situation und Mein Ziel.** Die Lernenden lesen die Situation und notieren die zwei Positionen aus der Pause. Kläre, was das Produkt ist: ein Sachtext für die Betriebszeitung, keine Stellungnahme. In der Spur mit Medien nennt S. 2 die Quelle kurz; der QR-Code folgt auf S. 5.
 
-**S. 3–4 · LF1 und LF2.** LF1 klärt den natürlichen und den vom Menschen verstärkten Treibhauseffekt (Kap. 9.1, S. 220) und die Folgen weltweit (S. 222). LF2 ordnet den eigenen Fall ein: Welche Folge für die Schweiz passt zu den Tagen mit Hitzeplan, was ist selbst erlebt und was laut Lehrmittel gemessen (S. 222)?
+**S. 3–4 · LF1 und LF2.** LF1 klärt den natürlichen und den vom Menschen verstärkten Treibhauseffekt (Kap. 9.1, S. 220) und die Folgen weltweit (S. 222). LF2 ordnet den Fall von S. 1 ein: Welche Folge für die Schweiz passt zu den Tagen mit Hitzeplan, was wurde im Fall erlebt und was ist laut Lehrmittel gemessen (S. 222)?
 
 > [!coaching] LF2 trennt Erlebtes und Gemessenes
 > Besteh darauf, dass Erlebtes und Gemessenes getrennt stehen, das Gemessene mit Seite. Frag bei jedem Satz: «Hast du das gesehen, oder steht es im Lehrmittel?» Eine gute Antwort sagt, dass ein Sommer die Entwicklung nicht belegt, aber zu ihr passt. Taucht in LF1 die Ozonschicht auf, verweise auf S. 221: Das ist ein anderes Thema und gehört nicht in die Antwort.
@@ -262,7 +262,7 @@ Die Schritte 01–04 stehen auf S. 8, Schritt 05 steht auf S. 10:
 
 **S. 7 · LF4.** LF4 verlangt eine begründete Aussage zur Zukunft und den Entscheid, ob sie als «erwartet» oder als Vermutung in Absatz 3 kommt.
 
-- *Spur ohne Medien:* Die Kette Ursache – Folge – Betroffene aus Kap. 9.1 (S. 220, S. 222–223) steht dem eigenen Betrieb gegenüber: Wo passt sie, wo nicht? Die Denkhilfe ordnet in drei Fundzeilen, was das Lehrmittel belegt, was im Betrieb gilt und was daraus folgt.
+- *Spur ohne Medien:* Die Kette Ursache – Folge – Betroffene aus Kap. 9.1 (S. 220, S. 222–223) steht dem Betrieb auf S. 1 gegenüber: Wo passt sie, wo nicht? Die Denkhilfe ordnet in drei Fundzeilen, was das Lehrmittel belegt, was im Betrieb gilt und was daraus folgt.
 - *Spur mit Medien:* Was Kap. 9.1 (S. 222) bis 2060 erwartet, steht dem gegenüber, was die Quelle aus den Szenarien von 2025 bis Ende Jahrhundert berichtet. Die Lernenden entscheiden, worauf sie ihre Aussage stützen. Die «Vertiefung (freiwillig)» steht erst auf S. 12: ein kurzer Artikel von SRF Meteo.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel, ganzer Text: Einleitung und drei Abschnitte) — was an den Szenarien von 2025 neu ist
@@ -270,7 +270,7 @@ Die Schritte 01–04 stehen auf S. 8, Schritt 05 steht auf S. 10:
 > Grenze: Der Artikel sagt nichts zu Arbeitsplätzen und nichts zu einzelnen Betrieben. Seine Zahlen haben den Stand der Szenarien vom November 2025. Er ist am Text geprüft (Stand in Kap. 5), nicht an den Grafiken der Seite.
 
 > [!coaching] Eine vorsichtige Aussage ist keine schwache Aussage
-> Eine gute Antwort auf LF4 nennt die Erwartung mit Fundstelle, sagt, wovon sie abhängt, und kennzeichnet, was für den eigenen Betrieb nur Vermutung ist. Hilfreich ist eine kleine Kette auf einem Blatt (Treibhausgase → Hitze → Betroffene im Betrieb): hinter jeden Pfeil die Seite oder das Wort «Vermutung». Die Karte «Wirkungskette zeichnen» steht im Heft nicht; die Strategie bei LF4 nennt die Kette selbst. Schwach ist «Es wird immer heisser, also gilt der Hitzeplan bald jeden Sommer». Gelungen ist «Hitzeperioden werden häufiger (S. 222); dass der Hitzeplan bei uns öfter gilt, vermute ich». In der Spur mit Medien gilt zudem: Die Zahlen von Lehrmittel und Quelle messen Verschiedenes — Ort, Zeitraum, Bedingung. Wer sie gegeneinander ausspielt, hat nicht verglichen.
+> Eine gute Antwort auf LF4 nennt die Erwartung mit Fundstelle, sagt, wovon sie abhängt, und kennzeichnet, was für den Betrieb auf S. 1 nur Vermutung ist. Hilfreich ist eine kleine Kette auf einem Blatt (Treibhausgase → Hitze → Betroffene im Betrieb): hinter jeden Pfeil die Seite oder das Wort «Vermutung». Die Karte «Wirkungskette zeichnen» steht im Heft nicht; die Strategie bei LF4 nennt die Kette selbst. Schwach ist «Es wird immer heisser, also gilt der Hitzeplan bald jeden Sommer». Gelungen ist «Hitzeperioden werden häufiger (S. 222); dass der Hitzeplan bei uns öfter gilt, vermute ich». In der Spur mit Medien gilt zudem: Die Zahlen von Lehrmittel und Quelle messen Verschiedenes — Ort, Zeitraum, Bedingung. Wer sie gegeneinander ausspielt, hat nicht verglichen.
 
 **S. 8 · Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und die Indikatoren. Schritt 05 steht auf S. 10; dort schätzen sie ihre Arbeit ein. Er heisst in diesem Heft: die drei Absätze schreiben, nach der Legende markieren und an den zwei Kriterien prüfen.
 
@@ -397,7 +397,7 @@ Die fünf Schritte auf S. 8:
 **S. 3–4 · LF1 und LF2.** LF1 klärt Nachhaltigkeit mit ihren drei Seiten und die zwei Klimaziele der Schweiz (Kap. 9.3, S. 231–232), die graue Energie (Kap. 9.2, S. 230) und die zwei Wege, auf denen der Verbrauch sinken soll (Kap. 9.3, S. 235). LF2 verlangt eine vorläufige Position zur Kaufpause in einem Satz und ein erstes Argument nach dem 3B-Schema (Kap. 17.3, S. 394). Die Klimaziele tragen im Lehrmittel den Vermerk «Stand 2025»; übernimm ihn so.
 
 > [!coaching] LF2 verlangt drei Teile, nicht eine Meinung
-> Besteh darauf, dass jedes Argument Behauptung, Begründung und Beispiel hat und dass das Beispiel aus dem eigenen Haushalt stammt. Frag: «Sagt dein zweiter Satz, warum — oder wiederholt er nur den ersten?» Eine gute Antwort nennt die Position ausdrücklich als vorläufig. Verlang keine Zahl zur Wirkung der Kaufpause: Das Lehrmittel belegt nur das Prinzip der grauen Energie (Kap. 9.2, S. 230). Das Musterbeispiel zum 3B-Schema im Lehrmittel (S. 394) hat einen anderen Gegenstand; die Lernenden bauen ihr eigenes.
+> Besteh darauf, dass jedes Argument Behauptung, Begründung und Beispiel hat und dass das Beispiel aus dem Alltag der Lernenden stammt. Frag: «Sagt dein zweiter Satz, warum — oder wiederholt er nur den ersten?» Eine gute Antwort nennt die Position ausdrücklich als vorläufig. Verlang keine Zahl zur Wirkung der Kaufpause: Das Lehrmittel belegt nur das Prinzip der grauen Energie (Kap. 9.2, S. 230). Das Musterbeispiel zum 3B-Schema im Lehrmittel (S. 394) hat einen anderen Gegenstand; die Lernenden bauen ihr eigenes.
 
 **S. 5–6 · LF3.** Auf S. 5 halten die Lernenden vier Funde auf dem separaten Blatt fest und sichern den wichtigsten im Heft. Auf S. 6 vergleichen sie mit dem Familienfall und formulieren ein Argument und einen Einwand.
 
@@ -406,8 +406,8 @@ Die fünf Schritte auf S. 8:
 
 **S. 7 · LF4.** LF4 verlangt die Position, den stärksten Einwand der Gegenseite und eine Antwort darauf — mit dem Entscheid, zu bleiben oder die Position zu ändern. Sie wägen ab, welcher Verzicht heute die mögliche Wirkung später wert ist.
 
-- *Spur ohne Medien:* Der Einwand kommt aus LF3 und stützt sich auf ein Instrument von S. 233. Die Denkhilfe hat drei Fundzeilen: Position und Grund, stärkster Einwand, Antwort. Bei der Antwort steht zuerst, was am Einwand stimmt.
-- *Spur mit Medien:* Der Einwand kommt aus der Quelle und trägt Zeitmarke und Rolle; die Antwort stützt sich auf Kap. 9.3 (S. 233 oder S. 235). Die «Vertiefung (freiwillig)» steht erst auf S. 12: ein kurzes Erklärvideo aus derselben Sendung.
+- *Spur ohne Medien:* Der Einwand kommt aus LF3 und stützt sich auf ein Instrument von S. 233. Die Denkhilfe hat drei Fundzeilen: Position und Grund, stärkster Einwand, Antwort. Bei der Antwort steht zuerst, was am Einwand stimmt; sie ist in der Ich-Form und sachlich gehalten (Kap. 16.1, S. 367), damit die anderen zuhören.
+- *Spur mit Medien:* Der Einwand kommt aus der Quelle und trägt Zeitmarke und Rolle; die Antwort stützt sich auf Kap. 9.3 (S. 233 oder S. 235) und bleibt in der Ich-Form und sachlich (Kap. 16.1, S. 367). Die «Vertiefung (freiwillig)» steht erst auf S. 12: ein kurzes Erklärvideo aus derselben Sendung.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video, 00:00–01:14) — was die Vorlage verlangte und was sie offen liess
 > Erwartet: Die Lernenden nennen die Forderung (die Wirtschaft soll nur so viel verbrauchen und abgeben, wie die Natur auf Dauer erträgt, 00:03–00:09), das Ziel mit Frist bezogen auf den Konsum im Land (00:50–01:01) und das, was offen blieb: den Weg dorthin (01:04). Festgelegt war einzig, dass die Massnahmen sozial tragbar sein müssen (01:07).

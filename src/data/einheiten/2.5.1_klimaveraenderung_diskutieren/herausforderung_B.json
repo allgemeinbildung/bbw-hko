@@ -157,7 +157,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 17.3 | S. 393-394 · eigener Fall",
-      "text": "Formulieren Sie Ihre vorläufige Position zur Kaufpause in einem Satz. Begründen Sie sie mit einem Argument nach dem 3B-Schema (Kap. 17.3, S. 394): Behauptung, Begründung und ein Beispiel aus Ihrem Haushalt.",
+      "text": "Formulieren Sie Ihre vorläufige Position zur Kaufpause in einem Satz. Begründen Sie sie mit einem Argument nach dem 3B-Schema (Kap. 17.3, S. 394): Behauptung, Begründung und ein Beispiel aus Ihrem Alltag.",
       "liefert": "Vorläufige Position mit erstem Argument",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -168,7 +168,7 @@
         ],
         "satzanfaenge": [
           "«Ich bin vorläufig für / gegen die Kaufpause, weil …»",
-          "«Das zeigt sich bei uns zum Beispiel an …»",
+          "«Das zeigt sich in meinem Alltag zum Beispiel an …»",
           "«Unsicher bin ich noch, ob …»"
         ],
         "produkt": "Position und Argument kommen als Stichworte auf die Stichwortkarte (S. 9)."
@@ -188,7 +188,7 @@
           },
           {
             "label": "Beispiel",
-            "text": "Stammt aus dem eigenen Haushalt, etwa ein Handy, das noch läuft. Eine Zahl zur Wirkung der Kaufpause ist nicht verlangt und im Lehrmittel nicht belegt."
+            "text": "Stammt aus Ihrem Alltag, etwa ein Handy, das noch läuft. Eine Zahl zur Wirkung der Kaufpause ist nicht verlangt und im Lehrmittel nicht belegt."
           },
           {
             "label": "Gutes Zeichen",
@@ -393,7 +393,7 @@
     {
       "ref": "lm-17-3-3b-schema",
       "fuer": "für jedes Argument und die Antwort auf den Einwand",
-      "tun": "Notieren Sie je Argument drei Stichworte: Behauptung, Begründung, Beispiel aus Ihrem Haushalt. Ebenso die Antwort auf den Einwand: was, warum, woran man es sieht."
+      "tun": "Notieren Sie je Argument drei Stichworte: Behauptung, Begründung, Beispiel aus Ihrem Alltag. Ebenso die Antwort auf den Einwand: was, warum, woran man es sieht."
     }
   ],
   "mindmap_zentrum": "Heute zahlen oder morgen Schäden tragen",
@@ -638,7 +638,7 @@
           "anlass": "«Ich bin unsicher, auf welcher Seite ich stehe.»",
           "fragen": [
             "Wie wirken die vier Instrumente in Kap. 9.3 und welches Beispiel nennt das Lehrmittel jeweils? Notieren Sie je einen passenden Fachbegriff.",
-            "Welches Instrument passt zur Haltung Ihres Vaters, welches zu jener Ihrer Schwester? Welches bindet stärker? Begründen Sie."
+            "Welches Instrument passt zur Haltung des Vaters auf S. 1, welches zu jener der Schwester? Welches bindet stärker? Begründen Sie."
           ],
           "fragen_separat": [
             {
@@ -690,7 +690,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 9.3 · Eigener Beitrag ↔ Regeln für alle",
           "pol_typ": "position_gegenposition",
-          "text": "Welchen Verzicht nehmen Sie heute für eine mögliche Entlastung in Kauf? Antworten Sie auf den stärksten Einwand mit einem Instrument (S. 233).",
+          "text": "Welchen Verzicht nehmen Sie heute für eine mögliche Entlastung in Kauf? Antworten Sie auf den stärksten Einwand mit einem Instrument (S. 233). Bleiben Sie in der Ich-Form und sachlich (Kap. 16.1, S. 367).",
           "liefert": "Position mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -711,7 +711,7 @@
               "gut_wenn": [
                 "nennt die eigene Position in einem Satz in der Ich-Form und begründet sie mit Behauptung, Begründung und Beispiel",
                 "formuliert den stärksten Einwand der Gegenseite selbst und stützt ihn auf ein Instrument (Kap. 9.3, S. 233) – nicht den schwächsten",
-                "sagt, was am Einwand stimmt, antwortet darauf und entscheidet: bleiben oder ändern",
+                "sagt, was am Einwand stimmt, antwortet darauf in Ich-Form und sachlich (Kap. 16.1, S. 367) und entscheidet: bleiben oder ändern",
                 "bedenkt eine Folge des Entscheids für die Familie und behauptet keine Zahl zur Wirkung der Kaufpause",
                 "nennt einen konkreten Verzicht heute und erklärt, warum die mögliche Wirkung den Aufwand wert ist oder nicht"
               ],
@@ -823,7 +823,7 @@
           "anlass": "«Ich bin unsicher, auf welcher Seite ich stehe.»",
           "fragen": [
             "Was fordert der Befürworter, wovor warnt der Bundesrat – und wen betrifft es jeweils? Halten Sie je zwei Aussagen fest.",
-            "Welche Aussage passt zur Haltung Ihres Vaters, welche zu jener Ihrer Schwester? Wo hinkt der Vergleich?"
+            "Welche Aussage passt zur Haltung des Vaters auf S. 1, welche zu jener der Schwester? Wo hinkt der Vergleich?"
           ],
           "fragen_separat": [
             {
@@ -869,7 +869,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 9.3 · Eigener Beitrag ↔ Regeln für alle",
           "pol_typ": "position_gegenposition",
-          "text": "Welchen Verzicht nehmen Sie heute für eine mögliche Entlastung in Kauf? Antworten Sie auf den stärksten Einwand mit Zeitmarke und Kap. 9.3, S. 233 oder 235.",
+          "text": "Welchen Verzicht nehmen Sie heute für eine mögliche Entlastung in Kauf? Antworten Sie auf den stärksten Einwand mit Zeitmarke und Kap. 9.3, S. 233 oder 235. Bleiben Sie in der Ich-Form und sachlich (Kap. 16.1, S. 367).",
           "liefert": "Position mit Antwort auf den Einwand",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -890,7 +890,7 @@
               "gut_wenn": [
                 "nennt die Position in einem Satz in der Ich-Form und begründet sie mit Behauptung, Begründung, Beispiel",
                 "nennt die Aussage der Quelle, die am stärksten gegen die eigene Position spricht – mit Zeitmarke und Rolle",
-                "sagt, was am Einwand stimmt, antwortet mit Kap. 9.3 (S. 233 oder S. 235), entscheidet: bleiben oder ändern",
+                "sagt, was am Einwand stimmt, antwortet mit Kap. 9.3 (S. 233 oder S. 235) in Ich-Form und sachlich (Kap. 16.1, S. 367), entscheidet: bleiben oder ändern",
                 "übernimmt keine Zahl der Sprechenden als Tatsache und behauptet keine Zahl zur Wirkung der Kaufpause",
                 "nennt einen konkreten Verzicht heute und erklärt, warum die mögliche Wirkung den Aufwand wert ist oder nicht"
               ],

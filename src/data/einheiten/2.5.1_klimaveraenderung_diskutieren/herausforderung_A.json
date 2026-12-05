@@ -171,17 +171,17 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 9.1 | S. 222 · eigener Fall",
-      "text": "Ordnen Sie Ihren Fall ein: Welche Folge für die Schweiz aus Kap. 9.1 (S. 222) passt zum Hitzeplan in Ihrem Betrieb? Notieren Sie getrennt, was Sie selbst erlebt haben und was laut Lehrmittel gemessen ist.",
+      "text": "Ordnen Sie den Fall von S. 1 ein: Welche Folge für die Schweiz aus Kap. 9.1 (S. 222) passt zum Hitzeplan im Betrieb? Notieren Sie getrennt, was im Fall erlebt wurde und was laut Lehrmittel gemessen ist.",
       "liefert": "Erlebtes und Gemessenes im eigenen Fall",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Notieren Sie getrennt: «selbst erlebt» und «gemessen» (mit Seite).",
+          "Notieren Sie getrennt: «im Fall erlebt» und «gemessen» (mit Seite).",
           "Klären Sie: Was geschah wann, wo und für wen?"
         ],
         "satzanfaenge": [
-          "«In unserem Betrieb habe ich erlebt, dass …»",
+          "«Im Betrieb auf S. 1 wurde erlebt, dass …»",
           "«Gemessen ist laut Kap. 9.1 (S. 222), dass …»",
           "«Aus einem einzelnen Sommer lässt sich …»"
         ],
@@ -395,7 +395,7 @@
     {
       "ref": "lm-17-2-w-fragen",
       "fuer": "für den Aufbau der Beschreibung: was, wer, wo, wann, wie, warum – ohne Wertung",
-      "tun": "Beantworten Sie in Absatz 1 Was, Wer, Wo und Wann für Ihren Betrieb, in Absatz 2 und 3 das Wie und das Warum. Schreiben Sie ohne Wertung und kennzeichnen Sie Vermutungen als solche."
+      "tun": "Beantworten Sie in Absatz 1 Was, Wer, Wo und Wann für den Betrieb auf S. 1, in Absatz 2 und 3 das Wie und das Warum. Schreiben Sie ohne Wertung und kennzeichnen Sie Vermutungen als solche."
     },
     {
       "ref": "__spur__",
@@ -659,7 +659,7 @@
           "anlass": "«Meine Aussagen brauchen Belege.»",
           "fragen": [
             "Welche zwei Veränderungen in der Schweiz nennt das Lehrmittel als bereits eingetreten und welche zwei erwartet es? Notieren Sie je Seite und passenden Begriff.",
-            "Welche Folge passt zum Hitzeplan aus LF2? Was wissen Sie über Ihren Betrieb, was bleibt offen?"
+            "Welche Folge passt zum Hitzeplan aus LF2? Was sagt S. 1 über den Betrieb, was bleibt offen?"
           ],
           "fragen_separat": [
             {
@@ -712,7 +712,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 9.1 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Wo passt die Kette Ursache, Folge, Betroffene zu Ihrem Betrieb? Gilt der Hitzeplan künftig öfter? Was ist daran erwartet, was nur vermutet? (Kap. 9.1, S. 220, 222–223)",
+          "text": "Wo passt die Kette Ursache, Folge, Betroffene zum Betrieb auf S. 1? Gilt der Hitzeplan künftig öfter? Was ist daran erwartet, was nur vermutet? (Kap. 9.1, S. 220, 222–223)",
           "liefert": "Begründete Aussage zur Zukunft",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -752,7 +752,7 @@
         "titel": "Denkhilfe zu LF4",
         "spalten": [
           "Was das Lehrmittel sagt",
-          "Was in meinem Betrieb gilt",
+          "Was im Betrieb auf S. 1 gilt",
           "Erwartet oder Vermutung?"
         ],
         "hinweis": "Ein Stichwort je Fundzeile.",
@@ -849,7 +849,7 @@
           "anlass": "«Meine Aussagen brauchen Belege.»",
           "fragen": [
             "Welche zwei Veränderungen sind schon eingetreten und welche zwei werden erwartet? Wovon hängt ab, wie stark sie ausfallen?",
-            "Welche der Aussagen passt zum Hitzeplan aus LF2? Was lässt sich für Ihren Betrieb daraus ableiten?"
+            "Welche der Aussagen passt zum Hitzeplan aus LF2? Was lässt sich für den Betrieb auf S. 1 daraus ableiten?"
           ],
           "fragen_separat": [
             {
