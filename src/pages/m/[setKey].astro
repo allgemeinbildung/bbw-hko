@@ -13,7 +13,8 @@
 // müssen funktionieren. Die statische Route /m/131-a (altes Mockup) hat Vorrang.
 import { loadEinheit } from '../../lib/einheiten'
 import { quelleEmbedSrc } from '../../lib/einheiten/quelle-embed'
-import type { Quelle, QuelleKarte, SituationJson } from '../../lib/einheiten/types'
+import { ROLLEN_FELDER, ROLLEN_SATZANFAENGE, rollenVon } from '../../lib/einheiten/rollen'
+import type { Quelle, QuelleKarte, Rollenkarte, SituationJson } from '../../lib/einheiten/types'
 
 const setKey = Astro.params.setKey ?? ''
 const einheit = loadEinheit(setKey, { spur: 'mit_medien' })
@@ -25,15 +26,20 @@ type Heft = {
   pflicht: Quelle | null
   ergaenzung: Quelle | null
   vertiefungen: Quelle[]
+  /** Rollenkarten (05.12.2026): Abschnitt «Ihre Rolle», jede Karte einzeln aufklappbar. */
+  rollen: Rollenkarte[]
 }
 
 function heftAus(sit: SituationJson | null | undefined, anker: 'a' | 'b'): Heft | null {
-  if (!sit || sit.spur !== 'mit_medien' || !Array.isArray(sit.quellen) || !sit.quellen.length) return null
-  const pflicht = sit.quellen.find((q) => q.rolle === 'pflicht') ?? null
-  const ergaenzung = sit.quellen.find((q) => q.rolle === 'ergaenzung') ?? null
-  const vertiefungen = sit.quellen.filter((q) => q.rolle === 'vertiefung')
-  if (!pflicht && !vertiefungen.length) return null
+  if (!sit || sit.spur !== 'mit_medien') return null
+  const quellen = Array.isArray(sit.quellen) ? sit.quellen : []
+  const pflicht = quellen.find((q) => q.rolle === 'pflicht') ?? null
+  const ergaenzung = quellen.find((q) => q.rolle === 'ergaenzung') ?? null
+  const vertiefungen = quellen.filter((q) => q.rolle === 'vertiefung')
+  const rollen = rollenVon(sit)
+  if (!pflicht && !vertiefungen.length && !rollen.length) return null
   return {
+    rollen,
     anker,
     buchstabe: anker === 'a' ? 'A' : 'B',
     titel: sit.titel ?? '',
@@ -147,7 +153,7 @@ const RASTER_ZEILEN = 4
       <header class="kopf">
         <p class="kick">Quellen zum Heft</p>
         <h1>{einheitTitel}</h1>
-        <p>Hier finden Sie die Quellen zu Ihrem Heft. Audio und Video spielen Sie direkt auf dieser Seite ab; Texte und Grafiken öffnen sich in einem neuen Tab.</p>
+        <p>Hier finden Sie die Quellen zu Ihrem Heft. Audio und Video spielen Sie direkt auf dieser Seite ab; Texte und Grafiken öffnen sich in einem neuen Tab.{hefte.some((h) => h.rollen.length) && ' Unter «Ihre Rolle» finden Sie Ihre Rollenkarte.'}</p>
       </header>
 
       {hefte.length > 1 && (
@@ -275,8 +281,32 @@ const RASTER_ZEILEN = 4
                 </button>
               </div>
             )}
+
+            {h.rollen.length > 0 && (
+              <div class="rollen" aria-labelledby={`rollen-${h.anker}`}>
+                <h3 class="zwischen" id={`rollen-${h.anker}`}>Ihre Rolle</h3>
+                <p class="rollen-hinweis">Öffnen Sie nur Ihre eigene Karte. Verraten Sie Ihrem Gegenüber nicht, was darauf steht.</p>
+                {h.rollen.map((k, i) => (
+                  <details class="rolle" id={`rolle-${h.anker}-${i + 1}`}>
+                    <summary>{k.rolle}</summary>
+                    <div class="rolle-inhalt">
+                      {ROLLEN_FELDER.map((f) => (
+                        <p><span>{f.frage}</span>{k[f.key]}</p>
+                      ))}
+                      {(k.satzanfaenge || []).length > 0 && (
+                        <div class="rolle-saetze">
+                          <span>{ROLLEN_SATZANFAENGE}</span>
+                          <ul>{(k.satzanfaenge || []).slice(0, 2).map((s) => <li>«{s}»</li>)}</ul>
+                        </div>
+                      )}
+                    </div>
+                  </details>
+                ))}
+              </div>
+            )}
           </section>
         ))}
+        <p class="woerter-link"><a href={`/m/${setKey}/woerter`}>Wörter üben – Exit-Ticket zur Einheit →</a></p>
       </main>
 
       <footer class="fuss">
@@ -444,6 +474,21 @@ const RASTER_ZEILEN = 4
     font: inherit; font-size: 16px; font-weight: 600; text-decoration: underline; cursor: pointer;
   }
   .drucken[hidden] { display: none; }
+
+  .rollen { margin-top: 22px; }
+  .rollen-hinweis { margin: 0 0 10px; font-size: 15px; }
+  .rolle { border: 2px solid var(--brand); border-radius: 12px; background: #fff; margin-bottom: 10px; }
+  .rolle summary {
+    list-style: none; cursor: pointer; padding: 14px 16px; min-height: 52px; box-sizing: border-box;
+    font-size: 18px; font-weight: 700; color: var(--brand-dark); display: flex; align-items: center;
+  }
+  .rolle summary::-webkit-details-marker { display: none; }
+  .rolle summary::before { content: '▸'; margin-right: 10px; }
+  .rolle[open] summary::before { content: '▾'; }
+  .rolle-inhalt { padding: 0 16px 14px; font-size: 16px; }
+  .rolle-inhalt p { margin: 0 0 10px; }
+  .rolle-inhalt p span, .rolle-saetze span { display: block; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--brand-dark); }
+  .rolle-saetze ul { margin: 2px 0 0; padding-left: 20px; font-style: italic; }
 
   .fuss { padding: 18px 16px 40px; font-size: 14px; color: var(--mute); }
 

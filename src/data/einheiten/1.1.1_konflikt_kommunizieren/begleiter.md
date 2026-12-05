@@ -38,7 +38,7 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3 (2–4) | 12 Seiten | Abmachung, Beobachtung und Deutung trennen, die Stelle im Plan als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
+| Heft A «<!--hko:hf_A.titel-->Übung gestrichen – wie spreche ich es an?<!--/hko-->» | 1 | 3 (2–4) | 12 Seiten | Abmachung, Beobachtung und Deutung trennen, die Abmachung aus dem Fall als Beleg nutzen, eine Bitte formulieren und das Gespräch zu zweit mit Rollenwechsel erproben |
 | Heft B «<!--hko:hf_B.titel-->Kritik im Gruppenkanal – wo stelle ich es richtig?<!--/hko-->» | 2 | 3 (2–4) | 12 Seiten | Kanal, Empfängerkreis und Zugriffsrecht klären, am Gruppenkanal prüfen, wer mitliest und was in den Zweierbereich gehört, einen Klärungssatz begründen und den Wechsel zu zweit führen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Einkauf am Samstag – wer übernimmt was?<!--/hko-->» | 3 | 3 | 4 Seiten | eine neue Abmachung im Haushalt prüfen, eine Lösungsskizze schreiben, ein kurzes Votum halten, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
@@ -125,7 +125,7 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan unten ist ein 
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe trennen, Stelle im Plan, Einstieg)<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe trennen, im Fall anwenden, Einstieg)<!--/hko--> | Heft A, S. 1–4 |
 | 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel, LF4 mit Entscheid, Gespräch erproben<!--/hko--> | Heft A, S. 5–9 |
 | 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Gesprächsnotiz überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 9–12 |
 | 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe, Empfängerkreis, Zugriff prüfen)<!--/hko--> | Heft B, S. 1–4 |
@@ -276,7 +276,7 @@ Die Einheit hat keine Vertiefungsquellen: S. 12 vertieft den Transfer mit dem Ma
 | <!--hko:hf_A.zahlen_tabelle[3].label-->Zehn Minuten Zeit für ein Gespräch<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[3].wert-->Do, 7.30 Uhr<!--/hko--> |
 
 > [!hinweis] Was die Situation trägt
-> Das kurze Falldokument steht vollständig in der Situation: zwei Sätze aus dem Ausbildungsplan. Daran lässt sich prüfen, was abgemacht ist, ohne eine Rechtsfrage zu lösen. Reibung entsteht, weil beide Anliegen berechtigt sind: Die Übung gehört zur Ausbildung, die Lieferung ist dringend. Offen bleibt, warum der Ersatztermin fehlt; genau das sollen die Lernenden erfragen, nicht unterstellen.
+> Die Abmachung steht vollständig in der Situation auf S. 1: zwei Sätze aus dem fiktiven Ausbildungsplan der Figur. Daran lässt sich prüfen, was abgemacht ist, ohne eine Rechtsfrage zu lösen. Reibung entsteht, weil beide Anliegen berechtigt sind: Die Übung gehört zur Ausbildung, die Lieferung ist dringend. Offen bleibt, warum der Ersatztermin fehlt; genau das sollen die Lernenden erfragen, nicht unterstellen.
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Meine Gesprächsnotiz und unser Klärungsgespräch<!--/hko-->
 
@@ -285,7 +285,7 @@ Die Einheit hat keine Vertiefungsquellen: S. 12 vertieft den Transfer mit dem Ma
 Die fünf Schritte auf S. 8:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Abmachung trennen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 auseinander, was abgemacht ist, was Sie beobachten und was Sie deuten.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Stelle, Einstieg notieren<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 die Stelle im Plan und Ihren ersten Satz in die Notiz.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Abmachung, Einstieg<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 die Abmachung mit Fundstelle S. 1 und Ihren ersten Satz in die Notiz.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Beleg und Bitte übernehmen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Übernehmen Sie Ihre Antwort c) aus LF3: einen Beleg mit Rückfrage oder Bitte.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Gespräch erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Zu zweit mit Ihrem Entscheid aus LF4: Sie bitten mit Fundstelle, Ihr Gegenüber nennt den Grund des Betriebs und fragt zurück. Dann tauschen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Mit Kriterien prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Nehmen Sie die Rückmeldung auf und ändern Sie eine Formulierung. Zeigen Sie, was nun besser ist.<!--/hko-->
@@ -297,6 +297,12 @@ Die fünf Schritte auf S. 8:
 - Gespräch zu zweit mit Rollenwechsel, Vereinbarung in einem Satz
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 04 (S. 8), wenn LF4 entschieden ist — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Lernende Person» und «Ausbildende Person». Jede Person liest nur ihre Karte. Nach rund drei Minuten tauschen beide Karte und Rolle.
+- **Beobachten:** Hält die ausbildende Person ihre Grenze («Wann gebe ich nach?») ein, bis eine Fundstelle und ein Angebot zur Mithilfe kommen? Fragt die lernende Person nach einem Termin, statt nur zu klagen? Die Karten nennen keinen Ersatztermin; den finden die beiden im Gespräch.
+
 ### Hinweise zu jeder Seite
 
 **S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen den Fall und die zwei Sätze aus dem Plan. Lass sie die Uhrzeiten in der Tabelle mit dem Text vergleichen: Die Übung und die Lieferung fallen auf denselben Nachmittag. «Meine erste Antwort» hält den spontanen Impuls fest; S. 12 greift sie wieder auf.
@@ -305,7 +311,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 trennt Abmachung, Beobachtung und Deutung. Dass der Vertrag bei Unklarheiten die erste Stelle zum Nachschlagen ist, steht in Kap. 1.4, S. 28; im Fall ist es der Ausbildungsplan. Strittige Fakten und eigene Sichtweisen auseinanderhalten: Kap. 1.4, S. 36. Das wertfreie Schildern und die Rückfrage: Kap. 19.2, S. 428–429; eine Deutung kann danebenliegen, weil Kommunikation nur gelingt, wenn die Nachricht so verstanden wird, wie sie gemeint ist. Die Wörterbox erklärt drei Wörter aus der Situation; die Karte «Einen Begriff erklären» hilft mit Beispiel und Gegenbeispiel.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt die zwei Sätze aus dem Plan, den Vergleich mit dem Auftrag und einen ersten Satz ohne Vorwurf. Die Karte zu Stichwortnotizen hilft, Stelle und Beobachtung knapp festzuhalten.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 wendet LF1 auf den Fall an: Die Lernenden trennen, was abgemacht ist (mit Fundstelle S. 1), was sich geändert hat und was sie nur vermuten, prüfen mit Kap. 1.4, S. 36, ob die Abmachung gilt, und formulieren einen ersten Satz ohne Vorwurf. Es gibt kein separates Falldokument; die Abmachung steht in der Situation auf S. 1. Die Karte zu Stichwortnotizen hilft, Abmachung und Änderung knapp festzuhalten.
 
 > [!coaching] LF1 und LF2: Deutung erkennen
 > Bestehe darauf, dass «Ihr ist meine Übung egal» als Deutung gekennzeichnet wird, nicht als Beobachtung. Frage zurück: «Woran hast du das gesehen?» Wer nur sagen kann, was er vermutet, hat eine Deutung. Beim Einstieg auf S. 4 hilft die offene Frage mit «Wie …?» aus Kap. 1.4, S. 36.
@@ -334,7 +340,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die Knoten mit beschrifteten Linien, ergänzen zwei leere Knoten und den Ast «gilt auch bei …». Das Glossar des Hefts steht daneben.
 
-**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, die erste Antwort von S. 1 im Vergleich und die drei Zeilen «Eine Abmachung als Beleg nutzen», «Eine Bitte mit Rückfrage verbinden» und «Mir noch unklar». Der Auftragsbogen greift auf die Stelle im Plan und den Einstieg zurück.
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, die erste Antwort von S. 1 im Vergleich und die drei Zeilen «Eine Abmachung als Beleg nutzen», «Eine Bitte mit Rückfrage verbinden» und «Mir noch unklar». Der Auftragsbogen greift auf die Abmachung als Beleg und den Einstieg zurück.
 
 ### Typische Stolpersteine
 
@@ -378,7 +384,7 @@ Die fünf Schritte auf S. 8:
 **<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
 <!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
 ☐ LF1: drei Begriffe mit Beispiel
-☐ LF2: Planstelle, Abweichung, Einstieg
+☐ LF2: Abmachung, Änderung, Vermutung, Einstieg
 ☐ LF4: zwei Wege verglichen, Entscheid mit Zugeständnis
 <!--/hko-->
 
@@ -465,6 +471,12 @@ Die fünf Schritte auf S. 8:
 - Klärungswechsel mit 4–6 Beiträgen, Übungsrollen statt Namen
 - Vermerk auf S. 9: Empfängerkreis, zwei geprüfte Punkte, Grund, Einwand, Folge
 <!--/hko-->
+
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 04 (S. 8), nach der Kanalwahl in LF4. Blatt «Rollenkarten» (ZIP, `rollenkarten`); in der Spur mit Medien auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Betroffene Person» und «Person mit Rückfrage». Jede Person liest nur ihre Karte. Nach dem ersten Wechsel tauschen beide Karte und Rolle.
+- **Beobachten:** Bleibt die Statuszeile im Gruppenkanal neutral? Fragt die betroffene Person im Zweierbereich zurück, statt sich zu rechtfertigen? Die Karte der Rückfrage verrät nicht, warum der Entwurf nicht zu sehen war — das klären die beiden im Wechsel.
 
 ### Hinweise zu jeder Seite
 

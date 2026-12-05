@@ -1,0 +1,309 @@
+---
+// Wörterspiel / Exit-Ticket zur Einheit (Entscheid Pietro 05.12.2026).
+// Öffentlich wie die QR-Seite /m/<ordner>: kein Login, kein Status-Check (gedruckte
+// Hefte müssen funktionieren), nichts wird an den Server geschickt ausser dem
+// normalen Seitenaufruf-Beacon aus Base.astro. Bestwert nur in localStorage.
+// Daten: set.glossar (Kern + Spur-Einträge), Sätze aus den Heften für «Lücke».
+// Doku: docs/woerter-spiel.md
+import Base from '../../../layouts/Base.astro'
+import { woerterSpielDaten } from '../../../lib/woerter-spiel'
+
+const setKey = Astro.params.setKey ?? ''
+const daten = woerterSpielDaten(setKey)
+if (!daten || daten.begriffe.length < 4) {
+  return new Response('Für diese Einheit gibt es kein Wörterspiel.', {
+    status: 404,
+    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+  })
+}
+const json = JSON.stringify(daten).replace(/</g, '\\u003c')
+---
+
+<Base title={`Wörter · ${daten.titel}`}>
+  <main class="ws" data-thema={daten.thema_nr ?? undefined}>
+    <header class="ws-kopf thema-top">
+      <p class="ws-ueber">Wörter üben · Exit-Ticket</p>
+      <h1>{daten.titel}</h1>
+    </header>
+
+    <section id="ws-start" class="ws-karte">
+      {daten.spuren.length > 0 && (
+        <fieldset class="ws-spur">
+          <legend>Mit welchem Heft haben Sie gearbeitet?</legend>
+          <div class="ws-reihe">
+            <label class="ws-wahl"><input type="radio" name="spur" value="ohne_medien" checked /> <span>Ohne Medien</span></label>
+            <label class="ws-wahl"><input type="radio" name="spur" value="mit_medien" /> <span>Mit Medien</span></label>
+          </div>
+        </fieldset>
+      )}
+      <p class="ws-text">Wählen Sie ein Spiel. Am Ende sehen Sie, welche Wörter Sie schon sicher können.</p>
+      <div class="ws-modi">
+        <button type="button" class="ws-btn ws-modus" data-modus="zuordnen">
+          <strong>Zuordnen</strong><span>Sie lesen eine Erklärung und wählen das passende Wort.</span>
+        </button>
+        <button type="button" class="ws-btn ws-modus" data-modus="luecke">
+          <strong>Lücke</strong><span>In einem Satz fehlt ein Wort. Welches gehört hinein?</span>
+        </button>
+        <button type="button" class="ws-btn ws-modus" data-modus="zeit">
+          <strong>Runde gegen die Zeit</strong><span>60 Sekunden, Punkte und Serien. <span id="ws-best-start"></span></span>
+        </button>
+      </div>
+      <p class="ws-klein">Ihre Antworten bleiben auf diesem Gerät. Es wird nichts gespeichert oder gesendet.</p>
+    </section>
+
+    <section id="ws-spiel" class="ws-karte" hidden>
+      <div class="ws-status">
+        <span id="ws-fortschritt"></span>
+        <span id="ws-punkte"></span>
+      </div>
+      <div class="ws-balken" aria-hidden="true"><div id="ws-balken-fuell"></div></div>
+      <p id="ws-aufgabe-titel" class="ws-ueber"></p>
+      <p id="ws-frage" class="ws-frage" tabindex="-1"></p>
+      <div id="ws-optionen" class="ws-optionen" role="group" aria-labelledby="ws-aufgabe-titel"></div>
+      <div id="ws-feedback" class="ws-feedback" role="status" aria-live="polite"></div>
+      <div class="ws-reihe ws-fuss">
+        <button type="button" id="ws-abbrechen" class="ws-btn ws-zweit">Beenden</button>
+        <button type="button" id="ws-weiter" class="ws-btn ws-primaer" hidden>Weiter</button>
+      </div>
+    </section>
+
+    <section id="ws-ende" class="ws-karte" hidden>
+      <p class="ws-ueber">Exit-Ticket</p>
+      <h2 id="ws-ende-titel" tabindex="-1">Das kann ich jetzt</h2>
+      <p id="ws-quote" class="ws-quote"></p>
+      <p id="ws-zeit-ergebnis" class="ws-text"></p>
+      <h3>Meine Wörter</h3>
+      <ul id="ws-liste" class="ws-liste"></ul>
+      <div id="ws-ueben-box">
+        <h3>Noch üben</h3>
+        <ul id="ws-ueben" class="ws-liste"></ul>
+      </div>
+      <p class="ws-klein">Zeigen Sie diese Karte Ihrer Lehrperson, wenn sie danach fragt.</p>
+      <div class="ws-reihe">
+        <button type="button" id="ws-nochmal" class="ws-btn ws-primaer">Noch einmal</button>
+        <button type="button" id="ws-zurueck" class="ws-btn ws-zweit">Anderes Spiel</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="application/json" id="ws-daten" set:html={json} />
+
+  <script is:inline>
+  (function () {
+    var D = JSON.parse(document.getElementById('ws-daten').textContent)
+    var $ = function (id) { return document.getElementById(id) }
+    var BEST_KEY = 'hko-woerter-best:' + D.slug
+    var modus = null, fragen = [], idx = 0, punkte = 0, serie = 0, besteSerie = 0
+    var stats = {}, timer = null, endeZeit = 0, gesperrt = false
+
+    function liesBest() { try { return parseInt(localStorage.getItem(BEST_KEY) || '0', 10) || 0 } catch (e) { return 0 } }
+    function schreibBest(n) { try { localStorage.setItem(BEST_KEY, String(n)) } catch (e) {} }
+    function zeigeBestStart() { var b = liesBest(); $('ws-best-start').textContent = b ? 'Ihr Bestwert: ' + b + ' Punkte.' : '' }
+    zeigeBestStart()
+
+    function mische(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t } return a }
+    function spur() { var r = document.querySelector('input[name="spur"]:checked'); return r ? r.value : null }
+    function pool() { var s = spur(); return D.begriffe.filter(function (b) { return !b.spur || b.spur === s }) }
+    function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') }
+
+    function lueckeAus(satz, begriff) {
+      var re = new RegExp('(^|[^\\p{L}])' + esc(begriff) + '(?=[^\\p{L}]|$)', 'iu')
+      return satz.replace(re, '$1_____')
+    }
+
+    function frageZuordnen(b, p) {
+      return { b: b, art: 'zuordnen', titel: 'Welches Wort passt zu dieser Erklärung?', text: b.definition, optionen: optionen(b, p) }
+    }
+    function frageLuecke(b, p) {
+      var satz = b.saetze.length ? b.saetze[Math.floor(Math.random() * b.saetze.length)] : null
+      var text = satz ? lueckeAus(satz, b.begriff) : '_____ heisst: ' + b.definition
+      return { b: b, art: 'luecke', titel: 'Welches Wort gehört in die Lücke?', text: text, optionen: optionen(b, p) }
+    }
+    function optionen(b, p) {
+      var andere = mische(p.filter(function (x) { return x.begriff.toLowerCase() !== b.begriff.toLowerCase() })).slice(0, 3)
+      return mische([b].concat(andere))
+    }
+
+    function baueFragen() {
+      var p = pool()
+      if (modus === 'zuordnen') return mische(p).slice(0, 12).map(function (b) { return frageZuordnen(b, p) })
+      if (modus === 'luecke') {
+        var mitSatz = p.filter(function (b) { return b.saetze.length })
+        var basis = mitSatz.length >= 4 ? mitSatz : p
+        return mische(basis).slice(0, 12).map(function (b) { return frageLuecke(b, p) })
+      }
+      // Zeit: genug gemischte Fragen für 60 s
+      var liste = []
+      for (var r = 0; r < 4; r++) mische(p).forEach(function (b) { liste.push(Math.random() < 0.5 ? frageZuordnen(b, p) : frageLuecke(b, p)) })
+      return liste
+    }
+
+    function starte(m) {
+      modus = m; fragen = baueFragen(); idx = 0; punkte = 0; serie = 0; besteSerie = 0; stats = {}
+      $('ws-start').hidden = true; $('ws-ende').hidden = true; $('ws-spiel').hidden = false
+      if (modus === 'zeit') {
+        endeZeit = Date.now() + 60000
+        timer = setInterval(tick, 250); tick()
+      }
+      zeige()
+    }
+
+    function tick() {
+      var rest = Math.max(0, Math.ceil((endeZeit - Date.now()) / 1000))
+      $('ws-fortschritt').textContent = 'Noch ' + rest + ' s'
+      $('ws-balken-fuell').style.width = (rest / 60 * 100) + '%'
+      if (rest <= 0) beende()
+    }
+
+    function statusZeile() {
+      if (modus === 'zeit') { $('ws-punkte').textContent = punkte + ' Punkte' + (serie > 1 ? ' · Serie ' + serie : '') }
+      else {
+        $('ws-fortschritt').textContent = 'Frage ' + (idx + 1) + ' von ' + fragen.length
+        $('ws-balken-fuell').style.width = (idx / fragen.length * 100) + '%'
+        $('ws-punkte').textContent = serie > 1 ? 'Serie ' + serie : ''
+      }
+    }
+
+    function zeige() {
+      if (idx >= fragen.length) return beende()
+      var f = fragen[idx]; gesperrt = false
+      statusZeile()
+      $('ws-aufgabe-titel').textContent = f.titel
+      $('ws-frage').textContent = f.text
+      $('ws-feedback').textContent = ''; $('ws-feedback').className = 'ws-feedback'
+      $('ws-weiter').hidden = true
+      var box = $('ws-optionen'); box.innerHTML = ''
+      f.optionen.forEach(function (o, i) {
+        var btn = document.createElement('button')
+        btn.type = 'button'; btn.className = 'ws-btn ws-option'
+        btn.textContent = o.begriff
+        btn.addEventListener('click', function () { antwort(o, btn) })
+        box.appendChild(btn)
+        if (i === 0) setTimeout(function () { btn.focus({ preventScroll: true }) }, 0)
+      })
+    }
+
+    function antwort(o, btn) {
+      if (gesperrt) return
+      gesperrt = true
+      var f = fragen[idx], ok = o === f.b
+      var s = stats[f.b.id] || (stats[f.b.id] = { b: f.b, richtig: 0, versuche: 0 })
+      s.versuche++; if (ok) s.richtig++
+      Array.prototype.forEach.call($('ws-optionen').children, function (el) {
+        el.disabled = true
+        if (el.textContent === f.b.begriff) el.classList.add('ist-richtig')
+      })
+      if (!ok) btn.classList.add('ist-falsch')
+      var fb = $('ws-feedback')
+      if (ok) {
+        serie++; besteSerie = Math.max(besteSerie, serie)
+        punkte += 10 + Math.min(serie - 1, 5) * 2
+        fb.className = 'ws-feedback ok'
+        fb.textContent = 'Richtig! «' + f.b.begriff + '»' + (serie > 2 ? ' · ' + serie + ' in Folge' : '')
+      } else {
+        serie = 0
+        fb.className = 'ws-feedback falsch'
+        fb.textContent = 'Nicht ganz. Richtig ist «' + f.b.begriff + '»: ' + f.b.definition
+      }
+      statusZeile()
+      if (modus === 'zeit') { setTimeout(function () { if (modus === 'zeit' && timer) { idx++; zeige() } }, ok ? 600 : 1800) }
+      else { $('ws-weiter').hidden = false; $('ws-weiter').focus() }
+    }
+
+    function beende() {
+      if (timer) { clearInterval(timer); timer = null }
+      $('ws-spiel').hidden = true; $('ws-ende').hidden = false
+      var liste = Object.keys(stats).map(function (k) { return stats[k] })
+      var r = 0, v = 0
+      liste.forEach(function (s) { r += s.richtig; v += s.versuche })
+      $('ws-quote').textContent = v ? 'Trefferquote: ' + Math.round(r / v * 100) + ' % (' + r + ' von ' + v + ')' : 'Noch keine Antwort gegeben.'
+      var zt = ''
+      if (modus === 'zeit') {
+        var best = liesBest()
+        zt = punkte + ' Punkte, längste Serie ' + besteSerie + '.'
+        if (punkte > best) { schreibBest(punkte); zt += ' Neuer Bestwert!' }
+        else if (best) zt += ' Ihr Bestwert: ' + best + ' Punkte.'
+      }
+      $('ws-zeit-ergebnis').textContent = zt
+      liste.sort(function (a, b) { return a.richtig / a.versuche - b.richtig / b.versuche })
+      var ul = $('ws-liste'), ueb = $('ws-ueben'); ul.innerHTML = ''; ueb.innerHTML = ''
+      liste.forEach(function (s) {
+        var q = Math.round(s.richtig / s.versuche * 100)
+        var li = document.createElement('li')
+        li.innerHTML = '<span class="ws-wort"></span><span class="ws-q ' + (q === 100 ? 'gut' : 'offen') + '">' + q + ' %</span>'
+        li.firstChild.textContent = s.b.begriff
+        ul.appendChild(li)
+        if (q < 100) {
+          var l2 = document.createElement('li'); l2.className = 'ws-ueben-eintrag'
+          var w = document.createElement('strong'); w.textContent = s.b.begriff
+          var d = document.createElement('span'); d.textContent = s.b.definition
+          l2.appendChild(w); l2.appendChild(d); ueb.appendChild(l2)
+        }
+      })
+      $('ws-ueben-box').hidden = !ueb.children.length
+      $('ws-ende-titel').focus()
+      zeigeBestStart()
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('.ws-modus'), function (b) {
+      b.addEventListener('click', function () { starte(b.getAttribute('data-modus')) })
+    })
+    $('ws-weiter').addEventListener('click', function () { idx++; zeige() })
+    $('ws-abbrechen').addEventListener('click', beende)
+    $('ws-nochmal').addEventListener('click', function () { starte(modus) })
+    $('ws-zurueck').addEventListener('click', function () { $('ws-ende').hidden = true; $('ws-start').hidden = false })
+  })()
+  </script>
+</Base>
+
+<style is:global>
+  .ws { max-width: 40rem; margin: 0 auto; padding: 1rem 1rem 6rem; color: #0f172a; }
+  .ws-kopf { background: #fff; border-radius: 0.75rem; padding: 1rem 1.1rem; margin-bottom: 1rem; border-top-width: 4px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .ws-kopf h1 { font-size: 1.3rem; font-weight: 700; line-height: 1.25; margin: 0.2rem 0 0; overflow-wrap: anywhere; }
+  .ws-ueber { font-size: 0.8rem; text-transform: uppercase; letter-spacing: .04em; color: #475569; font-weight: 600; margin: 0; }
+  .ws-karte { background: #fff; border-radius: 0.75rem; padding: 1.1rem; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .ws-text { margin: .75rem 0; line-height: 1.5; }
+  .ws-klein { font-size: .85rem; color: #475569; margin-top: 1rem; }
+  .ws-spur { border: 0; padding: 0; margin: 0 0 .5rem; }
+  .ws-spur legend { font-weight: 600; margin-bottom: .5rem; }
+  .ws-reihe { display: flex; gap: .6rem; flex-wrap: wrap; }
+  .ws-reihe > * { flex: 1 1 8rem; }
+  .ws-wahl { display: flex; align-items: center; gap: .5rem; min-height: 48px; padding: .5rem .8rem; border: 2px solid #cbd5e1; border-radius: .6rem; cursor: pointer; }
+  .ws-wahl:has(input:checked) { border-color: var(--brand); background: var(--brand-tint); }
+  .ws-wahl input { width: 1.2rem; height: 1.2rem; accent-color: var(--brand); }
+  .ws-modi { display: grid; gap: .6rem; }
+  .ws-btn { min-height: 48px; border-radius: .6rem; font: inherit; cursor: pointer; border: 2px solid #cbd5e1; background: #fff; color: inherit; padding: .6rem .9rem; text-align: left; }
+  .ws-btn:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; box-shadow: 0 0 0 4px var(--brand-ring); }
+  .ws-btn:hover:not(:disabled) { border-color: var(--brand); }
+  .ws-modus { display: flex; flex-direction: column; gap: .15rem; }
+  .ws-modus strong { color: var(--brand-dark); font-size: 1.05rem; }
+  .ws-modus span { font-size: .9rem; color: #334155; }
+  .ws-primaer { background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 600; text-align: center; }
+  .ws-primaer:hover { background: var(--brand-dark); }
+  .ws-zweit { text-align: center; }
+  .ws-status { display: flex; justify-content: space-between; font-size: .9rem; color: #334155; font-weight: 600; }
+  .ws-balken { height: 6px; background: #e2e8f0; border-radius: 3px; margin: .4rem 0 1rem; overflow: hidden; }
+  #ws-balken-fuell { height: 100%; width: 0; background: var(--brand); transition: width .25s; }
+  .ws-frage { font-size: 1.1rem; line-height: 1.5; margin: .4rem 0 1rem; overflow-wrap: anywhere; }
+  .ws-optionen { display: grid; gap: .55rem; }
+  @media (min-width: 640px) { .ws-optionen { grid-template-columns: 1fr 1fr; } }
+  .ws-option { font-weight: 600; overflow-wrap: anywhere; }
+  .ws-option.ist-richtig { border-color: #15803d; background: #dcfce7; }
+  .ws-option.ist-richtig::before { content: '✓ '; }
+  .ws-option.ist-falsch { border-color: #b91c1c; background: #fee2e2; }
+  .ws-option.ist-falsch::before { content: '✗ '; }
+  .ws-option:disabled { cursor: default; color: #0f172a; }
+  .ws-feedback { min-height: 1.5rem; margin: 1rem 0 .5rem; line-height: 1.45; }
+  .ws-feedback.ok { color: #166534; font-weight: 600; }
+  .ws-feedback.falsch { color: #7f1d1d; }
+  .ws-fuss { margin-top: .5rem; }
+  .ws-quote { font-size: 1.25rem; font-weight: 700; color: var(--brand-dark); margin: .5rem 0; }
+  #ws-ende h2 { font-size: 1.4rem; font-weight: 700; margin: .2rem 0; }
+  #ws-ende h3 { font-weight: 700; margin: 1rem 0 .4rem; }
+  .ws-liste { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+  .ws-liste li { display: flex; justify-content: space-between; gap: .75rem; padding: .45rem .6rem; border-radius: .4rem; background: #f8fafc; overflow-wrap: anywhere; }
+  .ws-q { font-weight: 700; white-space: nowrap; }
+  .ws-q.gut { color: #166534; } .ws-q.offen { color: #b45309; }
+  .ws-ueben-eintrag { flex-direction: column; justify-content: flex-start !important; }
+  .ws-ueben-eintrag span { font-size: .92rem; color: #334155; }
+</style>

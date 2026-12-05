@@ -23,6 +23,7 @@ nebeneinander darunter (oder darüber, wenn sie in den Daten zuerst kommen). Pro
 | Plan, Lernplan, Vorgehen, Ablauf eines Verfahrens, Zeitstrahl | `ablauf` | Liste (Regeln, Zuständigkeiten) |
 | Brief, Statement, Leserbrief, Kommentar | — (`text`) | Liste (Aufbau, Notizen) |
 | Gespräch, Interview, Rollenspiel | — (`wechsel`) | Liste (Argumente) |
+| Chat, Mail, Kanalwahl, digitale Nachricht | `kommunikation` | Liste (Vermerk, Empfängerkreis) |
 | Plakat | `netz` (Gliederung um ein Zentrum) oder Liste | Liste |
 | Tabelle mit mehreren Werten je Zeile (keine Beträge) | — (`kopf`/`zeilen`) | Liste |
 
@@ -95,6 +96,32 @@ Alle Felder sind optional und rein additiv; `marke` ist immer ein `key` aus `leg
 ```
 
 - 2–6 Schritte, Text ≤ 70, `zeit` ≤ 14. Ohne `marke` trägt der Kreis die Nummer.
+
+### Digitale Kommunikation — `kommunikation`
+
+Varianten: `chat` (1–2 Räume nebeneinander, Kopf «# Raum · Mitgliederzahl», Sprechblasen; eigene
+rechts und leicht grau, andere links), `mail` (Kopf An/Cc/Betreff, darunter der Text), `forum`
+(ein Raum: erster Beitrag, Antworten eingerückt). Gold: 1.1.1_konflikt_kommunizieren Heft B.
+
+```json
+{ "titel": "Erst Kanal, dann Zweierbereich",
+  "kommunikation": { "variante": "chat", "raeume": [
+    { "name": "Gruppenkanal", "mitglieder": 7, "nachrichten": [ { "wer": "Betroffen", "text": "Stand: Ich stehe auf Blatt 2 der Liste.", "seite": "rechts" } ] },
+    { "name": "Zweierbereich", "mitglieder": 2, "nachrichten": [
+      { "wer": "Betroffen", "text": "Hast du Blatt 2 gesehen?", "seite": "rechts" },
+      { "wer": "Rückfrage", "text": "Nein, nur Blatt 1.", "seite": "links" } ] } ] } }
+```
+
+```json
+{ "titel": "Die Mail", "kommunikation": { "variante": "mail",
+  "mail": { "an": "Leitung Verein", "cc": "Trainer", "betreff": "Turnierliste: mein Eintrag", "text": ["Guten Tag …", "Freundliche Grüsse"] } } }
+```
+
+- `chat`: 1–2 Räume, `forum`: genau 1; Raumname ≤ 28, `mitglieder` ganze Zahl ≥ 2 (optional);
+  je Raum 1–6 Nachrichten (forum 1–5), höchstens 8 im Block; `wer` ≤ 12, `text` ≤ 100.
+  `seite` fehlt → «Ich…» rechts, alle anderen links.
+- `mail`: `an`, `betreff` Pflicht (≤ 60 / ≤ 70), `cc` optional, `text` 1–4 Absätze, zusammen ≤ 420.
+- Word: Tabellen (Raum = umrandete Spalte, Nachricht = umrandeter Absatz mit Einzug).
 
 ## 3. Regeln
 

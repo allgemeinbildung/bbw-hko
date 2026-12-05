@@ -1,6 +1,7 @@
 import type { ComponentType, ReactNode } from 'react'
 import { HandlungsFlaeche } from '../chrome'
 import type { Fundzeilen as FundzeilenSpec, Leitfrage, Methode, SituationJson } from '../../../../lib/einheiten/types'
+import { rollenVon, rollenZeile } from '../../../../lib/einheiten/rollen'
 import { FERTIG_TITEL, FUNDZEILEN_HINWEIS, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
 import { Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
@@ -628,6 +629,7 @@ function S8({ sit }: HeftSeiteProps) {
       {abgaben.length > 0 && (
         <Kasten label="Das geben Sie ab" className="v42-abgaben">
           <ul {...fm(sit, 'handlungsprodukt.abgaben')}>{abgaben.map((a, i) => <li key={i}>{a}</li>)}</ul>
+          {rollenVon(sit).length > 0 && <p className="v42-h12-rollen" style={{ margin: '1mm 0 0', fontWeight: 600 }}>{rollenZeile(sit, S12.quelle)}</p>}
         </Kasten>
       )}
       {krit.length > 0 && (

@@ -110,7 +110,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bereiten ein Klärungsgespräch mit Gesprächsnotiz vor: LF1 trennt Abmachung, Beobachtung und Deutung, LF2 liefert die Stelle im Plan und einen Einstieg, LF3 einen Beleg mit Bitte, LF4 Ihren nächsten Schritt.",
+  "leitfragen_intro": "Sie bereiten ein Klärungsgespräch mit Gesprächsnotiz vor: LF1 trennt Abmachung, Beobachtung und Deutung, LF2 trennt im Fall Abmachung und Änderung und liefert einen Einstieg, LF3 einen Beleg mit Bitte, LF4 Ihren nächsten Schritt.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -191,39 +191,44 @@
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 1.4 | S. 36 · Falldokument",
-      "text": "Schreiben Sie die zwei Sätze aus Ihrem Ausbildungsplan heraus und vergleichen Sie sie mit dem Auftrag für Donnerstag: Was weicht ab? Notieren Sie einen ersten Satz, der die Änderung ohne Vorwurf anspricht.",
-      "liefert": "Stelle im Plan und Einstieg",
+      "knoten_ref": "Kap. 1.4 | S. 36 · Situation S. 1",
+      "text": "Trennen Sie im Fall auf S. 1: Was ist abgemacht (mit Fundstelle)? Was hat sich geändert? Was vermuten Sie nur? Prüfen Sie mit S. 36, ob die Abmachung gilt. Notieren Sie einen ersten Satz ohne Vorwurf.",
+      "liefert": "Abmachung, Änderung und Einstieg",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Notieren Sie zuerst das Stichwort aus dem Plan, dann, was am Donnerstag geplant ist.",
+          "Wenden Sie die drei Begriffe aus LF1 an: abgemacht, geändert, nur vermutet.",
           "Ohne Vorwurf: Schildern Sie, was Sie beobachten, und fragen Sie offen «Wie …?» (S. 36)."
         ],
         "satzanfaenge": [
-          "«Im Plan steht …; geplant ist jetzt …»",
-          "«Mir ist aufgefallen, dass …»",
-          "«Wie können wir …?»"
+          "«Abgemacht ist … (S. 1, Zeile …)»",
+          "«Geändert hat sich …»",
+          "«Mir ist aufgefallen, dass … Wie können wir …?»"
         ],
-        "produkt": "Stelle im Plan und erster Satz kommen in Ihre Gesprächsnotiz (Schritt 02)."
+        "produkt": "Fundstelle und erster Satz kommen in Ihre Gesprächsnotiz (Schritt 02)."
       },
       "loesung": {
-        "kern": "Zwei Aussagen des Plans gegen den Auftrag",
+        "kern": "Abmachung, Änderung und Vermutung getrennt",
         "zeilen": [
           {
-            "label": "Plan, Satz 1",
-            "text": "Übung der Materialprüfung am Donnerstagnachmittag, mit Anleitung: ein vereinbarter Ausbildungsschritt.",
-            "quelle": "Falldokument"
+            "label": "Abgemacht",
+            "text": "Am Donnerstagnachmittag Übung der Materialprüfung mit Anleitung; Änderungen werden gemeinsam besprochen.",
+            "quelle": "Situation S. 1"
           },
           {
-            "label": "Plan, Satz 2",
-            "text": "Änderungen besprechen wir gemeinsam: Eine Änderung ist möglich, aber erst nach einer gemeinsamen Besprechung.",
-            "quelle": "Falldokument"
+            "label": "Geändert",
+            "text": "Am Donnerstag soll die Lieferung fertig werden; der Übungstermin bleibt offen, besprochen wurde die Änderung nicht.",
+            "quelle": "Situation S. 1"
           },
           {
-            "label": "Abweichung",
-            "text": "Die Lieferung ersetzt die Übung, ohne dass die Änderung besprochen wurde; ein Ersatztermin fehlt. Dass die Lieferung dringend ist, bestreitet der Plan nicht."
+            "label": "Nur vermutet",
+            "text": "Etwa: «Meine Übung ist ihnen egal.» Das steht nirgends; es ist eine Deutung. Dass die Lieferung dringend ist, bestreitet die Abmachung nicht."
+          },
+          {
+            "label": "Gilt die Abmachung?",
+            "text": "Ja: Was im Ausbildungsplan steht, ist abgemacht; Änderungen bespricht man gemeinsam und sucht Lösungen statt Schuldige.",
+            "quelle": "Kap. 1.4, S. 36"
           },
           {
             "label": "Einstieg",
@@ -232,13 +237,13 @@
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Einstieg mit Vorwurf («Sie halten sich nicht an den Plan») oder nur die eigene Sicht."
+            "text": "Die Vermutung als Tatsache nennen oder mit Vorwurf einsteigen («Sie halten sich nicht an den Plan»)."
           }
         ]
       },
       "fertig_wenn": [
-        "beide Sätze aus dem Plan notiert",
-        "Abweichung benannt",
+        "Abmachung mit Fundstelle S. 1 notiert",
+        "Änderung und Vermutung getrennt",
         "Einstieg ohne Vorwurf formuliert"
       ],
       "stimmen": {
@@ -254,7 +259,7 @@
           },
           {
             "wer": "Tim",
-            "text": "Zuerst notiere ich, was im Plan steht, dann, was abweicht.",
+            "text": "Zuerst notiere ich, was abgemacht ist, dann, was sich geändert hat.",
             "loesung": {
               "stimmt": true,
               "warum": "So bleiben Abgemachtes und Beobachtetes getrennt. Vorgehen aus dieser Aufgabe, nicht wörtlich im Lehrmittel."
@@ -276,8 +281,8 @@
         "fundstelle": "S. 3"
       },
       {
-        "label": "02 Stelle, Einstieg notieren",
-        "hint": "Übernehmen Sie aus LF2 die Stelle im Plan und Ihren ersten Satz in die Notiz.",
+        "label": "02 Abmachung, Einstieg",
+        "hint": "Übernehmen Sie aus LF2 die Abmachung mit Fundstelle S. 1 und Ihren ersten Satz in die Notiz.",
         "fundstelle": "S. 4"
       },
       {
@@ -394,7 +399,31 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Lernende Person",
+        "wer_bin_ich": "Sie sind im 1. Lehrjahr und sprechen mit der Person, die Sie im Betrieb ausbildet.",
+        "was_weiss_ich": "Im Ausbildungsplan steht: Am Donnerstagnachmittag üben Sie die Materialprüfung. Änderungen besprechen Sie gemeinsam. Jetzt sollen Sie eine Lieferung fertig machen.",
+        "was_will_ich": "Sie wollen im Betrieb mithelfen. Die Übung soll aber nicht einfach wegfallen.",
+        "wann_gebe_ich_nach": "Wenn klar ist, dass die Übung nicht einfach wegfällt.",
+        "satzanfaenge": [
+          "Im Ausbildungsplan steht, dass …",
+          "Wann können wir …?"
+        ]
+      },
+      {
+        "rolle": "Ausbildende Person",
+        "wer_bin_ich": "Sie bilden die lernende Person im Betrieb aus und planen die Arbeit im Lager.",
+        "was_weiss_ich": "Eine Kundschaft wartet auf eine dringende Lieferung. Im Lager ist viel los. Am Donnerstagnachmittag brauchen Sie jede Hand.",
+        "was_will_ich": "Die Lieferung soll pünktlich fertig sein. Sie wollen wissen, warum die Übung gerade jetzt so wichtig ist.",
+        "wann_gebe_ich_nach": "Wenn die lernende Person zeigt, wo die Übung abgemacht ist, und bei der Lieferung hilft.",
+        "satzanfaenge": [
+          "Die Kundschaft wartet, darum …",
+          "Warum ist dir das gerade jetzt …?"
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -436,8 +465,8 @@
     },
     {
       "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Stelle im Plan (LF2)",
-      "tun": "Notieren Sie Stelle im Plan und Beobachtung nebeneinander, in Stichworten."
+      "fuer": "für Abmachung und Änderung (LF2)",
+      "tun": "Notieren Sie Abmachung und Änderung nebeneinander, in Stichworten."
     },
     {
       "ref": "lm-16-1-diskussion",
@@ -588,7 +617,7 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation lesen, LF1 und LF2 (Begriffe trennen, Stelle im Plan, Einstieg)",
+      "text": "Situation lesen, LF1 und LF2 (Begriffe trennen, im Fall anwenden, Einstieg)",
       "aktiv": true
     },
     {
@@ -1133,7 +1162,7 @@
     },
     "lf2": {
       "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für die Stelle im Plan und den Einstieg"
+      "fuer": "für die Abmachung und den Einstieg"
     },
     "produkt": {
       "ref": "lm-16-1-diskussion",

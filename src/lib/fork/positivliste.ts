@@ -52,7 +52,10 @@ const BILD: Schema = {
     'netz?': { zentrum: 'T', 'gruppen?': [{ key: 'T', text: 'T' }], knoten: [{ text: 'T', 'marke?': 'T', 'gruppe?': 'T', 'kante?': 'T' }] },
     'balken?': { 'einheit?': 'T', 'gruppen?': [{ key: 'T', text: 'T' }], posten: [{ text: 'T', betrag: 'Z', 'vorher?': 'Z', 'gruppe?': 'T', 'marke?': 'T' }], 'saldo?': 'T' },
     'waage?': { links: { titel: 'T', punkte: [{ text: 'T', 'gewicht?': 'Z', 'marke?': 'T' }] }, rechts: { titel: 'T', punkte: [{ text: 'T', 'gewicht?': 'Z', 'marke?': 'T' }] }, entscheid: 'T' },
-    'ablauf?': [{ 'zeit?': 'T', text: 'T', 'marke?': 'T' }] }],
+    'ablauf?': [{ 'zeit?': 'T', text: 'T', 'marke?': 'T' }],
+    // Digitale Kommunikation (05.12.2026): Variante und Mitgliederzahl bleiben fest, Texte sind frei.
+    'kommunikation?': { variante: 'T', 'raeume?': [{ name: 'T', 'mitglieder?': 'Z', nachrichten: [{ wer: 'T', text: 'T', 'seite?': 'T', 'marke?': 'T' }] }],
+      'mail?': { an: 'T', 'cc?': 'T', betreff: 'T', text: ['T'], 'marke?': 'T' } } }],
 }
 const T: Form = { schema: 'T', budget: 'text' }
 /** Ganze Schrittliste (F14): gleiche Anzahl, je Label dieselbe Nummer, Budget wie Objektliste. */
@@ -349,7 +352,7 @@ function texte(v: unknown, ohne: string[] = []): string[] {
   if (v && typeof v === 'object') return Object.entries(v).filter(([k]) => !ohne.includes(k)).flatMap(([, x]) => texte(x))
   return []
 }
-const BLOCKARTEN = ['eintraege', 'kopf', 'zeilen', 'text', 'wechsel', 'netz', 'balken', 'waage', 'ablauf']
+const BLOCKARTEN = ['eintraege', 'kopf', 'zeilen', 'text', 'wechsel', 'netz', 'balken', 'waage', 'ablauf', 'kommunikation']
 const blockarten = (bild: unknown) =>
   ((bild as { bloecke?: Record<string, unknown>[] })?.bloecke ?? []).map((b) => BLOCKARTEN.filter((k) => b[k] !== undefined))
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim()

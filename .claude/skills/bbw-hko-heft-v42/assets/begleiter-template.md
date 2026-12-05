@@ -286,6 +286,10 @@ Die fünf Schritte auf S. 8:
 - {{= je Eintrag von hf_A.handlungsprodukt.abgaben eine Zeile «- …»}}
 <!--/hko-->
 
+### Rollenkarten
+
+{{NUR BEI `handlungsprodukt.rollen`: drei Punkte — **Wann verteilen** (vor Schritt …, Dokument «Rollenkarten», QR-Seite «Ihre Rolle» in der Spur mit Medien) · **Zwei/… Karten** (Namen der Rollen, nur die eigene lesen, Rollentausch) · **Beobachten** (hält die Gegenrolle ihre Grenze; was die Karten bewusst nicht verraten). Sonst Abschnitt weglassen.}}
+
 ### Hinweise zu jeder Seite
 
 **S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** {{2–3 Sätze: was die Lernenden beim Lesen tun; was an der Situation nachrechenbar oder zu klären ist; wozu «Meine erste Antwort» dient (S. 12 greift sie auf)}}
@@ -444,6 +448,10 @@ Die fünf Schritte auf S. 8:
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - {{= je Eintrag von hf_B.handlungsprodukt.abgaben eine Zeile «- …»}}
 <!--/hko-->
+
+### Rollenkarten
+
+{{NUR BEI `handlungsprodukt.rollen`: drei Punkte — **Wann verteilen** (vor Schritt …, Dokument «Rollenkarten», QR-Seite «Ihre Rolle» in der Spur mit Medien) · **Zwei/… Karten** (Namen der Rollen, nur die eigene lesen, Rollentausch) · **Beobachten** (hält die Gegenrolle ihre Grenze; was die Karten bewusst nicht verraten). Sonst Abschnitt weglassen.}}
 
 ### Hinweise zu jeder Seite
 

@@ -225,6 +225,7 @@ Felder von `handlungsprodukt`:
 | `schritte` | genau 5, `label` «01 …» bis «05 …» (ganz ≤ 30), `hint` ≤ 140, Sie-Form; Heft 12: 01–04 mit `fundstelle` (§0) |
 | `hilfe_verweis` | `"Hilfe: Methoden auf der nächsten Seite"` (≤ 70; Wert wie im Skelett, auch im Heft 12) |
 | `abgaben` | höchstens 3, je ≤ 80 — gedruckt unter «Das geben Sie ab» |
+| `rollen` | **Pflicht bei interaktivem Produkt** (Gespräch, Interview, Diskussion, Rollenspiel, Gegenrolle, «zu zweit/zu viert»): 2–4 Rollenkarten mit `rolle`, `wer_bin_ich`, `was_weiss_ich`, `was_will_ich`, `wann_gebe_ich_nach`, `satzanfaenge[2]`. Je Gesprächsrolle des `format_detail` eine Karte. Herleiten aus Situation und Lösung: was die Rolle weiss, was sie will, unter welcher Bedingung sie nachgibt — die Bedingung beschreibt eine Haltung, nie das Ergebnis. B1, Sie-Form, keine echten Namen. Ohne Karten meldet `check-v42` `WARN_V42_ROLLEN_FEHLEN`. Gold: 1.1.1_konflikt_kommunizieren A/B, 3.3.1_kaufvertrag_beurteilen B. |
 
 **Kopplung Leitfrage ↔ Schritt** (`scripts/check-einheiten.mjs`, geprüft am Heft Kern + Spur,
 einmal je Spur; Warnungen zählen wie Fehler):

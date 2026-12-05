@@ -304,28 +304,48 @@
       "bloecke": [
         {
           "titel": "Erst Kanal, dann Zweierbereich",
-          "wechsel": [
-            {
-              "wer": "Im Kanal",
-              "text": "Stand: Ich stehe auf Blatt 2 der Liste."
-            },
-            {
-              "wer": "Betroffen",
-              "text": "Das hat mich geärgert. Hast du Blatt 2 gesehen?"
-            },
-            {
-              "wer": "Rückfrage",
-              "text": "Nein, nur Blatt 1. Du meinst, du stehst drauf?"
-            },
-            {
-              "wer": "Betroffen",
-              "text": "Ja. Schaust du nach?"
-            },
-            {
-              "wer": "Rückfrage",
-              "text": "Stimmt. Sorry."
-            }
-          ]
+          "kommunikation": {
+            "variante": "chat",
+            "raeume": [
+              {
+                "name": "Gruppenkanal",
+                "mitglieder": 7,
+                "nachrichten": [
+                  {
+                    "wer": "Betroffen",
+                    "text": "Stand: Ich stehe auf Blatt 2 der Liste.",
+                    "seite": "rechts"
+                  }
+                ]
+              },
+              {
+                "name": "Zweierbereich",
+                "mitglieder": 2,
+                "nachrichten": [
+                  {
+                    "wer": "Betroffen",
+                    "text": "Das hat mich geärgert. Hast du Blatt 2 gesehen?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Nein, nur Blatt 1. Du meinst, du stehst drauf?",
+                    "seite": "links"
+                  },
+                  {
+                    "wer": "Betroffen",
+                    "text": "Ja. Schaust du nach?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Stimmt. Sorry.",
+                    "seite": "links"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "titel": "Vermerk",
@@ -352,31 +372,49 @@
       "legende": [],
       "bloecke": [
         {
-          "titel": "Im Gruppenkanal",
-          "text": [
-            "Ich: «Stand: Mein Entwurf liegt seit Montag in meinem Ordner, ich gebe ihn jetzt frei.»"
-          ]
-        },
-        {
-          "titel": "Im Zweierbereich",
-          "wechsel": [
-            {
-              "wer": "Ich",
-              "text": "Deine Nachricht hat mich getroffen. Konntest du meinen Entwurf sehen?"
-            },
-            {
-              "wer": "Rückfrage",
-              "text": "Nein, der Ordner war für mich gesperrt. Du meinst, er war fertig?"
-            },
-            {
-              "wer": "Ich",
-              "text": "Ja. Jetzt ist er frei. Schaust du ihn bis morgen an?"
-            },
-            {
-              "wer": "Rückfrage",
-              "text": "Mache ich. Ich hätte zuerst fragen sollen."
-            }
-          ]
+          "titel": "Gruppenkanal und Zweierbereich",
+          "kommunikation": {
+            "variante": "chat",
+            "raeume": [
+              {
+                "name": "Gruppenkanal",
+                "mitglieder": 5,
+                "nachrichten": [
+                  {
+                    "wer": "Ich",
+                    "text": "Stand: Mein Entwurf liegt seit Montag in meinem Ordner, ich gebe ihn jetzt frei.",
+                    "seite": "rechts"
+                  }
+                ]
+              },
+              {
+                "name": "Zweierbereich",
+                "mitglieder": 2,
+                "nachrichten": [
+                  {
+                    "wer": "Ich",
+                    "text": "Deine Nachricht hat mich getroffen. Konntest du meinen Entwurf sehen?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Nein, der Ordner war für mich gesperrt. Du meinst, er war fertig?",
+                    "seite": "links"
+                  },
+                  {
+                    "wer": "Ich",
+                    "text": "Ja. Jetzt ist er frei. Schaust du ihn bis morgen an?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Mache ich. Ich hätte zuerst fragen sollen.",
+                    "seite": "links"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "titel": "Vermerk",
@@ -399,7 +437,31 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Betroffene Person",
+        "wer_bin_ich": "Sie bereiten an der Berufsfachschule zu viert eine Präsentation vor.",
+        "was_weiss_ich": "Ihr Entwurf liegt seit Montag in Ihrem eigenen Ordner. Im Gruppenkanal stand gestern: «Deine Folien sind immer noch nicht da.» Zwei haben ein Daumen-Zeichen gesetzt.",
+        "was_will_ich": "Sie wollen den Stand richtigstellen. Die Gruppe soll nicht gegen Sie sein.",
+        "wann_gebe_ich_nach": "Wenn die andere Person erklärt, was sie gesehen hat.",
+        "satzanfaenge": [
+          "Ich möchte kurz klären, …",
+          "Hast du gesehen, dass …?"
+        ]
+      },
+      {
+        "rolle": "Person mit Rückfrage",
+        "wer_bin_ich": "Sie sind in derselben Gruppe. Gestern haben Sie die Nachricht im Gruppenkanal geschrieben.",
+        "was_weiss_ich": "Sie haben nach den Folien gesucht und keine gefunden. Die Präsentation ist bald.",
+        "was_will_ich": "Alle sollen ihren Teil rechtzeitig liefern. Sie wollen wissen, wo die Folien sind.",
+        "wann_gebe_ich_nach": "Wenn Sie erfahren, wo der Entwurf liegt, und ihn anschauen können.",
+        "satzanfaenge": [
+          "Ich habe nachgeschaut und …",
+          "Bis wann …?"
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {

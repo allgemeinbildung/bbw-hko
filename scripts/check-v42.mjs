@@ -28,6 +28,7 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { ROLLEN_MAX, ROLLEN_TEXTFELDER, interaktivTreffer, rollenFormfehler } from './lib/rollen.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const EINHEITEN = join(ROOT, 'src/data/einheiten')
@@ -1127,6 +1128,47 @@ function grafikBlock(datei, pfad, b, keys) {
       a.forEach((s, j) => { max(datei, `${pfad}.ablauf[${j}].text`, s.text, 70); max(datei, `${pfad}.ablauf[${j}].zeit`, s.zeit, 14); marken.push([`ablauf[${j}]`, s.marke]) })
     }
   }
+  if (b?.kommunikation !== undefined) {
+    // Digitale Kommunikation (05.12.2026, references/produktbild.md): chat · mail · forum.
+    const k = b.kommunikation
+    const p0 = `${pfad}.kommunikation`
+    if (!k || !['chat', 'mail', 'forum'].includes(k.variante)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${p0}.variante`, 'Produktbild', zeige(k?.variante), '"chat", "mail" oder "forum"')
+    else if (k.variante === 'mail') {
+      const m = k.mail
+      if (!m || !istText(m.an) || !istText(m.betreff) || !Array.isArray(m.text) || !m.text.every(istText)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${p0}.mail`, 'Produktbild', kurz(zeige(m), 80), 'mail mit an, betreff (Text) und text[] (Absaetze); cc optional')
+      else {
+        max(datei, `${p0}.mail.an`, m.an, 60)
+        max(datei, `${p0}.mail.cc`, m.cc, 60)
+        max(datei, `${p0}.mail.betreff`, m.betreff, 70)
+        anzahl(datei, `${p0}.mail.text`, m.text, 1, 4, 'Absaetze')
+        const summe = m.text.reduce((n, t) => n + len(t), 0)
+        if (summe > 420) add('budget', 'ERR_V42_BUDGET', datei, `${p0}.mail.text (alle Absaetze)`, B, `${summe} Zeichen`, '≤ 420 Zeichen')
+        marken.push(['kommunikation.mail', m.marke])
+      }
+      if (k.raeume !== undefined) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${p0}.raeume`, 'Produktbild', 'gesetzt', 'bei variante "mail" keine raeume')
+    } else {
+      const r = k.raeume
+      const forum = k.variante === 'forum'
+      if (!Array.isArray(r) || !r.every((x) => istText(x?.name) && Array.isArray(x?.nachrichten) && x.nachrichten.every((n) => istText(n?.wer) && istText(n?.text) && (n.seite === undefined || ['links', 'rechts'].includes(n.seite)))) || r.some((x) => x.mitglieder !== undefined && !(Number.isInteger(x.mitglieder) && x.mitglieder >= 2))) {
+        add('regel', 'ERR_V42_PRODUKTBILD', datei, `${p0}.raeume`, 'Produktbild', kurz(zeige(r), 80), 'raeume[] mit name, mitglieder (ganze Zahl ≥ 2, optional) und nachrichten[] mit wer, text, seite links/rechts (optional)')
+      } else {
+        anzahl(datei, `${p0}.raeume`, r, 1, forum ? 1 : 2, 'Raeume')
+        let gesamt = 0
+        r.forEach((x, i) => {
+          max(datei, `${p0}.raeume[${i}].name`, x.name, 28)
+          anzahl(datei, `${p0}.raeume[${i}].nachrichten`, x.nachrichten, 1, forum ? 5 : 6, 'Nachrichten')
+          x.nachrichten.forEach((n, j) => {
+            max(datei, `${p0}.raeume[${i}].nachrichten[${j}].wer`, n.wer, PB_WER)
+            max(datei, `${p0}.raeume[${i}].nachrichten[${j}].text`, n.text, 100)
+            marken.push([`kommunikation.raeume[${i}].nachrichten[${j}]`, n.marke])
+            gesamt++
+          })
+        })
+        if (gesamt > 8) add('budget', 'ERR_V42_BUDGET', datei, `${p0}.raeume (alle Nachrichten)`, B, `${gesamt} Nachrichten`, '≤ 8 Nachrichten je Block')
+      }
+      if (k.mail !== undefined) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${p0}.mail`, 'Produktbild', 'gesetzt', `bei variante "${k.variante}" kein mail`)
+    }
+  }
   for (const [wo, m] of marken) {
     if (m && !keys.has(m)) add('regel', 'ERR_V42_PRODUKTBILD', datei, `${pfad}.${wo}.marke`, 'Entscheid E17', zeige(m), 'ein key aus legende')
   }
@@ -1143,7 +1185,7 @@ function budgetProduktBild(datei, basis, bild, grenze) {
   const keys = new Set((bild.legende ?? []).map((l) => l?.key))
   anzahl(datei, `${basis}.bloecke`, bild.bloecke, 2, 3, 'Bloecke')
   // Grafische Bloecke stehen ueber die ganze Breite; nebeneinander stehen nur die Textbloecke.
-  const textBloecke = (bild.bloecke ?? []).filter((b) => !['netz', 'balken', 'waage', 'ablauf'].some((k) => b?.[k] !== undefined)).length
+  const textBloecke = (bild.bloecke ?? []).filter((b) => !['netz', 'balken', 'waage', 'ablauf', 'kommunikation'].some((k) => b?.[k] !== undefined)).length
   const e26 = grenze.e26[textBloecke <= 2 ? 2 : 3]
   ;(bild.bloecke ?? []).forEach((b, i) => {
     max(datei, `${basis}.bloecke[${i}].titel`, b?.titel, 32)
@@ -1162,9 +1204,10 @@ function budgetProduktBild(datei, basis, bild, grenze) {
       // Grafische Blockarten (02.12.2026, references/produktbild.md der Skill)
       b?.netz !== undefined && 'netz', b?.balken !== undefined && 'balken',
       b?.waage !== undefined && 'waage', b?.ablauf !== undefined && 'ablauf',
+      b?.kommunikation !== undefined && 'kommunikation',
     ].filter(Boolean)
     if (arten.length !== 1) {
-      add('regel', 'ERR_V42_PRODUKTBILD', datei, `${basis}.bloecke[${i}]`, 'Entscheid E26', arten.length ? `${arten.length} Blockarten (${arten.join(' + ')})` : 'keine Blockart', 'genau eine von eintraege · kopf/zeilen · text · wechsel · netz · balken · waage · ablauf')
+      add('regel', 'ERR_V42_PRODUKTBILD', datei, `${basis}.bloecke[${i}]`, 'Entscheid E26', arten.length ? `${arten.length} Blockarten (${arten.join(' + ')})` : 'keine Blockart', 'genau eine von eintraege · kopf/zeilen · text · wechsel · netz · balken · waage · ablauf · kommunikation')
     }
     grafikBlock(datei, `${basis}.bloecke[${i}]`, b, keys)
     if (b?.text !== undefined) {
@@ -1194,6 +1237,24 @@ function budgetProduktBild(datei, basis, bild, grenze) {
       })
     }
   })
+}
+
+/**
+ * Rollenkarten (Entscheid Pietro 05.12.2026, references/datenvertrag.md): falsche Form = Fehler;
+ * interaktives Produkt ohne `rollen` = Warnung (Bestand bleibt gruen), gesammelt fuer die Rollout-Liste.
+ */
+const rollenWarnungen = []
+function regelRollen(datei, sit, L) {
+  const hp = sit?.handlungsprodukt ?? {}
+  for (const f of rollenFormfehler(hp.rollen)) add('regel', 'ERR_V42_ROLLEN', datei, f.pfad, 'Rollenkarten', f.ist, f.soll)
+  if (Array.isArray(hp.rollen)) {
+    hp.rollen.forEach((k, i) => {
+      for (const f of ROLLEN_TEXTFELDER) max(datei, `handlungsprodukt.rollen[${i}].${f}`, k?.[f], ROLLEN_MAX[f])
+      ;(Array.isArray(k?.satzanfaenge) ? k.satzanfaenge : []).forEach((t, j) => max(datei, `handlungsprodukt.rollen[${i}].satzanfaenge[${j}]`, t, ROLLEN_MAX.satzanfang))
+    })
+  }
+  const treffer = interaktivTreffer(hp)
+  if (treffer && hp.rollen === undefined) rollenWarnungen.push({ datei, heft: L, treffer, format: hp.format ?? '' })
 }
 
 /**
@@ -1451,6 +1512,7 @@ for (const [L, sit] of Object.entries(hefte)) {
   regel3(datei, sit)
   regel4(datei, sit, L, prinzip)
   regelRasterrest(datei, sit)
+  regelRollen(datei, sit, L)
 
   // Methoden-Anker: genau 4 Eintraege, genau einer «__spur__», alle Refs als Karte.
   const methoden = Array.isArray(sit.methoden) ? sit.methoden : []
@@ -1596,6 +1658,13 @@ if (stimmenWarnungen.length) {
   console.log(`
 Warnungen («Stimmen aus der Klasse», Heft 12 — kein Befund, Exit unveraendert) — ${stimmenWarnungen.length}`)
   for (const w of stimmenWarnungen) console.log(`  ${w.code}  ${w.datei} › ${w.pfad}  — ${w.text}`)
+}
+
+if (rollenWarnungen.length) {
+  console.log(`
+Warnungen (Rollenkarten — kein Befund, Exit unveraendert) — ${rollenWarnungen.length}`)
+  for (const w of rollenWarnungen) console.log(`  WARN_V42_ROLLEN_FEHLEN  ${w.datei} › handlungsprodukt.rollen  — interaktives Produkt («${w.treffer}») ohne Rollenkarten`)
+  console.log(`  Rollout-Liste: ${rollenWarnungen.map((w) => `${slug} Heft ${w.heft}`).join(' · ')} (alle Einheiten: node scripts/rollenkarten-rollout.mjs)`)
 }
 
 const proCode = {}

@@ -365,6 +365,11 @@ bliebe stehen; stattdessen ein Absatz mit den Lehrmittel-Abschnitten der Hefte
   Paare oder Gruppen, Rollen mit Auftrag für **beide** Gesprächsrollen (R-INT), Rollentausch, Dauer je Durchgang, was als Notiz
   abgegeben wird — aus `format_detail`, Schritten und Abgaben; dazu ein
   `coaching`-Callout zum Produkt.
+- **Rollenkarten** (Heft mit `handlungsprodukt.rollen`): im Kapitel des Hefts vor `### Hinweise zu jeder Seite`
+  ein Abschnitt `### Rollenkarten` mit drei Punkten — **Wann verteilen** (vor welchem Schritt, Dokument
+  `rollenkarten` im ZIP, QR-Seite «Ihre Rolle» in der Spur mit Medien), **Wie tauschen** (Karten nennen,
+  nur die eigene lesen, Rollentausch nach dem ersten Durchgang), **Beobachten** (hält die Gegenrolle ihre
+  Grenze, was die Karten bewusst nicht verraten).
 - **Zeitbedarf** in §1: Durchgänge × Dauer nachrechnen. Passt es nicht in
   die Block-Spanne (Heft 12) bzw. Seitenminuten (Bestand) oder Lektionen, steht eine `warnung` mit Staffelung — ebenso
   für KN-Formen, deren `format` pro Person mehr Zeit nennt, als zwei Lektionen

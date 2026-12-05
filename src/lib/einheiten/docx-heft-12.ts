@@ -14,6 +14,7 @@ import { abstand, anweisung, kriterienBlock, label, plusKasten, schrittTeile } f
 import { begriffsnetzTabelle, checklisteZweispaltigDocx, glossarBlock } from './docx-begriffsnetz-v42'
 import { beispielBandDocx } from './docx-produkt-bild-v42'
 import { grafikArt } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
+import { rollenVon, rollenZeile } from './rollen'
 import { FERTIG_TITEL, FUNDZEILEN_HINWEIS, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from './v42-profil'
 
 type Block = Paragraph | Table
@@ -583,12 +584,17 @@ const seite8: HeftSeiteDocx = (ctx) => {
   const krit = (sit.feedback_kriterien || []).filter((k) => k && k.indikator_produkt)
   const els: Block[] = [...seitenKopfDocx(S.auftrag, 'Auftrag', ctx)]
   if (auftrag.length) els.push(schritteDocx(auftrag, 0, ctx), spacer(120))
-  if (abgaben.length) els.push(kasten('Das geben Sie ab', abgaben.map((a) => new Paragraph({ children: [new TextRun({ text: a, size: 21 })], bullet: { level: 0 }, spacing: { after: 30 } })), ctx), spacer(100))
+  const rollen = rollenVon(sit).length > 0
+  if (abgaben.length) els.push(kasten('Das geben Sie ab', [
+    ...abgaben.map((a) => new Paragraph({ children: [new TextRun({ text: a, size: 21 })], bullet: { level: 0 }, spacing: { after: 30 } })),
+    // Rollenkarten (05.12.2026): eine Zeile, wo die Karte liegt.
+    ...(rollen ? [new Paragraph({ children: [new TextRun({ text: rollenZeile(sit, S.quelle), size: 21, bold: true })], spacing: { before: 20, after: 0 } })] : []),
+  ], ctx), spacer(100))
   if (krit.length) els.push(kasten('Woran sehe ich das in meinem Produkt?', krit.map((k) => p([new TextRun({ text: `${k.kn_kriterium}: `, bold: true, size: 21 }), new TextRun({ text: k.indikator_produkt!, size: 21 })], { spacing: { after: 40 } })), ctx), spacer(100))
   if (hp?.beispielbild) {
     // Band bis zum Seitenfuss (Pietro 03.12.2026): Beginn der Seite aus Schritten, Abgaben und Kriterien geschätzt
     // (an Word-Messungen der sieben Hefte geeicht), Rest als Mindesthöhe der Bildzeile.
-    const bisBand = 24.3 + 16.5 * auftrag.length + 4 + (abgaben.length ? 15 + 4.8 * abgaben.length : 0)
+    const bisBand = 24.3 + 16.5 * auftrag.length + 4 + (abgaben.length ? 15 + 4.8 * (abgaben.length + (rollen ? 1 : 0)) : 0)
       + (krit.length ? 15.6 + 4.2 * krit.reduce((a, k) => a + zeilenZahl(`${k.kn_kriterium}: ${k.indikator_produkt}`, 100), 0) : 0)
     const restMm = SEITE_UNTEN_MM - bisBand - BAND_KOPF_MM - BAND_SICHER_MM
     const grafik = (hp.beispielbild.bloecke || []).some((b) => b && grafikArt(b))

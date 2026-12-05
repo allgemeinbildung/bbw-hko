@@ -330,7 +330,31 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Kaufende Person",
+        "wer_bin_ich": "Sie haben vor fünf Monaten im Fachgeschäft ein Smartphone für CHF 420 gekauft.",
+        "was_weiss_ich": "Sie haben Quittung und Garantieschein. Seit gestern lädt das Gerät nicht mehr. Sie haben es nicht fallen gelassen und nicht nass gemacht.",
+        "was_will_ich": "Sie brauchen das Smartphone jeden Tag für Lehrbetrieb und Schule. Sie wollen eine Lösung, die Ihnen zusteht.",
+        "wann_gebe_ich_nach": "Wenn Sie nicht wochenlang ohne Gerät bleiben.",
+        "satzanfaenge": [
+          "Ich fordere …, weil …",
+          "Ich schlage vor, dass …"
+        ]
+      },
+      {
+        "rolle": "Geschäftsleitung",
+        "wer_bin_ich": "Sie leiten das Fachgeschäft und antworten auf Briefe von Kundinnen und Kunden.",
+        "was_weiss_ich": "Laut Garantieschein reparieren Sie defekte Geräte. Eine Reparatur dauert vier bis sechs Wochen. Ein Leihgerät ist nicht vorgesehen.",
+        "was_will_ich": "Sie wollen keinen Verlust machen. Die Kundschaft wollen Sie aber behalten.",
+        "wann_gebe_ich_nach": "Wenn die kaufende Person ihre Forderung mit einer Regel und einem Beleg begründet.",
+        "satzanfaenge": [
+          "Laut unserem Garantieschein …",
+          "Können Sie belegen, dass …?"
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
