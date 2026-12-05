@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden bekommen es nicht.
-> Die Lernenden arbeiten mit Heft A (zwölf Seiten, nur in der Spur mit Medien), Heft B (zwölf Seiten, ohne oder mit Medien),
+> Die Lernenden arbeiten mit Heft A (elf Seiten, nur in der Spur mit Medien), Heft B (elf Seiten, ohne oder mit Medien),
 > dem Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und dem KN-Blatt.
 > Für jedes Heft gibt es zu jeder vorhandenen Spur ein Dokument **«Lösungen»** nur für dich — hier also drei: Heft A mit Medien, Heft B ohne und mit Medien.
 > Hier findest du, **wie** du die Einheit führst: einen Zeitplan als Vorschlag, die Spuren und ihre Vorbereitung, Hinweise zu jeder Heftseite,
@@ -41,8 +41,8 @@ Heft A und Heft B schliessen mit einem Begriffsnetz, das um dasselbe Zentrum kre
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Nur ein Spruch – oder schon Ausgrenzung?<!--/hko-->» | 1 | 3 | 12 Seiten | die Kette vom Stereotyp zur Diskriminierung klären, das Schema der Strafnorm auf «gesagt» und «gepostet» anwenden, einen Radiobeitrag auswerten, drei Aussagen einordnen und die eigene Grenze festlegen |
-| Heft B «<!--hko:hf_B.titel-->Das Plakat im Gang – soll es hängen bleiben?<!--/hko-->» | 2 | 3 | 12 Seiten | Wert, Norm und Wertekonflikt klären, ein Plakat beschreiben, einen Artikel oder einen Lehrmittel-Abschnitt auswerten, einen Kommentar schreiben und ihn in einem Redebeitrag vertreten |
+| Heft A «<!--hko:hf_A.titel-->Nur ein Spruch – oder schon Ausgrenzung?<!--/hko-->» | 1 | 3 | 11 Seiten | die Kette vom Stereotyp zur Diskriminierung klären, das Schema der Strafnorm auf «gesagt» und «gepostet» anwenden, einen Radiobeitrag auswerten, drei Aussagen einordnen und die eigene Grenze festlegen |
+| Heft B «<!--hko:hf_B.titel-->Das Plakat im Gang – soll es hängen bleiben?<!--/hko-->» | 2 | 3 | 11 Seiten | Wert, Norm und Wertekonflikt klären, ein Plakat beschreiben, einen Artikel oder einen Lehrmittel-Abschnitt auswerten, einen Kommentar schreiben und ihn in einem Redebeitrag vertreten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Regeln für unseren Team-Chat<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im Verein: Sprüche einordnen, einen Entwurf mit fünf Regeln auswerten, zu dritt zwei Regeln aushandeln, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -146,20 +146,21 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
+Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+
 | S. | Teil | Arbeit der Lernenden | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und offene Fragen notieren | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt und Weg über die Leitfragen ansehen | |
-| 3 | LF1 Verstehen | Kette (A) oder Werte und Normen (B) klären | S. 2–3: 15–25 (20) |
-| 4 | LF2 Anwenden | Privat und öffentlich prüfen (A) oder Plakat beschreiben (B) | |
-| 5 | LF3 Analysieren | a) Vier Funde auf einem separaten Blatt belegen | S. 4–5: 20–30 (25) |
-| 6 | LF3 Analysieren | b) auf den Fall beziehen, c) den Baustein für Schritt 03 schreiben | |
-| 7 | LF4 Beurteilen | Grenze (A) oder Standpunkt (B) begründen. Denkhilfe in B ohne Medien | S. 6: 10–20 (15) |
-| 8 | Auftrag mit Beispiel | Fünf Schritte, Beispiel und Abgaben prüfen | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Prüfbericht (A) oder Kommentar und Stichwortzettel (B) erstellen | |
-| 10 | Prüfen und überarbeiten | Kriterien anwenden. In B am Schluss sprechen und nachfragen | |
-| 11 | Begriffsnetz und Glossar | Begriffe verbinden und ergänzen | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check und Mitnahme festhalten. Freiwillige Vertiefungen in den Medien-Spuren | |
+| 1 | Situation | Fall lesen und offene Fragen notieren; Produkt und Weg über die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 2 | LF1 Verstehen | Kette (A) oder Werte und Normen (B) klären | S. 2–3: 15–25 (20) |
+| 3 | LF2 Anwenden | Privat und öffentlich prüfen (A) oder Plakat beschreiben (B) | |
+| 4 | LF3 Analysieren | a) Vier Funde auf einem separaten Blatt belegen | S. 4–5: 20–30 (25) |
+| 5 | LF3 Analysieren | b) auf den Fall beziehen, c) den Baustein für Schritt 03 schreiben | |
+| 6 | LF4 Beurteilen | Grenze (A) oder Standpunkt (B) begründen. Denkhilfe in B ohne Medien | S. 6: 10–20 (15) |
+| 7 | Auftrag mit Beispiel | Fünf Schritte, Beispiel und Abgaben prüfen | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Prüfbericht (A) oder Kommentar und Stichwortzettel (B) erstellen | |
+| 9 | Prüfen und überarbeiten | Kriterien anwenden. In B am Schluss sprechen und nachfragen | |
+| 10 | Begriffsnetz und Glossar | Begriffe verbinden und ergänzen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check und Mitnahme festhalten. Freiwillige Vertiefungen in den Medien-Spuren | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
@@ -173,7 +174,7 @@ Mit S. 8 bereits in der zweiten Lektion beginnen. Für LF3 a) in allen Spuren Le
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage der Situation, Spannungsfeld, Zahlen, Persona | LF3: Material, Fragen, Lösung |
+| Situation, Leitfrage der Situation, Spannungsfeld, Zahlen, Produkt und Weg (S. 1) | LF3: Material, Fragen, Lösung |
 | LF1 und LF2 mit Stützen und Lösungen | LF4: Pol-Typ, Stützen, Lösung |
 | Produkt mit Schritten, Abgaben und Feedback-Kriterien | Quellen und Vertiefungen (nur mit Medien) |
 | Methodenkarten zu LF1, LF2 und Produkt (S. 2, 3, 8) | Methodenkarten zu LF3 und LF4 (S. 4, 6) |
@@ -287,9 +288,9 @@ Die fünf Schritte (01–04 auf S. 7, Schritt 05 auf S. 9):
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation.** Die Lernenden notieren, was offen bleibt — etwa, worum es im Beitrag geht und ob «unter uns gesagt» und «für alle sichtbar geschrieben» dasselbe ist. Der Quer-Check auf S. 11 nimmt diese Frage wieder auf. Auf S. 1 steht der Kurzeintrag des Radiobeitrags; der QR-Code folgt auf S. 4.
+**S. 1 — Situation.** Die Lernenden notieren, was offen bleibt — etwa, worum es im Beitrag geht und ob «unter uns gesagt» und «für alle sichtbar geschrieben» dasselbe ist. Der Quer-Check auf S. 11 nimmt diese Frage wieder auf. Unten auf S. 1 stehen das Produkt (Prüfbericht) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel; der Kurzeintrag des Radiobeitrags steht mit dem QR-Code auf S. 4.
 
-**S. 1–3 — Mein Ziel, LF1 und LF2.** LF1 klärt die Kette vom Stereotyp über das Vorurteil zur Diskriminierung, dazu Rassismus als eine ihrer Formen (Kap. 3.4, S. 116–117) und Ausgrenzung (Kap. 18.3, S. 418). LF2 wendet das Schema der Strafnorm auf die zwei Lagen der Situation an (Kap. 3.4, S. 117–118): Was gilt im Freundeskreis, was in der Kommentarspalte — und was beantwortet das Schema nicht? Das Heft fällt dabei **kein rechtliches Urteil** über den Spruch; es arbeitet mit der Annahme, die bei den Stützen steht. Die **Meinungsfreiheit** ist in den Kapiteln dieser Einheit nur in der Aufzählung der Grundrechte genannt (Kap. 3.4, S. 119) und über ihre Grenze an der Strafnorm sichtbar; erklärt wird sie dort nicht. Mehr dazu bietet nur die freiwillige Vertiefung 2 auf S. 11, und die gibt die Sicht einer Bundeskommission wieder.
+**S. 2–3 — LF1 und LF2.** LF1 klärt die Kette vom Stereotyp über das Vorurteil zur Diskriminierung, dazu Rassismus als eine ihrer Formen (Kap. 3.4, S. 116–117) und Ausgrenzung (Kap. 18.3, S. 418). LF2 wendet das Schema der Strafnorm auf die zwei Lagen der Situation an (Kap. 3.4, S. 117–118): Was gilt im Freundeskreis, was in der Kommentarspalte — und was beantwortet das Schema nicht? Das Heft fällt dabei **kein rechtliches Urteil** über den Spruch; es arbeitet mit der Annahme, die bei den Stützen steht. Die **Meinungsfreiheit** ist in den Kapiteln dieser Einheit nur in der Aufzählung der Grundrechte genannt (Kap. 3.4, S. 119) und über ihre Grenze an der Strafnorm sichtbar; erklärt wird sie dort nicht. Mehr dazu bietet nur die freiwillige Vertiefung 2 auf S. 11, und die gibt die Sicht einer Bundeskommission wieder.
 
 > [!hinweis] Was im Gesetz steht — falls jemand genauer fragt
 > Das Heft arbeitet mit der Kurzformel des Lehrmittels («das gleichberechtigte Dasein absprechen»). Der Wortlaut ist weiter: **Art. 261bis StGB** («Diskriminierung und Aufruf zu Hass», Fassung in Kraft seit 1. Juli 2020) bestraft, wer **öffentlich** gegen Personen oder Gruppen wegen ihrer Rasse, Ethnie, Religion oder sexuellen Orientierung zu Hass oder Diskriminierung aufruft, herabsetzende Ideologien verbreitet, sie «in einer gegen die Menschenwürde verstossenden Weise» herabsetzt oder diskriminiert, Völkermord leugnet oder ihnen eine für die Allgemeinheit bestimmte Leistung verweigert — mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe. Alter, Geschlecht oder Behinderung nennt die Norm nicht (darum greift diese Norm im Beispiel auf S. 7 nicht). Die **Meinungsfreiheit** steht in Art. 16 der Bundesverfassung; Art. 36 erlaubt, Grundrechte einzuschränken, wenn ein Gesetz es vorsieht, ein öffentliches Interesse oder der Schutz der Grundrechte anderer es rechtfertigt und die Einschränkung verhältnismässig ist; die **Menschenwürde** steht in Art. 7. Dass die Strafnorm der Meinungsfreiheit eine Grenze setzt, ist also im Lehrmittel eine Ableitung, im Recht aber belegt (Fedlex, StGB Stand 01.01.2026 und BV, geprüft am 05.10.2026). Andere Straftatbestände — etwa Ehrverletzungen — prüft das Heft nicht; «privat ist keine Straftat» gilt nur für diese eine Norm.
@@ -467,9 +468,9 @@ Die fünf Schritte (01–04 auf S. 7, Schritt 05 auf S. 9):
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation.** Die Lernenden notieren, wer in der Situation was sagt: zwei Lager und eine Lernende, die der Satz selbst trifft. Offen bleibt, was das Plakat bezweckt — das klärt LF2. In der Spur mit Medien steht der Kurzeintrag des Artikels auf S. 1; der QR-Code folgt auf S. 4.
+**S. 1 — Situation.** Die Lernenden notieren, wer in der Situation was sagt: zwei Lager und eine Lernende, die der Satz selbst trifft. Offen bleibt, was das Plakat bezweckt — das klärt LF2. Unten auf S. 1 stehen das Produkt (Kommentar und Redebeitrag) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel; in der Spur mit Medien steht der Kurzeintrag des Artikels mit dem QR-Code auf S. 4.
 
-**S. 1–3 — Mein Ziel, LF1 und LF2.** LF1 klärt Wert, Norm, Wertewandel und den Konflikt zweier Werte (Kap. 18.2, S. 413–415; auf S. 415 nur der Absatz zum Dilemma, die Beispiele der Seite braucht es nicht). LF2 beschreibt das Plakat mit den fünf Leitfragen zur Prüfung von Vorurteilen (Kap. 18.3, S. 418): Was zeigt es, welche Haltung steckt vermutlich dahinter, wem kann es nützen, wem schaden? **Kunst ist im Lehrmittel nicht belegt** — kein Kapitel der Einheit behandelt künstlerische Beiträge oder ihre Wirkung. Das Beschreiben der Haltung ist darum eine **Fallüberlegung** mit den fünf Fragen, keine Lehrmittelaussage; die Lösung sagt das ausdrücklich.
+**S. 2–3 — LF1 und LF2.** LF1 klärt Wert, Norm, Wertewandel und den Konflikt zweier Werte (Kap. 18.2, S. 413–415; auf S. 415 nur der Absatz zum Dilemma, die Beispiele der Seite braucht es nicht). LF2 beschreibt das Plakat mit den fünf Leitfragen zur Prüfung von Vorurteilen (Kap. 18.3, S. 418): Was zeigt es, welche Haltung steckt vermutlich dahinter, wem kann es nützen, wem schaden? **Kunst ist im Lehrmittel nicht belegt** — kein Kapitel der Einheit behandelt künstlerische Beiträge oder ihre Wirkung. Das Beschreiben der Haltung ist darum eine **Fallüberlegung** mit den fünf Fragen, keine Lehrmittelaussage; die Lösung sagt das ausdrücklich.
 
 > [!coaching] LF1 und LF2
 > Bei LF1 bestehst du auf der Trennung: Der Wert ist das Ziel, die Norm die Regel dazu. Bei LF2 heisst die Regel «erst beschreiben, dann urteilen» — und zwar in zwei Durchgängen: die fünf Fragen zuerst für den Satz, dann für das ganze Plakat. Der Satz drückt ein Vorurteil aus; das Plakat stellt ihn aus. Wer beides trennt, hat die Einleitung des Kommentars schon fast geschrieben. Hilfreiche Rückfrage: «Woran am Plakat erkennst du, dass es den Satz kritisiert — und was sieht jemand, der nur vorbeigeht?»
