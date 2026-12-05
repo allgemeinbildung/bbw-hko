@@ -1,0 +1,22 @@
+{
+  "zahlen": [
+    { "name": "Grillabende pro Saison", "wert": 20, "einheit": "" },
+    { "name": "Teilnehmende pro Abend", "wert": 18, "einheit": "Personen", "schreibweisen": ["rund 18", "etwa 18 Leute"] },
+    { "name": "Schweinefleisch pro Abend", "wert": 4, "einheit": "kg", "schreibweisen": ["4 Kilo", "4 kg"] },
+    { "name": "Kosten pro Abend aus der Vereinskasse", "wert": 90, "einheit": "CHF", "schreibweisen": ["90 Franken", "90 Fr.", "CHF 90"] },
+    { "name": "Zeit bis zum Vereinsabend", "wert": 2, "einheit": "Wochen", "schreibweisen": ["in zwei Wochen"] },
+    { "name": "Teammitglieder ohne Schweinefleisch", "wert": 2, "einheit": "Personen", "schreibweisen": ["Zwei im Team", "zwei essen kein Schwein"] },
+    { "name": "Folien am Vereinsabend", "wert": 3, "einheit": "Folien", "schreibweisen": ["drei Folien"] },
+    { "name": "Schweinefleisch pro Saison", "wert": 80, "einheit": "kg", "schreibweisen": ["80 Kilo", "80 kg"], "abgeleitet_aus": "Grillabende pro Saison × Schweinefleisch pro Abend = 20 × 4" },
+    { "name": "Kosten pro Saison aus der Vereinskasse", "wert": 1800, "einheit": "CHF", "schreibweisen": ["CHF 1800"], "abgeleitet_aus": "Grillabende pro Saison × Kosten pro Abend = 20 × 90" },
+    { "name": "Wasser für die Herstellung des Fleisches einer Saison", "wert": 384000, "einheit": "l", "schreibweisen": ["384’000 l", "384’000 Liter"], "abgeleitet_aus": "Schweinefleisch pro Saison × 4800 l je kg (Lehrmittelwert Kap. 9.2 S. 229) = 80 × 4800" },
+    { "name": "Wasser bei jedem zweiten Abend ohne Fleisch", "wert": 192000, "einheit": "l", "schreibweisen": ["192’000 l", "192’000 Liter"], "abgeleitet_aus": "384000 : 2 (halbe Fleischmenge)" },
+    { "name": "Schweinefleisch pro Abend bei weniger Fleisch (Annahme in LF4 ohne Medien, Beispiel Pol 2)", "wert": 3, "einheit": "kg", "schreibweisen": ["3 statt 4 kg"] },
+    { "name": "Wasser bei 3 kg pro Abend", "wert": 288000, "einheit": "l", "schreibweisen": ["288’000 Liter"], "abgeleitet_aus": "20 × 3 kg × 4800 l je kg (Kap. 9.2 S. 229)" },
+    { "name": "Schweinefleisch pro Person und Saison (LF3 b mit Medien, Deutung)", "wert": 4.4, "einheit": "kg", "schreibweisen": ["4,4 kg"], "abgeleitet_aus": "Schweinefleisch pro Saison : Teilnehmende pro Abend = 80 : 18 ≈ 4,4" },
+    { "name": "Abende ohne Fleisch zur Probe (Lösungsbild, LF4-Beispiel, Annahme)", "wert": 5, "einheit": "Abende", "schreibweisen": ["fünf Abende"] }
+  ],
+  "ausgeschlossen": [],
+  "geschrieben_am": "2026-12-05",
+  "von": { "rolle": "Executor A (Heft A, Phasen 4–6)", "modell": "claude-opus-5-5" }
+}

@@ -1,133 +1,221 @@
 {
   "id": "3.2.1_ernaehrung_nachhaltig_gestalten_set",
-  "einheit_titel": "Mein Essen in Zahlen",
   "modul": "3.2",
-  "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+  "modul_titel": "Bewusst konsumieren und handeln — ernährung nachhaltig gestalten",
+  "einheit_titel": "Ernährung nachhaltig gestalten",
   "lehrgang": "EFZ_4J",
   "thema": "T3",
-  "version": "1.0.0",
-  "erstellt_am": "2026-08-16",
+  "version": "2.1.0",
   "status": "entwurf",
-
   "prinzip_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_prinzip",
   "kn_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_kn",
   "herausforderungen": [
     "3.2.1_ernaehrung_nachhaltig_gestalten_hf_A",
-    "3.2.1_ernaehrung_nachhaltig_gestalten_hf_B",
-    "3.2.1_ernaehrung_nachhaltig_gestalten_hf_C"
+    "3.2.1_ernaehrung_nachhaltig_gestalten_hf_B"
   ],
-
+  "wochenplan": [
+    {
+      "woche": 1,
+      "lektionen": 3,
+      "inhalt": "Heft A"
+    },
+    {
+      "woche": 2,
+      "lektionen": 3,
+      "inhalt": "Heft B"
+    },
+    {
+      "woche": 3,
+      "lektionen": 3,
+      "inhalt": "Gemeinsamer Auftrag (2) + Rückmeldung (1)"
+    },
+    {
+      "woche": 4,
+      "lektionen": 3,
+      "inhalt": "KN (2) + Puffer (1)"
+    }
+  ],
   "konzept_progression": [
     {
       "position": 1,
       "herausforderung": "3.2.1_ernaehrung_nachhaltig_gestalten_hf_A",
-      "konzept": "Meine Konsumgewohnheit ist beobachtbar und belegbar — nicht bloss ein Gefühl."
+      "konzept": "KONZEPT_A"
     },
     {
       "position": 2,
       "herausforderung": "3.2.1_ernaehrung_nachhaltig_gestalten_hf_B",
-      "konzept": "Hinter einem Lebensmittel steht eine Kette, deren Ressourcenverbrauch grösser ist als das, was im Laden sichtbar wird."
-    },
-    {
-      "position": 3,
-      "herausforderung": "3.2.1_ernaehrung_nachhaltig_gestalten_hf_C",
-      "konzept": "Ob sich etwas ändert, hängt weniger vom guten Willen ab als von der Ebene, auf der angesetzt wird — und jede Ebene hat ihren Preis."
+      "konzept": "KONZEPT_B"
     }
   ],
-
-  "austausch_phase": {
-    "format": "gruppenpuzzle_jigsaw",
-    "dauer_min": 45,
-    "gruppenarbeit_jigsaw": {
-      "runde_1": "Expertise teilen — 90 Sek. pro Person: Welches Lebensmittel haben Sie verfolgt, welche Zahl hat Sie am meisten überrascht, welche Massnahme haben Sie empfohlen?",
-      "runde_2": "Gemeinsamkeit abstrahieren — Was war in allen drei Herausforderungen nötig, damit eine Aussage über Nachhaltigkeit überhaupt überprüfbar wurde? Sammeln Sie die Schritte, die bei allen vorkamen.",
-      "runde_3": "Übertragung — Bei welchem der drei Schritte war es am schwersten, eine Zahl mit einer klaren Bezugsgrösse zu finden? Und was folgt daraus, wenn jemand anders Ihnen eine Zahl über nachhaltigen Konsum präsentiert?"
+  "glossar": [],
+  "spur": "wahl",
+  "gemeinsamer_auftrag": {
+    "titel": "Vier Abende, eine Haushaltskasse",
+    "lebensbereich": "Wohnen (Wohngemeinschaft)",
+    "persona": {
+      "beruf": "Lernende/r EFZ, 2. Lehrjahr",
+      "betrieb": "eigener Lehrbetrieb",
+      "ort": "eigener Wohnort"
     },
-    "einzelarbeit_plenum": "Die Lehrperson leitet die Diskussion: In allen drei Herausforderungen musste eine Behauptung erst überprüfbar gemacht werden. Woran lag das jeweils — an der fehlenden Zahl, an der fehlenden Bezugsgrösse oder an der fehlenden Angabe, wer die Kosten trägt? Lässt sich daraus eine Regel ableiten, die für alle drei gilt?",
-    "einzelauftrag": "Fassen Sie das gemeinsame Prinzip Ihrer drei Herausforderungen (dreitägige Erhebung, Produktprofil, Massnahmenwahl) in 5 Sätzen zusammen und nennen Sie je ein Beispiel aus Ihrem eigenen Alltag. Zeigen Sie danach einer Mitlernenden oder einem Mitlernenden Ihre stärkste Kachel, Dimension oder These und erklären Sie sie in 60 Sekunden. Ihr Gegenüber prüft an zwei Fragen: Ist die Aussage auch ohne Vorwissen verständlich? Belegt die Zahl die Aussage wirklich? Notieren Sie die Rückmeldung und überarbeiten Sie eine Stelle."
-  },
-
-  "dekontextualisierungs_aufgabe": {
-    "auftrag": "Schreiben Sie zuerst Ihren eigenen Prüfweg für Aussagen über nachhaltigen Konsum auf: fünf nummerierte Schritte, in eigenen Worten und ohne Ihre eigenen Beispiele. Wenden Sie ihn danach auf den aktuellen Fall an, den Ihre Lehrperson stellt, und entscheiden Sie begründet.",
-    "format": "schriftlich — 5 nummerierte Prüfschritte, danach 5-7 Sätze Anwendung mit Lehrmittelbegriffen",
-    "ziel": "Eine Aussage über nachhaltigen Konsum ist erst dann überprüfbar, wenn benannt ist, welche Dimension sie meint, worauf ihre Zahl sich bezieht und wer die Kosten der vorgeschlagenen Änderung trägt.",
-    "gewicht_prozent": 15,
-    "abgabe": "Woche 3 — nach der Austauschphase",
-
-    "schritt_1_abstraktion": {
-      "variante": "pruefweg",
-      "titel": "Mein Prüfweg für Aussagen über nachhaltigen Konsum",
-      "einstieg": "Stellen Sie sich vor: Jemand behauptet, ein bestimmtes Produkt, ein Label oder eine Regelung sei «nachhaltig». Von der Sache selbst wissen Sie wenig. Trotzdem wissen Sie genau, WIE Sie vorgehen — dieses Vorgehen haben Sie in den drei Herausforderungen dreimal geübt. Jetzt schreiben Sie es einmal als Ihren eigenen Prüfweg auf.",
-      "leitfrage": "Was prüfe ich — egal um welche Aussage es geht — bevor ich einer Behauptung über nachhaltigen Konsum zustimme oder widerspreche?",
-      "auftrag": "Schreiben Sie Ihren Prüfweg in fünf nummerierten Schritten auf, in eigenen Worten und OHNE Ihre eigenen Beispiele (kein Erhebungsbogen, kein Produktprofil, keine Ihrer Massnahmen). Nutzen Sie den Wortspeicher: Jeder Baustein gehört in einen Ihrer Schritte.",
-      "format": "5 nummerierte Prüfschritte — Schritte, nicht Fliesstext",
-      "begriffe": [
-        "wer behauptet was, für wen, ab wann",
-        "welche der drei Dimensionen ist gemeint — und welche fehlt",
-        "Zahl und Bezugsgrösse (pro Kilo, pro Person, pro Jahr)",
-        "graue Energie und Vorkette",
-        "Wirkungsebene: Appell, Anreiz, Verbot oder Nachsorge",
-        "wer trägt die Kosten",
-        "Gegenposition und begründeter Entscheid"
-      ],
-      "slot_starter": [
-        "Zuerst fasse ich die Behauptung genau: …",
-        "Dann ordne ich sie einer Dimension zu und frage, welche fehlt: …",
-        "Danach prüfe ich die Zahl und ihre Bezugsgrösse: …",
-        "Ausserdem bestimme ich die Wirkungsebene und den Kostenträger: …",
-        "Zum Schluss formuliere ich die Gegenposition und entscheide trotzdem: …"
-      ],
-      "selbsttest": "Profi-Check: Ersetzen Sie in Ihrem Prüfweg testweise das Wort «Lebensmittel» durch «Ferienreise». Funktioniert jeder Schritt noch? Dann taugt Ihr Prüfweg für jede Aussage über nachhaltigen Konsum.",
-      "hinweis": "Das Werkzeug ist der Prüfweg selbst, nicht das Thema Ernährung. Wer den Weg nur an Lebensmitteln formulieren kann, hat ihn noch nicht abgelöst."
-    },
-
-    "schritt_2_anwendung": {
-      "_kommentar_lehrperson": "Der Fall ist AUSWECHSELBAR und steht bewusst nur hier — die Herausforderungen A/B/C und prinzip.json erwähnen ihn nirgends. Diese Einheit wird im März/April 2027 unterrichtet, also nach dem Abstimmungstermin: Verwenden Sie dann in aller Regel die Variante «entschieden». Die Variante «offen» ist beigefügt, damit die Aufgabe auch vor einem Abstimmungstermin funktioniert und beim Austausch des Falls sofort wieder brauchbar ist.",
-
-      "fall": {
-        "bezeichnung": "Volksinitiative «Für eine sichere Ernährung – durch Stärkung einer nachhaltigen inländischen Produktion, mehr pflanzliche Lebensmittel und sauberes Trinkwasser (Ernährungsinitiative)»",
-        "abstimmung": "27. September 2026",
-        "fundstellen": "Bundesbeschluss BBl 2026 800; Botschaft des Bundesrates BBl 2025 2506",
-        "kern": [
-          "Neuer Art. 104a BV: Der Netto-Selbstversorgungsgrad der Schweiz soll innert zehn Jahren auf mindestens 70 Prozent steigen. Heute liegt er bei rund 46 bis 50 Prozent, bei pflanzlichen Lebensmitteln bei rund 31 Prozent.",
-          "Die Produktion soll stärker auf pflanzliche statt auf tierische Lebensmittel ausgerichtet werden.",
-          "Neuer Art. 74a BV: Schutz von Trinkwasser und Biodiversität, weniger Pflanzenschutzmittel und Dünger.",
-          "Übergangsfristen von fünf beziehungsweise zehn Jahren für die Ausführungsbestimmungen."
-        ],
-        "positionen": "Bundesrat und Parlament empfehlen die Initiative zur Ablehnung, ohne Gegenvorschlag. Getragen wird sie von einem Komitee um Franziska Herren, das schon hinter der Trinkwasserinitiative von 2021 stand, unterstützt von Trinkwasserverbänden und Greenpeace. Das Nein-Komitee wird vom Schweizer Bauernverband um Markus Ritter angeführt.",
-        "alltagsbezuege": [
-          "mögliche Auswirkungen auf die Lebensmittelpreise",
-          "das Verhältnis von pflanzlichem und tierischem Angebot in Laden und Kantine",
-          "rund 60 Prozent der Schweizer Ackerfläche werden heute für Tierfutter genutzt",
-          "Umbau der Subventionen in der Landwirtschaft",
-          "Einkaufstourismus über die Grenze",
-          "die soziale Frage, wen höhere Lebensmittelpreise am stärksten trifft"
-        ]
+    "situation_text": "In unserer WG koche ich diese Woche an vier Abenden für uns drei; in der Haushaltskasse liegen 60 Franken. Im Kühlschrank sind noch Reis und ein halber Kohl. Mein Mitbewohner will jeden Abend Fleisch. Meine Mitbewohnerin sagt: «Am Wochenende werfen wir sowieso die Hälfte weg.» Das Wochenblatt des Quartierladens: (1) Hackfleisch Schwein, 500 g, Fr. 8.50, Schweiz · (2) Pouletbrust, 600 g, Fr. 13.50, Brasilien · (3) Rindsplätzli, 400 g, Fr. 16.–, Schweiz · (4) Linsen, 500 g, Fr. 2.80, Kanada · (5) Kartoffeln, 2 kg, Fr. 4.–, Schweiz, Saison · (6) Tomaten, 1 kg, Fr. 5.50, Spanien, ausser Saison · (7) Äpfel, 1 kg, Fr. 3.50, Schweiz, Saison · (8) Teigwaren, 1 kg, Fr. 2.50, Italien. Ich will einen Plan, der uns satt macht, in die Kasse passt und weniger im Abfall landet.",
+    "zahlen_tabelle": [
+      {
+        "label": "Haushaltskasse für die Woche",
+        "wert": "60 Franken"
       },
-
-      "variante_offen": {
-        "wann": "Solange die Vorlage noch nicht entschieden ist.",
-        "auftrag": "Wählen Sie EINE Kernaussage aus dem Abstimmungskampf — von der Ja- oder von der Nein-Seite. Wenden Sie Ihre fünf Prüfschritte der Reihe nach darauf an und entscheiden Sie am Schluss begründet, ob die Aussage trägt. Nennen Sie dabei ausdrücklich, welche Dimension die Aussage meint und welche sie auslässt, worauf ihre Zahl sich bezieht und wer die Kosten der vorgeschlagenen Änderung tragen würde."
+      {
+        "label": "Abende · Personen",
+        "wert": "4 · 3"
       },
-
-      "variante_entschieden": {
-        "wann": "Nach dem Abstimmungstermin — der Regelfall im März und April 2027.",
-        "auftrag": "Wählen Sie EINE Kernaussage aus dem damaligen Abstimmungskampf und wenden Sie Ihre fünf Prüfschritte darauf an. Ergänzen Sie danach zwei Schritte: Was ist seit dem Entscheid tatsächlich geschehen, und wen trifft er? Und welcher Ihrer fünf Schritte hätte das Ergebnis am ehesten vorhergesagt?",
-        "einordnung_fuer_die_lehrperson": [
-          "Bei einem Ja liegt im Frühjahr 2027 noch kein messbares Resultat vor: Es läuft erst die fünfjährige Frist für die Ausführungsbestimmungen, sichtbar sind Vernehmlassungen und Entwürfe. Genau das ist ein guter Prüfstoff — die Aufgabe fragt nach Wirkung, und die Antwort lautet hier zunächst «noch keine».",
-          "Bei einem Nein wandert die Debatte in die Agrarpolitik AP30+. Präzedenzfall ist die Trinkwasserinitiative von 2021: abgelehnt, Teilanliegen später dennoch aufgegriffen. Die Frage «Was ist aus dem Entscheid geworden» hat also auch bei einem Nein eine belegbare Antwort."
-        ]
-      },
-
-      "ersatzkriterien": {
-        "_kommentar": "Woran die Lehrperson erkennt, ob ein anderer Fall diese Aufgabe genauso trägt. Alle fünf Kriterien müssen erfüllt sein.",
-        "a": "Eidgenössische oder kantonale Vorlage mit direktem Alltagsbezug zu Ernährung, Konsum oder Ressourcen.",
-        "b": "Mindestens eine belegbare Zahl in offiziellen Unterlagen, an der sich Schritt 3 (Zahl und Bezugsgrösse) üben lässt.",
-        "c": "Mindestens zwei Dimensionen der Nachhaltigkeit stehen im Konflikt, nicht im Konsens — sonst gibt es nichts abzuwägen.",
-        "d": "Betroffenheit auf mindestens zwei der drei Ebenen: bei mir selbst, im Betrieb, über eine allgemeine Regelung.",
-        "e": "Pro- und Contra-Material ist auf Deutsch öffentlich verfügbar.",
-        "nicht_politische_ersatzfaelle": "Dieselben Kriterien erfüllen auch: das Nachhaltigkeitsversprechen einer Detailhändlerin, eine Nachhaltigkeitszusage im eigenen Lehrbetrieb oder das Versprechen eines Labels."
+      {
+        "label": "Produkte im Wochenblatt",
+        "wert": "8 Zeilen"
       }
-    }
+    ],
+    "leitfrage": "Wie plane ich vier Abende so, dass wir satt werden, die Kasse reicht und wir Ressourcen schonen – auch wenn nicht alle dasselbe wollen?",
+    "mehrdeutigkeit": {
+      "trade_off": "Satt werden mit kleinem Budget vs. Ressourcen schonen",
+      "hint": "Fleisch an jedem Abend und ein Plan mit weniger Fleisch lassen sich beide begründen, wenn Kasse, Menge und Resten stimmen."
+    },
+    "aktivierte_trade_offs": [
+      "Gewohntes Essen vs. Ressourcen schonen",
+      "Grosse Auswahl vs. weniger wegwerfen"
+    ],
+    "sprachmodi": [
+      "Rezeption schriftlich und bildlich",
+      "Produktion schriftlich und bildlich"
+    ],
+    "sozialform": {
+      "zulaessig": [
+        "einzel",
+        "partner",
+        "gruppe"
+      ],
+      "empfehlung": "Vergleichen Sie zu zweit Ihre Auswertung des Wochenblatts. Ihren Wochenplan schreiben Sie selbst."
+    },
+    "auftrag": "Werten Sie das Wochenblatt mit den Werkzeugen aus Heft A und Heft B aus und schreiben Sie einen Wochenplan für die WG.",
+    "schritte": [
+      {
+        "label": "01 Ressourcen einordnen",
+        "hint": "Wählen Sie drei Produkte. Welche Ressourcen stecken darin, welche Dimension ist betroffen? Werkzeug aus Heft A (S. 3–4)."
+      },
+      {
+        "label": "02 Auswertung",
+        "hint": "Notieren Sie auf A2 je Produkt die Zeilennummer, Preis, Herkunft oder Saison und eine Angabe zu den Ressourcen."
+      },
+      {
+        "label": "03 Kasse durchrechnen",
+        "hint": "Rechnen Sie mit Preis × Menge wie in Heft B (S. 4): Was kostet Fleisch an jedem Abend? Was bleibt übrig?"
+      },
+      {
+        "label": "04 Wochenplan",
+        "hint": "Schreiben Sie auf A3 vier Abende mit Einkaufsliste und Summe (höchstens 60 Franken) und drei begründete Regeln für die WG."
+      },
+      {
+        "label": "05 Prüfen und einschätzen",
+        "hint": "Prüfen Sie Plan und Auswertung mit den vier Kriterien (A4). Notieren Sie Ihre wichtigste Änderung."
+      }
+    ],
+    "abgaben": [
+      "Auswertung des Wochenblatts (A2): drei Produkte mit Zeilennummer",
+      "Wochenplan (A3): vier Abende, Einkaufsliste mit Summe, drei Regeln",
+      "Selbsteinschätzung auf den vier Kriterien (A4)"
+    ],
+    "produkte": [
+      {
+        "schritt": 2,
+        "form": "flaeche",
+        "modus": "Rezeption schriftlich und bildlich"
+      },
+      {
+        "schritt": 4,
+        "form": "flaeche",
+        "modus": "Produktion schriftlich und bildlich"
+      }
+    ],
+    "heft_bezug": [
+      {
+        "heft": "A",
+        "titel": "TITEL_A",
+        "inhalte": [
+          "Drei Dimensionen und Ressourcen im Essen (S. 3–4)",
+          "Möglichkeit wählen: Wirkung und Nachteil (S. 7)"
+        ]
+      },
+      {
+        "heft": "B",
+        "titel": "TITEL_B",
+        "inhalte": [
+          "Preis aus Kosten, Angebot und Nachfrage (S. 3)",
+          "Rechnen mit Preis × Menge (S. 4)"
+        ]
+      }
+    ],
+    "feedback_kriterien": [
+      {
+        "kn_kriterium": "Fachkorrektheit",
+        "dimension": "SuK",
+        "stufen": [
+          "Fachbegriffe fehlen oder sind falsch verwendet.",
+          "Einige Fachbegriffe stimmen, andere sind unklar oder falsch zugeordnet.",
+          "Die Fachbegriffe sind korrekt verwendet und passen zur Situation.",
+          "Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen."
+        ],
+        "indikator_produkt": "Auswertung: Ressource und Dimension stimmen, je Produkt mit Zeilennummer."
+      },
+      {
+        "kn_kriterium": "Argumentation",
+        "dimension": "SuK",
+        "stufen": [
+          "Für die Empfehlung ist keine Begründung erkennbar.",
+          "Eine Begründung ist angedeutet, bleibt aber lückenhaft.",
+          "Die Begründung ist nachvollziehbar und stützt sich auf Angaben aus dem Fall.",
+          "Die Begründung ist schlüssig; ein Einwand und die Folgen der Empfehlung sind berücksichtigt."
+        ],
+        "indikator_produkt": "Wochenplan: jede Regel mit Grund aus Wochenblatt oder Rechnung, ein Einwand."
+      },
+      {
+        "kn_kriterium": "Ökologisches Prinzip",
+        "dimension": "Ges",
+        "stufen": [
+          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird nicht angewendet.",
+          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen ist teilweise erkennbar.",
+          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird korrekt auf die Situation angewendet.",
+          "Der Zusammenhang wird auf einen neuen Fall übertragen."
+        ],
+        "indikator_produkt": "Plan verbindet Einkauf, Ressourcen und Resten der WG mit einer Folge."
+      },
+      {
+        "kn_kriterium": "Position / Werthaltung",
+        "dimension": "Ges",
+        "stufen": [
+          "Es ist keine eigene Position erkennbar.",
+          "Eine Position ist angedeutet, aber nicht klar.",
+          "Die eigene Position steht klar in Ich-Form.",
+          "Position begründet; der Konflikt zwischen Preis und Ressourcen ist anerkannt."
+        ],
+        "indikator_produkt": "Ich-Form: was ich der WG vorschlage; der Wunsch nach Fleisch ist ernst genommen."
+      }
+    ],
+    "kontext_ausschluss": [
+      "Grillabend, Unihockey, Vereinsabend (Heft A)",
+      "Personalrestaurant, Küchenleitung, Restenpreis (Heft B)",
+      "Lagerverpflegung, Lagerleitung, Rüsten (KN)"
+    ],
+    "erwartungshorizont": {
+      "gut_wenn": [
+        "Die Auswertung nennt drei Produkte mit Zeilennummer, Preis und Herkunft oder Saison und je eine passende Ressourcenangabe: etwa Wasser und Futter für Fleisch (nach Lehrmittel Kap. 9.2, S. 229: Rind 15 455 l, Schwein 4800 l, Huhn 3900 l je kg Herstellung), Transportweg bei Poulet aus Brasilien oder Tomaten aus Spanien, graue Energie bei Ware ausser Saison (Kap. 9.2, S. 230; Kap. 1.5, S. 37). Die Dimension ist richtig zugeordnet (Kap. 9.3, S. 231).",
+        "Die Rechnung stimmt: Fleisch an jedem Abend, etwa (1) + (2) + (3) + (1) = 8.50 + 13.50 + 16.– + 8.50 = Fr. 46.50; mit Teigwaren, Kartoffeln und Tomaten Fr. 58.50 — es bleiben Fr. 1.50, Gemüse und Früchte fehlen fast ganz. Ein Plan mit drei Fleischabenden und einem Linsenabend (Reis und Kohl aus dem Kühlschrank) kommt mit Linsen, Kartoffeln, Teigwaren und Äpfeln auf Fr. 50.80.",
+        "Der Wochenplan nennt vier Abende, eine Einkaufsliste mit Summe bis 60 Franken und drei Regeln mit Grund, darunter eine gegen Abfall (etwa: vor dem Einkauf in den Kühlschrank schauen, Reis und Kohl zuerst brauchen, Resten am Folgetag essen). Die Position steht in Ich-Form, der Wunsch nach Fleisch ist anerkannt."
+      ],
+      "tragfaehig": "Zum Beispiel: drei Fleischabende (Hackfleisch, Pouletbrust, Rindsplätzli), ein Linsenabend mit Reis und Kohl aus dem Kühlschrank, dazu Kartoffeln, Teigwaren und Äpfel statt Tomaten ausser Saison: Fr. 50.80; Regeln: Kühlschrank vor dem Einkauf prüfen, Resten am nächsten Tag essen, Fleisch kleiner portionieren. Ebenso tragfähig: Fleisch an jedem Abend, wenn die Rechnung aufgeht, die Mengen klein sind und eine Regel gegen Abfall und eine Folge für die Ressourcen begründet ist.",
+      "nicht_tragfaehig": "Ein Plan über 60 Franken oder ohne Summe; Ressourcenangaben ohne Bezug zur Zeile des Wochenblatts; Regeln ohne Grund; ein Plan, der Fleisch einfach verbietet oder die Resten im Kühlschrank übergeht, ohne die anderen in der WG ernst zu nehmen."
+    },
+    "bogen": [
+      "situation_auftrag",
+      "arbeitsflaeche",
+      "sprechspur",
+      "selbsteinschaetzung"
+    ]
   }
 }

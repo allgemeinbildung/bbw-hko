@@ -1,16 +1,20 @@
 {
   "id": "3.2.1_ernaehrung_nachhaltig_gestalten_hf_A",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "3.2",
-  "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+  "modul_titel": "Bewusst konsumieren und handeln — ernährung nachhaltig gestalten",
   "lehrgang": "EFZ_4J",
   "buchstabe": "A",
   "sit_farbe": "#C0392B",
   "sit_farbe_light": "#FADBD8",
   "sit_farbe_mid": "#E74C3C",
-  "titel": "Drei Tage auf dem Teller",
-  "wissensknoten": [
-    "drei_dimensionen_nachhaltigkeit"
-  ],
+  "titel": "Grillabend im Verein: Was steckt auf dem Rost?",
+  "herausforderung": {
+    "buchstabe": "A",
+    "label": "Essgewohnheiten reflektieren und Möglichkeiten beschreiben"
+  },
+  "prinzip_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_prinzip",
   "nrlp": {
     "nr": "3.2.1",
     "nr_primary": [
@@ -37,8 +41,9 @@
       "SM6"
     ],
     "sk": [
+      1,
       9,
-      5
+      3
     ],
     "kompetenz_id": "3.2.1",
     "lebensbezug_id": "3.2",
@@ -50,558 +55,1087 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 2. Lehrjahr und esse an einem normalen Wochentag an drei Orten: im Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe —, unterwegs und zu Hause. Im ABU lese ich, dass Nachhaltigkeit drei Dimensionen hat und dass unser Konsum Folgen für Umwelt und Gesellschaft hat. Über mein eigenes Essen habe ich dazu keine einzige Zahl. Ich weiss ungefähr, was ich mag, und ich habe eine Meinung dazu, wie andere sich ernähren — aber ich habe nie aufgeschrieben, was tatsächlich auf meinem Teller liegt, woher es kommt und was es kostet. Bevor ich über nachhaltige Ernährung urteile, will ich das erst einmal wissen. Drei Tage lang halte ich es fest.",
+  "situation_text": "Ich bin im 2. Lehrjahr und spiele in einem Unihockeyverein. Nach dem Freitagstraining grillieren wir fast immer zusammen: Würste und Steaks vom Grossverteiler, rund 4 Kilo Schweinefleisch für etwa 18 Leute, bezahlt mit 90 Franken aus der Vereinskasse. In einer Saison sind das 20 Grillabende. Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so. Zwei im Team essen kein Schweinefleisch, und die Resten nimmt der Trainer mit nach Hause. Jetzt bittet mich der Vorstand, am Vereinsabend in zwei Wochen mit drei Folien zu zeigen, was diese Gewohnheit bewirkt und was wir anders machen könnten. Einige sagen schon: «Ohne Wurst ist es kein Grillabend.» Ich will zeigen, was in unserem Grillfleisch steckt, und eine Änderung vorschlagen, die nicht gleich alle gegen mich aufbringt.",
   "zahlen_tabelle": [
     {
-      "label": "Erhebungsdauer",
-      "wert": "3 Tage"
+      "label": "Grillabende pro Saison",
+      "wert": "20"
     },
     {
-      "label": "Spalten im Erhebungsbogen",
-      "wert": "5"
+      "label": "Teilnehmende pro Abend",
+      "wert": "rund 18"
     },
     {
-      "label": "Belegte Befunde im Handlungsprodukt",
-      "wert": "3"
+      "label": "Schweinefleisch pro Abend",
+      "wert": "4 kg"
     },
     {
-      "label": "Bewertungskriterien von labelinfo.ch",
-      "wert": "4"
-    },
-    {
-      "label": "Dimensionen der Nachhaltigkeit",
-      "wert": "3"
+      "label": "Kosten pro Abend (Vereinskasse)",
+      "wert": "CHF 90"
     }
   ],
-  "leitfrage": "Was liegt tatsächlich auf meinem Teller — und was davon lässt sich belegen?",
-  "leitfragen_intro": "Sie legen den Erhebungsbogen in dieser Lektion an — fünf Spalten (Was · Herkunft · Verarbeitungsgrad · pflanzlich oder tierisch · Preis), eine Zeile pro Mahlzeit und Getränk — und führen ihn drei Tage lang mit: eintragen sofort nach dem Essen, nicht am Abend aus dem Gedächtnis. LF1 lösen Sie heute, LF2 bis LF4 in der zweiten Lektion mit dem ausgefüllten Bogen. Bearbeiten Sie die vier Leitfragen schriftlich. Nutzen Sie das Lehrmittel Kap. 9.3, Kap. 2.7 und Kap. 1.5 als Grundlage.",
+  "leitfrage": "Was bewirkt unsere Grillgewohnheit, und welche Änderung würde unser Verein auch wirklich mittragen?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Gewohntes Essen vs. Ressourcen schonen",
+    "hint": "Die Wurst gehört für viele zum Grillabend und braucht doch Wasser, Futter und Energie. Prüfen Sie, was eine Änderung spart und wer sie mitträgt."
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 9.3",
+      "titel": "Nachhaltigkeit",
+      "unterueberschrift": "Begriff und drei Dimensionen",
+      "seiten": "Seite 231",
+      "fuer_leitfrage": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 1.5",
+      "titel": "Ökologie im Umfeld",
+      "unterueberschrift": "Nachhaltiger Konsum, Abfall, Ressourcen",
+      "seiten": "Seite 37, 39, 42",
+      "fuer_leitfrage": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 9.2",
+      "titel": "Energie",
+      "unterueberschrift": "Wasser für Lebensmittel, graue Energie",
+      "seiten": "Seite 229-230",
+      "fuer_leitfrage": [
+        3,
+        4
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie bauen drei Folien zum Ressourcenverbrauch des Grillabends: LF1 liefert die Fachbegriffe, LF2 die Fallangaben nach Dimension, LF3 einen Fakt mit Fundstelle für Folie 2, LF4 die Möglichkeit für Folie 3.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 9.3 | S. 231",
-      "liefert": "die Spaltenzuordnung des Erhebungsbogens",
-      "text": "Erklären Sie die drei Dimensionen der Nachhaltigkeit in eigenen Worten und nennen Sie zu jeder Dimension ein Beispiel aus dem Essalltag. Bestimmen Sie danach, welche Spalte Ihres Erhebungsbogens zu welcher Dimension spricht.",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 9.3 | S. 231 · Kap. 1.5 | S. 37",
+      "text": "Erklären Sie mit dem Lehrmittel, was Nachhaltigkeit heisst und worauf nachhaltiger Konsum achtet. Ordnen Sie jeder der drei Dimensionen ein Beispiel vom Grillabend zu.",
+      "liefert": "Fachbegriffe und drei Dimensionen",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Lesen Sie Kap. 9.3 S. 231 und markieren Sie die drei Dimensionen einzeln.",
-          "Prüfen Sie jede Spalte Ihres Bogens: Zu welcher Dimension spricht sie?"
+          "Lesen Sie Kap. 9.3 S. 231: Notieren Sie die drei Dimensionen mit Stichwort.",
+          "Lesen Sie Kap. 1.5 S. 37: Worauf achtet, wer nachhaltig einkauft?"
         ],
         "satzanfaenge": [
-          "Ökologisch heisst, dass …",
-          "Diese Spalte gehört zu …, weil …"
+          "«Nachhaltig heisst, dass …»",
+          "«Ökologisch zeigt sich das am Grillabend bei …»"
         ],
-        "produkt": "Die Spaltenzuordnung begründet den Erhebungsbogen aus Schritt 1."
+        "produkt": "Die Fachbegriffe tragen Folie 2: Jede Folge bekommt dort ihre Dimension."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Lea",
+            "text": "Das Wort nachhaltig kommt ursprünglich aus der Forstwirtschaft.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Im Wald wird nur so viel Holz geschlagen, wie wieder nachwächst (Kap. 9.3, S. 231)."
+            }
+          },
+          {
+            "wer": "Dario",
+            "text": "Nachhaltig heisst einfach: gut für die Umwelt.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Zu eng: Nachhaltigkeit hat drei Dimensionen, neben der ökologischen auch die ökonomische und die soziale (Kap. 9.3, S. 231)."
+            }
+          }
+        ]
       },
       "loesung": {
-        "kern": "Die drei Dimensionen mit Essbeispiel",
+        "kern": "Nachhaltigkeit, drei Dimensionen, nachhaltiger Konsum",
         "zeilen": [
           {
+            "label": "Nachhaltigkeit",
+            "text": "Nicht mehr verbrauchen, als auf Dauer wieder bereitsteht; heute leben, ohne künftigen Generationen ihre Möglichkeiten zu nehmen (Definition der UNO).",
+            "quelle": "Kap. 9.3, S. 231"
+          },
+          {
             "label": "Ökologisch",
-            "text": "Natur und Umwelt sollen für künftige Generationen erhalten bleiben — zum Beispiel Herkunft und Verpackung einer Mahlzeit.",
-            "quelle": "Kap. 9.3"
+            "text": "Natur und Umwelt für später erhalten. Am Grillabend: Wasser und Futter für das Fleisch.",
+            "quelle": "Kap. 9.3, S. 231"
           },
           {
             "label": "Ökonomisch",
-            "text": "Die Wirtschaft soll dauerhaft eine tragfähige Grundlage für Erwerb bieten — zum Beispiel der Preis einer Mahlzeit im eigenen Budget.",
-            "quelle": "Kap. 9.3"
+            "text": "Die Wirtschaft soll dauerhaft tragen, Ressourcen nicht ausbeuten. Am Grillabend: 90 Franken pro Abend aus der Vereinskasse.",
+            "quelle": "Kap. 9.3, S. 231"
           },
           {
             "label": "Sozial",
-            "text": "Alle Mitglieder der Gesellschaft sollen an der Entwicklung teilhaben können — zum Beispiel wer mitisst und wo gekocht wird.",
-            "quelle": "Kap. 9.3"
+            "text": "Alle sollen teilhaben. Am Grillabend: gemeinsam essen, auch die zwei, die kein Schweinefleisch essen.",
+            "quelle": "Kap. 9.3, S. 231"
           },
           {
-            "label": "Zusammenspiel",
-            "text": "Erst wenn alle drei Dimensionen gleichrangig verfolgt werden, entsteht ökologisches Gleichgewicht.",
-            "quelle": "Kap. 9.3"
+            "label": "Nachhaltiger Konsum",
+            "text": "Achtet auf biologische Produktion, artgerechte Tierhaltung, faire Arbeitsbedingungen sowie Transportwege und -mittel.",
+            "quelle": "Kap. 1.5, S. 37"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Nachhaltig nur als «gut für die Umwelt» verstehen; die ökonomische und die soziale Dimension fehlen."
           }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Nachhaltigkeit erklärt",
+        "je Dimension ein Beispiel"
+      ]
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 2.7 | S. 73-74",
-      "liefert": "die ausgezählten Zahlen des Bogens",
-      "text": "Zählen Sie Ihren ausgefüllten Bogen von Hand aus: Wie viele Mahlzeiten waren überwiegend pflanzlich, wie viele stark verarbeitet? Ordnen Sie danach zwei Ihrer Einträge einer Bedürfnisart zu (Existenzbedürfnis oder Wahlbedürfnis).",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 9.3 | S. 231 · Kap. 1.5 | S. 39, 42 · eigener Fall",
+      "text": "Ordnen Sie diese Angaben den drei Dimensionen zu: Würste vom Grossverteiler, 4 kg Fleisch pro Abend, 90 Fr. aus der Kasse, Resten an den Trainer, zwei ohne Schweinefleisch. Nennen Sie zu drei die Ressource dahinter.",
+      "liefert": "Fallangaben nach Dimension und Ressource",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Zählen Sie mit Strichen aus, Zeile für Zeile — keine Rechenhilfe nötig.",
-          "Prüfen Sie bei jedem Eintrag zuerst, ob er lebensnotwendig ist."
+          "Notieren Sie zuerst je Angabe die Dimension, dann die Ressource.",
+          "Fragen Sie: Was braucht es, bis die Wurst auf dem Rost liegt? (Kap. 1.5, S. 42)"
         ],
         "satzanfaenge": [
-          "An drei Tagen habe ich … Mahlzeiten erfasst, davon …",
-          "Dieser Eintrag ist ein …bedürfnis, weil …"
+          "«… gehört zur … Dimension, weil …»",
+          "«Dahinter steckt die Ressource …»"
         ],
-        "produkt": "Diese Zahlen sind die Auszählung in Schritt 3 und die Basis jeder Kachel."
+        "produkt": "Die Angaben füllen Folie 1 (Gewohnheit mit Fallzahl) und ordnen die Folgen auf Folie 2."
       },
+      "fertig_wenn": [
+        "jede Angabe einer Dimension zugeordnet",
+        "zu drei Angaben eine Ressource genannt"
+      ],
       "loesung": {
-        "kern": "Wie zählen, wie zuordnen",
-        "zeilen": [
-          {
-            "label": "Pflanzlich zählen",
-            "text": "Als überwiegend pflanzlich zählt eine Mahlzeit, wenn Gemüse, Getreide oder Hülsenfrüchte den Hauptteil bilden, nicht Fleisch oder Milchprodukte."
-          },
-          {
-            "label": "Stark verarbeitet",
-            "text": "Stark verarbeitet ist, was industriell vorgefertigt ankommt, statt aus rohen Zutaten selbst zubereitet zu sein."
-          },
-          {
-            "label": "Existenzbedürfnis",
-            "text": "Nahrung selbst ist ein Existenzbedürfnis — sie ist lebensnotwendig, unabhängig von Marke oder Ort.",
-            "quelle": "Kap. 2.7"
-          },
-          {
-            "label": "Wahlbedürfnis",
-            "text": "Die Form des Essens, etwa ein Take-away statt Kochen zu Hause, ist ein Wahlbedürfnis, sobald die Existenz gesichert ist.",
-            "quelle": "Kap. 2.7"
-          },
-          {
-            "label": "Häufiger Fehler",
-            "text": "Nur nach Vorliebe einordnen, statt zu prüfen, ob das Bedürfnis überhaupt lebensnotwendig ist."
-          }
-        ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 1.5 | S. 37",
-      "liefert": "die drei tragenden Befunde",
-      "text": "Entscheiden Sie, welche drei Befunde Ihre Erhebung wirklich trägt, und begründen Sie, warum Sie die übrigen Beobachtungen weglassen. Halten Sie dabei fest, welche Angaben auf einer Verpackung überhaupt etwas aussagen — und was drei Tage belegen können und was nicht.",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Erst alles auszählen, dann entscheiden, welche drei Befunde tragen.",
-          "Befund-Test: Steht eine selbst ausgezählte Zahl aus dem Bogen dahinter?"
-        ],
-        "satzanfaenge": [
-          "Auffällig ist, dass …",
-          "Nicht sagen kann ich, ob …"
-        ],
-        "produkt": "Die drei gewählten Befunde werden zu den drei Kacheln in Schritt 4."
-      },
-      "loesung": {
-        "kern": "Was einen Befund tragfähig macht",
+        "kern": "Fallangaben nach Dimension, Ressourcen dahinter",
         "zeilen": [
           {
             "label": "Erwartet",
-            "text": "Ein Befund braucht eine ausgezählte Zahl aus dem eigenen Bogen — eine geschätzte Angabe zählt nicht als Beleg."
+            "text": "Würste vom Grossverteiler und 4 kg Fleisch: ökologisch (Tierhaltung, Transportweg). 90 Fr. aus der Kasse: ökonomisch. Resten an den Trainer: ökologisch, weniger Food Waste. Zwei ohne Schweinefleisch: sozial, alle sollen teilhaben.",
+            "quelle": "Kap. 1.5, S. 37, 39 · 9.3"
           },
           {
-            "label": "Verpackung sagt aus",
-            "text": "Etikette oder Preisschild sagen nur, was tatsächlich draufsteht — Herkunft, Gewicht, Preis, allenfalls ein Label.",
-            "quelle": "Kap. 1.5"
+            "label": "Ressourcen",
+            "text": "Wasser, Boden und Futter für die Tiere; Energie für Kühlung und Transport (Fallüberlegung). Natürliche Ressourcen sind Teile der Natur mit Nutzen, etwa Wasser, Boden, Rohstoffe.",
+            "quelle": "Kap. 1.5, S. 42"
           },
           {
-            "label": "Verpackung sagt nichts",
-            "text": "Ohne Deklaration sagt sie nichts zu Sozialverträglichkeit oder Tierwohl — labelinfo.ch bewertet diese getrennt.",
-            "quelle": "Kap. 1.5"
-          },
-          {
-            "label": "Nicht tragfähig",
-            "text": "Eine Beobachtung ohne eigene Zahl, etwa «ich esse eher gesund» — das ist eine Vermutung, kein Befund."
-          },
-          {
-            "label": "Grenze dreier Tage",
-            "text": "Drei Tage zeigen eine Tendenz, kein Jahresmuster — Ausnahmen und saisonale Schwankungen bleiben unsichtbar."
-          }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 9.3 | S. 231",
-      "liefert": "die Muster-Kachel als Vorlage",
-      "text": "Gestalten Sie eine einzige Befund-Kachel vollständig aus: Aussage in höchstens 12 Wörtern, die eigene Zahl aus dem Bogen, ein eigenes Foto und eine Zeile Einordnung, die eine der drei Dimensionen benennt. Diese eine Kachel ist Ihr Muster für die beiden übrigen.",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Sprechen Sie die Aussage laut: Passt sie in zwölf Wörter?",
-          "Fotografieren Sie das, worüber die Kachel spricht — nicht daneben."
-        ],
-        "satzanfaenge": [
-          "«Nur … von … Mahlzeiten waren …»",
-          "Diese Zahl gehört zur … Dimension, weil …"
-        ],
-        "produkt": "Diese eine Kachel ist das Muster für die beiden übrigen in Schritt 5."
-      },
-      "loesung": {
-        "kern": "Eine Kachel vollständig, als Muster",
-        "zeilen": [
-          {
-            "label": "Massstab",
-            "text": "Aussage höchstens 12 Wörter, eine eigene Zahl aus dem Bogen, ein eigenes Foto, eine Zeile Einordnung mit einer der drei Dimensionen."
-          },
-          {
-            "label": "Aussage",
-            "text": "«Nur 4 von 14 Mahlzeiten waren überwiegend pflanzlich» — kurz, mit Zahl, ohne Wertung."
-          },
-          {
-            "label": "Einordnung",
-            "text": "Die Zahl gehört zur ökologischen Dimension, weil tierische Lebensmittel mehr Fläche, Wasser und Energie brauchen als pflanzliche.",
-            "quelle": "Kap. 9.3"
+            "label": "Gutes Zeichen",
+            "text": "Eine Angabe wird zwei Dimensionen zugeordnet und begründet, etwa die Würste: günstig (ökonomisch) und mit Wasser hergestellt (ökologisch)."
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Eine Aussage ohne eigene Zahl aus dem Bogen — ein Eindruck ersetzt keinen Beleg."
+            "text": "Das Geld der Kasse wird als natürliche Ressource bezeichnet; es ist eine ökonomische Grösse."
+          }
+        ]
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nora",
+            "text": "Eine Angabe kann zu zwei Dimensionen passen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Die Würste sind günstig (ökonomisch) und brauchen Wasser für die Herstellung (ökologisch). Wichtig ist die Begründung (Kap. 9.3, S. 231)."
+            }
+          },
+          {
+            "wer": "Elias",
+            "text": "Geld ist auch eine natürliche Ressource.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Natürliche Ressourcen sind Teile der Natur mit Nutzen: Rohstoffe, Boden, Luft, Wasser (Kap. 1.5, S. 42). Geld gehört zur ökonomischen Dimension."
+            }
           }
         ]
       }
     }
   ],
-  "mindmap_zentrum": "Was drei Tage über mein Essen zeigen",
-  "mindmap_aeste": [
-    {
-      "titel": "Was ich erhebe",
-      "punkte": [
-        "Was: jede Mahlzeit und jedes Getränk einzeln",
-        "Herkunft laut Etikette oder Schild",
-        "Verarbeitungsgrad in drei Stufen",
-        "Pflanzlich oder tierisch, Preis in Franken"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Wie ich zähle",
-      "punkte": [
-        "Striche auf Papier, keine Rechenhilfe nötig",
-        "Pro Tag eine Zeile Zwischensumme",
-        "Anteile als Bruch, nicht als Kommazahl",
-        "Was ich nicht erfasst habe, wird notiert"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Die drei Dimensionen",
-      "punkte": [
-        "Ökologisch: Herkunft, Saison, Verpackung",
-        "Ökonomisch: Preis pro Mahlzeit, eigenes Budget",
-        "Sozial: wer mitisst, wo gekocht wird",
-        "Welche Dimension zeigt mein Bogen am schlechtesten?"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Was drei Tage nicht zeigen",
-      "punkte": [
-        "Ausnahmen und besondere Tage",
-        "Saisonale Schwankungen über das Jahr",
-        "Alles, was vor dem Laden passiert ist"
-      ],
-      "optional": true
-    }
-  ],
   "handlungsprodukt": {
-    "format": "Faktenorientierte Multimedia-Auswertung",
-    "titel": "Drei Tage auf meinem Teller",
-    "format_detail": "Eine A3-Seite oder eine Folie mit dem abfotografierten Erhebungsbogen und drei Befund-Kacheln, je mit Aussage (höchstens 12 Wörter), eigener Zahl aus dem Bogen, einem eigenen Foto und einer Zeile Einordnung.",
-    "beschreibung": "Ich werte meinen dreitägigen Erhebungsbogen aus und halte drei Befunde fest, die ich mit einer eigenen Zahl und einem eigenen Bild belegen kann.",
+    "format": "Faktenorientierte Kurzpräsentation: drei Folien mit Sprechtext für zwei Minuten am Vereinsabend",
+    "titel": "Drei Folien für den Vereinsabend",
+    "format_detail": "Drei Folien, auf Papier skizziert oder digital, mit je höchstens acht Stichwörtern und zwei bis drei Sätzen Sprechtext: Folie 1 die Gewohnheit mit einer Fallzahl, Folie 2 zwei Folgen mit Dimension und Fundstelle, Folie 3 zwei Möglichkeiten mit Vor- und Nachteil und Ihre Empfehlung. Vortrag von zwei Minuten vor den Vereinsmitgliedern; im Probevortrag zu zweit beantworten Sie eine Rückfrage.",
+    "beschreibung": "Ich zeige in drei Folien, was unser Grillabend an Ressourcen braucht, und empfehle eine Änderung, die der Verein mittragen kann.",
     "schritte": [
       {
-        "label": "Bogen vorbereiten",
-        "hint": "Zeichnen Sie den Bogen mit fünf Spalten auf ein Blatt: Was · Herkunft · Verarbeitungsgrad · pflanzlich oder tierisch · Preis. Eine Zeile pro Mahlzeit und Getränk."
+        "label": "01 Begriffe klären",
+        "hint": "Notieren Sie die Fachbegriffe für Folie 2: was nachhaltig heisst und die drei Dimensionen (LF1).",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "Drei Tage erheben",
-        "hint": "Tragen Sie sofort nach dem Essen ein, nicht am Abend aus dem Gedächtnis. Etiketten und Preisschilder dürfen Sie mit der Handykamera abfotografieren; die Fotos bleiben auf Ihrem Gerät."
+        "label": "02 Gewohnheit ordnen",
+        "hint": "Skizzieren Sie Folie 1: die Gewohnheit mit einer Fallzahl, dazu Ihre Angaben nach Dimension (LF2).",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "Von Hand auszählen",
-        "hint": "Zählen Sie mit Strichen aus: Anzahl Mahlzeiten, davon überwiegend pflanzlich, davon stark verarbeitet, Summe der Preise. Notieren Sie auch, was Sie nicht erfassen konnten."
+        "label": "03 Folgen belegen",
+        "hint": "Setzen Sie Ihren Fakt mit Fundstelle und die Folge aus LF3 auf Folie 2, je mit Dimension.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "Drei Befunde wählen",
-        "hint": "Ein Befund braucht eine Zahl aus Ihrem eigenen Bogen. Beobachtungen ohne Zahl gehören nicht auf die Auswertung."
+        "label": "04 Möglichkeit wählen",
+        "hint": "Bauen Sie Folie 3: zwei Möglichkeiten mit Vor- und Nachteil, dann Ihre Empfehlung aus LF4.",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "Kacheln gestalten",
-        "hint": "Bauen Sie die beiden übrigen Kacheln nach dem Muster aus Leitfrage 4. Ein Foto pro Kachel, eine Aussage, eine Zahl, eine Zeile Einordnung."
+        "label": "05 Probevortrag halten",
+        "hint": "Zu zweit: vortragen; das Gegenüber fragt zu Zahl oder Fundstelle nach und notiert, ob die Antwort trägt. Tauschen, Kriterien prüfen."
       }
     ],
-    "schreib_label": "AUSWERTUNG HIER ERARBEITEN",
-    "schreib_note": "-> wissen/drei_dimensionen_nachhaltigkeit",
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Ausgefüllter Erhebungsbogen über 3 Tage (Papier oder Foto davon)",
-      "Auswertung mit drei Befund-Kacheln (A3-Seite oder Folie)"
+      "Drei Folien mit Stichwörtern und Sprechtext (Skizze S. 9 oder digital)",
+      "Probevortrag von zwei Minuten mit einer beantworteten Rückfrage",
+      "Notiz des Gegenübers: Rückfrage und ob die Antwort trägt"
     ],
-    "scaffolding": {
-      "satzanfaenge": [
-        "«An drei Tagen habe ich … Mahlzeiten erfasst, davon …»",
-        "«Auffällig ist, dass …»",
-        "«Diese Zahl gehört zur … Dimension der Nachhaltigkeit, weil …»",
-        "«Nicht sagen kann ich, ob …»"
-      ],
-      "strategien": [
-        "Erst alles auszählen, dann erst entscheiden, welche drei Befunde die Auswertung tragen.",
-        "Pro Kachel genau eine Aussage — was eine zweite Aussage braucht, ist ein zweiter Befund.",
-        "Das Foto zeigt den Befund, es schmückt ihn nicht: fotografieren Sie das, worüber die Kachel spricht.",
-        "Aussagen ohne Zahl aus dem eigenen Bogen streichen, auch wenn sie stimmen könnten."
-      ],
-      "struktur": [
-        "Erhebungsbogen – Befund 1 – Befund 2 – Befund 3 – was drei Tage nicht zeigen"
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Orangensaft zum Sonntagszmorge der Familie",
+      "bloecke": [
+        {
+          "titel": "Folie 1: Unsere Gewohnheit",
+          "eintraege": [
+            {
+              "text": "Sonntag · 1 l Orangensaft · vier Personen"
+            },
+            {
+              "text": "«Orangensaft gehört bei uns zum Sonntag: gut 50 Liter im Jahr.»"
+            }
+          ]
+        },
+        {
+          "titel": "Folie 2: Zwei Folgen",
+          "eintraege": [
+            {
+              "text": "ökologisch: Transport braucht graue Energie (Lehrmittel S. 230)"
+            },
+            {
+              "text": "ökonomisch: rund 150 Franken im Jahr"
+            }
+          ]
+        },
+        {
+          "titel": "Folie 3: Zwei Möglichkeiten",
+          "eintraege": [
+            {
+              "text": "Apfelsaft aus der Region: + kurzer Weg · − anderer Geschmack"
+            },
+            {
+              "text": "Empfehlung: im Winter Apfelsaft testen"
+            }
+          ]
+        }
       ]
     },
-    "musterloesung": {
-      "hinweis": "Stufe 3–4. Exemplarisch ist die Zurückhaltung: jede Aussage stützt sich auf eine Zahl aus dem eigenen Bogen, und die Grenze der Stichprobe wird selbst benannt, statt sie zu überspielen.",
-      "abschnitte": [
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: drei Folien zum Grillabend im Unihockeyverein",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: Folie 3 darf ebenso «weniger Fleisch mit Label aus der Region» empfehlen (LF4). Erst zeigen, wenn die eigenen Folien stehen. Mit der Quelle kann Folie 2 auch den Fakt aus dem Artikel tragen (52 kg pro Kopf, Stand 2021, Abs. 4). Annahme: Die Probe mit fünf Abenden ist eine eigene Überlegung.",
+      "bloecke": [
         {
-          "titel": "Der Erhebungsbogen",
-          "zeilen": [
+          "titel": "Folie 1: Unsere Gewohnheit",
+          "eintraege": [
             {
-              "label": "Grundlage",
-              "text": "In drei Tagen habe ich 14 Mahlzeiten und Getränke erfasst: 5 im Lehrbetrieb, 4 unterwegs, 5 zu Hause. Erfasst habe ich jeweils, was es war, welche Herkunft auf der Etikette oder am Schild stand, wie stark verarbeitet es war, ob es überwiegend pflanzlich oder tierisch war und was es gekostet hat. Bei 4 Einträgen fehlt die Herkunft, weil auf Take-away-Verpackungen nichts angegeben war. Das habe ich in einer eigenen Zeile festgehalten, statt zu schätzen.",
-              "quelle": "eigener Bogen"
+              "text": "Stichwörter: Freitag · 20 Grillabende · 4 kg Schwein pro Abend · CHF 90 aus der Kasse"
+            },
+            {
+              "text": "Sprechtext: «Nach jedem Freitagstraining grillieren wir. In einer Saison sind das 80 Kilo Schweinefleisch.»"
             }
           ]
         },
         {
-          "titel": "Befund 1 — mehr tierisch als gedacht",
-          "zeilen": [
+          "titel": "Folie 2: Zwei Folgen",
+          "eintraege": [
             {
-              "label": "Kachel 1",
-              "text": "Aussage: «Nur 4 von 14 Mahlzeiten waren überwiegend pflanzlich.» Zahl: 4 von 14, das ist weniger als ein Drittel. Foto: mein Mittagessen am zweiten Tag. Einordnung: Das gehört zur ökologischen Dimension — tierische Lebensmittel brauchen in Herstellung und Anbau mehr Fläche, Wasser und Energie als pflanzliche. Vor der Erhebung hätte ich etwa die Hälfte geschätzt.",
-              "quelle": "Kap. 9.3, S. 231"
+              "text": "ökologisch: 384’000 l Wasser für die Herstellung von 80 kg Schweinefleisch (Lehrmittel S. 229)"
+            },
+            {
+              "text": "ökonomisch: CHF 1800 pro Saison aus der Vereinskasse (20 × CHF 90)"
+            },
+            {
+              "text": "Sprechtext: «Im Preis von 90 Franken sieht man das Wasser nicht, das in unserem Fleisch steckt.»"
             }
           ]
         },
         {
-          "titel": "Befund 2 — der Preis der Bequemlichkeit",
-          "zeilen": [
+          "titel": "Folie 3: Zwei Möglichkeiten",
+          "eintraege": [
             {
-              "label": "Kachel 2",
-              "text": "Aussage: «Unterwegs zahle ich pro Mahlzeit gut das Doppelte.» Zahl: 4 Mahlzeiten unterwegs kosteten zusammen 38.60 Franken, 5 Mahlzeiten zu Hause zusammen 21.40 Franken. Foto: die Verpackung vom Mittwoch. Einordnung: Das ist die ökonomische Dimension. Nach den Bedürfnisarten ist das Essen selbst ein Existenzbedürfnis, die Form unterwegs aber ein Wahlbedürfnis — dort liegt mein Spielraum.",
-              "quelle": "Kap. 2.7, S. 73–74"
-            }
-          ]
-        },
-        {
-          "titel": "Befund 3 — Herkunft steht selten drauf",
-          "zeilen": [
+              "text": "Jeder zweite Abend ohne Fleisch: + halb so viel Wasser (192’000 l) · − Widerstand im Team"
+            },
             {
-              "label": "Kachel 3",
-              "text": "Aussage: «Bei 4 von 14 Einträgen konnte ich keine Herkunft feststellen.» Zahl: 4 von 14. Foto: eine Take-away-Schale ohne Angaben. Einordnung: Ohne Herkunftsangabe lässt sich weder die ökologische noch die soziale Dimension beurteilen. Das Lehrmittel nennt vier Kriterien, nach denen labelinfo.ch Labels bewertet — angewendet werden können sie nur dort, wo überhaupt etwas deklariert ist.",
-              "quelle": "Kap. 1.5, S. 37"
-            }
-          ]
-        },
-        {
-          "titel": "Was drei Tage nicht zeigen",
-          "zeilen": [
+              "text": "Weniger Fleisch mit Label aus der Region: + Tierhaltung, Transportweg (Kap. 1.5 S. 37) · − teurer"
+            },
             {
-              "label": "Grenze",
-              "text": "Drei Tage sind eine kleine Stichprobe. Sie zeigen eine Tendenz, kein Jahresmittel: In dieser Woche hatte ich zwei Spätdienste, an denen ich unterwegs gegessen habe — in einer anderen Woche wäre das Verhältnis anders. Was mein Bogen ausserdem nicht erfasst, ist alles, was vor dem Laden passiert ist. Meine Zahlen beginnen erst beim Preisschild.",
-              "quelle": "eigener Bogen"
+              "text": "Empfehlung: fünf Abende ohne Fleisch zur Probe, mit Gemüse und Maiskolben; danach abstimmen",
+              "notiz": "Rückfrage: «Woher die Zahl?» – S. 229 (Herstellung)"
             }
           ]
         }
       ]
     }
   },
-  "methoden": [
+  "feedback_kriterien": [
     {
-      "ref": "lm-17-2-w-fragen",
-      "fuer": "für die Vollständigkeit des Erhebungsbogens",
-      "tun": "Gehen Sie jede Zeile Ihres Bogens mit denselben W-Fragen durch. Wo eine Antwort fehlt, tragen Sie «nicht feststellbar» ein statt zu schätzen."
+      "kn_kriterium": "Fachkorrektheit",
+      "dimension": "SuK",
+      "stufen": [
+        "Fachbegriffe fehlen oder sind falsch verwendet.",
+        "Einige Fachbegriffe stimmen, andere sind unklar oder falsch zugeordnet.",
+        "Die Fachbegriffe sind korrekt verwendet und passen zur Situation.",
+        "Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen."
+      ],
+      "indikator_produkt": "Folie 2: Dimension, Ressource und graue Energie stimmen, mit Seite oder Absatz."
     },
     {
-      "ref": "lm-16-3-gestaltung",
-      "fuer": "für die Gestaltung der A3-Seite",
-      "tun": "Prüfen Sie die Seite gegen die Gestaltungsregeln: heller Grund, leere Fläche zwischen den Kacheln, Farben sparsam. Der Bogen ist Beleg, nicht Schmuck."
-    },
-    {
-      "ref": "hko-erhebungsbogen",
-      "fuer": "für die Erhebung über die drei Tage"
-    },
-    {
-      "ref": "hko-befund-kachel",
-      "fuer": "für die drei Befund-Kacheln"
-    }
-  ],
-  "reflexion_fragen": [
-    {
-      "nr": "R1",
-      "text": "Was hat mich an meinem eigenen Erhebungsbogen überrascht?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R2",
-      "text": "Welche Rückmeldung habe ich zu meiner Muster-Kachel erhalten — und was habe ich daraufhin geändert?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Welchen meiner drei Befunde würde ich bei einer Erhebung über zwei Wochen zuerst überprüfen?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle vier Leitfragen sind schriftlich beantwortet.",
-        "LF1 nennt alle drei Dimensionen der Nachhaltigkeit mit je einem Essbeispiel.",
-        "LF2 enthält ausgezählte Zahlen aus dem eigenen Bogen, keine Schätzungen.",
-        "LF3 begründet, warum die drei gewählten Befunde tragen und die übrigen nicht."
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Alle drei Pflicht-Äste sind befüllt.",
-        "Der Ast «Die drei Dimensionen» ordnet mindestens zwei eigene Einträge einer Dimension zu.",
-        "Mindestens eine Verbindung zwischen «Was ich erhebe» und «Die drei Dimensionen» ist eingezeichnet."
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Der Erhebungsbogen deckt drei Tage lückenlos ab, Lücken sind als solche markiert.",
-        "Alle drei Befund-Kacheln nennen je eine Zahl aus dem eigenen Bogen.",
-        "Jede Kachel ordnet ihren Befund einer der drei Dimensionen zu.",
-        "Die Grenze der dreitägigen Stichprobe ist ausdrücklich benannt."
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle drei Reflexionsfragen sind beantwortet.",
-        "R2 nennt eine konkrete Änderung, die auf die Rückmeldung zurückgeht."
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Herausforderung lesen, LF1, Erhebungsbogen anlegen — Erhebung startet heute, Mindmap",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "Erhebung auswerten, LF2-LF3, Muster-Kachel (LF4)",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Auswertung fertigstellen, Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v3",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_prinzip",
-  "herausforderung": {
-    "buchstabe": "A",
-    "label": "Die eigene Ernährung über drei Tage erheben und drei Befunde belegen"
-  },
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Gewohnte Ernährung vs. belegte Folgen der eigenen Wahl",
-    "hint": "Beide Lesarten sind vertretbar. Für die Gewohnheit spricht, dass Essen Zeit, Geld und Umstände hat und nicht frei gewählt ist. Für die Zahlen spricht, dass eine Gewohnheit erst dann beurteilbar wird, wenn man sie beziffert. Bewertet wird, wie sauber Sie Ihre Befunde belegen — nicht, wie Sie sich ernähren."
-  },
-  "dekontextualisierung": {
-    "frage": "Bei welcher anderen Alltagsgewohnheit würde eine dreitägige Erhebung ähnlich viel zeigen — und woran erkenne ich, dass die Zahlen tragen?",
-    "ziel": "Die Lernenden lösen die Einsicht vom Essen ab: Eine Aussage über eigenes Verhalten wird erst überprüfbar, wenn eine erhobene Zahl mit ausgewiesener Grenze dahintersteht."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T5 — Globale gesellschaftliche Herausforderungen: derselbe Blick auf Ressourcen, aber auf gesellschaftlicher statt persönlicher Ebene.",
-    "r3_voraussicht": "T6 — Wohn- und Lebensformen: Ressourcenverbrauch im eigenen Haushalt planen und begründen."
-  },
-  "quellen_anker": [
-    {
-      "ref": "Kap. 9.3",
-      "titel": "Nachhaltigkeit — Definition, Ressourcenverbrauch, die drei Dimensionen der Nachhaltigkeit",
-      "seiten": "Seite 231",
-      "unterueberschrift": "Nachhaltige Entwicklung / Aspekte der Nachhaltigkeit",
-      "fuer_leitfrage": [
-        1,
-        4
-      ]
-    },
-    {
-      "ref": "Kap. 2.7",
-      "titel": "Preisbildung — Bedürfnis, Existenz- und Wahlbedürfnisse, Individual- und Kollektivbedürfnisse",
-      "seiten": "Seite 73-74",
-      "unterueberschrift": "Nachfrage / Bedürfnisarten",
-      "fuer_leitfrage": [
-        2
-      ]
-    },
-    {
-      "ref": "Kap. 1.5",
-      "titel": "Ökologie im Umfeld — Lebensmittellabels, labelinfo.ch mit vier Bewertungskriterien, Fairtrade, Bio, IP-Suisse",
-      "seiten": "Seite 37",
-      "unterueberschrift": "Lebensmittel-/Energielabels",
-      "fuer_leitfrage": [
-        3
-      ]
-    },
-    {
-      "ref": "Kap. 16.3",
-      "titel": "Präsentation — Visualisierungsmethoden und Grundsätze der Visualisierung",
-      "seiten": "Seite 369-370",
-      "unterueberschrift": "Grundsätze der Visualisierung",
-      "fuer_leitfrage": [
-        4
-      ]
+      "kn_kriterium": "Ökologisches Prinzip",
+      "dimension": "Ges",
+      "stufen": [
+        "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird nicht angewendet.",
+        "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen ist teilweise erkennbar.",
+        "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird korrekt auf die Situation angewendet.",
+        "Der Zusammenhang wird auf einen neuen Fall übertragen."
+      ],
+      "indikator_produkt": "Die Folien führen von der Gewohnheit über Wasser oder Energie zu den Folgen."
     }
   ],
   "lernfortschritt": {
-    "kriterien": [
-      {
-        "kriterium": "Dimensionen verstanden",
-        "indikator": "Die drei Dimensionen der Nachhaltigkeit werden korrekt unterschieden und am Essalltag illustriert.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Erhebung vollständig",
-        "indikator": "Drei Tage sind lückenlos erfasst, nicht Erfasstes ist markiert statt geschätzt.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Befunde belegt",
-        "indikator": "Jeder der drei Befunde stützt sich auf eine ausgezählte Zahl aus dem eigenen Bogen.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Grenzen benannt",
-        "indikator": "Die Aussagekraft der dreitägigen Stichprobe wird selbst eingeschätzt.",
-        "gewicht_prozent": 25
-      }
+    "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 8) und die Satzanfänge zu LF3.",
+    "scaffold_100": "Ergänzen Sie eine vierte Folie: Was zeigt dieselbe Prüfung bei den Getränken am Turnier?"
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Nachhaltigkeit und Ressource auf Folie 2"
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für die Empfehlung auf Folie 3",
+      "tun": "Schreiben Sie die Empfehlung als Behauptung, begründen Sie sie mit einer Fundstelle und geben Sie ein Beispiel aus dem Verein."
+    },
+    {
+      "ref": "lm-16-1-diskussion",
+      "fuer": "für die Rückfrage beim Probevortrag",
+      "tun": "Sichern Sie zuerst, ob Sie die Rückfrage richtig verstanden haben. Antworten Sie dann in der Ich-Form mit Zahl oder Fundstelle."
+    }
+  ],
+  "mindmap_zentrum": "Günstig essen oder Ressourcen schonen",
+  "mindmap_aeste": [
+    {
+      "titel": "Was nachhaltig heisst",
+      "punkte": [
+        "Nachhaltigkeit",
+        "Drei Dimensionen",
+        "Nachhaltiger Konsum"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Was im Essen steckt",
+      "punkte": [
+        "Natürliche Ressource",
+        "Ressourcenverbrauch",
+        "Graue Energie",
+        "Food Waste"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Was wir ändern können",
+      "punkte": [
+        "Konsumgewohnheit",
+        "Label",
+        "Transportweg"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Kann ich erklären, warum der Preis der Wurst nicht zeigt, was sie an Ressourcen braucht?",
+      "Weiss ich, wann eine Möglichkeit auf Folie 3 wenig spart, obwohl sie gut klingt?"
     ],
-    "scaffold_90": "Der Erhebungsbogen wird vorgedruckt abgegeben; die Lernenden tragen nur ein und zählen aus.",
-    "scaffold_100": "Zusätzlich wird ein vierter Erhebungstag am Wochenende erfasst und mit den drei Arbeitstagen verglichen."
+    "mitnahme": [
+      "Folgen einer Gewohnheit mit Fundstelle",
+      "Zwei Möglichkeiten mit Vor- und Nachteil",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Konsumgewohnheit",
+          "nach": "Ressourcenverbrauch",
+          "text": "bestimmt den"
+        },
+        {
+          "von": "Ressourcenverbrauch",
+          "nach": "Natürliche Ressource",
+          "text": "beansprucht"
+        },
+        {
+          "von": "Transportweg",
+          "nach": "Graue Energie",
+          "text": "braucht"
+        },
+        {
+          "von": "Food Waste",
+          "nach": "Ressourcenverbrauch",
+          "text": "erhöht den"
+        },
+        {
+          "von": "Label",
+          "nach": "Nachhaltiger Konsum",
+          "text": "macht erkennbar"
+        },
+        {
+          "von": "Drei Dimensionen",
+          "nach": "Nachhaltigkeit",
+          "text": "beschreiben"
+        },
+        {
+          "von": "Nachhaltiger Konsum",
+          "nach": "gilt auch bei …",
+          "text": "prüft auch dort, was dahintersteckt"
+        }
+      ],
+      "transfer": "Getränke am Turnier in Einweg- oder Mehrwegflaschen, Einkauf für ein Quartierfest, Menüplan einer Kantine",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Ökobilanz",
+          "Lebenszyklus"
+        ],
+        "mit_medien": [
+          "Treibhausgas",
+          "Ersatzprodukt"
+        ]
+      },
+      "quercheck": [
+        "Ja: 90 Franken pro Abend zeigen nicht die 384’000 Liter Wasser, die eine Saison Grillfleisch in der Herstellung braucht (S. 229).",
+        "Ja: Kleiner einkaufen senkt den Abfall, ändert an der Herstellung wenig; ein Label ändert die Menge nicht (LF4)."
+      ],
+      "mitnahme": [
+        "384’000 Liter Wasser pro Saison für die Herstellung (S. 229): ökologische Folge",
+        "Jeder zweite Abend ohne Fleisch: halb so viel Wasser, aber Widerstand; Label: bessere Tierhaltung, gleiche Menge",
+        "Wie ich Klimawerte für Fleisch belege, die das Lehrmittel nicht nennt."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1: Nachhaltigkeit und drei Dimensionen erklärt",
+        "LF2: Angaben zugeordnet, drei Ressourcen",
+        "LF4: Möglichkeit, Nachteil, Entscheid"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): Fakt mit Fundstelle, ganze Sätze"
+      ]
+    },
+    {
+      "produkt": "Folien",
+      "vollstaendig_wenn": [
+        "Drei Folien, je höchstens acht Stichwörter",
+        "Sprechtext: zwei bis drei Sätze je Folie",
+        "Probevortrag mit Rückfrage und Notiz"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit der Quelle, LF4, Folien beginnen",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Folien fertigstellen, Probevortrag zu zweit, Kriterien, Abschluss",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo braucht eine Gewohnheit von mir sonst noch Ressourcen, die ich im Preis nicht sehe?",
+    "ziel": "Was wir essen, verbraucht Ressourcen, die im Preis oft nicht sichtbar sind; wer Ernährung nachhaltiger gestalten will, wägt Gewohnheit, Kosten und Ressourcen gegeneinander ab."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Meine Konsumgewohnheit ist beobachtbar und belegbar — nicht bloss ein Gefühl.",
-    "lehrmittel_anker": "Kap. 9.3 S. 231 (drei Dimensionen der Nachhaltigkeit), Kap. 2.7 S. 73-74 (Existenz- und Wahlbedürfnisse), Kap. 1.5 S. 37 (Labels und ihre Bewertungskriterien)",
-    "kn_aktivierung": "Diese Herausforderung liefert die Fähigkeit, eine eigene Beobachtung in eine belegte Zahl mit ausgewiesener Grenze zu überführen.",
-    "transfer_check": "Die Lernenden können dieselbe Erhebung an einer anderen Alltagsgewohnheit durchführen, ohne über Ernährung zu sprechen."
+    "kernkonzept": "Ressourcen hinter einer Essgewohnheit sichtbar machen und eine mitgetragene Änderung beschreiben",
+    "lehrmittel_anker": "Kap. 9.3 S. 231 (Nachhaltigkeit, drei Dimensionen); Kap. 1.5 S. 37, 39, 42 (nachhaltiger Konsum, Food Waste, natürliche Ressourcen); Kap. 9.2 S. 229–230 (Wasser für Lebensmittel, graue Energie, Ökobilanz).",
+    "kn_aktivierung": "Im KN benennt die Lernende die Ressourcen hinter den zwei Menüplänen fürs Klassenlager, ordnet sie den drei Dimensionen zu und begründet einen Plan so, dass die anderen mitgehen.",
+    "transfer_check": "Kann die Lernende an einem neuen Essen zeigen, welche Ressourcen dahinterstecken, und eine Änderung mit Vor- und Nachteil begründen?"
   },
   "sk_anker": [
     {
-      "sk": 9,
-      "wo": "Die Auswertung verlangt, ökologische, ökonomische und soziale Beobachtungen am eigenen Essen zusammenzuführen statt sie getrennt zu behandeln."
+      "sk": 1,
+      "wo": "leitfragen[2] — eine Zahl aus Lehrmittel bzw. Quelle mit Fundstelle und Jahr von einer Meinung trennen"
     },
     {
-      "sk": 5,
-      "wo": "In LF3 und in der Reflexion stossen die eigene Vorannahme über das eigene Essverhalten und die ausgezählten Zahlen aufeinander; die Lernenden benennen die Differenz."
+      "sk": 9,
+      "wo": "leitfragen[3] — eine Möglichkeit wählen, die Ressourcen schont und vom Verein mitgetragen wird"
+    },
+    {
+      "sk": 3,
+      "wo": "Produkt (Folie 3) + handlungsprodukt.schritte[3] — zwei eigene Möglichkeiten für den Verein entwickeln und beschreiben"
     }
-  ]
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 9.2 | S. 229-230",
+          "text": "Verbinden Sie eine Angabe aus dem Lehrmittel mit Ihren Fallangaben aus LF2: Schreiben Sie einen Fakt mit Seite und eine Folge für den Verein, die auf Folie 2 passt.",
+          "liefert": "Fakt mit Fundstelle für Folie 2",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Wählen Sie die Angabe, die Ihr Publikum im Verein am meisten überrascht."
+            ],
+            "satzanfaenge": [
+              "«Für unseren Verein heisst das: …»"
+            ],
+            "produkt": "Fakt und Folge stehen auf Folie 2, mit Seite und Dimension (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Wasser, graue Energie und Ökobilanz bei Lebensmitteln",
+            "quelle_ref": "Kap. 9.2 | S. 229-230",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Wasser für die Herstellung: 1 Ei 200 l, 1 kg Rind 15’455 l, Schwein 4800 l, Huhn 3900 l (S. 229). Graue Energie: steckt in Herstellung, Transport und Entsorgung, über den ganzen Lebenszyklus; 1 kg Schokolade 2,5 kWh (S. 230). Ökobilanzen gibt es auch für Lebensmittel (S. 230).",
+                "quelle": "Kap. 9.2, S. 229–230"
+              },
+              {
+                "label": "b)",
+                "text": "20 × 4 kg = 80 kg pro Saison; 80 × 4800 l = 384’000 l Wasser für die Herstellung (S. 229). Nicht im Lehrmittel: Werte für Gemüse oder Ersatzprodukte, Klimawerte für Fleisch, Labels.",
+                "quelle": "Kap. 9.2, S. 229"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Für eine Saison Grillfleisch braucht es nach S. 229 rund 384’000 Liter Wasser. Das ist eine ökologische Folge unserer Gewohnheit; im Preis von 90 Franken sieht man sie nicht (Fallüberlegung). (Beispiel)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) eine Angabe mit Seite, eine Folge für den Verein und die Dimension nennt; das Wasser gilt der Herstellung, nicht dem Essen."
+              }
+            ]
+          },
+          "anlass": "«Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so.»",
+          "fragen": [
+            "Welche Ressourcen braucht die Herstellung von Lebensmitteln laut Lehrmittel? Notieren Sie zwei Angaben mit Seite, darunter den Wasserwert für Schweinefleisch.",
+            "Wie viel Wasser steckt nach S. 229 im Fleisch einer Grillsaison Ihres Vereins (20 Abende zu 4 kg)? Was sagt das Lehrmittel dazu nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 229 unten und auf S. 230 «Graue Energie» und «Ökobilanz»."
+              ],
+              "satzanfaenge": [
+                "«Laut Lehrmittel braucht … (S. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Rechnen Sie zuerst die Kilo pro Saison, dann mal Liter pro Kilo."
+              ],
+              "satzanfaenge": [
+                "«Nicht im Lehrmittel steht …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Ressource",
+                "Seite",
+                "Angabe"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fertig_wenn": [
+            "Fakt mit Seite",
+            "Folge für den Verein mit Dimension"
+          ],
+          "auftrag": "Lesen Sie in Kap. 9.2 auf S. 229 die Wasserangaben und auf S. 230 «Graue Energie» und «Ökobilanz». Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "9.2",
+            "seiten": "S. 229–230",
+            "thema": "Wasser für Lebensmittel, graue Energie und Ökobilanz"
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Aylin",
+                  "text": "Im Handy steckt vor allem graue Energie.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "In einem Smartphone stecken rund 220 kWh graue Energie, der Betrieb braucht ca. 1 kWh pro Jahr (Kap. 9.2, S. 230)."
+                  }
+                },
+                {
+                  "wer": "Luca",
+                  "text": "Eine Ökobilanz rechne ich schnell selbst aus.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Die Berechnungen sind sehr schwierig und werden nur von Fachleuten gemacht (Kap. 9.2, S. 230)."
+                  }
+                }
+              ]
+            },
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Lou",
+                  "text": "Eine Zahl überzeugt mehr, wenn ich sage, woher sie stammt.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Mit der Seite ist der Fakt prüfbar; das verlangt Folie 2 (Fundstelle, Kriterium Fachkorrektheit)."
+                  }
+                },
+                {
+                  "wer": "Yara",
+                  "text": "Die Literzahl auf S. 229 gilt für ein ganzes Schwein.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Nein: S. 229 nennt die Liter je Kilogramm Fleisch. Darum zuerst die Kilo pro Saison rechnen (Kap. 9.2, S. 229)."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 9.3 ↔ eigener Fall",
+          "pol_typ": "modell_eigener_fall",
+          "text": "Was zeigt Folie 3 zuerst: jeder zweite Grillabend ohne Fleisch, weniger Fleisch mit Label aus der Region oder kleiner einkaufen? Prüfen Sie mit den drei Dimensionen (S. 231), was es spart und wo das Modell nicht reicht.",
+          "liefert": "Möglichkeit mit Vor- und Nachteil",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Rechnen Sie mit S. 229: Wie viel Wasser spart die Möglichkeit pro Saison?"
+            ],
+            "satzanfaenge": [
+              "«Ökologisch spart diese Möglichkeit …»",
+              "«Das Modell sagt nicht, ob der Verein …»",
+              "«Ich zeige zuerst …, weil …»"
+            ],
+            "produkt": "Die gewählte Möglichkeit steht auf Folie 3, mit Vorteil, Nachteil und Ihrer Empfehlung."
+          },
+          "fertig_wenn": [
+            "Wirkung mit Fundstelle",
+            "Nachteil und Bedingung",
+            "Entscheid für Folie 3"
+          ],
+          "loesung": {
+            "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Wirkung ist mit Fundstelle genannt: Wasser nach S. 229, Tierhaltung und Transportweg nach Kap. 1.5 S. 37, Abfall nach S. 39.",
+                "Ein Nachteil und eine Bedingung, unter der der Verein mitzieht, sind genannt.",
+                "Eine Grenze des Modells ist gezeigt: Die drei Dimensionen sagen nicht, was der Verein mitträgt, und gewichten nicht.",
+                "Die Empfehlung folgt aus der Abwägung; alle drei Möglichkeiten sind begründbar."
+              ],
+              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Ökologisch halbiert das die Fleischmenge und nach S. 229 auch das Wasser für die Herstellung, von 384’000 auf 192’000 Liter pro Saison. Sozial können die zwei, die kein Schweinefleisch essen, ganz mitessen. Das Modell sagt aber nicht, ob der Verein mitzieht; einige wollen ihre Wurst. Darum schlage ich fünf Abende zur Probe vor. Dasselbe Abwägen gilt für die Getränke am Turnier.»",
+              "beispiel_pol_2": "Weniger Fleisch mit Label aus der Region (Annahme: 3 statt 4 kg pro Abend): «Tierhaltung und Transportweg werden besser (Kap. 1.5, S. 37), und das Wasser sinkt nach S. 229 auf 288’000 Liter pro Saison. Labelfleisch kostet wohl mehr, die 90 Franken reichen knapp. Das Modell sagt nicht, was dem Team schmeckt: Die Wurst bleibt, darum trägt der Verein es eher mit. Beim Einkauf fürs Turnier würde ich gleich prüfen.»",
+              "nicht_tragfaehig": "Eine Möglichkeit ohne Wirkung mit Fundstelle oder ohne Nachteil, oder ein Urteil über das Essen einzelner Mitglieder."
+            }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Selin",
+                "text": "Wer zuhört, will auch wissen, was eine Änderung kostet.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die ökonomische Dimension zählt mit (Kap. 9.3, S. 231): Auch die 90 Franken aus der Vereinskasse gehören in die Abwägung."
+                }
+              },
+              {
+                "wer": "Noah",
+                "text": "Die Wasserzahl auf S. 229 zeigt, was beim Grillieren verbraucht wird.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein: Das Wasser braucht es für die Herstellung des Fleisches, nicht beim Grillieren oder Essen (Kap. 9.2, S. 229)."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Möglichkeit",
+          "Was sie spart (Seite)",
+          "Wer dagegen sein könnte"
+        ],
+        "hinweis": "Eine Zeile je Möglichkeit genügt. Prüfen Sie mindestens zwei, bevor Sie entscheiden.",
+        "loesung_zeilen": [
+          [
+            "Jeder zweite Abend ohne Fleisch",
+            "halb so viel Wasser: 192’000 l (S. 229)",
+            "wer sagt: «Ohne Wurst kein Grillabend»"
+          ],
+          [
+            "Weniger Fleisch mit Label aus der Region",
+            "bessere Tierhaltung, kürzerer Transportweg (S. 37)",
+            "die Kasse, wenn Labelfleisch mehr kostet"
+          ],
+          [
+            "Kleiner einkaufen, Resten verteilen",
+            "weniger Food Waste (S. 39), kaum Wasser",
+            "wer lieber zu viel als zu wenig hat"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "beispiel": [
+          "Frage: Warum fahren viele mit dem Velo zur Arbeit? · Notiert: «kein Stau» (Seite 12)"
+        ]
+      },
+      "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Laut Lehrmittel (S. …) …»",
+        "«Bei unserem Grillabend …»",
+        "«Darum zeigt Folie 2 …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Empfehlung auf Folie 3"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Verbinden Sie einen Fakt aus dem Artikel mit Ihren Fallangaben aus LF2: Schreiben Sie den Fakt mit Absatz und Jahr und eine Folge für den Verein, die auf Folie 2 passt.",
+          "liefert": "Fakt mit Fundstelle für Folie 2",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie eine Zahl, keine Meinung: Wer sagt es, und in welchem Jahr gilt es?"
+            ],
+            "satzanfaenge": [
+              "«Für unseren Verein heisst das: …»"
+            ],
+            "produkt": "Fakt und Folge stehen auf Folie 2, mit Absatz, Jahr und Dimension (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Fleischgewohnheit und Möglichkeiten laut Artikel",
+            "quelle_ref": "q-321.2a-pflicht",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Gewohnheit: 2021 52 kg Fleisch pro Kopf, 94 % essen oft Fleisch, am liebsten Schwein (Abs. 4). Möglichkeiten: weniger Fleisch (Rat der Ernährungskommission, Abs. 4), vegane Grillabende (Abs. 5), Ersatzprodukte aus Erbsen (Abs. 7–8). Folge: bis 30 % der Treibhausgase (Abs. 7).",
+                "quelle": "Quelle, Abs. 4–8"
+              },
+              {
+                "label": "b)",
+                "text": "Ja, Schweinefleisch wie im Artikel (Abs. 4); 80 kg : 18 ≈ 4,4 kg pro Person und Saison (Deutung). Passend: weniger Fleisch, Ersatzprodukt. Nicht im Artikel: Kosten, Zustimmung im Verein.",
+                "quelle": "Quelle, Abs. 4"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Laut Artikel assen Schweizerinnen und Schweizer 2021 52 kg Fleisch pro Kopf (Abs. 4). Wir grillieren pro Saison 80 kg. Darum zeigt Folie 2 die Klimafolge (ökologisch, Abs. 7). (Beispiel)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) mit Fakt (Absatz, Jahr) und Folge mit Dimension; Meinungen (Abs. 2, 4, 8) als solche erkannt."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Wenig Pflanzliches im Westen (Abs. 9); nach UNO mehr Gemüse, weniger rotes Fleisch (Abs. 3)."
+              },
+              {
+                "label": "Hinweis",
+                "text": "Stand 2021; Planted (Abs. 8) wirbt fürs eigene Produkt."
+              }
+            ]
+          },
+          "anlass": "«Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so.»",
+          "fragen": [
+            "Welche Essgewohnheit beschreibt der Artikel als verbreitet, und welche zwei Möglichkeiten nennt er, anders zu essen? Notieren Sie je den Absatz und, wo es eines gibt, das Jahr.",
+            "Passt der Grillabend Ihres Vereins zu dieser Gewohnheit? Welche Möglichkeit aus dem Artikel passt zum Verein, und was sagt der Artikel dazu nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Notieren Sie beim Lesen zu jeder Zahl den Absatz und das Jahr."
+              ],
+              "satzanfaenge": [
+                "«Laut Artikel (Abs. …) …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Rechnen Sie: Wie viel Fleisch kommt pro Person und Saison auf den Rost?"
+              ],
+              "satzanfaenge": [
+                "«Nicht im Artikel steht …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Gewohnheit/Möglichkeit",
+                "Absatz",
+                "Aussage"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Mara",
+                  "text": "Im Artikel reden Leute mit ganz verschiedenen Interessen.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Es sprechen eine Tierschützerin, ein Grillmeister, ein Schweinezüchter, eine Landwirtin und ein Start-up-Gründer (Abs. 2, 4, 5, 8)."
+                  }
+                },
+                {
+                  "wer": "Jonas",
+                  "text": "«Fleisch gehört auf den Menüplan» ist ein Fakt aus dem Artikel.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Das ist die Meinung eines Schweinezüchters (Abs. 4). Ein Fakt ist die Zahl dazu: 52 kg pro Kopf im Jahr 2021 (Abs. 4)."
+                  }
+                }
+              ]
+            }
+          ],
+          "fertig_wenn": [
+            "Fakt mit Absatz und Jahr",
+            "Folge für den Verein mit Dimension"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 9.2 ↔ Quelle",
+          "pol_typ": "lehrmittel_quelle",
+          "text": "S. 229 nennt das Wasser für Fleisch, der Artikel sagt, wie fest Essgewohnheiten sitzen (Abs. 10). Was zeigt Folie 3 zuerst: jeder zweite Grillabend ohne Fleisch oder Ersatzprodukte neben der Wurst?",
+          "liefert": "Möglichkeit mit Vor- und Nachteil",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie zuerst beide Seiten, dann entscheiden Sie.",
+              "Nehmen Sie Ihren Fund aus LF3 dazu, mit Absatz und Jahr."
+            ],
+            "satzanfaenge": [
+              "«Nach S. 229 spart … an Wasser.»",
+              "«Laut Artikel (Abs. …) ist schwierig, dass …»",
+              "«Ich zeige zuerst …, weil …»"
+            ],
+            "produkt": "Die gewählte Möglichkeit steht auf Folie 3, mit Vorteil, Nachteil und Ihrer Empfehlung."
+          },
+          "fertig_wenn": [
+            "Wirkung mit Fundstelle",
+            "Nachteil und Bedingung",
+            "Entscheid für Folie 3"
+          ],
+          "loesung": {
+            "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Entscheid",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Beide Seiten sind benannt: die Wirkung nach Lehrmittel (Seite) und die Gewohnheit oder Möglichkeit nach Artikel (Absatz).",
+                "Ein Nachteil und eine Bedingung, unter der der Verein mitzieht, sind genannt.",
+                "Eine Aussage mit Eigeninteresse ist erkannt: Dass Ersatzprodukte nachhaltiger sind, sagt der Hersteller selbst (Abs. 8).",
+                "Mit der Ersatzquelle stützt sich die Gewohnheit auf Abs. 9 (zu wenig Pflanzliches), die Möglichkeit auf Abs. 3."
+              ],
+              "beispiel_pol_1": "Jeder zweite Abend ohne Fleisch: «Nach S. 229 sinkt das Wasser für die Herstellung von 384’000 auf 192’000 Liter pro Saison. Laut Artikel sitzen Essgewohnheiten tief, eine Umstellung braucht Zeit (Abs. 10). Darum starten wir mit fünf Abenden zur Probe, mit Gemüse und Maiskolben. Nachteil: Einige wollen ihre Wurst. Dasselbe Abwägen gilt für die Getränke am Turnier.»",
+              "beispiel_pol_2": "Ersatzprodukte neben der Wurst (Annahme: sie passen in die 90 Franken): «So bleibt das Grillieren ein Lebensgefühl, wie es der Grillmeister beschreibt (Abs. 2), und wer will, isst weniger Fleisch. Dass Ersatzprodukte nachhaltiger sind, sagt aber der Hersteller (Abs. 8); einen Wasserwert dafür nennt S. 229 nicht. Ich empfehle es, weil der Verein so eher mitzieht. Beim Turnier würde ich gleich prüfen.»",
+              "nicht_tragfaehig": "Ein Entscheid ohne Fundstelle auf einer der beiden Seiten oder ohne Nachteil, oder ein Urteil über das Essen einzelner Mitglieder."
+            }
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Selin",
+                "text": "Wer zuhört, will auch wissen, was eine Änderung kostet.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die ökonomische Dimension zählt mit (Kap. 9.3, S. 231): Auch die 90 Franken aus der Vereinskasse gehören in die Abwägung."
+                }
+              },
+              {
+                "wer": "Noah",
+                "text": "Die Wasserzahl auf S. 229 zeigt, was beim Grillieren verbraucht wird.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein: Das Wasser braucht es für die Herstellung des Fleisches, nicht beim Grillieren oder Essen (Kap. 9.2, S. 229)."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-321.2a-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Lesen Sie den Artikel (QR-Seite) vom Anfang bis und mit «Cervelat aus Erbsen» (Abs. 1–10). Beantworten Sie danach a) und b) in Stichworten."
+        },
+        {
+          "ref": "q-321.2a-vertiefung-1",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Welche Wasserwerte für Fleisch nennt das Video, und wie weichen sie von S. 229 ab?",
+          "erwartung": "Video (06:40–06:45): je kg Rind 15’000 l, Schwein 6000 l, Geflügel 4000 l. Lehrmittel S. 229: Rind 15’455 l, Schwein 4800 l, Huhn 3900 l. Rind und Huhn fast gleich, Schwein im Video deutlich höher; die Werte sind gerundet und stammen aus verschiedenen Quellen, darum immer die Fundstelle nennen. Dazu: Die Landwirtschaft braucht 70 % des Süsswassers weltweit (06:30). Zahlen weltweit, nicht Schweiz; Video online bis 14.12.2027."
+        },
+        {
+          "ref": "q-321.2a-vertiefung-2",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Warum ist die Distanz allein kein Mass dafür, wie stark eine Mango die Umwelt belastet?",
+          "erwartung": "Entscheidend ist das Transportmittel: Per Flugzeug belastet eine Mango die Umwelt zehnmal stärker als per Schiff (Abs. 3, Korrektur Abs. 5), weil Flugzeuge pro Kilometer und Kilogramm viel Energie brauchen (Abs. 6). Schiffsmangos und saisonale Freilanderdbeeren aus der Schweiz schneiden vergleichbar ab: Der Schiffstransport ist effizient, der Anbau hier eher belastend (Abs. 19). Passt zur Ökobilanz (Kap. 9.2, S. 230). Stand 2018."
+        }
+      ],
+      "kasten_s4": {
+        "typ": "vertiefung",
+        "titel": "Vertiefung (freiwillig)"
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen der Quelle (S. 5)",
+        "beispiel": [
+          "Frage: Warum fahren viele mit dem Velo zur Arbeit? · Notiert: «kein Stau» (Absatz 3)"
+        ]
+      },
+      "scaffold_90": "Beispiel der Folien an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "pro Kopf",
+          "erklaerung": "für jede Person gerechnet, im Durchschnitt"
+        },
+        {
+          "wort": "Treibhausgasemissionen",
+          "erklaerung": "Gase, die in die Luft gelangen und die Erde wärmer machen"
+        },
+        {
+          "wort": "Ersatzprodukt",
+          "erklaerung": "Lebensmittel, das ein anderes ersetzen soll, etwa «Poulet» aus Erbsen"
+        }
+      ],
+      "bruecke": [
+        "«Laut Artikel (Abs. …, Stand …) …»",
+        "«Bei uns im Verein …»",
+        "«Darum zeigt Folie 2 …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Artikel"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Empfehlung auf Folie 3"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Vorstand",
+      "erklaerung": "Leitung des Vereins, von den Mitgliedern gewählt"
+    },
+    {
+      "wort": "Saison",
+      "erklaerung": "Zeit im Jahr, in der der Verein spielt und trainiert"
+    },
+    {
+      "wort": "Gewohnheit",
+      "erklaerung": "etwas, das man immer wieder gleich macht, ohne neu zu entscheiden"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Nachhaltigkeit und die drei Dimensionen"
+    },
+    "lf2": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Ihre Zuordnung in Stichworten"
+    },
+    "produkt": {
+      "ref": "lm-16-2-statement",
+      "fuer": "für Aufbau und Sprechtext der drei Folien"
+    }
+  }
 }

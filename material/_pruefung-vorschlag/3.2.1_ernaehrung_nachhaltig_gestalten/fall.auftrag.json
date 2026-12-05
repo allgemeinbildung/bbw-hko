@@ -1,0 +1,23 @@
+{
+  "zahlen": [
+    { "name": "Haushaltskasse", "wert": 60, "einheit": "Franken", "schreibweisen": ["60 Franken"] },
+    { "name": "Abende", "wert": 4, "einheit": "" },
+    { "name": "Personen in der WG", "wert": 3, "einheit": "" },
+    { "name": "Produkte im Wochenblatt", "wert": 8, "einheit": "" },
+    { "name": "Hackfleisch Schwein", "wert": 8.5, "einheit": "Fr.", "schreibweisen": ["Fr. 8.50", "8.50"] },
+    { "name": "Pouletbrust", "wert": 13.5, "einheit": "Fr.", "schreibweisen": ["Fr. 13.50", "13.50"] },
+    { "name": "Rindsplätzli", "wert": 16, "einheit": "Fr.", "schreibweisen": ["Fr. 16.–", "16.–"] },
+    { "name": "Linsen", "wert": 2.8, "einheit": "Fr.", "schreibweisen": ["Fr. 2.80"] },
+    { "name": "Kartoffeln", "wert": 4, "einheit": "Fr.", "schreibweisen": ["Fr. 4.–"] },
+    { "name": "Tomaten", "wert": 5.5, "einheit": "Fr.", "schreibweisen": ["Fr. 5.50"] },
+    { "name": "Äpfel", "wert": 3.5, "einheit": "Fr.", "schreibweisen": ["Fr. 3.50"] },
+    { "name": "Teigwaren", "wert": 2.5, "einheit": "Fr.", "schreibweisen": ["Fr. 2.50"] },
+    { "name": "Fleisch an jedem Abend", "wert": 46.5, "einheit": "Fr.", "schreibweisen": ["Fr. 46.50"], "abgeleitet_aus": "Hackfleisch Schwein + Pouletbrust + Rindsplätzli + Hackfleisch Schwein" },
+    { "name": "Fleisch an jedem Abend mit Beilagen", "wert": 58.5, "einheit": "Fr.", "schreibweisen": ["Fr. 58.50"], "abgeleitet_aus": "Fleisch an jedem Abend + Teigwaren + Kartoffeln + Tomaten" },
+    { "name": "Rest bei Fleisch an jedem Abend", "wert": 1.5, "einheit": "Fr.", "schreibweisen": ["Fr. 1.50"], "abgeleitet_aus": "Haushaltskasse − Fleisch an jedem Abend mit Beilagen" },
+    { "name": "Plan mit Linsenabend", "wert": 50.8, "einheit": "Fr.", "schreibweisen": ["Fr. 50.80"], "abgeleitet_aus": "Hackfleisch Schwein + Pouletbrust + Rindsplätzli + Linsen + Kartoffeln + Teigwaren + Äpfel" }
+  ],
+  "ausgeschlossen": [],
+  "geschrieben_am": "2026-12-05",
+  "von": { "rolle": "Executor Set (Orchestrator-Worker)", "modell": "claude-opus-5-5" }
+}
