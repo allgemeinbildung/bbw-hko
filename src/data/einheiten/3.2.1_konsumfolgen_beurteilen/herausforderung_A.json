@@ -77,7 +77,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Günstiger Preis oder faire Folgen: sofort kaufen oder länger nutzen?",
-    "hint": "Günstig bestellen schont Ihr Budget und erfüllt einen Wunsch sofort. Weniger kaufen spart Abfall, verlangt aber Verzicht. Beides lässt sich begründen."
+    "hint": "Günstig bestellen schont das Budget und erfüllt einen Wunsch sofort. Weniger kaufen spart Abfall, verlangt aber Verzicht. Beides lässt sich begründen."
   },
   "quellen_anker": [
     {
@@ -110,7 +110,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie planen eine Bildfolge aus sechs Bildern mit Sprechtext. LF1 liefert die Begriffe, mit denen Sie Folgen benennen, LF2 den Weg Ihres Kaufs und zwei Möglichkeiten, anders zu handeln, LF3 Belege zu Gewohnheit und Folgen, LF4 Ihre begründete Haltung für das Schlussbild.",
+  "leitfragen_intro": "Sie planen eine Bildfolge aus sechs Bildern mit Sprechtext. LF1 liefert die Begriffe, mit denen Sie Folgen benennen, LF2 den Weg des Kaufs auf S. 1 und zwei Möglichkeiten, anders zu handeln, LF3 Belege zu Gewohnheit und Folgen, LF4 Ihre begründete Haltung für das Schlussbild.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -176,24 +176,24 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 9.2 | S. 230 · eigener Fall",
-      "text": "Zeichnen Sie den Lebensweg eines Gegenstands aus dem Warenkorb mit den fünf Stationen aus Kap. 9.2 (S. 230). Notieren Sie, auf welche zwei Stationen Ihr Kaufentscheid wirkt – und was Sie anders machen könnten.",
+      "text": "Zeichnen Sie den Lebensweg eines Gegenstands aus dem Warenkorb mit den fünf Stationen aus Kap. 9.2 (S. 230). Notieren Sie, auf welche zwei Stationen der Kaufentscheid im Fall wirkt – und was anders möglich wäre.",
       "liefert": "Weg meines Kaufs und zwei Möglichkeiten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
           "Fünf Kästchen: Rohstoff, Produktion, Transport, Gebrauch, Entsorgung oder Recycling.",
-          "Je Kästchen ein Stichwort; zwei einkreisen, auf die Ihr Entscheid wirkt."
+          "Je Kästchen ein Stichwort; zwei einkreisen, auf die der Entscheid im Fall wirkt."
         ],
         "satzanfaenge": [
           "«Bevor der Gegenstand bei mir ankommt, …»",
           "«Nach dem Gebrauch …»",
           "«Mein Entscheid wirkt auf …; anders wäre: …»"
         ],
-        "produkt": "Ihr Kauf kommt in Bild 1; was Sie anders machen könnten, wird zu den zwei Möglichkeiten in Bild 5."
+        "produkt": "Der Kauf im Fall kommt in Bild 1; was anders möglich wäre, wird zu den zwei Möglichkeiten in Bild 5."
       },
       "loesung": {
-        "kern": "Fünf Stationen am eigenen Kauf, zwei Möglichkeiten",
+        "kern": "Fünf Stationen am Kauf im Fall, zwei Möglichkeiten",
         "zeilen": [
           {
             "label": "Vollständig",
@@ -737,7 +737,7 @@
           "knoten_ref": "Kap. 1.5 · weniger kaufen ↔ Kap. 2.7 · mitbestellen",
           "pol_typ": "position_gegenposition",
           "text": "Kap. 2.7 (S. 74): Bedürfnisse fast unbegrenzt, Einkommen begrenzt, Wahl nach Nutzen. Kap. 1.5 (S. 41): Umgang mit Abfall. Mitbestellen oder weniger kaufen? Antworten Sie auch auf den stärksten Einwand der Gegenseite.",
-          "liefert": "Begründete Haltung zum eigenen Kauf",
+          "liefert": "Begründete Haltung zum Kauf im Fall",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
@@ -826,7 +826,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie aus LF2 und dem Beitrag (Ersatz: Kap. 9.2, S. 230 für Umwelt) je einen Sprechsatz zu zwei Folgen: Dimension, Zeitmarke und Status (wie in a).",
+          "text": "Schreiben Sie aus LF2 und dem Beitrag je einen Sprechsatz zu zwei Folgen: Dimension, Zeitmarke und Status (wie in a).",
           "liefert": "Belege zu Gewohnheit und Folgen",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -879,7 +879,7 @@
           "anlass": "«In meinem Warenkorb liegen schon alle drei Dinge, zusammen CHF 19.»",
           "fragen": [
             "Wie verbreitet ist der Kauf auf Billigplattformen, und welche Folgen nennt oder erwartet der Beitrag – für wen? Notieren Sie drei Aussagen mit Zeitmarke (Fakt, Sorge oder Erwartung?).",
-            "Was erkennen Sie in Ihrer Sammelbestellung wieder? Was wissen Sie über die alten Kopfhörer und was bleibt bei den neuen offen?"
+            "Was erkennen Sie in der Sammelbestellung auf S. 1 wieder? Was wissen Sie über die alten Kopfhörer, und was bleibt bei den neuen offen?"
           ],
           "fragen_hilfen": [
             {
@@ -925,13 +925,13 @@
           "knoten_ref": "Kap. 1.5 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
           "text": "Kap. 1.5 (S. 37, 41): nachhaltiger Konsum; Quelle: wie tatsächlich gekauft wird. Vergleichen Sie beides: Mitbestellen oder weniger kaufen? Antworten Sie auch auf den stärksten Einwand.",
-          "liefert": "Begründete Haltung zum eigenen Kauf",
+          "liefert": "Begründete Haltung zum Kauf im Fall",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
               "Schreiben Sie zwei Sätze: einen mit Seite (Lehrmittel), einen mit Zeitmarke (Quelle).",
-              "Prüfen Sie: Was davon trifft auf Ihren Warenkorb zu – und was nicht?"
+              "Prüfen Sie: Was davon trifft auf den Warenkorb auf S. 1 zu – und was nicht?"
             ],
             "satzanfaenge": [
               "«Nachhaltig wäre laut Kap. 1.5, … (Seite)»",
@@ -968,7 +968,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie den Beitrag auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Wenn Sie die Ersatzquelle sehen: Notieren Sie Preis und zwei Folgen; die Umweltfolge für c) finden Sie in Kap. 9.2, S. 230."
+          "auftrag": "Sehen Sie den Beitrag auf der QR-Seite zweimal. Notieren Sie Belege für a), prüfen Sie b). Ersatzquelle (Link geht nicht)? Notieren Sie Preis und zwei Folgen; die Umweltfolge für c) steht in Kap. 9.2, S. 230."
         },
         {
           "ref": "q-321a-vertiefung-1",

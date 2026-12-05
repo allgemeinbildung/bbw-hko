@@ -50,7 +50,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Am Valentinstag verkauft unsere Klasse 120 Rosen in der Mensa. Der Gewinn ist für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir schriftlich Preis und Rose vor. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.",
+  "situation_text": "Am Valentinstag verkauft unsere Klasse 120 Rosen in der Mensa. Der Gewinn ist für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. Für den Stand brauchen wir Eimer: Das Set für CHF 18 hält ein Jahr, das für CHF 30 drei Jahre. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir schriftlich Preis und Rose vor. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.",
   "zahlen_tabelle": [
     {
       "label": "Rosen, die wir verkaufen wollen",
@@ -172,14 +172,14 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 2.7 | S. 77 · eigener Fall",
-      "text": "Welcher Fall auf S. 77 erklärt CHF 1.80 statt CHF 0.90 pro Rose? Vergleichen Sie auch zwei Angebote für dieselbe Zahl Tornetze: CHF 18 für eine Saison oder CHF 30 für drei. Was kostet jedes Angebot je Saison?",
+      "text": "Welcher Fall auf S. 77 erklärt CHF 1.80 statt CHF 0.90 pro Rose? Vergleichen Sie auch die zwei Eimer-Sets auf S. 1: Was kostet jedes je Jahr?",
       "liefert": "Erklärung für den doppelten Einkaufspreis",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
           "S. 77: Was ändert sich beim Angebot oder bei der Nachfrage?",
-          "Netze: Teilen Sie den Angebotspreis durch die Zahl der Saisons."
+          "Eimer: Teilen Sie den Preis durch die Zahl der Jahre."
         ],
         "satzanfaenge": [
           "«Am Valentinstag verschiebt sich …, weil …»",
@@ -214,14 +214,14 @@
             "text": "Den Fall mit dem kleineren Angebot wählen: Dort sinkt die verkaufte Menge. Oder «weil Valentinstag ist», ohne das Modell."
           },
           {
-            "label": "Kosten je Saison",
-            "text": "CHF 18 ÷ 1 = CHF 18 je Saison. CHF 30 ÷ 3 = CHF 10 je Saison, falls das zweite Angebot wirklich drei Saisons hält. Bei gleicher Stückzahl ist es je Saison CHF 8 günstiger."
+            "label": "Kosten je Jahr",
+            "text": "CHF 18 ÷ 1 = CHF 18 je Jahr. CHF 30 ÷ 3 = CHF 10 je Jahr, falls das zweite Set wirklich drei Jahre hält (Angabe auf S. 1). Je Jahr ist es CHF 8 günstiger."
           }
         ]
       },
       "fertig_wenn": [
         "Preissprung mit dem Modell erklärt",
-        "Beide Kosten je Saison berechnet"
+        "Beide Kosten je Jahr berechnet"
       ]
     }
   ],
@@ -526,7 +526,7 @@
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
         "LF1: Nachfrage, Angebot, Marktgleichgewicht erklärt",
-        "LF2: Fall genannt, Einkaufspreis erklärt, Kosten je Saison",
+        "LF2: Fall genannt, Einkaufspreis erklärt, Kosten je Jahr",
         "LF4: Preis, Rose und Gewinn mit Fundstelle"
       ]
     },
@@ -579,7 +579,7 @@
   "prinzip_handoff": {
     "kernkonzept": "Einen Preis anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen und begründet festlegen, was fair ist",
     "lehrmittel_anker": "Kap. 2.7 S. 74-77 (Nachfrage, Angebot, Markt, Marktgleichgewicht, vier Fälle) · Kap. 11.2 S. 272-274 (Ursachen und Folgen weltweiter Produktion) · Kap. 1.2 S. 16-17 (Anspruchsgruppen, Zielkonflikt) · Kap. 1.5 S. 38 (fairer Handel) · Kap. 9.2 S. 230 (Transport braucht Energie)",
-    "kn_aktivierung": "LF2 übt Marktmodell und Kosten je Saison bei unterschiedlicher Haltbarkeit. LF3 trennt Preisfaktoren. LF4 und der Text mit Rückmeldung üben Urteil, Beleg und Gegensicht.",
+    "kn_aktivierung": "LF2 übt Marktmodell und Kosten je Jahr bei unterschiedlicher Haltbarkeit. LF3 trennt Preisfaktoren. LF4 und der Text mit Rückmeldung üben Urteil, Beleg und Gegensicht.",
     "transfer_check": "Kann die Lernende an einem neuen Preis sagen, was Herstellung, Transport, Angebot und Nachfrage dazu beitragen, und ihr Urteil gegen einen Einwand halten?"
   },
   "sk_anker": [
@@ -646,7 +646,7 @@
           "anlass": "«Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.»",
           "fragen": [
             "Wie hat sich der Transport verändert? Wo wird produziert und welche Folgen nennt das Lehrmittel? Notieren Sie drei Aussagen mit Seite.",
-            "Was erklärt den Preissprung Ihrer Rosen gemäss LF2? Was erfahren Sie über ihre Herstellung und Luftfracht aus dem Fall und was bleibt offen?"
+            "Was erklärt den Preissprung der Rosen auf S. 1 gemäss LF2? Was erfahren Sie über Herstellung und Luftfracht dieser Rosen aus dem Fall, und was bleibt offen?"
           ],
           "fragen_hilfen": [
             {
@@ -928,7 +928,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie den Ausschnitt auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Bei einer Ersatzquelle notieren Sie Absatzmenge, Herkunft, Weg und Anbau; den Preissprung erklären Sie mit Fall und LF2."
+          "auftrag": "Sehen Sie den Ausschnitt auf der QR-Seite zweimal. Notieren Sie Belege für a) und prüfen Sie b). Ersatzquelle (Link geht nicht)? Notieren Sie Absatzmenge, Herkunft, Weg und Anbau; den Preissprung erklären Sie mit LF2."
         },
         {
           "ref": "q-321b-vertiefung-1",

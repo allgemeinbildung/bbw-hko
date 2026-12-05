@@ -41,7 +41,7 @@ Beide Hefte arbeiten auf S. 11 mit einem Begriffsnetz um dasselbe Zentrum: «<!-
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
 | Heft A «<!--hko:hf_A.titel-->Billig bestellt – was hängt an meinem Kauf?<!--/hko-->» | 1 | 3 | 12 Seiten | Nachhaltigkeit und graue Energie klären, den Weg des eigenen Kaufs nachzeichnen und zwei Möglichkeiten finden, anders zu handeln, Gewohnheit und Folgen mit Fundstelle belegen, eine Haltung festlegen, eine Bildfolge aus sechs Bildern mit Sprechtext planen und aufnehmen oder zeigen |
-| Heft B «<!--hko:hf_B.titel-->Rosen für die Klassenkasse – welcher Preis ist richtig?<!--/hko-->» | 2 | 3 | 12 Seiten | Nachfrage, Angebot und Preisbildung klären, den doppelten Einkaufspreis mit der Nachfrage erklären, Herstellung und Transport belegen, vom Preisanstieg trennen und Kosten je Saison vergleichen, einen Preis mit Rose und Gewinn festlegen, zu zweit eine Preisbeurteilung schreiben, eine Rückmeldung geben und eine beantworten |
+| Heft B «<!--hko:hf_B.titel-->Rosen für die Klassenkasse – welcher Preis ist richtig?<!--/hko-->» | 2 | 3 | 12 Seiten | Nachfrage, Angebot und Preisbildung klären, den doppelten Einkaufspreis mit der Nachfrage erklären, Herstellung und Transport belegen, vom Preisanstieg trennen und Kosten je Jahr vergleichen, einen Preis mit Rose und Gewinn festlegen, zu zweit eine Preisbeurteilung schreiben, eine Rückmeldung geben und eine beantworten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Herbstferien – fliegen oder Zug fahren?<!--/hko-->» | 3 | 3 | 4 Seiten | Eine Angebotsübersicht in einer Tabelle auswerten, den Preisanstieg erklären, der Familie eine Empfehlung schreiben, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Den Nachweis an einem neuen Fall erbringen, in einer von drei Formen (Kap. 7) |
 
@@ -157,7 +157,7 @@ Die Seitenfolge gilt für beide Hefte und beide Spuren. Die Zeit steht nicht je 
 | 1 | Situation | Fall lesen, Zahlen und Spannungsfeld klären | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Ziel und Arbeitsschritte klären | |
 | 3 | LF1 Verstehen | Begriffe am Lehrmittel klären | S. 3–4: 15–25 (20) |
-| 4 | LF2 Anwenden | A: Lebensweg zeichnen · B: Marktmodell und Kosten je Saison | |
+| 4 | LF2 Anwenden | A: Lebensweg zeichnen · B: Marktmodell und Kosten je Jahr | |
 | 5 | LF3 Analysieren, a) | Abschnitt lesen oder Beitrag zweimal ansehen, Belege notieren | S. 5–6: 20–30 (25) |
 | 6 | LF3 Analysieren, b) und c) | Belege am Fall prüfen und Sätze für Schritt 03 schreiben | |
 | 7 | LF4 Beurteilen | Abwägen und entscheiden, ohne Medien mit Denkhilfe | S. 7: 10–20 (15) |
@@ -342,7 +342,7 @@ Die fünf Schritte auf S. 8:
 > Nimm den Satz ernst, er steht so in der Situation. Frag weiter: «Was von den drei Dingen brauchst du wirklich — und was kostet dich ein Gegenstand, der nach zwei Monaten kaputt ist?» Die Antwort führt zu Bild 5: Eine der zwei Möglichkeiten darf weniger kosten als die Bestellung.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Günstig bestellen schont Ihr Budget und erfüllt einen Wunsch sofort. Weniger kaufen spart Abfall, verlangt aber Verzicht. Beides lässt sich begründen.<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Günstig bestellen schont das Budget und erfüllt einen Wunsch sofort. Weniger kaufen spart Abfall, verlangt aber Verzicht. Beides lässt sich begründen.<!--/hko-->»
 > Erklärt jemand das Mitbestellen für verantwortungslos oder den Verzicht für weltfremd, frag nach dem Grund der Gegenseite: Was spricht bei knappem Lohn für die Bestellung, was bei einem Gegenstand, der zwei Monate hält, dagegen?
 
 ### Tafelbild — Begriffsnetz Heft A
@@ -412,7 +412,7 @@ Zur Zeile «Lehrmittel»: Kap. 1.2, S. 16–17 (Anspruchsgruppen, Zielkonflikt) 
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Am Valentinstag verkauft unsere Klasse 120 Rosen in der Mensa. Der Gewinn ist für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir schriftlich Preis und Rose vor. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.
+> Am Valentinstag verkauft unsere Klasse 120 Rosen in der Mensa. Der Gewinn ist für die Abschlussreise. Mit einer Kollegin bin ich für den Preis zuständig. Der Grosshändler verlangt diese Woche CHF 1.80 pro Rose statt wie sonst CHF 0.90. Er schreibt: «Jetzt wollen alle Rosen – ich zahle selbst das Doppelte.» Seine Rosen kommen per Luftfracht aus Übersee. Fairtrade-Rosen kosten CHF 2.30. Für den Stand brauchen wir Eimer: Das Set für CHF 18 hält ein Jahr, das für CHF 30 drei Jahre. In der Klasse sagen die einen: «CHF 5, an diesem Tag zahlen das alle.» Die anderen: «Mehr als CHF 3 ist Abzocke, unsere Kundschaft sind Lernende wie wir.» Bis Freitag schlagen wir schriftlich Preis und Rose vor. Ich will klären, warum die Rosen gerade jetzt das Doppelte kosten, was hinter dem Preis steckt und welchen Preis wir begründen können.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Welchen Preis verlangen wir – den, der an diesem Tag möglich ist, oder den, den alle fair finden?<!--/hko-->»
@@ -425,7 +425,7 @@ Zur Zeile «Lehrmittel»: Kap. 1.2, S. 16–17 (Anspruchsgruppen, Zielkonflikt) 
 | <!--hko:hf_B.zahlen_tabelle[3].label-->Verkaufspreis je Rose: Vorschläge der Klasse<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->CHF 3 · CHF 5<!--/hko--> |
 
 > [!hinweis] Was die Situation trägt
-> Die Lernenden stehen hier auf der anderen Seite des Ladentischs: Sie legen einen Preis fest, statt ihn zu zahlen. Der Fall liefert alles zum Rechnen — 120 Rosen, drei Einkaufspreise, zwei Vorschläge aus der Klasse — und einen Satz des Grosshändlers, der das Modell schon andeutet. Der Reibungspunkt: Was der Tag hergibt, füllt die Kasse für die Reise; die Kundschaft sind aber Lernende wie sie selbst, und die Fairtrade-Rose macht «fair» teurer. Alle Zahlen sind erfundene Fallzahlen. Herkunft und Luftfracht der Rosen sind Angaben der Situation, kein Wissen aus dem Lehrmittel.
+> Die Lernenden stehen hier auf der anderen Seite des Ladentischs: Sie legen einen Preis fest, statt ihn zu zahlen. Der Fall liefert alles zum Rechnen — 120 Rosen, drei Einkaufspreise, zwei Vorschläge aus der Klasse, zwei Eimer-Sets für den Stand — und einen Satz des Grosshändlers, der das Modell schon andeutet. Der Reibungspunkt: Was der Tag hergibt, füllt die Kasse für die Reise; die Kundschaft sind aber Lernende wie sie selbst, und die Fairtrade-Rose macht «fair» teurer. Alle Zahlen sind erfundene Fallzahlen. Herkunft und Luftfracht der Rosen sind Angaben der Situation, kein Wissen aus dem Lehrmittel.
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Preisbeurteilung zu zweit: unser Preis für die Rosen<!--/hko-->
 
@@ -450,7 +450,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 1 — Herausforderung (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 4 je im eigenen Heft bearbeitet werden. In der Medien-Spur steht der Quellenhinweis auf S. 2, der QR-Code auf S. 5.
 
-**S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Angebotspreise der Tornetze durch eine bzw. drei Saisons: CHF 18 und CHF 10 pro Saison.
+**S. 2–4 — Ziel, LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Preise der zwei Eimer-Sets aus der Situation (S. 1) durch ein bzw. drei Jahre: CHF 18 und CHF 10 pro Jahr. Das übt die Rechnung «je Zeiteinheit bei unterschiedlicher Haltbarkeit», die der KN am Sportmaterial verlangt.
 
 > [!coaching] LF2: erst das Modell, dann der Tag
 > Besteh darauf, dass die Antwort zwei Dinge nennt: was sich verschiebt (die Nachfrage) und was fast gleich bleibt (das Angebot). «Weil Valentinstag ist» genügt nicht. Wer den Fall mit dem kleineren Angebot wählt, dem hilft die Frage: «Werden an diesem Tag weniger Rosen verkauft als sonst — oder mehr?» Verweise auf die Texte unter den vier Grafiken, nicht auf die Kurven. Dass der Grosshändler selbst das Doppelte zahlt, steht in der Situation, nicht im Lehrmittel: Zu Rosen sagt das Kapitel nichts.
@@ -540,7 +540,7 @@ Die fünf Schritte auf S. 8:
 **<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
 ☐ LF1: Nachfrage, Angebot, Marktgleichgewicht erklärt
-☐ LF2: Fall genannt, Einkaufspreis erklärt, Kosten je Saison
+☐ LF2: Fall genannt, Einkaufspreis erklärt, Kosten je Jahr
 ☐ LF4: Preis, Rose und Gewinn mit Fundstelle
 <!--/hko-->
 

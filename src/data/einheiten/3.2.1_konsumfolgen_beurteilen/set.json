@@ -62,13 +62,15 @@
       "begriff": "ökologische Dimension",
       "definition": "Natur und Umwelt bleiben für spätere Generationen erhalten.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Dass die alten Kopfhörer nach zwei Monaten im Abfall lagen, betrifft die ökologische Dimension: Abfall belastet die Umwelt."
     },
     {
       "begriff": "ökonomische Dimension",
       "definition": "Die Wirtschaft sichert auf Dauer Arbeit und Wohlstand; hierher gehören auch Kosten.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Wenn die Person im Fall die Kopfhörer nach zwei Monaten ersetzen muss, trifft das die ökonomische Dimension: Sie zahlt erneut."
     },
     {
       "begriff": "soziale Dimension",
@@ -80,19 +82,22 @@
       "begriff": "Konsumgewohnheit",
       "definition": "Was ich immer wieder gleich kaufe, ohne neu zu überlegen.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Immer wieder bei der Billigplattform zu bestellen wäre für die Person im Fall eine Konsumgewohnheit."
     },
     {
       "begriff": "Lebensweg",
       "definition": "Weg eines Produkts vom Rohstoff bis zur Entsorgung (Lebenszyklus).",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Lebensweg der Kopfhörer im Fall beginnt beim Rohstoff und endet nach zwei Monaten im Abfall."
     },
     {
       "begriff": "graue Energie",
       "definition": "Energie für Herstellung und Transport, die im Produkt steckt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "In den Kopfhörern im Fall steckt graue Energie, noch bevor die Person im Fall sie benutzt."
     },
     {
       "begriff": "nachhaltiger Konsum",
@@ -138,7 +143,8 @@
       "begriff": "Nachfrage",
       "definition": "Was Kundinnen und Kunden zu einem Preis kaufen wollen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Am Valentinstag steigt die Nachfrage nach Rosen, und der Grosshändler verlangt CHF 1.80 statt CHF 0.90."
     },
     {
       "begriff": "Angebot",
@@ -186,13 +192,15 @@
       "begriff": "Zielkonflikt",
       "definition": "Wer das eine Ziel erreicht, erschwert oder verhindert das andere.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Klasse steckt in einem Zielkonflikt: Ein hoher Rosenpreis füllt die Kasse, ein tiefer schont die Kundschaft."
     },
     {
       "begriff": "Gewinn",
       "definition": "Einnahmen aus dem Verkauf minus Einkauf aller bestellten Ware (Rechnung zum Fall).",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Verkauft die Klasse alle 120 Rosen für je CHF 3, bleibt bei CHF 1.80 Einkauf ein Gewinn von CHF 144."
     },
     {
       "begriff": "Globalisierung",
