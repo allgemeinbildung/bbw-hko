@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-221.2a-*.json und q-221.2b-*.json (7 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten (Seitenplan Fassung 4), einen Auftragsbogen mit vier Seiten und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je elf Seiten (die letzte Seite bleibt leer), einen Auftragsbogen mit vier Seiten und das KN-Blatt.
 > Heft A gibt es nur mit Medien: Es arbeitet mit einem Fernsehbeitrag und braucht Abspielgerät und Kopfhörer. Heft B gibt es ohne und mit Medien.
 > Zu jedem Heft und jeder vorhandenen Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
@@ -39,8 +39,8 @@ Beide Hefte führen auf S. 10 zu einem Begriffsnetz um dasselbe Zentrum und ende
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Was am Pausentisch gesagt werden darf<!--/hko-->» | 1 | 3 | 12 Seiten | Begriffe klären, zwei Aussagen aus einem Gespräch einordnen, einen Fernsehbeitrag mit drei Fragen auswerten, drei Aussagen in einer Tabelle vergleichen, in drei Sätzen entscheiden |
-| Heft B «<!--hko:hf_B.titel-->Wer gehört dazu – und wer bestimmt mit?<!--/hko-->» | 2 | 3 | 12 Seiten | Begriffe und Regeln klären, zwei Sichtweisen fair beschreiben, Belege sammeln, eine Stellungnahme schreiben und als Votum vortragen |
+| Heft A «<!--hko:hf_A.titel-->Was am Pausentisch gesagt werden darf<!--/hko-->» | 1 | 3 | 11 Seiten | Begriffe klären, zwei Aussagen aus einem Gespräch einordnen, einen Fernsehbeitrag mit drei Fragen auswerten, drei Aussagen in einer Tabelle vergleichen, in drei Sätzen entscheiden |
+| Heft B «<!--hko:hf_B.titel-->Wer gehört dazu – und wer bestimmt mit?<!--/hko-->» | 2 | 3 | 11 Seiten | Begriffe und Regeln klären, zwei Sichtweisen fair beschreiben, Belege sammeln, eine Stellungnahme schreiben und als Votum vortragen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Sperre im Spielteam – was empfehlen wir?<!--/hko-->» | 3 | 3 | 4 Seiten | Befundblatt zum Protokoll ausfüllen, im Schlichtungsgespräch zu dritt eine Empfehlung fassen (mit Gesprächsnotiz), sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Den Nachweis an einem neuen Fall erbringen, in einer von drei Formen (Kap. 7) |
 
@@ -143,24 +143,23 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in jeder Spur dieselbe. **Heft A gibt es nur in der Spur mit Medien** — die Spalte «Spur-abhängig» beschreibt darum für Heft A immer die Medien-Spur, für Heft B beide. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
+Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in jeder Spur dieselbe. **Heft A gibt es nur in der Spur mit Medien** — die Spalte «Spur-abhängig» beschreibt darum für Heft A immer die Medien-Spur, für Heft B beide. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 4) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte | — | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 mit Karte | — | |
-| 5 | Analysieren I | LF3: ansehen bzw. lesen, Frage a) | ohne (nur Heft B): Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 | ohne (nur Heft B): Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Produkt herstellen (Heft A: Tabelle und drei Sätze · Heft B: Stellungnahme, Stichwortzettel, Votum) | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle bzw. des Lehrmittel-Abschnitts | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort», Produkt und Weg durch die Leitfragen ansehen, Lehrmittel ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte | — | |
+| 4 | Analysieren I | LF3: ansehen bzw. lesen, Frage a) | ohne (nur Heft B): Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 6 | Beurteilen | LF4 | ohne (nur Heft B): Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Produkt herstellen (Heft A: Tabelle und drei Sätze · Heft B: Stellungnahme, Stichwortzettel, Votum) | — | |
+| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle bzw. des Lehrmittel-Abschnitts | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 4–5: Der Ausschnitt dauert gut drei Minuten und wird zweimal angesehen, das sind sieben Minuten; mit dem Richtwert bleiben für drei Fragen knapp zwanzig Minuten, mit dem unteren Wert der Spanne gut zehn. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 4–5: Der Ausschnitt dauert gut drei Minuten und wird zweimal angesehen, das sind sieben Minuten; mit dem Richtwert bleiben für drei Fragen knapp zwanzig Minuten, mit dem unteren Wert der Spanne gut zehn. Im Heft stehen weder Woche noch Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
 > Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 8–11). Wird LF3 länger, fällt zuerst der Abschluss (S. 10–11) weg — oder du gibst dem Heft eine vierte Lektion.
@@ -174,7 +173,7 @@ Heft A hat nur die Spur mit Medien, Heft B hat beide. Der Grund liegt im Lehrpla
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld (S. 1) | Kurzeintrag zur Quelle auf S. 1 |
+| Situation, Leitfrage, Spannungsfeld, erste Antwort, Produkt und Weg (S. 1) | Lehrmittel-Abschnitt (ohne) oder Quelle mit QR (mit) auf S. 4 |
 | LF1 und LF2 mit Wörtern, Karten und Lehrmittelseiten (S. 2–3) | LF3: Quelle bzw. Lehrmittel-Abschnitt, Fragen a) bis c), Brücke (S. 4–5) |
 | Produkt, fünf Schritte mit Fundstelle, Abgaben, Indikatoren, Beispiel (S. 7) | LF4: worauf sich das Urteil stützt (S. 6) |
 | Die zwei Feedback-Kriterien mit Punkten (S. 9) | Denkhilfe auf S. 6 (ohne) bzw. Vertiefung auf S. 11 (mit) |
@@ -203,7 +202,7 @@ In Heft B verlangt LF4 in beiden Spuren dasselbe; nur der Beleg wechselt (Seite 
 
 ### Spur mit Medien
 
-- LF3 arbeitet mit der Quelle. S. 1 nennt sie nur kurz; die Karte mit QR-Code, der Auftrag, «Wörter zur Quelle» und Frage a) stehen auf S. 4, b) und c) auf S. 5. Frage a) ist ein Hörleitfaden mit Fundzeilen (Wer spricht · Zeitmarke · Aussage bzw. Sichtweise · Zeitmarke · Begründung), keine Tabelle.
+- LF3 arbeitet mit der Quelle. Die Karte mit QR-Code, der Auftrag, «Wörter zur Quelle» und Frage a) stehen auf S. 4, b) und c) auf S. 5. Frage a) ist ein Hörleitfaden mit Fundzeilen (Wer spricht · Zeitmarke · Aussage bzw. Sichtweise · Zeitmarke · Begründung), keine Tabelle.
 - LF4 bezieht die Quelle ein: in Heft A als Gegenüber zum Lehrmittel, in Heft B als Fundort für den stärksten Einwand.
 - Auf S. 11 steht der Kasten «Vertiefung (freiwillig)»: je Karte ein Titel, ein QR-Code und eine Leitfrage. Wer sie bearbeitet, kann daraus die Plus-Aufgabe speisen.
 
@@ -277,7 +276,7 @@ Die fünf Schritte auf S. 7 (01–04 mit Fundstelle: S. 2, 3, 5, 6):
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation, schreiben die zwei Aussagen des Mitarbeiters heraus und halten «Meine erste Antwort» fest. Kläre, dass der Fernsehbeitrag am Tisch von einer Abstimmung handelt, die entschieden ist: Die Erweiterung der Strafnorm um die sexuelle Orientierung wurde am 9. Februar 2020 angenommen (63,1 Prozent Ja; Bundesamt für Statistik) und gilt seit dem 1. Juli 2020 (Art. 261bis StGB, geprüft auf Fedlex am 05.10.2026). Der Quer-Check auf S. 11 nimmt die erste Antwort wieder auf.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen (LF1 die Begriffe für die Prüffragen, LF2 die Einordnung der zwei Aussagen vom Tisch, LF3 zwei Aussagen der Quelle mit Beleg, LF4 Urteil und Entscheid), Übersicht in drei Teilen und die Lehrmittel-Kapitel. Hier steht der Kurzeintrag der Quelle; der QR-Code folgt auf S. 4.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt, der Weg über die vier Leitfragen (LF1 die Begriffe für die Prüffragen, LF2 die Einordnung der zwei Aussagen vom Tisch, LF3 zwei Aussagen der Quelle mit Beleg, LF4 Urteil und Entscheid) und die Lehrmittel-Kapitel. Die Quelle mit dem QR-Code folgt auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 baut die Begriffskette vom Stereotyp über das Vorurteil zur Diskriminierung auf (Kap. 3.4, S. 116) und ergänzt Ausgrenzung und Verallgemeinerung (Kap. 18.3, S. 418). Wer zum Thema des Falls Begriffe braucht, findet sie in Kap. 12.1, S. 296–297. Die Box «Wörter für diese Seite» erklärt spöttisch, Merkmal und Etikett; die Karte «Einen Begriff erklären» hilft beim Formulieren. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse»: zwei Aussagen Gleichaltriger, genau eine davon eine Fehlvorstellung (wer ein Vorurteil hat, diskriminiere schon). Die Auflösung steht in den Lösungen.
 
@@ -438,9 +437,9 @@ Die fünf Schritte auf S. 7 (01–04 mit Fundstelle: S. 2, 3, 5, 6):
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und halten die zwei Stimmen der Runde fest. Kläre, dass die Aufgabe keine Auskunft über die eigene Herkunft verlangt. S. 1 nennt die Quelle der Medien-Spur kurz; der QR-Code steht auf S. 4.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und halten die zwei Stimmen der Runde fest. Kläre, dass die Aufgabe keine Auskunft über die eigene Herkunft verlangt. Die Quelle der Medien-Spur mit dem QR-Code folgt auf S. 4.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen (LF1 Begriffe und Regeln für die Einleitung, LF2 die zwei Sichtweisen mit Wert und Interesse, LF3 die Belege für den Hauptteil, LF4 Standpunkt und Einwand), Übersicht in drei Teilen und die Lehrmittel-Kapitel.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt, der Weg über die vier Leitfragen (LF1 Begriffe und Regeln für die Einleitung, LF2 die zwei Sichtweisen mit Wert und Interesse, LF3 die Belege für den Hauptteil, LF4 Standpunkt und Einwand) und die Lehrmittel-Kapitel.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt zwei Begriffe der Anpassung und was sie trennt (Kap. 3.4, S. 112) sowie die vier Voraussetzungen, die der Bund für eine Einbürgerung verlangt (S. 115, Kasten). Die Box «Wörter für diese Seite» erklärt Stimmcouvert, Hürde und Votum; die Karte «Einen Begriff erklären» hilft beim Formulieren. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse»; die Fehlvorstellung lautet: «Für den Pass genügen zehn Jahre Aufenthalt.»
 
