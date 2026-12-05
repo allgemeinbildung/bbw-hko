@@ -1,7 +1,7 @@
 {
   "id": "3.2.1_ernaehrung_nachhaltig_gestalten_set",
   "modul": "3.2",
-  "modul_titel": "Bewusst konsumieren und handeln — ernährung nachhaltig gestalten",
+  "modul_titel": "Bewusst konsumieren und handeln — Ernährung nachhaltig gestalten",
   "einheit_titel": "Ernährung nachhaltig gestalten",
   "lehrgang": "EFZ_4J",
   "thema": "T3",
@@ -39,15 +39,174 @@
     {
       "position": 1,
       "herausforderung": "3.2.1_ernaehrung_nachhaltig_gestalten_hf_A",
-      "konzept": "KONZEPT_A"
+      "konzept": "Ressourcen hinter einer Essgewohnheit sichtbar machen und eine mitgetragene Änderung beschreiben"
     },
     {
       "position": 2,
       "herausforderung": "3.2.1_ernaehrung_nachhaltig_gestalten_hf_B",
-      "konzept": "KONZEPT_B"
+      "konzept": "Preis und Wirtschaftlichkeit eines Menüs aus Kosten, Angebot und Nachfrage beurteilen und gegen Abfall abwägen"
     }
   ],
-  "glossar": [],
+  "glossar": [
+    {
+      "begriff": "Nachhaltigkeit",
+      "definition": "Nicht mehr verbrauchen, als auf Dauer wieder bereitsteht.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Drei Dimensionen",
+      "definition": "Ökologisch (Umwelt), ökonomisch (Geld) und sozial (Gesellschaft): alle drei zählen.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Nachhaltiger Konsum",
+      "definition": "Einkaufen mit Blick auf Herstellung, Tierhaltung, Arbeitsbedingungen und Transport.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Natürliche Ressource",
+      "definition": "Teil der Natur, den wir nutzen: Rohstoffe, Boden, Luft, Wasser.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Ressourcenverbrauch",
+      "definition": "Wie viel von den natürlichen Ressourcen wir nutzen und aufbrauchen.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Food Waste",
+      "definition": "Essbare Lebensmittel, die weggeworfen werden.",
+      "herkunft": "quelle",
+      "heft": "A"
+    },
+    {
+      "begriff": "Konsumgewohnheit",
+      "definition": "Was viele immer wieder gleich kaufen oder essen, ohne neu zu entscheiden.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Label",
+      "definition": "Zeichen auf einem Produkt: Es verspricht Regeln zu Umwelt, Tierhaltung oder Arbeit.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Transportweg",
+      "definition": "Strecke, die ein Produkt von der Herstellung bis zu uns zurücklegt.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Graue Energie",
+      "definition": "Energie, die schon für Herstellung, Transport und Entsorgung gebraucht wurde.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Ökobilanz",
+      "definition": "Rechnung, wie stark ein Produkt die Umwelt über sein ganzes Leben belastet.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Treibhausgas",
+      "definition": "Gas, das die Erde wärmer macht, wenn mehr davon in die Luft gelangt.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Ersatzprodukt",
+      "definition": "Lebensmittel, das ein anderes ersetzen soll, etwa «Poulet» aus Erbsen.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Herstellungskosten",
+      "definition": "Was Zutaten, Arbeit und Energie in der Küche kosten.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Transportkosten",
+      "definition": "Was die Lieferung eines Produkts kostet.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Graue Energie",
+      "definition": "Energie, die schon für Herstellung, Transport und Entsorgung gebraucht wurde.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Angebot",
+      "definition": "Menge, die Anbietende zu einem Preis verkaufen wollen.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Nachfrage",
+      "definition": "Menge, die Käuferinnen und Käufer zu einem Preis kaufen wollen.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Marktpreis",
+      "definition": "Preis, bei dem angebotene und nachgefragte Menge gleich gross sind.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Wirtschaftlichkeit",
+      "definition": "Ein Angebot ist wirtschaftlich, wenn die Einnahmen die Kosten decken.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Food Waste",
+      "definition": "Essbare Lebensmittel, die weggeworfen werden.",
+      "herkunft": "quelle",
+      "heft": "B"
+    },
+    {
+      "begriff": "Marktgleichgewicht",
+      "definition": "Angebotene und nachgefragte Menge sind gleich gross.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Angebotskurve",
+      "definition": "Kurve: Wie viel angeboten wird, wenn der Preis steigt oder sinkt.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Kaufkraft",
+      "definition": "Was man sich mit seinem Geld leisten kann.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Sortiment",
+      "definition": "Alle Waren, die ein Laden oder eine Küche anbietet.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    }
+  ],
   "spur": "wahl",
   "gemeinsamer_auftrag": {
     "titel": "Vier Abende, eine Haushaltskasse",
@@ -57,7 +216,7 @@
       "betrieb": "eigener Lehrbetrieb",
       "ort": "eigener Wohnort"
     },
-    "situation_text": "In unserer WG koche ich diese Woche an vier Abenden für uns drei; in der Haushaltskasse liegen 60 Franken. Im Kühlschrank sind noch Reis und ein halber Kohl. Mein Mitbewohner will jeden Abend Fleisch. Meine Mitbewohnerin sagt: «Am Wochenende werfen wir sowieso die Hälfte weg.» Das Wochenblatt des Quartierladens: (1) Hackfleisch Schwein, 500 g, Fr. 8.50, Schweiz · (2) Pouletbrust, 600 g, Fr. 13.50, Brasilien · (3) Rindsplätzli, 400 g, Fr. 16.–, Schweiz · (4) Linsen, 500 g, Fr. 2.80, Kanada · (5) Kartoffeln, 2 kg, Fr. 4.–, Schweiz, Saison · (6) Tomaten, 1 kg, Fr. 5.50, Spanien, ausser Saison · (7) Äpfel, 1 kg, Fr. 3.50, Schweiz, Saison · (8) Teigwaren, 1 kg, Fr. 2.50, Italien. Ich will einen Plan, der uns satt macht, in die Kasse passt und weniger im Abfall landet.",
+    "situation_text": "In unserer WG koche ich diese Woche an vier Abenden für uns drei; in der Haushaltskasse liegen 60 Franken. Im Kühlschrank sind noch Reis und ein halber Kohl. Mein Mitbewohner will jeden Abend Fleisch. Meine Mitbewohnerin sagt: «Am Wochenende werfen wir sowieso die Hälfte weg.» Wochenblatt des Quartierladens: (1) Hackfleisch Schwein, 500 g, Fr. 8.50, Schweiz · (2) Pouletbrust, 600 g, Fr. 13.50, Brasilien · (3) Rindsplätzli, 400 g, Fr. 16.–, Schweiz · (4) Linsen, 500 g, Fr. 2.80, Kanada · (5) Kartoffeln, 2 kg, Fr. 4.–, Schweiz, Saison · (6) Tomaten, 1 kg, Fr. 5.50, Spanien, ausser Saison · (7) Äpfel, 1 kg, Fr. 3.50, Schweiz, Saison · (8) Teigwaren, 1 kg, Fr. 2.50, Italien.",
     "zahlen_tabelle": [
       {
         "label": "Haushaltskasse für die Woche",
@@ -66,16 +225,12 @@
       {
         "label": "Abende · Personen",
         "wert": "4 · 3"
-      },
-      {
-        "label": "Produkte im Wochenblatt",
-        "wert": "8 Zeilen"
       }
     ],
     "leitfrage": "Wie plane ich vier Abende so, dass wir satt werden, die Kasse reicht und wir Ressourcen schonen – auch wenn nicht alle dasselbe wollen?",
     "mehrdeutigkeit": {
       "trade_off": "Satt werden mit kleinem Budget vs. Ressourcen schonen",
-      "hint": "Fleisch an jedem Abend und ein Plan mit weniger Fleisch lassen sich beide begründen, wenn Kasse, Menge und Resten stimmen."
+      "hint": "Fleisch jeden Abend oder weniger Fleisch lässt sich begründen, wenn Kasse, Menge und Resten stimmen."
     },
     "aktivierte_trade_offs": [
       "Gewohntes Essen vs. Ressourcen schonen",
@@ -93,7 +248,7 @@
       ],
       "empfehlung": "Vergleichen Sie zu zweit Ihre Auswertung des Wochenblatts. Ihren Wochenplan schreiben Sie selbst."
     },
-    "auftrag": "Werten Sie das Wochenblatt mit den Werkzeugen aus Heft A und Heft B aus und schreiben Sie einen Wochenplan für die WG.",
+    "auftrag": "Werten Sie das Wochenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie einen Wochenplan für die WG.",
     "schritte": [
       {
         "label": "01 Ressourcen einordnen",
@@ -105,7 +260,7 @@
       },
       {
         "label": "03 Kasse durchrechnen",
-        "hint": "Rechnen Sie mit Preis × Menge wie in Heft B (S. 4): Was kostet Fleisch an jedem Abend? Was bleibt übrig?"
+        "hint": "Rechnen Sie wie in Heft B (S. 4): Was kostet Fleisch an jedem Abend, was bleibt übrig?"
       },
       {
         "label": "04 Wochenplan",
@@ -113,12 +268,12 @@
       },
       {
         "label": "05 Prüfen und einschätzen",
-        "hint": "Prüfen Sie Plan und Auswertung mit den vier Kriterien (A4). Notieren Sie Ihre wichtigste Änderung."
+        "hint": "Prüfen Sie mit den vier Kriterien (A4) und notieren Sie Ihre wichtigste Änderung."
       }
     ],
     "abgaben": [
-      "Auswertung des Wochenblatts (A2): drei Produkte mit Zeilennummer",
-      "Wochenplan (A3): vier Abende, Einkaufsliste mit Summe, drei Regeln",
+      "Auswertung (A2): drei Produkte mit Zeilennummer",
+      "Wochenplan (A3) mit Summe und drei Regeln",
       "Selbsteinschätzung auf den vier Kriterien (A4)"
     ],
     "produkte": [
@@ -136,7 +291,7 @@
     "heft_bezug": [
       {
         "heft": "A",
-        "titel": "TITEL_A",
+        "titel": "Grillabend im Verein: Was steckt auf dem Rost?",
         "inhalte": [
           "Drei Dimensionen und Ressourcen im Essen (S. 3–4)",
           "Möglichkeit wählen: Wirkung und Nachteil (S. 7)"
@@ -144,7 +299,7 @@
       },
       {
         "heft": "B",
-        "titel": "TITEL_B",
+        "titel": "Resten zum halben Preis: Lohnt sich das?",
         "inhalte": [
           "Preis aus Kosten, Angebot und Nachfrage (S. 3)",
           "Rechnen mit Preis × Menge (S. 4)"
@@ -178,9 +333,9 @@
         "kn_kriterium": "Ökologisches Prinzip",
         "dimension": "Ges",
         "stufen": [
-          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird nicht angewendet.",
-          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen ist teilweise erkennbar.",
-          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird korrekt auf die Situation angewendet.",
+          "Konsum, Ressourcenverbrauch und Folgen werden nicht verbunden.",
+          "Konsum, Ressourcenverbrauch und Folgen werden teilweise verbunden.",
+          "Konsum, Ressourcenverbrauch und Folgen werden korrekt auf die Situation bezogen.",
           "Der Zusammenhang wird auf einen neuen Fall übertragen."
         ],
         "indikator_produkt": "Plan verbindet Einkauf, Ressourcen und Resten der WG mit einer Folge."
@@ -204,7 +359,7 @@
     ],
     "erwartungshorizont": {
       "gut_wenn": [
-        "Die Auswertung nennt drei Produkte mit Zeilennummer, Preis und Herkunft oder Saison und je eine passende Ressourcenangabe: etwa Wasser und Futter für Fleisch (nach Lehrmittel Kap. 9.2, S. 229: Rind 15 455 l, Schwein 4800 l, Huhn 3900 l je kg Herstellung), Transportweg bei Poulet aus Brasilien oder Tomaten aus Spanien, graue Energie bei Ware ausser Saison (Kap. 9.2, S. 230; Kap. 1.5, S. 37). Die Dimension ist richtig zugeordnet (Kap. 9.3, S. 231).",
+        "Die Auswertung nennt drei Produkte mit Zeilennummer, Preis und Herkunft oder Saison und je eine passende Ressourcenangabe: etwa Wasser und Futter für Fleisch (nach Lehrmittel Kap. 9.2, S. 229: Rind 15’455 l, Schwein 4800 l, Huhn 3900 l je kg Herstellung), Transportweg bei Poulet aus Brasilien oder Tomaten aus Spanien, graue Energie bei Ware ausser Saison (Kap. 9.2, S. 230; Kap. 1.5, S. 37). Die Dimension ist richtig zugeordnet (Kap. 9.3, S. 231).",
         "Die Rechnung stimmt: Fleisch an jedem Abend, etwa (1) + (2) + (3) + (1) = 8.50 + 13.50 + 16.– + 8.50 = Fr. 46.50; mit Teigwaren, Kartoffeln und Tomaten Fr. 58.50 — es bleiben Fr. 1.50, Gemüse und Früchte fehlen fast ganz. Ein Plan mit drei Fleischabenden und einem Linsenabend (Reis und Kohl aus dem Kühlschrank) kommt mit Linsen, Kartoffeln, Teigwaren und Äpfeln auf Fr. 50.80.",
         "Der Wochenplan nennt vier Abende, eine Einkaufsliste mit Summe bis 60 Franken und drei Regeln mit Grund, darunter eine gegen Abfall (etwa: vor dem Einkauf in den Kühlschrank schauen, Reis und Kohl zuerst brauchen, Resten am Folgetag essen). Die Position steht in Ich-Form, der Wunsch nach Fleisch ist anerkannt."
       ],

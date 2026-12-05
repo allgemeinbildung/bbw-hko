@@ -212,9 +212,9 @@
         "name": "Ökologisches Prinzip",
         "dimension": "Ges",
         "stufen": [
-          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird nicht angewendet.",
-          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen ist teilweise erkennbar.",
-          "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird korrekt auf die Situation angewendet.",
+          "Konsum, Ressourcenverbrauch und Folgen werden nicht verbunden.",
+          "Konsum, Ressourcenverbrauch und Folgen werden teilweise verbunden.",
+          "Konsum, Ressourcenverbrauch und Folgen werden korrekt auf die Situation bezogen.",
           "Der Zusammenhang wird auf einen neuen Fall übertragen."
         ]
       },
