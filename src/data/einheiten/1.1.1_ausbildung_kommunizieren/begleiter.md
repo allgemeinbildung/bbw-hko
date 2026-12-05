@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument richtet sich an dich als **Lehrperson**; in die Hand der Lernenden gehört es nicht.
-> Die Lernenden bekommen Heft A und Heft B (je zwölf Seiten, jedes wahlweise in der Spur ohne Medien oder mit Medien),
+> Die Lernenden bekommen Heft A und Heft B (je elf Seiten, jedes wahlweise in der Spur ohne Medien oder mit Medien),
 > den Auftragsbogen (vier Seiten) und das KN-Blatt.
 > Für dich liegt zu jedem Heft und jeder Spur ein Dokument **«Lösungen»** bereit: eine mögliche Lösung zu jedem Feld, vom ersten Schreibfeld bis zum Produkt und zum Abschluss.
 > Der Begleiter sagt dir, wie du die Einheit führen kannst — als Vorschlag: Zeitplan, Wahl der Spur, Hinweise zu jeder Heftseite, Stolpersteine, Erwartungshorizonte, Stand der Quellen, Bewertung im KN.
@@ -40,8 +40,8 @@ Beide Hefte schliessen mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:pri
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Ferien gestrichen – wie sage ich es im Betrieb?<!--/hko-->» | 1 | 3 | 12 Seiten | Begriffe für Zuhören und Konflikt klären, den eigenen Fall ordnen, die Ferienregel belegen, Ziel und Mindestziel festlegen, ein Gespräch zu zweit führen und die Vereinbarung notieren |
-| Heft B «<!--hko:hf_B.titel-->Schnell geteilt – aber sicher und im richtigen Ton?<!--/hko-->» | 2 | 3 | 12 Seiten | Regeln der E-Mail und zwei Pflichten klären, Kanäle ordnen, den sicheren Weg belegen, Weg und Ton entscheiden, zwei Nachrichten schreiben, sich antworten lassen und eine Stelle überarbeiten |
+| Heft A «<!--hko:hf_A.titel-->Ferien gestrichen – wie sage ich es im Betrieb?<!--/hko-->» | 1 | 3 | 11 Seiten | Begriffe für Zuhören und Konflikt klären, den eigenen Fall ordnen, die Ferienregel belegen, Ziel und Mindestziel festlegen, ein Gespräch zu zweit führen und die Vereinbarung notieren |
+| Heft B «<!--hko:hf_B.titel-->Schnell geteilt – aber sicher und im richtigen Ton?<!--/hko-->» | 2 | 3 | 11 Seiten | Regeln der E-Mail und zwei Pflichten klären, Kanäle ordnen, den sicheren Weg belegen, Weg und Ton entscheiden, zwei Nachrichten schreiben, sich antworten lassen und eine Stelle überarbeiten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Absagen im Teamchat – was gilt ab jetzt bei uns?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: ein Merkblatt mit Regeln schreiben, es in zwei Minuten frei erklären, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -145,22 +145,21 @@ In den Heften und auf dem Auftragsbogen steht keine Woche und keine Lektion; die
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
+Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
 
 | S. | Seite | Arbeit der Lernenden | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Den Fall lesen und den ersten Entscheid notieren. | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Das persönliche Ziel festhalten und die Leitfragen überblicken. | |
-| 3 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | S. 2–3: 15–25 (20) |
-| 4 | LF2 · Anwenden | A: Streit und Ziele ordnen. B: Kanäle ordnen. | |
-| 5 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz und Fachwort auf einem separaten Blatt notieren; das Wichtigste im Heft festhalten. | S. 4–5: 20–30 (25) |
-| 6 | LF3 b) und c) · Fall und Baustein | Funde auf den Fall beziehen und zwei Belege für Schritt 03 formulieren. | |
-| 7 | LF4 · Beurteilen | Vorgehen begründen. Ohne Medien die Denkhilfe nutzen. | S. 6: 10–20 (15) |
-| 8 | Auftrag mit Beispiel | Produkt, Schritte und Beispiel ansehen. | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | A: Plan, Gespräch und Notiz. B: Nachrichten, Antworten und Überarbeitung. | |
-| 10 | Prüfen und überarbeiten | Produkt anhand der Kriterien prüfen. | |
-| 11 | Begriffsnetz und Glossar | Verbindungen und zwei Wörter aus der eigenen Spur ergänzen. | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Erste Antwort prüfen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | |
+| 1 | Situation | Den Fall lesen und den ersten Entscheid notieren; Produkt und Weg durch die Leitfragen ansehen. | S. 1: 5–15 (10) |
+| 2 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | S. 2–3: 15–25 (20) |
+| 3 | LF2 · Anwenden | A: Streit und Ziele ordnen. B: Kanäle ordnen. | |
+| 4 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz und Fachwort auf einem separaten Blatt notieren; das Wichtigste im Heft festhalten. | S. 4–5: 20–30 (25) |
+| 5 | LF3 b) und c) · Fall und Baustein | Funde auf den Fall beziehen und zwei Belege für Schritt 03 formulieren. | |
+| 6 | LF4 · Beurteilen | Vorgehen begründen. Ohne Medien die Denkhilfe nutzen. | S. 6: 10–20 (15) |
+| 7 | Auftrag mit Beispiel | Produkt, Schritte und Beispiel ansehen. | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | A: Plan, Gespräch und Notiz. B: Nachrichten, Antworten und Überarbeitung. | |
+| 9 | Prüfen und überarbeiten | Produkt anhand der Kriterien prüfen. | |
+| 10 | Begriffsnetz und Glossar | Verbindungen und zwei Wörter aus der eigenen Spur ergänzen. | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Erste Antwort prüfen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Plan bzw. Entwürfe können in Lektion 2 beginnen. Für den Transfer im Rückblick, vor allem die Reflexion auf einem Blatt in Heft B, Zeit im Puffer einplanen. Leerblätter für LF3 a) (S. 4) und das Reflexionsblatt in Heft B (S. 11) bereithalten und ins Heft legen oder mit der Abgabe einreichen lassen. Wenn der Artikel sprachlich dicht ist, den ersten Fund zusammen notieren.
 
@@ -172,7 +171,7 @@ Heft A und Heft B liegen je in beiden Spuren vor. Situation, LF1 und LF2, Produk
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld, Persona, Angaben zum Fall | LF3: gelesener Text, Fragen, Lösung |
+| Situation, Leitfrage, Spannungsfeld, erste Antwort, Produkt und Weg (S. 1), Angaben zum Fall | LF3: gelesener Text, Fragen, Lösung |
 | LF1 und LF2 samt Stützen und Lösungen | LF4: Pol-Typ, Wortlaut, Stützen, Lösung |
 | Produkt, fünf Schritte, Abgaben, Feedback-Kriterien | Quelle, Ersatzquelle und Vertiefungen (nur mit Medien) |
 | Karten zu LF1 (S. 2), LF2 (S. 3) und Produkt (S. 8) | Karten zu LF3 (S. 4) und LF4 (S. 6) |
@@ -187,7 +186,7 @@ Heft A und Heft B liegen je in beiden Spuren vor. Situation, LF1 und LF2, Produk
 | LF3, Spur mit Medien | Lexikoneintrag, berufsbildung.ch (SDBB), ohne Datum, Abs. 1–3; vier Funde mit Absatz und Fachwort (separates Blatt) | Empfehlungen des Bundesamts für Cybersicherheit, ohne Datum, Abs. 4–9; vier Funde mit Absatz und Fachwort (separates Blatt) |
 | LF4, Pol-Typ ohne Medien | Regel ↔ Praxis im Fall | Modell ↔ eigener Fall |
 | LF4, Pol-Typ mit Medien | Lehrmittel ↔ Quelle | Modell ↔ eigener Fall |
-| Denkhilfe (S. 6) / Vertiefung (S. 11) | ohne: Denkhilfe (S. 6) · mit: Vertiefung (S. 11, 1 Karten) | ohne: Denkhilfe (S. 6) · mit: Vertiefung (S. 11, 1 Karten) |
+| Denkhilfe (S. 6) / Vertiefung (S. 11) | ohne: Denkhilfe (S. 6) · mit: Vertiefung (S. 11, 2 Karten) | ohne: Denkhilfe (S. 6) · mit: Vertiefung (S. 11, 2 Karten) |
 | Rezeptionskarte (S. 4) | Lesen in fünf Schritten (SQ3R) | Lesen in fünf Schritten (SQ3R) |
 
 Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel und ein Gesetzestext: Beide Kompetenzen, die auf S. 4 geübt werden, nennen das Lesen von Texten, einen Hör- oder Sehmodus führt kein Heft. Und in Heft B ist der Pol-Typ in beiden Spuren derselbe; es wechselt nur das Modell — ohne Medien die Prüffragen für Webseiten und die Regeln der E-Mail, mit Medien die Schutzregeln der Quelle.
@@ -201,7 +200,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 
 ### Spur mit Medien
 
-- **LF3** stützt sich auf einen **Artikel**: Auf S. 1 steht der Kurzeintrag, auf S. 4 die Quellenkarte mit QR-Code, der Leseauftrag und der Kasten «Auf einem separaten Blatt» (Tabelle: Aussage · Absatz · Fachwort) samt «Das Wichtigste daraus». Fundstelle ist die Absatznummer.
+- **LF3** stützt sich auf einen **Artikel**: Auf S. 4 stehen die Quellenkarte mit QR-Code, der Leseauftrag und der Kasten «Auf einem separaten Blatt» (Tabelle: Aussage · Absatz · Fachwort) samt «Das Wichtigste daraus». Fundstelle ist die Absatznummer.
 - **LF4** nimmt die Quelle auf. In Heft A steht die Aussage des Lehrmittels dem gegenüber, was die Quelle genauer und teils anders sagt; in Heft B liefert die Quelle die Regeln, an denen der Vorschlag der Gruppe gemessen wird.
 - **S. 11** trägt den Kasten «Vertiefung (freiwillig)» mit zwei Karten je Heft, jede mit Leitfrage und Antwortfeld: in Heft A ein Interview und drei Gesetzesartikel, in Heft B zwei Ratgebertexte.
 
@@ -232,7 +231,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 |---|---|
 | Titel | <!--hko:hf_A.titel-->Ferien gestrichen – wie sage ich es im Betrieb?<!--/hko--> |
 | Herausforderung | <!--hko:hf_A.herausforderung.label-->Ferienwunsch klären und ansprechen<!--/hko--> (1.1.1) |
-| Persona | <!--hko:hf_A.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_A.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_A.persona.ort-->eigener Wohnort<!--/hko--> |
+| Persona (Datenfeld, nicht im Heft) | <!--hko:hf_A.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_A.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_A.persona.ort-->eigener Wohnort<!--/hko--> |
 | Aspekte (Ges) | <!--hko:hf_A.nrlp.gesellschaft[0].aspekt-->Recht<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[1].aspekt-->Ethik<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[2].aspekt-->Identität und Sozialisation<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[2].iteration-->R1<!--/hko-->) |
 | Sprachmodi | <!--hko:hf_A.nrlp.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:hf_A.nrlp.sprachmodi[1]-->Interaktion und Kollaboration mündlich<!--/hko--> |
 | Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->8<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->6<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->2<!--/hko--> |
@@ -284,13 +283,13 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. In der Spur mit Medien steht auf S. 1 der Kurzeintrag der Quelle; der QR-Code kommt auf S. 4.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. Die Quelle der Spur mit Medien erscheint erst auf S. 4, mit dem QR-Code.
 
-**S. 1 — Mein Ziel.** Die Lernenden halten fest, was sie erreichen möchten.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Gesprächsplan und Vereinbarung) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
 **S. 2 — LF1.** LF1 holt drei Dinge aus dem Lehrmittel: die vier Botschaften einer Äusserung (Kap. 19.2, S. 427–428), die vier Arten, auf einen Konflikt zu reagieren (Kap. 1.4, S. 35), und drei Punkte, die eine Aussprache gelingen lassen (Kap. 1.4, S. 36; Kap. 19.2, S. 429).
 
-**S. 4 — LF2.** LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass das Gespräch mit der Person stattfindet, die den Plan macht, steht schon auf S. 1 und ist keine Aufgabe von LF2; das Lehrmittel sagt zur Rolle nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412) — Hintergrund, nicht Teil der Antwort.
+**S. 3 — LF2.** LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass das Gespräch mit der Person stattfindet, die den Plan macht, steht schon auf S. 1 und ist keine Aufgabe von LF2; das Lehrmittel sagt zur Rolle nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412) — Hintergrund, nicht Teil der Antwort.
 
 > [!coaching] LF1 und LF2
 > Zwei Dinge lohnt es sich einzufordern. Strittig ist der Zeitpunkt, nicht der Anspruch auf Ferien — wer das trennt, hat das Gespräch schon halb geplant. Und von den vier Botschaften im Satz des Kollegen lässt sich nur der Sachinhalt nachprüfen — ob er stimmt, klärt erst LF3; alles andere ist Deutung. Liest du «Der will mich kleinhalten», frag zurück: «Woran machst du das fest — und was könnte er sonst noch gemeint haben?» Bei den Zielen des Betriebs gehört «vermutlich» dazu; ob es stimmt, zeigt erst das Gespräch.
@@ -406,7 +405,7 @@ Die fünf Schritte auf S. 7:
 |---|---|
 | Titel | <!--hko:hf_B.titel-->Schnell geteilt – aber sicher und im richtigen Ton?<!--/hko--> |
 | Herausforderung | <!--hko:hf_B.herausforderung.label-->Digitale Kanäle sicher und passend nutzen<!--/hko--> (1.1.2 und 1.1.3) |
-| Persona | <!--hko:hf_B.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_B.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_B.persona.ort-->eigener Wohnort<!--/hko--> |
+| Persona (Datenfeld, nicht im Heft) | <!--hko:hf_B.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_B.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_B.persona.ort-->eigener Wohnort<!--/hko--> |
 | Aspekte (Ges) | <!--hko:hf_B.nrlp.gesellschaft[0].aspekt-->Technologische und digitale Transformation<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_B.nrlp.gesellschaft[1].aspekt-->Recht<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) |
 | Sprachmodi | <!--hko:hf_B.nrlp.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:hf_B.nrlp.sprachmodi[1]-->Interaktion und Kollaboration digital<!--/hko--> |
 | Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->8<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->6<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->4<!--/hko--> |
@@ -428,7 +427,7 @@ Der Aspekt Recht steht in der Tabelle oben, obwohl ihn weder 1.1.2 noch 1.1.3 im
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen, die jemand gefunden hat – mit einem einzigen Konto für alle. Im Gruppenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Dazu kommt: Wir werden nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein kurzer Satz im Chat reiche dafür. Ich will klären, welchen Weg ich für die Fotos vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.
+> An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen – mit einem Konto für alle. Im Gruppenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Ausserdem werden wir nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein Satz im Chat reiche. Ich kläre, welchen Weg ich vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Mache ich es so schnell und bequem, wie die Gruppe es will, oder so sicher und korrekt, wie es meine Kanäle und meine Pflichten verlangen?<!--/hko-->»
@@ -463,13 +462,13 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Gruppenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. In der Spur mit Medien steht der Kurzeintrag der Quelle auf S. 1.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Gruppenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. Die Quelle der Spur mit Medien erscheint erst auf S. 4, mit dem QR-Code.
 
-**S. 1 — Mein Ziel.** Die Lernenden halten fest, was sie erreichen möchten.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (zwei Nachrichten) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
 **S. 2 — LF1.** LF1 klärt, was das Lehrmittel für die E-Mail regelt — Aufbau, Sprache und Stil (Kap. 17.4, S. 400), CC und BCC (S. 401) — und was Sorgfalts- und Treuepflicht verlangen (Kap. 1.4, S. 31).
 
-**S. 4 — LF2.** LF2 ordnet die drei Kanäle des Falls nach Zweck, Adressatenkreis und Grenze. Für den Chat nennt das Lehrmittel keine Regeln: Was die Lernenden dazu schreiben, ist eine Übertragung der E-Mail-Regeln, keine Lehrmittelaussage.
+**S. 3 — LF2.** LF2 ordnet die drei Kanäle des Falls nach Zweck, Adressatenkreis und Grenze. Für den Chat nennt das Lehrmittel keine Regeln: Was die Lernenden dazu schreiben, ist eine Übertragung der E-Mail-Regeln, keine Lehrmittelaussage.
 
 > [!coaching] LF1 und LF2
 > Bei LF2 hilft es, auf dem Grund zu bestehen: Zu jedem «gehört nicht hinein» gehört eine Regel oder Pflicht aus LF1. Liest du nur «unsicher», frag: «Welche Pflicht meinst du — und wem gegenüber hast du sie?» Wird nach einer Regel für den Chat gefragt, sag offen, dass das Lehrmittel keine hat; die Lernenden übertragen, was für die E-Mail gilt, und das dürfen sie so benennen.

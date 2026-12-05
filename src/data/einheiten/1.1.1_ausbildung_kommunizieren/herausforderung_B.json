@@ -58,7 +58,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen, die jemand gefunden hat – mit einem einzigen Konto für alle. Im Gruppenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Dazu kommt: Wir werden nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein kurzer Satz im Chat reiche dafür. Ich will klären, welchen Weg ich für die Fotos vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.",
+  "situation_text": "An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen – mit einem Konto für alle. Im Gruppenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Ausserdem werden wir nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein Satz im Chat reiche. Ich kläre, welchen Weg ich vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.",
   "zahlen_tabelle": [],
   "leitfrage": "Mache ich es so schnell und bequem, wie die Gruppe es will, oder so sicher und korrekt, wie es meine Kanäle und meine Pflichten verlangen?",
   "mehrdeutigkeit": {
@@ -98,7 +98,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Am Schluss stehen zwei Nachrichten: eine an die Gruppe, eine an die Lehrperson. LF1 liefert die Regeln der E-Mail und zwei Pflichten, LF2 die Ordnung Ihrer Kanäle, LF3 zwei Belege zur Sicherheit, LF4 den Entscheid über Weg und Ton.",
+  "leitfragen_intro": "Am Schluss stehen zwei Nachrichten. LF1 liefert die Regeln der E-Mail und zwei Pflichten, LF2 die Ordnung Ihrer Kanäle, LF3 zwei Belege zur Sicherheit, LF4 den Entscheid über Weg und Ton.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -749,7 +749,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen auf S. 4",
         "beispiel": [
-          "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (S. 1)."
+          "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (S. 2)."
         ]
       },
       "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 7.",
