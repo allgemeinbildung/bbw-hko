@@ -6,9 +6,9 @@ Erzeugt mit `node scripts/fallbezug-warnungen.mjs` (Regeln R-FALL / R-INVENTAR, 
 
 | Code | Anzahl |
 |---|---|
-| WARN_FALL_POSSESSIV | 16 |
+| WARN_FALL_POSSESSIV | 13 |
 
-Je Einheit: 1.1.1_ausbildung_kommunizieren 0 · 1.1.1_konflikt_kommunizieren 0 · 1.1.1_rechte_verstehen_nutzen 0 · 1.2.1_lernzeit_planen 0 · 1.2.2_ki_kompetenznachweis_vorbereiten 0 · 1.3.1_konsum_verantworten_v42 5 · 2.1.1_informationen_hinterfragen 1 · 2.2.1_ausgrenzung_analysieren 0 · 2.2.1_meinungsfreiheit_reflektieren 0 · 2.3.1_anliegen_vertreten 0 · 2.4.1_haltung_zeigen 0 · 2.5.1_klimaveraenderung_diskutieren 0 · 3.1.1_konsum_verantworten_3j 7 · 3.2.1_ernaehrung_nachhaltig_gestalten 2 · 3.2.1_konsumfolgen_beurteilen 0 · 3.3.1_kaufvertrag_beurteilen 0 · 4.1.1_wohlbefinden_staerken 0 · 4.2.1_risiken_absichern 0 · 4.3.1_vielfalt_untersuchen 0 · 5.2.1_gesetze_veraendern 0 · 5.4.2_internationale_entscheide_wirken_4j 1
+Je Einheit: 1.1.1_ausbildung_kommunizieren 0 · 1.1.1_konflikt_kommunizieren 0 · 1.1.1_rechte_verstehen_nutzen 0 · 1.2.1_lernzeit_planen 0 · 1.2.2_ki_kompetenznachweis_vorbereiten 0 · 1.3.1_konsum_verantworten_v42 5 · 2.1.1_informationen_hinterfragen 1 · 2.2.1_ausgrenzung_analysieren 0 · 2.2.1_meinungsfreiheit_reflektieren 0 · 2.3.1_anliegen_vertreten 0 · 2.4.1_haltung_zeigen 0 · 2.5.1_klimaveraenderung_diskutieren 0 · 3.1.1_konsum_verantworten_3j 7 · 3.2.1_ernaehrung_nachhaltig_gestalten 0 · 3.2.1_konsumfolgen_beurteilen 0 · 3.3.1_kaufvertrag_beurteilen 0 · 4.1.1_wohlbefinden_staerken 0 · 4.2.1_risiken_absichern 0 · 4.3.1_vielfalt_untersuchen 0 · 5.2.1_gesetze_veraendern 0 · 5.4.2_internationale_entscheide_wirken_4j 0
 
 ## Abgleich mit dem Audit (Stand 05.12.2026, 63 Warnungen)
 
@@ -39,6 +39,3 @@ Justierung (Fehlalarme gesenkt von 363 auf 63): Possessiv nur bei Personen aus d
 | 3.1.1_konsum_verantworten_3j | B | WARN_FALL_POSSESSIV | handlungsprodukt.schritte[0].hint | «Ihr Budget» — S. 1 sagt «mein…» dazu: «… auf S. 1», «im Fall», «die Person im Fall» schreiben, oder ein eigenes Beispiel markieren («aus Ihrem Alltag») |
 | 3.1.1_konsum_verantworten_3j | B | WARN_FALL_POSSESSIV | handlungsprodukt.schritte[1].hint | «Ihrem Budget» — S. 1 sagt «mein…» dazu: «… auf S. 1», «im Fall», «die Person im Fall» schreiben, oder ein eigenes Beispiel markieren («aus Ihrem Alltag») |
 | 3.1.1_konsum_verantworten_3j | B | WARN_FALL_POSSESSIV | handlungsprodukt.schritte[2].hint | «Ihrem Budget» — S. 1 sagt «mein…» dazu: «… auf S. 1», «im Fall», «die Person im Fall» schreiben, oder ein eigenes Beispiel markieren («aus Ihrem Alltag») |
-| 3.2.1_ernaehrung_nachhaltig_gestalten | A | WARN_FALL_POSSESSIV | spuren.ohne_medien.leitfragen[0].fragen[1] | «Ihres Vereins» — Ding aus S. 1: «… auf S. 1», «im Fall», «die Person im Fall» schreiben, oder ein eigenes Beispiel markieren («aus Ihrem Alltag») |
-| 3.2.1_ernaehrung_nachhaltig_gestalten | A | WARN_FALL_POSSESSIV | spuren.mit_medien.leitfragen[0].fragen[1] | «Ihres Vereins» — Ding aus S. 1: «… auf S. 1», «im Fall», «die Person im Fall» schreiben, oder ein eigenes Beispiel markieren («aus Ihrem Alltag») |
-| 5.4.2_internationale_entscheide_wirken_4j | A | WARN_FALL_POSSESSIV | spuren.mit_medien.leitfragen[0].fragen[1] | «Ihrem Betrieb» — S. 1 sagt «mein…» dazu: «… auf S. 1», «im Fall», «die Person im Fall» schreiben, oder ein eigenes Beispiel markieren («aus Ihrem Alltag») |
