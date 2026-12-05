@@ -1,5 +1,5 @@
 {
-  "id": "5.4.2_internationale_entscheide_wirken_4j_hf_B",
+  "id": "5.4.2_internationale_entscheide_wirken_hf_B",
   "template": "heft_8page_v42",
   "heft_form": "12",
   "modul": "5.4",
@@ -14,7 +14,7 @@
     "buchstabe": "B",
     "label": "Interessen abwägen und Empfehlung begründen"
   },
-  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_prinzip",
   "nrlp": {
     "nr": "5.4.2",
     "nr_primary": [

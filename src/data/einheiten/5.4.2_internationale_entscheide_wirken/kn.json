@@ -1,16 +1,16 @@
 {
-  "id": "5.4.2_internationale_entscheide_wirken_4j_kn",
+  "id": "5.4.2_internationale_entscheide_wirken_kn",
   "modul": "5.4",
   "kompetenz_nr": "5.4.2",
   "topic_slug": "internationale_entscheide_wirken",
   "lehrgang": "EFZ_4J",
   "version": "2.1.0",
   "erstellt_am": "2026-12-05",
-  "set_ref": "5.4.2_internationale_entscheide_wirken_4j_set",
-  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
+  "set_ref": "5.4.2_internationale_entscheide_wirken_set",
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_prinzip",
   "anchored_situations": [
-    "5.4.2_internationale_entscheide_wirken_4j_hf_A",
-    "5.4.2_internationale_entscheide_wirken_4j_hf_B"
+    "5.4.2_internationale_entscheide_wirken_hf_A",
+    "5.4.2_internationale_entscheide_wirken_hf_B"
   ],
   "dominanter_aspekt": "Wirtschaft",
   "kern_kompetenzversprechen": "Ich kann an einem Beispiel erklären, wie ein Entscheid im Ausland meinen Alltag und den Alltag anderer verändert, und eine mögliche Reaktion begründen.",

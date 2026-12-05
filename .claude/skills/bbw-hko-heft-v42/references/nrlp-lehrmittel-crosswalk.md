@@ -240,7 +240,7 @@ Präsentation) das einschlägige Methodenkapitel ist.
 
 **2026-08-16 — LB 5.4 (4J) um `6.6 Interessengruppen` (Kernkapitel) und `16.2 Statement`
 (Methodenkapitel) ergänzt.** Befund aus der Generierung
-`5.4.2_internationale_entscheide_wirken_4j`: Der gesellschaftliche Inhalt «Politik:
+`5.4.2_internationale_entscheide_wirken`: Der gesellschaftliche Inhalt «Politik:
 Interessen verschiedener Akteure» der Kompetenz 5.4.2 wird im Lehrmittel nur in 6.6
 (S. 172–179, Verbände/Vernehmlassung/Lobby) getragen; der einzige Sprachmodus der
 Kompetenz ist «Produktion mündlich», wofür 16.2 (S. 368, Statement-Aufbau) besser

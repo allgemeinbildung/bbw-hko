@@ -229,7 +229,7 @@ Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwe
 
 ### Vorbereitung der Spur mit Medien
 
-- **QR-Seite:** https://bbw-hko.ch/m/5.4.2_internationale_entscheide_wirken_4j mit den Ankern #a und #b; öffne sie vor der Lektion einmal.
+- **QR-Seite:** https://bbw-hko.ch/m/5.4.2_internationale_entscheide_wirken mit den Ankern #a und #b; öffne sie vor der Lektion einmal.
 - **Geräte:** Heft A: Video «Zölle: Schweizer KMU suchen nach Strategien für das USA-Geschäft», Ton nötig, Einstieg bei 03:10 des Beitrags (der Beitrag beginnt mit einem anderen Betrieb). Heft B: Video «US-Zölle: Einigung auf 15 Prozent», von 00:00 bis 03:30, danach folgt ein Gespräch mit dem Korrespondenten in Washington, das nicht zum Ausschnitt gehört.
 - **Kopfhörer:** für beide Videos; Hochdeutsch und Mundart gemischt, Untertitel lassen sich zuschalten.
 - **Zeitmarken:** Sie gelten ab Beginn des Beitrags im Player. Prüfe vor dem ersten Einsatz einmal, ob 03:10 (A) und 00:00 (B) an der richtigen Stelle beginnen; weicht der Player ab, sagst du den Lernenden die neue Startzeit.

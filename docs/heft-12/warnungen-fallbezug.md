@@ -8,7 +8,7 @@ Erzeugt mit `node scripts/fallbezug-warnungen.mjs` (Regeln R-FALL / R-INVENTAR, 
 |---|---|
 | WARN_FALL_POSSESSIV | 13 |
 
-Je Einheit: 1.1.1_ausbildung_kommunizieren 0 · 1.1.1_konflikt_kommunizieren 0 · 1.1.1_rechte_verstehen_nutzen 0 · 1.2.1_lernzeit_planen 0 · 1.2.2_ki_kompetenznachweis_vorbereiten 0 · 1.3.1_konsum_verantworten_v42 5 · 2.1.1_informationen_hinterfragen 1 · 2.2.1_ausgrenzung_analysieren 0 · 2.2.1_meinungsfreiheit_reflektieren 0 · 2.3.1_anliegen_vertreten 0 · 2.4.1_haltung_zeigen 0 · 2.5.1_klimaveraenderung_diskutieren 0 · 3.1.1_konsum_verantworten_3j 7 · 3.2.1_ernaehrung_nachhaltig_gestalten 0 · 3.2.1_konsumfolgen_beurteilen 0 · 3.3.1_kaufvertrag_beurteilen 0 · 4.1.1_wohlbefinden_staerken 0 · 4.2.1_risiken_absichern 0 · 4.3.1_vielfalt_untersuchen 0 · 5.2.1_gesetze_veraendern 0 · 5.4.2_internationale_entscheide_wirken_4j 0
+Je Einheit: 1.1.1_ausbildung_kommunizieren 0 · 1.1.1_konflikt_kommunizieren 0 · 1.1.1_rechte_verstehen_nutzen 0 · 1.2.1_lernzeit_planen 0 · 1.2.2_ki_kompetenznachweis_vorbereiten 0 · 1.3.1_konsum_verantworten_v42 5 · 2.1.1_informationen_hinterfragen 1 · 2.2.1_ausgrenzung_analysieren 0 · 2.2.1_meinungsfreiheit_reflektieren 0 · 2.3.1_anliegen_vertreten 0 · 2.4.1_haltung_zeigen 0 · 2.5.1_klimaveraenderung_diskutieren 0 · 3.1.1_konsum_verantworten_3j 7 · 3.2.1_ernaehrung_nachhaltig_gestalten 0 · 3.2.1_konsumfolgen_beurteilen 0 · 3.3.1_kaufvertrag_beurteilen 0 · 4.1.1_wohlbefinden_staerken 0 · 4.2.1_risiken_absichern 0 · 4.3.1_vielfalt_untersuchen 0 · 5.2.1_gesetze_veraendern 0 · 5.4.2_internationale_entscheide_wirken 0
 
 ## Abgleich mit dem Audit (Stand 05.12.2026, 63 Warnungen)
 

@@ -1,11 +1,11 @@
 {
-  "id": "5.4.2_internationale_entscheide_wirken_4j_ki",
-  "set_ref": "5.4.2_internationale_entscheide_wirken_4j_set",
-  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
-  "kn_ref": "5.4.2_internationale_entscheide_wirken_4j_kn",
+  "id": "5.4.2_internationale_entscheide_wirken_ki",
+  "set_ref": "5.4.2_internationale_entscheide_wirken_set",
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_prinzip",
+  "kn_ref": "5.4.2_internationale_entscheide_wirken_kn",
   "anchored_situations": [
-    "5.4.2_internationale_entscheide_wirken_4j_hf_A",
-    "5.4.2_internationale_entscheide_wirken_4j_hf_B"
+    "5.4.2_internationale_entscheide_wirken_hf_A",
+    "5.4.2_internationale_entscheide_wirken_hf_B"
   ],
   "modul": "5.4",
   "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",

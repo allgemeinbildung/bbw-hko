@@ -8,9 +8,9 @@ lehrgang: "EFZ 4J"
 thema: "T5 — Mich im Staat orientieren"
 lebensbezug: "5.4"
 quellen_json:
-  - "5.4.2_internationale_entscheide_wirken_4j_ki.json"
-  - "5.4.2_internationale_entscheide_wirken_4j_lernprompt.json"
-  - "5.4.2_internationale_entscheide_wirken_4j_lernbegleiter.json"
+  - "5.4.2_internationale_entscheide_wirken_ki.json"
+  - "5.4.2_internationale_entscheide_wirken_lernprompt.json"
+  - "5.4.2_internationale_entscheide_wirken_lernbegleiter.json"
 ---
 
 # KI-Toolbox — Lies mich!

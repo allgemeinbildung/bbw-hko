@@ -1,8 +1,8 @@
 {
-  "id": "5.4.2_internationale_entscheide_wirken_4j_lernbegleiter",
-  "set_ref": "5.4.2_internationale_entscheide_wirken_4j_set",
-  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
-  "kn_ref": "5.4.2_internationale_entscheide_wirken_4j_kn",
+  "id": "5.4.2_internationale_entscheide_wirken_lernbegleiter",
+  "set_ref": "5.4.2_internationale_entscheide_wirken_set",
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_prinzip",
+  "kn_ref": "5.4.2_internationale_entscheide_wirken_kn",
   "lehrgang": "EFZ_4J",
   "version": "2.0.0",
   "erstellt_am": "2026-12-05",

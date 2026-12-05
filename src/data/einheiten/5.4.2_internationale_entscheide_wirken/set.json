@@ -1,5 +1,5 @@
 {
-  "id": "5.4.2_internationale_entscheide_wirken_4j_set",
+  "id": "5.4.2_internationale_entscheide_wirken_set",
   "modul": "5.4",
   "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",
   "einheit_titel": "Internationale Entscheide wirken",
@@ -7,11 +7,11 @@
   "thema": "T5",
   "version": "2.1.0",
   "status": "entwurf",
-  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
-  "kn_ref": "5.4.2_internationale_entscheide_wirken_4j_kn",
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_prinzip",
+  "kn_ref": "5.4.2_internationale_entscheide_wirken_kn",
   "herausforderungen": [
-    "5.4.2_internationale_entscheide_wirken_4j_hf_A",
-    "5.4.2_internationale_entscheide_wirken_4j_hf_B"
+    "5.4.2_internationale_entscheide_wirken_hf_A",
+    "5.4.2_internationale_entscheide_wirken_hf_B"
   ],
   "wochenplan": [
     {
@@ -38,12 +38,12 @@
   "konzept_progression": [
     {
       "position": 1,
-      "herausforderung": "5.4.2_internationale_entscheide_wirken_4j_hf_A",
+      "herausforderung": "5.4.2_internationale_entscheide_wirken_hf_A",
       "konzept": "Einen Entscheid im Ausland in einer Wirkungskette bis zur eigenen Arbeit verfolgen und den unsichersten Pfeil mit einer Bedingung prüfen"
     },
     {
       "position": 2,
-      "herausforderung": "5.4.2_internationale_entscheide_wirken_4j_hf_B",
+      "herausforderung": "5.4.2_internationale_entscheide_wirken_hf_B",
       "konzept": "Die Interessen der Beteiligten an einem Handelsentscheid vergleichen, Absicht und geltende Regel trennen und eine Empfehlung mit Einwand begründen"
     }
   ],

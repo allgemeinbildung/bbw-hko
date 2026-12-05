@@ -2128,14 +2128,14 @@
     "bundle_dateien": 26
   },
   {
-    "id": "5.4.2_internationale_entscheide_wirken_4j",
+    "id": "5.4.2_internationale_entscheide_wirken",
     "status": "entwurf",
     "entwurf_komponenten": [],
     "kompetenz_nr": "5.4.2",
     "abgedeckte_kompetenzen": [
       "5.4.2"
     ],
-    "slug": "internationale_entscheide_wirken_4j",
+    "slug": "internationale_entscheide_wirken",
     "titel": "Ich kann an einem Beispiel erklären, wie ein Entscheid im Ausland meinen Alltag und den Alltag anderer verändert, und eine mögliche Reaktion begründen.",
     "einheit_titel": "Internationale Entscheide wirken",
     "lehrgang": "EFZ_4J",
