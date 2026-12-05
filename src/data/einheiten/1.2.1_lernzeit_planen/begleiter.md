@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden sehen es nicht.
-> Sie erhalten Heft A und Heft B (je zwölf Seiten, jedes in der Spur ohne Medien oder mit Medien),
+> Sie erhalten Heft A und Heft B (je elf Seiten, jedes in der Spur ohne Medien oder mit Medien),
 > den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»**, nur für dich: eine mögliche Lösung zu jedem Feld, von den Leitfragen über Quellenfragen, Denkhilfe und Vertiefungen bis zum Produkt und zum Abschluss.
 > Hier findest du, **wie** du die Einheit führst: einen Zeitplan als Vorschlag, den Einsatz der Spuren, Hinweise zu jeder Heftseite,
@@ -40,8 +40,8 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Meine Woche planen – und umplanen, wenn sie kippt<!--/hko-->» | 1 | 3 | 12 Seiten | Grundsätze und Prioritäten klären, die Woche des Falls durchrechnen, den Umgang mit Änderungen belegen, Reserve festlegen, den Plan zu zweit besprechen und anpassen |
-| Heft B «<!--hko:hf_B.titel-->Vor dem Kompetenznachweis: lesen, verarbeiten, abfragen<!--/hko-->» | 2 | 3 | 12 Seiten | Lernstrategien klären, ein Lernziel setzen, einen Text in fünf Schritten lesen, den Einsatz eines KI-Werkzeugs entscheiden, sich abfragen lassen und jede Rückmeldung prüfen |
+| Heft A «<!--hko:hf_A.titel-->Meine Woche planen – und umplanen, wenn sie kippt<!--/hko-->» | 1 | 3 | 11 Seiten | Grundsätze und Prioritäten klären, die Woche des Falls durchrechnen, den Umgang mit Änderungen belegen, Reserve festlegen, den Plan zu zweit besprechen und anpassen |
+| Heft B «<!--hko:hf_B.titel-->Vor dem Kompetenznachweis: lesen, verarbeiten, abfragen<!--/hko-->» | 2 | 3 | 11 Seiten | Lernstrategien klären, ein Lernziel setzen, einen Text in fünf Schritten lesen, den Einsatz eines KI-Werkzeugs entscheiden, sich abfragen lassen und jede Rückmeldung prüfen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Drei Wochen bis zum Kursabschluss – wie lernen wir?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: einen Ablaufplan für drei Wochen erstellen, den Vorschlag in zwei Minuten frei erklären, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -144,20 +144,21 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
+Jedes Heft hat elf bedruckte Seiten; die zwölfte Seite des Bogens bleibt leer.
+
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und Ausgangslage klären. | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Eigenes Ziel für das Heft formulieren. | |
-| 3 | LF1 Verstehen | A: Regeln und ABC erklären. B: Lernstrategien und Wirkung erklären. | S. 2–3: 15–25 (20) |
-| 4 | LF2 Anwenden | A: Reserve rechnen und Lernstoff ordnen. B: Lernziel und Leseplan erstellen. | |
-| 5 | LF3 Analysieren, a) | Lehrmittel oder Artikel lesen und vier Funde mit Stellen notieren. | S. 4–5: 20–30 (25) |
-| 6 | LF3 Analysieren, b) und c) | Funde mit dem Fall vergleichen und einen Baustein fürs Produkt ableiten. | |
-| 7 | LF4 Beurteilen | Varianten abwägen. Ohne Medien mit Denkhilfe, mit Medien mit freiwilliger Vertiefung. | S. 6: 10–20 (15) |
-| 8 | Auftrag mit Beispiel | Schritte, Abgaben und das Produktbeispiel ansehen. | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | A: Plan und Gesprächsnotiz. B: Übe-Prompt, Protokoll und Lernstand. | |
-| 10 | Prüfen und überarbeiten | Rückmeldung und Kriterien nutzen. | |
-| 11 | Begriffsnetz und Glossar | Beziehungen beschriften und zwei Begriffe aus LF3 ergänzen. | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, Mitnahme und Abschluss-Checkliste ausfüllen. | |
+| 1 | Situation | Fall lesen und Ausgangslage klären, erste Antwort notieren, Produkt und Weg durch die Leitfragen ansehen. | S. 1: 5–15 (10) |
+| 2 | LF1 Verstehen | A: Regeln und ABC erklären. B: Lernstrategien und Wirkung erklären. | S. 2–3: 15–25 (20) |
+| 3 | LF2 Anwenden | A: Reserve rechnen und Lernstoff ordnen. B: Lernziel und Leseplan erstellen. | |
+| 4 | LF3 Analysieren, a) | Lehrmittel oder Artikel lesen und vier Funde mit Stellen notieren. | S. 4–5: 20–30 (25) |
+| 5 | LF3 Analysieren, b) und c) | Funde mit dem Fall vergleichen und einen Baustein fürs Produkt ableiten. | |
+| 6 | LF4 Beurteilen | Varianten abwägen. Ohne Medien mit Denkhilfe, mit Medien mit freiwilliger Vertiefung. | S. 6: 10–20 (15) |
+| 7 | Auftrag mit Beispiel | Schritte, Abgaben und das Produktbeispiel ansehen. | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | A: Plan und Gesprächsnotiz. B: Übe-Prompt, Protokoll und Lernstand. | |
+| 9 | Prüfen und überarbeiten | Rückmeldung und Kriterien nutzen. | |
+| 10 | Begriffsnetz und Glossar | Beziehungen beschriften und zwei Begriffe aus LF3 ergänzen. | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, Mitnahme und Abschluss-Checkliste ausfüllen. | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
@@ -173,7 +174,7 @@ Beide Hefte gibt es in beiden Spuren. Kern, Produkt und Kriterien sind gleich; d
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld, Persona, Zahlen | LF3: Lehrmittel-Abschnitt oder Artikel, Fragen und Lösung |
+| Situation, Leitfrage, Spannungsfeld, Zahlen, erste Antwort, Produkt und Weg (S. 1) | LF3: Lehrmittel-Abschnitt oder Artikel, Fragen und Lösung |
 | LF1 und LF2 mit Stützen und Lösungen | LF4: Pol-Typ, Text, Stützen, Lösung |
 | Produkt, Schritte, Abgaben, Feedback-Kriterien | Quellen und Vertiefungen (nur mit Medien) |
 | Karten für LF1, LF2 und Produkt | Karten für LF3 und LF4 |
@@ -202,7 +203,7 @@ In Heft A bleibt der Pol-Typ in beiden Spuren gleich: Der Richtwert des Lehrmitt
 
 ### Spur mit Medien
 
-- **LF3** arbeitet mit einem **Artikel**: Kurzeintrag auf S. 1, Quellenkarte und Auftrag auf S. 4. Belegt wird mit der Absatznummer.
+- **LF3** arbeitet mit einem **Artikel**: Quellenkarte mit QR-Code und Auftrag auf S. 4. Belegt wird mit der Absatznummer.
 - **LF4** bezieht die Quelle ein: In Heft A stützt ein Absatz aus LF3 den Entscheid; in Heft B steht das Lehrmittel dem gegenüber, was die Quelle über KI-Werkzeuge beim Lernen sagt. Aussagen über KI stehen nur in dieser Spur, an der Quelle belegt.
 - **S. 6:** Der Kasten «Vertiefung (freiwillig)» bietet je Heft zwei Karten — einen Text und ein Video, je mit Leitfrage und Antwortfeld.
 
@@ -287,9 +288,11 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen und rechnen nach: fünf Abende zu drei Stunden, davon vierzehn vergeben, vier fallen weg. Lass sie die fünf Aufgaben des Plans vom Sonntag herausschreiben; sie brauchen sie in LF2 und LF4. In der Spur mit Medien stehen der Kurzeintrag auf S. 1 und die Quellenkarte auf S. 4.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen und rechnen nach: fünf Abende zu drei Stunden, davon vierzehn vergeben, vier fallen weg. Lass sie die fünf Aufgaben des Plans vom Sonntag herausschreiben; sie brauchen sie in LF2 und LF4. In der Spur mit Medien steht die Quellenkarte auf S. 4.
 
-**S. 1–3 — Ziel, LF1 und LF2.** LF1 klärt drei Grundsätze, ABC und einen Vorteil digitaler Planung (Kap. 20.5, S. 442–443). LF2 rechnet neun Stunden verplant und sechs frei nach Richtwert, am Sonntag vierzehn und eine. Danach ordnen die Lernenden je ein Thema ihrer Berufskunde-Prüfung mit Grund nach A, B und C.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Wochenplan mit Anpassungsnotiz) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
+
+**S. 2–3 — LF1 und LF2 (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt drei Grundsätze, ABC und einen Vorteil digitaler Planung (Kap. 20.5, S. 442–443). LF2 rechnet neun Stunden verplant und sechs frei nach Richtwert, am Sonntag vierzehn und eine. Danach ordnen die Lernenden je ein Thema ihrer Berufskunde-Prüfung mit Grund nach A, B und C.
 
 > [!coaching] LF1 und LF2
 > Der Richtwert von rund 60 Prozent steht im Lehrmittel bei der **Tagesplanung**; das Heft überträgt ihn auf die Woche. Sag das, wenn jemand fragt, ob das «stimmt» — es ist ein Richtwert des Lehrmittels, kein Gesetz. Die häufigste Verwechslung ist Reserve und Freizeit: Der Abend mit den Freunden ist eine Aufgabe im Plan, keine Reserve. Deine Rückfrage: «Was davon könntest du am Mittwoch noch verschieben?» Was Dringlichkeit von Priorität unterscheidet, erklärt das Lehrmittel nicht; eine Antwort dazu ist eigene Überlegung.
@@ -447,9 +450,11 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen und halten fest, wie im Fall bisher gelesen wurde und was beim Abfragen fehlte. Lass sie die zwei Wege am Schluss der Situation in je einem Stichwort notieren — es sind die zwei Pole des Hefts. In der Spur mit Medien stehen der Kurzeintrag auf S. 1 und die Quellenkarte auf S. 4.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen und halten fest, wie im Fall bisher gelesen wurde und was beim Abfragen fehlte. Lass sie die zwei Wege am Schluss der Situation in je einem Stichwort notieren — es sind die zwei Pole des Hefts. In der Spur mit Medien steht die Quellenkarte auf S. 4.
 
-**S. 1–3 — Ziel, LF1 und LF2.** LF1 verlangt vier Lernstrategien aus Kap. 20.6, S. 444, je mit ihrer Wirkung: verteilt lernen, mehrere Eingangskanäle, nur Verstandenes lernen, gegenseitig abfragen. LF2 verlangt ein Lernziel, das die fünf SMART-Kriterien erfüllt (Kap. 20.3, S. 438), und ordnet die fünf Leseschritte aus Kap. 17.1, S. 380 den zehn Tagen zu.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Abfrageprotokoll mit Lernstand-Notiz) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
+
+**S. 2–3 — LF1 und LF2 (Block S. 2–3: 15–25 (20) Min.).** LF1 verlangt vier Lernstrategien aus Kap. 20.6, S. 444, je mit ihrer Wirkung: verteilt lernen, mehrere Eingangskanäle, nur Verstandenes lernen, gegenseitig abfragen. LF2 verlangt ein Lernziel, das die fünf SMART-Kriterien erfüllt (Kap. 20.3, S. 438), und ordnet die fünf Leseschritte aus Kap. 17.1, S. 380 den zehn Tagen zu.
 
 > [!coaching] LF1 und LF2
 > Bestehe in LF1 auf zwei Teilen je Strategie: was ich tue und was es bewirkt. «Nochmals durchlesen» ist keine der Strategien der Seite; sie nennt das Wiederholen in eigenen Worten. In LF2 ist ein Ziel erst eines, wenn es sich abfragen lässt — deine Rückfrage: «Woran merkst du am Abend davor, dass du es erreicht hast?» Das «A» in SMART steht im Lehrmittel für «anspruchsvoll», und das Lehrmittel führt die Kriterien bei Projektarbeiten ein; das Heft überträgt sie auf ein Lernziel. Von Kap. 20.6 ist nur S. 444 verwendet: S. 445 ist in der Kapiteldatei, mit der die Einheit erzeugt wurde, beschädigt; Tipps für die Prüfung selbst sind darum nicht Stoff des Hefts.
