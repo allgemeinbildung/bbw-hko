@@ -1,16 +1,20 @@
 {
   "id": "5.4.2_internationale_entscheide_wirken_4j_hf_B",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "5.4",
-  "modul_titel": "Ich werde mit Nachrichten über Krisen und Konflikte konfrontiert, die auch die Schweiz und mich betreffen.",
+  "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",
   "lehrgang": "EFZ_4J",
   "buchstabe": "B",
   "sit_farbe": "#1A5276",
   "sit_farbe_light": "#D6EAF8",
   "sit_farbe_mid": "#2E86C1",
-  "titel": "Zwei Mitarbeitende, zwei Rechnungen",
-  "wissensknoten": [
-    "interessenverbaende_lobby"
-  ],
+  "titel": "Wem hilft ein Handelsentscheid?",
+  "herausforderung": {
+    "buchstabe": "B",
+    "label": "Interessen abwägen und Empfehlung begründen"
+  },
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
   "nrlp": {
     "nr": "5.4.2",
     "nr_primary": [
@@ -22,12 +26,12 @@
     ],
     "gesellschaft": [
       {
-        "aspekt": "Politik",
-        "iteration": "R2"
-      },
-      {
         "aspekt": "Wirtschaft",
         "iteration": "R4"
+      },
+      {
+        "aspekt": "Politik",
+        "iteration": "R2"
       }
     ],
     "sprachmodi": [
@@ -37,9 +41,9 @@
       "SM4"
     ],
     "sk": [
-      6,
       11,
-      12
+      5,
+      6
     ],
     "kompetenz_id": "5.4.2",
     "lebensbezug_id": "5.4",
@@ -51,561 +55,984 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 3. Lehrjahr und arbeite in meinem Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe. Seit gestern geht eine Meldung aus Brüssel um: Weil ein Abkommen nicht aktualisiert wurde, sollen Schweizer Zulassungen im Nachbarmarkt ab nächstem Jahr nicht mehr automatisch gelten. In der Pause streiten zwei Mitarbeitende darüber. Die eine sagt, ohne die Regeln des grossen Nachbarmarkts verlieren wir unsere Kundschaft; der andere sagt, wir übernähmen laufend Vorschriften, die bei uns niemand beschlossen habe. Ich weiss aus dem ABU, dass 55 Prozent unserer Exporte in die EU gehen und 71 Prozent unserer Importe von dort kommen — beide haben also etwas für sich. Am Abend sehe ich zum selben Entscheid drei Videos, und in jedem ist jemand anderes schuld. Mir wird klar: Hier steht nicht eine Wahrheit gegen eine Lüge, sondern Interesse gegen Interesse — und ich weiss noch nicht, wessen Rechnung ich am Ende mitbezahle.",
-  "zahlen_tabelle": [
-    {
-      "label": "Anteil der Schweizer Exporte in die EU (Kap. 11.2, S. 276)",
-      "wert": "55 %"
-    },
-    {
-      "label": "Anteil der Schweizer Importe aus der EU (Kap. 11.2, S. 276)",
-      "wert": "71 %"
-    },
-    {
-      "label": "Handelsvolumen Schweiz – EU inklusive Dienstleistungen (Kap. 11.2, S. 276)",
-      "wert": "rund CHF 1 Mrd. pro Tag"
-    },
-    {
-      "label": "Mitgliedstaaten der EU (Kap. 11.1, S. 258-259)",
-      "wert": "27 Staaten, knapp 450 Mio. Einwohnerinnen und Einwohner"
-    },
-    {
-      "label": "Umsatzanteil des eigenen Betriebs mit Kundschaft im EU-Raum",
-      "wert": "Platzhalter — im Betrieb erfragen"
-    }
-  ],
-  "leitfrage": "Wer will beim Marktzugang was — und wer trägt am Schluss die Kosten?",
-  "leitfragen_intro": "Die vier Leitfragen bauen aufeinander auf und liefern je einen Baustein: LF1 die Akteure und ihre Mittel, LF2 die Ausgangslage des Statements, LF3 die Interessen und den Zielkonflikt, LF4 den Hauptteil. Ohne die verbindliche Ebene aus LF2 ergibt der Zielkonflikt aus LF3 keinen Sinn. Bearbeiten Sie die vier Leitfragen schriftlich mit dem Lehrmittel Kap. 6.6, 11.1 und 16.2 als Grundlage.",
-  "auftakt_typ": "pfad",
-  "leitfragen": [
-    {
-      "nr": 1,
-      "bloom": "Verstehen",
-      "knoten_ref": "Kap. 6.6 | S. 177-179",
-      "liefert": "Akteursliste und Spalte «Mittel» der Akteurskarte",
-      "text": "Erklären Sie, was Verbände, Gewerkschaften und NGO sind und wie sie politische Entscheide beeinflussen — nennen Sie mindestens drei Wege. Bestimmen Sie daraus die vier bis fünf Akteure Ihrer Akteurskarte.",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Ordnen Sie zuerst die drei Begriffe einzeln, bevor Sie die Wege des Einflusses suchen.",
-          "Zählen Sie drei Wege ab und bestimmen Sie erst dann die vier bis fünf Akteure."
-        ],
-        "satzanfaenge": [
-          "Ein Verband ist …",
-          "Diese Gruppen beeinflussen Entscheide, indem sie …",
-          "Auf meine Akteurskarte gehören …"
-        ],
-        "produkt": "Die Wege werden zur Spalte «Mittel», die bestimmten Akteure zur ersten Spalte der Akteurskarte."
-      },
-      "loesung": {
-        "kern": "Verbände, Gewerkschaften, NGO und Einfluss",
-        "zeilen": [
-          {
-            "label": "Verbände",
-            "text": "Zweckvereinigungen, die die Interessen ihrer Mitglieder vertreten — nach Wirtschaftszweig oder nach Personengruppe.",
-            "quelle": "Kap. 6.6, S. 177"
-          },
-          {
-            "label": "Gewerkschaften",
-            "text": "Arbeitnehmerverbände, die die Interessen der Angestellten vertreten, z. B. der Schweizerische Gewerkschaftsbund oder Unia.",
-            "quelle": "Kap. 6.6, S. 177"
-          },
-          {
-            "label": "NGO",
-            "text": "Nichtregierungsorganisationen wie Amnesty International, WWF oder Greenpeace, die sich für Werte wie Menschenrechte oder Umweltschutz einsetzen.",
-            "quelle": "Kap. 6.6, S. 178-179"
-          },
-          {
-            "label": "Drei Wege",
-            "text": "Stellungnahme in der Vernehmlassung, Mitarbeit als Experten in Kommissionen, Lobbying bei den Räten — dazu Initiativen, Referenden und Abstimmungsparolen.",
-            "quelle": "Kap. 6.6, S. 179"
-          },
-          {
-            "label": "Akteure der Karte",
-            "text": "Vier bis fünf: die internationale Ebene mit ihren Organen, der Bundesrat, der die Beziehungen bilateral regelt, ein Arbeitgeberverband wie Swissmem oder economiesuisse, eine Gewerkschaft wie Unia oder der Schweizerische Gewerkschaftsbund, dazu das Stimmvolk, das die sieben Verträge angenommen hat.",
-            "quelle": "Kap. 6.6, S. 177; Kap. 11.1, S. 262 und S. 267"
-          }
-        ]
-      }
-    },
-    {
-      "nr": 2,
-      "bloom": "Anwenden",
-      "knoten_ref": "Kap. 11.1 | S. 262-263",
-      "liefert": "die Ausgangslage des Statements",
-      "text": "Ordnen Sie den Entscheid der richtigen Ebene zu: Welches Organ entscheidet, und was bedeutet es für einen Betrieb wie meinen, dass seine Beschlüsse in allen Mitgliedstaaten verbindlich sind? Fassen Sie beides in einem sprechfertigen Satz als Ausgangslage zusammen.",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Klären Sie zuerst, wer entscheidet, dann erst, was das für den Betrieb bedeutet.",
-          "Prüfen Sie, ob Sie das Parlament mit einem Landesparlament verwechseln."
-        ],
-        "satzanfaenge": [
-          "Zuständig ist …",
-          "Für meinen Betrieb bedeutet das, dass …",
-          "Ausgangslage: Der Entscheid fällt …"
-        ],
-        "produkt": "Dieser Satz eröffnet Ihr Statement als Ausgangslage; die geklärte Ebene trägt zugleich LF3."
-      },
-      "loesung": {
-        "kern": "Wer entscheidet, und wen bindet es",
-        "zeilen": [
-          {
-            "label": "Zuständiges Organ",
-            "text": "Der Rat der EU (Ministerrat) und das Europäische Parlament erlassen gemeinsam Gesetze, Verordnungen und Richtlinien — beide bilden die Legislative.",
-            "quelle": "Kap. 11.1, S. 262-263"
-          },
-          {
-            "label": "Supranational",
-            "text": "Die EU-Staaten treten Zuständigkeiten an die EU-Organe ab; deren Beschlüsse gelten dann automatisch für alle Mitgliedstaaten.",
-            "quelle": "Kap. 11.1, S. 262"
-          },
-          {
-            "label": "Für meinen Betrieb",
-            "text": "Ein Beschluss gilt in allen 27 Mitgliedstaaten gleich — ich kann mich nicht auf ein einzelnes, günstigeres Land berufen, wenn ich dorthin exportiere."
-          },
-          {
-            "label": "Häufiger Fehler",
-            "text": "Das Europäische Parlament mit einem Landesparlament verwechseln — es hat weniger Macht, weil es Gesetze nur zusammen mit dem Ministerrat beschliesst.",
-            "quelle": "Kap. 11.1, S. 263"
-          },
-          {
-            "label": "Muster-Ausgangslage",
-            "text": "«Über diesen Punkt entscheiden der Rat der EU und das Europäische Parlament gemeinsam, und ihr Beschluss ist für alle 27 Mitgliedstaaten verbindlich — auch für den Markt, in den unser Betrieb liefert.»",
-            "quelle": "Kap. 11.1, S. 262"
-          }
-        ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Analysieren",
-      "knoten_ref": "Kap. 11.1 | S. 267-269",
-      "liefert": "die Interessen- und Zielkonflikt-Einträge",
-      "text": "Tragen Sie für vier bis fünf Akteure je ein Interesse zusammen. Stellen Sie danach zwei Interessen gegenüber, die sich widersprechen, und benennen Sie begründet, wer bei welcher Lösung die Kosten trägt.",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Schreiben Sie pro Akteur nur ein Interesse auf und belegen Sie es mit Kapitel und Seite.",
-          "Formulieren Sie den Zielkonflikt zuerst als Satz «X will …, Y will …»."
-        ],
-        "satzanfaenge": [
-          "«Für … steht auf dem Spiel, dass …»",
-          "«Diese beiden Interessen stossen zusammen, weil …»"
-        ],
-        "produkt": "Die Interessen und der Zielkonflikt fliessen direkt in die entsprechenden Einträge der Akteurskarte ein."
-      },
-      "loesung": {
-        "kern": "Interessen, Zielkonflikt, Kostenträger",
-        "zeilen": [
-          {
-            "label": "Analysekriterium",
-            "text": "Pro Akteur zählt nur ein Interesse, belegt mit Kapitel und Seite — Bund, Wirtschaftsverbände, Gewerkschaften und Bevölkerung vertreten unterschiedliche Interessen.",
-            "quelle": "Kap. 11.1, S. 267-269"
-          },
-          {
-            "label": "Zielkonflikt",
-            "text": "Wirtschaftsverbände wollen die gegenseitige Anerkennung von Prüfungen ohne doppeltes Verfahren, Gewerkschaften wollen die flankierenden Massnahmen gegen Dumpinglöhne behalten.",
-            "quelle": "Kap. 11.1, S. 267"
-          },
-          {
-            "label": "Wer zahlt",
-            "text": "Fällt der Marktzugang weg, zahlen Exportbetriebe mit doppelten Prüfverfahren; fehlen die flankierenden Massnahmen, zahlen die Arbeitnehmenden mit Lohndruck."
-          },
-          {
-            "label": "Schwach vs. stark",
-            "text": "Schwach: nur ein Interesse behaupten. Stark: das Interesse mit einer Lehrmittelstelle belegen und sagen, wer bei welcher Lösung zahlt."
-          }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 16.2 | S. 368",
-      "liefert": "der Hauptteil des Statements (3B-Schema)",
-      "text": "Formulieren Sie den Hauptteil Ihres Statements sprechfertig: zwei Sätze aus der Sicht eines einzigen Akteurs — eine Behauptung, eine Begründung und ein Beleg.",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Wählen Sie einen einzigen Akteur und bleiben Sie konsequent in dessen Perspektive.",
-          "Bauen Sie die zwei Sätze streng nach Behauptung, Begründung, Beleg auf."
-        ],
-        "satzanfaenge": [
-          "«Ich bin der Ansicht, dass …»",
-          "«Das begründe ich damit, dass …»"
-        ],
-        "produkt": "Diese zwei Sätze bilden wörtlich den Hauptteil des gesprochenen Statements im 3B-Schema."
-      },
-      "loesung": {
-        "kern": "Hauptteil im 3B-Schema, eine Sicht",
-        "zeilen": [
-          {
-            "label": "Behauptung",
-            "text": "«Ich bin der Ansicht, dass die technische Anerkennung unserer Prüfungen für unseren Betrieb entscheidend ist.»"
-          },
-          {
-            "label": "Begründung",
-            "text": "«Ohne gegenseitige Anerkennung bräuchten unsere Bauteile eine zweite Prüfung im EU-Markt — das kostet Zeit und Geld.»",
-            "quelle": "Kap. 11.1, S. 267"
-          },
-          {
-            "label": "Beleg",
-            "text": "«Diese technischen Handelshemmnisse sind Teil der sieben Verträge der Bilateralen I.»",
-            "quelle": "Kap. 11.1, S. 267"
-          },
-          {
-            "label": "Massstab",
-            "text": "Der Hauptteil eines Statements schildert den Sachverhalt und begründet die zentrale Aussage — keine Einleitung, kein Schluss.",
-            "quelle": "Kap. 16.2, S. 368"
-          }
-        ]
-      }
-    }
-  ],
-  "mindmap_zentrum": "Wer will was beim Marktzugang",
-  "mindmap_aeste": [
-    {
-      "titel": "Die Akteure",
-      "punkte": [
-        "Staatenverbund mit seinen Organen: Rat, Kommission, Parlament",
-        "Bundesrat als Verhandlungsführung der Schweiz",
-        "Wirtschaftsverbände wie Swissmem oder economiesuisse",
-        "Gewerkschaften und die Belegschaft im Betrieb"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Ihre Interessen",
-      "punkte": [
-        "Zugang zum Binnenmarkt sichern",
-        "Gleiche Regeln für alle Anbietenden durchsetzen",
-        "Löhne und Arbeitsbedingungen schützen",
-        "Politisch selber bestimmen können"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Wer die Kosten trägt",
-      "punkte": [
-        "Betriebe über Anpassung an technische Vorschriften",
-        "Arbeitnehmende über Lohndruck ohne flankierende Massnahmen",
-        "Der Staat über abgegebene Entscheidungsmacht",
-        "Kundschaft und Bevölkerung über Preise und Auswahl"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Wege des Einflusses",
-      "punkte": [
-        "Stellungnahme in der Vernehmlassung",
-        "Lobbyarbeit im Parlament",
-        "Initiative, Referendum und Abstimmungsparolen",
-        "Öffentlichkeitsarbeit und Medien"
-      ],
-      "optional": true
-    }
-  ],
-  "handlungsprodukt": {
-    "format": "Gesprochenes Statement zur Interessenlage",
-    "titel": "Wer will was — und wer zahlt",
-    "format_detail": "Statement von 90 bis 120 Sekunden, gehalten an einer selbst erstellten Akteurskarte mit vier bis fünf Akteuren auf A3 oder als Folie.",
-    "beschreibung": "Ich erstelle eine Akteurskarte zu einem Entscheid über den Marktzugang und halte dazu ein Statement, in dem ich benenne, welche Interessen zusammenstossen und wer die Kosten trägt.",
-    "schritte": [
-      {
-        "label": "Akteure bestimmen",
-        "hint": "Übertragen Sie die vier bis fünf Akteure, die Sie in LF1 bestimmt haben: internationale Ebene, Bund, Wirtschaftsverband, Gewerkschaft, betroffene Bevölkerung."
-      },
-      {
-        "label": "Interessen zuordnen",
-        "hint": "Pro Akteur ein Satz: Was will dieser Akteur erreichen? Belegen Sie mit einer Stelle aus Kap. 6.6 oder Kap. 11.1."
-      },
-      {
-        "label": "Mittel eintragen",
-        "hint": "Pro Akteur ein Stichwort: Womit setzt er sein Interesse durch — Verhandlung, Vernehmlassung, Lobby, Abstimmung, Kaufentscheid?"
-      },
-      {
-        "label": "Zielkonflikt markieren",
-        "hint": "Ziehen Sie eine Linie zwischen den zwei Interessen, die sich widersprechen, und schreiben Sie daneben, wer bei welcher Lösung bezahlt."
-      },
-      {
-        "label": "Statement halten",
-        "hint": "Sprechen Sie 90 bis 120 Sekunden entlang der Struktur: Ausgangslage (Satz aus LF2) – Akteure und Interessen – Zielkonflikt mit Ihrem Hauptteil aus LF4 – wer zahlt – Schlusssatz. Nutzen Sie das 3B-Schema für jedes Argument."
-      }
-    ],
-    "schreib_label": "AKTEURSKARTE HIER ERARBEITEN",
-    "schreib_note": "-> wissen/interessenverbaende_lobby",
-    "abgaben": [
-      "Akteurskarte (4 bis 5 Akteure, je Interesse, Mittel und getragene Kosten)",
-      "Statement von 90 bis 120 Sekunden"
-    ],
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Für … steht auf dem Spiel, dass …»",
-        "«Dieser Akteur setzt sein Interesse durch, indem …»",
-        "«Diese beiden Interessen stossen zusammen, weil …»",
-        "«Wenn sich … durchsetzt, bezahlt … — und zwar mit …»"
-      ],
-      "strategien": [
-        "Pro Akteur nur ein Interesse aufschreiben. Wer zwei nennt, hat zwei Akteure zusammengezogen.",
-        "Jedes Interesse mit Kapitel und Seite belegen, bevor Sie es auf die Karte schreiben.",
-        "Den Zielkonflikt zuerst als Satz «X will …, Y will …» aufschreiben, dann erst sprechen.",
-        "Das Statement einmal laut halten und die Zeit stoppen."
-      ],
-      "struktur": [
-        "Ausgangslage (Satz aus LF2) – Akteure und Interessen – Zielkonflikt – Wer zahlt – Schlusssatz",
-        "Den Hauptteil im 3B-Schema liefert LF4; er trägt die Begründung im Zielkonflikt."
-      ]
-    },
-    "musterloesung": {
-      "hinweis": "Stufe 3–4. Exemplarisch ist, dass beide Interessen als legitim dargestellt werden: die Musterlösung benennt den Zielkonflikt und die Kostenträger, ohne eine Seite zur richtigen zu erklären.",
-      "abschnitte": [
-        {
-          "titel": "Ausgangslage",
-          "zeilen": [
-            {
-              "label": "Einstieg",
-              "text": "Es geht um den Zugang zu einem grossen Markt, in den 55 Prozent unserer Exporte gehen und aus dem 71 Prozent unserer Importe stammen. Das Handelsvolumen zwischen der Schweiz und der EU beträgt inklusive Dienstleistungen rund eine Milliarde Franken pro Tag. Wer diesen Zugang verliert, verliert nicht ein Detail, sondern die Grundlage vieler Aufträge.",
-              "quelle": "Kap. 11.2, S. 276"
-            }
-          ]
-        },
-        {
-          "titel": "Akteure und Interessen",
-          "zeilen": [
-            {
-              "label": "Karte",
-              "text": "Der Staatenverbund will einheitliche, für alle Mitgliedstaaten verbindliche Regeln; seine Organe erlassen Gesetze, Verordnungen und Richtlinien, an die sich alle halten müssen. Der Bundesrat will den Marktzugang sichern, ohne zu viel Entscheidungsmacht abzugeben — deshalb der bilaterale Weg. Die Wirtschaftsverbände wollen, dass unsere Prüfungen drüben anerkannt werden, damit kein zweites Verfahren nötig ist. Die Gewerkschaften wollen die flankierenden Massnahmen behalten, die Dumpinglöhne verhindern sollen.",
-              "quelle": "Kap. 11.1, S. 262 und S. 267"
-            }
-          ]
-        },
-        {
-          "titel": "Zielkonflikt und Kosten",
-          "zeilen": [
-            {
-              "label": "Kern",
-              "text": "Der Zielkonflikt läuft zwischen «Regeln übernehmen» und «selber bestimmen». Übernehmen wir die Regeln, bezahlt der Staat mit abgegebener Entscheidungsmacht und die Betriebe mit dem Aufwand der Anpassung — dafür bleibt der Markt offen. Übernehmen wir sie nicht, bezahlen die Exportbetriebe mit doppelten Zulassungsverfahren und verlorenen Aufträgen, und am Schluss die Belegschaft mit weniger Arbeit. Die Verbände wirken auf beide Seiten ein: über die Vernehmlassung, über Kommissionen und über Lobbyarbeit im Parlament.",
-              "quelle": "Kap. 6.6, S. 179"
-            }
-          ]
-        },
-        {
-          "titel": "Schlusssatz",
-          "zeilen": [
-            {
-              "label": "Schluss",
-              "text": "Beide Berufsbildenden in unserer Pause haben recht — sie sprechen bloss aus verschiedenen Interessen. Deshalb frage ich bei der nächsten solchen Meldung zuerst: Wer sagt das, was will diese Person erreichen, und wer bezahlt, wenn sie sich durchsetzt.",
-              "quelle": "Kap. 6.6, S. 179"
-            }
-          ]
-        }
-      ]
-    }
-  },
-  "methoden": [
-    {
-      "ref": "lm-17-3-3b-schema",
-      "fuer": "für jedes einzelne Argument im Statement",
-      "tun": "Bauen Sie jedes Argument in drei Schritten: Behauptung, Begründung, Beleg aus dem Lehrmittel."
-    },
-    {
-      "ref": "lm-16-2-statement",
-      "fuer": "für den Aufbau der 90 bis 120 Sekunden",
-      "tun": "Einleitung mit der Ausgangslage aus LF2, Hauptteil mit dem Zielkonflikt, Schluss mit der Frage, wer bezahlt."
-    },
-    {
-      "ref": "hko-akteurskarte",
-      "fuer": "für die Karte mit vier bis fünf Akteuren"
-    },
-    {
-      "ref": "hko-sprechspur",
-      "fuer": "für das gesprochene Statement"
-    }
-  ],
-  "reflexion_fragen": [
-    {
-      "nr": "R1",
-      "text": "Welches Interesse habe ich beim ersten Lesen übersehen — und weshalb ist es mir zuerst nicht aufgefallen?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R2",
-      "text": "Welcher Akteur ist meiner eigenen Lage am nächsten, und deckt sich sein Interesse wirklich mit meinem?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Woran erkenne ich künftig in einem Video oder Beitrag, aus welchem Interesse heraus jemand spricht?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle vier Leitfragen sind schriftlich beantwortet.",
-        "LF1 nennt mindestens drei Wege des Einflusses aus Kap. 6.6 und bestimmt vier bis fünf Akteure.",
-        "LF2 erklärt, was ein verbindlicher Beschluss für einen Schweizer Betrieb bedeutet, und endet mit einem Satz Ausgangslage.",
-        "LF3 nennt pro Akteur ein belegtes Interesse und stellt zwei sich widersprechende Interessen einander gegenüber.",
-        "LF4 enthält Behauptung, Begründung und Beleg in sprechfertiger Form."
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Alle drei Pflicht-Äste sind befüllt.",
-        "Zu jedem Akteur im Ast «Die Akteure» steht im Ast «Ihre Interessen» ein passender Eintrag.",
-        "Mindestens eine Verbindung markiert zwei Interessen, die sich widersprechen."
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Die Akteurskarte enthält 4 bis 5 Akteure mit Interesse, Mittel und getragenen Kosten.",
-        "Mindestens zwei Interessen sind mit Kapitel und Seite belegt.",
-        "Das Statement dauert 90 bis 120 Sekunden und benennt den Zielkonflikt ausdrücklich.",
-        "Beide Seiten des Zielkonflikts bleiben als begründbar stehen."
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle drei Reflexionsfragen sind beantwortet.",
-        "R2 prüft die eigene Lage, statt nur einen Akteur zu wiederholen."
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Herausforderung lesen, LF1-LF2, Mindmap",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Akteurskarte erstellen, Statement halten",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v3",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
-  "herausforderung": {
-    "buchstabe": "B",
-    "label": "Denselben Entscheid aus der Sicht mehrerer Akteure lesen und benennen, wessen Interesse sich durchsetzt und wer die Kosten trägt"
-  },
+  "situation_text": "Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.",
+  "zahlen_tabelle": [],
+  "leitfrage": "Welche Änderung würde ich beim Einkauf begrüssen, und wessen Interesse nehme ich damit weniger stark auf?",
   "mehrdeutigkeit": {
     "explizit": true,
-    "trade_off": "Regeln übernehmen vs. selber bestimmen",
-    "hint": "Beide Positionen sind vertretbar. Wer die Regeln übernimmt, sichert den Marktzugang, gibt aber Entscheidungsmacht ab. Wer selber bestimmt, behält die Macht, riskiert aber doppelte Verfahren und verlorene Aufträge. Bewertet wird, ob Sie beide Interessen sauber belegen — nicht, für welches Sie sich erwärmen."
-  },
-  "dekontextualisierung": {
-    "frage": "Bei welchem anderen Entscheid könnte ich dieselbe Akteurskarte zeichnen — und welche Akteure kämen dort neu dazu?",
-    "ziel": "Die Lernenden lösen die Einsicht vom Marktzugang ab: Hinter einem Entscheid stehen Interessen, und wer sie benennt, erkennt auch, wer die Kosten trägt."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R2 (Politik) · R4 (Wirtschaft)",
-    "r2_voraussicht": "T7 Schlussarbeit — Interessen und Quellen einer eigenen Fragestellung offenlegen und mündlich vertreten.",
-    "r3_voraussicht": "T8.2 — berufliche Zukunft planen: wirtschaftliche Rahmenbedingungen der eigenen Branche einordnen."
+    "trade_off": "Zugang zum Markt vs. Schutz vor Konkurrenz",
+    "hint": "Mehr importierte Sorten bringen Auswahl. Die Mosterei braucht verlässliche Bestellungen. Beide Interessen sind berechtigt. Wen belastet Ihre Empfehlung?"
   },
   "quellen_anker": [
     {
       "ref": "Kap. 6.6",
-      "titel": "Interessengruppen — Verbände, Gewerkschaften, NGO, politischer Einfluss und Lobby",
-      "seiten": "Seite 177-179",
-      "unterueberschrift": "Verbände / Funktion der Verbände in der Politik",
+      "titel": "Interessengruppen",
+      "unterueberschrift": "Interessen und Verbände",
+      "seiten": "Seite 172, 177-179",
       "fuer_leitfrage": [
-        1
+        1,
+        4
       ]
     },
     {
       "ref": "Kap. 11.1",
-      "titel": "Schweiz – EU — Supranationalität, Organe und verbindliche Beschlüsse",
-      "seiten": "Seite 262-263",
-      "unterueberschrift": "Aufbau und Funktionsweise der Europäischen Union",
+      "titel": "Schweiz – EU",
+      "unterueberschrift": "Bilaterale Verträge",
+      "seiten": "Seite 267-268",
       "fuer_leitfrage": [
         2
       ]
     },
     {
-      "ref": "Kap. 11.1",
-      "titel": "Schweiz – EU — bilaterale Verträge I und II, technische Handelshemmnisse, flankierende Massnahmen",
-      "seiten": "Seite 267-269",
-      "unterueberschrift": "Bilaterale Verträge",
-      "fuer_leitfrage": [
-        3
-      ]
-    },
-    {
       "ref": "Kap. 16.2",
-      "titel": "Statement — Aufbau in drei Zügen",
+      "titel": "Statement",
+      "unterueberschrift": "Aufbau",
       "seiten": "Seite 368",
-      "unterueberschrift": "Aufbau eines Statements",
       "fuer_leitfrage": [
         4
       ]
     }
   ],
-  "lernfortschritt": {
-    "kriterien": [
+  "leitfragen_intro": "Sie bauen Ihre Empfehlung Schritt für Schritt auf: LF1 klärt Beteiligte und Interessen, LF2 trennt Absicht und geltende Regel, LF3 liefert einen Vergleich mit Beleg, LF4 wägt zwei Wege ab.",
+  "auftakt_typ": "pfad",
+  "leitfragen": [
+    {
+      "nr": 1,
+      "bloom": "Verstehen",
+      "knoten_ref": "Kap. 6.6 | S. 172, 177",
+      "text": "Erklären Sie mit Kap. 6.6, was ein Interesse ist und wie Verbände Interessen vertreten. Wer entscheidet im Fall auf S. 1, wer ist betroffen, und was will jede Seite?",
+      "liefert": "Beteiligte und ihre Interessen",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Lesen Sie Kap. 6.6 S. 172 und S. 177 und notieren Sie die Seite zu jedem Begriff.",
+          "Trennen Sie: Wer entscheidet? Wer spürt die Folgen?"
+        ],
+        "satzanfaenge": [
+          "«Ein Interesse ist …, zum Beispiel …»",
+          "«Über … entscheidet …; betroffen ist …»"
+        ],
+        "produkt": "Die Beteiligten stehen oben auf Ihrer Stichwortkarte."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Lea",
+            "text": "Ein Verband spricht für viele Mitglieder mit ähnlichen Anliegen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Verbände sind Zweckvereinigungen, die die Interessen ihrer Mitglieder vertreten (Kap. 6.6, S. 177)."
+            }
+          },
+          {
+            "wer": "Kenan",
+            "text": "Wer von einem Entscheid betroffen ist, entscheidet auch mit.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Betroffen sein heisst nicht entscheiden: Im Fall entscheiden die Regierungen über Abgaben und der Laden übers Sortiment (Fallangabe S. 1)."
+            }
+          }
+        ]
+      },
+      "loesung": {
+        "kern": "Interesse, Verbände, Beteiligte im Fall",
+        "zeilen": [
+          {
+            "label": "Interesse",
+            "text": "Was einer Gruppe wichtig ist. Gruppen versuchen, Entscheide nach ihren Interessen und Werten zu gestalten.",
+            "quelle": "Kap. 6.6, S. 172"
+          },
+          {
+            "label": "Verbände",
+            "text": "Zweckvereinigungen, die die Interessen ihrer Mitglieder vertreten, etwa von Gewerbe, Landwirtschaft oder Konsumenten.",
+            "quelle": "Kap. 6.6, S. 177"
+          },
+          {
+            "label": "Wer entscheidet",
+            "text": "Die zwei Regierungen über die Abgaben, der Laden über sein Sortiment.",
+            "quelle": "Fallangabe S. 1"
+          },
+          {
+            "label": "Wer will was",
+            "text": "Kundschaft: Auswahl und tragbare Preise. Mosterei: sichere Nachfrage und Planung. Laden: ein Angebot, das sich verkauft (Fallüberlegung).",
+            "quelle": "Fallangabe S. 1"
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "Interesse mit Beispiel erklärt",
+        "Entscheidende und Betroffene getrennt",
+        "Je ein Anliegen jeder Seite"
+      ]
+    },
+    {
+      "nr": 2,
+      "bloom": "Anwenden",
+      "knoten_ref": "Kap. 11.1 | S. 267-268 · Kap. 6.6 | S. 177 · eigener Fall",
+      "text": "Lesen Sie die zwei Meldungen auf S. 1. Welche ist eine Absichtserklärung, welche eine geltende Regel? Was gilt damit heute für Apfelsaft aus der Region, und wem nützt es, wenn er planen kann?",
+      "liefert": "Absicht und geltende Regel unterschieden",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "Suchen Sie in jeder Meldung: Welche Ware? Ab wann? Wer muss sich daran halten?",
+          "Kap. 11.1 S. 267 zeigt, was ein Abkommen konkret regelt."
+        ],
+        "satzanfaenge": [
+          "«Meldung … ist eine Absicht, weil …»",
+          "«Für Apfelsaft gilt heute …»"
+        ],
+        "produkt": "Was schon gilt und was offen ist, kommt auf Ihre Stichwortkarte."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Ronja",
+            "text": "Eine Regel nennt meist, für welche Ware und ab wann sie gilt.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "So regeln Abkommen konkrete Dinge, etwa dass ein Gut nach einer Zulassungsprüfung keine zweite braucht (Kap. 11.1, S. 267)."
+            }
+          },
+          {
+            "wer": "Mattia",
+            "text": "Was zwei Regierungen erklären, gilt sofort für alle Säfte.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Meldung 1 ist eine Absicht ohne Termin. Gültig ist nur Meldung 2, und die betrifft Orangensaft (Fallangabe S. 1)."
+            }
+          }
+        ]
+      },
+      "loesung": {
+        "kern": "Absichtserklärung und geltende Regel am Fall",
+        "zeilen": [
+          {
+            "label": "Erwartet",
+            "text": "Meldung 1 ist eine Absichtserklärung: Die Regierungen wollen senken, Termin offen. Meldung 2 ist eine geltende Regel: Ware (Orangensaft), Frist (bis Ende Jahr). Für Apfelsaft gilt heute noch nichts Neues (Fallangabe)."
+          },
+          {
+            "label": "Gutes Zeichen",
+            "text": "Verbindet mit Kap. 11.1, S. 267: Ein Abkommen regelt etwas Bestimmtes; eine Erklärung allein ändert im Laden noch keinen Preis (Deutung)."
+          },
+          {
+            "label": "Wem nützt Planung",
+            "text": "Der Mosterei (Menge, Ernte), dem Laden (Bestellung) und der Kundschaft (verlässliches Angebot) (Fallüberlegung)."
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Die Ankündigung wird als geltende Regel gelesen, oder Meldung 2 wird auf alle Säfte ausgedehnt."
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "Beide Meldungen zugeordnet",
+        "Für Apfelsaft geklärt, was heute gilt"
+      ]
+    }
+  ],
+  "handlungsprodukt": {
+    "format": "Mündliches Empfehlungsstatement von etwa 90 Sekunden an die Filialleitung mit Stichwortkarte (zwei Interessen, je eine Folge, Empfehlung, Bedingung)",
+    "titel": "Meine Empfehlung: Stichwortkarte",
+    "format_detail": "Sie geben der Filialleiterin in etwa 90 Sekunden frei eine Empfehlung zum Saftsortiment. Auf S. 9 steht Ihre Stichwortkarte: oben die Beteiligten, darunter zwei Interessen mit je einer Folge, was schon gilt und was offen ist, Ihre Empfehlung mit Ihrem Vorrang, ein Einwand und eine Bedingung. Aufbau wie beim Statement: Einstieg mit der Ausgangslage, Hauptteil mit Grund und Einwand, Schluss mit der Empfehlung. Eine zweite Person vertritt das andere Interesse und fragt zurück. Danach ändern Sie einen Satz.",
+    "beschreibung": "Ich empfehle der Filialleitung einen Weg, nenne meinen Vorrang, nehme den Einwand der anderen Seite ernst und sage, unter welcher Bedingung meine Empfehlung gilt.",
+    "schritte": [
       {
-        "kriterium": "Akteure erkannt",
-        "indikator": "Vier bis fünf Akteure auf der richtigen Ebene benannt.",
-        "gewicht_prozent": 25
+        "label": "01 Beteiligte klären",
+        "hint": "Aus LF1: Notieren Sie oben auf S. 9 die Beteiligten und je ihr Interesse in Stichworten.",
+        "fundstelle": "S. 3"
       },
       {
-        "kriterium": "Interessen belegt",
-        "indikator": "Mindestens zwei Interessen mit Kapitel und Seite gestützt.",
-        "gewicht_prozent": 25
+        "label": "02 Geltung prüfen",
+        "hint": "Aus LF2: Halten Sie fest, was im Fall schon gilt und was erst angekündigt ist.",
+        "fundstelle": "S. 4"
       },
       {
-        "kriterium": "Zielkonflikt benannt",
-        "indikator": "Zwei widersprechende Interessen und die Kostenträger sind klar bezeichnet.",
-        "gewicht_prozent": 25
+        "label": "03 Interessen belegen",
+        "hint": "Aus LF3: Setzen Sie Ihren Vergleich aus a) bis c) mit Fundstelle und der offenen Frage auf die Karte.",
+        "fundstelle": "S. 6"
       },
       {
-        "kriterium": "Mündliche Umsetzung",
-        "indikator": "Das Statement ist in 90 bis 120 Sekunden verständlich aufgebaut.",
-        "gewicht_prozent": 25
+        "label": "04 Empfehlung wählen",
+        "hint": "Aus LF4: Schreiben Sie Empfehlung, Vorrang, einen Einwand mit Folge und eine Bedingung auf die Karte.",
+        "fundstelle": "S. 7"
+      },
+      {
+        "label": "05 Statement halten",
+        "hint": "Sprechen Sie frei, etwa 90 Sekunden. Die zuhörende Person vertritt die Gegenseite und fragt zurück; Sie ändern auf S. 10 einen Satz."
       }
     ],
-    "scaffold_90": "Die vier Akteure werden vorgegeben; die Lernenden ergänzen Interessen, Mittel und Kostenträger.",
-    "scaffold_100": "Zusätzlich wird ein fünfter Akteur ausserhalb der Schweiz und der EU aufgenommen und seine Wirkung auf den Zielkonflikt beschrieben."
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Stichwortkarte (S. 9): zwei Interessen, Folgen, Empfehlung, Bedingung",
+      "Statement, etwa 90 Sekunden, frei gesprochen",
+      "Rückfrage, Ihre Antwort und der geänderte Satz (S. 10)"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: mehr Pasta aus dem Ausland?",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Stichwortkarte",
+          "eintraege": [
+            {
+              "text": "Kundschaft will mehr Sorten → mehr Auswahl im Regal"
+            },
+            {
+              "text": "Teigwarenbetrieb im Dorf will sichere Abnahme → schwerer zu planen"
+            },
+            {
+              "text": "Empfehlung: zwei neue Sorten testen · Vorrang: Auswahl"
+            },
+            {
+              "text": "Einwand: Der Betrieb verliert Kundschaft · Bedingung: Test lohnt sich"
+            }
+          ]
+        },
+        {
+          "titel": "So beginne ich",
+          "text": [
+            "«Viele fragen nach neuen Sorten. Ich schlage Ihnen einen Mittelweg vor.»"
+          ]
+        }
+      ]
+    },
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: mehr importierte Säfte im Quartierladen?",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Ebenso gültig ist die Empfehlung, das Sortiment vorerst gleich zu lassen, bis für Apfelsaft ein Termin feststeht (Vorrang: Planung der Mosterei; Einwand: weniger Auswahl). Die Folgen sind Fallüberlegungen. Mit Medien steht als Beleg eine Zeitmarke statt der Seite.",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Stichwortkarte",
+          "eintraege": [
+            {
+              "text": "Beteiligte: Regierungen (Abgaben) · Laden (Sortiment) · Kundschaft · Mosterei"
+            },
+            {
+              "text": "Kundschaft will Auswahl und tragbare Preise → Folge: mehr Sorten im Regal"
+            },
+            {
+              "text": "Mosterei will planbare Nachfrage → Folge: weniger Bestellungen, schwerer zu planen"
+            },
+            {
+              "text": "Gilt: tiefere Abgabe nur für Orangensaft · Offen: Termin für die übrigen Säfte"
+            },
+            {
+              "text": "Beleg: Verbände vertreten Interessen ihrer Mitglieder (Kap. 6.6, S. 177)"
+            },
+            {
+              "text": "Empfehlung: kleines Testangebot, regionale Säfte im gleichen Umfang; Vorrang: Auswahl"
+            },
+            {
+              "text": "Einwand: Mosterei verliert Kundschaft · Bedingung: Laden prüft die Nachfrage nach dem Test"
+            }
+          ]
+        },
+        {
+          "titel": "Anfang und Schluss",
+          "text": [
+            "«Frau Filialleiterin, viele von uns wünschen mehr Auswahl beim Saft. Ich schlage einen Weg vor, der auch die Mosterei ernst nimmt.»",
+            "«Nehmen Sie zwei importierte Sorten zum Test, behalten Sie die regionalen Säfte, und prüfen Sie danach die Nachfrage.»"
+          ]
+        }
+      ]
+    }
+  },
+  "feedback_kriterien": [
+    {
+      "kn_kriterium": "Argumentation",
+      "dimension": "SuK",
+      "stufen": [
+        "Ein Grund für die Empfehlung fehlt.",
+        "Ein Grund ist angedeutet.",
+        "Die Empfehlung hat einen nachvollziehbaren Grund.",
+        "Der Grund trägt; ein Einwand ist mit seiner möglichen Folge aufgenommen."
+      ],
+      "indikator_produkt": "Die Empfehlung nennt einen Grund; der Einwand der anderen Seite wird beantwortet."
+    },
+    {
+      "kn_kriterium": "Position / Werthaltung",
+      "dimension": "Ges",
+      "stufen": [
+        "Eine eigene Position fehlt.",
+        "Eine Position ist angedeutet.",
+        "Die Position ist klar und nennt in Ich-Form einen eigenen Vorrang.",
+        "Die Position ist begründet und nimmt das andere Interesse ernst."
+      ],
+      "indikator_produkt": "Man hört in Ich-Form, was Ihnen wichtiger ist, und wen das belastet."
+    }
+  ],
+  "lernfortschritt": {
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 8), die Satzanfänge zu LF2 und LF3 und die Karte unter der Arbeitsfläche.",
+    "scaffold_100": "Schreiben Sie auf einem separaten Blatt 200–250 Wörter: Ihr Prinzip in einem Satz, die Übertragung auf den Fall Ihrer Lehrperson, eine Grenze."
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Interesse und Verband",
+      "tun": "Nennen Sie zum Begriff den Oberbegriff, ein Merkmal und ein Beispiel aus dem Saftfall."
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "hko-akteurskarte",
+      "fuer": "für Beteiligte, Interessen und Geltung",
+      "tun": "Trennen Sie auf Ihrer Skizze, wer entscheidet und wer betroffen ist."
+    },
+    {
+      "ref": "lm-16-2-statement",
+      "fuer": "für den Aufbau Ihres Statements",
+      "tun": "Einstieg mit der Ausgangslage, Hauptteil mit Grund und Einwand, Schluss mit der Empfehlung."
+    }
+  ],
+  "mindmap_zentrum": "Entscheid und Zugang zum Markt",
+  "mindmap_aeste": [
+    {
+      "titel": "Beteiligte",
+      "punkte": [
+        "Beteiligte",
+        "Verband"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Interesse und Zielkonflikt",
+      "punkte": [
+        "Interesse",
+        "Zielkonflikt",
+        "Konkurrenz"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Absichtserklärung und Regel",
+      "punkte": [
+        "Absichtserklärung",
+        "Verbindliche Regel"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Kann ich sagen, wer im Saftfall entscheidet und wer nur ein Interesse hat?",
+      "Weiss ich, wann aus der Ankündigung eine Regel für Apfelsaft wird (LF2)?"
+    ],
+    "mitnahme": [
+      "Zwei Interessen mit ihren Folgen",
+      "Eine Empfehlung mit Bedingung",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Verband",
+          "nach": "Interesse",
+          "text": "vertritt"
+        },
+        {
+          "von": "Beteiligte",
+          "nach": "Interesse",
+          "text": "haben je ein"
+        },
+        {
+          "von": "Interesse",
+          "nach": "Zielkonflikt",
+          "text": "führt bei Gegensatz zu"
+        },
+        {
+          "von": "Konkurrenz",
+          "nach": "Zielkonflikt",
+          "text": "verschärft"
+        },
+        {
+          "von": "Absichtserklärung",
+          "nach": "Verbindliche Regel",
+          "text": "kann später werden zu"
+        },
+        {
+          "von": "Verbindliche Regel",
+          "nach": "gilt auch bei …",
+          "text": "gibt auch dort Planungssicherheit"
+        }
+      ],
+      "transfer": "Neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Arbeitgeberverband",
+          "Gewerkschaft"
+        ],
+        "mit_medien": [
+          "Zugeständnis",
+          "Kontingent"
+        ]
+      },
+      "quercheck": [
+        "Ja: Regierungen entscheiden über Abgaben, der Laden übers Sortiment; Kundschaft und Mosterei haben Interessen.",
+        "Ja: erst wenn eine Regel Ware und Termin nennt; heute gilt sie nur für Orangensaft."
+      ],
+      "mitnahme": [
+        "Kundschaft will Auswahl, die Mosterei planbare Nachfrage.",
+        "Testangebot, wenn der Laden danach die Nachfrage prüft.",
+        "Wann die angekündigte Senkung für Apfelsaft gilt."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1 trennt Entscheidende und Betroffene",
+        "LF2 unterscheidet Absicht und geltende Regel",
+        "LF4 wägt zwei Wege ab und empfiehlt einen"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): zwei Interessen und eine offene Frage"
+      ]
+    },
+    {
+      "produkt": "Stichwortkarte",
+      "vollstaendig_wenn": [
+        "Zwei Interessen mit je einer Folge und Fundstelle",
+        "Empfehlung mit Vorrang, Einwand und Bedingung",
+        "Rückfrage beantwortet, ein Satz geändert"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit der Quelle, LF4 zu zweit",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Stichwortkarte, Statement, Prüfen, Abschluss mit Begriffsnetz",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wie prüfe ich bei einem angekündigten Handelsentscheid, wem er nützt, wen er belastet und ob er schon gilt?",
+    "ziel": "Derselbe Zugang zum Markt kann einer Gruppe helfen und eine andere belasten. Eine gute Empfehlung nennt den eigenen Vorrang und nimmt das andere Interesse ernst."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Hinter einem internationalen Entscheid stehen Akteure mit gegenläufigen Interessen — wer sie benennt, sieht auch, wer die Kosten trägt.",
-    "lehrmittel_anker": "Kap. 6.6 S. 177-179 (Verbände, Lobby, Vernehmlassung), Kap. 11.1 S. 262-263 (Supranationalität und Organe), Kap. 11.1 S. 267-269 (bilaterale Verträge), Kap. 16.2 S. 368 (Statement)",
-    "kn_aktivierung": "Diese Herausforderung liefert die Fähigkeit, eine Aussage einem Interesse zuzuordnen und den Zielkonflikt zu benennen, statt Positionen für Wahrheiten zu halten.",
-    "transfer_check": "Die Lernenden können eine Akteurskarte zu einem anderen Entscheid erstellen, ohne den Marktzugang zu erwähnen."
+    "kernkonzept": "Interessen von Beteiligten an einem Handelsentscheid vergleichen, Absicht und geltende Regel unterscheiden und eine Empfehlung mit Einwand begründen",
+    "lehrmittel_anker": "Kap. 6.6 S. 172, 177-179 (Interessen, Verbände, Einfluss), Kap. 11.1 S. 267-268 (was Abkommen regeln), Kap. 16.2 S. 368 (Statement).",
+    "kn_aktivierung": "Im KN unterscheidet die Lernende die geltende Einfuhrregel (Batteriepass) und die angekündigte Übergangsfrist und empfiehlt dem Verkehrsbetrieb eine Lösung mit Vorrang, Einwand und Bedingung.",
+    "transfer_check": "Kann die Lernende zwei Interessen an einem Handelsentscheid vergleichen, Absicht und Regel trennen und eine Empfehlung mit Einwand begründen?"
   },
   "sk_anker": [
     {
-      "sk": 6,
-      "wo": "In LF4 und im Statement begründen die Lernenden eine Position aus der Sicht eines Akteurs nach dem 3B-Schema mit Beleg."
-    },
-    {
       "sk": 11,
-      "wo": "Der markierte Zielkonflikt auf der Akteurskarte muss stehen bleiben: Beide Interessen werden als begründbar dargestellt, ohne aufgelöst zu werden."
+      "wo": "leitfragen[2] — Interesse und offene Frage auseinanderhalten"
     },
     {
-      "sk": 12,
-      "wo": "Im Ast «Wege des Einflusses» und in LF1 erarbeiten die Lernenden, über welche Kanäle Beteiligung an solchen Entscheiden überhaupt möglich ist."
+      "sk": 5,
+      "wo": "leitfragen[3] — den eigenen Vorrang mit dem Anliegen der anderen Seite abgleichen"
+    },
+    {
+      "sk": 6,
+      "wo": "Produkt — eine Empfehlung mit Einwand begründen"
     }
-  ]
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 6.6 | S. 177-179",
+          "text": "Schreiben Sie für Schritt 03 einen Satz, der die Interessen von Kundschaft und Mosterei vergleicht, und eine offene Frage für Ihre Empfehlung. Nennen Sie die Seite.",
+          "liefert": "Interessenvergleich mit offener Frage",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie: Steht es im Lehrmittel oder nur in Ihrem Fall?"
+            ],
+            "satzanfaenge": [
+              "«… braucht …, … möchte … Offen bleibt …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt mit Fundstelle und offener Frage auf die Stichwortkarte (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Interessenvertretung und Einfluss, am Saftfall",
+            "quelle_ref": "Kap. 6.6 | S. 177-179",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Arbeitgeberverbände vertreten Unternehmen und Gewerbe, Arbeitnehmerverbände (Gewerkschaften) die Beschäftigten (S. 177). Wege: Stellungnahme in der Vernehmlassung, Initiativen und Referenden, Abstimmungsparolen, Lobby in den Räten (S. 179)."
+              },
+              {
+                "label": "b)",
+                "text": "Kundschaft: Auswahl und tragbare Preise; Mosterei: planbare Nachfrage (Fallangabe). Das Lehrmittel nennt nur Gruppen und Wege; dass auch Landwirtschaft oder Konsumenten Verbände haben, steht auf S. 177. Was die Kundschaft im Quartier will, steht nur im Fall."
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Die Mosterei braucht planbare Nachfrage, die Kundschaft möchte Auswahl. Wie bei Verbänden vertritt jede Seite ihr eigenes Interesse (S. 177). Offen bleibt, wann tiefere Abgaben für Apfelsaft gelten (Fallangabe)."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) zwei Interessen vergleicht, eine Seite nennt und eine offene Frage stellt, die die Empfehlung beeinflusst."
+              }
+            ]
+          },
+          "anlass": "«Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen.»",
+          "fragen": [
+            "Wen vertreten Arbeitgeber- und Arbeitnehmerverbände, und auf welchen Wegen nehmen Verbände Einfluss? Notieren Sie zwei Stichworte mit Seite.",
+            "Welche Anliegen haben die Kundschaft und die Mosterei im Saftfall? Was steht dazu nur im Fall auf S. 1, nicht im Lehrmittel?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie zuerst S. 177, dann S. 179. Notieren Sie je ein Stichwort."
+              ],
+              "satzanfaenge": [
+                "«Laut S. … vertritt …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Fragen Sie für jede Seite: Was wäre für sie ein guter Ausgang?"
+              ],
+              "satzanfaenge": [
+                "«Die Mosterei möchte, dass …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Begriff",
+                "Seite",
+                "Aussage"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Stichworte notiert",
+              "Zu jedem Stichwort die Seite"
+            ],
+            [
+              "Je ein Anliegen beider Seiten",
+              "Gesagt, was nur im Fall steht"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei Interessen verglichen",
+            "Eine offene Frage und eine Seite"
+          ],
+          "auftrag": "Lesen Sie im Lehrmittel Kap. 6.6 S. 177–179. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "6.6",
+            "seiten": "S. 177–179",
+            "thema": "Verbände und wie sie Einfluss nehmen"
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Aline",
+                  "text": "Parteien und Verbände sind dasselbe.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Parteien sind politische Vereine in Bundesrat und Parlament (S. 172), Verbände vertreten Interessen ihrer Mitglieder (S. 177)."
+                  }
+                },
+                {
+                  "wer": "Moritz",
+                  "text": "Auch der WWF vertritt Interessen.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Das Lehrmittel nennt weitere Interessenverbände, etwa den WWF für Natur- und Umweltschutz (Kap. 6.6, S. 178)."
+                  }
+                }
+              ]
+            },
+            null
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 6.6 ↔ eigener Fall",
+          "pol_typ": "position_gegenposition",
+          "text": "Soll der Laden die Auswahl rasch erweitern oder die regionalen Säfte vorerst im gleichen Umfang führen? Empfehlen Sie einen Weg mit Ihrem Vorrang und nehmen Sie den Einwand der anderen Seite ernst.",
+          "liefert": "Empfehlung mit Vorrang und Einwand",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Zu zweit: Person 1 empfiehlt, Person 2 vertritt die Gegenseite und fragt zurück. Tauschen."
+            ],
+            "satzanfaenge": [
+              "«Ich empfehle …, weil mir … wichtiger ist.»",
+              "«Die Mosterei wendet ein, dass …»",
+              "«Das gilt, solange …»"
+            ],
+            "produkt": "Empfehlung, Vorrang, Einwand und Bedingung kommen auf die Stichwortkarte (Schritt 04)."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Nora",
+                "text": "Man kann klar empfehlen und den Einwand trotzdem ernst nehmen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Eine Empfehlung mit Bedingung zeigt, dass man die andere Seite gehört hat, etwa ein Test mit Prüfung der Nachfrage."
+                }
+              },
+              {
+                "wer": "Elias",
+                "text": "Nur ein Weg ist richtig; der andere ist einfach falsch.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Beide Wege lassen sich begründen. Entscheidend sind Vorrang, Einwand und Bedingung (Fallüberlegung)."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Position ↔ Gegenposition",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Empfehlung ist klar und nennt in Ich-Form, was Ihnen wichtiger ist.",
+                "Der Einwand der anderen Seite ist genannt, mit möglicher Folge; eine Bedingung begrenzt die Empfehlung.",
+                "Person 2 hat das andere Interesse vertreten und zurückgefragt; die Antwort ist begründet. Danach Rollen getauscht."
+              ],
+              "beispiel_pol_1": "Auswahl erweitern, aber klein: «Ich empfehle, zwei importierte Sorten zu testen. Mir ist die Auswahl wichtiger. Die Mosterei wendet ein, dass sie Bestellungen verliert; darum bleiben die regionalen Säfte im gleichen Umfang. Das gilt, solange der Laden nach dem Test die Nachfrage prüft.»",
+              "beispiel_pol_2": "Vorerst gleich führen: «Ich empfehle, das Sortiment vorerst gleich zu lassen. Für Apfelsaft ist die tiefere Abgabe nur angekündigt. Mir ist wichtiger, dass die Mosterei planen kann. Der Einwand der Kundschaft: weniger Auswahl. Sobald ein Termin feststeht, soll der Laden neu entscheiden.»",
+              "nicht_tragfaehig": "Nur «Import ist billiger» oder «Regional ist besser», ohne Vorrang, ohne Einwand und ohne Bezug zum Fall."
+            }
+          },
+          "fertig_wenn": [
+            "Empfehlung mit eigenem Vorrang",
+            "Einwand mit möglicher Folge",
+            "Rückfrage beantwortet, Rollen getauscht"
+          ]
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Weg",
+          "Vorteil",
+          "Grenze"
+        ],
+        "hinweis": "Je ein Stichwort pro Feld genügt. Füllen Sie eine Zeile für «rasch erweitern» und eine für «vorerst gleich führen».",
+        "loesung_zeilen": [
+          [
+            "Auswahl rasch erweitern",
+            "mehr Sorten für die Kundschaft",
+            "Mosterei verliert Bestellungen"
+          ],
+          [
+            "Vorerst gleich führen",
+            "Mosterei kann planen",
+            "weniger Auswahl, Wünsche offen"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "beispiel": [
+          "Frage: Wer vertritt die Beschäftigten? · Notiert: Gewerkschaften (S. 177)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Das Lehrmittel sagt (S. …): …»",
+        "«Im Saftfall heisst das: …»",
+        "«Offen bleibt für mich: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Wer vertritt die Beschäftigten? Notiert: «Gewerkschaften» (S. 177)."
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Einwand, Rückfrage und Antwort"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie für Schritt 03 einen Satz, der die Interessen von Kundschaft und Mosterei vergleicht, und eine offene Frage für Ihre Empfehlung. Nennen Sie die Zeitmarke.",
+          "liefert": "Interessenvergleich mit offener Frage",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie: Zeigt der Beitrag das, oder ist es Ihre Überlegung?"
+            ],
+            "satzanfaenge": [
+              "«Wie im Beitrag (…) will …; offen bleibt …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt mit Zeitmarke und offener Frage auf die Stichwortkarte (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Interessen und offene Punkte, am Saftfall",
+            "quelle_ref": "q-542b-pflicht",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Schweiz: Erleichterung, stabiler Zugang zum US-Markt (00:41–01:02). USA: Öffnung des Schweizer Markts, tiefere Zölle auf Industrieprodukte und Fisch, Kontingente für Fleisch (01:19–01:31). Offen: nur Absichtserklärung, Details unbekannt (03:16–03:30).",
+                "quelle": "Quelle, 00:41–03:30"
+              },
+              {
+                "label": "b)",
+                "text": "Leichteren Zugang wünschen Laden und Kundschaft, Schutz oder Zeit braucht die Mosterei (Fallangabe). Wie im Beitrag bleibt nach einer Absichtserklärung der Termin offen (03:16–03:30); für Apfelsaft gilt noch nichts Neues.",
+                "quelle": "Quelle, 03:16–03:30; Fall S. 1"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Wie im Beitrag jede Seite leichteren Zugang wollte (00:41, 01:19), will hier die Kundschaft Auswahl, die Mosterei braucht planbare Nachfrage. Offen bleibt, wann die Senkung für Apfelsaft gilt (Fallüberlegung)."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) zwei Interessen vergleicht, eine Zeitmarke nennt und eine offene Frage stellt, die die Empfehlung beeinflusst."
+              },
+              {
+                "label": "Hinweis",
+                "text": "Stand vom 14.11.2025 (Absichtserklärung); heutiger Stand im Begleiter (Dez. 2026). Kein Zollsatz nötig."
+              }
+            ]
+          },
+          "anlass": "«Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen.»",
+          "fragen": [
+            "Was wollten die Schweiz und die USA im Beitrag erreichen, und was war noch offen? Notieren Sie drei Aussagen mit Zeitmarke.",
+            "Wer wünscht im Saftfall den leichteren Zugang zum Markt, wer braucht Schutz oder Zeit? Was folgt aus einer Absichtserklärung für den Termin?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Schauen Sie den Ausschnitt zweimal: zuerst ganz, dann mit Pausen für die Zeitmarken."
+              ],
+              "satzanfaenge": [
+                "«Die Schweiz will …, die USA wollen …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Legen Sie Ihre Antwort aus LF1 neben die Aussagen aus a)."
+              ],
+              "satzanfaenge": [
+                "«Im Saftfall wünscht …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Wer spricht",
+                "Zeitmarke",
+                "Aussage"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Drei Aussagen notiert",
+              "Zu jeder Aussage die Zeitmarke"
+            ],
+            [
+              "Beide Seiten im Saftfall genannt",
+              "Gesagt, was zum Termin folgt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei Interessen verglichen",
+            "Eine offene Frage und eine Zeitmarke"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Quelle ↔ eigener Fall",
+          "pol_typ": "position_gegenposition",
+          "text": "Im Beitrag gibt jede Seite etwas, um leichteren Zugang zum Markt zu erhalten. Soll der Laden die Auswahl rasch erweitern oder regionale Säfte vorerst gleich führen? Empfehlen Sie mit Vorrang und Einwand.",
+          "liefert": "Empfehlung mit Vorrang und Einwand",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Nutzen Sie Ihre Zeitmarke aus a): Was war offen, als erklärt wurde?",
+              "Zu zweit: Person 1 empfiehlt, Person 2 vertritt die Gegenseite und fragt zurück. Tauschen."
+            ],
+            "satzanfaenge": [
+              "«Ich empfehle …, weil mir … wichtiger ist.»",
+              "«Wie im Beitrag ist noch offen, …»",
+              "«Das gilt, solange …»"
+            ],
+            "produkt": "Empfehlung, Vorrang, Einwand und Bedingung kommen auf die Stichwortkarte (Schritt 04)."
+          },
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Sina",
+                "text": "Im Beitrag macht auch die Schweiz Zugeständnisse.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Schweiz senkt Zölle auf US-Industrieprodukte und Fisch und gewährt Kontingente für Fleisch (01:25–01:31)."
+                }
+              },
+              {
+                "wer": "Jonas",
+                "text": "Nach dem Beitrag war das Abkommen schon fertig unterschrieben.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Es war erst eine Absichtserklärung; Details fehlten, ein Abkommen sollte noch ausgehandelt werden (03:16–03:30)."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Position ↔ Gegenposition, Beleg",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Empfehlung nennt in Ich-Form den eigenen Vorrang und stützt sich auf eine Zeitmarke aus LF3.",
+                "Der Einwand der anderen Seite ist genannt, mit möglicher Folge; eine Bedingung begrenzt die Empfehlung.",
+                "Person 2 hat das andere Interesse vertreten und zurückgefragt; die Antwort ist begründet. Danach Rollen getauscht."
+              ],
+              "beispiel_pol_1": "Auswahl erweitern, aber klein: «Im Beitrag wollten beide Seiten leichteren Zugang zum Markt (00:41, 01:19). Ich empfehle zwei importierte Sorten zum Test, weil mir Auswahl wichtiger ist. Die Mosterei wendet ein, dass sie Bestellungen verliert; darum bleiben die regionalen Säfte gleich. Das gilt, solange der Laden die Nachfrage prüft.»",
+              "beispiel_pol_2": "Vorerst gleich führen: «Im Beitrag war nach der Erklärung vieles offen (03:16–03:30). Auch für Apfelsaft gibt es noch keinen Termin. Ich empfehle, das Sortiment gleich zu lassen, weil mir die Planung der Mosterei wichtiger ist. Einwand: weniger Auswahl. Steht ein Termin fest, entscheidet der Laden neu.»",
+              "nicht_tragfaehig": "Die Absichtserklärung als geltende Regel behandeln oder ohne Vorrang und Einwand empfehlen."
+            }
+          },
+          "fertig_wenn": [
+            "Empfehlung mit Vorrang und Zeitmarke",
+            "Einwand mit Folge, Rollen getauscht"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-542b-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Schauen Sie das Video (QR-Seite) von 00:00 bis 03:30. Beantworten Sie a) und b) in Stichworten."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für Aussagen aus dem Video (S. 5)",
+        "beispiel": [
+          "Notiert bei 02:40: Korrespondent · Aufatmen · Details offen (Beispielwert)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Zugeständnis",
+          "erklaerung": "Eine Seite kommt einer Forderung der anderen entgegen."
+        },
+        {
+          "wort": "Kontingent",
+          "erklaerung": "festgelegte Menge, für die eine besondere Regel gilt"
+        },
+        {
+          "wort": "Durchbruch",
+          "erklaerung": "entscheidender Fortschritt in einer Verhandlung"
+        }
+      ],
+      "bruecke": [
+        "«Der Beitrag zeigt (Zeitmarke …): …»",
+        "«Im Saftfall heisst das: …»",
+        "«Offen bleibt für mich: …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für Aussagen aus dem Video",
+          "kurz_beispiel": "Notiert bei 02:40: Korrespondent · Aufatmen · Details offen."
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Einwand, Rückfrage und Antwort"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Sortiment",
+      "erklaerung": "alle Waren, die ein Laden anbietet"
+    },
+    {
+      "wort": "Einfuhrabgabe",
+      "erklaerung": "Geld, das bei der Einfuhr einer Ware anfällt"
+    },
+    {
+      "wort": "Mosterei",
+      "erklaerung": "Betrieb, der aus Obst Saft presst"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Interesse und Verband"
+    },
+    "lf2": {
+      "ref": "hko-akteurskarte",
+      "fuer": "für Beteiligte, Interessen und Geltung",
+      "kurz_beispiel": "Mosterei — Interesse: sichere Bestellungen · Wert: Planung. Gilt schon: nur Meldung 2."
+    },
+    "produkt": {
+      "ref": "lm-16-2-statement",
+      "fuer": "für den Aufbau Ihres Statements",
+      "kurz_beispiel": "«Viele wünschen mehr Auswahl. Testen Sie zwei Sorten, behalten Sie die regionalen. Prüfen Sie dann die Nachfrage.»"
+    }
+  }
 }

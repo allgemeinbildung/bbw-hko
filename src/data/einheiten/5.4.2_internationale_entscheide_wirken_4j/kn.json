@@ -2,52 +2,50 @@
   "id": "5.4.2_internationale_entscheide_wirken_4j_kn",
   "modul": "5.4",
   "kompetenz_nr": "5.4.2",
-  "topic_slug": "internationale_entscheide_wirken_4j",
+  "topic_slug": "internationale_entscheide_wirken",
   "lehrgang": "EFZ_4J",
-  "version": "1.0.0",
-  "erstellt_am": "2026-08-21",
+  "version": "2.1.0",
+  "erstellt_am": "2026-12-05",
   "set_ref": "5.4.2_internationale_entscheide_wirken_4j_set",
   "prinzip_ref": "5.4.2_internationale_entscheide_wirken_4j_prinzip",
   "anchored_situations": [
     "5.4.2_internationale_entscheide_wirken_4j_hf_A",
-    "5.4.2_internationale_entscheide_wirken_4j_hf_B",
-    "5.4.2_internationale_entscheide_wirken_4j_hf_C"
+    "5.4.2_internationale_entscheide_wirken_4j_hf_B"
   ],
   "dominanter_aspekt": "Wirtschaft",
-  "kern_kompetenzversprechen": "Ich verfolge einen internationalen Entscheid Schritt für Schritt bis in meinen Lehrbetrieb, ordne die Interessen der beteiligten Akteure ein und begründe mündlich, was dabei rechtlich gebunden und was politisch entschieden ist.",
-  "mehrdeutigkeits_pflicht": "Beide Seiten bleiben begründbar. Die Aufgabe ist nicht, die richtige Aussenpolitik zu finden, sondern offenzulegen, wer auf welcher Ebene entschieden hat, wie fest die Schweiz gebunden ist und wer die Folgen trägt. Bewertet wird die Qualität der Begründung, nicht die gewählte Seite.",
+  "kern_kompetenzversprechen": "Ich kann an einem Beispiel erklären, wie ein Entscheid im Ausland meinen Alltag und den Alltag anderer verändert, und eine mögliche Reaktion begründen.",
+  "mehrdeutigkeits_pflicht": "Ein leichterer Zugang zum Markt kann einer Gruppe helfen und eine andere belasten. Beide Interessen sind zu prüfen, bevor eine Reaktion begründet wird.",
   "hybrid_situation": {
-    "titel": "Ein Nachweis, den niemand hier beschlossen hat",
+    "titel": "Eine Nachtbuslinie mit weniger Fahrten",
     "persona": {
       "beruf": "Lernende/r EFZ, 3. Lehrjahr",
       "betrieb": "eigener Lehrbetrieb",
       "ort": "eigener Wohnort"
     },
-    "text": "Ich bin im 3. Lehrjahr. Im Pausenraum hängt seit Montag ein Schreiben unserer Lieferantin. Ab 1. März verlangt der grosse Nachbarmarkt für ein Verbrauchsmaterial, mit dem wir täglich arbeiten, einen digitalen Produktpass: Herkunft, Zusammensetzung und Entsorgung müssen je Lieferung belegt sein. Der Preis steigt um 3.20 Franken pro Einheit, zwei von acht Varianten fallen weg. Meine Chefin sagt, wir hätten keine Wahl, weil ein Teil unserer Arbeit über die Grenze geht. Die Lieferantin schreibt, die Schweiz habe diese Pflicht nie beschlossen. Der Branchenverband fordert, der Bund solle sie für alle übernehmen; ein kleiner Betrieb aus der Nachbarschaft schreibt dagegen, das ruiniere die Kleinen. Am Freitag soll ich im Team erklären, warum unser Material teurer wird.",
-    "leitfrage": "Wer hat hier auf welcher Ebene entschieden, wie fest ist unser Betrieb daran gebunden — und wer trägt die Mehrkosten?",
-    "definition_kurz": "Eine Hybrid-Herausforderung ist eine neue Situation, in der alle drei Herausforderungen dieser Einheit gleichzeitig stecken.",
-    "definition_lang": "Die Hybrid-Herausforderung ist die Prüfsituation des Kompetenznachweises. Die Persona ist dieselbe neutrale wie in den Lernaufgaben; neu ist der Fall — anderer Gegenstand, andere Beteiligte, andere Zahlen. Er aktiviert dieselben drei Konfliktarten wie die Lernaufgaben A, B und C. Damit lässt sich prüfen, ob die Lernenden das Prinzip auf eine unbekannte Lage übertragen können und nicht nur ihre eigene Herausforderung wiedergeben.",
+    "emotion_tag": "",
+    "text": "Ich brauche am Wochenende die Nachtbuslinie, um nach dem Ausgang nach Hause zu kommen. Die Schweiz und ein Nachbarland verlangen bei der Einfuhr neuer Busse einen Batteriepass. So sollen Firmen mit überprüfbaren Nachweisen vor billiger Konkurrenz ohne Nachweis geschützt sein. Diese Regel gilt bereits. Eine Übergangsfrist für ältere Bestellungen wird erst diskutiert. Unser Lieferant verlangt deshalb mehr für die neuen Busse, und unser Verkehrsbetrieb erwägt weniger Fahrten. Welche Lösung würde ich empfehlen, wenn die Fahrten verlässlich bleiben und die Mehrkosten tragbar sein sollen?",
+    "leitfrage": "Welche Lösung würde ich empfehlen, wenn die Fahrten verlässlich bleiben und die Mehrkosten tragbar sein sollen?",
     "aktivierte_trade_offs": [
-      "Offener Marktzugang vs. Schutz der eigenen Arbeitsplätze",
-      "Regeln übernehmen vs. selber bestimmen",
-      "Zugesagtes einhalten vs. neu entscheiden dürfen"
+      "Zugang zum Markt vs. Kosten auffangen",
+      "Zugang zum Markt vs. Schutz vor Konkurrenz",
+      "Handlungsspielraum vs. Verlässlichkeit gemeinsamer Regeln"
     ],
+    "definition_kurz": "Eine Hybrid-Herausforderung ist eine einzige Situation, die beide Lernaufgaben gleichzeitig verlangt.",
+    "definition_lang": "Die Hybrid-Herausforderung verbindet in einer einzigen Lage eine geltende Einfuhrregel, die Kosten auslöst, und eine erst diskutierte Erleichterung. Neu ist nicht die Person, sondern der Fall: der öffentliche Verkehr am Wochenende, der in keinem Heft vorkam. In A erklären die Lernenden eine Wirkungskette vom Entscheid bis zum Alltag, in B wägen sie Interessen ab und unterscheiden Ankündigung und geltende Regel; hier müssen sie beides zugleich tun und eine begründete Lösung an die zuständige Stelle richten. Gezeigt wird, dass sie das gemeinsame Prinzip übertragen — ein Entscheid verändert den Zugang zum Markt, und die Folgen hängen davon ab, wie Beteiligte reagieren und welchen Spielraum Regeln lassen —, nicht eine der beiden Aufgaben wiederholen.",
     "alignment_note": {
       "herausforderungen_mapping": [
         {
           "hf_letter": "A",
-          "scene_element": "Die Kette steht als Szene da, ohne benannt zu sein: Pflicht im Nachbarmarkt, Produktpass beim Lieferanten, Preis plus 3.20 Franken pro Einheit und zwei von acht Varianten weg, teureres Material, meine Erklärung im Team. Anders als in der Lernaufgabe wirkt hier kein Zoll über den Preis, sondern eine Nachweispflicht über den Aufwand."
+          "scene_element": "Die Einfuhrregel verteuert die Busse; der Lieferant verlangt mehr, der Verkehrsbetrieb erwägt weniger Fahrten. Die Kette reicht vom Entscheid bis zu mir als Fahrgast und zu einer zweiten betroffenen Gruppe."
         },
         {
           "hf_letter": "B",
-          "scene_element": "Chefin, Lieferantin, der Branchenverband der grossen Betriebe und der kleine Betrieb aus der Nachbarschaft vertreten vier gegenläufige Interessen; wer die Mehrkosten am Ende trägt, bleibt offen."
-        },
-        {
-          "hf_letter": "C",
-          "scene_element": "Der Satz der Lieferantin, die Schweiz habe diese Pflicht nie beschlossen, stellt genau die Frage nach dem Bindungsgrad: über den Marktzugang faktisch gebunden oder politisch neu entscheidbar."
+          "scene_element": "Die Regel schützt Anbieter mit Nachweis vor billiger Konkurrenz, belastet aber Betrieb und Fahrgäste. Die Übergangsfrist ist nur angekündigt; eine Empfehlung muss mit dem offenen Stand umgehen."
         }
       ],
-      "new_dimensions": []
+      "new_dimensions": [
+        "Handlungsspielraum vs. Verlässlichkeit gemeinsamer Regeln"
+      ]
     }
   },
   "kn_typen": [
@@ -63,192 +61,192 @@
         {
           "nr": 1,
           "typ": "Erklären",
-          "frage": "Erklären Sie mit eigenen Worten, was internationale Arbeitsteilung bedeutet und weshalb ein Betrieb in der Schweiz bei einem Verbrauchsmaterial wie diesem auf Einfuhren angewiesen sein kann (Kap. 11.2 S. 272-273).",
+          "frage": "Erklären Sie, wie die Einfuhrregel über den Lieferanten und den Verkehrsbetrieb bis zu Ihnen als Fahrgast wirkt.",
           "k_stufe": 2
         },
         {
           "nr": 2,
           "typ": "Anwenden",
-          "frage": "Ordnen Sie den Entscheid der richtigen Ebene zu: Wer hat diese Nachweispflicht erlassen, und was bedeutet es für einen Betrieb wie diesen, dass Beschlüsse eines Staatenverbunds für dessen Mitglieder verbindlich sind (Kap. 11.1 S. 262-263)?",
+          "frage": "Was gilt im Fall bereits, und was ist erst angekündigt? Was bedeutet das für die Beschaffung der neuen Busse?",
           "k_stufe": 3
         },
         {
           "nr": 3,
           "typ": "Beurteilen",
-          "frage": "Zwei Wege sind vertretbar: Die Schweiz übernimmt die Nachweispflicht für alle Betriebe, oder sie verzichtet darauf und nur die ausführenden Betriebe erfüllen sie. Bewerten Sie beide Wege gleichwertig, begründen Sie, für welchen Sie sich entscheiden, und benennen Sie, wer in Ihrer Lösung die Mehrkosten trägt.",
+          "frage": "Der Verkehrsbetrieb kann weniger Fahrten anbieten oder die Beschaffung aufschieben. Wie beurteilen Sie die beiden Wege?",
           "k_stufe": 3
         },
         {
           "nr": 4,
           "typ": "Transfer",
-          "frage": "Vergleichen Sie diesen Fall mit einer Herausforderung aus dem Unterricht: Was ist an der Kette vom Entscheid bis in den Betrieb gleich wie dort, und was ist hier neu?",
+          "frage": "Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was ist gleich, was ist anders, wo endet der Vergleich?",
           "k_stufe": 4
         },
         {
           "nr": 5,
           "typ": "Werthaltung",
-          "frage": "Die Lieferantin schreibt, die Schweiz habe diese Pflicht nie beschlossen. Begründen Sie, weshalb das nicht nur eine Preisfrage ist — und was Ihre Antwort über Ihre eigene Haltung zu Verlässlichkeit und Handlungsspielraum aussagt.",
+          "frage": "Welche Lösung empfehlen Sie wem? Nennen Sie Ihren Vorrang, einen Einwand der anderen Seite und eine Bedingung.",
           "k_stufe": 4
         }
       ],
       "sk": [
-        5,
         6,
+        9,
         11
       ],
       "aspekte": [
         "Wirtschaft",
-        "Politik",
-        "Recht"
+        "Politik"
       ],
       "sprachmodi": [
         "Rezeption schriftlich und bildlich",
         "Produktion mündlich",
         "Interaktion und Kollaboration mündlich"
       ],
-      "rubrik_ref": "rubrik_shared"
+      "rubrik_ref": "#rubrik_shared"
     },
     {
       "typ": "mini_case_schriftlich",
       "label": "Mini Case schriftlich",
-      "format": "schriftlich, 60 Min., Lehrmittel erlaubt",
+      "format": "schriftlich, 45-60 Min.",
       "ablauf": [
-        "Hybrid-Herausforderung und Aufgabenblatt werden ausgeteilt.",
-        "60 Min. Einzelarbeit; Lehrmittel und eigene Unterlagen erlaubt, kein Internet.",
-        "Abgabe von Hand oder digital, je nach Klassensetting."
+        "Hybrid-Herausforderung als Prüfungsblatt; Lehrmittel erlaubt nach LP-Entscheid; kein Internet.",
+        "Vier strukturierte Aufgaben steigender Komplexität."
       ],
       "aufgaben": [
         {
           "nr": 1,
           "typ": "Erklären",
-          "aufgabe": "Halten Sie die Kette vom Entscheid bis zum höheren Preis unseres Materials in vier bis sechs Schritten fest. Belegen Sie mindestens zwei Schritte mit Kapitel und Seite (Kap. 11.2 S. 272-273 und S. 275).",
+          "aufgabe": "Erklären Sie in einer Kette, wie die Einfuhrregel über Lieferant und Verkehrsbetrieb bis zu den Fahrgästen wirkt.",
           "k_stufe": 2
         },
         {
           "nr": 2,
           "typ": "Unterscheiden",
-          "aufgabe": "Zwei Aussagen der Situation stützen sich auf dieselbe Tatsache: «Wir haben keine Wahl» und «Die Schweiz hat das gar nie beschlossen». Erklären Sie, weshalb beide zutreffen können, und benennen Sie, was in diesem Fall vertraglich gebunden und was politisch entschieden ist (Kap. 1.3 S. 21-22, Kap. 11.1 S. 267-269).",
+          "aufgabe": "Unterscheiden Sie die geltende Regel und die angekündigte Übergangsfrist. Was folgt daraus für die nächsten Monate?",
           "k_stufe": 3
         },
         {
           "nr": 3,
           "typ": "Entscheiden",
-          "aufgabe": "Der Branchenverband fordert, der Bund solle dieselbe Nachweispflicht für alle übernehmen. Entscheiden Sie begründet, ob Sie diese Forderung unterstützen, und nennen Sie das stärkste Argument, das gegen Ihren Entscheid spricht (Kap. 6.6 S. 177-179).",
+          "aufgabe": "Begründen Sie eine Lösung für den Verkehrsbetrieb. Nennen Sie einen Einwand und dessen mögliche Folge.",
           "k_stufe": 3
         },
         {
           "nr": 4,
           "typ": "Forderung",
-          "aufgabe": "Formulieren Sie in Ich-Form eine Forderung an eine der beteiligten Seiten — Lieferantin, Betrieb, Branchenverband oder Bund —, damit die Mehrkosten nicht allein bei den kleinen Betrieben hängen bleiben. Begründen Sie, weshalb Sie diese Seite adressieren und nicht eine andere.",
+          "aufgabe": "Formulieren Sie eine konkrete Forderung an den Verkehrsbetrieb, mit Grund und Bedingung.",
           "k_stufe": 4
         }
       ],
       "sk": [
         6,
-        11,
-        12
+        9,
+        11
       ],
       "aspekte": [
         "Wirtschaft",
-        "Politik",
-        "Recht"
+        "Politik"
       ],
       "sprachmodi": [
         "Rezeption schriftlich und bildlich",
         "Produktion schriftlich und bildlich"
       ],
-      "rubrik_ref": "rubrik_shared"
+      "rubrik_ref": "#rubrik_shared"
     },
     {
       "typ": "werkschau_transfer",
       "label": "Werkschau + Transfer-Reflexion",
       "format": "schriftlich (+ optional Kurzpräsentation 5 Min.)",
       "ablauf": [
-        "Lernende wählen eines ihrer drei Handlungsprodukte aus den Lernaufgaben (Wirkungskette mit gesprochener Erklärung, Akteurskarte mit Statement oder sortierte Übersicht mit gesprochener Begründung).",
+        "Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (Stichwortzettel der Wirkungserklärung, Stichwortkarte des Empfehlungsstatements).",
         "Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?",
         "Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten."
       ],
       "reflexionsfragen": [
         "Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.",
-        "Erklären Sie, wie dieses Prinzip in der Hybrid-Herausforderung des KN sichtbar wird. Was ist gleich, was ist anders?",
-        "Wann versagt das Prinzip — und was haben Sie durch die drei Herausforderungen (Wirkungskette aufdecken, Interessenlage lesen, Bindungsgrad sortieren) insgesamt darüber gelernt?"
+        "Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?",
+        "Wo stösst das Prinzip an Grenzen — wann bleibt die erwartete Wirkung aus? Beziehen Sie beide Hefte ein."
       ],
       "optional_praesentation": "Kurzpräsentation 5 Min., LP stellt eine Anschlussfrage aus dem Fragepool von Typ 1.",
       "sk": [
         5,
-        6
+        6,
+        9
       ],
       "aspekte": [
         "Wirtschaft",
-        "Politik",
-        "Recht"
+        "Politik"
       ],
       "sprachmodi": [
-        "Produktion schriftlich und bildlich",
-        "Produktion mündlich"
+        "Produktion schriftlich und bildlich"
       ],
-      "rubrik_ref": "rubrik_shared"
+      "rubrik_ref": "#rubrik_shared"
     }
   ],
   "rubrik_shared": {
+    "dimensionen": [
+      "SuK",
+      "Ges"
+    ],
     "kriterien": [
       {
         "name": "Fachkorrektheit",
         "dimension": "SuK",
         "stufen": [
-          "Begriffe (internationale Arbeitsteilung, Handelsschranke, verbindlicher Beschluss, bilateraler Vertrag, Erzwingbarkeit, Interessengruppe) fehlen oder werden falsch verwendet.",
-          "Begriffe teilweise korrekt; Quellen ungenau oder gar nicht zitiert.",
-          "Begriffe aus Kap. 11.1, 11.2, 11.3, 6.6 und 1.3 korrekt und situationsangemessen verwendet, mit Kapitel- und Seitenangabe.",
-          "Differenziert und kontextualisiert; Handelsverflechtung und Bindungsgrad werden eigenständig verknüpft statt nebeneinander wiedergegeben."
+          "Rollen und Begriffe fehlen oder sind falsch.",
+          "Rollen und Begriffe sind teilweise richtig.",
+          "Rollen und Begriffe sind richtig und mit einer Fundstelle belegt.",
+          "Rollen und Begriffe sind sicher unterschieden und mit einer Fundstelle belegt."
         ]
       },
       {
         "name": "Argumentation",
         "dimension": "SuK",
         "stufen": [
-          "Behauptungen ohne Begründung; kein erkennbarer Aufbau.",
-          "Begründungen vorhanden, aber unbelegt oder sprunghaft.",
-          "Behauptung, Begründung und Beleg sind erkennbar aufgebaut; die Gegenposition wird erwähnt.",
-          "Das stärkste Gegenargument wird selbst formuliert und sachlich entkräftet, ohne es abzuwerten."
+          "Ein Grund für die Empfehlung fehlt.",
+          "Ein Grund ist angedeutet.",
+          "Die Empfehlung hat einen nachvollziehbaren Grund.",
+          "Der Grund trägt; ein Einwand ist mit seiner möglichen Folge aufgenommen."
         ]
       },
       {
         "name": "Wirtschaftliches Prinzip",
         "dimension": "Ges",
         "stufen": [
-          "Der Entscheid wird als blosse Meinung behandelt; weder die Kette bis in den Betrieb noch die Frage nach der Bindung wird gestellt.",
-          "Einzelne Schritte der Kette werden genannt, aber nicht verbunden; die Bindungsfrage bleibt unbeantwortet.",
-          "Die Kette vom Entscheid bis in den Betrieb ist lückenlos benannt, die Handlung ist als vertraglich gebunden oder politisch entschieden eingeordnet, und die Kostenträger sind bezeichnet.",
-          "Die Unterscheidung von Bindung und Spielraum wird auf einen neuen Zusammenhang übertragen und an der konkreten Lage durchgespielt."
+          "Ein Zusammenhang zwischen Entscheid und Folge fehlt.",
+          "Einzelne Wirkungen sind genannt, aber nicht verbunden.",
+          "Entscheid, Reaktion und Folge sind zu einer Kette verbunden.",
+          "Die Kette ist mit einer Bedingung auf einen anderen Fall übertragen."
         ]
       },
       {
         "name": "Position / Werthaltung",
         "dimension": "Ges",
         "stufen": [
-          "Keine erkennbare Position; oder eine Position ohne jede Begründung.",
-          "Position vorhanden, Begründung bleibt an der Oberfläche («das ist halt so vorgeschrieben»).",
-          "Position ist in Ich-Form begründet und die eigene Werthaltung wird benannt.",
-          "Der Zielkonflikt wird offen gehalten: Die Entscheidung ist begründet, ihr Preis wird ausdrücklich mitgenannt."
+          "Eine eigene Position fehlt.",
+          "Eine Position ist angedeutet.",
+          "Die Position ist klar und nennt in Ich-Form einen eigenen Vorrang.",
+          "Die Position ist begründet und nimmt das andere Interesse ernst."
         ]
       }
     ],
     "niveaubaender": [
       {
         "label": "unter 60 %",
-        "definition": "0–1 Punkte dominant"
+        "definition": "0–1 Punkte dominant (mind. 2 Kriterien auf 0 oder 1 Punkt)"
       },
       {
         "label": "80 %",
-        "definition": "mehrheitlich 2 Punkte"
+        "definition": "mehrheitlich 2 Punkte (mind. 3 Kriterien auf 2 Punkte)"
       },
       {
         "label": "100 %",
-        "definition": "3 Punkte in mind. 3 Kriterien"
+        "definition": "3 Punkte in mind. 3 von 4 Kriterien"
       }
     ]
   },
-  "template": "default_4page_v2",
+  "template": "kn_3er_default",
   "legacy": {},
   "source_refs": {},
   "registry_tags": {}
