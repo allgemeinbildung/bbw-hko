@@ -403,53 +403,44 @@ function zeilenKasten(titel: string, zeilen: string[], ctx: HeftDocxKontext): Bl
 
 const seite1: HeftSeiteDocx = (ctx) => {
   const { sit } = ctx
-  // Der 8-Seiten-Baustein mit reduziertem Heft: ohne Kompetenz, Lehrmittel, Quelle und Übersicht (stehen auf S. 2).
-  const red: SituationJson = { ...sit, quellen_anker: [], wochen_plan: [], quellen: [], nrlp: { ...(sit.nrlp ?? {}), kompetenzen: [], kompetenz_text: undefined, sprachmodi: [] } as SituationJson['nrlp'] }
-  const els = seite1Docx({ ...ctx, sit: red })
-  els.splice(0, 1, ...seitenKopfDocx(S.situation, 'Situation', ctx))
-  els.pop() // «So starten Sie» mit Verweis auf S. 8 — hier neu
-  return [
-    ...els,
-    ...schreibkasten('Meine erste Antwort', `Beantworten Sie die Leitfrage spontan in zwei Sätzen. Auf S. ${S.rueckblick} kommen Sie darauf zurück.`, 75, ctx),
-    new Paragraph({
-      children: [new TextRun({ text: 'So starten Sie: ', bold: true, size: 19 }), new TextRun({ text: worte(sit).soStarten, size: 19 })],
-      border: { top: { style: BorderStyle.SINGLE, size: 6, color: COLOR.ink, space: 4 } },
-      spacing: { before: 120, after: 0 },
-    }),
-  ]
-}
-
-const seite2: HeftSeiteDocx = (ctx) => {
-  const { sit } = ctx
   const hp = sit.handlungsprodukt
   const w = worte(sit)
-  const els: Block[] = [...seitenKopfDocx(S.ziel, 'Mein Ziel', ctx)]
-  els.push(kasten('Ihr Produkt', [
-    ...(hp?.titel ? [p(hp.titel, { run: { bold: true, size: 32 }, spacing: { after: 60 } })] : []),
-    ...(hp?.beschreibung ? [p(hp.beschreibung, { run: { size: 23 }, spacing: { after: 0 } })] : []),
-  ], ctx), spacer(160))
-  if (sit.leitfragen_intro) els.push(mini('Ihr Weg durch die Leitfragen', ctx), p(sit.leitfragen_intro, { run: { size: 22 }, spacing: { after: 200 } }))
-  if (sit.wochen_plan?.length) {
-    els.push(mini(w.uebersicht, ctx))
-    sit.wochen_plan.forEach((x) => els.push(p([new TextRun({ text: `${x.label}   `, font: 'Consolas', size: 19, color: COLOR.inkSoft }), new TextRun({ text: x.text, size: 21 })], { spacing: { after: 80 }, border: { bottom: { ...LINIE, space: 4 } } })))
-    els.push(spacer(160))
+  // S. 1 und das frühere «Mein Ziel» auf einer Seite (Entscheid Pietro 05.12.2026): ohne Persona, ohne Übersicht
+  // Teil 1–3 und ohne Quellenhinweis (QR steht auf der Quellenseite); Kompetenz und Sprachmodi unter der Situation.
+  const red: SituationJson = { ...sit, quellen_anker: [], wochen_plan: [], quellen: [] }
+  const els = seite1Docx({ ...ctx, sit: red }, { heft12: true })
+  els.splice(0, 1, ...seitenKopfDocx(S.situation, 'Situation', ctx))
+  els.pop() // «So starten Sie» des 8-Seiten-Hefts — hier nach dem Schreibkasten
+  els.push(
+    ...schreibkasten('Meine erste Antwort', `Beantworten Sie die Leitfrage spontan in zwei Sätzen. Auf S. ${S.rueckblick} kommen Sie darauf zurück.`, 16, ctx),
+    new Paragraph({
+      children: [new TextRun({ text: 'So starten Sie: ', bold: true, size: 19 }), new TextRun({ text: w.soStarten, size: 19 })],
+      border: { top: { style: BorderStyle.SINGLE, size: 6, color: COLOR.ink, space: 4 } },
+      spacing: { before: 60, after: 0 },
+    }),
+    spacer(80),
+  )
+  const ziel: Block[] = []
+  if (sit.leitfragen_intro) ziel.push(mini('Ihr Weg durch die Leitfragen', ctx), p(sit.leitfragen_intro, { run: { size: 20 }, spacing: { after: 80 } }))
+  if (hp?.titel || hp?.beschreibung) {
+    ziel.push(mini('Ihr Produkt', ctx))
+    if (hp?.titel) ziel.push(p(hp.titel, { run: { bold: true, size: 22 }, spacing: { after: 20 } }))
+    if (hp?.beschreibung) ziel.push(p(hp.beschreibung, { run: { size: 19 }, spacing: { after: 0 } }))
   }
+  if (ziel.length) els.push(kasten(null, ziel, ctx), spacer(60))
   if (sit.quellen_anker?.length) {
-    els.push(mini(w.imLehrmittel, ctx))
-    sit.quellen_anker.forEach((a) => els.push(new Paragraph({ children: [new TextRun({ text: a.titel || '', bold: true, size: 20 }), new TextRun({ text: [a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t) => ` · ${t}`).join(''), size: 20, color: COLOR.inkSoft })], bullet: { level: 0 }, spacing: { after: 30 } })))
-    els.push(spacer(160))
+    els.push(new Paragraph({
+      children: [
+        new TextRun({ text: `${w.imLehrmittel.toUpperCase()}   `, bold: true, size: 15, color: ctx.akzent }),
+        ...sit.quellen_anker.flatMap((a, i) => [
+          ...(i ? [new TextRun({ text: ' · ', size: 18, color: COLOR.inkSoft })] : []),
+          new TextRun({ text: a.titel || '', bold: true, size: 18 }),
+          new TextRun({ text: [a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t) => ` · ${t}`).join(''), size: 18, color: COLOR.inkSoft }),
+        ]),
+      ],
+      spacing: { after: 0 },
+    }))
   }
-  const pflicht = pflichtQuelle(sit)
-  if (pflicht) {
-    els.push(kasten(`Quelle für Seite ${S.quelle} · ${typEtikett(pflicht)}`, [p([new TextRun({ text: pflicht.titel, bold: true, size: 20 }), new TextRun({ text: ` · ${herausgeberDatum(pflicht)}   → QR-Code auf Seite ${S.quelle}`, size: 20 })], { spacing: { after: 0 } })], ctx), spacer(160))
-  }
-  const komp = kompetenzen(sit)
-  if (komp.length) {
-    els.push(mini(komp.length > 1 ? 'Kompetenzen' : 'Kompetenz', ctx))
-    komp.forEach((k) => els.push(p([...(k.nr ? [new TextRun({ text: `${k.nr} `, bold: true, color: ctx.akzent, size: 20 })] : []), new TextRun({ text: k.text, size: 20 })], { spacing: { after: 40 } })))
-  }
-  const modi = sit.nrlp?.sprachmodi ?? []
-  if (modi.length) els.push(mini(modi.length > 1 ? 'Sprachmodi' : 'Sprachmodus', ctx), p(modi.join(' · '), { run: { size: 20 }, spacing: { after: 0 } }))
   return els
 }
 
@@ -662,4 +653,4 @@ const seite12: HeftSeiteDocx = (ctx) => {
 }
 
 /** Feste Seitenfolge des 12-Seiten-Hefts in Word, Index + 1 = Seitenzahl. */
-export const SEITEN_12_DOCX: HeftSeiteDocx[] = [seite1, seite2, seite3, seite4, seite5, seite6, seite7, seite8, seite9, seite10, seite11, seite12]
+export const SEITEN_12_DOCX: HeftSeiteDocx[] = [seite1, seite3, seite4, seite5, seite6, seite7, seite8, seite9, seite10, seite11, seite12]

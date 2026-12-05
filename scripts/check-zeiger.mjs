@@ -247,7 +247,7 @@ function pruefeHeftseiten(E, B) {
       const heftGenannt = /Heft(?:s|e|en)?\s?(?:([AB])\b)?[^.;:!?\n]{0,25}$/.exec(f.text.slice(Math.max(0, s.pos - 45), s.pos))
       if (!imHeft && !heftGenannt) continue
       if (s.bis > HEFT_SEITEN) { B.fehler('ERR_ZEIGER_SEITE', f.feld, `nennt «${s.text}»; das Heft hat ${HEFT_SEITEN} Seiten`); continue }
-      const e = elementVor(f.text, s.pos, elementSeiten(E.hefte[0]?.json?.lehrgang, heftSeitenVon(E.hefte[0]?.json) === 12 ? '12' : undefined))
+      const e = elementVor(f.text, s.pos, elementSeiten(E.hefte[0]?.json?.lehrgang, heftSeitenVon(E.hefte[0]?.json) === 11 ? '12' : undefined))
       if (e && !s.seiten.some((n) => e.seiten.includes(n))) { B.fehler('ERR_ZEIGER_SEITE_ELEMENT', f.feld, `«${e.treffer} … ${s.text}»: ${e.name} steht im Heft auf S. ${e.seiten[0]}`); continue }
       // Mit Export: Das Element bzw. ein Wort in Guillemets vor dem Verweis muss auf der Seite gedruckt sein.
       const heft = imHeft ? f.traeger : heftGenannt?.[1]
@@ -263,7 +263,7 @@ function pruefeHeftseiten(E, B) {
     if (fundstellen.some((fs) => heftseitenIn(fs).some((x) => x.von <= HEFT_SEITEN))) return
     // Heft 12: Der letzte Schritt, der die Kriterien nennt, steht selbst auf S. 10 (seiten-12.tsx, istPruefSchritt).
     const alle = h.json.handlungsprodukt.schritte
-    if (HEFT_SEITEN === 12 && i === alle.length - 1 && /riteri/i.test(`${s?.label ?? ''} ${s?.hint ?? ''}`)) return
+    if (HEFT_SEITEN === 11 && i === alle.length - 1 && /riteri/i.test(`${s?.label ?? ''} ${s?.hint ?? ''}`)) return
     if (typeof s?.hint === 'string' && s.hint.trim() && !heftseitenIn(s.hint).some((x) => x.von <= HEFT_SEITEN)) B.fehler('ERR_ZEIGER_SCHRITT_OHNE_SEITE', `${h.datei} › handlungsprodukt.schritte[${i}].hint`, `Schritt «${s.label ?? i + 1}» nennt keine Heftseite`)
   })
   ;(E.json['set.json']?.gemeinsamer_auftrag?.schritte ?? []).forEach((s, i) => {

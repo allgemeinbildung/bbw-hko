@@ -14,7 +14,7 @@
         "erklaerung": "Zu Beginn des Prompts legen Sie fest, wer die KI sein soll. Dann fragt sie gezielter zu Ihrem Thema.",
         "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus Heft A ab.",
         "beispiel_basis": "Du bist mein Lerncoach. Thema: Rechte und Pflichten in der Lehre. Frag mich ab: Anspruch, Spielraum, Fundstelle. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
-        "warnung": "Weicht die KI vom Glossar auf S. 11 ab, gilt das Glossar."
+        "warnung": "Weicht die KI vom Glossar auf S. 10 ab, gilt das Glossar."
       },
       {
         "key": "kontextualisieren",

@@ -251,28 +251,28 @@
   "handlungsprodukt": {
     "format": "Beratungsinterview zu zweit mit Rollenwechsel, mit Interviewbogen",
     "titel": "Mein Interviewbogen und unsere Beratung",
-    "format_detail": "Ein Beratungsinterview zu zweit, rund vier Minuten pro Durchgang, danach tauschen Sie die Rollen. Die beratende Person fragt nach, spiegelt eine Aussage und begründet den Rat; die ratsuchende Person schildert, fragt zum Rat nach und entscheidet. Vorher füllen Sie auf S. 9 den Interviewbogen aus: Sachverhalt, Regel mit Fundstelle, Folge, offene Frage, nächster Schritt.",
+    "format_detail": "Ein Beratungsinterview zu zweit, rund vier Minuten pro Durchgang, danach tauschen Sie die Rollen. Die beratende Person fragt nach, spiegelt eine Aussage und begründet den Rat; die ratsuchende Person schildert, fragt zum Rat nach und entscheidet. Vorher füllen Sie auf S. 8 den Interviewbogen aus: Sachverhalt, Regel mit Fundstelle, Folge, offene Frage, nächster Schritt.",
     "beschreibung": "Ich prüfe Noors Fall in drei Schritten, belege die Regel und berate sie so, dass sie die offene Frage klärt und ihren nächsten Schritt selbst wählt.",
     "schritte": [
       {
         "label": "01 Fallprüfung klären",
         "hint": "Halten Sie mit LF1 fest, was Sachverhalt, Rechtslage und Rechtsfolge sind, und sagen Sie Noors Frage in eigenen Worten.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Fall prüfen",
         "hint": "Übernehmen Sie aus LF2 Angaben, offene Frage, Regel, Folge und Noors Bitte an die Berufsbildnerin.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Rat belegen",
         "hint": "Übernehmen Sie Ihre Antwort c) aus LF3: Rat mit Fundstelle und Wenn-Satz.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Beratung erproben",
         "hint": "Zu zweit mit Ihrer Position aus LF4: Die beratende Person fragt nach und spiegelt, die ratsuchende fragt zurück. Dann tauschen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Mit Kriterien prüfen",
@@ -281,7 +281,7 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Interviewbogen auf S. 9: Sachverhalt, Regel, Folge, Frage, Schritt",
+      "Interviewbogen auf S. 8: Sachverhalt, Regel, Folge, Frage, Schritt",
       "Beratung zu zweit mit Rollenwechsel, Entscheid in einem Satz",
       "Rückmeldung des Gegenübers zu einer Stelle, in einem Satz"
     ],
@@ -456,7 +456,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
     "scaffold_100": "Führen Sie die Beratung ein zweites Mal: Die ratsuchende Person bringt eine neue Angabe ein. Notieren Sie, wie sich Ihr Rat ändert."
   },
   "methoden": [
@@ -825,12 +825,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wer schliesst die Turnhalle ab? · Stichwort notiert: Hauswart (Beispielwert, Abschnitt 3)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Laut Lehrmittel (S. …) hilft …»",
         "«Bei Noor ist noch offen …»",
@@ -878,7 +878,7 @@
               },
               {
                 "label": "b)",
-                "text": "Bekannt: 17 Jahre, zehn Stunden reine Arbeitszeit. Offen: ob der Plan gilt. Zu Noors Plan sagt der Artikel nichts; die Grenze steht auf Heft-S. 4 (Kap. 1.4, S. 32).",
+                "text": "Bekannt: 17 Jahre, zehn Stunden reine Arbeitszeit. Offen: ob der Plan gilt. Zu Noors Plan sagt der Artikel nichts; die Grenze steht auf Heft-S. 3 (Kap. 1.4, S. 32).",
                 "quelle": "Fall; Kap. 1.4, S. 32"
               },
               {
@@ -903,7 +903,7 @@
           "anlass": "«Auf dem Plan stehen für die 17-Jährige an einem Werktag zehn Stunden reine Arbeitszeit, zusätzlich zu den Pausen, und sie weiss nicht, ob der Plan endgültig ist.»",
           "fragen": [
             "Welche Schritte oder Forderungen nennt die Quelle zu langen Arbeitstagen von Lernenden? Notieren Sie je eine Aussage mit Absatz, in der Reihenfolge der Quelle.",
-            "Trennen Sie in Noors Fall Bekanntes und Offenes. Was sagt der Artikel nicht über ihren Plan? Für die Regel hilft S. 4."
+            "Trennen Sie in Noors Fall Bekanntes und Offenes. Was sagt der Artikel nicht über ihren Plan? Für die Regel hilft S. 3."
           ],
           "fragen_hilfen": [
             {
@@ -1004,12 +1004,12 @@
       ],
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Artikels (S. 5)",
+        "fuer": "für das Lesen des Artikels (S. 4)",
         "beispiel": [
           "Frage: Wer schliesst die Turnhalle ab? · Stichwort notiert: Hauswart (Beispielwert, Abschnitt 3)"
         ]
       },
-      "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "schuften",

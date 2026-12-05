@@ -256,11 +256,11 @@
     "schritte": [
       {
         "label": "01 Regel und Spielraum",
-        "hint": "Notieren Sie wie in Heft A (S. 4), was an der Einladung verbindlich ist und wo es Spielraum gibt."
+        "hint": "Notieren Sie wie in Heft A (S. 3), was an der Einladung verbindlich ist und wo es Spielraum gibt."
       },
       {
         "label": "02 Offene Frage, zwei Wege",
-        "hint": "Halten Sie wie in Heft B (S. 4 und S. 7) fest, was noch offen ist, und skizzieren Sie zwei Wege."
+        "hint": "Halten Sie wie in Heft B (S. 3 und S. 6) fest, was noch offen ist, und skizzieren Sie zwei Wege."
       },
       {
         "label": "03 Mitteilung",
@@ -304,16 +304,16 @@
         "heft": "A",
         "titel": "Ferienwoche offen – wie bringe ich meinen Wunsch ein?",
         "inhalte": [
-          "Anspruch und Wunsch trennen (S. 3)",
-          "Regel, Datum und Bitte mit Rückfrage (S. 4)"
+          "Anspruch und Wunsch trennen (S. 2)",
+          "Regel, Datum und Bitte mit Rückfrage (S. 3)"
         ]
       },
       {
         "heft": "B",
         "titel": "Zehn Stunden im Plan – was rate ich Noor?",
         "inhalte": [
-          "Angaben, offene Frage, Regel, Folge (S. 4)",
-          "Zwei Wege abwägen (S. 7)"
+          "Angaben, offene Frage, Regel, Folge (S. 3)",
+          "Zwei Wege abwägen (S. 6)"
         ]
       }
     ],

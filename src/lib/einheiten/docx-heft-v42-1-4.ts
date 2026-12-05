@@ -312,7 +312,11 @@ export function kasten(label: string | null, inhalt: Block[], ctx: HeftDocxKonte
 
 // ── Seite 1 · Herausforderung ──────────────────────────────────────────────
 
-export function seite1Docx(ctx: HeftDocxKontext): Block[] {
+/**
+ * `heft12`: S. 1 des 11-Seiten-Hefts (Entscheid Pietro 05.12.2026) — ohne Persona, Kompetenz und Sprachmodi
+ * stehen unter der Situation statt im Kopf.
+ */
+export function seite1Docx(ctx: HeftDocxKontext, opt: { heft12?: boolean } = {}): Block[] {
   const { sit } = ctx
   const pflicht = pflichtQuelle(sit)
   const els: Block[] = [...seitenKopfDocx(1, 'Herausforderung', ctx)]
@@ -335,7 +339,7 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
     margins: { top: 20, bottom: letzte ? 80 : 20, left: 0, right: 0 },
     borders: kopfRand(letzte),
   })
-  const kopfZeilen = [new TableRow({
+  const kopfZeilen: TableRow[] = opt.heft12 ? [] : [new TableRow({
     children: [
       labelZelle('Persona', !komp.length && !modi.length),
       textZelle([new Paragraph({
@@ -370,11 +374,12 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
       ],
     }))
   }
-  els.push(new Table({
+  const kopfTabelle = kopfZeilen.length ? new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: kopfZeilen,
-  }))
-  els.push(spacer(40))
+  }) : undefined
+  if (kopfTabelle && !opt.heft12) els.push(kopfTabelle, spacer(40))
+  else els.push(spacer(40))
 
   // EBA: «So starten Sie» steht über der Situation, umrahmt (Besprechung EBA-gold 23.10.2026); EFZ unten.
   const rahmen = { style: BorderStyle.SINGLE, size: 12, color: ctx.akzent, space: 4 }
@@ -418,6 +423,7 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
     }
     els.push(new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, rows: zeilen }))
   }
+  if (kopfTabelle && opt.heft12) els.push(spacer(60), kopfTabelle)
   els.push(spacer(60))
 
   // Leitfrage | Spannungsfeld

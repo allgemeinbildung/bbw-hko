@@ -432,11 +432,13 @@ export function istHeft12(sit: MitHeftForm): boolean {
 
 /** Feste Seiten des 12-Seiten-Hefts — die eine Stelle für alle Verweise (Renderer HTML und Word, Deck, Werkstatt). */
 export const S12 = {
-  situation: 1, ziel: 2, lf1: 3, lf2: 4, quelle: 5, lf3b: 6, lf4: 7, auftrag: 8, flaeche: 9, pruefen: 10, netz: 11, rueckblick: 12,
+  // 11 Seiten seit 05.12.2026 (Entscheid Pietro): «Mein Ziel» steht auf S. 1, alles danach rückt eine Seite vor.
+  // Gedruckt bleibt S. 12 leer (Bogen). `ziel` bleibt als Schlüssel und zeigt auf S. 1.
+  situation: 1, ziel: 1, lf1: 2, lf2: 3, quelle: 4, lf3b: 5, lf4: 6, auftrag: 7, flaeche: 8, pruefen: 9, netz: 10, rueckblick: 11,
 } as const
 
-/** Seite eines 8-Seiten-Hefts → Seite(n) im 12-Seiten-Heft. 2 (LF1/LF2) → 3–4, 3 (LF3) → 5–6. */
-const ALT_NACH_12: Record<number, string> = { 1: '1', 2: '3–4', 3: '5–6', 4: '7', 5: '8', 6: '8', 7: '9', 8: '12' }
+/** Seite eines 8-Seiten-Hefts → Seite(n) im Heft 12 (heute 11 Seiten). 2 (LF1/LF2) → 2–3, 3 (LF3) → 4–5. */
+const ALT_NACH_12: Record<number, string> = { 1: '1', 2: '2–3', 3: '4–5', 4: '6', 5: '7', 6: '7', 7: '8', 8: '11' }
 
 /**
  * Heftseite für einen Verweis, der im 8-Seiten-Heft Seite `alt` hiesse. Im 8-Seiten-Heft
