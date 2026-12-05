@@ -1,0 +1,124 @@
+{
+  "id": "1.2.2_ki_kompetenznachweis_vorbereiten_ki",
+  "set_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_set",
+  "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
+  "kn_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_kn",
+  "anchored_situations": [
+    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_A",
+    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_B"
+  ],
+  "modul": "1.2",
+  "modul_titel": "Ins Berufsleben einsteigen — mit KI lernen",
+  "thema": "T1",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
+  "nrlp_anker": {
+    "thema_text": "Ins Berufsleben einsteigen: Ich lerne effektiv und setze meine Ressourcen effizient ein.",
+    "gesellschaft_details": [
+      {
+        "aspekt": "Technologische und digitale Transformation",
+        "detail": "Sinnvolle Anwendung von Tools der künstlichen Intelligenz, zielgerichtetes Prompten",
+        "kompetenz_anker": "1.2.2"
+      },
+      {
+        "aspekt": "Identität und Sozialisation",
+        "detail": "Lernstrategien, Selbstwirksamkeitsförderung",
+        "kompetenz_anker": "1.2.2"
+      }
+    ],
+    "schluesselkompetenzen_texte": [
+      "SK2 — Ziele setzen und anpassen",
+      "SK6 — Standpunkte begründen",
+      "SK8 — Lebensphasen planen"
+    ]
+  },
+  "ki_leitfragen": {
+    "offen": "Wobei hilft mir die KI beim Üben, ohne dass sie für mich denkt?",
+    "kritisch": "Woran merke ich, dass eine Antwort der KI nicht zu meinem Lernziel passt?"
+  },
+  "assignments": [
+    {
+      "key": "ki_1",
+      "pattern": "ai_lernassistent",
+      "titel": "Trägt meine Wahl? Die KI fragt",
+      "ziel": "Sie beantworten Fragen der KI und prüfen so, ob Sie Ihre Wahl selbst begründen können.",
+      "bezug": "In Heft A geben Sie selbst eine Erklärung, in Heft B prüfen Sie eine Auskunft. In beiden entscheiden Sie vom Lernziel her, was die Hilfe leisten soll.",
+      "auftrag": "Nehmen Sie Ihre Wahl mit Grund: aus Heft A die Hilfe, die Sie nutzen, oder aus Heft B, was Sie weitergeben. Die KI (künstliche Intelligenz) fragt, Sie antworten. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Meine Wahl und mein Grund: [meine Wahl mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn im Glossar Ihrer Hefte nach (S. 11). Steht er dort nicht, übernehmen Sie ihn nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihre Wahl und einen Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Ihre Wahl und einen Grund ohne KI auf.",
+        "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
+        "Entscheiden Sie nach Prompt 2, ob Ihre Wahl bleibt oder sich ändert."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Wahl und Grund standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben bestimmt, ob Ihre Wahl bleibt oder sich ändert."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jeden Begriff der KI haben Sie im Glossar nachgeschlagen. Fragt die KI nur, gilt das als erfüllt."
+        }
+      ],
+      "reflexion": [
+        "Welche Frage der KI konnten Sie nur mit Mühe beantworten?",
+        "Im Kompetenznachweis zeigen Sie selbst, was Sie können. Was nehmen Sie aus diesen Fragen mit?"
+      ]
+    },
+    {
+      "key": "ki_2",
+      "pattern": "ai_gegenpositionen",
+      "titel": "Plus: Zwei Gegenargumente zu meiner Wahl",
+      "ziel": "Sie hören zwei Gegenargumente der KI und antworten selbst auf das stärkere.",
+      "bezug": "In Heft A wägen Sie schnelle Hilfe und eigenes Können ab, in Heft B schnelle Orientierung und eigenes Prüfen. Dahinter steht: vom Lernziel her entscheiden, was die Hilfe leisten soll.",
+      "auftrag": "Nehmen Sie Ihre Wahl mit Grund aus Heft A oder Heft B. Die KI (künstliche Intelligenz) vertritt die Gegenseite. Ein Gegenargument ist ein Grund, der gegen Ihre Wahl spricht. Sie wählen das stärkere von zwei Gegenargumenten und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du vertrittst die Gegenseite. Thema: mit KI lernen und prüfen. Meine Wahl und mein Grund: [meine Wahl mit Grund]. Nenne zwei Gegenargumente dagegen, je in einem Satz. Nummeriere sie. Schreib meine Wahl nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der Antwort der KI, im selben Chat: «Ich antworte auf Gegenargument Nummer [Nummer]: [meine Antwort]. Stell mir eine Frage zur schwächsten Stelle meiner Antwort. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Regel zum Lernen, schlagen Sie sie im Lehrmittel nach (Kap. 20.6). Steht sie dort nicht, übernehmen Sie sie nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihre Wahl, einen Grund und ein eigenes Gegenargument zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Wahl, Grund und ein eigenes Gegenargument ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Gegenargumente der KI.",
+        "Schlagen Sie jede Regel zum Lernen im Lehrmittel nach.",
+        "Antworten Sie mit Prompt 2 auf das stärkere Gegenargument.",
+        "Notieren Sie, ob Ihre Wahl bleibt oder sich ändert, und warum."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Wahl, Grund und ein eigenes Gegenargument standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jede Regel zum Lernen haben Sie im Lehrmittel nachgeschlagen. Nennt die KI keine, gilt das als erfüllt."
+        },
+        {
+          "kriterium": "Gegenargument gewählt",
+          "indikator": "Sie haben selbst das stärkere Gegenargument gewählt und darauf geantwortet."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben notiert, ob Ihre Wahl bleibt oder sich ändert, und warum."
+        }
+      ],
+      "reflexion": [
+        "Welches Gegenargument war für Sie das stärkere, und warum?",
+        "Wo passte ein Gegenargument der KI nicht zu Ihrem Lernziel?",
+        "Im Kompetenznachweis begründen Sie Ihre Wahl selbst. Welches Gegenargument nehmen Sie dort auf?"
+      ]
+    }
+  ]
+}

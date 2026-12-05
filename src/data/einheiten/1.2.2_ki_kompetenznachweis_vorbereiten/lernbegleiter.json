@@ -1,0 +1,121 @@
+{
+  "id": "1.2.2_ki_kompetenznachweis_vorbereiten_lernbegleiter",
+  "set_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_set",
+  "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
+  "kn_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_kn",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "lernbegleiter": {
+    "version": "1.0",
+    "titel": "KI-Lernbegleiter — üben, prüfen und den Kompetenznachweis vorbereiten",
+    "ziel": "Sie üben mit der KI (künstliche Intelligenz) für den Kompetenznachweis. Ein Prompt ist Ihre Eingabe an die KI.",
+    "kompetenzversprechen": "Ich kann mich gezielt vorbereiten, indem ich eine KI um passende Hilfe bitte, ihre Aussagen prüfe und mein Können selbst zeige.",
+    "ki_frei_zuerst": {
+      "auftrag": "Schätzen Sie sich zuerst ohne KI ein, von 1 (unsicher) bis 5 (sicher). Üben Sie danach zuerst den Punkt mit der tiefsten Zahl.",
+      "selbsteinschaetzung": [
+        "Ich kann ein Lernziel klar und konkret festhalten (Kap. 20.3).",
+        "Ich kann eine Aussage der KI mit einem Beleg prüfen.",
+        "Ich kann an einem neuen Beispiel selbst zeigen, was ich verstanden habe."
+      ]
+    },
+    "begriffe": [
+      "Lernziel",
+      "Lernstrategie",
+      "Prompt",
+      "Hinweis",
+      "Eigenprobe",
+      "Rückfrage",
+      "Aussage",
+      "Fundstelle",
+      "Quelle",
+      "Beleg",
+      "Prüfnotiz",
+      "Gegenargument"
+    ],
+    "strategie_karten": [
+      {
+        "key": "retrieval",
+        "technik": "Abfragen lassen",
+        "wann": "Wenn Sie prüfen wollen, ob Sie die Begriffe aus beiden Heften erklären können.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Frag mich ab: Lernstrategie, Rückfrage, Aussage, Quelle, Beleg, Fundstelle. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die Lösung der KI vom Glossar in Ihren Heften ab, gilt das Glossar."
+      },
+      {
+        "key": "feynman",
+        "technik": "Selbst erklären",
+        "wann": "Wenn Sie einen Begriff kennen, ihn aber noch nicht in eigenen Worten sagen können.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Mein Begriff und meine Erklärung: [Begriff und Erklärung]. Nenne mir höchstens zwei Lücken. Schreib meine Erklärung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Prüfen Sie jede Lücke, die die KI nennt, im Glossar, bevor Sie Ihre Erklärung ändern."
+      },
+      {
+        "key": "uebungs_feedback",
+        "technik": "Rückmeldung holen",
+        "wann": "Wenn Sie einen Übungsfall im selben Chat gelöst haben und wissen wollen, was fehlt.",
+        "prompt_basis": "Du kennst meinen Übungsfall und meine Lösung aus diesem Chat. Prüfe ein Kriterium. Fachkorrektheit: Ist meine Erklärung richtig und passt sie zum Beispiel? Nenne mir Lücken als Fragen. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Du kennst meinen Übungsfall und meine Lösung aus diesem Chat. Prüfe zwei Kriterien. Fachkorrektheit: Ist meine Erklärung richtig und passt sie zum Beispiel? Technologisches Prinzip: Passen Lernziel, Hilfe und eigene Probe zusammen? Nenne mir je Kriterium eine Lücke als Frage. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt die Kriterien nur aus Ihrem Prompt: Ihre Rückmeldung ist ein Hinweis, keine Note. Schreiben Sie keine Namen in den Prompt."
+      },
+      {
+        "key": "mock_transfer",
+        "technik": "Übungsfall lösen",
+        "wann": "Wenn Sie üben wollen, Hilfe und eigene Probe in einem neuen Fall zu wählen.",
+        "prompt_basis": "Thema: Hilfe wählen und selbst zeigen. Erfinde einen neuen, kurzen Fall: Eine schnelle Hilfe steht bereit, und ich muss selbst zeigen, was ich kann. Nicht: Beobachtung und Deutung, Material im Betrieb, Foto im Kurs. Gib mir dazu eine Aufgabe. Warte auf meine Lösung. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Thema: Hilfe wählen und selbst zeigen. Erfinde einen neuen Fall: Ich lerne die Schachregeln, und eine App zeigt mir jeden Zug. Nicht: Beobachtung und Deutung, Material im Betrieb, Foto im Kurs. Gib mir dazu eine Aufgabe. Warte auf meine Lösung. Nenne mir danach Lücken bei zwei Kriterien. Technologisches Prinzip: Passen Lernziel, Hilfe und eigene Probe zusammen? Position / Werthaltung: Vertrete ich meine Wahl in Ich-Form? Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Verlangen Sie von der KI nie eine Lösung für Ihren Kompetenznachweis. Üben Sie an neuen Fällen."
+      },
+      {
+        "key": "repetitionsplan",
+        "technik": "Lernplan machen",
+        "wann": "Wenn in Ihrer Liste der Begriffe noch Kästchen leer sind.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Diese Begriffe kann ich noch nicht erklären: [meine Begriffe]. Ich habe [Anzahl] Tage Zeit. Mach mir einen Lernplan mit kurzen Lernzeiten. Erkläre die Begriffe nicht. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Diese Begriffe übe ich: [meine Begriffe]. Schreib mir zu jedem Begriff eine Frage für eine Lernkarte. Ordne die Fragen nach zwei Themen: mit KI üben, Antworten prüfen. Schreib keine Antworten. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die Antworten auf den Lernkarten schreiben Sie selbst, aus dem Glossar in Ihren Heften. Der Plan der KI ist ein Vorschlag."
+      }
+    ],
+    "kn_typ_tracks": [
+      {
+        "typ": "fachgespraech",
+        "label": "Fachgespräch",
+        "uebungsfokus": "Sie beantworten Fragen zu einem neuen Fall und begründen, welche Hilfe Sie nutzen.",
+        "prompt": "Thema: Hilfe wählen und selbst zeigen. Erfinde einen neuen, kurzen Fall in einem Kochkurs. Nicht: Beobachtung und Deutung, Material im Betrieb, Foto im Kurs. Stell mir dazu zwei Fragen, eine nach der anderen. Frag auch nach meinem Grund. Antworte in kurzen, einfachen Sätzen."
+      },
+      {
+        "typ": "mini_case_schriftlich",
+        "label": "Mini Case schriftlich",
+        "uebungsfokus": "Sie lösen einen neuen Fall schriftlich: Sie nennen Ihr Lernziel und wie Sie sich selbst prüfen.",
+        "prompt": "Thema: Hilfe wählen und selbst zeigen. Erfinde einen neuen Fall zur Theorieprüfung. Nicht: Beobachtung und Deutung, Material im Betrieb, Foto im Kurs. Stell mir zwei Aufgaben, eine nach der anderen: Was ist mein Lernziel? Wie prüfe ich mich? Antworte in kurzen, einfachen Sätzen."
+      },
+      {
+        "typ": "werkschau_transfer",
+        "label": "Werkschau + Transfer-Reflexion",
+        "uebungsfokus": "Sie sagen in einem Satz, was Sie gelernt haben, und prüfen ihn an einem neuen Fall.",
+        "prompt": "Thema: Hilfe wählen und selbst zeigen. Das habe ich gelernt: [was ich gelernt habe]. Erfinde einen neuen Fall in einem Tanzkurs. Nicht: Beobachtung und Deutung, Material im Betrieb, Foto im Kurs. Stell mir dazu zwei Fragen, eine nach der anderen. Antworte in kurzen, einfachen Sätzen."
+      }
+    ],
+    "rubrik_fokus": [
+      {
+        "dimension": "SuK",
+        "kriterien": [
+          "Fachkorrektheit",
+          "Argumentation"
+        ],
+        "so_uebst_du": "Sie üben richtige Erklärungen mit «Selbst erklären» und Ihren Grund mit den Fragen zum Fachgespräch oben."
+      },
+      {
+        "dimension": "Ges",
+        "kriterien": [
+          "Technologisches Prinzip",
+          "Position / Werthaltung"
+        ],
+        "so_uebst_du": "Sie üben mit der schriftlichen Aufgabe oben, Lernziel und eigene Probe passend zu wählen."
+      }
+    ],
+    "integritaet_warnung": "Die KI stellt Fragen und zeigt Lücken. Was auf Ihrem Blatt steht, schreiben Sie selbst.",
+    "selbstcheck": [
+      "Ich habe an neuen Fällen geübt, nicht an den Fällen aus meinen Heften.",
+      "Ich habe Angaben der KI nachgeschlagen.",
+      "Ich kann sagen, was die KI für mein Lernziel leisten soll und was ich selbst zeige."
+    ]
+  }
+}

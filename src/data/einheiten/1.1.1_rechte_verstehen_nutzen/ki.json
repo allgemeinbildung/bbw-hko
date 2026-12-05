@@ -1,0 +1,129 @@
+{
+  "id": "1.1.1_rechte_verstehen_nutzen_ki",
+  "set_ref": "1.1.1_rechte_verstehen_nutzen_set",
+  "prinzip_ref": "1.1.1_rechte_verstehen_nutzen_prinzip",
+  "kn_ref": "1.1.1_rechte_verstehen_nutzen_kn",
+  "anchored_situations": [
+    "1.1.1_rechte_verstehen_nutzen_hf_A",
+    "1.1.1_rechte_verstehen_nutzen_hf_B"
+  ],
+  "modul": "1.1",
+  "modul_titel": "Ins Berufsleben einsteigen — mit Regeln umgehen",
+  "thema": "T1",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
+  "nrlp_anker": {
+    "thema_text": "Ins Berufsleben einsteigen: Ich finde mich in meiner Ausbildung zurecht und kommuniziere auf konstruktive Art und Weise.",
+    "gesellschaft_details": [
+      {
+        "aspekt": "Recht",
+        "detail": "Lehrvertragsrecht, sozial akzeptable Lösungen",
+        "kompetenz_anker": "1.1.1"
+      },
+      {
+        "aspekt": "Ethik",
+        "detail": "Perspektivenübernahme, Konfliktstrategien",
+        "kompetenz_anker": "1.1.1"
+      },
+      {
+        "aspekt": "Identität und Sozialisation",
+        "detail": "Soziale Rollen, Rollenkonflikte",
+        "kompetenz_anker": "1.1.1"
+      }
+    ],
+    "schluesselkompetenzen_texte": [
+      "SK6 — Standpunkte begründen",
+      "SK4 — In Teams arbeiten",
+      "SK8 — Lebensphasen planen"
+    ]
+  },
+  "ki_leitfragen": {
+    "offen": "Wobei hilft mir die KI, wenn ich prüfe, was mir in der Lehre zusteht?",
+    "kritisch": "Woran merke ich, dass die KI eine Regel nennt, die im Lehrmittel nicht steht?"
+  },
+  "assignments": [
+    {
+      "key": "ki_1",
+      "pattern": "ai_lernassistent",
+      "titel": "Passt mein Schritt? Die KI fragt nach",
+      "ziel": "Sie beantworten Fragen der KI und prüfen so, ob Ihr nächster Schritt zur Regel passt.",
+      "bezug": "In Heft A geht es um eine Ferienwoche, in Heft B um einen Rat zur Arbeitszeit. In beiden prüfen Sie Angaben und Regel, hören die andere Sicht an und begründen den nächsten Schritt.",
+      "auftrag": "Nehmen Sie die Regel und den nächsten Schritt von Ihrem Merkzettel (Heft A) oder Interviewbogen (Heft B). Die KI (künstliche Intelligenz) stellt Fragen, Sie antworten. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist mein Lerncoach. Thema: Rechte und Pflichten in der Lehre. Meine Regel und mein nächster Schritt: [Regel und Schritt]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Regel oder eine Zahl, schlagen Sie sie im Lehrmittel nach (Kap. 1.4). Steht sie dort nicht, übernehmen Sie sie nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Regel, Fundstelle und nächsten Schritt zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Regel, Fundstelle und nächsten Schritt ohne KI auf.",
+        "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
+        "Entscheiden Sie nach Prompt 2, ob Ihr Schritt bleibt oder sich ändert."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Regel und Schritt standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben bestimmt, ob Ihr Schritt bleibt oder sich ändert."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jede Regel oder Zahl der KI haben Sie nachgeschlagen. Fragt die KI nur, gilt das als erfüllt."
+        }
+      ],
+      "reflexion": [
+        "Bei welcher Frage mussten Sie die Regel noch einmal lesen?",
+        "Im Kompetenznachweis begründen Sie einen nächsten Schritt selbst. Welche Frage stellen Sie sich dort zuerst?"
+      ]
+    },
+    {
+      "key": "ki_2",
+      "pattern": "ai_gegenpositionen",
+      "titel": "Plus: Was sagt der Betrieb dazu?",
+      "ziel": "Sie hören zwei Einwände der KI und antworten selbst auf den stärkeren.",
+      "bezug": "In Heft A wägen Sie Regel und Spielraum im Betrieb ab, in Heft B einen raschen Rat und offene Fragen. Dahinter steht: Angaben und Regel prüfen, die andere Sicht anhören, den Schritt begründen.",
+      "auftrag": "Nehmen Sie den nächsten Schritt von Ihrem Merkzettel oder Interviewbogen. Die KI (künstliche Intelligenz) spricht für die Seite, die im Betrieb die Einsätze plant. Ein Einwand ist ein Grund, den die andere Seite gegen Ihren Schritt nennt. Sie wählen den stärkeren von zwei Einwänden und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du sprichst für den Betrieb, der die Einsätze plant. Thema: Rechte und Pflichten in der Lehre. Mein nächster Schritt und meine Regel: [Schritt und Regel]. Nenne zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meinen Schritt nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Stell mir eine Frage zur schwächsten Stelle meiner Antwort. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Regel oder eine Pflicht, schlagen Sie sie im Lehrmittel nach (Kap. 1.4). Steht sie dort nicht, übernehmen Sie sie nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie den nächsten Schritt, die Regel und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Schritt, Regel und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Schlagen Sie jede Regel oder Pflicht der KI im Lehrmittel nach.",
+        "Antworten Sie mit Prompt 2 auf den stärkeren Einwand.",
+        "Notieren Sie, ob Ihr Schritt bleibt oder sich ändert, und warum."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Schritt, Regel und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jede Regel oder Pflicht der KI haben Sie im Lehrmittel nachgeschlagen. Nennt die KI keine, gilt das als erfüllt."
+        },
+        {
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst den stärkeren Einwand gewählt und darauf geantwortet."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben notiert, ob Ihr Schritt bleibt oder sich ändert, und warum."
+        }
+      ],
+      "reflexion": [
+        "Welcher Einwand war für Sie der stärkere, und warum?",
+        "Welcher Einwand der KI passte nicht zu den Angaben in Ihrem Heft?",
+        "Im Kompetenznachweis begründen Sie Ihren Schritt selbst. Wie gehen Sie dort auf die andere Sicht ein?"
+      ]
+    }
+  ]
+}

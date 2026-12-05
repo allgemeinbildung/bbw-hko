@@ -1,0 +1,115 @@
+{
+  "id": "1.2.2_ki_kompetenznachweis_vorbereiten_lernprompt",
+  "set_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_set",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Mit KI üben und Antworten prüfen». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Zu Beginn sagen Sie, welche Rolle die KI hat. Die Rolle bestimmt, ob sie Sie fragt oder selbst erklärt.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus Heft A ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Frag mich ab: Lernziel, Hinweis, Eigenprobe. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die KI vom Glossar auf S. 11 ab, gilt das Glossar."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, was Ihr Lernziel ist und was Sie schon können. Dann passen ihre Fragen zu Ihrer Arbeit.",
+        "thema_bezug": "Ihre eigene Erklärung mit Beispiel steht in Heft A.",
+        "beispiel_basis": "Ich übe für einen Kompetenznachweis. Mein Lernziel: selbst erklären können. Meine Erklärung mit Beispiel: [meine Erklärung mit Beispiel]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Erklärung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt, auch nicht aus der Klasse."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie bitten die KI, gegen Ihre Wahl zu sprechen. Sie nennt Gegenargumente, also Gründe dagegen. Welches zählt, entscheiden Sie.",
+        "thema_bezug": "In beiden Heften wägen Sie schnelle Hilfe gegen eigenes Können und Prüfen ab. Hier hören Sie die Gegenseite zu Ihrer Wahl.",
+        "beispiel_basis": "Thema: mit KI lernen und prüfen. Meine Wahl: [meine Wahl mit Grund]. Nenne zwei Gegenargumente, je in einem Satz. Schreib meine Wahl nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Kollegin, die keine Zeit verlieren will. Thema: mit KI lernen und prüfen. Meine Wahl: [meine Wahl mit Grund]. Nenne ein Gegenargument zur Zeit und eines zum Lernziel. Schreib meine Wahl nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt Ihr Lernziel nur aus dem Prompt. Ein Gegenargument kann gut klingen und trotzdem nicht zu Ihrem Ziel passen.",
+        "baukasten": {
+          "rolle": [
+            "eine Kollegin, die keine Zeit verlieren will",
+            "eine Lehrperson, die auf das Lernziel achtet",
+            "eine Person aus dem Team, die rasch eine Auskunft will"
+          ],
+          "kontext": [
+            "meine Wahl aus Heft A",
+            "mein Entscheid aus Heft B",
+            "mein Lernziel"
+          ],
+          "aufgabe": [
+            "zwei Gegenargumente nennen",
+            "ein Gegenargument zur Zeit nennen",
+            "nach einer Folge meiner Wahl fragen"
+          ],
+          "format": [
+            "ein Satz pro Gegenargument",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "chain_of_thought",
+        "titel": "Schritt für Schritt denken",
+        "erklaerung": "Sie bitten die KI, eine Aufgabe in kleinen Schritten mit Ihnen durchzugehen. Sie lösen jeden Schritt selbst, bevor der nächste kommt. So sehen Sie, wo Sie stocken.",
+        "thema_bezug": "In Heft A gerät die Person beim Erklären ohne Bildschirm ins Stocken. Hier gehen Sie Ihre Eigenprobe Schritt für Schritt durch.",
+        "beispiel_basis": "Thema: mit KI lernen und prüfen. Mein Lernziel: [mein Lernziel]. Führe mich in drei Schritten zu einer Eigenprobe. Gib mir immer nur einen Schritt. Warte auf meine Antwort. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist mein Lerncoach. Thema: mit KI lernen und prüfen. Mein Lernziel: [mein Lernziel]. Führe mich in drei Schritten zu einer Eigenprobe an einem neuen Beispiel. Gib mir immer nur einen Schritt. Warte auf meine Antwort. Sag mir am Schluss, bei welchem Schritt ich gestockt habe. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI darf die Schritte vorgeben, nicht die Lösung. Gibt sie Ihnen die Antwort, ist es keine Eigenprobe mehr.",
+        "baukasten": {
+          "rolle": [
+            "ein Lerncoach",
+            "eine Lernpartnerin",
+            "eine Lehrperson"
+          ],
+          "kontext": [
+            "mein Lernziel",
+            "meine Erklärung aus Heft A",
+            "meine Prüfnotiz aus Heft B"
+          ],
+          "aufgabe": [
+            "in drei Schritten führen",
+            "nach jedem Schritt warten",
+            "am Schluss eine Rückfrage stellen"
+          ],
+          "format": [
+            "ein Schritt pro Antwort",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Zuerst stellt die KI zwei Fragen zu Ihrer Erklärung aus Heft A. Dann, im selben Chat, zeigt sie auf Ihre schwächere Antwort und fragt nach.",
+      "prompt_1": "Du bist mein Lerncoach. Ich übe für einen Kompetenznachweis. Meine Erklärung mit Beispiel: [meine Erklärung mit Beispiel]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Erklärung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Schritt für Schritt denken"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Gegenargumente zu Ihrer Wahl. Dann antworten Sie auf eines, und die KI geht Ihre Antwort mit Ihnen Schritt für Schritt durch.",
+      "prompt_1": "Thema: mit KI lernen und prüfen. Meine Wahl: [meine Wahl mit Grund]. Nenne zwei Gegenargumente, je in einem Satz. Nummeriere sie. Schreib meine Wahl nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Ich antworte auf Gegenargument Nummer [Nummer]: [meine Antwort]. Geh meine Antwort mit mir in zwei Schritten durch. Gib mir immer nur einen Schritt. Warte auf meine Antwort. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Was ist der Unterschied zwischen einer Quelle und einem Beleg? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Eine Quelle ist die Herkunft einer Information. Ein Beleg ist jede Quelle, die zum Thema passt.",
+      "pruefung": "Ich prüfe im Glossar: Ein Beleg ist eine Stelle, die genau die genannte Aussage stützt. Satz eins zur Quelle stimmt."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}
