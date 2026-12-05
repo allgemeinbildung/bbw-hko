@@ -109,7 +109,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie schreiben zu zweit in einem geteilten Dokument einen Rechtsstaat-Check zu Ihrem Fall. LF1 liefert die Begriffe, LF2 die Zuordnung Ihres Falls an drei Prüfpunkten, LF3 zwei Belege für Teil 2, LF4 Ihr Urteil für Teil 3.",
+  "leitfragen_intro": "Sie schreiben zu zweit in einem geteilten Dokument einen Rechtsstaat-Check zum Fall auf S. 1. LF1 liefert die Begriffe, LF2 die Zuordnung des Falls an drei Prüfpunkten, LF3 zwei Belege für Teil 2, LF4 Ihr Urteil für Teil 3.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -193,7 +193,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 3.1 | S. 91 · Kap. 1.3 | S. 22-24 · eigener Fall",
-      "text": "Ordnen Sie Ihren Fall zu: Welche Gewalt auf welcher Ebene beschloss die Regel (Kap. 3.1, S. 91)? Notieren Sie zu den drei Prüfpunkten (rechts), was Sie wissen und was offen bleibt.",
+      "text": "Ordnen Sie den Fall von S. 1 zu: Welche Gewalt auf welcher Ebene beschloss die Regel (Kap. 3.1, S. 91)? Notieren Sie zu den drei Prüfpunkten (rechts), was Sie wissen und was offen bleibt.",
       "liefert": "Zuordnung des Falls an drei Prüfpunkten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -269,7 +269,7 @@
   "handlungsprodukt": {
     "format": "Gemeinsam geführtes Online-Dokument zu zweit: Rechtsstaat-Check zu einem Fall aus dem Alltag, mit Gegenbild, Urteil, Kommentaren und Antworten",
     "titel": "Rechtsstaat-Check zu zweit: Plan und geteiltes Dokument",
-    "format_detail": "Sie schreiben zu zweit in einem geteilten Dokument, das Ihre Schule bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt und welche Belege es sind, steht auf S. 6 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen (fremden Text nicht ändern), beantwortet die zwei erhaltenen und passt den eigenen Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 9 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.",
+    "format_detail": "Sie schreiben zu zweit in einem geteilten Dokument mit Kommentarfunktion, das Ihre Lehrperson bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt, steht auf S. 6 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen (fremden Text nicht ändern), beantwortet die zwei erhaltenen und passt den eigenen Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 9 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.",
     "beschreibung": "Ich prüfe zu zweit in einem geteilten Dokument, ob Macht geteilt und kontrolliert ist, stelle das Gegenbild daneben und kommentiere den anderen Teil.",
     "schritte": [
       {
@@ -279,7 +279,7 @@
       },
       {
         "label": "02 Fall zuordnen",
-        "hint": "«Stichworte»: je Prüfpunkt eine Notiz. Teil 1: Ihr Fall (LF2). Teil 2: Gegenbild ohne geteilte Macht.",
+        "hint": "«Stichworte»: je Prüfpunkt eine Notiz. Teil 1: der Fall (LF2). Teil 2: Gegenbild ohne geteilte Macht.",
         "fundstelle": "S. 4"
       },
       {
@@ -465,7 +465,7 @@
     {
       "ref": "lm-17-3-3b-schema",
       "fuer": "für Ihr Urteil in LF4 und Teil 3",
-      "tun": "Schreiben Sie: Behauptung (vertretbar oder nicht), Begründung mit Seite, Beispiel aus Ihrem Fall."
+      "tun": "Schreiben Sie: Behauptung (vertretbar oder nicht), Begründung mit Seite, Beispiel aus dem Fall."
     },
     {
       "ref": "lm-17-2-w-fragen",
@@ -668,13 +668,13 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 6.2 | S. 162",
-          "text": "Schreiben Sie für Teil 2 zwei bis drei Sätze: Wie liefe Ihr Fall ohne getrennte Gewalten? Stützen Sie sich auf zwei Merkmale aus a) mit Fachbegriff und Seite.",
+          "text": "Schreiben Sie für Teil 2 zwei bis drei Sätze: Wie liefe der Fall ohne getrennte Gewalten? Stützen Sie sich auf zwei Merkmale aus a) mit Fachbegriff und Seite.",
           "liefert": "Zwei Belege für das Gegenbild",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Wählen Sie zwei Merkmale, bei denen Ihr Fall am deutlichsten anders wäre."
+              "Wählen Sie zwei Merkmale, bei denen der Fall am deutlichsten anders wäre."
             ],
             "satzanfaenge": [
               "«Ohne getrennte Gewalten gäbe es im Fall …»"
@@ -1035,7 +1035,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.1 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Kap. 3.1 (S. 91) erklärt die Kontrolle der Gewalten; die Quelle zeigt eine Regierung in der Krise. Ihr Fall: Ist das Durchgreifen vertretbar – und welche Kontrolle verlangen Sie?",
+          "text": "Kap. 3.1 (S. 91) erklärt die Kontrolle der Gewalten; die Quelle zeigt eine Regierung in der Krise. Im Fall: Ist das Durchgreifen vertretbar – und welche Kontrolle verlangen Sie?",
           "liefert": "Begründetes Urteil mit verlangter Kontrolle",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -1077,7 +1077,7 @@
                 "text": "Die Quelle zeigt eine Krise im Land, nicht eine Gemeinde.",
                 "loesung": {
                   "stimmt": true,
-                  "warum": "Der Beitrag (Stand April 2020) handelt vom Notrecht der Regierung; Ihr Fall ist ein Entscheid der Gemeinde."
+                  "warum": "Der Beitrag (Stand April 2020) handelt vom Notrecht der Regierung; der Fall ist ein Entscheid der Gemeinde."
                 }
               },
               {
@@ -1085,7 +1085,7 @@
                 "text": "Weil es 2020 rasch ging, ist es auch bei uns vertretbar.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Gleichsetzen geht nicht: Ob das Durchgreifen in Ihrem Fall vertretbar ist, begründen Sie selbst mit Seite und Zeitmarke."
+                  "warum": "Gleichsetzen geht nicht: Ob das Durchgreifen im Fall vertretbar ist, begründen Sie selbst mit Seite und Zeitmarke."
                 }
               }
             ]
