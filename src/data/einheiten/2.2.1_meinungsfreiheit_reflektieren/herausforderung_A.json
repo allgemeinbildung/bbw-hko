@@ -757,12 +757,12 @@
           "scaffolding": {
             "strategien": [
               "Lesen Sie Ihre Antwort zu LF2 und Ihre Antwort c) zu LF3 nochmals.",
-              "Trennen Sie zwei Fragen: Was sagen die Seiten zur Grenze? Und was tun Sie selbst?"
+              "Trennen Sie: Was sagen die Seiten? Was tun Sie als Lernende/r gegenüber dem Mitarbeiter?"
             ],
             "satzanfaenge": [
               "«Nach dem Lehrmittel ist der Spott …, weil …»",
               "«In der Quelle sagt … dazu, dass …»",
-              "«Ich entscheide mich für …, weil …»"
+              "«Als Lernende/r entscheide ich mich für …, weil …»"
             ],
             "produkt": "Ihr Urteil füllt «Gedeckt?» (Schritt 04); Ihr Entscheid kommt unter die Tabelle."
           },
@@ -774,8 +774,8 @@
                 "zieht eine Aussage der Quelle mit Zeitmarke heran",
                 "trennt, was die Seiten zur Grenze sagen, von der eigenen Grenze und entscheidet: stehen lassen oder ansprechen"
               ],
-              "beispiel_pol_1": "Das Recht garantiert die freie Meinung (Kap. 7.1, S. 186); die Strafnorm greift erst, wo Menschen öffentlich das gleichberechtigte Dasein abgesprochen wird (Kap. 3.4, S. 117–118). Der Spott spricht niemandem ausdrücklich dieses Dasein ab, und eine Stimme in der Showpause will Witze erlaubt lassen (03:20–03:30). Ich lasse den Satz in der Runde stehen: Ein Streit vor allen hilft dem Kollegen nicht, der sich nicht zeigen will. Ich lache aber nicht mit, und wird jemand direkt angegangen, sage ich etwas.",
-              "beispiel_pol_2": "Die Kritik am Gesetz ist eine geschützte Meinung (Kap. 7.1, S. 186); sogar ein Betroffener in der Quelle lehnt das Gesetz ab (01:28). Der Spott spricht niemandem ausdrücklich das Dasein ab (Kap. 3.4, S. 117–118), macht aber einen Menschen wegen eines Merkmals lächerlich, und einer am Tisch ist mitgemeint. Meine Grenze liegt früher: Ich sage dem Mitarbeiter unter vier Augen, dass ich solche Sprüche nicht hören will. Annahme: Er hört mir zu.",
+              "beispiel_pol_1": "Das Recht garantiert die freie Meinung (Kap. 7.1, S. 186); die Strafnorm greift erst, wo Menschen öffentlich das gleichberechtigte Dasein abgesprochen wird (Kap. 3.4, S. 117–118). Der Spott spricht niemandem ausdrücklich dieses Dasein ab, und eine Stimme in der Showpause will Witze erlaubt lassen (03:20–03:30). Ich lasse den Satz in der Runde stehen: Als Lernende/r im ersten Lehrjahr widerspreche ich einem langjährigen Mitarbeiter nicht vor allen, und ein Streit hilft dem Kollegen nicht, der sich nicht zeigen will. Ich lache aber nicht mit, und wird jemand direkt angegangen, sage ich etwas.",
+              "beispiel_pol_2": "Die Kritik am Gesetz ist eine geschützte Meinung (Kap. 7.1, S. 186); sogar ein Betroffener in der Quelle lehnt das Gesetz ab (01:28). Der Spott spricht niemandem ausdrücklich das Dasein ab (Kap. 3.4, S. 117–118), macht aber einen Menschen wegen eines Merkmals lächerlich, und einer am Tisch ist mitgemeint. Meine Grenze liegt früher: Als Lernende/r sage ich dem Mitarbeiter unter vier Augen, dass ich solche Sprüche nicht hören will. Annahme: Er hört mir zu.",
               "nicht_tragfaehig": "Ein Entscheid ohne Recht und Schranke («das geht gar nicht», «man darf alles sagen») oder ein rechtliches Urteil über den Mitarbeiter, das die Seiten nicht hergeben."
             }
           },
@@ -810,7 +810,7 @@
             3,
             4
           ],
-          "auftrag": "Sehen Sie die Quelle (QR-Seite) zweimal an: erst wer spricht, dann die Zeitmarken. Füllen Sie dabei a) aus und beantworten Sie b) in Stichworten."
+          "auftrag": "Sehen Sie die Quelle (QR-Seite) zweimal an: erst wer spricht, dann die Zeitmarken. Füllen Sie dabei a) aus und beantworten Sie b) in Stichworten. Der Beitrag entstand rund um die Abstimmung 2020; das Gesetz gilt heute."
         },
         {
           "ref": "q-221.2a-vertiefung-1",
