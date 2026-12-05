@@ -124,7 +124,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bereiten Schritt für Schritt Ihr Budget und das Gespräch mit Ihrer Kollegin vor: LF1 liefert Gliederung und Risikobegriffe, LF2 die Zahlen und den Saldo Ihres Budgets, LF3 die Schuldenwege mit Beleg, LF4 Ihre Anpassungen, Schutzregeln und Ihre Antwort auf den stärksten Einwand.",
+  "leitfragen_intro": "Sie bereiten Schritt für Schritt Ihr Budget und das Gespräch mit der Kollegin von S. 1 vor: LF1 liefert Gliederung und Risikobegriffe, LF2 die Zahlen und den Saldo Ihres Budgets, LF3 die Schuldenwege mit Beleg, LF4 Ihre Anpassungen, Schutzregeln und Ihre Antwort auf den stärksten Einwand.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -588,7 +588,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Person mit Budget",
+        "wer_bin_ich": "Sie sind im 1. Lehrjahr und zeigen einer Kollegin aus dem Betrieb Ihr Budget und Ihre Anpassungen.",
+        "was_weiss_ich": "Sie kennen Ihre Zahlen aus LF2, den Saldo und die Posten, bei denen es knapp wird. Anpassungen, Schutzregeln und drei Argumente stehen in Ihrer Notiz.",
+        "was_will_ich": "Sie wollen zeigen, dass Ihr Budget bis Monatsende trägt, und Ihre Anpassungen mit Gründen vertreten.",
+        "wann_gebe_ich_nach": "Wenn der Einwand Ihr Argument wirklich trifft: Dann ändern Sie die Anpassung und sagen, wie.",
+        "satzanfaenge": [
+          "Mein stärkstes Argument ist …",
+          "Der Einwand trifft, darum …"
+        ],
+        "haltung": "Sie bleiben sachlich und stützen sich auf Ihre Zahlen, statt sich zu rechtfertigen.",
+        "stolpersteine": [
+          "Sie nennen Zahlen, nicht nur «Ich will sparsamer sein».",
+          "Sie übergehen den Einwand nicht, auch wenn er unbequem ist."
+        ]
+      },
+      {
+        "rolle": "Kollegin aus dem Betrieb",
+        "wer_bin_ich": "Sie arbeiten im selben Betrieb und kommen mit weniger Lohn über die Runden. Heute gehen Sie das Budget Ihres Gegenübers durch.",
+        "was_weiss_ich": "Sie sehen das Budget zum ersten Mal und kennen nur, was Ihr Gegenüber erzählt. Sie wissen aus Erfahrung, wie schnell ein Lehrlingslohn aufgebraucht ist.",
+        "was_will_ich": "Sie wollen verstehen, warum Ihr Gegenüber so plant. Sie fragen einmal nach und bringen einen echten Einwand.",
+        "wann_gebe_ich_nach": "Wenn Ihr Gegenüber den Einwand mit einer Zahl aus dem Budget beantwortet und einen Grund nennt.",
+        "satzanfaenge": [
+          "Und wo sparst du eigentlich …?",
+          "Hältst du das durch, wenn …?"
+        ],
+        "haltung": "Sie sind freundlich und neugierig, aber Sie geben sich nicht mit «Ich spare halt» zufrieden.",
+        "stolpersteine": [
+          "Sie machen keine eigenen Sparvorschläge. Ihr Gegenüber soll die Lösung finden.",
+          "Sie fragen genau einmal nach und bringen genau einen Einwand."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -1096,7 +1130,7 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Sie zeigt, wer betroffen ist (gesamt 8,8 %; 18–24 J. 10,4 %), nicht warum. a) dann: Welche Gruppen? c) Posten mit eigener Begründung."
+                "text": "Die Grafik zeigt, wer im Rückstand ist (gesamt 8,8 %; 18–24 Jahre 10,4 %), nicht warum. a) dann: Welche Gruppen? c) Posten mit eigener Begründung."
               }
             ]
           },

@@ -70,7 +70,8 @@
       "begriff": "Wahlbedürfnis",
       "definition": "Bedürfnis, auf das man verzichten könnte.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Das Handy vom Kollegen deckt eher ein Wahlbedürfnis, denn die Person im Fall könnte auf das Gerät verzichten."
     },
     {
       "begriff": "Bedürfnispyramide",
@@ -88,13 +89,15 @@
       "begriff": "Impulskauf",
       "definition": "Kauf aus spontanem Wunsch, ohne Planung oder Vergleich.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Weil die Kopfhörer spontan in der Mittagspause bestellt wurden, war das ein Impulskauf."
     },
     {
       "begriff": "Konsumdruck",
       "definition": "Druck aus dem Umfeld, etwas zu kaufen, um dazuzugehören.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Weil zwei aus der Klasse dieselben Kopfhörer hatten, spürte die Person im Fall Konsumdruck."
     },
     {
       "begriff": "Geweckter Wunsch",
@@ -106,7 +109,8 @@
       "begriff": "Massstab",
       "definition": "Eigene, überprüfbare Regel, nach der ich über einen Kauf entscheide.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Als Massstab für das Handy legt die Person im Fall fest: Sie wartet zwei Wochen und prüft den Wunsch dann nochmals."
     },
     {
       "begriff": "Nachfrage",
@@ -146,7 +150,8 @@
       "begriff": "Fixe Kosten",
       "definition": "Ausgaben, die jeden Monat gleich bleiben und sich kurzfristig nicht ändern lassen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Fixe Kosten wie das Handy-Abo mit 45 Franken gehen im Fall jeden Monat vom Lohn weg."
     },
     {
       "begriff": "Variable Kosten",
@@ -164,19 +169,22 @@
       "begriff": "Saldo",
       "definition": "Differenz zwischen Einnahmen und Ausgaben.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Beim Budget der Person im Fall ergeben Einnahmen minus Ausgaben einen Saldo im Minus."
     },
     {
       "begriff": "Engpass",
       "definition": "Zeitpunkt oder Posten, bei dem das Geld nicht mehr reicht.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Rund um den 20. entsteht im Fall ein Engpass, denn das Geld reicht nur bis dahin."
     },
     {
       "begriff": "Mahnung",
       "definition": "Zahlungsaufforderung nach Ablauf der Zahlungsfrist.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Auf die offene Rechnung für die Sneakers folgt eine Mahnung mit 20 Franken Gebühr."
     },
     {
       "begriff": "Schuldenspirale",

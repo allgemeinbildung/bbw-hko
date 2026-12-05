@@ -257,7 +257,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Erwartungshorizont; di
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.
+> Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Mein eigenes Handy ist alt, läuft aber noch. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Welche meiner Wünsche sind echte Bedürfnisse — und nach welchem Massstab entscheide ich, welchem ich folge?<!--/hko-->»
@@ -278,7 +278,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Erwartungshorizont; di
 Die fünf Schritte — 01 bis 04 auf S. 8, Schritt 05 auf S. 10:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Karte einteilen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Teilen Sie das Blatt in Felder ein, zum Beispiel nach Existenz- und Wahlbedürfnissen oder nach den Maslow-Stufen (LF1).<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Einträge verdichten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Tragen Sie mindestens acht Einträge ein (fünf haben Sie aus LF2), je Gut → Bedürfnis, als Stichwort.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Einträge verdichten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Tragen Sie mindestens acht Einträge ein: fünf aus LF2, Kopfhörer und Handy von S. 1 und ein weiterer, je Gut → Bedürfnis, als Stichwort.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Einflüsse belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Markieren Sie jeden Eintrag mit Farbe oder Symbol: echt, geweckt oder geweckt, aber berechtigt. Bei geweckten: Einfluss notieren (LF3).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Massstab entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Schreiben Sie Ihren Massstab-Satz aus LF4 an den Rand und darunter Ihren Entscheid zum Handy.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Schätzen Sie sich mit den zwei Feedback-Kriterien ein und verbessern Sie eine Stelle.<!--/hko-->
@@ -299,7 +299,7 @@ Die fünf Schritte — 01 bis 04 auf S. 8, Schritt 05 auf S. 10:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 liefert die Kategorien der Landkarte: Existenz- und Wahlbedürfnis, die fünf Stufen nach Maslow und den Unterschied zwischen Bedürfnis und Gut (Kap. 2.7, S. 73–75), in eigenen Worten. Die Box «Wörter für diese Seite» erklärt Mangel, befriedigen und lebensnotwendig; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» zeigt zwei Aussagen von Gleichaltrigen; die Lernenden kreuzen «stimmt» oder «stimmt nicht» an und begründen kurz. Eine Aussage verwechselt Handy und Existenzbedürfnis, die andere stimmt. Die Auflösung steht im Dokument «Lösungen» beim LF1 — besprich sie erst, wenn alle entschieden haben.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt fünf eigene Anschaffungen oder Wünsche im Dreischritt Gut → Bedürfnis → Art. Die Karte «Vom Gut zum Bedürfnis» gibt die drei Fragen dafür vor. Die drei «Stimmen aus der Klasse» prüfen den Dreischritt: Eine Aussage trägt ein Gut als Bedürfnis ein (die häufigste Verwechslung, siehe Stolpersteine), zwei stimmen. Die Auflösung steht in den «Lösungen» beim LF2.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt fünf eigene Anschaffungen oder Wünsche aus dem Alltag der Lernenden im Dreischritt Gut → Bedürfnis → Art. Die Karte «Vom Gut zum Bedürfnis» gibt die drei Fragen dafür vor. Die drei «Stimmen aus der Klasse» prüfen den Dreischritt: Eine Aussage trägt ein Gut als Bedürfnis ein (die häufigste Verwechslung, siehe Stolpersteine), zwei stimmen. Die Auflösung steht in den «Lösungen» beim LF2.
 
 > [!coaching] LF1 und LF2
 > Lass die Lernenden zuerst eigene Beispiele in die Pyramide einordnen, bevor du die Fachbegriffe abfragst — so wird die Theorie am eigenen Konsum verankert. Bestehe bei LF2 auf echten, eigenen Beispielen. Wer nur «Essen, Wohnen» nennt, wird aufgefordert, auch die Wahlbedürfnisse offen zu benennen.
@@ -327,7 +327,7 @@ Die fünf Schritte — 01 bis 04 auf S. 8, Schritt 05 auf S. 10:
 
 **S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren. Darunter steht ein Beispiel **an einem anderen Fall** (Spielkonsole): Es zeigt die Form — Felder, Einträge im Muster Gut → Bedürfnis, Legende mit drei Zeichen, Massstab und Entscheid am Rand —, nicht die Lösung zum eigenen Fall. Die mögliche Lösung zum Fall des Hefts steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene Karte steht.
 
-**S. 9 — Arbeitsfläche (Block S. 8–10).** Mindestens acht Einträge, je Gut → Bedürfnis als Stichwort. Jeder Eintrag bekommt mit Farbe oder Symbol eine von drei Markierungen: echt · geweckt · geweckt, aber berechtigt. Bei geweckten steht der Einfluss aus LF3 dabei. Darunter steht die Karte «Echt oder geweckt prüfen» mit dem Wegdenk-Test.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Mindestens acht Einträge, je Gut → Bedürfnis als Stichwort: die fünf eigenen aus LF2, dazu Kopfhörer und Handy aus dem Fall von S. 1 und mindestens ein weiterer. Jeder Eintrag bekommt mit Farbe oder Symbol eine von drei Markierungen: echt · geweckt · geweckt, aber berechtigt. Bei geweckten steht der Einfluss aus LF3 dabei. Darunter steht die Karte «Echt oder geweckt prüfen» mit dem Wegdenk-Test.
 
 **S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05 dieses Hefts: Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle, um einen Punkt mehr zu erreichen, und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (vierte Farbe auf der Karte).
 
@@ -466,6 +466,12 @@ Die fünf Schritte auf S. 8 (Schritt 05 ist hier das Gespräch, kein Prüfschrit
 - 2–3 Anpassungen (offene Rechnung zuerst, falls vorhanden) und 2 Schutzregeln
 - Gesprächsnotiz: 3 Argumente, Rückfrage und Antwort, Antwort auf den Einwand
 <!--/hko-->
+
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (S. 8), wenn Budget, Anpassungen und Schutzregeln stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`); in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Person mit Budget» und «Kollegin aus dem Betrieb». Jede Person liest nur ihre Karte. Nach 3–4 Minuten tauschen beide Karte und Rolle, damit jede Person ihr eigenes Budget vertritt.
+- **Beobachten:** Gibt sich die Kollegin erst zufrieden, wenn eine Zahl und ein Grund kommen («Wann gebe ich nach?»)? Nennt die Person mit Budget Zahlen statt Absichten? Die Karten nennen weder Anpassungen noch Schutzregeln noch die Antwort auf den Einwand; die finden die Lernenden selbst.
 
 ### Hinweise zu jeder Seite
 
