@@ -1,0 +1,125 @@
+{
+  "id": "3.2.1_ernaehrung_nachhaltig_gestalten_ki",
+  "set_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_set",
+  "prinzip_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_prinzip",
+  "kn_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_kn",
+  "anchored_situations": [
+    "3.2.1_ernaehrung_nachhaltig_gestalten_hf_A",
+    "3.2.1_ernaehrung_nachhaltig_gestalten_hf_B"
+  ],
+  "modul": "3.2",
+  "modul_titel": "Bewusst konsumieren und handeln — Ernährung nachhaltig gestalten",
+  "thema": "T3",
+  "lehrgang": "EFZ_4J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
+  "nrlp_anker": {
+    "thema_text": "Bewusst konsumieren und handeln: Ich denke über Essgewohnheiten nach und beurteile, was ein Essen kostet und an Ressourcen braucht.",
+    "gesellschaft_details": [
+      {
+        "aspekt": "Ökologie",
+        "detail": "Ressourcenverbrauch, nachhaltiger Konsum",
+        "kompetenz_anker": "3.2.1"
+      },
+      {
+        "aspekt": "Wirtschaft",
+        "detail": "Preisbildung durch Angebot und Nachfrage, Kosten",
+        "kompetenz_anker": "3.2.1"
+      }
+    ],
+    "schluesselkompetenzen_texte": [
+      "SK1 — Quellen unterscheiden",
+      "SK9 — Nachhaltig handeln",
+      "SK5 — Werthaltungen reflektieren"
+    ]
+  },
+  "ki_leitfragen": {
+    "offen": "Wobei hilft mir die KI, wenn ich eine Empfehlung zum Essen begründe?",
+    "kritisch": "Woran merke ich, dass die KI mit einer Zahl rechnet, die nicht in meinem Heft steht?"
+  },
+  "assignments": [
+    {
+      "key": "ki_1",
+      "pattern": "ai_lernassistent",
+      "titel": "Trägt meine Empfehlung? Die KI fragt",
+      "ziel": "Sie lassen die KI Fragen stellen und prüfen so, ob die Empfehlung auf Ihrer Folie 3 trägt.",
+      "bezug": "In Heft A geht es um eine Gewohnheit beim Essen, in Heft B um den Preis von Resten. In beiden wägen Sie ab, was günstig ist und was Ressourcen schont.",
+      "auftrag": "Nehmen Sie Ihre Empfehlung mit Grund von Folie 3 aus Heft A. Die KI (künstliche Intelligenz) fragt, Sie antworten und prüfen, ob die Empfehlung trägt. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist mein Lerncoach. Thema: nachhaltige Ernährung. Meine Empfehlung: [meine Empfehlung mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Bei welcher meiner drei Antworten war der Grund am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 11). Steht er dort nicht, übernehmen Sie ihn nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihre Empfehlung und einen Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Ihre Empfehlung und einen Grund ohne KI auf.",
+        "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
+        "Entscheiden Sie nach Prompt 2, ob Ihre Empfehlung bleibt oder sich ändert."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Empfehlung und Grund standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben bestimmt, ob die Empfehlung bleibt oder sich ändert."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jeden Begriff der KI haben Sie nachgeschlagen. Fragt die KI nur, gilt das als erfüllt."
+        }
+      ],
+      "reflexion": [
+        "Welche Frage der KI hat Ihre Empfehlung am stärksten geprüft?",
+        "Im Kompetenznachweis begründen Sie selbst eine Empfehlung zum Essen. Welche Frage nehmen Sie mit?"
+      ]
+    },
+    {
+      "key": "ki_2",
+      "pattern": "ai_gegenpositionen",
+      "titel": "Plus: Zwei Einwände gegen meine Empfehlung",
+      "ziel": "Sie prüfen die Empfehlung aus Ihrer E-Mail an zwei Einwänden der KI und wählen selbst den stärkeren.",
+      "bezug": "In Heft A wägen Sie eine Gewohnheit gegen Ressourcen ab, in Heft B einen tiefen Preis gegen die Kosten. Dahinter steht: Im Preis sieht man oft nicht, was ein Essen an Ressourcen braucht.",
+      "auftrag": "Nehmen Sie die Empfehlung aus Ihrer E-Mail an die Küchenleitung in Heft B. Die KI (künstliche Intelligenz) spricht für die Seite, die Ihre Empfehlung nicht teilt. Ein Einwand ist, was diese Seite dagegen sagt. Sie wählen den stärkeren von zwei Einwänden und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du sprichst für die Seite, die meine Empfehlung nicht teilt. Thema: nachhaltige Ernährung. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Stell mir dazu eine Frage zu Kosten oder Abfall. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt ein Einwand eine Zahl, rechnen Sie mit den Angaben in Heft B nach. Lässt sie sich dort nicht finden oder nachrechnen, übernehmen Sie sie nicht.",
+        "Klingt ein Einwand gut, fragen Sie sich: Passt er zu den Leuten und Zahlen in Heft B?"
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihre Empfehlung, einen Grund mit Zahl und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Empfehlung, Grund mit Zahl und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Rechnen Sie jede Zahl der KI mit den Angaben in Heft B nach.",
+        "Beantworten Sie mit Prompt 2 den Einwand, der für Sie stärker ist.",
+        "Notieren Sie, ob Ihre Empfehlung bleibt und was sie für Kosten und Abfall heisst."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Empfehlung, Grund mit Zahl und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Nachgerechnet",
+          "indikator": "Jede Zahl der KI haben Sie mit Heft B nachgerechnet. Nennt die KI keine, gilt das als erfüllt."
+        },
+        {
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst den stärkeren Einwand gewählt und darauf geantwortet."
+        },
+        {
+          "kriterium": "Kosten und Abfall",
+          "indikator": "Sie haben notiert, ob die Empfehlung bleibt und was sie für Kosten und Abfall heisst."
+        }
+      ],
+      "reflexion": [
+        "Welcher Einwand hat Ihre Empfehlung am stärksten geprüft, und warum?",
+        "Woran haben Sie gemerkt, ob ein Einwand der KI zu den Zahlen in Heft B passt?",
+        "Im Kompetenznachweis wägen Sie selbst ab, was günstig ist und was Ressourcen schont. Welchen Einwand denken Sie dort mit?"
+      ]
+    }
+  ]
+}

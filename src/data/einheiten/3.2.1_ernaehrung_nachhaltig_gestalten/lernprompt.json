@@ -1,0 +1,115 @@
+{
+  "id": "3.2.1_ernaehrung_nachhaltig_gestalten_lernprompt",
+  "set_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_set",
+  "lehrgang": "EFZ_4J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Ernährung nachhaltig gestalten». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Am Anfang des Prompts sagen Sie, wer die KI sein soll. Dann passen ihre Fragen zu dem, was Sie üben.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus beiden Heften ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: nachhaltige Ernährung. Frag mich ab: Konsumgewohnheit, Transportweg, Herstellungskosten, Marktpreis. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die KI vom Glossar in Ihren Heften ab, gilt das Glossar."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und woran Sie arbeiten. Dann passen ihre Fragen zu Ihrem Heft.",
+        "thema_bezug": "Ihre Empfehlung mit Grund steht auf Folie 3 in Heft A.",
+        "beispiel_basis": "Ich bin in der Lehre und lerne, wie man Essen nachhaltig plant. Meine Empfehlung: [meine Empfehlung mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie lassen die KI für die Seite sprechen, die Ihre Sicht nicht teilt. Ein Einwand ist, was diese Seite dagegen sagt. Ob ein Einwand zählt, entscheiden Sie.",
+        "thema_bezug": "In Heft A sagen einige: «Ohne Wurst ist es kein Grillabend.» Hier hören Sie die Seite, die an einer Gewohnheit festhält.",
+        "beispiel_basis": "Thema: nachhaltige Ernährung. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du sprichst für Leute, die ihr Essen so wollen wie immer. Thema: nachhaltige Ernährung. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände: einen zum Geschmack, einen zum Preis. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt Ihren Verein und Ihren Betrieb nicht. Ein Einwand, der gut klingt, passt nicht immer zu den Leuten in Ihrem Heft.",
+        "baukasten": {
+          "rolle": [
+            "jemand, der sein Essen wie immer will",
+            "eine Küche, die ihre Kosten decken muss",
+            "ein Gast, der wenig zahlen will"
+          ],
+          "kontext": [
+            "meine Empfehlung von Folie 3 aus Heft A",
+            "meine Empfehlung aus der E-Mail in Heft B",
+            "mein eigener Einwand"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zum Preis nennen",
+            "einen Einwand zur Gewohnheit nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "quellen_anfordern",
+        "titel": "Quellen verlangen",
+        "erklaerung": "Sie fragen die KI, welche Angabe in Ihrem Text einen Beleg braucht. Den Beleg suchen Sie selbst. So sehen Sie, wo noch eine Fundstelle fehlt.",
+        "thema_bezug": "Auf Folie 2 in Heft A braucht jede Folge eine Fundstelle. Ihre Folgen stehen dort.",
+        "beispiel_basis": "Thema: nachhaltige Ernährung. Meine Folge: [meine Folge mit Fundstelle]. Sag mir, welcher Teil einen Beleg braucht. Schreib meine Folge nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist mein Lerncoach. Thema: nachhaltige Ernährung. Meine zwei Folgen: [meine zwei Folgen]. Sag mir je Folge, ob eine Zahl, ein Begriff oder eine Fundstelle fehlt. Nenne selbst keine Zahl. Schreib meine Folgen nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Nennt die KI trotzdem eine Zahl oder eine Quelle, suchen Sie sie im Lehrmittel. Steht sie dort nicht, übernehmen Sie sie nicht.",
+        "baukasten": {
+          "rolle": [
+            "ein Lerncoach",
+            "eine Person, die genau nachfragt",
+            "eine Kollegin, die zuhört"
+          ],
+          "kontext": [
+            "meine Folgen von Folie 2 aus Heft A",
+            "mein Grund mit Zahl aus Heft B",
+            "meine Antwort auf einen Einwand"
+          ],
+          "aufgabe": [
+            "zeigen, was einen Beleg braucht",
+            "fragen, woher eine Zahl kommt",
+            "keine eigene Zahl nennen"
+          ],
+          "format": [
+            "je Folge ein Satz",
+            "als Frage an mich",
+            "kurze, einfache Sätze"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt fragt die KI zu Ihrer Empfehlung. Im zweiten Prompt, im selben Chat, fragt sie dort nach, wo Ihre Antwort schwächer war.",
+      "prompt_1": "Du bist mein Lerncoach. Thema: nachhaltige Ernährung. Meine Empfehlung: [meine Empfehlung mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Quellen verlangen"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihre Empfehlung. Dann antworten Sie auf einen davon, und die KI sagt, welcher Teil Ihrer Antwort einen Beleg braucht.",
+      "prompt_1": "Thema: nachhaltige Ernährung. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Sag mir, welcher Teil meiner Antwort einen Beleg braucht. Nenne selbst keine Zahl. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Thema: nachhaltige Ernährung. Wann ist ein Angebot wirtschaftlich? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Ein Angebot ist wirtschaftlich, wenn es für die Gäste günstig ist. Es gehört zur ökonomischen Seite der Nachhaltigkeit.",
+      "pruefung": "Ich schlage im Glossar nach: Wirtschaftlich ist es, wenn die Einnahmen die Kosten decken. Ökonomisch heisst Geld, das stimmt."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}
