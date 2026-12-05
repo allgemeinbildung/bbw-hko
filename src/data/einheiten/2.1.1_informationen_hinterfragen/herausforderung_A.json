@@ -432,7 +432,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Person mit Standort",
+        "wer_bin_ich": "Sie sind die Person auf S. 1. Am Familientisch sagen Sie, wem Sie glauben und warum.",
+        "was_weiss_ich": "Sie haben Ihre Übersicht mit Zielkonflikt und «Mein Standort» vor sich. Den stärksten Einwand der Gegenseite haben Sie in LF4 notiert.",
+        "was_will_ich": "Sie wollen zeigen, dass Ihr Standort begründet ist: mit Interesse, Wert und einer Zeitmarke.",
+        "wann_gebe_ich_nach": "Wenn der Einwand Sie überzeugt, ändern Sie Ihren Standort und sagen, was Sie umstimmt.",
+        "satzanfaenge": [
+          "Ich folge eher …, weil …",
+          "Das höre ich bei Zeitmarke …"
+        ],
+        "haltung": "Sie bleiben ruhig und zeigen bei jeder Antwort, woran Sie etwas hören.",
+        "stolpersteine": [
+          "Sie sagen nicht «Beide haben ein bisschen recht» ohne Entscheid.",
+          "Sie nennen eine Aussage nicht aus dem Gedächtnis, sondern mit Zeitmarke."
+        ]
+      },
+      {
+        "rolle": "Mutter am Familientisch",
+        "wer_bin_ich": "Sie sind die Mutter in der Familie. Sie hören dem Streit meist nur zu und fragen, wem Ihr Kind glaubt.",
+        "was_weiss_ich": "Sie haben den Radiobeitrag am Sonntag mitgehört. Beide Politikerinnen klangen für Sie überzeugend. Was die Individualbesteuerung für die Familie bedeutet, wissen Sie nicht genau.",
+        "was_will_ich": "Sie wollen verstehen, wer was will und wer den Preis trägt. Dazu bringen Sie den stärksten Einwand der Gegenseite aus LF4.",
+        "wann_gebe_ich_nach": "Wenn die Antwort eine Zeitmarke nennt und auf Ihren Einwand eingeht. Dann notieren Sie, was überzeugte.",
+        "satzanfaenge": [
+          "Woran hörst du das?",
+          "Wer zahlt, wenn …?"
+        ],
+        "haltung": "Sie sind interessiert und fragen freundlich, aber Sie lassen nicht gleich locker.",
+        "stolpersteine": [
+          "Sie fragen zweimal nach, dann bringen Sie den Einwand. Mehr nicht.",
+          "Sie sagen nicht, wem Sie selbst glauben."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -731,7 +765,7 @@
           "anlass": "«Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen.»",
           "fragen": [
             "Wer spricht im Beitrag, und was will jede Person erreichen? Halten Sie drei Aussagen mit Zeitmarke fest.",
-            "Ihre Schwester will heiraten: Welche betroffenen Paare nennt der Beitrag, und wer zahlt eher mehr? Was müssten Sie über Ihre Schwester wissen, das nicht im Beitrag steht?"
+            "Die Schwester auf S. 1 will heiraten: Welche betroffenen Paare nennt der Beitrag, und wer zahlt eher mehr? Was müssten Sie über sie wissen, das nicht im Beitrag steht?"
           ],
           "fragen_hilfen": [
             {

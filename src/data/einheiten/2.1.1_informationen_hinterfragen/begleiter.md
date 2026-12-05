@@ -299,6 +299,12 @@ Die fünf Schritte auf S. 8, je mit Fundstelle:
 - Gesprächsnotiz (Rückseite der Übersicht): 2 Rückfragen, Einwand, Antworten
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (S. 8), wenn die Übersicht und «Mein Standort» stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Person mit Standort» und «Mutter am Familientisch». Jede Person liest nur ihre Karte. Nach dem ersten Durchgang tauschen beide Karte und Rolle.
+- **Beobachten:** Nennt die Person mit Standort bei jeder Antwort eine Zeitmarke und entscheidet sie, ob sie bleibt oder ändert? Fragt die Mutter zweimal nach und bringt dann den Einwand aus ihrer LF4? Die Karten nennen weder einen Standort noch einen Einwand; beides kommt aus der eigenen Übersicht.
+
 ### Hinweise zu jeder Seite
 
 **S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, was offen bleibt — etwa, wer die zwei Politikerinnen sind und was die Vorlage überhaupt ändert — und halten «Meine erste Antwort» fest. Der Quer-Check auf S. 12 nimmt beides wieder auf.
@@ -470,7 +476,7 @@ Die fünf Schritte — 01 bis 04 auf S. 8, je mit Fundstelle, Schritt 05 auf S. 
 
 **S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Medien-Spur steht hier der Kurzeintrag der Grafik; der QR-Code folgt auf S. 5.
 
-**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt die vier Mittel, mit denen Medien lenken, was wir wahrnehmen — Auswahl der Themen, Gewichtung, Wortwahl, Bildmanipulation —, dazu Fake News und zwei Wege, sich selbst zu schützen (Kap. 7.1, S. 187–189). Neu im Pflichtteil: Im Feed wählt ein **Algorithmus** aus, und eine **Filterblase** entsteht, wenn man fast nur sieht, was zu den eigenen Ansichten passt. Beide Begriffe stehen **nicht im Lehrmittel**; die Lernenden erarbeiten sie über die Auswahl und Gewichtung einer Redaktion auf S. 188 («Wer wählt im Feed aus?»). Die Lösung kennzeichnet das als Deutung. Die Box «Wörter für diese Seite» erklärt Redaktion, tendenziös und retuschieren; die Karte «Einen Begriff erklären» hilft beim Formulieren.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt die vier Mittel, mit denen Medien lenken, was wir wahrnehmen — Auswahl der Themen, Gewichtung, Wortwahl, Bildmanipulation —, dazu Fake News und zwei Wege, sich selbst zu schützen (Kap. 7.1, S. 187–189). Neu im Pflichtteil: Im Feed wählt ein **Algorithmus** aus, und eine **Filterblase** entsteht, wenn man fast nur sieht, was zu den eigenen Ansichten passt. Beide Begriffe stehen **nicht im Lehrmittel**; die Hilfe auf S. 3 gibt je eine Kurzdefinition (Algorithmus: Auswahl per Programm, wie die Redaktion auf S. 188 nur automatisch; Filterblase: man sieht fast nur, was zu den Ansichten passt). Die Lösung kennzeichnet das als Deutung. Die Box «Wörter für diese Seite» erklärt Redaktion, tendenziös und retuschieren; die Karte «Einen Begriff erklären» hilft beim Formulieren.
 
 **S. 4 — Anwenden (Block S. 3–4).** LF2 wendet die drei Checks aus Kap. 20.7, S. 447 auf den Clip an und sammelt fünf Inhalte, die den Lernenden zuletzt angezeigt oder geschickt wurden, je mit Herkunft, Fakt oder Meinung und einem möglichen Grund der Anzeige («Warum wurde mir das angezeigt?», Spalte «Warum?»); damit steht das Rohmaterial des Protokolls schon hier. Chat-Inhalte werden **ohne Namen von Personen** notiert. Der Kasten «Stimmen aus der Klasse» (Pilot) steht hier mit der Fehlvorstellung «Wenn mir ein Clip oft angezeigt wird, stimmt er auch.» Die Karte «Fake News im Netz erkennen» fasst die drei Checks zusammen.
 
@@ -489,7 +495,7 @@ Die fünf Schritte — 01 bis 04 auf S. 8, je mit Fundstelle, Schritt 05 auf S. 
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, JAMES-Studie 2026, Abb. 37 und Text) — wo sich Jugendliche heute informieren
 > Erwartet: Am häufigsten nutzen Jugendliche zur Information Suchmaschinen (86 %), Messenger (76 %), KI-Anwendungen (66 %) und soziale Netzwerke (60 %); danach Videoportale (41 %), Portale von TV-Sendern (21 %), Wikipedia (20 %) und Zeitungsportale (15 %) (Abb. 37, S. 44; täglich oder mehrmals pro Woche).
-> Grenze: Die Studie zeigt Kanäle, keine Prüfwege (die zeigt die Grafik von 2018). Einen Zeitvergleich (Abb. 38, S. 45) und die Aussage zu KI-Antworten (S. 79) enthält der Ausschnitt nicht; die Fragen verlangen sie nicht. Selbstauskunft, Mehrfachnennungen; nur der Link steht im Heft, die Abbildung ist urheberrechtlich geschützt.
+> Grenze: Die Studie zeigt Kanäle, keine Prüfwege (die zeigt die Grafik von 2018). Einen Zeitvergleich mit früheren Jahren und die Aussage zu KI-Antworten enthält der Ausschnitt nicht; die Fragen verlangen sie nicht. Selbstauskunft, Mehrfachnennungen; nur der Link steht im Heft, die Abbildung ist urheberrechtlich geschützt.
 
 > [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Webseite Abs. 1–12) — warum mir diese Inhalte angezeigt werden
 > Erwartet: Plattformen wählen mit festgelegten Schritten aus, was jemand zu sehen bekommt, wie mit einem Filter — das heisst Algorithmus (Abs. 1). Mit hinein spielen Gerät, Surfverhalten, Likes und Teilen, Standort und Sprache, Tageszeit und das, was die eigenen Kontakte tun (Abs. 2–7); so wird der Newsfeed persönlich zugeschnitten, und wie genau, legen die Plattformen meist nicht offen (Abs. 8–9). Die Filterblase: Man sieht vor allem, was zu den eigenen Interessen und Ansichten passt, Abweichendes fällt weg, ohne dass man es merkt (Abs. 10). Gegenmittel sind, bewusst auch anderen Personen zu folgen und Gezeigtes regelmässig zu hinterfragen (Abs. 11–12).

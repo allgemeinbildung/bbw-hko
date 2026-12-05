@@ -56,13 +56,15 @@
       "begriff": "Partei",
       "definition": "Politischer Verein, der im Parlament mitwirkt und für seine Werte um Stimmen wirbt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Im Radiobeitrag begründet die Fraktionschefin der Mitte, warum ihre Partei den Wechsel verhindern will."
     },
     {
       "begriff": "Verband",
       "definition": "Vereinigung, die für die Anliegen ihrer Mitglieder eintritt, etwa eine Gewerkschaft.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Ein Verband wie eine Gewerkschaft setzt sich dafür ein, was seine Mitglieder erreichen wollen."
     },
     {
       "begriff": "NGO",
@@ -80,13 +82,15 @@
       "begriff": "Interessenkonflikt",
       "definition": "Gruppen wollen Gegensätzliches und ringen darum, wer sich durchsetzt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Wenn Mitte und GLP im Radiobeitrag Gegensätzliches wollen, ringen sie in einem Interessenkonflikt um Einfluss auf die Stimmberechtigten."
     },
     {
       "begriff": "Grundhaltung",
       "definition": "Politische Ausrichtung wie liberal, konservativ, links oder rechts.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Grundhaltung einer Politikerin erkenne ich an dem, was sie bewahren und was sie ändern will."
     },
     {
       "begriff": "Interesse",
@@ -142,25 +146,29 @@
       "begriff": "Wortwahl",
       "definition": "Beschönigende oder abwertende Wörter, die eine Sache in ein bestimmtes Licht rücken.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Wortwahl eines Clips verrät eine Meinung, wenn sie die Sache beschönigt oder abwertet."
     },
     {
       "begriff": "Bildmanipulation",
       "definition": "Ein Bild wird verändert, etwa durch Retusche, und zeigt etwas, das so nie geschah.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Bei einer Bildmanipulation wird ein Foto nachträglich verändert und zeigt dann etwas, das so nie geschah."
     },
     {
       "begriff": "Algorithmus",
       "definition": "Programm mit festen Regeln; es wählt im Feed aus, was ich zu sehen bekomme.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Ein Algorithmus wählt nach festen Regeln aus, welche Clips mir im Feed angezeigt werden."
     },
     {
       "begriff": "Filterblase",
       "definition": "Ich sehe fast nur, was zu meinen Ansichten passt, und merke es kaum.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer im Feed fast nur Clips sieht, die zu den eigenen Ansichten passen, steckt in einer Filterblase."
     },
     {
       "begriff": "Fake News",
