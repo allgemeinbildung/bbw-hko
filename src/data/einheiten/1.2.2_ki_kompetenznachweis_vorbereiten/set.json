@@ -55,6 +55,7 @@
     {
       "begriff": "Lernziel",
       "definition": "Was ich nach dem Üben selbst zeigen kann, klar und konkret formuliert.",
+      "beispielsatz": "Mein Lernziel ist, nach zwei Abenden den Unterschied zwischen Beobachtung und Deutung selbst zu erklären.",
       "herkunft": "lehrmittel",
       "heft": "A"
     },
@@ -67,18 +68,21 @@
     {
       "begriff": "Prompt",
       "definition": "Meine Eingabe an ein KI-Werkzeug.",
+      "beispielsatz": "Mein erster Prompt nennt das Ziel und meinen Versuch, den Unterschied zwischen Beobachtung und Deutung zu erklären.",
       "herkunft": "heft",
       "heft": "A"
     },
     {
       "begriff": "Hinweis",
       "definition": "Eine kurze Hilfe an einer Stelle, an der ich feststecke, keine fertige Lösung.",
+      "beispielsatz": "Der Hinweis der KI hilft mir zu prüfen, ob man etwas sehen oder hören kann.",
       "herkunft": "heft",
       "heft": "A"
     },
     {
       "begriff": "Eigenprobe",
       "definition": "Ich zeige mir an einem neuen Beispiel, was ich verstanden habe.",
+      "beispielsatz": "In der Eigenprobe erkläre ich meiner Kollegin ein neues Beispiel ohne Bildschirm.",
       "herkunft": "heft",
       "heft": "A"
     },
@@ -119,12 +123,14 @@
     {
       "begriff": "Aussage",
       "definition": "Etwas, das ich in einem Satz überprüfen kann.",
+      "beispielsatz": "Aussage (2) der Merkhilfe sagt, dass alles ausgeliehene Material an denselben Ort kommt.",
       "herkunft": "heft",
       "heft": "B"
     },
     {
       "begriff": "Fundstelle",
       "definition": "Der genaue Ort, an dem ich nachlesen kann, etwa Notiz und Satz.",
+      "beispielsatz": "Die Fundstelle für Aussage (1) ist Notiz 1, Satz 1.",
       "herkunft": "heft",
       "heft": "B"
     },
@@ -137,12 +143,14 @@
     {
       "begriff": "Beleg",
       "definition": "Eine Stelle, die genau die genannte Aussage stützt.",
+      "beispielsatz": "Notiz 1, Satz 1 ist der Beleg dafür, dass ausgeliehenes Material in den Schrank M kommt.",
       "herkunft": "heft",
       "heft": "B"
     },
     {
       "begriff": "Prüfnotiz",
       "definition": "Darin stehen meine Prüfschritte, meine Belege und mein Entscheid.",
+      "beispielsatz": "In meiner Prüfnotiz steht, dass ich Satz 1 weitergebe und die Ausnahme für Beschädigtes dazusage.",
       "herkunft": "heft",
       "heft": "B"
     },
