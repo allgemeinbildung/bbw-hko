@@ -3,7 +3,7 @@
   "template": "heft_8page_v42",
   "heft_form": "12",
   "modul": "3.2",
-  "modul_titel": "Bewusst konsumieren und handeln — ernährung nachhaltig gestalten",
+  "modul_titel": "Bewusst konsumieren und handeln — Ernährung nachhaltig gestalten",
   "lehrgang": "EFZ_4J",
   "buchstabe": "A",
   "sit_farbe": "#C0392B",
@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 2. Lehrjahr und spiele in einem Unihockeyverein. Nach dem Freitagstraining grillieren wir fast immer zusammen: Würste und Steaks vom Grossverteiler, rund 4 Kilo Schweinefleisch für etwa 18 Leute, bezahlt mit 90 Franken aus der Vereinskasse. In einer Saison sind das 20 Grillabende. Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so. Zwei im Team essen kein Schweinefleisch, und die Resten nimmt der Trainer mit nach Hause. Jetzt bittet mich der Vorstand, am Vereinsabend in zwei Wochen mit drei Folien zu zeigen, was diese Gewohnheit bewirkt und was wir anders machen könnten. Einige sagen schon: «Ohne Wurst ist es kein Grillabend.» Ich will zeigen, was in unserem Grillfleisch steckt, und eine Änderung vorschlagen, die nicht gleich alle gegen mich aufbringt.",
+  "situation_text": "Ich bin im 2. Lehrjahr und spiele in einem Unihockeyverein. Nach dem Freitagstraining grillieren wir fast immer zusammen: Würste und Steaks vom Grossverteiler, rund 4 Kilo Schweinefleisch für etwa 18 Leute, bezahlt mit 90 Franken aus der Vereinskasse. In einer Saison sind das 20 Grillabende. Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so. Zwei im Team essen kein Schweinefleisch, und die Resten nimmt der Trainer mit nach Hause. Jetzt bittet mich der Vorstand, am Vereinsabend in zwei Wochen mit drei Folien zu zeigen, was diese Gewohnheit bewirkt und was wir anders machen könnten. Einige sagen schon: «Ohne Wurst ist es kein Grillabend.»",
   "zahlen_tabelle": [
     {
       "label": "Grillabende pro Saison",
@@ -199,8 +199,8 @@
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 9.3 | S. 231 · Kap. 1.5 | S. 39, 42 · eigener Fall",
-      "text": "Ordnen Sie diese Angaben den drei Dimensionen zu: Würste vom Grossverteiler, 4 kg Fleisch pro Abend, 90 Fr. aus der Kasse, Resten an den Trainer, zwei ohne Schweinefleisch. Nennen Sie zu drei die Ressource dahinter.",
+      "knoten_ref": "Kap. 9.3 | S. 231 · Kap. 1.5 | S. 37, 39, 42 · eigener Fall",
+      "text": "Ordnen Sie die Angaben den drei Dimensionen zu: Würste vom Grossverteiler, 4 kg Fleisch pro Abend, 90 Fr. aus der Kasse, Resten an den Trainer, zwei ohne Schweinefleisch. Nennen Sie bei drei Angaben die Ressource.",
       "liefert": "Fallangaben nach Dimension und Ressource",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -320,7 +320,7 @@
           "titel": "Folie 2: Zwei Folgen",
           "eintraege": [
             {
-              "text": "ökologisch: Transport braucht graue Energie (Lehrmittel S. 230)"
+              "text": "ökologisch: langer Transportweg (Lehrmittel S. 37)"
             },
             {
               "text": "ökonomisch: rund 150 Franken im Jahr"
@@ -397,15 +397,15 @@
         "Die Fachbegriffe sind korrekt verwendet und passen zur Situation.",
         "Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen."
       ],
-      "indikator_produkt": "Folie 2: Dimension, Ressource und graue Energie stimmen, mit Seite oder Absatz."
+      "indikator_produkt": "Folie 2: Dimension, Ressource und belegter Fakt stimmen, je mit Fundstelle."
     },
     {
       "kn_kriterium": "Ökologisches Prinzip",
       "dimension": "Ges",
       "stufen": [
-        "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird nicht angewendet.",
-        "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen ist teilweise erkennbar.",
-        "Der Zusammenhang zwischen Konsum, Ressourcenverbrauch und Folgen wird korrekt auf die Situation angewendet.",
+        "Konsum, Ressourcenverbrauch und Folgen werden nicht verbunden.",
+        "Konsum, Ressourcenverbrauch und Folgen werden teilweise verbunden.",
+        "Konsum, Ressourcenverbrauch und Folgen werden korrekt auf die Situation bezogen.",
         "Der Zusammenhang wird auf einen neuen Fall übertragen."
       ],
       "indikator_produkt": "Die Folien führen von der Gewohnheit über Wasser oder Energie zu den Folgen."
@@ -451,7 +451,6 @@
       "punkte": [
         "Natürliche Ressource",
         "Ressourcenverbrauch",
-        "Graue Energie",
         "Food Waste"
       ],
       "optional": false
@@ -496,8 +495,8 @@
         },
         {
           "von": "Transportweg",
-          "nach": "Graue Energie",
-          "text": "braucht"
+          "nach": "Nachhaltiger Konsum",
+          "text": "wird beachtet bei"
         },
         {
           "von": "Food Waste",
@@ -523,8 +522,8 @@
       "transfer": "Getränke am Turnier in Einweg- oder Mehrwegflaschen, Einkauf für ein Quartierfest, Menüplan einer Kantine",
       "eigene_knoten": {
         "ohne_medien": [
-          "Ökobilanz",
-          "Lebenszyklus"
+          "Graue Energie",
+          "Ökobilanz"
         ],
         "mit_medien": [
           "Treibhausgas",
@@ -858,7 +857,8 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für den Lehrmittel-Abschnitt"
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Warum fahren viele mit dem Velo zur Arbeit? Notiert: «kein Stau» (Seite …)."
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",
@@ -906,15 +906,15 @@
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) mit Fakt (Absatz, Jahr) und Folge mit Dimension; Meinungen (Abs. 2, 4, 8) als solche erkannt."
+                "text": "c) mit Fakt (Absatz, Jahr) und Folge mit Dimension; Meinungen (Abs. 2, 4, 8) erkannt."
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Wenig Pflanzliches im Westen (Abs. 9); nach UNO mehr Gemüse, weniger rotes Fleisch (Abs. 3)."
+                "text": "Wenig Pflanzliches (Abs. 9); UNO: mehr Gemüse, weniger rotes Fleisch (Abs. 3)."
               },
               {
                 "label": "Hinweis",
-                "text": "Stand 2021; Planted (Abs. 8) wirbt fürs eigene Produkt."
+                "text": "Stand 2021; Planted (Abs. 8) wirbt für sich. Ersatz: Krebsrisiko ist Nebenbefund."
               }
             ]
           },
@@ -986,7 +986,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 9.2 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "S. 229 nennt das Wasser für Fleisch, der Artikel sagt, wie fest Essgewohnheiten sitzen (Abs. 10). Was zeigt Folie 3 zuerst: jeder zweite Grillabend ohne Fleisch oder Ersatzprodukte neben der Wurst?",
+          "text": "S. 229 nennt das Wasser für Fleisch, der Artikel zeigt Hürden und Möglichkeiten beim Umstellen. Was zeigt Folie 3 zuerst: jeder zweite Grillabend ohne Fleisch oder pflanzliche Alternativen neben der Wurst?",
           "liefert": "Möglichkeit mit Vor- und Nachteil",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -1101,7 +1101,8 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für den Artikel"
+          "fuer": "für den Artikel",
+          "kurz_beispiel": "Frage: Warum fahren viele mit dem Velo zur Arbeit? Notiert: «kein Stau» (Absatz 3)."
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",

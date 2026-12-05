@@ -3,7 +3,7 @@
   "template": "heft_8page_v42",
   "heft_form": "12",
   "modul": "3.2",
-  "modul_titel": "Bewusst konsumieren und handeln — ernährung nachhaltig gestalten",
+  "modul_titel": "Bewusst konsumieren und handeln — Ernährung nachhaltig gestalten",
   "lehrgang": "EFZ_4J",
   "buchstabe": "B",
   "sit_farbe": "#2471A3",
@@ -145,7 +145,7 @@
             }
           },
           {
-            "wer": "Lea",
+            "wer": "Lena",
             "text": "Was billig ist, wurde auch billig hergestellt.",
             "loesung": {
               "stimmt": false,
@@ -198,7 +198,7 @@
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Einnahmen = Menge × Preis. Die Kosten der 15 Resten fallen an, verkauft oder nicht.",
+          "Fehlbetrag = Kosten − Einnahmen. Einnahmen = Menge × Preis. Kosten fallen immer an.",
           "Wer wartet, zahlt 6 statt 11 Franken: Rechnen Sie die Differenz mal 10."
         ],
         "satzanfaenge": [
@@ -260,7 +260,7 @@
   "handlungsprodukt": {
     "format": "Schriftlicher Austausch mit der Küchenleitung: zu zweit verfasste Empfehlung per E-Mail (120–150 Wörter) und die Antwort jeder Person auf eine Rückfrage (3–4 Sätze)",
     "titel": "Unsere E-Mail an die Küchenleitung",
-    "format_detail": "Zu zweit schreiben Sie eine E-Mail von 120–150 Wörtern: Anrede, Empfehlung, zwei Gründe mit Zahl (Kosten von Herstellung oder Transport, Angebot und Nachfrage), ein Einwand mit Antwort, Gruss, beide Namen. Danach wählen Sie eine Rückfrage der Küchenleitung, und jede Person beantwortet sie schriftlich in 3–4 Sätzen.",
+    "format_detail": "Zu zweit schreiben Sie eine E-Mail von 120–150 Wörtern: Anrede, Empfehlung, zwei Gründe mit Zahl (Kosten von Herstellung oder Transport, Angebot und Nachfrage), ein Einwand mit Antwort, Gruss, beide Namen. Dazu beantwortet jede Person die Rückfrage aus LF4 schriftlich in 3–4 Sätzen.",
     "beschreibung": "Ich beurteile zu zweit, ob sich der Restenpreis lohnt, schreibe der Küchenleitung eine Empfehlung mit Zahlen und beantworte ihre Rückfrage schriftlich.",
     "schritte": [
       {
@@ -285,7 +285,7 @@
       },
       {
         "label": "05 Schreiben und prüfen",
-        "hint": "Schreiben Sie die E-Mail, beantworten Sie je die Rückfrage. Prüfen Sie mit den zwei Kriterien und überarbeiten Sie eine Stelle."
+        "hint": "Schreiben Sie E-Mail und Antworten (LF4). Prüfen Sie mit den Kriterien, holen Sie Rückmeldung eines anderen Teams, ändern Sie eine Stelle."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -331,7 +331,7 @@
             "Wir empfehlen den Restenpreis von 6 Franken ab 13.15 Uhr, aber nur, solange es hat. Eine Portion kostet 7 Franken: 3.50 für Zutaten und 3 Franken für die Küche, also Herstellung, dazu 50 Rappen Lieferung, also Transport. Diese Kosten fallen auch an, wenn wir die Resten wegwerfen.",
             "Verkaufen wir 15 Resten, nehmen wir 90 Franken ein statt nichts; der Fehlbetrag sinkt von 105 auf 15 Franken. Ist am Ende mehr Angebot da als Nachfrage, bringt ein tieferer Preis mehr Verkauf.",
             "Ein Einwand: Gäste könnten bis 13.15 Uhr warten. Warten 10 Gäste, fehlen 50 Franken; trotzdem bleiben 40 Franken mehr als heute, und weniger Essen landet im Abfall.",
-            "Freundliche Grüsse, Selin und Dario"
+            "Freundliche Grüsse, Rina und Kaan"
           ]
         },
         {
@@ -342,11 +342,11 @@
               "text": "Und wenn dann alle bis 13.15 Uhr warten?"
             },
             {
-              "wer": "Selin",
+              "wer": "Rina",
               "text": "Dann verlieren wir mehr, als die Resten bringen. Darum kündigen wir den Preis am Mittag nicht an. Mir ist wichtig, dass weniger Ressourcen im Abfall landen, auch wenn der Preis die Kosten nicht deckt."
             },
             {
-              "wer": "Dario",
+              "wer": "Kaan",
               "text": "Ich würde zusätzlich eine Woche lang zählen, wie viel übrig bleibt. Dann kocht die Küche weniger und spart Zutaten, bevor Resten entstehen."
             }
           ]
@@ -598,7 +598,8 @@
     },
     "lf2": {
       "ref": "hko-betraege-schaetzen",
-      "fuer": "für die Rechnung pro Tag"
+      "fuer": "für die Rechnung pro Tag",
+      "kurz_beispiel": "Sommerfest-Stand: 20 Becher × CHF 2 = CHF 40 Einnahmen; 20 × CHF 1.50 = CHF 30 Kosten; Differenz CHF 10 Plus."
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",
@@ -688,13 +689,9 @@
               "Beispiel: Angebot grösser, Preis und Menge",
               "zwei Funde, je mit Seite"
             ],
-            [
-              "je ein Punkt ähnlich und anders",
-              "notiert, was das Lehrmittel nicht sagt"
-            ]
+            null
           ],
           "fertig_wenn": [
-            "zwei bis drei ganze Sätze (c)",
             "eine Seite aus dem Lehrmittel genannt",
             "eine Zahl aus LF2 auf die Resten bezogen"
           ],
@@ -711,7 +708,7 @@
               "aussagen": [
                 {
                   "wer": "Sara",
-                  "text": "Eine Portion kostet um 14 Uhr gleich viel wie um 12 Uhr.",
+                  "text": "In der Herstellung kostet eine Portion um 14 Uhr gleich viel wie um 12 Uhr.",
                   "loesung": {
                     "stimmt": true,
                     "warum": "Die 7 Franken für Zutaten, Küche und Lieferung fallen beim Kochen an (Fallangabe S. 1)."
@@ -762,7 +759,7 @@
                 }
               },
               {
-                "wer": "Jonas",
+                "wer": "Leon",
                 "text": "Wer weniger kocht, hat danach gar keinen Abfall mehr.",
                 "loesung": {
                   "stimmt": false,
@@ -813,7 +810,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "Frage: Warum ist das Hallenbad am Sonntag voll? Notiert: «schlechtes Wetter» (Absatz 3)"
+          "Frage: Warum ist das Hallenbad am Sonntag voll? Notiert: «schlechtes Wetter» (Seite 18)"
         ]
       },
       "scaffold_90": "Beispiel der E-Mail an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
@@ -825,7 +822,8 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für den Lehrmittel-Abschnitt"
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Warum ist das Hallenbad am Sonntag voll? Notiert: «schlechtes Wetter» (Seite …)."
         },
         "lf4": {
           "ref": "hko-akteurskarte",
@@ -985,19 +983,11 @@
                 }
               },
               {
-                "wer": "Jonas",
+                "wer": "Leon",
                 "text": "Wer weniger kocht, hat danach gar keinen Abfall mehr.",
                 "loesung": {
                   "stimmt": false,
                   "warum": "Weniger kochen senkt die Resten, verhindert sie aber nicht ganz. Auch im Beitrag sinkt der Abfall um rund 30 bis 35 %, nicht auf null (02:07–02:20)."
-                }
-              },
-              {
-                "wer": "Lou",
-                "text": "Auch eine Empfehlung mit Bedingung ist eine klare Position.",
-                "loesung": {
-                  "stimmt": true,
-                  "warum": "Eine Bedingung, etwa «nur, was um 13.15 Uhr übrig ist», macht die Empfehlung genauer; sie bleibt ein Entscheid."
                 }
               }
             ]
