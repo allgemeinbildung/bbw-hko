@@ -193,7 +193,7 @@ Für die Pflichtquelle gelten die Fragen im Heft. Für a) je ein Leerblatt berei
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.
+> Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Mein eigenes Handy ist drei Jahre alt und läuft noch. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Welche meiner Wünsche sind echte Bedürfnisse — und nach welchem Massstab entscheide ich, welchem ich folge?<!--/hko-->»
@@ -238,7 +238,7 @@ Schritte 01–04 stehen auf S. 8, der Prüfschritt auf S. 10.
 
 **S. 5–6 – LF3.** Der Beitrag dauert gut drei Minuten. Beim zweiten Sehen sammeln die Lernenden vier konkrete Beobachtungen mit Zeitmarken auf dem Leerblatt. Sie vergleichen einen Fund mit dem Kopfhörerkauf und übertragen einen Einfluss auf einen eigenen Eintrag. Als Begriffe für S. 11 eignen sich Trend und Blind-Box.
 
-**S. 7 – LF4.** Das Lehrmittel hilft, das Bedürfnis zu benennen. Der Beitrag hilft, den Einfluss von aussen abzuwägen. Daraus folgen ein überprüfbarer Massstab und der Entscheid zum Handy.
+**S. 7 – LF4.** Das Lehrmittel hilft, das Bedürfnis zu benennen. Der Beitrag hilft, den Einfluss von aussen abzuwägen. Daraus folgen ein überprüfbarer Massstab und der Entscheid zum Handy. Das eigene Handy der Figur läuft noch (S. 1); die Zusage setzt die Annahme voraus, dass es ausfällt.
 
 > [!coaching] Massstab statt Gefühl
 > Ein Massstab ist dann gut, wenn die Lernende in einem Monat mit Ja oder Nein sagen kann, ob sie ihn eingehalten hat. Die Methodenkarte «3B-Schema» hilft beim Begründen: den Massstab als Behauptung schreiben, in einem Satz begründen und am Beispiel Handy prüfen. «Ich kaufe nur, was ich wirklich brauche» ist noch keiner; «Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe» schon.
@@ -383,7 +383,7 @@ Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Engpass markieren<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Risiken belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Kennzeichnen Sie Schuldenrisiken in Ihrem Budget. Begründen Sie mindestens einen Posten mit Ihrem Satz aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Anpassen und Regeln setzen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit: Sie bringen 3 Argumente, 1 Rückfrage und Antwort. Gegenüber: Folge erfragen, Einwand und Rückmeldung (Kriterien). Tauschen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit, je 4 Min.: Sie nennen 3 Argumente. Ihr Gegenüber fragt nach einer Folge und bringt einen Einwand. Sie antworten. Dann Tausch.<!--/hko-->
 
 **Abgaben**
 
@@ -393,11 +393,17 @@ Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
 - Gesprächsnotiz: 3 Argumente, 1 Rückfrage, Einwand und Antwort
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (Budgetgespräch), wenn Budget, Anpassungen und Regeln stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Person mit dem Budget» und «Kollegin oder Kollege». Jede Person liest nur ihre Karte. Nach 3–4 Minuten tauschen beide Karte und Rolle; jede Person zeigt dabei ihr eigenes Budget.
+- **Beobachten:** Nennt die budgetierende Person drei Argumente mit Zahlen? Bringt das Gegenüber eine Folge und einen Einwand, statt sofort zuzustimmen? Die Karten nennen weder eine Anpassung noch die Antwort auf den Einwand; beides finden die Lernenden im Gespräch.
+
 ### Hinweise zu jeder Seite
 
 **S. 1–2 – Situation und Ziel.** Die Abos ergeben CHF 45 + 20 + 65 = 130, die offene Rechnung CHF 180 + 20 = 200. Die Lernenden notieren eine erste Antwort zum Fall.
 
-**S. 3–4 – LF1 und LF2.** LF1 erklärt die Kostenarten und die Schuldenspirale (Kap. 2.2, S. 48). LF2 sammelt eigene Monatszahlen, berechnet den Saldo und sucht knappe Posten. Im Tablet-Angebot üben die Lernenden Gesamtkosten und Tragbarkeit. Kap. 8.1 S. 194–197 liefert die Vertragsform und den Vergleich mit dem Kreditkauf. Die Gebühr belastet bereits den ersten Monat.
+**S. 3–4 – LF1 und LF2.** LF1 erklärt die Kostenarten und die Schuldenspirale (Kap. 2.2, S. 48). LF2 sammelt eigene Monatszahlen, berechnet den Saldo und sucht knappe Posten. Das Tablet ist eine Annahme in der Frage (nur zur Nutzung, 12 × CHF 35 + CHF 60 Gebühr), kein Teil der Situation; die Lernenden üben daran Gesamtkosten und Tragbarkeit. Kap. 8.1 S. 194–197 liefert die Vertragsform (nur zur Nutzung: nie Eigentum; Miet-Kauf: Eigentum erst mit dem späteren Kauf) und den Vergleich mit dem Kreditkauf. Die Gebühr belastet bereits den ersten Monat.
 
 > [!coaching] LF1 und LF2
 > Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — die Hilfe zu LF2 und die Karte «Beträge schätzen und umrechnen» unterstützen dabei. Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 9 verlangt die Methodenkarte, Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
@@ -410,7 +416,7 @@ Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
 
 **S. 9 – Arbeitsfläche.** Im fertigen Budget stehen der Saldo vor und nach den Anpassungen und zwei Schutzregeln. Den Vergleich am eigenen Budget durchführen.
 
-**S. 10 – Prüfen und Gespräch.** Die budgetierende Person begründet mit drei Argumenten, stellt eine Rückfrage und beantwortet den Einwand. Die Kollegin fragt nach einer Folge, bringt einen Einwand und gibt Rückmeldung anhand der Kriterien. Nach 3–4 Minuten Rollen tauschen. Die Gesprächsnotiz gehört zur Abgabe. Das Tandemgespräch ist eine ergänzende Übung, der geführte nRLP-Sprachmodus bleibt Rezeption audiovisuell.
+**S. 10 – Prüfen und Gespräch.** Die budgetierende Person begründet mit drei Argumenten, stellt eine Rückfrage und beantwortet den Einwand. Das Gegenüber (Karte «Kollegin oder Kollege») fragt nach einer Folge, bringt einen Einwand und gibt Rückmeldung anhand der Kriterien. Nach 3–4 Minuten Rollen tauschen. Die Gesprächsnotiz gehört zur Abgabe. Das Tandemgespräch ist eine ergänzende Übung, der geführte nRLP-Sprachmodus bleibt Rezeption audiovisuell.
 
 **S. 11 – Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, davon eine zu «gilt auch bei …». Zwei Begriffe aus den LF3-Funden ergänzen das Netz.
 
