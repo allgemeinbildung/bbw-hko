@@ -57,7 +57,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. Am Morgen taucht in meinem Feed ein kurzer Clip auf: Ein Mann im Anzug sagt in die Kamera, Lernende hätten ab dem nächsten Sommer fünf Ferientage weniger, beschlossen sei das schon. Unten läuft ein Logo, das amtlich aussieht, dazu wütende Musik. Am Mittag sehe ich denselben Clip wieder, am Abend ein drittes Mal, diesmal von einem anderen Konto geteilt. Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet. Einer schreibt «Frechheit, schickt das allen!», eine Kollegin fragt, wer das eigentlich sagt. Niemand antwortet ihr. Ich will den Clip meiner Freundin schicken, die auch in der Lehre ist. Dann stutze ich: Ich weiss nicht, wer der Mann ist, woher das Logo kommt und warum gerade ich den Clip so oft sehe. Bevor ich weiterleite, will ich klären, ob ich ihm glauben kann – und was ich künftig mit solchen Inhalten tue.",
+  "situation_text": "Ich bin im 1. Lehrjahr. Am Morgen taucht in meinem Feed ein kurzer Clip auf: Ein Mann im Anzug sagt in die Kamera, Lernende hätten ab dem nächsten Sommer fünf Ferientage weniger, beschlossen sei das schon. Unten läuft ein Logo, das amtlich aussieht, dazu wütende Musik. Am Mittag sehe ich denselben Clip wieder, am Abend ein drittes Mal, diesmal von einem anderen Konto geteilt. Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet, eine Kollegin fragt, wer das eigentlich sagt. Niemand antwortet ihr. Ich will den Clip meiner Freundin schicken. Dann stutze ich: Ich weiss nicht, wer der Mann ist, woher das Logo kommt und warum gerade ich den Clip so oft sehe. Bevor ich weiterleite, will ich klären, ob ich ihm glauben kann – und was ich künftig mit solchen Inhalten tue.",
   "zahlen_tabelle": [
     {
       "label": "Clip in meinem Feed gesehen",
@@ -104,7 +104,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie halten Ihre Mediennutzung in einem Protokoll mit Reflexion fest: LF1 liefert Merkmale von Manipulation und den Algorithmus, LF2 Herkunft, Check und Anzeige-Grund für fünf Inhalte, LF3 einen Befund zum Vergleich mit dem Protokoll, LF4 die Grenze der Checks und Ihre eigene Regel mit Begründung.",
+  "leitfragen_intro": "Sie halten Ihre Mediennutzung in einem Protokoll mit Reflexion fest: LF1 liefert Merkmale von Manipulation und den Algorithmus, LF2 Herkunft, Check und Anzeige-Grund für fünf Inhalte, LF3 einen Befund zum Vergleich, LF4 die Grenze der Checks und Ihre Regel.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {

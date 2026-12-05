@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden bekommen es nicht.
-> Die Lernenden arbeiten mit Heft A (zwölf Seiten, Seitenplan Fassung 4, nur in der Spur mit Medien), Heft B (zwölf Seiten, ohne oder mit Medien),
+> Die Lernenden arbeiten mit Heft A (elf Seiten, die letzte Seite bleibt leer; nur in der Spur mit Medien), Heft B (elf Seiten, ohne oder mit Medien),
 > dem Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und dem KN-Blatt.
 > Für jedes Heft gibt es zu jeder vorhandenen Spur ein Dokument **«Lösungen»** nur für dich — hier also drei: Heft A mit Medien, Heft B ohne und mit Medien. Es zeigt zu jedem Feld eine mögliche Lösung in Grün — Leitfragen samt LF3 a) bis c), Denkhilfe bzw. Vertiefungen, Produkt und Rückblick.
 > Hier findest du, **wie** du die Einheit führst: einen Zeitplan als Vorschlag, die Spuren und ihre Vorbereitung,
@@ -40,8 +40,8 @@ Heft A und Heft B schliessen mit einem Begriffsnetz, das um dasselbe Zentrum kre
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Wer will hier was – und wem glaube ich?<!--/hko-->» | 1 | 3–5 | 12 Seiten | Interessengruppen klären, zwei Stimmen einer Grundhaltung zuordnen, einen Radiobeitrag hören und befragen, Beteiligte ordnen, einen eigenen Standpunkt festlegen und ihn zu zweit gegen Rückfragen vertreten |
-| Heft B «<!--hko:hf_B.titel-->Dreimal im Feed – und jetzt weiterleiten?<!--/hko-->» | 2 | 3–5 | 12 Seiten | Merkmale von Manipulation klären, Inhalte mit drei Checks prüfen, eine Grafik oder einen Lehrmittel-Abschnitt befragen, das eigene Protokoll führen und eine Regel mit Gegenargument begründen |
+| Heft A «<!--hko:hf_A.titel-->Wer will hier was – und wem glaube ich?<!--/hko-->» | 1 | 3–5 | 11 Seiten | Interessengruppen klären, zwei Stimmen einer Grundhaltung zuordnen, einen Radiobeitrag hören und befragen, Beteiligte ordnen, einen eigenen Standpunkt festlegen und ihn zu zweit gegen Rückfragen vertreten |
+| Heft B «<!--hko:hf_B.titel-->Dreimal im Feed – und jetzt weiterleiten?<!--/hko-->» | 2 | 3–5 | 11 Seiten | Merkmale von Manipulation klären, Inhalte mit drei Checks prüfen, eine Grafik oder einen Lehrmittel-Abschnitt befragen, das eigene Protokoll führen und eine Regel mit Gegenargument begründen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Der Jugendtreff soll früher schliessen<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im Quartier: Stimmen ordnen, ein Flugblatt prüfen, ein Statement halten und in der Gruppe diskutieren, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -144,7 +144,7 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–3 |
+| 1 | Situation, «Meine erste Antwort», Produkt und Weg, LF1 und LF2 | S. 1–3 |
 | 2 | LF3 (Quelle bzw. Lehrmittel-Abschnitt, Fragen a) bis c)) und LF4 | S. 4–6 |
 | 3 | Auftrag mit Beispiel, Arbeitsfläche (Heft A: dazu das Gespräch zu zweit) | S. 7–8 |
 | 4 | Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–11 |
@@ -162,24 +162,23 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. **Heft A gibt es nur in der Spur mit Medien** — die Spalte «Spur-abhängig» beschreibt darum für Heft A immer die Medien-Spur, für Heft B beide. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
+Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. **Heft A gibt es nur in der Spur mit Medien** — die Spalte «Spur-abhängig» beschreibt darum für Heft A immer die Medien-Spur, für Heft B beide. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 4) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte | — | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 mit Karte | — | |
-| 5 | Analysieren I | LF3: hören bzw. lesen, Frage a) | ohne (nur Heft B): Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 | ohne (nur Heft B): Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Produkt herstellen (Heft A: dazu das Gespräch zu zweit) | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle bzw. des Lehrmittel-Abschnitts | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort», Produkt und Weg durch die Leitfragen ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte | — | |
+| 4 | Analysieren I | LF3: hören bzw. lesen, Frage a) | ohne (nur Heft B): Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 6 | Beurteilen | LF4 | ohne (nur Heft B): Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Produkt herstellen (Heft A: dazu das Gespräch zu zweit) | — | |
+| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Quelle bzw. des Lehrmittel-Abschnitts | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 4–5: Der Radiobeitrag dauert knapp vier Minuten, zweimal gehört sind das acht; mit dem Richtwert bleiben für drei Fragen gut fünfzehn Minuten, mit dem unteren Wert der Spanne nur gut zehn. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 4–5: Der Radiobeitrag dauert knapp vier Minuten, zweimal gehört sind das acht; mit dem Richtwert bleiben für drei Fragen gut fünfzehn Minuten, mit dem unteren Wert der Spanne nur gut zehn.
 
 > [!hinweis] Wo drei Lektionen eng werden
 > Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 8–11). Wird LF3 länger, fällt zuerst der Abschluss (S. 10–11) weg — oder du gibst dem Heft eine vierte Lektion.
@@ -192,7 +191,7 @@ Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage der Situation, Spannungsfeld, Zahlen, Persona | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke, Lösung |
+| Situation, Leitfrage der Situation, Spannungsfeld, Zahlen, Produkt und Weg (S. 1) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke, Lösung |
 | LF1 und LF2 mit Wörtern, Karten und Lösungen | LF4: Pol-Typ, Stützen, Lösung |
 | Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 7 | Quellen, Vertiefungen und «Wörter zur Quelle» (nur mit Medien) |
 | Karten zu LF1, LF2 und zum Produkt | Karten zu LF3 und LF4 |
@@ -222,7 +221,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso ihr Erwartungshorizont; di
 
 ### Spur mit Medien
 
-- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 1, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5. In Heft A ist die Quelle ein Radiobeitrag, in Heft B eine Grafik.
+- **LF3** arbeitet mit einer **Quelle**: Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5. In Heft A ist die Quelle ein Radiobeitrag, in Heft B eine Grafik.
 - **LF4** bezieht in Heft A die Quelle direkt ein: Der Einwand, auf den die Lernenden antworten, ist die Stimme der Gegenseite im Beitrag. In Heft B bleibt LF4 beim eigenen Alltag.
 - **S. 11** zeigt unter dem Rückblick den Kasten «Vertiefung (freiwillig)» mit zwei weiteren Quellen, je mit einer Leitfrage und einem Feld «Meine Antwort» (Plus, Hausaufgabe).
 
@@ -265,7 +264,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso ihr Erwartungshorizont; di
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 1. Lehrjahr und wohne noch zu Hause. Meine ältere Schwester will im Sommer heiraten, und seither wird am Familientisch gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Mein Vater und meine Schwester werden dabei laut, meine Mutter hört meist nur zu. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere will den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Am nächsten Sonntag essen wir wieder zusammen. Bis dann will ich ordnen, wer im Beitrag welches Interesse vertritt und welcher Wert dahinter steht, und meinen eigenen Standpunkt finden.
+> Ich bin im 1. Lehrjahr. Meine Schwester will im Sommer heiraten, und am Familientisch wird gestritten, ob die Individualbesteuerung, die das Volk im März 2026 angenommen hat, gerecht ist. Am letzten Sonntag spielt uns meine Schwester einen Radiobeitrag aus der Zeit vor der Abstimmung vor: Zwei Politikerinnen sagen das Gegenteil. Die eine will beim Bisherigen bleiben, die andere den Wechsel, und beide klingen überzeugend. Danach fragt mich meine Mutter, wem ich glaube. Ich merke, dass ich nicht sagen kann, wer hier eigentlich was will und für wen. Bis zum nächsten Familienessen am Sonntag will ich ordnen, wer im Beitrag welches Interesse und welchen Wert vertritt, und meinen Standpunkt finden.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Wem glaube ich, wenn zwei Personen zur selben Frage das Gegenteil sagen?<!--/hko-->»
@@ -309,7 +308,7 @@ Die fünf Schritte auf S. 7, je mit Fundstelle:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, was offen bleibt — etwa, wer die zwei Politikerinnen sind und was die Vorlage überhaupt ändert — und halten «Meine erste Antwort» fest. Der Quer-Check auf S. 11 nimmt beides wieder auf.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen (LF1 die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung, LF3 Aussage, Interesse und Beleg, LF4 Zielkonflikt und Standpunkt), Übersicht in drei Teilen und die Lehrmittel-Kapitel. Hier steht der Kurzeintrag des Radiobeitrags; der QR-Code folgt auf S. 4.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Interessen-Übersicht und Gespräch zu zweit) und der Weg über die vier Leitfragen (LF1 die Begriffe für die Beteiligten, LF2 die vermutete Grundhaltung, LF3 Aussage, Interesse und Beleg, LF4 Zielkonflikt und Standpunkt), darunter die Lehrmittel-Kapitel. Der QR-Code zum Radiobeitrag steht auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, warum in der Politik dauernd um Einfluss gerungen wird und wer Interessen vertritt: Parteien, Verbände mit Gewerkschaften, NGO, dazu die Lobby (Kap. 6.6, S. 172 und 177–179). Die Box «Wörter für diese Seite» erklärt Parole, Stimmberechtigte und Parlament; die Karte «Einen Begriff erklären» hilft beim Formulieren. Verbände und NGO kommen im Radiobeitrag nicht vor — LF1 braucht sie trotzdem, damit die Lernenden sehen, welche Art von Beteiligten **fehlt**. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse» (Pilot): zwei Aussagen Gleichaltriger, genau eine davon ist eine Fehlvorstellung (wer nur betroffen ist, vertritt keine Gruppe). Die Auflösung steht in den Lösungen.
 
@@ -436,7 +435,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. Am Morgen taucht in meinem Feed ein kurzer Clip auf: Ein Mann im Anzug sagt in die Kamera, Lernende hätten ab dem nächsten Sommer fünf Ferientage weniger, beschlossen sei das schon. Unten läuft ein Logo, das amtlich aussieht, dazu wütende Musik. Am Mittag sehe ich denselben Clip wieder, am Abend ein drittes Mal, diesmal von einem anderen Konto geteilt. Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet. Einer schreibt «Frechheit, schickt das allen!», eine Kollegin fragt, wer das eigentlich sagt. Niemand antwortet ihr. Ich will den Clip meiner Freundin schicken, die auch in der Lehre ist. Dann stutze ich: Ich weiss nicht, wer der Mann ist, woher das Logo kommt und warum gerade ich den Clip so oft sehe. Bevor ich weiterleite, will ich klären, ob ich ihm glauben kann – und was ich künftig mit solchen Inhalten tue.
+> Ich bin im 1. Lehrjahr. Am Morgen taucht in meinem Feed ein kurzer Clip auf: Ein Mann im Anzug sagt in die Kamera, Lernende hätten ab dem nächsten Sommer fünf Ferientage weniger, beschlossen sei das schon. Unten läuft ein Logo, das amtlich aussieht, dazu wütende Musik. Am Mittag sehe ich denselben Clip wieder, am Abend ein drittes Mal, diesmal von einem anderen Konto geteilt. Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet, eine Kollegin fragt, wer das eigentlich sagt. Niemand antwortet ihr. Ich will den Clip meiner Freundin schicken. Dann stutze ich: Ich weiss nicht, wer der Mann ist, woher das Logo kommt und warum gerade ich den Clip so oft sehe. Bevor ich weiterleite, will ich klären, ob ich ihm glauben kann – und was ich künftig mit solchen Inhalten tue.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Leite ich weiter, was alle weiterleiten — oder prüfe ich zuerst?<!--/hko-->»
@@ -474,7 +473,7 @@ Die fünf Schritte — 01 bis 04 auf S. 7, je mit Fundstelle, Schritt 05 auf S. 
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden notieren, was sie über den Clip nicht wissen — wer spricht, woher das Logo stammt, warum sie ihn so oft sehen —, und halten «Meine erste Antwort» fest. Genau diese Lücken prüft LF2 mit den drei Checks.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Medien-Spur steht hier der Kurzeintrag der Grafik; der QR-Code folgt auf S. 4.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Protokoll mit Reflexion) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel. In der Medien-Spur steht der QR-Code zur Grafik auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt die vier Mittel, mit denen Medien lenken, was wir wahrnehmen — Auswahl der Themen, Gewichtung, Wortwahl, Bildmanipulation —, dazu Fake News und zwei Wege, sich selbst zu schützen (Kap. 7.1, S. 187–189). Neu im Pflichtteil: Im Feed wählt ein **Algorithmus** aus, und eine **Filterblase** entsteht, wenn man fast nur sieht, was zu den eigenen Ansichten passt. Beide Begriffe stehen **nicht im Lehrmittel**; die Hilfe auf S. 2 gibt je eine Kurzdefinition (Algorithmus: Auswahl per Programm, wie die Redaktion auf S. 188 nur automatisch; Filterblase: man sieht fast nur, was zu den Ansichten passt). Die Lösung kennzeichnet das als Deutung. Die Box «Wörter für diese Seite» erklärt Redaktion, tendenziös und retuschieren; die Karte «Einen Begriff erklären» hilft beim Formulieren.
 
@@ -649,18 +648,18 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Ordnen Sie die Stimmen mit Heft A, prüfen Sie das Flugblatt mit Heft B und vertreten Sie Ihren Rat mündlich.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Beteiligte ordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Ordnen Sie die drei Stimmen wie in der Interessen-Übersicht aus Heft A: wer, welches Interesse, welcher Wert? Stichworte: Station 1 (S. 1).<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Flugblatt prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Prüfen Sie das Flugblatt mit den drei Checks aus Heft B (Quellen-, Fakten-, Google-Check). Stichworte: Station 2 (S. 1).<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Statement<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Sprechen Sie frei (Station 3: Ihr Rat, S. 1). Hören Sie zu und notieren Sie je einen Einwand.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Diskussion<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Bringen Sie Ihren Einwand ein, vertreten Sie Ihre Position, antworten Sie, einigen Sie sich. Notiz: S. 2.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Ergebnis festhalten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Notieren Sie auf S. 2, worauf sich die Gruppe einigt und was offen bleibt; schätzen Sie sich selbst ein (S. 3).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Beteiligte ordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Ordnen Sie die drei Stimmen wie in der Interessen-Übersicht aus Heft A: wer, welches Interesse, welcher Wert? Stichworte: Station 1 (S. 2).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Flugblatt prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Prüfen Sie das Flugblatt mit den drei Checks aus Heft B (Quellen-, Fakten-, Google-Check). Stichworte: Station 2 (S. 2).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Statement<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Sprechen Sie frei (Station 3: Ihr Rat, S. 2). Hören Sie zu und notieren Sie je einen Einwand.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Diskussion<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Bringen Sie Ihren Einwand ein, vertreten Sie Ihre Position, antworten Sie, einigen Sie sich. Notiz: S. 3.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Ergebnis festhalten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Notieren Sie auf S. 3, worauf sich die Gruppe einigt und was offen bleibt; schätzen Sie sich selbst ein (S. 4).<!--/hko-->
 
 **Abgaben**
 
 <!--hko:set.gemeinsamer_auftrag.abgaben|liste-->
-- Stichwortkarte zum Statement (S. 1; 60–90 Sekunden, frei gesprochen)
-- Notiz zur Diskussion (S. 2): Einwand, Antwort, Ergebnis der Gruppe
-- Selbsteinschätzung auf den vier Kriterien (S. 3)
+- Stichwortkarte zum Statement (S. 2; 60–90 Sekunden, frei gesprochen)
+- Notiz zur Diskussion (S. 3): Einwand, Antwort, Ergebnis der Gruppe
+- Selbsteinschätzung auf den vier Kriterien (S. 4)
 <!--/hko-->
 
 > [!coaching] Das Flugblatt lässt sich im Zimmer nicht klären
