@@ -30,11 +30,10 @@ export const ROLLEN_REGELN: string[] = [
 ]
 
 /** Rollenspezifische Spielhilfe der Karte (nur vorhandene optionale Felder). */
-export function rollenHilfe(k: Rollenkarte): { haltung: string; start: string; stolpersteine: string[] } {
+export function rollenHilfe(k: Rollenkarte): { haltung: string; stolpersteine: string[] } {
   const t = (s: unknown) => (typeof s === 'string' ? s.trim() : '')
   return {
     haltung: t(k.haltung),
-    start: t(k.start_satz),
     stolpersteine: (Array.isArray(k.stolpersteine) ? k.stolpersteine : []).map(t).filter(Boolean).slice(0, 2),
   }
 }

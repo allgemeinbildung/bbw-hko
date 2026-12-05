@@ -603,8 +603,6 @@ export interface Rollenkarte {
   satzanfaenge: string[]
   /** Optional (05.12.2026, «So spielen Sie Ihre Rolle»): wie trete ich auf — ein Satz. */
   haltung?: string
-  /** Optional: der erste Satz, mit dem die Rolle beginnt (ohne Anführungszeichen). */
-  start_satz?: string
   /** Optional: 1–2 typische Fehler in dieser Rolle («Sie geben nicht sofort nach …»). */
   stolpersteine?: string[]
 }

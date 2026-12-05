@@ -1253,6 +1253,8 @@ function regelRollen(datei, sit, L) {
   if (Array.isArray(hp.rollen)) {
     hp.rollen.forEach((k, i) => {
       for (const f of ROLLEN_TEXTFELDER) max(datei, `handlungsprodukt.rollen[${i}].${f}`, k?.[f], ROLLEN_MAX[f])
+      if (typeof k?.haltung === 'string') max(datei, `handlungsprodukt.rollen[${i}].haltung`, k.haltung, ROLLEN_MAX.haltung)
+      ;(Array.isArray(k?.stolpersteine) ? k.stolpersteine : []).forEach((t, j) => max(datei, `handlungsprodukt.rollen[${i}].stolpersteine[${j}]`, t, ROLLEN_MAX.stolperstein))
       ;(Array.isArray(k?.satzanfaenge) ? k.satzanfaenge : []).forEach((t, j) => max(datei, `handlungsprodukt.rollen[${i}].satzanfaenge[${j}]`, t, ROLLEN_MAX.satzanfang))
     })
   }
@@ -1269,6 +1271,7 @@ function regelGlossar(set, hefte) {
   glossar.forEach((g, i) => {
     max('set.json', `glossar[${i}].begriff`, g?.begriff, 25)
     max('set.json', `glossar[${i}].definition`, g?.definition, 90)
+    if (typeof g?.beispielsatz === 'string') max('set.json', `glossar[${i}].beispielsatz`, g.beispielsatz, 200)
   })
   for (const [L, sit] of Object.entries(hefte)) {
     const kern = glossar.filter((g) => g?.heft === L && !g?.spur).map((g) => g.begriff)

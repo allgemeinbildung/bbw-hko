@@ -68,7 +68,8 @@
       "begriff": "Handlungsfähigkeit",
       "definition": "Volljährige und urteilsfähige Personen können selbst Verträge schliessen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Für die Handlungsfähigkeit zählt beim Snowboard-Kauf, dass die kaufende Person erst 17 Jahre alt ist."
     },
     {
       "begriff": "Internetkauf",
@@ -80,7 +81,8 @@
       "begriff": "Widerrufsrecht",
       "definition": "Recht, etwa bestimmte Haustür- oder Telefonkäufe innert 14 Tagen zu widerrufen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Grossmutter kann den Telefonkauf mit dem Widerrufsrecht innert 14 Tagen rückgängig machen."
     },
     {
       "begriff": "anfechtbarer Vertrag",
@@ -92,25 +94,29 @@
       "begriff": "Geschäftsbedingungen",
       "definition": "Vereinbarte Regeln des Geschäfts (AGB). Zwingendes Recht geht vor.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "In den Geschäftsbedingungen des Shops steht, dass man das Snowboard-Set nur ungeöffnet und innert 14 Tagen gegen einen Gutschein zurückgeben kann."
     },
     {
       "begriff": "Tatbestand",
       "definition": "Wer beteiligt ist, was geschehen ist, wer was will.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Tatbestand beschreibt, wer beteiligt ist und was beim Kauf des Snowboard-Sets geschehen ist."
     },
     {
       "begriff": "Rechtslage",
       "definition": "Welche Regel aus Gesetz oder Vertrag gilt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Bei der Rechtslage prüft man, welche Regel aus Gesetz oder Vertrag für den Fall gilt."
     },
     {
       "begriff": "Rechtsfolge",
       "definition": "Was aus der Regel für den Fall folgt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Rechtsfolge zeigt, was aus der Regel für das Smartphone folgt, zum Beispiel eine Reparatur oder das Geld zurück."
     },
     {
       "begriff": "Annahme",
@@ -156,7 +162,8 @@
       "begriff": "Mängelrüge",
       "definition": "Meldung eines Mangels samt Forderung an das Geschäft.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Mit einer Mängelrüge meldet man dem Fachgeschäft schriftlich, dass das Smartphone nicht mehr lädt."
     },
     {
       "begriff": "Ersatzlieferung",
@@ -168,19 +175,22 @@
       "begriff": "Minderung",
       "definition": "Forderung bei Mangel: Preis wird angemessen gesenkt.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Bei einer Minderung behält man das Smartphone, und das Geschäft senkt den Preis von CHF 420 angemessen."
     },
     {
       "begriff": "Wandelung",
       "definition": "Forderung bei Mangel: Kauf wird rückgängig gemacht.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Mit der Wandelung gibt man das defekte Smartphone zurück und bekommt die CHF 420 zurück."
     },
     {
       "begriff": "Gewährleistung",
       "definition": "Das Geschäft haftet für Mängel, auch für versteckte.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Dank der Gewährleistung haftet das Geschäft auch fünf Monate nach dem Kauf noch für den Defekt am Smartphone."
     },
     {
       "begriff": "vertragliche Garantie",

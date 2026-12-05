@@ -69,7 +69,6 @@ const satz = (karte?.satzanfaenge ?? []).filter(Boolean).slice(0, 2)
             <section class="hilfe" aria-labelledby="hilfe-titel">
               <h2 id="hilfe-titel">{ROLLEN_SPIELHILFE}</h2>
               {hilfe.haltung && <div class="feld"><h3>So trete ich auf</h3><p>{hilfe.haltung}</p></div>}
-              {hilfe.start && <div class="feld"><h3>Mein erster Satz</h3><p class="zitat">«{hilfe.start}»</p></div>}
               {satz.length > 0 && (
                 <div class="feld"><h3>{ROLLEN_SATZANFAENGE}</h3>{satz.map((s) => <p class="zitat">«{s}»</p>)}</div>
               )}
@@ -114,6 +113,8 @@ const satz = (karte?.satzanfaenge ?? []).filter(Boolean).slice(0, 2)
   .feld p { margin: 2px 0 0; }
   .zitat { font-style: italic; }
   .feld ul, .feld ol { margin: 4px 0 0; padding-left: 22px; }
+  .feld ul { list-style: disc outside; }
+  .feld ol { list-style: decimal outside; }
   .feld li + li { margin-top: 4px; }
   .immer { border-top: 1px solid var(--linie); padding-top: 10px; }
   .knopf { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; margin: 18px 16px 0; border: 2px solid var(--brand); border-radius: 10px; color: var(--brand-dark); font-weight: 700; text-decoration: none; }

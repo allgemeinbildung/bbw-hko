@@ -14,7 +14,7 @@ Entscheid Pietro 05.12.2026. Lernkarten zu den Begriffen einer Einheit, leicht g
 `src/lib/woerter-spiel.ts` → `woerterSpielDaten(slug)`:
 
 - Begriffe = `set.glossar` (`begriff`, `definition`). Einträge ohne `spur` sind Kern, Einträge mit `spur` gelten nur in dieser Spur. Die Spurwahl (ohne/mit Medien) erscheint nur, wenn das Glossar Spur-Einträge hat.
-- Lückensätze: hat ein Glossareintrag `beispielsatz` (optional, in `set.json › glossar[]`) und kommt der Begriff darin als ganzes Wort vor, gilt **nur dieser Satz** (Vorrang). Sonst Sätze aus den geladenen Heften A/B (`loadEinheit(slug, { spur })`, alle Strings ausser dem Glossar), in denen der Begriff als ganzes Wort vorkommt. Gefiltert: 40–200 Zeichen, ganzer Satz, keine Fragen, keine Klammern/Links/Verweise (LF, KN, Kap., Abs., Bild n), kein zweiter Glossarbegriff im Satz (sonst mehrdeutig). Seit 05.12.2026 zusätzlich ausgeschlossen: Teilbäume `stimmen`, `fragen_stimmen`, `aussagen` und jedes Objekt mit `stimmt: false` (dort stehen absichtlich Fehlvorstellungen), verneinte Begriffe («keinen Anspruch auf Umtausch», «statt einer Rückfrage», «Deutung ist nicht …», bis fünf Wörter Abstand), direkte Rede («…»), Etiketten am Satzanfang («Ratgeber: …») und Verweise auf Teilaufgaben («a)»). Höchstens 4 Sätze pro Begriff. Gepflegte Beispielsätze: `1.1.1_konflikt_kommunizieren` (8).
+- Lückensätze: hat ein Glossareintrag `beispielsatz` (optional, in `set.json › glossar[]`) und kommt der Begriff darin als ganzes Wort vor, gilt **nur dieser Satz** (Vorrang). Sonst Sätze aus den geladenen Heften A/B (`loadEinheit(slug, { spur })`, alle Strings ausser dem Glossar), in denen der Begriff als ganzes Wort vorkommt. Gefiltert: 40–200 Zeichen, ganzer Satz, keine Fragen, keine Klammern/Links/Verweise (LF, KN, Kap., Abs., Bild n), kein zweiter Glossarbegriff im Satz (sonst mehrdeutig). Seit 05.12.2026 zusätzlich ausgeschlossen: Teilbäume `stimmen`, `fragen_stimmen`, `aussagen` und jedes Objekt mit `stimmt: false` (dort stehen absichtlich Fehlvorstellungen), verneinte Begriffe («keinen Anspruch auf Umtausch», «statt einer Rückfrage», «Deutung ist nicht …», bis fünf Wörter Abstand), direkte Rede («…»), Etiketten am Satzanfang («Ratgeber: …») und Verweise auf Teilaufgaben («a)»). Höchstens 4 Sätze pro Begriff. Gepflegte Beispielsätze: `1.1.1_konflikt_kommunizieren` (8), `3.3.1_kaufvertrag_beurteilen` (10).
 - Weniger als 4 Begriffe → 404.
 
 ## Spielmodi
@@ -31,7 +31,7 @@ Bedienung: nur Tippen/Tastatur (kein Drag-and-Drop), Tippflächen ≥ 48 px, Fok
 ## Erweitern
 
 - Neuer Modus: in `baueFragen()` (Inline-Script der Seite) eine Fragefunktion nach dem Muster `frageZuordnen`/`frageLuecke` ergänzen (Rückgabe `{ b, art, titel, text, optionen }`) und eine Modus-Karte im Startbereich anlegen.
-- Bessere Lückensätze: Filter in `saetzeFuer()`. Später denkbar: ein eigenes Feld `glossar[].beispielsatz` in `set.json`, das Vorrang vor der Suche im Heft hat.
+- Bessere Lückensätze: Filter in `saetzeFuer()`. Das Feld `glossar[].beispielsatz` gibt es (siehe oben).
 - Styles sind `is:global` mit Präfix `ws-`, weil die Optionen per Script entstehen (scoped Styles würden sie nicht treffen).
 
 ## Dateien

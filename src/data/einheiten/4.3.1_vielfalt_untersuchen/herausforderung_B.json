@@ -464,8 +464,8 @@
       "titel": "Was schreibe ich dazu?",
       "punkte": [
         "Argument",
-        "Beleg",
-        "Forderung"
+        "Integration",
+        "Assimilation"
       ],
       "optional": false
     },
@@ -519,19 +519,24 @@
           "text": "fehlt bei Krieg; ist die Rückkehr unzumutbar, folgt die (S. 114)"
         },
         {
-          "von": "Beleg",
-          "nach": "Argument",
-          "text": "stützt das"
+          "von": "Argument",
+          "nach": "Personenfreizügigkeit",
+          "text": "stützt sich auf Regeln wie die"
         },
         {
           "von": "Argument",
-          "nach": "Forderung",
-          "text": "begründet die"
+          "nach": "Integration",
+          "text": "begründet, was sich anpasst und was eigen bleibt, etwa bei der (S. 112; Deutung)"
         },
         {
-          "von": "Forderung",
+          "von": "Integration",
+          "nach": "Assimilation",
+          "text": "lässt Eigenes bestehen, im Unterschied zur (S. 112)"
+        },
+        {
+          "von": "Argument",
           "nach": "gilt auch bei …",
-          "text": "klärt Gründe, Regeln und Erwartungen im Zusammenleben (anpassen/Eigenes) – das"
+          "text": "braucht auch dort Gründe, Regeln und einen Beleg – das"
         }
       ],
       "transfer": "Deutung, nicht Lehrmittelaussage: überall, wo eine Gruppe entscheidet, wer dazukommen oder bleiben darf, und danach aushandelt, was sich im Zusammenleben anpasst und was eigen bleibt – etwa beim Einzug in eine Wohngemeinschaft oder bei einem Wohnheim im Quartier. Zuerst Gründe und Regeln kennen, Rechtsstatus nicht mit kultureller Anpassung vermischen, dann fordern.",
@@ -755,7 +760,7 @@
           "scaffolding": {
             "strategien": [
               "Denkhilfe zuerst ausfüllen. Bleiberecht (S. 114) und Zusammenleben (S. 112) trennen.",
-              "S. 112: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
+              "S. 112, Glossar: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
             ],
             "satzanfaenge": [
               "«Die Regel sagt: … (S. …). Im Fall geschieht: …»",
@@ -961,7 +966,7 @@
           "scaffolding": {
             "strategien": [
               "S. 114, Kasten: Rückschaffung bei Krieg ist «unzumutbar» (Ausweis F).",
-              "S. 112: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
+              "S. 112, Glossar: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
             ],
             "satzanfaenge": [
               "«Regel (S. …): … Im Fall geschieht: …»",

@@ -37,7 +37,6 @@ function karteDocx(k: Rollenkarte, buchstabe: string, nr: number, akzent: string
   }
   const rechts: Paragraph[] = [p(ROLLEN_SPIELHILFE, { run: { bold: true, size: 20 }, spacing: { before: 0, after: 20 } })]
   if (hilfe.haltung) rechts.push(etikett('So trete ich auf'), text(hilfe.haltung))
-  if (hilfe.start) rechts.push(etikett('Mein erster Satz'), text(`«${hilfe.start}»`, true))
   const satz = (k.satzanfaenge || []).filter(Boolean).slice(0, 2)
   if (satz.length) rechts.push(etikett(ROLLEN_SATZANFAENGE), ...satz.map((s) => text(`«${s}»`, true)))
   if (hilfe.stolpersteine.length) rechts.push(etikett('Passen Sie auf'), ...hilfe.stolpersteine.map((s) => text(`– ${s}`)))

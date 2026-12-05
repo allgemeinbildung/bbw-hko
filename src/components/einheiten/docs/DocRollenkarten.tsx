@@ -8,8 +8,8 @@ import type { Rollenkarte, SituationJson } from '../../../lib/einheiten/types'
  * Produkten — A4, jede Karte auf einer eigenen halben Seite zum Ausschneiden, je Heft ab einer
  * neuen Seite. Gilt in beiden Spuren. Spiegel in src/lib/einheiten/docx-rollenkarten-v42.ts (Word).
  *
- * Jede Karte trägt links die vier Felder, rechts «So spielen Sie Ihre Rolle» (Haltung, erster Satz,
- * Satzanfänge, Stolpersteine) und unten die allgemeinen Spielregeln — die Lernenden halten nur
+ * Jede Karte trägt links die vier Felder, rechts «So spielen Sie Ihre Rolle» (Haltung, Satzanfänge,
+ * Stolpersteine) und unten die allgemeinen Spielregeln — die Lernenden halten nur
  * ihre eigene Hälfte in der Hand.
  *
  * Schnittlinie gestrichelt, Feldfragen fett — Kontur statt Farbe (Schwarz-Weiss-Kopie).
@@ -51,7 +51,6 @@ function Karte({ karte, buchstabe, nr }: { karte: Rollenkarte; buchstabe: string
         <div style={{ borderLeft: '0.8px solid var(--rule, #999)', paddingLeft: '4mm', display: 'flex', flexDirection: 'column', gap: '1.6mm', fontSize: '9.5pt', lineHeight: 1.3 }}>
           <div style={{ fontWeight: 700, fontSize: '10pt' }}>{ROLLEN_SPIELHILFE}</div>
           {hilfe.haltung && <div><span style={ETIKETT}>So trete ich auf: </span>{hilfe.haltung}</div>}
-          {hilfe.start && <div><div style={ETIKETT}>Mein erster Satz</div><div style={{ fontStyle: 'italic' }}>«{hilfe.start}»</div></div>}
           {satz.length > 0 && (
             <div>
               <div style={ETIKETT}>{ROLLEN_SATZANFAENGE}</div>

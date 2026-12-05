@@ -15,11 +15,10 @@ Je Karte in `handlungsprodukt.rollen[]` (2–4 Karten, gilt für beide Spuren). 
 | `rolle` | ja | Text | 32 | Titel der Karte, Knopf «Ich spiele: …» auf der QR-Seite |
 | `wer_bin_ich` · `was_weiss_ich` · `was_will_ich` · `wann_gebe_ich_nach` | ja | Text | 160 · 220 · 160 · 140 | die vier Felder der Karte |
 | `satzanfaenge` | ja | genau 2 Texte | je 60 | «So kann ich anfangen» |
-| `haltung` | nein (seit 05.12.2026) | Text, ein Satz | 110 (in `ROLLEN_MAX`, von check-v42 noch nicht gezählt) | «So spielen Sie Ihre Rolle» → «So trete ich auf» |
-| `start_satz` | nein | Text, ohne «» | 110 (dito) | «Mein erster Satz» |
+| `haltung` | nein (seit 05.12.2026) | Text, ein Satz | 110 (`ROLLEN_MAX`, von check-v42 gezählt) | «So spielen Sie Ihre Rolle» → «So trete ich auf» |
 | `stolpersteine` | nein | 1–2 Texte | je 110 (dito) | «Passen Sie auf» |
 
-Die drei optionalen Felder bilden mit den allgemeinen Spielregeln (`ROLLEN_REGELN` in `src/lib/einheiten/rollen.ts`: in der Rolle bleiben, nicht vorlesen, eigene Worte, nachfragen, nicht sofort nachgeben, Pause ok, nach dem Tausch «Was war schwer?») den Block «So spielen Sie Ihre Rolle». Wie die übrigen Felder: B1, Sie-Form, **verraten die Lösung nicht** (kein Ausweg, kein Ersatztermin, keine Rechtsfolge). Fehlen sie, erscheinen nur die allgemeinen Regeln.
+Die zwei optionalen Felder bilden mit den allgemeinen Spielregeln (`ROLLEN_REGELN` in `src/lib/einheiten/rollen.ts`: in der Rolle bleiben, nicht vorlesen, eigene Worte, nachfragen, nicht sofort nachgeben, Pause ok, nach dem Tausch «Was war schwer?») den Block «So spielen Sie Ihre Rolle». Wie die übrigen Felder: B1, Sie-Form, **verraten die Lösung nicht** (kein Ausweg, kein Ersatztermin, keine Rechtsfolge). Fehlen sie, erscheinen nur die allgemeinen Regeln.
 
 Ausgabe: Dokument «Rollenkarten» (HTML + Word, jede Karte auf einer eigenen halben A4-Seite mit Schnittlinie, Spielhilfe rechts, Regeln unten) und je Karte eine eigene Seite `/m/<ordner>/rolle/<heft>-<n>` (z. B. `b-1`, nur diese Karte, nur «zurück»). Die QR-Seite `/m/<ordner>` zeigt unter «Ihre Rolle» nur die Knöpfe, keinen Karteninhalt.
 
