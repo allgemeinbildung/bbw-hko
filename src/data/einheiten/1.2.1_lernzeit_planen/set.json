@@ -56,7 +56,8 @@
       "begriff": "Wochenplan",
       "definition": "Übersicht über alle Termine, Aufgaben und Tätigkeiten einer Woche.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Im Wochenplan trage ich die Bandprobe am Donnerstag und die Hausaufgaben für die Abende ein."
     },
     {
       "begriff": "ALPEN-Methode",
@@ -68,7 +69,8 @@
       "begriff": "ABC-Analyse",
       "definition": "Ordnet Aufgaben danach, ob sie getan werden müssen (A), sollen (B) oder können (C).",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Bei der ABC-Analyse bekommen die Hausaufgaben ein A, weil ich sie machen muss."
     },
     {
       "begriff": "Priorität",
@@ -80,13 +82,15 @@
       "begriff": "Pufferzeit",
       "definition": "Freie Zeit für Änderungen, Störungen oder längere Aufgaben.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Ich lasse am Mittwoch eine Stunde Pufferzeit frei, falls eine Aufgabe länger dauert."
     },
     {
       "begriff": "Nachkontrolle",
       "definition": "Letzter Schritt der Planung: Erledigtes streichen, Unerledigtes neu ansetzen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Am Freitag mache ich die Nachkontrolle: Was erledigt ist, streiche ich, den Rest setze ich neu an."
     },
     {
       "begriff": "Rückmeldung",
@@ -138,13 +142,15 @@
       "begriff": "Eingangskanal",
       "definition": "Sinn, über den ich Stoff aufnehme – etwa beim Lesen, Herausschreiben oder Erklären.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Beim Herausschreiben nutze ich einen weiteren Eingangskanal: Ich lese, schreibe und sage den Stoff laut."
     },
     {
       "begriff": "verteilt lernen",
       "definition": "Stoff in Portionen teilen und an mehreren Tagen zu festen Zeiten lernen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Ich will verteilt lernen: Jeden Abend lese ich ein paar Seiten, bis zum Kompetenznachweis in zehn Tagen."
     },
     {
       "begriff": "nur Verstandenes lernen",
@@ -168,13 +174,15 @@
       "begriff": "abfragen",
       "definition": "Sich Fragen zum Stoff stellen lassen und antworten; das festigt den Stoff.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Zum Üben lasse ich mich von meinem Bruder abfragen und notiere, was ich nicht weiss."
     },
     {
       "begriff": "Übe-Prompt",
       "definition": "Anweisung an ein KI-Werkzeug: abfragen, je eine Frage stellen, warten, dann rückmelden.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Mein Übe-Prompt sagt dem KI-Werkzeug: Stell eine Frage, warte auf meine Antwort und prüfe sie dann."
     },
     {
       "begriff": "Lernkartei",
