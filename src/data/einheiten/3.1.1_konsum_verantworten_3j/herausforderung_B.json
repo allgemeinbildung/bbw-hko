@@ -122,7 +122,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bereiten Schritt für Schritt Ihr Budget und das Gespräch mit Ihrer Kollegin vor: LF1 liefert Gliederung und Risikobegriffe, LF2 die Zahlen und den Saldo Ihres Budgets, LF3 die Schuldenwege mit Beleg, LF4 Ihre Anpassungen, Schutzregeln und Ihre Antwort auf den stärksten Einwand.",
+  "leitfragen_intro": "Sie bereiten Schritt für Schritt Ihr Budget und das Budgetgespräch zu zweit vor: LF1 liefert Gliederung und Risikobegriffe, LF2 die Zahlen und den Saldo Ihres Budgets, LF3 die Schuldenwege mit Beleg, LF4 Ihre Anpassungen, Schutzregeln und Ihre Antwort auf den stärksten Einwand.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -178,7 +178,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 2.1 | S. 46-47 · Kap. 2.2 | S. 48 · eigener Fall · Kap. 8.1 | S. 194-197",
-      "text": "Notieren Sie eigene Monatszahlen (Einnahmen, drei Kostenarten, offene Rechnungen), Saldo und Engpass. Tablet zur Nutzung (12 × CHF 35 + CHF 60 Gebühr): Prüfen Sie Kosten, Vertragsform und Eigentum mit Kap. 8.1.",
+      "text": "Notieren Sie eigene Monatszahlen (Einnahmen, Kostenarten, offene Rechnung), Saldo, Engpass. Annahme: Ein Tablet gibt es nur zur Nutzung (12 × CHF 35 + CHF 60 Gebühr). Prüfen Sie Kosten, Vertragsform, Eigentum (Kap. 8.1).",
       "liefert": "Zahlen, Saldo und knappe Posten",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -199,7 +199,7 @@
         "zeilen": [
           {
             "label": "Einnahmen",
-            "text": "Nettolohn laut eigener Lohnabrechnung. AHV, IV, EO und ALV werden ab Januar des Jahres abgezogen, in dem Lernende 18 werden. Weitere Abzüge stehen auf der Abrechnung. Die CHF 800 der Situation sind bereits netto.",
+            "text": "Nettolohn laut eigener Lohnabrechnung. AHV, IV, EO und ALV werden ab Januar des Jahres abgezogen, in dem Lernende 18 werden. Die CHF 800 der Situation sind bereits netto.",
             "quelle": "Kap. 2.1, S. 46-47"
           },
           {
@@ -212,7 +212,7 @@
           },
           {
             "label": "Angebot prüfen",
-            "text": "12 × CHF 35 + CHF 60 = CHF 480. Im ersten Monat CHF 95, danach je CHF 35. Vergleich mit dem Saldo nach Rückstellungen. S. 194 benennt die Vertragsform (oder Miet-Kauf, S. 196): Das Tablet gehört weiterhin der Anbieterin. Beim Kreditkauf gehört es in der Regel der kaufenden Person, bei Eigentumsvorbehalt erst mit der letzten Rate.",
+            "text": "12 × CHF 35 + CHF 60 = CHF 480: im ersten Monat CHF 95, danach je CHF 35. Mit dem Saldo nach Rückstellungen vergleichen. Nur zur Nutzung (S. 194, dort am Auto): nie Eigentum der nutzenden Person. Miet-Kauf (S. 196): Eigentum erst mit dem späteren Kauf. Kreditkauf (S. 197): in der Regel die kaufende Person, mit Eigentumsvorbehalt erst nach der letzten Rate.",
             "quelle": "Kap. 8.1, S. 194–197"
           }
         ]
@@ -305,7 +305,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Nettolohn CHF 800, Rechnung mit Mahngebühr CHF 200 offen",
-      "hinweis": "Beispielrechnung mit den Zahlen der Situation; die Lernenden arbeiten mit eigenen Zahlen. Erst zeigen, wenn das eigene Budget steht. Ein Saldo von 0 genügt, wenn die Rechnung bezahlt ist und eine Rückstellung beginnt.",
+      "hinweis": "Beispielrechnung mit den Zahlen der Situation; die übrigen Posten sind angenommen. Die Lernenden arbeiten mit eigenen Zahlen. Erst zeigen, wenn das eigene Budget steht. Ein Saldo von 0 genügt, wenn die Rechnung bezahlt ist und eine Rückstellung beginnt.",
       "legende": [
         {
           "key": "knapp",
@@ -459,7 +459,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Person mit dem Budget",
+        "wer_bin_ich": "Sie sind im 1. Lehrjahr und zeigen einer Kollegin aus dem Betrieb Ihr Budget mit den Anpassungen.",
+        "was_weiss_ich": "Sie kennen Ihre Zahlen aus LF2, Ihren Saldo vor und nach den Anpassungen und Ihre zwei Schutzregeln. Ihre drei Argumente stehen auf S. 9.",
+        "was_will_ich": "Sie wollen Ihre Anpassungen begründen und zeigen, dass Ihr Budget bis Monatsende trägt.",
+        "wann_gebe_ich_nach": "Wenn die Kollegin eine Folge nennt, die Sie übersehen haben, und Sie eine Anpassung ändern können.",
+        "satzanfaenge": [
+          "Meine wichtigste Anpassung ist …, weil …",
+          "Dein Einwand stimmt, aber …"
+        ],
+        "haltung": "Sie bleiben ruhig und nennen Zahlen. Sie hören den Einwand ganz an, bevor Sie antworten.",
+        "stolpersteine": [
+          "Sie übergehen den Einwand nicht und weichen nicht mit «Das ist halt so» aus.",
+          "Sie rechtfertigen nicht jede Ausgabe, sondern begründen Ihre Anpassungen."
+        ]
+      },
+      {
+        "rolle": "Kollegin oder Kollege",
+        "wer_bin_ich": "Sie arbeiten im selben Betrieb. Sie kommen mit weniger Lohn über die Runden und gehen das Budget mit durch.",
+        "was_weiss_ich": "Sie sehen das Budget mit Saldo und Anpassungen. Aus Erfahrung wissen Sie: Ein zu strenges Budget hält niemand einen Monat durch.",
+        "was_will_ich": "Sie wollen, dass das Budget wirklich bis Monatsende trägt. Sie fragen nach einer Folge und bringen einen Einwand.",
+        "wann_gebe_ich_nach": "Wenn die Person Ihren Einwand ernst nimmt und die Folge ihrer Anpassung nennen kann.",
+        "satzanfaenge": [
+          "Was passiert, wenn …?",
+          "Ich sehe ein Problem: …"
+        ],
+        "haltung": "Sie sind freundlich und interessiert, aber Sie fragen genau nach.",
+        "stolpersteine": [
+          "Sie geben keine fertige Lösung vor. Sie fragen nach, statt Ratschläge zu geben.",
+          "Sie sagen nicht «Das ist falsch», sondern nennen Ihren Einwand mit einem Grund."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -808,8 +842,8 @@
                 "Die Schutzregeln sind konkret und in einem Monat überprüfbar (Wenn-dann).",
                 "Die Folgen beider Möglichkeiten sind erkennbar. Der Einwand wird beantwortet und der Entscheid begründet."
               ],
-              "beispiel_pol_1": "Dabei bleiben: «Ich kündige Streaming sofort und das Fitness auf Dezember, kürze Kleider und Ausgang; die offene Rechnung zahle ich diesen Monat zuerst. So reicht das Geld bis Monatsende. Der Einwand stimmt nicht, weil mir 60 Franken für Ausgang bleiben. Regeln: Wenn eine Rechnung kommt, zahle ich sie am Zahltag zuerst. Wenn ich ein Abo abschliesse, dann nur eines, das ich monatlich kündigen kann.»",
-              "beispiel_pol_2": "Anpassen: «Der Einwand trifft: Wenn ich Ausgang ganz streiche, halte ich das nicht durch. Ich kürze ihn auf die Hälfte, kündige das Fitness und lege 30 Franken als Rückstellung zur Seite; die Rechnung zahle ich in zwei Teilen, das habe ich mit dem Shop abgemacht. Regeln: Wenn ich auf Rechnung bestelle, notiere ich das Zahlungsdatum sofort. Wenn mein Saldo unter 50 Franken fällt, kaufe ich nichts Neues.»",
+              "beispiel_pol_1": "Dabei bleiben (Annahme: Budget wie im Lösungsbild, Saldo −140): «Ich kündige Streaming sofort und das Fitness auf Vertragsende, kürze Kleider und Ausgang auf je 60; die offene Rechnung zahle ich diesen Monat zuerst. So ist mein Saldo 0 und es reicht bis Monatsende. Der Einwand stimmt nicht, weil mir 60 Franken für Ausgang bleiben. Regeln: Wenn eine Rechnung kommt, zahle ich sie am Zahltag zuerst. Wenn ich ein Abo abschliesse, dann nur eines, das ich monatlich kündigen kann.»",
+              "beispiel_pol_2": "Anpassen (Annahme: Der Shop erlaubt zwei Teilzahlungen): «Der Einwand trifft: Wenn ich Ausgang ganz streiche, halte ich das nicht durch. Ich kürze ihn auf die Hälfte, kündige das Fitness auf Vertragsende und lege 30 Franken als Rückstellung zur Seite; die Rechnung zahle ich in zwei Teilen. Regeln: Wenn ich auf Rechnung bestelle, notiere ich das Zahlungsdatum sofort. Wenn mein Saldo unter 50 Franken fällt, kaufe ich nichts Neues.»",
               "nicht_tragfaehig": "Nur Rückstellungen streichen; Regeln ohne Überprüfbarkeit («Ich will sparsamer sein»); den Einwand übergehen."
             }
           },

@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.",
+  "situation_text": "Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Mein eigenes Handy ist drei Jahre alt und läuft noch. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.",
   "zahlen_tabelle": [
     {
       "label": "Kopfhörer (Impulskauf vor drei Wochen)",
@@ -626,7 +626,7 @@
               },
               {
                 "label": "c) Beispiel",
-                "text": "Bei meinen Kopfhörern war es ein geweckter Wunsch: Zwei aus der Klasse hatten sie schon. Wie bei den Taschen im Film machte das den Kauf für mich reizvoll.",
+                "text": "Eigener Eintrag Markenpulli: ein geweckter Wunsch, denn drei aus der Klasse trugen ihn schon. Wie bei den Taschen im Film machte das ihn für mich reizvoll.",
                 "quelle": "Beitrag, 00:05–00:08"
               },
               {
@@ -718,7 +718,7 @@
                 "Die Folgen einer Zu- und einer Absage sind erkennbar. Der Entscheid folgt aus dem Massstab."
               ],
               "beispiel_pol_1": "Absage: «Das Handy trifft vor allem Anerkennung, nicht Kommunikation — mein altes reicht. Ich will es jetzt, aber das Geld brauche ich später. Mein Massstab: Ich kaufe nur, wenn ich den Wunsch auch ohne Feed und Klasse noch zwei Wochen später habe.»",
-              "beispiel_pol_2": "Zusage (wenn das eigene Handy ersetzt werden muss): «Der Wunsch ist geweckt — in meinem Feed tauchen Videos auf, die Lust auf Neues machen, ähnlich wie die Auspack-Videos in der Quelle —, aber berechtigt: Ich brauche ein Handy, das zuverlässig läuft. 300 Franken fehlen mir dann anderswo, das nehme ich in Kauf. Mein Massstab: Ich kaufe, wenn ein Existenz- oder Sicherheitsbedürfnis dahintersteht und der Preis in meinem Budget Platz hat.»",
+              "beispiel_pol_2": "Zusage (Annahme: Mein Handy fällt aus und ich brauche es für die Arbeit): «Der Wunsch ist geweckt — in meinem Feed tauchen Videos auf, die Lust auf Neues machen, ähnlich wie die Auspack-Videos in der Quelle —, aber berechtigt: Ich brauche ein Handy, das zuverlässig läuft. 300 Franken fehlen mir dann anderswo, das nehme ich in Kauf. Mein Massstab: Ich kaufe, wenn ein Existenz- oder Sicherheitsbedürfnis dahintersteht und der Preis in meinem Budget Platz hat.»",
               "nicht_tragfaehig": "Entscheid ohne Massstab («Ich will es halt») oder Massstab ohne Bezug zur Quelle."
             }
           },
