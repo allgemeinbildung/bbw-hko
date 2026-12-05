@@ -1,8 +1,10 @@
 ---
-titel: "Begleit-Dokument — Bis zu mir hinunter (5.4.2)"
-kompetenz: "5.4.2 — Ich verfolge einen internationalen Entscheid Schritt für Schritt bis in meinen Lehrbetrieb, ordne die Interessen der beteiligten Akteure ein und begründe mündlich, was dabei rechtlich gebunden und was politisch entschieden ist."
-autor: "Kernteam 1 — BBW Winterthur"
-stand: "2026-08-21"
+titel: "Begleit-Dokument — Internationale Entscheide wirken (5.4.2)"
+untertitel: "Zwei Hefte mit je zwölf Seiten, beide mit Spur ohne Medien und Spur mit Medien, ein gemeinsamer Auftrag und der Kompetenznachweis"
+kompetenz: "5.4.2 — Ich kann an einem Beispiel erklären, wie ein Entscheid im Ausland meinen Alltag und den Alltag anderer verändert, und eine mögliche Reaktion begründen."
+autor: "Kernteam 5 — BBW Winterthur"
+stand: "2026-12-05"
+version: "2.1.0"
 lehrgang: "EFZ 4J"
 thema: "T5 — Mich im Staat orientieren"
 lebensbezug: "5.4"
@@ -11,870 +13,781 @@ quellen_json:
   - "prinzip.json"
   - "herausforderung_A.json"
   - "herausforderung_B.json"
-  - "herausforderung_C.json"
   - "kn.json"
+  - "../../quellen/q-542*.json (2 Quellenkarten)"
 ---
 
-> Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden.
-> Die Unterlagen für die Lernenden (Herausforderungsblätter A/B/C, KN-Blatt) liegen
-> separat als gerenderte A4-Broschüren vor. Hier steht, **wie** du die Einheit
-> führst: Phasenablauf, fertige Scaffolds zum Abgeben, Coaching-Bewegungen,
-> bi-dimensionale Bewertung.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten Heft A und Heft B mit je zwölf Seiten, jedes in der Spur ohne Medien und in der Spur mit Medien, dazu den Auftragsbogen und am Schluss ein KN-Blatt.
+> Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen» nur für dich.
+> Hier findest du den Zeitplan als Vorschlag, die Spuren, Hinweise zu jeder Seite, Stolpersteine, den Quellen-Stand mit dem aktuellen Stand des Zollfalls, den Auftrag und den Kompetenznachweis.
+> Die Fälle in den Heften, im Auftrag und im KN sind erfunden. Nur die zwei Videos der Spur mit Medien zeigen den Zollfall Schweiz–USA von 2025; er ist ein historisches Beispiel, kein heute gültiger Stand.
 
-# Begleit-Dokument — Bis zu mir hinunter (5.4.2)
+## 0. Die Einheit in einem Blick
 
-> **Gilt für EFZ 4-jährig, 3. Lehrjahr.** Thema 5 «Mich im Staat orientieren», Lebensbezug 5.4 mit 12 Lektionen. Die Kompetenz 5.4.1 (recherchieren, Perspektiven nachvollziehen) ist die Schwester dieser Einheit und wird hier bewusst **nicht** mitbedient — 5.4.2 trägt die Wirkungskette, nicht die Werthaltungs- und Menschenrechtsachse.
+**Das Kompetenzversprechen**
 
-## 0. So funktioniert diese Einheit
+> «<!--hko:kn.kern_kompetenzversprechen-->Ich kann an einem Beispiel erklären, wie ein Entscheid im Ausland meinen Alltag und den Alltag anderer verändert, und eine mögliche Reaktion begründen.<!--/hko-->»
 
-1. **Von hinten gedacht (Backward Design).** Zuerst stand der Kompetenznachweis: eine neue Herausforderung, in der jemand einen internationalen Entscheid bis in den eigenen Betrieb verfolgen, die Interessen dahinter benennen und die Bindungsfrage beantworten muss. Erst danach wurden die drei Herausforderungen als Lernaufgaben gebaut, die genau dorthin führen.
+**Das Prinzip, das durch alles trägt**
 
-2. **Eine Kompetenz, drei Herausforderungen.** **A — Wirkungskette aufdecken** (über welche Schritte kommt ein Entscheid bei mir an), **B — Interessenlage lesen** (wer will was, und wer trägt die Kosten), **C — Bindungsgrad sortieren** (was ist vertraglich gebunden, was politisch entschieden). Drei unterscheidbare Denkoperationen, nicht dreimal dasselbe Vorgehen. Die Reihenfolge zeigt den inhaltlichen Aufbau, nicht eine zwingende Unterrichtssequenz.
+> «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Internationale Entscheide verändern den Zugang zum Markt. Wer die Folgen erklären will, zeigt, wie Beteiligte reagieren und welchen Spielraum Regeln lassen.<!--/hko-->»
 
-3. **Drei Phasen-Schichten.**
+Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Entscheid und Zugang zum Markt<!--/hko-->». Heft A verfolgt einen Entscheid im Ausland als Wirkungskette bis zur eigenen Arbeit, Heft B fragt, wem derselbe leichtere Zugang zum Markt nützt und wen er belastet. Der gemeinsame Auftrag überträgt beides auf ein Jugendfilmfestival, der KN auf den öffentlichen Verkehr am Wochenende.
 
-| Modell | Reichweite | Wofür |
+**Die Bausteine**
+
+| Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
+|---|---|---|---|---|
+| Heft A «<!--hko:hf_A.titel-->Warum unser Betrieb anders plant<!--/hko-->» | 1 | 3–4 | 12 Seiten | Rollen klären, Wirkungskette ordnen, eine Station belegen, den unsichersten Pfeil mit Bedingung prüfen, die Kette einer neuen Lernenden mündlich erklären |
+| Heft B «<!--hko:hf_B.titel-->Wem hilft ein Handelsentscheid?<!--/hko-->» | 2 | 3–4 | 12 Seiten | Beteiligte und Interessen klären, Absicht und geltende Regel trennen, Interessen vergleichen, eine Empfehlung mit Vorrang und Einwand mündlich vortragen |
+| Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Ein Jugendfilmfestival plant neu<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall: zwei Mitteilungen auswerten, ein Entscheidungsmemo an die Projektleitung schreiben, Selbsteinschätzung |
+| Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
+
+Alle Lernenden bearbeiten beide Hefte nacheinander. Der Auftrag führt sie vor dem KN zusammen.
+
+**Die Kompetenzen (nRLP EFZ 4J, Lebensbezug 5.4)**
+
+| Heft | Nr. | Kompetenz |
 |---|---|---|
-| BBW 4 Phasen | Ganze Einheit | Einstieg – Erarbeitung – Austausch – Nachweis |
-| IPERKA | Eine Lernaufgabe | Handlungsprodukt strukturiert erarbeiten |
-| AViVA-Bogen | Eine Herausforderung (~3 Lektionen) | Ankommen – Vorwissen – Informieren – Verarbeiten – Auswerten |
+| A | 5.4.2 | <!--hko:hf_A.nrlp.kompetenz_text-->Ich kann anhand eines Beispiels erklären, wie internationale politische Entscheidungen Auswirkungen auf mein Leben und das Leben von anderen haben können.<!--/hko--> |
+| B | 5.4.2 | <!--hko:hf_B.nrlp.kompetenz_text-->Ich kann anhand eines Beispiels erklären, wie internationale politische Entscheidungen Auswirkungen auf mein Leben und das Leben von anderen haben können.<!--/hko--> |
 
-4. **Bewertet wird das Produkt, bi-dimensional.** SuK und Ges ergeben zwei getrennte Noten und werden nie zu einer Zahl verrechnet. Die Bewertungsraster in den Herausforderungsblättern sind formative Selbstkontrolle, keine Benotung.
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich werde mit Nachrichten über Krisen und Konflikte konfrontiert, die auch die Schweiz und mich betreffen.<!--/hko-->» Beide Hefte vertiefen dieselbe Kompetenz 5.4.2. Die zweite Kompetenz des Lebensbezugs, 5.4.1 (Informationen zu aktuellen Krisen und Konflikten recherchieren, Perspektiven nachvollziehen, Rezeption audiovisuell), gehört nicht zu dieser Einheit; sie verlangt einen eigenen Baustein. Die Nummer 5.4.2 gibt es nur im Lehrgang EFZ 4J. Der Datensatz weist dem Lebensbezug zwölf Lektionen zu; diese Einheit braucht sie ganz, weil sie zwei Hefte, Auftrag und KN umfasst.
 
-5. **Mehrdeutigkeit ist gewollt.** Der zentrale Zielkonflikt lautet: **Offener Marktzugang steht gegen den Schutz der eigenen Arbeitsplätze — und übernommene Regeln stehen gegen politische Selbstbestimmung.** Es gibt keine Aussenpolitik, die das auflöst. Bewertet wird, ob die Lernenden offenlegen, wer auf welcher Ebene entschieden hat, wie fest die Schweiz gebunden ist und wer die Folgen trägt — nicht, welche Seite sie sympathischer finden.
+**Sprachmodi, Schlüsselkompetenzen und Produkte — was wo geübt wird**
 
-> [!hinweis] Lektionentotal
-> Abhängig von der Durchführungs-Variante (Kapitel 2): **3 Lektionen** (Austausch & Transfer) bis **7 Lektionen** (alle drei Herausforderungen einzeln), jeweils zu 45 Minuten, plus den KN. Jede Herausforderung = 2 Erarbeitungs-Lektionen; die Set-Phase (Austausch + Reflexion + Transfer) ist eine gemeinsame Schluss-Lektion. Der Lebensbezug 5.4 gibt 12 Lektionen her — es bleibt also Raum für 5.4.1 daneben.
+| Baustein | Sprachmodi | Schlüsselkompetenzen | Produkt |
+|---|---|---|---|
+| Heft A | <!--hko:prinzip.modi_pro_heft.A[0]-->Produktion mündlich<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.A[0]-->9<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[1]-->2<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[2]-->6<!--/hko--> | <!--hko:hf_A.handlungsprodukt.titel-->Meine Wirkungserklärung: Stichwortzettel<!--/hko--> |
+| Heft B | <!--hko:prinzip.modi_pro_heft.B[0]-->Produktion mündlich<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.B[0]-->11<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[1]-->5<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[2]-->6<!--/hko--> | <!--hko:hf_B.handlungsprodukt.titel-->Meine Empfehlung: Stichwortkarte<!--/hko--> |
+| Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK 6, 9, 11 (SK 12 als adressierte Forderung) | Auswertungsnotiz (A2) · Entscheidungsmemo (A3) |
+| KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->6<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->9<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->11<!--/hko--> | Fachgespräch · Mini Case · Werkschau mit Transfer |
 
-> [!hinweis] Diese Unterlagen sind Starthilfe, nicht Vollprogramm
-> Das Set liefert Kompetenz, Herausforderung und Ideen — den roten Faden, nicht die fertige Einheit (Zielanspruch rund 80 %). Die fachlichen Grundlagen (Globalisierung und Handelsverflechtung, Organe und Verträge im Verhältnis zum grossen Nachbarmarkt, Merkmale von Recht) erarbeiten Sie **vorab im Unterricht**; die Herausforderungsblätter setzen dieses Vorwissen voraus. Ergänzen Sie eigene Beispiele und Übungen aus Ihrem Fundus.
+Die Kompetenz 5.4.2 führt den Modus «Produktion mündlich» (Detail: fakten- und meinungsorientiert kommunizieren). Beide Hefte führen ihn am Produkt auf S. 8–10: Heft A mit einer faktenorientierten Erklärung, Heft B mit einer meinungsorientierten Empfehlung. Die Rezeption üben beide Hefte auf S. 5–6, ohne dass sie geführt ist: am Lehrmittel schriftlich, mit Medien audiovisuell am Video. Schriftliche Rezeption und Produktion des KN bereitet der Auftrag vor. Die mündliche Interaktion des Fachgesprächs hat im Auftrag keinen eigenen Platz (die Formel lässt nur zwei Auftragsmodi zu); sie wird in beiden Heften auf S. 7 geübt (Person 1 nennt, Person 2 fragt zurück, dann Rollenwechsel) und in den Rückfragen nach der Erklärung bzw. dem Statement. Von den sechs SK des Themas führen Hefte und KN SK 2, 5, 6, 9 und 11; SK 12 (Partizipation) üben die Lernenden im Auftrag mit dem Memo an die Projektleitung, ohne dass sie formal geführt ist.
 
----
+### Bewertung: Note nur im KN
 
-## 1. Kompetenz, Ressourcen, Architektur
+Ausgangspunkt ist die Rubrik des KN: Jedes Heft übt zwei ihrer Kriterien, der Auftrag alle vier, der KN weist sie nach.
 
-### Das Kompetenzversprechen
+| Baustein | Funktion | Kriterien | Note |
+|---|---|---|---|
+| Heft A | Übung | <!--hko:prinzip.kn_kriterien_verteilung.A[0]-->Fachkorrektheit<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.A[1]-->Wirtschaftliches Prinzip<!--/hko--> | nein |
+| Heft B | Übung | <!--hko:prinzip.kn_kriterien_verteilung.B[0]-->Argumentation<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.B[1]-->Position / Werthaltung<!--/hko--> | nein |
+| Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
+| KN | Nachweis | alle vier KN-Kriterien | ja |
 
-> «<!--hko:kn.kern_kompetenzversprechen-->Ich verfolge einen internationalen Entscheid Schritt für Schritt bis in meinen Lehrbetrieb, ordne die Interessen der beteiligten Akteure ein und begründe mündlich, was dabei rechtlich gebunden und was politisch entschieden ist.<!--/hko-->»
+Die Indikatoren stehen im Heft unter «Woran sehe ich das?» auf S. 8, die Punkteskala auf S. 10.
 
-Der Satz koppelt drei Operationen, die einzeln je zu wenig sind: Wer nur die Kette zeichnet, sieht die Interessen nicht. Wer nur die Interessen benennt, kann nicht sagen, wie fest die Schweiz gebunden ist. Und wer nur sortiert, weiss nicht, wo der Entscheid bei ihm ankommt.
+| Heft | KN-Kriterium | Dim. | Indikator am Produkt |
+|---|---|---|---|
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Wer beschliesst, wer ausführt und wer einführt, stimmt; eine Station hat eine Fundstelle.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Wirtschaftliches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Jeder Pfeil hat ein «weil»; der unsicherste Pfeil hat eine Bedingung mit «wenn».<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Die Empfehlung nennt einen Grund; der Einwand der anderen Seite wird beantwortet.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Man hört in Ich-Form, was Ihnen wichtiger ist, und wen das belastet.<!--/hko--> |
 
-### Ressourcenanalyse — was die Lernenden können müssen
+Heft A übt die Fachkorrektheit an den Rollen (wer beschliesst, wer führt aus, wer führt ein) und an der Fundstelle, das wirtschaftliche Prinzip an der Kette mit Bedingung. Heft B übt die Argumentation am Grund und am Einwand der Empfehlung, die Position am ausgesprochenen Vorrang.
 
-| GES — Gesellschaftswissen | SuK — Sprache und Kommunikation |
-|---|---|
-| Globalisierung, internationale Arbeitsteilung, Abbau von Handelsschranken (Kap. 11.2 S. 272–273) | Ein Statement in drei Zügen aufbauen: Behauptung – Begründung – Beleg (Kap. 16.2 S. 368) |
-| Aussenhandel der Schweiz: Exporte, Importe, wichtigste Handelspartner (Kap. 11.2 S. 275–276) | In 90 Sekunden frei sprechen statt ablesen |
-| Supranationalität und verbindliche Beschlüsse eines Staatenverbunds (Kap. 11.1 S. 262–263) | Eine selbst erstellte Darstellung sprechend führen (Kette, Karte, Übersicht) |
-| Bilaterale Verträge I und II, technische Handelshemmnisse, Schengen und Dublin (Kap. 11.1 S. 267–269) | Eine Zahl mit ihrer Quelle in einen gesprochenen Satz einbauen |
-| Verbände, Gewerkschaften, NGO, Vernehmlassung und Lobby (Kap. 6.6 S. 177–179) | Zwei Lesarten nebeneinanderstellen, ohne eine davon abzuwerten |
-| Recht als erzwingbare Ordnung; Abgrenzung zu Sitte, Brauch und Moral (Kap. 1.3 S. 21–22) | Eine Zuordnung begründen, statt sie zu behaupten |
+- Die Kriterien tragen Name und Dimension des KN, mit vier Stufen von 0 bis 3 Punkten, in beiden Spuren gleich. Die Stufen lauten in Heft, Auftrag und KN gleich; jeder Begriff darin wird im Heft geübt.
+- Die Lernenden füllen die Spalte «Selbst» vor der Abgabe aus; deine Rückmeldung nutzt dieselbe Skala.
+- Im KN entstehen zwei getrennte Noten, SuK und Ges (Kap. 7).
 
-### Verbindungsformel — so hängen GES und SuK zusammen
+> [!coaching] Die höchste Stufe beim wirtschaftlichen Prinzip
+> Für 3 Punkte verlangt das Kriterium, dass die Kette mit einer Bedingung auf einen anderen Fall übertragen wird. Im Heft üben die Lernenden das am Ast «gilt auch bei …» auf S. 11 und im Beispielbild auf S. 8 (Velolampen); am eigenen Produkt reicht für 2 Punkte eine verbundene Kette.
 
-> Die Lernende erklärt und begründet mündlich an einer selbst erstellten Darstellung, indem sie Wissen über Handelsverflechtung, Interessen und Bindungsgrad aus dem Lehrmittel nutzt, um einen internationalen Entscheid bis in den eigenen Lehrbetrieb nachvollziehbar zu machen.
+> [!hinweis] Hefte und Auftrag sind formativ
+> Ausserhalb des KN gibt es keine Note. Willst du den Auftrag gewichten, ist das dein eigener Entscheid; der Bogen nennt weder Note noch Gewicht.
 
-### Bloom-Zielprofil pro Leitfrage
+**Mehrdeutigkeit — ein Spannungsfeld je Baustein**
 
-| LF | Stufe | Funktion |
-|---|---|---|
-| LF1 | K2 Verstehen | Erklärproblem — den Mechanismus in eigenen Worten fassen |
-| LF2 | K3 Anwenden | Ein Modell aus dem Lehrmittel auf den eigenen Fall legen |
-| LF3 | K3/K4 Analysieren und Entscheiden | Zwei vertretbare Lesarten gegeneinander abwägen |
-| LF4 | K3+/K4 Formulieren | Fokussierte Sprachform-Teilaufgabe im Output-Modus |
-
-LF4 trainiert den Output-Sprachmodus **Produktion mündlich** als **einen Baustein**, der ins Handlungsprodukt einfliesst — nicht das ganze Produkt. In A ist das der Schlusszug der Erklärung (zwei Sätze mit Zahl und Quelle), in B der Hauptteil des Statements aus der Sicht eines einzigen Akteurs, in C der Zweisatz zu einer strittigen Zuordnung.
-
-### Mehrdeutigkeits-Architektur
-
-1. **<!--hko:hf_A.mehrdeutigkeit.trade_off-->Offener Marktzugang vs. Schutz der eigenen Arbeitsplätze<!--/hko-->** → Herausforderung A
-2. **Regeln übernehmen vs. selber bestimmen** → Herausforderung B
-3. **<!--hko:hf_C.mehrdeutigkeit.trade_off-->Zugesagtes einhalten vs. neu entscheiden dürfen<!--/hko-->** → Herausforderung C
-
-Alle drei Spannungsfelder sind im KN gleichzeitig aktiv — das ist der Grund, weshalb die Hybrid-Herausforderung nicht eine der drei Lernaufgaben wiederholt.
+1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Zugang zum Markt vs. Kosten auffangen<!--/hko-->
+2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Zugang zum Markt vs. Schutz vor Konkurrenz<!--/hko-->
+3. Gemeinsamer Auftrag: <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Anlass bezahlbar halten vs. örtlichen Verleih berücksichtigen<!--/hko--> — er aktiviert die Spannungsfelder beider Hefte zugleich.
+4. KN: Die Szene verbindet beide Spannungsfelder und dazu «Handlungsspielraum vs. Verlässlichkeit gemeinsamer Regeln» (Kap. 7).
 
 > [!mehrdeutigkeit] Der Grundsatz
-> <!--hko:kn.mehrdeutigkeits_pflicht-->Beide Seiten bleiben begründbar. Die Aufgabe ist nicht, die richtige Aussenpolitik zu finden, sondern offenzulegen, wer auf welcher Ebene entschieden hat, wie fest die Schweiz gebunden ist und wer die Folgen trägt. Bewertet wird die Qualität der Begründung, nicht die gewählte Seite.<!--/hko-->
+> «<!--hko:kn.mehrdeutigkeits_pflicht-->Ein leichterer Zugang zum Markt kann einer Gruppe helfen und eine andere belasten. Beide Interessen sind zu prüfen, bevor eine Reaktion begründet wird.<!--/hko-->» Aufgelöst statt gehalten ist das Spannungsfeld, wenn eine Antwort nur «Zölle sind schlecht», «Freihandel ist immer gut» oder «regional ist immer besser» sagt.
 
-### Zirkularität — wo das wieder auftaucht
+## 1. Zeitplan: ein Vorschlag für zwölf Lektionen
 
-| Iteration | Wo | Was dazukommt |
+<!-- Entscheid Pietro 02.12.2026: keine Minuten je Einzelseite. Spannen und Richtwert 04.12.2026: Blöcke 95–175 Min., Richtwert 135 = 3 Lektionen je Heft (= set.wochenplan), höchstens vier Lektionen; Abschluss ist Puffer. -->
+
+Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorschlag, und du teilst selbst ein. Jedes Heft braucht im Richtwert drei Lektionen, je nach Klasse zwei bis vier; der Auftrag braucht drei, der KN zwei plus einen Puffer.
+
+| Woche | Lektionen | Inhalt |
 |---|---|---|
-| **R1 (hier)** | T5.4 — Nachrichten über Krisen und Konflikte | Kette prüfen, Interessen benennen, Bindungsgrad unterscheiden. Politik R2, Wirtschaft R4, Recht R4; Produktion mündlich R2 |
-| R2 | T7 — Schlussarbeit | Eine eigene Fragestellung mit internationalem Bezug recherchieren, einordnen und mündlich vertreten |
-| R3 | T8.1 und T8.2 — Wandel der eigenen Branche | Technologischer und wirtschaftlicher Wandel unter globalen Bedingungen; die eigene berufliche Zukunft planen |
+| <!--hko:set.wochenplan[0].woche-->1<!--/hko--> | <!--hko:set.wochenplan[0].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[0].inhalt-->Heft A<!--/hko--> |
+| <!--hko:set.wochenplan[1].woche-->2<!--/hko--> | <!--hko:set.wochenplan[1].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[1].inhalt-->Heft B<!--/hko--> |
+| <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
+| <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
-R1 legt den Blick, es schliesst ihn nicht ab: Hier lernen die Lernenden, eine Meldung in eine prüfbare Kette zu zerlegen. Ob sie daraus eine eigene Position vor Publikum vertreten können, entscheidet sich erst in R2.
+### Lektion für Lektion (Vorschlag)
 
-### Lehrmittel-Anker (alle Herausforderungen)
+| Woche | Lektion | Was geschieht | Unterlagen |
+|---|---|---|---|
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft A, S. 5–7 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Stichwortzettel, Erklärung, Prüfen, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 8–12 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft B, S. 1–4 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit<!--/hko--> | Heft B, S. 5–7 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Stichwortkarte, Statement, Prüfen, Abschluss mit Begriffsnetz<!--/hko--> | Heft B, S. 8–12 |
+| 3 | 1 | Situation lesen, Wirkungskette und Interessencheck anwenden, Auswertungsnotiz | Auftragsbogen A1–A2, Hefte A und B |
+| 3 | 2 | Entscheidungsmemo schreiben, Selbsteinschätzung | Auftragsbogen A3–A4 |
+| 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
+| 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
+| 4 | 3 | Puffer | — |
 
-| Kap. | Titel | Seiten |
+**Mit vier Lektionen je Heft** (für A und B gleich):
+
+| Lektion | Seiten | Schwerpunkt |
 |---|---|---|
-| 11.1 | Schweiz – EU — Organe, Supranationalität, verbindliche Beschlüsse | 256–266 |
-| 11.1 | Schweiz – EU — bilaterale Verträge I und II, Schengen und Dublin | 267–269 |
-| 11.1 | Schweiz – EU — Europarat, UNO, WTO und Streitschlichtung, NATO | 270–271 |
-| 11.2 | Globalisierung — weltweite Verflechtung, Abbau von Handelsschranken, Arbeitsteilung | 272–274 |
-| 11.2 | Globalisierung — Aussenhandel der Schweiz, Handelspartner, Globalisierung der Politik | 275–281 |
-| 11.3 | Entwicklungsländer — protektionistische Handelspolitik, ungleicher Tausch | 285 |
-| 11.3 | Entwicklungsländer — Entwicklungszusammenarbeit, Verfassungsauftrag BV 54 | 286 |
-| 6.6 | Interessengruppen — Verbände, Gewerkschaften, NGO, Vernehmlassung, Lobby | 172–179 |
-| 1.3 | Rechtsgrundlagen — Recht als erzwingbare Ordnung, Stufenbau | 21–23 |
-| 16.2 | Statement — Aufbau eines Statements in drei Zügen | 368 |
+| 1 | S. 1–4 | Situation, LF1, LF2 |
+| 2 | S. 5–7 | LF3 mit Lehrmittel oder Video, LF4 zu zweit |
+| 3 | S. 8–10 | Stichwortzettel bzw. Stichwortkarte, Sprechprobe, Vortrag mit Rückfrage, Überarbeitung |
+| 4 | S. 10–12 | Zusatzblatt zur Schreibform (Kap. 3 und 4), Begriffsnetz, Rückblick |
 
-> [!hinweis] Zwei Anker stehen noch nicht im Crosswalk
-> Kap. 6.6 (Interessengruppen) und Kap. 16.2 (Statement) sind für 4J/5.4 fachlich einschlägig, aber noch nicht in der Crosswalk-Zeile eingetragen. Sie tragen hier Herausforderung B und den Output-Sprachmodus aller drei Herausforderungen. Wenn Sie mit einer anderen Ausgabe arbeiten, prüfen Sie diese beiden Seitenangaben zuerst.
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 11–12 als Hausaufgabe abschliesst.
 
-### 1.6 KI-Einsatz — Nutzungsideen für diese Einheit
+> [!hinweis] Wozu der Puffer da ist
+> Ohne Puffer fällt zuerst die Rückmeldung zum Auftrag weg, und gerade sie bereitet auf den KN vor. Verplane ihn darum nicht mit Stoff, sondern für Nachzügler, für einen Ausfall eines Videos oder für ein gestaffeltes Fachgespräch.
 
-Dieses Dokument macht **keine** KI-Regel. Ob und wie KI eingesetzt wird, entscheiden Sie; verbindliche Regelungen liegen auf Schullehrplan-Ebene.
+> [!warnung] Fachgespräch braucht mehr als zwei Lektionen
+> Das Fachgespräch dauert 30–35 Minuten je Person, mit 15 Minuten Vorbereitung. In zwei Lektionen schaffst du damit drei bis vier Personen. Staffle das Fachgespräch über mehrere Wochen oder wähle für die Klasse den Mini Case und führe Fachgespräche nur mit einzelnen Lernenden.
 
-> [!ki_einsatz] Wo KI in dieser Einheit sinnvoll wäre
-> - **Gegenpartei simulieren:** KI eine der Gegenpositionen übernehmen lassen («Sie sind Exportleiterin und finden die Regel gut») und die eigene Begründung daran härten. Das ist der direkteste Weg zu SK6 auf R4.
-> - **Sprechprobe:** die eigene 90-Sekunden-Erklärung diktieren, transkribieren lassen und fragen, an welcher Stelle die Kette springt. Der Nutzen liegt in der Lücke, die dabei sichtbar wird.
-> - **Begriffe gegenlesen:** einen Entwurf darauf prüfen lassen, ob «verbindlicher Beschluss», «bilateraler Vertrag» und «politischer Entscheid» sauber getrennt sind — und die Antwort anschliessend am Lehrmittel verifizieren.
-> - **Nicht:** die Akteure, die Interessen oder die Zuordnung generieren lassen. Genau das ist die Denkleistung, die im KN sichtbar werden soll.
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
----
+Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 nach Seitenplan Fassung 4. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
-## 2. Durchführungs-Varianten — deine Entscheidung
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|---|
+| 1 | Situation | Situation lesen (in B mit den zwei Meldungen), «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle ansehen | Quelle nur in der Spur mit Medien |  |
+| 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 3–4: 15–25 (20) |
+| 4 | Anwenden | LF2: in A vier Stationen ordnen, in B zwei Meldungen unterscheiden | — |  |
+| 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video zweimal sehen, Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 5–6: 20–30 (25) |
+| 6 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — |  |
+| 7 | Beurteilen | LF4: in A den unsichersten Pfeil mit Bedingung, in B zwei Wege abwägen; zu zweit mit Rückfrage | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
+| 8 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Stichwortzettel (A) bzw. Stichwortkarte (B), Sprechprobe | — |  |
+| 10 | Prüfen und überarbeiten | Vortrag mit Rückfrage, Punkteskala, ein geänderter Satz, Checkliste, Plus | — |  |
+| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | — |  |
 
-Sie wählen, wie die drei Herausforderungen verteilt werden. Die Variante bestimmt Lektionentotal **und** wie der KN aussieht. Es gibt **kein** Standardmodell — entscheiden Sie nach Klasse, Zeit und Niveau.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg; die Rückfrage nach der Erklärung und die Schreibform auf dem Zusatzblatt (Kap. 3 und 4) sicherst du dagegen im Produktblock. Bei vier Lektionen vertiefst du Sprechprobe und Überarbeitung, ohne eine Aufgabe zu streichen.
 
-Auch die **Reihenfolge** A → B → C ist frei: Der Konzeptbogen zeigt den inhaltlichen Aufbau, nicht eine zwingende Unterrichtssequenz. Sie können Herausforderungen weglassen oder umstellen — im KN wird nur geprüft, was tatsächlich geübt wurde.
+> [!hinweis] Welche Lektion überläuft
+> Mit dem Richtwert gehen drei Lektionen auf: L1 S. 1–4, L2 S. 5–7, L3 S. 8–12. Eng wird L3, weil alle sprechen sollen: Lass in Vierergruppen vortragen (zwei Paare hören einander zu), dann reicht eine halbe Lektion für alle Vorträge.
 
-### Variante A — Einzelarbeit, alle drei Herausforderungen
+## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Jede/r bearbeitet A, dann B, dann C selbst.
+Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spuren unterscheiden sich nur auf S. 5–7, beim Glossar und bei der Stütze.
 
-- **Lektionen:** 3 × 2 Erarbeitung = 6 + 1 Set-Schluss = **7 Lektionen** + KN
-- **Kompetenz:** voll — alle drei Denkoperationen selbst durchlaufen
-- **KN:** ungekürzt, alle drei Herausforderungen aktivierbar
+### Was gleich ist, was abweicht
 
-### Variante B — Einzelarbeit, Auswahl von 1–2 Herausforderungen
+| Gleich in beiden Spuren (Kern) | Spur-abhängig |
+|---|---|
+| Situation, Leitfrage, Spannungsfeld | LF3: Lehrmittel-Abschnitt oder Video mit QR-Code |
+| LF1 und LF2 mit Karten | Fragen a) und b) von LF3, Brücke auf S. 6 |
+| Produkt, fünf Schritte, Abgaben | LF4: Bezug auf das Lehrmittel oder auf das Video |
+| Feedback-Kriterien und Punkteskala | ohne Medien Denkhilfe auf S. 7 |
+| Begriffsnetz mit Zentrum und drei Ästen | zwei Glossarbegriffe aus LF3 der Spur |
+| Rückblick und Checkliste | Stütze (Satzanfänge zu LF3, Wörter zur Quelle) |
 
-- **Lektionen:** 2 bis 4 + 1 Set-Schluss + KN
+### Die Spuren in dieser Einheit
 
-> [!warnung] Der KN muss mitgekürzt werden
-> Wenn Sie C weglassen, darf im Fachgespräch die Frage 5 nicht in dieser Form gestellt werden und im Mini Case die Aufgabe 2 nicht — die Unterscheidung gebunden oder entschieden wurde nie geübt. Lassen Sie B weg, fällt Frage 2 des Fachgesprächs weg. Constructive Alignment heisst: geprüft wird nur, was Gelegenheit zum Lernen hatte. Streichen Sie im Fragepool, was Sie nicht unterrichtet haben.
+| Was | Heft A | Heft B |
+|---|---|---|
+| LF3, Spur ohne Medien | Kap. 11.2, S. 273–274: a) was den Handel wachsen liess und welche Folgen das Lehrmittel nennt, b) welcher Pfeil der Kette gestützt wird | Kap. 6.6, S. 177–179: a) wen Verbände vertreten und wie sie Einfluss nehmen, b) Anliegen von Kundschaft und Mosterei |
+| LF3, Spur mit Medien | Video SRF Schweiz aktuell, 03:10–06:10: a) Vorhaben und geprüfte Reaktion des Betriebs mit Zeitmarke, b) Vergleich mit dem Heftfall | Video SRF Tagesschau, 00:00–03:30: a) was beide Seiten wollten und was offen war, b) wer im Saftfall Öffnung oder Schutz braucht |
+| LF4, Pol-Typ ohne Medien | Modell aus dem Lehrmittel gegen den eigenen Fall | Position gegen Gegenposition |
+| LF4, Pol-Typ mit Medien | Lehrmittel gegen Quelle | Position gegen Gegenposition, mit Beleg aus dem Video |
+| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe «Reaktion · Folge · Bedingung» · mit: keine Vertiefung | ohne: Denkhilfe «Weg · Vorteil · Grenze» · mit: keine Vertiefung |
+| Karte zu LF3 | ohne: SQ3R (Lesen mit Fragen); mit: Stichwortnotizen, weil beim Sehen nur Schlüsselwörter Platz haben | ebenso |
+| Karte zu LF4 | 3B-Schema (Behauptung, Grund, Beispiel) für Pfeil und Bedingung | «Eine Diskussion führen» für Einwand, Rückfrage und Antwort |
 
-### Variante C — Gruppenarbeit mit Austausch & Transfer
+Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwei «wenn»-Sätze für zwei Personen mit Fundstelle; B: Interessenvergleich mit offener Frage), damit Schritt 03 in beiden Spuren dasselbe liefert.
 
-Drittel der Klasse je eine Herausforderung, dann Gruppenpuzzle.
+### Spur ohne Medien
 
-- **Lektionen:** 2 Erarbeitung + 1 Austausch = **3 Lektionen** + KN
+- LF3: Kasten «Lehrmittel-Abschnitt» auf S. 5 mit Kapitel, Seite und Thema; a) aus diesen Seiten, b) am eigenen Fall, c) mit der Brücke auf S. 6.
+- LF4: zwei Wege ohne Medium; die Denkhilfe auf S. 7 ordnet sie in Fundzeilen.
+- Die Spur ist Differenzierung, kein Notbehelf: Sie verbindet den Fall direkt mit dem Wirtschaftsmodell bzw. mit der Interessenvertretung im Lehrmittel.
 
-> [!warnung] Zwei Drittel werden nur stellvertretend erworben
-> Wer nur A bearbeitet hat, kennt die Bindungsfrage aus C ausschliesslich aus dem Puzzle-Vortrag einer Mitlernenden. Im KN sind aber alle drei Konfliktarten in einer Szene verwoben. **Gegenmittel:** Runde 2 des Gruppenpuzzles ernst nehmen (das gemeinsame Prinzip abstrahieren) und im KN eher das Fachgespräch wählen, weil Sie dort nachfragen können, wo das Verständnis dünn ist.
+### Spur mit Medien
 
-> [!coaching] Variante offen ansagen
-> Sagen Sie der Klasse zu Beginn, welche Variante läuft und warum. Lernende, die wissen, dass sie im Puzzle Expertin für ihr Drittel sind, arbeiten anders als Lernende, die glauben, sie machten eine von drei Übungen.
+- LF3: Video mit QR-Code, Auftrag, Wörter zur Quelle und a) auf S. 5, b) und c) auf S. 6.
+- LF4: In A verbindet die Frage das Modell aus Kap. 11.2 mit der Reaktion im Video, in B stützt eine Zeitmarke die Empfehlung.
+- S. 12: Es gibt keine Vertiefung; der Rückblick hat dafür mehr Platz.
 
----
+### Welche Spur wann
 
-## 3. Herausforderung A — Wirkungskette aufdecken
+- Du wählst je Klasse oder je Person; beide Spuren können im selben Zimmer laufen, weil Produkt, Schritte und Kriterien gleich sind.
+- Prüfregel: Die Kompetenz 5.4.2 führt nur «Produktion mündlich», keine mündliche oder audiovisuelle Rezeption. Darum ist die Spur ohne Medien in beiden Heften zulässig. Die Videos sind ein zusätzlicher Zugang; das Thema T5 nennt die audiovisuelle Rezeption, und die Spur mit Medien übt sie.
+- Die Plattform zeigt zuerst die Spur ohne Medien; der Export enthält beide Spuren und je Spur ein Dokument «Lösungen».
 
-### Steckbrief
+> [!coaching] Zwei Spuren in einem Zimmer
+> Im Plenum besprichst du LF1, LF2 und das Produkt gemeinsam; LF3 und LF4 arbeiten die Lernenden nach Spur getrennt. Weil der Baustein c) in beiden Spuren dasselbe verlangt, vergleichst du am Ende dieselbe Art Satz. Die Rückmeldung bleibt vergleichbar, weil die Kriterien nicht von der Spur abhängen.
+
+### Vorbereitung der Spur mit Medien
+
+- **QR-Seite:** https://bbw-hko.ch/m/5.4.2_internationale_entscheide_wirken_4j mit den Ankern #a und #b; öffne sie vor der Lektion einmal.
+- **Geräte:** Heft A: Video «Zölle: Schweizer KMU suchen nach Strategien für das USA-Geschäft», Ton nötig, Einstieg bei 03:10 des Beitrags (der Beitrag beginnt mit einem anderen Betrieb). Heft B: Video «US-Zölle: Einigung auf 15 Prozent», von 00:00 bis 03:30, danach folgt ein Gespräch mit dem Korrespondenten in Washington, das nicht zum Ausschnitt gehört.
+- **Kopfhörer:** für beide Videos; Hochdeutsch und Mundart gemischt, Untertitel lassen sich zuschalten.
+- **Zeitmarken:** Sie gelten ab Beginn des Beitrags im Player. Prüfe vor dem ersten Einsatz einmal, ob 03:10 (A) und 00:00 (B) an der richtigen Stelle beginnen; weicht der Player ab, sagst du den Lernenden die neue Startzeit.
+- **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»).
+
+> [!warnung] Wenn ein Video nicht geht
+> Für beide Videos gibt es keine Ersatzquelle. Geht ein Video nicht, arbeiten die Lernenden dieses Hefts in der Spur ohne Medien; beide Hefte haben sie, und Produkt, Schritte und Kriterien bleiben gleich.
+
+## 3. Herausforderung A — Folgen eines Entscheids erklären
 
 | Feld | Inhalt |
 |---|---|
-| Titel | <!--hko:hf_A.titel-->«Gestorben wegen einem Entscheid im Ausland»<!--/hko--> |
-| Herausforderung | <!--hko:hf_A.herausforderung.label-->Den Weg eines internationalen Handelsentscheids bis an den eigenen Arbeitsplatz in vier bis sechs belegten Schritten aufdecken<!--/hko--> |
-| Persona | <!--hko:hf_A.persona|persona-->Lernende/r EFZ, 3. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Wirtschaft (R4), Politik (R2) |
-| Sprachmodi | Produktion mündlich (SM4) |
-| Schlüsselkompetenzen | SK6 Standpunkte begründen · SK9 Nachhaltigkeit |
-| Handlungsprodukt | Gesprochene Erklärung 90 Sek. an einer selbst gezeichneten Wirkungskette (A3 oder Folie) |
-| Wissensknoten | internationale_arbeitsteilung |
+| Titel | <!--hko:hf_A.titel-->Warum unser Betrieb anders plant<!--/hko--> |
+| Herausforderung | <!--hko:hf_A.herausforderung.label-->Folgen eines Entscheids erklären<!--/hko--> (5.4.2) |
+| Persona | <!--hko:hf_A.persona.beruf-->Lernende/r EFZ, 3. Lehrjahr<!--/hko--> — <!--hko:hf_A.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_A.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_A.nrlp.gesellschaft[0].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[0].iteration-->R4<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[1].aspekt-->Politik<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[1].iteration-->R2<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_A.nrlp.sprachmodi[0]-->Produktion mündlich<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->9<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->2<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->6<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Zugang zum Markt vs. Kosten auffangen<!--/hko--> |
+| KN-Kriterien | Fachkorrektheit (SuK), Wirtschaftliches Prinzip (Ges) |
+| Lehrmittel | Kap. 11.2, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 272-275<!--/hko--> · Kap. 16.2, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 368<!--/hko--> |
+
+**Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 3. Lehrjahr und arbeite in meinem Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe — jeden Tag mit Material, Ware oder Geräten, die nicht aus der Schweiz kommen. Am Montag heisst es an der Morgenbesprechung, ein grosser Auftrag sei «gestorben wegen einem Zollentscheid, den irgendwer im Ausland gefällt hat». Für mich heisst das konkret: Was ich für diese Woche eingeplant hatte, ist verschoben, dafür kommt eine andere Arbeit mit anderem Material, und der Einkauf rechnet neu mit sechs statt zwei Wochen Lieferzeit. Im ABU habe ich gelernt, dass die Schweiz rund die Hälfte ihres Bruttoinlandprodukts im grenzüberschreitenden Handel verdient — jetzt merke ich, dass dieser Franken auch durch meinen Arbeitstag läuft. Den Satz von der Morgenbesprechung verstehe ich trotzdem nicht: Zwischen einem Entscheid irgendwo im Ausland und meinem Arbeitstag müssen Schritte liegen, die niemand benennt.
+> Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Das Einfuhrland erhebt neu einen Zusatzzoll auf solche Waren. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.
 <!--/hko-->
 
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität (verschobene Arbeiten und neue Lieferfristen sind Alltag jedes Betriebs, der über die Grenze einkauft), Verortung (eigener Betrieb, Morgenbesprechung, konkrete Zahlen aus Kap. 11.2), Problem (kein Reproduktionsauftrag — die Kette muss selbst rekonstruiert werden), Affektivität (der Satz des Betriebsleiters erklärt nichts und lässt die Lernende unbefriedigt zurück), Kognition (K2–K4), Aktivität (Wirkungskette zeichnen und sprechen), LJ-Passung (im 3. LJ ist der Betriebsalltag vertraut genug, um die Kette zu prüfen), Relevanz (jede Lehrstelle in der Exportindustrie hängt daran) — alle acht erfüllt.
+**Leitfrage:** «<!--hko:hf_A.leitfrage-->Wie kann der Entscheid im Ausland meine Arbeit und den Alltag anderer verändern, wenn der Betrieb den Preis senkt oder weniger verkauft?<!--/hko-->»
 
-### Unterrichtsfahrplan
+> [!hinweis] Was die Situation trägt
+> Der Fall ist erfunden und ohne Zahlen: Ein Einfuhrland beschliesst einen Zusatzzoll, der Händler will weniger bestellen, ausser der Lieferpreis sinkt. Der Reibungspunkt ist, dass niemand weiss, was das für die eigene Arbeit heisst. Die Lernenden sollen keine sichere Folge vorhersagen, sondern erklären, über welche Reaktionen der Entscheid ankommt und wovon die Folge abhängt. Die Adressatin, eine neue Lernende, zwingt zu einfachen Worten.
 
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
+### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Meine Wirkungserklärung: Stichwortzettel<!--/hko-->
 
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Den Satz des Betriebsleiters an die Wand projizieren, ohne Kommentar: «Was fehlt in diesem Satz?» | Plenum |
-| **Vorwissen** | Erste Vermutungen sammeln, welche Schritte zwischen Entscheid und Arbeitsplatz liegen | Einzel |
-| **Informieren** | LF1 + LF2: Kap. 11.2 S. 272–273 und Kap. 11.3 S. 285 lesen; Zahlentabelle auswerten | Einzel |
-| **Verarbeiten** | Mindmap; LF3 (Kette in 4–6 Schritte gliedern) + LF4 (Schlusszug sprechfertig); Kette auf A3 zeichnen | Einzel |
-| **Auswerten** | Erklärung zu zweit halten: «Welcher Schritt ist am schwächsten belegt?» — dann aufnehmen | Partner |
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zu Ihrer Arbeit wirkt. Auf S. 9 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.<!--/hko-->
 
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
+Die fünf Schritte auf S. 8:
 
-### Leitfragen mit Coaching-Hinweisen
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Rollen klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Aus LF1: Schreiben Sie oben auf S. 9, wer den Zoll beschliesst, wer ausführt und wer einführt.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Kette ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Aus LF2: Notieren Sie die vier Stationen untereinander, je mit einem «weil».<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Beleg einbauen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Aus LF3: Setzen Sie Ihre Antworten a) bis c) mit Fundstelle neben eine Station.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Bedingung nennen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Aus LF4: Schreiben Sie zum unsichersten Pfeil die Bedingung und den anderen Weg.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Erklären und verbessern<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Erklären Sie frei, etwa 75 Sekunden. Die zuhörende Person fragt zurück; Sie antworten und ändern auf S. 10 einen Satz.<!--/hko-->
 
-**LF1 (K2):** Globalisierung und internationale Arbeitsteilung erklären und begründen, warum ein Land ohne eigene Rohstoffe besonders stark davon abhängt.
+**Abgaben**
 
-> [!coaching] LF1
-> Verlangen Sie zwei getrennte Sätze: einen für die Verflechtung, einen für die Arbeitsteilung. Wer beide Begriffe in einen Satz packt, hat sie meist noch nicht auseinandergehalten. Die Zahlentabelle des Blattes (Kap. 11.2 S. 275) liefert den Beleg — lassen Sie eine Zahl daraus in die Antwort einbauen.
+<!--hko:hf_A.handlungsprodukt.abgaben|liste-->
+- Stichwortzettel (S. 9): Rollen, vier Stationen, Fundstelle, Bedingung
+- Mündliche Erklärung, etwa 75 Sekunden, frei gesprochen
+- Rückfrage, Ihre Antwort und der geänderte Satz (S. 10)
+<!--/hko-->
 
-**LF2 (K3):** Protektionistische Handelspolitik auf den eigenen Lehrbetrieb anwenden: Wer verlangt Schutz, wer bezahlt ihn, welches Material wird teurer?
+### Hinweise zu jeder Seite
 
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende beschreiben Schutzzölle nur als etwas, das «die anderen» machen, und übersehen, dass Schutz immer jemanden kostet — hier den eigenen Betrieb. Fragen Sie: «Wenn ein anderes Land seine Werkstätten schützt, wer bezahlt das in Winterthur?»
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation und schreiben ihre erste Antwort spontan. Frage nach dem Lesen: «Wer hat den Zoll beschlossen, und wer spürt ihn zuerst?» «Meine erste Antwort» kommt auf S. 12 zurück.
 
-**LF3 (K3/K4):** Den Weg vom Entscheid bis zum eigenen Arbeitstag in vier bis sechs Schritte gliedern und jeden Schritt belegen.
+**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
 
-> [!coaching] LF3 — erst zerlegen, dann belegen
-> Lassen Sie die Schritte zuerst auf Haftnotizen schreiben, eine pro Notiz, und dann erst ordnen. Wer direkt in die Kette schreibt, produziert drei Schritte und einen Sprung. Die Regel dazu steht in den Strategien des Blattes: pro Schritt genau ein Satz — wer zwei Sätze braucht, hat zwei Schritte zusammengezogen.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt Handelsschranke, Ausfuhr und Einfuhr und die Rollen im Fall (Kap. 11.2, S. 273 und 275). Die Wörterbox erklärt «Lieferpreis», «Einfuhrland» und «Berufsbildnerin»; die Karte «Einen Begriff erklären» hilft. Wichtig: Der Zoll fällt bei der Einfuhr an, also beim Händler im Einfuhrland; der Betrieb in der Schweiz spürt ihn über Bestellung und Preis.
 
-> [!troubleshooting] Herausforderung A — «Zoll rauf, Auftrag weg, fertig»
-> Häufigste Blockade bei LF3: Die/der Lernende springt vom Entscheid direkt zum verlorenen Auftrag und hält die Kette damit für erledigt. Nicht erklären und nicht ergänzen, sondern zurückfragen: «Was genau ist zwischen dem Entscheid und dem Anruf der Kundschaft passiert — wer hat als Erstes etwas gemerkt, und woran?» Sobald ein Zwischenschritt genannt wird (Preis, Offerte, Lieferfrist, Material), dieselbe Frage nochmals auf diesen Schritt anwenden. **Erst dann** zurück zum Beleg: Für jeden neu gefundenen Schritt fehlt jetzt eine Quelle.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 gibt vier Stationen in falscher Reihenfolge vor; die Lernenden ordnen sie und begründen jeden Pfeil mit «weil». Die Karte «3B-Schema» zeigt, wie aus einem Pfeil eine Behauptung mit Grund und Beispiel wird.
 
-**LF4 (K3+/K4):** Den Schlusszug der Erklärung sprechfertig formulieren — zwei Sätze mit dem Ankunftspunkt und der passenden Zahl samt Quelle.
+> [!coaching] Jeder Pfeil braucht eine handelnde Person
+> Frage bei jedem Pfeil: «Wer entscheidet hier etwas?» Der Zoll bewirkt nichts von selbst; der Händler entscheidet über die Bestellung, der Betrieb über Preis und Planung. So wird sichtbar, dass die Folge für die eigene Arbeit nicht feststeht.
 
-> [!coaching] LF4
-> Zwei Sätze klingt wenig und ist die schwierigste Teilaufgabe. Bestehen Sie darauf, dass Satz 1 den Ankunftspunkt **im eigenen Arbeitstag** benennt (nicht «in der Schweiz») und Satz 2 die Zahl mit Kapitel und Seite trägt. Wer die Quelle weglässt, hat behauptet statt begründet — genau das trennt in der Rubrik Stufe 2 von Stufe 3.
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-### Tafelbild — fachliche Soll-Lösung
+- *Spur ohne Medien:* Kap. 11.2, S. 273–274. a) verlangt, was den Handel wachsen liess (Abbau von Handelsschranken, gesenkte Zölle) und welche Folgen das Lehrmittel nennt (Arbeitsteilung, Verlust von Arbeitsplätzen durch Auslagerung, Druck auf kleinere Unternehmen und tiefe Löhne). b) prüft, welcher Pfeil der Kette dadurch gestützt wird. Das Lehrmittel beschreibt den Abbau von Schranken; dass eine neue Schranke den Handel bremsen kann, ist eine Deutung, die die Lernenden selbst ziehen. Rezeptionskarte ist SQ3R, weil die Lesefrage vor dem Lesen das Auswählen weniger Funde vorbereitet.
+- *Spur mit Medien:* Video, 180 Sekunden, ab 03:10. a) fragt nach dem Vorhaben des Betriebs (Verkauf über eine grosse US-Warenhauskette nach langer Vorbereitung) und nach der geprüften Reaktion (Lieferung über ein EU-Land, noch in Abklärung). b) vergleicht mit dem Heftfall. Die Wörterbox erklärt «abwälzen», «Abklärung» und «Detailhändler». Die Karte «Stichwortnotizen» hilft beim Mitschreiben.
 
-> [!tafelbild] Erwartungsbild — <!--hko:hf_A.mindmap_zentrum-->Vom Entscheid bis an meinen Arbeitsplatz<!--/hko-->
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Wer entscheidet was** — <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Staaten und Handelsblöcke setzen Zölle und Handelsschranken<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->WTO: 164 Mitglieder, über 90 Prozent des Welthandels<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[2]-->WTO ist zuständig für die Streitschlichtung bei Handelskonflikten<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[3]-->Schutz der eigenen Wirtschaft als politisches Ziel<!--/hko-->
-> - **Wie es sich fortpflanzt** — Preis für Material und Ware verändert sich · <!--hko:hf_A.mindmap_aeste[1].punkte[1]-->Lieferfristen und Verfügbarkeit verschieben sich<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[2]-->Offerten werden teurer, Aufträge verschieben sich<!--/hko--> · Betrieb wechselt Lieferanten oder Material
-> - **Wo es mich trifft** — Meine Arbeitsplanung für die Woche · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Welche Arbeit ich ausführe und mit welchem Material<!--/hko--> · Auslastung des Betriebs und Überstunden · <!--hko:hf_A.mindmap_aeste[2].punkte[3]-->Längerfristig: Zahl der Lehrstellen im Betrieb<!--/hko-->
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 fragt nach dem unsichersten Pfeil und vergleicht die zwei Wege des Betriebs: Lieferpreis senken (Bestellung bleibt eher, Ertrag je Stück sinkt) oder weniger verkaufen (Planung ändert sich). Danach nennt Person 1 Pfeil und Beleg, Person 2 fragt nach einer fehlenden Bedingung und sagt, ob sie den Pfeil nachvollziehen kann; dann tauschen sie. Im Heft steht der Ablauf bei den Hilfen als «Zu zweit …».
+
+- *Spur ohne Medien:* Modell aus dem Lehrmittel gegen den eigenen Fall; die Denkhilfe hat die Etiketten «Reaktion», «Folge», «Bedingung».
+- *Spur mit Medien:* Lehrmittel gegen Quelle: Das Modell sagt, dass Schranken Handel bremsen; der Betrieb im Video sucht einen anderen Weg. Es gibt keine Vertiefung.
+
+> [!coaching] Bedingung statt Prognose
+> Eine gute Antwort sagt nicht, was sicher passiert, sondern unter welcher Bedingung eine Folge eintritt: «Weniger Produktion folgt nur, wenn der Betrieb den Preis nicht senkt.» Achte darauf, dass Person 2 wirklich nach der Bedingung fragt und nicht nur zustimmt.
+
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Stichwortzettel zu Velolampen mit vier Stationen, Bedingung und Beleg und dazu Anfang und Schluss der Erklärung: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
+
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht der Stichwortzettel: Rollen, vier Stationen mit «weil», eine Fundstelle, der unsicherste Pfeil mit Bedingung. Die Karte «Statement» gibt den Aufbau: Einstieg mit einer Frage, Hauptteil mit den Stationen, Schluss mit der Bedingung (Kap. 16.2, S. 368). Die Erklärung dauert etwa 75 Sekunden; lass sie einmal halblaut proben.
+
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Die Lernenden erklären frei einer zweiten Person. Diese stellt eine Rückfrage und sagt, welcher Pfeil unklar blieb; die erklärende Person antwortet und ändert danach einen Satz auf dem Zettel. Dann Punkteskala mit den zwei Kriterien, Checkliste und Plus.
+
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die neun Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
+
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Wirkung in vier Stationen», «Eine Folge mit Bedingung erklären» und «Mir noch unklar». Stelle im Plenum die Grenzfrage: «Wann reisst ein Pfeil, obwohl der Entscheid gilt?»
+
+> [!coaching] Zusatzblatt: Kurzfall in vier Aufgaben (Plus auf S. 10, freiwillig, nicht benotet)
+> Das Plus auf S. 10 verweist auf einen Kurzfall auf einem separaten Blatt. Er übt die Schreibform des Mini Case (vier kurze Fallaufgaben), die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt).
 >
-> **Optionale Vertiefung** (für 100 %): **Wer die Wirkung abfedern könnte** — der Betrieb selbst über Lager und zweite Lieferquelle · Branchenverband und Gewerkschaft · der Bund über Verhandlungen und Abkommen · Streitschlichtung der WTO. Dieser Ast ist die Brücke zu Herausforderung B.
+> **Fallinfos (auf das Blatt schreiben):** «Im Zielland gilt neu für Einfuhren von Arbeitskleidung eine zusätzliche Sichtprüfung an der Grenze. Der Händler, der die Arbeitskleidung unseres Betriebs verkauft, will deshalb seltener bestellen. Eine kürzere Prüfung für bekannte Lieferanten wird erst diskutiert.»
+>
+> **Aufgaben:** 1. Erklären Sie in einer Kette, wie die neue Prüfung bis zu unserem Betrieb wirkt. 2. Unterscheiden Sie, was schon gilt und was erst diskutiert wird. 3. Begründen Sie eine Zwischenlösung für den Betrieb. 4. Formulieren Sie eine Forderung an den Betrieb oder an den Händler, mit Grund.
+>
+> **Lösung (Fallüberlegung):** 1. Sichtprüfung gilt → Einfuhr dauert länger und wird aufwendiger → Händler bestellt seltener, dafür grössere Mengen oder weniger → Betrieb plant die Produktion anders. 2. Gilt: die zusätzliche Prüfung. Diskutiert: die kürzere Prüfung. 3. Zum Beispiel: seltener, aber grössere Lieferungen anbieten, bis die kürzere Prüfung entschieden ist. 4. Zum Beispiel: «Ich fordere den Händler auf, die Bestellungen für das nächste Halbjahr früh zu nennen, damit wir planen können.» Jede Antwort mit einer Bedingung ist tragfähig.
 
-### Scaffold-Werkstatt (zum Abgeben)
+### Typische Stolpersteine
 
-**Ketten-Raster (80 %-Vorlage, zwei Zeilen ausgefüllt):**
+> [!warnung] Der Zoll als Rechnung des Betriebs
+> Lernende schreiben «Unser Betrieb muss den Zoll bezahlen». Im Fall fällt der Zoll bei der Einfuhr an, also beim Händler; der Betrieb spürt ihn über Bestellung und Preis. Frage: «Wo überquert die Ware die Grenze, und wer führt sie dort ein?»
 
-| Schritt | Was hier passiert | Beleg (Kap./S. oder Beobachtung) |
-|---|---|---|
-| *Bsp:* 1 — Der Entscheid | Ein Staat oder Handelsblock erhöht einen Zoll auf eine Warengruppe | Kap. 11.2 S. 273 |
-| *Bsp:* 2 — Der Preis reagiert | Material aus dieser Gruppe wird im Einkauf teurer | Kap. 11.3 S. 285 |
-| 3 — | | |
-| 4 — | | |
-| 5 — (optional) | | |
-| 6 — (optional) | | |
+> [!warnung] Sichere Folge statt Bedingung
+> «Wegen dem Zoll verliere ich meine Lehrstelle.» Das sagt weder der Fall noch das Lehrmittel. Frage: «Was müsste der Betrieb tun, damit das passiert, und was könnte er stattdessen tun?»
 
-**Schlusszug-Lückentext für die Erklärung (80 %-Vorlage):**
+> [!warnung] Die Abklärung als Ergebnis (Spur mit Medien)
+> Lernende schreiben, der Betrieb im Video liefere jetzt über Deutschland. Der Chef sagt nur, man prüfe Möglichkeiten und habe noch kein verbindliches Ergebnis. Zahlen zu Zoll und Währung aus dem Video gehören nicht in die Antworten.
 
-```
-SATZ 1 — wo der Entscheid bei mir ankommt:
-Bei mir kommt der Entscheid an, sobald ______________________________________
-_____________________________________________________________________________.
-
-SATZ 2 — die Zahl mit Quelle:
-Das ist kein Einzelfall: __________________________________ (Kap. ____, S. ____).
-```
-
-**Werkzeuge auf der Methodenseite des Blattes:** W-Fragen (Kap. 17.2) für das Zerlegen der Kette · Statement in drei Zügen (Kap. 16.2 S. 368) für den Schlusszug · Wirkungskette zeichnen (HKO-Karte) · Sprechspur (HKO-Karte) für die 90 Sekunden.
-
-> [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** Ketten-Raster mit zwei ausgefüllten Zeilen und der Schlusszug-Lückentext werden ausgeteilt; für sehr schwache Lernende werden die Stationen als Kärtchen vorgegeben und nur noch geordnet und belegt. **100 % (selbstgesteuert):** Zusatzauftrag — zeichnen Sie eine zweite Kette für ein Material, das Ihr Betrieb aus einer anderen Weltregion bezieht, und prüfen Sie, ob dieselben Schritte auftauchen.
-
-### Wann ist das Produkt fertig?
-
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-Leitfragen
-<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle vier Leitfragen sind schriftlich beantwortet.
-☐ LF1 verwendet die Begriffe Globalisierung und internationale Arbeitsteilung korrekt und benennt die drei Arten von Entscheidungsträgern.
-☐ LF2 nennt für den eigenen Betrieb ein konkretes Material oder Bauteil.
-☐ LF4 enthält zwei sprechfertige Sätze mit einer Zahl und deren Quelle.
-<!--/hko-->
-
-Mindmap
-<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Alle drei Pflicht-Äste sind befüllt.
-☐ Der Ast «Wo es mich trifft» nennt mindestens zwei Folgen aus dem eigenen Arbeitsalltag.
-☐ Mindestens eine Verbindung zwischen «Wie es sich fortpflanzt» und «Wo es mich trifft» ist eingezeichnet.
-<!--/hko-->
-
-Handlungsprodukt
-<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Die Kette hat 4 bis 6 Schritte und keine Lücke zwischen Entscheid und Arbeitsplatz.
-☐ Zu jedem Schritt steht ein Beleg: Kapitel und Seite oder eigene Beobachtung.
-☐ Die Erklärung dauert rund 90 Sekunden und ist frei gesprochen, nicht abgelesen.
-☐ Mindestens eine Zahl wird mit Quelle genannt.
-<!--/hko-->
-
-Reflexion
-<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle drei Reflexionsfragen sind beantwortet.
-☐ R2 benennt eine konkrete Rückmeldung und was daraufhin geändert wurde.
-<!--/hko-->
-
-### KI-Einsatz in dieser Herausforderung
-
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung A (gesprochene Erklärung an der Wirkungskette)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Lücken in der Kette suchen lassen:** die eigenen vier bis sechs Schritte eingeben und fragen, zwischen welchen zwei Schritten ein Sprung steckt. Die Antwort ist nur ein Hinweis — geprüft wird am Lehrmittel.
-> - **Sprechzeit testen:** den Schlusszug vorlesen lassen und die Dauer schätzen lassen, um zu sehen, ob die 90 Sekunden reichen.
-> - **Nicht:** die Kette generieren lassen. Das Zerlegen in belegte Einzelschritte ist genau die Leistung, die hier sichtbar werden soll.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Zwei getrennte Sätze verlangen — Verflechtung und Arbeitsteilung dürfen nicht in einen Satz.
-> 2. **LF3:** Haftnotizen vor der Kette, eine pro Schritt, danach ordnen.
-> 3. **LF4:** Satz 1 nennt den Ankunftspunkt im eigenen Arbeitstag, Satz 2 trägt die Quelle.
-> **Zum Abgeben bereit:** Ketten-Raster (80 %-Vorlage) · Schlusszug-Lückentext.
-
-> [!coaching] Perspektivenwechsel
-> Bevor die Kette gezeichnet wird: Lassen Sie die Lernende eine Minute lang die Position eines Betriebs im anderen Land einnehmen — «Ihr Betrieb verliert Aufträge an günstigere Anbieter. Was fordern Sie von Ihrer Regierung?» Wer den Schutzwunsch der Gegenseite einmal selbst formuliert hat, erklärt den Zoll nachher als Interessenlage und nicht als Schikane. Das ist die Haltung, die im Raster unter «Position/Werthaltung» zählt.
-
-### Mehrdeutigkeit halten
+> [!troubleshooting] Herausforderung A — «Das betrifft doch nur die Chefs.»
+> Spiegle die Situation: «Wer plant, woran du nächste Woche arbeitest? Und wovon hängt das ab?» Frage danach, wer ausser dir die Folgen spürt, etwa die Kundschaft des Händlers.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Das Spannungsfeld: **<!--hko:hf_A.mehrdeutigkeit.trade_off-->Offener Marktzugang vs. Schutz der eigenen Arbeitsplätze<!--/hko-->**. Für den offenen Zugang spricht, dass der Betrieb vom Export lebt; für den Schutz spricht, dass Arbeitsplätze unter zu starker Konkurrenz verschwinden können. Wenn jemand die Erklärung mit «Zölle sind einfach schädlich» beendet, lenken Sie zurück: «Und was sagen Sie dem Betrieb im anderen Land, der gerade schliesst?»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Senkt der Betrieb den Preis, bleibt der Zugang zum Markt offen, aber er verdient weniger. Verkauft er weniger, bleibt der Preis, aber die Arbeit ändert sich.<!--/hko-->»
+> Erklärt jemand die Preissenkung für die einzig richtige Lösung, frage nach dem Ertrag je Stück. Erklärt jemand «weniger verkaufen» für unvermeidlich, frage nach dem Preis.
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft A
 
-| SK | Demonstration |
-|---|---|
-| **SK6 Standpunkte begründen** | In LF4 und im Schlusszug der Erklärung begründen die Lernenden mit einer belegten Zahl, weshalb der Entscheid sie betrifft, statt ihn nur zu behaupten |
-| **SK9 Nachhaltigkeit** | Die Wirkungskette verlangt, wirtschaftliche Verflechtung und die eigene Arbeitssituation in einer Darstellung zusammenzuführen statt getrennt zu betrachten |
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_A.mindmap_zentrum-->Entscheid und Zugang zum Markt<!--/hko-->»
+>
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_A.mindmap_aeste[0].titel-->Entscheid und Zoll<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Politischer Entscheid<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->Einfuhrzoll<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[2]-->Handelsschranke<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[1].titel-->Einfuhr und Ausfuhr<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[1].punkte[0]-->Einfuhr<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[1]-->Ausfuhr<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[2]-->Zugang zum Markt<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[2].titel-->Wirkungskette<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Wirkungskette<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Reaktion<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[2]-->Bedingung<!--/hko-->
+> - Zwei leere Knoten: ohne Medien etwa «Arbeitsteilung», «Spezialisierung»; mit Medien etwa «Abklärung», «Lieferweg».
+> - «gilt auch bei …»: neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen.
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Politischer Entscheid → Einfuhrzoll («legt fest») · Einfuhrzoll → Handelsschranke («ist eine») · Handelsschranke → Zugang zum Markt («erschwert») · Einfuhrzoll → Einfuhr («verteuert») · Wirkungskette → Bedingung («hängt ab von»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Bearbeiten Sie auf einem separaten Blatt den Kurzfall Ihrer Lehrperson: Kette erklären, Angaben unterscheiden, Lösung begründen, Forderung stellen.<!--/hko-->
 
----
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-## 4. Herausforderung B — Interessenlage lesen
+**<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1 ordnet Ausfuhr, Einfuhr und Beschluss zu
+☐ LF2 verbindet vier Stationen mit «weil»
+☐ LF4 nennt den unsichersten Pfeil mit Bedingung
+<!--/hko-->
 
-### Steckbrief
+**<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): Folge für zwei Personen mit Fundstelle
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[2].produkt-->Stichwortzettel<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Rollen, vier Stationen und eine Fundstelle
+☐ Unsicherster Pfeil mit Bedingung und anderem Weg
+☐ Rückfrage beantwortet, ein Satz geändert
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung A
+> **80 % (alle):** ein Stichwortzettel mit Rollen, vier Stationen, einer Fundstelle und einer Bedingung und eine freie Erklärung mit Rückfrage; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** der Kurzfall auf dem Zusatzblatt (Plus auf S. 10).
+
+## 4. Herausforderung B — Interessen abwägen und Empfehlung begründen
 
 | Feld | Inhalt |
 |---|---|
-| Titel | Zwei Berufsbildende, zwei Rechnungen |
-| Herausforderung | <!--hko:hf_B.herausforderung.label-->Denselben Entscheid aus der Sicht mehrerer Akteure lesen und benennen, wessen Interesse sich durchsetzt und wer die Kosten trägt<!--/hko--> |
-| Persona | <!--hko:hf_B.persona|persona-->Lernende/r EFZ, 3. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Politik (R2), Wirtschaft (R4) |
-| Sprachmodi | Produktion mündlich (SM4) |
-| Schlüsselkompetenzen | SK6 Standpunkte begründen · SK11 Mehrdeutigkeit · SK12 Partizipation |
-| Handlungsprodukt | Gesprochenes Statement 90–120 Sek. an einer selbst erstellten Akteurskarte (4–5 Akteure) |
-| Wissensknoten | interessenverbaende_lobby |
+| Titel | <!--hko:hf_B.titel-->Wem hilft ein Handelsentscheid?<!--/hko--> |
+| Herausforderung | <!--hko:hf_B.herausforderung.label-->Interessen abwägen und Empfehlung begründen<!--/hko--> (5.4.2) |
+| Persona | <!--hko:hf_B.persona.beruf-->Lernende/r EFZ, 3. Lehrjahr<!--/hko--> — <!--hko:hf_B.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_B.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_B.nrlp.gesellschaft[0].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[0].iteration-->R4<!--/hko-->) · <!--hko:hf_B.nrlp.gesellschaft[1].aspekt-->Politik<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[1].iteration-->R2<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_B.nrlp.sprachmodi[0]-->Produktion mündlich<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->11<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->5<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->6<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Zugang zum Markt vs. Schutz vor Konkurrenz<!--/hko--> |
+| KN-Kriterien | Argumentation (SuK), Position / Werthaltung (Ges) |
+| Lehrmittel | Kap. 6.6, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 172, 177-179<!--/hko--> · Kap. 11.1, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 267-268<!--/hko--> · Kap. 16.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 368<!--/hko--> |
+
+**Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 3. Lehrjahr und arbeite in meinem Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe. Seit gestern geht eine Meldung aus Brüssel um: Weil ein Abkommen nicht aktualisiert wurde, sollen Schweizer Zulassungen im Nachbarmarkt ab nächstem Jahr nicht mehr automatisch gelten. In der Pause streiten zwei Mitarbeitende darüber. Die eine sagt, ohne die Regeln des grossen Nachbarmarkts verlieren wir unsere Kundschaft; der andere sagt, wir übernähmen laufend Vorschriften, die bei uns niemand beschlossen habe. Ich weiss aus dem ABU, dass 55 Prozent unserer Exporte in die EU gehen und 71 Prozent unserer Importe von dort kommen — beide haben also etwas für sich. Am Abend sehe ich zum selben Entscheid drei Videos, und in jedem ist jemand anderes schuld. Mir wird klar: Hier steht nicht eine Wahrheit gegen eine Lüge, sondern Interesse gegen Interesse — und ich weiss noch nicht, wessen Rechnung ich am Ende mitbezahle.
+> Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.
 <!--/hko-->
 
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität (der Pausenstreit über den Nachbarmarkt ist in jedem Betrieb mit Kundschaft im Ausland zu hören), Verortung (eigener Betrieb, vier belegte Prozentzahlen aus Kap. 11.2), Problem (kein Reproduktionsauftrag — die Interessen müssen selbst zugeordnet werden), Affektivität (drei Videos, drei Schuldige: das ist die eigene Medienerfahrung der Klasse), Kognition (K2–K4), Aktivität (Akteurskarte und Statement), LJ-Passung (im 3. LJ tragen Lernende bereits eigene Positionen vor), Relevanz (die Frage kehrt bei jeder Vorlage zum Verhältnis Schweiz – EU wieder) — alle acht erfüllt.
+**Leitfrage:** «<!--hko:hf_B.leitfrage-->Welche Änderung würde ich beim Einkauf begrüssen, und wessen Interesse nehme ich damit weniger stark auf?<!--/hko-->»
 
-### Unterrichtsfahrplan
+> [!hinweis] Was die Situation trägt
+> Der Fall ist erfunden und ohne Zahlen. Die zwei Meldungen am Eingang sind die Unterlage für LF2: Meldung 1 ist eine gemeinsame Absichtserklärung ohne Termin, Meldung 2 eine geltende Regel für eine bestimmte Ware (Orangensaft) mit Frist. Für Apfelsaft aus der Region gilt damit noch nichts Neues. Der Reibungspunkt: Derselbe leichtere Zugang zum Markt bringt der Kundschaft Auswahl und der Mosterei Konkurrenz. Der Fall ist austauschbar; er hängt an keinem realen Zollsatz.
 
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
+### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Empfehlung: Stichwortkarte<!--/hko-->
 
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Die beiden Sätze der Berufsbildenden gegenüberstellen: «Wer hat recht?» — und die Frage stehen lassen | Plenum |
-| **Vorwissen** | Sammeln, wer bei so einem Entscheid überhaupt mitredet | Einzel |
-| **Informieren** | LF1 + LF2: Kap. 6.6 S. 177–179 und Kap. 11.1 S. 262–263 lesen | Einzel |
-| **Verarbeiten** | Mindmap; LF3 (Interessen zuordnen, Zielkonflikt markieren) + LF4 (Hauptteil sprechfertig); Akteurskarte bauen | Einzel |
-| **Auswerten** | Statement zu zweit halten: «Aus wessen Sicht sprichst du gerade?» | Partner |
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie geben der Filialleiterin in etwa 90 Sekunden frei eine Empfehlung zum Saftsortiment. Auf S. 9 steht Ihre Stichwortkarte: oben die Beteiligten, darunter zwei Interessen mit je einer Folge, was schon gilt und was offen ist, Ihre Empfehlung mit Ihrem Vorrang, ein Einwand und eine Bedingung. Aufbau wie beim Statement: Einstieg mit der Ausgangslage, Hauptteil mit Grund und Einwand, Schluss mit der Empfehlung. Eine zweite Person vertritt das andere Interesse und fragt zurück. Danach ändern Sie einen Satz.<!--/hko-->
 
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
+Die fünf Schritte auf S. 8:
 
-### Leitfragen mit Coaching-Hinweisen
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Beteiligte klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: Notieren Sie oben auf S. 9 die Beteiligten und je ihr Interesse in Stichworten.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Geltung prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: Halten Sie fest, was im Fall schon gilt und was erst angekündigt ist.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Interessen belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3: Setzen Sie Ihren Vergleich aus a) bis c) mit Fundstelle und der offenen Frage auf die Karte.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Empfehlung wählen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: Schreiben Sie Empfehlung, Vorrang, einen Einwand mit Folge und eine Bedingung auf die Karte.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Statement halten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie frei, etwa 90 Sekunden. Die zuhörende Person vertritt die Gegenseite und fragt zurück; Sie ändern auf S. 10 einen Satz.<!--/hko-->
 
-**LF1 (K2):** Verbände, Gewerkschaften und NGO erklären und mindestens drei Wege des Einflusses benennen.
+**Abgaben**
 
-> [!coaching] LF1
-> Verlangen Sie die drei Wege als **Verben**, nicht als Substantive: mitreden in der Vernehmlassung, Druck machen im Parlament, Öffentlichkeit herstellen. Wer «Lobby» als Wort notiert, hat den Weg nicht verstanden; wer sagt, was dabei getan wird, schon.
+<!--hko:hf_B.handlungsprodukt.abgaben|liste-->
+- Stichwortkarte (S. 9): zwei Interessen, Folgen, Empfehlung, Bedingung
+- Statement, etwa 90 Sekunden, frei gesprochen
+- Rückfrage, Ihre Antwort und der geänderte Satz (S. 10)
+<!--/hko-->
 
-**LF2 (K3):** Den Entscheid der richtigen Ebene zuordnen und erklären, was ein verbindlicher Beschluss für einen Schweizer Betrieb bedeutet.
+### Hinweise zu jeder Seite
 
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende verwechseln «verbindlich für die Mitgliedstaaten» mit «verbindlich für die Schweiz». Der Unterschied ist der Kern der ganzen Einheit. Fragen Sie: «Die Schweiz ist kein Mitglied — warum sitzt der Beschluss trotzdem in unserer Werkstatt?» Die Antwort führt über den Marktzugang, nicht über die Mitgliedschaft.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit den zwei Meldungen und schreiben ihre erste Antwort spontan. Lass die Meldungen laut lesen und frage noch nicht nach dem Unterschied; den klärt LF2.
 
-**LF3 (K3/K4):** Für vier bis fünf Akteure je ein Interesse zusammentragen, zwei widersprechende gegenüberstellen und benennen, wer bei welcher Lösung die Kosten trägt.
+**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen, Lehrmittel und in der Medien-Spur das Video in der Übersicht.
 
-> [!coaching] LF3 — ein Interesse pro Akteur
-> Bestehen Sie auf der Regel aus den Strategien: pro Akteur genau ein Interesse. Wer zwei nennt, hat zwei Akteure zusammengezogen (typisch: «die Wirtschaft» = Exportbetriebe plus Binnenmarktbetriebe, deren Interessen gegenläufig sind). Lassen Sie den Zielkonflikt zuerst als Satz «X will …, Y will …» aufschreiben, bevor auf der Karte markiert wird.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt «Interesse» (Kap. 6.6, S. 172) und «Verband» (S. 177) und trennt im Fall, wer entscheidet (Regierungen über Abgaben, Laden übers Sortiment) und wer betroffen ist (Kundschaft, Mosterei). Die Wörterbox erklärt «Sortiment», «Einfuhrabgabe» und «Mosterei».
 
-> [!troubleshooting] Herausforderung B — «Die machen das doch alle nur wegen dem Geld»
-> Häufigste Blockade bei LF3: Alle Akteure bekommen dasselbe Interesse zugeschrieben, damit verschwindet der Zielkonflikt und die Karte wird flach. Nicht widersprechen, sondern spiegeln: «Angenommen, das stimmt — warum streiten die beiden Berufsbildenden dann überhaupt, wenn beide dasselbe wollen?» Sobald der erste Unterschied benannt ist, dieselbe Frage auf den nächsten Akteur richten. **Erst dann** zurück zur Kostenfrage: Wenn sich dieses Interesse durchsetzt, wer zahlt?
+**S. 4 — Anwenden (Block S. 3–4).** LF2 unterscheidet die zwei Meldungen. Kap. 11.1, S. 267 zeigt, was ein Abkommen konkret regelt (etwa gegenseitig anerkannte Zulassungsprüfungen); daran sehen die Lernenden, dass eine Regel Ware, Geltung und Zeitpunkt nennt. Die Karte «Akteurskarte» hilft, Entscheidende und Betroffene zu trennen.
 
-**LF4 (K3+/K4):** Den Hauptteil des Statements sprechfertig formulieren — zwei Sätze aus der Sicht eines einzigen Akteurs, mit Behauptung, Begründung und Beleg.
+> [!coaching] Absicht ist nicht Regel
+> Frage bei jeder Meldung: «Muss sich heute jemand daran halten? Für welche Ware? Ab wann?» Meldung 1 beantwortet keine dieser Fragen. Das ist der Kern der Unterscheidung, die auch der KN verlangt.
 
-> [!coaching] LF4
-> Die Rolle muss vor dem Schreiben feststehen und laut genannt werden: «Ich spreche jetzt als Gewerkschaft.» Wer die Rolle offenlässt, schreibt automatisch die eigene Meinung. Prüfen Sie am fertigen Zweisatz nur eines: Steht die Rolle im Satz, oder muss man sie erraten?
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-### Tafelbild — fachliche Soll-Lösung
+- *Spur ohne Medien:* Kap. 6.6, S. 177–179. a) verlangt, wen Arbeitgeber- und Arbeitnehmerverbände vertreten (S. 177) und auf welchen Wegen Verbände Einfluss nehmen (Vernehmlassung, Initiativen und Referenden, Parolen, Lobby; S. 179). b) überträgt auf die Anliegen von Kundschaft und Mosterei. Das Lehrmittel nennt Rollen und Wege; die Anliegen im Quartier stehen nur im Fall. Rezeptionskarte ist SQ3R.
+- *Spur mit Medien:* Video, 210 Sekunden, ab 00:00. a) fragt, was die Schweiz (stabiler Zugang zum US-Markt) und die USA (Öffnung des Schweizer Markts für Industrieprodukte, Fisch, Kontingente für Fleisch) wollten und was offen war (nur Absichtserklärung, Details unbekannt). b) überträgt auf den Saftfall. Die Wörterbox erklärt «Zugeständnis», «Kontingent» und «Durchbruch». Die Karte «Stichwortnotizen» hilft beim Mitschreiben.
 
-> [!tafelbild] Erwartungsbild — Wer will was beim Marktzugang
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Die Akteure** — <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Staatenverbund mit seinen Organen: Rat, Kommission, Parlament<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Bundesrat als Verhandlungsführung der Schweiz<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[2]-->Wirtschaftsverbände wie Swissmem oder economiesuisse<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[3]-->Gewerkschaften und die Belegschaft im Betrieb<!--/hko-->
-> - **Ihre Interessen** — Zugang zum Binnenmarkt sichern · gleiche Regeln für alle Anbietenden durchsetzen · Löhne und Arbeitsbedingungen schützen · politisch selber bestimmen können
-> - **Wer die Kosten trägt** — <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Betriebe über Anpassung an technische Vorschriften<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Arbeitnehmende über Lohndruck ohne flankierende Massnahmen<!--/hko--> · der Staat über abgegebene Entscheidungsmacht · <!--hko:hf_B.mindmap_aeste[2].punkte[3]-->Kundschaft und Bevölkerung über Preise und Auswahl<!--/hko-->
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: die Auswahl rasch erweitern oder die regionalen Säfte vorerst im gleichen Umfang führen. Person 1 empfiehlt und nennt ihren Vorrang, Person 2 vertritt das andere Interesse, fragt nach der Folge für eine Betroffene und prüft die Antwort an Fall oder Fund; dann tauschen sie. Die Karte «Eine Diskussion führen» gibt die Regeln für Einwand und Rückfrage.
+
+- *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe hat die Etiketten «Weg», «Vorteil», «Grenze».
+- *Spur mit Medien:* Position gegen Gegenposition, mit einer Zeitmarke aus LF3; es gibt keine Vertiefung.
+
+> [!coaching] Beide Wege sind begründbar
+> Ein kleines Testangebot bei überprüfbarer Nachfrage ist ebenso tragfähig wie regionale Planung, solange die Senkung für Apfelsaft nur angekündigt ist. Gelungen ist eine Empfehlung, die den eigenen Vorrang offen sagt und eine Bedingung nennt. Schwach ist eine Empfehlung, die das andere Interesse nicht erwähnt.
+
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt eine Stichwortkarte zur Frage, ob ein Laden mehr Pasta aus dem Ausland führen soll, dazu Anfang und Schluss des Statements: die Form, nicht die Lösung.
+
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Stichwortkarte: Beteiligte, zwei Interessen mit je einer Folge, was gilt und was offen ist, Empfehlung, Vorrang, Einwand, Bedingung. Die Karte «Statement» gibt den Aufbau (Kap. 16.2, S. 368): Ausgangslage, Grund und Einwand, Empfehlung als Schluss.
+
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Das Statement dauert etwa 90 Sekunden und richtet sich an die Filialleiterin. Die zuhörende Person vertritt die Gegenseite und stellt eine Rückfrage; danach prüft sie, ob Grund, Einwand und Bedingung hörbar waren. Die sprechende Person ändert einen Satz. Dann Punkteskala, Checkliste und Plus.
+
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Die Lernenden verbinden die sieben Begriffe, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Die WTO kommt im Heft nicht vor; wenn eine Klasse fragt, wer Handelsstreitigkeiten zwischen Ländern regelt, nutze den Hintergrund in Kap. 5.
+
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Zwei Interessen mit ihren Folgen», «Eine Empfehlung mit Bedingung» und «Mir noch unklar». Grenzfrage im Plenum: «Wann gewinnt eine Ankündigung praktische Wirkung?»
+
+> [!coaching] Zusatzblatt: Werkwahl und Reflexion (Plus auf S. 10, freiwillig, nicht benotet)
+> Das Plus auf S. 10 verweist auf eine Schreibübung auf einem separaten Blatt. Sie übt die Form der Werkschau, die im Heft sonst keinen Platz hat. Teile das Blatt aus und sammle es mit dem Heft ein (Name und Seite oben aufs Blatt).
 >
-> **Optionale Vertiefung** (für 100 %): **Wege des Einflusses** — Stellungnahme in der Vernehmlassung · Lobbyarbeit im Parlament · <!--hko:hf_B.mindmap_aeste[3].punkte[2]-->Initiative, Referendum und Abstimmungsparolen<!--/hko--> · Öffentlichkeitsarbeit und Medien. Dieser Ast ist der SK12-Anker der Einheit.
+> **Auftrag:** Zuerst 2–3 Sätze: Welches der zwei Heftprodukte (Stichwortzettel aus Heft A oder Stichwortkarte aus Heft B) zeigt Ihr Können besser, und warum? Dann 200–250 Wörter zu dieser Ausgangslage: «Tiefere Einfuhrabgaben für Reis ermöglichen dem Lädeli im Quartier ein breiteres Sortiment. Ob es die Ersparnis an die Kundschaft weitergibt, entscheidet es selbst.» Formulieren Sie das Prinzip in einem Satz, übertragen Sie es auf den Reis (mindestens zwei Betroffene) und erklären Sie, wann die erwartete Wirkung ausbleibt.
+>
+> **Erwartung (mögliche Lösung):** Prinzip etwa: «Ein Entscheid im Ausland ändert den Zugang zum Markt; wer davon profitiert, hängt von den Reaktionen der Beteiligten ab.» Betroffene: Kundschaft (mehr Auswahl, vielleicht tiefere Preise), Anbieter von Reis aus der Region oder bisherige Lieferanten (mehr Konkurrenz), das Lädeli (Spielraum). Grenze: Gibt das Lädeli die Ersparnis nicht weiter, sinkt der Preis für die Kundschaft nicht; die Wirkung bleibt dann beim Lädeli.
 
-### Scaffold-Werkstatt (zum Abgeben)
+### Typische Stolpersteine
 
-**Akteurskarten-Raster (80 %-Vorlage, ein Akteur ausgefüllt):**
+> [!warnung] Die Ankündigung gilt schon
+> Lernende lesen Meldung 1 als geltende Regel und schreiben, Apfelsaft werde jetzt billiger. Frage: «Welche Ware nennt Meldung 1, und ab wann gilt sie?»
 
-| Akteur | Interesse (genau eines) | Mittel | Trägt die Kosten, wenn … |
-|---|---|---|---|
-| *Bsp:* Exportbetrieb | Zugang zum Binnenmarkt sichern | Verband, Gespräche mit dem Bund | … die Schweiz die Regeln nicht übernimmt und doppelt geprüft wird |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+> [!warnung] Betroffen heisst mitentscheiden
+> «Die Mosterei entscheidet mit.» Sie kann Einfluss nehmen, etwa über einen Verband (Kap. 6.6, S. 179), entscheidet aber nicht über das Sortiment des Ladens oder die Abgaben.
 
-**Statement-Lückentext für den Hauptteil (80 %-Vorlage):**
+> [!warnung] Der Zollsatz im Video als heutiger Stand (Spur mit Medien)
+> Das Video zeigt den Stand vom 14.11.2025. Was heute gilt, steht im Kasten in Kap. 5; die Antworten brauchen keinen Zollsatz.
 
-```
-ROLLE (laut nennen, bevor Sie sprechen):
-Ich spreche als __________________________________________________________.
-
-BEHAUPTUNG:
-Für uns steht auf dem Spiel, dass ________________________________________.
-
-BEGRÜNDUNG + BELEG:
-Das lässt sich zeigen: ___________________________ (Kap. ____, S. ____),
-und deshalb __________________________________________________________.
-```
-
-**Werkzeuge auf der Methodenseite des Blattes:** 3B-Schema (Kap. 17.3) für Behauptung–Begründung–Beleg · Statement in drei Zügen (Kap. 16.2 S. 368) · Akteurskarte (HKO-Karte) · Sprechspur (HKO-Karte).
-
-> [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** Akteurskarten-Raster mit einem ausgefüllten Akteur und der Statement-Lückentext werden ausgeteilt; für schwächere Lernende sind vier Akteure bereits vorgegeben und es werden nur Interessen, Mittel und Kostenträger ergänzt. **100 % (selbstgesteuert):** Zusatzauftrag — nehmen Sie einen fünften Akteur ausserhalb der Schweiz und der EU auf und beschreiben Sie, was sich dadurch am Zielkonflikt verschiebt.
-
-### Wann ist das Produkt fertig?
-
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-Leitfragen
-<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle vier Leitfragen sind schriftlich beantwortet.
-☐ LF1 nennt mindestens drei Wege des Einflusses aus Kap. 6.6 und bestimmt vier bis fünf Akteure.
-☐ LF2 erklärt, was ein verbindlicher Beschluss für einen Schweizer Betrieb bedeutet, und endet mit einem Satz Ausgangslage.
-☐ LF3 nennt pro Akteur ein belegtes Interesse und stellt zwei sich widersprechende Interessen einander gegenüber.
-☐ LF4 enthält Behauptung, Begründung und Beleg in sprechfertiger Form.
-<!--/hko-->
-
-Mindmap
-<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Alle drei Pflicht-Äste sind befüllt.
-☐ Zu jedem Akteur im Ast «Die Akteure» steht im Ast «Ihre Interessen» ein passender Eintrag.
-☐ Mindestens eine Verbindung markiert zwei Interessen, die sich widersprechen.
-<!--/hko-->
-
-Handlungsprodukt
-<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Die Akteurskarte enthält 4 bis 5 Akteure mit Interesse, Mittel und getragenen Kosten.
-☐ Mindestens zwei Interessen sind mit Kapitel und Seite belegt.
-☐ Das Statement dauert 90 bis 120 Sekunden und benennt den Zielkonflikt ausdrücklich.
-☐ Beide Seiten des Zielkonflikts bleiben als begründbar stehen.
-<!--/hko-->
-
-Reflexion
-<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle drei Reflexionsfragen sind beantwortet.
-☐ R2 prüft die eigene Lage, statt nur einen Akteur zu wiederholen.
-<!--/hko-->
-
-### KI-Einsatz in dieser Herausforderung
-
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung B (Statement an der Akteurskarte)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Rolle der Gegenpartei übernehmen lassen:** «Antworte mir als Gewerkschaftssekretärin auf mein Statement» — und den stärksten Einwand daraus ins eigene Statement einbauen. Das ist der direkte Weg von Rubrik-Stufe 3 auf Stufe 4.
-> - **Interessen-Zuordnung gegenprüfen:** die fertige Karte eingeben und fragen, welchem Akteur ein Interesse zugeschrieben wurde, das eigentlich einem anderen gehört. Die Antwort anschliessend am Lehrmittel prüfen.
-> - **Nicht:** die Akteure und ihre Interessen erzeugen lassen. Wer die Karte nicht selbst gebaut hat, kann im Statement die Rolle nicht halten.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Die drei Wege des Einflusses als Verben verlangen, nicht als Substantive.
-> 2. **LF3:** Pro Akteur genau ein Interesse; den Zielkonflikt zuerst als «X will …, Y will …»-Satz.
-> 3. **LF4:** Die Rolle vor dem Schreiben laut nennen — sonst wird es die eigene Meinung.
-> **Zum Abgeben bereit:** Akteurskarten-Raster (80 %-Vorlage) · Statement-Lückentext.
-
-> [!coaching] Perspektivenwechsel
-> Bevor der Hauptteil in LF4 entsteht: Lassen Sie die Lernende zwei Minuten lang die Rolle des Berufsbildenden einnehmen, dessen Position ihr **weniger** einleuchtet — «Sie finden, wir übernehmen zu viele Vorschriften. Was fürchten Sie konkret?» Wer die schwächer empfundene Seite einmal selbst stark gemacht hat, hält den Zielkonflikt im Statement offen, statt ihn zu entscheiden. Das ist SK7 im Dienst von SK11.
-
-### Mehrdeutigkeit halten
+> [!troubleshooting] Herausforderung B — «Ich kaufe einfach, was billiger ist.»
+> Frage: «Und wenn die Mosterei deshalb schliesst, gibt es den Saft aus der Region noch?» Das ist kein Urteil gegen den Preis, sondern die Gegenseite, die eine Empfehlung ernst nehmen muss.
 
 > [!mehrdeutigkeit] Herausforderung B
-> Das Spannungsfeld: **Regeln übernehmen vs. selber bestimmen**. Wer übernimmt, sichert den Marktzugang und gibt Entscheidungsmacht ab; wer selber bestimmt, behält die Macht und riskiert doppelte Verfahren und verlorene Aufträge. Wenn jemand die Karte mit «die sollen uns einfach in Ruhe lassen» kommentiert, lenken Sie zurück: «Und was sagen Sie dem Einkauf, wenn die Kundschaft im Nachbarmarkt ein zweites Prüfzeugnis verlangt?»
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Mehr importierte Sorten bringen Auswahl. Die Mosterei braucht verlässliche Bestellungen. Beide Interessen sind berechtigt. Wen belastet Ihre Empfehlung?<!--/hko-->»
+> Wer nur Auswahl will, nennt den Einwand der Mosterei; wer nur regional will, nennt den Wunsch der Kundschaft.
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft B
 
-| SK | Demonstration |
-|---|---|
-| **SK6 Standpunkte begründen** | In LF4 und im Statement begründen die Lernenden eine Position aus der Sicht eines Akteurs nach dem 3B-Schema mit Beleg |
-| **SK11 Mehrdeutigkeit** | Der markierte Zielkonflikt auf der Akteurskarte muss stehen bleiben: Beide Interessen werden als begründbar dargestellt, ohne aufgelöst zu werden |
-| **SK12 Partizipation** | Im Ast «Wege des Einflusses» und in LF1 erarbeiten die Lernenden, über welche Kanäle Beteiligung an solchen Entscheiden überhaupt möglich ist |
-
----
-
-## 5. Herausforderung C — Bindungsgrad sortieren
-
-### Steckbrief
-
-| Feld | Inhalt |
-|---|---|
-| Titel | <!--hko:hf_C.titel-->«Muss gar nicht» oder «darf gar nicht anders»?<!--/hko--> |
-| Herausforderung | <!--hko:hf_C.herausforderung.label-->Fünf staatliche Handlungen danach sortieren, ob sie vertraglich gebunden oder politisch entschieden sind, und jede Zuordnung begründen<!--/hko--> |
-| Persona | <!--hko:hf_C.persona|persona-->Lernende/r EFZ, 3. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Recht (R4), Politik (R2), Wirtschaft (R4) |
-| Sprachmodi | Produktion mündlich (SM4) |
-| Schlüsselkompetenzen | SK5 Werthaltungen reflektieren · SK6 Standpunkte begründen · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Sortierte Übersicht (5 Handlungen, je mit Begründung und Quelle) + gesprochene Begründung 90 Sek. zu den zwei strittigen Fällen |
-| Wissensknoten | rechtsordnung_erzwingbar |
-
-<!--hko:hf_C.situation_text|quote-->
-> Ich bin im 3. Lehrjahr. Seit dem Wochenende stehen unter demselben Beitrag über eine aussenpolitische Frage zwei Kommentare nebeneinander: «Die Schweiz muss das gar nicht machen» und «Die Schweiz darf gar nicht anders». Beide klingen sicher, beide haben über hundert Likes. Mein Onkel sagt am Familientisch, am Schluss entscheide sowieso die Politik; eine Mitlernende sagt in der Pause, das meiste sei längst vertraglich abgemacht. Ich will nicht raten, wem ich glaube. Ich will die einzelnen Handlungen des Staates selber sortieren können: Was ist durch einen Vertrag gebunden, und was wird politisch entschieden?
-<!--/hko-->
-
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität (zwei sich widersprechende Kommentare unter demselben Beitrag kennt jede Klasse), Verortung (Familientisch und Pause als zwei widersprechende Autoritäten), Problem (kein Reproduktionsauftrag — es gibt einen Massstab, aber keine Liste zum Abschreiben), Affektivität («ich will nicht raten, wem ich glaube» ist ein echtes Motiv), Kognition (K2–K4), Aktivität (sortieren, belegen, sprechen), LJ-Passung (Rechtsgrundlagen sind im 4-jährigen Lehrgang bis zum 3. LJ gelegt), Relevanz (die Unterscheidung trägt jede spätere aussenpolitische Debatte) — alle acht erfüllt.
-
-### Unterrichtsfahrplan
-
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Die beiden Kommentare nebeneinander an die Wand: «Können beide recht haben?» | Plenum |
-| **Vorwissen** | Die fünf Handlungen vorlesen und spontan sortieren lassen — ohne Begründung, nur Bauchgefühl | Einzel |
-| **Informieren** | LF1 + LF2: Kap. 1.3 S. 21–22 (Merkmale von Recht) und Kap. 11.1 S. 267–269 lesen | Einzel |
-| **Verarbeiten** | Mindmap; LF3 (die zwei strittigen Fälle) + LF4 (Zweisatz sprechfertig); Übersicht fertigstellen | Einzel |
-| **Auswerten** | Begründung vor einer Partnerperson halten: «Wo würdest du anders zuordnen — und warum?» | Partner |
-
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** Die vier Merkmale von Recht erklären und von Sitte, Brauch und Moral abgrenzen.
-
-> [!coaching] LF1
-> Lassen Sie die vier Merkmale als **Prüffragen** neben die Tabelle schreiben, nicht als Definition darunter: Ist es erzwingbar? Steht es schriftlich? Gilt es unbedingt? Gilt es für alle? Ein Massstab, den man nicht anwenden kann, ist keiner — und genau das passiert, wenn er als Merksatz auswendig gelernt wird.
-
-**LF2 (K3):** Die fünf Handlungen den beiden Spalten zuordnen und je Kapitel und Seite notieren.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende ordnen alles, was mit Geld zu tun hat, automatisch «politisch entschieden» zu und alles, was fremd klingt, «vertraglich gebunden». Die <!--hko:hf_C.mindmap_aeste[2].punkte[0]-->Höhe des Budgets für die Entwicklungszusammenarbeit<!--/hko--> ist tatsächlich politisch — aber nicht, weil es um Geld geht, sondern weil der Verfassungsauftrag das Ziel bindet und nicht den Betrag (Kap. 11.3 S. 286). Verlangen Sie das Merkmal, nicht die Intuition.
-
-**LF3 (K3/K4):** Die zwei Zuordnungen wählen, bei denen am längsten gezögert wurde, und für jede beide Lesarten begründen.
-
-> [!coaching] LF3 — das Zögern ist der Lernstoff
-> Sagen Sie das ausdrücklich: Wer nirgends gezögert hat, hat zu schnell sortiert und soll nochmals durch. Lassen Sie beide Lesarten **untereinander** aufschreiben, bevor entschieden wird — wer zuerst entscheidet, findet nur noch Belege für das schon Gewählte.
-
-> [!troubleshooting] Herausforderung C — «Ein Vertrag ist ein Vertrag, also gebunden — Ende»
-> Häufigste Blockade bei LF3: Die/der Lernende wendet das Merkmal «schriftlich vereinbart» mechanisch an und findet deshalb keine strittigen Fälle. Nicht erklären, sondern zurückfragen: «Wer hat diesen Vertrag denn abgeschlossen — und konnte die Schweiz damals auch Nein sagen?» Sobald sichtbar wird, dass jede Bindung einmal ein politischer Entscheid war, dieselbe Frage nach vorne richten: «Und könnte sie ihn morgen kündigen oder neu verhandeln?» **Erst dann** zurück zur Zuordnung: Was in diesem Moment gilt, ist gebunden — dass es einmal entschieden wurde, ändert daran nichts.
-
-**LF4 (K3+/K4):** Zu einer strittigen Zuordnung einen sprechfertigen Zweisatz formulieren: Satz 1 benennt beide Lesarten, Satz 2 begründet die eigene Zuordnung mit einer Quelle.
-
-> [!coaching] LF4
-> Prüfen Sie am fertigen Zweisatz nur eines: Kommt die Gegenlesart in Satz 1 vor, **ohne** dass sie schon abgewertet wird («man könnte zwar auch sagen, aber das ist falsch»)? Wer die Gegenseite im ersten Satz erledigt, hat zwei Sätze geschrieben, aber nur eine Lesart.
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — Gebunden oder entschieden
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Woran ich Bindung erkenne** — erzwingbar durch den Staat oder eine Behörde · schriftlich fixiert in einem Vertrag oder Gesetz · unbedingt verbindlich und allgemeingültig · es gibt eine Stelle, die den Streit schlichtet
-> - **Vertraglich gebunden** — <!--hko:hf_C.mindmap_aeste[1].punkte[0]-->Dubliner Abkommen: Asylgesuche werden nach vereinbarten Regeln behandelt<!--/hko--> · <!--hko:hf_C.mindmap_aeste[1].punkte[1]-->WTO: Streitschlichtungsentscheide bei Handelskonflikten umsetzen<!--/hko--> · <!--hko:hf_C.mindmap_aeste[1].punkte[2]-->Landverkehrsabkommen: Verlagerung des alpenquerenden Verkehrs<!--/hko--> · verbindliche Beschlüsse eines Staatenverbunds für seine Mitglieder
-> - **Politisch entschieden** — <!--hko:hf_C.mindmap_aeste[2].punkte[0]-->Höhe des Budgets für die Entwicklungszusammenarbeit<!--/hko--> · einem neuen Abkommen zustimmen oder es ablehnen · <!--hko:hf_C.mindmap_aeste[2].punkte[2]-->Beitritt zu einer Organisation beantragen oder einfrieren<!--/hko--> · wie ein Verfassungsauftrag konkret ausgestaltet wird
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_B.mindmap_zentrum-->Entscheid und Zugang zum Markt<!--/hko-->»
 >
-> **Optionale Vertiefung** (für 100 %): **Warum die Grenze wandert** — ein Vertrag wurde einmal politisch beschlossen · <!--hko:hf_C.mindmap_aeste[3].punkte[1]-->Verträge lassen sich kündigen oder neu verhandeln<!--/hko--> · der Verfassungsauftrag bindet das Ziel, nicht den Betrag · die Auslegung eines Begriffs bleibt strittig. Dieser Ast ist der SK5-Anker und trägt die beiden strittigen Fälle.
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_B.mindmap_aeste[0].titel-->Beteiligte<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Beteiligte<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Verband<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[1].titel-->Interesse und Zielkonflikt<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Interesse<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Zielkonflikt<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[2]-->Konkurrenz<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Absichtserklärung und Regel<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Absichtserklärung<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Verbindliche Regel<!--/hko-->
+> - Zwei leere Knoten: ohne Medien etwa «Arbeitgeberverband», «Gewerkschaft»; mit Medien etwa «Zugeständnis», «Kontingent».
+> - «gilt auch bei …»: neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen.
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Verband → Interesse («vertritt») · Interesse → Zielkonflikt («führt bei Gegensatz zu») · Konkurrenz → Zielkonflikt («verschärft») · Absichtserklärung → Verbindliche Regel («kann später werden zu»). Es zählt die Beschriftung, nicht die Wahl der Linien.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Schreiben Sie auf einem separaten Blatt 200–250 Wörter: Ihr Prinzip in einem Satz, die Übertragung auf den Fall Ihrer Lehrperson, eine Grenze.<!--/hko-->
 
-### Scaffold-Werkstatt (zum Abgeben)
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-**Sortier-Übersicht (80 %-Vorlage, drei Handlungen vorsortiert):**
+**<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1 trennt Entscheidende und Betroffene
+☐ LF2 unterscheidet Absicht und geltende Regel
+☐ LF4 wägt zwei Wege ab und empfiehlt einen
+<!--/hko-->
 
-| Handlung | Gebunden / Entschieden | Merkmal, das den Ausschlag gibt | Quelle |
+**<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): zwei Interessen und eine offene Frage
+<!--/hko-->
+
+**<!--hko:hf_B.bewertungsraster[2].produkt-->Stichwortkarte<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Zwei Interessen mit je einer Folge und Fundstelle
+☐ Empfehlung mit Vorrang, Einwand und Bedingung
+☐ Rückfrage beantwortet, ein Satz geändert
+<!--/hko-->
+
+**<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung B
+> **80 % (alle):** eine Stichwortkarte mit zwei Interessen, Folgen, Empfehlung, Vorrang, Einwand und Bedingung und ein freies Statement mit Rückfrage; als Stütze das Beispielbild auf S. 8 und die Satzanfänge zu LF3 auf S. 5–6. **100 % (Vertiefung):** Werkwahl und Reflexion auf dem Zusatzblatt (Plus auf S. 10).
+
+## 5. Quellen-Stand
+
+Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Prüfstand. Im Repository stehen nur Metadaten, keine Volltexte.
+
+<!--hko:quellen|quellenstand-->
+| Rolle | Titel | Herausgeber | Datum | Verortung | Länge | Geprüft am | Link |
+|---|---|---|---|---|---|---|---|
+| A · Quelle (q-542a-pflicht) | Zölle: Schweizer KMU suchen nach Strategien für das USA-Geschäft | SRF Schweiz aktuell | 13.08.2025 | 03:10–06:10 | 3:00 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:15772f19-51c2-4da9-a081-bd021dbe3be0&subdivisions=false) |
+| B · Quelle (q-542b-pflicht) | US-Zölle: Einigung auf 15 Prozent | SRF Tagesschau | 14.11.2025 | 00:00–03:30 | 3:30 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:0615d7d0-e896-445f-90b5-b96bac892794&subdivisions=false) |
+<!--/hko-->
+
+**Was du über die Quellen wissen musst**
+
+- **Video Schweiz aktuell (Heft A):** Reportage vom 13.08.2025 aus einem Bündner Betrieb, kurz nach Inkrafttreten der damaligen US-Zusatzzölle. Der Beitrag dauert gut acht Minuten und beginnt mit einem anderen Betrieb; verwendet wird nur 03:10–06:10. Der Betrieb prüft andere Lieferwege; ein Ergebnis zeigt der Beitrag nicht. Es gibt keine Ersatzquelle.
+- **Video Tagesschau (Heft B):** Nachrichtenbeitrag vom 14.11.2025 zur Einigung der Schweiz mit den USA. Verwendet wird nur 00:00–03:30. Der Beitrag zeigt eine Absichtserklärung; die Umsetzung und ein verbindliches Abkommen waren damals offen. Es gibt keine Ersatzquelle.
+- **Zeitmarken:** relativ zum Beitrag im Player, aus dem Untertitel-Transkript der Sendung umgerechnet; am Player nicht gegengehört (Kap. 2, «Vorbereitung»).
+
+> [!hinweis] Stand des Zollfalls (Dez. 2026) — getrennt vom historischen Beleg
+> Die Videos zeigen 2025. Für dich zur Einordnung, nicht für die Antworten der Lernenden:
+> - Im August 2025 galt für Schweizer Waren ein US-Zusatzzoll von 39 Prozent. Am 14.11.2025 vereinbarten die USA, die Schweiz und Liechtenstein eine rechtlich unverbindliche Absichtserklärung; die Zusatzzölle wurden danach grundsätzlich auf höchstens 15 Prozent gesenkt, mit Ausnahmen, rückwirkend ab 14.11.2025 (Bund, Medienmitteilungen vom 14.11.2025 und 10.12.2025).
+> - Stand 04.12.2026 laut SECO: Die Verhandlungen über ein rechtsverbindliches Abkommen laufen weiter; seit 24.07.2026 gilt ein variabler Zusatzzoll von höchstens 12,5 Prozent unter Anrechnung bestehender Zölle, mit Ausnahmen und eigenen Regelungen für einzelne Branchen (SECO, «Handelsbeziehung Schweiz–USA», abgerufen 04.12.2026).
+> - Prüfe den Stand vor dem Einsatz auf der Seite des SECO. Keine Antwort im Heft setzt einen Zollsatz voraus.
+
+> [!hinweis] Hintergrund WTO (kein Leseauftrag)
+> Die Welthandelsorganisation WTO hat das Ziel eines freien Welthandels mit fairen Spielregeln und ist für die Streitschlichtung bei Handelskonflikten zuständig (Kap. 11.1, S. 271). Mitglieder können Handelsstreitigkeiten in einem geregelten Verfahren behandeln lassen; daneben stützen sich die Schweizer Handelsbeziehungen auf bilaterale Abkommen (SECO). Nutze das, wenn eine Klasse in Heft B fragt, wer Regeln zwischen Ländern durchsetzt; im Heft steht es nicht.
+
+> [!warnung] Wenn der Zollfall ausgetauscht wird
+> Der Zollfall ist volatil. Die Hefte sind so gebaut, dass S. 1–4 und S. 7–12 an den erfundenen Fällen hängen und nur die Spur mit Medien den realen Fall zeigt. Wird ein Video ersetzt, ändern sich: Quellenkarte und Ausschnitt, Zeitmarken in Auftrag und Lösung, Wörter zur Quelle, LF3 a) und b) mit Lösung, die Zeitmarken in LF4 und in den Stimmen zu LF4, die zwei Glossarbegriffe der Spur und dieser Abschnitt. Gleich bleiben müssen der Ertrag: in A eine belegte Reaktion eines Betriebs, in B ein belegter Interessenvergleich mit offener Frage.
+
+> [!hinweis] Links pflegen
+> Prüfe die Links vor jedem Einsatz der Spur mit Medien und halbjährlich. Fällt eine Quelle dauerhaft aus, arbeitet die Klasse in der Spur ohne Medien, bis eine neue Karte vorliegt.
+
+## 6. Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Ein Jugendfilmfestival plant neu<!--/hko-->»
+
+### Funktion
+
+Der Auftrag ist eine Generalprobe mit Rückmeldung: ein neuer Fall im Lebensbereich (<!--hko:set.gemeinsamer_auftrag.lebensbereich-->Freiwilliges Engagement in der Freizeit<!--/hko-->), alle vier KN-Kriterien im gleichen Wortlaut, ohne Note.
+
+- **Gleiche Anforderung, anderer Fall:** Die Lernenden verfolgen eine neue Regel bis zum eigenen Anlass (Heft A) und wägen ab, wem eine Buchung nützt (Heft B).
+- **In allen Spuren identisch:** Der Auftrag braucht kein Medium; die zwei Mitteilungen auf A1 sind die ganze Unterlage.
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt die Seiten aus beiden Heften.
+- **Sprachmodi:** Die Hefte führen nur die mündliche Produktion; darum führt der Auftrag <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->.
+
+### Die Situation
+
+<!--hko:set.gemeinsamer_auftrag.situation_text|quote-->
+> Ich helfe im Team eines Jugendfilmfestivals mit. Leinwand und Lautsprecher mieten wir jeweils beim örtlichen Verleih. Mitteilung 1, von der Nachbarstadt jenseits der Grenze: «Ab nächstem Monat entfällt unsere Gebühr für die Ausleihe städtischer Veranstaltungstechnik an Gruppen aus dem Ausland.» Mitteilung 2, von unserer Projektleitung: «Ein Angebot von dort könnte dadurch günstiger werden. Der örtliche Verleih zählt aber auf uns. Bitte bring bis zur nächsten Sitzung einen Vorschlag.»
+<!--/hko-->
+
+**Leitfrage:** «<!--hko:set.gemeinsamer_auftrag.leitfrage-->Wo buchen wir die Technik, wenn der Anlass bezahlbar bleiben und der örtliche Verleih nicht übergangen werden soll?<!--/hko-->»
+
+**Spannungsfeld:** <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Anlass bezahlbar halten vs. örtlichen Verleih berücksichtigen<!--/hko-->. Aktiviert werden zugleich:
+
+<!--hko:set.gemeinsamer_auftrag.aktivierte_trade_offs|liste-->
+- Zugang zum Markt vs. Kosten auffangen
+- Zugang zum Markt vs. Schutz vor Konkurrenz
+<!--/hko-->
+
+**Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie mit Heft A und Heft B die zwei Mitteilungen aus und empfehlen Sie der Projektleitung schriftlich eine Buchung.<!--/hko-->
+
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Wirkungskette anwenden<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Verfolgen Sie wie in Heft A (S. 4 und 6), wie die neue Regel bis zu Ihrem Festival wirkt.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Interessen prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Bestimmen Sie wie in Heft B (S. 4 und 7), wer was will und was schon gilt.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Mitteilungen auswerten<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Notieren Sie auf A2 zwei Angaben aus den Mitteilungen mit Fundstelle und je eine mögliche Folge.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Memo schreiben<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Empfehlen Sie der Projektleitung auf A3 in 5–7 Sätzen eine Buchung mit Grund, Einwand und einer Bedingung.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Selbsteinschätzung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie auf A4 beide Produkte mit den vier Kriterien. Halten Sie Ihre wichtigste Änderung fest.<!--/hko-->
+
+**Abgaben**
+
+<!--hko:set.gemeinsamer_auftrag.abgaben|liste-->
+- Auswertungsnotiz (A2): zwei Fundstellen, je eine mögliche Folge
+- Entscheidungsmemo (A3): 5–7 Sätze mit Vorschlag, Einwand, Bedingung
+- Selbsteinschätzung auf den vier Kriterien mit einer Änderung (A4)
+<!--/hko-->
+
+> [!coaching] Was die Mitteilungen sagen und was nicht
+> Mitteilung 1 ist eine Regel der Nachbarstadt: Die Gebühr entfällt ab nächstem Monat. Mitteilung 2 ist eine Vermutung der Projektleitung: Das Angebot «könnte» günstiger werden. Transport, Aufbau und Versicherung nennt keine Mitteilung; wer damit rechnet, kennzeichnet es als Annahme. Das Memo richtet sich an die Projektleitung, die entscheidet; so üben die Lernenden, eine begründete Forderung an die zuständige Stelle zu richten (SK 12).
+
+### Ablauf über drei Lektionen (Vorschlag)
+
+Der Bogen hat vier Seiten: A1 Situation und Auftrag, A2 die Arbeitsfläche für die Auswertungsnotiz (Schritt 03), A3 die Arbeitsfläche für das Entscheidungsmemo (Schritt 04), A4 die Selbsteinschätzung mit den Spalten «Selbst» und «Fremd».
+
+| Lektion | Was geschieht | Bogen | Sozialform |
 |---|---|---|---|
-| *Bsp:* Asylgesuch nach dem Dubliner Abkommen behandeln | gebunden | schriftlich vereinbart, Verfahren geregelt | Kap. 11.1 S. 268 |
-| *Bsp:* Streitschlichtungsentscheid der WTO umsetzen | gebunden | es gibt eine Stelle, die den Streit entscheidet | Kap. 11.1 S. 271 |
-| *Bsp:* <!--hko:hf_C.mindmap_aeste[2].punkte[0]-->Höhe des Budgets für die Entwicklungszusammenarbeit<!--/hko--> festlegen | entschieden | Verfassungsauftrag bindet das Ziel, nicht den Betrag | Kap. 11.3 S. 286 |
-| <!--hko:hf_C.mindmap_aeste[2].punkte[1]-->Einem neuen Abkommen zustimmen oder es ablehnen<!--/hko--> | | | |
-| Den alpenquerenden Güterverkehr auf die Schiene verlagern | | | |
+| 1 | Situation lesen, Wirkungskette und Interessencheck anwenden, Auswertungsnotiz schreiben | A1–A2 | einzeln, dann zu zweit vergleichen |
+| 2 | Entscheidungsmemo schreiben, Selbsteinschätzung | A3–A4 | einzeln |
+| 3 | Rückmeldung, Verbesserung von Notiz oder Memo | A4 | einzeln |
 
-**Zweisatz-Lückentext für die strittigen Fälle (80 %-Vorlage):**
+> [!hinweis] Sozialform
+> Der Auftrag führt keinen Interaktionsmodus; die Produkte entstehen einzeln. Empfehlung: <!--hko:set.gemeinsamer_auftrag.sozialform.empfehlung-->Vergleichen Sie zu zweit Ihre Folgen: Wer vorstellt, zeigt eine Fundstelle, wer zuhört, schlägt eine andere Deutung vor. Das Memo schreiben Sie selbst.<!--/hko-->
 
-```
-SATZ 1 — beide Lesarten, keine davon abgewertet:
-Diese Handlung lässt sich als ____________________ lesen, weil ______________,
-und ebenso als ____________________, weil _________________________________.
+### Das Entscheidungsmemo
 
-SATZ 2 — meine Zuordnung mit Quelle:
-Ich ordne sie ____________________ zu, weil ______________________________
-(Kap. ____, S. ____).
-```
+Das Memo richtet sich an die Projektleitung, hat 5–7 Sätze und enthält einen Vorschlag, einen Grund, einen Einwand mit seiner Folge und eine Bedingung. Es ist kein Brief mit Anrede und Grussformel; ein klarer erster Satz mit dem Vorschlag genügt. Die Auswertungsnotiz auf A2 trägt zwei Angaben aus den Mitteilungen mit Fundstelle (Mitteilung 1 oder 2) und je eine mögliche Folge.
 
-**Werkzeuge auf der Methodenseite des Blattes:** 3B-Schema (Kap. 17.3) · Statement in drei Zügen (Kap. 16.2 S. 368) · Quellenangaben (Kap. 20.8) für die Belegspalte · Sprechspur (HKO-Karte).
+### Kriterien und Indikatoren
 
-> [!differenzieren] 80 vs. 100 — Herausforderung C
-> **80 % (alle):** Sortier-Übersicht mit drei vorsortierten Handlungen und der Zweisatz-Lückentext werden ausgeteilt; die Lernenden sortieren die zwei strittigen und begründen sie. **100 % (selbstgesteuert):** Zusatzauftrag — suchen Sie eine sechste staatliche Handlung selbst und ordnen Sie sie mit demselben Massstab ein.
+Die vier Kriterien stehen auf A4 im Wortlaut des KN (Kap. 7).
 
-### Wann ist das Produkt fertig?
+| Kriterium | Dim. | Indikator im Auftrag |
+|---|---|---|
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].indikator_produkt-->Die Notiz trennt, was die Nachbarstadt regelt und was die Projektleitung vermutet.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].indikator_produkt-->Das Memo nennt einen Grund und beantwortet den Einwand der anderen Seite.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].kn_kriterium-->Wirtschaftliches Prinzip<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].indikator_produkt-->Die Folgen für Team und Verleih sind von der neuen Regel her erklärt, mit Bedingung.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].indikator_produkt-->Das Memo sagt in Ich-Form, was wichtiger ist, und anerkennt das Anliegen des Verleihs.<!--/hko--> |
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
+### Erwartungshorizont
 
-Leitfragen
-<!--hko:hf_C.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle vier Leitfragen sind schriftlich beantwortet.
-☐ LF1 nennt die vier Merkmale von Recht und grenzt sie von Sitte, Brauch und Moral ab.
-☐ LF2 ordnet alle fünf Handlungen zu und nennt je Kapitel und Seite.
-☐ LF4 enthält zu beiden strittigen Zuordnungen je einen Zweisatz, der beide Lesarten benennt und die Zuordnung mit einer Quelle begründet.
+> [!erwartungshorizont] Gemeinsamer Auftrag — beide Wege sind vertretbar
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[0]-->Die Notiz trennt die geltende Regel der Nachbarstadt (Gebühr entfällt) von der Vermutung der Projektleitung (könnte günstiger werden).<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[1]-->Die Folgen sind als Kette erklärt: tiefere Leihkosten → mehr Spielraum im Budget fürs Team; weniger Buchungen → weniger Umsatz für den örtlichen Verleih, je mit Bedingung.<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[2]-->Das Memo empfiehlt eine Buchung in 5–7 Sätzen, nennt in Ich-Form den Vorrang, einen Einwand mit Folge und eine Bedingung.<!--/hko-->
+> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Zum Beispiel: «Ich schlage vor, beide Angebote mit allen Kosten zu vergleichen, auch Transport und Aufbau. Ist das Angebot aus der Nachbarstadt dann klar günstiger, buchen wir dort, weil der Anlass bezahlbar bleiben soll. Der örtliche Verleih verliert dadurch eine Buchung; darum informieren wir ihn früh. Ist der Unterschied klein, bleiben wir beim örtlichen Verleih.» Ebenso tragfähig: örtlich buchen, weil Nähe und Verlässlichkeit zählen, mit Bedingung zum Preisunterschied.<!--/hko-->
+> - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->«Gratis ist immer besser» oder «Wir bleiben, weil es immer so war», ohne Fundstelle aus den Mitteilungen, ohne Einwand und ohne Bedingung.<!--/hko-->
+
+### Rückmeldung vor dem KN
+
+Plane zwischen Abgabe und KN mindestens eine Lektion Rückmeldung ein. Der Bogen lässt offen, wer die Spalte «Fremd» ausfüllt, und nennt weder Lehrperson noch Note. Im Vorschlag liest du die Memos, wählst je ein Kriterium mit dem grössten Abstand zwischen «Selbst» und «Fremd» und lässt die Lernenden genau diese Stelle verbessern.
+
+### Abgrenzung zum KN
+
+| | Gemeinsamer Auftrag | KN |
+|---|---|---|
+| Zweck | Übung mit Rückmeldung | Nachweis |
+| Kriterien | dieselben vier, gleicher Wortlaut, gleiche Stufen | vier KN-Kriterien |
+| Situation | neu, verbindet A und B, freiwilliges Engagement | neu, verbindet A und B, öffentliche Mobilität |
+| Produkt | Auswertungsnotiz und Entscheidungsmemo | eine der drei KN-Formen |
+| Rückmeldung | Selbsteinschätzung und Rückmeldung nach deinem Entscheid | Note |
+
+Auftrag und KN unterscheiden sich im Lebensbereich und in der Produktform; der Fall des KN kommt im Auftrag nicht vor. Diese Gegenstände sind im Auftrag ausgeschlossen:
+
+<!--hko:set.gemeinsamer_auftrag.kontext_ausschluss|liste-->
+- Export von Leuchtengehäusen (Heft A)
+- Saftsortiment beim Einkauf (Heft B)
+- Nächtlicher öffentlicher Verkehr (KN)
 <!--/hko-->
 
-Mindmap
-<!--hko:hf_C.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Alle drei Pflicht-Äste sind befüllt.
-☐ Jede der fünf Handlungen steht in genau einer der beiden Spalten-Äste.
-☐ Mindestens eine Verbindung zeigt, weshalb eine Handlung auch in der anderen Spalte stehen könnte.
-<!--/hko-->
+## 7. Der Kompetenznachweis (KN)
 
-Handlungsprodukt
-<!--hko:hf_C.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Alle fünf Handlungen sind zugeordnet und je mit einer Quelle belegt.
-☐ Die zwei strittigen Zuordnungen sind markiert und mit beiden Lesarten festgehalten.
-☐ Die gesprochene Begründung dauert rund 90 Sekunden und ist frei gesprochen.
-☐ Die eigene Zuordnung wird begründet, ohne die Gegenlesart für falsch zu erklären.
-<!--/hko-->
-
-Reflexion
-<!--hko:hf_C.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle drei Reflexionsfragen sind beantwortet.
-☐ R3 benennt eine eigene Haltung und belegt sie an der eigenen Sortierung.
-<!--/hko-->
-
-### KI-Einsatz in dieser Herausforderung
-
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung C (sortierte Übersicht mit gesprochener Begründung)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Widerspruch anfordern:** die eigene Sortierung eingeben und ausdrücklich um die stärkste Gegenlesart bitten («Warum könnte man Nummer 4 anders einordnen?»). Das liefert Material für Satz 1 des Zweisatzes.
-> - **Massstab-Check:** prüfen lassen, ob jede Begründung wirklich eines der vier Merkmale nennt — und nicht bloss ein Gefühl. Die Antwort anschliessend am Lehrmittel verifizieren.
-> - **Nicht:** die Zuordnung übernehmen. Wer die Sortierung nicht selbst verantwortet, kann die strittigen Fälle nicht begründen — und genau die werden im KN geprüft.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Die vier Merkmale als Prüffragen neben die Tabelle schreiben, nicht als Definition darunter.
-> 2. **LF3:** Beide Lesarten untereinander aufschreiben, bevor entschieden wird.
-> 3. **LF4:** Die Gegenlesart darf in Satz 1 nicht schon erledigt werden.
-> **Zum Abgeben bereit:** Sortier-Übersicht (80 %-Vorlage) · Zweisatz-Lückentext.
-
-> [!coaching] Perspektivenwechsel
-> Bevor die strittigen Fälle begründet werden: Lassen Sie die Lernende eine Minute lang die Rolle des Onkels am Familientisch einnehmen — «Sie sind sicher, dass am Schluss die Politik entscheidet. Woran machen Sie das fest?» Wer die Gegenposition zuerst selbst stark macht, begründet nachher am Merkmal und nicht gegen eine Person. Das ist die Bewegung, die im Raster den Sprung von Stufe 3 auf Stufe 4 trägt.
-
-### Mehrdeutigkeit halten
-
-> [!mehrdeutigkeit] Herausforderung C
-> Das Spannungsfeld: **<!--hko:hf_C.mehrdeutigkeit.trade_off-->Zugesagtes einhalten vs. neu entscheiden dürfen<!--/hko-->**. Wer Zugesagtes einhält, bleibt verlässlich und behält den Zugang zu Märkten und Verfahren; wer neu entscheiden will, behält Spielraum und riskiert Vertrauen und Gegenmassnahmen. Wenn jemand die Übersicht mit «Verträge kann man ja immer kündigen» abschliesst, lenken Sie zurück: «Was kostet diese Kündigung — und wen im Betrieb trifft das zuerst?»
-
-### Wo welche SK geübt wird
-
-| SK | Demonstration |
-|---|---|
-| **SK5 Werthaltungen reflektieren** | In R3 und im Ast «Warum die Grenze wandert» prüfen die Lernenden, ob ihnen Verlässlichkeit oder Handlungsspielraum wichtiger ist und woran das an der eigenen Sortierung sichtbar wird |
-| **SK6 Standpunkte begründen** | In LF3, LF4 und der gesprochenen Begründung wird jede strittige Zuordnung nach dem 3B-Schema mit Merkmal und Quelle begründet |
-| **SK11 Mehrdeutigkeit** | Die zwei strittigen Fälle bleiben ausdrücklich zweideutig: Beide Lesarten werden festgehalten, bevor die eigene Zuordnung begründet wird |
-
----
-
-## 6. Austausch & Transfer — das eigenständige Abschluss-Arbeitsblatt
-
-Der Austausch ist ein eigenes Set-Dokument, kein Teil der Herausforderungsblätter. Es bietet drei wählbare Sozialformen; Sie entscheiden nach Variante und Klassengrösse.
-
-> [!hinweis] Was auf dem Blatt steht
-> Die Austausch-Hälfte (drei Runden oder Plenum oder Einzelauftrag) und die Transfer-Hälfte (Kapitel 7) stehen auf demselben Blatt. Die drei Dekontextualisierungs-Fragen der Herausforderungen A, B und C erscheinen dort als Beispiele — sie sind der Übergang vom Fall zum Prinzip.
-
-### Bei Variante C (Gruppenpuzzle) — volle Form, ~45 Min.
-
-| Runde | Auftrag | Zeit | Deine Moderation |
-|---|---|---|---|
-| **1 — Expertise teilen** | 90 Sekunden pro Person: Wirkungskette, Akteurskarte oder Sortierung erklären. Die Zuhörenden stellen genau eine Rückfrage: Welcher Schritt oder welche Zuordnung ist am schwächsten belegt? | ~15 Min. | Zeit hart stoppen. Die Rückfrage vorher an der Wand fixieren, sonst wird gelobt statt geprüft. |
-| **2 — Gemeinsamkeit abstrahieren** | Was haben alle drei Herausforderungen gemeinsam? Welche Fragen musste jede Person beantworten, egal an welchem Fall sie gearbeitet hat? | ~20 Min. | Am Flipchart mitschreiben und jede Formulierung zurückspiegeln: «Ist das eine Frage, die auch bei den anderen zwei Fällen funktioniert?» |
-| **3 — Transfer** | Bei welchem der drei Zugänge fällt es Ihnen persönlich am schwersten, sich zu entscheiden: bei der Kette, bei den Interessen oder bei der Bindung? Und weshalb? | ~10 Min. | Keine Lösung anbieten. Zwei bis drei Antworten laut hören lassen und stehen lassen. |
-
-> [!warnung] Die Qualität von Runde 2 entscheidet über den KN
-> Wer nur A bearbeitet hat, erhält B und C ausschliesslich hier. Bleibt Runde 2 bei «alle drei hatten mit Ausland zu tun», ist die Hybrid-Herausforderung des KN für zwei Drittel der Klasse unbearbeitbar. Ziel von Runde 2 sind die fünf Prüf-Fragen — Ebene, Bindung, Interessen, Kette, Zielkonflikt.
-
-> [!coaching] Plenum-Abschluss
-> Schliessen Sie mit einer einzigen Frage an die ganze Klasse: «In allen drei Herausforderungen wirkt ein Entscheid, den niemand von uns getroffen hat. Lässt sich daraus eine Regel ableiten, die für alle drei Fälle gilt?» Die Antworten sind der Rohstoff für das Prüf-Fragen-Rezept in Kapitel 7.
-
-### Bei Variante A (alle drei einzeln) — verkürzter Austausch, ~15 Min.
-
-Plenum statt Puzzle: Die Lehrperson führt die Diskussion entlang derselben Frage — wer entscheidet, wer trägt die Kosten, wie fest ist die Schweiz gebunden. Die Lernenden haben alle drei Zugänge selbst durchlaufen; hier geht es nur noch um die Abstraktion.
-
-### Bei Variante B (Auswahl 1–2) — gemischt
-
-Einzelauftrag als Grundlage: Das gemeinsame Prinzip der bearbeiteten Herausforderungen in 5 Sätzen zusammenfassen, je mit einem Beispiel aus dem Lehralltag. Danach kurzes Plenum, in dem Sie die **nicht** bearbeitete Denkoperation selbst nachliefern — sonst fehlt sie im KN ersatzlos.
-
----
-
-## 7. Transfer — vom Fall zum Prinzip
-
-Der Transfer läuft in zwei Schritten und ist die einzige Stelle der Einheit, an der ein aktueller Fall vorkommt.
-
-**Schritt 1 — Das eigene Einordnungs-Rezept.** Die Lernenden schreiben fünf Prüf-Fragen auf, die bei jedem internationalen Entscheid funktionieren, in eigenen Worten und ohne die Beispiele aus dem Unterricht. Die Bausteine dazu stehen auf dem Blatt: Entscheidungsebene · vertraglich gebunden oder politisch entschieden · Akteure und ihre Interessen · wer trägt die Kosten · Wirkungskette bis zu mir · Zielkonflikt mit zwei begründbaren Seiten. Format: fünf nummerierte **Fragen**, keine Prosa.
-
-**Schritt 2 — Das Rezept an einem aktuellen Fall anwenden.** Die Lernenden gehen ihre fünf Fragen sichtbar durch, stützen jede Antwort auf eine Quelle und tragen ein begründetes Fazit von 5 bis 7 Sätzen mündlich vor, mit einem Notizblatt als Stütze.
-
-> <!--hko:set.dekontextualisierungs_aufgabe.ziel-->Ein internationaler Entscheid wirkt nicht als Meinung, sondern über eine Kette: Jemand entscheidet auf einer bestimmten Ebene, Interessen setzen sich durch, eine Bindung entsteht oder eben nicht — und am Ende verändert sich etwas an meinem Arbeitsplatz. Wer diese Kette prüft, kann eine Nachricht einordnen, statt ihr einfach zu glauben.<!--/hko-->
-
-> [!hinweis] Der aktuelle Fall ist ein auswechselbares Beispiel
-> Für Schritt 2 liegt im `set.json` ein ausgearbeiteter Fall bereit: die Volksinitiative «Wahrung der schweizerischen Neutralität» mit Abstimmungstermin 27. September 2026 — inklusive Ausgangslage, Positionen von Bundesrat, Parlament und Parteien sowie einer Musterantwort auf alle fünf Prüf-Fragen. Der Fall trägt gut, weil er die Unterscheidung dieser Einheit sichtbar trennt: Ein angenommener Verfassungstext wäre bindend, die Auslegung der unbestimmten Begriffe bliebe politisch offen; und über das Embargogesetz und die Beschaffung reicht die Kette bis in Betriebe hinein.
-> **Er ist aber nur das Beispiel, nicht die Einheit.** Ist der Termin vorbei oder passt der Fall nicht zur Klasse, ersetzen Sie ihn — die drei Herausforderungen, das Prinzip und das Prüf-Fragen-Rezept bleiben unverändert. Der Ersatzhinweis im `set.json` nennt Falltyp, fünf Eigenschaften eines tauglichen Ersatzfalls (unter anderem: mindestens ein völkerrechtlicher Vertrag oder eine internationale Organisation berührt, öffentlich umstritten, in einer Lektion recherchierbar) und vier Beispiele — Handels- oder Freihandelsabkommen, Übernahme oder Nichtübernahme von Sanktionen, ein Dossier im Verhältnis Schweiz – EU, ein Beschaffungs- oder Kooperationsentscheid.
-> **Der KN kennt diesen Fall nicht.** Die Hybrid-Herausforderung in Kapitel 8 steht bewusst auf einem eigenen, dauerhaften Fall — geprüft wird das Rezept, nicht die Aktualität.
-
-> [!lernziel] So sieht guter Transfer aus
-> Eine Lernende wendet ihre fünf Fragen auf einen Beschaffungsentscheid an, von dem sie in der Zeitung gelesen hat: «Entschieden hat der Bundesrat, also auf nationaler Ebene. Gebunden ist er dabei an das Beschaffungsrecht und an ein Abkommen über die gegenseitige Öffnung der Märkte — welchen Anbieter er wählt, bleibt politisch. Interessen: der Verteidigungsbereich will Kompatibilität, die Industrie will Gegengeschäfte, die Kritikerinnen wollen Transparenz. Die Kosten trägt die Steuerzahlerin, den Nutzen teils die Zulieferbetriebe. Bei mir kommt es an, wenn unser Betrieb ein Gegengeschäft erhält. Der Zielkonflikt: Verlässlichkeit gegenüber Partnern gegen die eigene Wahlfreiheit — beides bleibt begründbar.» Kein einziges Wort über den Unterrichtsfall.
-
-> [!warnung] Typischer Stolperstein
-> Schwache Transfers erzählen den Fall nach, statt die Fragen anzuwenden: viel Inhalt, keine Struktur. Erkennbar daran, dass die fünf Fragen im Vortrag nicht mehr auftauchen. Verlangen Sie, dass die Nummer der Frage jeweils laut genannt wird — «Frage 2: gebunden oder entschieden?». Das klingt schematisch und ist genau der Punkt: Das Werkzeug soll sichtbar sein, nicht der Fall.
-
----
-
-## 8. Der Kompetenznachweis (KN)
-
-### Hybrid-Herausforderung — «<!--hko:kn.hybrid_situation.titel-->Ein Nachweis, den niemand hier beschlossen hat<!--/hko-->»
-
-**Persona:** <!--hko:kn.hybrid_situation.persona|persona-->Lernende/r EFZ, 3. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko-->. Dieselbe neutrale Persona wie in den drei Herausforderungen (Persona-Regel 2026-09). Neu ist der **Fall**, nicht die Person: anderer Gegenstand (Nachweispflicht statt Zoll), andere Beteiligte (Lieferantin, Branchenverband, kleiner Nachbarbetrieb), andere Zahlen — so verlangt es Check 11.
+**Hybrid-Herausforderung: «<!--hko:kn.hybrid_situation.titel-->Eine Nachtbuslinie mit weniger Fahrten<!--/hko-->»**
 
 <!--hko:kn.hybrid_situation.text|quote-->
-> Ich bin im 3. Lehrjahr. Im Pausenraum hängt seit Montag ein Schreiben unserer Lieferantin. Ab 1. März verlangt der grosse Nachbarmarkt für ein Verbrauchsmaterial, mit dem wir täglich arbeiten, einen digitalen Produktpass: Herkunft, Zusammensetzung und Entsorgung müssen je Lieferung belegt sein. Der Preis steigt um 3.20 Franken pro Einheit, zwei von acht Varianten fallen weg. Meine Chefin sagt, wir hätten keine Wahl, weil ein Teil unserer Arbeit über die Grenze geht. Die Lieferantin schreibt, die Schweiz habe diese Pflicht nie beschlossen. Der Branchenverband fordert, der Bund solle sie für alle übernehmen; ein kleiner Betrieb aus der Nachbarschaft schreibt dagegen, das ruiniere die Kleinen. Am Freitag soll ich im Team erklären, warum unser Material teurer wird.
+> Ich brauche am Wochenende die Nachtbuslinie, um nach dem Ausgang nach Hause zu kommen. Die Schweiz und ein Nachbarland verlangen bei der Einfuhr neuer Busse einen Batteriepass. So sollen Firmen mit überprüfbaren Nachweisen vor billiger Konkurrenz ohne Nachweis geschützt sein. Diese Regel gilt bereits. Eine Übergangsfrist für ältere Bestellungen wird erst diskutiert. Unser Lieferant verlangt deshalb mehr für die neuen Busse, und unser Verkehrsbetrieb erwägt weniger Fahrten. Welche Lösung würde ich empfehlen, wenn die Fahrten verlässlich bleiben und die Mehrkosten tragbar sein sollen?
 <!--/hko-->
 
-**Leitfrage:** «<!--hko:kn.hybrid_situation.leitfrage-->Wer hat hier auf welcher Ebene entschieden, wie fest ist unser Betrieb daran gebunden — und wer trägt die Mehrkosten?<!--/hko-->»
+> [!hinweis] Warum der Fall neu sein muss
+> Die Persona ist dieselbe neutrale Person wie in den Heften; den Transfer trägt der Fall. Neu sind der Lebensbereich (öffentliche Mobilität), der Gegenstand und die Regel. Die Einfuhrregel gilt im Fall bereits, die Übergangsfrist wird erst diskutiert. Alle Fallinformationen stehen auf demselben Blatt; es braucht weder Prozentrechnung noch eine eigene Rechtsrecherche.
 
-| Aus Herausforderung | zeigt sich im KN als |
+| Aus Heft | zeigt sich im KN als |
 |---|---|
-| **A — Wirkungskette** | Die Kette steht als Szene da: Vorschrift im Nachbarmarkt, Herkunftsnachweis beim Lieferanten, Kilopreis plus 1.40 Franken und zwei Sorten nicht lieferbar, teurere Schachtel, Erklärung im Team |
-| **B — Interessenlage** | Chefin, Lieferant, die grossen Betriebe im Branchenverband und die Nachbarsbäckerei vertreten vier gegenläufige Interessen; wer die Mehrkosten trägt, bleibt offen |
-| **C — Bindungsgrad** | Der Satz «die Schweiz habe diese Vorschrift gar nie beschlossen» stellt genau die Frage: vertraglich gebunden über den Marktzugang oder politisch neu entscheidbar |
+| A (Wirkungskette mit Bedingung) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[0].scene_element-->Die Einfuhrregel verteuert die Busse; der Lieferant verlangt mehr, der Verkehrsbetrieb erwägt weniger Fahrten. Die Kette reicht vom Entscheid bis zu mir als Fahrgast und zu einer zweiten betroffenen Gruppe.<!--/hko--> |
+| B (Interessen, Absicht und Regel) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[1].scene_element-->Die Regel schützt Anbieter mit Nachweis vor billiger Konkurrenz, belastet aber Betrieb und Fahrgäste. Die Übergangsfrist ist nur angekündigt; eine Empfehlung muss mit dem offenen Stand umgehen.<!--/hko--> |
 
-Alle drei Spannungsfelder der Einheit sind aktiv. Neue Konfliktdimensionen kommen keine dazu — der Zweck der Vorschrift bleibt in der Szene ausdrücklich ungenannt, damit keine Frage aufgeht, auf welche die Lernenden nicht vorbereitet sind.
+**Methodenwahl**
 
-### Methodenwahl — Entscheidungshilfe
-
-| Methode | Format | Prüft primär | Sprachmodi | Wählen Sie, wenn … |
+| Methode | Format | Prüft primär | Sprachmodi | Wähle, wenn |
 |---|---|---|---|---|
-| **Fachgespräch** | mündlich, 30–35 Min. pro Person | Begründungsqualität unter Nachfrage | Rezeption schriftlich und bildlich · Produktion mündlich · Interaktion mündlich | … die Klasse Variante C gelaufen ist und Sie prüfen wollen, wo das Verständnis dünn ist |
-| **Mini Case schriftlich** | schriftlich, 60 Min. | Struktur und Belegdisziplin | Rezeption + Produktion schriftlich und bildlich | … Sie eine grosse Klasse in einer Lektion prüfen wollen |
-| **Werkschau + Transfer-Reflexion** | schriftlich (+ optional 5 Min. Präsentation) | Übertragung des eigenen Werks auf den neuen Fall | Produktion schriftlich und bildlich · Produktion mündlich | … die Lernenden ihre Handlungsprodukte gut gemacht haben und der Transfer im Zentrum stehen soll |
+| Fachgespräch | <!--hko:kn.kn_typen[0].format-->mündlich, 30-35 Min. total pro Lernende/r<!--/hko--> | Erklären, Unterscheiden, Abwägen und Antworten auf Rückfragen | Rezeption schriftlich, Produktion und Interaktion mündlich | du Zeit für Einzelgespräche hast oder jemand mündlich stärker ist |
+| Mini Case schriftlich | <!--hko:kn.kn_typen[1].format-->schriftlich, 45-60 Min.<!--/hko--> | Kette, Unterscheidung, Begründung und Forderung | Rezeption und Produktion schriftlich | die ganze Klasse gleichzeitig geprüft wird |
+| Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | Übertragung des Prinzips und seine Grenze | Produktion schriftlich | die Produkte der Hefte gut gelungen sind |
 
-> [!coaching] Methodenwahl an Klasse und Variante koppeln
-> Nach Variante C ist das Fachgespräch die ehrlichste Wahl: Nur dort merken Sie, ob jemand die Denkoperation aus dem Puzzle nur nacherzählt. Nach Variante A trägt jede der drei Methoden. Nach Variante B streichen Sie zuerst die Fragen zu der Denkoperation, die nicht unterrichtet wurde — und wählen dann.
+> [!coaching] Methodenwahl an die Zeit koppeln
+> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch staffelst du über mehrere Wochen (Kap. 1). Für Mini Case und Werkschau bereiten die Zusatzblätter in Kap. 3 und Kap. 4 vor (Plus auf S. 10). Die Rubrik ist in allen drei Formen dieselbe.
 
-> [!hinweis] Ausblick — weitere Prüfformen möglich
-> Die drei Methoden sind ein Startset, kein Abschluss. Weitere Formen — ein Critical Incident, ein Produkt mit Präsentation — tragen dieselbe Hybrid-Herausforderung und dieselbe Rubrik, sind aber noch nicht ausgearbeitet. Wenn Sie eine davon aufbauen, bleiben Sie bei den vier Kriterien.
+**Fachgespräch — Fragen**
 
-### Fragenpool Fachgespräch
+| # | Typ | K | Frage |
+|---|---|---|---|
+| 1 | Erklären | 2 | <!--hko:kn.kn_typen[0].fragestruktur[0].frage-->Erklären Sie, wie die Einfuhrregel über den Lieferanten und den Verkehrsbetrieb bis zu Ihnen als Fahrgast wirkt.<!--/hko--> |
+| 2 | Anwenden | 3 | <!--hko:kn.kn_typen[0].fragestruktur[1].frage-->Was gilt im Fall bereits, und was ist erst angekündigt? Was bedeutet das für die Beschaffung der neuen Busse?<!--/hko--> |
+| 3 | Beurteilen | 3 | <!--hko:kn.kn_typen[0].fragestruktur[2].frage-->Der Verkehrsbetrieb kann weniger Fahrten anbieten oder die Beschaffung aufschieben. Wie beurteilen Sie die beiden Wege?<!--/hko--> |
+| 4 | Transfer | 4 | <!--hko:kn.kn_typen[0].fragestruktur[3].frage-->Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was ist gleich, was ist anders, wo endet der Vergleich?<!--/hko--> |
+| 5 | Werthaltung | 4 | <!--hko:kn.kn_typen[0].fragestruktur[4].frage-->Welche Lösung empfehlen Sie wem? Nennen Sie Ihren Vorrang, einen Einwand der anderen Seite und eine Bedingung.<!--/hko--> |
 
-**Frage 1 (Erklären, K2):** <!--hko:kn.kn_typen[0].fragestruktur[0].frage-->Erklären Sie mit eigenen Worten, was internationale Arbeitsteilung bedeutet und weshalb ein Betrieb in der Schweiz bei einem Verbrauchsmaterial wie diesem auf Einfuhren angewiesen sein kann (Kap. 11.2 S. 272-273).<!--/hko-->
+Die Lernenden bereiten sich 15 Minuten mit Notizen vor; das Lehrmittel ist erlaubt, das Internet nicht. Das Gespräch dauert 15 bis 20 Minuten.
 
-> [!erwartungshorizont] Frage 1 (Erklären, K2) — internationale Arbeitsteilung
-> **Vollständig:** Arbeitsteilung wird als Spezialisierung über Ländergrenzen erklärt, nicht nur als «Handel»; die Abhängigkeit wird an den Voraussetzungen festgemacht (Rohstoff, Anlagen oder Know-how fehlen hier) und mit dem Aussenhandelsanteil der Schweiz verbunden.
-> **Lückenhaft:** «Wir importieren halt alles» — ohne Mechanismus, ohne Beleg, ohne Unterscheidung zwischen «können wir nicht herstellen» und «lohnt sich nicht».
+> [!erwartungshorizont] Frage 1 (Erklären, K2) — die Kette bis zu den Fahrgästen
+> 2 Punkte: Einfuhrregel → Lieferant verlangt mehr → Verkehrsbetrieb erwägt weniger Fahrten → weniger Fahrten für mich; Rollen richtig zugeordnet.
+> 3 Punkte zusätzlich: Eine zweite betroffene Gruppe (etwa Beschäftigte im Nachtdienst oder Gäste von Ausgehlokalen) und eine Bedingung sind genannt.
+> Nicht 3 Punkte: «Die Regel macht den Bus teurer» ohne handelnde Beteiligte.
 
-**Frage 2 (Anwenden, K3):** Ordnen Sie den Entscheid der richtigen Ebene zu: Wer hat diese Vorschrift erlassen, und was bedeutet es für einen Betrieb wie diesen, dass Beschlüsse eines Staatenverbunds für dessen Mitglieder verbindlich sind (Kap. 11.1 S. 262–263)?
+> [!erwartungshorizont] Frage 2 (Anwenden, K3) — geltende Regel und Ankündigung
+> 2 Punkte: Die Einfuhrregel gilt bereits; die Übergangsfrist ist nur diskutiert. Für die Beschaffung gilt also heute die Regel.
+> 3 Punkte zusätzlich: Die Folge für die Planung ist klar: Wer auf die Frist setzt, plant mit einer Unsicherheit.
+> Nicht 3 Punkte: Die Übergangsfrist wird als gültig behandelt.
 
-> [!erwartungshorizont] Frage 2 (Anwenden, K3) — Ebene und Verbindlichkeit
-> **Stufe 3 zeigt:** Die Ebene wird korrekt benannt (Organ eines Staatenverbunds, nicht «die EU» als diffuse Grösse), Supranationalität wird angewendet, und es wird gesagt, dass die Schweiz als Nichtmitglied nicht direkt gebunden ist — der Betrieb aber über den Marktzugang trotzdem betroffen ist.
-> **Stufe 4 zeigt zusätzlich:** Die Unterscheidung zwischen rechtlicher Bindung und faktischem Zwang wird ausdrücklich gemacht und an der Situation belegt.
-> **Nicht Stufe 4:** «Die Schweiz muss das übernehmen, weil die EU das so beschlossen hat» — klingt sicher, verwechselt aber Mitgliedschaft mit Marktzugang und löst die Spannung damit auf.
+> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — weniger Fahrten oder Aufschub
+> 2 Punkte: Beide Wege sind mit Vorteil und Grenze verglichen.
+> 3 Punkte zusätzlich: Die Wahl ist an die Bedingung gebunden, dass die Fahrten verlässlich und die Kosten tragbar bleiben, etwa ein Mindestangebot während des Aufschubs.
+> Nicht 3 Punkte: eine Antwort, die nur einen Weg für richtig erklärt.
 
-**Frage 3 (Beurteilen, K3):** Zwei Wege sind vertretbar: Die Schweiz übernimmt die Vorschrift für alle Betriebe, oder sie verzichtet darauf und nur die ausführenden Betriebe erfüllen sie. Bewerten Sie beide Wege gleichwertig, begründen Sie, für welchen Sie sich entscheiden, und benennen Sie, wer in Ihrer Lösung die Mehrkosten trägt.
+> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — Empfehlung an die zuständige Stelle
+> 2 Punkte: Eine Empfehlung in Ich-Form nennt den eigenen Vorrang und richtet sich an den Verkehrsbetrieb.
+> 3 Punkte zusätzlich: Ein Einwand (etwa Schutz der Anbieter mit Nachweis oder Mehrkosten) ist mit Folge aufgenommen, und eine Bedingung begrenzt die Empfehlung.
+> Nicht 3 Punkte: «Die Regel muss weg» ohne Einwand und ohne Adressat.
 
-> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — zwei Wege, zwei Rechnungen
-> **Stufe 3 zeigt:** Beide Wege werden mit je einem tragfähigen Argument dargestellt, bevor entschieden wird; die Entscheidung ist begründet; die Kostenträger werden konkret benannt (kleine Betriebe, ausführende Betriebe, Kundschaft).
-> **Stufe 4 zeigt zusätzlich:** Der Preis der eigenen Wahl wird selbst genannt — wer die Regel für alle will, sagt, dass die Kleinen zahlen; wer sie nur für die Ausfuhr will, sagt, dass zwei Standards im Betrieb entstehen.
-> **Nicht Stufe 4:** «Am besten übernimmt der Bund das für alle, dann ist es einheitlich» — eine saubere Lösung, die den Zielkonflikt wegräumt, statt ihn zu tragen.
+**Mini Case schriftlich — Aufgaben** (schriftlich, 45–60 Minuten, Prüfbogen mit dem Fall, kein Internet)
 
-**Frage 4 (Transfer, K4):** <!--hko:kn.kn_typen[0].fragestruktur[3].frage-->Vergleichen Sie diesen Fall mit einer Herausforderung aus dem Unterricht: Was ist an der Kette vom Entscheid bis in den Betrieb gleich wie dort, und was ist hier neu?<!--/hko-->
+1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie in einer Kette, wie die Einfuhrregel über Lieferant und Verkehrsbetrieb bis zu den Fahrgästen wirkt.<!--/hko-->» (Erklären, K2)
+2. «<!--hko:kn.kn_typen[1].aufgaben[1].aufgabe-->Unterscheiden Sie die geltende Regel und die angekündigte Übergangsfrist. Was folgt daraus für die nächsten Monate?<!--/hko-->» (Unterscheiden, K3)
+3. «<!--hko:kn.kn_typen[1].aufgaben[2].aufgabe-->Begründen Sie eine Lösung für den Verkehrsbetrieb. Nennen Sie einen Einwand und dessen mögliche Folge.<!--/hko-->» (Entscheiden, K3)
+4. «<!--hko:kn.kn_typen[1].aufgaben[3].aufgabe-->Formulieren Sie eine konkrete Forderung an den Verkehrsbetrieb, mit Grund und Bedingung.<!--/hko-->» (Forderung, K4)
 
-> [!erwartungshorizont] Frage 4 (Transfer, K4) — Vergleich mit dem Unterricht
-> **Stufe 3 zeigt:** Die Struktur wird als gleich erkannt (Entscheid, Preis- und Verfügbarkeitsreaktion, Ankunft im eigenen Arbeitstag) und mindestens ein Unterschied wird benannt.
-> **Stufe 4 zeigt zusätzlich:** Der Unterschied wird als **struktureller** benannt, nicht als inhaltlicher — im Unterrichtsfall kam der Entscheid über einen Zoll, hier über eine Vorschrift, die der Betrieb selbst erfüllen muss; dort traf es die Auftragslage, hier den Einkauf und das Sortiment.
-> **Nicht Stufe 4:** «Ist eigentlich genau gleich, einfach mit Schokolade statt Metall» — Oberflächenmerkmale statt Mechanismus.
+> [!erwartungshorizont] Mini Case — tragfähige Lösungen
+> Kette wie Frage 1 im Fachgespräch. Unterscheidung wie Frage 2. Tragfähig sind ein Aufschub der Beschaffung mit beibehaltenem Mindestangebot oder eine Zwischenlösung mit weniger, aber fest zugesagten Fahrten, sofern Grund, Einwand, Bedingung und Adressat stimmen. Die Forderung richtet sich an den Verkehrsbetrieb, nicht an «die Politik».
 
-**Frage 5 (Werthaltung, K4):** Der Lieferant sagt, die Schweiz habe diese Vorschrift nie beschlossen. Begründen Sie, weshalb das nicht nur eine Preisfrage ist — und was Ihre Antwort über Ihre eigene Haltung zu Verlässlichkeit und Handlungsspielraum aussagt.
+**Werkschau + Transfer-Reflexion**
 
-> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — Verlässlichkeit oder Spielraum
-> **Stufe 3 zeigt:** Es wird erkannt, dass hinter der Preisfrage eine Frage der Entscheidungsmacht steht; eine eigene Haltung wird in Ich-Form formuliert und begründet.
-> **Stufe 4 zeigt zusätzlich:** Die Haltung wird an der eigenen Antwort überprüft («ich merke, dass mir Verlässlichkeit wichtiger ist, weil ich zuerst an die Kundschaft gedacht habe») und der Zielkonflikt bleibt offen — beide Seiten behalten ihr Gewicht.
-> **Nicht Stufe 4:** «Ein Vertrag ist ein Vertrag, da gibt es nichts zu diskutieren» — eine Position ohne Gegenseite ist in dieser Rubrik keine Stufe 4, auch wenn sie souverän klingt.
+<!--hko:kn.kn_typen[2].ablauf|liste-->
+- Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (Stichwortzettel der Wirkungserklärung, Stichwortkarte des Empfehlungsstatements).
+- Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?
+- Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten.
+<!--/hko-->
 
-### Fragenpool Mini Case schriftlich
+Die drei Reflexionsfragen:
 
-**Aufgabe 1 (Erklären, K2):** <!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Halten Sie die Kette vom Entscheid bis zum höheren Preis unseres Materials in vier bis sechs Schritten fest. Belegen Sie mindestens zwei Schritte mit Kapitel und Seite (Kap. 11.2 S. 272-273 und S. 275).<!--/hko-->
+1. «<!--hko:kn.kn_typen[2].reflexionsfragen[0]-->Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.<!--/hko-->»
+2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
+3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — wann bleibt die erwartete Wirkung aus? Beziehen Sie beide Hefte ein.<!--/hko-->»
 
-> [!erwartungshorizont] Aufgabe 1 (Erklären, K2) — die Kette schriftlich
-> **Vollständig:** Vier bis sechs Schritte ohne Sprung, jeder Schritt ein Satz; mindestens zwei Belege mit Kapitel und Seite; der letzte Schritt endet beim Preis der Schachtel und nicht bei «der Wirtschaft».
-> **Lückenhaft:** Zwei bis drei Schritte mit einem Sprung dazwischen (Vorschrift → teurer), keine Belege, oder eine Kette, die im Allgemeinen endet statt im Betrieb.
+**Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 
-**Aufgabe 2 (Unterscheiden, K3):** Zwei Aussagen der Situation stützen sich auf dieselbe Tatsache: «Wir haben keine Wahl» und «Die Schweiz hat das gar nie beschlossen». Erklären Sie, weshalb beide zutreffen können, und benennen Sie, was in diesem Fall vertraglich gebunden und was politisch entschieden ist (Kap. 1.3 S. 21–22, Kap. 11.1 S. 267–269).
-
-> [!erwartungshorizont] Aufgabe 2 (Unterscheiden, K3) — beide Sätze können stimmen
-> **Stufe 3 zeigt:** Der Widerspruch wird aufgelöst, ohne eine Seite für falsch zu erklären: rechtlich nicht gebunden, faktisch über den Marktzugang gezwungen. Mindestens ein Merkmal von Recht wird genannt (erzwingbar, schriftlich fixiert, verbindlich, allgemeingültig).
-> **Stufe 4 zeigt zusätzlich:** Es wird gezeigt, dass sich die Zuordnung ändern kann — würde der Bund die Regel übernehmen, wäre sie auch rechtlich gebunden; die Grenze wandert also mit dem politischen Entscheid.
-> **Nicht Stufe 4:** «Der Lieferant hat recht, die Chefin übertreibt» — eine Seite gewinnt, der Zielkonflikt ist weg.
-
-**Aufgabe 3 (Entscheiden, K3):** Der Branchenverband fordert, der Bund solle dieselbe Regel für alle übernehmen. Entscheiden Sie begründet, ob Sie diese Forderung unterstützen, und nennen Sie das stärkste Argument, das gegen Ihren Entscheid spricht (Kap. 6.6 S. 177–179).
-
-> [!erwartungshorizont] Aufgabe 3 (Entscheiden, K3) — die Verbandsforderung
-> **Stufe 3 zeigt:** Ein klarer Entscheid mit Begründung; das Gegenargument wird genannt und nicht als Strohmann; die Rolle des Verbands wird als Interessenvertretung erkannt, nicht als neutrale Instanz.
-> **Stufe 4 zeigt zusätzlich:** Es wird benannt, wessen Interesse der Verband hier vertritt (die grossen Betriebe, für die einheitliche Regeln billiger sind als zwei Standards) und wer im eigenen Entscheid verliert.
-> **Nicht Stufe 4:** «Der Verband vertritt die Branche, also ist das gut für alle» — Interessenvertretung wird mit Gemeinwohl verwechselt und die Spannung verschwindet.
-
-**Aufgabe 4 (Forderung, K4):** Formulieren Sie in Ich-Form eine Forderung an eine der beteiligten Seiten — Lieferant, Betrieb, Branchenverband oder Bund —, damit die Mehrkosten nicht allein bei den kleinen Betrieben hängen bleiben. Begründen Sie, weshalb Sie diese Seite adressieren und nicht eine andere.
-
-> [!erwartungshorizont] Aufgabe 4 (Forderung, K4) — an wen und warum
-> **Stufe 3 zeigt:** Die Forderung steht in Ich-Form, richtet sich an genau eine Seite und ist umsetzbar; die Wahl der Adressatin ist begründet.
-> **Stufe 4 zeigt zusätzlich:** Die Begründung nennt das Mittel, über das diese Seite überhaupt wirken kann (Vernehmlassung, Lobbyarbeit, Verhandlung, Preisgestaltung) — die Adressatenwahl folgt der Handlungsmacht, nicht der Sympathie.
-> **Nicht Stufe 4:** «Der Bund soll das einfach zahlen» — eine Forderung ohne Weg und ohne Kostenträger; sie beendet den Zielkonflikt per Zuweisung.
-
-### Werkschau + Transfer-Reflexion
-
-Die Lernenden wählen eines ihrer drei Handlungsprodukte (Wirkungskette mit gesprochener Erklärung, Akteurskarte mit Statement oder sortierte Übersicht mit gesprochener Begründung), begründen die Wahl in 2–3 Sätzen und beantworten drei Fragen schriftlich (200–250 Wörter):
-
-1. <!--hko:kn.kn_typen[2].reflexionsfragen[0]-->Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.<!--/hko-->
-2. <!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Erklären Sie, wie dieses Prinzip in der Hybrid-Herausforderung des KN sichtbar wird. Was ist gleich, was ist anders?<!--/hko-->
-3. Wann versagt das Prinzip — und was haben Sie durch die drei Herausforderungen insgesamt darüber gelernt?
-
-> [!erwartungshorizont] Reflexion 1–3 (K3/K4) — Werkschau
-> **Stufe 3 zeigt:** Das Prinzip ist in einem Satz formuliert und nicht als Fallnacherzählung; die Wiedererkennung in der Hybrid-Herausforderung wird an einem konkreten Szenenelement festgemacht; bei Frage 3 wird mindestens eine Grenze des Prinzips genannt.
-> **Stufe 4 zeigt zusätzlich:** Der Unterschied zwischen eigenem Werk und Hybrid-Fall wird als struktureller benannt, und die Grenze des Prinzips wird an einem Beispiel gezeigt, in dem die Kette nicht mehr trägt (etwa wenn der Entscheid gar nicht ankommt, weil der Betrieb ausweichen kann).
-> **Nicht Stufe 4:** «Das Prinzip funktioniert immer» — Frage 3 ist genau dann nicht beantwortet, wenn sie mit einem Lob auf das eigene Werk beantwortet wird.
-
-### Bi-dimensionale Bewertung — so benotest du
-
-| Kriterium | Dimension |
-|---|---|
-| Fachkorrektheit | SuK |
-| Argumentation | SuK |
-| Wirtschaftliches Prinzip | Ges |
-| Position / Werthaltung | Ges |
-
-Vier Stufen pro Kriterium, **Skala 1–4, 1 = tiefste**. Das ist die rubrikinterne Kriteriumsskala, nicht die nRLP-Gütestufe 0–3.
-
-| Kriterium | 1 | 2 | 3 | 4 |
+| Kriterium | 0 Punkte | 1 Punkt | 2 Punkte | 3 Punkte |
 |---|---|---|---|---|
-| **Fachkorrektheit** (SuK) | Begriffe fehlen oder falsch | teilweise korrekt, Quellen ungenau | korrekt und situationsangemessen, mit Kap. und Seite | Handelsverflechtung und Bindungsgrad eigenständig verknüpft |
-| **Argumentation** (SuK) | Behauptungen ohne Begründung | Begründung unbelegt oder sprunghaft | Behauptung, Begründung, Beleg aufgebaut; Gegenposition erwähnt | stärkstes Gegenargument selbst formuliert und sachlich entkräftet |
-| **Wirtschaftliches Prinzip** (Ges) | Entscheid als blosse Meinung behandelt | einzelne Schritte genannt, nicht verbunden | Kette lückenlos, Bindung eingeordnet, Kostenträger benannt | Bindung und Spielraum auf einen neuen Zusammenhang übertragen |
-| **Position / Werthaltung** (Ges) | keine erkennbare Position | Position an der Oberfläche | Position in Ich-Form begründet, Werthaltung benannt | Zielkonflikt offen gehalten, Preis der Entscheidung mitgenannt |
+| **<!--hko:kn.rubrik_shared.kriterien[0].name-->Fachkorrektheit<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[0].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[0].stufen[0]-->Rollen und Begriffe fehlen oder sind falsch.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[1]-->Rollen und Begriffe sind teilweise richtig.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[2]-->Rollen und Begriffe sind richtig und mit einer Fundstelle belegt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[3]-->Rollen und Begriffe sind sicher unterschieden und mit einer Fundstelle belegt.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[1].name-->Argumentation<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[1].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[1].stufen[0]-->Ein Grund für die Empfehlung fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[1]-->Ein Grund ist angedeutet.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[2]-->Die Empfehlung hat einen nachvollziehbaren Grund.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[3]-->Der Grund trägt; ein Einwand ist mit seiner möglichen Folge aufgenommen.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[2].name-->Wirtschaftliches Prinzip<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[2].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[2].stufen[0]-->Ein Zusammenhang zwischen Entscheid und Folge fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[1]-->Einzelne Wirkungen sind genannt, aber nicht verbunden.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[2]-->Entscheid, Reaktion und Folge sind zu einer Kette verbunden.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[3]-->Die Kette ist mit einer Bedingung auf einen anderen Fall übertragen.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[3].name-->Position / Werthaltung<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[3].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[3].stufen[0]-->Eine eigene Position fehlt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[1]-->Eine Position ist angedeutet.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[2]-->Die Position ist klar und nennt in Ich-Form einen eigenen Vorrang.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[3]-->Die Position ist begründet und nimmt das andere Interesse ernst.<!--/hko--> |
 
-**Niveaubänder:** **unter 60 %** = Stufen 1–2 dominant · **80 %** = mehrheitlich Stufe 3 · **100 %** = Stufe 4 in mindestens 3 Kriterien.
+Niveaubänder: unter 60 %, wenn mindestens zwei Kriterien auf 0 oder 1 Punkt stehen · 80 %, wenn mindestens drei Kriterien 2 Punkte erreichen · 100 %, wenn mindestens drei von vier Kriterien 3 Punkte erreichen.
 
 ```
-AGGREGATION
-
-SuK-Note  = Fachkorrektheit + Argumentation
-Ges-Note  = Wirtschaftliches Prinzip + Position/Werthaltung
-
-Zwei Noten. Nie zu einer Zahl verrechnen.
-Beide Dimensionen zählen gleich viel.
+Endnote SuK = Mittel(Fachkorrektheit, Argumentation)
+Endnote Ges = Mittel(Wirtschaftliches Prinzip, Position / Werthaltung)
+→ zwei Noten: SuK und Ges bleiben getrennt und werden nicht verrechnet.
 ```
 
-> [!coaching] Bi-dim sauber halten
-> Bewerten Sie in zwei Durchgängen: zuerst nur SuK über alle Arbeiten, dann nur Ges. Wer Kriterium für Kriterium pro Person durchgeht, lässt einen starken Auftritt auf die Sachnote abfärben — mündliche Prüfformen sind dafür besonders anfällig.
+> [!warnung] Zwei Noten, nicht eine
+> Sprachliche Leistung und gesellschaftliches Urteil sind verschiedene Kompetenzen. Wer die Kette sauber erklärt, aber ohne Einwand empfiehlt, soll das in zwei Noten sehen.
 
 > [!mehrdeutigkeit] Der häufigste Bewertungsfehler
-> «Die klarste Antwort bekommt die höchste Note» ist in dieser Rubrik falsch. Wer sagt, die Schweiz sei ohnehin gebunden und damit sei alles klar, hat den Zielkonflikt aufgelöst — das ist Stufe 3 in der Argumentation und höchstens Stufe 2 bei Position/Werthaltung. Stufe 4 zeigt, wer die Spannung aushält und den Preis der eigenen Wahl benennt.
+> Die klarste Lösung ist nicht automatisch die beste. «Die Regel muss weg, dann fährt der Bus wieder» klingt entschieden, übergeht aber den Schutz der Anbieter mit Nachweis und erreicht darum bei Position / Werthaltung keine 3 Punkte. Volle Punkte gibt es, wenn beide Seiten des Spannungsfelds sichtbar abgewogen sind.
