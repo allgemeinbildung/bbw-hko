@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Im Sommer bin ich 18 geworden. Die Offerte meiner Krankenkasse für das neue Jahr liegt vor mir: Die Kinderprämie fällt weg, ich zahle neu selbst. Ich muss ankreuzen, welche Franchise ich will – den Betrag, den ich im Jahr zuerst selbst zahle, bevor die Kasse etwas übernimmt. Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262. Aber ich verdiene CHF 1'050, trainiere im Verein und habe CHF 900 gespart. Meine Mutter rät: «Rechne drei Fälle: ohne Arzt, mit CHF 1'500 Behandlungskosten, mit CHF 5'000.» In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit. In zehn Tagen muss die Offerte zurück. Ich will klären, welche Franchise zu mir passt.",
+  "situation_text": "Im Sommer bin ich 18 geworden. Die Offerte meiner Krankenkasse für das neue Jahr liegt vor mir: Die Kinderprämie fällt weg, ich zahle neu selbst. Ich muss ankreuzen, welche Franchise ich will – den Betrag, den ich im Jahr zuerst selbst zahle, bevor die Kasse etwas übernimmt. Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262. Aber ich verdiene CHF 1'050, trainiere im Verein und habe CHF 900 gespart. Meine Mutter rät: «Rechne drei Fälle: ohne Arzt, mit CHF 1'500 Behandlungskosten, mit CHF 5'000.» In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit. In zehn Tagen muss die Offerte zurück. Offerte, Zahlen und Personen sind erfunden. Ich will klären, welche Franchise zu mir passt.",
   "zahlen_tabelle": [
     {
       "label": "Prämie im Monat mit Franchise CHF 300",
@@ -103,7 +103,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie erstellen eine Vergleichstabelle zu zwei Franchisen und entscheiden sich für eine. LF1 liefert die Begriffe, LF2 die Zahlen für beide Spalten, LF3 zwei Belege zu Ihrer Lage, LF4 Ihren begründeten Entscheid.",
+  "leitfragen_intro": "Sie erstellen eine Vergleichstabelle zu zwei Franchisen und entscheiden sich für eine. LF1 liefert die Begriffe, LF2 die Zahlen für beide Spalten, LF3 zwei Belege zur Lage auf S. 1, LF4 Ihren begründeten Entscheid.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -255,7 +255,7 @@
   "handlungsprodukt": {
     "format": "Vergleichstabelle zu zwei Franchisen mit begründetem Entscheid",
     "titel": "Zwei Franchisen im Vergleich – mein Entscheid",
-    "format_detail": "Eine Tabelle auf S. 9 (S. 9 ist Ihr Blatt, ohne Linien): zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Unter der Tabelle stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben für sich selbst und für die Person, die zu Hause mitentscheidet.",
+    "format_detail": "Eine Tabelle auf S. 9 (S. 9 ist Ihr Blatt, ohne Linien): zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Unter der Tabelle stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben in Ich-Form als die Person von S. 1, verständlich auch für die Person, die zu Hause mitentscheidet.",
     "beschreibung": "Ich rechne zwei Franchisen in drei Fällen durch und entscheide, welche ich ankreuze, ob ich die Unfalldeckung brauche und woher das Geld kommt, wenn ich krank werde.",
     "schritte": [
       {
@@ -270,7 +270,7 @@
       },
       {
         "label": "03 Meine Lage belegen",
-        "hint": "Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle unter die Tabelle. Sie stützen Ihre Lage.",
+        "hint": "Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle unter die Tabelle. Sie stützen den Entscheid.",
         "fundstelle": "S. 6"
       },
       {
@@ -444,7 +444,7 @@
     },
     {
       "ref": "hko-verzichten-abwaegen",
-      "fuer": "für Schritt 04 – Ihre Posten: tiefe Franchise, Unfalldeckung. Muss, soll oder kann weg?",
+      "fuer": "für Schritt 04 – die Posten tiefe Franchise und Unfalldeckung: Muss, soll oder kann weg?",
       "beispiel": [
         "Klassenreise, Kasse 600.— für 3 Wünsche:",
         "Unterkunft 400.— → A, muss sein",
@@ -646,8 +646,8 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 4.2 | S. 130-131",
-          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Seite (S. 130–131) und Fachbegriff: einen zu Krankheit, einen zu Unfall.",
-          "liefert": "Zwei Belege zur eigenen Lage",
+          "text": "Schreiben Sie zwei Belege für die Lage auf S. 1, je mit Seite (S. 130–131) und Fachbegriff: einen zu Krankheit, einen zu Unfall.",
+          "liefert": "Zwei Belege zur Lage im Fall",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
@@ -686,7 +686,7 @@
           "anlass": "«In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit.»",
           "fragen": [
             "Wer zahlt laut Lehrmittel bei Krankheit, wer bei Unfall? Was deckt die Grundversicherung bei Krankheit nicht?",
-            "Ihre Berufsbildnerin sagt, der Betrieb versichere Sie auch in der Freizeit. Ab wann gilt das, und was gilt nach dem Austritt aus dem Betrieb?"
+            "Laut der Berufsbildnerin auf S. 1 ist die Person über den Betrieb auch in der Freizeit versichert. Ab wann gilt das, und was gilt nach dem Austritt aus dem Betrieb?"
           ],
           "fragen_hilfen": [
             {
@@ -768,14 +768,14 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 4.2 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Berechnen Sie wie in Kap. 4.2 (S. 129) das «maximale Risiko» der hohen Franchise. Was sagt diese Zahl über Ihre Lage – und was nicht? Entscheiden Sie: Franchise CHF 300 oder CHF 2'500?",
+          "text": "Berechnen Sie wie in Kap. 4.2 (S. 129) das «maximale Risiko» der hohen Franchise. Was sagt diese Zahl über die Lage auf S. 1 – und was nicht? Entscheiden Sie: Franchise CHF 300 oder CHF 2'500?",
           "liefert": "Begründeter Entscheid für eine Franchise",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Wie S. 129, mit Ihren Zahlen: CHF 2'200 mehr Kostenbeteiligung − CHF 1'080 Prämie gespart."
+              "Wie S. 129, mit den Zahlen von S. 1: 2'200 mehr Kostenbeteiligung − 1'080 Prämie gespart."
             ],
             "satzanfaenge": [
               "«Nach der Rechnung von S. 129 ist mein Risiko …»",
@@ -872,8 +872,8 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Fundstelle und Fachbegriff: einen aus der Grafik, einen aus dem Text.",
-          "liefert": "Zwei Belege zur eigenen Lage",
+          "text": "Schreiben Sie zwei Belege für die Lage auf S. 1, je mit Fundstelle und Fachbegriff: einen aus der Grafik, einen aus dem Text.",
+          "liefert": "Zwei Belege zur Lage im Fall",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
@@ -922,7 +922,7 @@
           "anlass": "«Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262.»",
           "fragen": [
             "Wie verteilen sich die Erwachsenen laut Grafik auf die Franchisen? Für wen lohnt sich laut Text die höchste, für wen die tiefste Stufe? Nennen Sie drei Funde.",
-            "Ab welchen Behandlungskosten ist bei Ihnen die tiefe Franchise günstiger (LF2)? Wie weicht das von der Quelle ab, und was sagt die Quelle nicht über Sie?"
+            "Ab welchen Behandlungskosten ist im Fall die tiefe Franchise günstiger (LF2)? Wie weicht das von der Quelle ab, und was sagt die Quelle nicht über die Person im Fall?"
           ],
           "fragen_hilfen": [
             {
@@ -986,7 +986,7 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "S. 130, «Sparmöglichkeiten»: Welchen Weg lässt Ihnen die Offerte offen?",
+              "S. 130, «Sparmöglichkeiten»: Welchen Weg lässt die Offerte auf S. 1 offen?",
               "Unfalldeckung: S. 131 – ab wann zahlt der Betrieb, und wie lange nach dem Austritt?"
             ],
             "satzanfaenge": [
@@ -1026,7 +1026,7 @@
                 "text": "Wählen viele die hohe Franchise, ist sie auch für mich richtig.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Die Quelle zeigt, wie andere wählen, nicht was zu Ihrer Lage passt; Ihre Rechnung (LF2) und Ihr Erspartes entscheiden."
+                  "warum": "Die Quelle zeigt, wie andere wählen, nicht was zur Lage auf S. 1 passt; die Rechnung (LF2) und das Ersparte entscheiden."
                 }
               }
             ]
