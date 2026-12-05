@@ -1,9 +1,11 @@
 ---
-titel: "Begleit-Dokument — Der Preis sagt nicht die Wahrheit (3.2.1)"
-kompetenz: "3.2.1 — Ich kann aufdecken, welche Kosten im Preis eines Produkts fehlen, und begründet entscheiden, wer sie tragen soll."
+titel: "Begleit-Dokument — Der Preis sagt nicht die Wahrheit (3.2)"
+untertitel: "Zwei Hefte in je zwei Spuren, ein gemeinsamer Auftrag, ein Kompetenznachweis"
+kompetenz: "3.2 — Ich kann Konsumgewohnheiten reflektieren, Möglichkeiten nachhaltigen Konsums beschreiben und einen Preis anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und begründen, wer die Kosten tragen soll, die nicht im Preis stehen."
 autor: "Kernteam 1 — BBW Winterthur"
-stand: "2026-08-11"
-lehrgang: "EFZ 3J / EFZ 4J"
+stand: "2026-12-05"
+version: "2.1.0"
+lehrgang: "EFZ 3J"
 thema: "T3 — Bewusst konsumieren und handeln"
 lebensbezug: "3.2"
 quellen_json:
@@ -11,831 +13,837 @@ quellen_json:
   - "prinzip.json"
   - "herausforderung_A.json"
   - "herausforderung_B.json"
-  - "herausforderung_C.json"
   - "kn.json"
+  - "../../quellen/q-321.3*.json (8 Karten)"
 ---
 
-> Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden.
-> Die Unterlagen für die Lernenden (Herausforderungsblätter A/B/C, KN-Blatt) liegen
-> separat als gerenderte A4-Broschüren vor. Hier steht, **wie** du die Einheit
-> führst: Phasenablauf, fertige Scaffolds zum Abgeben, Coaching-Bewegungen,
-> bi-dimensionale Bewertung.
+> Dieses Dokument richtet sich an dich als **Lehrperson**, nicht an die Lernenden.
+> Die Lernenden erhalten Heft A und Heft B (je zwölf Seiten, Seitenplan Fassung 4, beide in der Spur ohne oder mit Medien),
+> den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
+> Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»** nur für dich: eine mögliche Lösung zu jedem Feld, auch zu LF3 a) bis c), zur Denkhilfe bzw. zu den Vertiefungen, zum Produkt und zum Rückblick.
+> Hier steht, **wie** du die Einheit führst: Zeitplan als Vorschlag, Wahl der Spur, Hinweise zu jeder Heftseite, Stolpersteine,
+> Quellen-Stand mit Austauschregel, Durchführung von Auftrag und KN und die Bewertung.
 
-# Begleit-Dokument — Der Preis sagt nicht die Wahrheit (3.2.1)
+## 0. Die Einheit in einem Blick
 
-> **Gilt für EFZ 3-jährig und EFZ 4-jährig.** Die Kompetenzen 3.2.1 und 3.2.2 stehen in beiden Lehrplänen unter derselben Nummer mit demselben Wortlaut. Im 3-jährigen Lehrgang liegt Thema 3 im 1. Lehrjahr, im 4-jährigen im 2. Lehrjahr — die Einheit ist inhaltlich identisch, die Persona ist überall dieselbe neutrale («Lernende/r EFZ, 1. Lehrjahr, eigener Lehrbetrieb, eigener Wohnort»).
+**Das Kompetenzversprechen**
 
-## 0. So funktioniert diese Einheit
+> «<!--hko:kn.kern_kompetenzversprechen-->Ich kann Konsumgewohnheiten reflektieren, Möglichkeiten nachhaltigen Konsums beschreiben und einen Preis anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und begründen, wer die Kosten tragen soll, die nicht im Preis stehen.<!--/hko-->»
 
-1. **Von hinten gedacht (Backward Design).** Zuerst stand der Kompetenznachweis: eine neue Herausforderung, in der jemand einen Preis beurteilen und eine Kostenzurechnung begründen muss. Erst danach wurden die drei Herausforderungen als Lernaufgaben gebaut, die genau dorthin führen.
+**Das Prinzip, das durch alles trägt**
 
-2. **Eine Kompetenz, drei Herausforderungen.** **A — Preisweg aufdecken** (woraus entsteht ein Preis, was fehlt darin), **B — Kosten zurechnen** (wer soll die Folgekosten tragen), **C — Eigenen Entscheid verantworten** (was heisst das für meinen eigenen Kauf). Die Reihenfolge zeigt den inhaltlichen Aufbau, nicht eine zwingende Unterrichtssequenz.
+> «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Was an der Kasse steht, deckt nicht alle Kosten eines Produkts; den Rest tragen andere Menschen oder die Umwelt — bis Käuferinnen, Betriebe oder Regeln das ändern.<!--/hko-->»
 
-3. **Drei Phasen-Schichten.**
+Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Tiefer Preis oder wahre Kosten<!--/hko-->». Heft A kommt vom eigenen Gerät her (was ein neues Handy kostet, das nicht auf dem Preisschild steht, und welche Möglichkeit Rohstoffe und Abfall spart), Heft B vom Einkauf im Lehrbetrieb her (ob ein höherer Preis gerechtfertigt ist und wer bei der billigsten Tafel draufzahlt). Der gemeinsame Auftrag führt beides in den Familienhaushalt, der KN in einen weiteren Lebensbereich — das Prinzip wird übertragen, nicht wiederholt.
 
-| Modell | Reichweite | Wofür |
+**Die Bausteine**
+
+| Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
+|---|---|---|---|---|
+| Heft A «<!--hko:hf_A.titel-->Das zweite Preisschild: Was kostet mein Handy wirklich?<!--/hko-->» | 1 | 3 (2–4) | 12 Seiten | Nachhaltigkeit und ihre drei Aspekte klären, den Preis pro Nutzungsjahr rechnen, eine Kostenzeile mit Fundstelle belegen, eine Möglichkeit wählen, ein zweites Preisschild gestalten und den Sprechtext zu zweit vortragen |
+| Heft B «<!--hko:hf_B.titel-->Warum die Schokolade teurer wird<!--/hko-->» | 2 | 3 (2–4) | 12 Seiten | Preisbildung erklären, drei Angebote gegen das Budget rechnen, den Preisgrund des Lieferanten prüfen, zu zweit eine Empfehlung schreiben und einem anderen Tandem zurückmelden |
+| Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Reparieren oder neu kaufen?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall, Auswertung eines Offertenblatts und Nachricht an die Eltern, Rückmeldung |
+| Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
+
+Alle Lernenden bearbeiten beide Hefte nacheinander, in der Reihenfolge A vor B: Heft B setzt den Begriff der externen Kosten und das Verursacherprinzip aus Heft A voraus und stellt dann die Frage, wer die Kosten tragen soll. Der gemeinsame Auftrag führt beide Hefte vor dem KN zusammen.
+
+**Die Kompetenzen (nRLP EFZ 3J, Lebensbezug 3.2)**
+
+| Heft | Nr. | Kompetenz |
 |---|---|---|
-| BBW 4 Phasen | Ganze Einheit | Einstieg – Erarbeitung – Austausch – Nachweis |
-| IPERKA | Eine Lernaufgabe | Handlungsprodukt strukturiert erarbeiten |
-| AViVA-Bogen | Eine Herausforderung (~3 Lektionen) | Ankommen – Vorwissen – Informieren – Verarbeiten – Auswerten |
+| A | 3.2.1 | <!--hko:hf_A.nrlp.kompetenz_text-->Ich kann die Konsumgewohnheiten in unserer Gesellschaft reflektieren und Möglichkeiten der nachhaltigen Konsumation beschreiben.<!--/hko--> |
+| B | 3.2.2 | <!--hko:hf_B.nrlp.kompetenz_text-->Ich kann den Preis und die Wirtschaftlichkeit eines Produkts oder einer Dienstleistung anhand von Herstellung, Transport sowie Angebot und Nachfrage beurteilen.<!--/hko--> |
 
-4. **Bewertet wird das Produkt, bi-dimensional.** SuK und Ges ergeben zwei getrennte Noten und werden nie zu einer Zahl verrechnet. Die Bewertungsraster in den Herausforderungsblättern sind formative Selbstkontrolle, keine Benotung.
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat.<!--/hko-->» Der nRLP-Datensatz sieht für diesen Lebensbezug 18 Lektionen vor; die Einheit braucht davon zwölf, mit vier Lektionen je Heft vierzehn (Kap. 1). Sie ist auch für EFZ 4J freigegeben; dort liegt das Thema im zweiten Lehrjahr, die Hefte nennen kein Lehrjahr.
 
-5. **Mehrdeutigkeit ist gewollt.** Der zentrale Zielkonflikt lautet: **Ein tiefer Preis heute steht gegen Folgekosten, die jemand anderes trägt.** Es gibt keine Rechnung, die das auflöst. Bewertet wird, ob die Lernenden die Lücke offenlegen und ihren Entscheid begründen — nicht, welchen Entscheid sie treffen.
+**Sprachmodi, Schlüsselkompetenzen und Produkte — was wo geübt wird**
 
-> [!hinweis] Lektionentotal
-> Abhängig von der Durchführungs-Variante (Kapitel 2): **3 Lektionen** (Austausch & Transfer) bis **7 Lektionen** (alle drei Herausforderungen einzeln), jeweils zu 45 Minuten, plus den KN. Jede Herausforderung = 2 Erarbeitungs-Lektionen; die Set-Phase (Austausch + Reflexion + Transfer) ist eine gemeinsame Schluss-Lektion.
+| Baustein | Sprachmodi | Schlüsselkompetenzen | Produkt |
+|---|---|---|---|
+| Heft A | <!--hko:prinzip.modi_pro_heft.A[0]-->Produktion multimedial<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.A[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[1]-->9<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[2]-->5<!--/hko--> | <!--hko:hf_A.handlungsprodukt.titel-->Zweites Preisschild für ein Handy<!--/hko--> |
+| Heft B | <!--hko:prinzip.modi_pro_heft.B[0]-->Interaktion und Kollaboration schriftlich<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.B[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[1]-->5<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[2]-->3<!--/hko--> | <!--hko:hf_B.handlungsprodukt.titel-->Unsere Empfehlung an die Geschäftsleitung<!--/hko--> |
+| Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK1, SK9 (aus A), SK5 (aus A und B) | Auswertung des Offertenblatts (Rezeption) · Nachricht an die Eltern (Produktion) |
+| KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->5<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->9<!--/hko--> | Fachgespräch, Mini Case schriftlich oder Werkschau mit Transfer-Reflexion |
 
-> [!hinweis] Diese Unterlagen sind Starthilfe, nicht Vollprogramm
-> Das Set liefert Kompetenz, Herausforderung und Ideen — den roten Faden, nicht die fertige Einheit (Zielanspruch rund 80 %). Die fachlichen Grundlagen (Angebot und Nachfrage, Produktionsfaktoren, Verursacherprinzip) üben Sie **vorab im Unterricht**; die Herausforderungsblätter setzen dieses Vorwissen voraus. Ergänzen Sie eigene Beispiele und Übungen aus Ihrem Fundus.
+Die schriftlichen KN-Modi (Rezeption und Produktion schriftlich und bildlich) bereitet der Auftrag auf A2 und A3 vor. Produktion mündlich und Interaktion mündlich führt kein Baustein formal; das Prinzip-Dokument weist diese Lücke aus. Geübt werden beide trotzdem: im Probevortrag zu zweit auf S. 10 von Heft A, mit einer Rückfrage zur Fundstelle einer Kostenzeile. Alle vier SK des Themas T3 kommen vor; SK3 nur in Heft B (eine eigene Lösung für die Geschäftsleitung, etwa weniger Tafeln zum höheren Preis).
 
----
+### Bewertung: Note nur im KN
 
-## 1. Kompetenz, Ressourcen, Architektur
+Die KN-Rubrik ist der Ausgangspunkt: Jedes Heft übt zwei der vier KN-Kriterien, der gemeinsame Auftrag alle vier, der KN weist sie nach.
 
-### Das Kompetenzversprechen
+| Baustein | Funktion | Kriterien | Note |
+|---|---|---|---|
+| Heft A | Übung | <!--hko:prinzip.kn_kriterien_verteilung.A[0]-->Fachkorrektheit<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.A[1]-->Position / Werthaltung<!--/hko--> | nein |
+| Heft B | Übung | <!--hko:prinzip.kn_kriterien_verteilung.B[0]-->Argumentation<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.B[1]-->Ethisches Prinzip<!--/hko--> | nein |
+| Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
+| KN | Nachweis | alle vier KN-Kriterien | ja |
 
-> «<!--hko:kn.kern_kompetenzversprechen-->Ich kann aufdecken, welche Kosten im Preis eines Produkts fehlen, und begründet entscheiden, wer sie tragen soll.<!--/hko-->»
+Die Indikatoren stehen in jedem Heft auf S. 8 im Kasten «Woran sehe ich das?», die Punkteskala auf S. 10:
 
-Der Satz koppelt die beiden nRLP-Kompetenzen bewusst: Ohne Preisbildungswissen (3.2.2) lässt sich die Lücke nicht bestimmen, ohne Nachhaltigkeitswissen (3.2.1) nicht benennen, was fehlt.
+| Heft | KN-Kriterium | Dim. | Indikator am Produkt |
+|---|---|---|---|
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Jede Kostenzeile nennt Aspekt, Träger und Fundstelle; der Preis pro Jahr stimmt.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Der Sprechtext empfiehlt in Ich-Form und sagt, was für ein neues Gerät spricht.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Zwei Gründe mit einer Zahl aus LF2; ein Einwand ist genannt und beantwortet.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Ethisches Prinzip<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Der Text sagt, wer bei der gewählten Tafel draufzahlt und wer das tragen soll.<!--/hko--> |
 
-### Ressourcenanalyse — was die Lernenden können müssen
+Warum diese Verteilung: Die Kostenzeilen auf dem Preisschild in Heft A zeigen am deutlichsten, ob Aspekt, Träger und Fundstelle stimmen, und der Sprechtext ist meinungsorientiert — er verlangt eine Position in Ich-Form, die auch das neue Gerät gelten lässt. Die Empfehlung in Heft B verlangt Gründe mit Zahl und die Antwort auf einen Einwand, und sie muss sagen, wer bei der gewählten Tafel draufzahlt und wer das tragen soll.
 
-| GES — Gesellschaftswissen | SuK — Sprache und Kommunikation |
-|---|---|
-| Angebot, Nachfrage, Marktgleichgewicht und Signalfunktion des Preises (Kap. 2.7 S. 76) | Multimediale Produktion: Bild, Text und Ton aufeinander abstimmen |
-| Verschiebung der Kurven durch Rohstoffverteuerung oder neue Steuern (Kap. 2.7 S. 77) | Eine Sprechspur schreiben und frei sprechen statt ablesen |
-| Produktionsfaktoren Arbeit, Boden/Umwelt, Kapital (Kap. 2.7 S. 81–82) | Kollaboratives Schreiben in einem geteilten Dokument |
-| Umweltverschmutzung als Marktversagen; vier umweltpolitische Instrumente (Kap. 9.3 S. 233) | Schriftliche Rückmeldung als Frage statt als Urteil formulieren |
-| Verursacherprinzip im Umweltschutz-Gesetz; Vermeiden – Vermindern – Verwerten (Kap. 1.5 S. 41) | Position – Begründung – Beleg – Gegenargument als Textstruktur |
-| Globale Arbeitsteilung und Zusammenhang von Konsumverhalten und Rohstoffabbau (Kap. 11.2 S. 279) | Zahlen und Belege sprachlich einbinden, mit Kapitel- und Seitenangabe |
+**Ethik als dominanter Aspekt.** Die Einheit führt Ökologie und Wirtschaft (je R1) und als dritten Aspekt Ethik (R3); dominant ist Ethik, darum heisst das dritte KN-Kriterium «Ethisches Prinzip». Gemeint ist keine Ethiktheorie und kein Lehrmittelkapitel zur Moral, sondern eine Frage, die durch alle Bausteine läuft: **Wer trägt die Kosten, die nicht im Preis stehen — und wer soll sie tragen?** Der erste Teil ist eine Beschreibung (Arbeitende, Anbauende, Umwelt), der zweite ein begründetes Urteil (die Käuferin, der Betrieb, die Verursachenden nach Kap. 1.5, S. 41 und Kap. 9.3, S. 233). Wer nur den ersten Teil leistet, steht bei 1 Punkt; 2 Punkte gibt es erst, wenn auch gesagt und begründet ist, wer tragen **soll**. Heft B übt das ausdrücklich (LF3 b), LF4, Empfehlung); Heft A bereitet es mit dem Träger in jeder Kostenzeile vor. Damit grenzt sich die Einheit von den zwei Nachbareinheiten desselben Lebensbezugs ab (Konsumfolgen: Wirtschaft; Ernährung: Ökologie).
 
-### Verbindungsformel — so hängen GES und SuK zusammen
+- Die Kriterien tragen in den Heften **Name und Dimension des KN** und dieselben 0 bis 3 Punkte, in beiden Spuren gleich.
+- Die Lernenden kreuzen vor der Abgabe ihre Punkte an (Spalte «Selbst»); du gibst Rückmeldung auf derselben Skala.
+- Bewertet wird nur im KN, und zwar **bi-dimensional**: SuK und Ges als zwei getrennte Noten (Kap. 7).
 
-> Die Lernende macht eine Preisbildung sprachlich sichtbar — multimedial, schriftlich-kollaborativ und gesprochen —, indem sie ökonomisches und ökologisches Wissen aus dem Lehrmittel nutzt, um eine Kostenzurechnung zu begründen und einen eigenen Konsumentscheid zu verantworten.
+> [!coaching] KN-Wortlaut im Heft lesen
+> Die Punktebeschreibungen im Heft sind wörtlich die des KN. Darum verlangen sie manchmal mehr, als das Heftprodukt zeigen kann: Beim «Ethischen Prinzip» gibt es 3 Punkte erst, wenn die Frage, wer die Kosten tragen soll, auf einen neuen Fall übertragen wird. Heft B übt diese Übertragung nicht im Kern der Empfehlung, sondern mit einem einzelnen Satz (im Lösungsbild: dieselbe Frage beim Kaffee für die Pausenecke) und über die Plus-Aufgabe auf S. 10. Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile: Sagt die Empfehlung, wer bei der gewählten Tafel draufzahlt und wer das tragen soll, sind 2 Punkte erreicht; 3 Punkte gibt es erst mit dem Schritt auf einen zweiten Fall.
 
-### Bloom-Zielprofil pro Leitfrage
+> [!hinweis] Hefte und Auftrag sind formativ
+> Weder die Hefte noch der gemeinsame Auftrag ergeben eine Note; die Note entsteht nur im KN. Eine Gewichtung des Auftrags wäre ein eigener Entscheid, für diese Einheit ist keiner getroffen.
 
-| LF | Stufe | Funktion |
-|---|---|---|
-| LF1 | K2 Verstehen | Erklärproblem — den Mechanismus in eigenen Worten fassen |
-| LF2 | K3 Anwenden | Ein Modell aus dem Lehrmittel auf den eigenen Fall legen |
-| LF3 | K3 Entscheiden | Zwei vertretbare Optionen gegeneinander abwägen |
-| LF4 | K3+/K4 Formulieren | Fokussierte Sprachform-Teilaufgabe im Output-Modus |
+**Mehrdeutigkeit — ein Spannungsfeld je Baustein**
 
-LF4 trainiert den Output-Sprachmodus als **einen Baustein**, der ins Handlungsprodukt einfliesst — nicht das ganze Produkt. In A ist das die Sprechspur des Schlussbildes, in B der Gegenargument-Abschnitt, in C die drei Zeilen des Preisschilds.
-
-### Mehrdeutigkeits-Architektur
-
-1. **<!--hko:hf_A.mehrdeutigkeit.trade_off-->Tiefer Preis heute vs. Folgekosten, die andere tragen<!--/hko-->** → Herausforderung A
-2. **<!--hko:hf_B.mehrdeutigkeit.trade_off-->Verantwortung bei der Konsumentin vs. beim Unternehmen vs. beim Staat<!--/hko-->** → Herausforderung B
-3. **<!--hko:hf_C.mehrdeutigkeit.trade_off-->Knappes Lehrlingsbudget vs. nachhaltigere, teurere Wahl<!--/hko-->** → Herausforderung C
+1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Neu kaufen vs. länger nutzen und Kosten senken<!--/hko-->
+2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Tiefer Preis heute vs. Kosten, die andere tragen<!--/hko-->
+3. Gemeinsamer Auftrag: <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Kleiner Preis jetzt vs. tiefere Kosten über die Jahre<!--/hko--> — er aktiviert zugleich die Spannungsfelder beider Hefte.
+4. KN: alle drei Spannungsfelder der Einheit in einer Szene, auch das dritte (freiwillig verzichten gegen Verursacher zahlen lassen) (Kap. 7).
 
 > [!mehrdeutigkeit] Der Grundsatz
-> <!--hko:kn.mehrdeutigkeits_pflicht-->Kein Preis lässt sich vollständig richtig rechnen. Die Aufgabe ist nicht, die eine korrekte Zahl zu finden, sondern offenzulegen, welche Kosten fehlen, und begründet zu entscheiden, wer sie tragen soll. Bewertet wird die Qualität der Begründung, nicht die gewählte Seite.<!--/hko-->
+> Ein tiefer Preis ist nicht falsch: Er schont das Budget, und wer wenig Geld hat, muss darauf achten. Ein höherer Preis ist nicht automatisch fair: Er kann auch höheren Gewinn bedeuten (das zeigt die Quelle in Heft B). Beide Seiten bleiben begründbar, solange gesagt ist, welche Kosten fehlen und wer sie trägt. Aufgelöst statt gehalten ist das Spannungsfeld, wenn eine Seite nur noch als Hindernis vorkommt: «Billig ist immer Ausbeutung» oder «Was andere tragen, geht mich nichts an». Achte darauf, dass in jeder Begründung der Preis und die fehlenden Kosten je mit einem Grund stehen.
 
-### Zirkularität — wo das wieder auftaucht
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
-| Iteration | Wo | Was dazukommt |
+Der Zeitplan ist ein Vorschlag: Hefte und Auftragsbogen nennen weder Woche noch Lektion, die Zeit teilst du selbst ein. Jedes Heft braucht im Richtwert **drei Lektionen**, je nach Klasse zwei bis vier; der gemeinsame Auftrag drei Lektionen, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen:
+
+| Woche | Lektionen | Inhalt |
 |---|---|---|
-| **R1 (hier)** | T3.2 — Konsum mit Folgen | Preis lesen, Lücke benennen, Kosten zurechnen |
-| R2 | T5.3 — Globale gesellschaftliche Herausforderungen | Dieselbe Frage als politische Gestaltungsfrage: Klima, Energie, Globalisierung |
-| R3 | T8.4 — Finanzen heute und in Zukunft | Anschaffungen über die Lebensdauer rechnen; langfristige Folgekosten von Konsum- und Vorsorgeentscheiden |
+| <!--hko:set.wochenplan[0].woche-->1<!--/hko--> | <!--hko:set.wochenplan[0].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[0].inhalt-->Heft A<!--/hko--> |
+| <!--hko:set.wochenplan[1].woche-->2<!--/hko--> | <!--hko:set.wochenplan[1].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[1].inhalt-->Heft B<!--/hko--> |
+| <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
+| <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
-R1 legt den Blick, es schliesst ihn nicht ab: Hier lernen die Lernenden, die Lücke zu sehen und einer Partei zuzurechnen. Ob diese Zurechnung politisch durchsetzbar ist, kommt erst in R2.
+Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um je eine Lektion (zusammen vierzehn); Auftrag und KN bleiben gleich.
 
-### Lehrmittel-Anker (alle Herausforderungen)
+### Lektion für Lektion (Vorschlag)
 
-| Kap. | Titel | Seiten |
+**Mit drei Lektionen je Heft** (Richtwert im Seitenplan):
+
+| Woche | Lektion | Was geschieht | Unterlagen |
+|---|---|---|---|
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–4 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle, LF4, Preisschild beginnen<!--/hko--> | Heft A, S. 5–8 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Preisschild und Sprechtext fertig, Probevortrag zu zweit, Kriterien, Abschluss<!--/hko--> | Heft A, S. 9–12 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Preis und Rechnung)<!--/hko--> | Heft B, S. 1–4 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle, LF4 zu zweit, Empfehlung beginnen<!--/hko--> | Heft B, S. 5–8 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Empfehlung fertig, Rückmeldung, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 9–12 |
+| 3 | 1 | Situation lesen, Preis pro Jahr mit Strom rechnen, Offertenblatt auswerten, Preisunterschied erklären (Schritte 01–03) | Auftragsbogen A1–A2, Hefte A und B |
+| 3 | 2 | Nachricht an die Eltern, Selbsteinschätzung (Schritte 04–05) | Auftragsbogen A3–A4 |
+| 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
+| 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
+| 4 | 3 | Puffer | — |
+
+**Mit vier Lektionen je Heft** (obere Spanne) verteilen sich die Seiten so, für Heft A und Heft B gleich:
+
+| Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 2.7 | Preisbildung — Nachfrage, Angebot, Markt, Marktgleichgewicht | 73–77 |
-| 2.7 | Preisbildung — erweiterter Wirtschaftskreislauf, Produktionsfaktoren | 79, 81–82 |
-| 9.3 | Nachhaltigkeit — Marktversagen, vier umweltpolitische Instrumente, Lenkungsabgaben | 233 |
-| 9.3 | Nachhaltigkeit — Energiestrategie 2050, 2000-Watt-Gesellschaft | 234–235 |
-| 1.5 | Ökologie im Umfeld — Labels, Fairtrade, Bio, IP-Suisse | 37–38 |
-| 1.5 | Ökologie im Umfeld — Abfall, Recycling, Littering, Umweltschutz-Gesetz | 39–41 |
-| 11.2 | Globalisierung — Arbeitsteilung, Warenhandel, Importe und Exporte der Schweiz | 272–276 |
-| 11.2 | Globalisierung — Globalisierung der Umwelt, Ressourcenverbrauch | 279 |
-| 9.4 | Mobilität — Energieverbrauch des Verkehrs, Mobility Pricing *(Nebenanker)* | 236–240 |
+| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–4 |
+| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 5–7 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 8–9 |
+| 4 | Prüfen und überarbeiten (Heft A mit Probevortrag, Heft B mit Rückmeldung an ein anderes Tandem), Begriffsnetz, Rückblick | S. 10–12 |
 
-> [!hinweis] Kapitel 9.4 ist bewusst Nebenanker
-> Für 3.2.1 liefert Mobilität starken ökologischen Kontext (38 % des Endenergieverbrauchs, 41 % der CO₂-Emissionen). Für 3.2.2 gibt das Kapitel wenig her — einzig Mobility Pricing taugt als Transferbeispiel für staatliche Preissteuerung. Nutzen Sie es als Zusatzmaterial, nicht als Grundlage einer Herausforderung.
+Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Abschluss (S. 11–12) zuerst weg, und das Begriffsnetz wird zur Hausaufgabe.
 
-### 1.6 KI-Einsatz — Nutzungsideen für diese Einheit
+> [!hinweis] Wozu der Puffer da ist
+> Der Puffer fängt Absenzen, Nachholarbeit und gestaffelte Fachgespräche auf. Fehlt er, fällt zuerst die Rückmeldelektion des Auftrags weg — genau die Lektion, die den Auftrag zur Generalprobe macht. Plane ihn darum nicht im Voraus mit Stoff.
 
-Dieses Dokument macht **keine** KI-Regel. Ob und wie KI eingesetzt wird, entscheiden Sie; verbindliche Regelungen liegen auf Schullehrplan-Ebene.
+> [!warnung] KN-Form Fachgespräch braucht mehr als zwei Lektionen
+> Ein Fachgespräch dauert laut KN-Blatt 30–35 Minuten pro Person, davon 15 Minuten Vorbereitung, die mehrere Lernende gleichzeitig machen können. Das Gespräch selbst (15–20 Minuten) führst du einzeln: Bei 20 Lernenden sind das fünf bis knapp sieben Stunden — das passt nicht in zwei Lektionen. Wählst du das Fachgespräch, staffle die Gespräche ab der Rückmeldelektion des Auftrags und in den KN-Lektionen samt Puffer, während die übrigen Lernenden am Auftrag oder an ihrer Verbesserung arbeiten. Mini Case (45–60 Minuten) und Werkschau passen in die zwei KN-Lektionen.
 
-> [!ki_einsatz] Wo KI in dieser Einheit sinnvoll wäre
-> - **Recherche-Sparring:** KI nach möglichen versteckten Kostenposten eines Produkts fragen und die Antworten anschliessend am Lehrmittel prüfen — was sich nicht belegen lässt, fliegt raus. Das trainiert SK1 direkt.
-> - **Gegenposition simulieren:** KI die Rolle der Gegenseite übernehmen lassen (Hersteller, Marktbefürworterin, Budget-Realistin), um die eigene Begründung zu härten.
-> - **Sprachliche Prüfung:** einen fertigen Entwurf auf Struktur und Ton gegenlesen lassen — bleibt die Position begründet, ist der Zielkonflikt noch offen?
-> - **Nicht:** die Zahlen erfinden lassen. Alle Werte in dieser Einheit stammen aus dem Lehrmittel oder aus der Zahlentabelle des Herausforderungsblattes.
+> [!warnung] Probevortrag (Heft A) und Schreiben zu zweit (Heft B) brauchen Zeit im Zimmer
+> **Heft A:** Ein Durchgang dauert rund drei Minuten (60–90 Sekunden Sprechtext, eine Rückfrage mit Antwort, kurze Notiz), mit Rollenwechsel rund sechs Minuten je Paar. Alle Paare sprechen gleichzeitig, das passt in den Block S. 8–10. Lässt du alle vor der Klasse vortragen, brauchen 20 Lernende rund eine Stunde — dann nur drei, vier Freiwillige im Plenum, die übrigen zu zweit. **Heft B:** Der schriftliche Rollentausch in LF4 hat vier Schreibgänge (Empfehlung, Einwand, Antwort, dann getauscht) und füllt den Block S. 7 ganz. Empfehlung zu zweit, Rückmeldung an ein anderes Tandem und Überarbeitung brauchen den ganzen Block S. 8–10; die Rückmeldung setzt voraus, dass zwei Tandems gleichzeitig fertig sind. Lass früh fertige Tandems sich gegenseitig zurückmelden, oder verlege die Rückmeldung an den Anfang der nächsten Lektion.
 
----
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-## 2. Durchführungs-Varianten — deine Entscheidung
+Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe; die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert.
 
-Sie wählen, wie die drei Herausforderungen verteilt werden. Die Variante bestimmt Lektionentotal **und** wie der KN aussieht. Es gibt **kein** Standardmodell — entscheiden Sie nach Klasse, Zeit und Niveau.
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|---|
+| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz | — | S. 1–2: 5–15 (10) |
+| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel-Kapitel ansehen | mit: Kurzeintrag der Quelle (QR auf S. 5) | |
+| 3 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte; Heft B mit «Stimmen aus der Klasse» | — | S. 3–4: 15–25 (20) |
+| 4 | Anwenden | LF2 mit Karte; Heft A: Preis pro Nutzungsjahr · Heft B: Summen, Stückzahlen, «Stimmen aus der Klasse» | — | |
+| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 20–30 (25) |
+| 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 7 | Beurteilen | LF4; Heft B: schriftlicher Rollentausch zu zweit mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
+| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–10: 30–60 (45) |
+| 9 | Arbeitsfläche | Heft A: Preisschild und Sprechtext skizzieren · Heft B: Empfehlung zu zweit, Feld für die Rückmeldung | — | |
+| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit · Heft B: Rückmeldung an ein anderes Tandem | — | |
+| 11 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 11–12: 15–25 (20) |
+| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Auch die **Reihenfolge** A → B → C ist frei: Der Konzeptbogen zeigt den inhaltlichen Aufbau, nicht eine zwingende Unterrichtssequenz. Sie können Herausforderungen weglassen oder umstellen — im KN wird nur geprüft, was tatsächlich geübt wurde.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 11–12) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Preisschild, Sprechtext und Probevortrag, in Heft B Empfehlung, Rückmeldung an ein anderes Tandem und Überarbeitung in denselben 45 Minuten. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
 
-### Variante A — Einzelarbeit, alle drei Herausforderungen
+> [!hinweis] Wo drei Lektionen eng werden
+> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 5 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 8, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. Die Teile auf S. 2 der Hefte schneiden erst nach LF2; beginne darum, wo es geht, schon in Lektion 1 mit dem Lehrmittel-Abschnitt oder dem ersten Ansehen der Quelle. Läuft der Produktblock in Lektion 3 über — in Heft B eher als in Heft A —, fällt der Abschluss weg, oder du gibst dem Heft eine vierte Lektion.
 
-Jede/r bearbeitet A, dann B, dann C selbst.
+## 2. Zwei Spuren: ohne Medien und mit Medien
 
-- **Lektionen:** 3 × 2 Erarbeitung = 6 + 1 Set-Schluss = **7 Lektionen** + KN
-- **Kompetenz:** voll — alle drei Herausforderungen selbst durchlaufen
-- **KN:** ungekürzt, alle drei Herausforderungen aktivierbar
+Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selben Produkt und unterscheiden sich nur darin, **wie** die Lernenden in LF3 und LF4 auf die Realität schauen: über einen Lehrmittel-Abschnitt (ohne Medien) oder über ein Video von SRF (mit Medien). LF3 hat in beiden Spuren dieselbe Form: ein Anlass aus der Situation, die Fragen a) und b), die Frage c) mit der Brücke.
 
-### Variante B — Einzelarbeit, Auswahl von 1–2 Herausforderungen
+### Was gleich ist, was abweicht
 
-- **Lektionen:** 2 bis 4 + 1 Set-Schluss + KN
+| Gleich in beiden Spuren (Kern) | Spur-abhängig |
+|---|---|
+| Situation, Leitfrage, Spannungsfeld, Persona, Zahlen | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Fundzeilen, Brücke, Lösung |
+| LF1 und LF2 mit Wörtern, Karten, Stimmen und Lösungen | LF4: Pol-Typ, Text (in Heft A), Hilfen, Stimmen, Lösung |
+| Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 8 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
+| Karten zu LF1, LF2, LF4 und zum Produkt | Karte zu LF3 (ohne: SQ3R · mit: Stichwortnotizen) |
+| Begriffsnetz mit drei Ästen, Glossar-Kern, Rückblick, Checkliste | Denkhilfe auf S. 7 (ohne) bzw. Vertiefung auf S. 12 (mit) · zwei leere Knoten und Glossarbegriffe je Spur |
+| Gemeinsamer Auftrag, KN | die Stütze für die Grundanforderung (80 %): Brücke und Satzanfänge je Spur |
 
-> [!warnung] Der KN muss mitgekürzt werden
-> Wenn Sie B weglassen, dürfen im Fachgespräch die Fragen 2 und 3 nicht in dieser Form gestellt werden — die Zurechnungslogik wurde nie geübt. Constructive Alignment heisst: geprüft wird nur, was Gelegenheit zum Lernen hatte. Streichen Sie im Fragepool, was Sie nicht unterrichtet haben.
+### Die Spuren in dieser Einheit
 
-### Variante C — Gruppenarbeit mit Austausch & Transfer
+| Was | Heft A | Heft B |
+|---|---|---|
+| LF3, Spur ohne Medien | Kap. 11.2, S. 279: Globalisierung der Umwelt; a) zwei Folgen unseres Konsums in anderen Ländern mit Seite und warum ein Land sie schwer allein löst, b) welche Folge ein neues Gerät auslöst, wer sie trägt, was das Lehrmittel über Handys nicht sagt | Kap. 9.3, S. 233: Politische Instrumente gegen Marktversagen; a) Marktversagen und zwei Instrumente mit Beispiel und Seite, b) welche Kosten der Tafel zu 2.40 vielleicht niemand bezahlt, wer sie trägt und wer sie tragen sollte |
+| LF3, Spur mit Medien | Quelle: Erklärclip von SRF Kids «Clip und klar!» (2023), 00:23–03:59; a) drei Folgen des Rohstoffabbaus mit Ort und Zeitmarke, b) wer sie trägt, welche Möglichkeit von S. 1 sie verringert, was der Beitrag nicht sagt | Quelle: Beitrag der Tagesschau (März 2026), 00:27–03:12; a) drei Beteiligte mit Zeitmarke und was sie vom Preis haben, b) passt der Preisgrund des Lieferanten, wer trägt bei 2.40 die fehlenden Kosten, was fehlt |
+| LF4, Pol-Typ ohne Medien | Modell ↔ eigener Fall (Vermeiden, Vermindern, Verwerten nach S. 41 gegen das Handy auf S. 1) | Position ↔ Gegenposition (höherer Preis mit weniger Tafeln gegen die günstigste Tafel für alle) |
+| LF4, Pol-Typ mit Medien | Lehrmittel ↔ Quelle (S. 41 setzt beim Abfall an, der Beitrag beim Abbau) | Position ↔ Gegenposition (wie ohne Medien) |
+| Kasten (Denkhilfe S. 7 · Vertiefung S. 12) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten (Videos) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten (Artikel und Video) |
+| Karte zu LF3 | ohne: «Lesen in fünf Schritten (SQ3R)» — eine dichte Lehrmittelseite wird überflogen, befragt und gezielt gelesen · mit: «Stichwortnotizen» — beim Video wird angehalten und notiert | ohne: «Lesen in fünf Schritten (SQ3R)» · mit: «Stichwortnotizen» |
 
-Drittel der Klasse je eine Herausforderung, dann Gruppenpuzzle.
+In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spuren unterscheiden sich dort nur in den Hilfen, in einer Stimme, im Erwartungshorizont (mit Medien stützt eine Stelle des Beitrags die Empfehlung) und im Kasten. In Heft A unterscheiden sich die zwei LF4 im Text: Ohne Medien prüfen die Lernenden die drei Möglichkeiten mit dem Modell von S. 41 und zeigen seine Grenze, mit Medien stellen sie S. 41 gegen die Folgen des Abbaus aus dem Beitrag.
 
-- **Lektionen:** 2 Erarbeitung + 1 Austausch = **3 Lektionen** + KN
+### Spur ohne Medien
 
-> [!warnung] Zwei Drittel werden nur stellvertretend erworben
-> Wer nur A bearbeitet hat, kennt die Zurechnungsfrage aus B ausschliesslich aus dem Puzzle-Vortrag einer Mitlernenden. Im KN sind aber alle drei Konfliktarten in einer Szene verwoben. **Gegenmittel:** Runde 2 des Gruppenpuzzles ernst nehmen (das gemeinsame Prinzip abstrahieren) und im KN eher das Fachgespräch wählen, weil Sie dort nachfragen können, wo das Verständnis dünn ist.
+- **LF3** arbeitet mit einem Lehrmittel-Abschnitt: Der Kasten «Lehrmittel-Abschnitt» auf S. 5 nennt Kapitel, Seite und Thema, der Auftrag darunter sagt, welcher Abschnitt zu lesen ist (Heft A: «Globalisierung der Umwelt», S. 279; Heft B: «Politische Instrumente», S. 233). Frage a) wird in Fundzeilen aus dieser Seite beantwortet, b) am eigenen Fall; c) auf S. 6 verbindet beides mit der Brücke (Satzanfänge mit Seitenzahl).
+- **LF4** stellt zwei Pole ohne Medium gegenüber; auf S. 7 hilft eine **Denkhilfe** in Fundzeilen (Heft A: Möglichkeit · Vermeidet welche Kosten · Nachteil für mich; Heft B: Tafel · Wer zahlt mehr · Wer trägt Kosten).
+- **Warum:** Die Spur ist kein Notbehelf, sondern Differenzierung — mehr Struktur, weniger Material, alle Fachaussagen aus dem Lehrmittel. Sie eignet sich für Klassen ohne Geräte und für Lernende, die mehr Gerüst brauchen. Zugeständnis: Das Lehrmittel nennt keine Handy-Rohstoffe und nichts zu Kakao; die Lernenden übertragen eine allgemeine Aussage auf den Fall und kennzeichnen das als Deutung.
 
-> [!coaching] Variante offen ansagen
-> Sagen Sie der Klasse zu Beginn, welche Variante läuft und warum. Lernende, die wissen, dass sie im Puzzle Expertin für ihr Drittel sind, arbeiten anders als Lernende, die glauben, sie machten eine von drei Übungen.
+### Spur mit Medien
 
----
+- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 2, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 5, b) und c) auf S. 6. In beiden Heften ist die Quelle ein Video; die Lernenden notieren zu jedem Fund die Zeitmarke, in den Antworten dazu das Jahr.
+- **LF4** bezieht die Quelle ein: In Heft A steht S. 41 gegen die Folgen des Abbaus laut Beitrag, in Heft B darf eine Stelle des Beitrags die Empfehlung stützen.
+- **S. 12** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu sehen oder zu lesen ist, stellt eine eigene Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
 
-## 3. Herausforderung A — Preisweg aufdecken
+### Welche Spur wann
 
-### Steckbrief
+- **Du wählst pro Klasse oder pro Lernende/n.** Weil Kern, Produkt, Kriterien und Auftrag gleich sind, können beide Spuren im selben Raum laufen.
+- **Prüfregel:** Verlangt die Kompetenz eines Hefts Rezeption mündlich oder audiovisuell, gibt es für dieses Heft nur die Medien-Spur. Die Kompetenzen 3.2.1 (Produktion multimedial) und 3.2.2 (Interaktion und Kollaboration schriftlich) verlangen keine Rezeption — beide Spuren sind zulässig, die Rezeption in LF3 ist geübt, nicht geführt. Die Medien-Spur übt sie audiovisuell, wie es der Modus des Themas T3 nahelegt.
+- Die Einheit ist auf Wahl gestellt; der Export enthält beide Spuren.
+
+> [!coaching] Zwei Spuren in einem Zimmer
+> Bespreche im Plenum, was beide Spuren teilen: Situation, LF1 und LF2, Produkt, Feedback-Kriterien, Begriffsnetz. LF3 und LF4 besprichst du in zwei Gruppen nach Spur; die Lösungen in Kap. 3 und 4 sind dafür getrennt aufgeführt. Die Rückmeldung bleibt vergleichbar, weil die Kriterien gleich sind. Achte darauf, dass die Fundstelle je Spur anders aussieht: Seite ohne Medien, Zeitmarke und Jahr mit Medien.
+
+### Vorbereitung der Spur mit Medien
+
+- **QR-Seite:** Die QR-Codes führen auf `https://bbw-hko.ch/m/3.2.1_wahre_kosten` — Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst.
+- **Geräte:** ein Gerät mit Internetzugang je Person oder Paar. Heft A: Video mit Ton, Ausschnitt 00:23–03:59 (3:36 Minuten), zweimal ansehen (zuerst ganz, dann für Orte und Zeitmarken). Heft B: Video mit Ton, Ausschnitt 00:27–03:12 (2:45 Minuten), zweimal ansehen (zuerst die Preisgründe, dann wer davon etwas hat).
+- **Kopfhörer:** für beide Quellen, beide Ersatzquellen und drei der vier Vertiefungen (alle ausser dem Kakao-Artikel in Heft B). SRF bietet Untertitel an. Geprüft sind die Untertitel, nicht Bild und Ton.
+- **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»). Zwei Startpunkte musst du kennen: Der Clip in Heft A beginnt mit einem Vorspann, der Ausschnitt erst bei 00:23 mit der Begrüssung. Der Beitrag in Heft B beginnt mit einer **fremden Kurzmeldung**; der Ausschnitt startet bei 00:27 mit dem Osterhasen. Schau einmal am Player, ob das stimmt.
+
+> [!warnung] Wenn ein Link nicht geht
+> **Heft A:** Fällt die Quelle aus, tritt die **Ersatzquelle** an ihre Stelle (Tagesschau 2016, 00:00–02:18): gleicher Auftrag, gleiche Fragen, eigene Zeile «Mit Ersatzquelle» in der Lösung. Sie zeigt nur den Kobaltabbau im Kongo und nur Folgen für Menschen (Arbeit ohne Schutz, Todesfälle, Kinderarbeit laut UNICEF); eine Folge für die Umwelt nennt sie nicht — lass die Lernenden das in a) so notieren. **Heft B:** Die Ersatzquelle (Tagesschau 2023, 00:00–02:20) zeigt die Zeit, als der Kakaopreis stieg; b) fällt damit anders aus (der Preisgrund des Lieferanten passt dort), und die Bauern kommen nur über die schlechte Ernte vor. Fällt eine **Vertiefung** aus, entfällt sie, sie ist freiwillig. Geht gar nichts, wechselt das Heft in die Spur ohne Medien; halte dafür einige Exemplare bereit.
+
+## 3. Herausforderung A — Versteckte Kosten aufdecken
 
 | Feld | Inhalt |
 |---|---|
-| Titel | <!--hko:hf_A.titel-->Warum kostet Vanille plötzlich das Vierfache?<!--/hko--> |
-| Herausforderung | <!--hko:hf_A.herausforderung.label-->Aufdecken, welche Herstellungs- und Transportkosten im Preis eines Alltagsprodukts nicht sichtbar sind<!--/hko--> |
-| Persona | <!--hko:hf_A.persona|persona-->Lernende/r EFZ, 1. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Wirtschaft (R1), Ökologie (R1) |
-| Sprachmodi | Rezeption audiovisuell · Produktion multimedial |
-| Schlüsselkompetenzen | SK1 Quellen unterscheiden · SK9 Nachhaltig handeln |
-| Handlungsprodukt | Vertonte Bildstrecke 1–2 Min., 6–8 Bilder + Sprechspur 150–200 Wörter |
-| Wissensknoten | preisbildung_angebot_nachfrage |
+| Titel | <!--hko:hf_A.titel-->Das zweite Preisschild: Was kostet mein Handy wirklich?<!--/hko--> |
+| Herausforderung | <!--hko:hf_A.herausforderung.label-->Versteckte Kosten aufdecken und Möglichkeiten zeigen<!--/hko--> (3.2.1) |
+| Persona | <!--hko:hf_A.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_A.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_A.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_A.nrlp.gesellschaft[0].aspekt-->Ökologie<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[1].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_A.nrlp.sprachmodi[0]-->Produktion multimedial<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->1<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->9<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->5<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Neu kaufen vs. länger nutzen und Kosten senken<!--/hko--> |
+| KN-Kriterien | Fachkorrektheit (SuK), Position / Werthaltung (Ges) |
+| Lehrmittel | Kap. 9.3, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 231<!--/hko--> · Kap. 1.5, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 37-41<!--/hko--> · Kap. 11.2, <!--hko:hf_A.quellen_anker[2].seiten-->Seite 279<!--/hko--> |
 
-> Seit Montag hängt an der Theke der Bäckerei, bei der ich mein Znüni hole, ein handgeschriebener Zettel: «Vanillegipfeli neu 2.80 statt 2.40 — Zyklon in Madagaskar». Daneben liegen für 1.60 die Gipfeli mit Aroma. Im Radio hiess es am selben Morgen: Ein Kilo Bourbon-Vanille kostet im Einkauf 1250 Franken statt bisher 320, synthetisches Vanillin dagegen 28 Franken das Kilo. «Der Markt entscheidet», sagt die Verkäuferin, als ich nachfrage. Mich beschäftigt das: Im billigen Aroma steckt Erdöl, das auf keinem der beiden Zettel auftaucht.
+**Die Situation**
 
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität (jede/r kauft ein und sieht Preise steigen), Verortung (Preiszettel an der Theke, sechs konkrete Zahlen), Problem (kein Reproduktionsauftrag — der Preis muss erklärt werden), Affektivität (der Satz «Der Markt entscheidet» lässt die Lernende unbefriedigt zurück), Kognition (K2–K4), Aktivität (Bildstrecke), LJ-Passung (Angebot und Nachfrage sind im 1. LJ neu, aber greifbar), Relevanz (jede/r kauft täglich) — alle acht erfüllt.
+<!--hko:hf_A.situation_text|quote-->
+> Mein Handy ist zweieinhalb Jahre alt, und der Akku hält kaum noch bis am Mittag. In meiner Klasse wechseln die meisten alle zwei Jahre auf ein neues Gerät. Mein Abo bietet mir eines für 349 Franken an. Im Handyladen höre ich von zwei anderen Möglichkeiten: Ein neuer Akku kostet 89 Franken, dann hält mein Gerät rund zwei weitere Jahre. Ein generalüberholtes Gerät kostet 189 Franken und hält mindestens drei Jahre. Alte Geräte nimmt der Laden zurück, und in meiner Schublade liegen schon zwei. Der Jugendtreff in meinem Quartier sammelt für seinen Kanal kurze Beiträge zur Frage «Was kostet das wirklich?». Ich habe zugesagt, bis Ende Monat ein zweites Preisschild für ein Handy zu gestalten und es in einem kurzen Sprechtext zu erklären. Zuerst will ich klären, was mein Handy wirklich kostet und welche Möglichkeit ich zeige.
+<!--/hko-->
 
-### Unterrichtsfahrplan
+**Leitfrage:** «<!--hko:hf_A.leitfrage-->Was kostet mein Handy wirklich – und welche Möglichkeit zeige ich auf dem zweiten Preisschild?<!--/hko-->»
 
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
+| Zahl | Wert |
+|---|---|
+| <!--hko:hf_A.zahlen_tabelle[0].label-->Abo-Angebot: neues Gerät<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[0].wert-->CHF 349<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[1].label-->Neuer Akku (rund 2 Jahre länger)<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[1].wert-->CHF 89<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[2].label-->Generalüberholtes Gerät (mind. 3 Jahre)<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[2].wert-->CHF 189<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[3].label-->Alte Handys in der Schublade<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[3].wert-->2<!--/hko--> |
 
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Zahlentabelle projizieren, ohne Erklärung: «Was ist hier passiert?» | Plenum |
-| **Vorwissen** | Erste Vermutungen sammeln; Preisweg-Stationen grob skizzieren | Einzel |
-| **Informieren** | LF1 + LF2: Kap. 2.7 S. 76–77 und S. 81–82 lesen, Erdöl-Beispiel als Vorlage nutzen | Einzel |
-| **Verarbeiten** | Mindmap; LF3 (Empfehlung) + LF4 (Sprechspur Schlussbild); Bildstrecke bauen | Einzel |
-| **Auswerten** | Bildstrecken zu zweit gegenseitig anschauen: «Wo ist die Lücke sichtbar?» | Partner |
+> [!hinweis] Was die Situation trägt
+> Die Situation ist nachrechenbar: Beim gewohnten Wechsel nach zwei Jahren kostet das neue Gerät 174.50 Franken pro Jahr, der Akku 44.50 Franken pro zusätzliches Jahr, das generalüberholte Gerät höchstens 63 Franken pro Jahr. Sie hat ein Publikum (der Kanal des Jugendtreffs) und eine Gewohnheit, die ernst genommen werden muss (die meisten in der Klasse wechseln alle zwei Jahre). Der Reibungspunkt: Die Rechnung macht den Akkutausch klar billig, aber auch ein neuer Akku braucht Rohstoffe und hält nur rund zwei Jahre — die Abwägung in LF4 ist darum keine reine Preisfrage. Der Fall ist ein Handy in Ich-Form, nicht das Handy der Lernenden: **Niemand muss sein eigenes Gerät, sein Abo, seinen Lohn oder seinen Konsum offenlegen.**
 
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
+### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Zweites Preisschild für ein Handy<!--/hko-->
 
-### Leitfragen mit Coaching-Hinweisen
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Preisschild, auf Papier skizziert oder digital: oben der sichtbare Preis, darunter drei Zeilen mit Kosten, die nicht im Preis stehen (je mit Fundstelle und wer sie trägt), eine Zeile «Preis pro Nutzungsjahr», unten die Möglichkeit, die Sie empfehlen. Dazu ein Sprechtext von 60–90 Sekunden mit Einstieg, drei Aussagen und Ihrer Position in Ich-Form, die auch die andere Seite nennt. Eine Aufnahme mit dem eigenen Gerät ist freiwillig; ohne Aufnahme tragen Sie den Sprechtext vor. Im Probevortrag zu zweit beantworten Sie eine Rückfrage.<!--/hko-->
 
-**LF1 (K2):** Mit Angebots- und Nachfragekurve erklären, warum der Vanillepreis nach dem Ernteausfall steigt.
+Die fünf Schritte auf S. 8:
 
-> [!coaching] LF1
-> Verweisen Sie ausdrücklich auf das **Erdöl-Beispiel auf S. 77**: sinkende Fördermenge, gleichbleibende Nachfrage, steigender Preis. Das ist strukturgleich mit dem Zyklon. Lassen Sie die Lernenden das Diagramm abzeichnen und nur die Beschriftung austauschen — wer die Analogie selbst herstellt, hat den Mechanismus verstanden. Wer bei «weil es weniger gibt» stehen bleibt, hat ihn nur benannt.
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie die Fachbegriffe für die Kostenzeilen: Nachhaltigkeit, drei Aspekte (LF1).<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Preis pro Jahr rechnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Setzen Sie den Preis pro Nutzungsjahr aufs Preisschild; ordnen Sie die Möglichkeiten (LF2).<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Kostenzeile belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Setzen Sie Ihre Kostenzeile aus LF3 c) aufs Preisschild, mit Träger und Fundstelle.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Möglichkeit wählen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Setzen Sie die Möglichkeit aus LF4 aufs Preisschild; im Sprechtext Ihre Position und die andere Seite.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Probevortrag halten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Zu zweit: vortragen; das Gegenüber fragt, woher eine Angabe stammt, und notiert, ob die Antwort trägt. Tauschen, Kriterien prüfen.<!--/hko-->
 
-**LF2 (K3):** Kostenbestandteile den Produktionsfaktoren zuordnen.
+**Abgaben**
 
-> [!warnung] Typischer Stolperstein bei LF2
-> Lernende ordnen fast alles dem Faktor **Arbeit** zu, weil Anbau und Ernte anschaulich sind, und übersehen **Boden und Umwelt** als eigenen Produktionsfaktor. Genau der ist hier aber teurer geworden. Fragen Sie: «Die Leute haben gleich lange gearbeitet — warum ist es trotzdem teurer?»
+<!--hko:hf_A.handlungsprodukt.abgaben|liste-->
+- Zweites Preisschild mit drei Kostenzeilen (Skizze S. 9 oder digital)
+- Sprechtext von 60–90 Sekunden, aufgenommen oder vorgetragen
+- Notiz des Gegenübers: Rückfrage und ob die Antwort trägt
+<!--/hko-->
 
-**LF3 (K3):** Empfehlung Bourbon-Vanille oder Vanillin, mit Benennung der fehlenden Umweltkosten.
+### Hinweise zu jeder Seite
 
-> [!coaching] LF3 — beide Optionen zuerst gleich stark machen
-> Lassen Sie vor der Entscheidung eine Zwei-Spalten-Notiz anlegen: pro Variante zwei Argumente. Erst dann entscheiden. Wer sofort entscheidet, argumentiert rückwärts und findet nur noch Belege für das schon Gewählte.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in einem Satz fest: Welche Möglichkeit nehme ich? Die meisten wählen hier aus dem Bauch heraus — das neue Gerät, weil es üblich ist, oder den Akku, weil er am billigsten aussieht. Die erste Antwort kommt auf S. 12 zurück; darum nicht überspringen.
 
-> [!troubleshooting] Herausforderung A — «Dann nimmt man halt die echte Vanille, fertig»
-> Häufigste Blockade bei LF3: Die/der Lernende löst den Zielkonflikt sofort in die ökologisch erwünschte Richtung auf und hält das für die Antwort. Nicht widersprechen und nicht korrigieren, sondern zurückfragen: «Angenommen, dein Chef sagt, dann kostet das Gipfeli 40 Rappen mehr und die Kundschaft geht zum Grossverteiler — was antwortest du ihm?» Sitzt die Einsicht, dass der Entscheid etwas kostet, kann sie/er ihn treffen. **Erst dann** zurück zur Frage nach den fehlenden Kosten: Die gelten nämlich für beide Varianten, nur an unterschiedlichen Orten.
+**S. 2 — Mein Ziel (Block S. 1–2).** Produkt (zweites Preisschild mit Sprechtext), Weg durch die Leitfragen (LF1 Fachbegriffe, LF2 Preis pro Nutzungsjahr und Möglichkeiten, LF3 Kostenzeile mit Fundstelle, LF4 Möglichkeit fürs Preisschild), Übersicht in drei Teilen und die Kapitel 9.3, 1.5 und 11.2. In der Medien-Spur steht hier der Kurzeintrag der Quelle.
 
-**LF4 (K3+/K4):** Sprechspur für das Schlussbild — drei Sätze, was der Preis anzeigt und was er verschweigt.
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt, was Nachhaltigkeit heisst und welche drei Aspekte sie hat (Kap. 9.3, S. 231), und worauf nachhaltiger Konsum achtet: Produktion, Arbeitsbedingungen im Herkunftsland, Transportwege (Kap. 1.5, S. 37); je Aspekt ein Beispiel vom Handy auf S. 1. Die Box «Wörter für diese Seite» erklärt Akku, generalüberholt, Abo und Jugendtreff; die Karte «Einen Begriff erklären» hilft beim Formulieren. Statt «Stimmen aus der Klasse» steht hier «Fertig, wenn …».
 
-> [!coaching] LF4
-> Drei Sätze klingt wenig und ist die schwierigste Teilaufgabe der Herausforderung. Bestehen Sie darauf, dass Satz 1 und Satz 2 gegenläufig sind (was der Preis zeigt / was er verschweigt) und Satz 3 offen bleibt. Wer alle drei Sätze in dieselbe Richtung schreibt, hat die Spannung verloren.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 verlangt drei Rechnungen (Preis pro Nutzungsjahr), die Zuordnung der drei Möglichkeiten und der zwei alten Handys zu Vermeiden, Vermindern und Verwerten und die Frage, wer nach S. 41 die Entsorgung zahlt (Verursacherprinzip, Kap. 1.5, S. 41; Elektroschrott wird gesammelt und recycelt, S. 39). Die Karte «Beträge schätzen und umrechnen» zeigt die Teilung an einem anderen Fall.
 
-### Tafelbild — fachliche Soll-Lösung
+> [!coaching] LF1 und LF2
+> Bestehe in LF1 auf allen drei Aspekten: Viele nennen nur den ökologischen und halten «nachhaltig» für «gut für die Umwelt». Frag zurück: «Wer verdient an deinem Handy, und wer arbeitet dafür?» — damit kommen der ökonomische und der soziale Aspekt. In LF2 hilft die Frage: «Was ist bei jeder Möglichkeit schon bezahlt, was kommt neu dazu?» Der Akku verlängert ein Gerät, das schon da ist; die 44.50 Franken sind darum Kosten pro **zusätzliches** Jahr, die 63 Franken beim generalüberholten Gerät eine Obergrenze, weil es mindestens drei Jahre hält.
 
-> [!tafelbild] Erwartungsbild — Der Preis der Vanille
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Was den Preis treibt** — Angebot sinkt nach dem Ernteausfall · Nachfrage bleibt gleich hoch · je knapper das Gut, desto höher der Preis · <!--hko:hf_A.mindmap_aeste[0].punkte[3]-->Signalfunktion: der Preis lenkt Angebot und Nachfrage<!--/hko-->
-> - **Was im Preis steckt** — Produktionsfaktor Arbeit (Anbau, Handbestäubung, Ernte, Trocknung) · Produktionsfaktor Boden und Umwelt (Fläche, Rohstoff) · Produktionsfaktor Kapital (Lager, Transport, Verarbeitung) · Handelsmarge und Import
-> - **Was im Preis fehlt** — <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Bodenerosion und Bodenvergiftung im Anbauland<!--/hko--> · Treibhausgase des Transports · Erdöl als Rohstoff im synthetischen Vanillin · Arbeitsbedingungen der Pflückenden
->
-> **Optionale Vertiefung** (für 100 %): **Wer könnte die Lücke schliessen?** — Label wie Fairtrade oder Bio (Kap. 1.5 S. 37–38) · Lenkungsabgabe des Staates (Kap. 9.3 S. 233) · höherer Verkaufspreis im Laden. Dieser Ast ist die Brücke zu Herausforderung B.
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation, dass die meisten in der Klasse alle zwei Jahre wechseln. Die Leitfrage von LF3 führt den Begriff «externe Kosten» ein — eine Heftdefinition, gestützt auf die Frage in Kap. 2.7, S. 80, keine Definition des Lehrmittels. Frage a) steht auf S. 5 in Fundzeilen, b) und c) auf S. 6; c) liefert die Kostenzeile mit Fundstelle und Träger für das Preisschild (Schritt 03).
 
-### Scaffold-Werkstatt (zum Abgeben)
+- *Spur ohne Medien:* Kap. 11.2, S. 279, Abschnitt «Globalisierung der Umwelt». a) verlangt zwei Folgen unseres Konsums in anderen Ländern mit Seite (Umweltbelastung neben Ressourcenverbrauch; Schäden an Wald und Boden in Schwellenländern, deren Gründe oft in unserem Konsum liegen) und den Grund, warum ein Land das schwer allein löst (Wettbewerbsnachteil bei strengeren Gesetzen); Fundzeilen Folge · Wo · Seite. b) überträgt das auf das neue Gerät: Rohstoffe aus anderen Ländern, Schäden dort, nicht von der Käuferin bezahlt (Deutung). Im Lehrmittel steht **nicht**: welche Rohstoffe in einem Handy stecken, aus welchen Ländern, unter welchen Arbeitsbedingungen. Karte: «Lesen in fünf Schritten (SQ3R)», weil eine dichte Seite überflogen, befragt und gezielt gelesen wird.
+- *Spur mit Medien:* Erklärclip von SRF Kids «Clip und klar!» (2023), Ausschnitt 00:23–03:59, zweimal ansehen. a) verlangt drei Folgen mit Ort und Zeitmarke (Fundzeilen Folge · Ort · Zeitmarke), etwa Krater und vergiftete Böden beim Kupfer in Chile (01:10–01:39), einsturzgefährdete Gruben und Kinderarbeit beim Kobalt im Kongo (01:40–02:06), schlecht geschützte, schlecht bezahlte Arbeit (02:18–02:32), Fabriken in Asien mit giftigen Stoffen (03:04–03:27). b) fragt, wer diese Kosten trägt, welche Möglichkeit von S. 1 sie verringert und was der Beitrag nicht sagt (keine Preise, keine Entsorgung). Die Box «Wörter zur Quelle» erklärt Kobalt, Grube, Krater und Chemikalien. Karte: «Stichwortnotizen», weil beim Video angehalten und notiert wird.
 
-**Preisweg-Tabelle (80 %-Vorlage, zwei Zeilen ausgefüllt):**
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 verlangt die Möglichkeit fürs Preisschild — Akku tauschen, generalüberholtes Gerät oder neues Gerät — mit Zuordnung nach S. 41, einem Nachteil und einem Entscheid. Alle drei sind begründbar; die Lösung zeigt zwei gleichwertige Beispiele. Karte: «3B-Schema» für die Begründung.
 
-| Station | Was hier passiert | Kosten im Preis | Kosten, die niemand zahlt |
-|---|---|---|---|
-| *Bsp:* Anbau Madagaskar | Handbestäubung jeder Blüte, Ernte nach 9 Monaten | Löhne der Pflückenden | Bodenbelastung, Wasserverbrauch |
-| *Bsp:* Transport | Schiff und LKW nach Europa | Fracht, Zoll, Versicherung | Treibhausgase der Fracht |
-| Trocknung / Fermentation | | | |
-| Import und Handel | | | |
-| Verarbeitung im Betrieb | | | |
-| Verkauf über die Theke | | | |
+- *Spur ohne Medien:* Modell gegen eigenen Fall — die Lernenden prüfen jede Möglichkeit mit Vermeiden, Vermindern, Verwerten (S. 41) und zeigen, wo das Modell nicht reicht (es ordnet Abfall, sagt aber nichts zu den Rohstoffen eines neuen Akkus oder zur Qualität eines gebrauchten Geräts). Die Denkhilfe (Möglichkeit · Vermeidet welche Kosten · Nachteil für mich) wird vor dem Schreiben ausgefüllt, mindestens zwei Zeilen.
+- *Spur mit Medien:* Lehrmittel gegen Quelle — S. 41 setzt beim Abfall an, der Beitrag beim Abbau; wer weniger neue Geräte braucht, verringert beides. Erwartet ist, dass der Kobalt im Akku (01:40–01:46) als Nachteil des Akkutauschs auftaucht. Der Kasten «Vertiefung» steht auf S. 12 und ist freiwillig.
 
-**Sprechspur-Lückentext für das Schlussbild (80 %-Vorlage):**
+> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video 00:04–04:33) — wer das Recycling bezahlt
+> Erwartet: Laut Beitrag (2024) steckt der vorgezogene Recyclingbeitrag schon im Kaufpreis (00:17–00:21), bei einem Handy 10 Rappen (01:59); er bezahlt Sammeln, Transport und Zerlegen (01:54–01:57). Bei Geräten, die über Online-Plattformen ohne diesen Beitrag kommen, trägt die Recycling-Organisation die Kosten (02:54–03:22); am Ende dürften alle Kundinnen und Kunden mehr bezahlen (04:29–04:31). Das passt zum Verursacherprinzip (Kap. 1.5, S. 41) — und zeigt, dass ein Teil der Entsorgung **doch** im Preis steht.
+> Grenze: Beträge und Mengen Stand 2024, Aussagen der Branchenverbände im Beitrag, nicht gegengeprüft. Die genannten Plattformen sind Gegenstand der Nachbareinheit «Konsumfolgen beurteilen»; hier zählt nur die Frage, wer zahlt.
 
-```
-SATZ 1 — was der Preis anzeigt:
-Der Preis von ____________ Franken zeigt, dass ____________________________
-______________________________________________________________________.
+> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Video 00:00–02:31) — gebraucht kaufen
+> Erwartet: Laut Beitrag (2026) kaufen Menschen gebrauchte Geräte wegen der Umwelt und weil sie billiger sind (00:51–01:08), und sie geben Ausgedientes zurück, damit es weiterverwendet wird (01:10–01:20); verbrauchen, wiederverwenden, rezyklieren entspricht Vermeiden, Vermindern, Verwerten (Kap. 1.5, S. 41). Unternehmen investieren laut einer Studie vor allem dort, wo sie damit Kosten senken, etwa Material sparen (01:58–02:20); 27 % haben das Thema verankert, nur 7 % investieren wesentlich (01:45–01:53).
+> Grenze: Anteile Stand 2026, Aussage der Quelle; die Stimmen aus dem Laden einer Secondhand-Kette sind Einzelstimmen und kommen aus einem Geschäft, das davon lebt. Zur Qualität gebrauchter Geräte sagt der Beitrag nichts.
 
-SATZ 2 — was er verschweigt (gegenläufig zu Satz 1):
-Nicht angezeigt wird dagegen ____________________________________________,
-weil diese Kosten ______________________________________________________.
+> [!coaching] Kostenzeile mit Träger und Fundstelle
+> Eine gute Kostenzeile hat drei Teile: was fehlt (eine Folge von Herstellung oder Entsorgung), wo das steht (Seite oder Zeitmarke mit Jahr) und wer es trägt (Arbeitende, Umwelt dort, spätere Generationen). Schwach: «+ Umwelt kaputt» — kein Ort, kein Beleg, kein Träger. Gelungen: «+ Kobalt für den Akku aus Gruben im Kongo, teils mit Kinderarbeit (Beitrag, 01:46–02:06, 2023) – tragen die Arbeitenden dort.» In LF4 bestehst du darauf, dass auch die Möglichkeit, die am billigsten ist, einen Nachteil hat.
 
-SATZ 3 — offen halten, nicht auflösen:
-Wer sie am Ende trägt, ist ______________________________________________.
-```
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7), Schritt 05 ist der Probevortrag. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (ein Wasserkocher für 19 Franken): Es zeigt die Form — sichtbarer Preis, Preis pro Jahr mit Annahme, drei Kostenzeilen mit Platzhalter für die Fundstelle und Träger, darunter Möglichkeit und zwei Sätze Sprechtext —, nicht die Lösung und keine Weltzahl. Die mögliche Lösung zum Handy steht im Dokument **«Lösungen»**; zeig sie erst, wenn das eigene Preisschild steht.
 
-> [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** Preisweg-Tabelle mit zwei ausgefüllten Zeilen und der Sprechspur-Lückentext werden ausgeteilt. **100 % (selbstgesteuert):** Zusatzauftrag — rechnen Sie den Verkaufspreis eines zweiten Produkts aus Ihrem eigenen Betrieb gegen und prüfen Sie, ob dieselbe Lücke auftaucht. Kein zusätzliches Pflicht-Pensum, sondern Vertiefung für die, die schneller sind.
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht das Preisschild als Skizze (oder digital): oben der sichtbare Preis, drei Kostenzeilen mit Fundstelle und Träger, eine Zeile «Preis pro Nutzungsjahr», unten die empfohlene Möglichkeit; darunter Linien für den Sprechtext. Die Karte darunter ist «Aufbau eines Statements»: mit einer Frage ans Publikum einsteigen, drei Kosten mit Fundstelle nennen, mit der Empfehlung schliessen. Organisation: Jede Person gestaltet ihr eigenes Preisschild; der Probevortrag auf S. 10 läuft zu zweit. Eine Aufnahme mit dem eigenen Gerät ist freiwillig und geht direkt an dich, **nichts wird auf eine Plattform geladen**; ohne Aufnahme wird der Sprechtext vorgetragen.
 
-### Wann ist das Produkt fertig?
+> [!coaching] Probevortrag zu zweit
+> Gib die Struktur vor: Person 1 trägt den Sprechtext vor (60–90 Sekunden), Person 2 hört mit einem Auftrag zu — sie stellt genau eine Rückfrage, woher eine Angabe auf dem Preisschild stammt, und notiert, ob die Antwort trägt. Dann wechseln die Rollen. Zuhören heisst hier: die Kostenzeile finden, an der Fundstelle oder Träger fehlen. Die vortragende Person antwortet in Ich-Form mit Seite oder Zeitmarke; «Das weiss man doch» trägt nicht. Die Notiz des Gegenübers ist Teil der Abgabe; einen eigenen Bewertungsbogen für den Vortrag gibt es nicht, die Rückmeldung läuft über die zwei Kriterien.
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05: Probevortrag zu zweit, danach schätzen sich die Lernenden auf der Punkteskala der zwei Kriterien ein (Spalte «Selbst»), überarbeiten eine Stelle und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (ein zweites Schild für die Möglichkeit, die sie nicht empfehlen).
 
-Leitfragen
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ LF1 nennt Angebot, Nachfrage und Knappheit als Preistreiber
-☐ LF3 enthält eine Empfehlung mit Begründung, nicht nur eine Aufzählung
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Jeder Begriff des Hefts ist ein Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Ast «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff ihrer Spur ein. Darunter erklärt das Glossar dieselben Begriffe, dazu die Begriffe der Spur.
 
-Mindmap
-☐ Alle drei Pflicht-Äste befüllt
-☐ Ast «Was im Preis fehlt» nennt mindestens drei konkrete Posten
-☐ Mindestens eine Verbindung zwischen «Was den Preis treibt» und «Was im Preis fehlt» eingezeichnet
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check mit zwei Fragen (was der Preis eines neuen Handys nicht zeigt und wer diese Kosten trägt; wann länger nutzen wenig spart), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Kosten zeigen, die nicht im Preis stehen · Preis pro Nutzungsjahr rechnen · Mir noch unklar*. Der gemeinsame Auftrag greift auf S. 3, 4 und 6 zurück (Kasten auf A1); das Heft bleibt darum bei den Lernenden.
 
-Handlungsprodukt
-☐ Bildstrecke dauert 1–2 Minuten und hat 6–8 Bilder
-☐ Preisweg von der Blüte bis zum Verkauf nachvollziehbar
-☐ Mindestens zwei fehlende Kostenposten benannt und begründet
-☐ Sprechspur verständlich und frei gesprochen, nicht abgelesen
+### Typische Stolpersteine
 
-Reflexion
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ R2 nennt einen konkreten Rohstoff aus dem eigenen Lehrbetrieb
+> [!warnung] Auch ein neuer Akku braucht Rohstoffe
+> Die Rechnung in LF2 macht den Akkutausch klar billig, und viele schliessen daraus, er habe keine versteckten Kosten. Doch auch der neue Akku wird hergestellt: Laut Beitrag steckt Kobalt im Akku, und das meiste stammt aus dem Kongo (01:40–01:46, 2023). In der Spur ohne Medien nennt das Lehrmittel den Kobalt nicht; dort genügt die Deutung, dass jedes neue Teil Rohstoffe braucht. Frag zurück: «Woraus besteht der neue Akku, und hält das Gerät danach ewig?» — die Antwort ist ein Nachteil, kein Gegenargument gegen den Akku.
 
-### KI-Einsatz in dieser Herausforderung
+> [!warnung] Fundstelle für etwas, das dort nicht steht
+> In der Spur ohne Medien schreiben Lernende «Kinderarbeit beim Kobalt (S. 279)». S. 279 nennt Umweltschäden in Schwellenländern, aber keine Handy-Rohstoffe und keine Kinderarbeit; Arbeitsbedingungen im Herkunftsland stehen allgemein in Kap. 1.5, S. 37. Bestehe darauf, dass Fundstelle und Aussage zusammenpassen und eine Übertragung aufs Handy als Deutung dasteht («Beim Handy vermute ich …»). Genau das trennt 2 von 3 Punkten bei der Fachkorrektheit.
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung A (vertonte Bildstrecke)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Sprechspur straffen lassen:** den eigenen Entwurf auf Länge und Verständlichkeit prüfen lassen — passen die drei Sätze in die Sekunden, die das Schlussbild steht?
-> - **Stationen gegenprüfen:** die selbst gesammelte Stationenliste des Preiswegs auf Lücken abfragen und die Vorschläge anschliessend am Lehrmittel verifizieren.
-> - **Nicht:** die Zahlen oder die Kostenposten generieren lassen — die Recherche- und Prüfleistung ist genau die SK1, die hier sichtbar werden soll.
+> [!warnung] Preise pro Jahr gegeneinander ausspielen
+> 44.50, 63 und 174.50 Franken sind nicht ganz vergleichbar: Der Akku verlängert ein Gerät, das schon bezahlt ist, und hält nur rund zwei Jahre; das generalüberholte Gerät hält mindestens drei Jahre, 63 Franken sind also eine Obergrenze. Und die zwei alten Handys «kosten nichts» nur, solange niemand fragt, was mit ihren Rohstoffen geschieht (Kap. 1.5, S. 39). Lass die Lernenden auf dem Preisschild dazuschreiben, auf welche Jahre sich die Zahl bezieht.
 
-### Coaching & Scaffolds — auf einen Blick
+> [!warnung] Kindersendung und Zahl ohne Jahr (Spur mit Medien)
+> Der Clip ist eine Erklärsendung für Kinder und spricht die Zuschauenden mit «du» an. Für 16- bis 20-Jährige wirkt das einfach; sag vorher, dass das Absicht ist (klare Sprache, klare Orte) und dass der Ton nichts über die Richtigkeit sagt. Der Ausschnitt nennt kaum Zahlen; wer die Ersatzquelle sieht, notiert dort Zahlen, die für 2016 gelten (Todesfälle, Kinder in Minen laut UNICEF). Bestehe darauf, dass jede Aussage im Preisschild «laut Beitrag» und das Jahr trägt.
 
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Erdöl-Diagramm von S. 77 abzeichnen und nur die Beschriftung austauschen — die Analogie muss selbst hergestellt werden.
-> 2. **LF3:** Zwei-Spalten-Notiz vor der Entscheidung, damit nicht rückwärts argumentiert wird.
-> 3. **LF4:** Satz 1 und Satz 2 müssen gegenläufig sein, Satz 3 bleibt offen.
-> **Zum Abgeben bereit:** Preisweg-Tabelle (80 %-Vorlage) · Sprechspur-Lückentext.
+> [!warnung] Urteil über das Handy anderer
+> Der Sprechtext kippt leicht in ein Urteil über Mitlernende («Wer jedes Jahr ein neues Handy kauft, ist schuld») oder in Fragen nach dem eigenen Gerät in der Klasse. Beides ist nicht tragfähig. Niemand muss offenlegen, welches Gerät er oder sie hat, was das Abo kostet oder wie viel Lohn dafür draufgeht; gearbeitet wird am Handy auf S. 1.
 
-> [!coaching] Perspektivenwechsel
-> Bevor die Empfehlung in LF3 geschrieben wird: Lassen Sie die Lernende eine Minute lang die Position des Berufsbildners einnehmen — «Sie führen den Betrieb und haben eine Kundschaft, die auf 20 Rappen schaut. Was spricht aus Ihrer Sicht für das Vanillin?» Das verhindert, dass die Empfehlung zur moralischen Belehrung kippt, und ist genau die Haltung, die im Raster unter «Position/Werthaltung» zählt.
-
-### Mehrdeutigkeit halten
+> [!troubleshooting] Herausforderung A — «Alle haben ein neues Handy, das ist halt so»
+> Spiegeln statt widerlegen: «Was müsste ein altes Gerät können, damit du es noch zwei Jahre gern brauchst?» Die Antwort liefert oft schon eine Möglichkeit mit Bedingung (Akku tauschen, wenn die Kamera noch reicht), und die Gewohnheit wird Teil des Sprechtexts statt sein Gegner.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Das Spannungsfeld: **<!--hko:hf_A.mehrdeutigkeit.trade_off-->Tiefer Preis heute vs. Folgekosten, die andere tragen<!--/hko-->**. Beide Varianten haben ungezahlte Kosten — die echte Vanille im Anbauland, das Vanillin in der Erdölkette. Es gibt hier keine saubere Seite. Wenn jemand die Bildstrecke mit «deshalb sollten alle Bio kaufen» beendet, lenken Sie zurück: «Was kostet dieser Vorschlag — und wen trifft das?»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Ein neues Gerät ist bequem und üblich. Länger nutzen spart Rohstoffe, Abfall und Geld, braucht aber Kompromisse. Prüfen Sie, was der Preis verschweigt.<!--/hko-->»
+> Erklärt jemand das neue Gerät für falsch oder das Sparen für übertrieben, frag nach der anderen Seite: «Was spricht für ein neues Gerät, und welche Kosten tragen dann andere?» Akku, generalüberholtes Gerät und ein neues Gerät mit Rückgabe der alten sind gültig, wenn Nachteil und Kostenzeilen stimmen.
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft A
 
-| SK | Demonstration |
-|---|---|
-| **SK1 Quellen unterscheiden** | LF3 und Ast «Was im Preis fehlt»: trennt belegte Angaben aus dem Lehrmittel von Vermutungen über Anbaubedingungen |
-| **SK9 Nachhaltig handeln** | Die Bildstrecke führt ökonomische Preisbildung und ökologische Folgen in einer Darstellung zusammen, statt sie getrennt zu behandeln |
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_A.mindmap_zentrum-->Tiefer Preis oder wahre Kosten<!--/hko-->»
+>
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_A.mindmap_aeste[0].titel-->Was nachhaltig heisst<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Nachhaltigkeit<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->Drei Aspekte<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[2]-->Nachhaltiger Konsum<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[1].titel-->Was im Preis fehlt<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[1].punkte[0]-->Externe Kosten<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[1]-->Rohstoff<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[2]-->Verursacherprinzip<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[2].titel-->Was ich tun kann<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Preis pro Nutzungsjahr<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Vermeiden<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[2]-->Vermindern<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[3]-->Verwerten<!--/hko-->
+> - Zwei leere Knoten: in der Spur ohne Medien etwa Umweltbelastung und Wettbewerbsnachteil (Kap. 11.2, S. 279), in der Spur mit Medien etwa Kobalt und Arbeitsbedingungen (Beitrag).
+> - «gilt auch bei …» (offener Ast): eigene Beispiele, etwa eine Kaffeemaschine mit Kapseln, Kleider aus dem Billigladen oder die Gratislieferung im Onlinehandel.
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Drei Aspekte → Nachhaltigkeit («beschreiben») · Rohstoff → Externe Kosten («verursacht beim Abbau») · Verursacherprinzip → Externe Kosten («verlangt, dass Verursachende sie tragen») · Vermeiden → Rohstoff («spart») · Preis pro Nutzungsjahr → Nachhaltiger Konsum («zeigt, dass länger nutzen sich lohnt») · Externe Kosten → «gilt auch bei …» («fehlen auch dort im Preis»). Es zählt, dass die Beschriftung den Zusammenhang nennt, nicht welche fünf Linien gewählt werden.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Gestalten Sie ein zweites Schild für die Möglichkeit, die Sie nicht empfehlen, und vergleichen Sie beide Preise pro Jahr.<!--/hko-->
 
----
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-## 4. Herausforderung B — Kosten zurechnen
+**<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1: Nachhaltigkeit und drei Aspekte erklärt
+☐ LF2: drei Preise pro Jahr, Stufen zugeordnet
+☐ LF4: Möglichkeit, Nachteil, Entscheid
+<!--/hko-->
 
-### Steckbrief
+**<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): Kostenzeile mit Fundstelle, ganze Sätze
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[2].produkt-->Preisschild<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Preis, drei Kostenzeilen mit Fundstelle, Preis pro Jahr
+☐ Sprechtext von 60–90 Sekunden mit Position
+☐ Probevortrag mit Rückfrage und Notiz
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung A
+> **80 % (alle):** ein Preisschild mit sichtbarem Preis, drei Kostenzeilen mit Fundstelle und Träger, Preis pro Nutzungsjahr und Möglichkeit, dazu ein Sprechtext von 60–90 Sekunden in Ich-Form, der die andere Seite nennt, und der Probevortrag mit einer beantworteten Rückfrage. Als Stütze dienen das Beispiel auf S. 8 (Preisschild für einen Wasserkocher), die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** Die Lernenden gestalten ein zweites Schild für die Möglichkeit, die sie nicht empfehlen, und vergleichen die zwei Preise pro Jahr — so wird sichtbar, dass sie die Gegenseite kennen, und genau das verlangt «Position / Werthaltung» für 3 Punkte.
+
+## 4. Herausforderung B — Einen Preis anhand seiner Kosten beurteilen
 
 | Feld | Inhalt |
 |---|---|
-| Titel | Soll der Staat den Preis steuern? |
-| Herausforderung | <!--hko:hf_B.herausforderung.label-->Begründet Stellung nehmen, wer die Folgekosten des Konsums tragen soll — Konsument/in, Unternehmen oder Staat<!--/hko--> |
-| Persona | <!--hko:hf_B.persona|persona-->Lernende/r EFZ, 1. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Wirtschaft (R1), Ethik (R1) |
-| Sprachmodi | Interaktion und Kollaboration schriftlich |
-| Schlüsselkompetenzen | SK5 Werthaltungen reflektieren · SK6 Standpunkte begründen · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Kollaborative Stellungnahme 300–400 W + Rückmeldung 80–120 W |
-| Wissensknoten | verursacherprinzip_lenkungsabgabe |
+| Titel | <!--hko:hf_B.titel-->Warum die Schokolade teurer wird<!--/hko--> |
+| Herausforderung | <!--hko:hf_B.herausforderung.label-->Einen Preis anhand seiner Kosten beurteilen<!--/hko--> (3.2.2) |
+| Persona | <!--hko:hf_B.persona.beruf-->Lernende/r EFZ, 1. Lehrjahr<!--/hko--> — <!--hko:hf_B.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_B.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_B.nrlp.gesellschaft[0].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_B.nrlp.gesellschaft[1].aspekt-->Ethik<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[1].iteration-->R3<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_B.nrlp.sprachmodi[0]-->Interaktion und Kollaboration schriftlich<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->1<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->5<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->3<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Tiefer Preis heute vs. Kosten, die andere tragen<!--/hko--> |
+| KN-Kriterien | Argumentation (SuK), Ethisches Prinzip (Ges) |
+| Lehrmittel | Kap. 2.7, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 76-81<!--/hko--> · Kap. 9.2, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 230<!--/hko--> · Kap. 9.3, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 233<!--/hko--> |
 
-> Im Schulzimmer liegt seit heute Morgen die Kopie einer Jahresrechnung auf dem Tisch: 4200 Franken für Sonderabfall — Farbreste, Lösungsmittel, leere Gebinde. Der Betrieb, der sie bezahlen muss, hat an den Rand geschrieben: «Das müsste der Farbhersteller zahlen, nicht wir — wir haben das Zeug ja bloss verstrichen.» Ein Mitlernender sieht es umgekehrt: Wäre lösungsmittelfreie Farbe wirklich besser, würde die Kundschaft sie von selbst verlangen.
+**Die Situation**
 
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität (Entsorgungsrechnungen dieser Art treffen in jedem Betrieb ein), Verortung (die Rechnung liegt auf dem Tisch, konkrete Summe), Problem (zwei legitime Positionen prallen aufeinander), Affektivität (die handschriftliche Randnotiz ist der emotionale Einstieg), Kognition (K2–K4), Aktivität (Stellungnahme + Peer-Rückmeldung), LJ-Passung (Verursacherprinzip ist konkret genug fürs 1. LJ), Relevanz (betrifft jeden Betrieb) — alle acht erfüllt.
+<!--hko:hf_B.situation_text|quote-->
+> Jedes Jahr im Dezember schenkt unser Lehrbetrieb 150 Kundinnen und Kunden eine Tafel Schokolade mit Firmenlogo. Dieses Jahr bestellen meine Kollegin und ich die Tafeln, das Budget beträgt 450 Franken. Der bisherige Lieferant verlangt neu 3.20 statt 2.50 Franken pro Tafel. Er schreibt, Kakao sei knapp und teuer geworden. Ein Onlineanbieter liefert für 2.40 Franken, sagt aber nichts darüber, woher der Kakao kommt und wer ihn anbaut. Ein dritter Anbieter verlangt 3.60 Franken und verspricht, den Kakaobauern einen festen Mindestpreis zu zahlen. Die Geschäftsleitung will bis Ende Monat unsere gemeinsame Empfehlung, schriftlich. Ich will klären, ob der höhere Preis gerechtfertigt ist und wer draufzahlt, wenn wir die billigste Tafel nehmen.
+<!--/hko-->
 
-### Unterrichtsfahrplan
+**Leitfrage:** «<!--hko:hf_B.leitfrage-->Ist der höhere Preis gerechtfertigt – und welche Tafel empfehle ich, wenn ich auch an die Menschen denke, die den Kakao anbauen?<!--/hko-->»
 
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
+| Zahl | Wert |
+|---|---|
+| <!--hko:hf_B.zahlen_tabelle[0].label-->Tafeln für Kundinnen und Kunden<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[0].wert-->150<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[1].label-->Budget<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[1].wert-->CHF 450<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[2].label-->Bisheriger Lieferant, neu (Vorjahr)<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[2].wert-->CHF 3.20 (2.50)<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[3].label-->Onlineanbieter / mit Mindestpreis<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->CHF 2.40 / 3.60<!--/hko--> |
 
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Blitzumfrage im Raum: «Wer soll die 4200 Franken zahlen?» — Positionen sichtbar aufstellen | Plenum |
-| **Vorwissen** | Argumente zur eigenen Position sammeln, noch ohne Lehrmittel | Einzel |
-| **Informieren** | LF1 + LF2: Kap. 1.5 S. 41 und Kap. 9.3 S. 233 lesen, Instrumente zuordnen | Einzel |
-| **Verarbeiten** | Mindmap; LF3 (Entscheid) + LF4 (Gegenargument); Stellungnahme zu zweit schreiben | Partner |
-| **Auswerten** | Stellungnahmen tauschen, schriftliche Rückmeldung verfassen | Partner |
+> [!hinweis] Was die Situation trägt
+> Die Zahlen gehen auf: 150 Tafeln kosten zu 2.40 Franken 360 Franken (90 unter Budget), zu 3.20 Franken 480 Franken (30 darüber; Vorjahr 375), zu 3.60 Franken 540 Franken (90 darüber); im Budget liegen 140 Tafeln zu 3.20 (448 Franken) oder 125 zu 3.60 (450 Franken). Die Situation hat drei Angebote mit je einer Lücke: einen Preisgrund, den man prüfen muss («Kakao knapp und teuer»), eine Herkunft, die niemand nennt, und ein Versprechen (Mindestpreis), das man glauben muss. Der Reibungspunkt ist die ethische Frage: Wer zahlt drauf, wenn der Betrieb die billigste Tafel nimmt — und soll das so sein? Die Empfehlung geht an eine Geschäftsleitung, nicht an die Klasse; niemand muss eigenen Konsum offenlegen.
 
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
+### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Unsere Empfehlung an die Geschäftsleitung<!--/hko-->
 
-### Leitfragen mit Coaching-Hinweisen
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Zu zweit schreiben Sie eine Empfehlung von 120–160 Wörtern: Anrede, Empfehlung, Beurteilung des Preises mit zwei Grössen (Herstellung, Transport, Angebot und Nachfrage) und einer Zahl aus LF2, wer die Kosten trägt, die nicht im Preis stehen, ein Einwand mit Antwort, eine eigene Lösung, beide Namen. Dann schreiben Sie einem anderen Tandem eine Rückmeldung in 3–4 Sätzen und überarbeiten eine Stelle Ihrer Empfehlung.<!--/hko-->
 
-**LF1 (K2):** Verursacherprinzip in eigenen Worten und mit Rechtsgrundlage.
+Die fünf Schritte auf S. 8:
 
-> [!coaching] LF1
-> Bestehen Sie auf der Jahreszahl und dem Gesetzesnamen (Umweltschutz-Gesetz, 1983). Nicht aus Formalismus: Wer weiss, dass das Prinzip seit über vierzig Jahren im Gesetz steht, argumentiert anders als jemand, der es für eine aktuelle Meinung hält.
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Preis und Kosten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Angebote durchrechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Summen, Stückzahlen und den Preisgrund des Lieferanten.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Fehlende Kosten belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Nehmen Sie Ihre Antwort c) aus LF3: Preisgrund mit Fundstelle, wer die Kosten trägt.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Empfehlung abwägen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Entscheiden Sie mit LF4 und halten Sie den stärksten Einwand und Ihre Antwort fest.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Schreiben und prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Schreiben Sie die Empfehlung zu zweit. Geben Sie einem anderen Tandem Rückmeldung, prüfen Sie mit den Kriterien, ändern Sie eine Stelle.<!--/hko-->
 
-**LF2 (K3):** Den vier Instrumenten je ein Beispiel aus dem Fall der Farbe zuordnen.
+**Abgaben**
 
-> [!warnung] Typischer Stolperstein bei LF2
-> **Anreiz** und **Verbot** werden regelmässig verwechselt. Der Unterschied: Bei einem Anreiz bleibt die Wahl bestehen, sie wird nur teurer oder billiger; bei einem Verbot fällt die Option weg. Prüffrage an die Klasse: «Könnten Sie es trotzdem noch tun, wenn Sie zahlen?» — Ja heisst Anreiz.
+<!--hko:hf_B.handlungsprodukt.abgaben|liste-->
+- Empfehlung an die Geschäftsleitung, 120–160 Wörter, mit beiden Namen
+- Rückmeldung an ein anderes Tandem, 3–4 Sätze
+- Eine überarbeitete Stelle der Empfehlung
+<!--/hko-->
 
-**LF3 (K3):** Entscheiden, wer die 4200 Franken tragen soll.
+### Rollenkarten
 
-> [!coaching] LF3 — die Position schriftlich festhalten, bevor diskutiert wird
-> Lassen Sie beide Partner **getrennt und schriftlich** entscheiden, bevor sie sich einigen. Sonst übernimmt in jedem Paar eine Person die Position der anderen, und der Gegenargument-Abschnitt in LF4 wird leer. Der Punkt, an dem sie uneinig waren, ist später das beste Material.
+- **Wann verteilen:** bei LF4 (S. 7) die Karten «Empfehlende Person» und «Person mit dem Einwand», sobald Person 1 ihre Empfehlung mit einer Zahl notiert hat — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Die dritte Karte, «Rückmeldendes Tandem», erst bei Schritt 05 (S. 10), wenn zwei Tandems ihre Empfehlung fertig haben. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Drei Karten:** Jede Person liest nur ihre Karte. Nach dem ersten Durchgang (Empfehlung, Einwand, Antwort) tauschen die zwei Personen Karte und Rolle. Die Karte des rückmeldenden Tandems gilt für beide Personen dieses Tandems.
+- **Beobachten:** Trifft der Einwand die schwächste Stelle (Budget oder die Frage, wer die Kosten trägt), und nimmt die Antwort ihn auf, statt auszuweichen? Hält die Person mit dem Einwand ihre Grenze — ein Einwand, nicht mehrere, und sie verrät nicht, welche Tafel sie selbst wählen würde? Schreibt das rückmeldende Tandem nach, statt umzuschreiben? Die Karten nennen bewusst weder eine richtige Tafel noch einen fertigen Einwand.
 
-> [!troubleshooting] Herausforderung B — «Der Staat soll das einfach zahlen»
-> Häufigste Blockade bei LF3: Die Zurechnung wird an die Allgemeinheit delegiert, weil das niemandem wehtut. Nicht als falsch abtun — es ist eine der vier legitimen Optionen (Nachsorge). Zurückfragen: «Der Staat hat kein eigenes Geld. Wer zahlt in dem Fall konkret — und ändert das etwas am Verhalten des Herstellers?» Sitzt die Einsicht, dass Nachsorge das Verhalten nicht steuert, kann sie/er die Option bewusst wählen oder verwerfen. **Erst dann** zurück zur Instrumenten-Tabelle: Die Wahl des Instruments ist die Antwort auf LF3.
+### Hinweise zu jeder Seite
 
-**LF4 (K3+/K4):** Gegenargument-Abschnitt — stärkstes Argument der Gegenseite nennen und entkräften.
+**S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» fest: Ist 3.20 gerechtfertigt, ja oder nein, mit einem Grund. Viele antworten hier «nein, der Lieferant will mehr verdienen» oder «ja, Kakao ist teuer» — beides prüft das Heft später (S. 4 und LF3), und S. 12 vergleicht.
 
-> [!coaching] LF4
-> «Stärkstes» heisst wörtlich: das Argument, das der eigenen Position am meisten wehtut. Wer ein schwaches Gegenargument aufbaut, um es leicht umzuwerfen, verliert Punkte im Raster-Kriterium «Argumentation». Lassen Sie das Paar prüfen: «Würde die Gegenseite diesen Satz unterschreiben?»
+**S. 2 — Mein Ziel (Block S. 1–2).** Produkt (Empfehlung zu zweit mit Rückmeldung an ein anderes Tandem), Weg durch die Leitfragen (LF1 Preisbildung und Kosten, LF2 Rechnung, LF3 Preisgrund und wer die Kosten trägt, LF4 Empfehlung mit Einwand), Kapitel 2.7, 9.2 und 9.3, in der Medien-Spur der Kurzeintrag der Quelle.
 
-### Tafelbild — fachliche Soll-Lösung
+**S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Marktpreis bilden und was geschieht, wenn ein Rohstoff knapp wird (Kap. 2.7, S. 76, Beispiel Erdöl auf S. 77), ordnet die Kosten einer Tafel den Produktionsfaktoren zu (S. 81) und den Transport dem Lebenszyklus (Kap. 9.2, S. 230). Die Box erklärt Kundengeschenk, Lieferant und Mindestpreis; die Karte «Einen Begriff erklären» hilft. In den «Stimmen aus der Klasse» stimmt, dass die Schweiz Rohstoffe wie Kakao einführt (S. 80); falsch ist, dass der Ladenpreis zeige, was die Herstellung wirklich kostet.
 
-> [!tafelbild] Erwartungsbild — Wer trägt die Folgekosten?
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Das Verursacherprinzip** — Umweltschutz-Gesetz USG von 1983 · wer den Abfall verursacht, zahlt die Entsorgung · Vollzug liegt bei den Kantonen · Reihenfolge Vermeiden – Vermindern – Verwerten
-> - **Die vier Instrumente des Staates** — Appelle (unverbindlich) · Anreize inkl. Lenkungsabgaben (CO₂-Abgabe, LSVA, Abfallgebühr) · Verbote und Beschränkungen · Nachsorge (ARA, KVA)
-> - **Argumente der Gegenseite** — der Markt regelt die Nachfrage selbst · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Abgaben verteuern das Angebot und treffen kleine Betriebe<!--/hko--> · Wettbewerbsnachteil gegenüber dem Ausland · wer wenig verdient, zahlt anteilig mehr
->
-> **Optionale Vertiefung** (für 100 %): **Was es kostet, wenn niemand zahlt** — Littering 200 Mio. Franken pro Jahr · rund 1 Franken pro Person und Tag für die Gesamtentsorgung · Verunreinigung von Böden und Gewässern · Material fällt aus dem Stoffkreislauf (Kap. 1.5 S. 40).
+**S. 4 — Anwenden (Block S. 3–4).** LF2 ist die Rechnung: drei Summen für 150 Tafeln, zwei Stückzahlen im Budget, dazu die Frage, welchen Grund aus LF1 der Lieferant nennt und welche Kosten nicht. Die Karte «Beträge schätzen und umrechnen» gibt ein Rechenbeispiel an einem anderen Fall. In den Stimmen stimmt, dass weniger Tafeln einen höheren Preis je Tafel erlauben; falsch ist «teurer heisst einfach mehr Gewinn» als allgemeine Regel.
 
-### Scaffold-Werkstatt (zum Abgeben)
+> [!coaching] Preisgrund und Kosten auseinanderhalten
+> Der Kern von LF1 und LF2 ist die Unterscheidung zwischen dem **Grund**, den der Lieferant nennt (knapper Rohstoff, also ein kleineres Angebot, Kap. 2.7, S. 76), und den **Kosten**, die er nicht aufschlüsselt (Anbau, Arbeit, Maschinen, Transport, Gewinn). Die Rückfrage, die weiterhilft: «Was müsste der Lieferant dir zeigen, damit du ihm glaubst?» Bei der Stückzahl bestehst du auf dem Abrunden: 450 : 3.20 ergibt 140 Tafeln, nicht 141 — die 141. Tafel sprengt das Budget.
 
-**Positions-Raster (80 %-Vorlage, eine Zeile ausgefüllt):**
+**S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).** Anlass ist in der Spur ohne Medien der Satz über den Onlineanbieter ohne Herkunftsangabe, in der Spur mit Medien der Preisgrund des Lieferanten. Die Leitfrage von LF3 verbindet in beiden Spuren die Quelle mit der Rechnung aus LF2: Wer trägt die Kosten, die nicht im Preis stehen, und wer soll sie tragen? Frage a) steht auf S. 5 in Fundzeilen, b) und c) auf S. 6; c) liefert den Satz für Schritt 03.
 
-| Wer zahlt? | Argument dafür | Argument dagegen | Welches Instrument passt? |
-|---|---|---|---|
-| *Bsp:* Farbhersteller | Entscheidet über die Zusammensetzung | Wälzt die Kosten auf den Preis ab | Anreiz (Lenkungsabgabe) |
-| Verarbeitender Betrieb | | | |
-| Kundschaft | | | |
-| Allgemeinheit über Steuern | | | |
+- *Spur ohne Medien:* Kap. 9.3, S. 233, Abschnitt «Politische Instrumente». a) fragt, warum das Lehrmittel Umweltverschmutzung ein Marktversagen nennt und mit welchen Instrumenten der Staat Verursachende zahlen lässt (Fundzeilen Instrument · Beispiel · Seite): Appelle, Anreize mit Lenkungsabgaben nach dem Verursacherprinzip (Abfallgebühr, CO₂-Abgabe, LSVA), Verbote, Nachsorge. b) fragt, welche Kosten der Tafel zu 2.40 vielleicht niemand bezahlt, wer sie trägt und wer sie tragen sollte; zu Kakao und Lieferketten im Ausland sagt S. 233 nichts. Karte: «Lesen in fünf Schritten (SQ3R)».
+- *Spur mit Medien:* Beitrag der Tagesschau vom 10.03.2026, Ausschnitt 00:27–03:12, zweimal ansehen. a) verlangt drei Beteiligte mit Zeitmarke und was sie vom Preis haben (Fundzeilen Wer · Was er vom Preis hat · Zeitmarke): der Hersteller mit mehr Gewinn und teureren Osterhasen trotz gesunkenem Kakaopreis (00:35–00:57), sein Chef mit der Begründung (01:22–01:34), die Erklärung mit Ernteausfall, Preissturz seit Mai und Verträgen für ein Jahr (01:35–02:03), der Detailhandel teils teurer, teils gleich oder billiger (02:09–02:25), die Bauern, denen ein hoher Preis Einkommen bringt, und der Weltmarkt (02:33–02:58). b) prüft den Preisgrund des Lieferanten am Beitrag. Die Box «Wörter zur Quelle» erklärt Ernteausfall, Betriebsgewinn und Weltmarkt. Karte: «Stichwortnotizen».
 
-**Stellungnahme-Gerüst (80 %-Vorlage):**
+**S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 ist in beiden Spuren gleich: höherer Preis mit weniger Tafeln oder die günstigste Tafel für alle 150? Die Arbeit ist ein **schriftlicher Rollentausch zu zweit**: Person 1 notiert die Empfehlung mit einer Zahl aus LF2, Person 2 antwortet schriftlich mit dem stärksten Einwand, Person 1 antwortet; dann tauschen sie. Beide Rollen haben einen Auftrag (Rollenkarten oben). In den Stimmen stimmt, dass ein Einwand die Empfehlung genauer macht; falsch ist, dass bei einer teureren Tafel die Bauern sicher mehr erhalten. Die Karte «Akteurskarte bauen» hilft zu sehen, wer bei jeder Tafel zahlt und wer Kosten trägt (Lieferant, Anbauende, Geschäftsleitung, Kundschaft).
 
-```
-POSITION (1–2 Sätze):
-Wir vertreten die Position, dass ________________________________________
-die Kosten tragen soll.
+- *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe (Tafel · Wer zahlt mehr · Wer trägt Kosten) wird vor dem Schreiben ausgefüllt, mindestens zwei Zeilen. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Spalte.
+- *Spur mit Medien:* Position gegen Gegenposition; eine Stelle des Beitrags stützt die Empfehlung (etwa: ein Preis kann hoch bleiben, obwohl der Kakao billiger wird, 01:41–02:03). Der Kasten «Vertiefung» steht auf S. 12 und ist freiwillig.
 
-BEGRÜNDUNG MIT BELEG (3–4 Sätze, mind. 2 Quellenangaben):
-Das Verursacherprinzip verlangt, dass __________________________________
-(Kap. ____, S. ____). In unserem Fall bedeutet das ______________________
-_______________________________________________________________________.
+> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel Abs. 2–8) — wer vom teuren Kakao etwas hatte
+> Erwartet: Laut Artikel (2024) hat sich der Kakaopreis nach Ernteausfällen mehr als verdoppelt (Abs. 2). Der Hersteller hatte volle Lager und war gegen steigende Preise abgesichert (Abs. 3), erhöhte seine Preise weltweit um 10,1 % und machte mehr Gewinn (Abs. 5); die Regalpreise im Detailhandel stiegen im Schnitt um 5,3 % (Abs. 6, laut Branchenverband). Die meisten Bäuerinnen und Bauern in Ghana und der Elfenbeinküste erhielten den Preis, den der Staat im Herbst festgelegt hatte — laut einer Fachperson ein Drittel unter dem Weltmarktpreis (Abs. 7); der Staat sichert sich so Einnahmen (Abs. 8).
+> Grenze: Zahlen Stand 2023/24, Aussagen der Quelle; der Abschnitt zu Lateinamerika, der Ausblick und der Kasten gehören nicht zum Ausschnitt. Für LF4 zeigt der Artikel: Ein höherer Preis im Laden kommt nicht automatisch beim Anbau an.
 
-GEGENARGUMENT (2 Sätze — das stärkste, nicht das einfachste):
-Dagegen wird eingewendet, dass _________________________________________.
-Dieser Einwand ist berechtigt, weil ____________________________________.
+> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Video 00:00–02:16) — was ein Label den Bauern bringt
+> Erwartet: Laut Beitrag (2019) garantiert das Label einen Mindestpreis und eine Prämie (00:59); die Prämie geht an die Kooperative, und die Bauern wissen oft nicht, wofür sie verwendet wird (01:03–01:10); ein Bauer erhielt im Vorjahr 35 Franken Prämie (01:16). Auch bei einem zweiten Label hilft die Prämie nicht aus der Armut (01:26–01:40); laut Fachleuten verbessern die Zertifikate vor allem das Image der Industrie (01:51–01:58). Für den Anbieter zu 3.60 heisst das: Ein Mindestpreis ist ein Versprechen, dessen Wirkung man prüfen muss.
+> Grenze: Stand 2019, die Labelregeln wurden seither überarbeitet. Die Stellungnahmen der Labels am Schluss (ab 02:03) stehen nur im Bild, nicht in den Untertiteln — wer nur hört, sieht den Beitrag einseitiger, als er ist. Fairer Handel als Begriff: Kap. 1.5, S. 38.
 
-ENTKRÄFTUNG (2 Sätze):
-Er spricht aber nicht gegen ____________, sondern für _________________
-_______________________________________________________________________.
+> [!coaching] Empfehlung mit Zahl, Einwand mit Antwort, Träger mit Urteil
+> Eine starke Empfehlung nennt die Tafel im ersten Satz und stützt sie mit zwei Gründen, einer davon mit einer Zahl aus LF2. Die Karte «3B-Schema» gibt jedem Grund drei Teile: Behauptung, Begründung mit Zahl, Beispiel aus dem Fall. Dazu gehört ein Satz, der sagt, wer bei der gewählten Tafel draufzahlt **und wer das tragen soll**. Schwach: «Wir nehmen die faire Tafel, weil das besser ist» — keine Zahl, kein Einwand, kein Träger. Gelungen: Wer 125 Tafeln zu 3.60 empfiehlt, rechnet die 450 Franken, nimmt die 25 Kundinnen ohne Tafel als Einwand auf, schlägt eine Lösung vor und begründet, warum die Kosten beim Anbau der Betrieb tragen soll und nicht die Bauern.
 
-SCHLUSSFOLGERUNG (1–2 Sätze, Zielkonflikt offen lassen):
-Uns ist bewusst, dass __________________________________________________.
-Wir halten es trotzdem für richtiger, __________________________________.
-```
+**S. 8 — Auftrag (Block S. 8–10: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7); Schritt 05 ist Schreiben und Prüfen. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Bananen für den Trainingstag im Sportverein) zeigt die Form als Fliesstext: eine kurze Empfehlung mit Zahl, Einwand und Antwort und zwei Namen, darunter die Rückmeldung eines Tandems mit einer Stelle, die trägt, und einer Nachfrage. Die mögliche Lösung zum Kundengeschenk steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene Empfehlung steht.
 
-**Rückmeldungs-Gerüst (80 %-Vorlage):**
+**S. 9 — Arbeitsfläche (Block S. 8–10).** Hier entsteht die Empfehlung zu zweit, 120–160 Wörter mit Anrede, Empfehlung, Preisbeurteilung mit zwei Grössen und einer Zahl aus LF2, dem Satz zu den fehlenden Kosten, einem Einwand mit Antwort, einer eigenen Lösung und beiden Namen; darunter das Feld für die Rückmeldung an ein anderes Tandem. Organisation: Die Paare aus LF4 bleiben zusammen; eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, dann tauschen sie für die Überarbeitung, damit beide einen Anteil haben. Die Karte darunter ist das «3B-Schema»; für die Rückmeldung nennt die Methodenseite die Karte «Regeln fürs Feedbackgeben».
 
-```
-STÄRKE:    An eurer Stellungnahme überzeugt uns ________________________.
-NACHFRAGE: Wie meint ihr das mit ______________________________________?
-VORSCHLAG: Konkret würden wir ergänzen ________________________________.
-```
+> [!coaching] Rückmeldung an ein anderes Tandem
+> Gib die Form vor: eine Stelle, die trägt, mit Grund; eine Stelle, bei der das Tandem nachfragt, als Frage formuliert; 3–4 Sätze, schriftlich, sachlich. Das rückmeldende Tandem schreibt nichts um. Die beste Nachfrage zielt auf eine Behauptung ohne Beleg — etwa: «Woher wisst ihr, dass die Bauern bei 2.40 zu wenig erhalten?» Daraus entsteht die Überarbeitung, die als dritte Abgabe zählt («vielleicht» einfügen oder eine Fundstelle nennen).
 
-> [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** Positions-Raster, Stellungnahme-Gerüst und Rückmeldungs-Gerüst werden ausgeteilt. **100 % (selbstgesteuert):** Zusatzauftrag — prüfen Sie eine zweite Lenkungsabgabe aus Kap. 9.3 (CO₂-Abgabe oder LSVA) darauf, wie sie in Ihrem eigenen Berufsfeld wirken würde. Kein zusätzliches Pflicht-Pensum, sondern Vertiefung für die, die schneller sind.
+**S. 10 — Prüfen und überarbeiten (Block S. 8–10).** Hier steht Schritt 05: Das Tandem prüft mit der Punkteskala der zwei Kriterien (Spalte «Selbst»), liest die Rückmeldung des anderen Tandems und ändert eine Stelle. Dazu die Checkliste und das Plus (eine Regel für künftige Einkäufe, etwa den Kaffee in der Pausenecke).
 
-### Wann ist das Produkt fertig?
+**S. 11 — Begriffe vernetzen (Block S. 11–12: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Linien, eine davon zum Ast «gilt auch bei …», und zwei leeren Knoten je Spur. Der Ast «Wer die Kosten trägt» verbindet externe Kosten, Verursacherprinzip und fairen Handel — hier liegt der ethische Kern des Hefts. Darunter das Glossar.
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
+**S. 12 — Rückblick (Block S. 11–12).** Quer-Check mit zwei Fragen (warum ein höherer Preis trotz knappem Budget gerechtfertigt sein kann; wann ein tiefer Preis verschweigt, wer die Kosten der Herstellung trägt), die erste Antwort im Vergleich und «Das nehme ich mit» — *Einen Preis aus Angebot und Kosten erklären · Sagen, wer Kosten ausserhalb des Preises trägt · Mir noch unklar*. Der Auftragsbogen greift auf S. 3 und S. 7 zurück.
 
-Leitfragen
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ LF1 nennt das Umweltschutz-Gesetz als Rechtsgrundlage
-☐ LF2 ordnet allen vier Instrumenten ein betriebsnahes Beispiel zu
+### Typische Stolpersteine
 
-Mindmap
-☐ Alle drei Pflicht-Äste befüllt
-☐ Ast «Argumente der Gegenseite» enthält mindestens drei ernstzunehmende Einwände
-☐ Mindestens eine Verbindung zwischen Instrument und Gegenargument eingezeichnet
+> [!warnung] «Wer trägt» ist nicht «wer soll tragen»
+> Viele beschreiben richtig, wer draufzahlt («die Bauern»), und hören dort auf. Das ist beim Ethischen Prinzip 1 Punkt: Betroffene sind genannt, aber nicht mit dem Preis verbunden und nicht beurteilt. Für 2 Punkte braucht es das Urteil, wer die Kosten tragen soll, mit Grund — etwa nach dem Verursacherprinzip (Kap. 9.3, S. 233) die Käuferin bzw. der Betrieb. Frag zurück: «Und findest du das richtig so? Wer sollte es bezahlen?»
 
-Handlungsprodukt
-☐ Stellungnahme umfasst 300–400 Wörter und folgt der vorgegebenen Struktur
-☐ Mindestens zwei Aussagen mit Kapitel und Seite belegt
-☐ Stärkstes Gegenargument genannt und ernsthaft entkräftet, nicht abgewertet
-☐ Rückmeldung enthält Stärke, Nachfrage und Verbesserungsvorschlag
+> [!warnung] Rückerstattung gilt für die CO₂-Abgabe, nicht für die LSVA (Spur ohne Medien)
+> Auf Kap. 9.3, S. 233 steht der Satz zur Rückerstattung direkt neben den Beispielen Abfallgebühr, CO₂-Abgabe und LSVA. Lernende lesen daraus, alle drei Abgaben würden an die Bevölkerung zurückverteilt. Das Lehrmittel sagt die Rückerstattung nur für die CO₂-Abgabe; auch laut BAFU geht der grösste Teil ihrer Erträge zurück. Lass in a) die LSVA als Beispiel einer Abgabe nach dem Verursacherprinzip stehen, aber ohne Rückerstattung.
 
-Reflexion
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ R1 benennt ein konkretes Argument, nicht nur ein Gefühl
+> [!warnung] Kakaopreis gefallen, Schokolade trotzdem teurer (Spur mit Medien)
+> Laut Beitrag (März 2026) ist der Kakaopreis seit dem Mai davor stark gefallen, die Osterhasen sind aber teurer geworden. Lernende schliessen daraus, der Fall auf S. 1 sei überholt oder der Lieferant lüge. Beides trägt nicht: «Kakao knapp und teuer» ist nur die **Begründung des Lieferanten**, keine Aussage des Hefts über die Welt; der Beitrag zeigt, dass man sie prüfen muss (feste Verträge für ein Jahr, höherer Gewinn). Fall B bleibt gültig, ob der Kakaopreis steigt oder fällt. Bestehe darauf, dass jede Zahl aus der Quelle ihr Jahr trägt («laut Beitrag, Stand 2026»; Ersatzquelle: Dezember 2023).
 
-### KI-Einsatz in dieser Herausforderung
+> [!warnung] Teurer heisst nicht fairer
+> «Die Tafel zu 3.20 ist teurer, also bekommen die Bauern mehr» — das sagt S. 1 nicht; nur der Anbieter zu 3.60 verspricht einen Mindestpreis, und auch das ist ein Versprechen. Umgekehrt ist 2.40 nicht bewiesen unfair: Die Herkunft ist unbekannt, also ist jede Aussage über die Bauern eine Vermutung und muss so dastehen («vielleicht»). Externe Kosten sind eine Heftdefinition; wer dafür Kap. 2.7, S. 80 als Definition angibt, belegt falsch — dort steht nur die Frage, wer sie übernimmt.
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung B (kollaborative Stellungnahme)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Gegenposition simulieren:** KI die Rolle des Farbherstellers oder der Marktbefürworterin übernehmen lassen und Gegenargumente liefern — genau das Material, das LF4 braucht.
-> - **Entwurf auf Ton prüfen:** die fertige Stellungnahme gegenlesen lassen — wird die Gegenseite ernst genommen oder abgewertet?
-> - **Rückmeldung schärfen:** die eigene Peer-Rückmeldung daraufhin prüfen lassen, ob sie Fragen statt Urteile enthält.
-> - **Nicht:** die Position wählen oder die Stellungnahme schreiben lassen — die begründete eigene Position (SK6) ist der Kern dieser Herausforderung.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF2:** Prüffrage «Könnten Sie es trotzdem noch tun, wenn Sie zahlen?» trennt Anreiz von Verbot.
-> 2. **LF3:** Beide Partner entscheiden getrennt und schriftlich, bevor sie sich einigen.
-> 3. **LF4:** Test «Würde die Gegenseite diesen Satz unterschreiben?» sichert, dass das Gegenargument stark ist.
-> **Zum Abgeben bereit:** Positions-Raster · Stellungnahme-Gerüst · Rückmeldungs-Gerüst.
-
-> [!coaching] Perspektivenwechsel
-> Vor dem Schreiben: Jedes Paar füllt zuerst die Zeile des **Kostenträgers aus, den es NICHT gewählt hat** — inklusive dessen bestem Argument. Eine Minute lang aus dessen Sicht denken: «Warum finden Sie es unfair, dass Sie zahlen sollen?» Das speist direkt SK7 Verständnis fördern und verhindert, dass die Stellungnahme zur Abrechnung wird.
-
-### Mehrdeutigkeit halten
+> [!troubleshooting] Herausforderung B — «Wir nehmen die billigste, Budget ist Budget»
+> Spiegeln statt moralisieren: «Stell dir vor, die Geschäftsleitung fragt: Woher kommt der Kakao in dieser Tafel, und wer hat ihn geerntet? Was antwortest du?» Wer darauf keine Antwort hat, findet den Einwand selbst — und kann die billigste Tafel trotzdem empfehlen, mit einer Bedingung (Herkunft belegen lassen).
 
 > [!mehrdeutigkeit] Herausforderung B
-> Das Spannungsfeld: **<!--hko:hf_B.mehrdeutigkeit.trade_off-->Verantwortung bei der Konsumentin vs. beim Unternehmen vs. beim Staat<!--/hko-->**. Alle drei Zuordnungen sind begründbar, und keine löst das Problem — die 4200 Franken verschwinden nicht, sie werden nur anders verbucht. Wenn eine Gruppe schreibt «damit ist das Problem gelöst», lenken Sie zurück: «Wo sind die Kosten jetzt — und wer merkt es dort?»
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Die günstigste Tafel schont das Budget und reicht für alle. Ob beim Anbau andere Menschen Kosten tragen, die nicht im Preis stehen, zeigt ihr Preis nicht.<!--/hko-->»
+> Beide Wege sind gültig: weniger Tafeln zum höheren Preis oder die günstigste Tafel mit Bedingung. Nicht gültig ist «beides ist gut» ohne Entscheid — frag dann: «Welchen Satz würdet ihr der Geschäftsleitung als Erstes schreiben?»
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft B
 
-| SK | Demonstration |
-|---|---|
-| **SK5 Werthaltungen reflektieren** | LF3: legt offen, welche Werthaltung hinter der Zuordnung steht — Eigenverantwortung, Herstellerpflicht oder Solidarität |
-| **SK6 Standpunkte begründen** | Stellungnahme: belegte Position und Auseinandersetzung mit dem stärksten Einwand |
-| **SK11 Mehrdeutigkeit** | Schlussfolgerung: lässt stehen, dass die Kosten nur verschoben und nicht beseitigt werden |
-
----
-
-## 5. Herausforderung C — Eigenen Entscheid verantworten
-
-### Steckbrief
-
-| Feld | Inhalt |
-|---|---|
-| Titel | Das 199-Franken-Handy |
-| Herausforderung | <!--hko:hf_C.herausforderung.label-->Für ein selbst gewähltes Produkt ein zweites, ehrliches Preisschild gestalten und die eigene Kaufentscheidung begründen<!--/hko--> |
-| Persona | <!--hko:hf_C.persona|persona-->Lernende/r EFZ, 1. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte (Ges) | Wirtschaft (R1), Ökologie (R1) |
-| Sprachmodi | Produktion multimedial |
-| Schlüsselkompetenzen | SK6 Standpunkte begründen · SK9 Nachhaltig handeln · SK11 Mehrdeutigkeit |
-| Handlungsprodukt | Ehrliches Preisschild (3 Zeilen) + gesprochene Kaufbegründung 45–60 Sek. |
-| Wissensknoten | versteckte_kosten_konsumentscheid |
-
-> Mein Handy ist nach drei Jahren so langsam, dass die Apps, die ich täglich brauche, dauernd abstürzen. Im Onlineshop stehen zwei Geräte nebeneinander: eines für 199 Franken, eines für 450 Franken mit fünf Jahren Update-Garantie und austauschbarem Akku. Bei einem Lehrlingslohn von 850 Franken im Monat ist das ein Unterschied, den ich deutlich spüre.
-
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> Authentizität (fast jede/r Lernende steht regelmässig vor genau diesem Entscheid), Verortung (zwei Angebote im Onlineshop, Lohn und beide Preise konkret), Problem (kein Reproduktionsauftrag — das Budget widerspricht der Rechnung), Affektivität (das eigene Geld), Kognition (K2–K4), Aktivität (Preisschild + gesprochene Begründung), LJ-Passung (1. LJ, erster eigener Lohn), Relevanz (unmittelbar) — alle acht erfüllt. Diese Herausforderung ist die persönlichste der drei; rechnen Sie mit echter Beteiligung.
-
-### Unterrichtsfahrplan
-
-**AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung.** Die Lernenden arbeiten selbstständig; Sie begleiten mit Coaching-Gesprächen und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| **Ankommen** | Handzeichen: «Wer würde das 199-Franken-Gerät nehmen?» — Verhältnis notieren, am Schluss wiederholen | Plenum |
-| **Vorwissen** | Was steckt in einem Smartphone? Erste Sammlung ohne Lehrmittel | Einzel |
-| **Informieren** | LF1 + LF2: Kap. 11.2 S. 279 und Kap. 1.5 S. 41 lesen | Einzel |
-| **Verarbeiten** | Mindmap; LF3 (Rechnung + Entscheid) + LF4 (drei Zeilen); Preisschild gestalten und Begründung aufnehmen | Einzel |
-| **Auswerten** | Handzeichen wiederholen — hat sich das Verhältnis verschoben? Warum? | Plenum |
-
-**Set-Schluss:** Austausch, Reflexion, Transfer → Kapitel 6/7 (je nach Variante).
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** Zusammenhang von Konsumverhalten, Rohstoffabbau und Umweltbelastung in anderen Ländern.
-
-> [!coaching] LF1
-> Der Satz im Lehrmittel («Die Gründe dafür liegen oft in unserem Konsumverhalten») ist der Angelpunkt der ganzen Herausforderung. Lassen Sie ihn wörtlich abschreiben und dann in eigene Worte übersetzen. Wer nur allgemein über Umweltschäden schreibt, hat die Rückbindung an das eigene Handeln verfehlt.
-
-**LF2 (K3):** Vermeiden – Vermindern – Verwerten auf den Handykauf anwenden.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Fast alle springen direkt zu **Verwerten** (recyceln), weil das die vertrauteste Stufe ist. Genau die ist im Lehrmittel aber die letzte. Fragen Sie nach: «Was steht davor — und warum steht es davor?» Vermeiden heisst hier: das alte Gerät reparieren lassen. Das haben die wenigsten auf dem Radar.
-
-**LF3 (K3):** Entscheid zwischen 199 und 450 Franken, mit Lohn, Nutzen und Nutzungsdauer.
-
-> [!coaching] LF3 — erst rechnen, dann entscheiden
-> Bestehen Sie auf der Reihenfolge. Der Preis pro Nutzungsjahr (199 : 2 = ~100, 450 : 5 = 90) dreht das Ergebnis um — und genau diese Umkehrung ist der Lerneffekt. Wer zuerst entscheidet und dann rechnet, merkt sie nicht.
-
-> [!troubleshooting] Herausforderung C — «Dann ist ja klar, ich nehme das teure»
-> Häufigste Blockade bei LF3: Nach der Rechnung erscheint der Fall gelöst, und die Budgetrealität verschwindet aus der Begründung. Nicht korrigieren, sondern zurückfragen: «Du hast diesen Monat 850 Franken. Woher kommen die 450 — und was fällt dafür weg?» Sitzt die Einsicht, dass eine Jahresrechnung kein Bargeld ist, kann sie/er beide Seiten benennen. **Erst dann** zurück zum Preisschild: Ein ehrliches Schild zeigt beides — die Rechnung und das, was sie für jemanden mit knappem Budget wert ist.
-
-**LF4 (K3+/K4):** Drei Zeilen fürs Preisschild, je höchstens zwölf Wörter.
-
-> [!coaching] LF4
-> Die Wortgrenze ist die eigentliche Übung. Zwölf Wörter zwingen zur Auswahl des stärksten Posten und zum Streichen von Füllwörtern. Lassen Sie zuerst lang schreiben und dann kürzen — nicht umgekehrt.
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — Das zweite Preisschild
-> So sieht die fachlich vollständige Mindmap aus — das gehört an die Tafel, das sollen die Lernenden mindestens finden.
-> **Pflicht-Äste** (alle sollen sie finden):
-> - **Was auf dem Preisschild steht** — Verkaufspreis 199 Franken · Mehrwertsteuer und Handelsmarge · gesetzliche Gewährleistung · Versand und Verpackung
-> - **Was nicht darauf steht** — <!--hko:hf_C.mindmap_aeste[1].punkte[0]-->Rohstoffabbau und Bodenbelastung im Herkunftsland<!--/hko--> · Transport rund um die halbe Welt · kurze Update-Dauer erzwingt den nächsten Kauf · Elektroschrott am Ende der Nutzung
-> - **Was ich stattdessen tun kann** — Vermeiden: altes Gerät länger nutzen oder reparieren · Vermindern: gebrauchtes Gerät übernehmen · Verwerten: Handy in die Rücknahme statt in die Schublade
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_B.mindmap_zentrum-->Tiefer Preis oder wahre Kosten<!--/hko-->»
 >
-> **Optionale Vertiefung** (für 100 %): **Was mein Entscheid wirklich kostet** — Preis pro Nutzungsjahr statt Kaufpreis · <!--hko:hf_C.mindmap_aeste[3].punkte[1]-->Ersatzbeschaffung nach zwei statt nach fünf Jahren<!--/hko--> · austauschbarer Akku verlängert die Lebensdauer. Dieser Ast trägt zugleich LF3.
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_B.mindmap_aeste[0].titel-->Wie ein Preis entsteht<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Angebot<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Nachfrage<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[2]-->Marktpreis<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[1].titel-->Was eine Tafel kostet<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Produktionsfaktoren<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Lebenszyklus<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Wer die Kosten trägt<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Externe Kosten<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Verursacherprinzip<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[2]-->Fairer Handel<!--/hko-->
+> - Zwei leere Knoten: in der Spur ohne Medien etwa Marktversagen und Lenkungsabgabe (Kap. 9.3, S. 233), in der Spur mit Medien etwa Ernteausfall und Weltmarkt (Beitrag).
+> - «gilt auch bei …» (offener Ast): eigene Beispiele, etwa der Kaffee für die Pausenecke, Kleider aus der Fast Fashion oder die Gratislieferung im Onlinehandel.
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Angebot → Marktpreis («bildet mit der Nachfrage den») · Produktionsfaktoren → Angebot («werden sie teurer, verschiebt sich das») · Lebenszyklus → Externe Kosten («zeigt, wo sie entstehen») · Verursacherprinzip → Externe Kosten («verlangt, dass Verursachende sie tragen») · Fairer Handel → Marktpreis («sichert einen stabilen Preis statt nur den») · Externe Kosten → «gilt auch bei …» («fehlen auch dort im Preis»). Es zählt, dass die Beschriftung den Zusammenhang nennt, nicht welche fünf Linien gewählt werden.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Schlagen Sie der Geschäftsleitung eine Regel für künftige Einkäufe vor, etwa für den Kaffee in der Pausenecke, und begründen Sie sie.<!--/hko-->
 
-### Scaffold-Werkstatt (zum Abgeben)
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-**Preisschild-Vorlage (80 %-Vorlage):**
+**<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1 erklärt Preisbildung und ordnet die Kosten einer Tafel zu
+☐ LF2: drei Summen und zwei Stückzahlen gerechnet
+☐ LF4: Empfehlung, Einwand und Antwort notiert
+<!--/hko-->
 
-```
-┌──────────────────────────────────────────────┐
-│                                              │
-│              CHF 199.—                       │
-│              Smartphone, 128 GB              │
-│                                              │
-│   Nicht im Preis enthalten:                  │
-│   + ________________________________         │
-│   + ________________________________         │
-│   + ________________________________         │
-│                                              │
-│   Preis pro Nutzungsjahr:  CHF ______        │
-│   Vergleichsgerät:         CHF ______        │
-│                                              │
-└──────────────────────────────────────────────┘
-```
+**<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): in ganzen Sätzen
+<!--/hko-->
 
-**Rechenhilfe Preis pro Nutzungsjahr:**
+**<!--hko:hf_B.bewertungsraster[2].produkt-->Empfehlung und Rückmeldung<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Empfehlung mit 120–160 Wörtern und beiden Namen
+☐ Rückmeldung an ein anderes Tandem in 3–4 Sätzen
+☐ Eine Stelle der eigenen Empfehlung überarbeitet
+<!--/hko-->
 
-| | Günstiges Gerät | Vergleichsgerät |
+**<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung B
+> **80 % (alle):** eine Empfehlung zu zweit mit zwei Gründen, einer Zahl aus LF2, einem Einwand mit Antwort, einem Satz, wer bei der gewählten Tafel draufzahlt und wer das tragen soll, und beiden Namen; dazu die Rückmeldung an ein anderes Tandem und eine überarbeitete Stelle. Als Stütze dienen das Beispiel auf S. 8 (Bananen für den Trainingstag), die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** Die Lernenden schlagen der Geschäftsleitung eine Regel für künftige Einkäufe vor, etwa für den Kaffee in der Pausenecke, und begründen sie — genau die Übertragung auf einen neuen Fall, die das «Ethische Prinzip» für 3 Punkte verlangt.
+
+## 5. Quellen-Stand
+
+Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Stand, an dem Abruf, Titel, Datum und Sachlage zuletzt geprüft wurden. Das Repository enthält nur diese Metadaten, keine Volltexte und keine Transkripte.
+
+<!--hko:quellen|quellenstand-->
+| Rolle | Titel | Herausgeber | Datum | Verortung | Länge | Geprüft am | Link |
+|---|---|---|---|---|---|---|---|
+| A · Quelle (q-321.3a-pflicht) | Warum die Handyproduktion so problematisch ist | SRF Kids – Clip und klar! | 16.11.2023 | 00:23–03:59 | 3:36 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:542f5246-a32f-4376-a117-aaf8aa7e2b12&subdivisions=false) |
+| A · Ersatzquelle (q-321.3a-pflicht-ersatz) | Im Smartphone steckt Kinderarbeit | SRF Tagesschau | 19.01.2016 | 00:00–02:18 | 2:18 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:232b462a-3686-4bf5-adb8-cfab92bcf69e&subdivisions=false) |
+| A · Vertiefung 1 (q-321.3a-vertiefung-1) | Elektroschrott: Wegen Billig-Plattformen fehlt Recycling-Betrag | SRF 10 vor 10 | 21.08.2024 | 00:04–04:33 | 4:29 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:3ecd5e2e-638a-4c94-9dbc-480364280b04&subdivisions=false) |
+| A · Vertiefung 2 (q-321.3a-vertiefung-2) | Secondhand Day 2026 | SRF Tagesschau | 14.11.2026 | 00:00–02:31 | 2:31 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:c0e7a885-784f-43b3-bfda-19b3efe5a2eb&subdivisions=false) |
+| B · Quelle (q-321.3b-pflicht) | Teurere Schoggi-Hasen trotz tieferem Kakao-Preis – warum? | SRF Tagesschau | 10.03.2026 | 00:27–03:12 | 2:45 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:ab886dad-2a0d-4f44-8f3c-41313515ff7a&subdivisions=false) |
+| B · Ersatzquelle (q-321.3b-pflicht-ersatz) | Schweizer Schoggi wegen hohen Kakaopreisen teurer | SRF Tagesschau | 25.12.2023 | 00:00–02:20 | 2:20 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:508da107-b5a1-44b1-bea6-9109bb8f60cf&subdivisions=false) |
+| B · Vertiefung 1 (q-321.3b-vertiefung-1) | Die meisten Kakao-Bauern haben nichts von den hohen Preisen | SRF News | 07.03.2024 | Abs. 1–8 (bis vor «Lateinamerika») | 307 Wörter | 05.12.2026 | [srf.ch](https://www.srf.ch/news/wirtschaft/teurere-schokolade-die-meisten-kakao-bauern-haben-nichts-von-den-hohen-preisen) |
+| B · Vertiefung 2 (q-321.3b-vertiefung-2) | Ist Fairtrade wirklich fair? | SRF Tagesschau | 29.01.2019 | 00:00–02:16 | 2:16 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:a94b2c86-c3cf-4ba4-8d88-309a00759960&subdivisions=false) |
+<!--/hko-->
+
+**Was du über die Quellen wissen musst**
+
+- **Quelle A** (SRF Kids «Clip und klar!», November 2023) ist ein Erklärclip einer Kindersendung mit «du»-Ansprache. Er nennt Orte und Folgen, aber fast keine Zahlen (etwa 60 Materialien, etwa 30 Metalle) und keine Preise. Der Vorspann (bis 00:22) und der Schluss mit Zusammenfassung und Tipps (ab 04:00) gehören nicht zum Ausschnitt; die Tipps nähmen LF4 vorweg (länger nutzen, weitergeben, richtig entsorgen).
+- **Ersatzquelle A** (Tagesschau, Januar 2016) stützt sich auf einen Bericht einer Menschenrechtsorganisation und eine Zahl von UNICEF, beides Stand 2016. Sie zeigt nur den Kobaltabbau und nur Folgen für Menschen; ein Korrespondent ordnet ein, dass die Lieferketten unübersichtlich sind.
+- **Vertiefung A1** (10 vor 10, August 2024): Beträge und Mengen zum Recycling Stand 2024, Aussagen der Branchenverbände. Der Titel auf SRF enthält einen Tippfehler; die Karte führt den berichtigten Titel.
+- **Vertiefung A2** (Tagesschau, 14.11.2026): Anteile aus einer Studie zur Kreislaufwirtschaft, Stand 2026, Aussage der Quelle; Stimmen aus einem Secondhand-Geschäft.
+- **Quelle B** (Tagesschau, 10.03.2026) beginnt mit einer **fremden Kurzmeldung** (00:00–00:26), der Ausschnitt startet bei 00:27. Die Untertitel sind Live-Untertitel; Zeitmarken können bis 5 Sekunden nachlaufen. Gewinn und Preise Stand März 2026; der Beitrag sagt, der Kakaopreis sei seit dem Mai davor stark gefallen.
+- **Ersatzquelle B** (Tagesschau, 25.12.2023) zeigt die Zeit davor: Kakaopreis seit Jahresbeginn fast 70 % höher, Ernte rund ein Drittel tiefer, eine Manufaktur erhöht ihre Preise um 7–8 %. Stand Dezember 2023.
+- **Vertiefung B1** (SRF News, 07.03.2024) ist ein Artikel, Ausschnitt Abs. 1–8 (307 Wörter); Zahlen Stand 2023/24, Aussagen einer Fachperson und eines Branchenverbands.
+- **Vertiefung B2** (Tagesschau, 29.01.2019) beruht auf einer Recherche des Kassensturz. **Stand 2019, die Labelregeln wurden seither revidiert**; die Antworten der Labels stehen am Schluss nur im Bild.
+
+> [!hinweis] Stand Dez. 2026 — Zahlen tragen ein Jahr
+> Alle Quellenzahlen gelten mit ihrem Jahr und als Aussage der Quelle: Handy-Rohstoffe (2023), Kobalt und Kinder in Minen (2016), Recyclingbeitrag 10 Rappen je Handy (2024), Anteile Kreislaufwirtschaft (2026), Gewinn und Osterhasenpreis (März 2026), Kakaopreis +70 % (Dezember 2023), Kakaopreis mehr als verdoppelt und Bauernpreis ein Drittel unter dem Weltmarkt (2023/24), Labelprämie (2019). Keine dieser Zahlen steht in einer Pflichtantwort ohne Jahr. Bestehe darauf, dass die Lernenden das Jahr mitschreiben («laut Beitrag, Stand 2026»).
+
+> [!hinweis] Austauschregel: Fall zeitlos, Aktuelles austauschbar
+> Situationen, Fallzahlen, LF1, LF2, LF4, Produkte, Auftrag und KN hängen an keiner Quelle und nennen kein Jahr; sie bleiben bei einem Wechsel gleich. Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, die Fundstelle von Schritt 03, die Quellenzeile auf S. 2 und der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A eine Kostenzeile mit Fundstelle und Träger, in Heft B ein geprüfter Preisgrund und wer davon etwas hat oder nicht. Steigt oder fällt der Kakaopreis künftig anders, bleibt Fall B gültig, weil «Kakao knapp und teuer» nur die Begründung des Lieferanten ist.
+
+> [!hinweis] Links pflegen
+> Prüfe die Links **halbjährlich** und vor jedem Einsatz der Medien-Spur; eine automatische Prüfung gibt es nicht. Alle Videos laufen über SRF Play; die Karten nennen kein Ablaufdatum. Fällt eine Quelle dauerhaft aus, wird sie nach der Austauschregel ersetzt, und die Tabelle oben zieht beim nächsten Laden von selbst nach. Bis dahin läuft das betroffene Heft mit der Ersatzquelle oder in der Spur ohne Medien.
+
+## 6. Gemeinsamer Auftrag «Reparieren oder neu kaufen?»
+
+### Funktion
+
+Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall in einem neuen Lebensbereich (<!--hko:set.gemeinsamer_auftrag.lebensbereich-->Wohnen (Familienhaushalt)<!--/hko-->), der die Werkzeuge aus Heft A (Preis pro Nutzungsjahr, Kosten, die nicht im Preis stehen) und Heft B (Preis aus Herstellung, Transport, Angebot und Nachfrage; wer trägt die Kosten) verbindet. Er wird mit **allen vier KN-Kriterien** zurückgemeldet, im selben Wortlaut und mit denselben Punkten wie im KN — aber **ohne Note**.
+
+- **Gleiche Anforderung, anderer Fall:** Der Auftrag verbindet A und B auf dem Niveau des KN (K3–K4), mit eigenem Fall, eigenen Zahlen und eigener Produktform.
+- **In allen Spuren identisch:** Hier laufen die Spuren zusammen; alle Angaben, auch das Offertenblatt mit drei Zeilen und der Strompreis, stehen auf dem Bogen. Ein Medium braucht es nicht.
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt je Heft, was der Auftrag braucht — Heft A S. 4 (Preis pro Nutzungsjahr) und S. 3, 6 (Kosten, die nicht im Preis stehen), Heft B S. 3 (Preis aus Angebot, Nachfrage und Kosten) und S. 7 (wer trägt die Kosten, Einwand prüfen).
+- **Sprachmodi:** Keiner der vier KN-Modi wird von einem Heft geführt; der Auftrag nimmt darum die zwei Modi, die mehr KN-Formen tragen: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->.
+
+### Die Situation
+
+<!--hko:set.gemeinsamer_auftrag.situation_text|quote-->
+> Bei uns zu Hause ist die Waschmaschine nach neun Jahren kaputt. Meine Eltern bitten mich, bis Samstag einen Vorschlag zu machen. Das Fachgeschäft hat uns ein Offertenblatt gegeben: (1) Reparatur für 290 Franken, danach hält die alte Maschine rund 3 Jahre und braucht 220 kWh Strom pro Jahr. (2) Gerät 1 für 549 Franken braucht 180 kWh pro Jahr, hält rund 8 Jahre, hergestellt in Asien. (3) Gerät 2 für 1090 Franken braucht 120 kWh pro Jahr, hält rund 15 Jahre, Ersatzteile garantiert, hergestellt in Europa. Strom kostet uns 0.30 Franken pro kWh. Kaufen wir neu, nimmt das Geschäft die alte Maschine zurück. Mein Vater sagt: «Reparieren ist am billigsten.» Meine Schwester will das günstigste neue Gerät.
+<!--/hko-->
+
+**Leitfrage:** «<!--hko:set.gemeinsamer_auftrag.leitfrage-->Was schlage ich meinen Eltern vor – den kleinsten Preis heute oder die tiefsten Kosten über die Jahre, und wer trägt die übrigen Kosten?<!--/hko-->»
+
+**Spannungsfeld:** <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Kleiner Preis jetzt vs. tiefere Kosten über die Jahre<!--/hko-->. Aktiviert werden zugleich:
+
+<!--hko:set.gemeinsamer_auftrag.aktivierte_trade_offs|liste-->
+- Neu kaufen vs. länger nutzen und Kosten senken
+- Tiefer Preis heute vs. Kosten, die andere tragen
+<!--/hko-->
+
+**Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie das Offertenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie Ihren Eltern eine Nachricht mit Ihrem Vorschlag.<!--/hko-->
+
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Preis pro Jahr rechnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Rechnen Sie wie in Heft A (S. 4) für jede Zeile den Preis pro Nutzungsjahr, dazu den Strom pro Jahr.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie auf A2 je Zeile: Preis pro Jahr, Lebensdauer, Herkunft und eine Kostenart, die nicht im Preis steht.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Preisunterschied erklären<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Erklären Sie wie in Heft B (S. 3) mit Herstellung, Transport, Angebot und Nachfrage, warum die Preise so verschieden sind.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Nachricht<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Schreiben Sie auf A3 Ihren Eltern 80–120 Wörter: Vorschlag, zwei Gründe mit Zahl, ein Einwand, was mit der alten Maschine geschieht.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Prüfen und einschätzen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie mit den vier Kriterien (A4) und notieren Sie Ihre wichtigste Änderung.<!--/hko-->
+
+**Abgaben**
+
+<!--hko:set.gemeinsamer_auftrag.abgaben|liste-->
+- Auswertung des Offertenblatts (A2), je Zeile mit Nummer
+- Nachricht an die Eltern (A3), 80–120 Wörter
+- Selbsteinschätzung auf den vier Kriterien (A4)
+<!--/hko-->
+
+> [!coaching] Was das Offertenblatt nicht sagt
+> Das Offertenblatt nennt Preis, Stromverbrauch, Lebensdauer und Herkunft, aber nichts über die Arbeitsbedingungen bei der Herstellung, den Transportweg im Einzelnen oder die Rohstoffe. Wer schreibt, Gerät 1 sei billiger, weil es in Asien unter schlechten Bedingungen hergestellt werde, stellt eine Vermutung auf; sie ist zulässig, wenn sie als Vermutung dasteht («Ich vermute …») und sich auf eine Seite stützt (Kap. 11.2, S. 279; Kap. 1.5, S. 37). Ebenso sind die Lebensdauern Angaben des Geschäfts («rund»); eine Rechnung damit genügt, ohne sie zu bezweifeln. Annahmen gehören auf A2 oder A3.
+
+### Ablauf über drei Lektionen (Vorschlag)
+
+Der Ablauf ist ein Vorschlag. Der Bogen hat vier Seiten: **A1** Situation mit Offertenblatt, Zahlen, Leitfrage, Spannungsfeld, Auftrag, Schritte, Abgaben, Sozialform und der Kasten mit dem Bezug auf die Hefte · **A2** Auswertung des Offertenblatts (erstes Produkt, Schritt 02) · **A3** Nachricht an die Eltern (zweites Produkt, Schritt 04) · **A4** Selbsteinschätzung mit den vier KN-Kriterien, Spalten «Selbst» und «Fremd».
+
+| Lektion | Was geschieht | Bogen | Sozialform |
+|---|---|---|---|
+| 1 | Situation lesen, Preis pro Jahr mit Strom rechnen, Offertenblatt auswerten, Preisunterschied erklären (Schritte 01–03) | A1–A2 | einzeln, Rechnung zu zweit vergleichen |
+| 2 | Nachricht an die Eltern, Selbsteinschätzung (Schritte 04–05) | A3–A4 | einzeln |
+| 3 | Rückmeldung, Verbesserung, eine Stelle neu schreiben | A4 | zu zweit, dann einzeln |
+
+> [!hinweis] Sozialform
+> Der Auftrag hat keinen Interaktionsmodus; die Sozialform ist frei, die Produkte bleiben individuell. Der Vergleich zu zweit sichert die Rechnung, bevor jede Person ihre eigene Nachricht schreibt. Empfehlung: <!--hko:set.gemeinsamer_auftrag.sozialform.empfehlung-->Vergleichen Sie zu zweit Ihre Rechnung pro Jahr. Die Nachricht an Ihre Eltern schreiben Sie selbst.<!--/hko-->
+
+### Die Nachricht an die Eltern
+
+Die Nachricht richtet sich an die Eltern im Fall, die bis Samstag einen Vorschlag erwarten: 80–120 Wörter mit Vorschlag, zwei Gründen mit Zahl aus der Auswertung, einem Einwand (Vater oder Schwester) mit Antwort, einem Satz dazu, wer welche Kosten trägt, und dem Weg für die alte Maschine. Sie ist keine Kaufberatung für die eigene Familie der Lernenden und keine Offerte; bewertet wird die Begründung, nicht die Wahl.
+
+- Sie wird auf A3 von Hand geschrieben und mit dem Bogen abgegeben; wer am Gerät arbeitet, gibt einen Ausdruck oder die Datei direkt dir.
+- **Nichts wird auf die Plattform geladen.**
+
+### Kriterien und Indikatoren
+
+Die vier Kriterien stehen auf A4 im Wortlaut des KN, mit denselben 0 bis 3 Punkten (Kap. 7). Woran du sie im Auftrag erkennst:
+
+| Kriterium | Dim. | Indikator im Auftrag |
 |---|---|---|
-| Kaufpreis | CHF 199 | CHF 450 |
-| Update-Garantie / erwartete Nutzung | ____ Jahre | ____ Jahre |
-| **Preis pro Nutzungsjahr** | CHF ____ | CHF ____ |
-| Wie oft Elektroschrott in 10 Jahren? | ____ mal | ____ mal |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].indikator_produkt-->Auswertung: Preis pro Jahr und Kostenart je Zeile richtig, mit Zeilennummer.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].indikator_produkt-->Nachricht: Empfehlung mit zwei Gründen mit Zahl und einer Antwort auf einen Einwand.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].kn_kriterium-->Ethisches Prinzip<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].indikator_produkt-->Nachricht nennt, wer Kosten von Herstellung, Strom oder Entsorgung trägt.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].indikator_produkt-->Ich-Form: was ich vorschlage; die Sicht von Vater oder Schwester ist ernst genommen.<!--/hko--> |
 
-**Sprechgerüst für die Kaufbegründung (80 %-Vorlage):**
+### Erwartungshorizont
 
-```
-Auf dem Schild steht 199 Franken. Nicht darauf steht ____________________.
-Pro Nutzungsjahr kostet mich das Gerät ___________, das Vergleichsgerät __________.
-Ich entscheide mich für ____________, weil ______________________________.
-Gegen meinen Entscheid spricht __________________________________________.
-```
+> [!erwartungshorizont] Gemeinsamer Auftrag — drei Vorschläge sind vertretbar
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[0]-->Die Auswertung rechnet je Zeile richtig: Reparatur 290 : 3 = rund 96.70 Fr. plus Strom 220 × 0.30 = 66 Fr., zusammen rund 162.70 Fr. pro Jahr; Gerät 1 549 : 8 = rund 68.60 Fr. plus 54 Fr., rund 122.60 Fr.; Gerät 2 1090 : 15 = rund 72.70 Fr. plus 36 Fr., rund 108.70 Fr. Dazu je Zeile Lebensdauer, Herkunft und eine Kostenart, die nicht im Preis steht (Rohstoffe und Umweltschäden bei der Herstellung, Lehrmittel Kap. 11.2, S. 279; Transportweg im Lebenszyklus, Kap. 9.2, S. 230; Entsorgung der alten Maschine, Kap. 1.5, S. 41).<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[1]-->Der Preisunterschied ist mit Fachbegriffen erklärt: Herstellungskosten aus den Produktionsfaktoren (Kap. 2.7, S. 81), Transport als Teil des Lebenszyklus (Kap. 9.2, S. 230), Angebot und Nachfrage (Kap. 2.7, S. 76). Dass Gerät 1 weniger kostet, weil es in Asien hergestellt wird, ist eine Vermutung und als solche gekennzeichnet.<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[2]-->Die Nachricht nennt einen Vorschlag, zwei Gründe mit Zahl aus der Auswertung, einen Einwand (Vater oder Schwester) mit Antwort und sagt, wer welche Kosten trägt und was mit der alten Maschine geschieht (Rücknahme = Verwerten, Kap. 1.5, S. 41). Die Position steht in Ich-Form.<!--/hko-->
+> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Zum Beispiel: Ich schlage Gerät 2 vor. Es kostet jetzt am meisten, pro Jahr mit Strom aber am wenigsten (rund 108.70 Fr. gegen 162.70 Fr. für die Reparatur), und es hält rund 15 Jahre, sodass seltener ein neues Gerät hergestellt werden muss. Papa hat recht, dass die Reparatur heute am billigsten ist, aber sie braucht am meisten Strom. Die alte Maschine nimmt das Geschäft zurück. Ebenso tragfähig: die Reparatur, wenn das Budget jetzt knapp ist und die Rohstoffe für ein neues Gerät gespart werden sollen — mit der Rechnung pro Jahr und dem höheren Stromverbrauch als Einwand.<!--/hko-->
+> - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->Eine Empfehlung nur nach dem Preis heute ohne Rechnung pro Jahr; Rechnungen ohne Strom oder mit falscher Lebensdauer; keine Kostenart, die nicht im Preis steht; Behauptungen über Arbeitsbedingungen oder Umweltschäden eines bestimmten Herstellers, die das Offertenblatt nicht hergibt; keine Antwort auf den Einwand.<!--/hko-->
 
-> [!differenzieren] 80 vs. 100 — Herausforderung C
-> **80 % (alle):** Preisschild-Vorlage, Rechenhilfe und Sprechgerüst werden ausgeteilt. **100 % (selbstgesteuert):** Zusatzauftrag — prüfen Sie eine dritte Option (gebrauchtes Gerät oder Reparatur des bestehenden Handys) und rechnen Sie sie in dieselbe Tabelle. Kein zusätzliches Pflicht-Pensum, sondern Vertiefung für die, die schneller sind.
+Die Rechnung im ersten Punkt ist nachgerechnet; die Beträge pro Jahr sind auf 10 Rappen gerundet, und wer genauer rundet, rechnet nicht falsch. Die Reparatur ist heute am billigsten und pro Jahr am teuersten; Gerät 2 ist umgekehrt. Die Kostenarten, die nicht im Preis stehen, stützen sich auf dieselben Seiten wie in den Heften (Kap. 11.2, S. 279; Kap. 9.2, S. 230; Kap. 1.5, S. 37 und 41).
 
-### Wann ist das Produkt fertig?
+### Rückmeldung vor dem KN
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
+Zwischen der Abgabe und dem KN liegt im Vorschlag mindestens eine Lektion Rückmeldung, die dritte Lektion von Woche 3. Der Bogen lässt offen, wer die Spalte «Fremd» ausfüllt (du, eine Partnerin oder ein Partner, beide), und nennt weder Lehrperson noch Note. Im Vorschlag tauschen die Lernenden zuerst zu zweit die Nachrichten und rechnen eine Zeile der Auswertung nach; danach gibst du Rückmeldung in der Spalte «Fremd» auf derselben Skala wie die Selbsteinschätzung, besonders beim Ethischen Prinzip (steht da, wer welche Kosten tragen soll?), und jede Person schreibt eine Stelle neu. Wird diese Lektion gestrichen, verliert der Auftrag seinen Sinn; dafür gibt es den Puffer (Kap. 1).
 
-Leitfragen
-☐ Alle 4 Leitfragen schriftlich beantwortet
-☐ LF2 nennt zu Vermeiden, Vermindern und Verwerten je eine konkrete Möglichkeit
-☐ LF3 enthält eine Rechnung und einen Entscheid, nicht nur eine Meinung
+### Abgrenzung zum KN
 
-Mindmap
-☐ Alle drei Pflicht-Äste befüllt
-☐ Ast «Was nicht darauf steht» nennt mindestens drei belegbare Posten
-☐ Mindestens eine Verbindung zwischen versteckten Kosten und Handlungsmöglichkeit eingezeichnet
+| | Gemeinsamer Auftrag | KN |
+|---|---|---|
+| Zweck | Übung mit Rückmeldung | Nachweis |
+| Kriterien | dieselben vier KN-Kriterien, gleicher Wortlaut, gleiche Punkte | vier KN-Kriterien |
+| Situation | neu, verbindet A und B, Lebensbereich Wohnen (Familienhaushalt) | neu, verbindet A und B, anderer Lebensbereich |
+| Produkt | Auswertung des Offertenblatts und Nachricht an die Eltern | eine der drei KN-Formen |
+| Rückmeldung | Selbsteinschätzung, Peer und Lehrperson, vor dem KN | Note |
 
-Handlungsprodukt
-☐ Preisschild zeigt Verkaufspreis und genau drei Zeilen versteckter Kosten
-☐ Jede Zeile lässt sich einer Stelle im Lehrmittel zuordnen
-☐ Preis pro Nutzungsjahr für beide Geräte gerechnet
-☐ Gesprochene Begründung dauert 45–60 Sekunden und nennt auch das Gegenargument
+Der Auftrag spielt in einem anderen Lebensbereich als der KN und verlangt schriftliche Produkte statt eines Gesprächs oder einer Prüfung — bei gleichen Kriterien. Keiner der Gegenstände aus Heft A, Heft B oder dem KN kommt im Auftrag vor:
 
-Reflexion
-☐ Alle 3 Reflexionsfragen beantwortet
-☐ R2 nennt eine konkrete Anschaffung aus dem eigenen Lehrbetrieb
+<!--hko:set.gemeinsamer_auftrag.kontext_ausschluss|liste-->
+- Handy, Akku, Jugendtreff, Preisschild (Heft A)
+- Schokolade, Kakao, Kundengeschenk, Geschäftsleitung (Heft B)
+- Bedruckte Kleidung, Schulanlass, Klassenkasse (KN)
+<!--/hko-->
 
-### KI-Einsatz in dieser Herausforderung
+## 7. Der Kompetenznachweis (KN)
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung C (ehrliches Preisschild)
-> Ob und wie KI zum Einsatz kommt, entscheiden Sie. Sinnvoll wären hier:
-> - **Zeilen kürzen lassen:** die drei Preisschild-Zeilen auf die Zwölf-Wörter-Grenze bringen lassen, nachdem die Lernende sie selbst formuliert hat — das Kürzen ist eine gute Sprachübung, das Erfinden nicht.
-> - **Gegenposition simulieren:** KI die Rolle einer Person mit knappem Budget übernehmen lassen, die den ökologischen Entscheid für unrealistisch hält.
-> - **Rechnung gegenprüfen:** den Preis pro Nutzungsjahr nachrechnen lassen — als Kontrolle, nicht als Ersatz.
-> - **Nicht:** die Kaufbegründung sprechen oder schreiben lassen — die verantwortete eigene Entscheidung (SK6, SK11) ist genau das, was hier gezeigt werden soll.
+**Hybrid-Herausforderung: «<!--hko:kn.hybrid_situation.titel-->Shirts für die Abschlussfeier<!--/hko-->»**
 
-### Coaching & Scaffolds — auf einen Blick
+<!--hko:kn.hybrid_situation.text|quote-->
+> Für unsere Abschlussfeier will die Klasse 24 Klassenshirts bestellen. Die Druckerei bietet ein Shirt für 9 Franken an, Herkunft unbekannt, und eines aus fair produzierter Bio-Baumwolle für 22 Franken. Sie schreibt, die Preise seien gestiegen, weil Baumwolle nach einer schlechten Ernte knapp sei. In der Klassenkasse liegen 300 Franken. Ein Teil der Klasse sagt, nach der Feier trage sowieso niemand das Shirt. Was empfehle ich der Klasse – und wer trägt die Kosten, die auf keinem Preisschild stehen?
+<!--/hko-->
 
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. **LF1:** Den Schlüsselsatz aus Kap. 11.2 wörtlich abschreiben und dann in eigene Worte übersetzen.
-> 2. **LF3:** Erst rechnen, dann entscheiden — die Umkehrung durch den Preis pro Nutzungsjahr ist der Lerneffekt.
-> 3. **LF4:** Lang schreiben, dann auf zwölf Wörter kürzen.
-> **Zum Abgeben bereit:** Preisschild-Vorlage · Rechenhilfe · Sprechgerüst.
+> [!hinweis] Warum der Fall neu sein muss
+> Die Persona ist dieselbe neutrale wie in den Heften; den Transfer trägt allein der Fall. Neu ist der Gegenstand: Kleidung für einen Klassenanlass, mit einer festen Kasse statt eines Budgets im Betrieb und mit einem Preisgrund (knappe Baumwolle), den man wie in Heft B prüfen muss, während der Satz, nach der Feier trage niemand das Shirt, die Gewohnheit aus Heft A aufnimmt. Nachgerechnet: 24 × 9 = 216 Franken, es bleiben 84 Franken; 24 × 22 = 528 Franken, es fehlen 228 Franken, 9.50 Franken pro Person. Wird ein Shirt fünfmal getragen, kostet es pro Mal 1.80 bzw. 4.40 Franken. Prüfgegenstand ist nicht die Rechnung allein, sondern ob die Lernenden begründen, wer die Kosten tragen soll, die auf keinem Preisschild stehen.
 
-> [!coaching] Perspektivenwechsel
-> Vor der Aufnahme der Begründung: Lassen Sie die Lernende eine Minute aus der Sicht der Person argumentieren, die sich anders entschieden hat — «Warum ist deren Entscheid vernünftig?» Wer beide Entscheide verteidigen kann, formuliert danach eine ehrlichere Begründung. Das ist genau die Haltung, die im Raster unter «Position/Werthaltung» auf Stufe 4 verlangt wird.
-
-### Mehrdeutigkeit halten
-
-> [!mehrdeutigkeit] Herausforderung C
-> Das Spannungsfeld: **<!--hko:hf_C.mehrdeutigkeit.trade_off-->Knappes Lehrlingsbudget vs. nachhaltigere, teurere Wahl<!--/hko-->**. Diese Herausforderung hat eine Falle: Die Rechnung legt scheinbar die «richtige» Antwort nahe, und Lernende ahnen, welche Antwort im Unterricht erwünscht ist. Sagen Sie ausdrücklich, dass beide Entscheide volle Punktzahl erreichen können. Wer sich fürs günstige Gerät entscheidet und sauber begründet, warum die Jahresrechnung an der Budgetrealität scheitert, zeigt mehr Kompetenz als jemand, der die erwartete Antwort abliefert.
-
-### Wo welche SK geübt wird
-
-| SK | Demonstration |
+| Aus Heft | zeigt sich im KN als |
 |---|---|
-| **SK6 Standpunkte begründen** | Gesprochene Kaufbegründung: Position mit Begründung und ausdrücklicher Nennung des Gegenarguments |
-| **SK9 Nachhaltig handeln** | LF2 und Ast «Was ich stattdessen tun kann»: ökologische Handlungsstufen auf die eigene Anschaffung anwenden |
-| **SK11 Mehrdeutigkeit** | Der Entscheid muss offenlassen, dass ökonomische Machbarkeit und ökologische Wirkung hier auseinanderfallen |
+| A (Gewohnheit, versteckte Kosten, länger nutzen) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[0].scene_element-->Der Satz, nach der Feier trage sowieso niemand das Shirt — ein Kauf aus Gewohnheit, dessen Rohstoffe und Abfall im Preis nicht stehen, und die Frage nach einer Möglichkeit, weniger oder länger zu nutzen.<!--/hko--> |
+| B (Preisgrund, Kasse, wer trägt die Kosten) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[1].scene_element-->Die Begründung mit der knappen Baumwolle, die zwei Preise gegen die Kasse von 300 Franken und das Shirt unbekannter Herkunft — ein Preis, der sich aus Angebot und Nachfrage erklären lässt, und Kosten, die andere tragen.<!--/hko--> |
 
----
+**Methodenwahl**
 
-## 6. Austausch & Transfer — das eigenständige Abschluss-Arbeitsblatt
-
-Der Austausch und der Transfer liegen als **eigenständiges Set-Dokument** vor, nicht im Herausforderungsblatt. Es bietet drei wählbare Sozialformen: **EA** (Einzelauftrag), **GA** (Gruppenpuzzle, 3 Runden), **PL** (Plenumssynthese).
-
-> [!hinweis] Was auf dem Blatt steht
-> - **Seite 1 — Austausch:** Oben die drei Handlungsprodukte nebeneinander, darunter die drei Sozialformen zum Ankreuzen, jede mit Notizfeld. **Sie wählen eine** — passend zur Variante: Variante C → GA, Variante A → PL oder EA, Variante B → EA/PL gemischt.
-> - **Seite 2 — Transfer:** Der Transfer-Auftrag mit Schreibhilfe und Selbstcheck. Hier geben die Lernenden ihren Transfer ab (Kapitel 7). Das Blatt liegt fertig im ZIP-Bundle.
-
-### Bei Variante C (Austausch & Transfer) — voller Gruppenpuzzle
-
-Format: Gruppenpuzzle, **30 Minuten**. Neue Gruppen mit je einer A-, B- und C-Expertin.
-
-| Runde | Auftrag | Zeit | Deine Moderation |
-|---|---|---|---|
-| **1** | Expertise teilen — 90 Sek. pro Person: Welches Produkt, welche fehlenden Kosten, welcher Entscheid? | 5 Min. | Zeit hart stoppen. Wer überzieht, nimmt Runde 2 die Luft. |
-| **2** | Gemeinsamkeit abstrahieren — Was haben Vanille, Sonderabfall und Handy gemeinsam? | 15 Min. | Hier liegt der ganze Wert. Gehen Sie herum und fragen Sie: «Formuliert das als einen Satz, der für alle drei gilt.» |
-| **3** | Transfer — Bei welchem der drei Fälle fällt es am schwersten, die Kosten jemandem zuzurechnen? | 10 Min. | Auf Begründung bestehen, nicht auf Konsens. Uneinigkeit ist hier ein gutes Zeichen. |
-
-> [!warnung] Die Qualität von Runde 2 entscheidet über den KN
-> Die Hybrid-Herausforderung im KN verlangt genau diese Abstraktion: dieselbe Struktur in einem neuen Fall wiedererkennen. Wer aus Runde 2 nur mit «alle drei haben mit Umwelt zu tun» herauskommt, hat im KN nichts in der Hand. Lassen Sie mindestens zwei Gruppen ihren Satz vorlesen und schärfen Sie ihn im Plenum nach.
-
-> [!coaching] Plenum-Abschluss
-> Sammeln Sie die Sätze aus Runde 2 an der Tafel und stellen Sie eine einzige Frage: «Welcher dieser Sätze würde auch für ein Produkt gelten, das heute niemand von uns genannt hat?» Der Satz, der das aushält, ist der Transfer-Anker.
-
-### Bei Variante A (alle drei einzeln) — verkürzter Austausch
-
-Plenum-Synthese, rund 15 Minuten: Alle haben alle drei Herausforderungen bearbeitet, es fehlt also nur die Abstraktion. Direkt mit der Frage aus Runde 2 einsteigen.
-
-### Bei Variante B (Auswahl 1–2) — gemischt
-
-Einzelauftrag (5 Sätze zum gemeinsamen Prinzip) plus kurze Plenumsrunde. Benennen Sie ausdrücklich, welche Herausforderung nicht bearbeitet wurde und was damit im KN entfällt.
-
----
-
-## 7. Transfer — vom Fall zum Prinzip
-
-**Auftrag:** <!--hko:set.dekontextualisierungs_aufgabe.auftrag-->Übertragen Sie das Kernprinzip aus Ihren drei Herausforderungen auf einen neuen, selbst gewählten Kontext ausserhalb der behandelten Beispiele.<!--/hko--> Schriftlich, 5–7 Sätze, mit Lehrmittelbegriffen. Gewicht: 15 % des Set-Ergebnisses, Abgabe in Woche 3 vor dem KN.
-
-**Der Anker-Satz:**
-
-> «<!--hko:set.dekontextualisierungs_aufgabe.ziel-->Ein Preis zeigt, was jemand bezahlt — nicht, was etwas kostet. Wer die Differenz trägt, ist eine Entscheidung von Menschen, keine Eigenschaft des Produkts.<!--/hko-->»
-
-> [!lernziel] So sieht guter Transfer aus
-> Beispiel (Kontext ausserhalb des Lehrbetriebs): «Der Eintritt ins Hallenbad kostet 6 Franken. Das ist nicht, was ein Besuch kostet — die Gemeinde zahlt Heizung, Personal und Unterhalt aus Steuergeldern dazu. Wer nie ins Hallenbad geht, zahlt trotzdem mit; wer täglich geht, zahlt anteilig weniger als er verursacht. Ob das gerecht ist, hängt davon ab, ob man das Bad als Grundversorgung oder als Konsumgut sieht. Nach dem Verursacherprinzip müsste der Eintritt höher sein. Politisch entschieden wurde anders — und diese Entscheidung könnte man auch wieder ändern.» Das Prinzip ist übertragen, ohne dass Vanille, Farbe oder Handy vorkommen.
-
-> [!warnung] Typischer Stolperstein
-> Schwache Transfers wiederholen einen der drei Originalfälle mit ausgetauschtem Produkt («Statt Vanille nehme ich Kaffee»). Das ist Variation, nicht Transfer. Prüffrage: **Kommt in der Antwort ein anderer Kostenträger vor als in den drei Herausforderungen?** Wenn nein, zurückschicken.
-
----
-
-## 8. Der Kompetenznachweis (KN)
-
-### Hybrid-Herausforderung — «Zwei Jacken und eine Gemeinderechnung»
-
-Persona: **dieselbe neutrale wie in A, B und C** — Lernende/r EFZ, 1. Lehrjahr, eigener Lehrbetrieb, eigener Wohnort. Neu ist nicht die Person, sondern der **Fall**: anderer Gegenstand, andere Beteiligte, andere Zahlen. Den Transfer trägt hier allein die Sache.
-
-> Die eigene Winterjacke hat einen kaputten Reissverschluss, flicken lohne sich nicht. Im Regal hängen zwei neue: 39 Franken die eine, 189 Franken die andere, mit Reparaturservice und Ersatzteilen auf zehn Jahre. Am selben Abend steht in der Lokalzeitung, dass die Gemeinde 12'000 Franken im Jahr dafür zahlt, überfüllte Kleidercontainer zu leeren und die unbrauchbaren Textilien zu verbrennen. Ein Leserbrief fordert eine vorgezogene Entsorgungsgebühr auf Kleidern, die Ladeninhaberin hält dagegen, das treffe nur die Kundschaft mit wenig Geld. Beim Blick auf die 39 Franken stellt sich die Frage, ob die eigene Jacke nicht dieselbe Rechnung offen lässt.
-
-**Leitfrage:** «<!--hko:kn.hybrid_situation.leitfrage-->Welche Jacke empfehle ich mir selbst — und wer sollte die Kosten tragen, die auf keiner der beiden Etiketten stehen?<!--/hko-->»
-
-| Aus Herausforderung | zeigt sich im KN als |
-|---|---|
-| **A** Preisweg aufdecken | Der Unterschied 39 zu 189 Franken erklärt sich über Material, Herstellungsort und Transportweg — nichts davon steht auf der Etikette |
-| **B** Kosten zurechnen | Die 12'000 Franken der Gemeinde, der Leserbrief und die Antwort der Ladeninhaberin stellen die Zurechnungsfrage: Herstellerin, Kundschaft oder Allgemeinheit |
-| **C** Eigenen Entscheid verantworten | Der eigene Kauf mit dem eigenen Lohn erzwingt die Wahl zwischen billig-jetzt und langlebig-teurer |
-
-Keine neue Konfliktdimension: Alles, was die Szene verlangt, wurde in A, B oder C vorbereitet.
-
-### Methodenwahl — Entscheidungshilfe
-
-| Methode | Format | Prüft primär | Sprachmodi | Wählen wenn |
+| Methode | Format | Prüft primär | Sprachmodi | Wähle, wenn |
 |---|---|---|---|---|
-| **Fachgespräch** | mündlich, 30–35 Min. | Tiefe des Verständnisses, Umgang mit Nachfragen | Rezeption schriftlich · Produktion mündlich · Interaktion mündlich | Variante C gelaufen ist (Sie können nachfragen, wo das Puzzle dünn war) |
-| **Mini Case schriftlich** | schriftlich, 60 Min. | Präzision, Beleg-Disziplin, schriftliche Argumentation | Rezeption + Produktion schriftlich und bildlich | Die Klasse gross ist und Sie vergleichbare Bedingungen brauchen |
-| **Werkschau + Transfer-Reflexion** | schriftlich (+ optional 5 Min. Präsentation) | Selbsteinschätzung, Abstraktion vom eigenen Produkt | Produktion schriftlich und bildlich · Produktion mündlich | Variante A gelaufen ist und die Handlungsprodukte gut geworden sind |
+| Fachgespräch | <!--hko:kn.kn_typen[0].format-->mündlich, 30-35 Min. total pro Lernende/r<!--/hko--> | mündliche Begründung, Umgang mit Rückfragen, Werthaltung | Rez. schr., Prod. mündl., Interaktion mündl. | mündlich starke Klasse, genug Zeit für gestaffelte Gespräche (Kap. 1) |
+| Mini Case schriftlich | <!--hko:kn.kn_typen[1].format-->schriftlich, 45-60 Min.<!--/hko--> | Rechnung, Unterscheidung von Preis und fehlenden Kosten, schriftlicher Entscheid, Bedingungen | Rez. schr., Prod. schr. | grössere Gruppen, Vergleichbarkeit |
+| Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | Reflexion über das eigene Produkt (Preisschild oder Empfehlung) und Übertragung auf den neuen Fall | Prod. schr. (+ mündl.) | Prozessorientierung, Differenzierung |
 
-> [!coaching] Methodenwahl an Klasse und Variante koppeln
-> Es gibt keine beste Methode, nur eine passende. Faustregel: Je weniger die Lernenden selbst durchlaufen haben, desto eher Fachgespräch — dort merken Sie sofort, ob jemand die Zurechnungslogik nur nacherzählt. Bei Variante A mit drei eigenen Produkten ist die Werkschau die ehrlichere Prüfung.
+> [!coaching] Methodenwahl an die Zeit koppeln
+> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch nicht: Es braucht gestaffelte Termine ab der Rückmeldelektion des Auftrags, in den KN-Lektionen und im Puffer (Kap. 1). Die Rubrik ist in allen drei Formen dieselbe, ebenso die Hybrid-Herausforderung.
 
-> [!hinweis] Ausblick — weitere Prüfformen möglich
-> Die drei KN-Typen sind ein Startset, kein abgeschlossener Katalog. Weitere Formen — etwa ein Critical Incident oder ein Produkt mit Präsentation — tragen dieselbe Hybrid-Herausforderung und dieselbe Rubrik, sind aber noch nicht ausgearbeitet.
+**Fachgespräch — Fragen**
 
-### Fragenpool Fachgespräch
-
-| # | Typ | K | Fokus |
+| # | Typ | K | Frage |
 |---|---|---|---|
-| 1 | Erklären | K2 | Warum 39 Franken möglich sind, welche Kostenarten fehlen |
-| 2 | Anwenden | K3 | Verursacherprinzip auf die 12'000 Franken der Gemeinde anwenden |
-| 3 | Beurteilen | K3 | Vorgezogene Gebühr vs. Finanzierung durch die Gemeinde — beide gleichwertig bewerten |
-| 4 | Transfer | K4 | Vergleich mit einer Herausforderung aus dem Unterricht |
-| 5 | Werthaltung | K4 | Was der eigene Entscheid über die eigene Haltung aussagt |
+| 1 | Erklären | 2 | <!--hko:kn.kn_typen[0].fragestruktur[0].frage-->Erklären Sie, welche Kosten im Preis des günstigen Shirts nicht stehen, und ordnen Sie sie den drei Aspekten der Nachhaltigkeit zu.<!--/hko--> |
+| 2 | Anwenden | 3 | <!--hko:kn.kn_typen[0].fragestruktur[1].frage-->Rechnen Sie aus, was beide Angebote die Klasse kosten und was das für die Kasse heisst. Was kostet ein Shirt pro Mal Tragen, wenn es fünfmal getragen wird?<!--/hko--> |
+| 3 | Beurteilen | 3 | <!--hko:kn.kn_typen[0].fragestruktur[2].frage-->Beurteilen Sie, ob die knappe Baumwolle den Preis erklärt und ob der höhere Preis gerechtfertigt ist. Was zeigt der tiefe Preis nicht?<!--/hko--> |
+| 4 | Transfer | 4 | <!--hko:kn.kn_typen[0].fragestruktur[3].frage-->Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was hilft Ihnen von dort, und was ist hier anders?<!--/hko--> |
+| 5 | Werthaltung | 4 | <!--hko:kn.kn_typen[0].fragestruktur[4].frage-->Ein Teil der Klasse will das günstige Shirt. Wer soll Ihrer Meinung nach die Kosten tragen, die nicht im Preis stehen, und wie gehen Sie mit der anderen Sicht um?<!--/hko--> |
 
-> [!erwartungshorizont] Frage 1 (Erklären, K2) — Preisbestandteile und Lücke
-> **Stufe 3 zeigt:** Der tiefe Preis wird über Herstellungsort, Lohnniveau und Transportweg erklärt; mindestens zwei fehlende Posten werden genannt (z. B. Umweltbelastung der Rohstoffgewinnung, Treibhausgase des Transports), mit Bezug auf Kap. 2.7 oder 11.2.
-> **Vollständig statt lückenhaft:** Vollständig heisst, dass sowohl die enthaltenen als auch die fehlenden Kosten vorkommen. Wer nur aufzählt, was fehlt, ohne zu sagen, was drin ist, hat die Hälfte der Frage beantwortet.
-> **Nicht ausreichend:** «Weil dort die Löhne tiefer sind» als einzige Erklärung — das nennt einen Faktor, aber keine Kostenarten.
+Ablauf: 15 Minuten Vorbereitung (Fall lesen, Notizen auf A4, Lehrmittel erlaubt, kein Internet), danach 15–20 Minuten Gespräch mit den fünf Fragen in steigender Komplexität.
 
-> [!erwartungshorizont] Frage 2 (Anwenden, K3) — Verursacherprinzip
-> **Stufe 3 zeigt:** Das Verursacherprinzip wird korrekt benannt (Umweltschutz-Gesetz, wer verursacht, zahlt) und auf den Fall gelegt: Weggeworfen wird die Jacke von der Kundschaft, über Material und Lebensdauer entscheidet aber die Herstellerin — beide Zurechnungen werden als möglich erkannt.
-> **Stufe 4 zeigt zusätzlich:** Die Antwort unterscheidet zwischen physischem Verursachen und Verursachen durch Produktgestaltung und begründet, welche der beiden Lesarten hier trägt.
-> **Nicht Stufe 4:** «Der Betrieb hat es benutzt, also zahlt der Betrieb» — klingt sauber, wendet das Prinzip aber mechanisch an, ohne die zweite Lesart überhaupt zu prüfen.
+> [!erwartungshorizont] Frage 1 (Erklären, K2) — Kosten, die im günstigen Shirt fehlen
+> 2 Punkte: nennt mindestens zwei Kosten, die nicht im Preis stehen — etwa Wasser, Boden und Rohstoffe beim Anbau, Transport (Lebenszyklus, Kap. 9.2, S. 230), Arbeit beim Anbau und Nähen (Kap. 1.5, S. 37), Abfall, wenn das Shirt nach einmal Tragen weggeworfen wird — und ordnet sie mindestens zwei Aspekten zu.
+> 3 Punkte zusätzlich: ordnet alle drei Aspekte zu (Kap. 9.3, S. 231), nennt je eine Seite und kennzeichnet, dass bei unbekannter Herkunft jede Aussage über die Arbeitsbedingungen eine Vermutung ist.
+> Nicht 2 Punkte: «Billig ist immer schlecht produziert» ohne Kostenart, ohne Aspekt, ohne Vorbehalt.
 
-> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — vorgezogene Gebühr vs. Gemeinde
-> **Stufe 3 zeigt:** Beide Wege werden mit je einem tragfähigen Argument dargestellt und als gleichwertig behandelt, bevor eine Entscheidung fällt; die Entscheidung ist begründet.
-> **Stufe 4 zeigt zusätzlich:** Der Preis der eigenen Entscheidung wird mitgenannt — etwa dass eine Gebühr Haushalte mit wenig Geld härter trifft oder dass die Finanzierung über die Gemeinde auch jene zahlen lässt, die kaum etwas wegwerfen.
-> **Nicht Stufe 4:** Eine Antwort, die einen der beiden Wege als «offensichtlich richtig» behandelt und den anderen nur als Strohmann aufbaut — sie löst den Zielkonflikt auf, statt ihn zu tragen.
+> [!erwartungshorizont] Frage 2 (Anwenden, K3) — die Rechnung
+> 2 Punkte: 216 Franken (84 Franken Rest) und 528 Franken (228 Franken fehlen, 9.50 Franken pro Person); pro Mal Tragen bei fünfmal 1.80 bzw. 4.40 Franken.
+> 3 Punkte zusätzlich: zeigt, dass der Preis pro Tragen davon abhängt, wie oft das Shirt wirklich getragen wird — bei einmal Tragen kostet das günstige Shirt 9 Franken pro Mal; dieselbe Überlegung wie der Preis pro Nutzungsjahr in Heft A.
 
-> [!erwartungshorizont] Frage 4 (Transfer, K4) — Vergleich mit dem Unterricht
-> **Stufe 3 zeigt:** Eine der drei Herausforderungen wird konkret benannt und mindestens eine strukturelle Gemeinsamkeit gezeigt (etwa: auch dort fehlten Kosten im Preis).
-> **Stufe 4 zeigt zusätzlich:** Es wird auch ein Unterschied benannt — zum Beispiel, dass hier zum ersten Mal derselbe Mensch Entscheider und Betroffener ist, weil er die Jacke selbst bezahlt.
-> **Nicht Stufe 4:** Eine reine Nacherzählung der eigenen Herausforderung mit dem Zusatz «das ist genau gleich» — die Gemeinsamkeit wird behauptet, nicht gezeigt.
+> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — knappe Baumwolle und tiefer Preis
+> 2 Punkte: Knappe Baumwolle verkleinert das Angebot, der Preis steigt (Kap. 2.7, S. 76); der tiefe Preis zeigt nicht, wer bei Anbau und Herstellung Kosten trägt.
+> 3 Punkte zusätzlich: sieht, dass die knappe Baumwolle beide Shirts betrifft und den Unterschied von 9 zu 22 Franken nicht erklärt; der Unterschied liegt eher in der Herstellung (fair, bio) — eine Begründung, die man wie den Preisgrund in Heft B prüfen muss. Der höhere Preis ist gerechtfertigt, soweit er Kosten deckt, die sonst andere tragen.
+> Nicht 3 Punkte: «Die Druckerei sagt es, also stimmt es» oder «22 Franken ist fair, also klar» — klingt sicher, übergeht aber die Prüfung des Preisgrunds und löst das Spannungsfeld vorschnell auf.
 
-> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — der eigene Entscheid
-> **Stufe 3 zeigt:** Der Entscheid wird benannt und mit mehr als dem Preis begründet; eine eigene Werthaltung wird erkennbar (Sparsamkeit, Langlebigkeit, Solidarität mit Produzierenden).
-> **Stufe 4 zeigt zusätzlich:** Die Begründung legt offen, was der Entscheid kostet — was die/der Lernende in Kauf nimmt, und für wen.
-> **Nicht Stufe 4:** «Ich nehme das teure, weil Nachhaltigkeit wichtig ist.» Souverän formuliert, aber der Zielkonflikt ist weg: Es fehlt, was dieser Entscheid mit einem Lehrlingslohn bedeutet.
+> [!erwartungshorizont] Frage 4 (Transfer, K4) — Vergleich mit einem Heft
+> 2 Punkte: nennt ein Werkzeug aus einem Heft, das hilft (Heft A: Preis pro Nutzungsjahr, Kostenzeilen mit Träger, Vermeiden vor Verwerten; Heft B: Preisgrund prüfen, Menge gegen Budget, wer trägt die Kosten).
+> 3 Punkte zusätzlich: nennt auch, was anders ist — hier entscheidet eine ganze Klasse mit einer Kasse, das Produkt wird vielleicht nur einmal gebraucht, und es gibt eine dritte Möglichkeit (kein neues Shirt).
 
-### Fragenpool Mini Case schriftlich
+> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — wer soll die Kosten tragen
+> 2 Punkte: vertritt in Ich-Form eine Empfehlung und sagt mit Grund, wer die Kosten tragen soll, die nicht im Preis stehen (etwa: wer kauft, nach dem Verursacherprinzip, Kap. 9.3, S. 233).
+> 3 Punkte zusätzlich: nimmt die Sicht derer ernst, die das günstige Shirt wollen (knappe Kasse, kurzer Gebrauch), und macht ein Angebot — etwa weniger Shirts, ein Shirt, das länger getragen wird, oder gar keins —, ohne den Konflikt zwischen Preis und fehlenden Kosten zu verschweigen. Überträgt die Lernende die Frage ausdrücklich auf einen weiteren Fall, ist das beim Ethischen Prinzip 3 Punkte.
+> Nicht 3 Punkte: «Wer billig kauft, ist schuld» oder «Was in anderen Ländern passiert, geht uns nichts an» — eine Seite wird abgewertet statt anerkannt.
 
-| # | Typ | K | Fokus |
-|---|---|---|---|
-| 1 | Erklären | K2 | Enthaltene und fehlende Kostenarten, mit Quellenangabe |
-| 2 | Unterscheiden | K3 | Warum Gemeinderechnung und Jackenpreis unterschiedlich zu beurteilen sind |
-| 3 | Entscheiden | K3 | Kaufentscheid mit Preis pro Nutzungsjahr und Gegenargument |
-| 4 | Forderung | K4 | Forderung in Ich-Form an eine der beteiligten Seiten |
+**Mini Case schriftlich — Aufgaben** (Fall als Prüfungsblatt, Lehrmittel nach deinem Entscheid, kein Internet, 45–60 Minuten)
 
-### Werkschau + Transfer-Reflexion
+1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie mit Angebot und Nachfrage, warum die Preise der Shirts gestiegen sein können.<!--/hko-->» (Erklären, K2)
+2. «<!--hko:kn.kn_typen[1].aufgaben[1].aufgabe-->Rechnen Sie die Kosten beider Angebote für die Klasse aus. Unterscheiden Sie dann: Welche Kosten stehen im Preis, welche nicht, und wer trägt sie?<!--/hko-->» (Unterscheiden, K3)
+3. «<!--hko:kn.kn_typen[1].aufgaben[2].aufgabe-->Entscheiden Sie sich für ein Angebot oder eine andere Lösung. Begründen Sie den Entscheid und nennen Sie die Folgen beider Möglichkeiten.<!--/hko-->» (Entscheiden, K3)
+4. «<!--hko:kn.kn_typen[1].aufgaben[3].aufgabe-->Formulieren Sie zwei begründete Bedingungen an die Bestellung oder an die Klasse, damit weniger Kosten auf andere abgewälzt werden.<!--/hko-->» (Forderung, K4)
 
-Die Lernenden wählen eines ihrer drei Handlungsprodukte (Bildstrecke, Stellungnahme oder Preisschild), begründen die Wahl in 2–3 Sätzen und beantworten drei Reflexionsfragen in 200–250 Wörtern. Optional 5 Min. Kurzpräsentation mit einer Anschlussfrage aus dem Fragepool von Typ 1.
+Für Aufgabe 2 gilt dieselbe Rechnung wie im Fachgespräch (216 und 528 Franken). Im Preis stehen Material, Druck und Gewinn der Anbieterin; nicht im Preis stehen Folgen beim Anbau und bei der Herstellung, die andere tragen, und der Abfall nach dem Fest. Die Bedingungen in Aufgabe 4 sind gut, wenn jede einen Grund aus dem Fall nennt und an der Bestellung ansetzt (Herkunft belegen lassen, nur bestellen, wer es länger trägt) oder an der Klasse (Kasse aufstocken, weniger kaufen).
 
-### Bi-dimensionale Bewertung — so benotest du
+**Werkschau + Transfer-Reflexion**
 
-| Kriterium | Dimension |
-|---|---|
-| Fachkorrektheit | SuK |
-| Argumentation | SuK |
-| Wirtschaftliches Prinzip | Ges |
-| Position / Werthaltung | Ges |
+<!--hko:kn.kn_typen[2].ablauf|liste-->
+- Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (zweites Preisschild mit Sprechtext für den Jugendtreff, gemeinsame Empfehlung an die Geschäftsleitung mit Rückmeldung).
+- Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?
+- Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten.
+<!--/hko-->
 
-Der dominante Aspekt ist **Wirtschaft** — er kommt in allen drei Herausforderungen vor. Deshalb heisst Kriterium 3 «Wirtschaftliches Prinzip».
+Die drei Reflexionsfragen:
 
-Die Stufenskala ist **1–4, 1 = tiefste**. Das ist die rubrikinterne Kriteriumsskala, **nicht** die nRLP-Gütestufe 0–3.
+1. «<!--hko:kn.kn_typen[2].reflexionsfragen[0]-->Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.<!--/hko-->»
+2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
+3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — und was zeigen Ihnen die beiden Herausforderungen zusammen darüber, wann ein tiefer Preis Kosten auf andere abwälzt und wann nicht?<!--/hko-->»
 
-| Stufe | Bedeutung |
-|---|---|
-| 1 | Grundlegend fehlend oder falsch |
-| 2 | Teilweise vorhanden, ungenau oder unbelegt |
-| 3 | Korrekt, belegt und situationsangemessen |
-| 4 | Differenziert, eigenständig verknüpft, Zielkonflikt getragen |
+Die Werkwahl in Kurzform üben die Hefte auf S. 12 («Das nehme ich mit», Quer-Check); die Langform von 200–250 Wörtern übt kein Heft vollständig. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
 
-Niveaubänder: **unter 60 %** = Stufen 1–2 dominant · **80 %** = mehrheitlich Stufe 3 · **100 %** = Stufe 4 in mindestens 3 Kriterien.
+**Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
+
+| Kriterium | 0 Punkte | 1 Punkt | 2 Punkte | 3 Punkte |
+|---|---|---|---|---|
+| **<!--hko:kn.rubrik_shared.kriterien[0].name-->Fachkorrektheit<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[0].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[0].stufen[0]-->Fachbegriffe fehlen oder sind falsch verwendet.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[1]-->Einige Fachbegriffe stimmen, andere sind unklar oder falsch zugeordnet.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[2]-->Die Fachbegriffe sind korrekt verwendet und passen zur Situation.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[3]-->Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[1].name-->Argumentation<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[1].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[1].stufen[0]-->Für die Empfehlung ist keine Begründung erkennbar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[1]-->Eine Begründung ist angedeutet, bleibt aber lückenhaft.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[2]-->Die Begründung ist nachvollziehbar und stützt sich auf Angaben aus dem Fall.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[3]-->Die Begründung ist schlüssig; ein Einwand und die Folgen der Empfehlung sind berücksichtigt.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[2].name-->Ethisches Prinzip<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[2].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[2].stufen[0]-->Es ist nicht erkennbar, wer die Kosten trägt, die nicht im Preis stehen.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[1]-->Betroffene Menschen oder die Umwelt sind genannt, aber nicht mit dem Preis verbunden.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[2]-->Es ist begründet, wer die Kosten trägt, die nicht im Preis stehen, und wer sie tragen soll.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[3]-->Die Frage, wer die Kosten tragen soll, wird auf einen neuen Fall übertragen.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[3].name-->Position / Werthaltung<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[3].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[3].stufen[0]-->Es ist keine eigene Position erkennbar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[1]-->Eine Position ist angedeutet, aber nicht klar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[2]-->Die eigene Position steht klar in Ich-Form; die andere Seite ist genannt.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[3]-->Position begründet; das Spannungsfeld zwischen Preis und Kosten ist anerkannt.<!--/hko--> |
+
+Niveaubänder: **unter 60 %** (mindestens zwei Kriterien auf 0 oder 1 Punkt) · **80 %** (mindestens drei Kriterien auf 2 Punkten) · **100 %** (3 Punkte in mindestens drei von vier Kriterien).
 
 ```
-Aggregation:
-  SuK-Note = Fachkorrektheit + Argumentation
-  Ges-Note = Wirtschaftliches Prinzip + Position/Werthaltung
-
-  Die beiden Noten werden getrennt ausgewiesen
-  und NIE zu einer Zahl verrechnet.
+Endnote SuK = Mittel(Fachkorrektheit, Argumentation)
+Endnote Ges = Mittel(Ethisches Prinzip, Position / Werthaltung)
+→ zwei Noten: SuK und Ges bleiben getrennt und werden nicht verrechnet.
 ```
 
-> [!coaching] Bi-dim sauber halten
-> Die häufigste Vermischung: Eine sprachlich starke Arbeit zieht die Ges-Note mit hoch. Bewerten Sie deshalb in zwei Durchgängen — erst alle Arbeiten nur auf SuK, dann alle nur auf Ges. Wer beides gleichzeitig beurteilt, mittelt unbewusst.
+> [!warnung] Zwei Noten, nicht eine
+> Trage SuK und Ges als zwei Noten ein. Wer richtig rechnet und Begriffe sauber verwendet, aber nicht sagt, wer die fehlenden Kosten tragen soll, soll das ebenso sehen können wie umgekehrt — genau dafür bleiben die Dimensionen getrennt.
 
 > [!mehrdeutigkeit] Der häufigste Bewertungsfehler
-> «Die klarste Lösung bekommt die beste Note» ist hier falsch. Eine Antwort, die sich glatt für die nachhaltige Variante entscheidet und alle Einwände wegräumt, ist auf Stufe 2 oder 3 — nicht auf 4. Stufe 4 verlangt, dass die Entscheidung fällt **und** ihr Preis benannt wird. Wer schreibt «ich nehme das günstige Gerät, weil ich mir das andere schlicht nicht leisten kann, und ich weiss, dass ich die Kosten damit nur verschiebe», hat mehr verstanden als jemand mit der erwartbaren Antwort.
+> «Die moralisch klarste Wahl ergibt die höchste Punktzahl» ist falsch. «Immer das faire Shirt, weil fair» klingt ethisch, erreicht beim Ethischen Prinzip und bei «Position / Werthaltung» aber nicht 3 Punkte, solange die fehlenden 228 Franken und die Sicht derer, die das Shirt kaum tragen werden, übergangen sind. Umgekehrt kann eine Empfehlung für das günstige Shirt oder für gar kein Shirt 3 Punkte erreichen, wenn sie sagt, wer die fehlenden Kosten trägt, begründet, wer sie tragen soll, und das Spannungsfeld zwischen Preis und Kosten offen benennt. Bewertet wird die Begründung, nicht die Gesinnung.

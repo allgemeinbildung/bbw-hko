@@ -1,0 +1,21 @@
+{
+  "id": "q-321.3b-pflicht",
+  "typ": "video",
+  "titel": "Teurere Schoggi-Hasen trotz tieferem Kakao-Preis – warum?",
+  "herausgeber": "SRF Tagesschau",
+  "datum": "2026-03-10",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:ab886dad-2a0d-4f44-8f3c-41313515ff7a&subdivisions=false",
+  "urn": "urn:srf:video:ab886dad-2a0d-4f44-8f3c-41313515ff7a",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "00:27",
+    "bis": "03:12"
+  },
+  "dauer_sek": 165,
+  "kurzbeschrieb": "Nachrichtenbeitrag über die Preise eines Schokoladenherstellers vor Ostern, mit Stimmen aus dem Unternehmen und Angaben aus dem Detailhandel.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.3b-pflicht/gewaehlt",
+  "ersatz_ref": "q-321.3b-pflicht-ersatz",
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegen die VTT-Untertitel (Live-Untertitel). Die Kurzmeldung davor (00:00–00:26) gehört nicht zum Ausschnitt. Preise Stand März 2026.",
+  "konstruiert": false
+}

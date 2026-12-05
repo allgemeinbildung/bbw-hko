@@ -1,0 +1,20 @@
+{
+  "id": "q-321.3b-vertiefung-1",
+  "typ": "artikel",
+  "titel": "Die meisten Kakao-Bauern haben nichts von den hohen Preisen",
+  "titel_original": "Teurere Schokolade - Die meisten Kakao-Bauern haben nichts von den hohen Preisen",
+  "herausgeber": "SRF News",
+  "datum": "2024-03-07",
+  "url": "https://www.srf.ch/news/wirtschaft/teurere-schokolade-die-meisten-kakao-bauern-haben-nichts-von-den-hohen-preisen",
+  "sprachmodus": "Rezeption schriftlich und bildlich",
+  "verortung": {
+    "absaetze": "Abs. 1–8 (bis vor «Lateinamerika»)"
+  },
+  "woerter": 307,
+  "kurzbeschrieb": "Text über den gestiegenen Kakaopreis: was ein Schokoladenhersteller, der Detailhandel und die Bäuerinnen und Bauern in Westafrika davon spüren.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.3b-vertiefung-1/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf srf.ch. Kein Text der Quelle im Repo. Preise und Prozentzahlen Stand 2023/24, nur mit Jahr als Aussage der Quelle verwenden. Abschnitt Lateinamerika, Ausblick und Kasten gehören nicht zum Ausschnitt.",
+  "konstruiert": false
+}
