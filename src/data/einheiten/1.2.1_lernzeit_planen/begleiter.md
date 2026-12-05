@@ -261,7 +261,7 @@ In Heft A bleibt der Pol-Typ in beiden Spuren gleich: Der Richtwert des Lehrmitt
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Mein Wochenplan mit Anpassungsnotiz<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 9 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch von je rund fünf Minuten pro Plan: Sie stellen Ihren Plan vor, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie antworten auf die Rückfrage, fragen bei Bedarf nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 9 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch von je rund fünf Minuten pro Plan: Sie zeigen Ihren Wochenplan, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie antworten auf die Rückfrage, fragen bei Bedarf nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
@@ -278,6 +278,12 @@ Die fünf Schritte auf S. 8:
 - Anpassungsnotiz: zwei erhaltene Rückmeldungen, meine Antwort, mein Entscheid
 - Eine selbst gegebene Rückmeldung als Satz
 <!--/hko-->
+
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (S. 9), wenn der Wochenplan steht — nicht früher, sonst ersetzt die Karte das eigene Planen. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Planende Person» und «Gegenüber mit Rückfrage». Jede Person liest nur ihre Karte. Nach rund fünf Minuten tauschen beide Karte und Rolle; dann stellt die andere Person ihren Plan vor.
+- **Beobachten:** Zeigt das Gegenüber auf eine Zeile, nennt es eine Stelle, die trägt, und eine mit Frage? Antwortet die planende Person mit einem Grund, statt sich zu rechtfertigen? Die Karten nennen keine Reserve und keine Zahl; was sich im Plan ändert, finden die beiden im Gespräch.
 
 ### Hinweise zu jeder Seite
 
