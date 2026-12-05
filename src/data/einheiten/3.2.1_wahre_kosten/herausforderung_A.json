@@ -193,7 +193,7 @@
       ],
       "scaffolding": {
         "strategien": [
-          "Teilen Sie jeden Preis auf S. 1 durch die Jahre, die das Gerät damit hält.",
+          "Preis : Nutzungsjahre. Beim neuen Gerät zählt der Wechsel in der Klasse: alle 2 Jahre.",
           "Lesen Sie Kap. 1.5 S. 41: Was heisst Vermeiden, Vermindern, Verwerten?"
         ],
         "satzanfaenge": [
@@ -212,7 +212,7 @@
         "zeilen": [
           {
             "label": "Rechnung",
-            "text": "Neues Gerät beim gewohnten Wechsel: 349 : 2 = 174.50 Franken pro Jahr. Akku: 89 : 2 = 44.50 Franken pro zusätzliches Jahr. Generalüberholt: 189 : 3 = 63 Franken pro Jahr (höchstens, es hält mindestens drei Jahre).",
+            "text": "Neues Gerät (Annahme: Wechsel wie in der Klasse, alle 2 Jahre, S. 1): 349 : 2 = 174.50 Franken pro Jahr. Akku: 89 : 2 = 44.50 Franken pro zusätzliches Jahr. Generalüberholt: 189 : 3 = 63 Franken pro Jahr (höchstens, es hält mindestens drei Jahre).",
             "quelle": "S. 1"
           },
           {
@@ -269,6 +269,39 @@
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "rollen": [
+      {
+        "rolle": "Vortragende Person",
+        "wer_bin_ich": "Sie tragen Ihren Sprechtext zum zweiten Preisschild vor, 60–90 Sekunden, in Ich-Form.",
+        "was_weiss_ich": "Sie kennen Ihr Preisschild mit den drei Kostenzeilen, den Preis pro Jahr aus LF2 und Ihre Möglichkeit aus LF4. Zu jeder Zeile haben Sie Seite oder Zeitmarke.",
+        "was_will_ich": "Sie wollen zeigen, welche Kosten im Preis fehlen, wer sie trägt und welche Möglichkeit Sie empfehlen.",
+        "wann_gebe_ich_nach": "Wenn die Rückfrage eine Zeile zeigt, bei der Fundstelle oder Träger fehlt: Dann ergänzen Sie sie oder streichen die Aussage.",
+        "satzanfaenge": [
+          "Das steht auf …, weil …",
+          "Das weiss ich nicht sicher, denn …"
+        ],
+        "haltung": "Sie antworten kurz, mit Seite oder Zeitmarke.",
+        "stolpersteine": [
+          "Sie antworten nicht «Das weiss man doch».",
+          "Sie urteilen nicht über das Handy anderer."
+        ]
+      },
+      {
+        "rolle": "Zuhörende Person",
+        "wer_bin_ich": "Sie hören den Sprechtext Ihres Gegenübers und stellen genau eine Rückfrage.",
+        "was_weiss_ich": "Sie kennen den Fall auf S. 1 und die Kostenzeilen, aber nicht den Sprechtext Ihres Gegenübers.",
+        "was_will_ich": "Sie wollen wissen, woher eine Angabe auf dem Preisschild stammt, und notieren, ob die Antwort trägt.",
+        "wann_gebe_ich_nach": "Wenn die Antwort eine Seite oder Zeitmarke nennt und sagt, wer die Kosten trägt.",
+        "satzanfaenge": [
+          "Woher stammt die Angabe …?",
+          "Wer trägt bei dieser Zeile …?"
+        ],
+        "haltung": "Sie fragen sachlich und nur einmal.",
+        "stolpersteine": [
+          "Sie fragen nicht nach dem Gerät Ihres Gegenübers."
+        ]
+      }
+    ],
     "abgaben": [
       "Zweites Preisschild mit drei Kostenzeilen (Skizze S. 9 oder digital)",
       "Sprechtext von 60–90 Sekunden, aufgenommen oder vorgetragen",
@@ -332,9 +365,9 @@
           "titel": "Möglichkeit und Sprechtext",
           "text": [
             "Möglichkeit: Akku für 89 Franken tauschen, die zwei alten Handys zurückgeben.",
-            "«Wer von euch wechselt alle zwei Jahre das Handy? Ein neues kostet im Abo 349 Franken, das sind 174.50 Franken pro Jahr.",
-            "Was nicht auf dem Preisschild steht: Für die Rohstoffe leiden Wald und Boden in anderen Ländern (Lehrmittel S. 279). Ob die Menschen dort fair bezahlt werden, zeigt der Preis nicht. Diese Kosten tragen andere.",
-            "Ich tausche darum den Akku für 89 Franken und gebe meine zwei alten Handys zurück. Ein neues Gerät wäre bequemer, und bei uns ist das normal. Aber 44.50 Franken pro Jahr und kein neues Gerät wiegen für mich mehr als der Komfort.»"
+            "«Wer von euch wechselt alle zwei Jahre das Handy? Ein neues kostet im Abo 349 Franken, das sind 174.50 Franken pro Jahr. Der Akku für 89 Franken hält mein Gerät rund zwei Jahre länger: 44.50 Franken pro Jahr.",
+            "Was nicht auf dem Preisschild steht: Für die Rohstoffe leiden Wald und Boden in anderen Ländern (Lehrmittel S. 279). Ob die Menschen dort fair bezahlt werden, zeigt der Preis nicht. Diese Kosten tragen andere, nicht ich an der Kasse. Und zwei alte Handys liegen schon in meiner Schublade.",
+            "Ich tausche darum den Akku für 89 Franken und gebe meine zwei alten Handys zurück. Ein neues Gerät wäre bequemer, und bei uns ist das normal. Aber 44.50 Franken pro Jahr und kein neues Gerät wiegen für mich mehr als der Komfort. Ihr dürft anders entscheiden, aber fragt zuerst, was der Preis verschweigt.»"
           ]
         }
       ]
@@ -626,7 +659,7 @@
           },
           "anlass": "«In meiner Klasse wechseln die meisten alle zwei Jahre auf ein neues Gerät.»",
           "fragen": [
-            "Welche Folgen in anderen Ländern hängen laut Lehrmittel mit unserem Konsum zusammen, und warum löst ein Land sie schwer allein? Notieren Sie zwei Angaben mit Seite.",
+            "Welche Folgen in anderen Ländern hängen laut Lehrmittel mit unserem Konsum zusammen, und warum löst ein Land sie schwer allein? Notieren Sie zwei Folgen und den Grund, je mit Seite.",
             "Welche dieser Folgen kann ein neues Gerät für das Handy auf S. 1 auslösen, und wer trägt sie? Was sagt das Lehrmittel über Handys nicht?"
           ],
           "fragen_hilfen": [
@@ -650,18 +683,18 @@
           "fragen_fundzeilen": [
             {
               "etiketten": [
-                "Folge",
-                "Wo",
+                "Folge oder Grund",
+                "Was steht dort",
                 "Seite"
               ],
-              "zeilen": 2
+              "zeilen": 3
             },
             null
           ],
           "fragen_fertig_wenn": [
             [
               "zwei Folgen mit Seite",
-              "Grund, warum ein Land es schwer allein löst"
+              "Grund, warum ein Land es schwer allein löst, mit Seite"
             ],
             [
               "eine Folge beim Handy",
@@ -811,17 +844,17 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Laut Beitrag (2023): Kupfer in Chile: Krater, giftige Chemikalien in Boden und Wasser (01:10–01:39). Kobalt aus dem Kongo, im Akku: Gruben können einstürzen, teils Kinderarbeit (01:40–02:06). Arbeitende schlecht geschützt, wenig Lohn (02:18–02:32). Auch: Fabriken in Asien (03:04–03:27).",
+                "text": "Laut Beitrag (2023): Kupfer in Chile: Krater, giftige Chemikalien in Boden und Wasser (01:10–01:39). Kobalt aus dem Kongo, im Akku: Gruben können einstürzen, teils Kinderarbeit (01:40–02:06). Arbeitende ungeschützt, wenig Lohn (02:18–02:32). Fabriken in Asien (03:04–03:27).",
                 "quelle": "Quelle, 01:10–03:27"
               },
               {
                 "label": "b)",
-                "text": "Kosten tragen Arbeitende, Kinder und Natur dort, nicht die Käuferin (Deutung). Akku oder generalüberholt: kein neues Gerät; der Akku braucht aber Kobalt (01:40–01:46). Nicht im Ausschnitt: Preise, Entsorgung.",
+                "text": "Kosten tragen Arbeitende und Natur dort, nicht die Käuferin (Deutung). Akku oder generalüberholt: kein neues Gerät; der Akku braucht aber Kobalt (01:40–01:46). Nicht im Ausschnitt: Preise, Entsorgung.",
                 "quelle": "S. 1; Quelle, 01:40–01:46"
               },
               {
                 "label": "c) Beispiel",
-                "text": "«+ Kobalt für den Akku aus Gruben im Kongo, teils mit Kinderarbeit (Beitrag, 01:46–02:06) – tragen die Arbeitenden dort.» Diese Kosten fehlen in den 349 Franken. (Beispiel)"
+                "text": "«+ Kobalt für den Akku aus Gruben im Kongo, teils mit Kinderarbeit (Beitrag, 01:40–02:06, 2023) – tragen die Arbeitenden dort.» Diese Kosten fehlen in den 349 Franken. (Beispiel)"
               },
               {
                 "label": "Gut, wenn",
@@ -829,7 +862,7 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "Tagesschau (2016): Kobaltminen im Kongo, Arbeit ohne Schutz (00:30–00:45), viele Todesfälle (00:46–00:57), laut UNICEF rund 40’000 Kinder in Minen (01:03–01:10)."
+                "text": "Tagesschau (2016): Kobaltminen im Kongo, Arbeit ohne Schutz (00:30–00:45), viele Todesfälle (00:46–00:57), laut UNICEF rund 40’000 Kinder in Minen (01:03–01:10). Keine Umweltfolge."
               }
             ]
           },
@@ -922,7 +955,7 @@
               ],
               "beispiel_pol_1": "Generalüberholtes Gerät (Annahme: es läuft wie versprochen): «Nach S. 41 heisst ein Gerät erneut verwenden Vermindern; die zwei alten Handys gebe ich zum Verwerten zurück. Laut Beitrag werden für neue Geräte Krater gegraben und Böden vergiftet (01:23–01:39). Mit 63 Franken pro Jahr für mindestens drei Jahre braucht es kein neues Gerät. Neu wäre üblich, aber diese Kosten tragen andere. Darum zeige ich das generalüberholte Gerät.»",
               "beispiel_pol_2": "Akku tauschen: «Laut Beitrag steckt im Akku Kobalt aus Gruben, in denen teils Kinder arbeiten (01:40–02:06). Auch ein neuer Akku braucht also Kobalt, aber viel weniger Rohstoffe als ein ganzes Gerät. Nach S. 41 vermeide ich so Abfall, für 44.50 Franken pro Jahr. Ein neues Gerät wäre bequemer, doch der tiefe Preis an der Kasse zeigt diese Kosten nicht. Ich zeige den Akkutausch.»",
-              "nicht_tragfaehig": "Ein Entscheid ohne Bezug auf S. 41 oder ohne Folge aus dem Beitrag, oder einer, der den Kobalt im Akku übergeht."
+              "nicht_tragfaehig": "Ein Entscheid ohne Bezug auf S. 41 oder ohne Folge aus dem Beitrag, oder einer für den Akkutausch, der das Kobalt im Akku übergeht."
             }
           }
         }
@@ -941,7 +974,7 @@
           "ref": "q-321.3a-vertiefung-1",
           "rolle": "vertiefung",
           "leitfrage_vertiefung": "Wer bezahlt laut Beitrag das Recycling – und wer bei Geräten ohne Recyclingbeitrag?",
-          "erwartung": "Laut Beitrag (2024): Der vorgezogene Recyclingbeitrag steckt schon im Kaufpreis (00:17–00:21), bei einem Handy 10 Rappen (01:59); er bezahlt Sammeln, Transport und Zerlegen (01:54–01:57). Bei Geräten von Online-Plattformen ohne Beitrag trägt die Recycling-Organisation die Kosten (03:13–03:22); später dürften alle Kundinnen und Kunden mehr zahlen (04:29–04:31). Passt zum Verursacherprinzip (Kap. 1.5, S. 41). Stand 2024."
+          "erwartung": "Laut Beitrag (2024): Der vorgezogene Recyclingbeitrag steckt schon im Kaufpreis (00:17–00:21), bei einem Handy 10 Rappen (01:59); er bezahlt Firmen, die den Elektroschrott zerlegen (00:23–00:26), und deckt Sammeln und Transport (01:54–01:57). Bei Geräten von Online-Plattformen ohne Beitrag trägt die Recycling-Organisation die Kosten (03:13–03:22); später dürften alle Kundinnen und Kunden mehr zahlen (04:29–04:31). Passt zum Verursacherprinzip (Kap. 1.5, S. 41). Stand 2024."
         },
         {
           "ref": "q-321.3a-vertiefung-2",
