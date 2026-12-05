@@ -162,7 +162,7 @@ Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 nach Seitenplan Fass
 | 1 | Situation | Situation lesen (in B mit den zwei Meldungen), «Meine erste Antwort» | — | S. 1–2: 5–15 (10) |
 | 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Lehrmittel und Quelle ansehen | Quelle nur in der Spur mit Medien |  |
 | 3 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 3–4: 15–25 (20) |
-| 4 | Anwenden | LF2: in A vier Stationen ordnen, in B zwei Meldungen unterscheiden | — |  |
+| 4 | Anwenden | LF2: in A drei Stationen ordnen und die vierte ergänzen, in B zwei Meldungen unterscheiden | — |  |
 | 5 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video zweimal sehen, Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 5–6: 20–30 (25) |
 | 6 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — |  |
 | 7 | Beurteilen | LF4: in A den unsichersten Pfeil mit Bedingung, in B zwei Wege abwägen; zu zweit mit Rückfrage | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 7: 10–20 (15) |
@@ -255,7 +255,7 @@ Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwe
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Das Einfuhrland erhebt neu einen Zusatzzoll auf solche Waren; bezahlen muss ihn, wer sie einführt. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.
+> Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Er führt sie in sein Land ein. Sein Land, das Einfuhrland, erhebt neu einen Zusatzzoll auf solche Waren; bezahlen muss ihn, wer sie einführt, also der Händler. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Wie kann der Entscheid im Ausland meine Arbeit und den Alltag anderer verändern, wenn der Betrieb den Preis senkt oder weniger verkauft?<!--/hko-->»
@@ -265,7 +265,7 @@ Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwe
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Meine Wirkungserklärung: Stichwortzettel<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zu Ihrer Arbeit wirkt. Auf S. 9 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 9 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.<!--/hko-->
 
 Die fünf Schritte auf S. 8:
 
@@ -291,7 +291,7 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt Handelsschranke, Ausfuhr und Einfuhr und die Rollen im Fall (Kap. 11.2, S. 273 und 275). Die Wörterbox erklärt «Lieferpreis», «Einfuhrland» und «Berufsbildnerin»; die Karte «Einen Begriff erklären» hilft. Wichtig: Der Zoll fällt bei der Einfuhr an, also beim Händler im Einfuhrland; der Betrieb in der Schweiz spürt ihn über Bestellung und Preis.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 gibt vier Stationen in falscher Reihenfolge vor; die Lernenden ordnen sie und begründen jeden Pfeil mit «weil». Die Karte «3B-Schema» zeigt, wie aus einem Pfeil eine Behauptung mit Grund und Beispiel wird.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 gibt drei Stationen in falscher Reihenfolge vor; die Lernenden ordnen sie, ergänzen die vierte («Einfuhr wird teurer») und begründen jeden Pfeil mit «weil», den ersten mit der Handelsschranke (Kap. 11.2, S. 273). Die Karte «3B-Schema» zeigt, wie aus einem Pfeil eine Behauptung mit Grund und Beispiel wird.
 
 > [!coaching] Jeder Pfeil braucht eine handelnde Person
 > Frage bei jedem Pfeil: «Wer entscheidet hier etwas?» Der Zoll bewirkt nichts von selbst; der Händler entscheidet über die Bestellung, der Betrieb über Preis und Planung. So wird sichtbar, dass die Folge für die eigene Arbeit nicht feststeht.
@@ -440,6 +440,12 @@ Die fünf Schritte auf S. 8:
 - Rückfrage, Ihre Antwort und der geänderte Satz (S. 10)
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (S. 8), wenn die Stichwortkarte (Schritt 04) steht — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Drei Karten:** «Empfehlende Person», «Gegenseite: Mosterei» und «Gegenseite: Kundschaft». Person 1 liest «Empfehlende Person»; Person 2 nimmt die Gegenseite, die dem Vorrang von Person 1 widerspricht. Jede Person liest nur ihre Karte. Nach dem ersten Durchgang tauschen beide Karte und Rolle.
+- **Beobachten:** Fragt die Gegenseite nach der Folge für ihre Seite, statt nur zu widersprechen? Nimmt die empfehlende Person den Einwand auf und ergänzt ihre Bedingung? Die Karten nennen weder einen Vorrang noch eine Lösung für den Laden; den Mittelweg finden die beiden im Gespräch.
+
 ### Hinweise zu jeder Seite
 
 **S. 1 — Situation (Block S. 1–2: 5–15 (10) Min.).** Die Lernenden lesen die Situation mit den zwei Meldungen und schreiben ihre erste Antwort spontan. Lass die Meldungen laut lesen und frage noch nicht nach dem Unterschied; den klärt LF2.
@@ -448,14 +454,14 @@ Die fünf Schritte auf S. 8:
 
 **S. 3 — Verstehen (Block S. 3–4: 15–25 (20) Min.).** LF1 klärt «Interesse» (Kap. 6.6, S. 172) und «Verband» (S. 177) und trennt im Fall, wer entscheidet (Regierungen über Abgaben, Laden übers Sortiment) und wer betroffen ist (Kundschaft, Mosterei). Die Wörterbox erklärt «erwägen», «Einfuhrabgabe» und «Mosterei».
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 unterscheidet die zwei Meldungen. Kap. 11.1, S. 267 zeigt, was ein Abkommen konkret regelt (etwa gegenseitig anerkannte Zulassungsprüfungen); daran sehen die Lernenden, dass eine Regel Ware, Geltung und Zeitpunkt nennt. Die Karte «Akteurskarte» hilft, Entscheidende und Betroffene zu trennen.
+**S. 4 — Anwenden (Block S. 3–4).** LF2 unterscheidet die zwei Meldungen. Die Aufgabe ist aus den zwei Meldungen auf S. 1 lösbar. Kap. 11.1, S. 267 dient nur als Beispiel dafür, dass ein Abkommen Konkretes regelt (etwa gegenseitig anerkannte Zulassungsprüfungen); die Lernenden sehen, dass eine Regel Ware, Geltung und Zeitpunkt nennt. Die Karte «Akteurskarte» hilft, Entscheidende und Betroffene zu trennen.
 
 > [!coaching] Absicht ist nicht Regel
 > Frage bei jeder Meldung: «Muss sich heute jemand daran halten? Für welche Ware? Ab wann?» Meldung 1 beantwortet keine dieser Fragen. Das ist der Kern der Unterscheidung, die auch der KN verlangt.
 
 **S. 5–6 — Analysieren (Block S. 5–6: 20–30 (25) Min.).**
 
-- *Spur ohne Medien:* Kap. 6.6, S. 177–179. a) verlangt, wen Arbeitgeber- und Arbeitnehmerverbände vertreten (S. 177) und auf welchen Wegen Verbände Einfluss nehmen (Vernehmlassung, Initiativen und Referenden, Parolen, Lobby; S. 179). b) überträgt auf die Anliegen von Kundschaft und Mosterei. Das Lehrmittel nennt Rollen und Wege; die Anliegen im Quartier stehen nur im Fall auf S. 1 (Kundschaft: Auswahl, tiefere Preise; Mosterei: Bestellungen). Rezeptionskarte ist SQ3R.
+- *Spur ohne Medien:* Kap. 6.6, S. 177–179. a) verlangt, wen Verbände der Landwirtschaft und der Konsumenten vertreten (S. 177) und auf welchen Wegen Verbände Einfluss nehmen (Vernehmlassung, Initiativen und Referenden, Parolen, Lobby; S. 179). b) überträgt auf die Anliegen von Kundschaft und Mosterei. Das Lehrmittel nennt Gruppen und Wege; die Anliegen im Quartier stehen nur im Fall auf S. 1 (Kundschaft: Auswahl, tiefere Preise; Mosterei: Bestellungen). Rezeptionskarte ist SQ3R.
 - *Spur mit Medien:* Video, 210 Sekunden, ab 00:00. a) fragt, was die Schweiz (stabiler Zugang zum US-Markt) und die USA (Öffnung des Schweizer Markts für Industrieprodukte, Fisch, Kontingente für Fleisch) wollten und was offen war (nur Absichtserklärung, Details unbekannt). b) überträgt auf den Saftfall. Die Wörterbox erklärt «Zugeständnis», «Kontingent» und «Durchbruch». Die Karte «Stichwortnotizen» hilft beim Mitschreiben.
 
 **S. 7 — Beurteilen (Block S. 7: 10–20 (15) Min.).** LF4 wägt zwei Wege ab: die Auswahl rasch erweitern oder die regionalen Säfte vorerst im gleichen Umfang führen. Person 1 empfiehlt und nennt ihren Vorrang, Person 2 vertritt das andere Interesse, fragt nach der Folge für eine Betroffene und prüft die Antwort an Fall oder Fund; dann tauschen sie. Die Karte «Eine Diskussion führen» gibt die Regeln für Einwand und Rückfrage.
@@ -510,7 +516,7 @@ Die fünf Schritte auf S. 8:
 > - «<!--hko:hf_B.mindmap_aeste[0].titel-->Beteiligte<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Beteiligte<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Verband<!--/hko-->
 > - «<!--hko:hf_B.mindmap_aeste[1].titel-->Interesse und Zielkonflikt<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Interesse<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Zielkonflikt<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[2]-->Konkurrenz<!--/hko-->
 > - «<!--hko:hf_B.mindmap_aeste[2].titel-->Absichtserklärung und Regel<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Absichtserklärung<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Geltende Regel<!--/hko-->
-> - Zwei leere Knoten: ohne Medien etwa «Arbeitgeberverband», «Gewerkschaft»; mit Medien etwa «Zugeständnis», «Kontingent».
+> - Zwei leere Knoten: ohne Medien etwa «Bauernverband», «Vernehmlassung»; mit Medien etwa «Zugeständnis», «Kontingent».
 > - «gilt auch bei …»: neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen.
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Verband → Interesse («vertritt») · Interesse → Zielkonflikt («führt bei Gegensatz zu») · Konkurrenz → Zielkonflikt («verschärft») · Absichtserklärung → Geltende Regel («kann später werden zu»). Es zählt die Beschriftung, nicht die Wahl der Linien.

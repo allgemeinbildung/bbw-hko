@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Das Einfuhrland erhebt neu einen Zusatzzoll auf solche Waren; bezahlen muss ihn, wer sie einführt. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.",
+  "situation_text": "Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Er führt sie in sein Land ein. Sein Land, das Einfuhrland, erhebt neu einen Zusatzzoll auf solche Waren; bezahlen muss ihn, wer sie einführt, also der Händler. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.",
   "zahlen_tabelle": [],
   "leitfrage": "Wie kann der Entscheid im Ausland meine Arbeit und den Alltag anderer verändern, wenn der Betrieb den Preis senkt oder weniger verkauft?",
   "mehrdeutigkeit": {
@@ -85,7 +85,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bauen Ihre Erklärung Schritt für Schritt auf: LF1 klärt die Rollen, LF2 ordnet die Kette, LF3 liefert einen Beleg, LF4 prüft den unsichersten Pfeil. So zeigen Sie den Zusammenhang vom Entscheid bis zu Ihrer Arbeit.",
+  "leitfragen_intro": "Sie bauen Ihre Erklärung Schritt für Schritt auf: LF1 klärt die Rollen, LF2 ordnet die Kette, LF3 liefert einen Beleg, LF4 prüft den unsichersten Pfeil. So zeigen Sie den Zusammenhang vom Entscheid bis zur Arbeit im Betrieb.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -163,18 +163,18 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 11.2 | S. 273-274 · eigener Fall",
-      "text": "Ordnen Sie diese Stationen zu einer Kette: Händler bestellt weniger · Zusatzzoll wird beschlossen · Betrieb plant weniger Produktion · Einfuhr wird teurer. Erklären Sie jeden Pfeil mit «weil».",
+      "text": "Ordnen Sie die Stationen: Händler bestellt weniger · Zusatzzoll wird beschlossen · Betrieb plant weniger Produktion. Ergänzen Sie die fehlende Station. Jeder Pfeil bekommt ein «weil», der erste mit der Handelsschranke.",
       "liefert": "die Wirkungskette mit vier Stationen",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Beginnen Sie beim Beschluss im Ausland und enden Sie bei Ihrer Arbeit.",
+          "Beginnen Sie beim Beschluss: Was ändert er für den Händler? Das ist die fehlende Station.",
           "Fragen Sie bei jedem Pfeil: Wer reagiert hier, und warum?"
         ],
         "satzanfaenge": [
           "«… führt zu …, weil …»",
-          "«Bei mir heisst das …»"
+          "«Im Betrieb heisst das …»"
         ],
         "produkt": "Die vier Stationen sind das Gerüst Ihres Stichwortzettels."
       },
@@ -204,7 +204,7 @@
         "zeilen": [
           {
             "label": "Erwartet",
-            "text": "Zusatzzoll wird beschlossen → Einfuhr wird teurer → Händler bestellt weniger → Betrieb plant weniger Produktion; je ein «weil», z. B. «weil der Händler mehr für die Einfuhr bezahlt»."
+            "text": "Zusatzzoll wird beschlossen → Einfuhr wird teurer (die fehlende Station) → Händler bestellt weniger → Betrieb plant weniger Produktion. Erstes «weil»: Der Zoll ist eine Handelsschranke und verteuert die Einfuhr (S. 273); weiter z. B. «weil der Händler mehr für die Einfuhr bezahlt»."
           },
           {
             "label": "Gutes Zeichen",
@@ -216,12 +216,12 @@
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Die Kette springt vom Beschluss direkt zur eigenen Arbeit, ohne Händler und Betrieb, oder der Zoll wird beim Betrieb verbucht."
+            "text": "Die Kette springt vom Beschluss direkt zur Arbeit im Betrieb, ohne Händler und Betrieb, oder der Zoll wird beim Betrieb verbucht."
           }
         ]
       },
       "fertig_wenn": [
-        "Vier Stationen in einer Reihenfolge",
+        "Fehlende Station ergänzt, Kette geordnet",
         "Jeder Pfeil mit «weil» erklärt"
       ]
     }
@@ -229,7 +229,7 @@
   "handlungsprodukt": {
     "format": "Mündliche Wirkungserklärung von etwa 75 Sekunden für eine neue Lernende mit Stichwortzettel (vier Stationen, Fundstelle, Bedingung)",
     "titel": "Meine Wirkungserklärung: Stichwortzettel",
-    "format_detail": "Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zu Ihrer Arbeit wirkt. Auf S. 9 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.",
+    "format_detail": "Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 9 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.",
     "beschreibung": "Ich erkläre in vier Stationen, wie ein Zoll im Ausland bis zu meiner Arbeit wirkt, belege eine Station und nenne die Bedingung für den unsichersten Pfeil.",
     "schritte": [
       {
@@ -571,13 +571,13 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 11.2 | S. 273-274",
-          "text": "Schreiben Sie für Schritt 03 je einen «wenn»-Satz zu einer Folge für Sie und zu einer Folge für eine andere Person. Nennen Sie die Seite, die Ihre Kette stützt.",
+          "text": "Schreiben Sie für Schritt 03 je einen «wenn»-Satz zu einer Folge für die Person im Fall und zu einer Folge für eine andere Person. Nennen Sie die Seite, die Ihre Kette stützt.",
           "liefert": "Belegte Folgen für zwei Personen",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
-              "Prüfen Sie: Steht die Folge im Lehrmittel oder nur in Ihrem Fall?"
+              "Prüfen Sie: Steht die Folge im Lehrmittel oder nur im Fall auf S. 1?"
             ],
             "satzanfaenge": [
               "«Wenn …, dann kann … (S. …)»"
@@ -800,7 +800,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie für Schritt 03 je einen «wenn»-Satz zu einer Folge für Sie und zu einer Folge für eine andere Person. Nennen Sie die Zeitmarke, die Ihre Kette stützt.",
+          "text": "Schreiben Sie für Schritt 03 je einen «wenn»-Satz zu einer Folge für die Person im Fall und zu einer Folge für eine andere Person. Nennen Sie die Zeitmarke, die Ihre Kette stützt.",
           "liefert": "Belegte Folgen für zwei Personen",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -845,7 +845,7 @@
           "anlass": "«Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis.»",
           "fragen": [
             "Welches Vorhaben des Betriebs gerät im Beitrag unter Druck, und welche Reaktion prüft er? Notieren Sie zwei Aussagen mit Zeitmarke.",
-            "Vergleichen Sie mit Ihrem Betrieb auf S. 1: Was ist ähnlich, was anders? Was sagt der Beitrag nicht über die Folgen für die Beschäftigten?"
+            "Vergleichen Sie mit dem Betrieb auf S. 1: Was ist ähnlich, was anders? Was sagt der Beitrag nicht über die Folgen für die Beschäftigten?"
           ],
           "fragen_hilfen": [
             {

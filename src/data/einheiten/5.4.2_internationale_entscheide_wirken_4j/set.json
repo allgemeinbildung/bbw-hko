@@ -58,13 +58,15 @@
       "begriff": "Einfuhrzoll",
       "definition": "Abgabe, die anfällt, wenn eine Ware in ein Land eingeführt wird.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Händler bezahlt für die Gehäuse einen Einfuhrzoll, sobald er sie in sein Land einführt."
     },
     {
       "begriff": "Handelsschranke",
       "definition": "Etwas, das den Handel zwischen Ländern erschwert, zum Beispiel ein Zoll.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Zusatzzoll ist eine Handelsschranke, weil er die Gehäuse für den Händler teurer macht."
     },
     {
       "begriff": "Einfuhr",
@@ -88,19 +90,22 @@
       "begriff": "Wirkungskette",
       "definition": "Verbundene Schritte vom Entscheid bis zur Folge; jeder Pfeil braucht einen Grund.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "In der Wirkungskette folgt auf den Zusatzzoll zuerst die teurere Einfuhr und dann die kleinere Bestellung des Händlers."
     },
     {
       "begriff": "Reaktion",
       "definition": "Was eine beteiligte Person oder ein Betrieb auf einen Entscheid hin tut.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Reaktion des Händlers auf den Zusatzzoll ist eine kleinere Bestellung."
     },
     {
       "begriff": "Bedingung",
       "definition": "Was zutreffen muss, damit eine Folge eintritt; oft mit «wenn» gesagt.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Als Bedingung für weniger Produktion gilt: Der Händler bestellt weniger, und der Betrieb hält den Lieferpreis."
     },
     {
       "begriff": "Arbeitsteilung",
@@ -146,13 +151,15 @@
       "begriff": "Interesse",
       "definition": "Was einer Person oder Gruppe wichtig ist und was sie erreichen will.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Mosterei hat ein Interesse an sicheren Bestellungen, die Kundschaft an mehr Auswahl."
     },
     {
       "begriff": "Zielkonflikt",
       "definition": "Zwei Anliegen lassen sich nur teilweise zugleich erfüllen.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Im Quartierladen entsteht ein Zielkonflikt: Mehr Auswahl für die Kundschaft heisst weniger Bestellungen für die Mosterei."
     },
     {
       "begriff": "Konkurrenz",
@@ -164,7 +171,8 @@
       "begriff": "Absichtserklärung",
       "definition": "Die Beteiligten sagen, was sie vorhaben; gelten muss es noch nicht.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Meldung 1 am Eingang ist eine Absichtserklärung: Die zwei Regierungen sagen, was sie vorhaben."
     },
     {
       "begriff": "Geltende Regel",
@@ -173,15 +181,15 @@
       "heft": "B"
     },
     {
-      "begriff": "Arbeitgeberverband",
-      "definition": "Verband, der die Interessen von Unternehmen und Gewerbe vertritt.",
+      "begriff": "Bauernverband",
+      "definition": "Verband, der die Interessen der Landwirtschaft vertritt.",
       "herkunft": "lehrmittel",
       "heft": "B",
       "spur": "ohne_medien"
     },
     {
-      "begriff": "Gewerkschaft",
-      "definition": "Verband, der die Interessen der Arbeitnehmenden vertritt.",
+      "begriff": "Vernehmlassung",
+      "definition": "Verfahren, in dem Verbände zu einem Gesetzesentwurf Stellung nehmen.",
       "herkunft": "lehrmittel",
       "heft": "B",
       "spur": "ohne_medien"
