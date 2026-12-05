@@ -6,9 +6,9 @@
   "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",
   "lehrgang": "EFZ_4J",
   "buchstabe": "B",
-  "sit_farbe": "#1A5276",
+  "sit_farbe": "#2471A3",
   "sit_farbe_light": "#D6EAF8",
-  "sit_farbe_mid": "#2E86C1",
+  "sit_farbe_mid": "#3498DB",
   "titel": "Wem hilft ein Handelsentscheid?",
   "herausforderung": {
     "buchstabe": "B",
@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.",
+  "situation_text": "Ich bin im 3. Lehrjahr und kaufe oft für unseren Haushalt ein. Im Laden in meinem Quartier gibt es vor allem Fruchtsaft aus der Region, am meisten Apfelsaft. Zwei Länder kündigen tiefere Einfuhrabgaben für Saft an. Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen. Am Eingang hängen zwei Meldungen. Meldung 1: «Die zwei Regierungen erklären gemeinsam, dass sie die Abgaben für Fruchtsaft senken wollen. Details und Termin folgen.» Meldung 2: «Seit diesem Monat gilt für Orangensaft aus beiden Ländern eine tiefere Abgabe, befristet bis Ende Jahr.» Die Filialleiterin fragt die Stammkundschaft nach ihrer Meinung. Ich will ihr eine Empfehlung geben.",
   "zahlen_tabelle": [],
   "leitfrage": "Welche Änderung würde ich beim Einkauf begrüssen, und wessen Interesse nehme ich damit weniger stark auf?",
   "mehrdeutigkeit": {
@@ -170,8 +170,8 @@
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 11.1 | S. 267-268 · Kap. 6.6 | S. 177 · eigener Fall",
-      "text": "Lesen Sie die zwei Meldungen auf S. 1. Welche ist eine Absichtserklärung, welche eine geltende Regel? Was gilt damit heute für Apfelsaft aus der Region, und wem nützt es, wenn er planen kann?",
+      "knoten_ref": "Kap. 11.1 | S. 267 · eigener Fall",
+      "text": "Lesen Sie die zwei Meldungen auf S. 1. Welche ist eine Absichtserklärung, welche eine geltende Regel? Was gilt damit heute für Apfelsaft, und wem nützt es, wenn man früh planen kann?",
       "liefert": "Absicht und geltende Regel unterschieden",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -367,7 +367,7 @@
   ],
   "lernfortschritt": {
     "scaffold_90": "Beispiel an einem anderen Fall (S. 8), die Satzanfänge zu LF2 und LF3 und die Karte unter der Arbeitsfläche.",
-    "scaffold_100": "Schreiben Sie auf einem separaten Blatt 200–250 Wörter: Ihr Prinzip in einem Satz, die Übertragung auf den Fall Ihrer Lehrperson, eine Grenze."
+    "scaffold_100": "Wählen Sie auf einem separaten Blatt ein Produkt (2–3 Sätze Grund). Dann 200–250 Wörter: Prinzip, Übertragung auf den Fall Ihrer Lehrperson, Grenze."
   },
   "methoden": [
     {
@@ -413,7 +413,7 @@
       "titel": "Absichtserklärung und Regel",
       "punkte": [
         "Absichtserklärung",
-        "Verbindliche Regel"
+        "Geltende Regel"
       ],
       "optional": false
     },
@@ -458,11 +458,11 @@
         },
         {
           "von": "Absichtserklärung",
-          "nach": "Verbindliche Regel",
+          "nach": "Geltende Regel",
           "text": "kann später werden zu"
         },
         {
-          "von": "Verbindliche Regel",
+          "von": "Geltende Regel",
           "nach": "gilt auch bei …",
           "text": "gibt auch dort Planungssicherheit"
         }
@@ -616,7 +616,7 @@
           "fragen_hilfen": [
             {
               "strategien": [
-                "Lesen Sie zuerst S. 177, dann S. 179. Notieren Sie je ein Stichwort."
+                "Lesen Sie zuerst S. 177, dann S. 179."
               ],
               "satzanfaenge": [
                 "«Laut S. … vertritt …»"
@@ -667,19 +667,19 @@
               "form": "sprechblasen",
               "aussagen": [
                 {
-                  "wer": "Aline",
-                  "text": "Parteien und Verbände sind dasselbe.",
-                  "loesung": {
-                    "stimmt": false,
-                    "warum": "Parteien sind politische Vereine in Bundesrat und Parlament (S. 172), Verbände vertreten Interessen ihrer Mitglieder (S. 177)."
-                  }
-                },
-                {
                   "wer": "Moritz",
                   "text": "Auch der WWF vertritt Interessen.",
                   "loesung": {
                     "stimmt": true,
                     "warum": "Das Lehrmittel nennt weitere Interessenverbände, etwa den WWF für Natur- und Umweltschutz (Kap. 6.6, S. 178)."
+                  }
+                },
+                {
+                  "wer": "Aline",
+                  "text": "Parteien und Verbände sind dasselbe.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Verbände vertreten die Interessen ihrer Mitglieder (S. 177) und haben enge Kontakte zu den Parteien (S. 179): zwei verschiedene Akteure."
                   }
                 }
               ]
@@ -690,7 +690,7 @@
         {
           "nr": 4,
           "bloom": "Beurteilen",
-          "knoten_ref": "Kap. 6.6 ↔ eigener Fall",
+          "knoten_ref": "Kap. 6.6 · meine Empfehlung ↔ Einwand der Gegenseite",
           "pol_typ": "position_gegenposition",
           "text": "Soll der Laden die Auswahl rasch erweitern oder die regionalen Säfte vorerst im gleichen Umfang führen? Empfehlen Sie einen Weg mit Ihrem Vorrang und nehmen Sie den Einwand der anderen Seite ernst.",
           "liefert": "Empfehlung mit Vorrang und Einwand",
@@ -775,7 +775,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
         "beispiel": [
-          "Frage: Wer vertritt die Beschäftigten? · Notiert: Gewerkschaften (S. 177)"
+          "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Beispielwert, Seite 40)"
         ]
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
@@ -787,8 +787,7 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
-          "fuer": "für den Lehrmittel-Abschnitt",
-          "kurz_beispiel": "Frage: Wer vertritt die Beschäftigten? Notiert: «Gewerkschaften» (S. 177)."
+          "fuer": "für den Lehrmittel-Abschnitt"
         },
         "lf4": {
           "ref": "lm-16-1-diskussion",
@@ -827,7 +826,7 @@
               },
               {
                 "label": "b)",
-                "text": "Leichteren Zugang wünschen Laden und Kundschaft, Schutz oder Zeit braucht die Mosterei (Fallangabe). Wie im Beitrag bleibt nach einer Absichtserklärung der Termin offen (03:16–03:30); für Apfelsaft gilt noch nichts Neues.",
+                "text": "Leichteren Zugang wünschen Laden und Kundschaft, Schutz oder Zeit braucht die Mosterei (Fallangabe). Wie im Beitrag bleiben nach einer Absichtserklärung die Details offen (03:16–03:30); für Apfelsaft gilt noch nichts Neues.",
                 "quelle": "Quelle, 03:16–03:30; Fall S. 1"
               },
               {
@@ -847,7 +846,7 @@
           "anlass": "«Unser Laden erwägt darum mehr importierte Sorten, und die regionale Mosterei fürchtet um ihre Bestellungen.»",
           "fragen": [
             "Was wollten die Schweiz und die USA im Beitrag erreichen, und was war noch offen? Notieren Sie drei Aussagen mit Zeitmarke.",
-            "Wer wünscht im Saftfall den leichteren Zugang zum Markt, wer braucht Schutz oder Zeit? Was folgt aus einer Absichtserklärung für den Termin?"
+            "Wer wünscht im Saftfall den leichteren Zugang zum Markt, wer braucht Schutz oder Zeit? Was bleibt nach einer Absichtserklärung offen?"
           ],
           "fragen_hilfen": [
             {
@@ -885,7 +884,7 @@
             ],
             [
               "Beide Seiten im Saftfall genannt",
-              "Gesagt, was zum Termin folgt"
+              "Gesagt, was noch offen bleibt"
             ]
           ],
           "fertig_wenn": [
@@ -896,7 +895,7 @@
         {
           "nr": 4,
           "bloom": "Beurteilen",
-          "knoten_ref": "Quelle ↔ eigener Fall",
+          "knoten_ref": "Quelle · meine Empfehlung ↔ Einwand der Gegenseite",
           "pol_typ": "position_gegenposition",
           "text": "Im Beitrag gibt jede Seite etwas, um leichteren Zugang zum Markt zu erhalten. Soll der Laden die Auswahl rasch erweitern oder regionale Säfte vorerst gleich führen? Empfehlen Sie mit Vorrang und Einwand.",
           "liefert": "Empfehlung mit Vorrang und Einwand",
@@ -962,14 +961,14 @@
             3,
             4
           ],
-          "auftrag": "Schauen Sie das Video (QR-Seite) von 00:00 bis 03:30. Beantworten Sie a) und b) in Stichworten."
+          "auftrag": "Schauen Sie das Video (QR-Seite) von 00:00 bis 03:30 zweimal. Beantworten Sie a) mit Zeitmarke und b) in Stichworten."
         }
       ],
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
         "fuer": "für Aussagen aus dem Video (S. 5)",
         "beispiel": [
-          "Notiert bei 02:40: Korrespondent · Aufatmen · Details offen (Beispielwert)"
+          "Notiert bei 12:30: Trainer · Training neu 18 Uhr · Grund: Halle besetzt (Beispielwert)"
         ]
       },
       "scaffold_90": "Beispiel an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
@@ -995,8 +994,7 @@
       "karten": {
         "lf3": {
           "ref": "lm-17-2-stichwortnotizen",
-          "fuer": "für Aussagen aus dem Video",
-          "kurz_beispiel": "Notiert bei 02:40: Korrespondent · Aufatmen · Details offen."
+          "fuer": "für Aussagen aus dem Video"
         },
         "lf4": {
           "ref": "lm-16-1-diskussion",
@@ -1007,8 +1005,8 @@
   },
   "woerter_lf1": [
     {
-      "wort": "Sortiment",
-      "erklaerung": "alle Waren, die ein Laden anbietet"
+      "wort": "erwägen",
+      "erklaerung": "genau überlegen, ob man etwas tun will"
     },
     {
       "wort": "Einfuhrabgabe",
@@ -1026,13 +1024,11 @@
     },
     "lf2": {
       "ref": "hko-akteurskarte",
-      "fuer": "für Beteiligte, Interessen und Geltung",
-      "kurz_beispiel": "Mosterei — Interesse: sichere Bestellungen · Wert: Planung. Gilt schon: nur Meldung 2."
+      "fuer": "für Beteiligte, Interessen und Geltung"
     },
     "produkt": {
       "ref": "lm-16-2-statement",
-      "fuer": "für den Aufbau Ihres Statements",
-      "kurz_beispiel": "«Viele wünschen mehr Auswahl. Testen Sie zwei Sorten, behalten Sie die regionalen. Prüfen Sie dann die Nachfrage.»"
+      "fuer": "für den Aufbau Ihres Statements"
     }
   }
 }
