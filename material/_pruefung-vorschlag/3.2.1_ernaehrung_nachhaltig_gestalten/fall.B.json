@@ -1,0 +1,29 @@
+{
+  "zahlen": [
+    { "name": "Menüpreis am Mittag", "wert": 11, "einheit": "CHF", "schreibweisen": ["11 Franken", "CHF 11"] },
+    { "name": "Kosten je Portion", "wert": 7, "einheit": "CHF", "schreibweisen": ["7 Franken", "CHF 7"], "abgeleitet_aus": "Zutaten 3.50 + Küche 3.00 + Lieferung 0.50" },
+    { "name": "Zutaten je Portion", "wert": 3.5, "einheit": "CHF", "schreibweisen": ["3.50"] },
+    { "name": "Küche je Portion (Arbeit, Energie)", "wert": 3, "einheit": "CHF", "schreibweisen": ["3 Franken", "3.00"] },
+    { "name": "Lieferung je Portion", "wert": 0.5, "einheit": "CHF", "schreibweisen": ["50 Rappen", "0.50"] },
+    { "name": "Übrige Portionen pro Tag", "wert": 15, "einheit": "Stück", "schreibweisen": ["rund 15 Portionen", "ca. 15", "15 Resten"] },
+    { "name": "Restenpreis", "wert": 6, "einheit": "CHF", "schreibweisen": ["6 Franken", "CHF 6"] },
+    { "name": "Beginn Restenverkauf", "wert": "13.15", "einheit": "Uhrzeit", "schreibweisen": ["13.15 Uhr"] },
+    { "name": "Vorbestellung bis", "wert": "10.00", "einheit": "Uhrzeit", "schreibweisen": ["10 Uhr"] },
+    { "name": "Gäste, die warten (Annahme der Rechnung)", "wert": 10, "einheit": "Personen", "schreibweisen": ["10 Gäste"] },
+    { "name": "Einnahmen aus den Resten pro Tag", "wert": 90, "einheit": "CHF", "schreibweisen": ["90 Franken"], "abgeleitet_aus": "Übrige Portionen 15 × Restenpreis 6" },
+    { "name": "Kosten der übrigen Portionen pro Tag", "wert": 105, "einheit": "CHF", "schreibweisen": ["105 Franken"], "abgeleitet_aus": "Übrige Portionen 15 × Kosten je Portion 7" },
+    { "name": "Fehlbetrag mit Restenverkauf", "wert": 15, "einheit": "CHF", "schreibweisen": ["15 Franken"], "abgeleitet_aus": "105 − 90" },
+    { "name": "Weniger Einnahmen, wenn Gäste warten", "wert": 50, "einheit": "CHF", "schreibweisen": ["50 Franken"], "abgeleitet_aus": "10 Gäste × (Menüpreis 11 − Restenpreis 6)" },
+    { "name": "Mehr als ohne Restenverkauf, auch wenn 10 Gäste warten", "wert": 40, "einheit": "CHF", "schreibweisen": ["40 Franken"], "abgeleitet_aus": "Einnahmen 90 − weniger Einnahmen 50" },
+    { "name": "Portionen weniger mit Vorbestellung (Annahme in LF4, Pol 2)", "wert": 10, "einheit": "Stück", "schreibweisen": ["10 Portionen"] },
+    { "name": "Ersparnis Zutaten bei 10 Portionen weniger", "wert": 35, "einheit": "CHF", "schreibweisen": ["35 Franken"], "abgeleitet_aus": "10 × Zutaten 3.50" },
+    { "name": "Übrige Portionen mit Vorbestellung (Annahme)", "wert": 5, "einheit": "Stück", "schreibweisen": ["rund 5 Portionen"], "abgeleitet_aus": "15 − 10" },
+    { "name": "Lehrjahr", "wert": 2, "einheit": "", "schreibweisen": ["2. Lehrjahr"] }
+  ],
+  "ausgeschlossen": [
+    { "was": "Ort des Falls", "werte": ["Sportverein", "Wohngemeinschaft", "Schule"], "grund": "Heft B spielt im Personalrestaurant des Lehrbetriebs; Verein (Heft A), WG (Auftrag) und Schule (KN) sind andere Lebensbereiche." },
+    { "was": "Restenverkauf vor 13.15 Uhr", "werte": ["vor 13.15 Uhr"], "grund": "Die Küchenleitung plant den Restenpreis erst ab 13.15 Uhr." }
+  ],
+  "geschrieben_am": "2026-12-05",
+  "von": { "rolle": "Executor B", "modell": "claude-opus-5-5" }
+}

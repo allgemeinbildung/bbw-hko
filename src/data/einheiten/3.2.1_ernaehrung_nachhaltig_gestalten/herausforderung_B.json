@@ -1,20 +1,24 @@
 {
   "id": "3.2.1_ernaehrung_nachhaltig_gestalten_hf_B",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "3.2",
-  "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+  "modul_titel": "Bewusst konsumieren und handeln — ernährung nachhaltig gestalten",
   "lehrgang": "EFZ_4J",
   "buchstabe": "B",
-  "sit_farbe": "#1A5276",
+  "sit_farbe": "#2471A3",
   "sit_farbe_light": "#D6EAF8",
-  "sit_farbe_mid": "#2E86C1",
-  "titel": "Der Weg zurück",
-  "wissensknoten": [
-    "graue_energie_oekobilanz"
-  ],
+  "sit_farbe_mid": "#3498DB",
+  "titel": "Resten zum halben Preis: Lohnt sich das?",
+  "herausforderung": {
+    "buchstabe": "B",
+    "label": "Preis und Wirtschaftlichkeit eines Menüs beurteilen"
+  },
+  "prinzip_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_prinzip",
   "nrlp": {
-    "nr": "3.2.1",
+    "nr": "3.2.2",
     "nr_primary": [
-      "3.2.1"
+      "3.2.2"
     ],
     "lebensbezug": "3.2",
     "themen": [
@@ -22,29 +26,28 @@
     ],
     "gesellschaft": [
       {
-        "aspekt": "Ökologie",
-        "iteration": "R1"
-      },
-      {
         "aspekt": "Wirtschaft",
         "iteration": "R2"
+      },
+      {
+        "aspekt": "Ökologie",
+        "iteration": "R1"
       }
     ],
     "sprachmodi": [
-      "Rezeption audiovisuell",
-      "Produktion multimedial"
+      "Interaktion und Kollaboration schriftlich"
     ],
     "sprachmodus_ids": [
-      "SM2",
-      "SM6"
+      "SM8"
     ],
     "sk": [
       1,
+      5,
       9
     ],
-    "kompetenz_id": "3.2.1",
+    "kompetenz_id": "3.2.2",
     "lebensbezug_id": "3.2",
-    "kompetenz_text": "Ich kann die Konsumgewohnheiten in unserer Gesellschaft reflektieren und Möglichkeiten der nachhaltigen Konsumation beschreiben.",
+    "kompetenz_text": "Ich kann den Preis und die Wirtschaftlichkeit eines Produkts oder einer Dienstleistung anhand von Herstellung, Transport sowie Angebot und Nachfrage beurteilen.",
     "lebensbezug_text": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat."
   },
   "persona": {
@@ -52,81 +55,135 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich nehme ein einziges Lebensmittel aus meiner Erhebung und will wissen, was es gekostet hat, bevor es einen Preis hatte. Im Lehrmittel lese ich, dass in einem Frühstücksei 200 Liter Wasser stecken und dass die graue Energie eines Produkts meist grösser ist als alles, was ich beim Gebrauch sehe. Bei meinem Lebensmittel weiss ich davon nichts. Auf der Verpackung stehen ein Preis, ein Gewicht und vielleicht ein Land. Was zwischen Anbau und Ladenregal passiert ist — Wasser, Futter, Transport, Verpackung, wer wie viel am Preis verdient hat —, steht nirgends. Ich verfolge den Weg rückwärts und halte fest, was ich belegen kann und was ich nicht herausfinde.",
+  "situation_text": "Ich bin im 2. Lehrjahr und esse jeden Mittag im Personalrestaurant unseres Lehrbetriebs. Ein Menü kostet 11 Franken. Nach dem Mittag bleiben fast jeden Tag rund 15 Portionen übrig, und am Abend landen sie im Abfall. Laut Küchenleitung kostet eine Portion 7 Franken: 3.50 für Zutaten, 3 Franken für Arbeit und Energie in der Küche und 50 Rappen für die Lieferung. Nun will die Küchenleitung die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen. Eine Köchin ist dagegen: Sie würde lieber weniger kochen und die Gäste bis 10 Uhr vorbestellen lassen. Die Küchenleitung bittet uns Lernende, ihr zu zweit per E-Mail zu sagen, ob sich der Restenpreis lohnt; danach will sie nachfragen. Bis Ende Woche schreiben meine Kollegin und ich eine Empfehlung, die rechnet und auch an den Abfall denkt.",
   "zahlen_tabelle": [
     {
-      "label": "Wasser für 1 Frühstücksei",
-      "wert": "200 Liter"
+      "label": "Menüpreis am Mittag",
+      "wert": "CHF 11"
     },
     {
-      "label": "Wasser für 1 kg Rindfleisch",
-      "wert": "15'455 Liter"
+      "label": "Kosten je Portion (Zutaten, Küche, Lieferung)",
+      "wert": "CHF 7"
     },
     {
-      "label": "Wasser für 1 kg Schweinefleisch",
-      "wert": "4800 Liter"
+      "label": "Übrige Portionen pro Tag",
+      "wert": "ca. 15"
     },
     {
-      "label": "Wasser für 1 kg Hühnerfleisch",
-      "wert": "3900 Liter"
-    },
-    {
-      "label": "Graue Energie für 1 kg Schokolade",
-      "wert": "2,5 kWh"
-    },
-    {
-      "label": "Anteil grauer Energie am Verbrauch eines Schweizer Durchschnittshaushalts",
-      "wert": "rund zwei Drittel"
-    },
-    {
-      "label": "Anteil des Verkehrs am Schweizer Endenergieverbrauch 2023",
-      "wert": "rund 38 %"
+      "label": "Restenpreis ab 13.15 Uhr",
+      "wert": "CHF 6"
     }
   ],
-  "leitfrage": "Was steckt in meinem Lebensmittel, bevor es einen Preis bekommt?",
-  "leitfragen_intro": "Wählen Sie in dieser Lektion Ihr Lebensmittel: eines, dessen Packung Sie fotografieren können und auf der Gewicht und Preis stehen — ohne diese Angaben finden Sie zu wenig Belege. Haben Sie Herausforderung A bearbeitet, nehmen Sie eines aus Ihrem Erhebungsbogen. LF1 lösen Sie mit dem Lehrmittel, LF2 bis LF4 arbeiten an diesem einen Produkt. Bearbeiten Sie die vier Leitfragen schriftlich. Nutzen Sie das Lehrmittel Kap. 9.2, Kap. 9.4 und Kap. 9.3 sowie eine selbst gesuchte Dokumentation als Grundlage.",
+  "leitfrage": "Ist ein tieferer Preis für Resten wirtschaftlich sinnvoll – und was empfehle ich, damit weniger im Abfall landet?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Günstig essen vs. Kosten decken",
+    "hint": "Ein tiefer Restenpreis freut die Gäste und rettet Essen, deckt aber die Kosten nicht. Dazu steht die Frage: volle Auswahl bis zuletzt oder weniger wegwerfen?"
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 2.7",
+      "titel": "Preisbildung",
+      "unterueberschrift": "Nachfrage, Markt, Verschiebung des Gleichgewichts",
+      "seiten": "Seite 74-77",
+      "fuer_leitfrage": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "ref": "Kap. 2.7",
+      "titel": "Preisbildung",
+      "unterueberschrift": "Produktionsfaktoren Boden, Arbeit, Kapital",
+      "seiten": "Seite 81",
+      "fuer_leitfrage": [
+        1
+      ]
+    },
+    {
+      "ref": "Kap. 9.2",
+      "titel": "Energie",
+      "unterueberschrift": "Graue Energie für Herstellung und Transport",
+      "seiten": "Seite 230",
+      "fuer_leitfrage": [
+        1
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie schreiben zu zweit eine E-Mail an die Küchenleitung: LF1 liefert Preisbildung und Kostenteile, LF2 die Rechnung zum Restenverkauf, LF3 eine Massnahme oder ein Modell mit Fundstelle, LF4 Ihre Empfehlung mit Einwand und Antwort.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 9.2 | S. 230",
-      "liefert": "die Phasen des Lebenszyklus",
-      "text": "Erklären Sie die Begriffe «graue Energie» und «Ökobilanz» in eigenen Worten und zeigen Sie am Beispiel Schokolade (2,5 kWh pro Kilo), in welchen Phasen des Lebenszyklus graue Energie anfällt.",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 2.7 | S. 76, 81 · Kap. 9.2 | S. 230",
+      "text": "Erklären Sie mit dem Lehrmittel, wie Angebot und Nachfrage einen Preis bilden. Ordnen Sie die Kosten einer Portion (S. 1) der Herstellung oder dem Transport zu. Wann ist ein Angebot wirtschaftlich?",
+      "liefert": "Preisbildung und Kostenteile einer Portion",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Lesen Sie Kap. 9.2 und markieren Sie, wo im Lebenszyklus Energie anfällt.",
-          "Rechnen Sie das Schokoladenbeispiel einmal selbst nach: 2,5 kWh pro Kilo."
+          "Lesen Sie Kap. 2.7 S. 76 und notieren Sie, was Angebot und Nachfrage mit dem Preis tun.",
+          "Wirtschaftlich heisst in diesem Heft: Die Einnahmen eines Angebots decken seine Kosten."
         ],
         "satzanfaenge": [
-          "Graue Energie ist die Energie, die …",
-          "In der Phase … fällt sie an, weil …"
+          "«Ein Preis bildet sich, wenn …»",
+          "«Zur Herstellung gehören …, zum Transport …»"
         ],
-        "produkt": "Die Phasen des Lebenszyklus geben der Wegskizze in Schritt 2 ihr Gerüst."
+        "produkt": "Preisbildung und Kostenteile sind Gründe in der E-Mail: Herstellung, Transport, Nachfrage."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Aron",
+            "text": "Diamanten sind teuer, weil es nur wenige davon gibt.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Je knapper ein Gut ist, desto höher ist sein Preis; das Lehrmittel nennt Diamanten als Beispiel (Kap. 2.7, S. 76)."
+            }
+          },
+          {
+            "wer": "Lea",
+            "text": "Was billig ist, wurde auch billig hergestellt.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Der Preis entsteht aus Angebot und Nachfrage, nicht nur aus den Kosten (S. 76). Auch die Resten wurden für 7 Franken hergestellt."
+            }
+          }
+        ]
       },
       "loesung": {
-        "kern": "Graue Energie und Ökobilanz erklärt",
+        "kern": "Preis aus Angebot und Nachfrage, Kosten zugeordnet",
         "zeilen": [
           {
-            "label": "Graue Energie",
-            "text": "Alle Energie, die ein Produkt vor dem eigenen Gebrauch braucht — für Rohstoffe, Herstellung und Transport.",
-            "quelle": "Kap. 9.2"
+            "label": "Preisbildung",
+            "text": "Auf dem Markt treffen Angebot und Nachfrage zusammen; daraus bildet sich der Preis. Je knapper ein Gut, desto höher der Preis.",
+            "quelle": "Kap. 2.7, S. 76"
           },
           {
-            "label": "Anteil im Haushalt",
-            "text": "Der Schweizer Durchschnittshaushalt verbraucht zwei Drittel seiner Energie als graue Energie, nur ein Drittel direkt als Strom oder Heizöl.",
-            "quelle": "Kap. 9.2"
+            "label": "Marktgleichgewicht",
+            "text": "Angebotene und nachgefragte Menge sind gleich gross. Teurere Rohstoffe verschieben das Angebot und führen zu einem neuen Gleichgewicht.",
+            "quelle": "Kap. 2.7, S. 76"
           },
           {
-            "label": "Schokolade-Beispiel",
-            "text": "1 kg Schokolade braucht 2,5 kWh graue Energie — vom Anbau der Kakaobohne bis zur fertigen Tafel, nicht erst beim Essen.",
-            "quelle": "Kap. 9.2"
+            "label": "Herstellung",
+            "text": "Zutaten 3.50 und Küche 3.00 (Arbeit, Energie): Für Güter braucht es die Produktionsfaktoren Boden, Arbeit, Kapital. Die Zuordnung ist Fallüberlegung.",
+            "quelle": "Kap. 2.7, S. 81"
           },
           {
-            "label": "Ökobilanz",
-            "text": "Eine Ökobilanz misst Umweltbelastung, Ressourcenverbrauch und Energieart eines Produkts über Herstellung, Nutzung und Entsorgung.",
-            "quelle": "Kap. 9.2"
+            "label": "Transport",
+            "text": "Lieferung 0.50: Auch für den Transport eines Guts braucht es Energie; sie zählt wie die Herstellung zur grauen Energie.",
+            "quelle": "Kap. 9.2, S. 230"
+          },
+          {
+            "label": "Wirtschaftlich",
+            "text": "Heftdefinition, nicht aus dem Lehrmittel: Ein Angebot ist wirtschaftlich, wenn die Einnahmen die Kosten decken. Menü: 11 Franken Preis gegen 7 Franken Kosten, also ja."
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Den Preis nur aus den Kosten erklären. Er entsteht auch aus Angebot und Nachfrage (S. 76)."
           }
         ]
       }
@@ -134,498 +191,901 @@
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 9.2 | S. 229",
-      "liefert": "die belegten Stationen des Wegs",
-      "text": "Rekonstruieren Sie für Ihr Lebensmittel die Stationen von der Erzeugung bis ins Regal (Anbau oder Haltung, Verarbeitung, Transport, Verpackung, Verkauf) und notieren Sie zu jeder Station, welche Ressource dort verbraucht wird. Ziehen Sie dafür eine Dokumentation oder ein Erklärvideo bei und halten Sie fest, welche Angabe von dort stammt.",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 2.7 | S. 74-77 · eigener Fall",
+      "text": "Rechnen Sie mit den Angaben von S. 1: Was bringen 15 Resten zu 6 Franken, wie gross bleibt der Fehlbetrag, und was fehlt, wenn 10 Gäste bis 13.15 Uhr warten? Was zeigt das über die Nachfrage am Mittag?",
+      "liefert": "Rechnung zum Restenverkauf pro Tag",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Zeichnen Sie rückwärts: vom Regal zur Erzeugung, eine Zeile pro Station.",
-          "Notieren Sie zu jeder Angabe sofort, aus welcher Quelle sie stammt."
+          "Einnahmen = Menge × Preis. Die Kosten der 15 Resten fallen an, verkauft oder nicht.",
+          "Wer wartet, zahlt 6 statt 11 Franken: Rechnen Sie die Differenz mal 10."
         ],
         "satzanfaenge": [
-          "Vor dem Regal liegt die Station …",
-          "Dort wird … verbraucht, laut …"
+          "«Mit dem Restenpreis nimmt die Küche … Franken ein.»",
+          "«Warten 10 Gäste, fehlen …, weil …»"
         ],
-        "produkt": "Diese Stationen und Quellen füllen Wegskizze und Belege, Schritte 2 und 3."
+        "produkt": "Die Zahlen sind Ihr Grund mit Zahl in der E-Mail; die wartenden Gäste sind der Einwand."
+      },
+      "stimmen": {
+        "form": "chat",
+        "titel": "Lernende im Betrieb",
+        "aussagen": [
+          {
+            "wer": "Tim",
+            "text": "Menge mal Preis ergibt die Einnahmen eines Tages.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "15 Portionen zu 6 Franken ergeben 90 Franken Einnahmen (Fallrechnung)."
+            }
+          },
+          {
+            "wer": "Lina",
+            "text": "Resten zum halben Preis bringen nur Verlust.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Die 105 Franken Kosten der Resten fallen ohnehin an. Der Verkauf bringt 90 Franken dazu; der Fehlbetrag sinkt auf 15 Franken (Fallrechnung)."
+            }
+          }
+        ]
       },
       "loesung": {
-        "kern": "Stationen und ihre Ressource",
+        "kern": "90 Fr. Einnahmen, Fehlbetrag 15 statt 105 Fr.",
         "zeilen": [
           {
-            "label": "Anbau/Haltung",
-            "text": "Grösster Ressourcenposten: 1 kg Rindfleisch braucht 15'455 Liter Wasser, 1 kg Hühnerfleisch 3900 Liter.",
-            "quelle": "Kap. 9.2"
+            "label": "Einnahmen",
+            "text": "Fallrechnung: 15 × 6 Franken = 90 Franken pro Tag statt 0 Franken."
           },
           {
-            "label": "Verarbeitung",
-            "text": "Strom und Wasser für Reinigung, Kühlung und Zerlegung im Verarbeitungsbetrieb."
+            "label": "Fehlbetrag",
+            "text": "Kosten der 15 Resten: 15 × 7 = 105 Franken; sie sind schon angefallen. Ohne Verkauf fehlen 105 Franken, mit Verkauf 105 − 90 = 15 Franken."
           },
           {
-            "label": "Transport",
-            "text": "Treibstoff für den Weg vom Erzeugerbetrieb zum Verteilzentrum und weiter ins Regal."
+            "label": "Wartende Gäste",
+            "text": "Warten 10 Gäste, die sonst 11 Franken zahlen, bis 13.15 Uhr, nimmt die Küche 10 × 5 = 50 Franken weniger ein."
           },
           {
-            "label": "Verpackung/Verkauf",
-            "text": "Verpackungsmaterial und Kühlenergie im Laden bis zum Verkauf."
+            "label": "Nachfrage",
+            "text": "Ein tieferer Preis erhöht die gekaufte Menge (S. 74). Fallüberlegung: Hier kann sich die Nachfrage zeitlich verschieben, vom Mittag auf 13.15 Uhr.",
+            "quelle": "Kap. 2.7, S. 74, 77"
           },
           {
             "label": "Häufiger Fehler",
-            "text": "Nur die Herstellung nennen und den Weg dorthin — Anbau, Transport, Verpackung — weglassen."
+            "text": "Den Restenpreis mit den Kosten vergleichen (6 kleiner als 7) und daraus Verlust schliessen. Die Kosten fallen auch ohne Verkauf an."
           }
         ]
       }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 9.4 | S. 236-237",
-      "liefert": "die Station mit der grössten Last",
-      "text": "Entscheiden Sie begründet, welche Station Ihres Wegs die grösste Umweltlast trägt. Prüfen Sie dabei jede Zahl auf ihre Bezugsgrösse: Gilt sie pro Kilo, pro Stück oder pro Jahr — und ist sie mit den Zahlen der anderen Stationen überhaupt vergleichbar?",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Notieren Sie zu jeder Zahl die Bezugsgrösse, bevor Sie zwei vergleichen.",
-          "Zahlen mit verschiedener Bezugsgrösse sind nicht vergleichbar — sagen Sie es."
-        ],
-        "satzanfaenge": [
-          "Die grösste Last trägt …, weil …",
-          "Vergleichbar ist das nicht, weil …"
-        ],
-        "produkt": "Diese Entscheidung füllt die ökologische Karte in Schritt 4."
-      },
-      "loesung": {
-        "kern": "Bezugsgrössen vor dem Vergleich prüfen",
-        "zeilen": [
-          {
-            "label": "Erwartet",
-            "text": "Meist trägt Anbau oder Haltung die grösste Last — Wasserzahlen liegen dort im Tausenderbereich pro Kilo, weit vor Transport oder Verpackung."
-          },
-          {
-            "label": "Bezugsgrösse",
-            "text": "38 % Anteil des Verkehrs gilt für den gesamten Schweizer Endenergieverbrauch 2023 — nicht für ein einzelnes Produkt.",
-            "quelle": "Kap. 9.4"
-          },
-          {
-            "label": "Ebenfalls tragfähig",
-            "text": "Bei einem Produkt mit langem Transportweg kann der Transport die grösste Last tragen — das ist von Fall zu Fall zu prüfen."
-          },
-          {
-            "label": "Nicht tragfähig",
-            "text": "Literzahlen pro Kilo einfach mit Prozentzahlen des Landesverbrauchs addieren — die Bezugsgrössen passen nicht zusammen."
-          }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 9.3 | S. 231",
-      "liefert": "die Muster-Dimension des Profils",
-      "text": "Formulieren Sie eine einzige Dimension Ihres Produktprofils vollständig aus: eine Aussage, ein Beleg mit Quelle und Bezugsgrösse, eine offene Frage. Diese eine Dimension ist Ihr Muster für die beiden übrigen.",
-      "feld_hoehe_mm": 15,
-      "scaffolding": {
-        "strategien": [
-          "Eine Aussage, ein Beleg, eine offene Frage — mehr passt auf keine Karte.",
-          "Die offene Frage benennt, was Sie nicht herausgefunden haben."
-        ],
-        "satzanfaenge": [
-          "Belegt ist, dass … (Quelle …, pro Kilo)",
-          "Offen bleibt, ob …"
-        ],
-        "produkt": "Diese eine Dimension ist das Muster für die beiden übrigen Karten, Schritt 5."
-      },
-      "loesung": {
-        "kern": "Eine Dimension vollständig, als Muster",
-        "zeilen": [
-          {
-            "label": "Massstab",
-            "text": "Eine Aussage, ein Beleg mit Quelle und Bezugsgrösse, eine offene Frage — pro Dimension genau diese drei Teile."
-          },
-          {
-            "label": "Aussage",
-            "text": "«Mein Lebensmittel belastet vor allem die ökologische Dimension.»"
-          },
-          {
-            "label": "Beleg",
-            "text": "Ökologische Nachhaltigkeit heisst, Natur und Umwelt für künftige Generationen zu erhalten — die passende Zahl liefert die eigene Wegskizze.",
-            "quelle": "Kap. 9.3"
-          },
-          {
-            "label": "Offene Frage",
-            "text": "Welche Bezugsgrösse macht meine Zahl mit anderen Produkten überhaupt vergleichbar?"
-          }
-        ]
-      }
-    }
-  ],
-  "mindmap_zentrum": "Der Weg meines Lebensmittels",
-  "mindmap_aeste": [
-    {
-      "titel": "Stationen des Wegs",
-      "punkte": [
-        "Anbau oder Tierhaltung: Fläche, Futter, Wasser",
-        "Verarbeitung: Energie, Kühlung, Abfall",
-        "Transport: Distanz, Verkehrsmittel, Treibstoff",
-        "Verpackung und Verkauf: Material, Kühlung, Retouren"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Was ich beziffern kann",
-      "punkte": [
-        "Wasser pro Kilo aus dem Lehrmittel",
-        "Graue Energie über den ganzen Lebenszyklus",
-        "Verkehrsanteil am Energieverbrauch",
-        "Preis im Regal und Gewicht auf der Packung"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Woher meine Angaben stammen",
-      "punkte": [
-        "Lehrmittel mit Kapitel und Seite",
-        "Etikette und Preisschild",
-        "Dokumentation oder Erklärvideo mit Titel und Minute",
-        "Was ich nirgends gefunden habe"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Die soziale Dimension",
-      "punkte": [
-        "Wer arbeitet an welcher Station",
-        "Preisanteil des Erzeugerbetriebs",
-        "Label wie Fairtrade, Bio oder IP-Suisse"
-      ],
-      "optional": true
     }
   ],
   "handlungsprodukt": {
-    "format": "Faktenorientiertes Produktprofil",
-    "titel": "Profil meines Lebensmittels",
-    "format_detail": "Drei Karten oder drei Folien — je eine pro Dimension der Nachhaltigkeit — mit Aussage, Beleg samt Quelle und Bezugsgrösse und einer offenen Frage; dazu eine gezeichnete Wegskizze mit allen Stationen und dem jeweils verbrauchten Ressourcentyp.",
-    "beschreibung": "Ich verfolge ein Lebensmittel bis zu seiner Quelle zurück und halte in einem Profil entlang der drei Dimensionen der Nachhaltigkeit fest, was ich belegen kann und was offen bleibt.",
+    "format": "Schriftlicher Austausch mit der Küchenleitung: zu zweit verfasste Empfehlung per E-Mail (120–150 Wörter) und die Antwort jeder Person auf eine Rückfrage (3–4 Sätze)",
+    "titel": "Unsere E-Mail an die Küchenleitung",
+    "format_detail": "Zu zweit schreiben Sie eine E-Mail von 120–150 Wörtern: Anrede, Empfehlung, zwei Gründe mit Zahl (Kosten von Herstellung oder Transport, Angebot und Nachfrage), ein Einwand mit Antwort, Gruss, beide Namen. Danach wählen Sie eine Rückfrage der Küchenleitung, und jede Person beantwortet sie schriftlich in 3–4 Sätzen.",
+    "beschreibung": "Ich beurteile zu zweit, ob sich der Restenpreis lohnt, schreibe der Küchenleitung eine Empfehlung mit Zahlen und beantworte ihre Rückfrage schriftlich.",
     "schritte": [
       {
-        "label": "Lebensmittel wählen",
-        "hint": "Wählen Sie ein Produkt, dessen Packung Sie fotografieren können — Gewicht und Preis müssen darauf stehen. Falls Sie Herausforderung A bearbeitet haben, nehmen Sie eines aus Ihrem Erhebungsbogen."
+        "label": "01 Preis und Kosten klären",
+        "hint": "Notieren Sie aus LF1, wie der Preis entsteht und welche Kosten einer Portion zur Herstellung und welche zum Transport gehören.",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "Weg rückwärts skizzieren",
-        "hint": "Zeichnen Sie die Stationen vom Regal zurück zur Erzeugung. Für jede Station eine Zeile: was passiert dort, welche Ressource wird gebraucht."
+        "label": "02 Restenverkauf rechnen",
+        "hint": "Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was fehlt, wenn Gäste warten. Das wird Ihr Grund mit Zahl.",
+        "fundstelle": "S. 4"
       },
       {
-        "label": "Belege suchen",
-        "hint": "Nutzen Sie zuerst das Lehrmittel, dann eine Dokumentation oder ein Erklärvideo. Notieren Sie zu jeder Zahl Quelle und Bezugsgrösse — ohne Bezugsgrösse ist eine Zahl unbrauchbar."
+        "label": "03 Massnahme belegen",
+        "hint": "Nehmen Sie Ihre Antwort c) aus LF3: ein Modell oder eine Massnahme mit Fundstelle und ihre Wirkung auf Kosten oder Abfall.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "Drei Dimensionen füllen",
-        "hint": "Ordnen Sie Ihre Belege der ökologischen, der ökonomischen und der sozialen Dimension zu. Wo Sie nichts finden, formulieren Sie eine offene Frage statt einer Vermutung."
+        "label": "04 Empfehlung abwägen",
+        "hint": "Entscheiden Sie mit LF4: Restenpreis oder kleinere Kochmenge? Halten Sie den stärksten Einwand und Ihre Antwort fest.",
+        "fundstelle": "S. 7"
       },
       {
-        "label": "Profil gestalten",
-        "hint": "Bauen Sie die beiden übrigen Karten nach dem Muster aus Leitfrage 4 und legen Sie die Wegskizze daneben."
+        "label": "05 Schreiben und prüfen",
+        "hint": "Schreiben Sie die E-Mail, beantworten Sie je die Rückfrage. Prüfen Sie mit den zwei Kriterien und überarbeiten Sie eine Stelle."
       }
     ],
-    "schreib_label": "PRODUKTPROFIL HIER ERARBEITEN",
-    "schreib_note": "-> wissen/graue_energie_oekobilanz",
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Wegskizze mit allen Stationen und Ressourcentypen",
-      "Produktprofil auf drei Karten oder Folien (je eine Dimension)",
-      "Quellenliste mit Lehrmittelseiten und der genutzten Dokumentation oder dem Erklärvideo"
+      "E-Mail an die Küchenleitung, 120–150 Wörter, mit beiden Namen",
+      "Je Person eine Antwort auf die Rückfrage, 3–4 Sätze",
+      "Rückmeldung eines anderen Teams und eine überarbeitete Stelle"
     ],
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Auf dem Weg vom Anbau ins Regal durchläuft mein Produkt …»",
-        "«Belegt ist: … Liter pro Kilo, gemäss …»",
-        "«Diese Zahl gilt pro …, sie ist deshalb nicht direkt vergleichbar mit …»",
-        "«Offen bleibt für mich, …»"
-      ],
-      "strategien": [
-        "Rückwärts arbeiten: vom Regal zur Erzeugung, nicht umgekehrt — so fällt auf, wo eine Station fehlt.",
-        "Zu jeder Zahl sofort die Bezugsgrösse notieren, sonst geht sie verloren.",
-        "Aus dem Erklärvideo nur übernehmen, was auch benannt ist; wo das Video bloss behauptet, notieren Sie eine offene Frage.",
-        "Eine Dimension darf leer bleiben — dann steht dort die offene Frage und nicht eine Vermutung."
-      ],
-      "struktur": [
-        "Wegskizze – ökologische Dimension – ökonomische Dimension – soziale Dimension – was offen bleibt"
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Salat vom Vortag im Hofladen günstiger?",
+      "bloecke": [
+        {
+          "titel": "E-Mail (Ausschnitt)",
+          "text": [
+            "Guten Tag Frau Keller",
+            "Wir empfehlen, Salat vom Vortag bis 10 Uhr für 2 statt 4 Franken zu verkaufen. 8 Stück bringen 16 Franken statt nichts; die Kosten von 2.50 pro Salat sind schon da.",
+            "Freundliche Grüsse, Ana und Nils"
+          ]
+        },
+        {
+          "titel": "Rückfrage und Antwort",
+          "wechsel": [
+            {
+              "wer": "Frau Keller",
+              "text": "Und wenn dann alle bis 10 Uhr warten?"
+            },
+            {
+              "wer": "Ana",
+              "text": "Frischer Salat kommt erst ab 10 Uhr. Mir ist wichtig, dass weniger auf dem Kompost landet."
+            }
+          ]
+        }
       ]
     },
-    "musterloesung": {
-      "hinweis": "Stufe 3–4. Exemplarisch ist der Umgang mit Bezugsgrössen und Lücken: Zahlen werden nicht summiert, wenn sie sich auf Verschiedenes beziehen, und wo nichts belegbar ist, steht eine Frage statt einer Schätzung.",
-      "abschnitte": [
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Resten ab 13.15 Uhr für 6 statt 11 Franken?",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: Die Empfehlung «kleinere Kochmenge mit Vorbestellung» ist ebenso gültig (siehe LF4). Erst zeigen, wenn die eigene E-Mail steht. Annahme: Die Regel «nur solange es hat» und die Woche mit Messung nennt die Situation nicht; die Namen sind erfunden.",
+      "bloecke": [
         {
-          "titel": "Wegskizze — 1 kg Rindshackfleisch",
-          "zeilen": [
-            {
-              "label": "Stationen",
-              "text": "Regal, gekühlt · Verpackung in Schale und Folie · Zerlegung und Verarbeitung im Betrieb · Transport zum Schlachthof und zum Verteilzentrum · Tierhaltung mit Futterbau und Weide · Anbau des Futters. Ressourcen je Station: Kühlenergie im Regal, Kunststoff bei der Verpackung, Strom und Wasser in der Verarbeitung, Treibstoff im Transport, Futter, Fläche und Wasser in der Haltung.",
-              "quelle": "eigene Skizze"
-            }
+          "titel": "E-Mail an die Küchenleitung",
+          "text": [
+            "Guten Tag",
+            "Wir empfehlen den Restenpreis von 6 Franken ab 13.15 Uhr, aber nur, solange es hat. Eine Portion kostet 7 Franken: 3.50 für Zutaten und 3 Franken für die Küche, also Herstellung, dazu 50 Rappen Lieferung, also Transport. Diese Kosten fallen auch an, wenn wir die Resten wegwerfen.",
+            "Verkaufen wir 15 Resten, nehmen wir 90 Franken ein statt nichts; der Fehlbetrag sinkt von 105 auf 15 Franken. Ist am Ende mehr Angebot da als Nachfrage, bringt ein tieferer Preis mehr Verkauf.",
+            "Ein Einwand: Gäste könnten bis 13.15 Uhr warten. Warten 10 Gäste, fehlen 50 Franken; trotzdem bleiben 40 Franken mehr als heute, und weniger Essen landet im Abfall.",
+            "Freundliche Grüsse, Selin und Dario"
           ]
         },
         {
-          "titel": "Ökologische Dimension",
-          "zeilen": [
+          "titel": "Rückfrage und Antworten",
+          "wechsel": [
             {
-              "label": "Aussage",
-              "text": "Der grösste Ressourcenverbrauch entsteht vor der Verarbeitung, nicht im Laden. Beleg: Für 1 kg Rindfleisch werden rund 15'455 Liter Wasser gebraucht, für 1 kg Hühnerfleisch 3900 Liter — die Zahlen gelten je pro Kilo Fleisch und schliessen Futteranbau und Tränkewasser ein. Das passt zum Befund des Lehrmittels, dass die graue Energie eines Produkts zwei Drittel des Haushaltsverbrauchs ausmacht und über den ganzen Lebenszyklus anfällt. Offene Frage: Wie viel dieses Wassers ist Regen auf Schweizer Grasland und wie viel entnommenes Grundwasser?",
-              "quelle": "Kap. 9.2, S. 229–230"
-            }
-          ]
-        },
-        {
-          "titel": "Ökonomische Dimension",
-          "zeilen": [
+              "wer": "Leitung",
+              "text": "Und wenn dann alle bis 13.15 Uhr warten?"
+            },
             {
-              "label": "Aussage",
-              "text": "Der Preis im Regal bildet die Vorkette nicht ab. Beleg: Ich zahle 16.50 Franken für 1 kg; im Verkaufspreis sind Kühlung, Verpackung und Handelsmarge enthalten, Wasser und Fläche dagegen nicht. Der Transportanteil lässt sich einordnen: Der Verkehr verursachte 2023 rund 38 Prozent des Schweizer Endenergieverbrauchs und deckte ihn zu 93 Prozent mit Erdölprodukten. Diese Zahl gilt für den gesamten Verkehr, nicht für mein Päckli — sie zeigt die Grössenordnung, nicht meinen Anteil. Offene Frage: Welcher Anteil meiner 16.50 Franken bleibt beim Erzeugerbetrieb?",
-              "quelle": "Kap. 9.4, S. 236"
-            }
-          ]
-        },
-        {
-          "titel": "Soziale Dimension",
-          "zeilen": [
+              "wer": "Selin",
+              "text": "Dann verlieren wir mehr, als die Resten bringen. Darum kündigen wir den Preis am Mittag nicht an. Mir ist wichtig, dass weniger Ressourcen im Abfall landen, auch wenn der Preis die Kosten nicht deckt."
+            },
             {
-              "label": "Aussage",
-              "text": "Hier finde ich am wenigsten. Beleg: Auf der Packung steht das Herkunftsland und ein Label; das Lehrmittel nennt vier Kriterien, nach denen labelinfo.ch Labels bewertet — Glaubwürdigkeit, Sozialverträglichkeit, Tierwohl und Umweltfreundlichkeit. Zu Arbeitsbedingungen in Schlachtung und Verarbeitung steht auf meiner Packung nichts, und das Erklärvideo behauptet dazu etwas, ohne eine Quelle zu nennen. Ich übernehme es deshalb nicht. Offene Frage: Woran erkenne ich am Regal, ob ein Label die soziale Dimension überhaupt prüft?",
-              "quelle": "Kap. 1.5, S. 37"
-            }
-          ]
-        },
-        {
-          "titel": "Was offen bleibt",
-          "zeilen": [
-            {
-              "label": "Grenze",
-              "text": "Meine drei Zahlen stammen aus drei verschiedenen Bezugssystemen: Liter pro Kilo, Prozent des Landesverbrauchs, Franken pro Packung. Sie lassen sich nebeneinanderstellen, aber nicht zusammenzählen. Ausserdem gilt die Wasserzahl für Rindfleisch allgemein und nicht für dieses Schweizer Produkt — die Haltung hier unterscheidet sich von einer Mast in einem trockenen Land. Für ein belastbares Urteil bräuchte ich eine Ökobilanz, und die wird laut Lehrmittel nur von Fachleuten erstellt.",
-              "quelle": "Kap. 9.2, S. 230"
+              "wer": "Dario",
+              "text": "Ich würde zusätzlich eine Woche lang zählen, wie viel übrig bleibt. Dann kocht die Küche weniger und spart Zutaten, bevor Resten entstehen."
             }
           ]
         }
       ]
     }
   },
-  "methoden": [
+  "feedback_kriterien": [
     {
-      "ref": "lm-17-2-w-fragen",
-      "fuer": "für die Vollständigkeit der Wegskizze",
-      "tun": "Prüfen Sie jede Station Ihres Wegs mit denselben W-Fragen. Wo eine Antwort fehlt, fehlt eine Station oder ein Beleg."
+      "kn_kriterium": "Argumentation",
+      "dimension": "SuK",
+      "stufen": [
+        "Für die Empfehlung ist keine Begründung erkennbar.",
+        "Eine Begründung ist angedeutet, bleibt aber lückenhaft.",
+        "Die Begründung ist nachvollziehbar und stützt sich auf Angaben aus dem Fall.",
+        "Die Begründung ist schlüssig; ein Einwand und die Folgen der Empfehlung sind berücksichtigt."
+      ],
+      "indikator_produkt": "Zwei Gründe mit Zahl aus dem Fall; der Einwand der wartenden Gäste ist beantwortet."
     },
     {
-      "ref": "lm-16-3-gestaltung",
-      "fuer": "für die drei Dimensionskarten",
-      "tun": "Halten Sie auf jeder Karte dieselbe Reihenfolge ein: Aussage, Beleg, offene Frage. Gleiche Struktur macht die drei Dimensionen vergleichbar."
-    },
-    {
-      "ref": "hko-storyboard",
-      "fuer": "für die Planung der Wegskizze"
-    },
-    {
-      "ref": "lm-20-8-quellenangaben",
-      "fuer": "für die Quellenliste am Schluss",
-      "tun": "Jede Zahl im Produktprofil braucht Kapitel und Seite oder die Fundstelle in der Dokumentation. Die Quellenliste sammelt sie."
-    }
-  ],
-  "reflexion_fragen": [
-    {
-      "nr": "R1",
-      "text": "Welche Station auf dem Weg meines Lebensmittels hatte ich vorher gar nicht auf der Rechnung?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R2",
-      "text": "Welche Rückmeldung habe ich zu meiner Muster-Dimension erhalten — und welche Zahl habe ich daraufhin nachgeprüft?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Wo in meinem Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe — begegnet mir eine Zahl, deren Bezugsgrösse ich bisher nie hinterfragt habe?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle vier Leitfragen sind schriftlich beantwortet.",
-        "LF1 unterscheidet graue Energie und Ökobilanz und verortet die graue Energie im Lebenszyklus.",
-        "LF2 nennt für jede Station die dort verbrauchte Ressource und weist die genutzte Dokumentation oder das Erklärvideo aus.",
-        "LF3 prüft mindestens zwei Zahlen ausdrücklich auf ihre Bezugsgrösse."
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Alle drei Pflicht-Äste sind befüllt.",
-        "Der Ast «Woher meine Angaben stammen» nennt mindestens eine Lücke.",
-        "Mindestens eine Verbindung zwischen «Stationen des Wegs» und «Was ich beziffern kann» ist eingezeichnet."
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Die Wegskizze enthält mindestens vier Stationen mit je einem Ressourcentyp.",
-        "Alle drei Dimensionen sind mit Aussage, Beleg und offener Frage besetzt.",
-        "Jede Zahl im Profil nennt Quelle und Bezugsgrösse.",
-        "Nicht Auffindbares steht als offene Frage da, nicht als Vermutung."
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle drei Reflexionsfragen sind beantwortet.",
-        "R3 nennt eine konkrete Zahl aus dem eigenen Arbeitsalltag."
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Herausforderung lesen, LF1-LF2, Wegskizze, Mindmap",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Belege sammeln, Muster-Dimension",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Profil fertigstellen, Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v3",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "3.2.1_ernaehrung_nachhaltig_gestalten_prinzip",
-  "herausforderung": {
-    "buchstabe": "B",
-    "label": "Ein Lebensmittel bis zur Quelle zurückverfolgen und entlang der drei Dimensionen belegen"
-  },
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Tiefer Preis im Laden vs. Ressourcenverbrauch in der Kette",
-    "hint": "Beide Lesarten bleiben stehen. Für den tiefen Preis spricht, dass günstige Lebensmittel Menschen mit kleinem Budget ernähren. Für den Blick auf die Kette spricht, dass ein Preis nur die Kosten zeigt, die jemand in Rechnung gestellt hat. Bewertet wird, wie sauber Sie Ihre Belege ausweisen — nicht, welches Produkt Sie wählen."
-  },
-  "dekontextualisierung": {
-    "frage": "Bei welchem anderen Gegenstand aus meinem Alltag würde derselbe Weg rückwärts ähnlich viel zutage fördern — und wo käme ich nicht weiter?",
-    "ziel": "Die Lernenden lösen die Einsicht vom einzelnen Lebensmittel ab: Hinter jedem Produkt steht eine Kette, deren Ressourcenverbrauch nur mit ausgewiesener Bezugsgrösse beurteilbar wird."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T5 — Globale gesellschaftliche Herausforderungen: dieselbe Kette, aber als weltweite Arbeitsteilung und Umweltfrage.",
-    "r3_voraussicht": "T6 — Wohn- und Lebensformen: Ressourcenketten im eigenen Haushalt beurteilen und Entscheide daran ausrichten."
-  },
-  "quellen_anker": [
-    {
-      "ref": "Kap. 9.2",
-      "titel": "Energie — graue Energie über den Lebenszyklus, Ökobilanz, Beispiele Schokolade, Smartphone und Personenwagen",
-      "seiten": "Seite 230",
-      "unterueberschrift": "Graue Energie / Ökobilanz",
-      "fuer_leitfrage": [
-        1,
-        3
-      ]
-    },
-    {
-      "ref": "Kap. 9.2",
-      "titel": "Energie — Ressourcenverbrauch am Beispiel Wasser, Wassermengen für Lebensmittel und Kleidung",
-      "seiten": "Seite 229",
-      "unterueberschrift": "Ressourcenverbrauch am Beispiel Wasser",
-      "fuer_leitfrage": [
-        2
-      ]
-    },
-    {
-      "ref": "Kap. 9.4",
-      "titel": "Mobilität — Energieverbrauch und CO2-Emissionen des Verkehrs, Bodenbeanspruchung",
-      "seiten": "Seite 236-237",
-      "unterueberschrift": "Auswirkungen der Mobilität",
-      "fuer_leitfrage": [
-        3
-      ]
-    },
-    {
-      "ref": "Kap. 9.3",
-      "titel": "Nachhaltigkeit — die drei Dimensionen als Ordnungsraster für das Produktprofil",
-      "seiten": "Seite 231",
-      "unterueberschrift": "Aspekte der Nachhaltigkeit",
-      "fuer_leitfrage": [
-        4
-      ]
-    },
-    {
-      "ref": "Kap. 11.2",
-      "titel": "Globalisierung — Globalisierung der Umwelt, Umweltschäden entlang weltweiter Warenströme",
-      "seiten": "Seite 279",
-      "unterueberschrift": "Globalisierung der Umwelt",
-      "fuer_leitfrage": [
-        2
-      ]
-    },
-    {
-      "ref": "Kap. 1.5",
-      "titel": "Ökologie im Umfeld — Lebensmittellabels und ihre vier Bewertungskriterien für die soziale Dimension",
-      "seiten": "Seite 37",
-      "unterueberschrift": "Lebensmittel-/Energielabels",
-      "fuer_leitfrage": [
-        4
-      ]
+      "kn_kriterium": "Position / Werthaltung",
+      "dimension": "Ges",
+      "stufen": [
+        "Es ist keine eigene Position erkennbar.",
+        "Eine Position ist angedeutet, aber nicht klar.",
+        "Die eigene Position steht klar in Ich-Form.",
+        "Position begründet; der Konflikt zwischen Preis und Ressourcen ist anerkannt."
+      ],
+      "indikator_produkt": "Die Antwort auf die Rückfrage zeigt die Haltung in Ich-Form und nennt Preis und Abfall."
     }
   ],
   "lernfortschritt": {
-    "kriterien": [
-      {
-        "kriterium": "Grundbegriffe erklärt",
-        "indikator": "Graue Energie und Ökobilanz werden korrekt unterschieden und am Lebenszyklus verortet.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Kette rekonstruiert",
-        "indikator": "Mindestens vier Stationen sind benannt und mit einem Ressourcentyp versehen.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Belege ausgewiesen",
-        "indikator": "Jede Zahl trägt Quelle und Bezugsgrösse; Zahlen aus verschiedenen Bezugssystemen werden nicht vermischt.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Lücken benannt",
-        "indikator": "Wo nichts belegbar ist, steht eine offene Frage statt einer Vermutung.",
-        "gewicht_prozent": 25
-      }
+    "scaffold_90": "Beispiel der E-Mail an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+    "scaffold_100": "Nennen Sie in der E-Mail einen dritten Weg, etwa Resten zum Mitnehmen am Abend, und rechnen Sie ihn mit den Zahlen von S. 1 durch."
+  },
+  "methoden": [
+    {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für die Rechnung pro Tag: Einnahmen, Kosten, Fehlbetrag"
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "hko-akteurskarte",
+      "fuer": "für Küche, Gäste und Köchin: wer gewinnt, wer verliert bei jedem Weg"
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für die Gründe in der E-Mail",
+      "tun": "Jeder Grund der E-Mail hat drei Teile: Empfehlung, Begründung mit Zahl, Beispiel aus dem Personalrestaurant."
+    }
+  ],
+  "mindmap_zentrum": "Günstig essen oder Ressourcen schonen",
+  "mindmap_aeste": [
+    {
+      "titel": "Kosten einer Portion",
+      "punkte": [
+        "Herstellungskosten",
+        "Transportkosten",
+        "Graue Energie"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Angebot und Nachfrage",
+      "punkte": [
+        "Angebot",
+        "Nachfrage",
+        "Marktpreis"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Wirtschaftlichkeit und Abfall",
+      "punkte": [
+        "Wirtschaftlichkeit",
+        "Food Waste"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Kann ich erklären, warum ein tieferer Preis sinnvoll sein kann, der die Kosten nicht deckt?",
+      "Weiss ich, wann ein Restenpreis nur die Nachfrage verschiebt?"
     ],
-    "scaffold_90": "Die Stationen der Kette werden als leere Liste vorgegeben; die Lernenden ergänzen nur Ressourcen und Belege.",
-    "scaffold_100": "Zusätzlich wird ein zweites, vergleichbares Lebensmittel profiliert und die beiden Profile werden gegenübergestellt."
+    "mitnahme": [
+      "Preis aus Kosten, Angebot und Nachfrage erklären",
+      "Eine Empfehlung schriftlich verteidigen",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Nachfrage",
+          "nach": "Marktpreis",
+          "text": "bildet zusammen mit dem Angebot den"
+        },
+        {
+          "von": "Herstellungskosten",
+          "nach": "Angebot",
+          "text": "steigen sie, verschiebt sich das"
+        },
+        {
+          "von": "Transportkosten",
+          "nach": "Graue Energie",
+          "text": "zeigen einen Teil der"
+        },
+        {
+          "von": "Wirtschaftlichkeit",
+          "nach": "Herstellungskosten",
+          "text": "vergleicht die Einnahmen mit den"
+        },
+        {
+          "von": "Angebot",
+          "nach": "Food Waste",
+          "text": "ist es grösser als die Nachfrage, droht"
+        },
+        {
+          "von": "Food Waste",
+          "nach": "gilt auch bei …",
+          "text": "gibt es auch dort"
+        }
+      ],
+      "transfer": "Bäckerei verkauft Brot ab 18 Uhr günstiger, Hofladen mit Gemüse vom Vortag, Kiosk am Ende eines Turniers",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Marktgleichgewicht",
+          "Angebotskurve"
+        ],
+        "mit_medien": [
+          "Kaufkraft",
+          "Sortiment"
+        ]
+      },
+      "quercheck": [
+        "Ja: Die Kosten der Resten (105 Franken) fallen ohnehin an; 90 Franken Einnahmen sind besser als nichts, der Fehlbetrag sinkt auf 15 Franken.",
+        "Ja: wenn Gäste, die sonst 11 Franken zahlen, bis 13.15 Uhr warten. Dann fehlen Einnahmen, und gekocht wird gleich viel."
+      ],
+      "mitnahme": [
+        "Der Preis entsteht aus Angebot und Nachfrage; die Kosten zeigen, ob ein Angebot wirtschaftlich ist.",
+        "Empfehlung mit Zahl, Einwand nennen, Antwort mit Bedingung, Haltung in Ich-Form.",
+        "Wie viel weniger die Küche kochen kann, ohne dass Menüs ausgehen."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1 erklärt Preisbildung und ordnet drei Kostenteile zu",
+        "LF2: Einnahmen, Fehlbetrag und wartende Gäste gerechnet",
+        "LF4: Position, Rückfrage und Antwort notiert"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): in ganzen Sätzen"
+      ]
+    },
+    {
+      "produkt": "E-Mail und Antworten",
+      "vollstaendig_wenn": [
+        "E-Mail mit 120–150 Wörtern und beiden Namen",
+        "Empfehlung mit zwei Gründen mit Zahl und einem Einwand",
+        "Je Person eine Antwort auf die Rückfrage"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2 (Preis und Rechnung)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit der Quelle, LF4 zu zweit",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "E-Mail und Antworten schreiben, Feedback-Kriterien, Abschluss",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo sonst entscheidet ein tieferer Preis darüber, ob etwas verkauft oder weggeworfen wird, und woran sehe ich, ob er sich lohnt?",
+    "ziel": "Im Preis eines Essens sind nicht alle Ressourcen sichtbar; wer über einen tieferen Preis entscheidet, wägt Kosten, Nachfrage und weggeworfene Ressourcen gegeneinander ab."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Hinter einem Lebensmittel steht eine Kette, deren Ressourcenverbrauch grösser ist als das, was im Laden sichtbar wird.",
-    "lehrmittel_anker": "Kap. 9.2 S. 229 (Wassermengen je Lebensmittel), Kap. 9.2 S. 230 (graue Energie und Ökobilanz), Kap. 9.4 S. 236-237 (Verkehr als Energie- und Emissionstreiber), Kap. 9.3 S. 231 (drei Dimensionen)",
-    "kn_aktivierung": "Diese Herausforderung liefert die Fähigkeit, eine fremde Zahl auf ihre Bezugsgrösse zu prüfen und eine Kette systematisch aufzuschlüsseln.",
-    "transfer_check": "Die Lernenden können denselben Weg an einem Nicht-Lebensmittel rekonstruieren, ohne Ernährung zu erwähnen."
+    "kernkonzept": "Preis und Wirtschaftlichkeit eines Menüs aus Kosten, Angebot und Nachfrage beurteilen und gegen Abfall abwägen",
+    "lehrmittel_anker": "Kap. 2.7 S. 74-77 (Nachfrage, Markt, Preisbildung, Verschiebung von Angebot und Nachfrage) und S. 81 (Produktionsfaktoren); Kap. 9.2 S. 230 (graue Energie für Herstellung und Transport).",
+    "kn_aktivierung": "Im KN rechnet die Lernende die Kosten zweier Menüpläne gegen die Lagerkasse und begründet in Ich-Form, wie sie tiefen Preis, Abfall und Ressourcen abwägt.",
+    "transfer_check": "Kann die Lernende bei einem neuen Angebot Kosten und Einnahmen vergleichen und eine Empfehlung mit Zahl gegen einen Einwand schriftlich vertreten?"
   },
   "sk_anker": [
     {
       "sk": 1,
-      "wo": "In LF2 und LF3 trennen die Lernenden belegte Angaben aus Lehrmittel und Etikette von blossen Behauptungen einer Dokumentation und weisen jede Quelle einzeln aus."
+      "wo": "leitfragen[2] — in LF3 eine Aussage des Lehrmittels bzw. des Beitrags mit Fundstelle vom eigenen Fall unterscheiden"
+    },
+    {
+      "sk": 5,
+      "wo": "leitfragen[3] + Schritt 05 — die eigene Haltung zwischen tiefem Preis und weniger Abfall schriftlich vertreten"
     },
     {
       "sk": 9,
-      "wo": "Das Produktprofil verlangt, ökologische, ökonomische und soziale Folgen derselben Kette gemeinsam zu betrachten statt nur den Umweltaspekt."
+      "wo": "Produkt — eine Empfehlung, die Abfall senkt und die Kosten im Blick behält"
     }
-  ]
+  ],
+  "woerter_lf1": [
+    {
+      "wort": "Personalrestaurant",
+      "erklaerung": "Kantine eines Betriebs für die Mitarbeitenden"
+    },
+    {
+      "wort": "Küchenleitung",
+      "erklaerung": "Person, die die Küche führt und über Menüs und Preise entscheidet"
+    },
+    {
+      "wort": "Resten",
+      "erklaerung": "Portionen, die nach dem Mittag übrig bleiben"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Preis, Angebot, Nachfrage und Wirtschaftlichkeit"
+    },
+    "lf2": {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für die Rechnung pro Tag"
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für jeden Grund in der E-Mail"
+    }
+  },
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 2.7 | S. 76-77",
+          "text": "Verbinden Sie S. 77 mit Ihrer Rechnung aus LF2: Was heisst ein grösseres Angebot am Ende des Mittags für den Restenpreis? Schreiben Sie zwei bis drei Sätze.",
+          "liefert": "Modell oder Massnahme mit Fundstelle",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie die Zahlen aus LF2 dazu: Was ändert der tiefere Preis an der verkauften Menge?"
+            ],
+            "satzanfaenge": [
+              "«Laut Lehrmittel (S. …) …; bei uns …»"
+            ],
+            "produkt": "Modell und Wirkung sind ein Grund in der E-Mail (Schritt 03); die Seite nennen Sie dazu."
+          },
+          "loesung": {
+            "kern": "Grösseres Angebot, tieferer Preis – Resten am Mittag",
+            "quelle_ref": "Kap. 2.7 | S. 76-77",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Auf dem Markt treffen Angebot und Nachfrage zusammen und bilden den Preis; im Gleichgewicht sind beide Mengen gleich (S. 76). Grosse Tomatenernte: Das Angebot wächst bei gleicher Nachfrage, der Preis wird gesenkt, und es werden mehr Tomaten gekauft (S. 77).",
+                "quelle": "Kap. 2.7, S. 76-77"
+              },
+              {
+                "label": "b)",
+                "text": "Ähnlich: Nach dem Mittag ist mehr Angebot da als Nachfrage; ein tieferer Preis soll mehr Verkauf bringen. Anders (Fallüberlegung): Die Küche setzt den Preis selbst, und Gäste können warten (LF2). Zu weggeworfenem Essen sagt S. 76–77 nichts.",
+                "quelle": "Kap. 2.7, S. 76-77"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Nach S. 77 senkt ein grosses Angebot den Preis, und es wird mehr gekauft. Bei uns bringen 15 Resten zu 6 Franken 90 Franken statt nichts. Sie können aber Gäste zum Warten bringen; darum empfehlen wir den Preis nur mit einer Bedingung. (Beispiel.)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) nennt das Modell mit Seite und bezieht es mit einer Zahl aus LF2 auf die Resten. Auch gültig: Das Modell passt nur halb, weil Gäste warten können."
+              }
+            ]
+          },
+          "anlass": "«Nun will die Küchenleitung die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen.»",
+          "fragen": [
+            "Wie bildet sich laut Lehrmittel ein Preis? Was geschieht mit Preis und Menge, wenn das Angebot bei gleicher Nachfrage wächst? Notieren Sie das Beispiel mit Seite.",
+            "Was ist bei den Resten nach 13.15 Uhr ähnlich wie in diesem Beispiel, was anders? Was sagt das Lehrmittel dazu nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie zuerst S. 76 (Markt), dann auf S. 77 nur das Beispiel zum Angebot."
+              ],
+              "satzanfaenge": [
+                "«Laut Lehrmittel (S. …) sinkt …»",
+                "«Im Beispiel auf S. 77 wird …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Denken Sie an die Gäste: Können sie mit dem Kauf warten? Und wer setzt den Preis?"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Was ändert sich",
+                "Seite",
+                "Folge für den Preis"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Preisbildung mit Seite notiert",
+              "Beispiel: Angebot grösser, Preis und Menge",
+              "zwei Funde, je mit Seite"
+            ],
+            [
+              "je ein Punkt ähnlich und anders",
+              "notiert, was das Lehrmittel nicht sagt"
+            ]
+          ],
+          "fertig_wenn": [
+            "zwei bis drei ganze Sätze (c)",
+            "eine Seite aus dem Lehrmittel genannt",
+            "eine Zahl aus LF2 auf die Resten bezogen"
+          ],
+          "auftrag": "Lesen Sie in Kap. 2.7 S. 76 den Abschnitt «Markt» und auf S. 77 das Beispiel zum Angebot. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "2.7",
+            "seiten": "S. 76–77",
+            "thema": "Preisbildung und Verschiebung von Angebot und Nachfrage"
+          },
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Sara",
+                  "text": "Eine Portion kostet um 14 Uhr gleich viel wie um 12 Uhr.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Die 7 Franken für Zutaten, Küche und Lieferung fallen beim Kochen an (Fallangabe S. 1)."
+                  }
+                },
+                {
+                  "wer": "Ben",
+                  "text": "Wer Resten billiger verkauft, senkt ihre Kosten.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Die Kosten von 7 Franken sind schon angefallen; der Preis ändert nur die Einnahmen (Fallrechnung LF2)."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 2.7 · Restenpreis ↔ kleinere Kochmenge mit Vorbestellung",
+          "pol_typ": "position_gegenposition",
+          "text": "Restenpreis ab 13.15 Uhr oder kleinere Kochmenge mit Vorbestellung bis 10 Uhr? Notieren Sie Ihre Position mit einer Zahl aus LF2 und beantworten Sie die Rückfrage Ihres Gegenübers schriftlich.",
+          "liefert": "Empfehlung mit Einwand und Antwort",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Person 1 notiert die Empfehlung, Person 2 fragt als Küchenleitung nach. Dann tauschen.",
+              "Erst die Denkhilfe, dann den Konflikt abwägen: tiefer Preis gegen Ressourcen im Abfall."
+            ],
+            "satzanfaenge": [
+              "«Der Restenpreis bringt …, aber …»",
+              "«Weniger kochen spart …, riskiert aber …»",
+              "«Unsere Position: …, weil …»"
+            ],
+            "produkt": "Empfehlung und Antwort auf die Rückfrage übernehmen Sie in die E-Mail und auf S. 9."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Mia",
+                "text": "Eine gute Rückfrage zielt auf die schwächste Stelle der Empfehlung.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Rückfrage prüft die Empfehlung; trifft sie die schwächste Stelle, zeigt die Antwort, ob die Begründung trägt."
+                }
+              },
+              {
+                "wer": "Jonas",
+                "text": "Wer weniger kocht, hat danach gar keinen Abfall mehr.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Weniger kochen senkt die Resten, verhindert sie aber nicht ganz; zudem kann ein Menü ausgehen (Fallüberlegung)."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Restenpreis ↔ kleinere Menge",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Position in Ich- oder Wir-Form mit einer Zahl aus LF2 (90 Franken statt 0, 50 Franken weniger, 105 Franken Kosten).",
+                "Die Rückfrage trifft eine schwache Stelle; die Antwort nimmt sie auf und nennt eine Bedingung.",
+                "Tiefer Preis und Ressourcen im Abfall sind beide genannt: Der Konflikt ist anerkannt.",
+                "Beide Personen haben geschrieben, die Rollen wurden getauscht."
+              ],
+              "beispiel_pol_1": "Restenpreis: «Wir empfehlen den Restenpreis: 15 Resten zu 6 Franken bringen 90 Franken statt nichts. Rückfrage: Und wenn alle warten? Antwort: Wir verkaufen nur, was um 13.15 Uhr übrig ist. Warten 10 Gäste, fehlen 50 Franken; es bleiben trotzdem 40 Franken mehr als heute. Mir ist wichtig, dass weniger Essen im Abfall landet, auch wenn der Preis die Kosten nicht deckt.»",
+              "beispiel_pol_2": "Kleinere Kochmenge (Annahme: Mit Vorbestellung kocht die Küche 10 Portionen weniger): «Wir empfehlen, weniger zu kochen. Das spart allein bei den Zutaten 10 × 3.50 = 35 Franken pro Tag, und es bleiben nur noch rund 5 Portionen übrig. Rückfrage: Und wenn ein Menü ausgeht? Antwort: Dann gibt es ein einfaches zweites Gericht. Den tiefen Preis für die Gäste geben wir auf, weil uns weniger verschwendete Ressourcen wichtiger sind.»",
+              "nicht_tragfaehig": "Eine Empfehlung ohne Zahl, eine Antwort, die die Rückfrage übergeht, oder «beides ist gut» ohne Entscheid."
+            }
+          }
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Weg",
+          "Wirkung auf Kosten",
+          "Wirkung auf Abfall"
+        ],
+        "hinweis": "Eine Zeile je Weg: Restenpreis und kleinere Kochmenge. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Spalte allein.",
+        "loesung_zeilen": [
+          [
+            "Restenpreis ab 13.15 Uhr",
+            "90 Franken Einnahmen statt 0; warten 10 Gäste, 50 Franken weniger",
+            "bis 15 Portionen weniger im Abfall"
+          ],
+          [
+            "Kleinere Kochmenge mit Vorbestellung bis 10 Uhr",
+            "weniger Zutaten (Annahme: 10 × 3.50 = 35 Franken)",
+            "weniger übrig; Risiko: ein Menü geht aus"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "beispiel": [
+          "Frage: Warum ist das Hallenbad am Sonntag voll? Notiert: «schlechtes Wetter» (Absatz 3)"
+        ]
+      },
+      "scaffold_90": "Beispiel der E-Mail an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "bruecke": [
+        "«Laut Lehrmittel (S. …) …»",
+        "«In unserem Personalrestaurant …»",
+        "«Darum empfehlen wir …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "hko-akteurskarte",
+          "fuer": "für Küche, Gäste und Köchin: wer gewinnt, wer verliert"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Verbinden Sie eine Massnahme aus dem Beitrag mit Ihrer Rechnung aus LF2: Was bringt sie für Kosten oder Abfall? Schreiben Sie zwei bis drei Sätze mit Zeitmarke.",
+          "liefert": "Modell oder Massnahme mit Fundstelle",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Wählen Sie eine Massnahme, die vor dem Abfall ansetzt: beim Kochen oder bei den Portionen."
+            ],
+            "satzanfaenge": [
+              "«Im Beitrag (…) zeigt sich, dass …; bei uns …»"
+            ],
+            "produkt": "Massnahme und Wirkung sind ein Grund in der E-Mail (Schritt 03); die Zeitmarke nennen Sie dazu."
+          },
+          "loesung": {
+            "kern": "Gründe, Coaching mit Messung, kleinere Portionen",
+            "quelle_ref": "q-321.2b-pflicht",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Gründe: hohe Kaufkraft, Überfluss (00:54); volles Sortiment gewünscht (01:07). Massnahmen: Coaching mit Messung, im Schnitt 35 % weniger Abfall (01:56–02:10); Hotel rund 30 % weniger, spart Geld (02:20); Tellerrückläufe gewogen, Stärkebeilagen kleiner (02:35).",
+                "quelle": "Quelle, 00:54–02:45"
+              },
+              {
+                "label": "b)",
+                "text": "Messen und kleinere Portionen passen zum Personalrestaurant; Fallüberlegung: Sie senken Kosten vor dem Abfall (vgl. 02:35). Zu Restenpreis und wartenden Gästen sagt der Beitrag nichts.",
+                "quelle": "Quelle, 02:35–02:45"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Ein Hotel wiegt die Tellerrückläufe und serviert kleinere Stärkebeilagen (02:35). Bei uns bleiben täglich 15 Portionen für 105 Franken übrig. Messen wir eine Woche, sehen wir, wo wir kleiner kochen können. (Beispiel.)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) nennt eine Massnahme mit Zeitmarke und ihre Wirkung auf Kosten oder Abfall mit einer Zahl von S. 1 oder LF2."
+              },
+              {
+                "label": "Hinweis",
+                "text": "Zeitmarken aus den Untertiteln (± Sekunden). UNO-Zahl (00:34): Stand 2024; Ländervergleich laut Fachleuten unsicher (02:48)."
+              }
+            ]
+          },
+          "anlass": "«Nach dem Mittag bleiben fast jeden Tag rund 15 Portionen übrig, und am Abend landen sie im Abfall.»",
+          "fragen": [
+            "Welche Gründe für Food Waste nennt der Beitrag, und welche Massnahmen zeigen Wirkung? Notieren Sie drei Funde, je mit Zeitmarke.",
+            "Welche Massnahme aus dem Beitrag passt zu unserem Personalrestaurant? Was sagt der Beitrag über einen Restenpreis oder über Gäste, die warten, nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Halten Sie bei jedem Fund kurz an und notieren Sie die Zeitmarke."
+              ],
+              "satzanfaenge": [
+                "«Ab … nennt der Beitrag …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Vergleichen Sie mit S. 1: Wer kocht, wer isst, wer setzt den Preis?"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Grund oder Massnahme",
+                "Zeitmarke",
+                "Wirkung"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "drei Funde, je mit Zeitmarke",
+              "bei jeder Massnahme die Wirkung"
+            ],
+            [
+              "eine Massnahme auf S. 1 bezogen",
+              "notiert, was nicht im Beitrag steht"
+            ]
+          ],
+          "fertig_wenn": [
+            "Massnahme mit Zeitmarke genannt (c)",
+            "Wirkung auf Kosten oder Abfall",
+            "eine Zahl aus LF2 auf die Resten bezogen"
+          ],
+          "fragen_stimmen": [
+            null,
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Sara",
+                  "text": "Der Beitrag zeigt auch Hotels und Restaurants.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Der Beitrag zeigt Coachings für Gastronomiebetriebe und ein Hotel in Basel (01:51–02:45)."
+                  }
+                },
+                {
+                  "wer": "Ben",
+                  "text": "Messen allein senkt den Abfall schon.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Nach der Messung folgen Massnahmen und eine Erfolgsmessung (02:02); erst die Massnahmen senken den Abfall."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Quelle · Restenpreis ↔ kleinere Kochmenge mit Vorbestellung",
+          "pol_typ": "position_gegenposition",
+          "text": "Restenpreis ab 13.15 Uhr oder kleinere Kochmenge mit Vorbestellung bis 10 Uhr? Notieren Sie Ihre Position mit einer Zahl aus LF2 und beantworten Sie die Rückfrage Ihres Gegenübers schriftlich.",
+          "liefert": "Empfehlung mit Einwand und Antwort",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Person 1 notiert die Empfehlung, Person 2 fragt als Küchenleitung nach. Dann tauschen.",
+              "Wägen Sie den Konflikt ab: tiefer Preis gegen Ressourcen im Abfall (Beitrag: messen)."
+            ],
+            "satzanfaenge": [
+              "«Der Restenpreis bringt …, aber …»",
+              "«Weniger kochen spart …, riskiert aber …»",
+              "«Unsere Position: …, weil …»"
+            ],
+            "produkt": "Empfehlung und Antwort auf die Rückfrage übernehmen Sie in die E-Mail und auf S. 9."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Mia",
+                "text": "Eine gute Rückfrage zielt auf die schwächste Stelle der Empfehlung.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Rückfrage prüft die Empfehlung; trifft sie die schwächste Stelle, zeigt die Antwort, ob die Begründung trägt."
+                }
+              },
+              {
+                "wer": "Jonas",
+                "text": "Wer weniger kocht, hat danach gar keinen Abfall mehr.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Weniger kochen senkt die Resten, verhindert sie aber nicht ganz. Auch im Beitrag sinkt der Abfall um rund 30 bis 35 %, nicht auf null (02:07–02:20)."
+                }
+              },
+              {
+                "wer": "Lou",
+                "text": "Auch eine Empfehlung mit Bedingung ist eine klare Position.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Eine Bedingung, etwa «nur, was um 13.15 Uhr übrig ist», macht die Empfehlung genauer; sie bleibt ein Entscheid."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Restenpreis ↔ kleinere Menge",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Position in Ich- oder Wir-Form mit einer Zahl aus LF2 oder dem Beitrag (90 Franken statt 0; im Schnitt 35 % weniger, 02:07).",
+                "Die Rückfrage trifft eine schwache Stelle; die Antwort nimmt sie auf und nennt eine Bedingung.",
+                "Tiefer Preis und Ressourcen im Abfall sind beide genannt: Der Konflikt ist anerkannt.",
+                "Beide Personen haben geschrieben, die Rollen wurden getauscht."
+              ],
+              "beispiel_pol_1": "Restenpreis: «Wir empfehlen den Restenpreis: 15 Resten zu 6 Franken bringen 90 Franken statt nichts. Rückfrage: Und wenn alle warten? Antwort: Wir verkaufen nur, was um 13.15 Uhr übrig ist. Warten 10 Gäste, fehlen 50 Franken; es bleiben trotzdem 40 Franken mehr als heute. Mir ist wichtig, dass weniger Essen im Abfall landet, auch wenn der Preis die Kosten nicht deckt.»",
+              "beispiel_pol_2": "Kleinere Kochmenge (Annahme: Mit Vorbestellung kocht die Küche 10 Portionen weniger): «Wir empfehlen, weniger zu kochen und zuerst zu messen; im Beitrag spart ein Hotel so Geld (02:20–02:28). Allein die Zutaten von 10 Portionen kosten 35 Franken pro Tag. Rückfrage: Und wenn ein Menü ausgeht? Antwort: Dann gibt es ein einfaches zweites Gericht. Den tiefen Preis für die Gäste geben wir auf, weil uns weniger verschwendete Ressourcen wichtiger sind.»",
+              "nicht_tragfaehig": "Eine Empfehlung ohne Zahl, eine Antwort, die die Rückfrage übergeht, oder «beides ist gut» ohne Entscheid."
+            }
+          }
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-321.2b-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Sehen Sie den Beitrag (QR-Seite) zweimal an: zuerst die Gründe, dann die Massnahmen. Beantworten Sie a) mit Zeitmarken, b) in Stichworten."
+        },
+        {
+          "ref": "q-321.2b-vertiefung-1",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Was kostet weggeworfenes Essen einen Gastrobetrieb, und wo kann er laut Text ansetzen?",
+          "erwartung": "Laut einer Studie von 2018 kostet ein Kilogramm Food Waste in der Gastronomie rund 24 Franken, heute geschätzt 30 bis 40 Franken Vollkosten (Abs. 3–4). Ansetzen: Überproduktion vermeiden (Abs. 6), Angebot offener formulieren (Abs. 7), Abfall messen, Personal einbeziehen, Produktionsplan und Portionen anpassen, Service und Gäste fragen (Abs. 11–15); im Schnitt rund 35 % weniger (Abs. 8). Zahlen sind Aussagen der Quelle mit Jahr."
+        },
+        {
+          "ref": "q-321.2b-vertiefung-2",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Was zeigt die Bilanz 2026 über Betriebe und Haushalte?",
+          "erwartung": "Ziel des Aktionsplans: 25 % weniger bis 2025; erreicht wurden 2017–2024 nur rund 5 % (Schätzung ZHAW, Abs. 1–3). Fortschritte vor allem im Detailhandel und in Gastrobetrieben, die Food Waste systematisch messen; bei den Haushalten braucht es mehr (Abs. 5). Der Bundesrat setzt weiter auf freiwillige Initiativen, nächste Überprüfung 2028 (Abs. 6). Stand 06.05.2026, Aussage der Quelle."
+        }
+      ],
+      "kasten_s4": {
+        "typ": "vertiefung",
+        "titel": "Vertiefung (freiwillig)"
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für das Ansehen des Beitrags (S. 5)",
+        "beispiel": [
+          "Velowerkstatt (Beispiel) · Grund: Ersatzteile fehlen · Massnahme: Vorrat anlegen · 01:20"
+        ]
+      },
+      "scaffold_90": "Beispiel der E-Mail an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "woerter_quelle": [
+        {
+          "wort": "Food Waste",
+          "erklaerung": "essbare Lebensmittel, die weggeworfen werden"
+        },
+        {
+          "wort": "Kaufkraft",
+          "erklaerung": "was man sich mit seinem Geld leisten kann"
+        },
+        {
+          "wort": "Sortiment",
+          "erklaerung": "alle Waren eines Ladens"
+        },
+        {
+          "wort": "Stärkebeilage",
+          "erklaerung": "Beilage wie Reis, Teigwaren, Kartoffeln"
+        }
+      ],
+      "bruecke": [
+        "«Im Beitrag (Zeitmarke …) …»",
+        "«In unserem Personalrestaurant …»",
+        "«Darum empfehlen wir …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für das Ansehen des Beitrags"
+        },
+        "lf4": {
+          "ref": "hko-akteurskarte",
+          "fuer": "für Küche, Gäste und Köchin: wer gewinnt, wer verliert"
+        }
+      }
+    }
+  }
 }
