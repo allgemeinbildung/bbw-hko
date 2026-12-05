@@ -118,19 +118,19 @@
       "nr": 1,
       "bloom": "Verstehen",
       "knoten_ref": "Kap. 3.4 | S. 111 · Kap. 12.1 | S. 292 · Kap. 12.2 | S. 299",
-      "text": "Erklären Sie mit Kap. 3.4 (S. 111) «Migrationshintergrund» und zwei Einwanderungsgründe. Notieren Sie mit Kap. 12.1 (S. 292) und 12.2 (S. 299) drei Formen des Zusammenlebens.",
+      "text": "Erklären Sie mit Kap. 3.4 (S. 111) «Migrationshintergrund» und zwei Einwanderungsgründe. Nennen Sie mit Kap. 12.1 (S. 292) und 12.2 (S. 299) zwei Lebensformen und aus S. 1 zwei Unterschiede im Team.",
       "liefert": "Begriffe zum Beschreiben von Vielfalt",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "S. 111, erster Absatz: Begriff und zwei der vier Gründe notieren.",
-          "S. 292 (Abs. 1) und S. 299: drei Formen in Stichworten notieren."
+          "S. 111, erster Absatz: Begriff und zwei Gründe notieren.",
+          "S. 292, 299: zwei Formen notieren. S. 1: zwei Unterschiede, ohne Namen."
         ],
         "satzanfaenge": [
           "«Einen Migrationshintergrund hat, wer …»",
           "«Menschen wandern ein wegen …»",
-          "«Formen des Zusammenlebens sind …»"
+          "«Im Team (S. 1) unterscheiden sich …»"
         ],
         "produkt": "Die Begriffe nutzen Sie für Schritt 01 und das Netz (S. 11)."
       },
@@ -149,7 +149,7 @@
           },
           {
             "label": "Lebensformen",
-            "text": "Drei unterscheidbare Formen zulassen, z. B. Single-Leben/Alleinleben, Partnerschaft (oder Ehe), Konkubinat (S. 299), Patchworkfamilie, Paar ohne Kinder (S. 292).",
+            "text": "Zwei unterscheidbare Formen zulassen, z. B. Alleinleben, Partnerschaft (oder Ehe), Konkubinat (S. 299), Patchworkfamilie, Paar ohne Kinder (S. 292).",
             "quelle": "Kap. 12.1 S. 292, 12.2 S. 299"
           },
           {
@@ -158,8 +158,8 @@
             "quelle": "Kap. 12.2, S. 299"
           },
           {
-            "label": "Nicht im Lehrmittel",
-            "text": "Für Schritt 01: Alter und Erstsprache stehen auf diesen Seiten nicht; wer sie nennt, liegt nicht falsch (eigene Beobachtung). Ohne Namen: Niemand wird zugeordnet."
+            "label": "Im Team (S. 1)",
+            "text": "Für Schritt 01 genügen zwei Unterschiede: Erstsprache (vier im Team), Alter oder Dauer im Betrieb (Kollege kurz vor der Pensionierung, die Person im Fall im 2. Lehrjahr), Können. Ohne Namen."
           }
         ]
       },
@@ -263,7 +263,7 @@
   "handlungsprodukt": {
     "format": "Interview mit Leitfaden, Stichwortnotizen und Fazit",
     "titel": "Mein Interview: sechs Fragen, Notizen, Fazit",
-    "format_detail": "Sie führen ein Interview von rund zehn Minuten mit einer Person aus Ihrem Lehrbetrieb oder aus Ihrer Klasse. Thema ist, wie die Zusammenarbeit in einem gemischten Team läuft. S. 9 ist Ihr Blatt, ohne Linien: links der Leitfaden mit sechs Fragen, hinter jeder Frage steht die Frageart. Mindestens zwei Fragen gelten dem, was gut läuft, zwei dem, was schwierig ist, eine dient zum Nachhaken. Rechts stehen Ihre Stichwortnotizen zu den Antworten, unten Ihr Fazit in drei Sätzen, ohne Namen. Sie fragen nach Erfahrungen im Zusammenarbeiten, nie nach Herkunft, Aufenthalt, Religion oder Familie. Die befragte Person entscheidet, was sie erzählt; sie darf eine Frage auslassen, prüft am Schluss Ihr Fazit, sagt in einem Satz, ob es stimmt, und stellt eine Rückfrage zu Ihrer Begründung, die Sie mündlich beantworten.",
+    "format_detail": "Sie führen ein Interview von rund zehn Minuten mit einer Person aus Ihrem Umfeld, zum Beispiel aus dem Lehrbetrieb oder aus der Klasse. Die Frageideen liefert der Fall auf S. 1, die Antworten die befragte Person aus ihrer Erfahrung. Thema ist, wie die Zusammenarbeit in einem gemischten Team läuft, das die Person kennt. S. 9 ist Ihr Blatt, ohne Linien: links der Leitfaden mit sechs Fragen, hinter jeder Frage steht die Frageart. Mindestens zwei Fragen gelten dem, was gut läuft, zwei dem, was schwierig ist, eine dient zum Nachhaken. Rechts stehen Ihre Stichwortnotizen zu den Antworten, unten Ihr Fazit in drei Sätzen, ohne Namen. Sie fragen nach Erfahrungen im Zusammenarbeiten, nie nach Herkunft, Aufenthalt, Religion oder Familie. Die befragte Person entscheidet, was sie erzählt; sie darf eine Frage auslassen, prüft am Schluss Ihr Fazit, sagt in einem Satz, ob es stimmt, und stellt eine Rückfrage zu Ihrer Begründung, die Sie mündlich beantworten.",
     "beschreibung": "Ich interviewe eine Person zur Zusammenarbeit im gemischten Team. Sie bestimmt, was sie erzählt. Ich notiere Stichworte und schreibe ein Fazit (3 Sätze, ohne Namen).",
     "schritte": [
       {
@@ -584,7 +584,7 @@
     {
       "produkt": "Leitfragen",
       "vollstaendig_wenn": [
-        "LF1: Migrationshintergrund, Gründe, drei Lebensformen",
+        "LF1: Migrationshintergrund, Gründe, Lebensformen, Teamunterschiede",
         "LF2: je ein Beispiel «gleich für alle», «darf bleiben»",
         "LF4: Entscheid, stärkster Einwand und Antwort darauf"
       ]
@@ -702,7 +702,7 @@
           "anlass": "«Ich weiss aber, dass es bei uns Missverständnisse gibt.»",
           "fragen": [
             "Welche Chance (S. 111), Schwierigkeit (S. 112) und Aussage zur Anpassung nennt das Lehrmittel? Ordnen Sie je ein Fachwort (LF1/LF2/S. 11) zu.",
-            "Wo sehen Sie bei uns im Team Ähnliches? Was passt nicht auf ein Team, weil das Lehrmittel von der Gesellschaft spricht?"
+            "Wo sehen Sie im Team (S. 1) Ähnliches? Was passt nicht auf ein Team, weil das Lehrmittel von der Gesellschaft spricht?"
           ],
           "fragen_hilfen": [
             {
@@ -719,7 +719,7 @@
                 "Denken Sie an die Pause und an die Anweisung auf S. 1."
               ],
               "satzanfaenge": [
-                "«Bei uns zeigt sich das, wenn …»"
+                "«Im Team (S. 1) zeigt sich das, wenn …»"
               ]
             }
           ],
@@ -796,8 +796,8 @@
                 "stützt sich auf das Lehrmittel: Gewinn (S. 111) oder umstrittene Anpassung (S. 112); die Übertragung auf das Team ist Fallüberlegung",
                 "sagt, was daraus für Satz 2 im Fazit folgt; kein Urteil über eine Herkunft oder eine Person"
               ],
-              "beispiel_pol_1": "Mein Fazit zeigt, was unser Team stark macht. Laut Lehrmittel bringen Fachleute aus dem Ausland, was sonst fehlen würde (S. 111); bei uns kann auch jede Person etwas, das andere nicht können (Fallüberlegung). Der stärkste Einwand: Ein Porträt ohne Missverständnisse ist geschönt. Ich bleibe dabei, denn die Zeitung lesen alle im Betrieb, und niemand soll sich blossgestellt fühlen. Nach dem Schwierigen frage ich trotzdem; Satz 2 nennt eine zweite Stärke. Satz 3 sagt ehrlich: Was für alle gilt und was jede Person behalten darf, handeln wir noch aus (S. 112: umstritten). Das gilt für Neue wie für Langjährige – auch in einer neuen Klasse.",
-              "beispiel_pol_2": "Mein Fazit zeigt auch, was schwierig ist. Wie weit Anpassung gehen muss, ist umstritten (S. 112); bei uns zeigt sich das in der Pause, wenn zwei Sprachen durcheinandergehen (Fallüberlegung). Der stärkste Einwand: Meine Berufsbildnerin wünscht etwas Positives, und ein offenes Wort kann jemanden treffen. Ich antworte: Satz 2 nennt keine Namen und beschreibt eine Lage, nicht eine Person. Für die andere Wahl spricht: Ein Porträt darf stolz machen. Was für alle gilt und was jede Person behalten darf, handeln beide Seiten aus – auch dort, wo jemand neu in eine Wohngemeinschaft zieht. Annahme: Die befragte Person ist einverstanden.",
+              "beispiel_pol_1": "Mein Fazit zeigt, was unser Team stark macht. Laut Lehrmittel bringen Fachleute aus dem Ausland, was sonst fehlen würde (S. 111); im Team (S. 1) kann auch jede Person etwas, das andere nicht können (Fallüberlegung). Der stärkste Einwand: Ein Porträt ohne Missverständnisse ist geschönt. Ich bleibe dabei, denn die Zeitung lesen alle im Betrieb, und niemand soll sich blossgestellt fühlen. Nach dem Schwierigen frage ich trotzdem; Satz 2 nennt eine zweite Stärke. Satz 3 sagt ehrlich: Was für alle gilt und was jede Person behalten darf, handeln wir noch aus (S. 112: umstritten). Das gilt für Neue wie für Langjährige – auch in einer neuen Klasse.",
+              "beispiel_pol_2": "Mein Fazit zeigt auch, was schwierig ist. Wie weit Anpassung gehen muss, ist umstritten (S. 112); im Team (S. 1) zeigt sich das in der Pause, wenn zwei Sprachen durcheinandergehen (Fallüberlegung). Der stärkste Einwand: Meine Berufsbildnerin wünscht etwas Positives, und ein offenes Wort kann jemanden treffen. Ich antworte: Satz 2 nennt keine Namen und beschreibt eine Lage, nicht eine Person. Für die andere Wahl spricht: Ein Porträt darf stolz machen. Was für alle gilt und was jede Person behalten darf, handeln beide Seiten aus – auch dort, wo jemand neu in eine Wohngemeinschaft zieht. Annahme: Die befragte Person ist einverstanden.",
               "nicht_tragfaehig": "Wahl ohne Einwand; ein Einwand, der nur zum Schein genannt ist; ein Urteil über eine Herkunft oder eine Person; ein Fazit mit Namen."
             }
           },
@@ -864,7 +864,7 @@
       "scaffold_90": "Das Beispiel auf S. 8 zeigt Fragen mit Notizen und ein Fazit; die Satzanfänge und die Brücke auf S. 5–6 helfen beim Ableiten.",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
-        "«Bei uns im Team ist es so: …»",
+        "«Im Team (S. 1) ist es so: …»",
         "«Darum frage ich im Interview: …»"
       ],
       "karten": {
@@ -932,7 +932,7 @@
           "anlass": "«Ich weiss aber, dass es bei uns Missverständnisse gibt.»",
           "fragen": [
             "Welchen Gewinn erhoffte sich das Spital, welche Schwierigkeiten nennt der Artikel? Notieren Sie Absatz, Sprecher und je ein Fachwort (LF1/LF2/S. 11).",
-            "Wo sehen Sie bei uns im Team Ähnliches? Für wen zeigt Abs. 4 eine Sprachhürde, und was bleibt über das Anpassen offen? (Ersatzquelle: Kontakte und Störungen, Abs. 2.)"
+            "Wo sehen Sie im Team (S. 1) Ähnliches? Für wen zeigt Abs. 4 eine Sprachhürde, und was bleibt über das Anpassen offen? (Ersatzquelle: Kontakte und Störungen, Abs. 2.)"
           ],
           "fragen_hilfen": [
             {
@@ -949,7 +949,7 @@
                 "Denken Sie an die Pause und an die Anweisung auf S. 1."
               ],
               "satzanfaenge": [
-                "«Bei uns zeigt sich das, wenn …»"
+                "«Im Team (S. 1) zeigt sich das, wenn …»"
               ]
             }
           ],
@@ -1000,7 +1000,7 @@
                 "mit Ersatzquelle (Erhebung 2024): Abs. 2 trägt beide Seiten (meist harmonisch; ein Drittel fühlt sich gestört)"
               ],
               "beispiel_pol_1": "Mein Fazit zeigt, was unser Team stark macht. Auch das Spital nennt sein Projekt trotz allem eine wertvolle Erfahrung (Abs. 10), und ein Pflegefachmann glaubt, Patienten und Mitarbeitende seien zufrieden gewesen (Abs. 5). Der stärkste Einwand: Die Quelle verschweigt das Schwierige nicht (Abs. 3–4, 12); ein Porträt ohne Missverständnisse wäre geschönt. Ich bleibe dabei: Die Zeitung lesen alle im Betrieb, niemand soll sich blossgestellt fühlen. Nach dem Schwierigen frage ich trotzdem; Satz 2 nennt eine zweite Stärke. Satz 3 sagt ehrlich, dass wir noch aushandeln, was für alle gilt und was jede Person behalten darf. Das gilt für Neue wie für Langjährige – auch in einer neuen Klasse.",
-              "beispiel_pol_2": "Mein Fazit zeigt auch, was schwierig ist. In der Quelle waren laut Spital Aufwand und Sprache Hürden, und am Ende waren die Erwartungen beider Seiten nicht erfüllt (Abs. 3–4, 12); bei uns gehen in der Pause zwei Sprachen durcheinander (Fallüberlegung). Der stärkste Einwand: Meine Berufsbildnerin wünscht etwas Positives, und auch das Spital betont den Wert der Erfahrung (Abs. 10). Ich antworte: Satz 2 nennt keine Namen und beschreibt eine Lage, nicht eine Person. Für die andere Wahl spricht: Ein Porträt darf stolz machen. Was für alle gilt und was jede Person behalten darf, handeln beide Seiten aus – auch dort, wo jemand neu in eine Wohngemeinschaft zieht. Annahme: Die befragte Person ist einverstanden.",
+              "beispiel_pol_2": "Mein Fazit zeigt auch, was schwierig ist. In der Quelle waren laut Spital Aufwand und Sprache Hürden, und am Ende waren die Erwartungen beider Seiten nicht erfüllt (Abs. 3–4, 12); im Team (S. 1) gehen in der Pause zwei Sprachen durcheinander (Fallüberlegung). Der stärkste Einwand: Meine Berufsbildnerin wünscht etwas Positives, und auch das Spital betont den Wert der Erfahrung (Abs. 10). Ich antworte: Satz 2 nennt keine Namen und beschreibt eine Lage, nicht eine Person. Für die andere Wahl spricht: Ein Porträt darf stolz machen. Was für alle gilt und was jede Person behalten darf, handeln beide Seiten aus – auch dort, wo jemand neu in eine Wohngemeinschaft zieht. Annahme: Die befragte Person ist einverstanden.",
               "nicht_tragfaehig": "Wahl ohne Einwand; ein Einwand, der nur zum Schein genannt ist; ein Schluss von den sieben Fachkräften auf ein Land; ein Fazit mit Namen."
             }
           },
@@ -1086,7 +1086,7 @@
       ],
       "bruecke": [
         "«Laut … (Abs. …): …»",
-        "«Bei uns im Team ist es so: …»",
+        "«Im Team (S. 1) ist es so: …»",
         "«Darum frage ich im Interview: …»"
       ],
       "karten": {

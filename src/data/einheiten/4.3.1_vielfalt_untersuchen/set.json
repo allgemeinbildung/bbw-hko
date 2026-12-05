@@ -86,13 +86,15 @@
       "begriff": "Integration",
       "definition": "Sich an die neue Umgebung anpassen und Teile der eigenen Kultur behalten.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Im Team ist Integration, wenn sich alle an dieselben Sicherheitsregeln halten und trotzdem jede Person Eigenes behalten darf."
     },
     {
       "begriff": "Erwartung",
       "definition": "Was Menschen voneinander verlangen oder erhoffen, zum Beispiel in einem Team.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Berufsbildnerin im Fall hat die Erwartung, dass das Porträt etwas Positives zeigt."
     },
     {
       "begriff": "offene Frage",
@@ -104,7 +106,8 @@
       "begriff": "Klärungsfrage",
       "definition": "Frage zum Nachhaken: Sie macht eine Antwort genauer.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Mit einer Klärungsfrage hakt die Person im Fall nach, damit die Antwort über die Pause genauer wird."
     },
     {
       "begriff": "Suggestivfrage",
@@ -150,19 +153,22 @@
       "begriff": "Push-Faktor",
       "definition": "Grund, der Menschen aus ihrem Gebiet wegdrückt, zum Beispiel Krieg.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Der Krieg war für den Nachbarn im Fall ein Push-Faktor, denn er drückte ihn aus seiner Heimat weg."
     },
     {
       "begriff": "Pull-Faktor",
       "definition": "Grund, der Menschen in ein anderes Gebiet zieht, zum Beispiel guter Verdienst.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Eine Stelle im Heim ist für die Pflegefachfrau im Fall ein Pull-Faktor, denn Arbeit zieht Menschen an."
     },
     {
       "begriff": "Personenfreizügigkeit",
       "definition": "Recht für EU/EFTA-Angehörige, herzukommen und zu bleiben, etwa mit einer Stelle.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Dank der Personenfreizügigkeit darf die Pflegefachfrau aus Deutschland hier arbeiten, wenn sie eine Stelle hat."
     },
     {
       "begriff": "Familiennachzug",
@@ -174,13 +180,15 @@
       "begriff": "Asylgrund",
       "definition": "Grund, der zu Asyl berechtigt: laut Lehrmittel nur Verfolgung.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer wegen seiner Religion oder politischen Anschauung verfolgt wird, hat laut Lehrmittel einen Asylgrund."
     },
     {
       "begriff": "vorläufige Aufnahme",
       "definition": "Wer gehen müsste, bleibt vorläufig, weil die Rückkehr etwa unzumutbar ist: Ausweis F.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Für den Nachbarn im Fall gilt die vorläufige Aufnahme, weil eine Rückkehr in den Krieg unzumutbar wäre."
     },
     {
       "begriff": "Integration",
