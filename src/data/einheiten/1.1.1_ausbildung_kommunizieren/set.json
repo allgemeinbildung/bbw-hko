@@ -56,19 +56,22 @@
       "begriff": "Ferienanspruch",
       "definition": "Bezahlte Ferien, die der Betrieb gewähren muss",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Ferienanspruch der lernenden Person bleibt auch bei einer Feriensperre im Oktober bestehen."
     },
     {
       "begriff": "schulfreie Zeit",
       "definition": "Zeit ohne Unterricht an der Berufsfachschule",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Für die Reise der Familie eignet sich die schulfreie Zeit der Herbstferien am besten."
     },
     {
       "begriff": "Rücksichtnahme",
       "definition": "Wünsche bei der Planung berücksichtigen",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Rücksichtnahme heisst für den Betrieb, bei der Ferienplanung auch die Wünsche der lernenden Person zu berücksichtigen."
     },
     {
       "begriff": "Sachinhalt",
@@ -110,7 +113,8 @@
       "begriff": "Verhandeln",
       "definition": "Miteinander sprechen und eine Lösung suchen, die für beide Seiten trägt",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Beim Verhandeln sucht die lernende Person mit dem Betrieb eine Lösung, die für beide Seiten trägt."
     },
     {
       "begriff": "Arbeitszeit",
@@ -150,7 +154,8 @@
       "begriff": "Treuepflicht",
       "definition": "Pflicht, Geschäftsgeheimnisse zu wahren und keine Schwarzarbeit zu leisten",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Treuepflicht verlangt von der lernenden Person, Geschäftsgeheimnisse des Betriebs zu wahren."
     },
     {
       "begriff": "Geschäftsgeheimnis",
@@ -168,7 +173,8 @@
       "begriff": "Betreff",
       "definition": "Kurze Zeile über der E-Mail, die sagt, worum es in der Nachricht geht",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Im Betreff der Nachricht an die Lehrperson steht kurz, worum es geht: um einen Tag mehr Zeit für die Gruppenarbeit."
     },
     {
       "begriff": "CC",
@@ -192,13 +198,15 @@
       "begriff": "Medienkompetenz",
       "definition": "Digitale Medien bedienen und verantwortungsbewusst und kritisch damit umgehen",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Zur Medienkompetenz gehört, dass die Gruppe prüft, wer hinter einer Gratis-Seite steht, bevor sie Fotos hochlädt."
     },
     {
       "begriff": "Privatsphäre",
       "definition": "Was nicht alle sehen sollen, etwa die eigene Adresse; BCC schützt sie beim Versand",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer Fotos mit Kundennamen im Hintergrund hochlädt, gefährdet die Privatsphäre der genannten Personen."
     },
     {
       "begriff": "Endung",
