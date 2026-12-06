@@ -230,7 +230,7 @@
   "handlungsprodukt": {
     "format": "Klärungsgespräch zu zweit mit Gesprächsplan und Vereinbarungsnotiz",
     "titel": "Mein Gesprächsplan und unsere Vereinbarung",
-    "format_detail": "Führen Sie zu zweit ein Gespräch von rund fünf Minuten. Ihr Gegenüber spielt den Betrieb, widerspricht und fragt nach. Antworten Sie mit Bezug auf Ihre Belege. Plan auf S. 8: Ziel, Mindestziel, zwei Belege mit Fundstelle, Ich-Botschaft, zwei offene Fragen, Vorschlag. Notieren Sie zwei Sätze zur Vereinbarung und einen zur Rückmeldung.",
+    "format_detail": "Führen Sie zu zweit ein Gespräch. Ihr Gegenüber spielt den Betrieb, widerspricht und fragt nach. Antworten Sie mit Bezug auf Ihre Belege. Plan auf S. 8: Ziel, Mindestziel, zwei Belege mit Fundstelle, Ich-Botschaft, zwei offene Fragen, Vorschlag. Notieren Sie zwei Sätze zur Vereinbarung und einen zur Rückmeldung.",
     "beschreibung": "Ich plane das Gespräch über meine Ferienwoche, führe es mit einem Gegenüber, das den Betrieb spielt und Einwände bringt, und halte fest, was wir vereinbart haben.",
     "schritte": [
       {
@@ -255,7 +255,7 @@
       },
       {
         "label": "05 Gespräch führen, notieren",
-        "hint": "Rund fünf Minuten zu zweit. Der Betrieb widerspricht, fragt nach und meldet zurück. Antworten Sie mit Beleg.",
+        "hint": "Zu zweit. Der Betrieb widerspricht, fragt nach und meldet zurück. Antworten Sie mit Beleg.",
         "fundstelle": "S. 8"
       }
     ],
