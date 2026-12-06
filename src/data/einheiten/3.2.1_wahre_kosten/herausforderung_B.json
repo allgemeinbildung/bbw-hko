@@ -270,7 +270,7 @@
   "handlungsprodukt": {
     "format": "Gemeinsam verfasste Empfehlung an die Geschäftsleitung (zu zweit, 120–160 Wörter) mit schriftlicher Rückmeldung an ein anderes Tandem (3–4 Sätze) und Überarbeitung",
     "titel": "Unsere Empfehlung an die Geschäftsleitung",
-    "format_detail": "Zu zweit schreiben Sie eine Empfehlung von 120–160 Wörtern: Anrede, Empfehlung, Beurteilung des Preises mit zwei Grössen (Herstellung, Transport, Angebot und Nachfrage) und einer Zahl aus LF2, wer die Kosten trägt, die nicht im Preis stehen, ein Einwand mit Antwort, eine eigene Lösung, beide Namen. Dann schreiben Sie einem anderen Tandem eine Rückmeldung in 3–4 Sätzen und überarbeiten eine Stelle Ihrer Empfehlung.",
+    "format_detail": "Zu zweit schreiben Sie eine Empfehlung von 120–160 Wörtern: Anrede, Empfehlung, Beurteilung des Preises mit zwei Grössen (Herstellung, Transport, Angebot und Nachfrage) und einer Zahl aus LF2, wer die Kosten trägt, die nicht im Preis stehen, ein Einwand mit Antwort, eine eigene Lösung, beide Namen. Dann schreiben Sie einem anderen Tandem auf einem separaten Blatt eine Rückmeldung in 3–4 Sätzen und überarbeiten eine Stelle Ihrer Empfehlung.",
     "beschreibung": "Ich beurteile mit meiner Kollegin den Preis der Tafeln, wir schreiben der Geschäftsleitung eine Empfehlung, melden einem anderen Tandem zurück und überarbeiten den Text.",
     "schritte": [
       {
@@ -295,13 +295,13 @@
       },
       {
         "label": "05 Schreiben und prüfen",
-        "hint": "Schreiben Sie die Empfehlung zu zweit. Geben Sie einem anderen Tandem Rückmeldung, prüfen Sie mit den Kriterien, ändern Sie eine Stelle."
+        "hint": "Empfehlung zu zweit schreiben, Rückmeldung an ein anderes Tandem auf ein separates Blatt, mit den Kriterien prüfen, eine Stelle ändern."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Empfehlung an die Geschäftsleitung, 120–160 Wörter, mit beiden Namen",
-      "Rückmeldung an ein anderes Tandem, 3–4 Sätze",
+      "Rückmeldung an ein anderes Tandem, 3–4 Sätze, auf separatem Blatt",
       "Eine überarbeitete Stelle der Empfehlung"
     ],
     "beispielbild": {
