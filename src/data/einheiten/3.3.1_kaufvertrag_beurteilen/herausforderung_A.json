@@ -108,7 +108,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "LF1 liefert Regeln, LF2 den Tatbestand, LF3 die Rechtslage und LF4 die Rechtsfolge. Auf S. 8 entsteht Ihr Prüfbericht.",
+  "leitfragen_intro": "LF1 liefert Regeln, LF2 den Tatbestand, LF3 die Rechtslage und LF4 die Rechtsfolge. Daraus entsteht Ihr Prüfbericht.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -129,7 +129,7 @@
           "«Unter 18 darf ich kaufen, wenn …»",
           "«Ein Widerruf ist möglich, wenn …»"
         ],
-        "produkt": "Auf S. 8 in «Rechtslage»: Regel zum Vertrag und zum Alter, mit Seite. Widerruf, «anfechtbar»: für Prüffrage 3."
+        "produkt": "In der Tabelle, «Rechtslage»: Regel zu Vertrag und Alter, mit Seite. Widerruf, «anfechtbar»: für Prüffrage 3."
       },
       "loesung": {
         "kern": "Vertrag, Alter, anfechtbar, Widerruf",
@@ -183,7 +183,7 @@
           "«Fest steht: bestellt, bezahlt …; behauptet wird …»",
           "«Ich will …; der Shop will vermutlich …»"
         ],
-        "produkt": "Daraus füllen Sie auf S. 8 die Spalte «Tatbestand»: je Prüffrage ein Stichwort."
+        "produkt": "Daraus füllen Sie in der Tabelle «Tatbestand» aus: je Prüffrage ein Stichwort."
       },
       "loesung": {
         "kern": "Tatbestand: wer, was, wer will was",
@@ -226,12 +226,12 @@
   "handlungsprodukt": {
     "format": "Prüfbericht zum eigenen Kauf als Tabelle mit Tatbestand, Rechtslage und Rechtsfolge und einem Entscheid",
     "titel": "Prüfbericht zu meinem Kauf",
-    "format_detail": "Tabelle auf S. 8: vier Prüffragen (S. 1), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und den Kollegen im Fall.",
+    "format_detail": "Tabelle auf einem separaten Blatt: vier Prüffragen (S. 1), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Auf S. 8 Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und den Kollegen im Fall.",
     "beschreibung": "Vier Prüffragen zu meinem Kauf: 1) Vertrag? 2) Alter? 3) Widerruf, Rücktritt oder Anfechtung? 4) Geschäftsbedingungen? Darunter: mein Entscheid.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Vertrag und Alter. Auf S. 8 Tabelle zeichnen: 4 Prüffragen (S. 1) als Zeilen, 3 Spalten wie im Beispiel.",
+        "hint": "LF1: Vertrag und Alter. Tabelle auf separatem Blatt zeichnen: 4 Prüffragen (S. 1) als Zeilen, 3 Spalten wie im Beispiel.",
         "fundstelle": "S. 2"
       },
       {
@@ -246,7 +246,7 @@
       },
       {
         "label": "04 Rechtsfolge beurteilen",
-        "hint": "LF4: Rechtsfolge eintragen. Darunter in zwei Sätzen: Ihr Weg und der nächste Schritt.",
+        "hint": "LF4: Rechtsfolge eintragen; auf S. 8 in zwei Sätzen Ihr Weg und der nächste Schritt.",
         "fundstelle": "S. 6"
       },
       {
@@ -256,8 +256,8 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Prüfbericht (S. 8): vier Zeilen, zwei Sätze zu Entscheid und nächstem Schritt",
-      "Ganzes Heft gemäss Checkliste (S. 9)"
+      "Prüfbericht: Blatt mit vier Zeilen; S. 8: Entscheid, nächster Schritt (2 Sätze)",
+      "Ganzes Heft gemäss Checklisten (S. 9 und 11)"
     ],
     "beispielbild": {
       "titel": "Unbestelltes Buch · Auszug aus dem Prüfbericht",
@@ -714,7 +714,7 @@
               "«Aus dem Schema folgt …; offen bleibt …»",
               "«Ich wähle …, weil …»"
             ],
-            "produkt": "Rechtsfolge in die Tabelle, Entscheid darunter."
+            "produkt": "Rechtsfolge in die Tabelle, Entscheid auf S. 8."
           },
           "loesung": {
             "kern": "Erwartung: Schema ↔ mein Fall, Entscheid",
@@ -895,7 +895,7 @@
               "«Laut Lehrmittel (S. …) …; laut Quelle (Abs. …) …»",
               "«Ich wähle …, weil …»"
             ],
-            "produkt": "Rechtsfolge in die Tabelle, Entscheid darunter."
+            "produkt": "Rechtsfolge in die Tabelle, Entscheid auf S. 8."
           },
           "loesung": {
             "kern": "Erwartung: Lehrmittel ↔ Quelle, Entscheid",
