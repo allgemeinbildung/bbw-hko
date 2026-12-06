@@ -116,8 +116,8 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
 | 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–3 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Kaufimpulse belegen, LF4: Massstab prüfen, Landkarte beginnen<!--/hko--> | Heft A, S. 4–7 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Landkarte fertigstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 8–11 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Kaufimpulse belegen, LF4: Massstab prüfen, Auftrag lesen<!--/hko--> | Heft A, S. 4–7 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Landkarte erstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 8–11 |
 | 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Budget aufstellen)<!--/hko--> | Heft B, S. 1–3 |
 | 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Schuldenwege belegen, LF4: Anpassungen und Schutzregeln prüfen<!--/hko--> | Heft B, S. 4–7 |
 | 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Budget fertigstellen, Budgetgespräch zu zweit, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 8–11 |
@@ -153,7 +153,7 @@ Jedes Heft hat drei Bogen A3 mit elf Inhaltsseiten A4; beim Broschürendruck ble
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
-Die Einheit ist sequenziell: Die Tabelle oben ist der Grundplan, S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden schon vorher lesen, um sich vorzubereiten. Variante mit derselben Reihenfolge: Bleibt in Lektion 2 nach S. 7 noch Zeit, beginnen sie S. 8 gleich dort (Heft A: «Landkarte beginnen»); sonst startet S. 8 in Lektion 3. Für Heft B ist S. 9 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
+Die Einheit ist sequenziell: Die Tabelle oben ist der Grundplan, S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden schon vorher lesen, um sich vorzubereiten. Variante mit derselben Reihenfolge: Bleibt in Lektion 2 nach S. 7 noch Zeit, beginnen sie S. 8 gleich dort; sonst startet S. 8 in Lektion 3. Für Heft B ist S. 9 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
 
 ## 2. Spur mit Medien
 

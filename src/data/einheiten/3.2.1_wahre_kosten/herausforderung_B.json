@@ -591,12 +591,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4 zu zweit, Empfehlung beginnen",
+      "text": "LF3 mit Quelle oder Lehrmittel-Abschnitt, LF4 zu zweit, Auftrag lesen",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Empfehlung fertig, Rückmeldung, Feedback-Kriterien, Abschluss",
+      "text": "Empfehlung schreiben, Rückmeldung, Feedback-Kriterien, Abschluss",
       "aktiv": false
     }
   ],
@@ -828,7 +828,7 @@
           "Wer zahlt mehr",
           "Wer trägt Kosten"
         ],
-        "hinweis": "Eine Zeile je Tafel, mindestens zwei. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Spalte allein.",
+        "hinweis": "Eine Zeile je Tafel, mindestens zwei. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Zeile allein.",
         "loesung_zeilen": [
           [
             "3.60 mit Mindestpreis (125 Tafeln)",

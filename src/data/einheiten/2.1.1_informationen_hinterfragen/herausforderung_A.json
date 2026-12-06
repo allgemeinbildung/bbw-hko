@@ -265,7 +265,7 @@
       },
       {
         "label": "05 Im Gespräch vertreten",
-        "hint": "Zu zweit: Das Gegenüber fragt zweimal nach («Woran hörst du das?», «Wer zahlt?»), bringt den Einwand aus LF4 und notiert, was überzeugte.",
+        "hint": "Zu zweit: Das Gegenüber fragt zweimal nach («Woran hörst du das?», «Wer zahlt?»), bringt den Einwand aus LF4. Notiz auf separatem Blatt.",
         "fundstelle": "S. 6"
       }
     ],
@@ -455,7 +455,7 @@
         "wer_bin_ich": "Sie sind die Mutter in der Familie. Sie hören dem Streit meist nur zu und fragen, wem Ihr Kind glaubt.",
         "was_weiss_ich": "Sie haben den Radiobeitrag am Sonntag mitgehört. Beide Politikerinnen klangen für Sie überzeugend. Was die Individualbesteuerung für die Familie bedeutet, wissen Sie nicht genau.",
         "was_will_ich": "Sie wollen verstehen, wer was will und wer den Preis trägt. Dazu bringen Sie den stärksten Einwand der Gegenseite aus LF4.",
-        "wann_gebe_ich_nach": "Wenn die Antwort eine Zeitmarke nennt und auf Ihren Einwand eingeht. Dann notieren Sie, was überzeugte.",
+        "wann_gebe_ich_nach": "Wenn die Antwort eine Zeitmarke nennt und auf Ihren Einwand eingeht. Dann notieren Sie auf einem separaten Blatt, was überzeugte.",
         "satzanfaenge": [
           "Woran hörst du das?",
           "Wer zahlt, wenn …?"

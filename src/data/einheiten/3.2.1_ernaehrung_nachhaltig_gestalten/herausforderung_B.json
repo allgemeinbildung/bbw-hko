@@ -578,7 +578,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4 zu zweit",
+      "text": "LF3 mit Quelle oder Lehrmittel-Abschnitt, LF4 zu zweit",
       "aktiv": false
     },
     {
@@ -826,7 +826,7 @@
           "Wirkung auf Kosten",
           "Wirkung auf Abfall"
         ],
-        "hinweis": "Eine Zeile je Weg: Restenpreis und kleinere Kochmenge. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Spalte allein.",
+        "hinweis": "Eine Zeile je Weg: Restenpreis und kleinere Kochmenge. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Zeile allein.",
         "loesung_zeilen": [
           [
             "Restenpreis ab 13.15 Uhr",

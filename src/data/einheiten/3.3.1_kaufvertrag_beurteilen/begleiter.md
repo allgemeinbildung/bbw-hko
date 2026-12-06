@@ -292,7 +292,7 @@ Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
 **Beispiel auf S. 7.** Zwei Prüfzeilen zu einem unbestellten Buch zeigen die Tabelle und den Entscheid. Für den eigenen Prüfbericht bearbeiten die Lernenden alle vier Fragen auf S. 1. Eine mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 8 — Arbeitsfläche.** Hier entsteht der Entscheid in zwei Sätzen mit dem nächsten Schritt. Die Prüfbericht-Tabelle zeichnen die Lernenden auf ein separates Blatt (Name und Seite oben, Blatt ins Heft legen oder mit der Abgabe einreichen): vier Zeilen (die Prüffragen) und drei Spalten (Tatbestand, Rechtslage mit Fundstelle, Rechtsfolge für mich). Die Tabelle wird schon in Schritt 01 gezeichnet und füllt sich über LF1 bis LF4; lass sie darum früh anlegen.
+**S. 8 — Arbeitsfläche.** Hier entsteht der Entscheid in zwei Sätzen mit dem nächsten Schritt. Die Prüfbericht-Tabelle zeichnen die Lernenden auf ein separates Blatt (Name und Seite oben, Blatt ins Heft legen oder mit der Abgabe einreichen): vier Zeilen (die Prüffragen) und drei Spalten (Tatbestand, Rechtslage mit Fundstelle, Rechtsfolge für mich). Die Tabelle entsteht nach S. 7 in den Schritten 01–04 anhand der Notizen aus LF1 bis LF4; wer sich vorbereiten will, darf S. 7 vorher lesen.
 
 **S. 9–11 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 9 prüfen die Lernenden Regeln und Anwendung. Auf S. 10 beschriften sie Verbindungen und ergänzen zwei Fachbegriffe aus ihren LF3-Funden. Auf S. 11 beantworten sie die zwei gedruckten Fragen des Quer-Checks, vergleichen ihre erste Antwort von S. 1 («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und halten das Prüfschema, eine Widerrufsregel und eine offene Frage fest. Der Auftragsbogen nutzt S. 2 und das Blatt zu S. 8.
 

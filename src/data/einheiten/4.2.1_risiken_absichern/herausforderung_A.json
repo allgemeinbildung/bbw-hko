@@ -601,7 +601,7 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, Tabelle auf separatem Blatt füllen",
+      "text": "Situation, LF1, LF2: Begriffe klären, zehn Zahlen für drei Fälle rechnen",
       "aktiv": true
     },
     {
@@ -611,7 +611,7 @@
     },
     {
       "label": "Teil 3",
-      "text": "Auftrag (S. 7), Belege und Entscheid auf S. 8, prüfen (S. 9), Abschluss",
+      "text": "Auftrag (S. 7), Tabelle (Blatt), Belege und Entscheid (S. 8), prüfen, Abschluss",
       "aktiv": false
     }
   ],

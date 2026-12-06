@@ -556,12 +556,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3: Kaufimpulse belegen, LF4: Massstab prüfen, Landkarte beginnen",
+      "text": "LF3: Kaufimpulse belegen, LF4: Massstab prüfen, Auftrag lesen",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Landkarte fertigstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "text": "Landkarte erstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz",
       "aktiv": false
     }
   ],

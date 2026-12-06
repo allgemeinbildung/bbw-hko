@@ -162,7 +162,7 @@ Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; beim Broschü
 | 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
 | 6 | Beurteilen | LF4: entscheiden und den stärksten Einwand beantworten (A) bzw. Regel, Fall und Zusammenleben abwägen und fordern (B) | ohne: Denkhilfe (Fundzeilen) vor dem Schreibfeld | S. 6: 10–20 (15) |
 | 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
-| 8 | Arbeitsfläche | A: Leitfaden schreiben, Interview führen, Stichworte notieren, Fazit, Rückmeldung/Rückfrage · B: Leserbrief und Liste «Meine Belege» | — | |
+| 8 | Arbeitsfläche | A: Leitfaden schreiben, Interview führen, Stichworte notieren, Fazit (Rückmeldung/Rückfrage auf separatem Blatt) · B: Leserbrief und Liste «Meine Belege» | — | |
 | 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
 | 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus der Quelle der Spur | S. 10–11: 15–25 (20) |
 | 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung (freiwillig)» | |
@@ -280,7 +280,7 @@ Die fünf Schritte stehen auf S. 7 (01–04 mit Fundstelle; Schritt 05 ist hier 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
 - Leitfaden (S. 8): sechs Fragen, je mit Frageart
 - Stichwortnotizen zu den Antworten (S. 8)
-- Fazit (3 Sätze, ohne Namen; S. 8), Rückmeldung und Rückfrage auf separatem Blatt
+- Fazit (3 Sätze, ohne Namen; S. 8), Rückmeldung/Rückfrage auf Blatt
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
@@ -404,7 +404,7 @@ Drei Dinge solltest du zu LF1 wissen. Erstens gilt die Erklärung von «Migratio
 <!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ Sechs Fragen, je mit Frageart; Gutes und Schwieriges
 ☐ Stichwortnotizen zu den Antworten
-☐ Fazit (3 Sätze, ohne Namen), Rückmeldung und Rückfrage notiert
+☐ Fazit (3 Sätze, ohne Namen; S. 8), Rückmeldung/Rückfrage auf Blatt
 <!--/hko-->
 
 **<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**

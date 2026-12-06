@@ -242,7 +242,7 @@
       },
       {
         "label": "05 Abfragerunde führen",
-        "hint": "Vier Fragen zu acht Punkten, einzeln. Tabelle wie im Beispiel auf separatem Blatt; Lernstand auf S. 8. Rückmeldungen nach Kriterien prüfen."
+        "hint": "Vier Fragen, acht Punkte. Tabelle auf separatem Blatt, Rückmeldungen an der Unterlage prüfen. Lernstand, Vorgehen: S. 8. Kriterien prüfen."
       }
     ],
     "hilfe_verweis": "Die Karte auf S. 8 hilft beim Produkt.",
@@ -408,7 +408,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 4–5 helfen bei LF3.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 5 helfen bei LF3.",
     "scaffold_100": "Zweite Runde mit vier neuen Fragen. Oder auf ein Blatt (200–250 Wörter): Was hilft mir? Was übertrage ich auf neuen Stoff? Wo sind Grenzen?"
   },
   "methoden": [
@@ -729,7 +729,7 @@
               "«Für das eigene Verarbeiten spricht, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid kommt ins Protokoll auf dem separaten Blatt."
+            "produkt": "Ihr Entscheid bestimmt Übe-Prompt und Lernstand auf S. 8."
           },
           "loesung": {
             "kern": "Selbst verarbeiten ↔ Zusammenfassung, Entscheid je Teil",
@@ -785,7 +785,7 @@
           "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 4–5 helfen bei LF3.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 5 helfen bei LF3.",
       "bruecke": [
         "«Auf S. … steht …»",
         "«Für mein Lernziel werde ich …»"
@@ -922,7 +922,7 @@
               "«Die Quelle zeigt in Abs. …, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid kommt ins Protokoll auf dem separaten Blatt."
+            "produkt": "Ihr Entscheid bestimmt Übe-Prompt und Lernstand auf S. 8."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Kap. 20.6 ↔ Quelle, Entscheid",
@@ -978,7 +978,7 @@
           "Frage: Warum wird der Teich flach? Notiz: Schlamm sammelt sich (Abs. 2)."
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 4–5 helfen bei LF3.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 5 helfen bei LF3.",
       "woerter_quelle": [
         {
           "wort": "gestaffelt",

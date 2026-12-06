@@ -548,7 +548,7 @@
   ],
   "abschluss": {
     "quercheck": [
-      "Zeigt meine Wegskizze, wer zuständig ist und welchen Weg mein Anliegen geht?",
+      "Zeigen meine Karte (S. 8) und meine Wegskizze, wer zuständig ist und welchen Weg mein Anliegen geht?",
       "Zeigen «Fest» und «Offen», was von den CHF 900 bleibt und was mich das kostet?"
     ],
     "mitnahme": [
@@ -664,12 +664,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4, Karte und Wegskizze auf S. 8 beginnen",
+      "text": "LF3 mit der Quelle, LF4",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Karte fertigstellen, Kurzvortrag halten, Kriterien, Abschluss",
+      "text": "Auftrag, Karte (S. 8), Wegskizze (Blatt), Kurzvortrag, Kriterien, Abschluss",
       "aktiv": false
     }
   ],

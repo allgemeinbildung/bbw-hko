@@ -96,7 +96,7 @@ Warum diese Verteilung: Der Prüfbericht in Heft A ordnet jede Aussage einer Stu
 - Im KN gibt es zwei getrennte Noten, eine für SuK und eine für Ges (Kap. 7).
 
 > [!coaching] Das Heftprodukt rückmelden
-> Drei Punkte sind im Prüfbericht erreichbar, wenn die eigene Grenze mit der Wirkung auf Betroffene begründet ist und die nächste Handlung klar wird. Den Transfer üben die Lernenden im Rückblick auf S. 11 und im gemeinsamen Auftrag.
+> Drei Punkte sind im Prüfbericht erreichbar, wenn die eigene Grenze mit der Wirkung auf Betroffene begründet ist und die nächste Handlung klar wird. Den Transfer üben die Lernenden im Begriffsnetz auf S. 10 («gilt auch bei …») und im gemeinsamen Auftrag.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Weder die Hefte noch der Auftrag geben eine Note. Wolltest du den Auftrag gewichten, wäre das ein eigener Entscheid; für diese Einheit ist keiner getroffen.
@@ -501,7 +501,7 @@ Die Karten auf S. 2–4 stützen Begriffe, Perspektiven und Lesen; SQ3R auf S. 4
 
 **S. 7 — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem anderen Fall: einem Berg alter Velos als Kunstaktion auf einem Quartierplatz. Der Auszug zeigt Beschrieb, Standpunkt und ein Argument. Daneben stehen Stichworte zu Standpunkt, Einwand und Rückfrage. Der Kommentar der Lernenden hat zwei Argumente und einen Schluss. Die mögliche Lösung zum Plakat steht im Dokument **«Lösungen»** — zeig sie erst nach den Redebeiträgen.
 
-**S. 8 — Arbeitsfläche.** Hier entstehen der Kommentar (120–150 Wörter, für die Leserschaft der Schulzeitung; das sind von Hand etwa 15 bis 20 Zeilen, die Fläche reicht neben dem Stichwortzettel) und der Stichwortzettel. Danach folgt der Redebeitrag **im Gespräch zu zweit**: Person 1 trägt ihren Standpunkt in einer Minute vor, frei gesprochen mit dem Zettel; Person 2 stellt eine Rückfrage, Person 1 antwortet einmal; dann wird getauscht. Ein Paar braucht dafür etwa fünf Minuten, alle Paare sprechen gleichzeitig, ohne Aufnahme und ohne Gerät. Abgegeben werden Kommentar und Stichwortzettel auf Papier. Die Rückmeldung stützt sich auf die Kriterien des Hefts und die notierte Antwort.
+**S. 8 — Arbeitsfläche.** Hier entstehen der Kommentar (120–150 Wörter, für die Leserschaft der Schulzeitung; das sind von Hand etwa 15 bis 20 Zeilen, neben dem Stichwortzettel wird es eng; wer grösser schreibt, nutzt für den Stichwortzettel oder den Kommentar ein separates Blatt) und der Stichwortzettel. Danach folgt der Redebeitrag **im Gespräch zu zweit**: Person 1 trägt ihren Standpunkt in einer Minute vor, frei gesprochen mit dem Zettel; Person 2 stellt eine Rückfrage, Person 1 antwortet einmal; dann wird getauscht. Ein Paar braucht dafür etwa fünf Minuten, alle Paare sprechen gleichzeitig, ohne Aufnahme und ohne Gerät. Abgegeben werden Kommentar und Stichwortzettel auf Papier. Die Rückmeldung stützt sich auf die Kriterien des Hefts und die notierte Antwort.
 
 > [!coaching] Der Redebeitrag ist kein Vorlesen
 > Gib drei Züge vor: Standpunkt in einem Satz, das stärkere Argument mit Beispiel, ein Satz dazu, was die andere Seite richtig sieht. Wer zuhört, hat eine Aufgabe — die Rückfrage soll den Standpunkt wirklich prüfen, nicht bestätigen; gut ist eine Frage aus der Sicht derer, die der Satz auf dem Plakat trifft. Gesprochen wird über das Plakat, nicht über Personen in der Klasse. Bilde die Paare möglichst aus verschiedenen Standpunkten; dann ist die Rückfrage echt.

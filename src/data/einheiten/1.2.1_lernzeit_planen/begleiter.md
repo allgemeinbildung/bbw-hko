@@ -153,20 +153,20 @@ Jedes Heft hat elf Inhaltsseiten; die zwölfte Druckseite bleibt leer.
 | 3 | LF2 Anwenden | A: Reserve rechnen und Lernstoff ordnen. B: Lernziel und Leseplan erstellen. | |
 | 4 | LF3 Analysieren, a) | Lehrmittel oder Artikel lesen und vier Funde mit Stellen notieren. | S. 4–5: 20–30 (25) |
 | 5 | LF3 Analysieren, b) und c) | Funde mit dem Fall vergleichen und einen Baustein fürs Produkt ableiten. | |
-| 6 | LF4 Beurteilen | Varianten abwägen. Ohne Medien mit Denkhilfe, mit Medien mit freiwilliger Vertiefung. | S. 6: 10–20 (15) |
+| 6 | LF4 Beurteilen | Varianten abwägen. Ohne Medien mit Denkhilfe vor dem Schreibfeld. | S. 6: 10–20 (15) |
 | 7 | Auftrag mit Beispiel | Schritte 01–04, Abgaben und das Produktbeispiel ansehen. | S. 7–9: 30–60 (45) |
-| 8 | Arbeitsfläche | A: Plan und Gesprächsnotiz. B: Übe-Prompt, Protokoll und Lernstand. | |
+| 8 | Arbeitsfläche | A: Plan und Anpassungsnotiz (gegebene Rückmeldung: separates Blatt). B: Lernziel, Übe-Prompt und Lernstand (Protokoll-Tabelle: separates Blatt). | |
 | 9 | Prüfen und überarbeiten | Schritt 05, Rückmeldung und Kriterien nutzen. | |
 | 10 | Begriffsnetz und Glossar | Beziehungen beschriften und zwei Begriffe aus LF3 ergänzen. | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Quer-Check beantworten, die erste Antwort von S. 1 vergleichen, Mitnahme und Abschluss-Checkliste ausfüllen. | |
+| 11 | Rückblick | Quer-Check beantworten, die erste Antwort von S. 1 vergleichen, Mitnahme und Abschluss-Checkliste ausfüllen. Mit Medien zusätzlich die freiwillige Vertiefung (zwei Karten). | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
 Halte für LF3 a) Leerblätter bereit. Die Lernenden schreiben vier Funde mit Seite oder Absatz aufs Blatt, übernehmen den wichtigsten ins Heft und legen das Blatt ins Heft oder reichen es mit der Abgabe ein.
 
-Die Einheit ist sequenziell: Die Tabelle oben ist der Grundplan, und die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
+Die Einheit ist sequenziell: Die Lektionstabelle oben ist der Grundplan, und die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
 
-Variante bei knapper Zeit, mit derselben Reihenfolge: Für A beginnt der Wochenplan auf S. 8 schon gegen Ende von Lektion 2, sobald S. 7 gelesen ist. Für B lesen die Lernenden am Ende von Lektion 2 den Auftrag (S. 7) und beginnen danach auf S. 8 mit dem Übe-Prompt.
+Heft A beginnt den Planentwurf auf S. 8 schon im Grundplan gegen Ende von Lektion 2, sobald S. 7 gelesen ist. Variante bei knapper Zeit, mit derselben Reihenfolge, betrifft Heft B: Die Lernenden lesen am Ende von Lektion 2 den Auftrag (S. 7) und beginnen danach auf S. 8 mit dem Übe-Prompt.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -180,7 +180,7 @@ Beide Hefte gibt es in beiden Spuren. Kern, Produkt und Kriterien sind gleich; d
 | LF1 und LF2 mit Stützen und Lösungen | LF4: Pol-Typ, Text, Stützen, Lösung |
 | Produkt, Schritte, Abgaben, Feedback-Kriterien | Quellen und Vertiefungen (nur mit Medien) |
 | Karten für LF1, LF2 und Produkt | Karten für LF3 und LF4 |
-| Begriffsnetz, Glossar-Kern, Abschluss, Checkliste | Kasten S. 6 (Denkhilfe oder Vertiefung) · zwei Glossarbegriffe der Spur |
+| Begriffsnetz, Glossar-Kern, Abschluss, Checkliste | Denkhilfe auf S. 6 (ohne Medien) · Vertiefung auf S. 11 (mit Medien) · zwei Glossarbegriffe der Spur |
 | Gemeinsamer Auftrag, KN | Stütze für die Grundanforderung (80 %) |
 
 ### Die Spuren in dieser Einheit
@@ -191,7 +191,7 @@ Beide Hefte gibt es in beiden Spuren. Kern, Produkt und Kriterien sind gleich; d
 | LF3, Spur mit Medien | Artikel, feel-ok.ch (ohne Datum), Abs. 12–35; vier Funde mit Absatz | Artikel, PH Zürich, Akzente 4/2024, Abs. 6–8; vier Funde mit Absatz |
 | LF4, Pol-Typ ohne Medien | Modell ↔ eigener Fall | Position ↔ Gegenposition |
 | LF4, Pol-Typ mit Medien | Modell ↔ eigener Fall | Lehrmittel ↔ Quelle |
-| Kasten S. 6 | ohne: Denkhilfe · mit: Vertiefung (2 Karten) | ohne: Denkhilfe · mit: Vertiefung (2 Karten) |
+| Denkhilfe S. 6 / Vertiefung S. 11 | ohne: Denkhilfe auf S. 6 · mit: Vertiefung (2 Karten) auf S. 11 | ohne: Denkhilfe auf S. 6 · mit: Vertiefung (2 Karten) auf S. 11 |
 | Rezeptionskarte auf S. 4 | Lesen in fünf Schritten (SQ3R) | Lesen in fünf Schritten (SQ3R) |
 
 In Heft A bleibt der Pol-Typ in beiden Spuren gleich: Der Richtwert des Lehrmittels steht der Woche des Falls gegenüber; mit Medien kommt ein Beleg aus LF3 dazu. Beide Quellen sind Artikel — für Heft A wurde ein anderer Typ gesucht, der geprüfte Datensatz trägt aber LF3 nicht und ist jetzt Vertiefung 1.
@@ -207,7 +207,7 @@ In Heft A bleibt der Pol-Typ in beiden Spuren gleich: Der Richtwert des Lehrmitt
 
 - **LF3** arbeitet mit einem **Artikel**: Quellenkarte mit QR-Code und Auftrag auf S. 4. Belegt wird mit der Absatznummer.
 - **LF4** bezieht die Quelle ein: In Heft A stützt ein Absatz aus LF3 den Entscheid; in Heft B steht das Lehrmittel dem gegenüber, was die Quelle über KI-Werkzeuge beim Lernen sagt. Aussagen über KI stehen nur in dieser Spur, an der Quelle belegt.
-- **S. 6:** Der Kasten «Vertiefung (freiwillig)» bietet je Heft zwei Karten — einen Text und ein Video, je mit Leitfrage und Antwortfeld.
+- **S. 11:** Der Kasten «Vertiefung (freiwillig)» bietet je Heft zwei Karten — einen Text und ein Video, je mit Leitfrage und Antwortfeld.
 
 ### Welche Spur wann
 
@@ -307,7 +307,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 **S. 6 — LF4.** LF4 verlangt einen Entscheid mit Zahlen: wie viele der fünfzehn Stunden verplant werden, wie viele offen bleiben und was zuerst weicht.
 
 - *Spur ohne Medien:* Modell gegen eigenen Fall — der Richtwert des Lehrmittels (Kap. 20.5, S. 443) steht der Woche gegenüber, in der die Reserve fehlt. Die Denkhilfe fragt nach: was der Richtwert sagt · wie es in meiner Woche ist · mein Entscheid.
-- *Spur mit Medien:* derselbe Pol-Typ; dazu stützt ein Beleg aus LF3 den Entscheid, mit Absatz. Der Kasten «Vertiefung» ist freiwillig.
+- *Spur mit Medien:* derselbe Pol-Typ; dazu stützt ein Beleg aus LF3 den Entscheid, mit Absatz. Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig; seine Erwartungshorizonte folgen hier.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Datensatz, PDF-Seite 14, Abs. 2–3) — Sorgen vor Lehrbeginn
 > Erwartet: Am häufigsten nannten die Befragten die Sorge, mit den schulischen Aufgaben überfordert zu sein, und lange Arbeitszeiten samt weniger Ferien (je 63 Prozent), dahinter zu wenig Verständnis für Fehler oder persönliche Schwierigkeiten (60 Prozent). Die Zeit betreffen die ersten zwei; diese Zuordnung ist eigene Begründung der Lernenden. Abs. 2 nennt, worauf sie sich gefreut haben.
@@ -401,7 +401,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein Wochenplan für den Fall mit Legende und Reserve, eine Anpassungsnotiz mit zwei erhaltenen Rückmeldungen und dem eigenen Entscheid, eine gegebene Rückmeldung in einem Satz. Als Stütze dient das Beispiel auf S. 7 und die Satzanfänge auf S. 4–5. **100 % (Vertiefung):** die eigene nächste Woche nach demselben Muster planen und für die wichtigste Aufgabe ein Ziel nach SMART setzen (Kap. 20.3, S. 438; im Lehrmittel bei Projektarbeiten eingeführt).
+> **80 % (alle):** ein Wochenplan für den Fall mit Legende und Reserve, eine Anpassungsnotiz mit zwei erhaltenen Rückmeldungen und dem eigenen Entscheid, eine gegebene Rückmeldung in einem Satz. Als Stütze dient das Beispiel auf S. 7 und die Satzanfänge auf S. 5. **100 % (Vertiefung):** die eigene nächste Woche nach demselben Muster planen und für die wichtigste Aufgabe ein Ziel nach SMART setzen (Kap. 20.3, S. 438; im Lehrmittel bei Projektarbeiten eingeführt).
 
 ## 4. Herausforderung B — Stoff verarbeiten und abfragen lassen
 
@@ -441,7 +441,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Lernziel, Lesevorgehen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ziel und Leseplan aus LF2 übernehmen. An der Quelle von LF3 üben.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Kernaussagen festhalten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Vier eigene Sätze aus LF3 c) für den Probelauf.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Einsatz des Werkzeugs<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Nach LF4 festhalten: Was geht schnell, was üben Sie vertieft, wofür hilft KI?<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Abfragerunde führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Vier Fragen zu acht Punkten, einzeln. Tabelle wie im Beispiel auf separatem Blatt; Lernstand auf S. 8. Rückmeldungen nach Kriterien prüfen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Abfragerunde führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Vier Fragen, acht Punkte. Tabelle auf separatem Blatt, Rückmeldungen an der Unterlage prüfen. Lernstand, Vorgehen: S. 8. Kriterien prüfen.<!--/hko-->
 
 **Abgaben**
 
@@ -471,7 +471,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 **S. 6 — LF4.** LF4 verlangt einen getrennten Entscheid: für das, was beim Abfragen sass, und für das, was nicht sass – was selbst verarbeitet, was nur durchgegangen wird und wofür das KI-Werkzeug dient. Die Trennlinie gibt die Situation: Der Bruder hat abgefragt, bei der Hälfte fehlte die Antwort.
 
 - *Spur ohne Medien:* Position gegen Gegenposition — die Zusammenfassung der Kollegin durchgehen oder den Stoff selbst verarbeiten (Kap. 17.1, S. 380; Kap. 20.6, S. 444). Verlangt ist, einen Einwand gegen die eigene Wahl zu nennen und zu beantworten. Die Denkhilfe fragt nach: Zusammenfassung durchgehen · Stoff selbst verarbeiten · mein Entscheid. Was die Lernenden hier über das Werkzeug sagen, ist Fallüberlegung, nicht Wissen aus dem Lehrmittel.
-- *Spur mit Medien:* Lehrmittel gegen Quelle — Kap. 20.6, S. 444 sagt, wie Stoff bleibt; die Quelle (Abs. 6 und 8; bei der Ersatzquelle Abs. 11–12), wann ein KI-Werkzeug dabei hilft. Der Kasten «Vertiefung» ist freiwillig.
+- *Spur mit Medien:* Lehrmittel gegen Quelle — Kap. 20.6, S. 444 sagt, wie Stoff bleibt; die Quelle (Abs. 6 und 8; bei der Ersatzquelle Abs. 11–12), wann ein KI-Werkzeug dabei hilft. Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig; seine Erwartungshorizonte folgen hier.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Webseite, Abs. 1–6 und Abs. 12) — warum Antworten geprüft werden
 > Erwartet: Generative KI stellt selbst Inhalte her, etwa Texte, Bilder, Videos oder Musik (Abs. 1). Sie macht Fehler und erfindet Inhalte (Abs. 6) und gibt Erfundenes als wahr aus, zum Beispiel Fakten oder Zitate (Abs. 12). Eingaben können weiterverwendet werden (Abs. 6). Die Folgerung ziehen die Lernenden selbst: jede Rückmeldung an der Unterlage prüfen, nichts Persönliches eingeben.

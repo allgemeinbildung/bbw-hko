@@ -623,17 +623,17 @@
   "wochen_plan": [
     {
       "label": "Etappe 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, Fall zuordnen, Plan (S. 8) anlegen",
+      "text": "Situation, LF1, LF2: Begriffe klären, Fall zuordnen",
       "aktiv": true
     },
     {
       "label": "Etappe 2",
-      "text": "LF3 mit der Quelle, LF4 beurteilen, eigenen Teil ins Dokument",
+      "text": "LF3 mit der Quelle, LF4 beurteilen",
       "aktiv": false
     },
     {
       "label": "Etappe 3",
-      "text": "Urteil, Kommentare und Antworten, Text anpassen, Kriterien, Abschluss",
+      "text": "Auftrag (S. 7), Plan (S. 8), Urteil, Kommentare, Anpassen, Kriterien, Abschluss",
       "aktiv": false
     }
   ],

@@ -32,7 +32,7 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Wer einen Konflikt klären will, prüft zuerst die Grundlage und wählt dann eine Form, in der das Anliegen verständlich ist und beide Seiten reagieren können.<!--/hko-->»
 
-Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Klarheit oder Beziehung?<!--/hko-->» Heft A übt das im Gespräch mit der ausbildenden Person, Heft B in einem digitalen Wechsel. Der gemeinsame Auftrag überträgt beides auf eine Abmachung im Familienhaushalt, der KN auf einen neuen Fall in einem anderen Lebensbereich.
+Beide Hefte vernetzen auf S. 10 die Begriffe um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Klarheit oder Beziehung?<!--/hko-->» Heft A übt das im Gespräch mit der ausbildenden Person, Heft B in einem digitalen Wechsel. Der gemeinsame Auftrag überträgt beides auf eine Abmachung im Familienhaushalt, der KN auf einen neuen Fall in einem anderen Lebensbereich.
 
 **Die Bausteine**
 
@@ -168,7 +168,7 @@ Jedes Heft hat drei Bogen A3 mit elf Inhaltsseiten A4; die zwölfte Druckseite b
 | 4 | Analysieren I | Abschnitt bzw. Artikel lesen, Frage a) mit zwei Fundzeilen | mit: Quelle mit QR und Wörtern zur Quelle · ohne: Kasten «Lehrmittel-Abschnitt» | S. 4–5: 20–30 (25) |
 | 5 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — |  |
 | 6 | Beurteilen | LF4: zwei Wege bzw. Kanäle vergleichen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
+| 7 | Auftrag | Schritte 01–04 mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Gesprächsnotiz (A) bzw. Wechsel und Vermerk (B), Probe zu zweit | — |  |
 | 9 | Prüfen und überarbeiten | Schritt 05 mit Punkteskala, eine Formulierung überarbeiten, Rückmeldung | — |  |
 | 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Spur | S. 10–11: 15–25 (20) |
@@ -189,8 +189,8 @@ Beide Hefte haben beide Spuren. Die Spuren teilen Situation, LF1, LF2, Produkt u
 |---|---|
 | Situation, Leitfrage, erste Antwort, Produkt und Weg (S. 1) | Lehrmittel-Abschnitt (ohne) oder Quelle mit QR (mit) auf S. 4 |
 | LF1 und LF2 mit Karten (S. 2–3) | LF3 a): Lehrmittel-Abschnitt oder Artikel (S. 4) |
-| Produkt, Schritte, Indikatoren und Beispielbild (S. 7–8) | Wörter zur Quelle (nur mit Medien) |
-| Feedback-Kriterien und Punkteskala (S. 9) | LF4: Denkhilfe (ohne) oder Fund aus LF3 (mit) |
+| Produkt, Schritte 01–04, Indikatoren, Beispielbild und Arbeitsfläche (S. 7–8) | Wörter zur Quelle (nur mit Medien) |
+| Schritt 05, Feedback-Kriterien und Punkteskala (S. 9) | LF4: Denkhilfe (ohne) oder Fund aus LF3 (mit) |
 | Begriffsnetz mit denselben Knoten (S. 10) | zwei Glossarbegriffe der Spur (S. 10) |
 | Rückblick (S. 11) | Stütze: Satzanfänge und Brücke zur jeweiligen Grundlage |
 

@@ -584,12 +584,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4, Folien beginnen",
+      "text": "LF3 mit Quelle oder Lehrmittel-Abschnitt, LF4, Auftrag lesen",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Folien fertigstellen, Probevortrag zu zweit, Kriterien, Abschluss",
+      "text": "Folien erstellen, Probevortrag zu zweit, Kriterien, Abschluss",
       "aktiv": false
     }
   ],
