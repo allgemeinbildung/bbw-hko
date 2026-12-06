@@ -223,7 +223,7 @@
   "handlungsprodukt": {
     "format": "Planungsgespräch zu zweit mit Wochenplan und Anpassungsnotiz",
     "titel": "Mein Wochenplan mit Anpassungsnotiz",
-    "format_detail": "Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 8 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch von je rund fünf Minuten pro Plan: Sie zeigen Ihren Wochenplan, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie antworten auf die Rückfrage, fragen bei Bedarf nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz.",
+    "format_detail": "Sie planen alle 15 Abendstunden der Woche neu, als wäre wieder Sonntag, und besprechen den Plan zu zweit. Probe danach: Hält der Plan, wenn Mittwoch und Freitag je 2 Stunden wegfallen, wie es der neue Einsatzplan aus der Situation verlangt? Auf S. 8 steht Ihr Wochenplan für die Abende von Montag bis Freitag, je drei Stunden: die festen Termine, die Aufgaben mit Priorität A, B oder C und die Reserve. Jede Zeile trägt eine Marke aus der Legende: fest (Termin, der sich nicht verschieben lässt), verschiebbar (Aufgabe, die auch an einem anderen Abend Platz hat), Reserve (frei gelassen). Danach führen Sie mit Ihrer Lernpartnerin oder Ihrem Lernpartner ein Gespräch über den Plan: Sie zeigen Ihren Wochenplan, Ihr Gegenüber gibt zwei Rückmeldungen nach den Feedbackregeln (eine Stelle, die trägt; eine, die nachfragt), Sie antworten auf die Rückfrage, fragen bei Bedarf nach und halten unter dem Plan in der Anpassungsnotiz fest, was Sie ändern, was Sie beibehalten und warum. Dann tauschen Sie die Rollen; eine der zwei Rückmeldungen, die Sie selbst gegeben haben, notieren Sie in einem Satz auf einem separaten Blatt.",
     "beschreibung": "Ich plane die Abendstunden, bespreche den Plan zu zweit und begründe meine Änderung.",
     "schritte": [
       {
@@ -248,14 +248,14 @@
       },
       {
         "label": "05 Plan besprechen, anpassen",
-        "hint": "Auf S. 8, zu zweit je rund 5 Min.: Plan zeigen, zwei Rückmeldungen hören, auf die Rückfrage antworten, Änderung notieren. Rollen tauschen."
+        "hint": "Plan zu zweit besprechen: zwei Rückmeldungen hören, antworten, Änderung notieren. Gegebene Rückmeldung: separates Blatt. Kriterien prüfen."
       }
     ],
     "hilfe_verweis": "Die Karte auf S. 8 hilft beim Produkt.",
     "abgaben": [
       "Wochenplan: fest · verschiebbar · Reserve",
       "Anpassungsnotiz: zwei erhaltene Rückmeldungen, meine Antwort, mein Entscheid",
-      "Eine selbst gegebene Rückmeldung als Satz"
+      "Eine selbst gegebene Rückmeldung als Satz auf einem separaten Blatt"
     ],
     "beispielbild": {
       "titel": "Zeitplan fürs Familienfest",
@@ -1069,7 +1069,7 @@
       "ref": "lm-17-2-stichwortnotizen",
       "fuer": "für die Anpassungsnotiz",
       "kurz_beispiel": "Stärke: früher Start. Frage: bei Verspätung? Notiz: Anruf verschieben.",
-      "tun": "Pro Plan rund fünf Minuten Gespräch: eine Stelle, die trägt, und eine Frage, als Ich-Botschaft. Antworten Sie, dann notieren Sie die Anpassung."
+      "tun": "Im Gespräch: eine Stelle, die trägt, und eine Frage, als Ich-Botschaft. Antworten Sie, dann notieren Sie die Anpassung."
     }
   }
 }
