@@ -13,8 +13,13 @@ const BASIS = join(import.meta.dirname, '../../src/data')
 const lies = (einheit, datei) => JSON.parse(readFileSync(join(BASIS, 'einheiten', einheit, `${datei}.json`), 'utf8'))
 const EFZ = '1.3.1_konsum_verantworten_v42'
 const EBA = '1.1.1_lehrvertrag_orientieren_v42'
+// Heft 8 gibt es im EFZ seit dem Umbau auf Heft 12 nicht mehr auf der Platte: der Stand vom
+// 05.10.2026 (348fb55) liegt als Fixture neben den Tests. Heft 12 prüft die echte Einheit.
+const FIX = join(import.meta.dirname, 'fixtures', 'efz8-1.3.1_konsum_verantworten_v42')
+const liesFix = (datei) => JSON.parse(readFileSync(join(FIX, `${datei}.json`), 'utf8'))
 const gold = {
-  efz: { A: lies(EFZ, 'herausforderung_A'), B: lies(EFZ, 'herausforderung_B'), set: lies(EFZ, 'set') },
+  efz: { A: liesFix('herausforderung_A'), B: liesFix('herausforderung_B'), set: liesFix('set') },
+  efz12: { A: lies(EFZ, 'herausforderung_A'), B: lies(EFZ, 'herausforderung_B'), A2: lies('1.1.1_konflikt_kommunizieren', 'herausforderung_A') },
   eba: { A: lies(EBA, 'herausforderung_A'), B: lies(EBA, 'herausforderung_B'), set: lies(EBA, 'set'), dossier: lies(EBA, 'dossier') },
 }
 const METHODEN = new Set(readdirSync(join(BASIS, 'methoden')).filter((f) => f.endsWith('.json') && !f.startsWith('_')).map((f) => f.slice(0, -5)))
@@ -32,7 +37,8 @@ test('jedes Muster trifft einen echten Pfad einer Gold-Einheit und führt zurüc
     }
     const quellen = f.datei === 'heft'
       ? (f.nurEba ? [['herausforderung_A', gold.eba.A], ['herausforderung_B', gold.eba.B]]
-        : [['herausforderung_A', gold.efz.A], ['herausforderung_B', gold.efz.B], ['herausforderung_A', gold.eba.A]])
+        : [['herausforderung_A', gold.efz.A], ['herausforderung_B', gold.efz.B], ['herausforderung_A', gold.eba.A],
+          ['herausforderung_A', gold.efz12.A], ['herausforderung_B', gold.efz12.B], ['herausforderung_A', gold.efz12.A2]])
       : f.datei === 'set' ? [['set', gold.efz.set], ['set', gold.eba.set]] : [['dossier', gold.eba.dossier]]
     let treffer = 0
     for (const [datei, roh] of quellen) {
@@ -296,4 +302,32 @@ test('pflichtPfade Dossier bei EBA-Situation und -Produktwechsel: Info-Karten un
     for (const p of dA) assert.equal(erlaubtFuerAuftrag(a, 'dossier', p, { eba: true }), null, p)
   }
   assert.deepEqual(pflichtPfade('leitfrage_umformulieren', 'dossier', gold.eba.dossier, { eba: true, heft: 'A' }), [])
+})
+
+// Heft 12 (06.12.2026): Jeder Wert jeder v4.2-Einheit besteht seine eigene Formprüfung —
+// sonst lehnt der Server schon das unveränderte Original ab (z. B. `fundstelle` in H24L).
+test('Originale aller v4.2-Einheiten bestehen ihre Formprüfung', async () => {
+  const fs = await import('node:fs')
+  const { FELDER, konkretePfade, pruefeWert } = await import('../../src/lib/fork/positivliste.ts')
+  const { lesePfad } = await import('../../src/lib/fork/adresse.ts')
+  const methodenRefs = new Set(fs.readdirSync('src/data/methoden').map((f) => f.replace(/\.json$/, '')))
+  const P = 'src/data/einheiten/'
+  const fehler = []
+  for (const d of fs.readdirSync(P)) {
+    const a = `${P}${d}/herausforderung_A.json`
+    if (!fs.existsSync(a) || JSON.parse(fs.readFileSync(a, 'utf8')).template !== 'heft_8page_v42') continue
+    for (const datei of ['herausforderung_A', 'herausforderung_B', 'set']) {
+      if (!fs.existsSync(`${P}${d}/${datei}.json`)) continue
+      const roh = JSON.parse(fs.readFileSync(`${P}${d}/${datei}.json`, 'utf8'))
+      const glossarBegriffe = (JSON.parse(fs.readFileSync(`${P}${d}/set.json`, 'utf8')).glossar ?? []).map((g) => g.begriff)
+      for (const f of FELDER.filter((x) => x.datei === (datei === 'set' ? 'set' : 'heft'))) {
+        for (const p of konkretePfade(f.muster, roh)) {
+          const v = lesePfad(roh, p)
+          const g = pruefeWert(datei, p, v, v, { methodenRefs, glossarBegriffe })
+          if (g) fehler.push(`${d} ${datei}:${p} ${g}`)
+        }
+      }
+    }
+  }
+  assert.deepEqual(fehler, [])
 })

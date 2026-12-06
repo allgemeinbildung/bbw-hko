@@ -30,8 +30,9 @@ export function fm(sit: SituationJson | null | undefined, pfad: string): Marke {
 }
 
 /** Rohpfad einer Leitfrage: Raster- und Beurteilen-Leitfrage liegen in der Spur, der Rest im Kern. */
-export function lfPfad(sit: Pick<SituationJson, 'spur'>, lf: Pick<Leitfrage, 'nr' | 'antwortform' | 'pol_typ'>): string {
-  const inSpur = lf.antwortform === 'raster' || !!lf.pol_typ
+export function lfPfad(sit: Pick<SituationJson, 'spur' | 'heft_form'>, lf: Pick<Leitfrage, 'nr' | 'antwortform' | 'pol_typ'>): string {
+  // Heft 12: LF3 und LF4 liegen immer in der Spur (Lesen bzw. Quelle), auch ohne Raster oder Pol.
+  const inSpur = lf.antwortform === 'raster' || !!lf.pol_typ || (sit.heft_form === '12' && Number(lf.nr) >= 3)
   return inSpur && sit.spur ? `spuren.${sit.spur}.leitfragen[nr=${lf.nr}]` : `leitfragen[nr=${lf.nr}]`
 }
 

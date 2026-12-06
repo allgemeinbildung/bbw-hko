@@ -116,7 +116,7 @@ Zeichenbudget (§6). Felder für die Lehrperson sind mit **LP** markiert.
 | H22 | `handlungsprodukt.titel` | Text | S5 Auftrag |
 | H23 | `handlungsprodukt.format`, `.format_detail`, `.beschreibung` | Text | S5 Auftrag |
 | H24 | `handlungsprodukt.schritte[label=*].hint` | Text (`label` nie) | S5 Schritt n |
-| H24L | `handlungsprodukt.schritte` | ganze Liste `{label,hint}`; gleiche Anzahl; jedes `label` beginnt mit derselben Nummer wie das Original an dieser Stelle (Präfix bis zum ersten Leerzeichen, z. B. «01»); Budget wie Objekt (Summe × 1.15) (F14) | S5 Schritte |
+| H24L | `handlungsprodukt.schritte` | ganze Liste `{label,hint,fundstelle?}` (`fundstelle` Heft 12); gleiche Anzahl; jedes `label` beginnt mit derselben Nummer wie das Original an dieser Stelle (Präfix bis zum ersten Leerzeichen, z. B. «01»); Budget wie Objekt (Summe × 1.15) (F14) | S5 Schritte |
 | H25 | `handlungsprodukt.hilfe_verweis`, `.schreib_label`, `.schreib_note` | Text | S5 |
 | H26 | `handlungsprodukt.abgaben` | Liste Text, 1–4 | S5 Abgabe |
 | H27 | `handlungsprodukt.scaffolding` | `{satzanfaenge[],strategien[],struktur[]}` | S5 |
@@ -130,6 +130,17 @@ Zeichenbudget (§6). Felder für die Lehrperson sind mit **LP** markiert.
 | H35 | `mindmap_aeste` | Liste gleicher Anzahl, `transfer`/`optional` unverändert, `punkte` nur Begriffe aus dem Glossar des Hefts | S8 Netz |
 | H36 | `abschluss` | `{quercheck[],mitnahme[],loesung}`; Anzahl `quercheck`/`mitnahme` unverändert, `loesung` **LP** | S8 Abschluss |
 | H37 | `bewertungsraster` | Liste gleicher Anzahl `{produkt,vollstaendig_wenn[]}` | S8 Checkliste |
+| H38 | `…leitfragen[nr=*].anlass` (Heft 12) | Text | LF n Anlass |
+| H39 | `…leitfragen[nr=*].fragen` (Heft 12) | Liste Text, gleiche Anzahl (Teilfragen a/b) | LF n Teilfragen |
+| H40 | `…leitfragen[nr=*].fragen_hilfen` (Heft 12) | Liste gleicher Anzahl, je `{strategien?,satzanfaenge?,produkt?}` oder `null` | LF n Hilfe |
+| H41 | `…leitfragen[nr=*].fragen_separat`, `.fragen_fundzeilen` (Heft 12) | Liste gleicher Anzahl, je Objekt oder `null`; Anzahl Spalten/Etiketten und `zeilen` unverändert | LF n Blatt |
+| H42 | `…leitfragen[nr=*].fertig_wenn`, `.fragen_fertig_wenn` (Heft 12) | Liste Text gleicher Anzahl bzw. Liste von Listen (oder `null`) gleicher Anzahl | LF n Fertig wenn |
+| H43 | `spuren.<s>.leitfragen[nr=*].auftrag`, `.abschnitt` (Heft 12) | Text / `{kap,seiten,thema}` | LF n Auftrag |
+| H44 | `…leitfragen[nr=*].stimmen`, `.fragen_stimmen` (Heft 12) | `{form,titel?,aussagen[{wer,text,loesung{stimmt,warum}}]}`; `form` und Anzahl Aussagen unverändert | LF n Stimmen |
+| H45 | `handlungsprodukt.rollen` (Heft 12) | Liste gleicher Anzahl `{rolle,wer_bin_ich,was_weiss_ich,was_will_ich,wann_gebe_ich_nach,satzanfaenge[],haltung,stolpersteine?[]}` | Rollenkarten |
+| H46 | `woerter_lf1` (Heft 12) | Liste gleicher Anzahl `{wort,erklaerung}` | LF 1 Wörter |
+| H47 | `karten`, `spuren.<s>.karten` (Heft 12) | `{lf1?,lf2?,produkt?}` bzw. `{lf3?,lf4?}` je `{ref,fuer?,kurz_beispiel?,tun?}`; `ref` unverändert | Karten |
+| H48 | `spuren.<s>.bruecke` (Heft 12) | Liste Text, gleiche Anzahl | LF n Brücke |
 
 ### Auftragsbogen (`set`)
 
@@ -181,6 +192,8 @@ sowie jede Datei ausser den vier oben (`kn.json`, `prinzip.json`, `ki.json`,
 ---
 
 ## §4 Die vier Aufträge
+
+**Heft 12 (06.12.2026):** H38–H48 gelten nur, wo das Heft sie führt. Erlaubt: Leitfrage umformulieren H38–H42, H44 (Ziel auch H39 Teilfragen) · eigener Text H38–H44, H48 · Situation H38–H40, H42, H44–H46 (Pflicht H38, H39, H44–H46) · Handlungsprodukt H39, H42, H45, H47 (Pflicht H45, H47). Bei eigenem Text sind je geänderter Leitfrage H39, H40, H42, H43 Pflicht.
 
 Je Auftrag: **Ziel** (was die Lehrperson markieren darf), **erlaubt** (was das
 Modell ersetzen darf) und **Pflicht-Abhängigkeiten** (4a). Jede
