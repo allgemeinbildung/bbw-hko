@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden bekommen es nicht.
-> Die Lernenden arbeiten mit Heft A und Heft B (je zwölf Seiten, je ohne oder mit Medien),
+> Die Lernenden arbeiten mit Heft A und Heft B (je elf Seiten, je ohne oder mit Medien),
 > dem Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und dem KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument «Lösungen» — nur für dich, mit einer möglichen Lösung für jedes Feld.
 > Die Einheit gilt für **EFZ 3J und EFZ 4J**: Das Thema T3 liegt im dreijährigen Lehrgang im 1., im vierjährigen im 2. Lehrjahr.
@@ -40,8 +40,8 @@ Beide Hefte zeigen auf S. 10 ein Begriffsnetz um dasselbe Zentrum: «<!--hko:pri
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Geklickt und bereut – bin ich an den Kauf gebunden?<!--/hko-->» | 1 | 3 | 12 Seiten | Regeln zu Vertrag, Alter und Widerruf klären, den eigenen Kauf als Tatbestand ordnen, einen Text mit Fundstellen auswerten, die Rechtsfolge beurteilen und einen Prüfbericht mit Entscheid schreiben |
-| Heft B «<!--hko:hf_B.titel-->Nach fünf Monaten defekt – was fordere ich, und wie?<!--/hko-->» | 2 | 3 | 12 Seiten | Pflichten und Forderungen bei einem Mangel klären, einen Brief planen, ein Video oder einen Lehrmittel-Abschnitt mit Fundstellen auswerten, eine Mängelrüge schreiben, als Geschäft antworten, das Gespräch zu zweit führen und das Ergebnis notieren |
+| Heft A «<!--hko:hf_A.titel-->Geklickt und bereut – bin ich an den Kauf gebunden?<!--/hko-->» | 1 | 3 | 11 Seiten | Regeln zu Vertrag, Alter und Widerruf klären, den eigenen Kauf als Tatbestand ordnen, einen Text mit Fundstellen auswerten, die Rechtsfolge beurteilen und einen Prüfbericht mit Entscheid schreiben |
+| Heft B «<!--hko:hf_B.titel-->Nach fünf Monaten defekt – was fordere ich, und wie?<!--/hko-->» | 2 | 3 | 11 Seiten | Pflichten und Forderungen bei einem Mangel klären, einen Brief planen, ein Video oder einen Lehrmittel-Abschnitt mit Fundstellen auswerten, eine Mängelrüge schreiben, als Geschäft antworten, das Gespräch zu zweit führen und das Ergebnis notieren |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Am Telefon zugesagt – kommt Grossmutter da heraus?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall in der Familie: den Fall prüfen, einen Fristenplan aufschreiben, ihn einer Person frei erklären, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -146,22 +146,21 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Beide Hefte folgen dem Seitenplan Fassung 4. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
+Beide Hefte folgen dem Seitenplan Fassung 4 mit elf bedruckten Seiten; die letzte Seite des Bogens bleibt leer. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen, Angaben und offene Fragen notieren | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Ziel und Weg zum Produkt lesen | |
-| 3 | LF1 Verstehen | Regeln im Lehrmittel nachschlagen | S. 2–3: 15–25 (20) |
-| 4 | LF2 Anwenden | Fall ordnen, in B den Brief planen | |
-| 5 | LF3 Analysieren | Lehrmittel-Abschnitt lesen oder QR-Quelle nutzen; a) Fundstellen notieren | S. 4–5: 20–30 (25) |
-| 6 | LF3 Analysieren | b) auf den Fall beziehen; c) Beleg fürs Produkt schreiben | |
-| 7 | LF4 Beurteilen | Weg bzw. Forderung abwägen; Denkhilfe ohne Medien | S. 6: 10–20 (15) |
-| 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel lesen | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | A: Prüfbericht zeichnen und schreiben; B: Brief, Antwort, Gespräch, Ergebnisnotiz | |
-| 10 | Prüfen und überarbeiten | Produkt mit den Kriterien prüfen und verbessern | |
-| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe ergänzen | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen; mit Medien freiwillige Vertiefung | |
+| 1 | Situation | Fall lesen, Angaben und offene Fragen notieren, erste Antwort geben, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 2 | LF1 Verstehen | Regeln im Lehrmittel nachschlagen | S. 2–3: 15–25 (20) |
+| 3 | LF2 Anwenden | Fall ordnen, in B den Brief planen | |
+| 4 | LF3 Analysieren | Lehrmittel-Abschnitt lesen oder QR-Quelle nutzen; a) Fundstellen notieren | S. 4–5: 20–30 (25) |
+| 5 | LF3 Analysieren | b) auf den Fall beziehen; c) Beleg fürs Produkt schreiben | |
+| 6 | LF4 Beurteilen | Weg bzw. Forderung abwägen; Denkhilfe ohne Medien | S. 6: 10–20 (15) |
+| 7 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel lesen | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | A: Prüfbericht zeichnen und schreiben; B: Brief, Antwort, Gespräch, Ergebnisnotiz | |
+| 9 | Prüfen und überarbeiten | Produkt mit den Kriterien prüfen und verbessern | |
+| 10 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe ergänzen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen; mit Medien freiwillige Vertiefung | |
 
 Beginne die Arbeitsfläche bereits in Lektion 2. In B brauchen Antwort, zwei Gespräche und Notiz gut eine Viertelstunde. Das Video auf S. 4 dauert knapp drei Minuten; einmal ansehen und beim zweiten Durchgang Zeitmarken notieren.
 
@@ -262,7 +261,7 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation und Ziel.** Preis und Lohn vergleichen, die zwei Behauptungen des Kollegen notieren. Beide werden im Prüfbericht geprüft.
+**S. 1 — Situation und Ziel.** Preis und Lohn vergleichen, die zwei Behauptungen des Kollegen notieren. Beide werden im Prüfbericht geprüft. Unten auf S. 1 stehen das Produkt (Prüfbericht), der Weg über die vier Leitfragen und die Lehrmittel-Kapitel.
 
 **S. 2–3 — LF1 und LF2.** LF1 holt vier Regeln aus dem Lehrmittel: wie ein Kaufvertrag entsteht und wer ihn schliessen darf (Kap. 2.4, S. 55; zum Alter auch Kap. 1.3, S. 25–27), wann ein Vertrag anfechtbar ist (S. 56–57) und für welche Geschäfte ein Widerruf gilt (S. 60). LF2 verlangt nur den ersten der drei Arbeitsschritte aus Kap. 1.3, S. 27: festhalten, was geschehen ist — noch kein Urteil. Dazu trennen die Lernenden, was feststeht, von den Behauptungen des Kollegen, und ordnen den Kauf in den Ablauf von Kap. 2.4, S. 58 ein.
 
@@ -307,7 +306,7 @@ Die fünf Schritte auf S. 7:
 > Kap. 2.4, S. 63 sagt zweierlei: Erst die Bestellung sei das Angebot, das der Shop annimmt — und der Klick binde. Ob die Bestätigung per E-Mail im Fall schon die Annahme ist, entscheidet weder das Lehrmittel noch das Heft. Wer das als offene Frage notiert und daraus den Schluss zieht, den Shop früh anzuschreiben, hat mehr verstanden als jemand mit einer glatten Antwort. An anderer Stelle (S. 60) heisst es zudem, wer bestelle, nehme ein Angebot an — das gilt, wo das Geschäft ein verbindliches Angebot gemacht hat, etwa mit Ware und Preisschild im Laden (OR Art. 7 Abs. 3), nicht für den Onlineshop. Das Gesetz entscheidet die Frage für den Fall nicht: Die Bestätigung des Eingangs ist Pflicht des Shops (UWG Art. 3 Abs. 1 Bst. s) und für sich noch keine Annahme; es kommt auf ihren Wortlaut und die Geschäftsbedingungen an. Darum bleibt «offen, hängt von der Bestätigung ab» die richtige Antwort.
 
 > [!warnung] Markt- und Messestand: Lehrmittel S. 60 (LF1) und OR Art. 40c
-> Zum Markt- und Messestand sagen Lehrmittel (Kap. 2.4, S. 60, nachgeschlagen bei LF1 auf S. 2) und Gesetz nicht dasselbe: OR Art. 40c (Stand 1. Oktober 2026) schliesst den Widerruf aus, wenn die Kundin die Verhandlungen ausdrücklich gewünscht **oder** am Markt- oder Messestand gekauft hat; Kap. 2.4, S. 60 fasst die zwei Fälle in einem Satz zusammen, der sich wie eine Bedingung liest. Fragt jemand nach: Es gilt das Gesetz. (Das Marktstand-Beispiel mit CHF 40 steht nur noch in der alten Methoden-Referenz, nicht auf S. 2 des 12-Seiten-Hefts.)
+> Zum Markt- und Messestand sagen Lehrmittel (Kap. 2.4, S. 60, nachgeschlagen bei LF1 auf S. 2) und Gesetz nicht dasselbe: OR Art. 40c (Stand 1. Oktober 2026) schliesst den Widerruf aus, wenn die Kundin die Verhandlungen ausdrücklich gewünscht **oder** am Markt- oder Messestand gekauft hat; Kap. 2.4, S. 60 fasst die zwei Fälle in einem Satz zusammen, der sich wie eine Bedingung liest. Fragt jemand nach: Es gilt das Gesetz. (Das Marktstand-Beispiel mit CHF 40 steht nur noch in der alten Methoden-Referenz, nicht auf S. 2 des Hefts.)
 
 > [!warnung] Absätze zählen (Spur mit Medien)
 > Die Fundzeilen verlangen die Absatznummer, und die Lösung zählt Zwischentitel und Listenpunkte mit. Auf dem Handy sind die Abschnitte der Seite zunächst eingeklappt. Zähl die ersten vier Absätze gemeinsam am Beamer; danach stimmen die Nummern der Klasse mit denen der Lösung überein.
@@ -422,7 +421,7 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation und Ziel.** Preis, Kaufdatum, Entdeckung und Reparaturdauer festhalten. In Stichworten notieren, wer was behauptet.
+**S. 1 — Situation und Ziel.** Preis, Kaufdatum, Entdeckung und Reparaturdauer festhalten. In Stichworten notieren, wer was behauptet. Unten auf S. 1 stehen das Produkt (Mängelrüge mit Antwort, Gespräch und Notiz), der Weg über die vier Leitfragen und die Lehrmittel-Kapitel.
 
 **S. 2–3 — LF1 und LF2.** LF1 holt aus Kap. 2.4, S. 61 die Pflichten der Käuferseite und die drei Forderungen, aus S. 62 die Dauer der Haftung (nur der erste Absatz zur Garantie) und aus Kap. 19.2, S. 429 zwei Regeln für eine Aussprache. LF2 ordnet den eigenen Fall und plant den Brief in den vier Teilen von Kap. 17.4, S. 398: Anlass, Absicht, Begründung, Schluss.
 
