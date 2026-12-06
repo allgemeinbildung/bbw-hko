@@ -103,7 +103,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie erstellen eine Vergleichstabelle zu zwei Franchisen und entscheiden sich für eine. LF1 liefert die Begriffe, LF2 die Zahlen für beide Spalten, LF3 zwei Belege zur Lage auf S. 1, LF4 Ihren begründeten Entscheid.",
+  "leitfragen_intro": "Sie erstellen eine Vergleichstabelle zu zwei Franchisen und entscheiden sich für eine. LF1 liefert die Begriffe, LF2 die Zahlen, LF3 zwei Belege zur Lage auf S. 1, LF4 den Entscheid.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {

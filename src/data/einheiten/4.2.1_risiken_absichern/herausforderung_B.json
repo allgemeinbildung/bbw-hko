@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Seit einem halben Jahr fahre ich mit dem Roller zur Arbeit. Vor drei Monaten habe ich auf dem Heimweg kurz aufs Handy geschaut und eine Velofahrerin gestreift. Sie stürzte, konnte zwei Wochen nicht arbeiten, ihr Velo ist kaputt. Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen «grober Fahrlässigkeit» fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police. Bis Ende Monat soll ich mich melden. So viel habe ich nicht auf dem Konto. Ein Kollege meint: «Du bist doch versichert, die spinnen.» Unfall und Zahlen sind erfunden; in LF2 wählen Sie drei Situationen aus Ihrem eigenen Alltag. Ich will klären, wofür ich selbst geradestehe, obwohl ich versichert bin, wo das in meinem Alltag sonst noch gilt und was ich ändere, damit es nicht wieder so weit kommt.",
+  "situation_text": "Seit einem halben Jahr fahre ich mit dem Roller zur Arbeit. Vor drei Monaten habe ich auf dem Heimweg kurz aufs Handy geschaut und eine Velofahrerin gestreift. Sie stürzte, konnte zwei Wochen nicht arbeiten, ihr Velo ist kaputt. Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen «grober Fahrlässigkeit» fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police. Bis Ende Monat soll ich mich melden. So viel habe ich nicht auf dem Konto. Ein Kollege meint: «Du bist doch versichert, die spinnen.» Unfall und Zahlen sind erfunden; in LF2 wählen Sie drei Situationen aus Ihrem eigenen Alltag. Ich will klären, wofür ich selbst geradestehe und was ich ändere.",
   "zahlen_tabelle": [
     {
       "label": "Von der Versicherung bezahlter Schaden",
@@ -114,7 +114,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie erstellen eine Haftungs-Übersicht zum Unfall auf S. 1 und zu drei Situationen aus Ihrem Alltag. LF1 liefert die Begriffe, LF2 vier eingeordnete Situationen, LF3 Belege dafür, was die Versicherung zahlt und was sie zurückfordert, LF4 Ihre drei begründeten Massnahmen.",
+  "leitfragen_intro": "Sie erstellen eine Haftungs-Übersicht zum Unfall auf S. 1 und zu drei Situationen aus Ihrem Alltag. LF1 liefert die Begriffe, LF2 die Einordnung, LF3 Belege, LF4 drei Massnahmen.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -731,7 +731,7 @@
             "satzanfaenge": [
               "«Für meinen Unfall leite ich ab: …»"
             ],
-            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Seite. Die drei Marken sind auf S. 7 erklärt."
+            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Seite. Die drei Marken sind auf S. 1 erklärt."
           },
           "loesung": {
             "kern": "Versicherung zahlt – drei Dinge bleiben bei mir",
@@ -945,7 +945,7 @@
             "satzanfaenge": [
               "«Für meinen Unfall leite ich ab: …»"
             ],
-            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Stelle. Die drei Marken sind auf S. 7 erklärt."
+            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Stelle. Die drei Marken sind auf S. 1 erklärt."
           },
           "loesung": {
             "kern": "Regress meist bei grobem Fehler; Opfer erhält alles",
