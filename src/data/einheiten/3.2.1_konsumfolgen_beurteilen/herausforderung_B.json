@@ -228,12 +228,12 @@
   "handlungsprodukt": {
     "format": "Gemeinsam verfasste Preisbeurteilung mit schriftlicher Rückmeldung und Antwort",
     "titel": "Preisbeurteilung zu zweit: unser Preis für die Rosen",
-    "format_detail": "Schreiben Sie zu zweit 6–8 Sätze in ein Heft auf S. 8 (beide Namen, drei Teile: 1 Text, 2 Rückmeldung, 3 Antwort). Auf die Ausgangslage folgen drei Gründe mit Beleg: Nachfrage, Herstellung, Transport. Nennen Sie einen Einwand und Ihr Urteil mit Preis, Rose und Gewinn. Tauschen Sie mit einem anderen Tandem (2–3 Sätze) und antworten Sie in 2 Sätzen (was Sie ändern oder begründet behalten).",
+    "format_detail": "Schreiben Sie zu zweit 6–8 Sätze in ein Heft auf S. 8 (beide Namen, zwei Teile: 1 Text, 2 Antwort). Auf die Ausgangslage folgen drei Gründe mit Beleg: Nachfrage, Herstellung, Transport. Nennen Sie einen Einwand und Ihr Urteil mit Preis, Rose und Gewinn. Tauschen Sie mit einem anderen Tandem: Die Rückmeldung (2–3 Sätze) schreiben Sie auf ein separates Blatt. Antworten Sie in 2 Sätzen (was Sie ändern oder begründet behalten).",
     "beschreibung": "Ich schreibe mit meiner Kollegin der Klasse, welchen Preis wir verlangen und warum, hole die Rückmeldung eines anderen Tandems ein und antworte darauf schriftlich.",
     "schritte": [
       {
         "label": "01 Markt klären",
-        "hint": "Legen Sie auf S. 8 in einem Heft mit beiden Namen drei Teile an: 1 Text, 2 Rückmeldung, 3 Antwort. Nutzen Sie LF1.",
+        "hint": "Legen Sie auf S. 8 in einem Heft mit beiden Namen zwei Teile an: 1 Text, 2 Antwort. Nutzen Sie LF1.",
         "fundstelle": "S. 2"
       },
       {
@@ -253,14 +253,14 @@
       },
       {
         "label": "05 Rückmelden und antworten",
-        "hint": "Heft tauschen. Je Tandem: Stärke und Rückfrage (2–3 Sätze). In 2 Sätzen antworten: Was ändern Sie oder behalten Sie begründet?",
+        "hint": "Heft tauschen. Stärke und Rückfrage (2–3 Sätze) auf separatem Blatt. In 2 Sätzen antworten: Was ändern Sie oder behalten Sie begründet?",
         "fundstelle": "S. 8"
       }
     ],
     "hilfe_verweis": "Hilfen und Karten stehen bei den Leitfragen und auf S. 8.",
     "abgaben": [
       "Preisbeurteilung zu zweit (6–8 Sätze) mit Urteil",
-      "Erhaltene Rückmeldung (2–3 S.) + Antwort (2 S.), gegebene im anderen Heft"
+      "Erhaltene Rückmeldung (Blatt, 2–3 Sätze) + Antwort (2 Sätze)"
     ],
     "beispielbild": {
       "titel": "Karten am Quartierflohmarkt",
