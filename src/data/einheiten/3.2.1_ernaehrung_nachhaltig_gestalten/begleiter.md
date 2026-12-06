@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument richtet sich an dich als **Lehrperson**, nicht an die Lernenden.
-> Die Lernenden erhalten Heft A und Heft B (je zwölf Seiten, Seitenplan Fassung 4, beide in der Spur ohne oder mit Medien),
+> Die Lernenden erhalten Heft A und Heft B (je elf Seiten, die letzte Seite bleibt leer; beide in der Spur ohne oder mit Medien),
 > den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»** nur für dich: eine mögliche Lösung zu jedem Feld, auch zu LF3 a) bis c), zur Denkhilfe bzw. zu den Vertiefungen, zum Produkt und zum Rückblick.
 > Hier steht, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der Spuren, Hinweise zu jeder Heftseite,
@@ -40,8 +40,8 @@ Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Grillabend im Verein: Was steckt auf dem Rost?<!--/hko-->» | 1 | 3 (2–4) | 12 Seiten | Begriffe klären, Fallangaben nach Dimension ordnen, einen Fakt mit Fundstelle belegen, eine Möglichkeit wählen, drei Folien bauen und zu zweit vortragen |
-| Heft B «<!--hko:hf_B.titel-->Resten zum halben Preis: Lohnt sich das?<!--/hko-->» | 2 | 3 (2–4) | 12 Seiten | Preisbildung erklären, den Restenverkauf durchrechnen, eine Massnahme belegen, zu zweit abwägen und der Küchenleitung schreiben |
+| Heft A «<!--hko:hf_A.titel-->Grillabend im Verein: Was steckt auf dem Rost?<!--/hko-->» | 1 | 3 (2–4) | 11 Seiten | Begriffe klären, Fallangaben nach Dimension ordnen, einen Fakt mit Fundstelle belegen, eine Möglichkeit wählen, drei Folien bauen und zu zweit vortragen |
+| Heft B «<!--hko:hf_B.titel-->Resten zum halben Preis: Lohnt sich das?<!--/hko-->» | 2 | 3 (2–4) | 11 Seiten | Preisbildung erklären, den Restenverkauf durchrechnen, eine Massnahme belegen, zu zweit abwägen und der Küchenleitung schreiben |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Vier Abende, eine Haushaltskasse<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall, Auswertung eines Wochenblatts und Wochenplan mit Einkaufsliste, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -144,7 +144,7 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–3 |
+| 1 | Situation, «Meine erste Antwort», Produkt und Weg, LF1 und LF2 | S. 1–3 |
 | 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 4–6 |
 | 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
 | 4 | Prüfen und überarbeiten (Heft A mit Probevortrag), Begriffsnetz, Rückblick | S. 9–11 |
@@ -162,24 +162,23 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der A
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe; die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert.
+Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe; die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz | — | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel-Kapitel ansehen | mit: Kurzeintrag der Quelle (QR auf S. 4) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse»; Heft B: Rechnung pro Tag | — | |
-| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Heft A: drei Folien skizzieren · Heft B: E-Mail zu zweit und Antworten auf die Rückfrage | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste | mit: Kasten «Vertiefung» (freiwillig) | |
+| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz, Produkt und Weg durch die Leitfragen ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse»; Heft B: Rechnung pro Tag | — | |
+| 4 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 6 | Beurteilen | LF4 mit «Stimmen aus der Klasse»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Heft A: drei Folien skizzieren · Heft B: E-Mail zu zweit und Antworten auf die Rückfrage | — | |
+| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit | — | |
+| 10 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Folien und Probevortrag, in Heft B E-Mail, zwei Antworten und eine Team-Rückmeldung in denselben 45 Minuten. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Folien und Probevortrag, in Heft B E-Mail, zwei Antworten und eine Team-Rückmeldung in denselben 45 Minuten. Im Heft steht auf S. 1 nur der Weg durch die Leitfragen, ohne Woche und ohne Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
 > Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. In Heft A beginnen die Folien darum schon in Lektion 2 (so steht es im Heft); in Heft B beginnt die E-Mail erst in Lektion 3 und wird dort eng. Läuft der Produktblock über, fällt der Abschluss weg — oder du gibst dem Heft eine vierte Lektion.
@@ -192,7 +191,7 @@ Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selbe
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld, Persona, Zahlen | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Fundzeilen, Brücke, Lösung |
+| Situation, Leitfrage, Spannungsfeld, Zahlen, Produkt und Weg (S. 1) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Fundzeilen, Brücke, Lösung |
 | LF1 und LF2 mit Wörtern, Karten, Stimmen und Lösungen | LF4: Pol-Typ, Text (in Heft A), Hilfen, Stimmen, Lösung |
 | Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 7 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
 | Karten zu LF1, LF2 und zum Produkt | Karte zu LF3 (Heft B mit Medien: Stichwortnotizen zum Video) |
@@ -223,7 +222,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spur
 
 ### Spur mit Medien
 
-- **LF3** arbeitet mit einer **Quelle**: Kurzeintrag auf S. 1, Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5. In Heft A notieren die Lernenden zu jedem Fund Absatz und Jahr, in Heft B die Zeitmarke.
+- **LF3** arbeitet mit einer **Quelle**: Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5. In Heft A notieren die Lernenden zu jedem Fund Absatz und Jahr, in Heft B die Zeitmarke.
 - **LF4** bezieht die Quelle ein: In Heft A steht S. 229 gegen den Artikel, in Heft B darf die Position eine Zahl aus dem Beitrag tragen.
 - **S. 11** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu lesen oder zu sehen ist, stellt eine eigene Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
 
@@ -302,7 +301,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in einem Satz fest: Was bewirkt der Grillabend? Lass sie die Saisonmenge schon hier überschlagen (80 kg); die Rechnung braucht LF3 b). Die erste Antwort kommt auf S. 11 zurück — darum nicht überspringen.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt (drei Folien), Weg durch die Leitfragen (LF1 Begriffe, LF2 Fallangaben, LF3 Fakt für Folie 2, LF4 Möglichkeit für Folie 3), Übersicht in drei Teilen und die Kapitel 9.3, 1.5 und 9.2. In der Medien-Spur steht hier der Kurzeintrag der Quelle.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (drei Folien) und der Weg durch die Leitfragen (LF1 Begriffe, LF2 Fallangaben, LF3 Fakt für Folie 2, LF4 Möglichkeit für Folie 3), darunter die Kapitel 9.3, 1.5 und 9.2 unter «Im Lehrmittel». Die Quelle der Medien-Spur beginnt erst auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Nachhaltigkeit und ihre drei Dimensionen (Kap. 9.3, S. 231) und worauf nachhaltiger Konsum achtet (Kap. 1.5, S. 37); je Dimension ein Beispiel vom Grillabend. Die Box «Wörter für diese Seite» erklärt Vorstand, Saison und Gewohnheit; die Karte «Einen Begriff erklären» hilft beim Formulieren. In den «Stimmen aus der Klasse» ist die Aussage falsch, nachhaltig heisse einfach gut für die Umwelt.
 
@@ -432,7 +431,7 @@ Die fünf Schritte auf S. 7:
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 2. Lehrjahr und esse jeden Mittag im Personalrestaurant unseres Lehrbetriebs. Ein Menü kostet 11 Franken. Nach dem Mittag bleiben fast jeden Tag rund 15 Portionen übrig, und am Abend landen sie im Abfall. Laut Küchenleitung kostet eine Portion 7 Franken: 3.50 für Zutaten, 3 Franken für Arbeit und Energie in der Küche und 50 Rappen für die Lieferung. Nun will die Küchenleitung die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen. Eine Köchin ist dagegen: Sie würde lieber weniger kochen und die Gäste bis 10 Uhr vorbestellen lassen. Die Küchenleitung bittet uns Lernende, ihr zu zweit per E-Mail zu sagen, ob sich der Restenpreis lohnt; danach will sie nachfragen. Bis Ende Woche schreiben meine Kollegin und ich eine Empfehlung, die rechnet und auch an den Abfall denkt.
+> Ich bin im 2. Lehrjahr und esse jeden Mittag im Personalrestaurant unseres Lehrbetriebs. Ein Menü kostet 11 Franken. Nach dem Mittag bleiben fast jeden Tag rund 15 Portionen übrig, und am Abend landen sie im Abfall. Laut Küchenleitung kostet eine Portion 7 Franken: 3.50 für Zutaten, 3 Franken für Arbeit und Energie, 50 Rappen für die Lieferung. Nun will die Küchenleitung die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen. Eine Köchin ist dagegen: Sie würde lieber weniger kochen und die Gäste bis 10 Uhr vorbestellen lassen. Meine Kollegin und ich sagen der Küchenleitung bis Ende Woche per E-Mail, ob sich der Restenpreis lohnt; danach fragt sie nach.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Ist ein tieferer Preis für Resten wirtschaftlich sinnvoll – und was empfehle ich, damit weniger im Abfall landet?<!--/hko-->»
@@ -477,7 +476,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» fest: Lohnt sich der Restenpreis, ja oder nein, mit einem Grund. Die meisten antworten hier mit «nein, unter den Kosten» — gut so, denn S. 3 stellt genau das auf die Probe, und S. 11 vergleicht.
 
-**S. 1 — Mein Ziel (Block S. 1).** Produkt (E-Mail zu zweit und Antworten auf eine Rückfrage), Weg durch die Leitfragen (LF1 Preis und Kosten, LF2 Rechnung, LF3 Massnahme oder Modell, LF4 Empfehlung mit Einwand), Kapitel 2.7 und 9.2, in der Medien-Spur der Kurzeintrag der Quelle.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (E-Mail zu zweit und Antworten auf eine Rückfrage) und der Weg durch die Leitfragen (LF1 Preis und Kosten, LF2 Rechnung, LF3 Massnahme oder Modell, LF4 Empfehlung mit Einwand), darunter die Kapitel 2.7 und 9.2 unter «Im Lehrmittel». Die Quelle der Medien-Spur beginnt erst auf S. 4.
 
 **S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Preis bilden (Kap. 2.7, S. 76), ordnet Zutaten und Küche der Herstellung (Produktionsfaktoren, S. 81) und die Lieferung dem Transport zu (graue Energie, Kap. 9.2, S. 230) und fragt, wann ein Angebot wirtschaftlich ist. Diese Definition stammt aus dem Heft, nicht aus dem Lehrmittel. Die Box erklärt Personalrestaurant, Küchenleitung und Resten; die Karte «Einen Begriff erklären» hilft. Falsch ist in den Stimmen die Aussage, was billig sei, sei auch billig hergestellt.
 
@@ -617,7 +616,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Stand, an de
 > Laut Bilanz des Bundesrats vom 06.05.2026 sanken die Lebensmittelverluste in der Schweiz 2017–2024 um rund 5 %, statt der angestrebten 25 % bis 2025; die nächste Überprüfung ist für 2028 angekündigt (Vertiefung B2). Diese Zahl steht in keiner Pflichtantwort. Alle übrigen Quellenzahlen tragen ihr eigenes Jahr: 52 kg Fleisch pro Kopf (2021), rund 24 Franken pro kg Food Waste in der Gastronomie (laut Studie 2018, heute laut Coach geschätzt 30 bis 40 Franken), 170 kg pro Person und Jahr (laut Video: UNO, Stand 2024), Mangos (2018). Bestehe darauf, dass die Lernenden diese Jahre mitschreiben.
 
 > [!hinweis] Austauschweg für Fall und Quelle
-> Situationen, Fallzahlen, LF1, LF2, LF4, Produkt, Auftrag und KN hängen an keiner Quelle und bleiben bei einem Wechsel gleich. Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, die Fundstelle von Schritt 03, die Quellenzeile auf S. 1 und der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A ein Fakt mit Fundstelle und eine Möglichkeit für Folie 2 und 3, in Heft B eine Massnahme mit Wirkung auf Kosten oder Abfall. Aktuelle Zahlen kommen nur in eine Vertiefung und in den datierten Standkasten, nie in eine Pflichtantwort.
+> Situationen, Fallzahlen, LF1, LF2, LF4, Produkt, Auftrag und KN hängen an keiner Quelle und bleiben bei einem Wechsel gleich. Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, die Fundstelle von Schritt 03, der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A ein Fakt mit Fundstelle und eine Möglichkeit für Folie 2 und 3, in Heft B eine Massnahme mit Wirkung auf Kosten oder Abfall. Aktuelle Zahlen kommen nur in eine Vertiefung und in den datierten Standkasten, nie in eine Pflichtantwort.
 
 > [!hinweis] Links pflegen
 > Prüfe die Links **halbjährlich** und vor jedem Einsatz der Medien-Spur; eine automatische Prüfung gibt es nicht. Fällt eine Quelle dauerhaft aus, wird sie nach dem Austauschweg ersetzt, und die Tabelle oben zieht beim nächsten Laden von selbst nach. Bis dahin läuft das betroffene Heft in der Spur ohne Medien.
@@ -740,7 +739,7 @@ Der Auftrag spielt in einem anderen Lebensbereich als der KN und verlangt schrif
 <!--/hko-->
 
 > [!hinweis] Warum der Fall neu sein muss
-> Die Persona ist dieselbe neutrale wie in den Heften; den Transfer trägt allein der Fall. Neu ist der Gegenstand: die Verpflegung einer ganzen Klasse während fünf Tagen, mit einer festen Lagerkasse statt eines Verkaufspreises und mit Arbeit (zwei Freiwillige zum Rüsten), die im Preis von Plan 2 nicht steckt. Nachgerechnet: Plan 1 kostet 15 × 22 × 5 = 1650 Franken und liegt 150 Franken über den 1500 Franken der Kasse; Plan 2 kostet 13 × 22 × 5 = 1430 Franken, es bleiben 70 Franken. Prüfgegenstand ist nicht die Rechnung allein, sondern ob die Lernenden Gewohnheit, Kosten und Ressourcen abwägen und eine Empfehlung so begründen, dass die anderen mitgehen.
+> Die Persona ist dieselbe neutrale wie in den Datensätzen der Hefte (im gedruckten Heft steht sie nicht mehr); den Transfer trägt allein der Fall. Neu ist der Gegenstand: die Verpflegung einer ganzen Klasse während fünf Tagen, mit einer festen Lagerkasse statt eines Verkaufspreises und mit Arbeit (zwei Freiwillige zum Rüsten), die im Preis von Plan 2 nicht steckt. Nachgerechnet: Plan 1 kostet 15 × 22 × 5 = 1650 Franken und liegt 150 Franken über den 1500 Franken der Kasse; Plan 2 kostet 13 × 22 × 5 = 1430 Franken, es bleiben 70 Franken. Prüfgegenstand ist nicht die Rechnung allein, sondern ob die Lernenden Gewohnheit, Kosten und Ressourcen abwägen und eine Empfehlung so begründen, dass die anderen mitgehen.
 
 | Aus Heft | zeigt sich im KN als |
 |---|---|
