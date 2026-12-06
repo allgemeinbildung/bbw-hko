@@ -120,10 +120,10 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->LF1 und LF2: Ursache, Folgen, Fall<!--/hko--> | Heft A, S. 1–3; Lehrmittel |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->LF1 und LF2: Ursache, Folgen, Fall<!--/hko--> | Heft A, S. 1–3 (bei Zeit Einstieg auf S. 4); Lehrmittel |
 | 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 und LF4: belegen und entscheiden<!--/hko--> | Heft A, S. 4–8; mit Medien: Abspielgerät, Kopfhörer |
 | 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Beschreiben, prüfen, zurückblicken<!--/hko--> | Heft A, S. 8–11 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Begriffe und meine vorläufige Position<!--/hko--> | Heft B, S. 1–3; Lehrmittel |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2: Begriffe und meine vorläufige Position<!--/hko--> | Heft B, S. 1–3 (bei Zeit Einstieg auf S. 4); Lehrmittel |
 | 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Fundstellen, LF4 entscheiden, Stichwortkarte beginnen<!--/hko--> | Heft B, S. 4–8; mit Medien: Abspielgerät, Kopfhörer |
 | 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Statement halten und erwidern, mit den Feedback-Kriterien prüfen, Abschluss<!--/hko--> | Heft B, S. 8–11 |
 | 3 | 1 | Schreiben lesen und allein in der Tabelle auswerten, Belegtes von Vermutetem trennen, Position und erwarteten Einwand notieren (Schritte 01–03) | Auftragsbogen A1–A2, Hefte A und B |
@@ -131,6 +131,8 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 | 3 | 3 | Rückmeldung auf den vier Kriterien, Verbesserung | Auftragsbogen A4 |
 | 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
+
+Die Tabelle ist der Grundplan, die Reihenfolge der Seiten bleibt in beiden Heften gleich: Die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
 
 > [!hinweis] Wozu der Puffer da ist
 > Ohne Puffer fällt als Erstes die Rückmeldung zum Auftrag weg, und damit die einzige Stelle, an der die Lernenden vor dem KN alle vier Kriterien an sich selbst gesehen haben. Verplane ihn nicht mit neuem Stoff. Er fängt auch auf, wenn ein Link ausfällt und ein Heft um eine Lektion rutscht.
@@ -140,11 +142,11 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Halte für LF3 in beiden Spuren Leerblätter bereit. Die Lernenden schreiben Name und Heftseite aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
+Jedes Heft hat elf bedruckte Seiten A4; beim Broschürendruck auf drei A3-Bogen bleibt die zwölfte Druckseite leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Halte für LF3 in beiden Spuren Leerblätter bereit. Die Lernenden schreiben Name und Heftseite aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation und Mein Ziel | Fall, Leitfrage und Spannungsfeld erschliessen, erste Antwort notieren, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 1 | Situation | Fall, Leitfrage und Spannungsfeld erschliessen, erste Antwort notieren, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
 | 2 | LF1 Verstehen | Begriffe und Zusammenhänge im Lehrmittel klären | S. 2–3: 15–25 (20) |
 | 3 | LF2 Anwenden | Wissen auf den eigenen Fall anwenden | |
 | 4 | LF3 Analysieren a) | Lehrmittel lesen oder Beitrag ansehen. Vier Funde auf dem separaten Blatt festhalten | S. 4–5: 20–30 (25) |
@@ -153,10 +155,10 @@ Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite blei
 | 7 | Auftrag mit Beispiel | Schritte und Beispiel lesen | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Beschreibung oder Stichwortkarte erstellen. In B Statement und Gespräch führen | |
 | 9 | Prüfen und überarbeiten | Produkt prüfen und eine Stelle verbessern | |
-| 10 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe nachschlagen | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Quercheck, Transfer und Rückblick ausfüllen | |
+| 10 | Begriffsnetz und Glossar | Verbindungen beschriften, Transferknoten «gilt auch bei …» ausfüllen und Begriffe nachschlagen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort vergleichen und Mitnahme ausfüllen | |
 
-Beginne die Quellenarbeit gegen Ende der ersten Lektion. Der Ausschnitt in Heft B dauert 3:41 Minuten. Plane zwei Durchgänge und sichere den ersten Fund gemeinsam.
+Variante, wenn in Lektion 1 Zeit bleibt: Beginne die Quellenarbeit schon gegen Ende der ersten Lektion (S. 4); die Reihenfolge der Seiten bleibt. Der Ausschnitt in Heft B dauert 3:41 Minuten. Plane zwei Durchgänge und sichere den ersten Fund gemeinsam.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -247,7 +249,7 @@ Die Schritte 01–04 stehen auf S. 7, Schritt 05 steht auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 · Situation und Mein Ziel.** Die Lernenden lesen die Situation und notieren die zwei Positionen aus der Pause. Kläre, was das Produkt ist: ein Sachtext für die Betriebszeitung, keine Stellungnahme. Unten auf S. 1 stehen «Meine erste Antwort», der Weg durch die Leitfragen, das Produkt und die Lehrmittel-Kapitel; S. 11 greift die erste Antwort wieder auf. Die Quelle der Spur mit Medien steht nicht auf S. 1: Der QR-Code folgt auf S. 4.
+**S. 1 · Situation.** Die Lernenden lesen die Situation und notieren die zwei Positionen aus der Pause. Kläre, was das Produkt ist: ein Sachtext für die Betriebszeitung, keine Stellungnahme. Unten auf S. 1 stehen «Meine erste Antwort», der Weg durch die Leitfragen, das Produkt und die Lehrmittel-Kapitel; S. 11 greift die erste Antwort wieder auf. Die Quelle der Spur mit Medien steht nicht auf S. 1: Der QR-Code folgt auf S. 4.
 
 **S. 2–3 · LF1 und LF2.** LF1 klärt den natürlichen und den vom Menschen verstärkten Treibhauseffekt (Kap. 9.1, S. 220) und die Folgen weltweit (S. 222). LF2 ordnet den Fall von S. 1 ein: Welche Folge für die Schweiz passt zu den Tagen mit Hitzeplan, was wurde im Fall erlebt und was ist laut Lehrmittel gemessen (S. 222)?
 
@@ -372,15 +374,15 @@ Die Schritte 01–04 stehen auf S. 7, Schritt 05 steht auf S. 9:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Stichwortkarte: Mein Statement zur Kaufpause<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 8) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen. Zuhörende halten fest, ob auf Rückfrage und Einwand eingegangen wird.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 8) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen. Zuhörende halten auf einem separaten Blatt fest, ob auf Rückfrage und Einwand eingegangen wird.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die Schritte 01–04 stehen auf S. 7, Schritt 05 steht auf S. 9:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Lösungsansätze ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: Lösungsansatz für die Begründung.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Position begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: Position und erstes Argument auf die Karte.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Zweites Argument belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3 c): zweites Argument und Einwand, mit Fundstellen.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Position festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: Entscheid und Erwiderung. Schluss mit einer Bitte.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Statement halten, erwidern<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie frei (Karte S. 8), erwidern Sie. Zuhörende: Rückfrage, Einwand; notieren, ob darauf eingegangen wird; Rückmeldung.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Statement halten, erwidern<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Sprechen Sie frei (Karte S. 8), erwidern Sie. Zuhörende: Rückfrage, Einwand, Rückmeldung.<!--/hko-->
 
 **Abgaben**
 
@@ -391,7 +393,7 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 · Situation und Mein Ziel.** Die Lernenden lesen die Situation und halten die zwei Haltungen in je einem Stichwort fest: die der Schwester und die des Vaters. Kläre die Abmachung der Familie, denn sie ist die Form des Produkts. Unten auf S. 1 stehen «Meine erste Antwort», der Weg durch die Leitfragen, das Produkt und die Lehrmittel-Kapitel; S. 11 greift die erste Antwort wieder auf. Die Quelle der Spur mit Medien steht nicht auf S. 1: Der QR-Code folgt auf S. 4.
+**S. 1 · Situation.** Die Lernenden lesen die Situation und halten die zwei Haltungen in je einem Stichwort fest: die der Schwester und die des Vaters. Kläre die Abmachung der Familie, denn sie ist die Form des Produkts. Unten auf S. 1 stehen «Meine erste Antwort», der Weg durch die Leitfragen, das Produkt und die Lehrmittel-Kapitel; S. 11 greift die erste Antwort wieder auf. Die Quelle der Spur mit Medien steht nicht auf S. 1: Der QR-Code folgt auf S. 4.
 
 **S. 2–3 · LF1 und LF2.** LF1 klärt Nachhaltigkeit mit ihren drei Seiten und die zwei Klimaziele der Schweiz (Kap. 9.3, S. 231–232), die graue Energie (Kap. 9.2, S. 230) und die zwei Wege, auf denen der Verbrauch sinken soll (Kap. 9.3, S. 235). LF2 verlangt eine vorläufige Position zur Kaufpause in einem Satz und ein erstes Argument nach dem 3B-Schema (Kap. 17.3, S. 394). Die Klimaziele tragen im Lehrmittel den Vermerk «Stand 2025»; übernimm ihn so.
 
@@ -412,11 +414,11 @@ Die fünf Schritte auf S. 7:
 > Erwartet: Die Lernenden nennen die Forderung (die Wirtschaft soll nur so viel verbrauchen und abgeben, wie die Natur auf Dauer erträgt, 00:03–00:09), das Ziel mit Frist bezogen auf den Konsum im Land (00:50–01:01) und das, was offen blieb: den Weg dorthin (01:04). Festgelegt war einzig, dass die Massnahmen sozial tragbar sein müssen (01:07).
 > Grenze: Das Stück nennt keine einzelne Massnahme und keine Kosten. Es stammt aus derselben Sendung wie die Quelle und erklärt eine Vorlage, die seit dem 9. Februar 2025 abgelehnt ist. Es ist **nicht gegengesehen** — die Erwartung stützt sich auf die Untertitel.
 
-**S. 7 · Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und die Indikatoren. Auf S. 9 schätzen sie ihre Arbeit ein. Schritt 05 heisst in diesem Heft: das Statement halten, auf einen Einwand erwidern und eine Rückmeldung aus der Runde notieren.
+**S. 7 · Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und die Indikatoren. Schritt 05 steht auf S. 9; dort schätzen sie ihre Arbeit ein. Er heisst in diesem Heft: das Statement halten, auf einen Einwand erwidern und eine Rückmeldung aus der Runde notieren.
 
 **Beispiel auf S. 7.** Das Beispiel steht an einem anderen Fall: ein Grillabend im Freundeskreis und die Frage, wer aufräumt. Es zeigt eine kurze Wechselrede — Kern des Statements, Einwand, Erwiderung — und darunter die Stichwortkarte dazu. Es zeigt die Form, nicht die Lösung. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; dort ist die Karte ausformuliert, im Heft genügen Stichworte.
 
-**S. 8 · Arbeitsfläche.** Hier entsteht die Stichwortkarte: Position in einem Satz, zwei Argumente nach dem 3B-Schema, erwarteter Einwand, Antwort darauf, Schluss mit einer Bitte an die Runde. Danach bildest du Runden zu dritt oder zu viert, die gleichzeitig arbeiten. Eine Person spricht rund zwei Minuten frei. Die Zuhörenden stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung; dazu halten sie fest, ob die Antwort auf Rückfrage und Einwand eingeht. Die sprechende Person erwidert. Dann wird getauscht, bis alle gesprochen haben. Abgegeben werden die Karte, eine Rückmeldung aus der Runde in einem Satz und ein Punkt der Gegenseite, den die Person gelten lässt. Deine Rückmeldung läuft über die zwei Kriterien des Hefts und stützt sich auf die Karte und die zwei Notizen.
+**S. 8 · Arbeitsfläche.** Hier entsteht die Stichwortkarte: Position in einem Satz, zwei Argumente nach dem 3B-Schema, erwarteter Einwand, Antwort darauf, Schluss mit einer Bitte an die Runde. Danach bildest du Runden zu dritt oder zu viert, die gleichzeitig arbeiten. Eine Person spricht rund zwei Minuten frei. Die Zuhörenden stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung; dazu halten sie auf einem separaten Blatt fest, ob die Antwort auf Rückfrage und Einwand eingeht. Die sprechende Person erwidert. Dann wird getauscht, bis alle gesprochen haben. Abgegeben werden die Karte, eine Rückmeldung aus der Runde in einem Satz und ein Punkt der Gegenseite, den die Person gelten lässt. Deine Rückmeldung läuft über die zwei Kriterien des Hefts und stützt sich auf die Karte und die zwei Notizen.
 
 > [!coaching] Zuerst sagen, was am Einwand stimmt
 > Gib der Runde eine feste Folge: Statement ohne Unterbruch, dann ein Einwand in einem Satz, dann die Erwiderung. Wer erwidert, gibt den Einwand zuerst in eigenen Worten wieder und sagt, was daran stimmt — erst dann folgt die Antwort in der Ich-Form. Wer zuhört, notiert den Einwand und ob er beantwortet oder übergangen wurde. Hört jemand eine Killerphrase, fragt die Runde nach dem Grund dahinter. Am Schluss darf ein Kompromiss stehen oder die Einsicht, dass man sich nicht einig ist (Kap. 16.1, S. 366).
