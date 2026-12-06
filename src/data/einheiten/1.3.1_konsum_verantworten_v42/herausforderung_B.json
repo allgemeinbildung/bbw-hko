@@ -260,7 +260,7 @@
   "handlungsprodukt": {
     "format": "Realistisches Monatsbudget mit Schutzregeln + Budgetgespräch",
     "titel": "Mein Budget, meine Regeln, mein Budgetgespräch",
-    "format_detail": "Ein ausgefülltes Monatsbudget mit Saldo vor und nach den Anpassungen, zwei Schutzregeln gegen Schulden und ein Budgetgespräch von 3–4 Minuten zu zweit: Ihr Gegenüber spielt die Kollegin.",
+    "format_detail": "Ein ausgefülltes Monatsbudget mit Saldo vor und nach den Anpassungen, zwei Schutzregeln gegen Schulden und ein Budgetgespräch zu zweit: Ihr Gegenüber spielt die Kollegin.",
     "beschreibung": "Ich plane mein Budget mit eigenen Zahlen, erkenne Schuldenrisiken und vertrete meine Anpassungen.",
     "schritte": [
       {
@@ -889,7 +889,7 @@
               }
             ]
           },
-          "anlass": "«Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.»",
+          "anlass": "«Bis dahin will ich ein realistisches Budget haben, einen Weg aus der Rechnung finden und meine Anpassungen begründen.»",
           "fragen": [
             "Wie geraten Jugendliche laut Lehrmittel in Schulden, und was kann folgen, wenn eine Rechnung unbezahlt bleibt?",
             "Was rät das Lehrmittel (S. 199), wenn das Geld vor dem Monatsende aufgebraucht ist? Was heisst das für die offene Rechnung auf S. 1?"
@@ -1134,7 +1134,7 @@
               }
             ]
           },
-          "anlass": "«Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.»",
+          "anlass": "«Bis dahin will ich ein realistisches Budget haben, einen Weg aus der Rechnung finden und meine Anpassungen begründen.»",
           "fragen": [
             "Welche Gründe für Schulden nennt die Statistik? Wählen Sie drei, die auch Menschen in Ihrem Alter treffen können, je mit Prozentwert.",
             "Welcher Grund zeigt sich in der Situation auf S. 1? Und wen zählt die Statistik: Was kann sie darum über Sie nicht sagen?"
