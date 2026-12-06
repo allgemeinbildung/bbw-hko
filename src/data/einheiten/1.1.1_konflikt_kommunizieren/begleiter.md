@@ -123,6 +123,8 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan unten ist ein 
 
 ### Lektion für Lektion (Vorschlag)
 
+Die Einheit läuft der Reihe nach: Die Tabelle ist der Grundplan, die Arbeitsfläche S. 8 beginnt erst nach dem Auftrag auf S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
+
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
 | 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Begriffe trennen, im Fall anwenden, Einstieg)<!--/hko--> | Heft A, S. 1–3 |
@@ -156,11 +158,11 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie das Begriffsnetz
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+Jedes Heft hat drei Bogen A3 mit elf Inhaltsseiten A4; die zwölfte Druckseite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | den Fall lesen, die erste Antwort in einem Satz notieren, Produkt und Weg durch die Leitfragen ansehen | — | S. 1: 5–15 (10) |
+| 1 | Situation | den Fall lesen, die erste Antwort in zwei Sätzen notieren, Produkt und Weg durch die Leitfragen ansehen | — | S. 1: 5–15 (10) |
 | 2 | Verstehen | LF1 mit Wörtern für diese Seite und Karte | — | S. 2–3: 15–25 (20) |
 | 3 | Anwenden | LF2 mit Karte; in B Empfängerkreis und zwei Prüfpunkte am Gruppenkanal | — |  |
 | 4 | Analysieren I | Abschnitt bzw. Artikel lesen, Frage a) mit zwei Fundzeilen | mit: Quelle mit QR und Wörtern zur Quelle · ohne: Kasten «Lehrmittel-Abschnitt» | S. 4–5: 20–30 (25) |
@@ -168,14 +170,14 @@ Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite blei
 | 6 | Beurteilen | LF4: zwei Wege bzw. Kanäle vergleichen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
 | 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Gesprächsnotiz (A) bzw. Wechsel und Vermerk (B), Probe zu zweit | — |  |
-| 9 | Prüfen und überarbeiten | Punkteskala, eine Formulierung überarbeiten, Rückmeldung | — |  |
+| 9 | Prüfen und überarbeiten | Schritt 05 mit Punkteskala, eine Formulierung überarbeiten, Rückmeldung | — |  |
 | 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: Begriffe der Spur | S. 10–11: 15–25 (20) |
 | 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, Das nehme ich mit | — |  |
 
 Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock S. 7–9, weil dort zu zweit gesprochen bzw. geschrieben und die Rolle getauscht wird.
 
 > [!hinweis] Welche Lektion überläuft
-> Mit dem Richtwert gehen drei Lektionen auf: L1 bis Frage a) auf S. 4, L2 Quelle fertig, S. 6 und Auftrag S. 7, L3 S. 8–11. Eng wird es in L3, wenn alle Paare zwei Durchgänge machen. Fängt die Zeit nicht, macht jedes Paar einen Durchgang mit Rollenwechsel, und die zweite Probe wandert in die vierte Lektion.
+> Variante zur Tabelle, mit derselben Reihenfolge der Seiten: L1 bis Frage a) auf S. 4, L2 Quelle fertig, S. 6 und Auftrag S. 7, L3 S. 8–11. Auch so gehen mit dem Richtwert drei Lektionen auf. Eng wird es in L3, wenn alle Paare zwei Durchgänge machen. Fängt die Zeit nicht, macht jedes Paar einen Durchgang mit Rollenwechsel, und die zweite Probe wandert in die vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -304,7 +306,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen den Fall und die zwei Sätze aus dem Plan. Lass sie die Uhrzeiten in der Tabelle mit dem Text vergleichen: Die Übung und die Lieferung fallen auf denselben Nachmittag. «Meine erste Antwort» hält den spontanen Impuls fest; S. 11 greift sie wieder auf.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen den Fall und die zwei Sätze aus dem Plan. Lass sie die Uhrzeiten in der Tabelle mit dem Text vergleichen: Die Übung und die Lieferung fallen auf denselben Nachmittag. «Meine erste Antwort» (zwei Sätze) hält den spontanen Impuls fest; S. 11 greift sie wieder auf.
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Gesprächsnotiz und Gespräch) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
@@ -339,7 +341,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Die Lernenden verbinden die Knoten mit beschrifteten Linien, ergänzen zwei leere Knoten und den Ast «gilt auch bei …». Das Glossar des Hefts steht daneben.
 
-**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, die erste Antwort von S. 1 im Vergleich und die drei Zeilen «Eine Abmachung als Beleg nutzen», «Eine Bitte mit Rückfrage verbinden» und «Mir noch unklar». Der Auftragsbogen greift auf die Abmachung als Beleg und den Einstieg zurück.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check (die gedruckten Fragen), die erste Antwort von S. 1 im Vergleich («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und die drei Zeilen «Eine Abmachung als Beleg nutzen», «Eine Bitte mit Rückfrage verbinden» und «Mir noch unklar». Der Auftragsbogen greift auf die Abmachung als Beleg und den Einstieg zurück.
 
 ### Typische Stolpersteine
 
@@ -429,8 +431,8 @@ Heft B trägt zwei Kompetenzen. So verteilen sich ihre Verben auf das Heft:
 
 | Verb aus dem nRLP | Wo im Heft |
 |---|---|
-| einrichten (1.1.2) | im Heft nur vorbereitet: LF2 c), S. 3 nennt, was ein Zweierbereich erfüllen muss (nur zwei Mitglieder, kein Zugriff für andere); wirklich eingerichtet wird er nur im optionalen Zusatz unter S. 3 |
-| sicher nutzen (1.1.2) | LF2, S. 3: Empfängerkreis am Gruppenkanal bestimmen, zwei Punkte vor dem Antworten prüfen; Schritt 02 und Vermerk S. 8 |
+| einrichten (1.1.2) | im Heft nur vorbereitet: LF2 c), S. 3 nennt, was ein Zweierbereich erfüllen muss (nur zwei Mitglieder, kein Zugriff für andere); wirklich eingerichtet wird er nur im optionalen Zusatz (Kasten im Begleiter nach dem Hinweis zu S. 3) |
+| sicher nutzen (1.1.2) | LF2, S. 3: Empfängerkreis am Gruppenkanal bestimmen, zwei Punkte vor dem Antworten prüfen; Schritt 02 auf S. 7, Vermerk auf S. 8 |
 | verantwortungsvoll einsetzen (1.1.3) | LF1, S. 2 und LF4, S. 6: was in den Gruppenkanal gehört und was zu zweit |
 | zielgruppengerecht einsetzen (1.1.3) | LF3 c), S. 5 und Wechsel auf S. 8: Klärungssatz für den Empfängerkreis |
 
@@ -479,7 +481,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen den Fall mit der Schulvorgabe. Lass sie die Vorgabe in eigenen Worten wiederholen, bevor sie die erste Antwort schreiben; S. 11 greift diese Antwort auf.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen den Fall mit der Schulvorgabe. Lass sie die Vorgabe in eigenen Worten wiederholen, bevor sie die erste Antwort in zwei Sätzen schreiben; S. 11 greift diese Antwort auf.
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Klärungswechsel mit Vermerk) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
@@ -505,7 +507,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 **S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte nennen die Fundstellen, «Woran sehe ich das?» die zwei Indikatoren. Das Beispielbild zeigt an einem anderen Fall, einem Eintrag in einer Turnierliste, die ganze Form des Produkts: erst eine neutrale Statuszeile im Gruppenkanal, dann die Wechselrede im Zweierbereich mit Übungsrollen, dann einen kurzen Vermerk; es zeigt die Form, nicht die Lösung. Die mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entstehen der Wechsel und der Vermerk. Zwei Lernende schreiben vier bis sechs kurze Chat-Beiträge auf dem Übungsblatt (mit dem optionalen Zusatz unter S. 3 im Klassenwerkzeug): Die betroffene Person nennt den Stand, fragt und schlägt vor; die Person mit Rückfrage prüft den Stand, spiegelt das Anliegen und klärt eine offene Frage. Dazu schreibt die betroffene Person eine neutrale Statuszeile für den Gruppenkanal, sofort oder nach der Klärung, je nach Wahl in LF4. Danach tauschen sie die Rollen. Die Arbeitsfläche ist leer: keine Vorlage, keine vorgedruckten Zeilen, keine Rollenkarte. Übungsrollen statt Namen; abgegeben werden der Wechsel und der Vermerk.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entstehen der Wechsel und der Vermerk. Zwei Lernende schreiben vier bis sechs kurze Chat-Beiträge auf dem Übungsblatt (mit dem optionalen Zusatz aus dem Begleiter, Kasten nach S. 3, im Klassenwerkzeug): Die betroffene Person nennt den Stand, fragt und schlägt vor; die Person mit Rückfrage prüft den Stand, spiegelt das Anliegen und klärt eine offene Frage. Dazu schreibt die betroffene Person eine neutrale Statuszeile für den Gruppenkanal, sofort oder nach der Klärung, je nach Wahl in LF4. Danach tauschen sie die Rollen. Die Arbeitsfläche ist leer: keine Vorlage, keine vorgedruckten Zeilen, keine Rollenkarte. Übungsrollen statt Namen; abgegeben werden der Wechsel und der Vermerk.
 
 > [!coaching] Spiegeln im Chat
 > Gib der Person mit Rückfrage einen festen Satzanfang: «Du meinst, …?» So wird Spiegeln auch schriftlich sichtbar. Achte darauf, dass im Gruppenkanal höchstens eine neutrale Zeile zum Stand steht und die Klärung im Zweierbereich bleibt.
@@ -514,7 +516,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Begriffsnetz mit beschrifteten Linien, zwei leeren Knoten und dem Ast «gilt auch bei …»; daneben das Glossar.
 
-**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, die erste Antwort im Vergleich und die Zeilen «Den Empfängerkreis vorab prüfen», «Öffentliche Info, persönliche Klärung» und «Mir noch unklar». Der Auftragsbogen greift die Kanalwahl auf.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check (die gedruckten Fragen), die erste Antwort von S. 1 im Vergleich («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und die Zeilen «Den Empfängerkreis vorab prüfen», «Öffentliche Info, persönliche Klärung» und «Mir noch unklar». Der Auftragsbogen greift die Kanalwahl auf.
 
 ### Typische Stolpersteine
 
