@@ -138,6 +138,8 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 | 4 | 1–2 | Kompetenznachweis in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
 
+Die Einheit läuft sequenziell: Die Tabelle ist der Grundplan, die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
+
 > [!hinweis] Wozu der Puffer da ist
 > Fehlt der Puffer, fällt bei der ersten Absenz meist die Rückmeldung zum Auftrag weg — und damit der Grund, den Auftrag überhaupt zu machen. Verplane die Lektion darum nicht mit Stoff. Sie nimmt Nachholarbeit auf, ein Nachgespräch zu einer Stelle, die jemanden getroffen hat, oder einen Teil der gestaffelten Fachgespräche.
 
@@ -146,25 +148,25 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; beim Broschürendruck bleibt die zwölfte Druckseite leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
 | S. | Teil | Arbeit der Lernenden | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und offene Fragen notieren; Produkt und Weg über die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 1 | Situation | Fall lesen; die Leitfrage in zwei Sätzen beantworten («Meine erste Antwort»); Produkt und Weg über die Leitfragen ansehen | S. 1: 5–15 (10) |
 | 2 | LF1 Verstehen | Kette (A) oder Werte und Normen (B) klären | S. 2–3: 15–25 (20) |
 | 3 | LF2 Anwenden | Privat und öffentlich prüfen (A) oder Plakat beschreiben (B) | |
 | 4 | LF3 Analysieren | a) Vier Funde auf einem separaten Blatt belegen | S. 4–5: 20–30 (25) |
 | 5 | LF3 Analysieren | b) auf den Fall beziehen, c) den Baustein für Schritt 03 schreiben | |
 | 6 | LF4 Beurteilen | Grenze (A) oder Standpunkt (B) begründen. Denkhilfe in B ohne Medien | S. 6: 10–20 (15) |
-| 7 | Auftrag mit Beispiel | Fünf Schritte, Beispiel und Abgaben prüfen | S. 7–9: 30–60 (45) |
+| 7 | Auftrag mit Beispiel | Schritte 01–04, Beispiel und Abgaben prüfen | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Prüfbericht (A) oder Kommentar und Stichwortzettel (B) erstellen | |
-| 9 | Prüfen und überarbeiten | Kriterien anwenden. In B am Schluss sprechen und nachfragen | |
+| 9 | Prüfen und überarbeiten | Schritt 05: Kriterien anwenden; in B zuerst sprechen und nachfragen | |
 | 10 | Begriffsnetz und Glossar | Begriffe verbinden und ergänzen | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Quer-Check und Mitnahme festhalten. Freiwillige Vertiefungen in den Medien-Spuren | |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich und Mitnahme festhalten. Freiwillige Vertiefungen in den Medien-Spuren | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
-Mit S. 8 bereits in der zweiten Lektion beginnen. Für LF3 a) in allen Spuren Leerblätter bereithalten. Die Lernenden schreiben Name und Heftseite oben aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
+Nach dem Grundplan der Tabelle beginnt S. 8 in der zweiten Lektion, erst nach S. 7. Für LF3 a) in allen Spuren und für die Tabelle des Prüfberichts in Heft A Leerblätter bereithalten. Die Lernenden schreiben Name und Heftseite oben aufs Blatt und legen es ins Heft oder reichen es mit der Abgabe ein.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -274,7 +276,7 @@ In Heft B hat LF4 in beiden Spuren denselben Pol-Typ und denselben Entscheid; de
 
 Die fünf Schritte (01–04 auf S. 7, Schritt 05 auf S. 9):
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Kette klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Zeichnen Sie auf S. 8 eine Tabelle (5 Spalten, 3 Zeilen). Setzen Sie die Stufen aus LF1 darüber.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Kette klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Zeichnen Sie auf einem separaten Blatt eine Tabelle (5 Spalten, 3 Zeilen). Setzen Sie die Stufen aus LF1 darüber.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Schema anwenden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Satz 1 unter der Tabelle: Was gilt nach LF2 privat gesagt und öffentlich gepostet?<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Aussagen einordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Tragen Sie drei Funde aus LF3 ein: Aussage, über wen, Stufe, Wirkung, Zeitmarke.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Grenze festlegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Aus LF4: Satz 2 nennt Ihre Grenze, Satz 3 sagt der Person aus dem Freundeskreis, was Sie nächstes Mal tun.<!--/hko-->
@@ -288,7 +290,7 @@ Die fünf Schritte (01–04 auf S. 7, Schritt 05 auf S. 9):
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation.** Die Lernenden notieren, was offen bleibt — etwa, worum es im Beitrag geht und ob «unter uns gesagt» und «für alle sichtbar geschrieben» dasselbe ist. Der Quer-Check auf S. 11 nimmt diese Frage wieder auf. Unten auf S. 1 stehen das Produkt (Prüfbericht) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel; der Kurzeintrag des Radiobeitrags steht mit dem QR-Code auf S. 4.
+**S. 1 — Situation.** Die Lernenden lesen die Situation genau und halten «Meine erste Antwort» in zwei Sätzen fest. Offen bleibt für viele, worum es im Beitrag geht und ob «unter uns gesagt» und «für alle sichtbar geschrieben» dasselbe ist; das klärt sich mit LF2 und LF3, notiert werden muss es nicht. Auf S. 11 vergleichen sie ihre erste Antwort mit der heutigen. Unten auf S. 1 stehen das Produkt (Prüfbericht) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel; der Kurzeintrag des Radiobeitrags steht mit dem QR-Code auf S. 4.
 
 **S. 2–3 — LF1 und LF2.** LF1 klärt die Kette vom Stereotyp über das Vorurteil zur Diskriminierung, dazu Rassismus als eine ihrer Formen (Kap. 3.4, S. 116–117) und Ausgrenzung (Kap. 18.3, S. 418). LF2 wendet das Schema der Strafnorm auf die zwei Lagen der Situation an (Kap. 3.4, S. 117–118): Was gilt im Freundeskreis, was in der Kommentarspalte — und was beantwortet das Schema nicht? Das Heft fällt dabei **kein rechtliches Urteil** über den Spruch; es arbeitet mit der Annahme, die bei den Stützen steht. Die **Meinungsfreiheit** ist in den Kapiteln dieser Einheit nur in der Aufzählung der Grundrechte genannt (Kap. 3.4, S. 119) und über ihre Grenze an der Strafnorm sichtbar; erklärt wird sie dort nicht. Mehr dazu bietet nur die freiwillige Vertiefung 2 auf S. 11, und die gibt die Sicht einer Bundeskommission wieder.
 
@@ -319,9 +321,9 @@ Die Karten stehen auf S. 2–4, 6 und 8. Bei den Hörfunden hilft die Unterschei
 
 **S. 7 — «So kann Ihr Produkt aussehen».** Das Beispiel steht an einem harmlosen anderen Fall: einem Radiogespräch über Jugendliche, gehört am Familientisch. Es zeigt eine der drei verlangten Tabellenzeilen und die drei Schlusssätze. Die mögliche Lösung zum Radiobeitrag steht im Dokument **«Lösungen»** bei deinen Unterlagen — zeig sie erst, wenn der eigene Prüfbericht steht.
 
-**S. 8 — Arbeitsfläche.** Hier entsteht der Prüfbericht: über der Tabelle die drei Stufen aus LF1, in der Tabelle drei eingeordnete Funde aus LF3 — über wen, Stufe, wie es ankommt, Zeitmarke als Beleg —, darunter drei Sätze: was nach dem Schema erlaubt ist, wo die eigene Grenze liegt, was man das nächste Mal tut. Geschrieben ist er für die Person aus dem Freundeskreis, die den Satz gesagt hat; das hält den Ton sachlich.
+**S. 8 — Arbeitsfläche.** Hier entsteht der Prüfbericht — die Tabelle auf einem separaten Blatt (Name und Seite oben, das Blatt wird ins Heft gelegt oder mit der Abgabe eingereicht; Leerblätter bereithalten): über der Tabelle die drei Stufen aus LF1, in der Tabelle drei eingeordnete Funde aus LF3 — über wen, Stufe, wie es ankommt, Zeitmarke als Beleg —, darunter drei Sätze: was nach dem Schema erlaubt ist, wo die eigene Grenze liegt, was man das nächste Mal tut. Die Fläche auf S. 8 bleibt für Skizze und Entwurf, etwa die drei Sätze in Stichworten. Geschrieben ist der Bericht für die Person aus dem Freundeskreis, die den Satz gesagt hat; das hält den Ton sachlich.
 
-**S. 10–11 — Begriffsnetz, Glossar und Rückblick.** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus der Quelle. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle. Die drei Zeilen «Das nehme ich mit» halten die Kette fest, den Satz, dass erlaubt noch nicht in Ordnung heisst, und was noch unklar ist. Der Auftragsbogen greift auf die Kette (S. 2) und die Spalten des Prüfberichts (S. 8) zurück — das Heft bleibt darum bei den Lernenden.
+**S. 10–11 — Begriffsnetz, Glossar und Rückblick.** Das Begriffsnetz stellt jeden Begriff des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine zum Feld «gilt auch bei …» und setzen in die zwei leeren Knoten Begriffe aus der Quelle. Darunter steht das Glossar des Hefts, ergänzt um die zwei Begriffe aus der Quelle. Die drei Zeilen «Das nehme ich mit» halten die Kette fest, den Satz, dass erlaubt noch nicht in Ordnung heisst, und was noch unklar ist. Der Auftragsbogen greift auf die Kette (S. 2) und die Spalten im Beispiel (S. 7) und im eigenen Prüfbericht zurück — das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -402,7 +404,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** ein vollständiger Prüfbericht — drei Aussagen mit Stufe, Wirkung und Zeitmarke, darunter drei Sätze. Als Stütze dienen das Beispiel auf S. 7, die Hörnotizen auf S. 4 und die Satzanfänge auf S. 5. **100 % (Vertiefung):** eine vierte Aussage einordnen, etwa aus einer Vertiefung, und zeigen, wo die Kette nicht mehr sauber trennt.
+> **80 % (alle):** ein vollständiger Prüfbericht — drei Aussagen mit Stufe, Wirkung und Zeitmarke, darunter drei Sätze. Als Stütze dienen das Beispiel auf S. 7, die Karte «Stichwortnotizen» und das Feld «Das Wichtigste daraus» auf S. 4 (die vier Funde stehen auf dem separaten Blatt) und die Satzanfänge auf S. 5. **100 % (Vertiefung):** eine vierte Aussage einordnen, etwa aus einer Vertiefung, und zeigen, wo die Kette nicht mehr sauber trennt.
 
 ## 4. Herausforderung B — Beitrag kommentieren
 
@@ -468,7 +470,7 @@ Die fünf Schritte (01–04 auf S. 7, Schritt 05 auf S. 9):
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation.** Die Lernenden notieren, wer in der Situation was sagt: zwei Lager und eine Lernende, die der Satz selbst trifft. Offen bleibt, was das Plakat bezweckt — das klärt LF2. Unten auf S. 1 stehen das Produkt (Kommentar und Redebeitrag) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel; in der Spur mit Medien steht der Kurzeintrag des Artikels mit dem QR-Code auf S. 4.
+**S. 1 — Situation.** Die Lernenden lesen die Situation genau: zwei Lager und eine Lernende, die der Satz selbst trifft. Dazu halten sie «Meine erste Antwort» in zwei Sätzen fest; auf S. 11 vergleichen sie ihre erste Antwort mit der heutigen. Offen bleibt, was das Plakat bezweckt — das klärt LF2, notiert werden muss es nicht. Unten auf S. 1 stehen das Produkt (Kommentar und Redebeitrag) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel; in der Spur mit Medien steht der Kurzeintrag des Artikels mit dem QR-Code auf S. 4.
 
 **S. 2–3 — LF1 und LF2.** LF1 klärt Wert, Norm, Wertewandel und den Konflikt zweier Werte (Kap. 18.2, S. 413–415; auf S. 415 nur der Absatz zum Dilemma, die Beispiele der Seite braucht es nicht). LF2 beschreibt das Plakat mit den fünf Leitfragen zur Prüfung von Vorurteilen (Kap. 18.3, S. 418): Was zeigt es, welche Haltung steckt vermutlich dahinter, wem kann es nützen, wem schaden? **Kunst ist im Lehrmittel nicht belegt** — kein Kapitel der Einheit behandelt künstlerische Beiträge oder ihre Wirkung. Das Beschreiben der Haltung ist darum eine **Fallüberlegung** mit den fünf Fragen, keine Lehrmittelaussage; die Lösung sagt das ausdrücklich.
 
@@ -627,7 +629,7 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 - **Gleiche Anforderung, anderer Fall:** Wie im KN verbindet der Auftrag beide Hefte auf demselben Niveau; er ist weder eine leichtere Vorstufe noch eine Vorwegnahme des KN.
 - **In allen Spuren identisch:** Hier laufen die Spuren zusammen. Der Auftrag braucht kein Medium; die drei Sprüche und der Entwurf mit den fünf Regeln stehen vollständig in der Situation.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt aus Heft A die Kette (S. 2) und die Spalten des Prüfberichts (S. 8), aus Heft B das Trennen von Absicht und Wirkung (S. 3) und den Standpunkt gegen den stärksten Einwand (S. 6 und S. 8).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt aus Heft A die Kette (S. 2) und die Spalten im Beispiel (S. 7) und im eigenen Prüfbericht, aus Heft B das Trennen von Absicht und Wirkung (S. 3) und den Standpunkt gegen den stärksten Einwand (S. 6 und S. 8).
 - **Sprachmodi:** Der Auftrag trägt genau die Modi des KN, die keines der Hefte führt — Heft A hört, Heft B spricht und schreibt: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Interaktion und Kollaboration mündlich<!--/hko-->.
 
 ### Die Situation
