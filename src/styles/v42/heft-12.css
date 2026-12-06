@@ -180,7 +180,7 @@
 .v42-h12 .v42-h12-s11 .v42-bn { height: 146mm; }
 .v42-h12 .v42-h12-s12:has(.v42-vertiefung) { gap: 3mm; }
 .v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-vertiefung .feld.v42-feld { min-height: 16mm; }
-.v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-h12-kasten > .feld { height: 18mm !important; }
+.v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-h12-kasten > .feld { height: 16mm !important; }
 .v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-h12-kasten > .feld { height: 100mm !important; }
 .v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-mitnahme-zeile .feld.v42-zeile { min-height: 16mm; }
 
@@ -215,3 +215,7 @@
 .v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-bloecke { column-gap: 8mm; }
 .v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-titel { font-size: 13pt; }
 .v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-blocktitel { font-size: 12pt; margin-bottom: 3mm; }
+
+/* Kleiner QR je Vertiefungsquelle (Pietro 06.12.): rechts neben Titel und Herkunft. */
+.v42-h12 .v42-vt-kopf { display: flex; gap: 2mm; align-items: flex-start; justify-content: space-between; }
+.v42-h12 .v42-vt-kopf > .qr-code { flex: none; }
