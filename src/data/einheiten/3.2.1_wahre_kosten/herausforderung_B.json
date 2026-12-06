@@ -111,7 +111,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie schreiben zu zweit eine Empfehlung an die Geschäftsleitung: LF1 liefert Preisbildung und Kosten einer Tafel, LF2 die Rechnung zu den drei Angeboten, LF3 einen Preisgrund und wer die Kosten trägt, LF4 Ihre Empfehlung mit Einwand und Antwort.",
+  "leitfragen_intro": "Sie schreiben zu zweit eine Empfehlung: LF1 klärt Preisbildung und Kosten, LF2 rechnet die Angebote, LF3 prüft den Preisgrund und wer die Kosten trägt, LF4 bringt Einwand und Antwort.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -271,7 +271,7 @@
     "format": "Gemeinsam verfasste Empfehlung an die Geschäftsleitung (zu zweit, 120–160 Wörter) mit schriftlicher Rückmeldung an ein anderes Tandem (3–4 Sätze) und Überarbeitung",
     "titel": "Unsere Empfehlung an die Geschäftsleitung",
     "format_detail": "Zu zweit schreiben Sie eine Empfehlung von 120–160 Wörtern: Anrede, Empfehlung, Beurteilung des Preises mit zwei Grössen (Herstellung, Transport, Angebot und Nachfrage) und einer Zahl aus LF2, wer die Kosten trägt, die nicht im Preis stehen, ein Einwand mit Antwort, eine eigene Lösung, beide Namen. Dann schreiben Sie einem anderen Tandem eine Rückmeldung in 3–4 Sätzen und überarbeiten eine Stelle Ihrer Empfehlung.",
-    "beschreibung": "Ich beurteile mit meiner Kollegin den Preis der Tafeln, wir schreiben der Geschäftsleitung eine Empfehlung, geben einem anderen Tandem Rückmeldung und überarbeiten unseren Text.",
+    "beschreibung": "Ich beurteile mit meiner Kollegin den Preis der Tafeln, wir schreiben der Geschäftsleitung eine Empfehlung, melden einem anderen Tandem zurück und überarbeiten den Text.",
     "schritte": [
       {
         "label": "01 Preis und Kosten klären",
