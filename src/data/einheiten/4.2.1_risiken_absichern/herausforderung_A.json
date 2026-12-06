@@ -196,7 +196,7 @@
           "«Bei CHF 1'500 kosten die beiden …»",
           "«Bei CHF 5'000 ist … günstiger, weil …»"
         ],
-        "produkt": "Diese zehn Zahlen füllen Ihre Tabelle auf S. 8 (Schritt 02)."
+        "produkt": "Diese zehn Zahlen füllen Ihre Tabelle (Schritt 02)."
       },
       "loesung": {
         "kern": "Zehn Zahlen, drei Fälle, ein Gleichstand",
@@ -255,12 +255,12 @@
   "handlungsprodukt": {
     "format": "Vergleichstabelle zu zwei Franchisen mit begründetem Entscheid",
     "titel": "Zwei Franchisen im Vergleich – mein Entscheid",
-    "format_detail": "Eine Tabelle auf S. 8 (S. 8 ist Ihr Blatt, ohne Linien): zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Unter der Tabelle stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben in Ich-Form als die Person von S. 1, verständlich auch für die Person, die zu Hause mitentscheidet.",
+    "format_detail": "Eine Tabelle auf einem separaten Blatt: zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Auf S. 8 stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben in Ich-Form als die Person von S. 1, verständlich auch für die Person, die zu Hause mitentscheidet.",
     "beschreibung": "Ich rechne zwei Franchisen in drei Fällen durch und entscheide, welche ich ankreuze, ob ich die Unfalldeckung brauche und woher das Geld kommt, wenn ich krank werde.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "Zeichnen Sie auf S. 8 eine Tabelle: links fünf Zeilennamen (LF2), daneben je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt die Begriffe.",
+        "hint": "Zeichnen Sie auf einem separaten Blatt eine Tabelle: links fünf Zeilen (LF2), je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt Begriffe.",
         "fundstelle": "S. 2"
       },
       {
@@ -270,7 +270,7 @@
       },
       {
         "label": "03 Meine Lage belegen",
-        "hint": "Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle unter die Tabelle. Sie stützen den Entscheid.",
+        "hint": "Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle auf S. 8. Sie stützen den Entscheid.",
         "fundstelle": "S. 5"
       },
       {
@@ -280,12 +280,12 @@
       },
       {
         "label": "05 Tabelle prüfen",
-        "hint": "Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 8 ab. Leitfragen und Begriffsnetz bleiben im Heft."
+        "hint": "Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 8 und die Tabelle ab. Leitfragen und Begriffsnetz bleiben im Heft."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Vergleichstabelle (S. 8): zwei Franchisen, drei Kostenfälle",
+      "Vergleichstabelle (separates Blatt): zwei Franchisen, drei Kostenfälle",
       "Entscheid in zwei bis drei Sätzen, mit zwei Belegen aus LF3"
     ],
     "beispielbild": {
@@ -601,17 +601,17 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, Tabelle (S. 8) anlegen und füllen",
+      "text": "Situation, LF1, LF2: Begriffe klären, Tabelle auf separatem Blatt füllen",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 zur Quelle, LF4 entscheiden, Belege unter die Tabelle",
+      "text": "LF3 zur Quelle (Belege in c), LF4 entscheiden",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Tabelle und Entscheid fertig, mit den Kriterien prüfen, Abschluss",
+      "text": "Auftrag (S. 7), Belege und Entscheid auf S. 8, prüfen (S. 9), Abschluss",
       "aktiv": false
     }
   ],
@@ -658,7 +658,7 @@
             "satzanfaenge": [
               "«Für meine Lage gilt: … (S. …)»"
             ],
-            "produkt": "Je ein Beleg zu Krankheit und zu Unfall kommt unter Ihre Tabelle (Schritt 03)."
+            "produkt": "Je ein Beleg zu Krankheit und zu Unfall kommt auf S. 8 (Schritt 03)."
           },
           "loesung": {
             "kern": "Krankheit, Unfall, Austritt: wer zahlt",
@@ -782,7 +782,7 @@
               "«Die Rechnung sagt nicht, dass ich …»",
               "«Ich wähle …, obwohl …, denn … Das Geld käme von …»"
             ],
-            "produkt": "Entscheid unter die Tabelle (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
+            "produkt": "Entscheid auf S. 8 (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Rechenmodell ↔ meine Lage",
@@ -884,7 +884,7 @@
             "satzanfaenge": [
               "«Für meine Lage gilt: … (Grafik / Abs. …)»"
             ],
-            "produkt": "Je ein Beleg aus der Grafik und aus dem Text kommt unter Ihre Tabelle (Schritt 03)."
+            "produkt": "Je ein Beleg aus der Grafik und aus dem Text kommt auf S. 8 (Schritt 03)."
           },
           "loesung": {
             "kern": "Zwei Randstufen vorn; Schwelle je nach Kosten",
@@ -994,7 +994,7 @@
               "«Die Quelle zeigt dazu, dass … (Grafik / Abs. …)»",
               "«Ich wähle …, obwohl …, denn … Das Geld käme von …»"
             ],
-            "produkt": "Entscheid unter die Tabelle (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
+            "produkt": "Entscheid auf S. 8 (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Entscheid",
@@ -1125,7 +1125,7 @@
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",
-      "fuer": "für den Entscheid in Ich-Form unter der Tabelle"
+      "fuer": "für den Entscheid in Ich-Form auf S. 8"
     }
   }
 }
