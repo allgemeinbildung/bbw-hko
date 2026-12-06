@@ -3,7 +3,7 @@
 **Nur EFZ.** EBA bleibt beim 8-Seiten-Heft (`eba-profil.md`); EBA-Einheiten
 werden nicht umgebaut.
 
-Heft 12 (`heft_form: "12"`, Seitenplan Fassung 4) ist der Standard für neue
+Heft 12 (`heft_form: "12"`, elf Seiten, Seitenplan Fassung 5 seit 05.12.2026) ist der Standard für neue
 EFZ-Einheiten (`references/datenvertrag.md` §13). Bestehende Einheiten werden
 auf einem von zwei Wegen umgestellt:
 
@@ -33,10 +33,29 @@ Heft A und B — Form übernehmen, Inhalt nie.
   Begriff zuordnen), leisten jetzt Frage a) und c).
 - **Befunde nie blind umsetzen.** Jeder Befund wird am Heft und an Quelle
   bzw. Lehrmittel geprüft (behoben · verworfen · belassen, mit Grund).
-- **Seitenverweise** in Texten für Lernende nach Fassung 4: S. 1 Situation ·
-  2 Mein Ziel · 3 LF1 · 4 LF2 · 5–6 LF3 · 7 LF4 · 8 Auftrag mit Beispiel ·
-  9 Arbeitsfläche · 10 Prüfen · 11 Begriffsnetz/Glossar · 12 Rückblick.
-  **Lehrmittel- und Quellenseiten nie umschreiben.**
+- **Seitenverweise** in Texten für Lernende nach Fassung 5: S. 1 Situation
+  und Ziel · 2 LF1 · 3 LF2 · 4–5 LF3 · 6 LF4 · 7 Auftrag mit Beispiel ·
+  8 Arbeitsfläche · 9 Prüfen · 10 Begriffsnetz/Glossar · 11 Rückblick
+  (S. 12 bleibt im Druck leer). **Lehrmittel- und Quellenseiten nie umschreiben.**
+- **Seitenzuordnung 8-Seiten-Heft → Heft 12** (`ALT_NACH_12` und `heftSeite` in
+  `src/lib/einheiten/v42-profil.ts`; Verweise im Text ersetzt nur, wer das Heft
+  meint, nie ein Lehrmittel):
+
+  | 8-Seiten-Heft | Heft 12 (11 Seiten) |
+  |---|---|
+  | S. 1 Situation | S. 1 Situation und Ziel |
+  | S. 2 LF1, LF2 | S. 2–3 (LF1 S. 2, LF2 S. 3) |
+  | S. 3 LF3 | S. 4–5 |
+  | S. 4 LF4 | S. 6 |
+  | S. 5 Auftrag | S. 7 |
+  | S. 6 Methoden, Beispielbild | S. 7 (Beispielbild; die Methoden sind Karten unter den Leitfragen) |
+  | S. 7 Arbeitsfläche | S. 8 |
+  | S. 8 Checkliste, Begriffsnetz, Glossar, Quer-Check | S. 9 Checkliste · S. 10 Netz und Glossar · S. 11 Quer-Check und Mitnahme (`heftSeite(8)` liefert pauschal 11) |
+
+  **Einheiten, die schon nach Fassung 4 (zwölf Seiten) umgebaut sind:** jeder
+  Heftverweis rückt eine Seite vor (S. 3 → 2 … S. 12 → 11); Verweise auf «Mein
+  Ziel» (S. 2) zeigen auf S. 1; Persona, Übersicht (`wochen_plan`) und der
+  Quellenhinweis «Quelle für Seite 5» stehen nicht mehr im Heft.
 - **Prüfen im Worktree** mit `LEHRMITTEL=<Pfad zu material/_lehrmittel>` des
   Haupt-Repos; ohne die Variable ist jede Lehrmittel-Prüfung «nicht geprüft».
 
@@ -96,7 +115,7 @@ Feldformen, Budgets und Codes: `references/datenvertrag.md` §13 und
 6. **Folgetexte ohne Rasterbegriffe:** Checkliste «Quelle», `scaffold_90`,
    Schritt 03, `abgaben`, `wochen_plan`, `eigene_knoten` (aus der LF3-Lösung),
    Glossar-Einträge mit `spur`, `set.gemeinsamer_auftrag.heft_bezug` (Seiten
-   nach Fassung 4), Begleiter (Seitenplan mit zwölf Zeilen), KI-Toolbox — O9.
+   nach Fassung 5), Begleiter (Seitenplan mit elf Zeilen), KI-Toolbox — O9.
 7. **Rasterreste entfernen:** jedes `raster`-Feld, `raster_zeilen`, `befund`,
    `quellen[0].raster`.
 8. **Prüfen** (Abschnitt 4), messen, jede Seite als Bild ansehen.
@@ -108,7 +127,7 @@ Feldformen, Budgets und Codes: `references/datenvertrag.md` §13 und
 - Medien-Frage a) unverändert in die Spur ohne Medien übernommen, obwohl das
   Kapitel sie nicht trägt (O3).
 - «Buch» statt «Lehrmittel» (O4); Box «Wörter zur Quelle» ohne Medien (O5).
-- Seitenverweise nach altem Plan («S. 3» für LF3, «S. 8» für das Glossar).
+- Seitenverweise nach altem Plan («S. 3» für LF3, «S. 8» für das Glossar) oder nach Fassung 4 (zwölf Seiten).
 - Eine Karte ohne `kurz` zugeteilt → `ERR_V42_KARTE_KURZ`; Kurzform selbst
   ergänzt, obwohl nur der Orchestrator die Kartei schreibt.
 - Eine Tabelle als Antwortfeld (`fragen_leitfaden`) stehen gelassen →
@@ -119,7 +138,7 @@ Feldformen, Budgets und Codes: `references/datenvertrag.md` §13 und
 - Layout seit 03.12.2026: Frage oben über die volle Breite, darunter Feld links und Hilfen-Panel rechts
   (gleich hoch); die Karte zeigt mehr aus der Kartei (Schritte, Beispiel, Fehler, Merksatz). Nach dem
   Umbau **neu messen**: Stimmen und lange Hilfen bestimmen die Zeilenhöhe, die Karte nimmt den Rest —
-  Überlauf auf S. 3, 4, 5 oder 7 heisst Hilfen oder Aussagen kürzen (nicht das Layout ändern).
+  Überlauf auf S. 2, 3, 4 oder 6 heisst Hilfen oder Aussagen kürzen (nicht das Layout ändern).
   Lehrmittel-Karten (`lm-…`) ohne `fehler` und ohne volles `beispiel` zeigen weniger — das ist erlaubt.
 
 ## 3. Weg 2 — Altbestand (3er-Set und älter) →12
@@ -158,5 +177,5 @@ node scripts/karten.mjs geaendert
 Grün heisst zusätzlich zum normalen Tor (`references/phase-9-tor.md` §0): kein
 `ERR_V42_RASTERREST`, `ERR_V42_HEFTFORM`, `ERR_V42_KARTE`,
 `ERR_V42_KARTE_KURZ`, `ERR_V42_WOERTER_LF1`, `ERR_KOH_KN3`, `ERR_KOH_SPF`;
-12 Seiten je Heft und Spur ohne Überlauf; der Kohärenz-Leser
+11 Seiten je Heft und Spur ohne Überlauf; der Kohärenz-Leser
 (`references/gegenleser.md` §4.5) ohne offenen Befund.

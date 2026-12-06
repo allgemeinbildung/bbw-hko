@@ -3,7 +3,7 @@
 **EBA_2J:** Zuerst [eba-profil.md](eba-profil.md) lesen; dessen Abweichungen ersetzen die entsprechenden EFZ-Regeln dieser Reference. EBA bleibt beim 8-Seiten-Heft.
 
 **Heftform.** Neue EFZ-Hefte entstehen als **Heft 12** (`heft_form: "12"`,
-Seitenplan Fassung 4, `references/datenvertrag.md` §13). Diese Reference
+elf Seiten, Seitenplan Fassung 5, `references/datenvertrag.md` §13). Diese Reference
 beschreibt Heft 12. Was nur für den 8-Seiten-Bestand gilt (LF3 als Raster),
 steht gesammelt in Abschnitt 16 und wird nur beim Abschluss eines alten
 Entwurfs gebraucht; den Weg vom 8-Seiter zum Heft 12 beschreibt
@@ -11,7 +11,7 @@ Entwurfs gebraucht; den Weg vom 8-Seiter zum Heft 12 beschreibt
 
 Ergebnis: `spuren.ohne_medien` und/oder `spuren.mit_medien` in
 `herausforderung_A.json` und `herausforderung_B.json` — LF3 (Fragen a) bis c))
-und LF4 je Spur **mit** Lösung, Kasten S. 7, Quellenbindung bzw.
+und LF4 je Spur **mit** Lösung, Kasten S. 6, Quellenbindung bzw.
 Lehrmittel-Abschnitt, Karten zu LF3 und LF4, Wörter zur Quelle (nur mit
 Medien), Brücke, Fundstellen, `scaffold_90`.
 
@@ -32,7 +32,7 @@ Grundlagen: `docs/heft-12/PROJEKT.md` (§1 Seitenplan, §2 O1–O10, §7),
 | Was | Woraus | Abdeckung prüfen |
 |---|---|---|
 | welche Spuren das Heft hat | Phase 0: Rezeptionsmodi des Hefts (`nrlp.sprachmodi`, `prinzip.modi_pro_heft`) | verlangt das Heft «Rezeption mündlich» oder «Rezeption audiovisuell», gibt es `ohne_medien` nicht (`ERR_V42_R4`) |
-| Typ der Quelle | `typ` und `sprachmodus` der Karte (in Phase Q hergeleitet: Rezeptionsmodus der Kompetenz, sonst des Themas) | **nur wenn das Heft einen Rezeptionsmodus führt:** der `sprachmodus` der Karte ist dieser geführte Modus. Führt das Heft keinen (die Rezeption auf S. 5 ist «geübt, nicht geführt», ENTSCHEIDE E27), muss die Karte keinen geführten Modus tragen |
+| Typ der Quelle | `typ` und `sprachmodus` der Karte (in Phase Q hergeleitet: Rezeptionsmodus der Kompetenz, sonst des Themas) | **nur wenn das Heft einen Rezeptionsmodus führt:** der `sprachmodus` der Karte ist dieser geführte Modus. Führt das Heft keinen (die Rezeption auf S. 4 ist «geübt, nicht geführt», ENTSCHEIDE E27), muss die Karte keinen geführten Modus tragen |
 | Lehrmittel-Abschnitt (ohne Medien) | Kapitel des Bauplans, am Text der Kapiteldatei geprüft | die genannten Seiten beantworten a) ganz (O3); `ohne_medien` deckt nur «Rezeption schriftlich und bildlich» |
 | Fragen a) und b) | Gelesenes der Spur und Situation | a) aus der Quelle bzw. den Seiten, b) am eigenen Fall (= Fall von S. 1, R-FALL `phase-4-heft-kern.md` §4.1); c) liefert den Baustein für Schritt 03 |
 | Pol-Typ von LF4 | `prinzip.pol_typ_verteilung` (je Heft und Spur) | Abschnitt 7 |
@@ -52,7 +52,7 @@ ausserdem `auftrag` und `abschnitt`; LF4 zusätzlich `pol_typ`.
 **Kein `raster`-Feld, in keiner Spur, auch nicht leer** (O10).
 
 Der Kasten heisst in den Feldern weiter `kasten_s4`; im Heft 12 steht er auf
-S. 7 (Beurteilen).
+S. 6 (Beurteilen).
 
 ## 3. Reihenfolge je Spur — Lösung vor Frage
 
@@ -79,7 +79,7 @@ S. 7 (Beurteilen).
    nehmen, aber nicht, welche Mittel einer 16-Jährigen offenstehen).
 4. **Wörter zur Quelle** (nur mit Medien) und **Brücke** (Abschnitt 6).
 5. **LF4** mit Erwartungshorizont (Abschnitt 7).
-6. **Kasten S. 7** (Abschnitt 8).
+6. **Kasten S. 6** (Abschnitt 8).
 7. **`quellen[]`** der Medien-Spur (Abschnitt 9).
 8. **Karten** `lf3`, `lf4` und `methoden_ref_rezeption` (Abschnitt 10),
    **`fundstellen`**, wo die Spur vom Kern abweicht (Abschnitt 11),
@@ -121,8 +121,8 @@ der Lösung so — sie gelten nicht als Lehrmittel- oder Quellenwissen (E7).
 
 ## 5. LF3 — Anlass, Fragen, Auftrag, Scaffold
 
-LF3 steht auf zwei Seiten: S. 5 (Quelle bzw. Lehrmittel-Abschnitt, Auftrag,
-Anlass-Satz, mit Medien die Wörter zur Quelle, Frage a), Karte) und S. 6
+LF3 steht auf zwei Seiten: S. 4 (Quelle bzw. Lehrmittel-Abschnitt, Auftrag,
+Anlass-Satz, mit Medien die Wörter zur Quelle, Frage a), Karte) und S. 5
 (b), c) mit der Brücke «Von der Quelle zu mir»).
 
 | Feld | Ohne Medien | Mit Medien |
@@ -134,7 +134,7 @@ Anlass-Satz, mit Medien die Wörter zur Quelle, Frage a), Karte) und S. 6
 | `fragen` | genau 2 (`ERR_V42_R1`), je ≤ 220 (`ERR_V42_BUDGET`): a) aus den genannten Lehrmittelseiten beantwortbar, b) am eigenen Fall | a) aus der Quelle, b) am eigenen Fall |
 | `text` | c): Anschluss an LF2 und Auftrag für den Baustein, ≤ 220; nennt das Lehrmittel | dasselbe; nennt das Medium («Artikel», «Beitrag») |
 | `auftrag` | Leseauftrag, ≤ 220: nennt Kapitel und Seiten, verlangt a) und b) in Stichworten (`ERR_V42_R3`, O2) | fehlt — der Auftrag steht in `quellen[0].auftrag` |
-| `abschnitt` | `kap`, `seiten`, `thema` — Kasten «Lehrmittel-Abschnitt» auf S. 5 statt der Quellenkarte mit QR; `kap` und `seiten` wie `knoten_ref` (`ERR_V42_R3`) | fehlt |
+| `abschnitt` | `kap`, `seiten`, `thema` — Kasten «Lehrmittel-Abschnitt» auf S. 4 statt der Quellenkarte mit QR; `kap` und `seiten` wie `knoten_ref` (`ERR_V42_R3`) | fehlt |
 | `liefert` | 3–7 Wörter, ≤ 50, nominal, ohne Anrede — **gleich in beiden Spuren** | gleich |
 | `feld_hoehe_mm` | `25` | `25` |
 | `scaffolding.strategien` | genau 2, je ≤ 90; eine nennt eine Seite oder Stelle zum Suchen | genau 2 |
@@ -159,10 +159,10 @@ der Form «Verb Sie» (`WARN_LF_MEHRFACHAUFTRAG`).
 
 | Feld | Ohne Medien | Mit Medien |
 |---|---|---|
-| `woerter_quelle` | **entfällt** (O5; `ERR_V42_R3`). Der Platz geht an a) oder bleibt leer. | 3–4 Einträge `{ wort, erklaerung }` (`ERR_V42_BUDGET`): schwere Wörter des Ausschnitts, Box auf S. 5. Erklärung in eigenen Worten, kein Satz der Quelle |
-| `bruecke` | 2–3 Satzanfänge «Von der Quelle zu mir» (S. 6, `ERR_V42_BUDGET`): Lehrmittel (mit Seite) → eigener Fall → Baustein | dasselbe: Quelle → eigener Fall → Baustein |
+| `woerter_quelle` | **entfällt** (O5; `ERR_V42_R3`). Der Platz geht an a) oder bleibt leer. | 3–4 Einträge `{ wort, erklaerung }` (`ERR_V42_BUDGET`): schwere Wörter des Ausschnitts, Box auf S. 4. Erklärung in eigenen Worten, kein Satz der Quelle |
+| `bruecke` | 2–3 Satzanfänge «Von der Quelle zu mir» (S. 5, `ERR_V42_BUDGET`): Lehrmittel (mit Seite) → eigener Fall → Baustein | dasselbe: Quelle → eigener Fall → Baustein |
 
-«Wörter für diese Seite» (S. 3, `woerter_lf1`) gehören zum Kern und bleiben in
+«Wörter für diese Seite» (S. 2, `woerter_lf1`) gehören zum Kern und bleiben in
 beiden Spuren (Phase 4).
 
 ## 7. LF4 — Pol-Typ, Frage, Erwartungshorizont
@@ -235,7 +235,7 @@ LF4 trägt **kein** `loesung.zeilen`; der Erwartungshorizont ist die Lösung
 Beispielen erfüllen. Sie verwenden nur Zahlen und Gegenstände aus der
 Situation des Hefts.
 
-## 8. Kasten S. 7 (Feld `kasten_s4`)
+## 8. Kasten S. 6 (Feld `kasten_s4`)
 
 | Feld | `ohne_medien` | `mit_medien` |
 |---|---|---|
@@ -280,8 +280,8 @@ umformuliert (E17).
 
 Im Heft 12 steht unter jeder Leitfrage eine Karte in Kurzform (`kurz`, ≤ 50
 Wörter, `references/karten.md` §7). Der Kern trägt `karten.lf1`, `karten.lf2`,
-`karten.produkt` (Phase 4); **die Spur trägt `karten.lf3` (S. 5) und
-`karten.lf4` (S. 7)** — `ERR_V42_KARTE` je Spur, `ERR_V42_KARTE_KURZ`, wenn
+`karten.produkt` (Phase 4); **die Spur trägt `karten.lf3` (S. 4) und
+`karten.lf4` (S. 6)** — `ERR_V42_KARTE` je Spur, `ERR_V42_KARTE_KURZ`, wenn
 die Karte keine Kurzform hat oder zu lang ist. Je Karte `ref` und `fuer`
 (einheitenspezifisch); `kurz_beispiel` ersetzt das Kurzbeispiel der Kartei, wo
 es wie ein Befund aus dem Heft aussähe.
@@ -306,7 +306,7 @@ Argumentationsschema) — in beiden Spuren meist dieselbe.
 | Feld | Inhalt |
 |---|---|
 | `ref` | = `karten.lf3.ref` |
-| `fuer` | wofür in diesem Heft, mit Seite: «für das Lesen der Quelle (S. 5)» bzw. «… des Lehrmittel-Abschnitts (S. 5)» |
+| `fuer` | wofür in diesem Heft, mit Seite: «für das Lesen der Quelle (S. 4)» bzw. «… des Lehrmittel-Abschnitts (S. 4)» |
 | `beispiel` | ein Eintrag im Muster der Karte, an einem neutralen, erfundenen Gegenstand |
 
 `beispiel` wird **immer** überschrieben (E15): Das Kartenbeispiel darf nicht
@@ -315,9 +315,9 @@ des Hefts, der Quelle oder des KN. Bestehende Karten werden nicht geändert.
 
 ## 11. Fundstellen der Spur
 
-Die Schritte 01–04 tragen im Kern `fundstelle` («S. 3», «S. 4», «S. 6»,
-«S. 7» — wo der Baustein im Heft steht; der Prüfschritt mit den Kriterien
-steht selbst auf S. 10 und braucht keine). Weicht eine Spur ab, trägt sie
+Die Schritte 01–04 tragen im Kern `fundstelle` («S. 2», «S. 3», «S. 5»,
+«S. 6» — wo der Baustein im Heft steht; der letzte Schritt, wenn er die
+Kriterien nennt, steht selbst auf S. 9 und braucht keine). Weicht eine Spur ab, trägt sie
 `fundstellen` parallel zu den Schritten (`null` = Kern gilt). Die Fundstelle
 der Quelle ohne Medien ist eine Seite im Lehrmittel, nie Absatz oder Zeitmarke
 (O2, O6). `check-zeiger` prüft, dass auf der genannten Heftseite steht, was
@@ -326,8 +326,8 @@ der Schritt verlangt.
 ## 12. `scaffold_90`
 
 Ein Satz je Spur; überschreibt `lernfortschritt.scaffold_90` des Kerns. Er
-nennt **nur Stützen, die es im Heft gibt** (E17): das Beispielbild auf S. 8,
-die Satzanfänge und die Brücke zu LF3 (S. 5–6). Keine Beispielzeile, kein
+nennt **nur Stützen, die es im Heft gibt** (E17): das Beispielbild auf S. 7,
+die Satzanfänge und die Brücke zu LF3 (S. 4–5). Keine Beispielzeile, kein
 Raster (O9, `ERR_V42_RASTERREST`).
 
 ## 13. Vorgaben für die Spur ohne Medien (PROJEKT.md §2, O1–O10)
@@ -337,15 +337,15 @@ Gelten für jedes Heft 12 mit `spuren.ohne_medien`.
 | Nr. | Vorgabe | Wo in dieser Reference · Prüfung |
 |---|---|---|
 | O1 | **Gleiche Form wie mit Medien:** Anlass-Satz (ein Satz der Situation), a) Quelle, b) mein Fall, c) Baustein für Schritt 03. Kein Raster, keine Beispielzeile, kein Spaltenschema, kein «→ Begriff». | §5 · `ERR_V42_R1`, `ERR_V42_RASTERREST` |
-| O2 | **Die Quelle ist der Lehrmittel-Abschnitt.** S. 5 trägt den Kasten «Lehrmittel-Abschnitt» (Kapitel, Seiten, Thema) statt der Quellenkarte mit QR. Fundstelle = Seitenzahl, nie Absatz oder Zeitmarke. Das Auftragsfeld nennt die Seiten. | §5 `abschnitt`, `auftrag` · `ERR_V42_R3` |
+| O2 | **Die Quelle ist der Lehrmittel-Abschnitt.** S. 4 trägt den Kasten «Lehrmittel-Abschnitt» (Kapitel, Seiten, Thema) statt der Quellenkarte mit QR. Fundstelle = Seitenzahl, nie Absatz oder Zeitmarke. Das Auftragsfeld nennt die Seiten. | §5 `abschnitt`, `auftrag` · `ERR_V42_R3` |
 | O3 | **a) muss aus den genannten Seiten beantwortbar sein**, am Kapiteltext geprüft (E7, E23). Trägt das Kapitel die Frage der Medien-Spur nicht, bekommt die Spur ohne Medien ihre eigene a). Gleich bleibt nur `liefert`. Probe: a) Satz für Satz neben die Lösungszeile a) legen. b) darf auch bei «nicht im Lehrmittel» enden und sagt es dann. | §3 Schritt 2–3 · Lösungs-Audit |
 | O4 | **Wortwahl einheitlich «Lehrmittel»**, nicht «Buch». | §5 · Gegenleser |
-| O5 | **Keine Box «Wörter zur Quelle» ohne Medien.** Der Platz geht an a) oder bleibt leer. «Wörter für diese Seite» (S. 3, LF1) bleiben. | §6 · `ERR_V42_R3` |
-| O6 | **Brücke «Von der Quelle zu mir»** (S. 6) und **Fundstellen** (Schritt-Text, → S. n) wie mit Medien. Fundstelle der Quelle = Seite im Lehrmittel. | §6, §11 · `ERR_V42_BUDGET`, `check-zeiger` |
+| O5 | **Keine Box «Wörter zur Quelle» ohne Medien.** Der Platz geht an a) oder bleibt leer. «Wörter für diese Seite» (S. 2, LF1) bleiben. | §6 · `ERR_V42_R3` |
+| O6 | **Brücke «Von der Quelle zu mir»** (S. 5) und **Fundstellen** (Schritt-Text, → S. n) wie mit Medien. Fundstelle der Quelle = Seite im Lehrmittel. | §6, §11 · `ERR_V42_BUDGET`, `check-zeiger` |
 | O7 | **Lösung:** `loesung.zeilen` mit den Labels `a)`, `b)`, `c) Beispiel`, `Gut, wenn`, jede Zeile mit Seite. `raster_zeilen` und `befund` entfallen. `quelle_ref` = Kapitel und Seiten, `quelle_stand` = Tag der Prüfung am Kapiteltext. Keine Wortfolge ab 14 Wörtern aus dem Lehrmittel. | §4 · `ERR_V42_LOESUNG`, `ERR_V42_RASTERREST`, `check-all` Leck |
 | O8 | **Rezeptionskarte je Einheit zuteilen.** `hko-quelle-raster` beschreibt das Raster und entfällt; Kandidat ist «Lesen in fünf Schritten (SQ3R)» (Lehrmittel Kap. 17.1), gewählt wird je Einheit, begründet im Bericht. Neue Karten nur als Vorschlag im Bericht. | §10 · `ERR_V42_RASTERREST`, Bericht §1 |
 | O9 | **Folgetexte ohne Rasterbegriffe:** Checkliste (keine Zeile «Jede Zeile hat einen Begriff»), `scaffold_90`, Schritt 03, Begleiter, KI-Toolbox, Auftragsbogen, Deck, Word, Lösungsdokument. | §12; Phase 4 §6, Phase 6, Phase 8 · Gegenleser |
-| O10 | **Prüfung «kein Rasterrest»** für jede Einheit auf 12 Seiten, in beiden Spuren. | `ERR_V42_RASTERREST` (`check-v42`) |
+| O10 | **Prüfung «kein Rasterrest»** für jede Einheit auf 11 Seiten, in beiden Spuren. | `ERR_V42_RASTERREST` (`check-v42`) |
 
 Für die Spur **mit** Medien gelten dieselbe Fragenform, Wörter zur Quelle,
 Brücke, Fundstellen und Karten (Handoff §3; Abschnitte 4–11).
@@ -431,12 +431,12 @@ Befund zu `spuren.*` oder zu einer eingebundenen Karte wird sofort behoben.
 (`references/phase-9-tor.md`). Im Worktree ohne Lehrmittel mit
 `LEHRMITTEL=<Pfad zu material/_lehrmittel>` aufrufen.
 
-**LF3 auf zwei Seiten läuft leicht über.** Seite 5 trägt Quelle bzw.
+**LF3 auf zwei Seiten läuft leicht über.** Seite 4 trägt Quelle bzw.
 Lehrmittel-Abschnitt, Auftrag, Anlass, Wörter zur Quelle, a) und die Karte;
-Seite 6 b) und c) mit der Brücke. Zeichenbudgets sind notwendig, nicht
+Seite 5 b) und c) mit der Brücke. Zeichenbudgets sind notwendig, nicht
 hinreichend: Der Executor misst sein Heft **und** sein Dokument «Lösungen»,
 bevor er abgibt (`references/phase-6-abschluss.md` §6, `references/lauf.md`
-§6); `messen-v42` prüft 12 Seiten je Heft und Spur. (Herkunft: Berichte
+§6); `messen-v42` prüft 11 Seiten je Heft und Spur. (Herkunft: Berichte
 `2026-10-03-121` §11 Nr. 2, `2026-10-03-221` §13 Nr. 1–2, `2026-10-04-331`
 §10.)
 

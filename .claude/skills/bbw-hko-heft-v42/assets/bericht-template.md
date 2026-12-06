@@ -49,7 +49,7 @@ des Bauplans ist geändert — oder welcher, mit wessen Freigabe.>
 | KN | «<Titel des Falls>» · Lebensbereich … |
 | Neue Methodenkarten | keine / … |
 | Quellenkarten | `q-…` (Anzahl je Heft); in diesem Lauf geändert: … |
-| Heftform | `heft_form: "12"` (12 Seiten, Fassung 4) / 8 Seiten (Bestand, EBA) · in A und B gleich |
+| Heftform | `heft_form: "12"` (11 Seiten, Fassung 5) / 8 Seiten (Bestand, EBA) · in A und B gleich |
 | Karten Heft 12 | je Heft: lf1 · lf2 · produkt · je Spur lf3 · lf4; Rezeptionskarte ohne Medien: <Karte> — Grund: … (O8) · Vorschläge für neue Karten: keine / … |
 
 ## 2. Tor und Messung (letzte Ausgaben, nach der letzten Änderung)

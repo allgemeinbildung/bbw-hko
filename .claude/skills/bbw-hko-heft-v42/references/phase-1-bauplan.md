@@ -8,10 +8,10 @@
 im Dialog traf, mit einer Empfehlung, höchstens zwei Alternativen, Herleitung.
 
 **Heftform.** Neue EFZ-Einheiten werden als **Heft 12** geplant
-(`heft_form: "12"`, Seitenplan Fassung 4: S. 1 Situation · 2 Mein Ziel ·
-3 LF1 · 4 LF2 · 5–6 LF3 · 7 LF4 · 8 Auftrag mit Beispiel · 9 Arbeitsfläche ·
-10 Prüfen · 11 Begriffsnetz/Glossar · 12 Rückblick; `references/datenvertrag.md`
-§13). EBA bleibt beim 8-Seiten-Heft (`eba-profil.md`). Jeder Bauplan trägt
+(`heft_form: "12"`, elf Seiten, Seitenplan Fassung 5 seit 05.12.2026: S. 1 Situation
+und Ziel · 2 LF1 · 3 LF2 · 4–5 LF3 · 6 LF4 · 7 Auftrag mit Beispiel ·
+8 Arbeitsfläche · 9 Prüfen · 10 Begriffsnetz/Glossar · 11 Rückblick; S. 12 bleibt
+im Druck leer; `references/datenvertrag.md` §13). EBA bleibt beim 8-Seiten-Heft (`eba-profil.md`). Jeder Bauplan trägt
 die Pflichttabelle «KN-Anforderung → Ort in A/B» (Abschnitt 3.15).
 
 **Leitprinzip.** Der Bauplan ist die Stelle, an der sich entscheidet, ob eine
@@ -97,7 +97,7 @@ trägt Phase Q nach, bevor der Bauplan vorgelegt wird (E27).
 ### 3.5 Sprachmodi je Heft — geführt und geübt (§4, E27)
 Das Heft **führt** die Sprachmodi seiner Kompetenz(en) von der Kompetenz-Ebene
 des Datensatzes (Phase 0) — nichts von der Themen-Ebene. Einen
-Rezeptionsmodus übt es auf S. 5 (Heft 12; im 8-Seiten-Bestand S. 3) an der Quelle des passenden Typs, einen
+Rezeptionsmodus übt es auf S. 4 (Heft 12; im 8-Seiten-Bestand S. 3) an der Quelle des passenden Typs, einen
 Produktions- oder Interaktionsmodus am Handlungsprodukt. **Default: alle
 Kompetenz-Modi.** Gestrichen wird ein Modus nur, wenn das Produkt ihn nicht
 tragen kann; er steht dann in §8 als Lücke und in §9 als Ausnahme. Rezeption
@@ -105,7 +105,7 @@ mündlich und audiovisuell werden nicht gestrichen (Phase 0, Abschnitt 4). Was
 das Heft führt, bestimmt die Spuren (`regel4`); nach diesem Entscheid die
 Spuren neu ablesen.
 
-- **Kein Rezeptionsmodus in der Kompetenz:** Die Rezeption auf S. 5 (Heft 12) ist
+- **Kein Rezeptionsmodus in der Kompetenz:** Die Rezeption auf S. 4 (Heft 12) ist
   «geübt, nicht geführt». Sie steht nicht unter den Modi des Hefts; §4 nennt
   sie in derselben Zeile als «geübt», §8 in Zeile A3.
 - **Zwei Rezeptionsmodi in einer Kompetenz** (mündlich und audiovisuell):
@@ -384,9 +384,9 @@ Regeltext: `references/phase-4-heft-kern.md` §4.1. Für den Bauplan heisst das:
   aus der Frage heraus. Annahmen stehen als «Annahme: …».
 - **Keine erfundenen Dokumente.** Der Bauplan verlangt nie ein «Falldokument», eine
   «Werkzeughilfe», «die Anleitung» oder «die Liste», die das Heft nicht druckt. Material
-  ausserhalb der 12 Seiten nur über die vorgesehenen Wege: Rollenkarten
+  ausserhalb der 11 Seiten nur über die vorgesehenen Wege: Rollenkarten
   (`handlungsprodukt.rollen[]`), Quellenkarte/QR-Seite, Begleiter
-  (`references/datenvertrag.md` §2.3, «Material ausserhalb der 12 Seiten»). Ein echtes Werkzeug
+  (`references/datenvertrag.md` §2.3, «Material ausserhalb der 11 Seiten»). Ein echtes Werkzeug
   (KI, App, geteiltes Dokument) steht im Bauplan nur mit Zulassungs- und Ersatzweg.
 - **Leitfrage in Hälften.** Hat die `leitfrage` zwei Hälften (zwei Pole, «und»), nennt der
   Bauplan je Hälfte die LF, die sie bedient.

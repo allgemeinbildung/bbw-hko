@@ -52,7 +52,7 @@ darum **keine Marker in H2** und keine zusätzlichen H2.
 
 H3 in fester Folge (das Skelett führt alle 27):
 §0 `Bewertung: Note nur im KN` · §1 `Lektion für Lektion (Vorschlag)`,
-`Seitenplan eines Hefts (<Minuten> Minuten, beide Spuren)` (Heft 12: `95–175 Minuten, Richtwert 135`, zwölf Zeilen nach Fassung 4, Zeit als Block-Spannen mit Richtwert, nicht je Seite — §2.0) · §2 `Was gleich ist, was
+`Seitenplan eines Hefts (<Minuten> Minuten, beide Spuren)` (Heft 12: `95–175 Minuten, Richtwert 135`, elf Zeilen nach Fassung 5, Zeit als Block-Spannen mit Richtwert, nicht je Seite — §2.0) · §2 `Was gleich ist, was
 abweicht`, `Die Spuren in dieser Einheit`, `Spur ohne Medien`, `Spur mit
 Medien`, `Welche Spur wann`, `Vorbereitung der Spur mit Medien` · §3 und §4 je
 `Produkt: <Marker>`, `Hinweise zu jeder Seite`, `Typische Stolpersteine`,
@@ -81,12 +81,12 @@ Richtwert, weil nicht alle Klassen gleich schnell arbeiten:
 
 | Block | Seiten | Spanne | Richtwert |
 |---|---|---|---|
-| Einstieg | S. 1–2 | 5–15 | 10 |
-| LF1, LF2 | S. 3–4 | 15–25 | 20 |
-| Quelle (LF3) | S. 5–6 | 20–30 | 25 |
-| LF4 | S. 7 | 10–20 | 15 |
-| Produkt (Auftrag, Arbeitsfläche, Prüfen) | S. 8–10 | 30–60 | 45 |
-| Abschluss (Begriffsnetz, Rückblick) | S. 11–12 | 15–25 | 20 |
+| Einstieg | S. 1 | 5–15 | 10 |
+| LF1, LF2 | S. 2–3 | 15–25 | 20 |
+| Quelle (LF3) | S. 4–5 | 20–30 | 25 |
+| LF4 | S. 6 | 10–20 | 15 |
+| Produkt (Auftrag, Arbeitsfläche, Prüfen) | S. 7–9 | 30–60 | 45 |
+| Abschluss (Begriffsnetz, Rückblick) | S. 10–11 | 15–25 | 20 |
 | **Total** | | **95–175** | **135** |
 
 Der Richtwert füllt drei Lektionen (= `set.wochenplan`, Zeitplan §1); die
@@ -230,7 +230,7 @@ und die Zeichenfolge aus eckiger Klammer, Ausrufezeichen und `loesung` — auch
 nicht in einem Hinweistext: Findet der Loader sie irgendwo, spiegelt er **gar
 nichts** mehr ein. Ebenfalls nicht im Begleiter ist das Dokument «Lösungen» je
 Heft und Spur (E19); es entsteht aus Feldern der Heft-Dateien, der Begleiter
-verweist nur darauf (Präambel, Hinweis zur Seite mit dem Beispielbild — Heft 12: S. 8; Bestand: S. 6 unten).
+verweist nur darauf (Präambel, Hinweis zur Seite mit dem Beispielbild — Heft 12: S. 7; Bestand: S. 6 unten).
 
 ### 4.2 Quellen-Stand
 
@@ -284,21 +284,23 @@ je Vertiefungskarte (ohne Medien-Spur keiner). Titel sind Pflicht bei
    «Selbsteinschätzung», Spalten «Selbst» und «Fremd»; wer «Fremd» ausfüllt,
    schreibt der Begleiter nicht vor.
 5. **Wörter** (E16): «Quelle», «Ersatzquelle», «Vertiefung (freiwillig)» — nie
-   «Pflichtquelle». Der QR-Code steht im Heft 12 auf S. 5 (Bestand: S. 3); ohne Medien steht dort der Kasten «Lehrmittel-Abschnitt».
+   «Pflichtquelle». Der QR-Code steht im Heft 12 auf S. 4 (Bestand: S. 3); ohne Medien steht dort der Kasten «Lehrmittel-Abschnitt».
 6. **Erwartungshorizont je Vertiefungskarte, mit Fundstelle** (E17.5): im
    Titel Typ und Zeitmarke, Absatz oder Abschnitt; im Text das Erwartete und
    was der Ausschnitt **nicht** hergibt (auch: nicht gegengehört). Grundlage:
    Archivtext der Karte und `quellen[].erwartung`. In §7 je Fachgespräch-Frage
    einer, mindestens für die Typen Erklären, Beurteilen und Werthaltung.
 7. **Nur Stützen nennen, die es gibt** (E17.5): im Heft 12 das Beispielbild auf
-   S. 8, die Satzanfänge und die Brücke zu LF3 (S. 5–6), die Karten je
+   S. 7, die Satzanfänge und die Brücke zu LF3 (S. 4–5), die Karten je
    Leitfrage; sonst nur, was `scaffold_90` der Spur nennt. Kein Raster, keine
    Beispielzeile, keine Zeile «Jede Zeile hat einen Begriff» (O9). (Bestand:
    Beispiel auf S. 6 und Beispielzeile im Raster.)
-7a. **Heft 12 erklären** (§1 und Seitenhinweise): Seitenplan Fassung 4
-   (S. 1 Situation · 2 Mein Ziel · 3 LF1 · 4 LF2 · 5–6 LF3 · 7 LF4 · 8 Auftrag
-   mit Beispiel · 9 Arbeitsfläche · 10 Prüfen · 11 Begriffsnetz/Glossar ·
-   12 Rückblick). Ohne Medien: Lehrmittel-Abschnitt statt Quelle, Wortwahl
+7a. **Heft 12 erklären** (§1 und Seitenhinweise): Seitenplan Fassung 5
+   (S. 1 Situation und Ziel — mit Produkt und Weg durch die Leitfragen · 2 LF1 ·
+   3 LF2 · 4–5 LF3 · 6 LF4 · 7 Auftrag mit Beispiel · 8 Arbeitsfläche ·
+   9 Prüfen · 10 Begriffsnetz/Glossar · 11 Rückblick; S. 12 bleibt leer). Die
+   Hinweise zu S. 1 nennen Situation und «Produkt und Weg» in zwei Absätzen
+   (Gold: `1.1.1_rechte_verstehen_nutzen`). Ohne Medien: Lehrmittel-Abschnitt statt Quelle, Wortwahl
    «Lehrmittel», und warum die Rezeptionskarte gewählt ist (O8). Bei
    Interaktion mündlich: Auftrag für beide Gesprächsrollen (R-INT).
 8. **KN-Wortlaut erklären** (`coaching` in §0): Die Stufentexte im Heft sind
@@ -327,7 +329,7 @@ je Vertiefungskarte (ohne Medien-Spur keiner). Titel sind Pflicht bei
     `ERR_PLATZHALTER`).
 
 **Herleitung der Prosa:** Hinweise je Seite aus Leitfragen, Quellenbindung,
-Kasten (Heft 12: S. 7), Karten, `beispielbild`, `abschluss` · Coaching aus dem, was die
+Kasten (Heft 12: S. 6), Karten, `beispielbild`, `abschluss` · Coaching aus dem, was die
 Lösung von einer schwachen Antwort trennt · Stolpersteine aus «nicht tragfähig»
 der Erwartungshorizonte, den LF3-Lösungen und den Zugeständnissen der Karten ·
 Zeitplan-Hinweise aus `kn.kn_typen[].format` und dem Produkttyp.
@@ -339,7 +341,7 @@ erste Absatz sagt, welches Heft welche Spur hat, und nennt den Grund
 (Prüfregel Leitfaden §4.4: Kompetenz verlangt Rezeption mündlich oder
 audiovisuell → nur Medien-Spur; oder: Quelle fehlt → nur ohne Medien). In `Die
 Spuren in dieser Einheit` steht in der fehlenden Zelle «entfällt». Im
-Heft-Kapitel haben die Seiten von LF3 und LF4 (Heft 12: S. 5–6 und S. 7; Bestand: S. 3 und S. 4) nur **eine** Zeile, ohne Spur-Vorsatz. Der
+Heft-Kapitel haben die Seiten von LF3 und LF4 (Heft 12: S. 4–5 und S. 6; Bestand: S. 3 und S. 4) nur **eine** Zeile, ohne Spur-Vorsatz. Der
 `coaching`-Callout «Zwei Spuren in einem Zimmer» steht nur, wenn mindestens ein
 Heft beide Spuren hat. Die `warnung` zum Linkausfall nennt den Rückweg «Spur
 ohne Medien» nur, wenn das Heft sie hat — sonst Ersatzquelle oder Lektion
@@ -361,7 +363,7 @@ bliebe stehen; stattdessen ein Absatz mit den Lehrmittel-Abschnitten der Hefte
 
 **7.3 Mündliches oder interaktives Produkt (Heft oder Auftrag).**
 
-- **Organisation im Zimmer** (Hinweis zur Arbeitsfläche — Heft 12: S. 9, Bestand: S. 7 — bzw. Produkt-Abschnitt in §6):
+- **Organisation im Zimmer** (Hinweis zur Arbeitsfläche — Heft 12: S. 8, Bestand: S. 7 — bzw. Produkt-Abschnitt in §6):
   Paare oder Gruppen, Rollen mit Auftrag für **beide** Gesprächsrollen (R-INT), Rollentausch, Dauer je Durchgang, was als Notiz
   abgegeben wird — aus `format_detail`, Schritten und Abgaben; dazu ein
   `coaching`-Callout zum Produkt.
@@ -382,7 +384,7 @@ bliebe stehen; stattdessen ein Absatz mit den Lehrmittel-Abschnitten der Hefte
   Schritt 05). Mit Interaktionsmodus ist die Sozialform Partner- oder
   Gruppenarbeit mit ausgewiesenem Anteil je Person (Leitfaden §7.3). Aufnahmen
   gehen direkt an die Lehrperson, nichts auf die Plattform.
-- Zeigt das Beispielbild (Heft 12: S. 8; Bestand: S. 6 unten) eine Wechselrede
+- Zeigt das Beispielbild (Heft 12: S. 7; Bestand: S. 6 unten) eine Wechselrede
   oder einen Fliesstext (E26), beschreibt der Hinweis zu dieser Seite diese Form.
 
 ## 8. Selbstprüfung und Prüfbefehl

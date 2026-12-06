@@ -31,8 +31,8 @@ in Schritt 6–7 unten.
 | Lösung LF3 | Zeilen `a)`, `b)`, `c) Beispiel`, `Gut, wenn` | `ERR_V42_LOESUNG` |
 | Karten | `lf1`, `lf2`, `produkt` im Kern, `lf3`, `lf4` je Spur; jede mit `kurz`, ≤ 50 Wörter | `ERR_V42_KARTE`, `ERR_V42_KARTE_KURZ` |
 | Wörter | `woerter_lf1` 3–4, keines steht in LF1; `woerter_quelle` (mit Medien) 3–4; `bruecke` 2–3; LF3-`auftrag` und jede Frage ≤ 220 | `ERR_V42_WOERTER_LF1`, `ERR_V42_BUDGET` |
-| Fundstellen | «→ S. n» der Schritte zeigt auf die Seite, die den Baustein trägt; 12 Seiten; der Schritt mit «Kriterien» braucht keine | `check-zeiger` |
-| Seiten | 12 Seiten je Heft und Spur, kein Überlauf | `messen-v42` |
+| Fundstellen | «→ S. n» der Schritte zeigt auf die Seite, die den Baustein trägt; 11 Seiten; der letzte Schritt, wenn er die «Kriterien» nennt, braucht keine | `check-zeiger` |
+| Seiten | 11 Seiten je Heft und Spur, kein Überlauf | `messen-v42` |
 
 **R-FALL und R-INVENTAR** (`references/phase-4-heft-kern.md` §4.1) laufen in `check-v42`
 als Warnungen mit (`WARN_FALL_POSSESSIV`, `WARN_FALL_ZAHL_FREMD`, `WARN_FALL_DOKUMENT_FEHLT`,
@@ -117,7 +117,7 @@ des Orchestrators nach dem Trockenlauf.)
 | `audit-paket --zusammenfuehren` | je Datei eine Zeile: `fall.json` aus `fall.A.json`, `fall.B.json` (und `fall.auftrag.json`); nach den Audits `belege.json` mit **allen** Lösungsfeldern und 0 «mit altem Hash», `probe.json` mit den Läufen. Exit 0 | Exit 1: eine Teildatei ist ungültig — an ihren Schreiber zurück (`references/audits.md` §1.4). Exit 2 «kein Ordner»: Kein Executor hat `fall.<…>.json` abgegeben (`references/belege.md` §6). «NICHT geschrieben: Es fehlt der Block …»: derselbe Fall für ein Heft |
 | `check-all` | zweiter Durchgang: letzte Zeile «GRUEN — keine Fehler.», Exit 0 (erster Durchgang: Tabelle oben). **Einmal je Aufruf:** «Lehrmittel», «nRLP-Datensaetze», «Namen», «Karten», «Skelette». **Je Einheit:** «Struktur · Status · Methoden · Sprache · Leck», «nRLP-Abgleich», «Kopplung · Autarkie · Begleiter-Marker», «Leitfragen-Loesungen», «Heft v4.x», dazu die fünf Beleg-Prüfungen «Belege», «Fakten», «Zeiger», «Zahlen», «Kohaerenz» (Codes im Kopf jedes Skripts, `references/belege.md` §11, §13). **«Namen»:** `check-namen.mjs <ordner>` prüft Ordner, IDs, Verweise, Quellenkarten, `archiv_ref` und Laufordner (`references/ableitungsregeln.md` §10). **«Karten»:** `karten.mjs geaendert` — keine bestehende Karte berührt, und keine Karte, deren Belege durch eine Änderung veraltet sind (`references/karten.md`). **«Skelette»:** `check-skelette.mjs` — die Vorlagen unter `assets/` und die Auftragsvorlagen verletzen selbst keine Regel; rot heisst: Der Fehler steht in der Skill, nicht in der Einheit — nicht beginnen bzw. nicht weiterschreiben, melden (Kürzel S). Warnungen an publizierten Einheiten stehen darunter und sind nur zu melden. «UNVOLLSTAENDIG» bzw. ein Hinweis «nicht geprueft — Quellenarchiv oder Lehrmittel fehlt lokal» heisst: Diese Prüfung ist **nicht gelaufen** — im Bericht als «nicht geprüft» führen, nie als grün; die Einheit ist dann nicht freigabereif | Abschnitt 2. `ERR_AUDIT_VERALTET`, `ERR_FAKT_ZEILE_VERWAIST`, `ERR_FAKT_OHNE_ZEILE` nach einer Korrektur: nicht die Daten ändern, sondern die betroffenen Felder neu auditieren (`references/lauf.md` §4.1). `ERR_PROBE_OFFEN`: den Befund entscheiden (`references/audits.md` §4.3). Nur bei einer abgeleiteten Einheit (`herkunft.json`, `references/belege.md` §8): `ERR_BELEG_KOPIERT`, `ERR_FAKT_KOPIERT` — die Zeile stammt aus der Vorlage, das Feld selbst auditieren; `ERR_VORLAGE_GEAENDERT` — die genannten Felder an der Abgeleiteten neu prüfen, danach `stand_commit` nachführen; «nicht geprueft» wegen `HINWEIS_HERKUNFT_NICHT_PRUEFBAR` — Git oder der Commit fehlt |
 | `export-v42` | schreibt je vorhandener Spur und Heft `heft-<a\|b>-<spur>.html/.docx`, `loesungen-<a\|b>-<spur>.html/.docx`, dazu `auftragsbogen.*` und `begleiter.docx` | Fehlermeldung lesen: meist ein Feld, das der Renderer erwartet und das fehlt. Kein Workaround im Skript. |
-| `messen-v42` | Exit 0: keine Seite läuft über und die Seitenzahl stimmt. Erwartet: 12 Seiten je Heft mit `heft_form: "12"` (8 im Bestand und bei EBA), 4 im Auftragsbogen, 5 je Dokument «Lösungen» | Exit 1: das Feld kürzen, das auf der gemeldeten Seite steht, auch wenn das Zeichenbudget eingehalten ist (die Budgets sind an einer Einheit gemessen). Exit 2: kein Browser — im Bericht als «nicht gemessen» führen; die Messung holt die lokale Abnahme nach. |
+| `messen-v42` | Exit 0: keine Seite läuft über und die Seitenzahl stimmt. Erwartet: 11 Seiten je Heft mit `heft_form: "12"` (8 im Bestand und bei EBA), 4 im Auftragsbogen, 5 je Dokument «Lösungen» | Exit 1: das Feld kürzen, das auf der gemeldeten Seite steht, auch wenn das Zeichenbudget eingehalten ist (die Budgets sind an einer Einheit gemessen). Exit 2: kein Browser — im Bericht als «nicht gemessen» führen; die Messung holt die lokale Abnahme nach. |
 | die fünf mit `--protokoll` (Schritt 7) | dieselben Prüfungen wie in `check-all`, dazu: `check-zeiger` und `check-kohaerenz` lesen mit `--export <tmp>` den **gedruckten** Seitentext (trägt die genannte Seite das genannte Element? steht ein Lösungssatz oder ein gesperrtes Wort im gedruckten Heft?). Jedes schreibt sein Protokoll in den Laufordner — Feld, Code, Fundstelle, **ohne Anker und ohne Textauszug**. Exit wie in Schritt 4 | wie `check-all`. `HINWEIS_EXPORT_UNPASSEND`: `<tmp>` ist nicht der Export dieser Einheit |
 | `node scripts/check-leck.mjs docs/cloud-run/bauplaene/<ordner>.md <laufordner>` — **nach dem Bericht, vor `git add`** (Bauplan und Bericht — `check-all` liest nur den Ordner der Einheit) | letzte Zeile «GRUEN — keine woertliche Uebernahme ab 14 Woertern.», Exit 0 | Exit 1: die gemeldete Stelle im Dokument umformulieren (eigene Worte plus Kapitel/Seite bzw. Karten-ID), auch bei einer Warnung. Exit 2: Lehrmittel oder Archiv fehlt — nicht geprüft, Bauplan und Bericht nicht committen. |
 | `bestand-v42 --pruefen` | «OK — … Dokumente unverändert.» | Die Skill hat etwas ausserhalb ihres Ordners verändert. Rückgängig machen (`git checkout -- <datei>`), Ursache in den Bericht. |
@@ -126,8 +126,8 @@ des Orchestrators nach dem Trockenlauf.)
 
 **Messung.** Die Executor haben ihr Heft schon in der Schreibphase gemessen
 (`references/lauf.md` §6); das Tor misst **alle** Dokumente, auch die Netz-Seite
-der Hefte (Heft 12: S. 11; Bestand: S. 8) und den Auftragsbogen. Die Messung verwendet die eingebetteten Produktionsschriften
-IBM Plex, HKO Hand und HKO Symbole; Segoe Print ist nur Fallback. Ein Überlauf bis 2 px auf der Seite mit Beispielbild (Heft 12: S. 8;
+der Hefte (Heft 12: S. 10; Bestand: S. 8) und den Auftragsbogen. Die Messung verwendet die eingebetteten Produktionsschriften
+IBM Plex, HKO Hand und HKO Symbole; Segoe Print ist nur Fallback. Ein Überlauf bis 2 px auf der Seite mit Beispielbild (Heft 12: S. 7;
 Bestand: S. 6) ist hingenommen und wird nur gemeldet; alles darüber wird in den Daten
 behoben. (Herkunft: ENTSCHEIDE E28 Nr. 2; Prompt
 `einheit-aus-bauplan-lokal.md`, Fassung bis 07.10.2026.)
@@ -236,16 +236,16 @@ Von Hand bleibt, was Sinn verlangt:
    einmal als Lernende/r gelesen — Besetzung, Paket und Aufträge stehen in
    `references/gegenleser.md`. Ein Gegenlesen **vor** den Korrekturen ersetzt
    das nicht. Sechs Fragen, je mit Ja oder mit Seite und Wortlaut:
-   1. LF2 verlangt nichts, was erst die Quelle bei LF3 zeigt (Heft 12: S. 5;
+   1. LF2 verlangt nichts, was erst die Quelle bei LF3 zeigt (Heft 12: S. 4;
       Bestand: S. 3; phase-4 §5).
    2. Jeder Teil von a) ist aus Quelle bzw. Lehrmittel-Abschnitt beantwortbar,
       b) sagt, wenn etwas nicht dort steht (phase-5 §3, O3).
-   3. Heft 12: Auftrag, Fragen, Karte auf S. 5 und Checkliste auf S. 10 sagen
+   3. Heft 12: Auftrag, Fragen, Karte auf S. 4 und Checkliste auf S. 9 sagen
       dasselbe über LF3 und nennen kein Raster (O9). (Bestand: Der Auftrag über
       dem Raster nennt nur Spaltenköpfe; Auftrag, Karte auf S. 6 und
       Checkliste auf S. 8 sagen dasselbe über den Begriff.)
    4. LF4 lässt zwei Möglichkeiten offen und verrät keine davon (phase-5 §7).
-   5. Das Beispielbild (Heft 12: S. 8; Bestand: S. 6) stimmt mit sich selbst,
+   5. Das Beispielbild (Heft 12: S. 7; Bestand: S. 6) stimmt mit sich selbst,
       mit den Definitionen des Hefts und mit «Das geben Sie ab» überein
       (phase-6 §5).
    6. Jede Quer-Check-Frage hat eine Stelle im Heft, an der ihre Antwort

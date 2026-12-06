@@ -1,6 +1,6 @@
 # Produktbild — Blockarten, Datenformat, Regeln
 
-> Gilt für `handlungsprodukt.beispielbild` (im Heft: Heft 12 S. 8, 8-Seiten-Heft S. 6) und
+> Gilt für `handlungsprodukt.beispielbild` (im Heft: Heft 12 S. 7, 8-Seiten-Heft S. 6) und
 > `handlungsprodukt.loesungsbild` (Dokument «Lösungen», nur Lehrperson).
 > Entscheid Pietro 02.12.2026: das Beispielbild wird grafischer — nicht als freies SVG je
 > Einheit, sondern als **datengetriebene Blockarten**, die der Renderer selbst zeichnet.
@@ -11,9 +11,9 @@
 ## 1. Welche Blockart zu welchem Produkt
 
 Ein Blatt hat 2–3 Blöcke, jeder Block **genau eine** Art. Eine grafische Art steht über
-die ganze Breite und füllt auf Heft-12-S. 8 den Rest der Seite; die Textblöcke stehen
+die ganze Breite und füllt auf Heft-12-S. 7 den Rest der Seite; die Textblöcke stehen
 nebeneinander darunter (oder darüber, wenn sie in den Daten zuerst kommen). Pro Blatt
-**höchstens eine** grafische Art — zwei passen auf S. 8 nicht.
+**höchstens eine** grafische Art — zwei passen auf S. 7 nicht.
 
 | Handlungsprodukt | Grafischer Block | Dazu (Textblock) |
 |---|---|---|
@@ -136,7 +136,7 @@ rechts und leicht grau, andere links), `mail` (Kopf An/Cc/Betreff, darunter der 
    Entscheid), nicht die Antworten des Hefts.
 4. **Kontur statt Farbe.** Die Hefte werden schwarz-weiss kopiert: Unterschiede über gefüllt,
    leer, halb, gestrichelt, grau. Akzentfarbe nur in Blocktiteln, wie bisher.
-5. **Platz S. 8.** Heft 12: der Kasten «So kann Ihr Produkt aussehen» beginnt direkt unter «Woran sehe ich das…» und reicht bis zum Seitenfuss (HTML: flex-grow; Word: Mindesthöhe der Bildzeile, geschätzt in `seite8`, docx-heft-12.ts). Ohne Grafik steht das Blatt in Grösse `gross` (HTML 12–14 pt). die Grafik wächst in den Rest der Seite und skaliert hinein, nie
+5. **Platz S. 7.** Heft 12: der Kasten «So kann Ihr Produkt aussehen» beginnt direkt unter «Woran sehe ich das…» und reicht bis zum Seitenfuss (HTML: flex-grow; Word: Mindesthöhe der Bildzeile, geschätzt in `seite8`, docx-heft-12.ts). Ohne Grafik steht das Blatt in Grösse `gross` (HTML 12–14 pt). die Grafik wächst in den Rest der Seite und skaliert hinein, nie
    darüber hinaus (`.a4-page` schneidet ab). Mit `node scripts/messen-v42.mjs` prüfen, in
    Word die Seitenzahl (12). Mehr Knoten oder Posten machen die Schrift kleiner — lieber
    weniger.

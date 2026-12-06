@@ -11,7 +11,7 @@ muss. Grundlage sind die Gold-Einheit
 Prüfskripte. **Der Vertrag ist eingefroren: Es gibt genau die Felder, die hier
 stehen. Kein neues Feld, kein umbenanntes, keine andere Form.**
 
-Die Abschnitte 2–8 führen jedes Feld der Gold-Dateien in der **8-Seiten-Form** (Bestand ohne `heft_form`, und EBA immer) und kein anderes. **Neue EFZ-Hefte entstehen in der 12-Seiten-Form** (`heft_form: "12"`, Seitenplan Fassung 4): Sie steht in Abschnitt 13 und geht den Abschnitten 2–4 vor, wo diese etwas anderes sagen. Was dort zu `raster`, Beispielzeile, `raster_zeilen` und `befund` steht, ist Abgrenzung zum 8-Seiten-Bestand und gilt für Heft 12 in keiner Spur. Was
+Die Abschnitte 2–8 führen jedes Feld der Gold-Dateien in der **8-Seiten-Form** (Bestand ohne `heft_form`, und EBA immer) und kein anderes. **Neue EFZ-Hefte entstehen in der Form «Heft 12»** (`heft_form: "12"`, seit 05.12.2026 elf Seiten, Seitenplan Fassung 5): Sie steht in Abschnitt 13 und geht den Abschnitten 2–4 vor, wo diese etwas anderes sagen. Was dort zu `raster`, Beispielzeile, `raster_zeilen` und `befund` steht, ist Abgrenzung zum 8-Seiten-Bestand und gilt für Heft 12 in keiner Spur. Was
 nach der Gold-Einheit durch einen Entscheid dazugekommen ist und in Gold nicht
 vorkommt (E25, E26), steht in Abschnitt 12.
 
@@ -83,7 +83,7 @@ Artikel).
 | `nrlp.kompetenz_text` | string | Satz der Kompetenz `nrlp.nr`, zeichengenau. | ABGELEITET ← Datensatz, `kompetenzen[].text` | `sync-einheiten-nrlp --check`: jede Abweichung ist ein Befund im Tor |
 | `nrlp.lebensbezug_text` | string | Satz des Lebensbezugs, zeichengenau. | ABGELEITET ← Datensatz, `lebensbezuege[].text` | wie oben |
 | `nrlp.kompetenzen` · `nrlp.kompetenzen[].nr` · `nrlp.kompetenzen[].text` | object[] · string · string | Alle Kompetenzen des Hefts mit ihrem Satz. **Die Skill schreibt dieses Feld nicht** (Form von Gold-Heft A). Beleg: `enrichKompetenzen()` in `src/lib/einheiten/kompetenz-text.ts` füllt es bei jedem Rendern frisch aus `nrlp.nr_primary` und überschreibt, was auf der Platte steht — aufgerufen von `src/pages/einheiten/[setKey].astro`, der Werkstatt und `scripts/export-v42.mjs`; die Renderer lesen es und fallen sonst auf `nrlp.kompetenz_text` zurück. `scripts/sync-einheiten-nrlp.mjs` gleicht nur `kompetenz_text` und `lebensbezug_text` ab, dieses Feld nicht. Eine Kopie auf der Platte wird also von keinem Skript verlangt und von keinem nachgeführt. Gold-Heft B (zwei Kompetenzen) trägt eine solche Kopie; sie ist zulässig, aber nicht nötig: `nr_primary` genügt, damit Seite 1 beide Sätze druckt. | — (entsteht beim Laden) | — |
-| `persona` · `persona.beruf` · `persona.betrieb` · `persona.ort` | object · string × 3 | Neutrale Person, keine erfundene Figur. `beruf` = «Lernende/r EFZ, N. Lehrjahr» mit dem Lehrjahr des Themas (`themen[].lehrjahr`). | KONSTANT `Lernende/r EFZ, <N>. Lehrjahr` · `eigener Lehrbetrieb` · `eigener Wohnort` | `ERR_PERSONA_SPEZIFISCH` |
+| `persona` · `persona.beruf` · `persona.betrieb` · `persona.ort` | object · string × 3 | Neutrale Person, keine erfundene Figur. Heft 12: nicht im Heft gedruckt (seit Fassung 5). `beruf` = «Lernende/r EFZ, N. Lehrjahr» mit dem Lehrjahr des Themas (`themen[].lehrjahr`). | KONSTANT `Lernende/r EFZ, <N>. Lehrjahr` · `eigener Lehrbetrieb` · `eigener Wohnort` | `ERR_PERSONA_SPEZIFISCH` |
 | `wochen` | number | Altfeld des Bogens; im Heft ohne sichtbare Wirkung. | KONSTANT `1` | — |
 
 ### 2.2 Seite 1 — Situation
@@ -97,7 +97,7 @@ Artikel).
 | `mehrdeutigkeit.trade_off` | string «X vs. Y» | Das Spannungsfeld; ein Eintrag aus `prinzip.mehrdeutigkeits_architektur.trade_off_raum`. | ABGELEITET ← `prinzip.json` | `ERR_V42_BUDGET` ≤ 70 |
 | `mehrdeutigkeit.hint` | string | Benennt beide Pole konkret, nimmt die Wahl nicht ab. Sie-Form. | GENERIERT Phase 4 | `ERR_V42_BUDGET` ≤ 160 |
 | `quellen_anker` · `quellen_anker[].ref` · `quellen_anker[].titel` · `quellen_anker[].unterueberschrift` · `quellen_anker[].seiten` · `quellen_anker[].fuer_leitfrage` | object[] 0–3 · string `Kap. X.Y` · string · string · string `Seite aa-bb` · number[] | Lehrmittel-Kapitel, auf die das Heft sich stützt, mit den Leitfragen, denen sie dienen. Seiten am Kapiteltext geprüft (Marker `[seite: NN]`). `unterueberschrift` nennt in eigenen Worten, was auf den Seiten steht. | GENERIERT Phase 4 ← Verortung Phase 0 | `ERR_V42_BUDGET` ≤ 3 Einträge; gedruckte Zeile «Titel · Unterüberschrift · Ref · Seiten» ≤ 90 |
-| `wochen_plan` · `wochen_plan[].label` · `wochen_plan[].text` · `wochen_plan[].aktiv` | object[3] · string · string · boolean | «Übersicht» auf Seite 1 in drei Teilen. Der Feldname ist alt; im Text steht keine Woche, keine Lektion, keine Minute (E17). | KONSTANT Labels `Teil 1`, `Teil 2`, `Teil 3`; `aktiv`: `true`, `false`, `false` · Text GENERIERT Phase 6 | `ERR_V42_BUDGET` genau 3 · Text ≤ 80 |
+| `wochen_plan` · `wochen_plan[].label` · `wochen_plan[].text` · `wochen_plan[].aktiv` | object[3] · string · string · boolean | «Übersicht» auf Seite 1 in drei Teilen (Heft 12: seit Fassung 5 nicht im Heft gedruckt, das Feld bleibt für Begleiter und Folien). Der Feldname ist alt; im Text steht keine Woche, keine Lektion, keine Minute (E17). | KONSTANT Labels `Teil 1`, `Teil 2`, `Teil 3`; `aktiv`: `true`, `false`, `false` · Text GENERIERT Phase 6 | `ERR_V42_BUDGET` genau 3 · Text ≤ 80 |
 
 ### 2.3 Seite 2 — Leitfragen 1 und 2
 
@@ -121,7 +121,7 @@ unter `spuren` (Abschnitte 3 und 4).
 | `leitfragen[].loesung` · `leitfragen[].loesung.kern` | object · string | Lösung, nur LP. `kern` ist die Kurzzeile. | GENERIERT Phase 4, zusammen mit der Frage | `WARN_LF_LOESUNG_ZU_LANG` kern ≤ 55 · `ERR_LF_LOESUNG_MISSING` |
 | `leitfragen[].loesung.zeilen` · `leitfragen[].loesung.zeilen[].label` · `leitfragen[].loesung.zeilen[].text` · `leitfragen[].loesung.zeilen[].quelle` | object[3–6] · string · string · string | Der Massstab in Zeilen. `quelle` = Fundstelle «Kap. X.Y, S. aa»; fehlt, wo die Zeile vom eigenen Fall der Lernenden handelt. Eigene Worte, kein Lehrmittelsatz. | GENERIERT Phase 4 ← Kapiteltext | `WARN_LF_LOESUNG_ZU_LANG`: 3–6 Zeilen · alle `text` zusammen ≤ 900 · `label` ≤ 24 · `quelle` ≤ 30 · `ERR_ESZETT_FOUND` |
 
-**Material ausserhalb der 12 Seiten** (R-INVENTAR): Eine Frage zeigt nur auf Material, das es
+**Material ausserhalb der 11 Seiten** (R-INVENTAR): Eine Frage zeigt nur auf Material, das es
 gibt. Ausserhalb des Hefts gibt es genau drei Wege — Rollenkarten (`handlungsprodukt.rollen[]`),
 Quellenkarte mit QR-Seite (`/m/<ordner>`, Ausschnitt, Ersatzquelle) und Begleiter (Hinweis für die
 Lehrperson, z. B. Zugang zu einem Werkzeug). Ein «Falldokument», eine «Werkzeughilfe», «die
@@ -140,7 +140,7 @@ steht auf S. 1 (Text oder `zahlen_tabelle`).
 | `handlungsprodukt.schritte` · `handlungsprodukt.schritte[].label` · `handlungsprodukt.schritte[].hint` | object[5] · string · string | Fünf Schritte zum Produkt. Label beginnt mit `01` bis `05`. Die Hinweise der Schritte 1–4 nennen ihre Leitfrage wörtlich («LF1» … «LF4»). Schritt 5 darf ein Prüfschritt oder ein Produktschritt sein (E12). Immer Objekte `{label, hint}`, nie Strings. | GENERIERT Phase 4 | `ERR_V42_BUDGET` genau 5 · Label ≤ 30 · Hint ≤ 140 · `ERR_KOPPLUNG_NICHT_1ZU1` · `WARN_HINT_OHNE_ABSENDER` |
 | `handlungsprodukt.hilfe_verweis` | string | Verweis auf die Methodenseite. | KONSTANT `Hilfe: Methoden auf der nächsten Seite` | `ERR_V42_BUDGET` ≤ 70 |
 | `handlungsprodukt.abgaben` | string[0–3] | Was abgegeben wird. In beiden Spuren wahr. | GENERIERT Phase 4 | `ERR_V42_BUDGET` ≤ 3 × ≤ 80 |
-| `handlungsprodukt.rollen` · `rollen[].rolle` · `rollen[].wer_bin_ich` · `rollen[].was_weiss_ich` · `rollen[].was_will_ich` · `rollen[].wann_gebe_ich_nach` · `rollen[].satzanfaenge` · `rollen[].haltung` (optional) · `rollen[].stolpersteine` (optional) | object[2–4] · string × 5 · string[2] · string · string[1–2] | **Rollenkarten** (Entscheid Pietro 05.12.2026): Material für das Gegenüber bei interaktiven Produkten (Gespräch, Interview, Diskussion, Rollenspiel, Gegenrolle, «zu zweit/zu viert»). Gilt in beiden Spuren. B1, Sie-Form, aus Fall, Situation und Lösung hergeleitet, **verrät die Lösung nicht** (keine Einigung, kein Ersatztermin, keine Ursache, die die Lernenden herausfinden sollen), keine echten Namen. `wann_gebe_ich_nach` ist die Grenze der Rolle. **Optionale Spielhilfe** («So spielen Sie Ihre Rolle», Entscheid Pietro 05.12.2026): `haltung` = ein Satz, wie die Rolle auftritt («So trete ich auf»); `stolpersteine` = 1–2 typische Fehler in dieser Rolle («Passen Sie auf»), je ein Satz; beide verraten die Lösung nicht. Ein Feld «erster Satz» (`start_satz`) gibt es nicht mehr — «So kann ich anfangen» (`satzanfaenge`) bleibt. Erscheint als Dokument «Rollenkarten» (A4, zwei Karten je Seite), auf der QR-Seite unter «Ihre Rolle», als Zeile im Auftrag (Heft 12 S. 8) und als Folie «Rollen verteilen»; im Begleiter je Heft `### Rollenkarten`. | GENERIERT Phase 4 | `ERR_V42_ROLLEN` (Form: 2–4 Karten, alle Felder Text, genau 2 Satzanfänge, `haltung` Text, `stolpersteine` 1–2 Texte, keine fremden Felder) · `ERR_V42_BUDGET` rolle ≤ 32 · wer ≤ 160 · weiss ≤ 220 · will ≤ 160 · nachgeben ≤ 140 · Satzanfang ≤ 60 · haltung ≤ 110 · Stolperstein ≤ 110 je Text · `WARN_V42_ROLLEN_FEHLEN` (interaktives Produkt laut `format`/`format_detail` ohne Karten; Heuristik `scripts/lib/rollen.mjs`, Liste: `node scripts/rollenkarten-rollout.mjs`) |
+| `handlungsprodukt.rollen` · `rollen[].rolle` · `rollen[].wer_bin_ich` · `rollen[].was_weiss_ich` · `rollen[].was_will_ich` · `rollen[].wann_gebe_ich_nach` · `rollen[].satzanfaenge` · `rollen[].haltung` (optional) · `rollen[].stolpersteine` (optional) | object[2–4] · string × 5 · string[2] · string · string[1–2] | **Rollenkarten** (Entscheid Pietro 05.12.2026): Material für das Gegenüber bei interaktiven Produkten (Gespräch, Interview, Diskussion, Rollenspiel, Gegenrolle, «zu zweit/zu viert»). Gilt in beiden Spuren. B1, Sie-Form, aus Fall, Situation und Lösung hergeleitet, **verrät die Lösung nicht** (keine Einigung, kein Ersatztermin, keine Ursache, die die Lernenden herausfinden sollen), keine echten Namen. `wann_gebe_ich_nach` ist die Grenze der Rolle. **Optionale Spielhilfe** («So spielen Sie Ihre Rolle», Entscheid Pietro 05.12.2026): `haltung` = ein Satz, wie die Rolle auftritt («So trete ich auf»); `stolpersteine` = 1–2 typische Fehler in dieser Rolle («Passen Sie auf»), je ein Satz; beide verraten die Lösung nicht. Ein Feld «erster Satz» (`start_satz`) gibt es nicht mehr — «So kann ich anfangen» (`satzanfaenge`) bleibt. Erscheint als Dokument «Rollenkarten» (A4, zwei Karten je Seite), auf der QR-Seite unter «Ihre Rolle», als Zeile im Auftrag (Heft 12 S. 7) und als Folie «Rollen verteilen»; im Begleiter je Heft `### Rollenkarten`. | GENERIERT Phase 4 | `ERR_V42_ROLLEN` (Form: 2–4 Karten, alle Felder Text, genau 2 Satzanfänge, `haltung` Text, `stolpersteine` 1–2 Texte, keine fremden Felder) · `ERR_V42_BUDGET` rolle ≤ 32 · wer ≤ 160 · weiss ≤ 220 · will ≤ 160 · nachgeben ≤ 140 · Satzanfang ≤ 60 · haltung ≤ 110 · Stolperstein ≤ 110 je Text · `WARN_V42_ROLLEN_FEHLEN` (interaktives Produkt laut `format`/`format_detail` ohne Karten; Heuristik `scripts/lib/rollen.mjs`, Liste: `node scripts/rollenkarten-rollout.mjs`) |
 | `feedback_kriterien` | object[2] | Zwei KN-Kriterien, die das Heft übt: eines mit Dimension SuK, eines mit Ges. A und B zusammen decken alle vier. | — | `ERR_V42_R6` |
 | `feedback_kriterien[].kn_kriterium` | string | Name eines Kriteriums, zeichengenau wie `kn.rubrik_shared.kriterien[].name`. | ABGELEITET ← `prinzip.kn_kriterien_verteilung` und `kn.json` | `ERR_V42_R6` |
 | `feedback_kriterien[].dimension` | string `SuK` oder `Ges` | Dimension wie im KN. | ABGELEITET ← `kn.json`; im Skelett erst SuK, dann Ges | `ERR_V42_R6` |
@@ -774,24 +774,39 @@ neben Tabelle oder Liste) sind nicht abgetastet — dort entscheidet
 `messen-v42.mjs` (`references/phase-9-tor.md`).
 
 
-## 13. Heft 12 (`heft_form: "12"`) — Seitenplan Fassung 4
+## 13. Heft 12 (`heft_form: "12"`) — Seitenplan Fassung 5
+
+**Fassung 5 (Entscheid Pietro 05.12.2026):** Das Heft hat elf Seiten statt zwölf;
+der Name `heft_form: "12"` bleibt. «Mein Ziel» ist keine eigene Seite mehr. S. 1
+trägt Situation und Ziel (Situation mit Zahlen, Kompetenz und Sprachmodi,
+Leitfrage und Spannungsfeld, «Meine erste Antwort», «So starten Sie», ein Kasten
+«Ihr Weg durch die Leitfragen» + «Ihr Produkt», «Im Lehrmittel» als Fliesstext);
+alle Seiten danach rücken um eins vor: LF1 S. 2 · LF2 S. 3 · LF3 S. 4–5 · LF4 S. 6 ·
+Auftrag mit Beispiel S. 7 · Arbeitsfläche S. 8 · Prüfen S. 9 · Begriffsnetz und
+Glossar S. 10 · Rückblick S. 11. Gedruckt bleibt S. 12 leer (drei Bogen). **Nicht
+mehr im Heft gedruckt:** `persona`, `wochen_plan` (Übersicht Teil 1–3) und der
+Quellenhinweis «Quelle für Seite 5»; die Datenfelder bleiben im Vertrag
+(Begleiter und Folien nutzen sie). Auf S. 1 ist der Platz knapp: Situation,
+`leitfragen_intro` und Produktbeschreibung kurz halten. Quelle der Wahrheit:
+`S12` in `src/lib/einheiten/v42-profil.ts`, `seiteVonFeld12` und
+`ELEMENT_SEITEN_12` in `scripts/lib/pruefung.mjs`.
 
 Plan und Gründe: `docs/heft-12/PROJEKT.md` (§1 Seitenplan, §2 Spur ohne Medien
-O1–O10). Alles hier ist **additiv**: Ein Heft ohne `heft_form` bleibt beim
+O1–O10; dort steht noch die Fassung 4 mit zwölf Seiten). Alles hier ist **additiv**: Ein Heft ohne `heft_form` bleibt beim
 8-Seiten-Plan der Abschnitte 2–4, EBA bleibt immer dort. Mit `heft_form: "12"`
 gelten die Abschnitte 2–4 weiter, mit den Abweichungen unten; wo eine Zeile
 dort `raster`, `beispielzeile`, `raster_zeilen`, `befund` oder
 `hko-quelle-raster` verlangt, gilt sie für Heft 12 **nicht**.
-Die Codes stehen in `scripts/check-v42.mjs` (Budgets über `ERR_V42_BUDGET`), `scripts/check-zeiger.mjs` und `scripts/check-kohaerenz.mjs`; Seitenzahl und Überlauf misst `scripts/messen-v42.mjs` (12 Seiten je Heft und Spur).
+Die Codes stehen in `scripts/check-v42.mjs` (Budgets über `ERR_V42_BUDGET`), `scripts/check-zeiger.mjs` und `scripts/check-kohaerenz.mjs`; Seitenzahl und Überlauf misst `scripts/messen-v42.mjs` (11 Seiten je Heft und Spur).
 
 ### 13.1 Kern (`herausforderung_A/B.json`)
 
 | Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
 |---|---|---|---|---|
-| `heft_form` | `"12"` | Schaltet den Seitenplan Fassung 4. Steht direkt nach `template`. In A und B gleich. | KONSTANT | `ERR_V42_HEFTFORM`: in A und B gleich |
-| `woerter_lf1` · `woerter_lf1[].wort` · `woerter_lf1[].erklaerung` | object[3–4] · string × 2 | «Wörter für diese Seite» bei LF1 (S. 3): Wörter aus der Situation oder der Frage, die Lernende stolpern lassen. **Nie** ein Begriff, den LF1 erklären lässt. | GENERIERT Phase 4 | `ERR_V42_BUDGET`: 3–4 Einträge · `ERR_V42_WOERTER_LF1`: `wort` und `erklaerung` gesetzt, kein Wort steht im Text von LF1 |
-| `karten` · `karten.lf1` · `karten.lf2` · `karten.produkt` | object · MethodeRef × 3 | Karte unter LF1 (S. 3), unter LF2 (S. 4) und unter der Arbeitsfläche (S. 9). `ref` aus der Kartei, `fuer` einheitenspezifisch; optional `kurz_beispiel` statt des Karten-Beispiels. Die Karte braucht `kurz` in der Kartei. | GENERIERT Phase 4 | `ERR_V42_KARTE`: `lf1`, `lf2`, `produkt` im Kern gesetzt · `ERR_V42_KARTE_KURZ`: Karte trägt `kurz`, Schritte und Beispiel (bzw. `kurz_beispiel`) zusammen ≤ 50 Wörter |
-| `handlungsprodukt.schritte[].fundstelle` | string `S. n` | Fundstelle am Schritt («→ S. n», S. 8): wo im Heft der Baustein steht. Heftseiten nach Fassung 4. | GENERIERT Phase 4 | `check-zeiger`: Seite 1–12 und dort steht der Baustein; Schritte 01–04 tragen eine, der Prüfschritt mit «Kriterien» steht selbst auf S. 10 und braucht keine |
+| `heft_form` | `"12"` | Schaltet den Seitenplan Fassung 5 (elf Seiten). Steht direkt nach `template`. In A und B gleich. | KONSTANT | `ERR_V42_HEFTFORM`: in A und B gleich |
+| `woerter_lf1` · `woerter_lf1[].wort` · `woerter_lf1[].erklaerung` | object[3–4] · string × 2 | «Wörter für diese Seite» bei LF1 (S. 2): Wörter aus der Situation oder der Frage, die Lernende stolpern lassen. **Nie** ein Begriff, den LF1 erklären lässt. | GENERIERT Phase 4 | `ERR_V42_BUDGET`: 3–4 Einträge · `ERR_V42_WOERTER_LF1`: `wort` und `erklaerung` gesetzt, kein Wort steht im Text von LF1 |
+| `karten` · `karten.lf1` · `karten.lf2` · `karten.produkt` | object · MethodeRef × 3 | Karte unter LF1 (S. 2), unter LF2 (S. 3) und unter der Arbeitsfläche (S. 8). `ref` aus der Kartei, `fuer` einheitenspezifisch; optional `kurz_beispiel` statt des Karten-Beispiels. Die Karte braucht `kurz` in der Kartei. | GENERIERT Phase 4 | `ERR_V42_KARTE`: `lf1`, `lf2`, `produkt` im Kern gesetzt · `ERR_V42_KARTE_KURZ`: Karte trägt `kurz`, Schritte und Beispiel (bzw. `kurz_beispiel`) zusammen ≤ 50 Wörter |
+| `handlungsprodukt.schritte[].fundstelle` | string `S. n` | Fundstelle am Schritt («→ S. n», S. 7): wo im Heft der Baustein steht. Heftseiten nach Fassung 5. | GENERIERT Phase 4 | `check-zeiger`: Seite 1–11 und dort steht der Baustein; Schritte 01–04 tragen eine, der letzte Schritt, wenn er die «Kriterien» nennt, steht selbst auf S. 9 und braucht keine |
 | `methoden` | MethodeRef[] | Bleibt lesbar; im Heft 12 tragen die `karten` die Werkzeuge. | — | — |
 
 ### 13.2 Beide Spuren
@@ -805,7 +820,7 @@ Rest (O10).
 | `leitfragen[nr=3].antwortform` | `"fragen"` | Fragenform statt Raster. | KONSTANT | `ERR_V42_R1` |
 | `leitfragen[nr=3].anlass` | string | Ein Satz der Situation (Ich-Form, in Guillemets), an den die Fragen anschliessen. | GENERIERT Phase 5 | `ERR_V42_R1`: gesetzt |
 | `leitfragen[nr=3].fragen` | string[2] | a) aus der Quelle beantwortbar (ohne Medien: aus den genannten Lehrmittelseiten, O3), b) am eigenen Fall; b) darf bei «nicht in der Quelle» enden und sagt es. | GENERIERT Phase 5 ← Quelle | `ERR_V42_R1`: genau 2 · `ERR_V42_BUDGET`: je ≤ 220 |
-| `leitfragen[nr=3].fragen_hilfen` | `({ strategien?: string[≤2], satzanfaenge?: string[≤3] } \| null)[2]` | **Optional.** Hilfe neben genau der Frage, zu der sie gehört: Index parallel zu `fragen` (0 = a, 1 = b), `null` = keine eigene Hilfe. Je ≤ 90 bzw. ≤ 60 Zeichen. Der Renderer setzt sie als schmale Spalte rechts neben die Frage (S. 5 bzw. S. 6, HTML und Word). `scaffolding` gehört dann zu c) allein und darf je eine Strategie und einen Satzanfang weniger haben (≥ 1). Ohne das Feld stehen alle Hilfen bei c) wie bisher. | GENERIERT Phase 5 | `ERR_V42_R1`: Liste mit 2 Einträgen, jeder `null` oder nicht leer · `ERR_V42_BUDGET` · `WARN_V42_HILFE_ZUORDNUNG`: Feld nicht gesetzt, obwohl `scaffolding` Hilfen trägt |
+| `leitfragen[nr=3].fragen_hilfen` | `({ strategien?: string[≤2], satzanfaenge?: string[≤3] } \| null)[2]` | **Optional.** Hilfe neben genau der Frage, zu der sie gehört: Index parallel zu `fragen` (0 = a, 1 = b), `null` = keine eigene Hilfe. Je ≤ 90 bzw. ≤ 60 Zeichen. Der Renderer setzt sie als schmale Spalte rechts neben die Frage (S. 4 bzw. S. 5, HTML und Word). `scaffolding` gehört dann zu c) allein und darf je eine Strategie und einen Satzanfang weniger haben (≥ 1). Ohne das Feld stehen alle Hilfen bei c) wie bisher. | GENERIERT Phase 5 | `ERR_V42_R1`: Liste mit 2 Einträgen, jeder `null` oder nicht leer · `ERR_V42_BUDGET` · `WARN_V42_HILFE_ZUORDNUNG`: Feld nicht gesetzt, obwohl `scaffolding` Hilfen trägt |
 | `leitfragen[nr=3].fragen_fundzeilen` | `({ etiketten: string[2–4], zeilen: number 2–4 } \| null)[2]` | **Optional.** Feldart «Fundzeilen» (Entscheid Pietro 03.12.2026): statt des Karofelds unter Frage a) bzw. b) je Fund ein **nummerierter Block in voller Breite des Schreibfelds** mit kurzen Etiketten und Linien dahinter («1 Weg: …… Stelle (Absatz): …… Beispiel oder Wert: ……»), untereinander; jeder Block mindestens 22 mm hoch, die Blöcke teilen sich die Höhe des ersetzten Felds (HTML: wächst in den freien Platz; Word: Höhe aus der Felderhöhe, Linien als Tabulator). Ab vier Etiketten stehen zwei je Reihe. Index parallel zu `fragen`, `null` = Karofeld. `etiketten` = die Etiketten (je ≤ 22 Zeichen, ohne Doppelpunkt), `zeilen` = Zahl der Blöcke (= Zahl der verlangten Funde, höchstens 4). Das Panel der Frage trägt dann den festen Satz «Wenn Sie lieber tabellarisch arbeiten: Zeichnen Sie die Tabelle auf ein separates Blatt.» Gedacht für Hörleitfaden (Lehrplan: Rezeption mündlich «mithilfe eines Hörleitfadens»), Sehauftrag, Lesezettel. | GENERIERT Phase 5 | `ERR_V42_R1`: Form, 2–4 Etiketten, `zeilen` 2–4 · `ERR_V42_BUDGET` ≤ 22 |
 | `leitfragen[nr=3].fragen_separat` | `({ anweisung: string ≤190 Z., ≤2 Sätze; kopf: string[2–5, je ≤28 Z.]; wichtigstes?: string ≤30 Z. } \| null)[2]` | **Optional.** Baustein «Auf einem separaten Blatt» (Entscheid Pietro 03.12.2026) für Frage a) bzw. b), wenn die Antwort mehr als ca. 3 × 3 Felder, eine Tabelle, Skizze oder einen längeren Text braucht als die Quellenseite fasst. **Ersetzt** Schreibfeld bzw. Fundzeilen der Frage: Kasten in voller Breite unter der Frage (Titel mit Symbol «Auf einem separaten Blatt», `anweisung`, `kopf` als eine Zeile «Kopfzeile: A · B · C», fester Hinweis «Name und Seite oben aufs Blatt; Blatt ins Heft legen oder mit der Abgabe einreichen»), darunter das kurze Feld «Das Wichtigste daraus» (`wichtigstes`, 3 Linien) neben dem Hilfen-Panel gleicher Höhe, damit die Folgefragen im Heft weiterarbeiten. Der Panelsatz «Wenn Sie lieber tabellarisch arbeiten …» entfällt. Beispiel: `{ "anweisung": "Zeichnen Sie eine Tabelle mit diesen Spalten und füllen Sie drei Zeilen.", "kopf": ["Weg", "Stelle (Absatz)", "Beispiel oder Wert"] }`. Keine «markieren»-Formulierung. Der Begleiter nennt das Blatt. | GENERIERT Phase 5 | `ERR_V42_R1`: Form, Länge, > 2 Sätze, «markieren», zugleich `fragen_fundzeilen` derselben Frage · `WARN_V42_HILFE_ZUORDNUNG` bei Fundzeilen mit mehr als 3 Etiketten × 3 Zeilen (separates Blatt erwägen) |
 | `leitfragen[nr=3].fragen_leitfaden` | — | **entfällt im Heft 12** (war die vorgedruckte Tabelle): Tabellen sind kein Antwortfeld (harte Regel, `SKILL.md`). Ersatz: `fragen_fundzeilen` mit denselben Spaltenköpfen als Etiketten. | — | `ERR_V42_TABELLE` |
@@ -813,8 +828,8 @@ Rest (O10).
 | `leitfragen[nr=3].fragen_stimmen` · `leitfragen[nr=3].stimmen` | `(Stimmen \| null)[2]` · `Stimmen` | **Optional.** Kasten «Stimmen aus der Klasse» zu Frage a), b) bzw. c) (Form wie §13.8; eine Fehlvorstellung je Kasten). Die Lösungen stehen im Lösungsdokument bei LF3 unter «Stimmen aus der Klasse · Frage a)» usw. | GENERIERT Phase 5 | wie §13.8 |
 | `leitfragen[nr=3].raster` | — | entfällt, auch leer (O10); `fragen_fundzeilen` ist **kein** Raster: keine Beispielzeile, kein «→ Begriff», Etiketten aus den Daten | — | `ERR_V42_RASTERREST` |
 | `leitfragen[nr=3].loesung.zeilen[].label` | `a)` · `b)` · `c) Beispiel` · `Gut, wenn` (+ Medien: `Mit Ersatzquelle`, `Hinweis`) | Lösung je Frage, jede Zeile mit Fundstelle (Absatz/Zeitmarke bzw. Seite). `raster_zeilen` und `befund` entfallen (O7). | GENERIERT Phase 5 | `ERR_V42_LOESUNG`: die vier Labels vorhanden, jede Zeile mit Text · `raster_zeilen`, `befund` → `ERR_V42_RASTERREST` |
-| `karten` · `karten.lf3` · `karten.lf4` | object · MethodeRef × 2 | Karte auf S. 5 (Rezeption) und S. 7 (LF4). Legt sich über die Kern-Zuteilung. | GENERIERT Phase 5 | `ERR_V42_KARTE` je Spur, `ERR_V42_KARTE_KURZ` |
-| `bruecke` | string[2–3] | Satzanfänge «Von der Quelle zu mir» bei c) auf S. 6: Quelle → eigener Fall → Baustein. | GENERIERT Phase 5 | `ERR_V42_BUDGET`: 2–3 Einträge |
+| `karten` · `karten.lf3` · `karten.lf4` | object · MethodeRef × 2 | Karte auf S. 4 (Rezeption) und S. 6 (LF4). Legt sich über die Kern-Zuteilung. | GENERIERT Phase 5 | `ERR_V42_KARTE` je Spur, `ERR_V42_KARTE_KURZ` |
+| `bruecke` | string[2–3] | Satzanfänge «Von der Quelle zu mir» bei c) auf S. 5: Quelle → eigener Fall → Baustein. | GENERIERT Phase 5 | `ERR_V42_BUDGET`: 2–3 Einträge |
 | `fundstellen` | (string \| null)[] | Optional, parallel zu `handlungsprodukt.schritte`: Fundstelle dieser Spur, wo sie vom Kern abweicht (ohne Medien: Lehrmittelseite). `null` = Kern gilt. | GENERIERT Phase 5 | `check-zeiger` |
 | `methoden_ref_rezeption` | MethodeRef | Bleibt für den Platzhalter `__spur__` in `methoden`; **nie** `hko-quelle-raster` (O8). | GENERIERT Phase 5 | `ERR_V42_RASTERREST` bei `hko-quelle-raster` in `methoden` oder `karten` |
 
@@ -835,15 +850,15 @@ Rest (O10).
 Die Felder sind rein additiv: Fehlen sie, rendern HTML und Word wie vorher. Die
 Passt die Antwort nicht in die Fundzeilen (mehr als 3 × 3 Felder, Tabelle, Skizze, längerer Text), gilt `fragen_separat[i]` statt `fragen_fundzeilen[i]`.
 Fundzeilen ersetzen nur das Feld; die Frage selbst, ihre Hilfe und die Karte darunter bleiben.
-**Die Denkhilfe** (`kasten_s4.typ = "denkhilfe"`, S. 7, Spur ohne Medien) erscheint im Heft 12 ebenfalls
+**Die Denkhilfe** (`kasten_s4.typ = "denkhilfe"`, S. 6, Spur ohne Medien) erscheint im Heft 12 ebenfalls
 als drei Fundzeilen; ihre `spalten` (2–4) werden zu Etiketten, kein eigenes Feld nötig.
-**Wörter zur Quelle** (`woerter_quelle`) stehen im Panel von Frage a) (S. 5), nicht mehr als Kasten über der Frage.
+**Wörter zur Quelle** (`woerter_quelle`) stehen im Panel von Frage a) (S. 4), nicht mehr als Kasten über der Frage.
 
 ### 13.3 Nur Spur mit Medien
 
 | Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
 |---|---|---|---|---|
-| `spuren.mit_medien.woerter_quelle` · `[].wort` · `[].erklaerung` | object[3–4] · string × 2 | Box «Wörter zur Quelle» auf S. 5: schwere Wörter der Pflichtquelle. | GENERIERT Phase 5 ← Quelle | `ERR_V42_BUDGET`: 3–4 Einträge |
+| `spuren.mit_medien.woerter_quelle` · `[].wort` · `[].erklaerung` | object[3–4] · string × 2 | Box «Wörter zur Quelle» auf S. 4: schwere Wörter der Pflichtquelle. | GENERIERT Phase 5 ← Quelle | `ERR_V42_BUDGET`: 3–4 Einträge |
 | `spuren.mit_medien.quellen[pflicht].auftrag` | string | Wie Abschnitt 4, aber ohne Spalten und Zeilenzahl: nennt die QR-Seite und verlangt a) und b). | GENERIERT Phase 5 | `ERR_V42_BUDGET` ≤ 220 · `ERR_V42_RASTERREST` bei «Raster»/«Beispielzeile» |
 | `spuren.mit_medien.quellen[pflicht].raster` | — | entfällt | — | `ERR_V42_RASTERREST` |
 
@@ -852,7 +867,7 @@ als drei Fundzeilen; ihre `spalten` (2–4) werden zu Etiketten, kein eigenes Fe
 | Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
 |---|---|---|---|---|
 | `spuren.ohne_medien.leitfragen[nr=3].knoten_ref` | string `Kap. X.Y \| S. aa-bb` | Der Lehrmittel-Abschnitt, am Kapiteltext geprüft (die Quelle dieser Spur). | GENERIERT Phase 5 | `ERR_V42_R3`: gesetzt |
-| `spuren.ohne_medien.leitfragen[nr=3].abschnitt` · `.kap` · `.seiten` · `.thema` | object · string × 3 | Kasten «Lehrmittel-Abschnitt» auf S. 5 statt Quellenkarte: Kapitel, Seiten (wie `knoten_ref`), Thema als Satzteil. | ABGELEITET ← `knoten_ref` · `thema` GENERIERT | `ERR_V42_R3`: `kap`, `seiten`, `thema` gesetzt; Gleichheit mit `knoten_ref` prüft der Gegenleser |
+| `spuren.ohne_medien.leitfragen[nr=3].abschnitt` · `.kap` · `.seiten` · `.thema` | object · string × 3 | Kasten «Lehrmittel-Abschnitt» auf S. 4 statt Quellenkarte: Kapitel, Seiten (wie `knoten_ref`), Thema als Satzteil. | ABGELEITET ← `knoten_ref` · `thema` GENERIERT | `ERR_V42_R3`: `kap`, `seiten`, `thema` gesetzt; Gleichheit mit `knoten_ref` prüft der Gegenleser |
 | `spuren.ohne_medien.leitfragen[nr=3].auftrag` | string | Leseauftrag: nennt die Seiten, verlangt a) und b). Wortwahl «Lehrmittel», nie «Buch» (O4). | GENERIERT Phase 5 | `ERR_V42_R3`: gesetzt · `ERR_V42_BUDGET` ≤ 220 · `ERR_V42_RASTERREST` bei «Raster»/«Beispielzeile» |
 | `spuren.ohne_medien.leitfragen[nr=3].loesung.quelle_ref` | string | Kapitel und Seiten. | ABGELEITET | — |
 | `spuren.ohne_medien.woerter_quelle` | — | entfällt (O5, Pietro 02.12.) | — | `ERR_V42_R3` |
@@ -862,7 +877,7 @@ als drei Fundzeilen; ihre `spalten` (2–4) werden zu Etiketten, kein eigenes Fe
 ### 13.5 Kartei: Kurzform `kurz`
 
 `src/data/methoden/<id>.json` → `kurz.schritte` (string[3–5]) und
-`kurz.beispiel` (string): die Karte im 12-Seiten-Heft, zusammen **≤ 50 Wörter**.
+`kurz.beispiel` (string): die Karte im Heft 12, zusammen **≤ 50 Wörter**.
 Optional dazu `kurz.merk` und `kurz.lesen`: Merksatz bzw. Lehrmittel-Hinweis in der
 Heft-12-Fassung, wenn `merk` bzw. `lesen` der Karte (die auch andere Formate speisen)
 «markieren/unterstreichen» enthalten — harte Regel, `SKILL.md`; sie haben im Heft 12
@@ -891,10 +906,10 @@ des Kerns.
 | Rasterrest (O10) | jedes `raster`-Feld (auch leer), `raster_zeilen`, `befund`, «Raster»/«Beispielzeile» im LF3-Auftrag, im Quellen-Auftrag und in `scaffold_90`, `hko-quelle-raster` in `methoden` oder `karten` | `ERR_V42_RASTERREST` |
 | R-KN3 | ein Stufenbegriff aus `feedback_kriterien[].stufen`, der im Heft sonst nicht vorkommt, ist ein Befund: Heft-Kriterien nennen nur Begriffe, die das Heft übt; es gibt keinen «Vorgriff auf den KN» (Pietro 03.12.2026) | `ERR_KOH_KN3` (`check-kohaerenz`) |
 | R-SPF | `mehrdeutigkeit.trade_off` oder `.hint` teilt mindestens ein Wort mit `prinzip.mindmap_zentrum_kurz` | `ERR_KOH_SPF` (`check-kohaerenz`) |
-| Seiten | 12 Seiten je Heft und Spur, kein Überlauf | `messen-v42.mjs` |
+| Seiten | 11 Seiten je Heft und Spur, kein Überlauf | `messen-v42.mjs` |
 | Fundstellen | «→ S. n» zeigt auf die Seite, auf der der Baustein steht | `check-zeiger` |
 | Stimmen | `stimmen` an jeder Leitfrage (LF3 = Frage c), `fragen_stimmen` an LF3 (Frage a), b)); Form, 2–3 Aussagen, Längen; `loesung` je Aussage (Warnung, wenn sie fehlt) | `ERR_V42_R1`, `ERR_V42_BUDGET`, `WARN_V42_STIMMEN_LOESUNG`, `WARN_V42_STIMMEN_FEHLVORSTELLUNG` |
-| Fertig, wenn | `fertig_wenn`, `fragen_fertig_wenn[i]`: 2–3 Punkte, je ≤ 60 Zeichen, ohne Kästchen-Zeichen; nur im 12-Seiten-Heft | `ERR_V42_R1`, `ERR_V42_BUDGET` |
+| Fertig, wenn | `fertig_wenn`, `fragen_fertig_wenn[i]`: 2–3 Punkte, je ≤ 60 Zeichen, ohne Kästchen-Zeichen; nur im Heft 12 | `ERR_V42_R1`, `ERR_V42_BUDGET` |
 | Keine Tabelle (Entscheid 03.12.2026) | `fragen_leitfaden` im Heft 12 gesetzt (löste eine Tabelle als Antwortfeld aus); `raster` bleibt `ERR_V42_RASTERREST` | `ERR_V42_TABELLE` |
 | Kein Markieren (Entscheid 03.12.2026) | «markieren / unterstreichen / anstreichen / hervorheben» im Satz mit Quelle, Artikel, Text, Lehrmittel, lesen, Beitrag, Absatz, Abschnitt, Kapitel, Stelle oder Seite — in Daten und angezeigter Kartenfassung; Markieren im eigenen Produkt bleibt erlaubt | `ERR_V42_MARKIEREN` |
 
@@ -904,7 +919,7 @@ Pilot (Entscheid Pietro 03.12.2026), rein additiv. Ein Feld **an der Leitfrage**
 (`leitfragen[nr=1|2]` im Kern, `spuren.<spur>.leitfragen[nr=3|4]`); an LF3 steht `stimmen` bei Frage c),
 `fragen_stimmen[i]` (parallel zu `fragen`, `null` = keiner) bei Frage a) und b) — die Einschränkung
 «nur LF1/LF2/LF4» gilt seit 03.12.2026 nicht mehr. Der
-Renderer setzt den Kasten **unter die Hilfen** des Hilfen-Panels rechts neben dem Schreibfeld (S. 3–7;
+Renderer setzt den Kasten **unter die Hilfen** des Hilfen-Panels rechts neben dem Schreibfeld (S. 2–6;
 Panel 80 mm, weisse Fläche im hellen Panel) — HTML und Word. Ohne das Feld rendert alles wie vorher.
 
 | Feldpfad | Typ / Wertform | Bedeutung | Herkunft | Budget / Regel |
@@ -935,8 +950,8 @@ Panel 80 mm, weisse Fläche im hellen Panel) — HTML und Word. Ohne das Feld re
 Der Kasten misst mit zwei Aussagen ≈ 68 mm, mit drei ≈ 80 mm (`sprechblasen`) bis 94 mm (`chat`, mit
 Namenszeile); eine Aussage kostet je nach Zeilenzahl 12–14 mm. Das Panel samt Hilfen und Kasten ist
 ≈ 135–165 mm hoch und **bestimmt die Höhe der Zeile**: es darf die Seite nicht über die Karte hinaus
-füllen. Freier Platz bei Mindesthöhe des Felds (je Seite das Minimum über beide Einheiten): S. 3 ≈ 11 mm,
-S. 4 ≈ 12 mm, S. 7 ≈ 5 mm — mehr als drei Aussagen oder längere Hilfen passen nicht, ohne dass die Karte
+füllen. Freier Platz bei Mindesthöhe des Felds (je Seite das Minimum über beide Einheiten): S. 2 ≈ 11 mm,
+S. 3 ≈ 12 mm, S. 6 ≈ 5 mm — mehr als drei Aussagen oder längere Hilfen passen nicht, ohne dass die Karte
 auf `knapp` bleibt (die Panelbreite ist 80 statt 56 mm, damit die Texte weniger Zeilen brauchen).
 
 **Beispiel beider Spuren:** die Gold-Einheit `1.3.1_konsum_verantworten_v42`,

@@ -299,7 +299,7 @@ Audit»; E38.)
   (wie der Wert im Text steht, wenn es abweicht) und `abgeleitet_aus` (die
   Rechnung, wenn der Wert aus anderen Fallzahlen folgt).
 - `ausgeschlossen[]`: `was` · `werte[]` · wahlweise `grund` — was die Situation
-  ausschliesst (ein Wochentag, ein Datum). Das Beispielbild (Heft 12: S. 8; Bestand: S. 6), das
+  ausschliesst (ein Wochentag, ein Datum). Das Beispielbild (Heft 12: S. 7; Bestand: S. 6), das
   Lösungsbild und die Lösungen dürfen es nicht als möglich zeigen.
 - je Fall `geschrieben_am` und `von`.
 
@@ -479,9 +479,9 @@ Schlusszeile lautet dann nicht «GRUEN», und unter `--cloud` ist es ein Fehler.
   beginnen. Jede genannte Marke braucht einen Beleg — die Hauptzeile oder
   `weitere_belege`.
 - *Seite.* Nennt die Lösung «Kap. x.y, S. n» oder «S. n» über der Heftlänge
-  (Heft 12: 12; Bestand und EBA: 8), muss ein Beleg mit `herkunft: lehrmittel`
+  (Heft 12: 11; Bestand und EBA: 8), muss ein Beleg mit `herkunft: lehrmittel`
   auf dieser Seite (im Bereich) stehen, und kein Beleg ausserhalb der genannten
-  Seiten. «S. 1» bis «S. 12» (Bestand: «S. 8») ohne Kapitel sind Heftseiten.
+  Seiten. «S. 1» bis «S. 11» (Bestand: «S. 8») ohne Kapitel sind Heftseiten.
   In der Spur ohne Medien von Heft 12 ist die Fundstelle jeder LF3-Lösungszeile
   eine Lehrmittelseite (O7) — sie wird wie jede Lehrmittelseite belegt.
 - *Absatz.* «Abs. n» meint den Absatz der Quelle. «S. 62, Absatz 2» meint
@@ -504,17 +504,18 @@ Schlusszeile lautet dann nicht «GRUEN», und unter `--cloud` ist es ein Fehler.
   «ausser» zählt nicht).
 - *Seitenzeiger.* Welches Feld auf welcher Heftseite steht, ist am Renderer
   abgelesen. Heft 12 (`ELEMENT_SEITEN_12`, `seiteVonFeld12` in
-  `scripts/lib/pruefung.mjs`): Situation 1 · Mein Ziel 2 · LF1 3 · LF2 4 ·
-  LF3, Quelle bzw. Lehrmittel-Abschnitt 5–6 · LF4, Denkhilfe, Vertiefung 7 ·
-  «Das geben Sie ab», Beispiel 8 · Arbeitsfläche 9 · Kriterien, Checkliste 10
-  (und 12) · Begriffsnetz, Glossar 11 · Quer-Check, Rückblick 12; Karten unter
+  `scripts/lib/pruefung.mjs`): Situation und Ziel 1 (seit Fassung 5, 05.12.2026; «Mein Ziel»
+  ist keine eigene Seite) · LF1 2 · LF2 3 ·
+  LF3, Quelle bzw. Lehrmittel-Abschnitt 4–5 · LF4, Denkhilfe, Vertiefung 6 ·
+  «Das geben Sie ab», Beispiel 7 · Arbeitsfläche 8 · Kriterien, Checkliste 9
+  (und 11) · Begriffsnetz, Glossar 10 · Quer-Check, Rückblick 11; Karten unter
   LF1–LF4 und der Arbeitsfläche. Die Schritte tragen ihre Fundstelle
   (`schritte[].fundstelle`, Spur: `fundstellen`). 8-Seiten-Bestand
   (`ELEMENT_SEITEN`): Situation 1 · LF1, LF2 2 · LF3, Raster 3 · LF4,
   Denkhilfe, Vertiefung 4 · «Das geben Sie ab», Kriterien 5 · Methoden,
   Beispiel 6 · Arbeitsfläche 7 · Checkliste, Begriffsnetz, Glossar,
   Quer-Check 8. Geprüft wird ein Verweis, der das Element unmittelbar vor der
-  Seite nennt («Checkliste (S. 10)», «Glossar auf S. 11»).
+  Seite nennt («Checkliste (S. 9)», «Glossar auf S. 10»).
 
 Die Bibliotheken dazu: `scripts/lib/pruefung.mjs` (Aufruf, Einheit laden,
 Schwere, Bericht, Textfelder, Seiten, Marken), `scripts/lib/aussagen.mjs`

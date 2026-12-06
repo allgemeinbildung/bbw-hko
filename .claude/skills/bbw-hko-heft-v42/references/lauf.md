@@ -31,7 +31,7 @@ der Ablauf darum herum.
 |---|---|---|---|
 | **Einzelstart** | ein Satz im Gespräch: «Erzeuge mit der Skill die Einheit aus Bauplan `<ordner>`» — oder Lehrgang und Kompetenz ohne Bauplan | mit freigegebenem Bauplan: Abschnitt 3. Ohne: Phasen 0, 1, Q und der eine Stopp (`SKILL.md` §3), danach Abschnitt 3 | am Schluss Dev-Server und der Stopp vor der Freigabe (Abschnitt 9) |
 | **Schleife** | `docs/cloud-run/prompts/alle-bauplaene-seriell.md` (`/loop` oder `/goal`) | der Prompt bestimmt den nächsten Bauplan; dann Abschnitt 3 | genau eine Einheit je Durchgang; kein Dev-Server, kein Warten auf Pietro |
-| **Umbau auf Heft 12** | der Aufruf nennt einen vorhandenen EFZ-Ordner, der auf 12 Seiten umgestellt werden soll (8→12 oder Altbestand→12) | `references/umbau.md` — Weg 1 (v4.2-Bestand) beginnt beim Bestand und baut nur die betroffenen Felder um, Weg 2 (3er-Set und ältere) ist ein Neubau über den normalen Lauf | ein Worker schreibt nur `src/data/einheiten/<ordner>/`; Karten und Kartei nur der Orchestrator; Status bleibt, wie er ist |
+| **Umbau auf Heft 12** | der Aufruf nennt einen vorhandenen EFZ-Ordner, der auf Heft 12 (elf Seiten) umgestellt werden soll (8→12 oder Altbestand→12) | `references/umbau.md` — Weg 1 (v4.2-Bestand) beginnt beim Bestand und baut nur die betroffenen Felder um, Weg 2 (3er-Set und ältere) ist ein Neubau über den normalen Lauf | ein Worker schreibt nur `src/data/einheiten/<ordner>/`; Karten und Kartei nur der Orchestrator; Status bleibt, wie er ist |
 | **Abschluss** | der Aufruf nennt einen **vorhandenen** Ordner unter `src/data/einheiten/`, der noch `"entwurf"` trägt («bring `<ordner>` bis zur Freigabe») | Bestand aufnehmen: jede Datei gegen den Bauplan lesen, Fehlendes nachziehen (Executor je Datei); dann Abschnitt 4 ab Schritt 6 | nie von sich aus — nur, wenn der Aufruf den Ordner nennt |
 
 [Einzelstart, Schleife: P-einzel, P-loop. Abschluss: E32, P-abschluss, P-1a;
@@ -247,9 +247,9 @@ node scripts/messen-v42.mjs <eigener-temp-ordner>
   (`loesungen-<a|b>-<spur>.html`). Im Dokument «Lösungen» steht LF3 auf S. 2,
   LF4 und die Vertiefungen auf S. 3 — ein Überlauf auf «Lösungen S. 3» wird an
   `erwartungshorizont` bzw. `erwartung` behoben, nicht an LF3. Im Heft 12
-  prüft `messen-v42` auch die Seitenzahl: 12 je Heft und Spur.
+  prüft `messen-v42` auch die Seitenzahl: 11 je Heft und Spur.
   [B `2026-10-03-221` §13 Nr. 1]
-- **Die Netz-Seite des Hefts (Heft 12: S. 11; Bestand: S. 8) und der
+- **Die Netz-Seite des Hefts (Heft 12: S. 10; Bestand: S. 8) und der
   Auftragsbogen zählen noch nicht:** Ohne `set.json` zeichnet der Renderer
   das Netz ohne Glossar. Beides misst der
   Orchestrator im Tor. [B `2026-10-05-241` §10]
@@ -263,7 +263,7 @@ node scripts/messen-v42.mjs <eigener-temp-ordner>
   entscheidet die Messung. [Rb §4; B `2026-10-03-221` §13 Nr. 2,
   B `2026-10-04-421` §10; E38 Stufe B]
 - Hingenommen ist ein Überlauf bis 2 px auf der Seite mit dem Beispielbild
-  (Heft 12: S. 8; Bestand: S. 6); er wird nur gemeldet.
+  (Heft 12: S. 7; Bestand: S. 6); er wird nur gemeldet.
   [E28 Nr. 2, P-einzel]
 - Meldet ein Skript kurz einen JSON-Fehler in der Datei des **anderen**
   Executors, läuft es nochmals. [P-loop §3]

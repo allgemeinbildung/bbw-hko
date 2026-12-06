@@ -11,10 +11,11 @@ Phasen 2–5 sind für das Heft abgeschlossen. Phase 6 erfindet nichts dazu, sie
 verdichtet, was da ist.
 
 **Heft 12** (`heft_form: "12"`, `references/datenvertrag.md` §13): Begriffsnetz
-und Glossar stehen auf **S. 11**, Quer-Check, «Meine erste Antwort im
-Vergleich» und «Das nehme ich mit» auf **S. 12**, Checkliste und Plus auf
-**S. 10**, das Beispielbild auf **S. 8** unter dem Auftrag, die Übersicht
-(`wochen_plan`) auf **S. 2**. Die leeren Knoten heissen dort «aus LF3». Kein
+und Glossar stehen auf **S. 10**, Quer-Check, «Meine erste Antwort im
+Vergleich» und «Das nehme ich mit» auf **S. 11**, Checkliste und Plus auf
+**S. 9**, das Beispielbild auf **S. 7** unter dem Auftrag. Die Übersicht
+(`wochen_plan`) ist seit Fassung 5 (05.12.2026) **nicht mehr im Heft gedruckt**;
+das Feld bleibt für Begleiter und Folien. Die leeren Knoten heissen dort «aus LF3». Kein
 Text dieser Phase nennt ein Raster, eine Beispielzeile oder «Jede Zeile hat
 einen Begriff» (O9, `ERR_V42_RASTERREST`). In Klammern stehen unten die Seiten
 des 8-Seiten-Bestands und von EBA.
@@ -40,7 +41,7 @@ Inhalt, nicht die Vorgabe: Ein Brief ist Fliesstext, ein Gespräch Wechselrede.
 
 ## 1. Begriffsnetz — `mindmap_zentrum`, `mindmap_aeste`
 
-S. 11 (Bestand: S. 8) druckt das Zentrum, die Knoten der drei Äste als einzelne Pillen (Titel
+S. 10 (Bestand: S. 8) druckt das Zentrum, die Knoten der drei Äste als einzelne Pillen (Titel
 in der Ecke), zwei leere Knoten «aus LF3» (Bestand: «aus meinem Raster») und das offene Feld mit dem
 Titel des Transfer-Asts; darunter das Glossar. Linien zeichnen die Lernenden.
 
@@ -84,7 +85,7 @@ als Datei im Repo**; sie nennt Fundstellen, keinen Text aus Lehrmittel oder Quel
 
 ## 2. Abschluss — `abschluss`
 
-S. 12 (Bestand: S. 8) druckt `quercheck` als zwei Zeilen zum Abhaken und `mitnahme` als drei
+S. 11 (Bestand: S. 8) druckt `quercheck` als zwei Zeilen zum Abhaken und `mitnahme` als drei
 Beschriftungen mit Schreiblinie unter «Das nehme ich mit». `loesung` erscheint
 nie im Heft, nur im Dokument «Lösungen» (E19).
 
@@ -129,7 +130,7 @@ trägt nur deren Schlüssel; das Skript geht die vorhandenen Schlüssel von
 
 ## 3. Checkliste — `bewertungsraster`
 
-S. 10 (Bestand: S. 8) druckt vier Gruppen in zwei Spalten und zwei Reihen: `produkt` als Gruppentitel, jeden
+S. 9 (Bestand: S. 8) druckt vier Gruppen in zwei Spalten und zwei Reihen: `produkt` als Gruppentitel, jeden
 Punkt aus `vollstaendig_wenn` als Zeile mit Kästchen.
 
 | Feld | Regel | Prüfung |
@@ -148,7 +149,7 @@ Kein Gewicht, keine Punkte, keine Note. Jede Bedingung ist zählbar oder sichtba
   Zeile zu Raster, Spalten oder «Jede Zeile hat einen Begriff» (O9).
   (Bestand: Raster vollständig, Begriff je Zeile, Befund.)
 - Zeile 3: deckt die `abgaben`, mit denselben Zahlen und Mengen.
-- Zeile 4: die drei festen Teile von Netz und Rückblick (Heft 12: S. 11–12; Bestand: S. 8) — Begriffsnetz mit mindestens fünf
+- Zeile 4: die drei festen Teile von Netz und Rückblick (Heft 12: S. 10–11; Bestand: S. 8) — Begriffsnetz mit mindestens fünf
   beschrifteten Verbindungen, Quer-Check abgehakt, «Das nehme ich mit» ausgefüllt.
 
 Ein Verweis auf das andere Heft («aus Herausforderung A») ist hier
@@ -156,7 +157,7 @@ Ein Verweis auf das andere Heft («aus Herausforderung A») ist hier
 
 ## 4. Übersicht — `wochen_plan`
 
-S. 2 «Mein Ziel» (Bestand: S. 1) druckt unter «Übersicht» je Eintrag `label` und `text`.
+Bestand: S. 1 druckt unter «Übersicht» je Eintrag `label` und `text`. Heft 12: nicht im Heft gedruckt (seit Fassung 5, vorher S. 2 «Mein Ziel»); das Feld bleibt im Vertrag.
 
 | Feld | Regel | Prüfung |
 |---|---|---|
@@ -175,7 +176,7 @@ Zwei gezeichnete Blätter vom Typ `ProduktBild` (E17); fehlt eines: `ERR_V42_PRO
 
 | | `beispielbild` | `loesungsbild` |
 |---|---|---|
-| Wo | Heft S. 8 unter dem Auftrag (Bestand: S. 6 unter den Methodenkarten), beide Spuren, Unterzeile «Beispiel an einem anderen Fall» | Dokument «Lösungen», nur Lehrperson, in Grün |
+| Wo | Heft 12: S. 7 unter dem Auftrag (Bestand: S. 6 unter den Methodenkarten), beide Spuren, Unterzeile «Beispiel an einem anderen Fall» | Dokument «Lösungen», nur Lehrperson, in Grün |
 | Fall | ein **anderer** Lebensbereich als Heft, Auftrag und KN | der Fall des Hefts, mit den Zahlen der Situation |
 | `hinweis` | fehlt | Pflicht: wann zeigen, worauf achten; sagt, dass es eine von vielen Lösungen ist |
 | Grenze | eng: `{ eintraege: 5, text: 105 }` | weiter: `{ eintraege: 7, text: 130 }` |
@@ -352,13 +353,13 @@ Gemessen werden die Seiten des eigenen Hefts in jeder vorhandenen Spur und
 das eigene Dokument «Lösungen». Ein Überlauf wird im Feld der gemeldeten Seite
 behoben, auch wenn dessen Zeichenbudget eingehalten ist; für
 `loesungsbild.hinweis` gibt es kein Budget (ein Lauf: 458 px). `messen-v42`
-prüft im Heft 12 auch die Seitenzahl (12 je Heft und Spur). Netz-Seite (Heft 12:
-S. 11; Bestand: S. 8) und der Auftragsbogen zählen erst im Tor, weil ihnen `set.json` noch fehlt. Was der
+prüft im Heft 12 auch die Seitenzahl (11 je Heft und Spur). Netz-Seite (Heft 12:
+S. 10; Bestand: S. 8) und der Auftragsbogen zählen erst im Tor, weil ihnen `set.json` noch fehlt. Was der
 Executor mit seinem Heft abgibt und was er tut, wenn der Export «nicht im
 Index» meldet, steht in `references/lauf.md` §6. Dasselbe gilt nach jeder
 späteren Korrektur am Heft.
 
-**Die Auftragsseite (Heft 12: S. 8; Bestand: S. 6) läuft über oder eine Karte
+**Die Auftragsseite (Heft 12: S. 7; Bestand: S. 6) läuft über oder eine Karte
 widerspricht dem Beispielbild: nie die Karte ändern.** Die Karten stehen in vielen
 publizierten Heften. Gekürzt und angepasst wird im Heft — am Beispielbild, an
 `fuer`, ausnahmsweise an einem überschriebenen `beispiel` der Methoden-Referenz.

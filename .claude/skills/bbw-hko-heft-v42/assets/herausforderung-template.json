@@ -163,31 +163,31 @@
       {
         "label": "01 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
         "hint": "{{HINWEIS, nennt LF1 wörtlich — ≤ 140 Zeichen}}",
-        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 3}}"
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 5 — hier S. 2}}"
       },
       {
         "label": "02 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
         "hint": "{{HINWEIS, nennt LF2 wörtlich — ≤ 140 Zeichen}}",
-        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 4}}"
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 5 — hier S. 3}}"
       },
       {
         "label": "03 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
         "hint": "{{HINWEIS, nennt LF3 wörtlich — ≤ 140 Zeichen}}",
-        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 6}}"
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 5 — hier S. 5}}"
       },
       {
         "label": "04 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
         "hint": "{{HINWEIS, nennt LF4 wörtlich — ≤ 140 Zeichen}}",
-        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 4 — hier S. 7}}"
+        "fundstelle": "{{FUNDSTELLE des Bausteins im Heft nach Seitenplan Fassung 5 — hier S. 6}}"
       },
       {
         "label": "05 {{TÄTIGKEIT — Label ganz ≤ 30 Zeichen}}",
-        "hint": "{{HINWEIS: Prüfschritt mit den zwei Feedback-Kriterien auf S. 10, ohne Fundstelle — ≤ 140 Zeichen}}"
+        "hint": "{{HINWEIS: Prüfschritt mit den zwei Feedback-Kriterien auf S. 9, ohne Fundstelle — ≤ 140 Zeichen}}"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "{{ABGABE — ≤ 80 Zeichen; höchstens 3 Einträge; LF3-Antworten mit Seite S. 5–6}}"
+      "{{ABGABE — ≤ 80 Zeichen; höchstens 3 Einträge; LF3-Antworten mit Seite S. 4–5}}"
     ],
     "beispielbild": {
       "titel": "{{Beispiel an einem anderen Fall: FALL, der weder im Heft noch im Auftrag noch im KN vorkommt — ≤ 90 Zeichen}}",
@@ -290,7 +290,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "{{STÜTZE, die es im Heft wirklich gibt: Beispielbild auf S. 8 und die Satzanfänge zu LF3 (S. 5–6)}}",
+    "scaffold_90": "{{STÜTZE, die es im Heft wirklich gibt: Beispielbild auf S. 7 und die Satzanfänge zu LF3 (S. 4–5)}}",
     "scaffold_100": "{{PLUS-AUFGABE, Sie-Form, ohne das Wort Spur — ≤ 150 Zeichen}}"
   },
   "methoden": [
@@ -480,15 +480,15 @@
   ],
   "karten": {
     "lf1": {
-      "ref": "{{ID einer Karte mit kurz in src/data/methoden/ — Karte unter LF1 (S. 3)}}",
+      "ref": "{{ID einer Karte mit kurz in src/data/methoden/ — Karte unter LF1 (S. 2)}}",
       "fuer": "{{WOFÜR bei LF1}}"
     },
     "lf2": {
-      "ref": "{{ID einer Karte mit kurz — Karte unter LF2 (S. 4)}}",
+      "ref": "{{ID einer Karte mit kurz — Karte unter LF2 (S. 3)}}",
       "fuer": "{{WOFÜR bei LF2}}"
     },
     "produkt": {
-      "ref": "{{ID einer Karte mit kurz — Karte unter der Arbeitsfläche (S. 9)}}",
+      "ref": "{{ID einer Karte mit kurz — Karte unter der Arbeitsfläche (S. 8)}}",
       "fuer": "{{WOFÜR beim Produkt}}"
     }
   },
@@ -604,12 +604,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "{{ID der Rezeptionskarte in src/data/methoden/ — = karten.lf3.ref}}",
-        "fuer": "{{für das Lesen des Lehrmittel-Abschnitts (S. 5)}}",
+        "fuer": "{{für das Lesen des Lehrmittel-Abschnitts (S. 4)}}",
         "beispiel": [
           "{{NEUTRALES BEISPIEL im Muster der Karte, Sujet weder aus dem Heft noch aus der Quelle}}"
         ]
       },
-      "scaffold_90": "{{STÜTZE dieser Spur: Beispielbild auf S. 8 und die Satzanfänge zu LF3 (S. 5–6)}}",
+      "scaffold_90": "{{STÜTZE dieser Spur: Beispielbild auf S. 7 und die Satzanfänge zu LF3 (S. 4–5)}}",
       "bruecke": [
         "«{{SATZANFANG Quelle: Das Lehrmittel sagt (S. …) …}}»",
         "«{{SATZANFANG eigener Fall}}»",
@@ -621,7 +621,7 @@
           "fuer": "{{WOFÜR bei LF3}}"
         },
         "lf4": {
-          "ref": "{{ID einer Karte mit kurz — Karte bei LF4 (S. 7)}}",
+          "ref": "{{ID einer Karte mit kurz — Karte bei LF4 (S. 6)}}",
           "fuer": "{{WOFÜR bei LF4}}"
         }
       }
@@ -744,12 +744,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "{{ID der Rezeptionskarte in src/data/methoden/ — = karten.lf3.ref}}",
-        "fuer": "{{für das Lesen der Quelle (S. 5)}}",
+        "fuer": "{{für das Lesen der Quelle (S. 4)}}",
         "beispiel": [
           "{{NEUTRALES BEISPIEL im Muster der Karte, Sujet weder aus dem Heft noch aus der Quelle}}"
         ]
       },
-      "scaffold_90": "{{STÜTZE dieser Spur: Beispielbild auf S. 8 und die Satzanfänge zu LF3 (S. 5–6)}}",
+      "scaffold_90": "{{STÜTZE dieser Spur: Beispielbild auf S. 7 und die Satzanfänge zu LF3 (S. 4–5)}}",
       "woerter_quelle": [
         {
           "wort": "{{SCHWERES WORT der Quelle — 3 bis 4 Einträge}}",
@@ -767,7 +767,7 @@
           "fuer": "{{WOFÜR bei LF3}}"
         },
         "lf4": {
-          "ref": "{{ID einer Karte mit kurz — Karte bei LF4 (S. 7)}}",
+          "ref": "{{ID einer Karte mit kurz — Karte bei LF4 (S. 6)}}",
           "fuer": "{{WOFÜR bei LF4}}"
         }
       }

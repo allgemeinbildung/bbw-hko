@@ -1,6 +1,6 @@
 ---
 name: bbw-hko-heft-v42
-description: "Standard-Generator für neue ABU-Einheiten in bbw-hko im Format v4.2: zwei Hefte A/B (EFZ: zwölf Seiten, Heft 12 nach Seitenplan Fassung 4; EBA: acht Seiten), gemeinsamer Auftrag, Kompetenznachweis und Begleiter. Für EFZ 3J/4J mit Medien-Spuren; für EBA 2J mit A2-Profil, drei Leitfragen und Dossier. Verwenden für neue Einheiten, Baupläne, Produktionsläufe, den Abschluss vorhandener v4.2-Entwürfe und den Umbau bestehender EFZ-Einheiten auf Heft 12. Nicht für ausdrücklich bestellte alte 3er-Sets oder die separate KI-Toolbox."
+description: "Standard-Generator für neue ABU-Einheiten in bbw-hko im Format v4.2: zwei Hefte A/B (EFZ: elf Seiten, Heft 12 nach Seitenplan Fassung 5; EBA: acht Seiten), gemeinsamer Auftrag, Kompetenznachweis und Begleiter. Für EFZ 3J/4J mit Medien-Spuren; für EBA 2J mit A2-Profil, drei Leitfragen und Dossier. Verwenden für neue Einheiten, Baupläne, Produktionsläufe, den Abschluss vorhandener v4.2-Entwürfe und den Umbau bestehender EFZ-Einheiten auf Heft 12. Nicht für ausdrücklich bestellte alte 3er-Sets oder die separate KI-Toolbox."
 ---
 
 # bbw-hko Heft v4.2 — Generator
@@ -18,12 +18,27 @@ andere Einheit.
 
 ## Heft 12 — der Standard für EFZ
 
-Neue EFZ-Hefte haben **zwölf Seiten** (`heft_form: "12"` in A und B,
-Seitenplan Fassung 4, `docs/heft-12/PROJEKT.md` §1):
+Neue EFZ-Hefte haben **elf Seiten** (`heft_form: "12"` in A und B; der Name
+bleibt, auch wenn das Heft seit dem 05.12.2026 elf Seiten zählt). Seitenplan
+**Fassung 5** (Entscheid Pietro 05.12.2026; Fassung 4 hatte zwölf Seiten mit
+«Mein Ziel» auf S. 2; Plan und Gründe: `docs/heft-12/PROJEKT.md` §1). Gedruckt
+bleibt S. 12 leer (drei Bogen A3). Quelle der
+Wahrheit: `S12` in `src/lib/einheiten/v42-profil.ts`.
 
-| S. | 1 | 2 | 3 | 4 | 5–6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| | Situation | Mein Ziel | LF1 Verstehen | LF2 Anwenden | LF3 Analysieren | LF4 Beurteilen | Auftrag mit Beispiel | Arbeitsfläche | Prüfen und überarbeiten | Begriffsnetz, Glossar | Rückblick |
+| S. | 1 | 2 | 3 | 4–5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| | Situation und Ziel | LF1 Verstehen | LF2 Anwenden | LF3 Analysieren | LF4 Beurteilen | Auftrag mit Beispiel | Arbeitsfläche | Prüfen und überarbeiten | Begriffsnetz, Glossar | Rückblick |
+
+**S. 1 trägt auch das frühere «Mein Ziel»:** Titel, Situation mit Zahlen,
+Kompetenz und Sprachmodi, Leitfrage mit Spannungsfeld, «Meine erste Antwort»
+(16 mm), «So starten Sie», **ein** Kasten «Ihr Weg durch die Leitfragen» + «Ihr
+Produkt», dazu «Im Lehrmittel» als Fliesstext. **Nicht mehr im Heft gedruckt:**
+`persona`, `wochen_plan` (Übersicht Teil 1–3) und der Quellenhinweis «Quelle für
+Seite 5» (der QR-Code steht auf der Quellenseite); die Datenfelder bleiben im
+Vertrag, Begleiter und Folien nutzen sie. **Platz auf S. 1 ist knapp:** Situation,
+`leitfragen_intro` und Produktbeschreibung kurz halten; Überlauf heisst kürzen.
+S. 4–5 sind LF3 (Quelle bzw. Lehrmittel-Abschnitt, Fragen). S. 9 trägt Kriterien, Plus und Checkliste; der letzte Schritt steht
+selbst dort, wenn er die Kriterien nennt.
 
 Was neu ist: LF3 in Fragenform (Anlass, a) Quelle, b) mein Fall, c) Baustein)
 **in beiden Spuren, ohne Raster**; je Leitfrage und für das Produkt eine
@@ -35,7 +50,7 @@ Codes: `references/datenvertrag.md` §13.
 **Optionale Felder an LF3** (Entscheid Pietro 03.12.2026, additiv, parallel zu
 `fragen`; `null` = nichts): `fragen_hilfen` setzt «So gehen Sie vor» und
 Satzanfänge **neben die Frage, zu der sie gehören** (sonst stehen alle bei c)
-auf S. 6); `fragen_fundzeilen` ersetzt das Karofeld durch **Fundzeilen**
+auf S. 5); `fragen_fundzeilen` ersetzt das Karofeld durch **Fundzeilen**
 (Hörleitfaden, Sehauftrag, Lesezettel — Lehrplan: Rezeption mündlich «mithilfe
 eines Hörleitfadens»): `{ "etiketten": ["Wer spricht", "Zeitmarke", "Aussage",
 "Will erreichen"], "zeilen": 3 }`; dazu `fragen_fertig_wenn` und `fragen_stimmen`
@@ -47,13 +62,13 @@ Blatt», s. u.). Beispiele und Budgets: `references/datenvertrag.md` §13.2.
 ein nummeriertes Feld in voller Breite des Schreibfelds (Etikett + Linie, mind.
 22 mm hoch, bei vier Etiketten zwei je Reihe), kein Raster, keine Spaltenköpfe.
 Das Hilfen-Panel nennt den Ausweg «Wenn Sie lieber tabellarisch arbeiten:
-Zeichnen Sie die Tabelle auf ein separates Blatt.» Auch die Denkhilfe auf S. 7
+Zeichnen Sie die Tabelle auf ein separates Blatt.» Auch die Denkhilfe auf S. 6
 (Spur ohne Medien) erscheint als Fundzeilen; ihre `spalten` werden zu Etiketten.
-Wer eine Tabelle braucht, baut sie als Produkt auf der Arbeitsfläche (S. 9), nie
+Wer eine Tabelle braucht, baut sie als Produkt auf der Arbeitsfläche (S. 8), nie
 als vorgedrucktes Antwortfeld.
 
 **Regel «separat» (Entscheid Pietro 03.12.2026, Baustein «Auf einem separaten
-Blatt»):** Verlangt eine Quellen-Frage (LF3 a/b, S. 5–6) mehr als ca. 3 × 3 Felder,
+Blatt»):** Verlangt eine Quellen-Frage (LF3 a/b, S. 4–5) mehr als ca. 3 × 3 Felder,
 eine Tabelle, eine Skizze oder einen längeren Text, als der Platz der Quellenseite
 hergibt, bekommt sie `fragen_separat[i] = { "anweisung", "kopf": [...] }` statt
 `fragen_fundzeilen[i]` (je Frage nur eines). Das Heft zeigt unter der Frage einen
@@ -87,28 +102,28 @@ nicht als Verstoss).
 **Kasten «Stimmen aus der Klasse» (optional, Pilot, Entscheid Pietro 03.12.2026; seit
 03.12.2026 an jeder Leitfrage und Teilfrage).**
 Ein Feld `stimmen` an LF1, LF2, LF4 oder an LF3 (= Frage c) bzw. `fragen_stimmen[i]` (Frage a), b))
-setzt unter die Hilfen (S. 3–7) zwei bis drei kurze Aussagen Gleichaltriger, je mit «stimmt» / «stimmt nicht» und «weil …» —
+setzt unter die Hilfen (S. 2–6) zwei bis drei kurze Aussagen Gleichaltriger, je mit «stimmt» / «stimmt nicht» und «weil …» —
 Edutainment, Vorwissen aktivieren, Mehrdeutigkeit (SK11). Form `chat` (Gruppenchat) oder
 `sprechblasen`; die Lösung steht je Aussage als `loesung { stimmt, warum }` und erscheint nur
 in den Lösungen der Lehrperson. Felder, Budgets, Platzbedarf: `references/datenvertrag.md` §13.8.
 Wann der Kasten gesetzt wird:
 
-- **Nur, wo `messen-v42` Reserve zeigt** (das Panel samt Kasten darf die Seite nicht über die Karte hinaus füllen: der Kasten misst 43 mm mit zwei, 65–94 mm mit drei Aussagen); er ersetzt nie eine Hilfe und verdrängt nie die Karte. Nach dem Setzen messen: kein Überlauf, 12 Seiten.
+- **Nur, wo `messen-v42` Reserve zeigt** (das Panel samt Kasten darf die Seite nicht über die Karte hinaus füllen: der Kasten misst 43 mm mit zwei, 65–94 mm mit drei Aussagen); er ersetzt nie eine Hilfe und verdrängt nie die Karte. Nach dem Setzen messen: kein Überlauf, 11 Seiten.
 - **Eine Fehlvorstellung pro Kasten**: eine typische Verwechslung zum Inhalt der Seite bzw. der Teilfrage (nicht «Falle» ohne Bezug), die anderen Aussagen stimmen. Die Fehlvorstellung steht nicht zuerst. Bei Teilfragen a), b), c) gilt das je Kasten.
 - **Keine Vorwegnahme** (Gegenleser 03.12.2026): Stimmen nehmen die Antwort der Frage nicht vorweg; Aussage zur Frage, nicht eine ihrer Antworten. «Fertig, wenn» deckt a)/b)/c) ab, nicht nur den Haupttext.
 - **Fachlich gedeckt**: jede Aussage und ihr `warum` lassen sich am Kapitel bzw. an der Quelle der Einheit belegen (Seite, Absatz, Zeitmarke in der Lösung der Frage); keine erfundenen Fakten, keine Zahlen, die weder im Lehrmittel noch in der Quelle stehen.
 - **Gleichaltrige, B1**: Vorname oder Kürzel einer erfundenen Person, kein echter Name von Lernenden, Aussage ≤ 80 Zeichen, Alltagssprache der Altersgruppe; die Anweisung des Renderers steht in der Sie-Form.
 - Die Aussage prüft das Wissen **dieser Seite**, die Lösung (`warum`) nennt, was gilt, ohne den Lehrmittel-Text zu kopieren. Höchstens ein Kasten je Panel; die Zahl der Kästen je Heft richtet sich nach dem leeren Platz der Panels (nächster Absatz).
 
-**Leerraum im Hilfen-Panel füllen** (Entscheid Pietro 03.12.2026). Das Panel streckt sich mit dem Schreibfeld; unten bleibt grauer Platz, wo wenig Hilfen stehen. Ziel: **kein Panel mit mehr als etwa 25 mm leerer Fläche unten.** Reihenfolge: (a) wo inhaltlich sinnvoll, «Stimmen aus der Klasse» an der Leitfrage bzw. Teilfrage ergänzen; (b) sonst den Baustein **«Fertig, wenn …»** (`fertig_wenn`, `fragen_fertig_wenn[i]`): zwei bis drei prüfbare Häkchen-Punkte zur Antwort («drei Wege genannt», «je eine Absatznummer»), ≤ 60 Zeichen, ganz unten im Panel. Wörter zur Quelle (S. 5) stehen im Panel von Frage a), nicht mehr als eigener Kasten darüber. Messen mit `messen-v42` (Überlauf) und dem freien Platz je Panel (Unterkante des letzten Panelinhalts bis Panelende); Panels unter 25 mm brauchen nichts.
+**Leerraum im Hilfen-Panel füllen** (Entscheid Pietro 03.12.2026). Das Panel streckt sich mit dem Schreibfeld; unten bleibt grauer Platz, wo wenig Hilfen stehen. Ziel: **kein Panel mit mehr als etwa 25 mm leerer Fläche unten.** Reihenfolge: (a) wo inhaltlich sinnvoll, «Stimmen aus der Klasse» an der Leitfrage bzw. Teilfrage ergänzen; (b) sonst den Baustein **«Fertig, wenn …»** (`fertig_wenn`, `fragen_fertig_wenn[i]`): zwei bis drei prüfbare Häkchen-Punkte zur Antwort («drei Wege genannt», «je eine Absatznummer»), ≤ 60 Zeichen, ganz unten im Panel. Wörter zur Quelle (S. 4) stehen im Panel von Frage a), nicht mehr als eigener Kasten darüber. Messen mit `messen-v42` (Überlauf) und dem freien Platz je Panel (Unterkante des letzten Panelinhalts bis Panelende); Panels unter 25 mm brauchen nichts.
 
-**Layout der Leitfrage und der Karte (Entscheid Pietro 03.12.2026).** Auf S. 3–7 steht die Frage
+**Layout der Leitfrage und der Karte (Entscheid Pietro 03.12.2026).** Auf S. 2–6 steht die Frage
 (LF-Nummer bzw. a)/b)/c), Fundzeile) **über die volle Breite**; darunter eine Zeile mit zwei gleich
-hohen Spalten: links das Schreibfeld (Karo oder Fundzeilen, auf S. 7 mit der Denkhilfe in Fundzeilen darüber),
+hohen Spalten: links das Schreibfeld (Karo oder Fundzeilen, auf S. 6 mit der Denkhilfe in Fundzeilen darüber),
 rechts das **Hilfen-Panel** (helle neutrale Fläche mit Kontur, 80 mm bzw. 46 %, mit allen Hilfen der
 Frage inkl. «Stimmen aus der Klasse» und «Fertig, wenn …»). Das Panel bestimmt die Höhe, das Feld streckt sich mit. Die
 **Methodenkarte** unten zeigt mehr aus der Kartei, Auswahl in `karteInhalt` (`v42-profil.ts`), Umfang je
-Seite in `KARTE_UMFANG` (S. 3, 5, 7 `knapp`, S. 4 `mittel`, S. 9 `voll`, mit `messen-v42` gemessen):
+Seite in `KARTE_UMFANG` (S. 2, 4, 6 `knapp`, S. 3 `mittel`, S. 8 `voll`, mit `messen-v42` gemessen; die Schlüssel im Code tragen noch die Zählung vor Fassung 5: 3, 5, 7 · 4 · 9):
 Schritte mit Erklärung, Beispiel, typischer Fehler (`fehler`), Merksatz (`merk`), bei Lehrmittel-Karten
 `lesen`, dazu `tun`. **Eine Karte braucht dafür** `kurz` (Pflicht), und je vollständiger sie ist, desto
 mehr zeigt sie: `hko-…`-Karten haben alles; Lehrmittel-Karten (`lm-…`) haben meist nur `kurz`, `lesen`
@@ -159,7 +174,7 @@ Inhalte nie kopieren. EBA bleibt beim 8-Seiten-Heft; Heft 12 gilt nicht. Die alt
 
 ## 0. Leitprinzip — einheitlich im Gerüst, frei in Modus, Kompetenz und Produkt
 
-Jede Einheit hat **dasselbe Gerüst** (zwei Hefte mit zwölf Seiten — EBA und
+Jede Einheit hat **dasselbe Gerüst** (zwei Hefte mit elf Seiten — EBA und
 Bestand: acht —, Kern und Spuren, vier Leitfragen mit fester Funktion, Kriterien im Wortlaut des KN,
 Begriffsnetz aus dem Glossar, gemeinsamer Auftrag, KN, Begleiter, Lösungen,
 Benennung, Sprache). **Hergeleitet** wird je Einheit aus Lehrplan und Prinzip:
@@ -236,7 +251,7 @@ Sonst wird nichts geschrieben. `src/data/einheiten.index.json` schreibt
 | **Einzelstart** | ein Satz im Gespräch: «Erzeuge mit der Skill die Einheit aus Bauplan `<ordner>`» — oder Lehrgang und Kompetenz, wenn es noch keinen Bauplan gibt | am Schluss Dev-Server und Stopp vor der Freigabe |
 | **Schleife** | `docs/cloud-run/prompts/alle-bauplaene-seriell.md` — wählt den nächsten freigegebenen Bauplan | eine Einheit je Durchgang; kein Dev-Server, kein Warten |
 | **Abschluss** | der Aufruf nennt einen vorhandenen Ordner mit `"entwurf"`, der bis zur Freigabe gebracht werden soll | beginnt beim Bestand, dann ab dem Tor |
-| **Umbau auf Heft 12** | der Aufruf nennt einen vorhandenen EFZ-Ordner, der auf zwölf Seiten umgestellt wird | `references/umbau.md`: Weg 1 (8→12) baut die genannten Felder um, Weg 2 (Altbestand→12) ist ein Neubau über den normalen Lauf |
+| **Umbau auf Heft 12** | der Aufruf nennt einen vorhandenen EFZ-Ordner, der auf elf Seiten umgestellt wird | `references/umbau.md`: Weg 1 (8→12) baut die genannten Felder um, Weg 2 (Altbestand→12) ist ein Neubau über den normalen Lauf |
 
 Jeder Start führt **denselben Ablauf mit denselben Rollen** aus:
 `references/lauf.md`. Lies sie, sobald ein freigegebener Bauplan vorliegt —
@@ -282,7 +297,7 @@ Reihenfolge ist eine Abhängigkeitsfolge und wird nicht umgestellt.
 | 2 | **Prinzip** | `prinzip.json` | `references/phase-2-3-prinzip-kn.md` | `assets/prinzip-template.json` |
 | 3 | **KN** | `kn.json` — vor den Heften, weil `rubrik_shared` die Feedback-Kriterien liefert; jede Aufgabe nur mit Gegenstück im Heft | `references/phase-2-3-prinzip-kn.md` | `assets/kn-template.json` |
 | 4 | **Heft-Kern** je Heft | `heft_form`, Situation, Spannungsfeld mit Bezug zum Zentrum, LF1 mit Wörtern, LF2 mit Lösung, Produkt, Schritte mit Fundstelle, Kriterien, Karten zu LF1, LF2 und Produkt, `methoden` | `references/phase-4-heft-kern.md` | `assets/herausforderung-template.json` |
-| 5 | **Spuren** je Heft | LF3 (Fragen a)–c), kein Raster) und LF4 je Spur **mit** Lösung an der Quelle, Kasten S. 7, Quellenbindung bzw. Lehrmittel-Abschnitt, Wörter zur Quelle (mit Medien), Brücke, Karten zu LF3 und LF4 | `references/phase-5-spuren.md` | (im Heft-Skelett) |
+| 5 | **Spuren** je Heft | LF3 (Fragen a)–c), kein Raster) und LF4 je Spur **mit** Lösung an der Quelle, Kasten S. 6, Quellenbindung bzw. Lehrmittel-Abschnitt, Wörter zur Quelle (mit Medien), Brücke, Karten zu LF3 und LF4 | `references/phase-5-spuren.md` | (im Heft-Skelett) |
 | 6 | **Abschluss und Bilder** je Heft | Begriffsnetz, Abschluss mit Lösung, Checkliste, Übersicht, Beispielbild, Lösungsbild | `references/phase-6-abschluss.md` | (im Heft-Skelett) |
 | 7 | **Set** | `set.json`: Glossar, gemeinsamer Auftrag mit `heft_bezug`, Wochenplan, `status: "entwurf"` | `references/phase-7-set.md` | `assets/set-template.json` |
 | 8 | **Begleiter** | `begleiter.md`; die Marker füllt `scripts/begleiter-marker.mjs` der Skill, nie die Hand | `references/phase-8-begleiter.md` | `assets/begleiter-template.md` |
@@ -472,7 +487,7 @@ Kurzfassung; vollständig in `references/auto-modus.md`.
    Durchgang GRUEN — darin `check-belege` (jedes Lösungsfeld mit gültiger
    Belegzeile, kein offener Befund der Lösbarkeitsprobe) und `check-fakten`
    (jede Aussage über die Welt belegt) —, Export und
-   Messung ohne Überlauf und mit der richtigen Seitenzahl (Heft 12: 12 je Heft
+   Messung ohne Überlauf und mit der richtigen Seitenzahl (Heft 12: 11 je Heft
    und Spur; bis 2 px auf der Seite mit Beispielbild hingenommen und gemeldet — E28),
    im Heft 12 dazu R-KN3 und R-SPF im Tor und der Kohärenz-Leser ohne offenen
    Befund (`references/phase-9-tor.md` §0),

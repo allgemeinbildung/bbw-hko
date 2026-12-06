@@ -18,7 +18,7 @@ Abdeckungstabelle) und **am Schluss** (Phase 9, der Vergleich).
 | # | Was | Woran man es prüft |
 |---|---|---|
 | F1 | Aufbau: Prinzip, zwei Hefte A/B, gemeinsamer Auftrag, KN, Begleiter, Lösungen | sechs Dateien im Ordner; `check-all` STRUKTUR |
-| F2 | Heft: **zwölf Seiten** in fester Folge nach Seitenplan Fassung 4 (`heft_form: "12"`, in A und B gleich), Template `heft_8page_v42`; EBA und Bestand: acht Seiten | `template`, `heft_form`; `ERR_V42_HEFTFORM`; `messen-v42` |
+| F2 | Heft: **elf Seiten** in fester Folge nach Seitenplan Fassung 5 (`heft_form: "12"`, in A und B gleich), Template `heft_8page_v42`; EBA und Bestand: acht Seiten | `template`, `heft_form`; `ERR_V42_HEFTFORM`; `messen-v42` |
 | F3 | Kern einmal, Spuren nur das Abweichende; eine Spur fehlt, wenn der Modus sie nicht trägt | `leitfragen` = LF1, LF2; `spuren.*` = LF3, LF4, Quellen, Kasten, Rezeptionskarte, `scaffold_90`; `regel1`, `regel4` |
 | F4 | Vier Leitfragen mit fester Funktion: LF1 verstehen (K2) · LF2 anwenden (K3) · LF3 analysieren, Fragen a) Quelle · b) eigener Fall (= Fall von S. 1, R-FALL) · c) Baustein (K4; Bestand: Raster + Befund) · LF4 beurteilen und entscheiden, Pol-Typ (K4) | `bloom`, `antwortform`, `pol_typ`; `prinzip.bloom_zielprofil` |
 | F5 | Fünf Schritte zum Produkt, die sagen, welche Leitfrage was liefert | `handlungsprodukt.schritte`, `liefert`; `check-einheiten` |
@@ -54,7 +54,7 @@ Inhalt nicht hinein, ist der Inhalt falsch geschnitten — nicht das Gerüst.
 **«Geführt» und «geübt» (ENTSCHEIDE E27).** *Geführt* heisst: Der Modus steht
 in `nrlp.sprachmodi` des Hefts und in `prinzip.modi_pro_heft` — das sind die
 Modi der Kompetenz(en), sonst keine. *Geübt* heisst: Das Heft übt den Modus,
-ohne ihn zu führen. LF3 (Heft 12: S. 5–6; Bestand: S. 3) übt in jedem Heft Rezeption
+ohne ihn zu führen. LF3 (Heft 12: S. 4–5; Bestand: S. 3) übt in jedem Heft Rezeption
 (LF3 analysiert eine Quelle; das gehört zum Gerüst). Nennt die Kompetenz keinen Rezeptionsmodus, ist
 diese Rezeption «geübt, nicht geführt» — sie steht in keinem der zwei Felder,
 geht nicht in die Formel des Auftrags, und die Abdeckungstabelle weist sie als
@@ -78,7 +78,7 @@ Zeilen mit den Spalten «Befund» und «Lücke».
 | # | Prüfung | Soll |
 |---|---|---|
 | A1 | jeder Modus aus `modi_kn` → Heft A, Heft B oder Auftrag | mit der Stelle, an der er geführt oder geübt wird |
-| A2 | jeder geführte Modus eines Hefts → LF3 (Rezeption, Heft 12: S. 5–6) oder Produkt | eine benannte Stelle im Heft |
+| A2 | jeder geführte Modus eines Hefts → LF3 (Rezeption, Heft 12: S. 4–5) oder Produkt | eine benannte Stelle im Heft |
 | A3 | Rezeption bei LF3, die das Heft nicht führt → «geübt»; zweiter Rezeptionsmodus einer Kompetenz → «freiwillig geübt» | Modus und Typ der Quelle bzw. der Vertiefung genannt; keine Lücke |
 | A4 | jeder Modus des Auftrags → mindestens ein Produkt | `modus` mindestens eines Eintrags in `produkte` (bei nur einem Modus tragen ihn beide) |
 | A5 | jeder Kompetenz-Modus des Lebensbezugs → geführt | in dem Heft, das die Kompetenz trägt — sonst Lücke |
