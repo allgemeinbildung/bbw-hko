@@ -217,7 +217,7 @@
   "handlungsprodukt": {
     "format": "Abfrageprotokoll einer Übungsrunde mit einem KI-Werkzeug mit Lernstand-Notiz",
     "titel": "Abfrageprotokoll mit Lernstand-Notiz",
-    "format_detail": "Ihr Produkt hat vier Teile auf S. 8: (1) Ihr Lernziel in einem Satz – es gilt dem Kompetenznachweis aus der Situation (zwei Kapitel); (2) Ihr Übe-Prompt – Rolle: abfragen; Regel: eine Frage, dann warten; Rückmeldung nach jeder Antwort; (3) das Protokoll von vier Fragen als Tabelle mit den Spalten Frage · Meine Antwort · Rückmeldung · Geprüft (stimmt oder stimmt nicht, mit Seite oder Absatz Ihrer Unterlage); (4) die Lernstand-Notiz: was sitzt, was noch offen ist, Ihr nächster Schritt. Die Abfragerunde ist ein Probelauf: Stoff der Runde sind genau acht Punkte – die vier Lernstrategien aus LF1 und Ihre vier Kernaussagen aus LF3 c) (S. 5). Im Prompt verlangen Sie, dass das Werkzeug daraus vier Fragen wählt. Der nächste Schritt in der Lernstand-Notiz führt zu den zwei Kapiteln aus der Situation zurück. Sie arbeiten mit einem KI-Werkzeug, das an Ihrer Schule zugelassen ist. Das Protokoll ist für Sie selbst bestimmt.",
+    "format_detail": "Ihr Produkt hat vier Teile. Auf S. 8 stehen (1) Ihr Lernziel in einem Satz – es gilt dem Kompetenznachweis aus der Situation (zwei Kapitel); (2) Ihr Übe-Prompt – Rolle: abfragen; Regel: eine Frage, dann warten; Rückmeldung nach jeder Antwort; (4) die Lernstand-Notiz: was sitzt, was noch offen ist, Ihr nächster Schritt. (3) Das Protokoll von vier Fragen zeichnen Sie als Tabelle auf einem separaten Blatt, mit den Spalten Frage · Meine Antwort · Rückmeldung · Geprüft (stimmt oder stimmt nicht, mit Seite oder Absatz Ihrer Unterlage). Die Abfragerunde ist ein Probelauf: Stoff der Runde sind genau acht Punkte – die vier Lernstrategien aus LF1 und Ihre vier Kernaussagen aus LF3 c) (S. 5). Im Prompt verlangen Sie, dass das Werkzeug daraus vier Fragen wählt. Der nächste Schritt in der Lernstand-Notiz führt zu den zwei Kapiteln aus der Situation zurück. Sie arbeiten mit einem KI-Werkzeug, das an Ihrer Schule zugelassen ist. Das Protokoll ist für Sie selbst bestimmt.",
     "beschreibung": "Im Probelauf fragt mich ein KI-Werkzeug, das an meiner Schule zugelassen ist, zu acht Punkten ab: vier Lernstrategien, vier Kernaussagen. Ich prüfe jede Rückmeldung und notiere, was sitzt.",
     "schritte": [
       {
@@ -242,7 +242,7 @@
       },
       {
         "label": "05 Abfragerunde führen",
-        "hint": "S. 8: vier Fragen zu den acht Punkten (LF1, LF3), einzeln. Tabelle wie im Beispiel. Lernstand und Vorgehen beim nächsten Stoff notieren."
+        "hint": "Vier Fragen zu acht Punkten, einzeln. Tabelle wie im Beispiel auf separatem Blatt; Lernstand auf S. 8. Rückmeldungen nach Kriterien prüfen."
       }
     ],
     "hilfe_verweis": "Die Karte auf S. 8 hilft beim Produkt.",
@@ -729,7 +729,7 @@
               "«Für das eigene Verarbeiten spricht, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 8."
+            "produkt": "Ihr Entscheid kommt ins Protokoll auf dem separaten Blatt."
           },
           "loesung": {
             "kern": "Selbst verarbeiten ↔ Zusammenfassung, Entscheid je Teil",
@@ -922,7 +922,7 @@
               "«Die Quelle zeigt in Abs. …, dass …»",
               "«Ich entscheide: Was ich wusste, …; was ich nicht wusste, …»"
             ],
-            "produkt": "Ihr Entscheid kommt ins Protokoll auf S. 8."
+            "produkt": "Ihr Entscheid kommt ins Protokoll auf dem separaten Blatt."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Kap. 20.6 ↔ Quelle, Entscheid",
