@@ -20,7 +20,7 @@ quellen_json:
 > Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten Heft A und Heft B mit je elf Seiten, jedes in der Spur ohne Medien und in der Spur mit Medien, dazu den Auftragsbogen und am Schluss ein KN-Blatt.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen» nur für dich.
 > Hier findest du den Zeitplan als Vorschlag, die Spuren, Hinweise zu jeder Seite, Stolpersteine, den Quellen-Stand, den Auftrag und den Kompetenznachweis.
-> Beide Hefte verlangen ein KI-Werkzeug, das die Lernenden an der Schule nutzen dürfen; das Material für jede Eingabe ist erfunden und steht im Heft.
+> Beide Hefte kommen ohne KI-Werkzeug aus; wer an der Schule ein zugelassenes Werkzeug nutzen darf, kann es einsetzen. Das Material für jede Eingabe ist erfunden und steht im Heft.
 
 ## 0. Die Einheit in einem Blick
 
@@ -32,7 +32,7 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Wer rasch Hilfe holen kann, entscheidet vom Lernziel her, was die Hilfe leisten soll und was die Person selbst erklären oder belegen will.<!--/hko-->»
 
-Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Schnelle Hilfe oder selbst prüfen<!--/hko-->». Heft A prüft den Nutzen der Hilfe am eigenen Können, Heft B an einer Fundstelle. Der gemeinsame Auftrag überträgt beides auf einen Fall im überbetrieblichen Kurs, der KN auf einen Fall im Quartier.
+Beide Hefte vernetzen auf S. 10 die Begriffe um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Schnelle Hilfe oder selbst prüfen<!--/hko-->». Heft A prüft den Nutzen der Hilfe am eigenen Können, Heft B an einer Fundstelle. Der gemeinsame Auftrag überträgt beides auf einen Fall im überbetrieblichen Kurs, der KN auf einen Fall im Quartier.
 
 **Die Bausteine**
 
@@ -136,7 +136,9 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion; der Plan ist ein Vorsch
 | 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
 
-**Mit vier Lektionen je Heft** (für A und B gleich):
+Die Tabelle ist der Grundplan: Die Seiten folgen einander, die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden schon vorher lesen, um sich vorzubereiten.
+
+**Variante mit vier Lektionen je Heft** (für A und B gleich, dieselbe Reihenfolge):
 
 | Lektion | Seiten | Schwerpunkt |
 |---|---|---|
@@ -151,11 +153,11 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus, wenn sie S. 10–11 als H
 > Ohne Puffer fällt zuerst die Rückmeldung zum Auftrag weg, und gerade sie bereitet auf den KN vor. Verplane ihn darum nicht mit Stoff, sondern für Nachzügler, für einen Ausfall des KI-Werkzeugs oder für ein gestaffeltes Fachgespräch.
 
 > [!warnung] Fachgespräch braucht mehr als zwei Lektionen
-> Das Fachgespräch dauert 30–35 Minuten je Person, mit 15 Minuten Vorbereitung. In zwei Lektionen schaffst du damit drei bis vier Personen. Staffle das Fachgespräch über mehrere Wochen oder wähle für die Klasse den Mini Case und führe Fachgespräche nur mit einzelnen Lernenden. Die Eingaben an die KI (zwei in Heft A, eine Rückfrage in Heft B) brauchen funktionierende Geräte; plane bei der ersten Nutzung zehn Minuten für die Anmeldung ein.
+> Das Fachgespräch dauert 30–35 Minuten je Person, mit 15 Minuten Vorbereitung. In zwei Lektionen schaffst du damit drei bis vier Personen. Staffle das Fachgespräch über mehrere Wochen oder wähle für die Klasse den Mini Case und führe Fachgespräche nur mit einzelnen Lernenden. Die Eingaben an die KI (zwei in Heft A, eine Rückfrage in Heft B) brauchen funktionierende Geräte, sofern die Klasse ein Werkzeug einsetzt; plane bei der ersten Nutzung zehn Minuten für die Anmeldung ein.
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
+Jedes Heft besteht aus drei Bogen A3 mit elf Inhaltsseiten A4; beim Broschürendruck bleibt die zwölfte Druckseite leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren gleich.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
@@ -165,13 +167,13 @@ Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Se
 | 4 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video sehen (A) oder Artikel lesen (B), Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 4–5: 20–30 (25) |
 | 5 | Analysieren II | b) am eigenen Fall (in B zu zweit), c) mit der Brücke «Von der Quelle zu mir» | — |  |
 | 6 | Beurteilen | LF4: zwei Wege abwägen und entscheiden; in A mit Rückfrage zu zweit | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 7 | Auftrag | fünf Schritte mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
+| 7 | Auftrag | Schritte 01–04 mit Fundstelle, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Hinweisdialog mit eigener Erklärung (A) bzw. Prüfnotiz (B) | — |  |
-| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste | — |  |
+| 9 | Prüfen und überarbeiten | Schritt 05: Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste | — |  |
 | 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 10–11: 15–25 (20) |
 | 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | — |  |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 2–3, weil die zwei Eingaben an die KI Wartezeit am Gerät brauchen, und in Heft B das Produkt mit 200–250 Wörtern.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in Heft A der Block S. 2–3, weil die zwei Eingaben an die KI Wartezeit am Gerät brauchen (nur wenn ein Werkzeug eingesetzt wird), und in Heft B das Produkt mit 200–250 Wörtern.
 
 > [!hinweis] Welche Lektion überläuft
 > Mit dem Richtwert gehen drei Lektionen auf: L1 S. 1–3, L2 S. 4–7, L3 S. 8–11. In Heft B wird L3 eng, weil die Prüfnotiz länger ist; lass die Lernenden auf einem Zusatzblatt mit Seite und Name weiterschreiben und verschiebe den Rückblick, wenn nötig, in den Auftrag.
@@ -186,7 +188,7 @@ Beide Hefte haben beide Spuren. Kern, Produkt und Kriterien sind gleich; die Spu
 |---|---|
 | Situation mit Fallunterlagen, Leitfrage, Spannungsfeld | LF3: Lehrmittel-Abschnitt oder Quelle mit QR-Code |
 | LF1 und LF2 mit Karten | Fragen a) und b) von LF3, Brücke auf S. 5 |
-| Produkt, fünf Schritte, Abgaben | LF4: Bezug auf das Lehrmittel oder auf die Quelle |
+| Produkt, Schritte 01–05, Abgaben | LF4: Bezug auf das Lehrmittel oder auf die Quelle |
 | Feedback-Kriterien und Punkteskala | ohne Medien Denkhilfe auf S. 6 |
 | Begriffsnetz mit Zentrum und drei Ästen | zwei Glossarbegriffe aus LF3 der Spur |
 | Rückblick und Checkliste | Stütze (Satzanfänge zu LF3, Wörter zur Quelle) |
@@ -265,7 +267,7 @@ Die Bausteine c) von LF3 sind in beiden Spuren eines Hefts wortgleich, damit Sch
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Dialog in vier Beiträgen: Ihre zwei Eingaben, die Antwort von S. 1 und eine zweite Antwort, in Stichworten oder kurzen Sätzen. Die zweite Antwort stammt aus einem KI-Werkzeug, das an Ihrer Schule zugelassen ist, oder Sie schreiben sie selbst und kennzeichnen sie mit «erwartet». Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Lernziel festhalten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, was Sie danach selbst zeigen können und was die KI dafür leisten soll.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Zwei Eingaben erproben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre zwei Eingaben. Notieren Sie beide Antworten in Stichworten.<!--/hko-->
@@ -311,7 +313,7 @@ Die fünf Schritte auf S. 7:
 > [!coaching] Beide Wege sind möglich
 > Eine gute Antwort wählt einen Weg und nennt einen Nachweis: ein neues Beispiel ohne Vorlage erklären. Schwach ist «Ich lese einfach die Erklärung», weil dort kein Nachweis steht. Gelungen ist «Ich lese einmal zur Orientierung, lege es weg und trenne dann ein neues Beispiel selbst». Achte darauf, dass Person 2 wirklich eine Rückfrage stellt und nicht nur zustimmt.
 
-**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Dialog zu Brutto- und Nettolohn als Wechselrede mit einer kurzen Probe daneben: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 nennen ihre Fundstelle im Heft, darunter steht «Woran sehe ich das?». Das Beispielbild zeigt einen Dialog zu Brutto- und Nettolohn als Wechselrede mit einer kurzen Probe daneben: die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
 
 **S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht der Hinweisdialog: zwei Eingaben, zwei Antworten in Stichworten, die eigene Erklärung an einem neuen Beispiel mit der Stelle in der Kursnotiz und 2–3 Sätze zur Wahl. Die Karte «3B-Schema» hilft bei der Begründung.
 
@@ -319,7 +321,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Die Lernenden verbinden die sechs Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
 
-**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, erste Antwort von S. 1 im Vergleich und die Zeilen «Eine Hilfe passend zum Lernziel wählen», «Mein Können mit einem Beispiel prüfen» und «Mir noch unklar». Der Quer-Check fragt nicht nach einer Grenze des Prinzips; stelle sie im Plenum: «Wo reicht eine schnelle Hilfe aus, und wo nicht?»
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check (die gedruckten Fragen), erste Antwort von S. 1 im Vergleich («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und die Zeilen «Eine Hilfe passend zum Lernziel wählen», «Mein Können mit einem Beispiel prüfen» und «Mir noch unklar». Der Quer-Check fragt nicht nach einer Grenze des Prinzips; stelle sie im Plenum: «Wo reicht eine schnelle Hilfe aus, und wo nicht?»
 
 > [!coaching] Zusatzblatt zur KN-Vorbereitung (freiwillig, nicht benotet)
 > Auf S. 9–11 hat das Heft keinen Platz für längere Schreibaufträge, die der KN verlangt (Mini Case, Werkschau). Wenn Zeit bleibt, lösen die Lernenden nach S. 11 auf einem separaten Blatt (mit Seite und Name) zwei kurze Aufgaben am Fall dieses Hefts: **1. Werkwahl** (Abgabe 3 auf S. 7–8): In 2–3 Sätzen begründen, welchen der zwei Dialogschritte sie für die Erklärung wählen würden. **2. Vier Kurzantworten** (S. 2, 3 und 6): Was ist mein Ziel, welche Hilfe passt, wie prüfe ich mich? Welcher Satz der KI stimmt mit der Kursnotiz, welcher nicht? Wie entscheide ich im Übungsfenster, und was ist ein Einwand? Welche Eingabe verlangt nur einen Hinweis? Ein Satz je Antwort genügt; die Lösungen stehen in den Lösungen zu LF1, LF2 und LF4.
@@ -423,7 +425,7 @@ Die fünf Schritte auf S. 7:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Eine Prüfnotiz von 200–250 Wörtern für eine Person aus Ihrem Team, in drei Abschnitten: Prüfung (zwei Aussagen mit Fundstelle und Status, Ihre Rückfrage an die KI und die Antwort gekürzt: die Antwort von S. 1 oder, mit einem an Ihrer Schule zugelassenen KI-Werkzeug, die Antwort auf Ihre Rückfrage), Entscheidung (was Sie weitergeben, mit Begründung und Folge) und Grenze (was Ihre Prüfung nicht klärt). Reicht der Platz nicht, schreiben Sie auf einem Zusatzblatt mit Seite und Name weiter.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Aussagen herauslösen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Lösen Sie mit LF1 die zwei Aussagen der Merkhilfe heraus und trennen Sie Aussage, Quelle und Beleg.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Stelle erfragen und prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Ihre Rückfrage an die KI und den Vergleich mit der gültigen Notiz.<!--/hko-->
@@ -465,9 +467,9 @@ Die fünf Schritte auf S. 7:
 - *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe hat die Etiketten «Haltung», «Grund», «Folge».
 - *Spur mit Medien:* Position gegen Gegenposition mit dem Befund des Artikels zu veralteten Angaben; es gibt keine Vertiefung.
 
-**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die fünf Schritte nennen ihre Fundstelle im Heft, darunter «Woran sehe ich das?». Das Beispielbild zeigt eine Prüfung zum Aushang eines Hallenbads: eine Tabelle mit zwei Aussagen, Fundstelle und Status und daneben Rückfrage, Entscheid, Einwand, Folge und Grenze. Eine mögliche Lösung steht im Dokument «Lösungen».
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 nennen ihre Fundstelle im Heft, darunter «Woran sehe ich das?». Das Beispielbild zeigt eine Prüfung zum Aushang eines Hallenbads: eine Tabelle mit zwei Aussagen, Fundstelle und Status und daneben Rückfrage, Entscheid, Einwand, Folge und Grenze. Eine mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die Prüfnotiz mit 200–250 Wörtern in drei Abschnitten: Prüfung, Entscheidung, Grenze. Die Lernenden bauen den Vergleich selbst. Halte Zusatzblätter bereit; wer mehr Platz braucht, schreibt mit Seite und Name weiter und legt das Blatt ins Heft.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die Prüfnotiz mit 200–250 Wörtern in drei Abschnitten: Prüfung, Entscheidung, Grenze. Die Lernenden schreiben den Vergleich selbst als Text; eine Tabelle wie im Beispiel auf S. 7 zeichnen sie auf ein separates Blatt, S. 8 bleibt für den Text. Halte Zusatzblätter bereit; wer mehr Platz braucht, schreibt mit Seite und Name weiter und legt das Blatt ins Heft.
 
 > [!coaching] Status zuerst, Text danach
 > Lass die Lernenden zuerst je Aussage nur drei Wörter notieren: Aussage, Stelle, Status. Erst dann schreiben sie den Text. So bleibt die Prüfung sichtbar und geht nicht in einem langen Absatz unter.
@@ -476,10 +478,10 @@ Die fünf Schritte auf S. 7:
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Begriffsnetz mit sechs Begriffen, zwei Begriffen aus LF3 und dem Ast «gilt auch bei …», daneben das Glossar.
 
-**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, erste Antwort im Vergleich und die Zeilen «Für eine Aussage den passenden Beleg suchen», «Offene Aussagen beim Weitergeben benennen» und «Mir noch unklar». Der Quer-Check fragt nicht nach der Grenze des Prinzips; stelle sie im Plenum: «Was klärt meine Prüfung nicht?»
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check (die gedruckten Fragen), erste Antwort von S. 1 im Vergleich («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und die Zeilen «Für eine Aussage den passenden Beleg suchen», «Offene Aussagen beim Weitergeben benennen» und «Mir noch unklar». Der Quer-Check fragt nicht nach der Grenze des Prinzips; stelle sie im Plenum: «Was klärt meine Prüfung nicht?»
 
 > [!coaching] Zusatzblatt zur KN-Vorbereitung (freiwillig, nicht benotet)
-> Die Prüfnotiz übt 200–250 Wörter, aber als Prüfung einer Merkhilfe, nicht als Reflexion über das Prinzip, wie sie der KN in der Werkschau verlangt. Wenn Zeit bleibt, schreiben die Lernenden nach S. 11 auf einem separaten Blatt (mit Seite und Name) 200–250 Wörter in drei Teilen: **Prinzip** in einem Satz (was sie aus Heft A oder B mitnehmen), **Vergleich** (was gilt im Fall von S. 10, «gilt auch bei …», gleich wie im Heft, was ist anders) und **Grenze** (wo reicht eine schnelle Hilfe aus, und was wäre der nächste Schritt). Ein Fall des KN kommt dabei nicht vor.
+> Die Prüfnotiz übt 200–250 Wörter, aber als Prüfung einer Merkhilfe, nicht als Reflexion über das Prinzip, wie sie der KN in der Werkschau verlangt. Wenn Zeit bleibt, schreiben die Lernenden nach S. 11 auf einem separaten Blatt (mit Seite und Name) 200–250 Wörter in drei Teilen: **Prinzip** in einem Satz (was sie aus Heft A oder B mitnehmen), **Vergleich** (was gilt im Fall, den sie auf S. 10 unter «gilt auch bei …» notiert haben (ist das Feld leer, zuerst einen Fall wählen und eintragen), gleich wie im Heft, was ist anders) und **Grenze** (wo reicht eine schnelle Hilfe aus, und was wäre der nächste Schritt). Ein Fall des KN kommt dabei nicht vor.
 
 ### Typische Stolpersteine
 
