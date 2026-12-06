@@ -281,7 +281,7 @@ In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spur
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Drei Folien, auf Papier skizziert oder digital, mit je höchstens acht Stichwörtern und zwei bis drei Sätzen Sprechtext: Folie 1 die Gewohnheit mit einer Fallzahl, Folie 2 zwei Folgen mit Dimension und Fundstelle, Folie 3 zwei Möglichkeiten mit Vor- und Nachteil und Ihre Empfehlung. Vortrag von zwei Minuten vor den Vereinsmitgliedern; im Probevortrag zu zweit beantworten Sie eine Rückfrage.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie die Fachbegriffe für Folie 2: was nachhaltig heisst und die drei Dimensionen (LF1).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Gewohnheit ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Skizzieren Sie Folie 1: die Gewohnheit mit einer Fallzahl, dazu Ihre Angaben nach Dimension (LF2).<!--/hko-->
@@ -331,7 +331,7 @@ Die fünf Schritte auf S. 7:
 > [!coaching] Wirkung, Nachteil, Bedingung
 > Eine gute Antwort in LF4 hat drei Teile: was die Möglichkeit spart (mit Seite), was sie kostet oder wer dagegen ist, und unter welcher Bedingung der Verein mitzieht. Die Karte «3B-Schema» hilft, die Empfehlung als Behauptung mit Begründung und Beispiel zu schreiben. Schwach: «Wir sollten weniger Fleisch essen, das ist besser für die Umwelt» — ohne Zahl, ohne Nachteil. Gelungen: Wer jeden zweiten Abend ohne Fleisch vorschlägt, rechnet die halbe Wassermenge aus, nennt den Widerstand im Team und schlägt fünf Abende zur Probe vor.
 
-**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6), Schritt 05 ist der Probevortrag. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (Orangensaft zum Sonntagszmorge einer Familie): Es zeigt die Form — drei Folien mit Titel, Stichwörtern und einem Sprechsatz, Folge mit Dimension und Seite, Möglichkeit mit Plus und Minus —, nicht die Lösung. Die mögliche Lösung zum Grillabend steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigenen Folien stehen.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6), Schritt 05 (Probevortrag) steht auf S. 9. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (Orangensaft zum Sonntagszmorge einer Familie): Es zeigt die Form — drei Folien mit Titel, Stichwörtern und einem Sprechsatz, Folge mit Dimension und Seite, Möglichkeit mit Plus und Minus —, nicht die Lösung. Die mögliche Lösung zum Grillabend steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigenen Folien stehen.
 
 **S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entstehen die drei Folien als Skizze (oder digital), je höchstens acht Stichwörter und zwei bis drei Sätze Sprechtext. Darunter steht die Karte «Aufbau eines Statements» für Aufbau und Sprechtext. Die Folien sind die Grundlage für den Probevortrag auf S. 9; wer digital arbeitet, gibt einen Ausdruck oder die Datei direkt dir ab.
 
@@ -450,7 +450,7 @@ Die fünf Schritte auf S. 7:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Zu zweit schreiben Sie eine E-Mail von 120–150 Wörtern: Anrede, Empfehlung, zwei Gründe mit Zahl (Kosten von Herstellung oder Transport, Angebot und Nachfrage), ein Einwand mit Antwort, Gruss, beide Namen. Dazu beantwortet jede Person die Rückfrage aus LF4 schriftlich in 3–4 Sätzen.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Preis und Kosten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Restenverkauf rechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was bei wartenden Gästen fehlt.<!--/hko-->
@@ -506,7 +506,7 @@ Die fünf Schritte auf S. 7:
 > [!coaching] Empfehlung mit Zahl, Einwand mit Antwort
 > Eine starke E-Mail nennt die Empfehlung im ersten Satz und stützt sie mit zwei Gründen mit Zahl, je aus einem anderen Bereich (Kosten der Herstellung oder des Transports; Angebot und Nachfrage). Die Karte «3B-Schema» gibt jedem Grund drei Teile: Empfehlung, Begründung mit Zahl, Beispiel aus dem Personalrestaurant. Schwach: «Wir finden den Restenpreis gut, weil weniger weggeworfen wird» — keine Zahl, kein Einwand. Gelungen: Wer den Restenpreis empfiehlt, rechnet die 90 Franken, nimmt die wartenden Gäste als Einwand auf und nennt eine Bedingung (den Preis am Mittag nicht ankündigen).
 
-**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6); Schritt 05 ist Schreiben und Prüfen. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Salat vom Vortag im Hofladen) zeigt die Form als Wechselrede: ein Ausschnitt der E-Mail mit Empfehlung und einer Zahl, darunter Rückfrage und Antwort in Ich-Form. Die mögliche Lösung zum Personalrestaurant steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene E-Mail steht.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6); Schritt 05 (Schreiben und Prüfen) steht auf S. 9. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Salat vom Vortag im Hofladen) zeigt die Form als Wechselrede: ein Ausschnitt der E-Mail mit Empfehlung und einer Zahl, darunter Rückfrage und Antwort in Ich-Form. Die mögliche Lösung zum Personalrestaurant steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene E-Mail steht.
 
 **S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die E-Mail zu zweit, 120–150 Wörter mit Anrede, Empfehlung, zwei Gründen mit Zahl, Einwand mit Antwort, Gruss und beiden Namen. Darunter beantwortet **jede Person** die Rückfrage aus LF4 schriftlich in 3–4 Sätzen, in Ich-Form. Organisation: Die Paare aus LF4 bleiben zusammen; eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, dann tauschen sie für die Überarbeitung, damit beide einen Anteil haben. Die Karte darunter ist das «3B-Schema».
 

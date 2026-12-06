@@ -384,7 +384,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9.
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Engpass markieren<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Risiken belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Kennzeichnen Sie Schuldenrisiken in Ihrem Budget. Begründen Sie mindestens einen Posten mit Ihrem Satz aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Anpassen und Regeln setzen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit, je 4 Min.: Sie nennen 3 Argumente. Ihr Gegenüber fragt nach einer Folge und bringt einen Einwand. Sie antworten. Dann Tausch.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit, je 4 Min.: 3 Argumente nennen, auf Einwand antworten. Gegenüber fragt nach einer Folge, gibt Rückmeldung (Kriterien). Tausch.<!--/hko-->
 
 **Abgaben**
 
@@ -396,7 +396,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9.
 
 ### Rollenkarten
 
-- **Wann verteilen:** vor Schritt 05 (Budgetgespräch), wenn Budget, Anpassungen und Regeln stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** vor Schritt 05 (Budgetgespräch, S. 9), wenn Budget, Anpassungen und Regeln stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
 - **Zwei Karten:** «Person mit dem Budget» und «Kollegin oder Kollege». Jede Person liest nur ihre Karte. Nach 3–4 Minuten tauschen beide Karte und Rolle; jede Person zeigt dabei ihr eigenes Budget.
 - **Beobachten:** Nennt die budgetierende Person drei Argumente mit Zahlen? Bringt das Gegenüber eine Folge und einen Einwand, statt sofort zuzustimmen? Die Karten nennen weder eine Anpassung noch die Antwort auf den Einwand; beides finden die Lernenden im Gespräch.
 

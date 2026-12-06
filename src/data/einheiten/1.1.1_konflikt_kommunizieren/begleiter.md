@@ -281,7 +281,7 @@ Die Einheit hat keine Vertiefungsquellen: S. 11 vertieft den Transfer mit dem Ma
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Ein Gespräch zu zweit von rund drei Minuten. Sie sprechen als lernende Person, Ihr Gegenüber als ausbildende Person, danach tauschen Sie die Rollen. Vorher notieren Sie auf S. 8 Fundstelle, Einstieg, Bitte und nächsten Schritt, nachher die Vereinbarung in einem Satz.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Abmachung trennen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 auseinander, was abgemacht ist, was Sie beobachten und was Sie deuten.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Abmachung, Einstieg<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 die Abmachung mit Fundstelle S. 1 und Ihren ersten Satz in die Notiz.<!--/hko-->
@@ -456,7 +456,7 @@ Heft B trägt zwei Kompetenzen. So verteilen sich ihre Verben auf das Heft:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Ein Wechsel von vier bis sechs kurzen Chat-Beiträgen zu zweit auf dem Übungsblatt, der Arbeitsfläche S. 8. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Darunter der Vermerk: Empfängerkreis, die zwei geprüften Punkte, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Kanäle unterscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Halten Sie mit LF1 fest, welche Kanäle es im Fall gibt und wer in jedem mitliest.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Empfängerkreis prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 den Empfängerkreis und aus c) die zwei geprüften Punkte in den Vermerk.<!--/hko-->

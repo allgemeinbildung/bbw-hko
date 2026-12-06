@@ -277,7 +277,7 @@ Die fünf Schritte auf S. 7:
 
 ### Rollenkarten
 
-- **Wann verteilen:** vor Schritt 05 (S. 8), wenn der Gesprächsplan steht — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** vor Schritt 05 (S. 7), wenn der Gesprächsplan auf S. 8 steht und bevor das Gespräch beginnt — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
 - **Wie tauschen:** Zwei Karten, «Lernende Person» und «Ausbildende Person». Jede Person liest nur ihre Karte. Nach rund fünf Minuten tauschen beide Karte und Rolle, sodass jede Person ihr eigenes Gespräch einmal führt.
 - **Beobachten:** Hält die ausbildende Person ihre Grenze («Wann gebe ich nach?») ein, bis ein Wunsch begründet ist und ein Angebot kommt? Fragt die lernende Person nach, statt nur zu klagen? Die Karten nennen weder eine Einigung noch einen Ersatztermin und lassen offen, ob die erwähnte Woche als abgemacht galt; eine Lösung finden die beiden im Gespräch.
 
@@ -456,7 +456,7 @@ Die fünf Schritte auf S. 7:
 
 ### Rollenkarten
 
-- **Wann verteilen:** vor Schritt 05 (S. 8), erst wenn beide Nachrichten geschrieben sind — die Karte der Lehrperson nennt, worauf sie achtet, und würde sonst die E-Mail vorwegnehmen. Blatt «Rollenkarten» (ZIP, `rollenkarten`); in der Spur mit Medien auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** vor den Antworten in Schritt 05 (S. 7), erst wenn beide Nachrichten auf S. 8 geschrieben sind — die Karte der Lehrperson nennt, worauf sie achtet, und würde sonst die E-Mail vorwegnehmen. Blatt «Rollenkarten» (ZIP, `rollenkarten`); in der Spur mit Medien auch auf der QR-Seite unter «Ihre Rolle».
 - **Wie tauschen:** Zwei Karten, «Gruppenmitglied» und «Lehrperson». Nur die antwortende Person liest die Karte der Rolle, in der sie gerade antwortet. Nach den zwei Antworten tauschen Schreibende und Antwortende.
 - **Beobachten:** Kommt aus der Gruppenrolle ein Einwand, den die Nachricht wirklich auslöst (Aufwand, Zeit), und aus der Rolle der Lehrperson eine Rückfrage zur Begründung statt nur «Gut geschrieben»? Die Karten verraten weder den Weg für die Fotos noch, ob die Lehrperson den Tag gewährt; das zeigt erst die Antwort auf die Nachricht.
 
@@ -657,7 +657,7 @@ Der Auftrag ist die Probe vor dem KN, mit Rückmeldung statt Note: ein Fall, den
 
 ### Ablauf über drei Lektionen (Vorschlag)
 
-Der Bogen hat vier Seiten: A1 mit Situation, Auftrag und dem Kasten zu den Heften · A2 als freie Fläche für das Merkblatt · A3 mit vier Stationen für die Erklärung · A4 mit der Selbsteinschätzung in den Spalten «Selbst» und «Fremd». Die Schritte 01 bis 03 sind Vorarbeit auf einem Notizblatt, das nicht abgegeben wird; halte dafür Papier bereit. Schritt 01 und Schritt 02 verlangen ausdrücklich ein Übertragen: die Notizen zu den vier Botschaften aus Heft A (S. 3) und die Ordnung der Kanäle aus Heft B (S. 3 und S. 8) werden auf den Teamchat angewendet — die Hefte müssen also auf dem Tisch liegen. Der Vorschlag rechnet mit zwei Lektionen für die Arbeit und einer für die Rückmeldung; einteilen kannst du es anders.
+Der Bogen hat vier Seiten: A1 mit Situation, Auftrag und dem Kasten zu den Heften · A2 als freie Fläche für das Merkblatt · A3 mit vier Stationen für die Erklärung · A4 mit der Selbsteinschätzung in den Spalten «Selbst» und «Fremd». Die Schritte 01 bis 03 sind Vorarbeit auf einem Notizblatt, das nicht abgegeben wird; halte dafür Papier bereit. Schritt 01 und Schritt 02 verlangen ausdrücklich ein Übertragen: die Notizen zu den vier Botschaften aus Heft A (S. 3) und die Ordnung der Kanäle aus Heft B (S. 3) werden auf den Teamchat angewendet — die Hefte müssen also auf dem Tisch liegen. Der Vorschlag rechnet mit zwei Lektionen für die Arbeit und einer für die Rückmeldung; einteilen kannst du es anders.
 
 | Lektion | Was geschieht | Bogen | Sozialform |
 |---|---|---|---|

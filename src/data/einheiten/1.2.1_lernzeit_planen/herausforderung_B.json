@@ -782,7 +782,7 @@
         "ref": "lm-17-1-sq3r",
         "fuer": "für den Lehrmittel-Abschnitt (S. 4)",
         "beispiel": [
-          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 11)."
+          "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
         ]
       },
       "scaffold_90": "Das Beispiel auf S. 7 zeigt das Protokoll. Die Satzanfänge auf S. 4–5 helfen bei LF3.",
@@ -794,7 +794,7 @@
         "lf3": {
           "ref": "lm-17-1-sq3r",
           "fuer": "für den Lehrmittel-Abschnitt",
-          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 11)."
+          "kurz_beispiel": "Frage: Wann blüht der Krokus? Notiz: früh im Jahr (S. 12)."
         },
         "lf4": {
           "ref": "lm-17-3-3b-schema",

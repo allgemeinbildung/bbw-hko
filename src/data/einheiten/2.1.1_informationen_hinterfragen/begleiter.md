@@ -415,7 +415,7 @@ Heft A hat nur die Spur mit Medien. Wo die Lösungen unten «in beiden Spuren» 
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** eine Übersicht mit drei Beteiligten (bei mindestens zwei mit Interesse, Wert und Zeitmarke; bei Betroffenen ohne eigene Stimme das Interesse als Folgerung und der Wert «nicht genannt»), der markierte Zielkonflikt und zwei Sätze Standpunkt. Dazu das Gespräch zu zweit mit zwei beantworteten Rückfragen. Als Stützen dienen das Beispiel auf S. 7 (offene Läden am Sonntag), die Satzanfänge und die Brücke zu LF3 (S. 4–5) und, wenn nötig, eine erste Aussage, die du mit der Klasse gemeinsam notierst. **100 % (Vertiefung):** eine weitere Stimme aus einer Vertiefung einordnen — etwa die Kantone — und zeigen, wie sie den Zielkonflikt verschiebt.
+> **80 % (alle):** eine Übersicht mit drei Beteiligten (bei mindestens zwei mit Interesse, Wert und Zeitmarke; bei Betroffenen ohne eigene Stimme das Interesse als Folgerung und der Wert «nicht genannt»), der markierte Zielkonflikt und zwei Sätze Standpunkt. Dazu das Gespräch zu zweit mit zwei beantworteten Rückfragen. Als Stützen dienen das Beispiel auf S. 7 (offene Läden am Sonntag), die Satzanfänge und die Brücke zu LF3 (S. 5) und, wenn nötig, eine erste Aussage, die du mit der Klasse gemeinsam notierst. **100 % (Vertiefung):** eine weitere Stimme aus einer Vertiefung einordnen — etwa die Kantone — und zeigen, wie sie den Zielkonflikt verschiebt.
 
 ## 4. Herausforderung B — Inhalte vor dem Weiterleiten prüfen
 
