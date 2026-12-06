@@ -57,7 +57,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "In der Zeitung meiner Wohngemeinde steht ein Leserbrief. Darin heisst es: Zu uns kämen fast nur noch Menschen, die Asyl wollten. Die wenigsten seien verfolgt. Wer nur ein besseres Leben suche, solle wieder gehen. Einige in meinem Umfeld sagen: «Endlich schreibt das jemand.» Ich denke an drei Menschen, die ich kenne: an die Pflegefachfrau aus Deutschland im Heim meiner Grossmutter. An den Maurer aus Portugal, dessen Frau und Kinder nachgezogen sind. Und an unseren Nachbarn. Er ist vor einem Krieg geflohen und wurde vorläufig aufgenommen. Stimmt für sie, was im Brief steht? Die Zeitung druckt Antworten, die bis Freitag eintreffen. Ich will dem Brief antworten. Zuerst will ich klären, aus welchen Gründen Menschen herkommen, welche Regeln für sie gelten und was ich selbst fordere.",
+  "situation_text": "In der Zeitung meiner Wohngemeinde steht ein Leserbrief. Darin heisst es: Zu uns kämen fast nur noch Menschen, die Asyl wollten. Die wenigsten seien verfolgt. Wer nur ein besseres Leben suche, solle wieder gehen. Ich denke an drei Menschen, die ich kenne: an die Pflegefachfrau aus Deutschland im Heim meiner Grossmutter. An den Maurer aus Portugal, dessen Frau und Kinder nachgezogen sind. Und an unseren Nachbarn. Er ist vor einem Krieg geflohen und wurde vorläufig aufgenommen. Stimmt für sie, was im Brief steht? Die Zeitung druckt Antworten, die bis Freitag eintreffen. Ich will dem Brief antworten. Zuerst will ich klären, aus welchen Gründen Menschen herkommen, welche Regeln für sie gelten und was ich selbst fordere.",
   "zahlen_tabelle": [
     {
       "label": "Brief in der Zeitung (für dieses Heft)",
@@ -319,7 +319,7 @@
           "text": [
             "Im Blatt stand, abends brauche niemand die Bibliothek. Ich sehe das anders.",
             "Viele kommen erst abends. Lernende arbeiten bis 17.30 Uhr. Laut Aushang schliesst sie um 17 Uhr.",
-            "Ein langer Abend kostet wenig: eine Aufsicht, drei Stunden Lohn (Budget S. 3).",
+            "Ein langer Abend kostet wenig: eine Aufsicht, drei Stunden Lohn (Budget S. 4).",
             "Geld ist knapp. Doch leere Räume kosten auch. Ich fordere: donnerstags bis 20 Uhr offen."
           ]
         },
@@ -332,7 +332,7 @@
             },
             {
               "marke": "beleg",
-              "text": "Drei Stunden Lohn je Donnerstag – Budget der Gemeinde, S. 3"
+              "text": "Drei Stunden Lohn je Donnerstag – Budget der Gemeinde, S. 4"
             },
             {
               "marke": "wertung",
@@ -879,12 +879,12 @@
               {
                 "label": "a)",
                 "text": "2025 (EU/EFTA; Fachwort): Erwerbstätigkeit 88 355 (95 %; Pull, Deutung), Familiennachzug 42 170 (53 %; Familiennachzug), Aus-/Weiterbildung 17 579 (50 %; Pull), Übertritte 8119 (0 %; Drittstaat). Auch: Ohne Erw. 5087 (92 %), Übrige 4076 (23 %); Total 165 386.",
-                "quelle": "Quelle, S. 10, Balken"
+                "quelle": "Quelle, S. 11, Balken"
               },
               {
                 "label": "b)",
                 "text": "Nur B, C, L ≥12 Mon. (ohne N, F; S. 16). «Fast nur noch Asyl» passt hier nicht; «nur 5 % wegen Asyl» falsch; Verfolgung unprüfbar.",
-                "quelle": "Quelle, S. 10 (Titel), S. 16"
+                "quelle": "Quelle, S. 11 (Titel), S. 16"
               },
               {
                 "label": "c) Beispiel",
@@ -897,7 +897,7 @@
               {
                 "label": "Mit Ersatzquelle",
                 "text": "Grafik 2024 (EU/EFTA): Erwerb 89 410 (95 %), Familie 42 433 (51 %), Bildung 17 652 (49 %), Übertritte 11 433 (0 %); Ohne Erw. 4655 (90 %), Übrige 5024 (20 %); Total 170 607 (Def. S. 15).",
-                "quelle": "Ersatzquelle, S. 10"
+                "quelle": "Ersatzquelle, S. 11"
               },
               {
                 "label": "Hinweis",
