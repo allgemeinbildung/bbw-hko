@@ -34,7 +34,7 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Wer in der Ausbildung etwas klären will, holt zuerst die Information, die gilt, wählt dann Weg und Ton, die zum Gegenüber und zur eigenen Rolle passen, und schützt dabei, was nicht allen gehört.<!--/hko-->»
 
-Beide Hefte schliessen mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Klar sagen oder Rücksicht nehmen<!--/hko-->». Heft A stellt die Frage im Gespräch von Angesicht zu Angesicht (im Lehrbetrieb), Heft B in geschriebenen Nachrichten an zwei verschiedene Adressaten (an der Berufsfachschule). Der gemeinsame Auftrag trägt beides in einen Verein, der KN in einen vierten Lebensbereich.
+Beide Hefte vernetzen auf S. 10 die Begriffe um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Klar sagen oder Rücksicht nehmen<!--/hko-->». Heft A stellt die Frage im Gespräch von Angesicht zu Angesicht (im Lehrbetrieb), Heft B in geschriebenen Nachrichten an zwei verschiedene Adressaten (an der Berufsfachschule). Der gemeinsame Auftrag trägt beides in einen Verein, der KN in einen vierten Lebensbereich.
 
 **Die Bausteine**
 
@@ -137,19 +137,21 @@ In den Heften und auf dem Auftragsbogen steht keine Woche und keine Lektion; die
 | 4 | 1–2 | Kompetenznachweis in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
 
+Die Einheit läuft der Reihe nach; die Tabelle ist der Grundplan, die Arbeitsfläche auf S. 8 beginnt erst nach dem Auftrag auf S. 7. Den Auftrag (S. 7) dürfen die Lernenden schon vorher lesen, um sich vorzubereiten.
+
 > [!hinweis] Wozu der Puffer da ist
 > Wird es eng, verschwindet erfahrungsgemäss zuerst die Rückmeldung zum Auftrag — und mit ihr der Grund, ihn vor dem KN zu machen. Halte die letzte Lektion darum frei von Stoff. Sie fängt nachzuholende Gespräche aus Heft A, gestaffelte Fachgespräche oder eine ausgefallene Lektion auf.
 
 > [!warnung] Drei Stellen, an denen gesprochen wird, brauchen mehr Zeit
-> Das Fachgespräch rechnet mit 30 bis 35 Minuten je Person; für eine ganze Klasse genügen die zwei KN-Lektionen nicht. Wählst du es, kannst du die Gespräche ab Woche 3, Lektion 3, staffeln und den Puffer dazunehmen, während die anderen am Auftrag arbeiten. Mini Case und Werkschau gehen in zwei Lektionen auf. In Heft A dauert ein Gespräch rund fünf Minuten; in einem Paar führt jede Person ihres einmal, mit Vereinbarungsnotiz und Rückmeldung sind das gut zwanzig der 45 Minuten des Produktblocks (S. 7–9) — der Gesprächsplan sollte darum schon stehen, wenn die Lektion beginnt. Im Auftrag dauert die Erklärung zwei Minuten; in Dreiergruppen mit kurzer Rückmeldung rechnest du mit rund zehn Minuten je Gruppe.
+> Das Fachgespräch rechnet mit 30 bis 35 Minuten je Person; für eine ganze Klasse genügen die zwei KN-Lektionen nicht. Wählst du es, kannst du die Gespräche ab Woche 3, Lektion 3, staffeln und den Puffer dazunehmen, während die anderen am Auftrag arbeiten. Mini Case und Werkschau gehen in zwei Lektionen auf. In Heft A dauert ein Gespräch rund fünf Minuten; in einem Paar führt jede Person ihres einmal, mit Vereinbarungsnotiz und Rückmeldung sind das gut zwanzig der 45 Minuten des Produktblocks (S. 7–9) — wer in Lektion 3 gleich mit dem Gespräch beginnen will, lässt den Gesprächsplan darum schon in Lektion 2 fertig werden (dieselbe Reihenfolge, nur früher abgeschlossen). Im Auftrag dauert die Erklärung zwei Minuten; in Dreiergruppen mit kurzer Rückmeldung rechnest du mit rund zehn Minuten je Gruppe.
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
+Jedes Heft hat drei Bogen A3 mit elf Inhaltsseiten A4; beim Broschürendruck bleibt die zwölfte Druckseite leer. Beide Hefte folgen in beiden Spuren dem Seitenplan Fassung 4.
 
 | S. | Seite | Arbeit der Lernenden | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Den Fall lesen und den ersten Entscheid notieren; Produkt und Weg durch die Leitfragen ansehen. | S. 1: 5–15 (10) |
+| 1 | Situation | Den Fall genau lesen, die Leitfrage spontan in zwei Sätzen beantworten («Meine erste Antwort»); Produkt und Weg durch die Leitfragen ansehen. | S. 1: 5–15 (10) |
 | 2 | LF1 · Verstehen | Fachbegriffe mit dem Lehrmittel erklären. | S. 2–3: 15–25 (20) |
 | 3 | LF2 · Anwenden | A: Streit und Ziele ordnen. B: Kanäle ordnen. | |
 | 4 | LF3 a) · Quelle | Vier Funde mit Seite oder Absatz und Fachwort auf einem separaten Blatt notieren; das Wichtigste im Heft festhalten. | S. 4–5: 20–30 (25) |
@@ -159,7 +161,7 @@ Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite blei
 | 8 | Arbeitsfläche | A: Plan, Gespräch und Notiz. B: Nachrichten, Antworten und Überarbeitung. | |
 | 9 | Prüfen und überarbeiten | Produkt anhand der Kriterien prüfen. | |
 | 10 | Begriffsnetz und Glossar | Verbindungen und zwei Wörter aus der eigenen Spur ergänzen. | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Erste Antwort prüfen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | |
+| 11 | Rückblick | Quer-Check beantworten, die erste Antwort von S. 1 mit der heutigen vergleichen und den Transfer beginnen. Mit Medien auch freiwillig vertiefen. | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Plan bzw. Entwürfe können in Lektion 2 beginnen. Für den Transfer im Rückblick, vor allem die Reflexion auf einem Blatt in Heft B, Zeit im Puffer einplanen. Leerblätter für LF3 a) (S. 4) und das Reflexionsblatt in Heft B (S. 11) bereithalten und ins Heft legen oder mit der Abgabe einreichen lassen. Wenn der Artikel sprachlich dicht ist, den ersten Fund zusammen notieren.
 
@@ -259,7 +261,7 @@ Zwei Besonderheiten. Alle acht Quellen der Einheit sind Texte, sieben Artikel un
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Mein Gesprächsplan und unsere Vereinbarung<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Führen Sie zu zweit ein Gespräch von rund fünf Minuten. Ihr Gegenüber spielt den Betrieb, widerspricht und fragt nach. Antworten Sie mit Bezug auf Ihre Belege. Plan auf S. 8: Ziel, Mindestziel, zwei Belege mit Fundstelle, Ich-Botschaft, zwei offene Fragen, Vorschlag. Notieren Sie zwei Sätze zur Vereinbarung und einen zur Rückmeldung.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Führen Sie zu zweit ein Gespräch. Ihr Gegenüber spielt den Betrieb, widerspricht und fragt nach. Antworten Sie mit Bezug auf Ihre Belege. Plan auf S. 8: Ziel, Mindestziel, zwei Belege mit Fundstelle, Ich-Botschaft, zwei offene Fragen, Vorschlag. Notieren Sie zwei Sätze zur Vereinbarung und einen zur Rückmeldung.<!--/hko-->
 
 Die fünf Schritte auf S. 7:
 
@@ -267,7 +269,7 @@ Die fünf Schritte auf S. 7:
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Streitpunkt und beide Ziele notieren.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Aus LF3 c) je ein Beleg mit Fundstelle für Wunsch und Betrieb.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Vorgehen entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Aus LF4 Ziel, Mindestziel und Vorschlag ableiten; für den Plan auf S. 8 Ich-Botschaft und zwei offene Fragen ergänzen.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Gespräch führen, notieren<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Rund fünf Minuten zu zweit. Der Betrieb widerspricht, fragt nach und meldet zurück. Antworten Sie mit Beleg.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Gespräch führen, notieren<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Zu zweit. Der Betrieb widerspricht, fragt nach und meldet zurück. Antworten Sie mit Beleg.<!--/hko-->
 
 **Abgaben**
 
@@ -283,13 +285,13 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. Die Quelle der Spur mit Medien erscheint erst auf S. 4, mit dem QR-Code.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Beim Lesen ordnen die Lernenden die vier Angaben der Tabelle: wann gebucht, welche Woche gewünscht, wie lange die Sperre dauert, welche Woche eingetragen ist. Zu klären ist, dass die Novemberwoche einen Schultag enthält — daran hängen LF3 und LF4. Dazu beantworten sie die Leitfrage spontan in zwei Sätzen («Meine erste Antwort»); darauf kommen sie auf S. 11 zurück. Die Quelle der Spur mit Medien erscheint erst auf S. 4, mit dem QR-Code.
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Gesprächsplan und Vereinbarung) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
 **S. 2 — LF1.** LF1 holt drei Dinge aus dem Lehrmittel: die vier Botschaften einer Äusserung (Kap. 19.2, S. 427–428), die vier Arten, auf einen Konflikt zu reagieren (Kap. 1.4, S. 35), und drei Punkte, die eine Aussprache gelingen lassen (Kap. 1.4, S. 36; Kap. 19.2, S. 429).
 
-**S. 3 — LF2.** LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass das Gespräch mit der Person stattfindet, die den Plan macht, steht schon auf S. 1 und ist keine Aufgabe von LF2; das Lehrmittel sagt zur Rolle nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412) — Hintergrund, nicht Teil der Antwort.
+**S. 3 — LF2.** LF2 wendet das an: Was ist strittig, was will jede Seite, und welche vier Botschaften stecken im Satz des Kollegen aus dem dritten Lehrjahr («Da kann man nichts machen.»)? Dass das Gespräch mit der Person stattfindet, die mich ausbildet, steht schon auf S. 1 und ist keine Aufgabe von LF2; dass sie den Ferienplan gemacht hat, erfahren die Lernenden erst auf der Rollenkarte; das Lehrmittel sagt zur Rolle nur in einem Absatz, dass Rollen die Identität prägen (Kap. 18.1, S. 412) — Hintergrund, nicht Teil der Antwort.
 
 > [!coaching] LF1 und LF2
 > Zwei Dinge lohnt es sich einzufordern. Strittig ist der Zeitpunkt, nicht der Anspruch auf Ferien — wer das trennt, hat das Gespräch schon halb geplant. Und von den vier Botschaften im Satz des Kollegen lässt sich nur der Sachinhalt nachprüfen — ob er stimmt, klärt erst LF3; alles andere ist Deutung. Liest du «Der will mich kleinhalten», frag zurück: «Woran machst du das fest — und was könnte er sonst noch gemeint haben?» Bei den Zielen des Betriebs gehört «vermutlich» dazu; ob es stimmt, zeigt erst das Gespräch.
@@ -328,7 +330,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 10 — Begriffsnetz und Glossar.** Mindestens fünf beschriftete Verbindungen, darunter eine zu «gilt auch bei …». Zwei leere Knoten mit Begriffen aus LF3 ergänzen. Ohne Medien passen Arbeitszeit und Erholung, mit Medien Lehrjahr und Pflichtunterricht.
 
-**S. 11 — Rückblick.** Zum ersten Satz und zum belegten Klärungsgespräch zurückkehren. Im Lehrmittel nachlesen und mit Fundstelle festhalten, was zu Anordnungen der Kursleitung (Kap. 1.4, S. 31) und zu zusätzlichen Kurskosten (S. 34) gilt.
+**S. 11 — Rückblick.** Die Lernenden beantworten den Quer-Check (die gedruckten Fragen) und vergleichen ihre erste Antwort von S. 1 mit der heutigen: Was sehen sie jetzt anders, was hat sich bestätigt – und warum? Im Lehrmittel nachlesen und mit Fundstelle festhalten, was zu Anordnungen der Kursleitung (Kap. 1.4, S. 31) und zu zusätzlichen Kurskosten (S. 34) gilt.
 
 ### Typische Stolpersteine
 
@@ -433,7 +435,7 @@ Der Aspekt Recht steht in der Tabelle oben, obwohl ihn weder 1.1.2 noch 1.1.3 im
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Mache ich es so schnell und bequem, wie die Gruppe es will, oder so sicher und korrekt, wie es meine Kanäle und meine Pflichten verlangen?<!--/hko-->»
 
 > [!hinweis] Was die Situation trägt
-> Der Fall verbindet drei Dinge, die Lernende im ersten Lehrjahr kennen: Zeitdruck in einer Gruppe, ein Werkzeug, das jemand «gefunden» hat, und die Scheu, als Einzige oder Einziger zu widersprechen. Er enthält zwei Aufgaben für zwei Adressaten — die Gruppe und die Lehrperson — und macht so sichtbar, was «zielgruppengerecht» heisst. Die Reibung liegt bei den zwei Fotos: Im Hintergrund stehen Namen von Kundinnen und Kunden. Ob ein Einsatzplan mit solchen Namen ein Geschäftsgeheimnis ist, sagt das Lehrmittel nicht ausdrücklich; das Heft behandelt es als Deutung und rät, im Betrieb zu fragen. Auch das Gesetz zählt nicht auf, was ein Geschäftsgeheimnis ist (OR Art. 321a Abs. 4 spricht von «geheim zu haltenden Tatsachen»). Sicher ist etwas anderes, das nicht im Lehrmittel steht: Namen von Kundinnen und Kunden sind Personendaten im Sinn des Datenschutzgesetzes (Art. 5 Bst. a) — ein zweiter Grund, die Fotos wegzulassen, falls jemand danach fragt. Zahlen hat der Fall keine.
+> Der Fall verbindet drei Dinge, die Lernende im ersten Lehrjahr kennen: Zeitdruck in einer Gruppe, eine Gratis-Seite, die die Gruppe vorschlägt und deren Betreiber niemand kennt, und die Scheu, als Einzige oder Einziger zu widersprechen. Er enthält zwei Aufgaben für zwei Adressaten — die Gruppe und die Lehrperson — und macht so sichtbar, was «zielgruppengerecht» heisst. Die Reibung liegt bei den zwei Fotos: Im Hintergrund stehen Namen von Kundinnen und Kunden. Ob ein Einsatzplan mit solchen Namen ein Geschäftsgeheimnis ist, sagt das Lehrmittel nicht ausdrücklich; das Heft behandelt es als Deutung und rät, im Betrieb zu fragen. Auch das Gesetz zählt nicht auf, was ein Geschäftsgeheimnis ist (OR Art. 321a Abs. 4 spricht von «geheim zu haltenden Tatsachen»). Sicher ist etwas anderes, das nicht im Lehrmittel steht: Namen von Kundinnen und Kunden sind Personendaten im Sinn des Datenschutzgesetzes (Art. 5 Bst. a) — ein zweiter Grund, die Fotos wegzulassen, falls jemand danach fragt. Zahlen hat der Fall keine.
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Zwei Nachrichten: an die Gruppe und an die Lehrperson<!--/hko-->
 
@@ -462,7 +464,7 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden halten fest, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Gruppenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. Die Quelle der Spur mit Medien erscheint erst auf S. 4, mit dem QR-Code.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen genau, was die Gruppe vorhat (eine Gratis-Seite, ein Konto für alle, das Passwort im Gruppenchat), was an den eigenen Fotos heikel ist und was noch zu erledigen bleibt (die Bitte an die Lehrperson). Eine Tabelle mit Angaben gibt es hier nicht. Dazu beantworten sie die Leitfrage spontan in zwei Sätzen («Meine erste Antwort»); darauf kommen sie auf S. 11 zurück. Die Quelle der Spur mit Medien erscheint erst auf S. 4, mit dem QR-Code.
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (zwei Nachrichten) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
 
@@ -504,7 +506,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 10 — Begriffsnetz und Glossar.** Mindestens fünf beschriftete Verbindungen, darunter eine zu «gilt auch bei …». Zwei Begriffe aus LF3 wählen. Ohne Medien passen Endung und Belegbarkeit, mit Medien Passwort und zweiter Faktor.
 
-**S. 11 — Rückblick.** Auf einem Blatt ein Produkt aus A oder B wählen und die Wahl in zwei bis drei Sätzen begründen. Danach 200–250 Wörter schreiben: Grundregel, ein konkreter neuer Fall im Vergleich, Grenze der Regel und was beide Hefte zusammen zeigen. Das Blatt kommt ins Heft.
+**S. 11 — Rückblick.** Die Lernenden beantworten den Quer-Check (die gedruckten Fragen) und vergleichen ihre erste Antwort von S. 1 mit der heutigen: Was sehen sie jetzt anders, was hat sich bestätigt – und warum? Auf einem Blatt ein Produkt aus A oder B wählen und die Wahl in zwei bis drei Sätzen begründen. Danach 200–250 Wörter schreiben: Grundregel, ein konkreter neuer Fall im Vergleich, Grenze der Regel und was beide Hefte zusammen zeigen. Das Blatt kommt ins Heft.
 
 ### Typische Stolpersteine
 
