@@ -203,7 +203,7 @@
           "«Im Team müssen alle …, zum Beispiel …»",
           "«Behalten darf jede Person …, zum Beispiel …»"
         ],
-        "produkt": "Daraus wird Frage 1 (S. 8, Schritt 02); das Fazit greift sie auf."
+        "produkt": "Daraus wird Frage 1 auf S. 8 (Schritt 02 auf S. 7); das Fazit greift sie auf."
       },
       "loesung": {
         "kern": "Integration: anpassen und Eigenes behalten",
@@ -288,14 +288,14 @@
       },
       {
         "label": "05 Interview führen, Fazit",
-        "hint": "Interview führen (Zweck nennen, S. 8 notieren). Fazit zeigen: Person prüft es, gibt Feedback und stellt eine Rückfrage – Sie begründen."
+        "hint": "Interview führen (Zweck nennen, S. 8 notieren). Fazit zeigen: Person prüft, gibt Feedback und fragt nach (separates Blatt) – Sie begründen."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Leitfaden (S. 8): sechs Fragen, je mit Frageart",
       "Stichwortnotizen zu den Antworten (S. 8)",
-      "Fazit (3 Sätze, ohne Namen) mit Rückmeldung und Rückfrage (S. 8)"
+      "Fazit (3 Sätze, ohne Namen; S. 8), Rückmeldung und Rückfrage auf separatem Blatt"
     ],
     "beispielbild": {
       "titel": "Beispiel, gekürzt: Interview nach dem Hausfest",
@@ -407,7 +407,7 @@
             },
             {
               "text": "Rückmeldung / Rückfrage: «Stimmt so. Warum ohne Pausen-Detail?» → «Ohne Namen soll niemand erkennbar sein.»",
-              "notiz": "Schritt 05: Prüfung, Rückfrage beantwortet"
+              "notiz": "Schritt 05: Prüfung, Rückfrage beantwortet (separates Blatt)"
             }
           ]
         }
@@ -618,12 +618,12 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, S. 8 anlegen, Frage 1",
+      "text": "Situation, LF1, LF2: Begriffe klären",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 bearbeiten, LF4, Fragen 2 bis 5, Frage 6 vorbereiten",
+      "text": "LF3 bearbeiten, LF4, Auftrag lesen, auf S. 8 den Leitfaden schreiben",
       "aktiv": false
     },
     {
