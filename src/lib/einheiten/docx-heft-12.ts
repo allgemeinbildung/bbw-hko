@@ -15,7 +15,7 @@ import { begriffsnetzTabelle, checklisteZweispaltigDocx, glossarBlock } from './
 import { beispielBandDocx } from './docx-produkt-bild-v42'
 import { grafikArt } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
 import { rollenVon, rollenZeile } from './rollen'
-import { FERTIG_TITEL, FUNDZEILEN_HINWEIS, TABELLE_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from './v42-profil'
+import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, TABELLE_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from './v42-profil'
 
 type Block = Paragraph | Table
 const S = S12
@@ -596,7 +596,7 @@ const seite8: HeftSeiteDocx = (ctx) => {
 
 const seite9: HeftSeiteDocx = (ctx) => [
   ...seitenKopfDocx(S.flaeche, 'Arbeitsfläche', ctx),
-  p(`Schritte 01–04, Abgabe und Beispiel stehen auf S. ${S.auftrag}, Schritt 05 auf S. ${S.pruefen}. ${TABELLE_HINWEIS}`, { run: { size: 18, color: COLOR.inkSoft } }),
+  p(arbeitsflaecheSatz(ctx.sit.handlungsprodukt?.schritte), { run: { size: 18, color: COLOR.inkSoft } }),
   label(ctx.sit.handlungsprodukt?.titel || 'Hier erarbeiten', ctx),
   // Höhe des Felds: der Rest der Seite nach Kopf, Zeile, Beschriftung und der (geschätzten) Karte.
   karoFeld(170, Math.max(80, 204 - karteMm(ctx.sit.karten?.produkt, 9)), ctx.akzent),

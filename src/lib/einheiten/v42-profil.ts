@@ -84,7 +84,18 @@ export const FUNDZEILE_MM = 22
 /** Satz im Hilfen-Panel, wenn die Antwort in Fundzeilen steht (Entscheid Pietro 03.12.2026). */
 /** Heft 12, S. 8: Tabellen haben auf der Arbeitsfläche selten genug Platz (Entscheid Pietro 06.12.2026). */
 export const TABELLE_HINWEIS = 'Eine Tabelle zeichnen Sie auf ein separates Blatt: Name und Seite oben aufs Blatt, Blatt ins Heft legen oder mit der Abgabe einreichen.'
-/** Heft 12, S. 11: Vergleich mit der ersten Antwort (Entscheid Pietro 06.12.2026). */
+
+/** S. 8 · Hinweis über der Arbeitsfläche: nennt S. 9 nur, wenn der letzte Schritt die Kriterien nennt und darum dort steht (06.12.2026). */
+export function arbeitsflaecheSatz(schritte: { label?: string; hint?: string }[] | undefined): string {
+  const alle = (schritte || []).filter((s) => s && (s.label || s.hint))
+  const nr = (n: number) => String(n).padStart(2, '0')
+  const letzter = alle[alle.length - 1]
+  const pruef = !!letzter && /riteri/i.test(`${letzter.label ?? ''} ${letzter.hint ?? ''}`)
+  const n = alle.length
+  if (n === 0) return `Auftrag, Abgabe und Beispiel stehen auf S. ${S12.auftrag}. ${TABELLE_HINWEIS}`
+  if (pruef && n > 1) return `Schritte ${nr(1)}–${nr(n - 1)}, Abgabe und Beispiel stehen auf S. ${S12.auftrag}, Schritt ${nr(n)} auf S. ${S12.pruefen}. ${TABELLE_HINWEIS}`
+  return `Schritte ${nr(1)}–${nr(n)}, Abgabe und Beispiel stehen auf S. ${S12.auftrag}. ${TABELLE_HINWEIS}`
+}/** Heft 12, S. 11: Vergleich mit der ersten Antwort (Entscheid Pietro 06.12.2026). */
 export const VERGLEICH_FRAGE = (s: number) => `Lesen Sie Ihre Antwort auf S. ${s}. Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?`
 export const FUNDZEILEN_HINWEIS = 'Wenn Sie lieber tabellarisch arbeiten: Zeichnen Sie die Tabelle auf ein separates Blatt.'
 

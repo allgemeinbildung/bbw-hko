@@ -2,7 +2,7 @@ import type { ComponentType, ReactNode } from 'react'
 import { HandlungsFlaeche } from '../chrome'
 import type { Fundzeilen as FundzeilenSpec, Leitfrage, Methode, SituationJson } from '../../../../lib/einheiten/types'
 import { rollenVon, rollenZeile } from '../../../../lib/einheiten/rollen'
-import { FERTIG_TITEL, FUNDZEILEN_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
+import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
 import { Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
 import { eingabe, FeedbackKriterien, Kaestchen, schrittTeile, Zeile } from './seiten-5-8'
@@ -625,7 +625,7 @@ function S9(props: HeftSeiteProps) {
   return (
     <>
       <SeitenKopf nr={S12.flaeche} titel="Arbeitsfläche" />
-      <p className="methoden-intro">{worte(props.sit).arbeitsflaeche}</p>
+      <p className="methoden-intro">{arbeitsflaecheSatz(props.sit.handlungsprodukt?.schritte)}</p>
       {setze ? (
         <HandlungsFlaeche label={label} value={wert} onChange={setze} />
       ) : (
