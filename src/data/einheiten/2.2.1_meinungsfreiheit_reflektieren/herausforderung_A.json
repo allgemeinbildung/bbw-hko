@@ -263,7 +263,7 @@
   "handlungsprodukt": {
     "format": "Vergleichstabelle zu drei Aussagen (eine aus dem Gespräch, zwei aus der Quelle) mit vier Prüffragen, darunter drei Sätze zur Meinungsfreiheit",
     "titel": "Vergleichstabelle: drei Aussagen, vier Prüffragen",
-    "format_detail": "Sie erstellen auf einer Seite eine Tabelle mit vier Spalten: Prüffrage, Aussage im Gespräch, Aussage 1 der Quelle, Aussage 2 der Quelle. Die Tabelle hat fünf Zeilen: zuoberst jede Aussage im Wortlaut, darunter die vier Prüffragen «Über wen?», «Verallgemeinert?», «Kritik oder Herabsetzung?» und «Gedeckt?» (mit Beleg: Seite im Lehrmittel oder Stelle der Quelle). Unter die Tabelle schreiben Sie drei Sätze: was die Meinungsfreiheit hier schützt, wo und warum Sie Ihre Grenze ziehen, was Sie am Tisch tun. Die Tabelle ist für Sie selbst und für die Person, die am Tisch gesprochen hat.",
+    "format_detail": "Sie zeichnen auf einem separaten Blatt eine Tabelle mit vier Spalten: Prüffrage, Aussage im Gespräch, Aussage 1 der Quelle, Aussage 2 der Quelle. Die Tabelle hat fünf Zeilen: zuoberst jede Aussage im Wortlaut, darunter die vier Prüffragen «Über wen?», «Verallgemeinert?», «Kritik oder Herabsetzung?» und «Gedeckt?» (mit Beleg: Seite im Lehrmittel oder Stelle der Quelle). Auf S. 8 schreiben Sie drei Sätze: was die Meinungsfreiheit hier schützt, wo und warum Sie Ihre Grenze ziehen, was Sie am Tisch tun. Die Tabelle ist für Sie selbst und für die Person, die am Tisch gesprochen hat.",
     "beschreibung": "Ich stelle drei Aussagen nebeneinander, eine vom Tisch, zwei aus der Quelle, prüfe jede mit denselben vier Fragen und halte in drei Sätzen fest, was ich dem Mitarbeiter sage oder warum ich schweige.",
     "schritte": [
       {
@@ -288,7 +288,7 @@
       },
       {
         "label": "05 Drei Sätze, dann prüfen",
-        "hint": "Schreiben Sie die drei Sätze auf S. 8 unter die Tabelle. Prüfen Sie Ihr Produkt mit den zwei Kriterien."
+        "hint": "Schreiben Sie die drei Sätze auf S. 8 (Tabelle: separates Blatt). Prüfen Sie Ihr Produkt mit den zwei Kriterien."
       }
     ],
     "hilfe_verweis": "Hilfe: Methode auf S. 8",
@@ -609,12 +609,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4, Tabelle beginnen",
+      "text": "LF3 mit der Quelle, LF4",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Tabelle und drei Sätze fertigstellen, Feedback-Kriterien, Abschluss",
+      "text": "Auftrag, Tabelle und drei Sätze, Feedback-Kriterien, Abschluss",
       "aktiv": false
     }
   ],
@@ -639,7 +639,7 @@
     },
     {
       "sk": 6,
-      "wo": "Produkt (drei Sätze unter der Tabelle, S. 8) — begründen, was ich am Tisch tue"
+      "wo": "Produkt (drei Sätze auf S. 8) — begründen, was ich am Tisch tue"
     }
   ],
   "spuren": {
@@ -764,7 +764,7 @@
               "«In der Quelle sagt … dazu, dass …»",
               "«Als Lernende/r entscheide ich mich für …, weil …»"
             ],
-            "produkt": "Ihr Urteil füllt «Gedeckt?» (Schritt 04); Ihr Entscheid kommt unter die Tabelle."
+            "produkt": "Ihr Urteil füllt «Gedeckt?» (Schritt 04); Ihr Entscheid kommt in die drei Sätze."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Recht ↔ Stimmen, Entscheid",

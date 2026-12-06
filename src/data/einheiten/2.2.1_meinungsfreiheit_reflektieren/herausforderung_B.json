@@ -649,12 +649,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "Belege und Standpunkt (LF3–4), Stellungnahme beginnen",
+      "text": "Belege und Standpunkt (LF3–4)",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Stellungnahme, Votum, Kriterien und Abschluss",
+      "text": "Auftrag, Stellungnahme, Votum, Kriterien und Abschluss",
       "aktiv": false
     }
   ],
