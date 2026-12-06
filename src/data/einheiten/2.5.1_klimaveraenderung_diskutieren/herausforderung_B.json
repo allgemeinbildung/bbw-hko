@@ -209,7 +209,7 @@
   "handlungsprodukt": {
     "format": "Statement von zwei Minuten mit Stichwortkarte und Erwiderung auf einen Einwand",
     "titel": "Stichwortkarte: Mein Statement zur Kaufpause",
-    "format_detail": "Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 8) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen. Zuhörende halten fest, ob auf Rückfrage und Einwand eingegangen wird.",
+    "format_detail": "Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 8) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen. Zuhörende halten auf einem separaten Blatt fest, ob auf Rückfrage und Einwand eingegangen wird.",
     "beschreibung": "Ich spreche rund zwei Minuten frei zur Kaufpause und antworte auf einen Einwand.",
     "schritte": [
       {
@@ -234,7 +234,7 @@
       },
       {
         "label": "05 Statement halten, erwidern",
-        "hint": "Sprechen Sie frei (Karte S. 8), erwidern Sie. Zuhörende: Rückfrage, Einwand; notieren, ob darauf eingegangen wird; Rückmeldung."
+        "hint": "Sprechen Sie frei (Karte S. 8), erwidern Sie. Zuhörende: Rückfrage, Einwand, Rückmeldung."
       }
     ],
     "hilfe_verweis": "Beispiel auf S. 7, Methodenkarte auf S. 8",
