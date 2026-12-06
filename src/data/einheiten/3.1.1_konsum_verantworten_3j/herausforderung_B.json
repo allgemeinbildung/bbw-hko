@@ -252,7 +252,7 @@
       },
       {
         "label": "05 Budgetgespräch",
-        "hint": "Zu zweit, je 4 Min.: 3 Argumente nennen, auf Einwand antworten. Gegenüber fragt nach einer Folge, gibt Rückmeldung (Kriterien). Tausch."
+        "hint": "Zu zweit: 3 Argumente nennen, auf Einwand antworten. Gegenüber fragt nach einer Folge, gibt Rückmeldung (Kriterien). Tausch."
       }
     ],
     "hilfe_verweis": "Die Karten zu den Leitfragen und auf S. 8 unterstützen Sie.",
@@ -464,7 +464,7 @@
       {
         "rolle": "Person mit dem Budget",
         "wer_bin_ich": "Sie sind im 1. Lehrjahr und zeigen einer Kollegin aus dem Betrieb Ihr Budget mit den Anpassungen.",
-        "was_weiss_ich": "Sie kennen Ihre Zahlen aus LF2, Ihren Saldo vor und nach den Anpassungen und Ihre zwei Schutzregeln. Ihre drei Argumente stehen auf S. 8.",
+        "was_weiss_ich": "Sie kennen Ihre Zahlen aus LF2, Ihren Saldo vor und nach den Anpassungen und Ihre zwei Schutzregeln. Notieren Sie vor dem Gespräch auf S. 8 drei Argumente für Ihre Anpassungen.",
         "was_will_ich": "Sie wollen Ihre Anpassungen begründen und zeigen, dass Ihr Budget bis Monatsende trägt.",
         "wann_gebe_ich_nach": "Wenn die Kollegin eine Folge nennt, die Sie übersehen haben, und Sie eine Anpassung ändern können.",
         "satzanfaenge": [

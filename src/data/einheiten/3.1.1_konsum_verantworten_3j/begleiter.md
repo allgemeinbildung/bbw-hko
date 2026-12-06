@@ -135,11 +135,11 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften gleich.
+Jedes Heft hat drei Bogen A3 mit elf Inhaltsseiten A4; beim Broschürendruck bleibt die zwölfte Druckseite leer. Die Seitenfolge ist in beiden Heften gleich.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen, erste Antwort notieren, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 1 | Situation | Fall lesen, erste Antwort in zwei Sätzen notieren, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
 | 2 | Verstehen | LF1 mit Lehrmittel und Methodenkarte bearbeiten | S. 2–3: 15–25 (20) |
 | 3 | Anwenden | LF2 am eigenen Fall bearbeiten | |
 | 4 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | S. 4–5: 20–30 (25) |
@@ -153,7 +153,7 @@ Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite blei
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
-Das Produkt beginnt in der zweiten Lektion. Beginne bei Bedarf bereits dort mit S. 7–8. Für Heft B ist S. 9 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
+Die Einheit ist sequenziell: Die Tabelle oben ist der Grundplan, S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden schon vorher lesen, um sich vorzubereiten. Variante mit derselben Reihenfolge: Bleibt in Lektion 2 nach S. 7 noch Zeit, beginnen sie S. 8 gleich dort (Heft A: «Landkarte beginnen»); sonst startet S. 8 in Lektion 3. Für Heft B ist S. 9 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
 
 ## 2. Spur mit Medien
 
@@ -230,7 +230,7 @@ Schritte 01–04 stehen auf S. 7, der Prüfschritt auf S. 9.
 
 ### Hinweise zu jeder Seite
 
-**S. 1 – Situation und Ziel.** Die Lernenden halten offene Fragen und eine erste Antwort fest. Der Quer-Check auf S. 11 nimmt sie wieder auf.
+**S. 1 – Situation und Ziel.** Die Lernenden lesen die Situation genau und halten ihre erste Antwort in zwei Sätzen fest. Auf S. 11 beantworten sie die gedruckten Quer-Check-Fragen und vergleichen die erste Antwort mit ihrer Sicht von heute.
 
 **S. 2–3 – LF1 und LF2.** LF1 liefert die Kategorien der Landkarte (Kap. 2.7, S. 73–75). LF2 verlangt fünf eigene Anschaffungen oder Wünsche im Dreischritt Gut → Bedürfnis → Art.
 
@@ -250,7 +250,7 @@ Schritte 01–04 stehen auf S. 7, der Prüfschritt auf S. 9.
 
 **S. 9–10 – Prüfen und vernetzen.** Die Lernenden schätzen sich anhand der zwei Kriterien ein und verbessern eine Stelle. Im Begriffsnetz beschriften sie mindestens fünf Verbindungen, davon eine zum Transferfeld «gilt auch bei …». Zwei Begriffe aus ihren LF3-Funden ergänzen die leeren Knoten.
 
-**S. 11 – Rückblick und Vertiefung.** Im Rückblick halten die Lernenden Massstab, Entscheid und offene Fragen fest. Sie prüfen, wann ihr Massstab bei einem anderen Kauf an Grenzen kommt. Beide Vertiefungen sind freiwillig.
+**S. 11 – Rückblick und Vertiefung.** Im Rückblick beantworten die Lernenden die zwei Quer-Check-Fragen (Herkunft des Wunsches, begründeter Entscheid zum Handy), vergleichen ihre erste Antwort von S. 1 («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und halten Massstab, Entscheid und «Mir noch unklar» fest. Sie prüfen, wann ihr Massstab bei einem anderen Kauf an Grenzen kommt. Beide Vertiefungen sind freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Audio) — bezahlte Werbung erkennen
 > Erwartet sind zwei bis drei Merkmale: Kennzeichnungswörter wie Werbung, Ad oder gesponsert, oft versteckt · ein Rabattcode oder ein Produkt, das auffällig im Mittelpunkt steht · nur Positives, kein Nachteil · die Prüffrage vor dem Kauf (Vertraue ich der Person, brauche ich das?).
@@ -330,7 +330,7 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** Landkarte mit mindestens acht Einträgen, Legende mit drei Markierungen, Massstab-Satz und Entscheid. Als Stütze dient das Beispiel auf S. 7 («So kann Ihr Produkt aussehen»): eine ausgefüllte Landkarte an einem anderen Fall. **100 % (Vertiefung):** ein weiterer belegter Einfluss als vierte Farbe auf der Karte (siehe Tafelbild).
+> **80 % (alle):** Landkarte mit mindestens acht Einträgen, Legende mit drei Markierungen, Massstab-Satz und Entscheid. Als Stütze dient das Beispiel auf S. 7 («So kann Ihr Produkt aussehen»): ein Ausschnitt einer ausgefüllten Landkarte an einem anderen Fall. **100 % (Vertiefung):** ein weiterer belegter Einfluss als vierte Farbe auf der Karte (siehe Tafelbild).
 
 ## 4. Herausforderung B — Budget planen und Schulden vermeiden
 
@@ -384,7 +384,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9.
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Engpass markieren<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Risiken belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Kennzeichnen Sie Schuldenrisiken in Ihrem Budget. Begründen Sie mindestens einen Posten mit Ihrem Satz aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Anpassen und Regeln setzen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit, je 4 Min.: 3 Argumente nennen, auf Einwand antworten. Gegenüber fragt nach einer Folge, gibt Rückmeldung (Kriterien). Tausch.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit: 3 Argumente nennen, auf Einwand antworten. Gegenüber fragt nach einer Folge, gibt Rückmeldung (Kriterien). Tausch.<!--/hko-->
 
 **Abgaben**
 
@@ -402,7 +402,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9.
 
 ### Hinweise zu jeder Seite
 
-**S. 1 – Situation und Ziel.** Die Abos ergeben CHF 45 + 20 + 65 = 130, die offene Rechnung CHF 180 + 20 = 200. Die Lernenden notieren eine erste Antwort zum Fall.
+**S. 1 – Situation und Ziel.** Die Abos ergeben CHF 45 + 20 + 65 = 130, die offene Rechnung CHF 180 + 20 = 200. Die Lernenden halten ihre erste Antwort zum Fall in zwei Sätzen fest.
 
 **S. 2–3 – LF1 und LF2.** LF1 erklärt die Kostenarten und die Schuldenspirale (Kap. 2.2, S. 48). LF2 sammelt eigene Monatszahlen, berechnet den Saldo und sucht knappe Posten. Das Tablet ist eine Annahme in der Frage (nur zur Nutzung, 12 × CHF 35 + CHF 60 Gebühr), kein Teil der Situation; die Lernenden üben daran Gesamtkosten und Tragbarkeit. Kap. 8.1 S. 194–197 liefert die Vertragsform (nur zur Nutzung: nie Eigentum; Miet-Kauf: Eigentum erst mit dem späteren Kauf) und den Vergleich mit dem Kreditkauf. Die Gebühr belastet bereits den ersten Monat.
 
@@ -421,7 +421,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9.
 
 **S. 10 – Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, davon eine zu «gilt auch bei …». Zwei Begriffe aus den LF3-Funden ergänzen das Netz.
 
-**S. 11 – Rückblick und Vertiefung.** Der Quer-Check greift den Umgang mit einer gemahnten Rechnung und die eigene Verantwortung auf. Beide Vertiefungen sind freiwillig.
+**S. 11 – Rückblick und Vertiefung.** Der Quer-Check fragt, ob das Geld mit den Anpassungen bis Monatsende reicht und ob die Lernenden bei einer gemahnten Rechnung wissen, was sie tun und wofür sie verantwortlich sind. Danach vergleichen sie ihre erste Antwort von S. 1 mit ihrer Sicht von heute. Beide Vertiefungen sind freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Audio 00:04–03:10) — junge Leute und Schulden
 > Gründe: Druck durch soziale Medien (man sieht, was andere kaufen, und will mithalten), Konsumgesellschaft und steigende Preise, der Umgang mit Geld wird zu Hause nicht immer gelernt. Hilfe: Der Verein will Junge früh an bestehende Stellen verweisen und arbeitet mit Unterlagen für Schulen, Gemeinden und Lehrbetriebe sowie mit Berichten von Betroffenen.
@@ -501,7 +501,7 @@ Heft B hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** vollständiges Budget mit Saldo vor und nach den Anpassungen, zwei überprüfbare Schutzregeln, Gespräch geführt. Als Stütze dient das Beispiel auf S. 7 («So kann Ihr Produkt aussehen»): ein ausgefülltes Budget mit Anpassungen, Regeln und Gesprächsnotiz an einem anderen Fall. **100 % (Vertiefung):** ein zweites Szenario mit einer unerwarteten Ausgabe einbauen und das Budget mit Rückstellungen anpassen (siehe Tafelbild).
+> **80 % (alle):** vollständiges Budget mit Saldo vor und nach den Anpassungen, zwei überprüfbare Schutzregeln, Gespräch geführt. Als Stütze dient das Beispiel auf S. 7 («So kann Ihr Produkt aussehen»): ein Budgetauszug mit Anpassungen, Regeln und einem kurzen Einwand samt Antwort an einem anderen Fall; die vollständige Gesprächsnotiz zeigt das Lösungsbild im Dokument «Lösungen». **100 % (Vertiefung):** ein zweites Szenario mit einer unerwarteten Ausgabe einbauen und das Budget mit Rückstellungen anpassen (siehe Tafelbild).
 
 ## 5. Quellen-Stand
 
