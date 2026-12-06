@@ -80,7 +80,7 @@ Der KN hat vier Kriterien: Jedes Heft übt zwei davon, der gemeinsame Auftrag al
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Im Heft stehen die zwei Kriterien auf S. 9, je mit einer Indikator-Zeile, die sagt, woran sie sich am Produkt zeigen:
+Im Heft stehen die zwei Kriterien mit ihren Stufen auf S. 9; der Kasten «Woran sehe ich das in meinem Produkt?» auf S. 7 nennt je eine Indikator-Zeile, die sagt, woran sie sich am Produkt zeigen:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -138,6 +138,8 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 | 4 | 1–2 | Kompetenznachweis in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
 
+Die Einheit läuft nacheinander: Die Tabelle ist der Grundplan, die Seiten folgen der Reihenfolge im Heft, und S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
+
 > [!hinweis] Wozu der Puffer da ist
 > Fehlt der Puffer, fällt bei der ersten Absenz meist die Rückmeldung zum Auftrag weg — und damit der Grund, den Auftrag überhaupt zu machen. Verplane die Lektion darum nicht mit Stoff. Sie nimmt Nachholarbeit auf, Gespräche aus Heft B, die in Woche 2 nicht mehr Platz hatten, oder einen Teil der gestaffelten Fachgespräche.
 
@@ -146,21 +148,21 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Beide Hefte folgen dem Seitenplan Fassung 4 mit elf bedruckten Seiten; die letzte Seite des Bogens bleibt leer. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
+Beide Hefte folgen dem Seitenplan Fassung 4 mit elf Inhaltsseiten; beim Broschürendruck bleibt die zwölfte Druckseite leer. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen, Angaben und offene Fragen notieren, erste Antwort geben, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 1 | Situation | Fall genau lesen, erste Antwort in zwei Sätzen geben, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
 | 2 | LF1 Verstehen | Regeln im Lehrmittel nachschlagen | S. 2–3: 15–25 (20) |
 | 3 | LF2 Anwenden | Fall ordnen, in B den Brief planen | |
 | 4 | LF3 Analysieren | Lehrmittel-Abschnitt lesen oder QR-Quelle nutzen; a) Fundstellen notieren | S. 4–5: 20–30 (25) |
 | 5 | LF3 Analysieren | b) auf den Fall beziehen; c) Beleg fürs Produkt schreiben | |
 | 6 | LF4 Beurteilen | Weg bzw. Forderung abwägen; Denkhilfe ohne Medien | S. 6: 10–20 (15) |
 | 7 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel lesen | S. 7–9: 30–60 (45) |
-| 8 | Arbeitsfläche | A: Prüfbericht zeichnen und schreiben; B: Brief, Antwort, Gespräch, Ergebnisnotiz | |
+| 8 | Arbeitsfläche | A: Entscheid in zwei Sätzen schreiben (die Prüfbericht-Tabelle liegt auf einem separaten Blatt); B: Brief, Gespräch, Ergebnisnotiz (die Antwort des Geschäfts steht auf einem separaten Blatt) | |
 | 9 | Prüfen und überarbeiten | Produkt mit den Kriterien prüfen und verbessern | |
 | 10 | Begriffsnetz und Glossar | Verbindungen beschriften und Begriffe ergänzen | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen; mit Medien freiwillige Vertiefung | |
+| 11 | Rückblick | Quer-Check beantworten, erste Antwort von S. 1 vergleichen, «Das nehme ich mit» ausfüllen; mit Medien freiwillige Vertiefung | |
 
 Beginne die Arbeitsfläche bereits in Lektion 2. In B brauchen Antwort, zwei Gespräche und Notiz gut eine Viertelstunde. Das Video auf S. 4 dauert knapp drei Minuten; einmal ansehen und beim zweiten Durchgang Zeitmarken notieren.
 
@@ -242,21 +244,21 @@ Die zwei freiwilligen Vertiefungen stehen im Heft 12 auf S. 11.
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Prüfbericht zu meinem Kauf<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Tabelle auf S. 8: vier Prüffragen (S. 1), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und den Kollegen im Fall.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Tabelle auf einem separaten Blatt: vier Prüffragen (S. 1), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Auf S. 8 Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und den Kollegen im Fall.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Vertrag und Alter. Auf S. 8 Tabelle zeichnen: 4 Prüffragen (S. 1) als Zeilen, 3 Spalten wie im Beispiel.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Vertrag und Alter. Tabelle auf separatem Blatt zeichnen: 4 Prüffragen (S. 1) als Zeilen, 3 Spalten wie im Beispiel.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Tatbestand ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Je ein Stichwort zum Tatbestand. Bei «offen» den Grund nennen.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Rechtslage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Regeln mit Fundstelle: Fragen 1–2 aus LF1, Fragen 3–4 aus LF3.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Rechtsfolge beurteilen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Rechtsfolge eintragen. Darunter in zwei Sätzen: Ihr Weg und der nächste Schritt.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Rechtsfolge beurteilen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Rechtsfolge eintragen; auf S. 8 in zwei Sätzen Ihr Weg und der nächste Schritt.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Bericht fertigstellen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie mit den zwei Kriterien: Stimmen die Regeln? Sind sie auf den Kauf im Fall angewendet? Bessern Sie nach.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Prüfbericht (S. 8): vier Zeilen, zwei Sätze zu Entscheid und nächstem Schritt
-- Ganzes Heft gemäss Checkliste (S. 9)
+- Prüfbericht: Blatt mit vier Zeilen; S. 8: Entscheid, nächster Schritt (2 Sätze)
+- Ganzes Heft gemäss Checklisten (S. 9 und 11)
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
@@ -286,13 +288,13 @@ Die fünf Schritte auf S. 7:
 > [!coaching] LF4: zwei Sätze sauber trennen
 > Eine gute Antwort hat zwei Teile, die sich nicht vermischen: «Das gilt» (mit Seite) und «Das mache ich daraus» (mit eigener Haltung). Das Prüfschema aus Kap. 1.3, S. 27 hilft beim ersten Teil. Schwach: «Ich schicke es zurück, 14 Tage hat man immer.» Gelungen: «Das Gesetz gibt mir hier keinen Widerruf; mein Shop nimmt die Ware ungeöffnet gegen Gutschein zurück — das ist seine Regel, nicht meine Rechtslage. Ich bitte ihn zuerst um Stornierung.»
 
-**S. 7 — Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und Abgaben. Die Kriterien verwenden sie auf S. 9. Schritt 05 ist in diesem Heft die Kontrolle mit den zwei Kriterien: Stimmen die Regeln, und sind sie auf den eigenen Kauf angewendet?
+**S. 7 — Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und Abgaben. Die Kriterien verwenden sie auf S. 9. Schritt 05 steht auf S. 9 und ist in diesem Heft die Kontrolle mit den zwei Kriterien: Stimmen die Regeln, und sind sie auf den eigenen Kauf angewendet?
 
 **Beispiel auf S. 7.** Zwei Prüfzeilen zu einem unbestellten Buch zeigen die Tabelle und den Entscheid. Für den eigenen Prüfbericht bearbeiten die Lernenden alle vier Fragen auf S. 1. Eine mögliche Lösung steht im Dokument «Lösungen».
 
-**S. 8 — Arbeitsfläche.** Hier entsteht der Prüfbericht: eine selbst gezeichnete Tabelle mit vier Zeilen (die Prüffragen) und drei Spalten (Tatbestand, Rechtslage mit Fundstelle, Rechtsfolge für mich), darunter der Entscheid in zwei Sätzen mit dem nächsten Schritt. Die Tabelle wird schon in Schritt 01 gezeichnet und füllt sich über LF1 bis LF4; lass sie darum früh anlegen.
+**S. 8 — Arbeitsfläche.** Hier entsteht der Entscheid in zwei Sätzen mit dem nächsten Schritt. Die Prüfbericht-Tabelle zeichnen die Lernenden auf ein separates Blatt (Name und Seite oben, Blatt ins Heft legen oder mit der Abgabe einreichen): vier Zeilen (die Prüffragen) und drei Spalten (Tatbestand, Rechtslage mit Fundstelle, Rechtsfolge für mich). Die Tabelle wird schon in Schritt 01 gezeichnet und füllt sich über LF1 bis LF4; lass sie darum früh anlegen.
 
-**S. 9–11 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 9 prüfen die Lernenden Regeln und Anwendung. Auf S. 10 beschriften sie Verbindungen und ergänzen zwei Fachbegriffe aus ihren LF3-Funden. Auf S. 11 halten sie das Prüfschema, eine Widerrufsregel und eine offene Frage fest. Der Auftragsbogen nutzt S. 2 und 8.
+**S. 9–11 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 9 prüfen die Lernenden Regeln und Anwendung. Auf S. 10 beschriften sie Verbindungen und ergänzen zwei Fachbegriffe aus ihren LF3-Funden. Auf S. 11 beantworten sie die zwei gedruckten Fragen des Quer-Checks, vergleichen ihre erste Antwort von S. 1 («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und halten das Prüfschema, eine Widerrufsregel und eine offene Frage fest. Der Auftragsbogen nutzt S. 2 und das Blatt zu S. 8.
 
 ### Typische Stolpersteine
 
@@ -401,7 +403,7 @@ Die fünf Schritte auf S. 7:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Mängelrüge mit Antwort, Gespräch und Notiz<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Brief an die Geschäftsleitung: 80–100 Wörter vom Titel bis zum Schluss, plus Adressen, Datum, Anrede und Gruss. Forderung mit Frist, Regel aus LF3 und Beleg aus dem Fall. Daneben stehen Folge, Antwort auf «nur Reparatur» und Lösungsvorschlag. Briefe tauschen; als Geschäft in 2–3 Sätzen mit Einwand antworten. Je Brief ein Gespräch (rund vier Minuten): Das Geschäft bringt den Einwand und fragt nach; die kaufende Person antwortet und schlägt eine Lösung vor. Unter dem eigenen Brief stehen danach zwei Sätze: Ergebnis und berechtigter Einwand.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Brief an die Geschäftsleitung: 80–100 Wörter vom Titel bis zum Schluss, plus Adressen, Datum, Anrede und Gruss. Forderung mit Frist, Regel aus LF3 und Beleg aus dem Fall. Daneben stehen Folge, Antwort auf «nur Reparatur» und Lösungsvorschlag. Briefe tauschen; als Geschäft auf einem separaten Blatt in 2–3 Sätzen mit Einwand antworten. Je Brief ein Gespräch: Das Geschäft bringt den Einwand und fragt nach; die kaufende Person antwortet und schlägt eine Lösung vor. Unter dem eigenen Brief stehen danach zwei Sätze: Ergebnis und berechtigter Einwand.<!--/hko-->
 
 Die fünf Schritte auf S. 7:
 
@@ -409,13 +411,13 @@ Die fünf Schritte auf S. 7:
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meinen Fall ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Adressen, Datum, Anrede, Titel, Anlass, Gruss und Quittung als Beleg (S. 8; Kap. 17.4, S. 398–399).<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Forderung belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Regel aus LF3 in den Brief schreiben; die Fundstelle bleibt bei LF3 (nicht im Brief).<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Forderung, Ton entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Ich-Form und Frist. Daneben: Antwort auf «nur Reparatur», Folge, Vorschlag.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Brief, Antwort, Gespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->S. 8: Brief beenden, tauschen, unter fremdem Brief als Geschäft antworten. Gespräch: Einwand/Frage, Antwort/Vorschlag. Dann eigene Notiz.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Brief, Antwort, Gespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Brief beenden, tauschen. Antwort als Geschäft auf separatem Blatt, zurückgeben. Gespräch: Einwand/Frage, Antwort/Vorschlag. Dann Ihre Notiz.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
 - Brief (80–100 Wörter, Frist, zwei Belege) und Stichworte aus Schritt 04
-- Unter dem Brief: Antwort des Geschäfts (2–3 Sätze, ein Einwand)
+- Separates Blatt zum Brief: Antwort des Geschäfts (2–3 Sätze, ein Einwand)
 - Unter eigenem Brief: Notiz (2 Sätze) zu Ergebnis und berechtigtem Einwand
 <!--/hko-->
 
@@ -447,19 +449,19 @@ Die fünf Schritte auf S. 7:
 
 **Beispiel auf S. 7.** Der Auszug zum Rucksack zeigt die gekürzte Mängelrüge und das Gespräch ab dem Einwand. Für die schriftliche Antwort aus der Gegenrolle und die Ergebnisnotiz stehen Muster im Hinweis zum Lösungsbild im Dokument «Lösungen».
 
-**S. 8 — Arbeitsfläche.** In LF4 vergleichen die Lernenden zuerst schreiben und zuerst sprechen. Sie nennen je eine Folge und begründen ihre Wahl. Beim Smartphonefall hat das Geschäft um einen Brief gebeten. Darum spielen die Paare anschliessend diesen Ablauf:
+**S. 8 — Arbeitsfläche.** Beim Smartphonefall hat das Geschäft um einen Brief gebeten; die Reihenfolge (Vergleich in LF4 auf S. 6) ist damit vorgegeben. Die Paare spielen diesen Ablauf:
 
 1. **Brief:** die Mängelrüge an die Geschäftsleitung, 80 bis 100 Wörter vom Brieftitel bis zum Schluss, mit Forderung, Frist und zwei Belegen. Einzelarbeit.
-2. **Antwort:** Hefte tauschen. Die Partnerperson liest den Brief und schreibt darunter in zwei bis drei Sätzen die Antwort der Geschäftsleitung, mit einem Einwand aus der Situation auf S. 1.
+2. **Antwort:** Hefte tauschen. Die Partnerperson liest den Brief und schreibt auf ein separates Blatt (beide Namen oben) in zwei bis drei Sätzen die Antwort der Geschäftsleitung, mit einem Einwand aus der Situation auf S. 1. Das Blatt geht zurück an die Verfasserin oder den Verfasser und kommt ins Heft.
 3. **Gespräch:** rund vier Minuten. Die Partnerperson spielt die Geschäftsleitung, fragt nach einem Beleg und bringt ihren Einwand; die Verfasserin oder der Verfasser antwortet und macht einen Lösungsvorschlag. Danach Rollentausch für den zweiten Brief — je Paar also zwei Gespräche.
-4. **Ergebnisnotiz:** zwei Sätze im eigenen Heft: was nun gilt oder offen bleibt, und was das Geschäft zu Recht einwendet.
+4. **Ergebnisnotiz:** zwei Sätze unter dem eigenen Brief auf S. 8: was nun gilt oder offen bleibt, und was das Geschäft zu Recht einwendet.
 
-Alle Paare arbeiten gleichzeitig; du gehst herum. Abgegeben wird das Heft mit Brief, fremder Antwort und Notiz. Das Gespräch selbst wird nicht aufgezeichnet. Bei ungerader Zahl bildet eine Dreiergruppe einen Kreis: Jede Person antwortet auf den Brief der nächsten.
+Alle Paare arbeiten gleichzeitig; du gehst herum. Abgegeben wird das Heft mit Brief und Notiz, dazu das Blatt mit der fremden Antwort. Das Gespräch selbst wird nicht aufgezeichnet. Bei ungerader Zahl bildet eine Dreiergruppe einen Kreis: Jede Person antwortet auf den Brief der nächsten.
 
 > [!coaching] Das Reklamationsgespräch: erst anerkennen, dann antworten
 > Gib den Paaren eine Struktur: Forderung nennen — Einwand anhören — den Einwand in einem Satz anerkennen — antworten und einen Vorschlag machen — festhalten, was gilt. Die Gegenrolle ist kein Gegner: Sie vertritt den Garantieschein und darf nachgeben, wenn der Vorschlag vernünftig ist. Zuhören heisst hier, den Einwand zuerst in eigenen Worten zu wiederholen. Die Rückmeldung gibst du auf den zwei Kriterien des Hefts, festgemacht am Brief und an der Notiz; Brief, Stichworte und Notiz dienen der Rückmeldung. Beachte dabei: Der Indikator für 3 Punkte bei «Argumentation» verlangt, dass der Einwand beantwortet ist — das steht nicht im Brief, sondern in den Stichworten neben dem Brief und fällt im Gespräch. Wirf einen Blick auf diese Stichworte, oder hör bei einigen Paaren zu.
 
-**S. 9–11 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 9 prüfen die Lernenden Forderung, Antwort und Ergebnisnotiz. Auf S. 10 beschriften sie Verbindungen und ergänzen zwei Fachbegriffe aus ihren LF3-Funden. Auf S. 11 notieren sie eine belegte Forderung, ihren Grund für die Reihenfolge und eine offene Frage. Der Auftragsbogen nutzt S. 2, 6 und 8.
+**S. 9–11 — Prüfen, Begriffsnetz, Rückblick.** Auf S. 9 prüfen die Lernenden Forderung, Antwort und Ergebnisnotiz. Auf S. 10 beschriften sie Verbindungen und ergänzen zwei Fachbegriffe aus ihren LF3-Funden. Auf S. 11 beantworten sie die zwei gedruckten Fragen des Quer-Checks, vergleichen ihre erste Antwort von S. 1 («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und notieren eine belegte Forderung, ihren Grund für die Reihenfolge und eine offene Frage. Der Auftragsbogen nutzt S. 2, 6 und 8.
 
 ### Typische Stolpersteine
 
@@ -571,7 +573,7 @@ Der Auftrag ist die Generalprobe mit Rückmeldung: ein neuer Fall in einem ander
 
 - **Gleiche Anforderung, anderer Fall:** Geprüft wird mit dem Schema aus Heft A, gefordert mit dem Werkzeug aus Heft B; der Fall ist ein Geschäft am Telefon, bei dem das Gesetz — anders als in Heft A — einen Widerruf gibt.
 - **In allen Spuren identisch:** Der Auftrag braucht kein Medium; alles Nötige steht in der Situation und in den Zahlen.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 verweist auf Heft A (S. 8 und S. 2) und Heft B (S. 8, S. 6 und S. 2).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 verweist auf Heft A (Blatt zu S. 8 und S. 2) und Heft B (S. 8, S. 6 und S. 2).
 - **Schlüsselkompetenzen:** Der Auftrag nimmt SK 3 (einen gangbaren Weg planen) und SK 5 (die eigene Haltung prüfen, hier gegenüber Grossmutter und Onkel) wieder auf.
 - **Sprachmodi:** Die Hefte führen Rezeption und Interaktion; die zwei Produktionsmodi des KN übt erst der Auftrag: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Produktion mündlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->
 
@@ -592,7 +594,7 @@ Der Auftrag ist die Generalprobe mit Rückmeldung: ein neuer Fall in einem ander
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Prüfen Sie den Fall mit dem Schema aus Heft A, klären Sie Forderung und Ton mit Heft B und halten Sie für die Grossmutter fest, was bis wann zu tun ist; die Frist rechnen Sie vorsichtig ab der Zusage.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Fall prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Prüfen Sie mit Heft A (S. 8): Tatbestand, Rechtslage, Rechtsfolge. Das wird Station 1 und 2 (A3).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Fall prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Prüfen Sie mit Heft A (Blatt zu S. 8): Tatbestand, Rechtslage, Rechtsfolge. Das wird Station 1 und 2 (A3).<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Forderung und Ton klären<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Wie in Heft B (S. 8): Was verlangen Sie von der Firma, mit welchem Beleg? Das kommt in den Plan (A2), der Ton in die Erklärung (A3).<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Weg entscheiden<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Widerrufen, zahlen oder zuerst reden? Ihr Entscheid und Ihre Antwort an den Onkel stehen zuoberst im Plan (A2).<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Fristenplan<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Auf A2: Entscheid in Ich-Form, Antwort an den Onkel und 3–5 Schritte. Je Schritt: Tag (heute + n), Form und Beleg. Nach der Frist?<!--/hko-->
