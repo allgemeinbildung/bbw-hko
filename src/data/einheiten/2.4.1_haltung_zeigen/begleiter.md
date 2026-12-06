@@ -138,10 +138,10 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
 | 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2: drei Mittel, meine Haltung und Bildidee<!--/hko--> | Heft A, S. 1–3; Lehrmittel Kap. 7.1, Kap. 12.1 und Kap. 17.2 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Beispiele auswerten; LF4: Deutlichkeit wählen; Entwurf beginnen<!--/hko--> | Heft A, S. 4–8; ohne Medien: Lehrmittel (Kap. 12.1, Plakate auf S. 293); mit Medien: Gerät mit Bildschirm und Kopfhörer |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Beispiele auswerten; LF4: Deutlichkeit wählen; Entwurf beginnen<!--/hko--> | Heft A, S. 4–7, danach Beginn von S. 8; ohne Medien: Lehrmittel (Kap. 12.1, Plakate auf S. 293); mit Medien: Gerät mit Bildschirm und Kopfhörer |
 | 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Plakat-Entwurf fertigstellen, mit den Feedback-Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 8–11; Stifte zum Zeichnen |
 | 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, eigenes Werk wählen, Begriffe (LF1), Urteil begründen (LF2)<!--/hko--> | Heft B, S. 1–3; Lehrmittel Kap. 17.3 und Kap. 18.3 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Funde auswerten; LF4: andere Sicht und Rückfragen; Rezension beginnen<!--/hko--> | Heft B, S. 4–8; ohne Medien: Lehrmittel Kap. 17.2; mit Medien: Abspielgerät und Kopfhörer |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Funde auswerten; LF4: andere Sicht und Rückfragen; Rezension beginnen<!--/hko--> | Heft B, S. 4–7, danach Beginn von S. 8; ohne Medien: Lehrmittel Kap. 17.2; mit Medien: Abspielgerät und Kopfhörer |
 | 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Rezension fertig schreiben, Kriterien prüfen, Rückmeldung holen, Abschluss<!--/hko--> | Heft B, S. 8–11; jemand aus der Klasse für die Rückmeldung |
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, die drei Kurzbeschriebe in der Jury-Übersicht auswerten: was jeder Entwurf zeigt, welche Haltung und welches Mittel (mit Heft A), wie er auf zwei Gruppen wirken kann und welche Frage offen bleibt (fair wie in Heft B, noch ohne Urteil) | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Eigenes Urteil allein festlegen: Empfehlung, Argument, erwarteter Einwand, Antwort (Stationen 1 bis 3); Jury-Gespräch zu dritt, Ergebnisnotiz, Selbsteinschätzung auf den vier Kriterien | Auftragsbogen A3–A4; Sitzordnung für Dreiergruppen |
@@ -157,7 +157,7 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat elf bedruckte Seiten A4; die letzte Seite bleibt leer. Beide Spuren folgen derselben Seitenfolge.
+Jedes Heft hat elf Inhaltsseiten A4; beim Broschürendruck bleibt die zwölfte Druckseite leer. Beide Spuren folgen derselben Seitenfolge.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
@@ -171,11 +171,13 @@ Jedes Heft hat elf bedruckte Seiten A4; die letzte Seite bleibt leer. Beide Spur
 | 8 | Arbeitsfläche | Plakat und Werkkommentar (A) oder Rezension (B) ausarbeiten | |
 | 9 | Prüfen und überarbeiten | Kriterien anwenden und Rückmeldung nutzen | |
 | 10 | Begriffsnetz und Glossar | Verbindungen beschriften und zwei eigene Begriffe ergänzen | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen | |
+| 11 | Rückblick | Quer-Check abhaken, erste Antwort von S. 1 vergleichen und «Das nehme ich mit» ausfüllen | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
-Für die Medien-Spur in LF3 zweimaliges Sehen oder Hören einplanen. Die kurzen Rezeptionseinheiten bleiben so zusammenhängend. Beginnt die Arbeitsfläche am Ende der zweiten Lektion, bleibt in der dritten Zeit für die Rückmeldung. Bei Bedarf Begriffsnetz und Rückblick in die nächste Lektion verschieben.
+Die Einheit ist sequenziell: Die Tabelle oben ist der Grundplan, S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
+
+Für die Medien-Spur in LF3 zweimaliges Sehen oder Hören einplanen. Die kurzen Rezeptionseinheiten bleiben so zusammenhängend. Variante bei knapper Zeit: Die Arbeitsfläche (S. 8) beginnt erst zu Beginn der dritten Lektion; die Reihenfolge bleibt dieselbe (S. 7 vor S. 8). Beginnt sie dagegen schon am Ende der zweiten Lektion, bleibt in der dritten mehr Zeit für die Rückmeldung. Bei Bedarf Begriffsnetz und Rückblick in die nächste Lektion verschieben.
 
 > [!hinweis] Deutsch als Zweitsprache
 > Für diese Einheit ist die Bearbeitungszeit auf B1 nicht gemessen. Bei Bedarf LF2 mündlich vorbereiten oder die Rezension abschnittweise schreiben lassen. Fundzeilen und Satzanfänge helfen in beiden Spuren.
@@ -311,7 +313,7 @@ Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 
 **S. 9 — Prüfen und überarbeiten.** Die Lernenden nutzen die beiden Kriterien und verbessern eine Stelle. Vor der Abgabe zeigen die Kreise auf Bildaufbau, Symbol und Wortwahl.
 
-**S. 10–11 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen. Bei «gilt auch bei …» ein Beispiel aus einem anderen Bereich notieren. Zum Schluss Quer-Check und drei Rückblickzeilen ausfüllen.
+**S. 10–11 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen. Bei «gilt auch bei …» ein Beispiel aus einem anderen Bereich notieren. Zum Schluss den Quer-Check abhaken (die gedruckten Fragen), die erste Antwort von S. 1 mit der Frage «Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?» vergleichen und drei Rückblickzeilen ausfüllen.
 
 ### Typische Stolpersteine
 
@@ -410,10 +412,10 @@ Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 | <!--hko:hf_B.zahlen_tabelle[0].label-->Umfang der Rezension (Wörter)<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[0].wert-->150–200<!--/hko--> |
 | <!--hko:hf_B.zahlen_tabelle[1].label-->Abgabe an die Redaktion in<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[1].wert-->2 Wochen<!--/hko--> |
 | <!--hko:hf_B.zahlen_tabelle[2].label-->Ihr Werk für die Rezension<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[2].wert-->frei gewählt<!--/hko--> |
-| <!--hko:hf_B.zahlen_tabelle[3].label-->Rückmeldung unter der Rezension<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->1 Satz<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[3].label-->Rückmeldung zur Rezension<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->1 Satz<!--/hko--> |
 
 > [!hinweis] Was die Situation trägt — und was du klarstellen musst
-> Die Situation legt den Reibungspunkt offen: Alle im Freundeskreis finden das Werk grossartig, die Ich-Person nicht, und wer mitgearbeitet hat, könnte den Text lesen. Damit ist das Urteil nie nur Geschmack, es hat ein Gegenüber. **Der Kurzfilm der Ich-Person ist erfunden** — Film und Filmgruppe gibt es nicht. Er ist nur der Fall, an dem Beispielantworten und Lösungen arbeiten. **Die Lernenden rezensieren ein Werk, das sie selbst wählen.** Das Heft sagt beides ausdrücklich: am Schluss der Situation auf S. 1 und nochmals in der Einleitung zu den Leitfragen. Lies die Stelle trotzdem einmal mit der Klasse, sonst sucht jemand den Film im Netz oder schreibt über ihn. Die Zahlen-Tabelle hält die Vorgaben fest: Umfang, Frist, frei gewähltes Werk und ein Satz Rückmeldung unter der Rezension.
+> Die Situation legt den Reibungspunkt offen: Alle im Freundeskreis finden das Werk grossartig, die Ich-Person nicht, und wer mitgearbeitet hat, könnte den Text lesen. Damit ist das Urteil nie nur Geschmack, es hat ein Gegenüber. **Der Kurzfilm der Ich-Person ist erfunden** — Film und Filmgruppe gibt es nicht. Er ist nur der Fall, an dem Beispielantworten und Lösungen arbeiten. **Die Lernenden rezensieren ein Werk, das sie selbst wählen.** Das Heft sagt beides ausdrücklich: am Schluss der Situation auf S. 1 und nochmals in der Einleitung zu den Leitfragen. Lies die Stelle trotzdem einmal mit der Klasse, sonst sucht jemand den Film im Netz oder schreibt über ihn. Die Zahlen-Tabelle hält die Vorgaben fest: Umfang, Frist, frei gewähltes Werk und ein Satz Rückmeldung zur Rezension (auf einem separaten Blatt).
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Rezension für das Jugendmagazin<!--/hko-->
 
@@ -425,13 +427,13 @@ Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Urteil begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: Schreiben Sie das Urteil zuerst. Je Argument: Behauptung, Begründung und Beispiel aus dem Werk.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Beschreibung absichern<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Setzen Sie die Beschreibung (Titel, wer es gemacht hat, Inhalt) vor das Urteil. Prüfen Sie sie mit Ihren Prüfpunkten aus LF3 c).<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Andere Sicht einbauen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: Schreiben Sie, warum das Werk anders wirken kann und was Sie davon gelten lassen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Rezension prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Schreiben Sie den Schlusssatz, prüfen Sie Wortzahl und Kriterien. Ihr Gegenüber nennt in Ich-Form eine Stelle: was klar ist oder fehlt.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Rezension prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Schreiben Sie den Schlusssatz, prüfen Sie Wortzahl und Kriterien. Ihr Gegenüber schreibt auf ein separates Blatt: Was ist klar, was fehlt?<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Rezension: 150 bis 200 Wörter in vier Abschnitten
-- Darunter ein Satz Rückmeldung zu einer Textstelle
+- Rezension: 150–200 Wörter, davon die Beschreibung in zwei bis drei Sätzen
+- Ein Satz Rückmeldung zu einer Textstelle auf einem separaten Blatt
 <!--/hko-->
 
 > [!hinweis] Die Werkwahl vorbereiten
@@ -462,11 +464,11 @@ Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 
 **S. 7 — Auftrag und Beispiel.** Die gekürzte Hörspielrezension zeigt die vier Abschnitte und ein Argument mit einer Stelle im Werk. Für die Abgabe gelten zwei Argumente. Die Kriterien unterscheiden die Qualität der Argumentation und die Trennung von Werkbeschreibung und Wirkung.
 
-**S. 8 — Arbeitsfläche.** Die Rezension umfasst 150 bis 200 Wörter. Zuerst das Urteil entwerfen, dann seine Beschreibung davor setzen. Es folgen die andere Sicht und der Schlusssatz mit Empfehlung. Unten eine Zeile für die Rückmeldung frei lassen. Die Karte zum 3B-Schema hilft bei den zwei Argumenten.
+**S. 8 — Arbeitsfläche.** Die Rezension umfasst 150 bis 200 Wörter. Zuerst das Urteil entwerfen, dann seine Beschreibung davor setzen. Es folgen die andere Sicht und der Schlusssatz mit Empfehlung. Die Rückmeldung steht nicht auf S. 8, sondern auf einem separaten Blatt (siehe S. 9). Die Karte zum 3B-Schema hilft bei den zwei Argumenten.
 
-**S. 9 — Prüfen und überarbeiten.** Die andere Person schreibt einen Satz dazu, was an einer konkreten Stelle klar ist oder was sie noch wissen möchte. Die schreibende Person prüft Wortzahl und Kriterien und überarbeitet danach eine Stelle. Titel und Rückmeldung zählen nicht zur Wortzahl.
+**S. 9 — Prüfen und überarbeiten.** Die andere Person schreibt auf ein separates Blatt (Name und Seite oben) einen Satz dazu, was an einer konkreten Stelle klar ist oder was sie noch wissen möchte; das Blatt kommt ins Heft oder mit der Abgabe. Die schreibende Person prüft Wortzahl und Kriterien und überarbeitet danach eine Stelle. Titel und Rückmeldung zählen nicht zur Wortzahl.
 
-**S. 10–11 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen; bei «gilt auch bei …» einen anderen Fall nennen. Im Rückblick Quer-Check abhaken und «Das nehme ich mit» ausfüllen.
+**S. 10–11 — Begriffsnetz und Rückblick.** Beschriftete Linien und zwei Begriffe aus der jeweiligen Spur ergänzen; bei «gilt auch bei …» einen anderen Fall nennen. Im Rückblick den Quer-Check (die gedruckten Fragen) abhaken, die erste Antwort von S. 1 mit der Frage «Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?» vergleichen und «Das nehme ich mit» ausfüllen.
 
 ### Typische Stolpersteine
 
@@ -525,7 +527,7 @@ Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ 150–200 Wörter, vier Abschnitte (S. 8)
 ☐ Zwei Argumente und eine faire Antwort
-☐ Ein Satz Rückmeldung darunter
+☐ Ein Satz Rückmeldung auf separatem Blatt
 <!--/hko-->
 
 **<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
