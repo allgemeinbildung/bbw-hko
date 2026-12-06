@@ -51,7 +51,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "In meiner Klasse verdienen wir zwischen CHF 620 und CHF 1150 im Monat – je nach Branche und Betrieb, bei gleich vielen Arbeitsstunden. Das ärgert uns. Zu fünft haben wir eine Forderung aufgeschrieben: Für alle Lernenden soll ein Mindestlohn von CHF 900 im Monat gelten. Nur weiss niemand von uns, wer so etwas beschliessen kann. Ein Kollege winkt ab: «Wenn da alle mitreden, bleibt von euren CHF 900 nichts übrig.» Eine Kollegin findet: «Lieber etwas weniger fordern, dafür machen mehr Leute mit.» Am Freitag stellen wir unser Anliegen einer Gruppe aus anderen Klassen vor und bitten sie um Unterstützung. Bis dann will ich klären, wer für unsere Forderung zuständig ist, welchen Weg sie gehen muss, bis sie als Regel gilt, und wo ich fest bleibe und wo ich nachgebe.",
+  "situation_text": "In meiner Klasse verdienen wir zwischen CHF 620 und CHF 1150 im Monat – je nach Branche und Betrieb. Das ärgert uns. Zu fünft haben wir aufgeschrieben: Für alle Lernenden soll ein Mindestlohn von CHF 900 im Monat gelten. Nur weiss niemand von uns, wer so etwas beschliessen kann. Ein Kollege winkt ab: «Wenn da alle mitreden, bleibt von euren CHF 900 nichts übrig.» Eine Kollegin findet: «Lieber etwas weniger fordern, dafür machen mehr Leute mit.» Am Freitag stellen wir das Anliegen einer Gruppe aus anderen Klassen vor. Bis dann will ich klären, wer zuständig ist, welchen Weg die Forderung gehen muss, bis sie als Regel gilt, und wo ich fest bleibe und wo ich nachgebe.",
   "zahlen_tabelle": [
     {
       "label": "Tiefster Monatslohn in meiner Klasse",
@@ -108,7 +108,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bereiten einen Kurzvortrag von drei Minuten zu Ihrem Anliegen vor. LF1 liefert die Stationen eines Gesetzes, LF2 Ebene, Stufe und Ihr Anliegen in einem Satz, LF3 Belege, wo ein Anliegen sich verändert, LF4 Ihren Entscheid zu Weg und Fassung.",
+  "leitfragen_intro": "Für den Kurzvortrag liefert LF1 die Stationen eines Gesetzes, LF2 Ebene, Stufe und Ihren Satz, LF3 Belege für Änderungen, LF4 Ihren Entscheid zu Weg und Fassung.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -377,7 +377,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Mindestlohn von CHF 900 – Karte und Wegskizze",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach dem Kurzvortrag zeigen. Sie folgt Beispiel 2 von LF4 (angepasst, über ein Ratsmitglied ins Parlament). Ebenso gültig ist unverändert per Volksinitiative: andere Stationen (Unterschriften, Empfehlung/Gegenvorschlag, Rückzug oder Abstimmung – Kap. 6.4, S. 169–170), Stufe «Verfassung» (S. 169); in «Offen» steht der Preis (langer Weg, Ausgang offen). Petition (S. 170): allen Urteilsfähigen offen, Behörde nimmt sie nur zur Kenntnis – als erster Schritt gültig (dass allein keine Regel entsteht, ist Deutung). Belege: ohne Medien mit Seite; mit Medien beim Bundesgesetz-Weg bei «Behandlung in den Räten» eine Zeitmarke (00:11–00:14) plus eine Seite (z. B. Vernehmlassung, S. 171), beim Initiativweg zwei Zeitmarken (Gegenvorschlag/Räte 00:11–00:14 und Rückzug 00:18–00:20, 00:32; Zuordnung ist Deutung). Fallüberlegung: Brief ans Ratsmitglied, Beginn 2. Lehrjahr, Übergangszeit, «Stimmberechtigte» bei Referendumsfrist (vgl. S. 168), «Ja oder Nein zum ganzen Gesetz» und Folgerungen in Spalte 3. Ebene/Stufe sind Ableitung aus S. 159 und S. 22 – keine Aussage über geltende Lohnregeln. Beispiel S. 7: ganz erfunden (Kehricht: S. 159; Gemeinde: Kap. 3.1, S. 91). Auf S. 9 folgen unter der Wegskizze Dauer, Rückfrage und Antwort.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach dem Kurzvortrag zeigen. Sie folgt Beispiel 2 von LF4 (angepasst, über ein Ratsmitglied ins Parlament). Ebenso gültig ist unverändert per Volksinitiative: andere Stationen (Unterschriften, Empfehlung/Gegenvorschlag, Rückzug oder Abstimmung – Kap. 6.4, S. 169–170), Stufe «Verfassung» (S. 169); in «Offen» steht der Preis (langer Weg, Ausgang offen). Petition (S. 170): allen Urteilsfähigen offen, Behörde nimmt sie nur zur Kenntnis – als erster Schritt gültig (dass allein keine Regel entsteht, ist Deutung). Belege: ohne Medien mit Seite; mit Medien beim Bundesgesetz-Weg bei «Behandlung in den Räten» eine Zeitmarke (00:11–00:14) plus eine Seite (z. B. Vernehmlassung, S. 171), beim Initiativweg zwei Zeitmarken (Gegenvorschlag/Räte 00:11–00:14 und Rückzug 00:18–00:20, 00:32; Zuordnung ist Deutung). Fallüberlegung: Brief ans Ratsmitglied, Beginn 2. Lehrjahr, Übergangszeit, «Stimmberechtigte» bei Referendumsfrist (vgl. S. 168), «Ja oder Nein zum ganzen Gesetz» und Folgerungen in Spalte 3. Ebene/Stufe sind Ableitung aus S. 159 und S. 22 – keine Aussage über geltende Lohnregeln. Beispiel S. 7: ganz erfunden (Kehricht: S. 159; Gemeinde: Kap. 3.1, S. 91). Auf S. 8 folgen unter der Wegskizze Dauer, Rückfrage und Antwort.",
       "legende": [
         {
           "key": "fest",

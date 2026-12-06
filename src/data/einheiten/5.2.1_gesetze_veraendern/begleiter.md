@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-521a-*.json und q-521b-*.json (8 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je elf Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
 > Beide Hefte gibt es ohne und mit Medien. Die Fassung mit Medien arbeitet in beiden Heften mit einem Fernsehbeitrag von rund zweieinhalb bis drei Minuten (Pflichtquellen 2:49 bzw. 2:26 Min.; Ersatzquellen 3:46 bzw. 2:32 Min.); dafür braucht es Ton.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
@@ -39,8 +39,8 @@ Beide Hefte führen auf S. 10 ein Begriffsnetz um dasselbe Zentrum (S. 11: Rück
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Durchgreifen – und wer kontrolliert das?<!--/hko-->» | 1 | 3 | 12 Seiten | Gewalten und Ebenen klären, den Fall an drei Prüfpunkten zuordnen, Merkmale belegen, zu zweit in einem geteilten Dokument schreiben, urteilen, kommentieren und anpassen |
-| Heft B «<!--hko:hf_B.titel-->Vom Ärger zum Anliegen – und wie es Gesetz wird<!--/hko-->» | 2 | 3 | 12 Seiten | Stationen eines Gesetzes klären, Ebene und Stufe bestimmen, Veränderungen belegen, über Weg und Fassung entscheiden, einen Kurzvortrag halten |
+| Heft A «<!--hko:hf_A.titel-->Durchgreifen – und wer kontrolliert das?<!--/hko-->» | 1 | 3 | 11 Seiten | Gewalten und Ebenen klären, den Fall an drei Prüfpunkten zuordnen, Merkmale belegen, zu zweit in einem geteilten Dokument schreiben, urteilen, kommentieren und anpassen |
+| Heft B «<!--hko:hf_B.titel-->Vom Ärger zum Anliegen – und wie es Gesetz wird<!--/hko-->» | 2 | 3 | 11 Seiten | Stationen eines Gesetzes klären, Ebene und Stufe bestimmen, Veränderungen belegen, über Weg und Fassung entscheiden, einen Kurzvortrag halten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Neue Vereinsordnung – was schreibe ich dem Vorstand?<!--/hko-->» | 3 | 3 | 4 Seiten | Neuer Fall: den Entwurf einer Vereinsordnung auswerten, eine Stellungnahme mit Änderungsantrag schreiben, Rückmeldung erhalten |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -147,7 +147,7 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 | S. 1–3 |
+| 1 | Situation, «Meine erste Antwort», Produkt und Weg, LF1 und LF2 | S. 1–3 |
 | 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 4–6 |
 | 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
 | 4 | Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–11 |
@@ -162,24 +162,23 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
+Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort» | — | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | Medien: Kurzeintrag der Quelle (QR auf S. 4) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 mit Karte, «Stimmen aus der Klasse» und «Fertig, wenn …» | — | |
-| 5 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) mit Fundzeilen und eigener Hilfe | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | LF3 b) am eigenen Fall mit eigener Hilfe, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4 mit «Stimmen aus der Klasse» und «Fertig, wenn …» | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Produkt herstellen (Heft A: Plan, das Dokument entsteht am Gerät · Heft B: Karte und Wegskizze, dazu der Kurzvortrag) | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei zusätzliche Begriffe je Spur | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | mit: Kasten «Vertiefung» (freiwillig) | |
+| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort», Produkt und Weg durch die Leitfragen und «Im Lehrmittel» ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte, «Stimmen aus der Klasse» und «Fertig, wenn …» | — | |
+| 4 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) mit Fundzeilen und eigener Hilfe | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | LF3 b) am eigenen Fall mit eigener Hilfe, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 6 | Beurteilen | LF4 mit «Stimmen aus der Klasse» und «Fertig, wenn …» | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Produkt herstellen (Heft A: Plan, das Dokument entsteht am Gerät · Heft B: Karte und Wegskizze, dazu der Kurzvortrag) | — | |
+| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei zusätzliche Begriffe je Spur | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten sind LF3 (S. 4–5) und das Produkt: Mit dem Richtwert bleiben für Lesen oder Ansehen und drei Fragen 25 Minuten, für Auftrag, Arbeitsfläche und Prüfen 45. Im Heft steht auf S. 1 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe. In Heft A heissen sie «Etappe 1» bis «Etappe 3», weil «Teil 1» bis «Teil 3» dort die drei Teile des Dokuments meint; in Heft B heissen sie «Teil 1» bis «Teil 3».
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten sind LF3 (S. 4–5) und das Produkt: Mit dem Richtwert bleiben für Lesen oder Ansehen und drei Fragen 25 Minuten, für Auftrag, Arbeitsfläche und Prüfen 45.
 
 > [!hinweis] Wo drei Lektionen eng werden
 > Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4, Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 8–11). Es gibt also kaum Spielraum. In Heft A kommt das geteilte Dokument dazu (schreiben, vier Kommentare, vier Antworten, anpassen: rund 40 bis 75 Minuten, eigene Schätzung), in Heft B die Kurzvorträge (in Vierergruppen mit Wechsel, Rückfrage und Antwort rund zwanzig Minuten, ebenfalls eine eigene Rechnung). Das trägt der Block S. 7–9 (Richtwert 45 Minuten) nur, wenn Plan, Karte und Wegskizze vorher fast fertig sind. Du entscheidest: (1) In Heft A schreibt jede Person ihren Teil zwischen Lektion 2 und 3 — das Dokument ist geteilt, das geht ohne die andere Person. (2) S. 10–11 (der Abschluss, der Puffer des Hefts) werden Hausarbeit; sie brauchen kein Gerät und keine Gruppe. (3) Reicht beides nicht, nimmst du eine vierte Lektion; der Puffer in Woche 4 fehlt dann für die Rückmeldung zum Auftrag. Zuerst weglassen kannst du, was freiwillig ist: die Plus-Aufgabe und die Vertiefungen. Nicht kürzen solltest du in Heft A die Kommentare und Antworten und in Heft B den Vortrag mit der Rückfrage — sie sind der Sprachmodus der Kompetenz.
@@ -192,7 +191,7 @@ Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — 
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld (S. 1) | Kurzeintrag zur Quelle auf S. 1 (nur mit Medien) |
+| Situation, Leitfrage, Spannungsfeld, erste Antwort, Produkt und Weg (S. 1) | Lehrmittel-Abschnitt (ohne) oder Quelle mit QR-Code (mit) auf S. 4 |
 | LF1 und LF2 mit Wörtern, Karten und Lösungen (S. 2–3) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke, Lösung (S. 4–5) |
 | Produkt, fünf Schritte mit Fundstelle, Abgaben, «Woran sehe ich das?» (S. 7) | LF4: Pol-Typ, Text, Hilfen, Lösung (S. 6) |
 | Die zwei Feedback-Kriterien mit Punkten (S. 9) | Kasten: Denkhilfe auf S. 6 (ohne) bzw. Vertiefung auf S. 11 (mit) |
@@ -222,7 +221,7 @@ In Heft B bleibt der Pol-Typ in beiden Spuren derselbe; mit Medien kommen die Ze
 
 ### Spur mit Medien
 
-- LF3 arbeitet mit der Quelle. S. 1 nennt sie nur kurz; die Karte mit QR-Code, der Auftrag und die «Wörter zur Quelle» stehen auf S. 4, die Fragen a) bis c) auf S. 4–5. Unter a) halten die Lernenden drei Aussagen mit Zeitmarke in Fundzeilen fest (Zeitmarke, Wer, Aussage); die Zeitmarke ist der Beleg.
+- LF3 arbeitet mit der Quelle. Die Karte mit QR-Code, der Auftrag und die «Wörter zur Quelle» stehen auf S. 4, die Fragen a) bis c) auf S. 4–5. Unter a) halten die Lernenden drei Aussagen mit Zeitmarke in Fundzeilen fest (Zeitmarke, Wer, Aussage); die Zeitmarke ist der Beleg.
 - LF4 bezieht die Quelle ein: in Heft A als Gegenüber zum Lehrmittel (wie sich die Gewalten kontrollieren sollen und wie es in einer Krise lief), in Heft B als Anschauung dafür, wie Nachgeben aussieht.
 - Auf S. 11 steht der Kasten «Vertiefung (freiwillig)»: in Heft A zwei Karten (eine amtliche Seite zur Gewaltenteilung und ein Lexikoneintrag zum Rechtsstaat), in Heft B zwei Karten (eine amtliche Seite zur Gesetzgebung und ein Artikel zum Ausgang der Sache, die die Quelle zeigt). Jede Karte trägt Titel, QR-Code und Leitfrage.
 - Das Lehrmittel bleibt auch in dieser Spur nötig: LF1, LF2 und ein Teil von LF4 stützen sich darauf.
@@ -270,7 +269,7 @@ In Heft B bleibt der Pol-Typ in beiden Spuren derselbe; mit Medien kommen die Ze
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> In meiner Wohngemeinde wurden am Bahnhofplatz mehrmals Scheiben eingeschlagen und Wände versprayt. Vor zwei Wochen hat der Gemeinderat darum beschlossen: Wer unter 18 ist, darf sich ab 22 Uhr nicht mehr auf dem Bahnhofplatz aufhalten. Ich bin 17. Letzten Freitag wartete ich dort nach dem Training auf den Zug. Um 22.20 Uhr wurde ich weggeschickt, obwohl ich nichts getan hatte. Im Gruppenchat schreiben die einen: «Endlich greift jemand durch.» Die anderen: «Die machen einfach, was sie wollen.» Eine Kollegin schlägt vor, dass wir zwei bis Sonntag für den Chat aufschreiben, was Sache ist. Ich will darum klären: Wer hat die Regel beschlossen und gestützt worauf, gilt sie für alle gleich, und wer kann sie überprüfen oder ändern?
+> In meiner Wohngemeinde wurden am Bahnhofplatz mehrmals Scheiben eingeschlagen. Vor zwei Wochen hat der Gemeinderat darum beschlossen: Wer unter 18 ist, darf sich ab 22 Uhr nicht mehr auf dem Bahnhofplatz aufhalten. Ich bin 17. Letzten Freitag wurde ich um 22.20 Uhr weggeschickt, obwohl ich nichts getan hatte. Im Gruppenchat schreiben die einen: «Endlich greift jemand durch.» Die anderen: «Die machen einfach, was sie wollen.» Eine Kollegin schlägt vor, dass wir zwei bis Sonntag für den Chat aufschreiben, was Sache ist. Ich will darum klären: Wer hat die Regel beschlossen und gestützt worauf, gilt sie für alle gleich, und wer kann sie überprüfen oder ändern?
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Darf eine Behörde durchgreifen, wenn es schnell gehen soll – und wer sorgt dafür, dass sie dabei nicht allein bestimmt?<!--/hko-->»
@@ -312,7 +311,7 @@ Die fünf Schritte auf S. 7 (bei den Schritten 01 bis 04 zeigt die Fundstelle «
 
 Die Zeit steht je Block, nicht je Seite (Spannen: Seitenplan in Kap. 1).
 
-**S. 1–2 — Situation, Mein Ziel (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und halten fest, was feststeht: wer beschlossen hat, wen die Regel trifft, ab wann sie gilt; dann schreiben sie «Meine erste Antwort». Lass sie auch notieren, was nicht dasteht — die Grundlage des Beschlusses und die Stelle, die ihn überprüfen könnte. S. 1 zeigt Produkt, Weg durch die Leitfragen und die Übersicht; mit Medien steht dort der Kurzeintrag zur Quelle. Die Übersicht nennt die drei Arbeitsabschnitte «Etappe 1» bis «Etappe 3»; «Teil 1» bis «Teil 3» meint in diesem Heft nur die drei Teile des Dokuments. Die Liste «Im Lehrmittel» führt drei Kapitel. Gebraucht werden zwei weitere, die dort fehlen: Kap. 6.3, S. 167 (Verwaltungsgericht, für Prüfpunkt 3) und Kap. 6.4, S. 168–169 (Plus-Aufgabe). Sag sie an.
+**S. 1 — Situation, Produkt und Weg (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und halten fest, was feststeht: wer beschlossen hat, wen die Regel trifft, ab wann sie gilt; dann schreiben sie «Meine erste Antwort». Lass sie auch notieren, was nicht dasteht — die Grundlage des Beschlusses und die Stelle, die ihn überprüfen könnte. S. 1 zeigt auch Produkt und Weg durch die Leitfragen; die Quelle der Spur mit Medien steht erst auf S. 4. «Teil 1» bis «Teil 3» meint in diesem Heft nur die drei Teile des Dokuments. Die Liste «Im Lehrmittel» führt drei Kapitel. Gebraucht werden zwei weitere, die dort fehlen: Kap. 6.3, S. 167 (Verwaltungsgericht, für Prüfpunkt 3) und Kap. 6.4, S. 168–169 (Plus-Aufgabe). Sag sie an.
 
 **S. 2–3 — Verstehen, Anwenden (Block S. 2–3: 15–25 (20) Min.).** LF1 (S. 2) klärt mit Kap. 3.1 (S. 91) die drei Staatsgewalten auf Bund, Kanton und Gemeinde und den Zweck ihrer Trennung, mit Kap. 1.3 (S. 22 und 24), was eine Verordnung voraussetzt und was Rechtsgleichheit meint. «Wörter für diese Seite» erklärt durchgreifen, Behörde und gestützt; die Karte «Einen Begriff erklären» hilft beim Formulieren. LF1 liefert die Begriffe für alle drei Teile des Dokuments. LF2 (S. 3) wendet an: Welche Gewalt welcher Ebene hat beschlossen, und was bleibt zu jedem der drei Prüfpunkte offen? Die Prüfpunkte stehen bei LF2 unter den Hilfen. Die Tabelle auf S. 91 ordnet den Gemeinderat der ausführenden Gewalt der Gemeinde zu; der Regierungsrat des KN-Falls ist dort in der Spalte «Kanton» genannt. Für Prüfpunkt 3 schickt die Hilfe zu Kap. 6.3, S. 167.
 
@@ -448,7 +447,7 @@ Zwei Stellen der Lösung zu LF1 gehen über das Lehrmittel hinaus, und du sollte
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> In meiner Klasse verdienen wir zwischen CHF 620 und CHF 1150 im Monat – je nach Branche und Betrieb, bei gleich vielen Arbeitsstunden. Das ärgert uns. Zu fünft haben wir eine Forderung aufgeschrieben: Für alle Lernenden soll ein Mindestlohn von CHF 900 im Monat gelten. Nur weiss niemand von uns, wer so etwas beschliessen kann. Ein Kollege winkt ab: «Wenn da alle mitreden, bleibt von euren CHF 900 nichts übrig.» Eine Kollegin findet: «Lieber etwas weniger fordern, dafür machen mehr Leute mit.» Am Freitag stellen wir unser Anliegen einer Gruppe aus anderen Klassen vor und bitten sie um Unterstützung. Bis dann will ich klären, wer für unsere Forderung zuständig ist, welchen Weg sie gehen muss, bis sie als Regel gilt, und wo ich fest bleibe und wo ich nachgebe.
+> In meiner Klasse verdienen wir zwischen CHF 620 und CHF 1150 im Monat – je nach Branche und Betrieb. Das ärgert uns. Zu fünft haben wir aufgeschrieben: Für alle Lernenden soll ein Mindestlohn von CHF 900 im Monat gelten. Nur weiss niemand von uns, wer so etwas beschliessen kann. Ein Kollege winkt ab: «Wenn da alle mitreden, bleibt von euren CHF 900 nichts übrig.» Eine Kollegin findet: «Lieber etwas weniger fordern, dafür machen mehr Leute mit.» Am Freitag stellen wir das Anliegen einer Gruppe aus anderen Klassen vor. Bis dann will ich klären, wer zuständig ist, welchen Weg die Forderung gehen muss, bis sie als Regel gilt, und wo ich fest bleibe und wo ich nachgebe.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Bringe ich mein Anliegen so ein, wie ich es will – oder so, dass eine Mehrheit es mitträgt?<!--/hko-->»
@@ -489,7 +488,7 @@ Die fünf Schritte auf S. 7 (bei den Schritten 01 bis 04 zeigt die Fundstelle «
 
 Die Zeit steht je Block, nicht je Seite (Spannen: Seitenplan in Kap. 1).
 
-**S. 1–2 — Situation, Mein Ziel (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und halten die vier Angaben fest: tiefster und höchster Lohn, geforderter Betrag, Zahl der Unterstützenden; dann schreiben sie «Meine erste Antwort». Klär hier schon, was das Produkt ist — ein Vortrag vor einer Gruppe, die man gewinnen will, kein Referat über Gesetzgebung. S. 1 zeigt Produkt, Weg durch die Leitfragen und die Übersicht in drei Teilen; mit Medien steht dort der Kurzeintrag zur Quelle.
+**S. 1 — Situation, Produkt und Weg (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und halten die vier Angaben fest: tiefster und höchster Lohn, geforderter Betrag, Zahl der Unterstützenden; dann schreiben sie «Meine erste Antwort». Klär hier schon, was das Produkt ist — ein Vortrag vor einer Gruppe, die man gewinnen will, kein Referat über Gesetzgebung. S. 1 zeigt auch Produkt und Weg durch die Leitfragen; die Quelle der Spur mit Medien steht erst auf S. 4.
 
 **S. 2–3 — Verstehen, Anwenden (Block S. 2–3: 15–25 (20) Min.).** LF1 (S. 2) verlangt die acht Stationen, über die ein Bundesgesetz entsteht, je mit den Beteiligten (Kap. 6.5, S. 171), und die Wirkung von Referendum, Volksinitiative und Petition (Kap. 6.4, S. 168–170). «Wörter für diese Seite» erklärt Forderung, zuständig und Mindestlohn. Aus den acht Stationen wählen die Lernenden später vier bis sechs für die Wegskizze — jene, die ihr Anliegen betreffen; das steht bei LF1 unter «Ins Produkt». Die Petition steht allen Urteilsfähigen offen, die Behörde muss sie aber nur zur Kenntnis nehmen (S. 170); der KN fragt später nach dem Unterschied zwischen diesem Weg und dem Weg über ein Ratsmitglied. Beim Gegenvorschlag folgt das Glossar der Bundesverfassung: Die Bundesversammlung empfiehlt Annahme oder Ablehnung einer Volksinitiative und kann ihr einen Gegenentwurf gegenüberstellen (Art. 139). Das Lehrmittel nennt auf S. 170 neben dem Parlament auch den Bundesrat; die Lösung zu LF1 weist auf den Unterschied hin. LF2 (S. 3) wendet an: Welche Ebene ist nach der Aufgabenteilung in Kap. 6.2 (S. 159) zuständig, auf welcher Stufe müsste die Regel stehen (Kap. 1.3, S. 22), und wie lautet das Anliegen in einem Satz? Nach dem Lehrmittel führt beides zum Bund und zur Stufe Gesetz — als Ableitung aus zwei Seiten, nicht als Aussage über geltendes Recht.
 
