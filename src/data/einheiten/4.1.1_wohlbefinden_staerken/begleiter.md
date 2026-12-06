@@ -41,8 +41,8 @@ Heft A und Heft B schliessen mit einem Begriffsnetz um dasselbe Zentrum: «<!--h
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Alle zeigen sich perfekt – und wer bin ich?<!--/hko-->» | 1 | 3–5 | 11 Seiten | Identität, Wert, Norm und Sanktion klären, die Erwartungen im Fall ordnen, in LF3 (a–c) belegen, wie Erwartungen wirken, für die Person im Fall entscheiden, zu zweit darüber sprechen (mit Rückfrage) und eine Notiz schreiben |
-| Heft B «<!--hko:hf_B.titel-->Was die Umfrage zeigt – und was ich daraus mache<!--/hko-->» | 2 | 3–5 | 11 Seiten | die drei Bereiche der Gesundheit klären, Anteile berechnen, die Ergebnisse in LF3 (a–c) mit Belegen einordnen, entscheiden, wo die Person im Fall ansetzt, die Umfrage in einer Tabelle mit Balken auswerten und zwei Massnahmen ableiten |
+| Heft A «<!--hko:hf_A.titel-->Alle zeigen sich perfekt – und wer bin ich?<!--/hko-->» | 1 | 3 (2–4) | 11 Seiten | Identität, Wert, Norm und Sanktion klären, die Erwartungen im Fall ordnen, in LF3 (a–c) belegen, wie Erwartungen wirken, für die Person im Fall entscheiden, zu zweit darüber sprechen (mit Rückfrage) und eine Notiz schreiben |
+| Heft B «<!--hko:hf_B.titel-->Was die Umfrage zeigt – und was ich daraus mache<!--/hko-->» | 2 | 3 (2–4) | 11 Seiten | die drei Bereiche der Gesundheit klären, Anteile berechnen, die Ergebnisse in LF3 (a–c) mit Belegen einordnen, entscheiden, wo die Person im Fall ansetzt, die Umfrage in einer Tabelle mit Balken auswerten und zwei Massnahmen ableiten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->30 Tage ohne Ruhetag – mache ich mit?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im Verein: einen Aushang mit vier Regeln kommentieren, einen Entscheid treffen, ihn in einem frei gesprochenen Statement vertreten, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -144,6 +144,8 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Lektion für Lektion (Vorschlag)
 
+Die Einheit ist sequenziell: Die Tabelle ist der Grundplan, die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
+
 **Mit drei Lektionen je Heft** (Richtwert im Seitenplan):
 
 | Woche | Lektion | Was geschieht | Unterlagen |
@@ -152,8 +154,8 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 | 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit der Quelle (a–c), Entscheid treffen (LF4)<!--/hko--> | Heft A, S. 4–6; je nach Spur Lehrmittel oder Gerät |
 | 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Gespräch zu zweit, Notiz schreiben, Prüfen, Abschluss<!--/hko--> | Heft A, S. 7–11 |
 | 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, Bereiche klären (LF1), Anteile berechnen (LF2)<!--/hko--> | Heft B, S. 1–3; Lehrmittel Kap. 4.3 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle (a–c), Befund je Zeile, Entscheid (LF4)<!--/hko--> | Heft B, S. 4–6, 8; je nach Spur Lehrmittel oder Gerät; Lineal |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Massnahmen ableiten, Prüfen, Abschluss<!--/hko--> | Heft B, S. 7–11 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit der Quelle (a–c), Entscheid (LF4)<!--/hko--> | Heft B, S. 4–6; je nach Spur Lehrmittel oder Gerät |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Befund je Zeile, Massnahmen ableiten, Prüfen, Abschluss<!--/hko--> | Heft B, S. 7–11; Lineal, separates Blatt für die Tabelle |
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, die vier Regeln des Aushangs als Erwartungen lesen und an der Gesundheit prüfen, den Aushang kommentieren, entscheiden | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Statement in Stichworten planen, frei vor zwei Personen sprechen, Selbsteinschätzung auf den vier Kriterien | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
@@ -179,26 +181,26 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4 (Seitenplan Fassung 4); die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
+Jedes Heft besteht aus drei Bogen A3 mit elf Inhaltsseiten A4 (Seitenplan Fassung 4); die zwölfte Druckseite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, offene Fragen notieren, «Meine erste Antwort», Produkt und Weg durch die Leitfragen ansehen, Lehrmittel ansehen | — | S. 1: 5–15 (10) |
+| 1 | Situation | Situation genau lesen, «Meine erste Antwort», Produkt und Weg durch die Leitfragen ansehen, Lehrmittel ansehen | — | S. 1: 5–15 (10) |
 | 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
 | 3 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse» (in Heft B: Anteile berechnen) | — | |
 | 4 | Analysieren I | LF3: lesen, Frage a) in Fundzeilen mit eigener Hilfe und Karte | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
 | 5 | Analysieren II | LF3 b) am Fall mit eigener Hilfe und «Stimmen aus der Klasse», c) mit Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
 | 6 | Beurteilen | LF4 mit «Stimmen aus der Klasse» und Karte | ohne: Denkhilfe (Fundzeilen) vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 7 | Auftrag | Schritte mit Fundstelle (→ S. n), «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
-| 8 | Arbeitsfläche | Heft A: Gespräch zu zweit (mit Rückfrage), dann Notiz · Heft B: Tabelle mit Balken, Massnahmen, Entscheid; Produktkarte darunter | — | |
-| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
+| 7 | Auftrag | Schritte 01–04 mit Fundstelle (→ S. n), Abgaben, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Heft A: Gespräch zu zweit (mit Rückfrage), dann Notiz · Heft B: Massnahmen und Entscheid (die Tabelle mit Balken auf einem separaten Blatt); Produktkarte darunter | — | |
+| 9 | Prüfen und überarbeiten | Schritt 05, Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus | — | |
 | 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus Abschnitt bzw. Quelle | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung (freiwillig)» (2 Karten) | |
+| 11 | Rückblick | Quer-Check (die gedruckten Fragen), erste Antwort im Vergleich («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?»), «Das nehme ich mit», Checkliste «Abschluss» | mit: Kasten «Vertiefung (freiwillig)» (2 Karten) | |
 
 Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten sind LF3 (S. 4–5) und das Produkt (S. 7–9): Mit dem Richtwert bleiben für Lesen und drei Fragen 25 Minuten, für Auftrag, Arbeitsfläche und Prüfen 45. Im Heft steht weder eine Woche noch eine Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 8–11). In Heft B beginnt die Tabelle darum schon in Lektion 2. In Heft A kannst du das Lesen für LF3 in Lektion 1 vorziehen; wird es trotzdem eng, fällt zuerst der Abschluss (S. 10–11) weg — oder du gibst dem Heft eine vierte Lektion.
+> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt. **Variante mit derselben Reihenfolge:** Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Ende von S. 6, Lektion 3 gehört dem Auftrag (S. 7), der Arbeitsfläche (S. 8) und dem Abschluss (S. 9–11). Die Reihenfolge bleibt auch hier: S. 8 beginnt erst nach S. 7, in Heft B also auch die Tabelle auf dem separaten Blatt. Wer in Lektion 2 früher fertig ist, liest den Auftrag auf S. 7 zur Vorbereitung. In Heft A kannst du das Lesen für LF3 in Lektion 1 vorziehen; wird es trotzdem eng, fällt zuerst der Abschluss (S. 10–11) weg — oder du gibst dem Heft eine vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -301,15 +303,15 @@ In Heft B ist LF4 in beiden Spuren wortgleich; nur die Hilfen, die «Stimmen aus
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Meine Notiz nach dem Gespräch über Erwartungen<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie führen zuerst ein Gespräch zu zweit (je rund fünf Minuten pro Person) über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Person 1 erläutert ihre Deutung des Falls; Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück und stellt eine Rückfrage zum Entscheid, die Person 1 begründet beantwortet. Danach tauschen Sie die Rollen. Anschliessend schreiben Sie auf S. 8 eine Notiz in Stichworten mit drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Punkte), «Wirkung auf das Selbstbild – mit Beleg aus LF3» (zwei Wirkungen) und «Erkenntnis und Entscheid» (eine Erkenntnis, dazu der Entscheid). Alle mindestens sechs Einträge sind markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», notieren Sie eine Aussage Ihres Gegenübers in eigenen Worten sowie eine Rückfrage mit Antwort.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie führen zuerst ein Gespräch zu zweit über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Person 1 erläutert ihre Deutung des Falls; Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück und stellt eine Rückfrage zum Entscheid, die Person 1 begründet beantwortet. Danach tauschen Sie die Rollen. Anschliessend schreiben Sie auf S. 8 eine Notiz in Stichworten mit drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Punkte), «Wirkung auf das Selbstbild – mit Beleg aus LF3» (zwei Wirkungen) und «Erkenntnis und Entscheid» (eine Erkenntnis, dazu der Entscheid). Alle mindestens sechs Einträge sind markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», notieren Sie eine Aussage Ihres Gegenübers in eigenen Worten sowie eine Rückfrage mit Antwort.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->LF1: Begriffe für die Notiz (S. 8).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Erwartungen ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->LF2: Rubrik 1 (S. 8): mind. 3 Punkte mit «von wem» und «woran erkennbar».<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Wirkung belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->LF3: Rubrik 2 (S. 8): 2 Wirkungen auf das Selbstbild mit Beleg und Begriff.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Entscheid treffen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->LF4: Rubrik 3 (S. 8): eine Erkenntnis und den Entscheid in Ich-Form.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Gespräch, dann Notiz<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Zu zweit (S. 8): deuten; Gegenüber fasst zusammen, fragt nach, Sie antworten; Tausch, Notiz.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Gespräch, dann Notiz<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Zu zweit (S. 8): Sie deuten. Ihr Gegenüber fasst zusammen und fragt nach. Dann Tausch.<!--/hko-->
 
 **Abgaben**
 
@@ -321,7 +323,7 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation, Produkt und Weg (Block S. 1: 5–15 (10) Min.).** Die Lernenden notieren beim Lesen, wer im Fall etwas erwartet und woran man das merkt — die Gruppe, die Freundin, die Person selbst — und schreiben auf S. 1 «Meine erste Antwort». Offen bleibt, ob überhaupt eine Regel gilt; das klärt LF2. Unten auf S. 1 stehen Produkt und Weg durch die Leitfragen, darunter die Lehrmittelkapitel; den QR-Code der Quelle gibt es in der Spur mit Medien erst auf S. 4.
+**S. 1 — Situation, Produkt und Weg (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation genau (so steht es unter «So starten Sie»): wer im Fall etwas erwartet und woran man das merkt — die Gruppe, die Freundin, die Person selbst. Dann schreiben sie auf S. 1 «Meine erste Antwort». Offen bleibt, ob überhaupt eine Regel gilt; das klärt LF2. Unten auf S. 1 stehen Produkt und Weg durch die Leitfragen, darunter die Lehrmittelkapitel; den QR-Code der Quelle gibt es in der Spur mit Medien erst auf S. 4.
 
 **S. 2–3 — Verstehen und Anwenden (Block S. 2–3: 15–25 (20) Min.).** LF1 (S. 2, mit «Wörter für diese Seite», Karte «Einen Begriff erklären» und «Stimmen aus der Klasse») klärt die zwei Teile der Identität, Rolle und Selbstwert (Kap. 18.1, S. 412) sowie Wert, Norm und Sanktion (Kap. 18.2, S. 413–414). LF2 (S. 3, mit Karte «3B-Schema» und «Stimmen aus der Klasse») wendet die Kette aus dem Schaubild (Kap. 18.2, S. 417) auf den Fall an: Welche Regel gilt in der Gruppe, welcher Wert steht vermutlich dahinter, woran zeigt sich die Strafe — und was erwartet die Person von sich selbst? Zwei Dinge musst du wissen: Die Wörter **«Selbstbild» und «Fremdbild» stehen nicht im Lehrmittel**; es umschreibt beide, das Heft führt die Kurzwörter ein. Und von S. 414 wird nur bis vor den Teil zur Moral gelesen; die Beispiele auf S. 413–417 braucht es nicht, das Heft verwendet sie bewusst nicht.
 
@@ -349,18 +351,18 @@ Die fünf Schritte auf S. 7:
 > [!coaching] Ein Entscheid, der etwas kostet
 > Eine gute Antwort auf LF4 hat drei Teile: was das Modell oder die Fundstelle am Fall erklärt, wo es nicht ganz passt, und den Entscheid in Ich-Form der Person mit seinem Preis und dem Wert dahinter. Die Karte «Stichwortnotizen» hilft beim Ordnen, bevor geschrieben wird. Nicht tragfähig: «Sie soll einfach sie selbst sein» — das nennt keinen Preis. Gelungen ist ein Entscheid, der beide Seiten kennt und trotzdem wählt; der Regel der Gruppe zu folgen ist dabei genauso zulässig wie ein unbearbeitetes Bild von der Arbeit zu teilen, wenn gesagt ist, was es kostet.
 
-**S. 7 — Auftrag und Beispiel (Block S. 7–9: 30–60 (45) Min.).** Die Lernenden lesen die fünf Schritte mit ihren Fundstellen (→ S. 2, 3, 5, 6), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Kleidung am ersten Arbeitstag): ein Auszug der Notiz mit Legende und ein kurzer Gesprächsausschnitt mit Wiedergabe und Rückfrage. Die mögliche Lösung zum Fall steht im Dokument **«Lösungen»** — zeig sie erst nach Gespräch und Notiz. Sag an, was du einsammelst: «Das geben Sie ab» nennt das Produkt von S. 8, die Checkliste auf S. 9 und S. 11 hakt das ganze Heft ab.
+**S. 7 — Auftrag und Beispiel (Block S. 7–9: 30–60 (45) Min.).** Die Lernenden lesen die Schritte 01–04 mit ihren Fundstellen (→ S. 2, 3, 5, 6), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Kleidung am ersten Arbeitstag): ein Auszug der Notiz mit Legende und ein kurzer Gesprächsausschnitt mit Wiedergabe und Rückfrage. Die mögliche Lösung zum Fall steht im Dokument **«Lösungen»** — zeig sie erst nach Gespräch und Notiz. Sag an, was du einsammelst: «Das geben Sie ab» nennt das Produkt von S. 8, die Checkliste auf S. 9 und S. 11 hakt das ganze Heft ab.
 
 **S. 8 — Arbeitsfläche.** Zuerst das **Gespräch zu zweit** (beide Rollen haben einen klaren Auftrag): Person 1 deutet den Fall (Erwartungen, Wirkung, Entscheid); Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück («Du meinst: …?») und stellt **eine Rückfrage** zum Entscheid, die Person 1 begründet beantwortet. Danach wird getauscht. Ein Paar braucht rund zehn Minuten, alle Paare sprechen gleichzeitig, ohne Aufnahme und ohne Gerät. Danach entsteht die Notiz auf der freien Arbeitsfläche (darunter steht die Produktkarte «Stichwortnotizen»): drei Rubriken, mindestens sechs markierte Einträge (von aussen, eigener Massstab, noch offen), der Entscheid als ganzer Satz, unten die wiedergegebene Aussage samt Rückfrage und Antwort. Ein eigenes Bewertungsraster für das Gespräch gibt es nicht: Rückmeldung gibst du auf den zwei Kriterien des Hefts (S. 9), festgemacht an den Indikatoren (S. 7) und der Notiz.
 
 > [!coaching] Das Gespräch gilt dem Fall
 > Sag vor dem Gespräch zwei Dinge an: Der Impuls fragt nach dem Fall («Was erwartet die Gruppe von der Person?»), und niemand muss von sich erzählen. Wer zuhört, hat zwei Aufgaben — eine Aussage so wiedergeben, dass das Gegenüber sagt: «Ja, das meine ich», und eine Rückfrage zum Entscheid stellen. Damit üben die Lernenden zugleich das Antworten auf Rückfragen für ein mögliches Fachgespräch im KN. Lass die Paare selbst wählen und geh nicht mit, um mitzuhören: Du liest das Ergebnis in der Notiz.
 
-**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (andere Gruppe mit ähnlicher Regel).
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Schritt 05, Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (andere Gruppe mit ähnlicher Regel).
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Das Begriffsnetz stellt die zehn Begriffe des Hefts als Knoten um das Zentrum; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» (eine andere Gruppe, in der dieselbe Regel wirkt) und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um zwei Begriffe aus dem Abschnitt bzw. der Quelle.
 
-**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, Vergleich mit «Meine erste Antwort» (S. 1), die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 2–3 und S. 4–5 zurück — das Heft bleibt darum bei den Lernenden.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check (die gedruckten Fragen), Vergleich mit «Meine erste Antwort» (S. 1) — die Frage lautet: «Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?» —, die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 2–3 und S. 4–5 zurück — das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
@@ -471,27 +473,27 @@ Die fünf Schritte auf S. 7:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Auswertung der Umfrage – und zwei Massnahmen<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie werten die Umfrage auf S. 8 aus. Oben steht eine Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken, Befund je Zeile in einem Satz). Den Balken zeichnen Sie so: 4 cm sind 100 Prozent (alle zwanzig), je Person malen Sie 2 mm aus. In der Mitte stehen zwei Massnahmen der Person im Fall, je in zwei Teilen: zuerst, was sie ab wann tut und woran sie merkt, dass es wirkt (leerer Kreis); dann die Begründung mit einem Beleg aus der Tabelle oder aus LF3 von S. 4–5 (voller Kreis). Unten steht der Entscheid der Person in zwei Sätzen in Ich-Form: die Antwort auf den Einwand der anderen Haltung und worauf sie verzichtet. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen gelten für die Person im Fall; Angaben über sich selbst braucht es nicht.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie werten die Umfrage aus. Die Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken, Befund je Zeile in einem Satz) zeichnen Sie auf ein separates Blatt. Den Balken zeichnen Sie so: 4 cm sind 100 Prozent (alle zwanzig), je Person malen Sie 2 mm aus. Auf S. 8 oben stehen zwei Massnahmen der Person im Fall, je in zwei Teilen: zuerst, was sie ab wann tut und woran sie merkt, dass es wirkt (leerer Kreis); dann die Begründung mit einem Beleg aus der Tabelle oder aus LF3 von S. 4–5 (voller Kreis). Unten auf S. 8 steht der Entscheid der Person in zwei Sätzen in Ich-Form: die Antwort auf den Einwand der anderen Haltung und worauf sie verzichtet. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen gelten für die Person im Fall; Angaben über sich selbst braucht es nicht.<!--/hko-->
 
-Die fünf Schritte auf S. 7:
+Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Bereiche klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1: drei Bereiche der Gesundheit und zwei Merkmale (für Schritt 03).<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Anteile berechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: S. 8 oben, Tabelle (4 Zeilen): Frage, Anzahl, %, Balken (2 mm/Person).<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Anteile berechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->LF2: separates Blatt, Tabelle (4 Zeilen): Frage, Anzahl, %, Balken (2 mm/Person).<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Ergebnisse einordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->LF3: Befund je Zeile (1 Satz: Zahl, Bereich/Belastung); mind. 1 Beleg aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->LF4: S. 8 unten, 2 Sätze (Ich-Form): Einwand, Verzicht; 2 Punkte wählen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Massnahmen ableiten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->S. 8 Mitte: zwei Massnahmen wie Teilziele (Kap. 18.4, S. 421): was, ab wann, Wirkung, Beleg.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Massnahmen ableiten<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->S. 8 oben: zwei Massnahmen wie Teilziele (Kap. 18.4, S. 421): was, ab wann, Wirkung, Beleg.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_B.handlungsprodukt.abgaben|liste-->
-- Tabelle (S. 8): 4 Zeilen mit Anteil, Balken und Befund
+- Tabelle (separates Blatt): 4 Zeilen mit Anteil, Balken und Befund
 - Zwei Massnahmen mit Begründung und Beleg (Tabelle oder LF3)
 - Entscheid in 2 Sätzen: Antwort auf Einwand und Verzicht
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation, Produkt und Weg (Block S. 1: 5–15 (10) Min.).** Die Lernenden notieren, was gezählt wurde und in welchen zwei Zeilen sich die Person wiedererkennt, und schreiben auf S. 1 «Meine erste Antwort». Lass sie eine Zeile genau lesen: Die Zeile zur Bewegung zählt, wer sich bewegt, die anderen drei zählen, wem etwas fehlt oder wer belastet ist. Unten auf S. 1 stehen Produkt und Weg durch die Leitfragen, darunter die Lehrmittelkapitel; den QR-Code der Quelle gibt es in der Spur mit Medien erst auf S. 4.
+**S. 1 — Situation, Produkt und Weg (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation genau: was gezählt wurde und in welchen zwei Zeilen sich die Person wiedererkennt. Dann schreiben sie auf S. 1 «Meine erste Antwort». Lass sie eine Zeile genau lesen: Die Zeile zur Bewegung zählt, wer sich bewegt, die anderen drei zählen, wem etwas fehlt oder wer belastet ist. Unten auf S. 1 stehen Produkt und Weg durch die Leitfragen, darunter die Lehrmittelkapitel; den QR-Code der Quelle gibt es in der Spur mit Medien erst auf S. 4.
 
 **S. 2–3 — Verstehen und Anwenden (Block S. 2–3: 15–25 (20) Min.).** LF1 (S. 2, mit «Wörter für diese Seite», Karte «Einen Begriff erklären» und «Stimmen aus der Klasse») klärt die drei Bereiche der Gesundheit und zwei Merkmale eines gesunden Lebensstils (Kap. 4.3, S. 133–135). Das Lehrmittel führt dazu keine Liste; die Merkmale sind aus dem Text abgeleitet, mehrere sind richtig. Im Text steht «Wohlergehen», im Schaubild und im Lehrplan «Wohlbefinden» — gemeint ist dasselbe. Von S. 134 und 135 braucht es nur wenige Gedanken; die Seiten enthalten daneben wertende und medizinisch grobe Aussagen zu Gewicht, Kuren und Todesursachen, die das Heft bewusst nicht aufnimmt. LF2 (S. 3, mit Karte «Stichwortnotizen» und «Stimmen aus der Klasse») lässt die vier Anteile berechnen und jede Zeile einem Bereich und einer Belastung oder Reaktion aus der Tabelle auf S. 136 zuordnen.
 
@@ -516,18 +518,18 @@ Die fünf Schritte auf S. 7:
 > Erwartet: ein Ritual in der Stunde vor dem Zubettgehen (00:16–00:36); eine feste Zeit fürs Zubettgehen oder Aufstehen, auch am Wochenende (00:47–01:08); wer nachts nach etwa 20 Minuten nicht mehr einschläft, steht besser auf (01:18–01:35); Tageslicht am Morgen und Bewegung draussen (01:44–02:03). Zum Fall passt etwa die feste Zeit an Arbeitstagen — als Fallüberlegung.
 > Grenze: Der Beitrag von 2022 richtet sich an Menschen mit Schlafproblemen; das Heft fragt nach Gewohnheiten, nicht nach Beschwerden. Die Titel der vier Tipps stehen nur im Bild, und wer spricht, geht aus den Untertiteln nicht hervor. Geprüft sind nur die Untertitel, **Bild und Ton sind nicht gesichtet**.
 
-**S. 7 — Auftrag und Beispiel (Block S. 7–9: 30–60 (45) Min.).** Die Lernenden lesen die fünf Schritte mit ihren Fundstellen (→ S. 2, 3, 5, 6), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Schritt 04 verlangt den Entscheid und die Wahl von zwei Punkten der Umfrage; an diesen setzen in Schritt 05 die zwei Massnahmen an (klein wie Teilziele nach Kap. 18.4, S. 421). Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Arbeitsweg, 20 Befragte, Zahlen erfunden): zwei von vier Tabellenzeilen ohne Balken, eine Massnahme mit Marke (überprüfbar, mit Beleg) und der Entscheid. Die mögliche Lösung zur Betriebsumfrage steht im Dokument **«Lösungen»** — zeig sie erst nach der Abgabe.
+**S. 7 — Auftrag und Beispiel (Block S. 7–9: 30–60 (45) Min.).** Die Lernenden lesen die Schritte 01–04 mit ihren Fundstellen (→ S. 2, 3, 5, 6), die Abgaben und den Kasten «Woran sehe ich das in meinem Produkt?». Schritt 04 verlangt den Entscheid und die Wahl von zwei Punkten der Umfrage; an diesen setzen in Schritt 05 die zwei Massnahmen an (klein wie Teilziele nach Kap. 18.4, S. 421). Darunter steht ein **gekürztes Beispiel** an einem anderen Fall (Arbeitsweg, 20 Befragte, Zahlen erfunden): zwei von vier Tabellenzeilen ohne Balken, eine Massnahme mit Marke (überprüfbar, mit Beleg) und der Entscheid. Die mögliche Lösung zur Betriebsumfrage steht im Dokument **«Lösungen»** — zeig sie erst nach der Abgabe.
 
-**S. 8 — Arbeitsfläche.** Hier entsteht die Auswertung in drei Teilen (darunter die Produktkarte «3B-Schema»): Oben die Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken 4 cm = 100 % bzw. 2 mm je Person, Befund in einem Satz — ein Lineal genügt). In der Mitte die zwei Massnahmen der Person im Fall (was ab wann, Wirkung, Beleg aus Tabelle oder LF3). Unten der Entscheid in zwei Sätzen: Antwort auf den Einwand und Verzicht. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen für die Person im Fall. Das Produkt ist schriftlich; gesprochen wird in diesem Heft nicht.
+**S. 8 — Arbeitsfläche.** Hier entstehen die Massnahmen und der Entscheid (darunter die Produktkarte «3B-Schema»). Die Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken 4 cm = 100 % bzw. 2 mm je Person, Befund in einem Satz — ein Lineal genügt) zeichnen die Lernenden auf ein separates Blatt; sie gehört zur Abgabe. Oben auf S. 8 stehen die zwei Massnahmen der Person im Fall (was ab wann, Wirkung, Beleg aus Tabelle oder LF3). Unten der Entscheid in zwei Sätzen: Antwort auf den Einwand und Verzicht. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen für die Person im Fall. Das Produkt ist schriftlich; gesprochen wird in diesem Heft nicht.
 
 > [!coaching] Eine Massnahme ist erst eine, wenn man sie prüfen kann
 > «Mehr schlafen» ist ein Wunsch. Verlange drei Angaben: was genau, ab wann, woran die Person merkt, dass es wirkt. Das Lehrmittel stützt das mit dem Gedanken, ein Ziel in kleine, konkrete Teile zu zerlegen (Kap. 18.4, S. 421). Und frag bei jeder Massnahme nach dem Preis: Worauf verzichtet die Person dafür? Wer nichts nennen kann, hat meist eine Massnahme gewählt, die nichts ändert. Bewertet wird die Begründung — nie, ob dir die Massnahme vernünftig vorkommt.
 
-**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (fünfte Umfragefrage).
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Schritt 05, Punkteskala (0–3 Punkte) für die zwei Kriterien mit Heft-Stufen, Platz für eine Überarbeitung, Rückmeldung, Checkliste und die Plus-Aufgabe (fünfte Umfragefrage).
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Das Begriffsnetz stellt die zehn Begriffe des Hefts als Knoten um dasselbe Zentrum wie in Heft A; die Lernenden ziehen mindestens fünf beschriftete Linien, führen eine zum Feld «gilt auch bei …» (eine andere Lage, in der man aus Zahlen eine Massnahme ableitet) und setzen in die zwei leeren Knoten Begriffe aus LF3. Darunter steht das Glossar des Hefts, ergänzt um zwei Begriffe aus dem Abschnitt bzw. der Quelle.
 
-**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, Vergleich mit «Meine erste Antwort» (S. 1), die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 2–3 zurück — das Heft bleibt darum bei den Lernenden.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check (die gedruckten Fragen), Vergleich mit «Meine erste Antwort» (S. 1) — die Frage lautet: «Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?» —, die drei Zeilen «Das nehme ich mit» und die Checkliste «Abschluss»; in der Spur mit Medien darunter der Kasten «Vertiefung (freiwillig)». Der Auftragsbogen greift auf S. 2–3 zurück — das Heft bleibt darum bei den Lernenden.
 
 ### Typische Stolpersteine
 
