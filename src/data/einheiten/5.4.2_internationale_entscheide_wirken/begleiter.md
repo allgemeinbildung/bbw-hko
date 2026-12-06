@@ -165,7 +165,7 @@ Jedes Heft besteht aus drei Bogen A3 mit zwölf Druckseiten A4: elf Inhaltsseite
 | 4 | Analysieren I | Lehrmittel-Abschnitt lesen bzw. Video zweimal sehen, Frage a) | Kasten «Lehrmittel-Abschnitt» bzw. Quelle mit QR und Wörtern zur Quelle | S. 4–5: 20–30 (25) |
 | 5 | Analysieren II | b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | — |  |
 | 6 | Beurteilen | LF4: in A den unsichersten Pfeil mit Bedingung, in B zwei Wege abwägen; zu zweit mit Rückfrage | ohne Medien: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 7 | Auftrag | Schritte 01–04 mit Fundstelle, Abgaben, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
+| 7 | Auftrag | Alle fünf Schritte (01–04 mit Fundstelle), Abgaben, «Woran sehe ich das?», Beispielbild | — | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Stichwortzettel (A) bzw. Stichwortkarte (B), Sprechprobe | — |  |
 | 9 | Prüfen und überarbeiten | Vortrag mit Rückfrage, Punkteskala, ein geänderter Satz, Checkliste, Plus | — |  |
 | 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei Begriffe aus LF3 der Spur | S. 10–11: 15–25 (20) |
@@ -266,7 +266,7 @@ Die Bausteine c) von LF3 verlangen in beiden Spuren eines Hefts dasselbe (A: zwe
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 8 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.<!--/hko-->
 
-Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
+Die fünf Schritte auf S. 7 (Schritt 05 ist hier die freie Erklärung, kein Prüfschritt):
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Rollen klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Aus LF1: Schreiben Sie oben auf S. 8, wer den Zoll beschliesst, wer ausführt und wer einführt.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Kette ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Aus LF2: Notieren Sie die vier Stationen untereinander, je mit einem «weil».<!--/hko-->
@@ -308,11 +308,11 @@ Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
 > [!coaching] Bedingung statt Prognose
 > Eine gute Antwort sagt nicht, was sicher passiert, sondern unter welcher Bedingung eine Folge eintritt: «Weniger Produktion folgt nur, wenn der Betrieb den Preis nicht senkt.» Achte darauf, dass Person 2 wirklich nach der Bedingung fragt und nicht nur zustimmt.
 
-**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 nennen ihre Fundstelle im Heft; Schritt 05 steht auf S. 9. Darunter stehen die Abgaben und «Woran sehe ich das?». Das Beispielbild zeigt einen Stichwortzettel zu Velolampen mit vier Stationen, Bedingung und Beleg und dazu den Einstieg der Erklärung («So beginne ich»): die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 nennen ihre Fundstelle im Heft; Schritt 05 steht ebenfalls auf S. 7. Darunter stehen die Abgaben und «Woran sehe ich das?». Das Beispielbild zeigt einen Stichwortzettel zu Velolampen mit vier Stationen, Bedingung und Beleg und dazu den Einstieg der Erklärung («So beginne ich»): die Form, nicht die Lösung. Eine mögliche Lösung steht im Dokument «Lösungen».
 
 **S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht der Stichwortzettel: Rollen, vier Stationen mit «weil», eine Fundstelle, der unsicherste Pfeil mit Bedingung. Die Karte «Statement» gibt den Aufbau: Einstieg mit einer Frage, Hauptteil mit den Stationen, Schluss mit der Bedingung (Kap. 16.2, S. 368). Die Erklärung dauert etwa 75 Sekunden; lass sie einmal halblaut proben.
 
-**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Die Lernenden erklären frei einer zweiten Person. Diese stellt eine Rückfrage und sagt, welcher Pfeil unklar blieb; die erklärende Person antwortet und ändert danach einen Satz auf dem Zettel. Dann Punkteskala mit den zwei Kriterien, Checkliste und Plus.
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier halten die Lernenden fest, was Schritt 05 (S. 7) gebracht hat: Sie haben frei einer zweiten Person erklärt. Diese stellte eine Rückfrage und sagte, welcher Pfeil unklar blieb; die erklärende Person antwortete und ändert nun einen Satz auf dem Zettel. Dann Punkteskala mit den zwei Kriterien, Checkliste und Plus.
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Die Lernenden verbinden die neun Begriffe mit beschrifteten Linien, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Das Glossar steht daneben.
 
@@ -423,7 +423,7 @@ Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie geben der Filialleiterin in etwa 90 Sekunden frei eine Empfehlung zum Saftsortiment. Auf S. 8 steht Ihre Stichwortkarte: oben die Beteiligten, darunter zwei Interessen mit je einer Folge, was schon gilt und was offen ist, Ihre Empfehlung mit Ihrem Vorrang, ein Einwand und eine Bedingung. Aufbau wie beim Statement: Einstieg mit der Ausgangslage, Hauptteil mit Grund und Einwand, Schluss mit der Empfehlung. Eine zweite Person vertritt das andere Interesse und fragt zurück. Danach ändern Sie einen Satz.<!--/hko-->
 
-Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
+Die fünf Schritte auf S. 7 (Schritt 05 ist hier das freie Statement, kein Prüfschritt):
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Beteiligte klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: Notieren Sie oben auf S. 8 die Beteiligten und je ihr Interesse in Stichworten.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Geltung prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: Halten Sie fest, was im Fall schon gilt und was erst angekündigt ist.<!--/hko-->
@@ -441,7 +441,7 @@ Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 ### Rollenkarten
 
-- **Wann verteilen:** vor Schritt 05 (S. 9), wenn die Stichwortkarte (Schritt 04) steht — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Wann verteilen:** vor Schritt 05 (S. 7), wenn die Stichwortkarte (Schritt 04) steht — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
 - **Drei Karten:** «Empfehlende Person», «Gegenseite: Mosterei» und «Gegenseite: Kundschaft». Person 1 liest «Empfehlende Person»; Person 2 nimmt die Gegenseite, die dem Vorrang von Person 1 widerspricht. Jede Person liest nur ihre Karte. Nach dem ersten Durchgang tauschen beide Karte und Rolle.
 - **Beobachten:** Fragt die Gegenseite nach der Folge für ihre Seite, statt nur zu widersprechen? Nimmt die empfehlende Person den Einwand auf und ergänzt ihre Bedingung? Die Karten nennen weder einen Vorrang noch eine Lösung für den Laden; den Mittelweg finden die beiden im Gespräch.
 
@@ -471,11 +471,11 @@ Die Schritte 01–04 auf S. 7, Schritt 05 auf S. 9:
 > [!coaching] Beide Wege sind begründbar
 > Ein kleines Testangebot bei überprüfbarer Nachfrage ist ebenso tragfähig wie regionale Planung, solange die Senkung für Apfelsaft nur angekündigt ist. Gelungen ist eine Empfehlung, die den eigenen Vorrang offen sagt und eine Bedingung nennt. Schwach ist eine Empfehlung, die das andere Interesse nicht erwähnt.
 
-**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 nennen ihre Fundstelle im Heft; Schritt 05 steht auf S. 9. Darunter stehen die Abgaben und «Woran sehe ich das?». Das Beispielbild zeigt eine Stichwortkarte zur Frage, ob ein Laden mehr Pasta aus dem Ausland führen soll, dazu den Einstieg des Statements («So beginne ich»): die Form, nicht die Lösung.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 nennen ihre Fundstelle im Heft; Schritt 05 steht ebenfalls auf S. 7. Darunter stehen die Abgaben und «Woran sehe ich das?». Das Beispielbild zeigt eine Stichwortkarte zur Frage, ob ein Laden mehr Pasta aus dem Ausland führen soll, dazu den Einstieg des Statements («So beginne ich»): die Form, nicht die Lösung.
 
 **S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die Stichwortkarte: Beteiligte, zwei Interessen mit je einer Folge, was gilt und was offen ist, Empfehlung, Vorrang, Einwand, Bedingung. Die Karte «Statement» gibt den Aufbau (Kap. 16.2, S. 368): Ausgangslage, Grund und Einwand, Empfehlung als Schluss.
 
-**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Das Statement dauert etwa 90 Sekunden und richtet sich an die Filialleiterin. Die zuhörende Person vertritt die Gegenseite und stellt eine Rückfrage; danach prüft sie, ob Grund, Einwand und Bedingung hörbar waren. Die sprechende Person ändert einen Satz. Dann Punkteskala, Checkliste und Plus.
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier halten die Lernenden fest, was Schritt 05 (S. 7) gebracht hat: Das Statement dauerte etwa 90 Sekunden und richtete sich an die Filialleiterin. Die zuhörende Person vertrat die Gegenseite und stellte eine Rückfrage; danach prüfte sie, ob Grund, Einwand und Bedingung hörbar waren. Die sprechende Person ändert nun einen Satz. Dann Punkteskala, Checkliste und Plus.
 
 **S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Die Lernenden verbinden die sieben Begriffe, ergänzen zwei Begriffe aus LF3 und den Ast «gilt auch bei …». Die WTO kommt im Heft nicht vor; wenn eine Klasse fragt, wer Handelsstreitigkeiten zwischen Ländern regelt, nutze den Hintergrund in Kap. 5.
 

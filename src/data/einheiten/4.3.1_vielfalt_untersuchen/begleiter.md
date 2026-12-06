@@ -132,13 +132,13 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion — die Zeit teilst du s
 | 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation, LF1 und LF2: Gründe ordnen, drei Beispiele einordnen<!--/hko--> | Heft B, S. 1–3 |
 | 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 bearbeiten, LF4, Auftrag lesen, Leserbrief auf S. 8 beginnen<!--/hko--> | Heft B, S. 4–8 |
 | 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Leserbrief fertigstellen, mit den Kriterien prüfen, Abschluss<!--/hko--> | Heft B, S. 8–11 |
-
-Die Lektionen folgen der Reihenfolge der Seiten: Die Tabelle ist der Grundplan, und S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, Gründe, Folgen und Blickwechsel in Stichworten (Schritte 01–03) | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Kurzrede ergänzen und proben; Kurzrede und Antwort auf den Einwand im Paar mit Rollentausch; Selbsteinschätzung | Auftragsbogen A2–A4 |
 | 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
 | 4 | 1–2 | Kompetenznachweis in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
+
+Die Lektionen folgen der Reihenfolge der Seiten: Die Tabelle ist der Grundplan, und S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten.
 
 > [!hinweis] Wozu der Puffer da ist
 > Ohne Puffer kippt der Plan bei der ersten Absenz, und gestrichen wird dann meist die Rückmeldung zum Auftrag — die Lektion, die den Auftrag sinnvoll macht. Verplane den Puffer darum nicht mit Stoff: Er fängt Absenzen auf, trägt ein Interview, das nachgeholt werden muss, oder gestaffelte Fachgespräche.
@@ -267,7 +267,7 @@ In beiden Heften trägt LF4 in beiden Spuren denselben Pol-Typ, damit der Entsch
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Sie führen ein Interview von rund zehn Minuten mit einer Person aus Ihrem Umfeld, zum Beispiel aus dem Lehrbetrieb oder aus der Klasse. Die Frageideen liefert der Fall auf S. 1, die Antworten die befragte Person aus ihrer Erfahrung. Thema ist, wie die Zusammenarbeit in einem gemischten Team läuft, das die Person kennt. S. 8 ist Ihr Blatt, ohne Linien: links der Leitfaden mit sechs Fragen, hinter jeder Frage steht die Frageart. Mindestens zwei Fragen gelten dem, was gut läuft, zwei dem, was schwierig ist, eine dient zum Nachhaken. Rechts stehen Ihre Stichwortnotizen zu den Antworten, unten Ihr Fazit in drei Sätzen, ohne Namen. Sie fragen nach Erfahrungen im Zusammenarbeiten, nie nach Herkunft, Aufenthalt, Religion oder Familie. Die befragte Person entscheidet, was sie erzählt; sie darf eine Frage auslassen, prüft am Schluss Ihr Fazit, sagt in einem Satz, ob es stimmt, und stellt eine Rückfrage zu Ihrer Begründung, die Sie mündlich beantworten.<!--/hko-->
 
-Die Schritte 01–04 stehen auf S. 7 (mit Fundstelle), Schritt 05 auf S. 9:
+Die fünf Schritte stehen auf S. 7 (01–04 mit Fundstelle; Schritt 05 ist hier das Interview selbst samt Fazit, kein Prüfschritt):
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Vielfalt beschreiben<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie zu LF1 (S. 2), worin Menschen in Teams verschieden sind, ohne Namen. S. 8 anlegen: links Fragen, rechts Notizen, unten Fazit.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Anpassung klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Aus LF2 wird Frage 1: Was gilt für alle, was darf jede Person behalten? Nie nach Herkunft, Aufenthalt, Religion oder Familie fragen.<!--/hko-->

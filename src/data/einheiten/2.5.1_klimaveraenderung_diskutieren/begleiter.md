@@ -376,7 +376,7 @@ Die Schritte 01–04 stehen auf S. 7, Schritt 05 steht auf S. 9:
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sprechen Sie rund zwei Minuten frei in Ich-Form. Auf Ihrer Stichwortkarte (S. 8) stehen Position, zwei 3B-Argumente, erwarteter Einwand, Antwort und Schlussbitte. Zuhörende hören ausreden, stellen eine Rückfrage, bringen einen Einwand und geben eine Rückmeldung. Antworten Sie darauf und notieren Sie Rückmeldung und einen Punkt, den Sie gelten lassen. Zuhörende halten auf einem separaten Blatt fest, ob auf Rückfrage und Einwand eingegangen wird.<!--/hko-->
 
-Die Schritte 01–04 stehen auf S. 7, Schritt 05 steht auf S. 9:
+Die fünf Schritte stehen auf S. 7 (Schritt 05 ist hier das Statement mit der Erwiderung, kein Prüfschritt):
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Lösungsansätze ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Aus LF1: Lösungsansatz für die Begründung.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Position begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: Position und erstes Argument auf die Karte.<!--/hko-->
@@ -414,7 +414,7 @@ Die Schritte 01–04 stehen auf S. 7, Schritt 05 steht auf S. 9:
 > Erwartet: Die Lernenden nennen die Forderung (die Wirtschaft soll nur so viel verbrauchen und abgeben, wie die Natur auf Dauer erträgt, 00:03–00:09), das Ziel mit Frist bezogen auf den Konsum im Land (00:50–01:01) und das, was offen blieb: den Weg dorthin (01:04). Festgelegt war einzig, dass die Massnahmen sozial tragbar sein müssen (01:07).
 > Grenze: Das Stück nennt keine einzelne Massnahme und keine Kosten. Es stammt aus derselben Sendung wie die Quelle und erklärt eine Vorlage, die seit dem 9. Februar 2025 abgelehnt ist. Es ist **nicht gegengesehen** — die Erwartung stützt sich auf die Untertitel.
 
-**S. 7 · Auftrag mit Beispiel.** Die Lernenden lesen Produkt, Schritte und die Indikatoren. Schritt 05 steht auf S. 9; dort schätzen sie ihre Arbeit ein. Er heisst in diesem Heft: das Statement halten, auf einen Einwand erwidern und eine Rückmeldung aus der Runde notieren.
+**S. 7 · Auftrag mit Beispiel.** Die Lernenden lesen Produkt, die fünf Schritte und die Indikatoren. Schritt 05 steht ebenfalls auf S. 7; er heisst in diesem Heft: das Statement halten, auf einen Einwand erwidern und eine Rückmeldung aus der Runde notieren. Die Punkteskala folgt erst auf S. 9.
 
 **Beispiel auf S. 7.** Das Beispiel steht an einem anderen Fall: ein Grillabend im Freundeskreis und die Frage, wer aufräumt. Es zeigt eine kurze Wechselrede — Kern des Statements, Einwand, Erwiderung — und darunter die Stichwortkarte dazu. Es zeigt die Form, nicht die Lösung. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; dort ist die Karte ausformuliert, im Heft genügen Stichworte.
 
