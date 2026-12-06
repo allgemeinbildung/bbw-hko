@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument ist für dich als **Lehrperson** geschrieben; die Lernenden bekommen es nicht.
-> Die Lernenden arbeiten mit Heft A und Heft B (je zwölf Seiten, je ohne oder mit Medien),
+> Die Lernenden arbeiten mit Heft A und Heft B (je elf Seiten, je ohne oder mit Medien),
 > dem Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und dem KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument «Lösungen» — nur für dich, mit einer möglichen Lösung für jedes Feld.
 > Die Einheit gilt für **EFZ 4J, 1. Lehrjahr**; im dreijährigen Lehrgang gibt es den Lebensbezug 2.4 nicht.
@@ -40,8 +40,8 @@ Beide Hefte bündeln auf S. 10 das Gelernte in einem Begriffsnetz um dasselbe Ze
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Mein Plakat – wie deutlich zeige ich meine Haltung?<!--/hko-->» | 1 | 3 | 12 Seiten | drei Mittel erklären (Wortwahl, Bildaufbau, Symbol), die eigene Haltung als Ich-Satz mit «weil» fassen, eine Bildidee ordnen, an zwei Plakaten oder an einem Video Mittel und Wirkung belegen, entscheiden, ob die Schlagzeile klar aussagt oder das Plakat Raum für eigene Deutung lässt, ein Plakat entwerfen und es in vier Sätzen kommentieren |
-| Heft B «<!--hko:hf_B.titel-->Meine Rezension – klar urteilen und fair bleiben<!--/hko-->» | 2 | 3 | 12 Seiten | Bausteine einer fairen Rezension klären, ein eigenes Werk wählen, das Urteil mit zwei Argumenten begründen, an einem Lehrmittel-Abschnitt oder einer Radiokritik Beschreiben und Werten trennen, eine andere Sicht aufnehmen, die Rezension schreiben und eine Rückmeldung einholen |
+| Heft A «<!--hko:hf_A.titel-->Mein Plakat – wie deutlich zeige ich meine Haltung?<!--/hko-->» | 1 | 3 | 11 Seiten | drei Mittel erklären (Wortwahl, Bildaufbau, Symbol), die eigene Haltung als Ich-Satz mit «weil» fassen, eine Bildidee ordnen, an zwei Plakaten oder an einem Video Mittel und Wirkung belegen, entscheiden, ob die Schlagzeile klar aussagt oder das Plakat Raum für eigene Deutung lässt, ein Plakat entwerfen und es in vier Sätzen kommentieren |
+| Heft B «<!--hko:hf_B.titel-->Meine Rezension – klar urteilen und fair bleiben<!--/hko-->» | 2 | 3 | 11 Seiten | Bausteine einer fairen Rezension klären, ein eigenes Werk wählen, das Urteil mit zwei Argumenten begründen, an einem Lehrmittel-Abschnitt oder einer Radiokritik Beschreiben und Werten trennen, eine andere Sicht aufnehmen, die Rezension schreiben und eine Rückmeldung einholen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Drei Entwürfe für die Wand – welchen empfehlen wir?<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall im Lehrbetrieb: drei Kurzbeschriebe in einer Übersicht auswerten, eine eigene Empfehlung festlegen, sich im Gespräch zu dritt einigen, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -157,22 +157,21 @@ In den Heften und auf dem Auftragsbogen steht weder eine Woche noch eine Lektion
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft hat zwölf Seiten A4. Beide Spuren folgen derselben Seitenfolge.
+Jedes Heft hat elf bedruckte Seiten A4; die letzte Seite bleibt leer. Beide Spuren folgen derselben Seitenfolge.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und Spannungsfeld benennen | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt und Lernweg überblicken | |
-| 3 | LF1 Verstehen | Drei Mittel (A) oder Begriffe für das Urteil (B) klären | S. 2–3: 15–25 (20) |
-| 4 | LF2 Anwenden | Haltung und Bildidee festhalten (A) oder Werk und zwei Argumente wählen (B) | |
-| 5 | LF3 Analysieren, a) | Lehrmittel lesen oder den Beitrag über die QR-Seite öffnen. Drei Funde notieren | S. 4–5: 20–30 (25) |
-| 6 | LF3 Analysieren, b) und c) | Funde auf den eigenen Fall übertragen und Baustein für Schritt 03 schreiben | |
-| 7 | LF4 Beurteilen | Deutlichkeit begründen (A) oder andere Sicht und Rückfragen üben (B) | S. 6: 10–20 (15) |
-| 8 | Auftrag und Beispiel | Schritte, Abgaben, Indikatoren und Beispiel lesen | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Plakat und Werkkommentar (A) oder Rezension (B) ausarbeiten | |
-| 10 | Prüfen und überarbeiten | Kriterien anwenden und Rückmeldung nutzen | |
-| 11 | Begriffsnetz und Glossar | Verbindungen beschriften und zwei eigene Begriffe ergänzen | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen | |
+| 1 | Situation | Fall lesen, Spannungsfeld benennen, erste Antwort notieren, Produkt und Lernweg überblicken | S. 1: 5–15 (10) |
+| 2 | LF1 Verstehen | Drei Mittel (A) oder Begriffe für das Urteil (B) klären | S. 2–3: 15–25 (20) |
+| 3 | LF2 Anwenden | Haltung und Bildidee festhalten (A) oder Werk und zwei Argumente wählen (B) | |
+| 4 | LF3 Analysieren, a) | Lehrmittel lesen oder den Beitrag über die QR-Seite öffnen. Drei Funde notieren | S. 4–5: 20–30 (25) |
+| 5 | LF3 Analysieren, b) und c) | Funde auf den eigenen Fall übertragen und Baustein für Schritt 03 schreiben | |
+| 6 | LF4 Beurteilen | Deutlichkeit begründen (A) oder andere Sicht und Rückfragen üben (B) | S. 6: 10–20 (15) |
+| 7 | Auftrag und Beispiel | Schritte, Abgaben, Indikatoren und Beispiel lesen | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Plakat und Werkkommentar (A) oder Rezension (B) ausarbeiten | |
+| 9 | Prüfen und überarbeiten | Kriterien anwenden und Rückmeldung nutzen | |
+| 10 | Begriffsnetz und Glossar | Verbindungen beschriften und zwei eigene Begriffe ergänzen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check und «Das nehme ich mit» ausfüllen | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
@@ -282,9 +281,11 @@ Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und sagen in einem Satz, worin das Dilemma der Ich-Person liegt. Klär gleich hier, wer beim Thema der Situation bleibt und wer ein eigenes nimmt; wer wechselt, braucht in LF2 etwas mehr Zeit. Mit Medien steht der Kurzeintrag auf S. 1. Die Klasse sieht den Beitrag auf S. 4.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und sagen in einem Satz, worin das Dilemma der Ich-Person liegt. Klär gleich hier, wer beim Thema der Situation bleibt und wer ein eigenes nimmt; wer wechselt, braucht in LF2 etwas mehr Zeit. Den Beitrag mit Medien öffnet erst S. 4 (QR-Code).
 
-**S. 1–3 — Mein Ziel, LF1 und LF2.** Kap. 7.1 (S. 188) nennt vier Mittel, die lenken, wie ein Thema wirkt: Auswahl, Gewichtung, Sprache und Bild. LF1 lässt **drei** davon für das Plakat erklären — Wortwahl, Bildaufbau und Symbol; es sind dieselben drei, die später markiert werden. Auswahl und Gewichtung sind die zwei weiteren des Lehrmittels; sie stehen im Begriffsnetz, werden aber nicht verlangt. Bildaufbau und Symbol stehen auch im Glossar (S. 10). Der Wert, der hinter der Haltung steht, kommt erst in LF2: Kap. 12.1 (S. 292) nennt Treue und Vertrauen nur als Erwartungen an eine Partnerin oder einen Partner und erklärt «Wert» nicht; das Glossar (S. 10) erklärt «Wert», und LF2 fragt nach dem eigenen. LF2 verlangt die eigene Haltung als Ich-Satz mit «weil» und eine geordnet beschriebene Bildidee; die Ordnung (von oben nach unten oder von vorn nach hinten) kommt aus Kap. 17.2, S. 389. Drei Dinge stehen so nicht im Lehrmittel: was «Bildaufbau» und «Symbol» heissen (das Lehrmittel führt sie unter Bildmanipulation in Medien und erklärt nur die Retusche), dass sie auf einem Plakat erlaubte Mittel sind, und dass hinter einer Haltung ein Wert steht. Das erste erklärt das Heft, die zwei anderen sind Übertragungen der Einheit; LF1 sagt es in der Lösung, LF2 beim Wert («muss nicht im Lehrmittel stehen»).
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Plakat-Entwurf mit Werkkommentar) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
+
+**S. 2–3 — LF1 und LF2.** Kap. 7.1 (S. 188) nennt vier Mittel, die lenken, wie ein Thema wirkt: Auswahl, Gewichtung, Sprache und Bild. LF1 lässt **drei** davon für das Plakat erklären — Wortwahl, Bildaufbau und Symbol; es sind dieselben drei, die später markiert werden. Auswahl und Gewichtung sind die zwei weiteren des Lehrmittels; sie stehen im Begriffsnetz, werden aber nicht verlangt. Bildaufbau und Symbol stehen auch im Glossar (S. 10). Der Wert, der hinter der Haltung steht, kommt erst in LF2: Kap. 12.1 (S. 292) nennt Treue und Vertrauen nur als Erwartungen an eine Partnerin oder einen Partner und erklärt «Wert» nicht; das Glossar (S. 10) erklärt «Wert», und LF2 fragt nach dem eigenen. LF2 verlangt die eigene Haltung als Ich-Satz mit «weil» und eine geordnet beschriebene Bildidee; die Ordnung (von oben nach unten oder von vorn nach hinten) kommt aus Kap. 17.2, S. 389. Drei Dinge stehen so nicht im Lehrmittel: was «Bildaufbau» und «Symbol» heissen (das Lehrmittel führt sie unter Bildmanipulation in Medien und erklärt nur die Retusche), dass sie auf einem Plakat erlaubte Mittel sind, und dass hinter einer Haltung ein Wert steht. Das erste erklärt das Heft, die zwei anderen sind Übertragungen der Einheit; LF1 sagt es in der Lösung, LF2 beim Wert («muss nicht im Lehrmittel stehen»).
 
 > [!coaching] LF1 und LF2: vom Thema zur Haltung
 > Bei LF1 genügt, dass die drei Namen sitzen; sie wandern später als drei Kreise in den Entwurf. Bei LF2 hilft eine einzige Rückfrage: «Das ist dein Thema — und wie stehst du dazu?» Wer «Handys in der Pause» schreibt, hat ein Thema; wer sagt, was er sich wünscht und warum ihm das wichtig ist, hat eine Haltung. Besteh auf dem «weil» — die Frage verlangt es, und ohne Grund gibt es bei «Position / Werthaltung» keine 3 Punkte. Der Wert dahinter ist ein eigener Wert der Lernenden und muss nicht aus dem Lehrmittel stammen.
@@ -438,9 +439,11 @@ Die Schritte 01–04 auf S. 7, Prüfschritt 05 auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und die vier Abschnitte, die das Magazin verlangt: Beschreibung, Urteil, andere Sicht, Schlusssatz. Lass sie bis zum Ende der Seite zwei, drei Werke notieren, die in Frage kommen; entschieden wird in LF2. Mit Medien steht der Kurzeintrag auf S. 1. Die Klasse hört den Beitrag auf S. 4.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und die vier Abschnitte, die das Magazin verlangt: Beschreibung, Urteil, andere Sicht, Schlusssatz. Lass sie bis zum Ende der Seite zwei, drei Werke notieren, die in Frage kommen; entschieden wird in LF2. Den Beitrag mit Medien öffnet erst S. 4 (QR-Code).
 
-**S. 1–3 — Mein Ziel, LF1 und LF2.** LF1 holt die Bausteine aus dem Lehrmittel: womit eine Stellungnahme beginnt und endet (Kap. 17.3, S. 393), woraus ein Argument besteht (S. 394), was ein Kommentar vermeiden soll (S. 396) und was Vorurteil und Empathie heissen (Kap. 18.3, S. 418–419). Das Lehrmittel sagt S. 396 zum Kommentar; dass es auch für den Ton einer Rezension gilt, ist die Übertragung des Hefts. Auf S. 418 brauchen die Lernenden nur den Teil zum Vorurteil; die Beispiele dort nennen Herkunftsgruppen und gehören nicht zur Einheit. LF2 verlangt das eigene Urteil mit zwei Argumenten nach dem 3B-Schema, je mit einer Stelle aus dem Werk als Beispiel — auch das eine Übertragung des Hefts; im Lehrmittel ist das Beispiel ein Beleg. Das Musterbeispiel zum 3B-Schema im Lehrmittel (S. 394) hat ein anderes Thema; die Lernenden übernehmen den Bau, nicht den Inhalt.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Rezension) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
+
+**S. 2–3 — LF1 und LF2.** LF1 holt die Bausteine aus dem Lehrmittel: womit eine Stellungnahme beginnt und endet (Kap. 17.3, S. 393), woraus ein Argument besteht (S. 394), was ein Kommentar vermeiden soll (S. 396) und was Vorurteil und Empathie heissen (Kap. 18.3, S. 418–419). Das Lehrmittel sagt S. 396 zum Kommentar; dass es auch für den Ton einer Rezension gilt, ist die Übertragung des Hefts. Auf S. 418 brauchen die Lernenden nur den Teil zum Vorurteil; die Beispiele dort nennen Herkunftsgruppen und gehören nicht zur Einheit. LF2 verlangt das eigene Urteil mit zwei Argumenten nach dem 3B-Schema, je mit einer Stelle aus dem Werk als Beispiel — auch das eine Übertragung des Hefts; im Lehrmittel ist das Beispiel ein Beleg. Das Musterbeispiel zum 3B-Schema im Lehrmittel (S. 394) hat ein anderes Thema; die Lernenden übernehmen den Bau, nicht den Inhalt.
 
 > [!coaching] LF1 und LF2: an einer Stelle festmachen
 > Bei LF1 zählt, dass die drei Teile eines Arguments auseinandergehalten sind. Bei LF2 hilft die Rückfrage: «An welcher Stelle des Werks hast du das gemerkt?» Wer keine Stelle nennen kann, hat ein Gefühl, aber noch kein Argument — oder ein Werk gewählt, das er zu wenig kennt. Achte auf die zwei Wörter «auf mich»: Wer die Wirkung als eigene benennt, hat den Schritt zum zweiten Kriterium schon gemacht.
@@ -554,7 +557,7 @@ Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt, wann jede Quell
 
 **Was du über die Quellen wissen musst**
 
-- **Heft A, Quelle** (Video): ein Fernsehbericht aus einem anderen Land, mit einem **Kriegsgebiet als Schauplatz**, vom Mai 2023. Was seither mit den gezeigten Werken geschah, ist nicht recherchiert; der Kurzeintrag trägt darum «Stand Mai 2023». Im Heft stehen Rollen («Kulturleiterin», «Bürgermeister»), keine Namen von Personen vor Ort. Untertitel gelesen. Die Angaben zum Bild im Archiv sind aus dem Ton erschlossen.
+- **Heft A, Quelle** (Video): ein Fernsehbericht aus einem anderen Land, mit einem **Kriegsgebiet als Schauplatz**, vom Mai 2023. Was seither mit den gezeigten Werken geschah, ist nicht recherchiert; der Kurzbeschrieb der Quellenkarte trägt darum «Stand Mai 2023». Im Heft stehen Rollen («Kulturleiterin», «Bürgermeister»), keine Namen von Personen vor Ort. Untertitel gelesen. Die Angaben zum Bild im Archiv sind aus dem Ton erschlossen.
 - **Heft A, Ersatzquelle** (Video): derselbe Künstler wie in der Quelle, ein Bericht vom August 2024 aus einer Grossstadt. Lässt die Haltung der Werke ausdrücklich offen. Auch hier ist das Bild nicht angesehen.
 - **Heft A, Vertiefung 1** (Artikel): ein Gespräch im Blog einer Berufsfachschule, vom August 2026. Der Ausschnitt hängt nicht zusammen; ausserhalb davon geht es um weitere Plakate, auch zu politischen Themen. Die besprochene Ausstellung ist vorbei.
 - **Heft A, Vertiefung 2** (Radiobeitrag): Das Transkript, auf das sich die Erwartung stützt, stammt aus einer anderen Ausgabe desselben Tages als der verlinkte Beitrag. **Nicht gegengehört.** Die Ausstellung, um die es geht, läuft bis Ende November 2026.
