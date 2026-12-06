@@ -263,7 +263,7 @@
   "handlungsprodukt": {
     "format": "Strukturierte Notiz nach einem Gespräch zu zweit über Erwartungen",
     "titel": "Meine Notiz nach dem Gespräch über Erwartungen",
-    "format_detail": "Sie führen zuerst ein Gespräch zu zweit (je rund fünf Minuten pro Person) über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Person 1 erläutert ihre Deutung des Falls; Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück und stellt eine Rückfrage zum Entscheid, die Person 1 begründet beantwortet. Danach tauschen Sie die Rollen. Anschliessend schreiben Sie auf S. 8 eine Notiz in Stichworten mit drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Punkte), «Wirkung auf das Selbstbild – mit Beleg aus LF3» (zwei Wirkungen) und «Erkenntnis und Entscheid» (eine Erkenntnis, dazu der Entscheid). Alle mindestens sechs Einträge sind markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», notieren Sie eine Aussage Ihres Gegenübers in eigenen Worten sowie eine Rückfrage mit Antwort.",
+    "format_detail": "Sie führen zuerst ein Gespräch zu zweit über die Erwartungen im Fall und über Erwartungen, die junge Leute in der Lehre allgemein kennen. Niemand muss etwas von sich selbst erzählen. Person 1 erläutert ihre Deutung des Falls; Person 2 lässt ausreden, gibt eine Aussage in eigenen Worten zurück und stellt eine Rückfrage zum Entscheid, die Person 1 begründet beantwortet. Danach tauschen Sie die Rollen. Anschliessend schreiben Sie auf S. 8 eine Notiz in Stichworten mit drei Rubriken: «Erwartungen – von wem, woran erkennbar» (mindestens drei Punkte), «Wirkung auf das Selbstbild – mit Beleg aus LF3» (zwei Wirkungen) und «Erkenntnis und Entscheid» (eine Erkenntnis, dazu der Entscheid). Alle mindestens sechs Einträge sind markiert: Erwartung von aussen, eigener Massstab oder noch offen. Den Entscheid schreiben Sie als einen ganzen Satz in der Ich-Form der Person im Fall. Unten, unter «Aus dem Gespräch», notieren Sie eine Aussage Ihres Gegenübers in eigenen Worten sowie eine Rückfrage mit Antwort.",
     "beschreibung": "Zu zweit sprechen wir über die Erwartungen im Fall und solche, die viele in der Lehre kennen. Eigenes muss niemand erzählen. Danach schreibe ich die Notiz zum Fall.",
     "schritte": [
       {
@@ -288,7 +288,7 @@
       },
       {
         "label": "05 Gespräch, dann Notiz",
-        "hint": "Zu zweit, je 5 Min. (S. 8): Sie deuten. Ihr Gegenüber fasst zusammen und fragt nach. Dann Tausch."
+        "hint": "Zu zweit (S. 8): Sie deuten. Ihr Gegenüber fasst zusammen und fragt nach. Dann Tausch."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",

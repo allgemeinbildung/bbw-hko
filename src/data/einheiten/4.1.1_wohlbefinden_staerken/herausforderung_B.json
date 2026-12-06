@@ -202,7 +202,7 @@
           "«Die Zeile … gehört zum Bereich …, weil …»",
           "«Dazu passt aus der Tabelle (S. 136): …»"
         ],
-        "produkt": "Anzahl und Anteil: Tabelle (S. 8). Bereich oder Belastung: zum Einordnen im Befund je Zeile."
+        "produkt": "Anzahl und Anteil: Tabelle (separates Blatt). Bereich oder Belastung: zum Einordnen im Befund je Zeile."
       },
       "stimmen": {
         "form": "sprechblasen",
@@ -263,7 +263,7 @@
   "handlungsprodukt": {
     "format": "Auswertung einer Umfrage als Tabelle mit Balken und zwei begründeten Massnahmen",
     "titel": "Meine Auswertung der Umfrage – und zwei Massnahmen",
-    "format_detail": "Sie werten die Umfrage auf S. 8 aus. Oben steht eine Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken, Befund je Zeile in einem Satz). Den Balken zeichnen Sie so: 4 cm sind 100 Prozent (alle zwanzig), je Person malen Sie 2 mm aus. In der Mitte stehen zwei Massnahmen der Person im Fall, je in zwei Teilen: zuerst, was sie ab wann tut und woran sie merkt, dass es wirkt (leerer Kreis); dann die Begründung mit einem Beleg aus der Tabelle oder aus LF3 von S. 4–5 (voller Kreis). Unten steht der Entscheid der Person in zwei Sätzen in Ich-Form: die Antwort auf den Einwand der anderen Haltung und worauf sie verzichtet. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen gelten für die Person im Fall; Angaben über sich selbst braucht es nicht.",
+    "format_detail": "Sie werten die Umfrage aus. Die Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken, Befund je Zeile in einem Satz) zeichnen Sie auf ein separates Blatt. Den Balken zeichnen Sie so: 4 cm sind 100 Prozent (alle zwanzig), je Person malen Sie 2 mm aus. Auf S. 8 oben stehen zwei Massnahmen der Person im Fall, je in zwei Teilen: zuerst, was sie ab wann tut und woran sie merkt, dass es wirkt (leerer Kreis); dann die Begründung mit einem Beleg aus der Tabelle oder aus LF3 von S. 4–5 (voller Kreis). Unten auf S. 8 steht der Entscheid der Person in zwei Sätzen in Ich-Form: die Antwort auf den Einwand der anderen Haltung und worauf sie verzichtet. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen gelten für die Person im Fall; Angaben über sich selbst braucht es nicht.",
     "beschreibung": "Ich werte die Umfrage für das Lernendentreffen in einer Tabelle mit Balken aus und leite als Person im Fall zwei Massnahmen ab, die ich begründen und überprüfen kann.",
     "schritte": [
       {
@@ -273,7 +273,7 @@
       },
       {
         "label": "02 Anteile berechnen",
-        "hint": "LF2: S. 8 oben, Tabelle (4 Zeilen): Frage, Anzahl, %, Balken (2 mm/Person).",
+        "hint": "LF2: separates Blatt, Tabelle (4 Zeilen): Frage, Anzahl, %, Balken (2 mm/Person).",
         "fundstelle": "S. 3"
       },
       {
@@ -288,12 +288,12 @@
       },
       {
         "label": "05 Massnahmen ableiten",
-        "hint": "S. 8 Mitte: zwei Massnahmen wie Teilziele (Kap. 18.4, S. 421): was, ab wann, Wirkung, Beleg."
+        "hint": "S. 8 oben: zwei Massnahmen wie Teilziele (Kap. 18.4, S. 421): was, ab wann, Wirkung, Beleg."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Tabelle (S. 8): 4 Zeilen mit Anteil, Balken und Befund",
+      "Tabelle (separates Blatt): 4 Zeilen mit Anteil, Balken und Befund",
       "Zwei Massnahmen mit Begründung und Beleg (Tabelle oder LF3)",
       "Entscheid in 2 Sätzen: Antwort auf Einwand und Verzicht"
     ],
@@ -650,12 +650,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle (a–c), Befund je Zeile, Entscheid (LF4)",
+      "text": "LF3 mit der Quelle (a–c), Entscheid (LF4)",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Massnahmen ableiten, Prüfen, Abschluss",
+      "text": "Befund je Zeile, Massnahmen ableiten, Prüfen, Abschluss",
       "aktiv": false
     }
   ],
