@@ -51,7 +51,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "In meiner Wohngemeinde wurden am Bahnhofplatz mehrmals Scheiben eingeschlagen und Wände versprayt. Vor zwei Wochen hat der Gemeinderat darum beschlossen: Wer unter 18 ist, darf sich ab 22 Uhr nicht mehr auf dem Bahnhofplatz aufhalten. Ich bin 17. Letzten Freitag wartete ich dort nach dem Training auf den Zug. Um 22.20 Uhr wurde ich weggeschickt, obwohl ich nichts getan hatte. Im Gruppenchat schreiben die einen: «Endlich greift jemand durch.» Die anderen: «Die machen einfach, was sie wollen.» Eine Kollegin schlägt vor, dass wir zwei bis Sonntag für den Chat aufschreiben, was Sache ist. Ich will darum klären: Wer hat die Regel beschlossen und gestützt worauf, gilt sie für alle gleich, und wer kann sie überprüfen oder ändern?",
+  "situation_text": "In meiner Wohngemeinde wurden am Bahnhofplatz mehrmals Scheiben eingeschlagen. Vor zwei Wochen hat der Gemeinderat darum beschlossen: Wer unter 18 ist, darf sich ab 22 Uhr nicht mehr auf dem Bahnhofplatz aufhalten. Ich bin 17. Letzten Freitag wurde ich um 22.20 Uhr weggeschickt, obwohl ich nichts getan hatte. Im Gruppenchat schreiben die einen: «Endlich greift jemand durch.» Die anderen: «Die machen einfach, was sie wollen.» Eine Kollegin schlägt vor, dass wir zwei bis Sonntag für den Chat aufschreiben, was Sache ist. Ich will darum klären: Wer hat die Regel beschlossen und gestützt worauf, gilt sie für alle gleich, und wer kann sie überprüfen oder ändern?",
   "zahlen_tabelle": [
     {
       "label": "Die Regel gilt ab",
@@ -109,7 +109,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie schreiben zu zweit in einem geteilten Dokument einen Rechtsstaat-Check zum Fall auf S. 1. LF1 liefert die Begriffe, LF2 die Zuordnung des Falls an drei Prüfpunkten, LF3 zwei Belege für Teil 2, LF4 Ihr Urteil für Teil 3.",
+  "leitfragen_intro": "LF1 liefert die Begriffe, LF2 die Zuordnung, LF3 zwei Belege (Teil 2), LF4 das Urteil (Teil 3).",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -270,7 +270,7 @@
     "format": "Gemeinsam geführtes Online-Dokument zu zweit: Rechtsstaat-Check zu einem Fall aus dem Alltag, mit Gegenbild, Urteil, Kommentaren und Antworten",
     "titel": "Rechtsstaat-Check zu zweit: Plan und geteiltes Dokument",
     "format_detail": "Sie schreiben zu zweit in einem geteilten Dokument mit Kommentarfunktion, das Ihre Lehrperson bereitstellt. Teil 1 «Unser Check» (Person 1): die drei Prüfpunkte am Fall, je ein bis zwei Sätze – 1 Wer hat die Regel beschlossen und gestützt worauf? 2 Gilt sie für alle gleich? 3 Wer kann sie überprüfen oder ändern? Teil 2 «Gegenbild» (Person 2): dieselben drei Prüfpunkte in einem Staat ohne geteilte Macht, je ein Satz, dazu zwei Belege aus Ihren Antworten zu LF3 mit Fundstelle – woher das Gegenbild kommt, steht auf S. 5 bei c). Teil 3 «Unser Urteil» (gemeinsam): drei bis vier Sätze – vertretbar oder nicht, mit Grund und mit der Kontrolle, die Sie verlangen. Jede Person setzt zwei Kommentare zum Teil der anderen (fremden Text nicht ändern), beantwortet die zwei erhaltenen und passt den eigenen Text an; Kommentare und Antworten bleiben sichtbar. Sie schreiben für die Kolleginnen und Kollegen aus dem Gruppenchat. S. 8 ist Ihr Plan, ohne Linien: drei Felder – «Aufteilung», «Stichworte» zu den drei Prüfpunkten, «Kommentare» im Entwurf.",
-    "beschreibung": "Ich prüfe zu zweit in einem geteilten Dokument, ob Macht geteilt und kontrolliert ist, stelle das Gegenbild daneben und kommentiere den anderen Teil.",
+    "beschreibung": "Ich prüfe zu zweit im geteilten Dokument, ob Macht geteilt und kontrolliert ist, und kommentiere den anderen Teil.",
     "schritte": [
       {
         "label": "01 Gewalten klären",
