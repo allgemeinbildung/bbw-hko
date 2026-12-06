@@ -11,7 +11,9 @@
 // Überlauf, wenn auf einer Seite eines davon gilt (Toleranz 1 px):
 //   - `.a4-page` oder `.a4-page-body`: scrollHeight > clientHeight
 //   - das tiefste sichtbare Element im Seitenkörper ragt unter dessen Unterkante
-// Exit 0 = alles passt · 1 = mindestens eine Seite läuft über · 2 = Messung unmöglich.
+// Seitenzahl der Hefte (`heft-*.html`): 11 bei Heft 12 (seit 05.12.2026) (Seitenkörper mit Klasse `v42-h12-sN`),
+// sonst 8 — eine andere Zahl heisst: eine Seite fehlt oder eine ist zu viel (docs/heft-12/PROJEKT.md A4).
+// Exit 0 = alles passt · 1 = mindestens eine Seite läuft über oder die Seitenzahl stimmt nicht · 2 = Messung unmöglich.
 // Browser: CHROME_PATH, sonst Chrome oder Edge unter den üblichen Windows-Pfaden.
 
 import { spawn, spawnSync } from 'node:child_process'
@@ -157,7 +159,10 @@ try {
       zeilen.push([f, '–', `FEHLER: ${r.fehler}`])
       continue
     }
-    zeilen.push([f, `${r.seiten.length} Seiten`, r.seiten.length ? '' : 'keine .a4-page'])
+    const soll = /^heft-/i.test(f) ? (/class="[^"]*\bv42-h12-s\d/.test(html) ? 11 : 8) : null
+    const falsch = soll !== null && r.seiten.length !== soll
+    if (falsch) ueberlauf = true
+    zeilen.push([f, `${r.seiten.length} Seiten`, r.seiten.length ? (falsch ? `SEITENZAHL: ${r.seiten.length} statt ${soll}` : '') : 'keine .a4-page'])
     for (const s of r.seiten) {
       const g = bewerte(s)
       if (g.length) ueberlauf = true

@@ -64,7 +64,7 @@
       "prompt_strategie": [
         "Prompt 1: «Du bist mein Lerncoach. Thema: Konsum und Budget in der Lehre. Meine Regel: [meine Regel mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
         "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 11). Steht er dort nicht, übernehmen Sie ihn nicht."
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 10). Steht er dort nicht, übernehmen Sie ihn nicht."
       ],
       "ki_frei_vorher": "Schreiben Sie Ihre Regel und Ihren Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
       "schritte": [
@@ -101,7 +101,7 @@
       "prompt_strategie": [
         "Prompt 1: «Du vertrittst die andere Seite: Wunsch jetzt statt Sicherheit später. Thema: Konsum und Budget in der Lehre. Meine Regel: [meine Regel mit Grund]. Nenne mir zwei nummerierte Einwände gegen meine Regel. Schreib meine Regel nicht neu. Antworte in kurzen, einfachen Sätzen.»",
         "Prompt 2, nach Ihrer Wahl: «Ich finde Einwand [1 oder 2] stärker. Meine Antwort darauf: [meine Antwort]. Stell mir eine Frage zu der Stelle, die noch schwach ist. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 11). Steht er dort nicht, übernehmen Sie ihn nicht.",
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 10). Steht er dort nicht, übernehmen Sie ihn nicht.",
         "Bleiben Sie im selben Chat: Sonst kennt die KI Ihre Regel nicht mehr."
       ],
       "ki_frei_vorher": "Schreiben Sie Ihre Regel, Ihren Grund und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",

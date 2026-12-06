@@ -228,6 +228,12 @@ export interface Leitfrage {
    */
   liefert?: string
   /**
+   * Optional (R-INVENTAR, 05.12.2026): woraus die Antwort entsteht. Werte:
+   * "S. 1" · "LM S. n" · "Quelle Abs. n" / "Quelle 1:20–2:05" · "Glossar[: Begriff]" · "LF n".
+   * Nur für Bauplan und Prüfung (check-v42 WARN_LF_BRAUCHT_FORM); wird nicht gerendert.
+   */
+  braucht?: string[]
+  /**
    * Optional: Schreibhilfe für genau diese Leitfrage, gerendert als schmale
    * rechte Spalte neben Frage und Schreibfeld (HTML wie DOCX, in beiden Modi).
    * Bewusst dasselbe Vokabular wie `handlungsprodukt.scaffolding` — dort für
@@ -580,6 +586,43 @@ export interface ProduktBildBlock {
   waage?: ProduktBildWaage
   /** Zeitstrahl/Ablauf — Schritte von links nach rechts, optional Zeitangabe und Marke. */
   ablauf?: { zeit?: string; text: string; marke?: string }[]
+  /** Digitale Kommunikation — Chat-Räume, Mail, Forum (05.12.2026). */
+  kommunikation?: ProduktBildKommunikation
+}
+
+/** Eine Rollenkarte (`handlungsprodukt.rollen[]`): B1, Sie-Form, keine Lösung, keine echten Namen. */
+export interface Rollenkarte {
+  /** Titel der Karte, z. B. «Ausbildende Person». */
+  rolle: string
+  wer_bin_ich: string
+  was_weiss_ich: string
+  was_will_ich: string
+  /** Grenze oder Bedingung: wann die Rolle nachgibt. */
+  wann_gebe_ich_nach: string
+  /** Genau zwei Satzanfänge. */
+  satzanfaenge: string[]
+  /** Optional (05.12.2026, «So spielen Sie Ihre Rolle»): wie trete ich auf — ein Satz. */
+  haltung?: string
+  /** Optional: 1–2 typische Fehler in dieser Rolle («Sie geben nicht sofort nach …»). */
+  stolpersteine?: string[]
+}
+
+/**
+ * Digitale Kommunikation (Blockart `kommunikation`, 05.12.2026). Varianten:
+ * `chat` — Räume nebeneinander, Kopf mit Raumname und Mitgliederzahl, Sprechblasen links/rechts;
+ * `mail` — Kopf An/Cc/Betreff, darunter der Text; `forum` — Beitrag mit eingerückten Antworten.
+ */
+export interface ProduktBildKommunikation {
+  variante: 'chat' | 'mail' | 'forum'
+  /** chat: 1–2 Räume nebeneinander; forum: genau ein Raum (der Thread). */
+  raeume?: {
+    name: string
+    /** Mitgliederzahl im Kopf («Gruppenkanal · 7»). */
+    mitglieder?: number
+    nachrichten: { wer: string; text: string; /** `rechts`: eigene Nachricht (Blase rechts). */ seite?: 'links' | 'rechts'; marke?: string }[]
+  }[]
+  /** mail: Kopf und Text. */
+  mail?: { an: string; cc?: string; betreff: string; text: string[]; marke?: string }
 }
 
 export interface ProduktBildNetz {
@@ -726,6 +769,14 @@ export interface SituationJson {
     loesungsbild?: ProduktBild
     // C6 — language scaffolds for the Handlungsprodukt (additive); aligned to HP format + output Sprachmodus
     scaffolding?: { satzanfaenge?: string[]; strategien?: string[]; struktur?: string[] }
+    /**
+     * Rollenkarten (Entscheid Pietro 05.12.2026): Material für das Gegenüber bei interaktiven
+     * Produkten (Gespräch, Interview, Rollenspiel, Gegenrolle, «zu zweit»). 2–4 Karten, gilt für
+     * beide Spuren. Erscheint als eigenes Dokument «Rollenkarten» (A4 zum Ausschneiden), auf der
+     * QR-Seite `/m/<ordner>` (Abschnitt «Ihre Rolle»), als eine Zeile im Auftrag (Heft 12 S. 8)
+     * und als Folie «Rollen verteilen». Fehlt das Feld, ändert sich nichts.
+     */
+    rollen?: Rollenkarte[]
   }
   /**
    * Werkzeugseite «05 · Methoden» — vier feste Felder gegenüber der Arbeitsfläche.

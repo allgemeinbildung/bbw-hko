@@ -5,55 +5,47 @@
   "topic_slug": "wahre_kosten",
   "lehrgang": "EFZ_3J",
   "version": "1.0.0",
-  "erstellt_am": "2026-08-11",
-
+  "erstellt_am": "2026-12-05",
   "set_ref": "3.2.1_wahre_kosten_set",
   "prinzip_ref": "3.2.1_wahre_kosten_prinzip",
   "anchored_situations": [
     "3.2.1_wahre_kosten_hf_A",
-    "3.2.1_wahre_kosten_hf_B",
-    "3.2.1_wahre_kosten_hf_C"
+    "3.2.1_wahre_kosten_hf_B"
   ],
-
-  "dominanter_aspekt": "Wirtschaft",
-  "kern_kompetenzversprechen": "Ich kann aufdecken, welche Kosten im Preis eines Produkts fehlen, und begründet entscheiden, wer sie tragen soll.",
-  "mehrdeutigkeits_pflicht": "Kein Preis lässt sich vollständig richtig rechnen. Die Aufgabe ist nicht, die eine korrekte Zahl zu finden, sondern offenzulegen, welche Kosten fehlen, und begründet zu entscheiden, wer sie tragen soll. Bewertet wird die Qualität der Begründung, nicht die gewählte Seite.",
-
+  "dominanter_aspekt": "Ethik",
+  "kern_kompetenzversprechen": "Ich kann Konsumgewohnheiten reflektieren, Möglichkeiten nachhaltigen Konsums beschreiben und einen Preis anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und begründen, wer die Kosten tragen soll, die nicht im Preis stehen.",
+  "mehrdeutigkeits_pflicht": "Ein tiefer Preis kann vernünftig sein und trotzdem Kosten auf andere abwälzen. Beide Seiten sind zu prüfen, bevor eine Wahl begründet wird.",
   "hybrid_situation": {
-    "titel": "Zwei Jacken und eine Gemeinderechnung",
+    "titel": "Shirts für die Abschlussfeier",
     "persona": {
       "beruf": "Lernende/r EFZ, 1. Lehrjahr",
       "betrieb": "eigener Lehrbetrieb",
       "ort": "eigener Wohnort"
     },
-    "text": "Meine Winterjacke hat einen kaputten Reissverschluss; flicken lohne sich nicht, sagt man mir im Laden. Im Regal hängen zwei neue: 39 Franken die eine, 189 Franken die andere, mit Reparaturservice und Ersatzteilen auf zehn Jahre. Am selben Abend steht in der Lokalzeitung, dass die Gemeinde 12'000 Franken im Jahr dafür zahlt, überfüllte Kleidercontainer zu leeren und die unbrauchbaren Textilien zu verbrennen. Ein Leserbrief fordert eine vorgezogene Entsorgungsgebühr auf Kleidern, wie es sie bei Elektrogeräten gibt; die Ladeninhaberin hält im selben Artikel dagegen, das treffe am Ende nur die Kundschaft mit wenig Geld. Beim Blick auf die 39 Franken frage ich mich, ob meine neue Jacke nicht dieselbe Rechnung offen lässt.",
-    "leitfrage": "Welche Jacke empfehle ich mir selbst — und wer sollte die Kosten tragen, die auf keiner der beiden Etiketten stehen?",
-    "definition_kurz": "Eine Hybrid-Herausforderung ist eine neue Situation, in der alle drei Herausforderungen dieser Einheit gleichzeitig stecken.",
-    "definition_lang": "Die Hybrid-Herausforderung ist die Prüfsituation des Kompetenznachweises. Sie ist bewusst neu — anderer Gegenstand, andere Beteiligte, andere Zahlen —, aktiviert aber dieselben drei Konfliktarten wie die Lernaufgaben A, B und C. Die Persona ist dieselbe neutrale wie in den Lernaufgaben; den Transfer trägt allein der neue Fall. Damit lässt sich prüfen, ob die Lernenden das Prinzip übertragen können und nicht nur ihre eigene Herausforderung wiedergeben.",
+    "emotion_tag": "",
+    "text": "Für unsere Abschlussfeier will die Klasse 24 Klassenshirts bestellen. Die Druckerei bietet ein Shirt für 9 Franken an, Herkunft unbekannt, und eines aus fair produzierter Bio-Baumwolle für 22 Franken. Sie schreibt, die Preise seien gestiegen, weil Baumwolle nach einer schlechten Ernte knapp sei. In der Klassenkasse liegen 300 Franken. Ein Teil der Klasse sagt, nach der Feier trage sowieso niemand das Shirt. Was empfehle ich der Klasse – und wer trägt die Kosten, die auf keinem Preisschild stehen?",
+    "leitfrage": "Was empfehle ich der Klasse – und wer trägt die Kosten, die auf keinem Preisschild stehen?",
     "aktivierte_trade_offs": [
-      "Tiefer Preis heute vs. Folgekosten, die andere tragen",
-      "Verantwortung bei der Konsumentin vs. beim Unternehmen vs. beim Staat",
-      "Knappes Lehrlingsbudget vs. nachhaltigere, teurere Wahl"
+      "Tiefer Preis heute vs. Kosten, die andere tragen",
+      "Neu kaufen vs. länger nutzen und Kosten senken",
+      "Freiwillig verzichten vs. Verursacher zahlen lassen"
     ],
+    "definition_kurz": "Eine Hybrid-Herausforderung ist eine einzige Situation, die beide Lernaufgaben gleichzeitig verlangt.",
+    "definition_lang": "Die Hybrid-Herausforderung verbindet in einer einzigen Entscheidung die Gewohnheit, etwas neu zu kaufen und kaum zu brauchen, mit einem Preis, der wegen eines knappen Rohstoffs steigt, und mit einer knappen Kasse. Neu ist nicht die Person, sondern der Fall: Kleidung für einen Klassenanlass, die in keiner der beiden Herausforderungen vorkam. In A decken die Lernenden Kosten auf, die im Preis eines Geräts fehlen, und zeigen eine Möglichkeit, länger zu nutzen; in B beurteilen sie einen Preis anhand von Angebot, Nachfrage und Herstellung und fragen, wer die fehlenden Kosten trägt. Hier müssen sie beides zugleich tun: zwei Angebote nachrechnen, die Kosten benennen, die nicht im Preis stehen, und begründen, wer sie tragen soll. Gezeigt wird, dass sie das gemeinsame Prinzip übertragen, nicht eine der beiden Aufgaben wiederholen.",
     "alignment_note": {
       "herausforderungen_mapping": [
         {
           "hf_letter": "A",
-          "scene_element": "Der Preisunterschied von 39 zu 189 Franken erklärt sich über Material, Herstellungsort und Transportweg — nichts davon steht auf den beiden Etiketten."
+          "scene_element": "Der Satz, nach der Feier trage sowieso niemand das Shirt — ein Kauf aus Gewohnheit, dessen Rohstoffe und Abfall im Preis nicht stehen, und die Frage nach einer Möglichkeit, weniger oder länger zu nutzen."
         },
         {
           "hf_letter": "B",
-          "scene_element": "Die 12'000 Franken der Gemeinde, der Leserbrief und die Antwort der Ladeninhaberin stellen die Zurechnungsfrage: Herstellerin, Kundschaft oder Allgemeinheit über eine vorgezogene Gebühr."
-        },
-        {
-          "hf_letter": "C",
-          "scene_element": "Der eigene Kauf mit dem eigenen Lohn erzwingt die Wahl zwischen billig-jetzt und langlebig-reparierbar-teurer."
+          "scene_element": "Die Begründung mit der knappen Baumwolle, die zwei Preise gegen die Kasse von 300 Franken und das Shirt unbekannter Herkunft — ein Preis, der sich aus Angebot und Nachfrage erklären lässt, und Kosten, die andere tragen."
         }
       ],
       "new_dimensions": []
     }
   },
-
   "kn_typen": [
     {
       "typ": "fachgespraech",
@@ -67,162 +59,195 @@
         {
           "nr": 1,
           "typ": "Erklären",
-          "frage": "Erklären Sie mit eigenen Worten, warum eine Jacke 39 Franken kosten kann und welche Kostenarten in diesem Preis nicht enthalten sind (Kap. 2.7 S. 81-82, Kap. 11.2 S. 279).",
+          "frage": "Erklären Sie, welche Kosten im Preis des günstigen Shirts nicht stehen, und ordnen Sie sie den drei Aspekten der Nachhaltigkeit zu.",
           "k_stufe": 2
         },
         {
           "nr": 2,
           "typ": "Anwenden",
-          "frage": "Wenden Sie das Verursacherprinzip auf die 12'000 Franken der Gemeinde an: Wer wäre nach diesem Prinzip zahlungspflichtig, und woran machen Sie das fest (Kap. 1.5 S. 41)?",
+          "frage": "Rechnen Sie aus, was beide Angebote die Klasse kosten und was das für die Kasse heisst. Was kostet ein Shirt pro Mal Tragen, wenn es fünfmal getragen wird?",
           "k_stufe": 3
         },
         {
           "nr": 3,
           "typ": "Beurteilen",
-          "frage": "Der Leserbrief fordert eine vorgezogene Entsorgungsgebühr, die Ladeninhaberin hält dagegen. Beide Wege — Gebühr auf jedem Kleidungsstück oder Finanzierung durch die Gemeinde — sind vertretbar. Bewerten Sie beide gleichwertig und begründen Sie, weshalb Sie sich trotzdem für einen entscheiden.",
+          "frage": "Beurteilen Sie, ob die knappe Baumwolle den Preis erklärt und ob der höhere Preis gerechtfertigt ist. Was zeigt der tiefe Preis nicht?",
           "k_stufe": 3
         },
         {
           "nr": 4,
           "typ": "Transfer",
-          "frage": "Vergleichen Sie diesen Fall mit einer Herausforderung aus dem Unterricht: Was ist im Jacken-Entscheid gleich wie dort, und was ist neu?",
+          "frage": "Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was hilft Ihnen von dort, und was ist hier anders?",
           "k_stufe": 4
         },
         {
           "nr": 5,
           "typ": "Werthaltung",
-          "frage": "Sie entscheiden sich für eine der beiden Jacken. Begründen Sie, weshalb das nicht nur eine Preisfrage ist — und was Ihre Entscheidung über Ihre eigene Haltung aussagt.",
+          "frage": "Ein Teil der Klasse will das günstige Shirt. Wer soll Ihrer Meinung nach die Kosten tragen, die nicht im Preis stehen, und wie gehen Sie mit der anderen Sicht um?",
           "k_stufe": 4
         }
       ],
-      "sk": [5, 6, 11],
-      "aspekte": ["Wirtschaft", "Ökologie", "Ethik"],
+      "sk": [
+        1,
+        5,
+        9
+      ],
+      "aspekte": [
+        "Ökologie",
+        "Wirtschaft",
+        "Ethik"
+      ],
       "sprachmodi": [
         "Rezeption schriftlich und bildlich",
         "Produktion mündlich",
         "Interaktion und Kollaboration mündlich"
       ],
-      "rubrik_ref": "rubrik_shared"
+      "rubrik_ref": "#rubrik_shared"
     },
     {
       "typ": "mini_case_schriftlich",
       "label": "Mini Case schriftlich",
-      "format": "schriftlich, 60 Min., Lehrmittel erlaubt",
+      "format": "schriftlich, 45-60 Min.",
       "ablauf": [
-        "Hybrid-Herausforderung und Aufgabenblatt werden ausgeteilt.",
-        "60 Min. Einzelarbeit; Lehrmittel und eigene Unterlagen erlaubt, kein Internet.",
-        "Abgabe von Hand oder digital, je nach Klassensetting."
+        "Hybrid-Herausforderung als Prüfungsblatt; Lehrmittel erlaubt nach LP-Entscheid; kein Internet.",
+        "Vier strukturierte Aufgaben steigender Komplexität."
       ],
       "aufgaben": [
         {
           "nr": 1,
           "typ": "Erklären",
-          "aufgabe": "Erklären Sie kurz (3-5 Sätze), welche Kostenarten im Preis von 39 Franken enthalten sind und welche darin fehlen. Nennen Sie mindestens zwei fehlende Posten mit Kapitel- und Seitenangabe.",
+          "aufgabe": "Erklären Sie mit Angebot und Nachfrage, warum die Preise der Shirts gestiegen sein können.",
           "k_stufe": 2
         },
         {
           "nr": 2,
           "typ": "Unterscheiden",
-          "aufgabe": "Beide Zahlen — die Jacke für 39 Franken und die 12'000 Franken der Gemeinde — entstehen durch dieselbe Logik: Kosten fallen dort an, wo sie niemand eingerechnet hat. Erklären Sie, warum die Gemeinderechnung trotzdem anders zu beurteilen ist als der Jackenpreis.",
+          "aufgabe": "Rechnen Sie die Kosten beider Angebote für die Klasse aus. Unterscheiden Sie dann: Welche Kosten stehen im Preis, welche nicht, und wer trägt sie?",
           "k_stufe": 3
         },
         {
           "nr": 3,
           "typ": "Entscheiden",
-          "aufgabe": "Entscheiden Sie begründet, welche Jacke Sie kaufen. Rechnen Sie dabei mit dem Preis pro Nutzungsjahr und nennen Sie das Argument, das gegen Ihren Entscheid spricht.",
+          "aufgabe": "Entscheiden Sie sich für ein Angebot oder eine andere Lösung. Begründen Sie den Entscheid und nennen Sie die Folgen beider Möglichkeiten.",
           "k_stufe": 3
         },
         {
           "nr": 4,
           "typ": "Forderung",
-          "aufgabe": "Formulieren Sie in Ich-Form eine Forderung an eine der beteiligten Seiten — Herstellerin, Laden oder Gemeinde —, die dafür sorgt, dass die fehlenden Kosten künftig im Preis auftauchen. Begründen Sie, weshalb Sie diese Seite adressieren und nicht eine andere.",
+          "aufgabe": "Formulieren Sie zwei begründete Bedingungen an die Bestellung oder an die Klasse, damit weniger Kosten auf andere abgewälzt werden.",
           "k_stufe": 4
         }
       ],
-      "sk": [6, 9, 11],
-      "aspekte": ["Wirtschaft", "Ökologie", "Ethik"],
+      "sk": [
+        1,
+        5,
+        9
+      ],
+      "aspekte": [
+        "Ökologie",
+        "Wirtschaft",
+        "Ethik"
+      ],
       "sprachmodi": [
         "Rezeption schriftlich und bildlich",
         "Produktion schriftlich und bildlich"
       ],
-      "rubrik_ref": "rubrik_shared"
+      "rubrik_ref": "#rubrik_shared"
     },
     {
       "typ": "werkschau_transfer",
       "label": "Werkschau + Transfer-Reflexion",
       "format": "schriftlich (+ optional Kurzpräsentation 5 Min.)",
       "ablauf": [
-        "Lernende wählen eines ihrer drei Handlungsprodukte aus den Lernaufgaben (Bildstrecke zum Preisweg, Stellungnahme zur Kostenzurechnung oder zweites Preisschild).",
+        "Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (zweites Preisschild mit Sprechtext für den Jugendtreff, gemeinsame Empfehlung an die Geschäftsleitung mit Rückmeldung).",
         "Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?",
         "Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten."
       ],
       "reflexionsfragen": [
         "Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.",
-        "Erklären Sie, wie dieses Prinzip in der Hybrid-Herausforderung des KN sichtbar wird. Was ist gleich, was ist anders?",
-        "Wann versagt das Prinzip — und was haben Sie durch die drei Herausforderungen (Preisweg aufdecken, Kosten zurechnen, eigenen Entscheid verantworten) insgesamt darüber gelernt?"
+        "Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?",
+        "Wo stösst das Prinzip an Grenzen — und was zeigen Ihnen die beiden Herausforderungen zusammen darüber, wann ein tiefer Preis Kosten auf andere abwälzt und wann nicht?"
       ],
       "optional_praesentation": "Kurzpräsentation 5 Min., LP stellt eine Anschlussfrage aus dem Fragepool von Typ 1.",
-      "sk": [5, 6],
-      "aspekte": ["Wirtschaft", "Ökologie", "Ethik"],
-      "sprachmodi": [
-        "Produktion schriftlich und bildlich",
-        "Produktion mündlich"
+      "sk": [
+        5,
+        1,
+        9
       ],
-      "rubrik_ref": "rubrik_shared"
+      "aspekte": [
+        "Ökologie",
+        "Wirtschaft",
+        "Ethik"
+      ],
+      "sprachmodi": [
+        "Produktion schriftlich und bildlich"
+      ],
+      "rubrik_ref": "#rubrik_shared"
     }
   ],
-
   "rubrik_shared": {
+    "dimensionen": [
+      "SuK",
+      "Ges"
+    ],
     "kriterien": [
       {
         "name": "Fachkorrektheit",
         "dimension": "SuK",
         "stufen": [
-          "Begriffe (Angebot und Nachfrage, Produktionsfaktoren, Verursacherprinzip, Lenkungsabgabe) fehlen oder werden falsch verwendet.",
-          "Begriffe teilweise korrekt; Quellen ungenau oder gar nicht zitiert.",
-          "Begriffe aus Kap. 2.7, 9.3, 1.5 und 11.2 korrekt und situationsangemessen verwendet, mit Kapitel- und Seitenangabe.",
-          "Differenziert und kontextualisiert; Preismechanik und Kostenzurechnung werden eigenständig verknüpft statt nebeneinander wiedergegeben."
+          "Fachbegriffe fehlen oder sind falsch verwendet.",
+          "Einige Fachbegriffe stimmen, andere sind unklar oder falsch zugeordnet.",
+          "Die Fachbegriffe sind korrekt verwendet und passen zur Situation.",
+          "Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen."
         ]
       },
       {
         "name": "Argumentation",
         "dimension": "SuK",
         "stufen": [
-          "Behauptungen ohne Begründung; kein erkennbarer Aufbau.",
-          "Begründungen vorhanden, aber unbelegt oder sprunghaft.",
-          "Position, Begründung und Beleg sind erkennbar aufgebaut; die Gegenseite wird erwähnt.",
-          "Das stärkste Gegenargument wird selbst formuliert und sachlich entkräftet, ohne es abzuwerten."
+          "Für die Empfehlung ist keine Begründung erkennbar.",
+          "Eine Begründung ist angedeutet, bleibt aber lückenhaft.",
+          "Die Begründung ist nachvollziehbar und stützt sich auf Angaben aus dem Fall.",
+          "Die Begründung ist schlüssig; ein Einwand und die Folgen der Empfehlung sind berücksichtigt."
         ]
       },
       {
-        "name": "Wirtschaftliches Prinzip",
+        "name": "Ethisches Prinzip",
         "dimension": "Ges",
         "stufen": [
-          "Der Preis wird als gegebene Zahl behandelt; kein Bezug zu Angebot, Nachfrage oder Kostenarten.",
-          "Einzelne Preisbestandteile werden genannt, aber nicht in Beziehung gesetzt.",
-          "Der Preis wird als Ergebnis von Angebot, Nachfrage und eingerechneten Kosten erklärt; fehlende Kosten sind benannt.",
-          "Die Zurechnung fehlender Kosten wird als gestaltbare Entscheidung erkannt und an der konkreten Situation durchgerechnet."
+          "Es ist nicht erkennbar, wer die Kosten trägt, die nicht im Preis stehen.",
+          "Betroffene Menschen oder die Umwelt sind genannt, aber nicht mit dem Preis verbunden.",
+          "Es ist begründet, wer die Kosten trägt, die nicht im Preis stehen, und wer sie tragen soll.",
+          "Die Frage, wer die Kosten tragen soll, wird auf einen neuen Fall übertragen."
         ]
       },
       {
         "name": "Position / Werthaltung",
         "dimension": "Ges",
         "stufen": [
-          "Keine erkennbare Position; oder eine Position ohne jede Begründung.",
-          "Position vorhanden, Begründung bleibt an der Oberfläche («ist halt besser für die Umwelt»).",
-          "Position ist begründet und die eigene Werthaltung wird benannt.",
-          "Der Zielkonflikt wird offen gehalten: Die Entscheidung ist begründet, ihr Preis wird ausdrücklich mitgenannt."
+          "Es ist keine eigene Position erkennbar.",
+          "Eine Position ist angedeutet, aber nicht klar.",
+          "Die eigene Position steht klar in Ich-Form; die andere Seite ist genannt.",
+          "Position begründet; das Spannungsfeld zwischen Preis und Kosten ist anerkannt."
         ]
       }
     ],
     "niveaubaender": [
-      {"label": "unter 60 %", "definition": "0–1 Punkte dominant"},
-      {"label": "80 %", "definition": "mehrheitlich 2 Punkte"},
-      {"label": "100 %", "definition": "3 Punkte in mind. 3 Kriterien"}
+      {
+        "label": "unter 60 %",
+        "definition": "0–1 Punkte dominant (mind. 2 Kriterien auf 0 oder 1 Punkt)"
+      },
+      {
+        "label": "80 %",
+        "definition": "mehrheitlich 2 Punkte (mind. 3 Kriterien auf 2 Punkte)"
+      },
+      {
+        "label": "100 %",
+        "definition": "3 Punkte in mind. 3 von 4 Kriterien"
+      }
     ]
   },
-
-  "template": "default_4page_v2",
+  "template": "kn_3er_default",
   "legacy": {},
   "source_refs": {},
   "registry_tags": {}

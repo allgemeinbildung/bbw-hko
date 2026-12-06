@@ -82,6 +82,21 @@ export const SEPARAT_LINIEN = 3
 export const FUNDZEILE_MM = 22
 
 /** Satz im Hilfen-Panel, wenn die Antwort in Fundzeilen steht (Entscheid Pietro 03.12.2026). */
+/** Heft 12, S. 8: Tabellen haben auf der Arbeitsfläche selten genug Platz (Entscheid Pietro 06.12.2026). */
+export const TABELLE_HINWEIS = 'Eine Tabelle zeichnen Sie auf ein separates Blatt: Name und Seite oben aufs Blatt, Blatt ins Heft legen oder mit der Abgabe einreichen.'
+
+/** S. 8 · Hinweis über der Arbeitsfläche: nennt S. 9 nur, wenn der letzte Schritt die Kriterien nennt und darum dort steht (06.12.2026). */
+export function arbeitsflaecheSatz(schritte: { label?: string; hint?: string }[] | undefined): string {
+  const alle = (schritte || []).filter((s) => s && (s.label || s.hint))
+  const nr = (n: number) => String(n).padStart(2, '0')
+  const letzter = alle[alle.length - 1]
+  const pruef = !!letzter && /riteri/i.test(`${letzter.label ?? ''} ${letzter.hint ?? ''}`)
+  const n = alle.length
+  if (n === 0) return `Auftrag, Abgabe und Beispiel stehen auf S. ${S12.auftrag}. ${TABELLE_HINWEIS}`
+  if (pruef && n > 1) return `Schritte ${nr(1)}–${nr(n - 1)}, Abgabe und Beispiel stehen auf S. ${S12.auftrag}, Schritt ${nr(n)} auf S. ${S12.pruefen}. ${TABELLE_HINWEIS}`
+  return `Schritte ${nr(1)}–${nr(n)}, Abgabe und Beispiel stehen auf S. ${S12.auftrag}. ${TABELLE_HINWEIS}`
+}/** Heft 12, S. 11: Vergleich mit der ersten Antwort (Entscheid Pietro 06.12.2026). */
+export const VERGLEICH_FRAGE = (s: number) => `Lesen Sie Ihre Antwort auf S. ${s}. Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?`
 export const FUNDZEILEN_HINWEIS = 'Wenn Sie lieber tabellarisch arbeiten: Zeichnen Sie die Tabelle auf ein separates Blatt.'
 
 /** Panel-Baustein «Fertig, wenn …»: Titel und die Punkte (2–3) einer Frage, nur brauchbare. */
@@ -432,11 +447,13 @@ export function istHeft12(sit: MitHeftForm): boolean {
 
 /** Feste Seiten des 12-Seiten-Hefts — die eine Stelle für alle Verweise (Renderer HTML und Word, Deck, Werkstatt). */
 export const S12 = {
-  situation: 1, ziel: 2, lf1: 3, lf2: 4, quelle: 5, lf3b: 6, lf4: 7, auftrag: 8, flaeche: 9, pruefen: 10, netz: 11, rueckblick: 12,
+  // 11 Seiten seit 05.12.2026 (Entscheid Pietro): «Mein Ziel» steht auf S. 1, alles danach rückt eine Seite vor.
+  // Gedruckt bleibt S. 12 leer (Bogen). `ziel` bleibt als Schlüssel und zeigt auf S. 1.
+  situation: 1, ziel: 1, lf1: 2, lf2: 3, quelle: 4, lf3b: 5, lf4: 6, auftrag: 7, flaeche: 8, pruefen: 9, netz: 10, rueckblick: 11,
 } as const
 
-/** Seite eines 8-Seiten-Hefts → Seite(n) im 12-Seiten-Heft. 2 (LF1/LF2) → 3–4, 3 (LF3) → 5–6. */
-const ALT_NACH_12: Record<number, string> = { 1: '1', 2: '3–4', 3: '5–6', 4: '7', 5: '8', 6: '8', 7: '9', 8: '12' }
+/** Seite eines 8-Seiten-Hefts → Seite(n) im Heft 12 (heute 11 Seiten). 2 (LF1/LF2) → 2–3, 3 (LF3) → 4–5. */
+const ALT_NACH_12: Record<number, string> = { 1: '1', 2: '2–3', 3: '4–5', 4: '6', 5: '7', 6: '7', 7: '8', 8: '11' }
 
 /**
  * Heftseite für einen Verweis, der im 8-Seiten-Heft Seite `alt` hiesse. Im 8-Seiten-Heft
@@ -450,8 +467,8 @@ export function heftSeite(alt: number, sit: MitHeftForm): string {
 /** EFZ im Heft 12: dieselben Worte, nur die Seitenverweise nach dem Seitenplan Fassung 4. */
 const EFZ_12: V42Worte = {
   ...EFZ,
-  soStarten: `Lesen Sie die Situation genau. Halten Sie fest, was Sie noch nicht wissen oder können — am Ende des Hefts prüfen Sie es im Quer-Check (S. ${S12.rueckblick}).`,
-  arbeitsflaeche: `Schritte, Abgabe und Beispiel stehen auf S. ${S12.auftrag}.`,
+  soStarten: 'Lesen Sie die Situation genau.',
+  arbeitsflaeche: `Schritte 01–04, Abgabe und Beispiel stehen auf S. ${S12.auftrag}, Schritt 05 auf S. ${S12.pruefen}. ${TABELLE_HINWEIS}`,
   netzAnweisung: (t) =>
     `Verbinden Sie Begriffe mit Linien und schreiben Sie an jede Linie, wie die zwei Begriffe zusammenhängen — mindestens fünf Verbindungen, eine davon zum Feld «${t}»: eine andere Lage, in der dasselbe gilt. Schreiben Sie in die zwei leeren Knoten je einen Begriff aus LF3 (S. ${S12.quelle}–${S12.lf3b}).`,
   auftrag: { ...EFZ.auftrag, woerterVerweis: (hefte) => `Begriffe nachschlagen: Glossar in ${hefte}, je Seite ${S12.netz}.` },

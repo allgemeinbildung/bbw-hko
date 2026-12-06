@@ -1,0 +1,21 @@
+{
+  "id": "q-542a-pflicht",
+  "typ": "video",
+  "titel": "Zölle: Schweizer KMU suchen nach Strategien für das USA-Geschäft",
+  "herausgeber": "SRF Schweiz aktuell",
+  "datum": "2025-08-13",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:15772f19-51c2-4da9-a081-bd021dbe3be0&subdivisions=false",
+  "urn": "urn:srf:video:15772f19-51c2-4da9-a081-bd021dbe3be0",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "03:10",
+    "bis": "06:10"
+  },
+  "dauer_sek": 180,
+  "kurzbeschrieb": "Reportage aus einem Bündner Betrieb, der nach langer Vorbereitung in die USA liefern wollte und nach dem Zollentscheid von 2025 andere Lieferwege prüft.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-542a-pflicht/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegt das Untertitel-Transkript (Swissdox). Zeitmarken relativ zum Beitrag (Segment beginnt bei Sendungszeit 10:47); Ausschnitt = Sendungszeit 13:57–16:57, am Player nicht gegengehört. Zollsatz von 2025, Stand Dez. 2026 im Begleiter.",
+  "konstruiert": false
+}

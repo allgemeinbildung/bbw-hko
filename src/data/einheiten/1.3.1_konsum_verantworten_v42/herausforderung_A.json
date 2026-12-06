@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.",
+  "situation_text": "Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Mein eigenes Handy ist alt, läuft aber noch. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.",
   "zahlen_tabelle": [
     {
       "label": "Kopfhörer (Impulskauf vor drei Wochen)",
@@ -167,7 +167,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 2.7 | S. 73-74 · eigener Fall",
-      "text": "Ordnen Sie fünf Ihrer letzten grösseren Anschaffungen oder Wünsche zu: Welches Gut ist es, welches Bedürfnis steht dahinter, und zu welcher Bedürfnisart gehört es?",
+      "text": "Ordnen Sie fünf Ihrer letzten grösseren Anschaffungen oder Wünsche aus Ihrem Alltag zu: Welches Gut ist es, welches Bedürfnis steht dahinter, und zu welcher Bedürfnisart gehört es?",
       "liefert": "die eigenen Einträge der Landkarte",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -216,7 +216,7 @@
         "zeilen": [
           {
             "label": "Erwartet",
-            "text": "Fünf Einträge im Dreischritt Gut → Bedürfnis → Art, z. B. Kopfhörer → Unterhaltung, Dazugehörigkeit → Wahlbedürfnis."
+            "text": "Fünf eigene Einträge im Dreischritt Gut → Bedürfnis → Art, z. B. Markenpulli → Anerkennung → Wahlbedürfnis. Kopfhörer und Handy von S. 1 kommen erst auf der Karte dazu (Schritt 02)."
           },
           {
             "label": "Gutes Zeichen",
@@ -239,22 +239,22 @@
       {
         "label": "01 Karte einteilen",
         "hint": "Teilen Sie das Blatt in Felder ein, zum Beispiel nach Existenz- und Wahlbedürfnissen oder nach den Maslow-Stufen (LF1).",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Einträge verdichten",
-        "hint": "Tragen Sie mindestens acht Einträge ein (fünf haben Sie aus LF2), je Gut → Bedürfnis, als Stichwort.",
-        "fundstelle": "S. 4"
+        "hint": "Tragen Sie mindestens acht Einträge ein: fünf aus LF2, Kopfhörer und Handy von S. 1 und ein weiterer, je Gut → Bedürfnis, als Stichwort.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Einflüsse belegen",
         "hint": "Markieren Sie jeden Eintrag mit Farbe oder Symbol: echt, geweckt oder geweckt, aber berechtigt. Bei geweckten: Einfluss notieren (LF3).",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Massstab entscheiden",
         "hint": "Schreiben Sie Ihren Massstab-Satz aus LF4 an den Rand und darunter Ihren Entscheid zum Handy.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Prüfen",
@@ -265,7 +265,7 @@
     "abgaben": [
       "Bedürfnis-Landkarte A4 (mind. 8 Einträge, Legende mit drei Markierungen)",
       "Massstab-Satz und Entscheid zum Handy am Kartenrand",
-      "LF3: Antworten a) bis c) (S. 5–6)"
+      "LF3: Antworten a) bis c) (S. 4–5)"
     ],
     "beispielbild": {
       "titel": "Beispiel an einem anderen Fall: Kaufe ich die Spielkonsole für CHF 450?",
@@ -365,7 +365,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Kopfhörer gekauft — Handy für CHF 300 bis Freitag?",
-      "hinweis": "Eine mögliche, vollständige Landkarte, keine Vorlage: Die Einträge der Lernenden sind persönlich und dürfen ganz anders aussehen. Erst zeigen, wenn die eigene Karte steht.",
+      "hinweis": "Eine mögliche, vollständige Landkarte, keine Vorlage: Kopfhörer und Handy stammen aus dem Fall (S. 1), die übrigen Einträge sind Beispiele für eigene. Die Einträge der Lernenden sind persönlich und dürfen ganz anders aussehen. Erst zeigen, wenn die eigene Karte steht.",
       "legende": [
         {
           "key": "echt",
@@ -470,7 +470,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3.",
+    "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 7) und die Satzanfänge zu LF3.",
     "scaffold_100": "Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefungsquelle, falls Ihr Heft eine nennt) und als vierte Farbe auf der Karte zeigen."
   },
   "methoden": [
@@ -719,7 +719,7 @@
           "anlass": "«Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen.»",
           "fragen": [
             "Wodurch entstehen laut Lehrmittel neue Wünsche, und wodurch kaufen Menschen mehr? Nennen Sie drei Einflüsse.",
-            "Vor drei Wochen haben Sie die Kopfhörer bestellt: Welcher dieser Einflüsse hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Lehrmittel?"
+            "Vor drei Wochen hat die Person auf S. 1 die Kopfhörer bestellt: Welcher dieser Einflüsse hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Lehrmittel?"
           ],
           "fragen_hilfen": [
             {
@@ -811,7 +811,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.7 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Das Modell von Maslow ordnet Bedürfnisse in Stufen. Wo passt es auf Ihren Wunsch nach dem Handy, wo nicht? Entscheiden Sie: zusagen oder absagen — und mit welchem Massstab, auch für Ihre Sicherheit später?",
+          "text": "Das Modell von Maslow ordnet Bedürfnisse in Stufen. Wo passt es auf den Wunsch nach dem Handy auf S. 1, wo nicht? Entscheiden Sie: zusagen oder absagen — und mit welchem Massstab, auch für Ihre Sicherheit später?",
           "liefert": "Massstab-Satz und Entscheid zum Handy",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -864,8 +864,8 @@
                 "Eine Grenze des Modells für den eigenen Fall wird gezeigt (z. B. ein Gut trifft mehrere Stufen).",
                 "Der Massstab ist überprüfbar und der Entscheid folgt daraus."
               ],
-              "beispiel_pol_1": "Absage: «Das Handy trifft bei mir vor allem Anerkennung (Stufe 4), ein wenig auch Dazugehörigkeit — so sauber wie im Modell lassen sich die Stufen nicht trennen. Kommunikation deckt mein altes ab, falls es noch läuft. Der Wunsch ist stark, aber das Geld fehlt mir schon seit den Kopfhörern. Mein Massstab: Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe.»",
-              "beispiel_pol_2": "Zusage (wenn das eigene Handy ersetzt werden muss): «Maslow trennt die Stufen sauber, bei mir mischen sie sich: Ich brauche ein Handy, das zuverlässig läuft (Sicherheit), und ich will dazugehören (Dazugehörigkeit). 300 Franken sind viel bei meinem Lohn, darum lege ich sie zuerst zur Seite. Mein Massstab: Ich kaufe, wenn ein Sicherheitsbedürfnis dahintersteht und der Preis ins Budget passt.»",
+              "beispiel_pol_1": "Absage: «Das Handy trifft bei mir vor allem Anerkennung (Stufe 4), ein wenig auch Dazugehörigkeit — so sauber wie im Modell lassen sich die Stufen nicht trennen. Kommunikation deckt mein altes ab. Der Wunsch ist stark, aber das Geld fehlt mir schon seit den Kopfhörern. Mein Massstab: Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe.»",
+              "beispiel_pol_2": "Zusage (Annahme: mein altes Handy fällt bald aus): «Maslow trennt die Stufen sauber, bei mir mischen sie sich: Ich brauche ein Handy, das zuverlässig läuft (Sicherheit), und ich will dazugehören (Dazugehörigkeit). 300 Franken sind viel bei meinem Lohn, darum lege ich sie zuerst zur Seite. Mein Massstab: Ich kaufe, wenn ein Sicherheitsbedürfnis dahintersteht und der Preis ins Budget passt.»",
               "nicht_tragfaehig": "Entscheid ohne Massstab oder Modell ohne Bezug zum eigenen Fall."
             }
           }
@@ -895,12 +895,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«Bei meinem Eintrag … war es …»",
@@ -970,7 +970,7 @@
           "anlass": "«Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen.»",
           "fragen": [
             "Auf welchen Wegen entstehen laut Artikel Kaufwünsche bei Jugendlichen? Nennen Sie drei.",
-            "Vor drei Wochen haben Sie die Kopfhörer bestellt: Welcher dieser Wege hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Artikel?"
+            "Vor drei Wochen hat die Person auf S. 1 die Kopfhörer bestellt: Welcher dieser Wege hat gewirkt? Was hat auch mitgewirkt, steht aber nicht im Artikel?"
           ],
           "fragen_hilfen": [
             {
@@ -1082,7 +1082,7 @@
                 "Der Entscheid zum Handy folgt aus dem Massstab."
               ],
               "beispiel_pol_1": "Absage: «Das Handy trifft vor allem Anerkennung, nicht Kommunikation — mein altes reicht. Ich will es jetzt, aber das Geld brauche ich später. Mein Massstab: Ich kaufe nur, wenn ich den Wunsch auch ohne Feed und Klasse noch zwei Wochen später habe.»",
-              "beispiel_pol_2": "Zusage (wenn das eigene Handy ersetzt werden muss): «Der Wunsch ist geweckt — mein Feed zeigt mir solche Angebote, wie es die Quelle beschreibt —, aber berechtigt: Ich brauche ein Handy, das zuverlässig läuft. 300 Franken fehlen mir dann anderswo, das nehme ich in Kauf. Mein Massstab: Ich kaufe, wenn ein Existenz- oder Sicherheitsbedürfnis dahintersteht und der Preis in meinem Budget Platz hat.»",
+              "beispiel_pol_2": "Zusage (Annahme: mein altes Handy fällt bald aus): «Der Wunsch ist geweckt — mein Feed zeigt mir solche Angebote, wie es die Quelle beschreibt —, aber berechtigt: Ich brauche ein Handy, das zuverlässig läuft. 300 Franken fehlen mir dann anderswo, das nehme ich in Kauf. Mein Massstab: Ich kaufe, wenn ein Existenz- oder Sicherheitsbedürfnis dahintersteht und der Preis in meinem Budget Platz hat.»",
               "nicht_tragfaehig": "Entscheid ohne Massstab («Ich will es halt») oder Massstab ohne Bezug zur Quelle."
             }
           }
@@ -1117,12 +1117,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen der Quelle (S. 5)",
+        "fuer": "für das Lesen der Quelle (S. 4)",
         "beispiel": [
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Landkarte an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "Algorithmus",

@@ -202,7 +202,7 @@
           "«Die Zeile … gehört zum Bereich …, weil …»",
           "«Dazu passt aus der Tabelle (S. 136): …»"
         ],
-        "produkt": "Anzahl und Anteil: Tabelle (S. 9). Bereich oder Belastung: zum Einordnen im Befund je Zeile."
+        "produkt": "Anzahl und Anteil: Tabelle (separates Blatt). Bereich oder Belastung: zum Einordnen im Befund je Zeile."
       },
       "stimmen": {
         "form": "sprechblasen",
@@ -263,37 +263,37 @@
   "handlungsprodukt": {
     "format": "Auswertung einer Umfrage als Tabelle mit Balken und zwei begründeten Massnahmen",
     "titel": "Meine Auswertung der Umfrage – und zwei Massnahmen",
-    "format_detail": "Sie werten die Umfrage auf S. 9 aus. Oben steht eine Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken, Befund je Zeile in einem Satz). Den Balken zeichnen Sie so: 4 cm sind 100 Prozent (alle zwanzig), je Person malen Sie 2 mm aus. In der Mitte stehen zwei Massnahmen der Person im Fall, je in zwei Teilen: zuerst, was sie ab wann tut und woran sie merkt, dass es wirkt (leerer Kreis); dann die Begründung mit einem Beleg aus der Tabelle oder aus LF3 von S. 5–6 (voller Kreis). Unten steht der Entscheid der Person in zwei Sätzen in Ich-Form: die Antwort auf den Einwand der anderen Haltung und worauf sie verzichtet. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen gelten für die Person im Fall; Angaben über sich selbst braucht es nicht.",
+    "format_detail": "Sie werten die Umfrage aus. Die Tabelle mit vier Zeilen (Frage, Anzahl, Anteil in Prozent, Balken, Befund je Zeile in einem Satz) zeichnen Sie auf ein separates Blatt. Den Balken zeichnen Sie so: 4 cm sind 100 Prozent (alle zwanzig), je Person malen Sie 2 mm aus. Auf S. 8 oben stehen zwei Massnahmen der Person im Fall, je in zwei Teilen: zuerst, was sie ab wann tut und woran sie merkt, dass es wirkt (leerer Kreis); dann die Begründung mit einem Beleg aus der Tabelle oder aus LF3 von S. 4–5 (voller Kreis). Unten auf S. 8 steht der Entscheid der Person in zwei Sätzen in Ich-Form: die Antwort auf den Einwand der anderen Haltung und worauf sie verzichtet. Die Tabelle ist für das Lernendentreffen gedacht, die Massnahmen gelten für die Person im Fall; Angaben über sich selbst braucht es nicht.",
     "beschreibung": "Ich werte die Umfrage für das Lernendentreffen in einer Tabelle mit Balken aus und leite als Person im Fall zwei Massnahmen ab, die ich begründen und überprüfen kann.",
     "schritte": [
       {
         "label": "01 Bereiche klären",
         "hint": "LF1: drei Bereiche der Gesundheit und zwei Merkmale (für Schritt 03).",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Anteile berechnen",
-        "hint": "LF2: S. 9 oben, Tabelle (4 Zeilen): Frage, Anzahl, %, Balken (2 mm/Person).",
-        "fundstelle": "S. 4"
+        "hint": "LF2: separates Blatt, Tabelle (4 Zeilen): Frage, Anzahl, %, Balken (2 mm/Person).",
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Ergebnisse einordnen",
         "hint": "LF3: Befund je Zeile (1 Satz: Zahl, Bereich/Belastung); mind. 1 Beleg aus LF3.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Entscheiden",
-        "hint": "LF4: S. 9 unten, 2 Sätze (Ich-Form): Einwand, Verzicht; 2 Punkte wählen.",
-        "fundstelle": "S. 7"
+        "hint": "LF4: S. 8 unten, 2 Sätze (Ich-Form): Einwand, Verzicht; 2 Punkte wählen.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Massnahmen ableiten",
-        "hint": "S. 9 Mitte: zwei Massnahmen wie Teilziele (Kap. 18.4, S. 421): was, ab wann, Wirkung, Beleg."
+        "hint": "S. 8 oben: zwei Massnahmen wie Teilziele (Kap. 18.4, S. 421): was, ab wann, Wirkung, Beleg."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Tabelle (S. 9): 4 Zeilen mit Anteil, Balken und Befund",
+      "Tabelle (separates Blatt): 4 Zeilen mit Anteil, Balken und Befund",
       "Zwei Massnahmen mit Begründung und Beleg (Tabelle oder LF3)",
       "Entscheid in 2 Sätzen: Antwort auf Einwand und Verzicht"
     ],
@@ -354,7 +354,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Umfrage unter zwanzig Lernenden im Lehrbetrieb",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst nach der Abgabe zeigen. Sie folgt dem Entscheid «jetzt etwas ändern» (zweites Beispiel bei LF4); «die Lehre geht vor» mit zwei Massnahmen ausserhalb der Arbeitszeit ist ebenso tragfähig. Rechnung: 13 ÷ 20 = 65 %, 8 ÷ 20 = 40 %, 11 ÷ 20 = 55 %, 12 ÷ 20 = 60 %; Balken bei 2 mm je Person: 26, 16, 22 und 24 mm. Die Belege stammen aus der Tabelle und aus Kap. 4.3, S. 136–137, und passen zu jeder Fassung des Hefts; bei den Lernenden vergleicht mindestens ein Befund mit einem Beleg aus LF3 (S. 5–6). Annahmen: die Uhrzeit 21.30 Uhr, ein Pausenraum, die zwei Wochentage. Die Massnahmen gelten für die Person im Fall; eigene Massnahmen der Lernenden werden nicht eingesammelt. «Unter 7 Stunden» ist die Grenze der erfundenen Umfrage, keine Empfehlung.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst nach der Abgabe zeigen. Sie folgt dem Entscheid «jetzt etwas ändern» (zweites Beispiel bei LF4); «die Lehre geht vor» mit zwei Massnahmen ausserhalb der Arbeitszeit ist ebenso tragfähig. Rechnung: 13 ÷ 20 = 65 %, 8 ÷ 20 = 40 %, 11 ÷ 20 = 55 %, 12 ÷ 20 = 60 %; Balken bei 2 mm je Person: 26, 16, 22 und 24 mm. Die Belege stammen aus der Tabelle und aus Kap. 4.3, S. 136–137, und passen zu jeder Fassung des Hefts; bei den Lernenden vergleicht mindestens ein Befund mit einem Beleg aus LF3 (S. 4–5). Annahmen: die Uhrzeit 21.30 Uhr, ein Pausenraum, die zwei Wochentage. Die Massnahmen gelten für die Person im Fall; eigene Massnahmen der Lernenden werden nicht eingesammelt. «Unter 7 Stunden» ist die Grenze der erfundenen Umfrage, keine Empfehlung.",
       "legende": [
         {
           "key": "beleg",
@@ -461,7 +461,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 8 steht eine ausgefüllte Auswertung zu einem anderen Fall; die Satzanfänge und Karten geben den Einstieg in jeden Teil.",
+    "scaffold_90": "Auf S. 7 steht eine ausgefüllte Auswertung zu einem anderen Fall; die Satzanfänge und Karten geben den Einstieg in jeden Teil.",
     "scaffold_100": "Formulieren Sie eine fünfte Frage, die in der Umfrage fehlt, und begründen Sie, zu welchem Bereich der Gesundheit sie gehört."
   },
   "methoden": [
@@ -597,7 +597,7 @@
         ]
       },
       "quercheck": [
-        "Ja, wenn bei allen vier Zeilen ein Satz steht, der die Zahl deutet (im Lösungsbild die Spalte «Befund»), und mindestens einer davon mit einem Beleg aus LF3 (S. 5–6) vergleicht (Schritt 03).",
+        "Ja, wenn bei allen vier Zeilen ein Satz steht, der die Zahl deutet (im Lösungsbild die Spalte «Befund»), und mindestens einer davon mit einem Beleg aus LF3 (S. 4–5) vergleicht (Schritt 03).",
         "Ja, wenn jede Massnahme sagt, was genau ab wann geschieht und woran die Wirkung zu merken ist (Schritt 05), und der Entscheid in Ich-Form den Einwand beantwortet und den Verzicht nennt (Schritt 04, LF4)."
       ],
       "mitnahme": [
@@ -650,12 +650,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle (a–c), Befund je Zeile, Entscheid (LF4)",
+      "text": "LF3 mit der Quelle (a–c), Entscheid (LF4)",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Massnahmen ableiten, Prüfen, Abschluss",
+      "text": "Befund je Zeile, Massnahmen ableiten, Prüfen, Abschluss",
       "aktiv": false
     }
   ],
@@ -742,10 +742,10 @@
                 },
                 {
                   "wer": "Tobias",
-                  "text": "Passende Begriffe finde ich im Glossar auf S. 11.",
+                  "text": "Passende Begriffe finde ich im Glossar auf S. 10.",
                   "loesung": {
                     "stimmt": true,
-                    "warum": "Das Glossar auf S. 11 führt die Begriffe des Hefts, etwa Belastung, Stress und Gleichgewicht."
+                    "warum": "Das Glossar auf S. 10 führt die Begriffe des Hefts, etwa Belastung, Stress und Gleichgewicht."
                   }
                 }
               ]
@@ -837,7 +837,7 @@
               "«Dafür, jetzt etwas zu ändern, spricht …»",
               "«Ich entscheide: …; zum Einwand: …; ich verzichte auf …»"
             ],
-            "produkt": "S. 9 unten: zwei Sätze in Ich-Form der Person – Antwort auf den Einwand, Verzicht (Schritt 04)."
+            "produkt": "S. 8 unten: zwei Sätze in Ich-Form der Person – Antwort auf den Einwand, Verzicht (Schritt 04)."
           },
           "stimmen": {
             "form": "sprechblasen",
@@ -900,12 +900,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Welche Aufgaben haben Vereine? · Stichwort notiert: Freizeit und Ehrenamt (S. 92)"
         ]
       },
-      "scaffold_90": "Beispiel der Auswertung an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Auswertung an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "bruecke": [
         "«Das Lehrmittel nennt (S. …): …»",
         "«In der Umfrage zeigt Zeile …: …»",
@@ -1058,7 +1058,7 @@
               "«Dafür, jetzt etwas zu ändern, spricht …»",
               "«Ich entscheide: …; zum Einwand: …; ich verzichte auf …»"
             ],
-            "produkt": "S. 9 unten: zwei Sätze in Ich-Form der Person – Antwort auf den Einwand, Verzicht (Schritt 04)."
+            "produkt": "S. 8 unten: zwei Sätze in Ich-Form der Person – Antwort auf den Einwand, Verzicht (Schritt 04)."
           },
           "stimmen": {
             "form": "chat",
@@ -1126,12 +1126,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Lesen der Grafik (S. 5)",
+        "fuer": "für das Lesen der Grafik (S. 4)",
         "beispiel": [
           "Was gemessen: G3, Reihe Januar · Ausleihen einer Bibliothek je Monat · Wert: 240 Ausleihen (erfunden) · Aussage: im Januar wird am meisten ausgeliehen"
         ]
       },
-      "scaffold_90": "Beispiel der Auswertung an einem anderen Fall (S. 8), die Satzanfänge und die Brücke zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel der Auswertung an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
       "woerter_quelle": [
         {
           "wort": "inaktiv",

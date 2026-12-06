@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden.
-> Die Lernenden erhalten Heft A und Heft B (je zwölf Seiten, beide nur mit
+> Die Lernenden erhalten Heft A und Heft B (je elf Seiten, beide nur mit
 > Medien), den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es ein Dokument **«Lösungen»** (nur für dich): eine mögliche Lösung zu jedem Feld des Hefts, in Grün — Leitfragen, Antworten a)–c) mit Belegen, Vertiefungen, Produkt und Abschluss.
 > Hier steht, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der Medien-Spur,
@@ -35,14 +35,14 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Überlegte Konsum- und Geldentscheidungen entstehen, wenn ich meine momentanen Wünsche bewusst gegen meine langfristige Sicherheit abwäge und meinen Entscheid vor mir selbst begründen kann.<!--/hko-->»
 
-Beide Hefte haben auf S. 11 ein Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Wunsch jetzt oder Sicherheit später<!--/hko-->». Von dort führt der Weg über den gemeinsamen Auftrag in einen neuen Lebensbereich (Freizeit) und im KN in einen weiteren. Das Prinzip wird so Schritt für Schritt auf neue Fälle übertragen, nie bloss wiederholt.
+Beide Hefte haben auf S. 10 ein Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Wunsch jetzt oder Sicherheit später<!--/hko-->». Von dort führt der Weg über den gemeinsamen Auftrag in einen neuen Lebensbereich (Freizeit) und im KN in einen weiteren. Das Prinzip wird so Schritt für Schritt auf neue Fälle übertragen, nie bloss wiederholt.
 
 **Die Bausteine**
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3 | 12 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
-| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3 | 12 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
+| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3 | 11 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
+| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3 | 11 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Alle kommen ans Openair<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall, Entscheidungsblatt und Sprachnachricht, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -69,7 +69,7 @@ Jedes Heft verwendet zwei Kriterien für das eigene Produkt. Im gemeinsamen Auft
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-**Woran man es am Heftprodukt sieht** — die Indikatoren stehen auf Seite 8 jedes Hefts:
+**Woran man es am Heftprodukt sieht** — die Indikatoren stehen auf S. 7 jedes Hefts:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Warum diese Verteilung: Die Landkarte in Heft A steht und fällt mit korrekten B
 - Bewertet wird im KN **bi-dimensional**: SuK und Ges als zwei getrennte Noten (Kap. 7).
 
 > [!coaching] Kriterien im Heft und im KN lesen
-> In den Heften tragen die Feedback-Kriterien denselben Namen, dieselbe Dimension und dieselben 0 bis 3 Punkte wie im KN; die Stufentexte sind aber auf die Begriffe des jeweiligen Hefts zugeschnitten (z. B. Gut und Bedürfnis in Heft A; Saldo, Engpass und Schutzregeln in Heft B). Erst im gemeinsamen Auftrag (A4) und im KN stehen alle vier Kriterien im vollen KN-Wortlaut (inkl. Transfer). Massgebend für die Rückmeldung zum Heftprodukt ist zusätzlich die Zeile «Woran sehe ich das in meinem Produkt?» auf S. 8.
+> In den Heften tragen die Feedback-Kriterien denselben Namen, dieselbe Dimension und dieselben 0 bis 3 Punkte wie im KN; die Stufentexte sind aber auf die Begriffe des jeweiligen Hefts zugeschnitten (z. B. Gut und Bedürfnis in Heft A; Saldo, Engpass und Schutzregeln in Heft B). Erst im gemeinsamen Auftrag (A4) und im KN stehen alle vier Kriterien im vollen KN-Wortlaut (inkl. Transfer). Massgebend für die Rückmeldung zum Heftprodukt ist zusätzlich die Zeile «Woran sehe ich das in meinem Produkt?» auf S. 7.
 
 > [!hinweis] Hefte und Auftrag zählen nicht
 > Beide Hefte und der gemeinsame Auftrag sind formativ. Eine Gewichtung des Auftrags wäre ein eigener Entscheid in `set.json`; für diese Einheit ist keiner getroffen. Die Note entsteht nur im KN.
@@ -115,12 +115,12 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–4 |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Kaufimpulse belegen, LF4: Massstab prüfen, Landkarte beginnen<!--/hko--> | Heft A, S. 5–8 |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Landkarte fertigstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 9–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Budget aufstellen)<!--/hko--> | Heft B, S. 1–4 |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Schuldenwege belegen, LF4: Anpassungen und Schutzregeln prüfen<!--/hko--> | Heft B, S. 5–8 |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Budget fertigstellen, Budgetgespräch zu zweit, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 9–12 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–3 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3: Kaufimpulse belegen, LF4: Massstab prüfen, Auftrag lesen<!--/hko--> | Heft A, S. 4–7 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Landkarte erstellen, Feedback-Kriterien, Abschluss mit Begriffsnetz<!--/hko--> | Heft A, S. 8–11 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Budget aufstellen)<!--/hko--> | Heft B, S. 1–3 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3: Schuldenwege belegen, LF4: Anpassungen und Schutzregeln prüfen<!--/hko--> | Heft B, S. 4–7 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Budget fertigstellen, Budgetgespräch zu zweit, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 8–11 |
 | 3 | 1 | Gemeinsamer Auftrag: Situation lesen, Entscheidungsblatt schreiben | Auftragsbogen A1–A2, Hefte A und B |
 | 3 | 2 | Sprachnachricht planen und vortragen oder aufnehmen, Selbsteinschätzung | Auftragsbogen A3–A4 |
 | 3 | 3 | Rückmeldung (Lehrperson und Peer), Verbesserung | Auftragsbogen A4 |
@@ -133,24 +133,27 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 > [!warnung] KN-Form Fachgespräch braucht mehr als zwei Lektionen
 > Ein Fachgespräch dauert 30–35 Minuten pro Person. Für eine ganze Klasse passt das nicht in die zwei KN-Lektionen. Wählst du das Fachgespräch, führst du die Gespräche **gestaffelt** in Woche 3 (Lektion 3) und in Woche 4 inklusive Puffer, während die übrigen Lernenden am Auftrag oder an ihrer Verbesserung arbeiten. Mini Case schriftlich und Werkschau passen in die zwei Lektionen.
 
-### Seitenplan eines Hefts (Fassung 4, Vorschlag für 135 Minuten)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-| S. | Titel | Lernende tun | Min. |
-|---|---|---|---:|
-| 1 | Situation | Fall lesen und erste Antwort notieren | 5 |
-| 2 | Mein Ziel | Produkt und Weg durch das Heft überblicken | 3 |
-| 3 | Verstehen | LF1 mit Lehrmittel und Methodenkarte bearbeiten | 12 |
-| 4 | Anwenden | LF2 am eigenen Fall bearbeiten | 15 |
-| 5 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | 17 |
-| 6 | Analysieren II | Funde auf den Fall übertragen und den Baustein für Schritt 03 schreiben | 8 |
-| 7 | Beurteilen | LF4 begründen | 15 |
-| 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel ansehen | 5 |
-| 9 | Arbeitsfläche | Landkarte bzw. Budget fertigstellen | 35 |
-| 10 | Prüfen und überarbeiten | Gespräch in B, eigene Arbeit anhand der Kriterien prüfen | 10 |
-| 11 | Begriffsnetz und Glossar | Begriffe verbinden und zwei eigene Knoten ergänzen | 6 |
-| 12 | Rückblick | Erste Antwort überdenken, Erkenntnis festhalten; Vertiefung freiwillig (ausserhalb der 135 Min.) | 4 |
+Jedes Heft hat drei Bogen A3 mit elf Inhaltsseiten A4; beim Broschürendruck bleibt die zwölfte Druckseite leer. Die Seitenfolge ist in beiden Heften gleich.
 
-Das Produkt beginnt in der zweiten Lektion. Beginne bei Bedarf bereits dort mit S. 8–9. Für Heft B ist S. 10 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
+| S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|
+| 1 | Situation | Fall lesen, erste Antwort in zwei Sätzen notieren, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit Lehrmittel und Methodenkarte bearbeiten | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 am eigenen Fall bearbeiten | |
+| 4 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | Funde auf den Fall übertragen und den Baustein für Schritt 03 schreiben | |
+| 6 | Beurteilen | LF4 begründen | S. 6: 10–20 (15) |
+| 7 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel ansehen | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Landkarte bzw. Budget fertigstellen | |
+| 9 | Prüfen und überarbeiten | Gespräch in B, eigene Arbeit anhand der Kriterien prüfen | |
+| 10 | Begriffsnetz und Glossar | Begriffe verbinden und zwei eigene Knoten ergänzen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Erste Antwort überdenken, Erkenntnis festhalten; Vertiefung freiwillig (ausserhalb des Richtwerts von 135 Min.) | |
+
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
+
+Die Einheit ist sequenziell: Die Tabelle oben ist der Grundplan, S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden schon vorher lesen, um sich vorzubereiten. Variante mit derselben Reihenfolge: Bleibt in Lektion 2 nach S. 7 noch Zeit, beginnen sie S. 8 gleich dort; sonst startet S. 8 in Lektion 3. Für Heft B ist S. 9 mit zweimal 3–4 Minuten Gespräch im Tandem gerechnet.
 
 ## 2. Spur mit Medien
 
@@ -158,9 +161,9 @@ Die drei Kompetenzen 3.1.1, 3.1.2 und 3.1.3 führen im Lehrplan EFZ 3J Rezeption
 
 | Was | Heft A | Heft B |
 |---|---|---|
-| LF3, S. 5–6 | SRF Gesichter & Geschichten, ganzer Labubu-Beitrag (3:15) | SRF DOK, Ausschnitt 01:32–05:03 |
-| LF4, S. 7 | Lehrmittel und Beitrag abwägen | Anpassungen und Einwand abwägen |
-| Vertiefung, S. 12 | Zwei freiwillige Quellen | Zwei freiwillige Quellen |
+| LF3, S. 4–5 | SRF Gesichter & Geschichten, ganzer Labubu-Beitrag (3:15) | SRF DOK, Ausschnitt 01:32–05:03 |
+| LF4, S. 6 | Lehrmittel und Beitrag abwägen | Anpassungen und Einwand abwägen |
+| Vertiefung, S. 11 | Zwei freiwillige Quellen | Zwei freiwillige Quellen |
 
 Für die Pflichtquelle gelten die Fragen im Heft. Für a) je ein Leerblatt bereithalten. Die Lernenden schreiben Name und Heftseite oben hin, halten vier Funde fest und übertragen den Fund für b) ins Heft. Das Blatt kommt ins Heft oder zur Abgabe. In b) vergleichen sie mit dem Fall und schreiben in c) den Baustein für Schritt 03. Die Karte «Stichwortnotizen» hilft beim zweiten Sehen.
 
@@ -168,7 +171,7 @@ Für die Pflichtquelle gelten die Fragen im Heft. Für a) je ein Leerblatt berei
 
 - **QR-Seite:** Die QR-Codes in den Heften führen auf `https://bbw-hko.ch/m/3.1.1_konsum_verantworten_3j` — Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst.
 - **Geräte:** Die Lernenden brauchen ein Gerät mit Internetzugang, auf dem sie die QR-Seite öffnen. Die Quellen sind zwei Videos: in Heft A ein Beitrag von gut drei Minuten, in Heft B ein Ausschnitt von dreieinhalb Minuten. Die Lernenden sehen sie zweimal an. In Heft B startet der Player an der Zeitmarke 01:32 und läuft nach 05:03 weiter; das Heft nennt die Zeitmarken — sag an, wo Schluss ist.
-- **Kopfhörer:** für alle — schon die Quelle auf S. 5 hat Ton. Bei den Vertiefungen sind A1 und B1 Audiobeiträge, A2 ist ein Video in Mundart mit hochdeutschen Untertiteln.
+- **Kopfhörer:** für alle — schon die Quelle auf S. 4 hat Ton. Bei den Vertiefungen sind A1 und B1 Audiobeiträge, A2 ist ein Video in Mundart mit hochdeutschen Untertiteln.
 - **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»).
 
 > [!warnung] Wenn ein Link nicht geht
@@ -191,7 +194,7 @@ Für die Pflichtquelle gelten die Fragen im Heft. Für a) je ein Leerblatt berei
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.
+> Ich bin im 1. Lehrjahr und habe zum ersten Mal regelmässig eigenes Geld. Vor drei Wochen habe ich in der Mittagspause Kopfhörer für 250 Franken bestellt — zwei aus meiner Klasse hatten dieselben, und mein Feed zeigte sie mir tagelang. Seither liegen sie meistens in der Schublade; für unterwegs reichen meine alten. Das Geld fehlt mir seither. Jetzt kommt der nächste Wunsch: Ein Kollege verkauft sein Handy für 300 Franken und will bis Freitag Bescheid. Mein eigenes Handy ist drei Jahre alt und läuft noch. Ich merke, dass ich bei beiden Käufen nicht sagen könnte, ob der Wunsch von mir kommt oder von aussen. Ich will meine Bedürfnisse ordnen und mir einen Massstab geben, bevor ich am Freitag antworte.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Welche meiner Wünsche sind echte Bedürfnisse — und nach welchem Massstab entscheide ich, welchem ich folge?<!--/hko-->»
@@ -209,7 +212,7 @@ Für die Pflichtquelle gelten die Fragen im Heft. Für a) je ein Leerblatt berei
 
 **Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Eine A4-Übersicht, auf der Sie Ihre Bedürfnisse nach Kategorien ordnen, Einflüsse mit Farbe oder Symbol markieren und am Rand Ihren Massstab und Ihren Entscheid festhalten.<!--/hko-->
 
-Schritte 01–04 stehen auf S. 8, der Prüfschritt auf S. 10.
+Schritte 01–04 stehen auf S. 7, der Prüfschritt auf S. 9.
 
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Karte einteilen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Teilen Sie das Blatt in Felder ein, zum Beispiel nach Existenz- und Wahlbedürfnissen oder nach den Maslow-Stufen (LF1).<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Einträge verdichten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Tragen Sie mindestens acht Einträge ein (fünf haben Sie aus LF2), je Gut → Bedürfnis, als Stichwort.<!--/hko-->
@@ -222,32 +225,32 @@ Schritte 01–04 stehen auf S. 8, der Prüfschritt auf S. 10.
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
 - Bedürfnis-Landkarte A4 (mind. 8 Einträge, Legende mit drei Markierungen)
 - Massstab-Satz und Entscheid zum Handy am Kartenrand
-- Quellennotizen und Antworten zu LF3 (S. 5–6)
+- Quellennotizen und Antworten zu LF3 (S. 4–5)
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1–2 – Situation und Ziel.** Die Lernenden halten offene Fragen und eine erste Antwort fest. Der Quer-Check auf S. 12 nimmt sie wieder auf.
+**S. 1 – Situation und Ziel.** Die Lernenden lesen die Situation genau und halten ihre erste Antwort in zwei Sätzen fest. Auf S. 11 beantworten sie die gedruckten Quer-Check-Fragen und vergleichen die erste Antwort mit ihrer Sicht von heute.
 
-**S. 3–4 – LF1 und LF2.** LF1 liefert die Kategorien der Landkarte (Kap. 2.7, S. 73–75). LF2 verlangt fünf eigene Anschaffungen oder Wünsche im Dreischritt Gut → Bedürfnis → Art.
+**S. 2–3 – LF1 und LF2.** LF1 liefert die Kategorien der Landkarte (Kap. 2.7, S. 73–75). LF2 verlangt fünf eigene Anschaffungen oder Wünsche im Dreischritt Gut → Bedürfnis → Art.
 
 > [!coaching] LF1 und LF2
 > Lass die Lernenden zuerst eigene Beispiele in die Pyramide einordnen, bevor du die Fachbegriffe abfragst — so wird die Theorie am eigenen Konsum verankert. Bestehe bei LF2 auf echten, eigenen Beispielen. Wer nur «Essen, Wohnen» nennt, wird aufgefordert, auch die Wahlbedürfnisse offen zu benennen.
 
-**S. 5–6 – LF3.** Der Beitrag dauert gut drei Minuten. Beim zweiten Sehen sammeln die Lernenden vier konkrete Beobachtungen mit Zeitmarken auf dem Leerblatt. Sie vergleichen einen Fund mit dem Kopfhörerkauf und übertragen einen Einfluss auf einen eigenen Eintrag. Als Begriffe für S. 11 eignen sich Trend und Blind-Box.
+**S. 4–5 – LF3.** Der Beitrag dauert gut drei Minuten. Beim zweiten Sehen sammeln die Lernenden vier konkrete Beobachtungen mit Zeitmarken auf dem Leerblatt. Sie vergleichen einen Fund mit dem Kopfhörerkauf und übertragen einen Einfluss auf einen eigenen Eintrag. Als Begriffe für S. 10 eignen sich Trend und Blind-Box.
 
-**S. 7 – LF4.** Das Lehrmittel hilft, das Bedürfnis zu benennen. Der Beitrag hilft, den Einfluss von aussen abzuwägen. Daraus folgen ein überprüfbarer Massstab und der Entscheid zum Handy.
+**S. 6 – LF4.** Das Lehrmittel hilft, das Bedürfnis zu benennen. Der Beitrag hilft, den Einfluss von aussen abzuwägen. Daraus folgen ein überprüfbarer Massstab und der Entscheid zum Handy. Das eigene Handy der Figur läuft noch (S. 1); die Zusage setzt die Annahme voraus, dass es ausfällt.
 
 > [!coaching] Massstab statt Gefühl
 > Ein Massstab ist dann gut, wenn die Lernende in einem Monat mit Ja oder Nein sagen kann, ob sie ihn eingehalten hat. Die Methodenkarte «3B-Schema» hilft beim Begründen: den Massstab als Behauptung schreiben, in einem Satz begründen und am Beispiel Handy prüfen. «Ich kaufe nur, was ich wirklich brauche» ist noch keiner; «Ich kaufe nur, wenn ich den Wunsch zwei Wochen später noch habe» schon.
 
-**S. 8 – Auftrag und Beispiel.** Die Spielkonsole zeigt die Form der Landkarte an einem anderen Fall. Zeig die Lösung zum Heftfall erst nach der eigenen Karte.
+**S. 7 – Auftrag und Beispiel.** Die Spielkonsole zeigt die Form der Landkarte an einem anderen Fall. Zeig die Lösung zum Heftfall erst nach der eigenen Karte.
 
-**S. 9 – Arbeitsfläche.** Mindestens acht Einträge, je Gut → Bedürfnis. Farbe oder Symbol zeigt die drei Kategorien. Bei geweckten Wünschen steht der Einfluss aus LF3 dabei.
+**S. 8 – Arbeitsfläche.** Mindestens acht Einträge, je Gut → Bedürfnis. Farbe oder Symbol zeigt die drei Kategorien. Bei geweckten Wünschen steht der Einfluss aus LF3 dabei.
 
-**S. 10–11 – Prüfen und vernetzen.** Die Lernenden schätzen sich anhand der zwei Kriterien ein und verbessern eine Stelle. Im Begriffsnetz beschriften sie mindestens fünf Verbindungen, davon eine zum Transferfeld «gilt auch bei …». Zwei Begriffe aus ihren LF3-Funden ergänzen die leeren Knoten.
+**S. 9–10 – Prüfen und vernetzen.** Die Lernenden schätzen sich anhand der zwei Kriterien ein und verbessern eine Stelle. Im Begriffsnetz beschriften sie mindestens fünf Verbindungen, davon eine zum Transferfeld «gilt auch bei …». Zwei Begriffe aus ihren LF3-Funden ergänzen die leeren Knoten.
 
-**S. 12 – Rückblick und Vertiefung.** Im Rückblick halten die Lernenden Massstab, Entscheid und offene Fragen fest. Sie prüfen, wann ihr Massstab bei einem anderen Kauf an Grenzen kommt. Beide Vertiefungen sind freiwillig.
+**S. 11 – Rückblick und Vertiefung.** Im Rückblick beantworten die Lernenden die zwei Quer-Check-Fragen (Herkunft des Wunsches, begründeter Entscheid zum Handy), vergleichen ihre erste Antwort von S. 1 («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?») und halten Massstab, Entscheid und «Mir noch unklar» fest. Sie prüfen, wann ihr Massstab bei einem anderen Kauf an Grenzen kommt. Beide Vertiefungen sind freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Audio) — bezahlte Werbung erkennen
 > Erwartet sind zwei bis drei Merkmale: Kennzeichnungswörter wie Werbung, Ad oder gesponsert, oft versteckt · ein Rabattcode oder ein Produkt, das auffällig im Mittelpunkt steht · nur Positives, kein Nachteil · die Prüffrage vor dem Kauf (Vertraue ich der Person, brauche ich das?).
@@ -294,7 +297,7 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 >
 > **Tragfähige Verbindungen, zum Beispiel:** Werbung → Geweckter Wunsch («weckt») · Bedürfnis → Gut («wird befriedigt durch») · Konsumdruck → Impulskauf («führt zu») · Massstab → Impulskauf («bremst») · Massstab → «gilt auch bei …» («hilft auch dort beim Entscheiden»). Es zählt, dass die Beschriftung den Zusammenhang nennt, nicht welche fünf Linien gewählt werden.
 >
-> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung im Rückblick, S. 12) und als vierte Farbe auf der Karte zeigen.<!--/hko-->
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Einen weiteren Einfluss belegen (eigene Beobachtung oder eine Vertiefung im Rückblick, S. 11) und als vierte Farbe auf der Karte zeigen.<!--/hko-->
 
 ### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
@@ -327,7 +330,7 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** Landkarte mit mindestens acht Einträgen, Legende mit drei Markierungen, Massstab-Satz und Entscheid. Als Stütze dient das Beispiel auf S. 8 («So kann Ihr Produkt aussehen»): eine ausgefüllte Landkarte an einem anderen Fall. **100 % (Vertiefung):** ein weiterer belegter Einfluss als vierte Farbe auf der Karte (siehe Tafelbild).
+> **80 % (alle):** Landkarte mit mindestens acht Einträgen, Legende mit drei Markierungen, Massstab-Satz und Entscheid. Als Stütze dient das Beispiel auf S. 7 («So kann Ihr Produkt aussehen»): ein Ausschnitt einer ausgefüllten Landkarte an einem anderen Fall. **100 % (Vertiefung):** ein weiterer belegter Einfluss als vierte Farbe auf der Karte (siehe Tafelbild).
 
 ## 4. Herausforderung B — Budget planen und Schulden vermeiden
 
@@ -356,7 +359,7 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. Mein Lohn kommt einmal im Monat, und rund um den 20. ist das Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und das Fitness, das ich im Januar für ein Jahr unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt. Heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau; ich schreibe nichts auf. Eine Kollegin aus dem Betrieb kommt mit weniger Lohn über die Runden und bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.
+> Ich bin im 1. Lehrjahr. Rund um den 20. ist mein Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und ein Fitness-Jahresabo, das ich unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt. Heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau; ich schreibe nichts auf. Eine Kollegin aus dem Betrieb kommt mit weniger Lohn über die Runden und bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Wie plane ich mein Geld so, dass es bis Monatsende reicht und ich nicht in Schulden rutsche — und wie begründe ich meine Anpassungen?<!--/hko-->»
@@ -375,13 +378,13 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 
 **Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Ein Monatsbudget mit Saldo vor und nach den Anpassungen, zwei Schutzregeln und ein Budgetgespräch von 3–4 Minuten je Rolle. Tauschen Sie danach die Rollen.<!--/hko-->
 
-Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
+Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9.
 
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Budget aufstellen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Gliedern Sie Ihr Budget aus LF2 nach den drei Kostenarten aus LF1 und schreiben Sie den Saldo darunter.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Engpass markieren<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Markieren Sie in Ihrem Budget aus LF2 die Posten, bei denen es knapp wird — geht es auf, die mit dem kleinsten Spielraum.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Risiken belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Kennzeichnen Sie Schuldenrisiken in Ihrem Budget. Begründen Sie mindestens einen Posten mit Ihrem Satz aus LF3.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Anpassen und Regeln setzen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Tragen Sie Anpassungen (je mit Grund) und Schutzregeln aus LF4 ein; die Regeln setzen bei den Posten aus Schritt 03 an. Neuen Saldo rechnen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit: Sie bringen 3 Argumente, 1 Rückfrage und Antwort. Gegenüber: Folge erfragen, Einwand und Rückmeldung (Kriterien). Tauschen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Budgetgespräch<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu zweit: 3 Argumente nennen, auf Einwand antworten. Gegenüber fragt nach einer Folge, gibt Rückmeldung (Kriterien). Tausch.<!--/hko-->
 
 **Abgaben**
 
@@ -391,28 +394,34 @@ Schritte 01–04 stehen auf S. 8, Schritt 05 auf S. 10.
 - Gesprächsnotiz: 3 Argumente, 1 Rückfrage, Einwand und Antwort
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (Budgetgespräch, S. 9), wenn Budget, Anpassungen und Regeln stehen — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Person mit dem Budget» und «Kollegin oder Kollege». Jede Person liest nur ihre Karte. Nach 3–4 Minuten tauschen beide Karte und Rolle; jede Person zeigt dabei ihr eigenes Budget.
+- **Beobachten:** Nennt die budgetierende Person drei Argumente mit Zahlen? Bringt das Gegenüber eine Folge und einen Einwand, statt sofort zuzustimmen? Die Karten nennen weder eine Anpassung noch die Antwort auf den Einwand; beides finden die Lernenden im Gespräch.
+
 ### Hinweise zu jeder Seite
 
-**S. 1–2 – Situation und Ziel.** Die Abos ergeben CHF 45 + 20 + 65 = 130, die offene Rechnung CHF 180 + 20 = 200. Die Lernenden notieren eine erste Antwort zum Fall.
+**S. 1 – Situation und Ziel.** Die Abos ergeben CHF 45 + 20 + 65 = 130, die offene Rechnung CHF 180 + 20 = 200. Die Lernenden halten ihre erste Antwort zum Fall in zwei Sätzen fest.
 
-**S. 3–4 – LF1 und LF2.** LF1 erklärt die Kostenarten und die Schuldenspirale (Kap. 2.2, S. 48). LF2 sammelt eigene Monatszahlen, berechnet den Saldo und sucht knappe Posten. Im Tablet-Angebot üben die Lernenden Gesamtkosten und Tragbarkeit. Kap. 8.1 S. 194–197 liefert die Vertragsform und den Vergleich mit dem Kreditkauf. Die Gebühr belastet bereits den ersten Monat.
+**S. 2–3 – LF1 und LF2.** LF1 erklärt die Kostenarten und die Schuldenspirale (Kap. 2.2, S. 48). LF2 sammelt eigene Monatszahlen, berechnet den Saldo und sucht knappe Posten. Das Tablet ist eine Annahme in der Frage (nur zur Nutzung, 12 × CHF 35 + CHF 60 Gebühr), kein Teil der Situation; die Lernenden üben daran Gesamtkosten und Tragbarkeit. Kap. 8.1 S. 194–197 liefert die Vertragsform (nur zur Nutzung: nie Eigentum; Miet-Kauf: Eigentum erst mit dem späteren Kauf) und den Vergleich mit dem Kreditkauf. Die Gebühr belastet bereits den ersten Monat.
 
 > [!coaching] LF1 und LF2
-> Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — die Hilfe zu LF2 und die Karte «Beträge schätzen und umrechnen» unterstützen dabei. Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 9 verlangt die Methodenkarte, Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
+> Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — die Hilfe zu LF2 und die Karte «Beträge schätzen und umrechnen» unterstützen dabei. Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 8 verlangt die Methodenkarte, Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
 
-**S. 5–6 – LF3.** Den SRF-DOK-Ausschnitt zweimal ansehen und bei 05:03 stoppen. Vier Funde mit Details und Zeitmarken auf dem Leerblatt festhalten. Lohnpfändung und Kündigung kommen als Folgen vor. In b) vergleichen die Lernenden einen Fund mit einem Budgetposten. Wer keinen Engpass hat, denkt eine verspätete Zahlung durch. In c) begründen die Lernenden ein Schuldenrisiko für Schritt 03.
+**S. 4–5 – LF3.** Den SRF-DOK-Ausschnitt zweimal ansehen und bei 05:03 stoppen. Vier Funde mit Details und Zeitmarken auf dem Leerblatt festhalten. Lohnpfändung und Kündigung kommen als Folgen vor. In b) vergleichen die Lernenden einen Fund mit einem Budgetposten. Wer keinen Engpass hat, denkt eine verspätete Zahlung durch. In c) begründen die Lernenden ein Schuldenrisiko für Schritt 03.
 
-**S. 7 – LF4.** Zwei bis drei Anpassungen und zwei Schutzregeln beurteilen. Die Lernenden prüfen die Folgen der wichtigsten Anpassung und beantworten den stärksten Einwand.
+**S. 6 – LF4.** Zwei bis drei Anpassungen und zwei Schutzregeln beurteilen. Die Lernenden prüfen die Folgen der wichtigsten Anpassung und beantworten den stärksten Einwand.
 
-**S. 8 – Auftrag und Beispiel.** Anpassungen brauchen je einen Grund. Die erste gilt der offenen Rechnung, falls vorhanden. Läuft das Budget bereits ausgeglichen, vergrössern die Lernenden ihren Spielraum.
+**S. 7 – Auftrag und Beispiel.** Anpassungen brauchen je einen Grund. Die erste gilt der offenen Rechnung, falls vorhanden. Läuft das Budget bereits ausgeglichen, vergrössern die Lernenden ihren Spielraum.
 
-**S. 9 – Arbeitsfläche.** Im fertigen Budget stehen der Saldo vor und nach den Anpassungen und zwei Schutzregeln. Den Vergleich am eigenen Budget durchführen.
+**S. 8 – Arbeitsfläche.** Im fertigen Budget stehen der Saldo vor und nach den Anpassungen und zwei Schutzregeln. Den Vergleich am eigenen Budget durchführen.
 
-**S. 10 – Prüfen und Gespräch.** Die budgetierende Person begründet mit drei Argumenten, stellt eine Rückfrage und beantwortet den Einwand. Die Kollegin fragt nach einer Folge, bringt einen Einwand und gibt Rückmeldung anhand der Kriterien. Nach 3–4 Minuten Rollen tauschen. Die Gesprächsnotiz gehört zur Abgabe. Das Tandemgespräch ist eine ergänzende Übung, der geführte nRLP-Sprachmodus bleibt Rezeption audiovisuell.
+**S. 9 – Prüfen und Gespräch.** Die budgetierende Person begründet mit drei Argumenten, stellt eine Rückfrage und beantwortet den Einwand. Das Gegenüber (Karte «Kollegin oder Kollege») fragt nach einer Folge, bringt einen Einwand und gibt Rückmeldung anhand der Kriterien. Nach 3–4 Minuten Rollen tauschen. Die Gesprächsnotiz gehört zur Abgabe. Das Tandemgespräch ist eine ergänzende Übung, der geführte nRLP-Sprachmodus bleibt Rezeption audiovisuell.
 
-**S. 11 – Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, davon eine zu «gilt auch bei …». Zwei Begriffe aus den LF3-Funden ergänzen das Netz.
+**S. 10 – Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, davon eine zu «gilt auch bei …». Zwei Begriffe aus den LF3-Funden ergänzen das Netz.
 
-**S. 12 – Rückblick und Vertiefung.** Der Quer-Check greift den Umgang mit einer gemahnten Rechnung und die eigene Verantwortung auf. Beide Vertiefungen sind freiwillig.
+**S. 11 – Rückblick und Vertiefung.** Der Quer-Check fragt, ob das Geld mit den Anpassungen bis Monatsende reicht und ob die Lernenden bei einer gemahnten Rechnung wissen, was sie tun und wofür sie verantwortlich sind. Danach vergleichen sie ihre erste Antwort von S. 1 mit ihrer Sicht von heute. Beide Vertiefungen sind freiwillig.
 
 > [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Audio 00:04–03:10) — junge Leute und Schulden
 > Gründe: Druck durch soziale Medien (man sieht, was andere kaufen, und will mithalten), Konsumgesellschaft und steigende Preise, der Umgang mit Geld wird zu Hause nicht immer gelernt. Hilfe: Der Verein will Junge früh an bestehende Stellen verweisen und arbeitet mit Unterlagen für Schulen, Gemeinden und Lehrbetriebe sowie mit Berichten von Betroffenen.
@@ -492,7 +501,7 @@ Heft B hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** vollständiges Budget mit Saldo vor und nach den Anpassungen, zwei überprüfbare Schutzregeln, Gespräch geführt. Als Stütze dient das Beispiel auf S. 8 («So kann Ihr Produkt aussehen»): ein ausgefülltes Budget mit Anpassungen, Regeln und Gesprächsnotiz an einem anderen Fall. **100 % (Vertiefung):** ein zweites Szenario mit einer unerwarteten Ausgabe einbauen und das Budget mit Rückstellungen anpassen (siehe Tafelbild).
+> **80 % (alle):** vollständiges Budget mit Saldo vor und nach den Anpassungen, zwei überprüfbare Schutzregeln, Gespräch geführt. Als Stütze dient das Beispiel auf S. 7 («So kann Ihr Produkt aussehen»): ein Budgetauszug mit Anpassungen, Regeln und einem kurzen Einwand samt Antwort an einem anderen Fall; die vollständige Gesprächsnotiz zeigt das Lösungsbild im Dokument «Lösungen». **100 % (Vertiefung):** ein zweites Szenario mit einer unerwarteten Ausgabe einbauen und das Budget mit Rückstellungen anpassen (siehe Tafelbild).
 
 ## 5. Quellen-Stand
 
@@ -573,7 +582,7 @@ Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall
 
 ### Ablauf über drei Lektionen (Vorschlag)
 
-Der Auftragsbogen hat vier Seiten: **A1** Situation, Zahlen, Leitfrage, Spannungsfeld, Auftrag, Schritte, Abgaben, Sozialform und der Bezug auf die Hefte · **A2** Arbeitsfläche für das Entscheidungsblatt · **A3** Planung der Sprachnachricht (das Glossar steht in jedem Heft auf S. 11, nicht mehr auf dem Bogen) · **A4** Selbsteinschätzung mit den vier KN-Kriterien, Spalten «Selbst» und «Fremd» und den Zeilen «Das verbessere ich …» und «Rückmeldung, die ich erhalten habe».
+Der Auftragsbogen hat vier Seiten: **A1** Situation, Zahlen, Leitfrage, Spannungsfeld, Auftrag, Schritte, Abgaben, Sozialform und der Bezug auf die Hefte · **A2** Arbeitsfläche für das Entscheidungsblatt · **A3** Planung der Sprachnachricht (das Glossar steht in jedem Heft auf S. 10, nicht mehr auf dem Bogen) · **A4** Selbsteinschätzung mit den vier KN-Kriterien, Spalten «Selbst» und «Fremd» und den Zeilen «Das verbessere ich …» und «Rückmeldung, die ich erhalten habe».
 
 | Lektion | Was geschieht | Bogen | Sozialform |
 |---|---|---|---|

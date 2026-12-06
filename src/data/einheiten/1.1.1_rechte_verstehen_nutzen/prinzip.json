@@ -4,182 +4,133 @@
   "kompetenz_nr": "1.1.1",
   "topic_slug": "rechte_verstehen_nutzen",
   "lehrgang": "EFZ_3J",
-  "version": "1.0.0",
-  "erstellt_am": "2026-05-22",
-  "kern_kompetenzversprechen": "Ich kläre Tatbestand und Rechtsgrundlage aus geeigneten Quellen, beurteile meine Rolle und Verantwortung gegenüber dem Adressaten und beantworte eine rechtliche Anfrage schriftlich, begründet und adressatengerecht.",
+  "version": "2.1.0",
+  "erstellt_am": "2026-12-04",
+  "kern_kompetenzversprechen": "Ich kann Informationen zu meiner Ausbildung gezielt nutzen, um eine Regel zu prüfen und in einem Konflikt einen begründeten nächsten Schritt zu vereinbaren.",
   "bloom_zielprofil": {
     "LF1": "K2",
     "LF2": "K3",
-    "LF3": "K3",
-    "LF4": "K3+ oder K4"
+    "LF3": "K4",
+    "LF4": "K4"
   },
   "herausforderungen": {
     "A": {
-      "herausforderung": "Rechte, Pflichten und Datenschutz-Regeln aus Quellen extrahieren und als Regel-Spickzettel verdichten",
-      "konfliktart": "Betriebs-Anweisung vs. Lehrvertrags-Recht — welche Pflicht ist rechtlich im Vertrag verankert und welche nicht",
-      "handlungsprodukt_typ": "Regel-Spickzettel (rezeptiv-schriftlich, A4 strukturiert)",
+      "herausforderung": "Ferienregel klären",
+      "konfliktart": "Verbindliche Regel vs. Spielraum im Betrieb",
+      "handlungsprodukt_typ": "Klärungsgespräch mit Verhandlung, rund vier Minuten zu zweit (lernende Person und Berufsbildnerin oder Berufsbildner), je Person ein Merkzettel mit Anliegen, Beleg, Rückfrage und Abmachung",
+      "kompetenzen": [
+        "1.1.1"
+      ],
       "transferrable": true
     },
     "B": {
-      "herausforderung": "Fälle bearbeiten — Tatbestand, Rechtslage und Rechtsfolge methodisch durchspielen",
-      "konfliktart": "Rechtslage formal korrekt klären vs. eigene Rolle und Verantwortung als beratende Mitlernende ehrlich einordnen",
-      "handlungsprodukt_typ": "Fall-Mappe mit 2 Fällen nach Tatbestand-Rechtslage-Rechtsfolge-Schema (Produktion schriftlich)",
-      "transferrable": true
-    },
-    "C": {
-      "herausforderung": "Rechtliche Anfrage schriftlich und adressatengerecht beantworten",
-      "konfliktart": "Schnelle digitale Chat-Antwort vs. formelle Korrespondenz mit klarem Aufbau — Verantwortung für die korrekte Auskunft und für den passenden digitalen Kanal",
-      "handlungsprodukt_typ": "Antwortschreiben an Mitlernenden (E-Mail oder formeller Brief, 3B-Schema und Korrespondenz-Konventionen)",
+      "herausforderung": "Arbeitszeitfall prüfen",
+      "konfliktart": "Rasch Rat geben vs. zuerst offene Fragen klären",
+      "handlungsprodukt_typ": "Beratungsinterview zu zweit, rund vier Minuten pro Durchgang mit Rollenwechsel, je Person ein Interviewbogen mit Sachverhalt, Regel und Fundstelle, Folge, offener Frage und nächstem Schritt",
+      "kompetenzen": [
+        "1.1.1"
+      ],
       "transferrable": true
     }
   },
   "sk_pro_situation": {
     "A": [
-      1,
+      2,
       6,
-      11
+      4
     ],
     "B": [
-      1,
-      3,
-      11
-    ],
-    "C": [
       6,
-      7,
-      11
+      8,
+      4
     ]
   },
   "sk_schnittmenge_kn": {
     "primary": [
-      1,
+      4,
       6,
-      11
+      8
     ]
   },
   "aspekte": {
     "Recht": "R1",
     "Ethik": "R1",
-    "Identität und Sozialisation": "R1",
-    "Technologische und digitale Transformation": "R1"
+    "Identität und Sozialisation": "R1"
   },
   "modi_units": [
     "Rezeption schriftlich und bildlich",
-    "Produktion schriftlich und bildlich"
+    "Interaktion und Kollaboration mündlich"
   ],
   "modi_kn": [
     "Rezeption schriftlich und bildlich",
-    "Produktion schriftlich und bildlich",
     "Produktion mündlich",
-    "Interaktion und Kollaboration mündlich"
+    "Interaktion und Kollaboration mündlich",
+    "Produktion schriftlich und bildlich"
   ],
   "mehrdeutigkeits_architektur": {
     "trade_off_raum": [
-      "Schnell antworten (Mitlernende/r wartet) vs. sauber recherchieren (Antwort ist begründet und korrekt)",
-      "Vollständige Auskunft geben vs. eigene Rechtsunsicherheit ehrlich benennen",
-      "Quellen direkt zitieren vs. in eigenen Worten verständlich umformulieren"
+      "Verbindliche Regel vs. Spielraum im Betrieb",
+      "Rasch Rat geben vs. zuerst offene Fragen klären",
+      "Selbst ansprechen vs. Unterstützung holen"
     ],
-    "verbindlich": "Eine rechtliche Auskunft an einen Mitlernenden ist nie nur Wiedergabe — sie trägt Verantwortung. Die Aufgabe ist nicht, jede Unsicherheit zu verbergen oder jede Quelle abzudecken, sondern den Zielkonflikt zwischen Tempo, Vollständigkeit und Ehrlichkeit begründet auszuweisen."
+    "verbindlich": "Gesetzliche Grenzen gelten. Innerhalb dieser Grenzen begründen Lernende, wann sie selbst nachfragen oder Hilfe holen und welche Interessen bei der Lösung zählen."
   },
   "dekontextualisierungs_anker": {
-    "anker_statement": "Wer eine rechtliche oder regelbasierte Anfrage beantworten will, klärt zuerst Tatbestand und Rechtsgrundlage aus geeigneten Quellen, prüft die eigene Rolle und Verantwortung gegenüber dem Adressaten und formuliert die Antwort im passenden Kommunikationskanal mit nachvollziehbarer Begründung.",
-    "transferfeld": "Anfragen ausserhalb des Lehrbetriebs (Familie, Verein, Mietsache, Konsumentenanfrage), in denen Sachverhalt geklärt, Quelle gepruft und eine begründete schriftliche Antwort verfasst werden muss."
+    "anker_statement": "Wer einen Ausbildungskonflikt klärt, prüft Sachverhalt und Regel, hört die andere Sicht an und begründet den nächsten Schritt.",
+    "transferfeld": "Übertragbar auf jede Situation, in der eine feste Regel auf einen Wunsch oder eine offene Frage trifft und ich mit einer anderen Person einen nächsten Schritt finden muss (z. B. eine Hausordnung im Lehrlingsheim, eine Abmeldefrist im Sportverein, eine Frage zum Handyabo)."
   },
   "zirkularitaet": {
     "r1_aktuell": "R1",
-    "r2_voraussicht": "T4 — Verantwortung im sozialen und gesundheitlichen Zusammenleben übernehmen (Datenschutz und Rechtsfragen).",
-    "r3_voraussicht": "T7 — Arbeitsrecht und schriftliche Kommunikation im Anstellungsverhältnis nach der Lehre."
+    "r2_voraussicht": "T3 'Bewusst konsumieren und handeln' — Regeln in Verträgen prüfen",
+    "r3_voraussicht": "T4 'Verantwortung für mich und andere übernehmen' — Rechte nutzen, Hilfe holen"
   },
   "quellen_anker": {
     "chapters": [
       {
-        "ref": "Kap. 1.3",
-        "titel": "Rechtsgrundlagen — Lösen von Rechtsfällen (Tatbestand, Rechtslage, Rechtsfolge)",
-        "seiten": "Seite 21-25"
-      },
-      {
         "ref": "Kap. 1.4",
-        "titel": "Der Lehrvertrag — Rechte und Pflichten, Lohn, Arbeitszeit, Geschäftsgeheimnisse, Lohnabzüge",
+        "titel": "Der Lehrvertrag — Abschluss, Inhalt, Rechte, Pflichten, Konflikte im Lehrbetrieb",
         "seiten": "Seite 28-36"
       },
       {
-        "ref": "Kap. 17.2",
-        "titel": "Dokumentieren — Notiztechniken, Symbole, Markieren, Bündelung in eigenen Worten",
-        "seiten": "Seite 381-392"
+        "ref": "Kap. 1.3",
+        "titel": "Rechtsgrundlagen — Rechte und Pflichten, Lösen von Rechtsfällen",
+        "seiten": "Seite 21-27"
       },
       {
-        "ref": "Kap. 17.3",
-        "titel": "Argumentieren — Stellungnahme, 3B-Schema (Behauptung, Begründung, Beispiel)",
-        "seiten": "Seite 393-397"
-      },
-      {
-        "ref": "Kap. 17.4",
-        "titel": "Korrespondenz — Geschäftsbrief (Anlass, Absicht, Begründung, Schluss), E-Mail-Konventionen",
-        "seiten": "Seite 398-406"
+        "ref": "Kap. 1.1",
+        "titel": "Schule und Betrieb — Lernorte, Aufsicht durch den Kanton",
+        "seiten": "Seite 12-15"
       },
       {
         "ref": "Kap. 18.1",
-        "titel": "Identität — soziale Interaktion, Rollenübernahme als Arbeitnehmer/in",
+        "titel": "Identität — Rollen und Selbstbild",
         "seiten": "Seite 412"
       },
       {
-        "ref": "Kap. 20.7",
-        "titel": "Medienkompetenz — Datenschutz und Datenmissbrauch im Internet",
-        "seiten": "Seite 446-447"
-      },
-      {
-        "ref": "Kap. 20.8",
-        "titel": "Recherchieren — Suchstrategien, Schlüsselbegriffe, kritische Quellenbeurteilung",
-        "seiten": "Seite 448-451"
+        "ref": "Kap. 19.2",
+        "titel": "Konflikte — vier Ohren, Rückfrage, Aussprache",
+        "seiten": "Seite 427-429"
       }
     ],
     "konzepte": [
       "Lehrvertrag",
-      "Rechte und Pflichten Lernende",
-      "Pflichten Berufsbildende",
-      "Treuepflicht",
-      "Sorgfaltspflicht",
-      "Geschäftsgeheimnis",
-      "Lohnabzüge",
-      "Höchstarbeitszeit Jugendliche",
+      "Obligatorische Bestandteile",
+      "Kontrolle und Genehmigung",
+      "Ferien",
+      "Arbeitszeit",
+      "Höchstarbeitszeit",
+      "Rechte und Pflichten",
+      "Rechtsnormen",
       "Tatbestand",
       "Rechtslage",
       "Rechtsfolge",
-      "Sachverhalt",
-      "Datenschutz",
-      "Datenmissbrauch",
-      "Schlüsselbegriff",
-      "Suchstrategie",
-      "Quellenkritik",
-      "3B-Schema",
-      "Behauptung Begründung Beispiel",
-      "Geschäftsbrief",
-      "Anlass Absicht Begründung Schluss",
-      "Register",
-      "Adressatengerechtheit",
-      "Rollenübernahme als Arbeitnehmer/in"
-    ]
-  },
-  "persona_pool_units": {
-    "berufe": [
-      "Polymechaniker/in EFZ",
-      "Bäcker-Konditor-Confiseur/in EFZ",
-      "Informatiker/in EFZ"
-    ],
-    "orte": [
-      "Basel",
-      "Aarau",
-      "St. Gallen"
-    ]
-  },
-  "persona_pool_kn_neu": {
-    "berufe": [
-      "Schreiner/in EFZ",
-      "Maurer/in EFZ"
-    ],
-    "orte": [
-      "Thun",
-      "Biel/Bienne"
+      "Konfliktursachen",
+      "Vertrauensperson",
+      "Amt für Berufsbildung",
+      "Aussprache",
+      "offene Fragen",
+      "Rückfrage",
+      "Rollen"
     ]
   },
   "hybrid_situation_spec": {
@@ -188,18 +139,59 @@
     "must_activate_trade_offs_min": 1,
     "must_combine_herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
-    "persona_source": "persona_pool_kn_neu",
+    "persona_neutral": "Lernende/r EFZ, 1. Lehrjahr · eigener Lehrbetrieb · eigener Wohnort (Stufe 2: der Fall ist neu, nicht die Person)",
     "endet_mit_leitfrage": true,
     "lehrjahr_constraint": "match_units",
     "qualitaetskriterien": [
-      "Eine Szene — nicht drei separate Mini-Herausforderungen aneinandergereiht.",
-      "Konfliktart aller drei Herausforderungen ist sichtbar, ohne explizit benannt zu werden.",
+      "Eine Szene — nicht zwei separate Mini-Herausforderungen aneinandergereiht.",
+      "Konfliktart beider Herausforderungen ist sichtbar, ohne explizit benannt zu werden.",
       "Mindestens ein Spannungsfeld aus trade_off_raum spannt sich auf.",
-      "Persona ist neu (Beruf und Ort kommen in keiner sit_*.persona vor).",
+      "Der Fall ist neu: anderer Gegenstand, andere Beteiligte, andere Zahlen als in A und B — die Persona bleibt neutral und identisch.",
       "Leitfrage am Ende benennt die Spannung explizit, ohne Antwort vorzugeben."
+    ],
+    "fall_ausschluss_hefte_und_auftrag": [
+      "Laserschneider",
+      "Materialprüfung",
+      "Eilsendung"
     ]
-  }
+  },
+  "modi_pro_heft": {
+    "A": [
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration mündlich"
+    ],
+    "B": [
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration mündlich"
+    ]
+  },
+  "kn_kriterien_verteilung": {
+    "A": [
+      "Fachkorrektheit",
+      "Rechtliches Prinzip"
+    ],
+    "B": [
+      "Argumentation",
+      "Position / Werthaltung"
+    ]
+  },
+  "pol_typ_verteilung": {
+    "A": {
+      "ohne_medien": "recht_praxis",
+      "mit_medien": "recht_praxis"
+    },
+    "B": {
+      "ohne_medien": "position_gegenposition",
+      "mit_medien": "position_gegenposition"
+    }
+  },
+  "mindmap_zentrum_kurz": "Regel klären und handeln",
+  "modi_auftrag": [
+    "Produktion schriftlich und bildlich",
+    "Produktion mündlich"
+  ],
+  "modi_auftrag_herleitung": "modi_kn − (modi_pro_heft.A ∪ modi_pro_heft.B)",
+  "auftrag_lebensbereich": "Familie und Wohnen"
 }

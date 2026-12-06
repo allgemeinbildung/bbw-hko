@@ -1,0 +1,108 @@
+---
+titel: "KI-Toolbox — Lies mich! (5.2.1 Gesetze verändern)"
+untertitel: "Didaktischer Kompass zu den vier KI-Dokumenten — für Lehrpersonen"
+kompetenz: "5.2.1 — Ich kann an einem Beispiel aus meinem Alltag und an einem aktuellen Ereignis aufzeigen, wie der Rechtsstaat Macht teilt und kontrolliert, und ein eigenes politisches Anliegen so ausarbeiten und erläutern, dass es den Weg durch Gesetzgebung und Abstimmung bestehen kann — auch wenn es dabei nicht bleibt, wie ich es zuerst wollte."
+autor: "Kernteam 1 — BBW Winterthur"
+stand: "2026-12-04"
+lehrgang: "EFZ 3J"
+thema: "T5 — Mich im Staat orientieren"
+lebensbezug: "5.2"
+quellen_json:
+  - "5.2.1_gesetze_veraendern_ki.json"
+  - "5.2.1_gesetze_veraendern_lernprompt.json"
+  - "5.2.1_gesetze_veraendern_lernbegleiter.json"
+---
+
+# KI-Toolbox — Lies mich!
+
+> Dieses Blatt richtet sich an die **Lehrperson**, nicht an die Lernenden. Es erklärt in Kürze, **was** die vier KI-Dokumente dieser Einheit leisten und **wie** Sie sie einsetzen, ohne die Klasse zu überfrachten. Die KI-Toolbox ist ein **optionales Zusatzangebot** — kein Pflichtteil.
+
+---
+
+## 1. Was in der Toolbox steckt — vier Dokumente, drei Funktionen
+
+Alle vier liegen als **Word-Datei** im ZIP und sind frei anpassbar (siehe §3). Die Toolbox gilt für beide Spuren (ohne und mit Medien): Sie stützt sich nur auf den Kern der zwei Hefte (Glossarbegriffe, Produkte, Kriterien) und setzt keine Quelle und kein Medium voraus.
+
+| # | Dokument | Funktion | Wann |
+|---|---|---|---|
+| **1** | KI-Auftrag «Hält mein Satz? Drei Fragen» (Basis) | **Üben mit KI** — die KI stellt drei Fragen zum eigenen Satz (erster Satz aus «Unser Urteil» in Heft A oder das Anliegen in einem Satz aus Heft B); die Lernenden antworten und entscheiden, ob der Satz bleibt | sobald Heft A und Heft B fertig sind |
+| **2** | KI-Auftrag «Plus: Fest bleiben oder nachgeben?» (Plus) | **Üben mit KI** — die KI nennt zwei nummerierte Einwände; die Lernenden wählen den stärkeren, antworten darauf und notieren, wo sie fest bleiben und wo sie nachgeben | nach dem gemeinsamen Auftrag |
+| **P** | KI-Lernprompt | **Prompten lernen** — zwei Techniken mit fertigen Prompts; zwei weitere als Plus | vor den KI-Aufträgen |
+| **L** | KI-Lernbegleiter | **KN-Vorbereitung** — Selbsteinschätzung, Begriffe zum Abhaken, Lernstrategien, Üben an neuen Fällen | am Schluss, vor dem KN |
+
+> [!hinweis] Die vier Prompt-Techniken (Dokument P)
+> Basis: **Der KI eine Rolle geben** und **Kontext geben**, dazu eine fertige Folge aus zwei Prompts (nachfragen). Plus: **Gegenseite verlangen** und **Quellen verlangen** mit Baukasten, um eigene Prompts zu bauen.
+
+> [!hinweis] Der Fehler im Beispiel ist Absicht
+> Auf Seite 1 des Lernprompts steht ein kurzer Beispiel-Verlauf. Die Antwort der KI enthält dort **absichtlich einen Fehler** (sie nennt das Bundesgericht die Exekutive; laut Glossar ist es der Bundesrat) — die Lernenden sehen einmal, wie Prüfen aussieht. Kein Druckfehler. Im Lernbegleiter stehen kleine Notizfelder: unter den Prompts der zwei Basis-Karten «Das hat die KI gesagt · Das stimmt · Das stimmt nicht», am Schluss der KN-Seite «Mein Übungsfall · Das konnte ich · Das übe ich noch».
+
+---
+
+## 2. Die eine Grundregel: KI prüft, sie ersetzt nicht
+
+Alle vier Dokumente folgen demselben Prinzip — die KI **fragt, wendet ein und zeigt Lücken**, sie liefert das Produkt der Lernenden nie fertig. Jeder KI-Auftrag startet mit einem Schritt **«ohne KI»**: Satz und Grund stehen auf dem Blatt, bevor der erste Prompt abgeschickt wird (im Plus-Auftrag dazu ein eigener Einwand). Der Lernbegleiter beginnt mit einer ehrlichen Selbsteinschätzung, bevor die KI ins Spiel kommt.
+
+> [!warnung] Das ist die Leitplanke, nicht die Deko
+> Auch in der kleinsten Fassung (§3) bleibt der **«ohne KI zuerst»-Schritt drin**. Und: Im Kompetenznachweis zählt, was die Lernenden selbst können. Die KI darf hier üben helfen, nie die KN-Lösung schreiben — geübt wird an *neuen* Fällen (eine Regel für das Schwimmbad, ein Feuerwerksverbot an Silvester). Bei der KN-Form «Werkschau + Transfer-Reflexion» (auf dem Blatt der Lernenden: «Eigene Arbeiten zeigen und erklären») zeigen die Lernenden ein Produkt aus den Heften — also genau das, woran die KI-Aufträge Fragen stellen. Sagen Sie der Klasse an, welche KI-Regel für die gezeigten Arbeiten gilt.
+
+> [!warnung] Keine Namen in den Prompt
+> Der Satz «Schreiben Sie keine Namen in den Prompt.» steht im Basis- und im Plus-Auftrag beim Schritt «ohne KI», im Lernprompt in der Warnung zu **Kontext geben** und im Lernbegleiter in der Warnung der Karte **Rückmeldung holen** (Plus-Seite).
+
+> [!warnung] Behörden und Begriffe: immer nachschlagen
+> KI-Systeme verwechseln gern Gewalten, Ebenen und Volksrechte und erfinden Gesetzesartikel. Im Basis-Auftrag suchen die Lernenden jeden Begriff der KI im Glossar ihrer Hefte (S. 10); im Plus-Auftrag schlagen sie jede Behörde und jeden Begriff der KI im Lehrmittel nach (Kap. 3.1, 6.2 bis 6.5). Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat.
+
+---
+
+## 3. Basis und Plus — was Sie drucken
+
+Die Toolbox ist so gebaut, dass die **kleine Fassung die Vorgabe** ist. In der Basis schreiben die Lernenden keinen Prompt selbst: Sie bekommen fertige Prompts mit höchstens einer Lücke für ihren eigenen Text. Jeder Prompt bestellt bei der KI kurze, einfache Antworten. Was darüber hinausgeht, ist Plus — Sie legen es dazu, statt etwas wegzuschneiden.
+
+| Dokument | Basis | Plus |
+|---|---|---|
+| KI-Auftrag | «Hält mein Satz? Drei Fragen» — zwei Seiten: drei Schritte, zwei fertige Prompts | «Plus: Fest bleiben oder nachgeben?» — drei Seiten |
+| KI-Lernprompt | Seite 1: Der KI eine Rolle geben, Kontext geben, nachfragen | Seiten 2–3: Gegenseite verlangen, Quellen verlangen, Baukasten |
+| KI-Lernbegleiter | Seite 1: Abfragen lassen, Selbst erklären · Seite 2: Üben für den KN | Seite 3: Rückmeldung holen, Übungsfall lösen, Lernplan machen |
+
+Die KN-Seite des Lernbegleiters (Seite 2) hat je einen fertigen Prompt für die drei KN-Formen. Auf dem Blatt der Lernenden heissen sie «Fachgespräch», «Schriftliche Aufgabe zu einem neuen Fall» (Mini Case schriftlich) und «Eigene Arbeiten zeigen und erklären» (Werkschau + Transfer-Reflexion). Jeder Prompt bestellt einen neuen Fall in der Gemeinde (Schwimmbad, Feuerwerk) — nicht zum Bahnhofplatz, nicht zum Lohn der Lernenden, nicht zur Vereinsordnung.
+
+> [!differenzieren] Noch kleiner
+> Ein Dokument genügt. Für den Einstieg: der Basis-Auftrag allein. Vor dem KN: Seite 1 des Lernbegleiters mit **einer** Karte, z. B. *Abfragen lassen*. Der Schritt «ohne KI zuerst» bleibt immer drin.
+
+> [!differenzieren] Grösser
+> Das Plus ist für Lernende gedacht, die mit der Basis sicher arbeiten: Im Plus-Auftrag nennt die KI zwei Einwände gegen den eigenen Satz; welcher stärker ist und wo sie fest bleiben, entscheiden die Lernenden — das knüpft an «Fest» und «Offen» auf der Präsentationskarte von Heft B an. Die zwei Plus-Techniken verlangen von der KI die Gegenseite und Quellen, die die Lernenden nachprüfen. Im Plus-Auftrag beurteilen die Lernenden die Antworten der KI selbst; eigene Prompts bauen sie nur im Plus des Lernprompts (Baukasten). Beides ist deutlich anspruchsvoller als die Basis.
+
+---
+
+## 4. Didaktische Einsatz-Ideen
+
+> [!coaching] Staffeln statt stapeln
+> Nicht alles in einer Lektion. Verteilen Sie: **Lernprompt** als kurzer Input beim ersten KI-Einsatz · **Basis-Auftrag** sobald Heft A und Heft B fertig sind · **Lernbegleiter** ganz am Schluss zur KN-Vorbereitung.
+
+> [!coaching] Plenum-Demo am Beamer (Modeling)
+> Führen Sie **einen** Prompt live vor: eintippen, Antwort gemeinsam lesen, gemeinsam eine Behörde oder einen Schritt der Gesetzgebung im Lehrmittel nachschlagen (Kap. 6.5, acht Stationen). Die Lernenden sehen das kritische Prüfen einmal, bevor sie es selbst tun — das senkt die kognitive Last enorm. Der Beispiel-Verlauf auf Seite 1 des Lernprompts eignet sich als Einstieg: Wer findet die falsche Gewalt?
+
+> [!coaching] Gruppenpuzzle über die Techniken
+> Zwei bis vier Gruppen, je eine Prompt-Technik (zwei aus der Basis, bei Bedarf zwei aus dem Plus). Jede Gruppe probiert ihre Technik aus und erklärt sie den anderen.
+
+> [!coaching] Lernzirkel / Stationen
+> Vier Stationen = vier Dokumente. Die Klasse rotiert; an jeder Station ein klar abgegrenzter Mini-Auftrag (10–15 Min.). Gut, wenn Geräte knapp sind.
+
+> [!differenzieren] Als Vertiefung für Schnelle
+> Wer den Basis-Auftrag sicher gelöst hat und nach dem gemeinsamen Auftrag Zeit hat, bekommt den Plus-Auftrag als Zusatz. So bleibt die Toolbox optional und schafft trotzdem eine Differenzierungsstufe nach oben.
+
+---
+
+## 5. Kurz-Checkliste vor dem Einsatz
+
+> [!lernziel] In drei Minuten startklar
+> 1. **Brauche ich die Toolbox überhaupt?** Sie ist optional — kein schlechtes Gewissen, wenn nein.
+> 2. **Basis oder Basis mit Plus (§3)?** Die passenden Seiten drucken.
+> 3. **Geräte/KI-Zugang** geklärt? Wenn knapp → Plenum-Demo oder Stationen (§4).
+> 4. **«Ohne KI zuerst» und das Nachschlagen von Behörden und Begriffen** bleiben drin — immer.
+> 5. **Kein KN-Stoff in die KI.** Geübt wird an *anderen* Fällen, nie an der konkreten KN-Aufgabe.
+
+---
+
+## Anhang — Quellen dieses Dokuments
+
+Erzeugt aus der KI-Toolbox der Einheit 5.2.1 «Gesetze verändern» (`ki.json`, `lernprompt.json`, `lernbegleiter.json`). Die KI-Schicht wird komplementär zur fertigen Einheit erzeugt (Skill `hko-ki-komplement`) und ändert die verbindlichen Unit-Dateien nie.

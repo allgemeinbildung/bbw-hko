@@ -1,0 +1,19 @@
+{
+  "id": "q-321.2a-pflicht",
+  "typ": "artikel",
+  "titel": "Streit am Grill – Darf man Tiere essen?",
+  "herausgeber": "SRF News",
+  "datum": "2022-06-16",
+  "url": "https://www.srf.ch/news/schweiz/streit-am-grill-darf-man-tiere-essen",
+  "sprachmodus": "Rezeption schriftlich und bildlich",
+  "verortung": {
+    "absaetze": "Abs. 1–10 (ganzer Artikel)"
+  },
+  "woerter": 415,
+  "kurzbeschrieb": "Text zur Debatte, ob Fleisch auf den Grill gehört: Stimmen aus Tierschutz, Landwirtschaft und einem Start-up, dazu Zahlen zum Essen in der Schweiz.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.2a-pflicht/gewaehlt",
+  "ersatz_ref": "q-321.2a-pflicht-ersatz",
+  "lizenz_hinweis": "Nur Link auf srf.ch. Kein Text der Quelle im Repo. Zahlen zum Fleischkonsum Stand 2021, als Aussage der Quelle mit Jahr verwenden. Abschnitt «Weidetötung» gehört nicht zum Ausschnitt.",
+  "konstruiert": false
+}

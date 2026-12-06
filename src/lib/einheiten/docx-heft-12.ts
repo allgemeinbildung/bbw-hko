@@ -14,7 +14,8 @@ import { abstand, anweisung, kriterienBlock, label, plusKasten, schrittTeile } f
 import { begriffsnetzTabelle, checklisteZweispaltigDocx, glossarBlock } from './docx-begriffsnetz-v42'
 import { beispielBandDocx } from './docx-produkt-bild-v42'
 import { grafikArt } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
-import { FERTIG_TITEL, FUNDZEILEN_HINWEIS, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from './v42-profil'
+import { rollenVon, rollenZeile } from './rollen'
+import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, TABELLE_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from './v42-profil'
 
 type Block = Paragraph | Table
 const S = S12
@@ -267,12 +268,12 @@ function denkhilfeFundDocx(k: NonNullable<SituationJson['kasten_s4']>, ctx: Heft
  * Zeile «Feld | Panel». `feld` baut das linke Feld für die gegebene Höhe und Breite in mm;
  * ohne Panel (`panel` leer) steht das Feld allein in voller Breite.
  */
-function feldMitPanel(opts: { mm: number; panel: Block[]; panelMm: number; vorMm?: number; vor?: Block[]; feld: (mm: number, breiteMm: number) => Block[] }): Block[] {
+function feldMitPanel(opts: { mm: number; panel: Block[]; panelMm: number; maxMm?: number; vorMm?: number; vor?: Block[]; feld: (mm: number, breiteMm: number) => Block[] }): Block[] {
   const { panel, panelMm, vor = [], vorMm = 0 } = opts
   const mitPanel = panel.length > 0
   const breite = mitPanel ? SATZ_MM * (100 - PANEL_PCT) / 100 - 3 : SATZ_MM
   // Zeilenhöhe: Panel bestimmt sie, das Feld hat mindestens `mm`. Das Karofeld rastet auf Kästchen ein.
-  const zeile = Math.max(mitPanel ? panelMm : 0, opts.mm + vorMm + 2)
+  const zeile = Math.min(opts.maxMm ?? Infinity, Math.max(mitPanel ? panelMm : 0, opts.mm + vorMm + 2))
   // Aufgerundet auf ganze Kästchen plus 3 mm Reserve für die Schätzung: das Feld ist eher höher als das Panel
   // (die Panelzelle füllt die Zeile) als niedriger (dann bliebe unter dem Feld ein weisser Streifen).
   const feldMm = Math.max(KAESTCHEN_MM * 4, Math.ceil((zeile - vorMm - 2 + 3) / KAESTCHEN_MM) * KAESTCHEN_MM)
@@ -402,53 +403,44 @@ function zeilenKasten(titel: string, zeilen: string[], ctx: HeftDocxKontext): Bl
 
 const seite1: HeftSeiteDocx = (ctx) => {
   const { sit } = ctx
-  // Der 8-Seiten-Baustein mit reduziertem Heft: ohne Kompetenz, Lehrmittel, Quelle und Übersicht (stehen auf S. 2).
-  const red: SituationJson = { ...sit, quellen_anker: [], wochen_plan: [], quellen: [], nrlp: { ...(sit.nrlp ?? {}), kompetenzen: [], kompetenz_text: undefined, sprachmodi: [] } as SituationJson['nrlp'] }
-  const els = seite1Docx({ ...ctx, sit: red })
-  els.splice(0, 1, ...seitenKopfDocx(S.situation, 'Situation', ctx))
-  els.pop() // «So starten Sie» mit Verweis auf S. 8 — hier neu
-  return [
-    ...els,
-    ...schreibkasten('Meine erste Antwort', `Beantworten Sie die Leitfrage spontan in zwei Sätzen. Auf S. ${S.rueckblick} kommen Sie darauf zurück.`, 75, ctx),
-    new Paragraph({
-      children: [new TextRun({ text: 'So starten Sie: ', bold: true, size: 19 }), new TextRun({ text: worte(sit).soStarten, size: 19 })],
-      border: { top: { style: BorderStyle.SINGLE, size: 6, color: COLOR.ink, space: 4 } },
-      spacing: { before: 120, after: 0 },
-    }),
-  ]
-}
-
-const seite2: HeftSeiteDocx = (ctx) => {
-  const { sit } = ctx
   const hp = sit.handlungsprodukt
   const w = worte(sit)
-  const els: Block[] = [...seitenKopfDocx(S.ziel, 'Mein Ziel', ctx)]
-  els.push(kasten('Ihr Produkt', [
-    ...(hp?.titel ? [p(hp.titel, { run: { bold: true, size: 32 }, spacing: { after: 60 } })] : []),
-    ...(hp?.beschreibung ? [p(hp.beschreibung, { run: { size: 23 }, spacing: { after: 0 } })] : []),
-  ], ctx), spacer(160))
-  if (sit.leitfragen_intro) els.push(mini('Ihr Weg durch die Leitfragen', ctx), p(sit.leitfragen_intro, { run: { size: 22 }, spacing: { after: 200 } }))
-  if (sit.wochen_plan?.length) {
-    els.push(mini(w.uebersicht, ctx))
-    sit.wochen_plan.forEach((x) => els.push(p([new TextRun({ text: `${x.label}   `, font: 'Consolas', size: 19, color: COLOR.inkSoft }), new TextRun({ text: x.text, size: 21 })], { spacing: { after: 80 }, border: { bottom: { ...LINIE, space: 4 } } })))
-    els.push(spacer(160))
+  // S. 1 und das frühere «Mein Ziel» auf einer Seite (Entscheid Pietro 05.12.2026): ohne Persona, ohne Übersicht
+  // Teil 1–3 und ohne Quellenhinweis (QR steht auf der Quellenseite); Kompetenz und Sprachmodi unter der Situation.
+  const red: SituationJson = { ...sit, quellen_anker: [], wochen_plan: [], quellen: [] }
+  const els = seite1Docx({ ...ctx, sit: red }, { heft12: true })
+  els.splice(0, 1, ...seitenKopfDocx(S.situation, 'Situation', ctx))
+  els.pop() // «So starten Sie» des 8-Seiten-Hefts — hier nach dem Schreibkasten
+  els.push(
+    ...schreibkasten('Meine erste Antwort', `Beantworten Sie die Leitfrage spontan in zwei Sätzen. Auf S. ${S.rueckblick} kommen Sie darauf zurück.`, 16, ctx),
+    new Paragraph({
+      children: [new TextRun({ text: 'So starten Sie: ', bold: true, size: 19 }), new TextRun({ text: w.soStarten, size: 19 })],
+      border: { top: { style: BorderStyle.SINGLE, size: 6, color: COLOR.ink, space: 4 } },
+      spacing: { before: 60, after: 0 },
+    }),
+    spacer(80),
+  )
+  const ziel: Block[] = []
+  if (sit.leitfragen_intro) ziel.push(mini('Ihr Weg durch die Leitfragen', ctx), p(sit.leitfragen_intro, { run: { size: 20 }, spacing: { after: 80 } }))
+  if (hp?.titel || hp?.beschreibung) {
+    ziel.push(mini('Ihr Produkt', ctx))
+    if (hp?.titel) ziel.push(p(hp.titel, { run: { bold: true, size: 22 }, spacing: { after: 20 } }))
+    if (hp?.beschreibung) ziel.push(p(hp.beschreibung, { run: { size: 19 }, spacing: { after: 0 } }))
   }
+  if (ziel.length) els.push(kasten(null, ziel, ctx), spacer(60))
   if (sit.quellen_anker?.length) {
-    els.push(mini(w.imLehrmittel, ctx))
-    sit.quellen_anker.forEach((a) => els.push(new Paragraph({ children: [new TextRun({ text: a.titel || '', bold: true, size: 20 }), new TextRun({ text: [a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t) => ` · ${t}`).join(''), size: 20, color: COLOR.inkSoft })], bullet: { level: 0 }, spacing: { after: 30 } })))
-    els.push(spacer(160))
+    els.push(new Paragraph({
+      children: [
+        new TextRun({ text: `${w.imLehrmittel.toUpperCase()}   `, bold: true, size: 15, color: ctx.akzent }),
+        ...sit.quellen_anker.flatMap((a, i) => [
+          ...(i ? [new TextRun({ text: ' · ', size: 18, color: COLOR.inkSoft })] : []),
+          new TextRun({ text: a.titel || '', bold: true, size: 18 }),
+          new TextRun({ text: [a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t) => ` · ${t}`).join(''), size: 18, color: COLOR.inkSoft }),
+        ]),
+      ],
+      spacing: { after: 0 },
+    }))
   }
-  const pflicht = pflichtQuelle(sit)
-  if (pflicht) {
-    els.push(kasten(`Quelle für Seite ${S.quelle} · ${typEtikett(pflicht)}`, [p([new TextRun({ text: pflicht.titel, bold: true, size: 20 }), new TextRun({ text: ` · ${herausgeberDatum(pflicht)}   → QR-Code auf Seite ${S.quelle}`, size: 20 })], { spacing: { after: 0 } })], ctx), spacer(160))
-  }
-  const komp = kompetenzen(sit)
-  if (komp.length) {
-    els.push(mini(komp.length > 1 ? 'Kompetenzen' : 'Kompetenz', ctx))
-    komp.forEach((k) => els.push(p([...(k.nr ? [new TextRun({ text: `${k.nr} `, bold: true, color: ctx.akzent, size: 20 })] : []), new TextRun({ text: k.text, size: 20 })], { spacing: { after: 40 } })))
-  }
-  const modi = sit.nrlp?.sprachmodi ?? []
-  if (modi.length) els.push(mini(modi.length > 1 ? 'Sprachmodi' : 'Sprachmodus', ctx), p(modi.join(' · '), { run: { size: 20 }, spacing: { after: 0 } }))
   return els
 }
 
@@ -480,7 +472,7 @@ const seite4: HeftSeiteDocx = (ctx) => {
  * Frage oben, darunter Feld links und Panel rechts. Mit Fundzeilen: nummerierte Blöcke statt Karofeld (keine
  * Tabelle als Antwortfeld), das Panel nennt den Ausweg «Tabelle auf einem separaten Blatt».
  */
-function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, woerter?: SituationJson['woerter_quelle']): Block[] {
+function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, woerter?: SituationJson['woerter_quelle'], maxMm?: number): Block[] {
   const hilfe = frageHilfe(lf, i)
   const separat = frageSeparat(lf, i)
   const fund = separat ? undefined : frageFundzeilen(lf, i)
@@ -498,6 +490,7 @@ function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, w
     ...(sepKasten?.els ?? []),
     ...feldMitPanel({
       mm: separat ? 28 : mm,
+      maxMm,
       panel: mitPanel ? hilfenDocx(abs, st, ctx, fertig) : [],
       panelMm: hilfenMm(abs, st, fertig),
       feld: (h, b) => separat ? wichtigstesDocx(separat.wichtigstes, h - 3, b, ctx) : fund ? fundzeilenDocx(fund, h, b, ctx) : [karoFeld(b, h, ctx.akzent)],
@@ -505,6 +498,13 @@ function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, w
     spacer(100),
   ]
 }
+
+/**
+ * S. 4 mit Pflichtquelle: Obergrenze der Zeile «Fundzeilen | Hilfen». Die Panel-Schätzung (`hilfenMm`) liegt mit
+ * «Wörter zur Quelle» rund 35 mm über dem gedruckten Panel; ohne Deckel schob das Feld in 1.1.1 Rechte B die
+ * Methodenkarte auf eine zwölfte Seite (06.12.2026). Wächst das echte Panel darüber, wächst die Zeile in Word trotzdem.
+ */
+const FRAGE_A_MAX_MM = 85
 
 const seite5: HeftSeiteDocx = (ctx) => {
   const { sit } = ctx
@@ -522,7 +522,7 @@ const seite5: HeftSeiteDocx = (ctx) => {
   }
   if (lf?.anlass) els.push(p([new TextRun({ text: `LF${lf.nr}  `, bold: true, color: ctx.akzent, size: 20, font: 'Consolas' }), new TextRun({ text: lf.anlass, italics: true, size: 21 })], { spacing: { after: 120 } }))
   // «Wörter zur Quelle» stehen im Hilfen-Panel von Frage a) (wie im HTML).
-  if (lf?.fragen?.[0]) els.push(...frageDocx(lf, 0, pflicht ? 55 : 105, ctx, pflicht ? sit.woerter_quelle : undefined))
+  if (lf?.fragen?.[0]) els.push(...frageDocx(lf, 0, pflicht ? 55 : 105, ctx, pflicht ? sit.woerter_quelle : undefined, pflicht ? FRAGE_A_MAX_MM : undefined))
   els.push(...karteDocx(sit.karten?.lf3, ctx, 5))
   return els
 }
@@ -583,12 +583,17 @@ const seite8: HeftSeiteDocx = (ctx) => {
   const krit = (sit.feedback_kriterien || []).filter((k) => k && k.indikator_produkt)
   const els: Block[] = [...seitenKopfDocx(S.auftrag, 'Auftrag', ctx)]
   if (auftrag.length) els.push(schritteDocx(auftrag, 0, ctx), spacer(120))
-  if (abgaben.length) els.push(kasten('Das geben Sie ab', abgaben.map((a) => new Paragraph({ children: [new TextRun({ text: a, size: 21 })], bullet: { level: 0 }, spacing: { after: 30 } })), ctx), spacer(100))
+  const rollen = rollenVon(sit).length > 0
+  if (abgaben.length) els.push(kasten('Das geben Sie ab', [
+    ...abgaben.map((a) => new Paragraph({ children: [new TextRun({ text: a, size: 21 })], bullet: { level: 0 }, spacing: { after: 30 } })),
+    // Rollenkarten (05.12.2026): eine Zeile, wo die Karte liegt.
+    ...(rollen ? [new Paragraph({ children: [new TextRun({ text: rollenZeile(sit, S.quelle), size: 21, bold: true })], spacing: { before: 20, after: 0 } })] : []),
+  ], ctx), spacer(100))
   if (krit.length) els.push(kasten('Woran sehe ich das in meinem Produkt?', krit.map((k) => p([new TextRun({ text: `${k.kn_kriterium}: `, bold: true, size: 21 }), new TextRun({ text: k.indikator_produkt!, size: 21 })], { spacing: { after: 40 } })), ctx), spacer(100))
   if (hp?.beispielbild) {
     // Band bis zum Seitenfuss (Pietro 03.12.2026): Beginn der Seite aus Schritten, Abgaben und Kriterien geschätzt
     // (an Word-Messungen der sieben Hefte geeicht), Rest als Mindesthöhe der Bildzeile.
-    const bisBand = 24.3 + 16.5 * auftrag.length + 4 + (abgaben.length ? 15 + 4.8 * abgaben.length : 0)
+    const bisBand = 24.3 + 16.5 * auftrag.length + 4 + (abgaben.length ? 15 + 4.8 * (abgaben.length + (rollen ? 1 : 0)) : 0)
       + (krit.length ? 15.6 + 4.2 * krit.reduce((a, k) => a + zeilenZahl(`${k.kn_kriterium}: ${k.indikator_produkt}`, 100), 0) : 0)
     const restMm = SEITE_UNTEN_MM - bisBand - BAND_KOPF_MM - BAND_SICHER_MM
     const grafik = (hp.beispielbild.bloecke || []).some((b) => b && grafikArt(b))
@@ -599,10 +604,10 @@ const seite8: HeftSeiteDocx = (ctx) => {
 
 const seite9: HeftSeiteDocx = (ctx) => [
   ...seitenKopfDocx(S.flaeche, 'Arbeitsfläche', ctx),
-  p(`Schritte, Abgabe und Beispiel stehen auf S. ${S.auftrag}.`, { run: { size: 18, color: COLOR.inkSoft } }),
+  p(arbeitsflaecheSatz(ctx.sit.handlungsprodukt?.schritte), { run: { size: 18, color: COLOR.inkSoft } }),
   label(ctx.sit.handlungsprodukt?.titel || 'Hier erarbeiten', ctx),
   // Höhe des Felds: der Rest der Seite nach Kopf, Zeile, Beschriftung und der (geschätzten) Karte.
-  karoFeld(170, Math.max(80, 212 - karteMm(ctx.sit.karten?.produkt, 9)), ctx.akzent),
+  karoFeld(170, Math.max(80, 204 - karteMm(ctx.sit.karten?.produkt, 9)), ctx.akzent),
   ...karteDocx(ctx.sit.karten?.produkt, ctx, 9),
 ]
 
@@ -642,7 +647,7 @@ const seite12: HeftSeiteDocx = (ctx) => {
     els.push(abstand(80))
   }
   const vertiefung = sit.kasten_s4?.typ === 'vertiefung'
-  els.push(...schreibkasten('Meine erste Antwort im Vergleich', `Lesen Sie Ihre Antwort auf S. ${S.situation}. Was sehen Sie heute anders, und warum?`, vertiefung ? 20 : 130, ctx))
+  els.push(...schreibkasten('Meine erste Antwort im Vergleich', VERGLEICH_FRAGE(S.situation), vertiefung ? 20 : 130, ctx))
   const mitnahme = (sit.abschluss?.mitnahme || []).filter(Boolean)
   if (mitnahme.length) {
     els.push(label('Das nehme ich mit', ctx))
@@ -656,4 +661,4 @@ const seite12: HeftSeiteDocx = (ctx) => {
 }
 
 /** Feste Seitenfolge des 12-Seiten-Hefts in Word, Index + 1 = Seitenzahl. */
-export const SEITEN_12_DOCX: HeftSeiteDocx[] = [seite1, seite2, seite3, seite4, seite5, seite6, seite7, seite8, seite9, seite10, seite11, seite12]
+export const SEITEN_12_DOCX: HeftSeiteDocx[] = [seite1, seite3, seite4, seite5, seite6, seite7, seite8, seite9, seite10, seite11, seite12]

@@ -1,21 +1,24 @@
 {
   "id": "1.1.1_konflikt_kommunizieren_hf_B",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.1",
-  "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+  "modul_titel": "Ins Berufsleben einsteigen — Konflikte klären",
   "lehrgang": "EFZ_3J",
   "buchstabe": "B",
-  "sit_farbe": "#1A5276",
+  "sit_farbe": "#2471A3",
   "sit_farbe_light": "#D6EAF8",
-  "sit_farbe_mid": "#2E86C1",
-  "titel": "Kritik per Chat — welcher Kanal trägt diese Antwort?",
-  "emotion_tag": "Unter Druck",
-  "wissensknoten": [
-    "geschäftsbrief_email_register"
-  ],
+  "sit_farbe_mid": "#3498DB",
+  "titel": "Kritik im Gruppenkanal – wo stelle ich es richtig?",
+  "herausforderung": {
+    "buchstabe": "B",
+    "label": "Einen digitalen Klärungswechsel führen"
+  },
+  "prinzip_ref": "1.1.1_konflikt_kommunizieren_prinzip",
   "nrlp": {
-    "nr": "1.1.1",
+    "nr": "1.1.2",
     "nr_primary": [
-      "1.1.1",
+      "1.1.2",
       "1.1.3"
     ],
     "lebensbezug": "1.1",
@@ -26,455 +29,1194 @@
       {
         "aspekt": "Technologische und digitale Transformation",
         "iteration": "R1"
-      },
-      {
-        "aspekt": "Ethik",
-        "iteration": "R1"
       }
     ],
     "sprachmodi": [
       "Rezeption schriftlich und bildlich",
-      "Interaktion und Kollaboration schriftlich"
-    ],
-    "sk": [
-      6,
-      7,
-      11
+      "Interaktion und Kollaboration digital"
     ],
     "sprachmodus_ids": [
       "SM3",
-      "SM8"
+      "SM9"
     ],
-    "kompetenz_id": "1.1.1",
+    "sk": [
+      6,
+      2,
+      4
+    ],
+    "kompetenz_id": "1.1.2",
     "lebensbezug_id": "1.1",
-    "kompetenz_text": "Ich kann Informationen zu meiner Ausbildung aus analogen und digitalen Quellen entnehmen und gezielt nutzen, um in Konfliktsituationen angemessen zu kommunizieren.",
+    "kompetenz_text": "Ich kann die ausbildungsrelevanten IT-Infrastrukturen und digitalen Werkzeuge einrichten und sicher nutzen.",
     "lebensbezug_text": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere auf konstruktive Art und Weise."
   },
   "persona": {
-    "beruf": "Automobilfachmann/-frau EFZ",
-    "betrieb": "Garage Suter AG Aarau",
-    "ort": "Aarau"
+    "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+    "betrieb": "eigener Lehrbetrieb",
+    "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin Automobilfachmann-Lernende/r im 2. Lehrjahr bei der Garage Suter AG in Aarau und verdiene CHF 850 im Monat. Gestern hat mich mein Berufsbildner/in in der Werkstatt vor zwei Kunden und drei Mechanikern lautstark für einen falsch montierten Bremssattel kritisiert. Heute Morgen schickt er mir zusätzlich eine knappe WhatsApp-Nachricht an die private Nummer: «Brauche bis 18 Uhr deine Sicht der Sache. Sonst spreche ich mit der Lehrlingsverantwortlichen.» Ich fühle mich blossgestellt und unter Zeitdruck. Ich möchte meine Position zurückmelden — aber WhatsApp privat, geschäftliche E-Mail oder doch ein Brief an die Werkstattleitung? Und in welchem Ton?",
+  "situation_text": "Ich bin im 1. Lehrjahr. An der Berufsfachschule teilen wir zu viert die Folien für eine Präsentation im Übungswerkzeug. Gestern Abend schreibt jemand im Gruppenkanal: «Deine Folien sind immer noch nicht da. Dann halt ohne dich.» Zwei setzen ein Daumen-Zeichen darunter. Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir. Unsere Schulvorgabe lautet: «Im Gruppenkanal stehen nur Arbeitsstände, persönliche Rückmeldungen bleiben im freigegebenen Zweierbereich.» Ich will die Gruppe nicht gegen mich haben. Vorher kläre ich, was in den Gruppenkanal gehört und ob im Zweierbereich nur wir beide mitlesen.",
   "zahlen_tabelle": [
     {
-      "label": "Lehrlingslohn LJ2",
-      "wert": "CHF 850"
+      "label": "Mitglieder im Gruppenkanal",
+      "wert": "4 + Lehrperson"
     },
     {
-      "label": "Frist im WhatsApp",
-      "wert": "18:00 Uhr"
+      "label": "Entwurf im eigenen Ordner seit",
+      "wert": "Montag"
     },
     {
-      "label": "Verfügbare Kanäle",
-      "wert": "WhatsApp privat / Geschäfts-E-Mail / Brief"
+      "label": "Daumen-Zeichen darunter",
+      "wert": "2"
+    },
+    {
+      "label": "Abgabe der Präsentation",
+      "wert": "in 3 Tagen"
     }
   ],
-  "leitfrage": "Welcher Kanal und welches Register passen zu meiner Antwort — und wie schreibe ich sie so, dass sie trägt?",
-  "leitfragen_intro": "Bearbeiten Sie die vier Leitfragen schriftlich. Nutzen Sie das Lehrmittel Kap. 17.4 (Korrespondenz), Kap. 20.7 (Medienkompetenz) und Kap. 18.2 (Ethik) als Grundlage.",
-  "leitfragen": [
-    {
-      "nr": 1,
-      "bloom": "Verstehen",
-      "knoten_ref": "Kap. 17.4 | S. 398-400",
-      "text": "Erklären Sie mit eigenen Worten den Aufbau eines Geschäftsbriefes nach dem Schema Anlass-Absicht-Begründung-Schluss aus Kap. 17.4 sowie die wichtigsten Verhaltensregeln für eine geschäftliche E-Mail (Betreffzeile, Sprache, keine Emoticons).",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Brief-Aufbau und E-Mail-Regeln",
-        "zeilen": [
-          { "label": "Anlass", "text": "Warum ich schreibe: die Kritik von gestern in der Werkstatt und Ihre Nachricht von heute Morgen.", "quelle": "Kap. 17.4" },
-          { "label": "Absicht", "text": "Was ich erreichen will: meine Sicht darlegen und einen Gesprächstermin vereinbaren." },
-          { "label": "Begründung", "text": "Meine Argumente in ganzen Sätzen und geordnet — das wichtigste zuletzt." },
-          { "label": "Schluss", "text": "Wunsch oder nächster Schritt, keine Drohung." },
-          { "label": "E-Mail", "text": "Präzise Betreffzeile, Anrede mit Namen ohne Abkürzung, kurz und in Abschnitten, Ton dem Adressaten angemessen, keine Emoticons, Grussformel.", "quelle": "Kap. 17.4 | S. 400" }
-        ]
-      }
-    },
-    {
-      "nr": 2,
-      "bloom": "Anwenden",
-      "knoten_ref": "Kap. 20.7 | S. 446-447",
-      "text": "Prüfen Sie anhand der Kriterien aus Kap. 20.7 (Medienkompetenz: kritischer und verantwortungsvoller Umgang mit digitalen Kanälen): Welche Probleme entstehen, wenn Ihr Berufsbildner/in geschäftliche Konflikte über Ihre private WhatsApp-Nummer austrägt? Nennen Sie drei.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Drei Probleme mit dem privaten WhatsApp-Kanal",
-        "zeilen": [
-          { "label": "Problem 1", "text": "Privat und geschäftlich vermischen sich: Die private Nummer wird zum Dienstkanal, Erreichbarkeit ausserhalb der Arbeitszeit wird zur Erwartung.", "quelle": "Kap. 20.7" },
-          { "label": "Problem 2", "text": "Kein verlässlicher Nachweis: Eine Chat-Nachricht ist flüchtig, während Brief und E-Mail Beweismittel-Charakter haben.", "quelle": "Kap. 17.4" },
-          { "label": "Problem 3", "text": "Datenschutz: Betriebliche und persönliche Angaben laufen über einen privaten Dienst — Datenmissbrauch ist schnell geschehen.", "quelle": "Kap. 20.7" },
-          { "label": "Zusatz", "text": "Register-Bruch: Der Kanal signalisiert Nähe und Tempo. Für Kritik am Arbeitsverhalten ist beides falsch." }
-        ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 17.4 | S. 398-400",
-      "text": "Entscheiden Sie begründet zwischen den drei Optionen: (1) kurze WhatsApp-Antwort im gleichen Kanal, (2) sachliche Geschäftsmail an Ihren Berufsbildner/in, (3) formeller Brief an die Werkstattleitung. Begründen Sie Ihre Wahl mit zwei Argumenten aus Kap. 17.4 (Register, Beweismittel-Charakter) und einem aus Kap. 18.2 (Ethik: angemessener Umgang).",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Kanalwahl — Option 2 mit zwei Argumenten",
-        "zeilen": [
-          { "label": "Erwartet", "text": "Option 2, die sachliche Geschäftsmail an den Berufsbildner." },
-          { "label": "Argument Register", "text": "Für eine begründete Position trägt der Aufbau Anlass–Absicht–Begründung–Schluss weiter als eine Chat-Zeile.", "quelle": "Kap. 17.4" },
-          { "label": "Argument Beweismittel", "text": "Die E-Mail ist nachvollziehbar abgelegt — auch gegenüber der Lehrlingsverantwortlichen.", "quelle": "Kap. 17.4" },
-          { "label": "Ethik", "text": "Der Ton wahrt die Würde beider Seiten; die Frist um 18 Uhr wird sachlich beantwortet, nicht ignoriert.", "quelle": "Kap. 18.2" },
-          { "label": "Ebenfalls tragfähig", "text": "Option 1 als kurze Bestätigung im Chat («Ich melde mich heute per Mail»), wenn begründet wird, dass der Inhalt in den formellen Kanal wechselt." },
-          { "label": "Nicht tragfähig", "text": "Die Sache im Chat ausdiskutieren, weil es schneller geht." }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 17.4 | S. 398-400",
-      "text": "Schreiben Sie (1) Ihre Kanalbegründung (2–3 Sätze) und (2) einen deeskalierenden Eröffnungssatz.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Kanalbegründung und deeskalierender Eröffnungssatz",
-        "zeilen": [
-          { "label": "Kanalbegründung", "text": "Ich antworte Ihnen bewusst per E-Mail und nicht über WhatsApp, weil es um meine Arbeit geht und die Antwort für uns beide nachvollziehbar bleiben soll. Meine private Nummer möchte ich für Privates behalten." },
-          { "label": "Eröffnungssatz", "text": "Danke, dass Sie sich Zeit für meine Sicht nehmen — mir ist wichtig, dass der Bremssattel korrekt montiert ist, und ich möchte verstehen, was aus Ihrer Sicht schiefgelaufen ist." },
-          { "label": "Massstab", "text": "Sachlich und adressatengerecht, ohne Vorwurf im ersten Satz — und die Frist wird beantwortet statt übergangen.", "quelle": "Kap. 17.4" },
-          { "label": "Nicht tragfähig", "text": "«Sie haben mich vor Kunden blossgestellt» als Einstieg — inhaltlich verständlich, aber es öffnet kein Gespräch.", "quelle": "Kap. 19.2" }
-        ]
-      }
-    }
-  ],
-  "mindmap_zentrum": "Kanal · Register · Beweismittel",
-  "mindmap_aeste": [
-    {
-      "titel": "Geschäftsbrief (Kap. 17.4 S. 398-402)",
-      "punkte": [
-        "Anlass",
-        "Absicht",
-        "Begründung",
-        "Schluss",
-        "Beweismittel-Charakter"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Geschäftliche E-Mail (Kap. 17.4 S. 402-406)",
-      "punkte": [
-        "Präzise Betreffzeile",
-        "Adressatenorientierte Sprache",
-        "Keine Emoticons",
-        "Klare Anrede + Gruss",
-        "CC/BCC bewusst"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Medienkompetenz (Kap. 20.7)",
-      "punkte": [
-        "Privat vs. geschäftlich trennen",
-        "Verantwortungsvoller Umgang",
-        "Kanal passt zum Anlass?",
-        "Dokumentation und Archivierung"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Ethische Prüfung (Kap. 18.2)",
-      "punkte": [
-        "Wer hat hier welche Macht?",
-        "Welche Norm wird verletzt?",
-        "Wahrt mein Ton die Würde beider Seiten?"
-      ],
-      "optional": true
-    }
-  ],
-  "handlungsprodukt": {
-    "format": "Schriftliche Antwort plus Kanalbegründung",
-    "abgaben": ["Kanalbegründung (80–120 Wörter)", "Schreiben im gewählten Kanal (200–250 Wörter)"],
-    "titel": "Mein Konflikt-Schreiben mit Kanalbegründung",
-    "format_detail": "Zweiteilige A4-Abgabe: oben eine Kanalbegründung von 80-120 Wörtern (warum dieser Kanal, dieses Register), darunter die vollständige Antwort selbst (200-250 Wörter) im gewählten Format — entweder als Geschäftsmail-Layout oder als Brief-Layout aus Kap. 17.4.",
-    "beschreibung": "Ich liefere zwei Texte ab: eine kurze Meta-Begründung, weshalb ich diesen Kanal und dieses Register gewählt habe, und das Schreiben selbst. Bewertet wird nicht der Inhalt allein, sondern die Stimmigkeit zwischen Kanalwahl, Register und Adressat.",
-    "schritte": [
-      {
-        "label": "Kanäle vergleichen",
-        "hint": "Tabelle WhatsApp / Mail / Brief mit drei Spalten: Schnelligkeit, Verbindlichkeit (Beweismittel-Charakter), Register-Passung. Vorlage aus Kap. 17.4."
-      },
-      {
-        "label": "Adressat klären",
-        "hint": "Spricht das Schreiben an Ihren Berufsbildner/in direkt oder an die Werkstattleitung? Daraus folgen Anrede, Register und Verteiler (CC/BCC)."
-      },
-      {
-        "label": "Anlass-Absicht-Begründung-Schluss aufbauen",
-        "hint": "Vier-Spalten-Skizze, bevor Sie den Fliesstext schreiben (Kap. 17.4 S. 398)."
-      },
-      {
-        "label": "Antwort formulieren",
-        "hint": "Du-Form vermeiden; in Anschuldigung-Passagen ICH-Botschaften verwenden (vorbereitend für Sit C). Adressatengerechte Sprache, keine Emoticons, keine Logos."
-      },
-      {
-        "label": "Kanalbegründung schreiben",
-        "hint": "Drei Sätze: gewählter Kanal, zwei Pro-Argumente aus Kap. 17.4, ein medienkompetenzbezogenes Argument aus Kap. 20.7."
-      }
-    ],
-    "schreib_label": "ANTWORT UND KANALBEGRUENDUNG HIER ERARBEITEN",
-    "schreib_note": "-> wissen/geschäftsbrief_email_register",
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Betreff: …»",
-        "«Sehr geehrte/r …»",
-        "«Ich wähle diesen Kanal, weil …» (Kanalbegründung)",
-        "«Mein Vorschlag ist …» (Schluss)"
-      ],
-      "strategien": [
-        "Kanäle in einer Tabelle vergleichen (Schnelligkeit / Verbindlichkeit / Register)",
-        "Anlass-Absicht-Begründung-Schluss zuerst stichwortartig skizzieren",
-        "Du-Form vermeiden, Ich-Botschaften vorbereiten"
-      ],
-      "struktur": [
-        "Teil 1: Kanalbegründung (80–120 Wörter)",
-        "Teil 2: Schreiben mit Anlass – Absicht – Begründung – Schluss"
-      ]
-    },
-    "musterloesung": {
-      "hinweis": "Erst zeigen, wenn ein eigener Entwurf steht. Beispiel auf Stufe 3–4: Kanalwahl begründet statt behauptet, Ton sachlich, Frist eingehalten. Kanalbegründung 104 Wörter, Schreiben 214 Wörter.",
-      "abschnitte": [
-        {
-          "titel": "Teil 1 — Kanalbegründung",
-          "zeilen": [
-            {
-              "text": "Ich wähle die geschäftliche E-Mail. Die private WhatsApp-Nummer ist nicht der richtige Ort für eine Sache, die meine Arbeit betrifft — privat und geschäftlich gehören getrennt.",
-              "quelle": "Kap. 20.7"
-            },
-            {
-              "text": "Die E-Mail ist schriftlich und nachvollziehbar. Falls die Lehrlingsverantwortliche später dazukommt, gibt es einen sauberen Verlauf; eine Chat-Nachricht taugt dafür schlecht.",
-              "quelle": "Kap. 17.4"
-            },
-            {
-              "text": "Ein Brief wäre zwar am formellsten, käme aber nicht bis 18 Uhr an. Die E-Mail hält die Frist und bleibt trotzdem verbindlich. Den Ton halte ich sachlich — ich will die Sache klären, nicht zurückkritisieren."
-            }
-          ]
-        },
-        {
-          "titel": "Teil 2 — Kopf",
-          "zeilen": [
-            {
-              "label": "Betreff",
-              "text": "Meine Sicht zum Bremssattel — Rückmeldung bis heute 18 Uhr"
-            },
-            {
-              "label": "Anrede",
-              "text": "Sehr geehrter Herr Suter"
-            }
-          ]
-        },
-        {
-          "titel": "Teil 2 — Anlass und Absicht",
-          "zeilen": [
-            {
-              "label": "Anlass",
-              "text": "Sie haben mich gebeten, Ihnen bis heute 18 Uhr meine Sicht zum falsch montierten Bremssattel zu schildern."
-            },
-            {
-              "label": "Absicht",
-              "text": "Ich möchte Ihnen sachlich darlegen, wie es dazu kam, und einen Vorschlag machen, wie wir das künftig vermeiden."
-            }
-          ]
-        },
-        {
-          "titel": "Teil 2 — Begründung",
-          "zeilen": [
-            {
-              "text": "Der Bremssattel war falsch montiert — das ist mein Fehler, und ich stehe dazu. Ich hatte die Montage zum ersten Mal allein ausgeführt und die Anzugsreihenfolge nicht kontrolliert."
-            },
-            {
-              "text": "Was mich belastet, ist nicht die Kritik selbst, sondern dass sie vor zwei Kunden und drei Mechanikern kam. Rückmeldungen zu einem Fehler kommen besser konkret und unter vier Augen an.",
-              "quelle": "Kap. 19.1, S. 422–423"
-            }
-          ]
-        },
-        {
-          "titel": "Teil 2 — Schluss",
-          "zeilen": [
-            {
-              "text": "Mein Vorschlag ist, dass ich sicherheitsrelevante Montagen bis Ende Semester gegenzeichnen lasse und dass wir Rückmeldungen künftig kurz im Büro besprechen. Für ein Gespräch stehe ich jederzeit zur Verfügung."
-            },
-            {
-              "label": "Gruss",
-              "text": "Freundliche Grüsse, Jan Meier, Lernender Automobilfachmann 2. Lehrjahr"
-            }
-          ]
-        }
-      ]
-    }
-  },
-  "reflexion_fragen": [
-    {
-      "nr": "R1",
-      "text": "Was hat mich beim Lesen von Kap. 20.7 zur Trennung von privaten und geschäftlichen digitalen Kanälen überrascht?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R2",
-      "text": "In welcher anderen Situation in meinem Lehralltag werde ich diese Kanalwahl-Logik konkret anwenden müssen?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Was ändere ich konkret an meiner eigenen WhatsApp-Nutzung im Lehrbetrieb?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle 4 Leitfragen schriftlich beantwortet",
-        "Aufbau Anlass-Absicht-Begründung-Schluss erklärt",
-        "Drei Medienkompetenz-Probleme der privaten WhatsApp benannt"
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Zentrum und vier Ast-Titel übernommen",
-        "Pro Ast eigene Detail-Punkte ergänzt",
-        "Bezug zu Kap. 17.4 / 20.7 / 18.2 erkennbar"
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Kanalbegründung (80–120 Wörter) + Schreiben (200–250 Wörter)",
-        "Aufbau Anlass-Absicht-Begründung-Schluss erkennbar",
-        "Einheitliches Register, korrekte Anrede, keine Emoticons"
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle 3 Reflexionsfragen beantwortet",
-        "Konkrete Änderung der eigenen WhatsApp-Nutzung benannt"
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Situation lesen, LF1-LF2, Kanal-Vergleichstabelle und Mindmap",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Antwort plus Kanalbegründung verfassen",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "1.1.1_konflikt_kommunizieren_prinzip",
-  "herausforderung": {
-    "buchstabe": "B",
-    "label": "Kanal und Register für eine schriftliche Konfliktantwort wählen"
-  },
+  "leitfrage": "Wie korrigiere ich den Arbeitsstand so, dass die Gruppe Klarheit hat und die Rückmeldung persönlich geklärt werden kann?",
   "mehrdeutigkeit": {
     "explizit": true,
-    "trade_off": "Schnelle digitale Antwort vs. überlegtes persönliches Gespräch",
-    "hint": "WhatsApp gibt schnell Ruhe, hinterlässt aber kein verbindliches Dokument; ein Brief ist verbindlich, kostet aber Tage. Bewertet wird, ob Sie die Kanal-Konsequenzen sauber abwägen."
-  },
-  "dekontextualisierung": {
-    "frage": "Wie wähle ich generell den Kanal, wenn jemand mich digital unter Druck setzt — auch ausserhalb des Lehrbetriebs?",
-    "ziel": "Den Kommunikationskanal und das Register bewusst und begründet wählen, nicht reflexhaft im selben Kanal antworten."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T2 — Meinungen schriftlich öffentlich vertreten (Leserbrief, Kommentar).",
-    "r3_voraussicht": "T7 — Geschäftliche Korrespondenz in der Arbeitswelt nach der Lehre."
+    "trade_off": "Klarheit schaffen vs. Beziehung schützen",
+    "hint": "Klarheit über den Sachverhalt ist wichtig. Wer mitliest, beeinflusst, wie gut die Beziehung eine Korrektur aushält. Was schreibe ich wem?"
   },
   "quellen_anker": [
     {
       "ref": "Kap. 17.4",
-      "titel": "Korrespondenz — Geschäftsbrief (Anlass-Absicht-Begründung-Schluss) und E-Mail-Regeln",
-      "seiten": "Seite 398-406",
+      "titel": "Korrespondenz",
+      "unterueberschrift": "E-Mail, Adressaten, CC und BCC",
+      "seiten": "Seite 400-401",
       "fuer_leitfrage": [
         1,
+        2,
         3,
         4
       ]
     },
     {
       "ref": "Kap. 20.7",
-      "titel": "Medienkompetenz — kritischer Umgang mit digitalen Kanälen",
-      "seiten": "Seite 446-447",
+      "titel": "Medienkompetenz",
+      "unterueberschrift": "Missbrauch von Daten",
+      "seiten": "Seite 447",
       "fuer_leitfrage": [
-        2,
-        3
+        1,
+        2
       ]
     },
     {
-      "ref": "Kap. 18.2",
-      "titel": "Werte, Normen, Moral und Ethik — Zwickmühlen im Konflikt",
-      "seiten": "Seite 416-417",
+      "ref": "Kap. 19.2",
+      "titel": "Konflikte",
+      "unterueberschrift": "Vier Ohren, Rückfrage",
+      "seiten": "Seite 427-428",
       "fuer_leitfrage": [
-        3
+        4
       ]
     }
   ],
-  "lernfortschritt": {
-    "kriterien": [
+  "leitfragen_intro": "Sie führen einen Klärungswechsel: LF1 klärt Kanal und Empfängerkreis, LF2 prüft den Gruppenkanal, LF3 liefert den Klärungssatz, LF4 Ihre Kanalwahl.",
+  "auftakt_typ": "pfad",
+  "leitfragen": [
+    {
+      "nr": 1,
+      "bloom": "Verstehen",
+      "knoten_ref": "Kap. 17.4 | S. 400-401 · Kap. 20.7 | S. 447",
+      "text": "Erklären Sie die Begriffe Kanal, Empfängerkreis und Zugriffsrecht. Geben Sie zu jedem Begriff ein Beispiel aus dem Fall.",
+      "liefert": "Kanal, Empfängerkreis und Zugriffsrecht",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Kanal: Weg der Nachricht. Empfängerkreis: wer sie bekommt (CC und BCC, S. 401).",
+          "Zugriffsrecht: wer einen Bereich öffnen kann. Zum Schutz von Daten: Kap. 20.7, S. 447."
+        ],
+        "satzanfaenge": [
+          "«Ein Kanal ist …»",
+          "«Zum Empfängerkreis gehört …»",
+          "«Im Fall ist das …»"
+        ],
+        "produkt": "Die Kanäle aus dem Fall brauchen Sie für Schritt 01 und den Vermerk (S. 8)."
+      },
+      "loesung": {
+        "kern": "Kanal, Empfängerkreis, Zugriffsrecht am Fall",
+        "zeilen": [
+          {
+            "label": "Kanal",
+            "text": "Der Weg, auf dem eine Nachricht geht: E-Mail, Gruppenkanal, Zweierbereich. Nicht jeder Kanal eignet sich für alles; die E-Mail etwa nicht für vertrauliche Kommunikation (S. 400).",
+            "quelle": "Kap. 17.4, S. 400"
+          },
+          {
+            "label": "Empfängerkreis",
+            "text": "Alle, die eine Nachricht bekommen. Bei CC sehen alle den Verteiler, CC sparsam einsetzen; BCC schützt die Empfänger (S. 401). Übertragen: Im Gruppenkanal lesen alle Mitglieder mit.",
+            "quelle": "Kap. 17.4, S. 401"
+          },
+          {
+            "label": "Zugriffsrecht",
+            "text": "Wer einen Bereich oder Ordner öffnen kann. Kein eigener Begriff im Lehrmittel; es mahnt, den Umgang mit Daten kritisch zu prüfen, weil Missbrauch schnell geschieht (S. 447). Übertragung als Deutung.",
+            "quelle": "Kap. 20.7, S. 447 (Deutung)"
+          },
+          {
+            "label": "Beispiele aus dem Fall",
+            "text": "Kanal: Gruppenkanal und Zweierbereich. Empfängerkreis: alle Mitglieder des Gruppenkanals. Zugriffsrecht: wer meinen Ordner öffnen kann; vielleicht nur ich.",
+            "quelle": "Fall, S. 1"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Kanal und Empfängerkreis gleichsetzen; das Zugriffsrecht am Namen des Bereichs ablesen."
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "drei Begriffe in eigenen Worten erklärt",
+        "zu jedem Begriff ein Beispiel aus dem Fall"
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Aaron",
+            "text": "Ein Zweierbereich ist privat, weil er so heisst.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Der Name sagt nichts. Wer einen Bereich öffnen kann, bestimmt das Zugriffsrecht; das prüft man (eigene Deutung, nicht im Lehrmittel)."
+            }
+          },
+          {
+            "wer": "Leila",
+            "text": "Im Gruppenkanal lesen alle Mitglieder mit.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Dort ist der Empfängerkreis der ganze Kanal: alle, die auf der Mitgliederliste stehen."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "bloom": "Anwenden",
+      "knoten_ref": "Kap. 17.4 | S. 401 · Kap. 20.7 | S. 447 · Fall",
+      "text": "Die Kritik steht im Gruppenkanal (S. 1). a) Wer liest sie alles? b) Was gehört in den Gruppenkanal, was in den Zweierbereich, und warum? c) Welche zwei Dinge prüfen Sie, bevor Sie im Zweierbereich antworten?",
+      "liefert": "Empfängerkreis, Zuordnung und zwei Prüfpunkte",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "a) Mitglieder im Kasten auf S. 1 nachsehen. Wie bei CC sehen alle den Verteiler (S. 401).",
+          "b) Schulvorgabe im Fall nehmen. c) An das Zugriffsrecht aus LF1 denken."
+        ],
+        "satzanfaenge": [
+          "«Die Nachricht lesen …»",
+          "«In den Zweierbereich gehört …, weil …»",
+          "«Vor dem Antworten prüfe ich …»"
+        ],
+        "produkt": "a) und c) kommen in Ihren Vermerk (Schritt 02)."
+      },
+      "loesung": {
+        "kern": "Empfängerkreis, Zuordnung und zwei Prüfpunkte am Fall",
+        "zeilen": [
+          {
+            "label": "a) Wer liest",
+            "text": "Alle Mitglieder des Kanals: wir vier aus der Gruppe und die Lehrperson. Wie beim Verteiler mit CC sehen alle die Kritik und die zwei Daumen-Zeichen (S. 401).",
+            "quelle": "Fall, S. 1; Kap. 17.4, S. 401"
+          },
+          {
+            "label": "b) Zuordnung",
+            "text": "Gruppenkanal: nur der neutrale Arbeitsstand («Entwurf liegt im Ordner, ich gebe ihn frei»). Zweierbereich: die persönliche Rückmeldung zur Kritik. Grund: die Schulvorgabe; Persönliches nicht vor alle, auch nicht vor die Lehrperson.",
+            "quelle": "Fall (Schulvorgabe)"
+          },
+          {
+            "label": "c) Zwei Prüfpunkte",
+            "text": "1. Wer ist Mitglied im Zweierbereich? Genau wir zwei, niemand sonst. 2. Bleibt die Nachricht dort? Nur wir zwei können den Bereich öffnen, niemand kommt später dazu. Solange das offen ist: keine persönlichen Daten (Missbrauch von Daten, S. 447).",
+            "quelle": "Kap. 20.7, S. 447 (Deutung)"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Nur die Gruppe zählen und die Lehrperson übersehen; den Zweierbereich für privat halten, ohne die Mitglieder zu prüfen."
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "a) mit den Mitgliedern von S. 1 beantwortet",
+        "je eine Information zugeordnet, mit Grund",
+        "zwei Prüfpunkte notiert"
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nina",
+            "text": "Eine Antwort im Kanal sehen nur die, die gerade online sind.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Alle Mitglieder sehen sie, auch später. Der Empfängerkreis ist der ganze Kanal, wie der Verteiler bei CC (Kap. 17.4, S. 401)."
+            }
+          },
+          {
+            "wer": "Marco",
+            "text": "Die Mitglieder prüfe ich, bevor ich etwas schreibe.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Erst prüfen, wer mitliest, dann schreiben. Das ist die Fallregel dieser Aufgabe."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "handlungsprodukt": {
+    "format": "Klärungswechsel zu zweit auf dem Übungsblatt, mit Vermerk",
+    "titel": "Mein Klärungswechsel und mein Vermerk",
+    "format_detail": "Ein Wechsel von vier bis sechs kurzen Chat-Beiträgen zu zweit auf dem Übungsblatt, der Arbeitsfläche S. 8. Rollen: betroffene Person und Person mit Rückfrage, danach tauschen. Darunter der Vermerk: Empfängerkreis, die zwei geprüften Punkte, Grund für den Kanal, Einwand und Folge. Übungsrollen statt Namen.",
+    "beschreibung": "Ich prüfe, wer mitliest, stelle den Arbeitsstand richtig und kläre die Rückmeldung zu zweit, so dass die Gegenseite antworten kann.",
+    "schritte": [
       {
-        "kriterium": "Kanalkenntnis",
-        "indikator": "Kann mindestens zwei Unterschiede zwischen privatem Chat, geschäftlicher E-Mail und Brief in Funktion und Beweismittel-Charakter benennen.",
-        "gewicht_prozent": 25
+        "label": "01 Kanäle unterscheiden",
+        "hint": "Halten Sie mit LF1 fest, welche Kanäle es im Fall gibt und wer in jedem mitliest.",
+        "fundstelle": "S. 2"
       },
       {
-        "kriterium": "Adressatengerechtheit",
-        "indikator": "Schreiben verwendet einheitliches Register, korrekte Anrede und Schluss, keine Emoticons.",
-        "gewicht_prozent": 25
+        "label": "02 Empfängerkreis prüfen",
+        "hint": "Übernehmen Sie aus LF2 den Empfängerkreis und aus c) die zwei geprüften Punkte in den Vermerk.",
+        "fundstelle": "S. 3"
       },
       {
-        "kriterium": "Aufbau Anlass-Absicht-Begründung-Schluss",
-        "indikator": "Vier Strukturteile sind im Schreiben erkennbar und logisch verbunden.",
-        "gewicht_prozent": 25
+        "label": "03 Klärungssatz übernehmen",
+        "hint": "Übernehmen Sie Ihre Antwort c) aus LF3: einen Klärungssatz mit Grund für den Kanal.",
+        "fundstelle": "S. 5"
       },
       {
-        "kriterium": "Medienkompetenz-Begründung",
-        "indikator": "Kanalbegründung enthält mindestens ein Argument aus Kap. 20.7 zur Trennung von privaten und geschäftlichen Kanälen.",
-        "gewicht_prozent": 25
+        "label": "04 Wechsel führen",
+        "hint": "Mit Ihrer Wahl aus LF4: 1. neutrale Statuszeile im Kanal (sofort oder nach der Klärung), 2. Klärung zu zweit. Dann Rollen tauschen.",
+        "fundstelle": "S. 6"
+      },
+      {
+        "label": "05 Mit Kriterien prüfen",
+        "hint": "Überarbeiten Sie nach der Rückmeldung eine Nachricht gezielt. Zeigen Sie, was nun klarer ist."
       }
     ],
-    "scaffold_90": "Vorgegebenes Brief-/Mail-Layout-Template plus Kanalvergleichs-Tabelle als Vorlage.",
-    "scaffold_100": "Zusätzlich: Prüfen Sie, ob Ihre Wahl mit den Compliance-Regeln Ihres Betriebs (z. B. Datenschutz, Personalreglement) vereinbar ist."
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Klärungswechsel mit 4–6 Beiträgen, Übungsrollen statt Namen",
+      "Vermerk auf S. 8: Empfängerkreis, zwei geprüfte Punkte, Grund, Einwand, Folge"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Eintrag in der Turnierliste",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Erst Kanal, dann Zweierbereich",
+          "kommunikation": {
+            "variante": "chat",
+            "raeume": [
+              {
+                "name": "Gruppenkanal",
+                "mitglieder": 7,
+                "nachrichten": [
+                  {
+                    "wer": "Betroffen",
+                    "text": "Stand: Ich stehe auf Blatt 2 der Liste.",
+                    "seite": "rechts"
+                  }
+                ]
+              },
+              {
+                "name": "Zweierbereich",
+                "mitglieder": 2,
+                "nachrichten": [
+                  {
+                    "wer": "Betroffen",
+                    "text": "Das hat mich geärgert. Hast du Blatt 2 gesehen?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Nein, nur Blatt 1. Du meinst, du stehst drauf?",
+                    "seite": "links"
+                  },
+                  {
+                    "wer": "Betroffen",
+                    "text": "Ja. Schaust du nach?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Stimmt. Sorry.",
+                    "seite": "links"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "titel": "Vermerk",
+          "eintraege": [
+            {
+              "text": "Empfängerkreis: Kanal alle, Zweierbereich 2"
+            },
+            {
+              "text": "Geprüft: Mitglieder, Zugang"
+            },
+            {
+              "text": "Warum: Stand an alle, Klärung zu zweit"
+            },
+            {
+              "text": "Einwand: wirkt wie Rechtfertigung. Folge: Stand klar."
+            }
+          ]
+        }
+      ]
+    },
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Folien angeblich nicht abgegeben",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Wechsel geführt sind. Annahme: Der Ordner war für die anderen gesperrt, das nennt die Situation nicht. Achten Sie auf den neutralen Stand im Gruppenkanal, die geprüften Mitglieder, Rückfrage und Spiegeln im Zweierbereich.",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Gruppenkanal und Zweierbereich",
+          "kommunikation": {
+            "variante": "chat",
+            "raeume": [
+              {
+                "name": "Gruppenkanal",
+                "mitglieder": 5,
+                "nachrichten": [
+                  {
+                    "wer": "Ich",
+                    "text": "Stand: Mein Entwurf liegt seit Montag in meinem Ordner, ich gebe ihn jetzt frei.",
+                    "seite": "rechts"
+                  }
+                ]
+              },
+              {
+                "name": "Zweierbereich",
+                "mitglieder": 2,
+                "nachrichten": [
+                  {
+                    "wer": "Ich",
+                    "text": "Deine Nachricht hat mich getroffen. Konntest du meinen Entwurf sehen?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Nein, der Ordner war für mich gesperrt. Du meinst, er war fertig?",
+                    "seite": "links"
+                  },
+                  {
+                    "wer": "Ich",
+                    "text": "Ja. Jetzt ist er frei. Schaust du ihn bis morgen an?",
+                    "seite": "rechts"
+                  },
+                  {
+                    "wer": "Rückfrage",
+                    "text": "Mache ich. Ich hätte zuerst fragen sollen.",
+                    "seite": "links"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "titel": "Vermerk",
+          "eintraege": [
+            {
+              "text": "Empfängerkreis: Zweierbereich, genau 2 Rollen"
+            },
+            {
+              "text": "Im Kanal lesen mit: Gruppe und Lehrperson"
+            },
+            {
+              "text": "Geprüft: nur wir zwei Mitglied, niemand sonst kann öffnen"
+            },
+            {
+              "text": "Grund: Stand für alle, Rückmeldung persönlich"
+            },
+            {
+              "text": "Einwand: Jemand könnte sich vorgeführt fühlen. Folge: Alle kennen den Stand, die Rückmeldung bleibt persönlich."
+            }
+          ]
+        }
+      ]
+    },
+    "rollen": [
+      {
+        "rolle": "Betroffene Person",
+        "wer_bin_ich": "Sie bereiten an der Berufsfachschule zu viert eine Präsentation vor.",
+        "was_weiss_ich": "Ihr Entwurf liegt seit Montag in Ihrem eigenen Ordner. Im Gruppenkanal stand gestern: «Deine Folien sind immer noch nicht da.» Zwei haben ein Daumen-Zeichen gesetzt.",
+        "was_will_ich": "Sie wollen den Stand richtigstellen. Die Gruppe soll nicht gegen Sie sein.",
+        "wann_gebe_ich_nach": "Wenn die andere Person erklärt, was sie gesehen hat.",
+        "satzanfaenge": [
+          "Ich möchte kurz klären, …",
+          "Hast du gesehen, dass …?"
+        ],
+        "haltung": "Sie sind verärgert, bleiben aber sachlich und wollen die Sache klären.",
+        "stolpersteine": [
+          "Sie antworten nicht mit einem Gegenvorwurf.",
+          "Sie hören nicht auf, bevor der Stand geklärt ist."
+        ]
+      },
+      {
+        "rolle": "Person mit Rückfrage",
+        "wer_bin_ich": "Sie sind in derselben Gruppe. Gestern haben Sie die Nachricht im Gruppenkanal geschrieben.",
+        "was_weiss_ich": "Sie haben nach den Folien gesucht und keine gefunden. Die Präsentation ist bald.",
+        "was_will_ich": "Alle sollen ihren Teil rechtzeitig liefern. Sie wollen wissen, wo die Folien sind.",
+        "wann_gebe_ich_nach": "Wenn Sie erfahren, wo der Entwurf liegt, und ihn anschauen können.",
+        "satzanfaenge": [
+          "Ich habe nachgeschaut und …",
+          "Bis wann …?"
+        ],
+        "haltung": "Sie sind wegen des Termins gestresst, meinen es aber nicht böse.",
+        "stolpersteine": [
+          "Sie sagen nicht sofort «Alles gut». Zuerst wollen Sie wissen, wo der Entwurf liegt.",
+          "Sie greifen die Person nicht persönlich an."
+        ]
+      }
+    ]
+  },
+  "feedback_kriterien": [
+    {
+      "kn_kriterium": "Argumentation",
+      "dimension": "SuK",
+      "stufen": [
+        "Für die Wahl ist keine Begründung zu erkennen.",
+        "Die Wahl ist genannt; ein Grund, ein Einwand oder eine Folge fehlt.",
+        "Die Wahl ist mit dem Ziel begründet; ein Einwand ist genannt.",
+        "Die Begründung ist schlüssig; ein Einwand und eine mögliche Folge der Wahl sind berücksichtigt."
+      ],
+      "indikator_produkt": "Der Vermerk begründet die Kanalwahl und nennt Einwand und Folge."
+    },
+    {
+      "kn_kriterium": "Position / Werthaltung",
+      "dimension": "Ges",
+      "stufen": [
+        "Eine eigene Position fehlt.",
+        "Ein nächster Schritt ist angedeutet, bleibt aber unklar.",
+        "Der nächste Schritt ist klar in Ich-Form vertreten.",
+        "Der nächste Schritt ist begründet; das Anliegen der Gegenseite ist sichtbar berücksichtigt."
+      ],
+      "indikator_produkt": "Der Wechsel vertritt in Ich-Form einen nächsten Schritt und nimmt das Gegenanliegen auf."
+    }
+  ],
+  "lernfortschritt": {
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_100": "Schreiben Sie eine zweite Fassung Ihrer ersten Nachricht für eine Person, die Sie nicht gut kennen. Was ändern Sie, und warum?"
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Kanal, Empfängerkreis und Zugriffsrecht (LF1)",
+      "tun": "Erklären Sie jeden Begriff mit einem Beispiel aus dem Fall und einem Gegenbeispiel."
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Empfängerkreis, Zuordnung und Prüfpunkte (LF2)",
+      "tun": "Halten Sie in Stichworten fest, wer mitliest, was wohin gehört und was Sie prüfen."
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für den Grund Ihrer Kanalwahl im Vermerk",
+      "tun": "Begründen Sie Ihre Wahl in drei Teilen: Behauptung, Begründung, Beispiel."
+    }
+  ],
+  "mindmap_zentrum": "Klarheit oder Beziehung?",
+  "mindmap_aeste": [
+    {
+      "titel": "Wer meine Nachricht sieht",
+      "punkte": [
+        "Kanal",
+        "Empfängerkreis",
+        "Zugriffsrecht"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Was ich aus der Nachricht lese",
+      "punkte": [
+        "Beobachtung",
+        "Deutung"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Wie ich kläre",
+      "punkte": [
+        "Tonfall",
+        "Klärungssatz",
+        "Rückfrage"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Steht im Gruppenkanal nur der Arbeitsstand – und die persönliche Klärung im Zweierbereich?",
+      "Habe ich vor dem Wechsel geprüft, wer im Zweierbereich mitliest?"
+    ],
+    "mitnahme": [
+      "Den Empfängerkreis vorab prüfen",
+      "Öffentliche Info, persönliche Klärung",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Kanal",
+          "nach": "Empfängerkreis",
+          "text": "bestimmt mit den"
+        },
+        {
+          "von": "Zugriffsrecht",
+          "nach": "Empfängerkreis",
+          "text": "legt fest, wer gehört zum"
+        },
+        {
+          "von": "Beobachtung",
+          "nach": "Klärungssatz",
+          "text": "steht am Anfang vom"
+        },
+        {
+          "von": "Deutung",
+          "nach": "Rückfrage",
+          "text": "wird geprüft mit einer"
+        },
+        {
+          "von": "Tonfall",
+          "nach": "Klärungssatz",
+          "text": "prägt die Wirkung vom"
+        },
+        {
+          "von": "Empfängerkreis",
+          "nach": "Klärungssatz",
+          "text": "entscheidet, wo steht der"
+        },
+        {
+          "von": "Klärungssatz",
+          "nach": "gilt auch bei …",
+          "text": "hilft auch bei"
+        }
+      ],
+      "transfer": "umstrittene Fahrgemeinschaft bei einem Freizeitkurs: kurze Info an alle, Klärung zu zweit",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "CC und BCC",
+          "Betreffzeile"
+        ],
+        "mit_medien": [
+          "Interpretieren",
+          "Nachdoppeln"
+        ]
+      },
+      "quercheck": [
+        "Ja: Im Kanal steht nur «Entwurf liegt im Ordner, ich gebe ihn frei»; die Rückmeldung kläre ich im Zweierbereich.",
+        "Ja: Im Zweierbereich sind nur wir zwei Mitglied, und niemand sonst kann ihn öffnen."
+      ],
+      "mitnahme": [
+        "Vor dem Senden prüfen, wer mitliest, und die Mitglieder kontrollieren.",
+        "Den Stand an alle, die persönliche Klärung zu zweit.",
+        "Was gilt, wenn eine Person aus der Gruppe den Zweierbereich nicht nutzen will."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1: drei Begriffe mit Beispiel",
+        "LF2: Empfängerkreis, Zuordnung, Prüfpunkte",
+        "LF4: Kanal gewählt, mit Grund und Folge"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): Klärungssatz mit Grund"
+      ]
+    },
+    {
+      "produkt": "Klärungswechsel und Vermerk",
+      "vollstaendig_wenn": [
+        "4–6 Beiträge, Rollen getauscht, ohne Namen",
+        "Vermerk: Empfängerkreis, Prüfpunkte, Grund, Einwand, Folge"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2 (Begriffe, Empfängerkreis, Zugriff prüfen)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel, LF4 mit Kanalwahl, Wechsel führen",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Nachricht überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo sonst muss ich etwas richtigstellen, während andere mitlesen – und wie entscheide ich, was alle erfahren und was ich zu zweit kläre?",
+    "ziel": "Wer zuerst prüft, wer mitliest, kann den Sachverhalt für alle klarstellen und die persönliche Klärung dort führen, wo die Beziehung sie aushält."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Bewusste Kanal- und Register-Wahl: nicht reflexhaft im selben Kanal antworten, sondern Adressat und Verbindlichkeit bestimmen das Medium.",
-    "lehrmittel_anker": "Kap. 17.4 S. 398-406 (Geschäftsbrief und E-Mail) plus Kap. 20.7 S. 446-447 (Medienkompetenz) plus Kap. 18.2 S. 416-417 (ethische Prüfung).",
-    "kn_aktivierung": "Im KN erscheint diese Herausforderung als das Element Kanalwahl — kann die Lernende begründen, weshalb sie diesen Kanal und dieses Register gewählt hat?",
-    "transfer_check": "Vor jeder Antwort an Vorgesetzte zwei Sekunden überlegen: passt der Kanal zum Anlass, oder antworte ich nur reflexhaft?"
+    "kernkonzept": "Kanal und Empfängerkreis bewusst wählen, den Zugriff prüfen, einen Klärungswechsel mit Rückfrage führen",
+    "lehrmittel_anker": "Kap. 17.4 S. 400-401 (E-Mail, Adressaten, CC und BCC), Kap. 20.7 S. 447 (Gefahren digitaler Medien), Kap. 19.2 S. 427-428 (vier Ohren, Rückfrage).",
+    "kn_aktivierung": "Im KN wählt die Lernende für die Nachfrage im Gruppenkanal des Kurses einen Kanal und Empfängerkreis und begründet, was alle erfahren und was sie mit der Kursleitung persönlich klärt.",
+    "transfer_check": "Kann die Lernende in einem neuen Fall Kanal und Empfängerkreis begründet wählen, den Zugriff prüfen und eine Klärung so führen, dass das Anliegen der Gegenseite Platz hat?"
   },
   "sk_anker": [
     {
       "sk": 6,
-      "wo": "LF3 verlangt eine begründete Kanal-Entscheidung mit drei Argumenten, LF4 die ausformulierte Stellungnahme mit Anlass-Absicht-Begründung-Schluss."
+      "wo": "spuren.*.leitfragen[0] — LF3 trennt, was belegt ist, von dem, was nur vermutet wird, und begründet den Klärungssatz"
     },
     {
-      "sk": 7,
-      "wo": "In der Kanalbegründung muss die Lernende die Perspektive des Berufsbildner/in und der Werkstattleitung antizipieren — welche Wirkung hat der Kanal auf den Adressaten?"
+      "sk": 2,
+      "wo": "spuren.*.leitfragen[1] — LF4 passt das Ziel der Nachricht an die Lage an: Stand für alle, Klärung zu zweit"
     },
     {
-      "sk": 11,
-      "wo": "LF3 zwingt zur Anerkennung der Mehrdeutigkeit: WhatsApp ist schnell, aber unverbindlich; ein Brief ist verbindlich, aber langsam. Beide Pole sind im Spannungsfeld zu nennen."
+      "sk": 4,
+      "wo": "handlungsprodukt.schritte[3] — Klärungswechsel im Paar, beide Rollen mit Auftrag, Rollenwechsel"
     }
-  ]
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 17.4 | S. 400-401",
+          "text": "Schreiben Sie einen Klärungssatz mit Grund: Was schreiben Sie wem, und warum gehört es in diesen Kanal? Nutzen Sie dafür Ihre Antworten a) und b).",
+          "liefert": "Klärungssatz mit Grund für den Kanal",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Wählen Sie, was auch im Kanal gilt."
+            ],
+            "satzanfaenge": [
+              "«Im … schreibe ich: … Grund: …»"
+            ],
+            "produkt": "c) ist Ihr Klärungssatz (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "E-Mail-Hinweise, auf Kanal und Zweierbereich übertragen",
+            "quelle_ref": "Kap. 17.4 | S. 400-401",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Empfängerkreis: Bei CC sehen alle den Verteiler, CC sparsam einsetzen; BCC schützt die Empfänger (S. 401); E-Mail nicht für Vertrauliches (S. 400). Klarheit: kurz, auf den Punkt, Tonfall dem Adressaten angemessen, Betreff mit Bezug zum Inhalt (S. 400).",
+                "quelle": "Kap. 17.4, S. 400-401"
+              },
+              {
+                "label": "b)",
+                "text": "Übertragbar: bewusst wählen, wer mitliest, Persönliches nicht an alle; klar und ohne Vorwurf schreiben. Deutung, nicht im Lehrmittel: der Schluss auf Gruppenkanal und Zweierbereich. Was wohin gehört, bestimmt die Schulvorgabe.",
+                "quelle": "Kap. 17.4, S. 400-401; Fall"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Im Zweierbereich schreibe ich: «Mein Entwurf liegt seit Montag in meinem Ordner. Konntest du ihn sehen?» Grund: Es ist eine persönliche Rückmeldung; die gehört laut Schulvorgabe nicht vor alle."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) Satz und Empfängerkreis zusammen begründet; im Gruppenkanal steht höchstens der Arbeitsstand."
+              }
+            ]
+          },
+          "anlass": "«Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir.»",
+          "fragen": [
+            "Welche zwei Hinweise zur E-Mail betreffen den Empfängerkreis und die Klarheit einer Nachricht? Notieren Sie je ein Stichwort mit Seite.",
+            "Was davon lässt sich auf Gruppenkanal und Zweierbereich übertragen? Was regelt die Schulvorgabe, was der Hinweis nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 400 «Wie schreibe ich eine E-Mail?» und S. 401 zu CC und BCC."
+              ],
+              "satzanfaenge": [
+                "«Für den Empfängerkreis gilt …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Prüfen Sie jeden Hinweis: Gilt er auch im Kanal oder nur bei der E-Mail?"
+              ],
+              "satzanfaenge": [
+                "«Übertragen heisst das …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Hinweis",
+                "Stelle (Seite)",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "auftrag": "Lesen Sie in Kap. 17.4 die Seiten 400–401 zur E-Mail. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "17.4",
+            "seiten": "S. 400–401",
+            "thema": "E-Mail gezielt adressieren und aufbauen"
+          },
+          "fertig_wenn": [
+            "zwei Hinweise mit Seite (a)",
+            "Übertragung und Grenze genannt (b)",
+            "Satz mit Empfängerkreis, Grund (c)"
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Alma",
+                  "text": "Ein Smiley macht eine geschäftliche E-Mail höflicher.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Emoticons sind im geschäftlichen Bereich unpassend (Kap. 17.4, S. 400)."
+                  }
+                },
+                {
+                  "wer": "Fabio",
+                  "text": "Reine Grossbuchstaben wirken wie Schreien.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "So steht es im Lehrmittel (Kap. 17.4, S. 400)."
+                  }
+                }
+              ]
+            },
+            null
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Rea",
+                "text": "Vorwurf wiederholen ist ok.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ein Klärungssatz macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
+                }
+              },
+              {
+                "wer": "Cem",
+                "text": "Ein Satz mit Grund wirkt klarer als einer ohne.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Der Grund zeigt, warum der Kanal passt (eigene Überlegung zu dieser Aufgabe)."
+                }
+              }
+            ]
+          },
+          "fragen_fertig_wenn": [
+            null,
+            [
+              "Übertragbares genannt",
+              "Grenze des Hinweises genannt"
+            ]
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 19.2 ↔ eigener Fall",
+          "pol_typ": "modell_eigener_fall",
+          "text": "Prüfen Sie mit den vier Ohren eine Deutung der Nachricht im Kanal. Entscheiden Sie: nur zu zweit klären oder zusätzlich den Stand im Kanal nennen? Dazu: Einwand, Folge, Grenze des Modells.",
+          "liefert": "Kanalwahl mit Grund, Einwand und Folge",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Fallregel: im Gruppenkanal höchstens der Arbeitsstand, die Klärung zu zweit."
+            ],
+            "satzanfaenge": [
+              "«Beobachtung: …; Deutung: …»",
+              "«Meine Rückfrage lautet …»",
+              "«Ich schreibe … in den …, weil …»"
+            ],
+            "produkt": "Wahl, Einwand, Folge kommen in den Vermerk; im Wechsel: Stand, Frage, Vorschlag."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: vier Ohren ↔ Kanal im Fall",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Mindestens zwei Ohren sind auf die Nachricht angewendet: Sache (Folien fehlen) und Beziehung oder Appell als Deutung (Kap. 19.2, S. 427-428).",
+                "Eine Deutung wird mit einer Rückfrage geprüft, statt sie als Tatsache zu nehmen (S. 428).",
+                "Die Wahl hält die Fallregel ein (im Gruppenkanal höchstens der Arbeitsstand) und nennt einen Einwand und eine Folge.",
+                "Eine Grenze des Modells ist genannt: Die vier Ohren sagen nicht, welcher Kanal passt; das regelt die Schulvorgabe."
+              ],
+              "beispiel_pol_1": "Nur zu zweit klären: «Auf dem Sachohr höre ich: Die Folien fehlen. Auf dem Beziehungsohr: Du bist unzuverlässig. Das ist meine Deutung, keine Beobachtung. Ich frage im Zweierbereich: ‹Konntest du meinen Entwurf im Ordner sehen?› Einwand: Bis dahin glaubt die Gruppe, ich hätte nichts abgegeben. Folge: Niemand wird vor allen blossgestellt, der Stand folgt nach der Klärung. Grenze: Das Modell sagt mir nicht, wo ich schreiben soll, das sagt die Schulvorgabe.»",
+              "beispiel_pol_2": "Stand im Kanal und Wechsel: «Auf dem Appellohr höre ich: Liefere endlich. Dazu schreibe ich sofort eine neutrale Zeile in den Gruppenkanal: ‹Mein Entwurf liegt seit Montag im Ordner, ich gebe ihn frei.› Den Ärger kläre ich im Zweierbereich mit der Rückfrage, wie die Nachricht gemeint war. Annahme: Mein Ordner ist freigegeben. Einwand: Die Person könnte sich vorgeführt fühlen. Folge: Alle haben den richtigen Stand. Grenze: Das Modell sagt mir nicht, wo ich schreiben soll, das sagt die Schulvorgabe.»",
+              "nicht_tragfaehig": "Eine persönliche Antwort mit Vorwurf an die ganze Gruppe, oder gar keine Antwort, ohne Bezug zu den vier Ohren und zur Fallregel."
+            }
+          },
+          "fertig_wenn": [
+            "Deutung mit Rückfrage geprüft",
+            "Einwand, Folge und Grenze genannt"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Jana",
+                "text": "Mit dem Beziehungsohr verstehe ich immer richtig.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Eine Lesart kann danebenliegen. Eine einfache Rückfrage prüft sie (Kap. 19.2, S. 428)."
+                }
+              },
+              {
+                "wer": "Ivo",
+                "text": "Nachrichten haben mehrere Botschaften.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Jede Äusserung enthält vier Botschaften gleichzeitig (Kap. 19.2, S. 427)."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Kanal",
+          "Vorteil",
+          "Einwand"
+        ],
+        "hinweis": "Eine Zeile je Kanal genügt. Bei «Einwand»: Was spricht dagegen, und was darf dort nicht stehen?",
+        "loesung_zeilen": [
+          [
+            "Gruppenkanal",
+            "alle sehen den richtigen Stand",
+            "persönliche Rückmeldung stünde vor allen"
+          ],
+          [
+            "Zweierbereich",
+            "persönlich, nur zwei lesen mit",
+            "Mitglieder vorher prüfen; Gruppe wartet"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
+        "beispiel": [
+          "Frage: Wann öffnet das Hallenbad? · Stichwort notiert: ab 7 Uhr (Beispielwert, Abschnitt 1)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "bruecke": [
+        "«Im Lehrmittel steht (S. …), dass …»",
+        "«Den Tonfall wähle ich so: …»",
+        "«Im gewählten Kanal kläre ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-19-2-vier-ohren",
+          "fuer": "für die Lesarten der Nachricht"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie einen Klärungssatz mit Grund: Was schreiben Sie wem, und warum gehört es in diesen Kanal? Nutzen Sie dafür Ihre Antworten a) und b).",
+          "liefert": "Klärungssatz mit Grund für den Kanal",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Beziehen Sie sich auf die Vorgabe."
+            ],
+            "satzanfaenge": [
+              "«Im … schreibe ich: … Grund: …»"
+            ],
+            "produkt": "c) ist Ihr Klärungssatz (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Wie Wortwahl und Vorgehen eine Klärung prägen",
+            "quelle_ref": "q-111.3b-pflicht",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Zwei von: Tatsachen und eigenes Interpretieren trennen, nicht alles ist bös gemeint (Abs. 4); nicht anklagend ansprechen, nach einer Lösung fragen (Abs. 5); schriftlich nachdoppeln (Abs. 6).",
+                "quelle": "Quelle, Abs. 4-6"
+              },
+              {
+                "label": "b)",
+                "text": "Beobachtung: Die Folien fehlen laut Nachricht; mein Entwurf liegt seit Montag im Ordner. Deutung: ein Vorwurf oder ein gesperrter Ordner. In den Kanal gehört laut Schulvorgabe nur der Arbeitsstand.",
+                "quelle": "Fall; Quelle, Abs. 4"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Im Zweierbereich: «Mein Entwurf liegt seit Montag im Ordner. Wie lösen wir das?» Grund: nicht anklagend (Abs. 5), und die Rückmeldung ist persönlich."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) nennt einen Fund und begründet Satz und Empfängerkreis; keine persönliche Klarstellung an alle."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Zurechtweisung vor der Kundschaft: Publikum macht Kritik schwerer (Abs. 3); Hemmung wegen ungleicher Beziehung (Abs. 6). Dass ein anderer Rahmen hilft, ist Deutung.",
+                "quelle": "Ersatzquelle, Abs. 3, 6"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Interview zum Arbeitsplatz von Erwachsenen; die Kanalwahl im Schulfall ist Transfer."
+              }
+            ]
+          },
+          "anlass": "«Dabei liegt mein Entwurf seit Montag in meinem eigenen Ordner; vielleicht sieht ihn niemand ausser mir.»",
+          "fragen": [
+            "Welche zwei Stellen im Text zeigen, wie Wortwahl, Vorgehen oder Publikum eine Klärung beeinflussen? Notieren Sie sie mit Absatz oder Frage und was sie zeigen.",
+            "Was an der Nachricht im Gruppenkanal ist eine Beobachtung, was nur eine Deutung? Welcher Teil gehört laut Schulvorgabe in den Gruppenkanal?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Achten Sie auf Wörter und Schritte, die ein Gespräch ruhig halten oder belasten."
+              ],
+              "satzanfaenge": [
+                "«Im Text steht, dass …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Beobachtung: was Sie lesen oder sehen. Deutung: was Sie daraus schliessen."
+              ],
+              "satzanfaenge": [
+                "«Beobachtung: …; Deutung: …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Fund",
+                "Stelle (Absatz/Frage)",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fertig_wenn": [
+            "zwei Funde mit Stelle (a)",
+            "Beobachtung, Deutung getrennt (b)",
+            "Satz mit Empfängerkreis, Grund (c)"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Rea",
+                "text": "Vorwurf wiederholen ist ok.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ein Klärungssatz macht die Sache klar und lässt eine Antwort zu; Situation wert- und interpretationsfrei schildern (Kap. 19.2, S. 429)."
+                }
+              },
+              {
+                "wer": "Cem",
+                "text": "Ein Satz mit Grund wirkt klarer als einer ohne.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Der Grund zeigt, warum der Kanal passt (eigene Überlegung zu dieser Aufgabe)."
+                }
+              }
+            ]
+          },
+          "fragen_fertig_wenn": [
+            [
+              "zwei Stellen notiert",
+              "je mit Absatz oder Frage"
+            ],
+            [
+              "Beobachtung und Deutung getrennt",
+              "Teil für den Kanal benannt"
+            ]
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 17.4 · sofort im Gruppenkanal korrigieren ↔ zuerst zu zweit klären",
+          "pol_typ": "position_gegenposition",
+          "text": "Wägen Sie ab: sofort im Gruppenkanal sachlich korrigieren oder zuerst zu zweit klären? Nutzen Sie einen Fund aus LF3 und die Schulvorgabe, entscheiden Sie und nennen Sie Einwand und Folge Ihrer Wahl.",
+          "liefert": "Kanalwahl mit Grund, Einwand und Folge",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Fallregel: im Gruppenkanal höchstens der Arbeitsstand, die Klärung zu zweit.",
+              "Prüfen Sie Ihren Einwand mit den vier Ohren: Wie hört das Beziehungsohr die Korrektur?"
+            ],
+            "satzanfaenge": [
+              "«Für eine rasche Korrektur spricht …»",
+              "«Für die Klärung zu zweit spricht …»",
+              "«Ich wähle …; die Folge ist …»"
+            ],
+            "produkt": "Wahl, Einwand, Folge kommen in den Vermerk; im Wechsel: Stand, Frage, Vorschlag."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: rasch korrigieren ↔ zu zweit klären",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Beide Positionen sind mit einem Grund vertreten: rasche Korrektur (der falsche Stand bleibt sonst stehen) und Klärung zu zweit (Beziehung, Persönliches nicht vor allen).",
+                "Ein Fund aus LF3 stützt den Entscheid (z. B. nicht anklagend ansprechen, Abs. 5; Tatsachen von Deutung trennen, Abs. 4).",
+                "Die Wahl hält die Fallregel ein: im Gruppenkanal höchstens der Arbeitsstand.",
+                "Eine Folge der Wahl und ein Einwand sind genannt."
+              ],
+              "beispiel_pol_1": "Rasch korrigieren: «Ich schreibe sofort eine sachliche Zeile in den Gruppenkanal: ‹Mein Entwurf liegt seit Montag im Ordner, ich gebe ihn jetzt frei.› Sonst bleibt der falsche Stand bei allen hängen. Das ist eine Tatsache, kein Vorwurf (Abs. 4). Die Rückmeldung kläre ich danach zu zweit. Einwand: Die Person könnte sich vorgeführt fühlen; darum nenne ich niemanden. Folge: Alle haben den richtigen Stand.»",
+              "beispiel_pol_2": "Zuerst zu zweit: «Ich schreibe zuerst im Zweierbereich, nicht anklagend (Abs. 5): ‹Konntest du meinen Entwurf sehen?› Vielleicht war der Ordner gesperrt. Erst wenn das geklärt ist, steht im Gruppenkanal der richtige Stand. Einwand: Bis dahin glaubt die Gruppe, ich hätte nichts gemacht. Folge: Die Beziehung bleibt geschützt, die Korrektur kommt etwas später.»",
+              "nicht_tragfaehig": "Eine Rechtfertigung mit Vorwurf an alle («Ihr habt nicht einmal nachgeschaut») oder Schweigen, ohne Fund und ohne Fallregel."
+            }
+          },
+          "fertig_wenn": [
+            "beide Positionen mit Grund",
+            "Fund aus LF3 genutzt",
+            "Wahl mit Folge und Einwand"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Luca",
+                "text": "Sofort im Kanal zu korrigieren schützt immer die Beziehung.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Eine Korrektur kann auch vorführen. Sie bleibt beim Arbeitsstand; die Beziehung hängt von Ton und Rahmen ab (Fallregel)."
+                }
+              },
+              {
+                "wer": "Mila",
+                "text": "Eine neutrale Zeile im Kanal ist noch keine Klärung.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Sie stellt den Stand richtig; die persönliche Klärung folgt zu zweit (Fallregel)."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-111.3b-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Lesen Sie im Interview (QR-Seite) die Antworten auf die Fragen zum Vorgehen im Konflikt und zum nächsten Schritt. Beantworten Sie a) und b) in Stichworten."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Interviews (S. 4)",
+        "beispiel": [
+          "Frage: Wann öffnet das Hallenbad? · Stichwort notiert: ab 7 Uhr (Beispielwert, Abschnitt 1)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "woerter_quelle": [
+        {
+          "wort": "interpretieren",
+          "erklaerung": "deuten, wie etwas gemeint ist"
+        },
+        {
+          "wort": "anklagend",
+          "erklaerung": "mit einem Vorwurf"
+        },
+        {
+          "wort": "nachdoppeln",
+          "erklaerung": "noch einmal nachfragen oder nachfassen"
+        }
+      ],
+      "bruecke": [
+        "«Im Text steht, dass …»",
+        "«Den Tonfall wähle ich so: …»",
+        "«Im gewählten Kanal kläre ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für das Interview"
+        },
+        "lf4": {
+          "ref": "lm-19-2-vier-ohren",
+          "fuer": "für die Lesart Ihrer Korrektur"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Arbeitsstand",
+      "erklaerung": "wie weit eine Arbeit gerade ist"
+    },
+    {
+      "wort": "Entwurf",
+      "erklaerung": "erste Fassung, noch nicht fertig"
+    },
+    {
+      "wort": "freigegeben",
+      "erklaerung": "für bestimmte Personen geöffnet"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Kanal, Empfängerkreis und Zugriffsrecht"
+    },
+    "lf2": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Empfängerkreis, Zuordnung und Prüfpunkte",
+      "kurz_beispiel": "Vereinschat: 30 Mitglieder, Trainerin auch · Probezeit: an alle · Absage wegen Krankheit: zu zweit."
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für den Grund Ihrer Kanalwahl"
+    }
+  }
 }

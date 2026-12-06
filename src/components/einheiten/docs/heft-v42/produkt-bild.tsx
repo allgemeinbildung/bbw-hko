@@ -99,7 +99,7 @@ function blockZeichen(b: ProduktBildBlock): number {
  * Die Blockarten: vier Textarten (E26) — Tabelle vor Wechselrede vor Fliesstext, sonst Liste,
  * wie bisher — und vier grafische (02.12.2026, produkt-grafik.tsx), die vor allen anderen gelten.
  */
-export type BlockArt = 'tabelle' | 'wechsel' | 'text' | 'liste' | 'netz' | 'balken' | 'waage' | 'ablauf'
+export type BlockArt = 'tabelle' | 'wechsel' | 'text' | 'liste' | 'netz' | 'balken' | 'waage' | 'ablauf' | 'kommunikation'
 export function blockArt(b: ProduktBildBlock): BlockArt {
   const g = grafikArt(b)
   if (g) return g

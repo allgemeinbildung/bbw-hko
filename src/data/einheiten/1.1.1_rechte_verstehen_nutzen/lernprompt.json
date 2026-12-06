@@ -3,74 +3,112 @@
   "set_ref": "1.1.1_rechte_verstehen_nutzen_set",
   "lehrgang": "EFZ_3J",
   "version": "2.0.0",
-  "erstellt_am": "2026-10-07",
+  "erstellt_am": "2026-12-05",
   "lernprompt": {
     "version": "1.2",
-    "thema_kontext": "Dieses Blatt gehört zur Einheit «Rechte verstehen & nutzen». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Rechte verstehen und nutzen». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
     "techniken": [
       {
         "key": "rollen_prompting",
         "titel": "Der KI eine Rolle geben",
-        "erklaerung": "Sie sagen der KI, wer sie für Sie sein soll. Dann fragt oder antwortet sie aus dieser Rolle.",
-        "thema_bezug": "Als Lerncoach fragt die KI Begriffe zum Lehrvertrag ab.",
-        "beispiel_basis": "Du bist mein Lerncoach. Thema: Lehrvertrag in der Schweiz. Frag mich ab zu: Lehrvertrag, Treuepflicht, Lohnabzüge. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
-        "warnung": "Weicht die KI vom Lehrmittel ab (Kap. 1.4), gilt das Lehrmittel."
+        "erklaerung": "Zu Beginn des Prompts legen Sie fest, wer die KI sein soll. Dann fragt sie gezielter zu Ihrem Thema.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus Heft A ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: Rechte und Pflichten in der Lehre. Frag mich ab: Anspruch, Spielraum, Fundstelle. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die KI vom Glossar auf S. 10 ab, gilt das Glossar."
       },
       {
         "key": "kontextualisieren",
         "titel": "Kontext geben",
-        "erklaerung": "Sie sagen der KI, wer Sie sind und worum es geht. Ohne diese Angaben bleibt ihre Antwort allgemein.",
-        "thema_bezug": "Ihre Regel zum Lehrvertrag: ein Satz mit Quelle aus einer Ihrer Arbeiten.",
-        "beispiel_basis": "Ich bin im 1. Lehrjahr in der Schweiz. Ich antworte Mitlernenden auf eine Frage zum Lehrvertrag. Meine Regel: [meine Regel mit Quelle]. Stell mir drei Fragen dazu, eine nach der anderen. Schreib meine Regel nicht neu. Antworte in kurzen, einfachen Sätzen.",
-        "warnung": "Schreiben Sie keine Namen in den Prompt."
+        "erklaerung": "Sie sagen der KI, in welcher Lage Sie sind und was Sie schon notiert haben. So passen ihre Fragen zu Ihrem Fall.",
+        "thema_bezug": "Ihre Bitte mit Grund steht auf Ihrem Merkzettel, Heft A.",
+        "beispiel_basis": "Ich bin im 1. Lehrjahr und will im Betrieb eine Bitte vorbringen. Meine Bitte mit Grund: [meine Bitte mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Bitte nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt, auch nicht vom Betrieb."
       },
       {
         "key": "gegenposition_fordern",
         "titel": "Gegenseite verlangen",
-        "erklaerung": "Sie verlangen von der KI, was die andere Seite sagt. Das nennt man einen Einwand. So sehen Sie, ob Ihre Begründung hält.",
-        "thema_bezug": "In dieser Einheit sieht der Betrieb eine Frage oft anders als die Lernenden. Ihre Behauptung mit Begründung nehmen Sie aus einer Ihrer Arbeiten.",
-        "beispiel_basis": "Thema: Lehrvertrag in der Schweiz. Meine Behauptung: [meine Behauptung mit Begründung]. Nenne mir zwei Einwände aus der Sicht des Betriebs. Sag mir nicht, wer recht hat. Antworte in kurzen, einfachen Sätzen.",
-        "beispiel_fortgeschritten": "Du bist Berufsbildner/in in einem Lehrbetrieb in der Schweiz. Thema: Lehrvertrag. Meine Behauptung: [meine Behauptung mit Begründung]. Nenne mir drei Einwände aus deiner Sicht. Nenne zu jedem Einwand das Recht, auf das du dich stützt. Ich schlage jedes Recht im Lehrmittel nach. Sag mir nicht, wer recht hat. Antworte in kurzen, einfachen Sätzen.",
-        "warnung": "Ein Einwand der KI ist noch kein Recht. Welcher Einwand zählt, entscheiden Sie mit dem Lehrmittel (Kap. 1.4).",
+        "erklaerung": "Sie bitten die KI, für die andere Seite zu sprechen. Sie nennt Einwände, also Gründe gegen Ihren Schritt. Welcher Einwand zählt, entscheiden Sie.",
+        "thema_bezug": "In Heft A plant der Betrieb die Einsätze, in Heft B kann ein rascher Rat zu früh kommen. Hier hören Sie, was die andere Seite gegen Ihren Schritt sagt.",
+        "beispiel_basis": "Thema: Rechte und Pflichten in der Lehre. Mein nächster Schritt: [mein nächster Schritt]. Nenne zwei Einwände der anderen Seite, je in einem Satz. Schreib meinen Schritt nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist die Berufsbildnerin und musst die Einsätze im Betrieb planen. Thema: Rechte und Pflichten in der Lehre. Meine Bitte mit Grund: [meine Bitte mit Grund]. Nenne einen Einwand zur Planung und einen zum Spielraum. Schreib meine Bitte nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt die Angaben in Ihrem Heft nicht. Ein Einwand kann stark klingen und trotzdem nicht zu den Angaben passen.",
         "baukasten": {
-          "rolle": ["Berufsbildner/in im Lehrbetrieb", "Chef/in eines kleinen Betriebs", "Personalabteilung"],
-          "kontext": ["Lehrvertrag in der Schweiz", "1. Lehrjahr", "meine Behauptung mit Begründung"],
-          "aufgabe": ["zwei Einwände nennen", "zu jedem Einwand das Recht nennen", "nicht sagen, wer recht hat"],
-          "format": ["je Einwand ein Satz", "nummerierte Liste", "kurze, einfache Sätze"]
+          "rolle": [
+            "die Berufsbildnerin, die die Einsätze plant",
+            "eine Kollegin, die rasch einen Rat will",
+            "eine Vertrauensperson, die zuerst nachfragt"
+          ],
+          "kontext": [
+            "meine Bitte aus Heft A",
+            "mein Rat aus Heft B",
+            "mein nächster Schritt mit Regel"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zum Spielraum nennen",
+            "eine offene Frage nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
         }
       },
       {
         "key": "quellen_anfordern",
         "titel": "Quellen verlangen",
-        "erklaerung": "Sie verlangen zu jeder Angabe die Quelle. So können Sie nachschlagen, ob die Angabe stimmt. Ohne Quelle bleibt offen, woher die KI sie hat.",
-        "thema_bezug": "Beim Lehrvertrag ist die Quelle ein Artikel im Gesetz, zum Beispiel im Obligationenrecht (OR). Ihre Regeln nehmen Sie aus einer Ihrer Arbeiten.",
-        "beispiel_basis": "Thema: Lehrvertrag in der Schweiz. Hier sind meine Regeln: [meine Regeln in Stichworten]. Nenne zu jeder Regel den Artikel im Gesetz. Sag es, wenn du unsicher bist. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
-        "beispiel_fortgeschritten": "Du bist Lerncoach für Recht in der Lehre. Thema: Lehrvertrag in der Schweiz. Hier sind meine Regeln: [meine Regeln in Stichworten]. Nenne zu jeder Regel Gesetz und Artikel. Schreib das Wort unsicher dazu, wenn du den Artikel nicht sicher kennst. Erfinde keinen Artikel. Ich prüfe jede Quelle im Lehrmittel nach. Antworte in kurzen, einfachen Sätzen.",
-        "warnung": "Die KI erfindet manchmal Artikel, die echt klingen. Schlagen Sie jede Quelle im Lehrmittel nach (Kap. 1.4), bevor Sie sie übernehmen.",
+        "erklaerung": "Sie verlangen von der KI, dass sie sagt, wo eine Regel steht. Dann können Sie die Fundstelle selbst prüfen. Eine Fundstelle der KI kann falsch sein.",
+        "thema_bezug": "In Heft A und Heft B belegen Sie die Regel mit einer Fundstelle. Hier nennt die KI eine Fundstelle, und Sie prüfen sie im Lehrmittel.",
+        "beispiel_basis": "Thema: Rechte und Pflichten in der Lehre. Meine Regel: [meine Regel]. Nenne mir Gesetz und Artikel, wo diese Regel steht. Ich prüfe jede Fundstelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Fachperson für Berufsbildung. Thema: Rechte und Pflichten in der Lehre. Mein Sachverhalt: [mein Sachverhalt]. Nenne die Regel, die dazu passt, mit Gesetz und Artikel. Sag mir, wenn du unsicher bist. Ich prüfe jede Angabe im Lehrmittel nach. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Prüfen Sie jede Fundstelle der KI im Lehrmittel (Kap. 1.3 und 1.4). Steht sie dort nicht, übernehmen Sie sie nicht.",
         "baukasten": {
-          "rolle": ["Lerncoach für Recht in der Lehre", "Mitarbeiter/in beim Amt für Berufsbildung", "Lehrperson an der Berufsfachschule"],
-          "kontext": ["Lehrvertrag in der Schweiz", "meine Regeln in Stichworten", "1. Lehrjahr, unter 18 Jahren"],
-          "aufgabe": ["zu jeder Regel Gesetz und Artikel nennen", "sagen, wo du unsicher bist", "keinen Artikel erfinden"],
-          "format": ["Tabelle: Regel, Gesetz, Artikel", "eine Zeile je Regel", "kurze, einfache Sätze"]
+          "rolle": [
+            "eine Fachperson für Berufsbildung",
+            "eine Lehrperson der Berufsfachschule",
+            "eine Vertrauensperson"
+          ],
+          "kontext": [
+            "meine Regel aus Heft A",
+            "mein Sachverhalt aus Heft B",
+            "meine offene Frage"
+          ],
+          "aufgabe": [
+            "Gesetz und Artikel nennen",
+            "sagen, wo ich nachlesen kann",
+            "sagen, wenn du unsicher bist"
+          ],
+          "format": [
+            "ein Satz pro Fundstelle",
+            "als Liste",
+            "kurze, einfache Sätze"
+          ]
         }
       }
     ],
     "stacking_seite_1": {
-      "technik_keys": ["Der KI eine Rolle geben", "Kontext geben"],
-      "logik_und_ziel": "Mit Prompt 1 stellt die KI Ihnen in ihrer Rolle zwei Fragen. Mit Prompt 2 zeigt sie auf Ihre ungenaue Antwort und fragt nach.",
-      "prompt_1": "Du bist Mitlernende/r im 1. Lehrjahr in der Schweiz. Thema: Lehrvertrag. Du willst meine Regel verstehen: [meine Regel mit Quelle]. Stell mir zwei Fragen dazu, eine nach der anderen. Schreib meine Regel nicht neu. Antworte in kurzen, einfachen Sätzen.",
-      "prompt_2": "Du hast mir zwei Fragen gestellt. Zeig mir, welche meiner zwei Antworten ungenau war. Stell mir dazu noch eine Frage. Sag mir die Lösung nicht. Antworte in kurzen, einfachen Sätzen."
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Zuerst stellt die KI zwei Fragen zu Ihrer Bitte aus Heft A. Danach, im selben Chat, zeigt sie auf Ihre schwächere Antwort und fragt nach.",
+      "prompt_1": "Du bist mein Lerncoach. Ich will im Betrieb eine Bitte vorbringen. Meine Bitte mit Grund: [meine Bitte mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Bitte nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
     },
     "stacking_seite_2": {
-      "technik_keys": ["Gegenseite verlangen", "Quellen verlangen"],
-      "logik_und_ziel": "Prompt 1 holt zwei Einwände gegen Ihre Behauptung. Prompt 2 verlangt zu jedem Einwand die Quelle, damit Sie ihn im Lehrmittel prüfen können.",
-      "prompt_1": "Du bist Berufsbildner/in in einem Lehrbetrieb in der Schweiz. Thema: Lehrvertrag. Meine Behauptung: [meine Behauptung mit Begründung]. Nenne mir zwei Einwände aus deiner Sicht. Sag mir nicht, wer recht hat. Antworte in kurzen, einfachen Sätzen.",
-      "prompt_2": "Du hast mir zwei Einwände genannt. Nenne zu jedem Einwand das Gesetz und den Artikel, auf den du dich stützt. Schreib das Wort unsicher dazu, wenn du den Artikel nicht sicher kennst. Ich prüfe jede Quelle im Lehrmittel nach. Antworte in kurzen, einfachen Sätzen."
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Quellen verlangen"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihren Schritt. Dann antworten Sie auf einen, und die KI nennt eine Fundstelle, die Sie im Lehrmittel prüfen.",
+      "prompt_1": "Thema: Rechte und Pflichten in der Lehre. Mein nächster Schritt: [mein nächster Schritt]. Nenne zwei Einwände der anderen Seite, je in einem Satz. Nummeriere sie. Schreib meinen Schritt nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Nenne eine Fundstelle, an der ich meine Antwort prüfen kann. Ich schlage sie im Lehrmittel nach. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen."
     },
     "beispiel_dialog": {
-      "frage": "Du bist mein Lerncoach. Thema: Lehrvertrag in der Schweiz. Wie werden Überstunden von Lernenden ausgeglichen? Antworte in kurzen, einfachen Sätzen.",
-      "antwort": "Überstunden werden mit Freizeit von gleicher Dauer ausgeglichen. Oder es gibt einen Lohnzuschlag von 50 Prozent.",
-      "pruefung": "Ich schlage in Kap. 1.4 nach. Freizeit von gleicher Dauer stimmt. Der Lohnzuschlag beträgt aber 25 Prozent, nicht 50."
+      "frage": "Du bist mein Lerncoach. Wie viele Stunden darf eine 17-jährige lernende Person an einem Tag höchstens arbeiten? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Bis 18 Jahre sind es höchstens zehn Stunden pro Tag. Überstunden zählen dabei mit.",
+      "pruefung": "Ich schlage im Lehrmittel nach (Kap. 1.4, S. 32): höchstens neun Stunden. Die Überstunden zählen mit, das stimmt."
     },
     "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
   }

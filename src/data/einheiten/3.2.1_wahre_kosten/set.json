@@ -1,59 +1,420 @@
 {
   "id": "3.2.1_wahre_kosten_set",
-  "einheit_titel": "Der Preis sagt nicht die Wahrheit",
   "modul": "3.2",
-  "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+  "modul_titel": "Bewusst konsumieren und handeln — versteckte Kosten beurteilen",
+  "einheit_titel": "Der Preis sagt nicht die Wahrheit",
   "lehrgang": "EFZ_3J",
-  "lehrgaenge": ["EFZ_3J", "EFZ_4J"],
+  "lehrgaenge": [
+    "EFZ_3J",
+    "EFZ_4J"
+  ],
   "thema": "T3",
-  "version": "1.0.0",
-  "erstellt_am": "2026-08-11",
+  "version": "2.1.0",
   "status": "entwurf",
-
   "prinzip_ref": "3.2.1_wahre_kosten_prinzip",
   "kn_ref": "3.2.1_wahre_kosten_kn",
-
   "herausforderungen": [
     "3.2.1_wahre_kosten_hf_A",
-    "3.2.1_wahre_kosten_hf_B",
-    "3.2.1_wahre_kosten_hf_C"
+    "3.2.1_wahre_kosten_hf_B"
   ],
-
+  "wochenplan": [
+    {
+      "woche": 1,
+      "lektionen": 3,
+      "inhalt": "Heft A"
+    },
+    {
+      "woche": 2,
+      "lektionen": 3,
+      "inhalt": "Heft B"
+    },
+    {
+      "woche": 3,
+      "lektionen": 3,
+      "inhalt": "Gemeinsamer Auftrag (2) + Rückmeldung (1)"
+    },
+    {
+      "woche": 4,
+      "lektionen": 3,
+      "inhalt": "KN (2) + Puffer (1)"
+    }
+  ],
   "konzept_progression": [
     {
       "position": 1,
       "herausforderung": "3.2.1_wahre_kosten_hf_A",
-      "konzept": "Ein Preis entsteht aus Angebot und Nachfrage — er bildet aber nur die Kosten ab, die jemand tatsächlich in Rechnung stellt."
+      "konzept": "Kosten sichtbar machen, die im Preis eines Geräts fehlen, und eine Möglichkeit nachhaltigen Konsums begründet zeigen"
     },
     {
       "position": 2,
       "herausforderung": "3.2.1_wahre_kosten_hf_B",
-      "konzept": "Fehlende Kosten verschwinden nicht — sie werden jemandem zugerechnet, und diese Zurechnung ist eine begründbare Entscheidung."
-    },
-    {
-      "position": 3,
-      "herausforderung": "3.2.1_wahre_kosten_hf_C",
-      "konzept": "Der ausgeschriebene Preis ist nur ein Massstab unter mehreren — wer über die Nutzungsdauer und die Folgekosten rechnet, entscheidet auf einer anderen Grundlage."
+      "konzept": "Einen Preis aus Angebot, Nachfrage, Herstellung und Transport beurteilen und begründen, wer die Kosten tragen soll, die nicht im Preis stehen"
     }
   ],
-
-  "austausch_phase": {
-    "format": "gruppenpuzzle_jigsaw",
-    "dauer_min": 30,
-    "gruppenarbeit_jigsaw": {
-      "runde_1": "Expertise teilen — 90 Sek. pro Person: Welches Produkt, welche fehlenden Kosten, welcher Entscheid?",
-      "runde_2": "Gemeinsamkeit abstrahieren — Was haben Vanille, Sonderabfall und Handy gemeinsam? Welches Grundprinzip steckt dahinter?",
-      "runde_3": "Transfer — Bei welchem der drei Fälle fällt es am schwersten, die fehlenden Kosten jemandem zuzurechnen, und warum?"
+  "glossar": [
+    {
+      "begriff": "Nachhaltigkeit",
+      "definition": "Nicht mehr verbrauchen, als langfristig nachkommt, damit auch später Lebende genug haben.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Wer ein Handy länger nutzt, braucht weniger neue Rohstoffe – das ist nachhaltiger."
     },
-    "einzelarbeit_plenum": "Lehrperson leitet die Diskussion: In allen drei Herausforderungen fehlt etwas im Preis. Wer trägt es jeweils — und liesse sich daraus eine Regel ableiten, die für alle drei gilt?",
-    "einzelauftrag": "Fassen Sie das gemeinsame Prinzip Ihrer drei Herausforderungen (Preisweg der Vanille, Entsorgungsrechnung, zweites Preisschild) in 5 Sätzen zusammen und nennen Sie je ein Beispiel aus Ihrem Alltag im Lehrbetrieb — oder dort, wo Sie zuletzt gearbeitet haben."
-  },
-
-  "dekontextualisierungs_aufgabe": {
-    "auftrag": "Übertragen Sie das Kernprinzip aus Ihren drei Herausforderungen auf einen neuen, selbst gewählten Kontext ausserhalb der behandelten Beispiele.",
-    "format": "schriftlich, 5-7 Sätze, Lehrmittelbegriffe verwenden",
-    "ziel": "Ein Preis zeigt, was jemand bezahlt — nicht, was etwas kostet. Wer die Differenz trägt, ist eine Entscheidung von Menschen, keine Eigenschaft des Produkts.",
-    "gewicht_prozent": 15,
-    "abgabe": "Woche 3 — vor KN"
+    {
+      "begriff": "Drei Aspekte",
+      "definition": "Ökologisch (Umwelt), ökonomisch (Geld, Wirtschaft) und sozial (Menschen).",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Beim Handy zeigt sich der soziale Aspekt an den Arbeitsbedingungen bei der Herstellung."
+    },
+    {
+      "begriff": "Nachhaltiger Konsum",
+      "definition": "Beim Kauf auch auf Produktion, Arbeitsbedingungen und Transportwege achten.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Wer nachhaltig konsumiert, fragt auch, wo und wie ein Gerät hergestellt wurde."
+    },
+    {
+      "begriff": "Externe Kosten",
+      "definition": "Kosten, die weder Käufer noch Verkäufer zahlen, sondern andere Menschen oder die Umwelt.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Schäden beim Abbau von Rohstoffen sind externe Kosten: Sie stehen nicht im Preis des Geräts."
+    },
+    {
+      "begriff": "Rohstoff",
+      "definition": "Unverarbeitetes Material, aus dem etwas hergestellt wird.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Für jedes neue Handy braucht es Rohstoffe, die irgendwo abgebaut werden."
+    },
+    {
+      "begriff": "Verursacherprinzip",
+      "definition": "Wer Kosten oder Abfall verursacht, soll sie bezahlen.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Nach dem Verursacherprinzip bezahlt die Entsorgung, wer den Abfall verursacht."
+    },
+    {
+      "begriff": "Preis pro Nutzungsjahr",
+      "definition": "Kaufpreis geteilt durch die Jahre, in denen man das Ding braucht.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "349 Franken für zwei Jahre ergeben 174.50 Franken pro Nutzungsjahr."
+    },
+    {
+      "begriff": "Vermeiden",
+      "definition": "Abfall gar nicht erst entstehen lassen.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Wer den Akku tauscht, statt ein neues Gerät zu kaufen, vermeidet Abfall."
+    },
+    {
+      "begriff": "Vermindern",
+      "definition": "Dinge wiederverwenden, damit weniger Abfall entsteht.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Ein generalüberholtes Gerät wird wieder verwendet; das vermindert Abfall."
+    },
+    {
+      "begriff": "Verwerten",
+      "definition": "Was nicht vermeidbar ist, sammeln, recyceln oder umweltschonend entsorgen.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Alte Handys zurückgeben heisst verwerten: Sie werden gesammelt und recycelt."
+    },
+    {
+      "begriff": "Umweltbelastung",
+      "definition": "Schaden an Boden, Wasser, Luft oder Wald, den Herstellung oder Konsum verursachen.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien",
+      "beispielsatz": "Der Abbau von Rohstoffen in anderen Ländern ist eine Umweltbelastung, die im Preis fehlt."
+    },
+    {
+      "begriff": "Wettbewerbsnachteil",
+      "definition": "Ein Land mit strengen Umweltregeln produziert teurer als eines mit lockeren Regeln.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien",
+      "beispielsatz": "Strenge Umweltgesetze können für ein Land ein Wettbewerbsnachteil sein."
+    },
+    {
+      "begriff": "Kobalt",
+      "definition": "Metall im Akku eines Handys, laut Beitrag vor allem aus der Demokratischen Republik Kongo.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien",
+      "beispielsatz": "Auch ein neuer Akku braucht Kobalt."
+    },
+    {
+      "begriff": "Arbeitsbedingungen",
+      "definition": "Wie sicher, wie lange und für welchen Lohn Menschen arbeiten.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien",
+      "beispielsatz": "Im Beitrag sind die Arbeitsbedingungen in vielen Gruben gefährlich und schlecht bezahlt."
+    },
+    {
+      "begriff": "Angebot",
+      "definition": "Was Anbietende zu einem bestimmten Preis verkaufen wollen.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Wird Kakao knapp, sinkt das Angebot, und der Preis steigt."
+    },
+    {
+      "begriff": "Nachfrage",
+      "definition": "Was die Kundschaft zu einem bestimmten Preis kaufen will.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Steigt der Preis, sinkt die nachgefragte Menge."
+    },
+    {
+      "begriff": "Marktpreis",
+      "definition": "Preis, bei dem angebotene und nachgefragte Menge gleich gross sind.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Der Marktpreis für Kakao bildet sich aus Angebot und Nachfrage."
+    },
+    {
+      "begriff": "Produktionsfaktoren",
+      "definition": "Boden und Umwelt, Arbeit und Kapital, die es zum Herstellen braucht.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Für eine Tafel braucht es Kakaofelder, Arbeit bei der Ernte und Maschinen."
+    },
+    {
+      "begriff": "Lebenszyklus",
+      "definition": "Weg eines Produkts vom Rohstoff über Herstellung und Transport bis zur Entsorgung.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Im Lebenszyklus einer Tafel kostet auch der Transport."
+    },
+    {
+      "begriff": "Externe Kosten",
+      "definition": "Kosten, die weder Käufer noch Verkäufer zahlen, sondern andere Menschen oder die Umwelt.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "Erhalten die Bauern zu wenig für den Kakao, tragen sie externe Kosten der billigen Tafel."
+    },
+    {
+      "begriff": "Mindestpreis",
+      "definition": "Preis, der nie unterschritten wird, damit Produzierende mindestens diesen Betrag erhalten.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "Der Anbieter zu 3.60 verspricht den Bauern einen festen Mindestpreis."
+    },
+    {
+      "begriff": "Wirtschaftlichkeit",
+      "definition": "Ein Angebot lohnt sich, wenn es ins Budget passt und den Preis wert ist.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "150 Tafeln zu 3.60 sprengen das Budget; wirtschaftlich passen 125 Tafeln."
+    },
+    {
+      "begriff": "Verursacherprinzip",
+      "definition": "Wer Kosten verursacht, soll sie bezahlen.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien",
+      "beispielsatz": "Nach dem Verursacherprinzip zahlt die Abfallgebühr, wer Abfall verursacht."
+    },
+    {
+      "begriff": "Lenkungsabgabe",
+      "definition": "Abgabe, die Umweltschädliches teurer macht, damit man es weniger tut.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien",
+      "beispielsatz": "Die CO₂-Abgabe ist eine Lenkungsabgabe."
+    },
+    {
+      "begriff": "Ernteausfall",
+      "definition": "Ein Teil der Ernte fällt aus, etwa wegen schlechten Wetters.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien",
+      "beispielsatz": "Nach Ernteausfällen in Westafrika stieg laut Beitrag der Kakaopreis."
+    },
+    {
+      "begriff": "Weltmarkt",
+      "definition": "Handel über Ländergrenzen, auf dem sich der Preis aus Angebot und Nachfrage bildet.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien",
+      "beispielsatz": "Laut Beitrag bildet sich der Kakaopreis auf dem Weltmarkt."
+    }
+  ],
+  "spur": "wahl",
+  "gemeinsamer_auftrag": {
+    "titel": "Reparieren oder neu kaufen?",
+    "lebensbereich": "Wohnen (Familienhaushalt)",
+    "persona": {
+      "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+      "betrieb": "eigener Lehrbetrieb",
+      "ort": "eigener Wohnort"
+    },
+    "situation_text": "Bei uns zu Hause ist die Waschmaschine nach neun Jahren kaputt. Meine Eltern bitten mich, bis Samstag einen Vorschlag zu machen. Das Fachgeschäft hat uns ein Offertenblatt gegeben: (1) Reparatur für 290 Franken, danach hält die alte Maschine rund 3 Jahre und braucht 220 kWh Strom pro Jahr. (2) Gerät 1 für 549 Franken braucht 180 kWh pro Jahr, hält rund 8 Jahre, hergestellt in Asien. (3) Gerät 2 für 1090 Franken braucht 120 kWh pro Jahr, hält rund 15 Jahre, Ersatzteile garantiert, hergestellt in Europa. Strom kostet uns 0.30 Franken pro kWh. Kaufen wir neu, nimmt das Geschäft die alte Maschine zurück. Mein Vater sagt: «Reparieren ist am billigsten.» Meine Schwester will das günstigste neue Gerät.",
+    "zahlen_tabelle": [
+      {
+        "label": "(1) Reparatur · hält noch",
+        "wert": "290 Fr. · rund 3 Jahre"
+      },
+      {
+        "label": "(2) Gerät 1 · hält",
+        "wert": "549 Fr. · rund 8 Jahre"
+      },
+      {
+        "label": "(3) Gerät 2 · hält",
+        "wert": "1090 Fr. · rund 15 Jahre"
+      },
+      {
+        "label": "Strompreis",
+        "wert": "0.30 Fr. pro kWh"
+      }
+    ],
+    "leitfrage": "Was schlage ich meinen Eltern vor – den kleinsten Preis heute oder die tiefsten Kosten über die Jahre, und wer trägt die übrigen Kosten?",
+    "mehrdeutigkeit": {
+      "trade_off": "Kleiner Preis jetzt vs. tiefere Kosten über die Jahre",
+      "hint": "Reparieren, das günstige oder das teurere Gerät lässt sich begründen, wenn die Rechnung und die Kosten für andere stimmen."
+    },
+    "aktivierte_trade_offs": [
+      "Neu kaufen vs. länger nutzen und Kosten senken",
+      "Tiefer Preis heute vs. Kosten, die andere tragen"
+    ],
+    "sprachmodi": [
+      "Rezeption schriftlich und bildlich",
+      "Produktion schriftlich und bildlich"
+    ],
+    "sozialform": {
+      "zulaessig": [
+        "einzel",
+        "partner",
+        "gruppe"
+      ],
+      "empfehlung": "Vergleichen Sie zu zweit Ihre Rechnung pro Jahr. Die Nachricht an die Eltern schreiben Sie selbst."
+    },
+    "auftrag": "Werten Sie das Offertenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie den Eltern eine Nachricht mit Ihrem Vorschlag.",
+    "schritte": [
+      {
+        "label": "01 Preis pro Jahr rechnen",
+        "hint": "Rechnen Sie wie in Heft A (S. 3) für jede Zeile den Preis pro Nutzungsjahr, dazu den Strom pro Jahr."
+      },
+      {
+        "label": "02 Auswertung",
+        "hint": "Notieren Sie auf A2 je Zeile: Preis pro Jahr, Lebensdauer, Herkunft und eine Kostenart, die nicht im Preis steht."
+      },
+      {
+        "label": "03 Preisunterschied erklären",
+        "hint": "Erklären Sie wie in Heft B (S. 2) mit Herstellung, Transport, Angebot und Nachfrage, warum die Preise so verschieden sind."
+      },
+      {
+        "label": "04 Nachricht",
+        "hint": "Schreiben Sie auf A3 den Eltern 80–120 Wörter: Vorschlag, zwei Gründe mit Zahl, Einwand mit Antwort, wer welche Kosten trägt, alte Maschine."
+      },
+      {
+        "label": "05 Prüfen und einschätzen",
+        "hint": "Prüfen Sie mit den vier Kriterien (A4) und notieren Sie Ihre wichtigste Änderung."
+      }
+    ],
+    "abgaben": [
+      "Auswertung des Offertenblatts (A2), je Zeile mit Nummer",
+      "Nachricht an die Eltern (A3), 80–120 Wörter",
+      "Selbsteinschätzung auf den vier Kriterien (A4)"
+    ],
+    "produkte": [
+      {
+        "schritt": 2,
+        "form": "flaeche",
+        "modus": "Rezeption schriftlich und bildlich"
+      },
+      {
+        "schritt": 4,
+        "form": "flaeche",
+        "modus": "Produktion schriftlich und bildlich"
+      }
+    ],
+    "heft_bezug": [
+      {
+        "heft": "A",
+        "titel": "Das zweite Preisschild: Was kostet mein Handy wirklich?",
+        "inhalte": [
+          "Preis pro Nutzungsjahr rechnen (S. 3)",
+          "Kosten, die nicht im Preis stehen (S. 2, 5)"
+        ]
+      },
+      {
+        "heft": "B",
+        "titel": "Warum die Schokolade teurer wird",
+        "inhalte": [
+          "Preis aus Angebot, Nachfrage und Kosten (S. 2)",
+          "Wer trägt die Kosten? Einwand prüfen (S. 6)"
+        ]
+      }
+    ],
+    "feedback_kriterien": [
+      {
+        "kn_kriterium": "Fachkorrektheit",
+        "dimension": "SuK",
+        "stufen": [
+          "Fachbegriffe fehlen oder sind falsch verwendet.",
+          "Einige Fachbegriffe stimmen, andere sind unklar oder falsch zugeordnet.",
+          "Die Fachbegriffe sind korrekt verwendet und passen zur Situation.",
+          "Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen."
+        ],
+        "indikator_produkt": "Auswertung: Preis pro Jahr und Kostenart je Zeile richtig, mit Zeilennummer."
+      },
+      {
+        "kn_kriterium": "Argumentation",
+        "dimension": "SuK",
+        "stufen": [
+          "Für die Empfehlung ist keine Begründung erkennbar.",
+          "Eine Begründung ist angedeutet, bleibt aber lückenhaft.",
+          "Die Begründung ist nachvollziehbar und stützt sich auf Angaben aus dem Fall.",
+          "Die Begründung ist schlüssig; ein Einwand und die Folgen der Empfehlung sind berücksichtigt."
+        ],
+        "indikator_produkt": "Nachricht: Empfehlung mit zwei Gründen mit Zahl und einer Antwort auf einen Einwand."
+      },
+      {
+        "kn_kriterium": "Ethisches Prinzip",
+        "dimension": "Ges",
+        "stufen": [
+          "Es ist nicht erkennbar, wer die Kosten trägt, die nicht im Preis stehen.",
+          "Betroffene Menschen oder die Umwelt sind genannt, aber nicht mit dem Preis verbunden.",
+          "Es ist begründet, wer die Kosten trägt, die nicht im Preis stehen, und wer sie tragen soll.",
+          "Die Frage, wer die Kosten tragen soll, wird auf einen neuen Fall übertragen."
+        ],
+        "indikator_produkt": "Nachricht nennt, wer Kosten von Herstellung, Strom oder Entsorgung trägt."
+      },
+      {
+        "kn_kriterium": "Position / Werthaltung",
+        "dimension": "Ges",
+        "stufen": [
+          "Es ist keine eigene Position erkennbar.",
+          "Eine Position ist angedeutet, aber nicht klar.",
+          "Die eigene Position steht klar in Ich-Form; die andere Seite ist genannt.",
+          "Position begründet; das Spannungsfeld zwischen Preis und Kosten ist anerkannt."
+        ],
+        "indikator_produkt": "Ich-Form: was ich vorschlage; die Sicht von Vater oder Schwester ist ernst genommen."
+      }
+    ],
+    "kontext_ausschluss": [
+      "Handy, Akku, Jugendtreff, Preisschild (Heft A)",
+      "Schokolade, Kakao, Kundengeschenk, Geschäftsleitung (Heft B)",
+      "Bedruckte Kleidung, Schulanlass, Klassenkasse (KN)"
+    ],
+    "erwartungshorizont": {
+      "gut_wenn": [
+        "Die Auswertung rechnet je Zeile richtig: Reparatur 290 : 3 = rund 96.70 Fr. plus Strom 220 × 0.30 = 66 Fr., zusammen rund 162.70 Fr. pro Jahr; Gerät 1 549 : 8 = rund 68.60 Fr. plus 54 Fr., rund 122.60 Fr.; Gerät 2 1090 : 15 = rund 72.70 Fr. plus 36 Fr., rund 108.70 Fr. Dazu je Zeile Lebensdauer, Herkunft und eine Kostenart, die nicht im Preis steht (Rohstoffe und Umweltschäden bei der Herstellung, Lehrmittel Kap. 11.2, S. 279; Transportweg im Lebenszyklus, Kap. 9.2, S. 230; Entsorgung der alten Maschine, Kap. 1.5, S. 41).",
+        "Der Preisunterschied ist mit Fachbegriffen erklärt: Herstellungskosten aus den Produktionsfaktoren (Kap. 2.7, S. 81), Transport als Teil des Lebenszyklus (Kap. 9.2, S. 230), Angebot und Nachfrage (Kap. 2.7, S. 76). Dass Gerät 1 weniger kostet, weil es in Asien hergestellt wird, ist eine Vermutung und als solche gekennzeichnet.",
+        "Die Nachricht nennt einen Vorschlag, zwei Gründe mit Zahl aus der Auswertung, einen Einwand (Vater oder Schwester) mit Antwort und sagt, wer welche Kosten trägt und was mit der alten Maschine geschieht (Rücknahme = Verwerten, Kap. 1.5, S. 41). Die Position steht in Ich-Form."
+      ],
+      "tragfaehig": "Zum Beispiel: Ich schlage Gerät 2 vor. Es kostet jetzt am meisten, pro Jahr mit Strom aber am wenigsten (rund 108.70 Fr. gegen 162.70 Fr. für die Reparatur), und es hält rund 15 Jahre, sodass seltener ein neues Gerät hergestellt werden muss. Papa hat recht, dass die Reparatur heute am billigsten ist, aber sie braucht am meisten Strom. Die Kosten der Herstellung, die nicht im Preis stehen, tragen sonst die Menschen und die Umwelt dort; ich finde, das soll tragen, wer das Gerät kauft, also wir. Die alte Maschine nimmt das Geschäft zurück. Ebenso tragfähig: die Reparatur, wenn das Budget jetzt knapp ist und die Rohstoffe für ein neues Gerät gespart werden sollen — mit der Rechnung pro Jahr und dem höheren Stromverbrauch als Einwand.",
+      "nicht_tragfaehig": "Eine Empfehlung nur nach dem Preis heute ohne Rechnung pro Jahr; Rechnungen ohne Strom oder mit falscher Lebensdauer; keine Kostenart, die nicht im Preis steht; Behauptungen über Arbeitsbedingungen oder Umweltschäden eines bestimmten Herstellers, die das Offertenblatt nicht hergibt; keine Antwort auf den Einwand."
+    },
+    "bogen": [
+      "situation_auftrag",
+      "arbeitsflaeche",
+      "sprechspur",
+      "selbsteinschaetzung"
+    ]
   }
 }

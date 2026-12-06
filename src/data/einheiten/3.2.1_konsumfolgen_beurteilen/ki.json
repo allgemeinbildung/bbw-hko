@@ -49,7 +49,7 @@
       "prompt_strategie": [
         "Prompt 1: «Du bist mein Lerncoach. Thema: Folgen und Preis eines Kaufs. Mein Schlusssatz: [mein Schlusssatz mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
         "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Nennt die KI einen Begriff oder eine Zahl, schlagen Sie in Ihren Heften nach (Glossar, S. 11; Tabelle zum Fall). Steht es dort nicht, übernehmen Sie es nicht."
+        "Prüfen: Nennt die KI einen Begriff oder eine Zahl, schlagen Sie in Ihren Heften nach (Glossar, S. 10; Tabelle zum Fall). Steht es dort nicht, übernehmen Sie es nicht."
       ],
       "ki_frei_vorher": "Schreiben Sie Ihren Schlusssatz samt Grund ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
       "schritte": [
@@ -85,7 +85,7 @@
       "auftrag": "Ihr Schlusssatz ist der Sprechsatz zu Bild 6 (Heft A) oder das Urteil am Schluss Ihrer Preisbeurteilung (Heft B). Die KI nennt zwei Einwände dagegen. Ein Einwand ist, was die andere Seite dagegen sagt. Sie prüfen die Einwände und antworten auf den stärkeren. Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
       "prompt_strategie": [
         "Prompt 1: «Du bist die andere Seite. Thema: Folgen und Preis eines Kaufs. Mein Schlusssatz: [mein Schlusssatz mit Grund]. Nenne zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Nennt die KI einen Begriff oder eine Zahl, schlagen Sie in Ihren Heften nach (Glossar, S. 11; Tabelle zum Fall). Steht es dort nicht, übernehmen Sie es nicht.",
+        "Prüfen: Nennt die KI einen Begriff oder eine Zahl, schlagen Sie in Ihren Heften nach (Glossar, S. 10; Tabelle zum Fall). Steht es dort nicht, übernehmen Sie es nicht.",
         "Wählen: Welcher Einwand stärker ist, bestimmen Sie selbst und nicht die KI.",
         "Prompt 2, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Was an meiner Antwort ist noch offen? Stell mir dazu eine Frage. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»"
       ],

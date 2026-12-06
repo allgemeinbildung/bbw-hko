@@ -5,18 +5,17 @@
   "kn_ref": "1.1.1_konflikt_kommunizieren_kn",
   "anchored_situations": [
     "1.1.1_konflikt_kommunizieren_hf_A",
-    "1.1.1_konflikt_kommunizieren_hf_B",
-    "1.1.1_konflikt_kommunizieren_hf_C"
+    "1.1.1_konflikt_kommunizieren_hf_B"
   ],
   "modul": "1.1",
-  "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+  "modul_titel": "Ins Berufsleben einsteigen — Konflikte klären",
   "thema": "T1",
   "lehrgang": "EFZ_3J",
   "version": "2.0.0",
-  "erstellt_am": "2026-10-07",
-  "timing": "nach Austausch & Transfer, zur Vorbereitung auf den Kompetenznachweis",
+  "erstellt_am": "2026-12-05",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
   "nrlp_anker": {
-    "thema_text": "Ins Berufsleben einsteigen: Ich kenne meine Rechte und Pflichten im Lehrvertrag und löse Konflikte fair.",
+    "thema_text": "Ins Berufsleben einsteigen: Ich finde mich in meiner Ausbildung zurecht und kommuniziere auf konstruktive Art und Weise.",
     "gesellschaft_details": [
       {
         "aspekt": "Recht",
@@ -29,11 +28,6 @@
         "kompetenz_anker": "1.1.1"
       },
       {
-        "aspekt": "Identität und Sozialisation",
-        "detail": "Soziale Rollen, Rollenkonflikte",
-        "kompetenz_anker": "1.1.1"
-      },
-      {
         "aspekt": "Technologische und digitale Transformation",
         "detail": "Situative und zweckmässige Nutzung digitaler Kommunikationsregeln der verschiedenen Tools",
         "kompetenz_anker": "1.1.3"
@@ -41,94 +35,94 @@
     ],
     "schluesselkompetenzen_texte": [
       "SK6 — Standpunkte begründen",
-      "SK7 — Verständnis fördern",
-      "SK11 — Mit Mehrdeutigkeiten umgehen"
+      "SK4 — In Teams arbeiten",
+      "SK8 — Lebensphasen planen"
     ]
   },
   "ki_leitfragen": {
-    "offen": "Was bleibt in einem Konflikt Ihre eigene Arbeit, auch wenn eine KI hilft?",
-    "kritisch": "Was weiss eine KI über Ihren Lehrvertrag und Ihren Lehrbetrieb nicht?"
+    "offen": "Wobei hilft mir die KI, wenn ich einen Konflikt in der Ausbildung klären will?",
+    "kritisch": "Woran merke ich, dass die KI eine Regel nennt, die so nirgends abgemacht ist?"
   },
   "assignments": [
     {
       "key": "ki_1",
       "pattern": "ai_lernassistent",
-      "titel": "Drei Fragen zu Ihrer Aussage",
-      "ziel": "Sie nutzen die KI als Fragestellerin und entscheiden selbst, was Sie an Ihrer Aussage ändern.",
-      "bezug": "In Herausforderung A, B und C geht es um Rechte, Kanal und Gespräch. Immer gilt: zuerst die Sache klären, dann Kanal und Ton wählen, dann fair reden.",
-      "auftrag": "Nehmen Sie Ihr Positionspapier, Ihr Schreiben oder Ihr Drehbuch. Die KI (künstliche Intelligenz) stellt Fragen zu Ihrer wichtigsten Aussage daraus. Ein Prompt ist Ihre Eingabe an die KI.",
+      "titel": "Hält mein Schritt? Die KI fragt",
+      "ziel": "Sie lassen die KI Fragen stellen und prüfen so, ob Ihr nächster Schritt hält.",
+      "bezug": "In Heft A geht es um eine Abmachung im Ausbildungsplan, in Heft B um Kritik im Gruppenkanal. In beiden prüfen Sie zuerst die Grundlage und wählen dann eine Form, auf die beide Seiten antworten können.",
+      "auftrag": "Nehmen Sie den nächsten Schritt aus Ihrer Gesprächsnotiz in Heft A oder aus Ihrem Vermerk in Heft B. Die KI (künstliche Intelligenz) stellt Fragen, Sie antworten und prüfen, ob der Schritt hält. Ein Prompt ist Ihre Eingabe an die KI.",
       "prompt_strategie": [
-        "Prompt 1: «Du bist mein Lerncoach. Thema: Konflikt im Lehrbetrieb. Meine wichtigste Aussage: [meine wichtigste Aussage]. Stell mir dazu drei Fragen, eine nach der anderen. Frag nach Sache und Ton. Gib mir keine Lösung. Antworte in kurzen, einfachen Sätzen.»",
-        "Prompt 2, nach der dritten Frage: «Welche meiner drei Antworten war am wenigsten klar? Stell mir dazu noch eine Frage. Gib mir keine Lösung. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Schlagen Sie jede Angabe zu Recht und Regeln im Lehrmittel nach (Kap. 1.4, 17.4, 19.2). Fehlt sie dort, übernehmen Sie sie nicht."
+        "Prompt 1: «Du bist mein Lerncoach. Thema: einen Konflikt in der Ausbildung klären. Mein nächster Schritt und mein Grund: [Schritt und Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 10). Steht er dort nicht, übernehmen Sie ihn nicht."
       ],
-      "ki_frei_vorher": "Notieren Sie ohne KI Ihre wichtigste Aussage in einem Satz. Schreiben Sie keine Namen in den Prompt.",
+      "ki_frei_vorher": "Schreiben Sie den nächsten Schritt und einen Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
       "schritte": [
-        "Notieren Sie ohne KI Ihre wichtigste Aussage in einem Satz.",
+        "Schreiben Sie den nächsten Schritt und einen Grund ohne KI auf.",
         "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
-        "Entscheiden Sie nach Prompt 2, was Sie an Ihrer Aussage ändern."
+        "Entscheiden Sie nach Prompt 2, ob Ihr Schritt bleibt oder sich ändert."
       ],
       "guetekriterien": [
         {
           "kriterium": "Zuerst ohne KI",
-          "indikator": "Ihre Aussage stand auf dem Blatt, bevor Sie die KI geöffnet haben."
+          "indikator": "Schritt und Grund standen vor Prompt 1 auf dem Blatt."
         },
         {
           "kriterium": "Selbst entschieden",
-          "indikator": "Sie haben selbst entschieden, was Sie an Ihrer Aussage ändern."
+          "indikator": "Sie haben bestimmt, ob der Schritt bleibt oder sich ändert."
         },
         {
           "kriterium": "Nachgeschlagen",
-          "indikator": "Jede Angabe zu Recht und Regeln ist nachgeschlagen. Hat die KI nur gefragt, ist das erfüllt."
+          "indikator": "Jeden Begriff der KI haben Sie nachgeschlagen. Fragt die KI nur, gilt das als erfüllt."
         }
       ],
       "reflexion": [
-        "Welche Frage der KI hat Ihnen eine Lücke in Ihrer Aussage gezeigt?",
-        "Im Kompetenznachweis prüfen Sie Sache und Ton ohne KI. Welche Frage stellen Sie sich dann selbst?"
+        "Welche Frage der KI hat Ihren Schritt am stärksten geprüft?",
+        "Im Kompetenznachweis begründen Sie Ihr Anliegen selbst. Welche Frage der KI nehmen Sie mit?"
       ]
     },
     {
       "key": "ki_2",
       "pattern": "ai_gegenpositionen",
-      "titel": "Plus: Die Gegenseite spricht",
-      "ziel": "Sie lassen die KI die Gegenseite vertreten und prüfen, ob Ihre Position danach noch hält.",
-      "bezug": "In Herausforderung A, B und C geht es um Rechte, Kanal und Gespräch. Immer gilt: zuerst die Sache klären, dann Kanal und Ton wählen, dann fair reden.",
-      "auftrag": "Ihre Position ist, was Sie im Konflikt Ihrer Herausforderung verlangen. Die KI (künstliche Intelligenz) spielt die Gegenseite: die andere Person im Konflikt. Ein Einwand ist, was sie dagegen sagt. Sie prüfen, welcher Einwand zählt. Ein Prompt ist Ihre Eingabe an die KI.",
+      "titel": "Plus: Die Gegenseite hat ein Wort",
+      "ziel": "Sie hören von der KI zwei Einwände der Gegenseite und wählen selbst, auf welchen Sie antworten.",
+      "bezug": "In Heft A wägen Sie zwischen Abmachung und Ablauf im Betrieb ab, in Heft B zwischen Klarheit und Beziehung. Dahinter steht: zuerst die Grundlage prüfen, dann eine Form wählen, auf die beide antworten können.",
+      "auftrag": "Nehmen Sie den nächsten Schritt aus Heft A oder aus Heft B. Die KI (künstliche Intelligenz) spricht für die Gegenseite, also für den Betrieb oder die Gruppe. Ein Einwand ist, was die Gegenseite gegen Ihren Schritt sagt. Sie wählen den stärkeren von zwei Einwänden und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
       "prompt_strategie": [
-        "Prompt 1: «Du bist Berufsbildner/in in der Schweiz. Thema: ein Konflikt in der Lehre. Meine Position: [meine Position]. Nenne mir drei Einwände aus deiner Sicht. Nenne zu jedem Einwand das Recht oder die Regel dahinter. Schreib meine Position nicht neu. Antworte in kurzen, einfachen Sätzen.»",
-        "Prompt 2, wenn Sie einen Einwand gewählt haben: «Diesen Einwand nehme ich ernst: [ein Einwand]. Das antworte ich darauf: [meine Antwort]. Bleib in deiner Rolle. Sag mir, was du darauf sagst. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Schlagen Sie jede Angabe zu Recht und Regeln im Lehrmittel nach (Kap. 1.4, 17.4, 19.2). Fehlt sie dort, übernehmen Sie sie nicht."
+        "Prompt 1: «Du sprichst für die Gegenseite: Der Ablauf im Betrieb oder in der Gruppe geht vor. Thema: einen Konflikt in der Ausbildung klären. Mein nächster Schritt und mein Grund: [Schritt und Grund]. Nenne zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meinen Schritt nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Stell mir eine Frage zur schwächsten Stelle meiner Antwort. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Regel oder Pflicht, schlagen Sie sie im Lehrmittel nach (Kap. 1.4). Steht sie dort nicht, übernehmen Sie sie nicht."
       ],
-      "ki_frei_vorher": "Schreiben Sie Ihre Position und Ihr Recht oder Ihre Regel ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "ki_frei_vorher": "Schreiben Sie den nächsten Schritt, einen Grund und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
       "schritte": [
-        "Schreiben Sie Ihre Position und Ihr Recht oder Ihre Regel ohne KI auf.",
-        "Holen Sie mit Prompt 1 drei Einwände der Gegenseite.",
-        "Schlagen Sie jede Angabe zu Recht und Regeln im Lehrmittel nach.",
-        "Antworten Sie mit Prompt 2 auf den Einwand, der für Sie am meisten zählt.",
-        "Notieren Sie, was Sie von der KI übernehmen und was Sie mit Grund zurückweisen."
+        "Schreiben Sie den nächsten Schritt, einen Grund und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Schlagen Sie jede Regel oder Pflicht der KI im Lehrmittel nach.",
+        "Antworten Sie mit Prompt 2 auf den Einwand, der für Sie stärker ist.",
+        "Notieren Sie, ob Ihr Schritt bleibt oder sich ändert, und warum."
       ],
       "guetekriterien": [
         {
-          "kriterium": "Position zuerst",
-          "indikator": "Ihre Position und Ihr Recht standen auf dem Blatt, bevor die KI geantwortet hat."
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Schritt, Grund und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
         },
         {
           "kriterium": "Nachgeschlagen",
-          "indikator": "Jede Angabe zu Recht und Regeln haben Sie im Lehrmittel nachgeschlagen."
+          "indikator": "Jede Regel oder Pflicht der KI haben Sie im Lehrmittel nachgeschlagen. Nennt die KI keine, gilt das als erfüllt."
         },
         {
-          "kriterium": "Einwand selbst gewählt",
-          "indikator": "Sie haben selbst gewählt, welcher Einwand für Sie am meisten zählt."
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst den stärkeren Einwand gewählt und darauf geantwortet."
         },
         {
-          "kriterium": "Übernommen oder zurückgewiesen",
-          "indikator": "Bei jedem Einwand steht, ob Sie ihn übernehmen oder zurückweisen, mit Grund."
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben notiert, ob der Schritt bleibt oder sich ändert, und warum."
         }
       ],
       "reflexion": [
-        "Welcher Einwand der Gegenseite hat Ihre Position verändert?",
-        "Wo hat die KI etwas zum Recht behauptet, das im Lehrmittel anders steht?",
-        "Im Kompetenznachweis vertreten Sie Ihre Position ohne KI. Welchen Einwand der Gegenseite bedenken Sie dann von Anfang an?"
+        "Welcher Einwand war für Sie am stärksten, und warum?",
+        "Wo passte ein Einwand der KI nicht zum Fall in Ihrem Heft?",
+        "Im Kompetenznachweis begründen Sie Ihren nächsten Schritt selbst. Auf welchen Einwand achten Sie dort?"
       ]
     }
   ]

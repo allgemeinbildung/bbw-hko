@@ -57,7 +57,7 @@
  */
 import { readFileSync, existsSync, readdirSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import { aufruf, ladeEinheit, Bericht, schluss, textfelder, zeitmarkenIn, seitenIn, absaetzeIn, lehrmittelVerweise, ELEMENT_SEITEN, elementSeiten, HEFT_SEITEN, BOGEN_SEITEN, ERFUNDEN } from './lib/pruefung.mjs'
+import { aufruf, ladeEinheit, Bericht, schluss, textfelder, zeitmarkenIn, seitenIn, absaetzeIn, lehrmittelVerweise, ELEMENT_SEITEN, elementSeiten, heftSeitenVon, BOGEN_SEITEN, ERFUNDEN } from './lib/pruefung.mjs'
 import { archivWurzel, lehrmittelWurzel, ladeArchivtext, ausschnittDerKarte, kapitelDateien, ladeKapitel, parseZeit, formatZeit, kopfFeld } from './lib/archiv.mjs'
 import { seitenAusHtml } from './lib/seitentext.mjs'
 
@@ -85,8 +85,11 @@ const innerhalb = (ist, soll) => Math.abs(ist - soll) <= soll * TOL_WOERTER
 
 const berichte = []
 let nichtGeprueft = ''
+/** Seitenzahl des Hefts der gerade geprüften Einheit (8, Heft 12: 12) — gesetzt je Einheit. */
+let HEFT_SEITEN = 8
 for (const ordner of A.ordner) {
   const E = ladeEinheit(A.wurzel, ordner)
+  HEFT_SEITEN = heftSeitenVon(E.hefte?.[0]?.json)
   const B = new Bericht(NAME, E, { streng: A.streng })
   berichte.push(B)
   if (!E.v42) { B.hinweis('HINWEIS_KEIN_V42', ordner, 'kein Heft im Format heft_8page_v42 — nichts zu prüfen'); continue }
@@ -244,7 +247,7 @@ function pruefeHeftseiten(E, B) {
       const heftGenannt = /Heft(?:s|e|en)?\s?(?:([AB])\b)?[^.;:!?\n]{0,25}$/.exec(f.text.slice(Math.max(0, s.pos - 45), s.pos))
       if (!imHeft && !heftGenannt) continue
       if (s.bis > HEFT_SEITEN) { B.fehler('ERR_ZEIGER_SEITE', f.feld, `nennt «${s.text}»; das Heft hat ${HEFT_SEITEN} Seiten`); continue }
-      const e = elementVor(f.text, s.pos, elementSeiten(E.hefte[0]?.json?.lehrgang))
+      const e = elementVor(f.text, s.pos, elementSeiten(E.hefte[0]?.json?.lehrgang, heftSeitenVon(E.hefte[0]?.json) === 11 ? '12' : undefined))
       if (e && !s.seiten.some((n) => e.seiten.includes(n))) { B.fehler('ERR_ZEIGER_SEITE_ELEMENT', f.feld, `«${e.treffer} … ${s.text}»: ${e.name} steht im Heft auf S. ${e.seiten[0]}`); continue }
       // Mit Export: Das Element bzw. ein Wort in Guillemets vor dem Verweis muss auf der Seite gedruckt sein.
       const heft = imHeft ? f.traeger : heftGenannt?.[1]
@@ -253,7 +256,14 @@ function pruefeHeftseiten(E, B) {
     }
   }
   // SCHRITT: jeder Hinweis nennt eine Seite.
+  // Heft 12: die Seite steht am Schritt (`fundstelle`, Spur kann mit `fundstellen[]` übersteuern).
   for (const h of E.hefte) (h.json.handlungsprodukt?.schritte ?? []).forEach((s, i) => {
+    const fundstellen = [s?.fundstelle, ...Object.values(h.json.spuren ?? {}).map((sp) => sp?.fundstellen?.[i])].filter((x) => typeof x === 'string')
+    for (const fs of fundstellen) for (const x of heftseitenIn(fs)) if (x.bis > HEFT_SEITEN && !/Kap\./.test(fs)) B.fehler('ERR_ZEIGER_SEITE', `${h.datei} › handlungsprodukt.schritte[${i}].fundstelle`, `nennt «${x.text}»; das Heft hat ${HEFT_SEITEN} Seiten`)
+    if (fundstellen.some((fs) => heftseitenIn(fs).some((x) => x.von <= HEFT_SEITEN))) return
+    // Heft 12: Der letzte Schritt, der die Kriterien nennt, steht selbst auf S. 10 (seiten-12.tsx, istPruefSchritt).
+    const alle = h.json.handlungsprodukt.schritte
+    if (HEFT_SEITEN === 11 && i === alle.length - 1 && /riteri/i.test(`${s?.label ?? ''} ${s?.hint ?? ''}`)) return
     if (typeof s?.hint === 'string' && s.hint.trim() && !heftseitenIn(s.hint).some((x) => x.von <= HEFT_SEITEN)) B.fehler('ERR_ZEIGER_SCHRITT_OHNE_SEITE', `${h.datei} › handlungsprodukt.schritte[${i}].hint`, `Schritt «${s.label ?? i + 1}» nennt keine Heftseite`)
   })
   ;(E.json['set.json']?.gemeinsamer_auftrag?.schritte ?? []).forEach((s, i) => {

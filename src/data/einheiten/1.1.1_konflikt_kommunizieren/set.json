@@ -1,53 +1,397 @@
 {
   "id": "1.1.1_konflikt_kommunizieren_set",
-  "einheit_titel": "Im Konflikt kommunizieren",
   "modul": "1.1",
-  "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+  "modul_titel": "Ins Berufsleben einsteigen — Konflikte klären",
+  "einheit_titel": "Konflikte in der Ausbildung klären",
   "lehrgang": "EFZ_3J",
-  "lehrgaenge": ["EFZ_3J", "EFZ_4J"],
+  "lehrgaenge": [
+    "EFZ_3J",
+    "EFZ_4J"
+  ],
   "thema": "T1",
-  "version": "1.0.0",
-  "erstellt_am": "2026-05-22",
+  "version": "2.1.0",
+  "status": "publiziert",
   "prinzip_ref": "1.1.1_konflikt_kommunizieren_prinzip",
   "kn_ref": "1.1.1_konflikt_kommunizieren_kn",
   "herausforderungen": [
     "1.1.1_konflikt_kommunizieren_hf_A",
-    "1.1.1_konflikt_kommunizieren_hf_B",
-    "1.1.1_konflikt_kommunizieren_hf_C"
+    "1.1.1_konflikt_kommunizieren_hf_B"
+  ],
+  "wochenplan": [
+    {
+      "woche": 1,
+      "lektionen": 3,
+      "inhalt": "Heft A"
+    },
+    {
+      "woche": 2,
+      "lektionen": 3,
+      "inhalt": "Heft B"
+    },
+    {
+      "woche": 3,
+      "lektionen": 3,
+      "inhalt": "Gemeinsamer Auftrag (2) + Rückmeldung (1)"
+    },
+    {
+      "woche": 4,
+      "lektionen": 3,
+      "inhalt": "KN (2) + Puffer (1)"
+    }
   ],
   "konzept_progression": [
     {
       "position": 1,
       "herausforderung": "1.1.1_konflikt_kommunizieren_hf_A",
-      "konzept": "Rechte und Pflichten aus dem Lehrvertrag als Sachgrundlage für eine begründete Position."
+      "konzept": "Eine Abmachung als Beleg nutzen, Beobachtung und Deutung trennen, eine Bitte im Gespräch klären"
     },
     {
       "position": 2,
       "herausforderung": "1.1.1_konflikt_kommunizieren_hf_B",
-      "konzept": "Bewusste Kanal- und Register-Wahl: nicht reflexhaft im selben Kanal antworten, sondern Adressat und Verbindlichkeit bestimmen das Medium."
-    },
-    {
-      "position": 3,
-      "herausforderung": "1.1.1_konflikt_kommunizieren_hf_C",
-      "konzept": "Konfliktgespräch als Zusammenspiel von Ich-Botschaft, aktivem Zuhören und Win-Win-Vorschlag — Beziehung wird durch Form gewahrt, nicht durch Schweigen."
+      "konzept": "Kanal und Empfängerkreis bewusst wählen, den Zugriff prüfen, einen Klärungswechsel mit Rückfrage führen"
     }
   ],
-  "austausch_phase": {
-    "format": "gruppenpuzzle_jigsaw",
-    "dauer_min": 30,
-    "gruppenarbeit_jigsaw": {
-      "runde_1": "Expertise teilen — 90 Sek. pro Person: Problem, Entscheid, stärkstes Argument.",
-      "runde_2": "Gemeinsamkeit abstrahieren — Was haben alle drei Herausforderungen gemeinsam? Welches Grundprinzip steckt dahinter?",
-      "runde_3": "Transfer — Welche Herausforderung wäre persönlich am schwierigsten und warum?"
+  "glossar": [
+    {
+      "begriff": "Ausbildungsabmachung",
+      "definition": "Was Lernende und Betrieb für die Ausbildung vereinbart haben, etwa im Ausbildungsplan.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Die Ausbildungsabmachung steht im Ausbildungsplan: Am Donnerstagnachmittag übe ich die Materialprüfung."
     },
-    "einzelarbeit_plenum": "Lehrperson leitet Diskussion: Was haben alle drei Herausforderungen gemeinsam? Welches Prinzip lässt sich verallgemeinern?",
-    "einzelauftrag": "Fassen Sie das gemeinsame Prinzip Ihrer drei Herausforderungen (Positionspapier, Kanalwahl, Konfliktgespräch) in 5 Sätzen zusammen und nennen Sie je ein Beispiel aus Ihrem Lehralltag."
-  },
-  "dekontextualisierungs_aufgabe": {
-    "auftrag": "Übertragen Sie das Kernprinzip aus Ihren drei Herausforderungen auf einen neuen, selbst gewählten Kontext.",
-    "format": "schriftlich, 5-7 Sätze, Lehrmittelbegriffe verwenden",
-    "ziel": "Wer im Konflikt handlungsfähig ist, klärt zuerst die Sachlage und die eigenen Rechte, wählt dann bewusst den Kommunikationskanal und das Register, und führt das Gespräch so, dass beide Seiten ihr Gesicht wahren.",
-    "gewicht_prozent": 15,
-    "abgabe": "Woche 3 — vor KN"
+    {
+      "begriff": "Fundstelle",
+      "definition": "Die Stelle, an der eine Abmachung steht und die ich als Beleg nennen kann.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Im Gespräch nenne ich die Fundstelle, damit mein Gegenüber im Plan nachlesen kann."
+    },
+    {
+      "begriff": "Beobachtung",
+      "definition": "Was sich ohne Wertung schildern lässt, weil man es gesehen oder gehört hat.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Deutung",
+      "definition": "Wie ich etwas verstehe; sie kann stimmen oder falsch sein.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Anliegen",
+      "definition": "Was einer Person in einer Sache wichtig ist und was sie erreichen möchte.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Ich-Botschaft",
+      "definition": "Eine Aussage aus eigener Sicht («Ich …») statt eines Vorwurfs («Du …»).",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Mit einer Ich-Botschaft sage ich meinem Gegenüber, wie es mir geht und was ich brauche."
+    },
+    {
+      "begriff": "Rückfrage",
+      "definition": "Eine Frage, mit der ich prüfe, ob ich mein Gegenüber richtig verstanden habe.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Mit einer kurzen Rückfrage prüfe ich im Gespräch, ob ich meine ausbildende Person richtig verstanden habe."
+    },
+    {
+      "begriff": "Aussprache",
+      "definition": "Ein vereinbartes Gespräch, in dem beide Seiten einen Konflikt klären.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Am Donnerstag um halb acht habe ich zehn Minuten für eine Aussprache mit der Person, die mich ausbildet."
+    },
+    {
+      "begriff": "Konfliktursache",
+      "definition": "Ein Grund, aus dem ein Konflikt entsteht, etwa ein unklarer Arbeitsablauf.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Vorbereitung",
+      "definition": "Vor dem Gespräch Fakten, Sichtweisen und Ziele ordnen und Notizen machen.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Zurechtweisung",
+      "definition": "Jemandem streng sagen, was er falsch gemacht hat, oft vor anderen.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Asymmetrische Beziehung",
+      "definition": "Eine Beziehung, in der eine Seite mehr zu sagen hat als die andere.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Kanal",
+      "definition": "Der Weg, auf dem eine Nachricht geht, etwa Gruppenkanal, E-Mail oder Gespräch.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Empfängerkreis",
+      "definition": "Alle Personen, die eine Nachricht bekommen oder mitlesen können.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "Zum Empfängerkreis im Gruppenkanal gehört auch die Lehrperson."
+    },
+    {
+      "begriff": "Zugriffsrecht",
+      "definition": "Wer einen digitalen Bereich oder Ordner öffnen und lesen kann.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "Nur wer ein Zugriffsrecht auf meinen Ordner hat, kann meinen Entwurf öffnen und lesen."
+    },
+    {
+      "begriff": "Beobachtung",
+      "definition": "Was in einer Nachricht wirklich steht, ohne meine Wertung.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Deutung",
+      "definition": "Wie ich eine Nachricht verstehe; sie kann anders gemeint sein.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Klärungssatz",
+      "definition": "Ein kurzer Satz, der die Sache klar macht und eine Antwort möglich macht.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Rückfrage",
+      "definition": "Eine Frage, mit der ich prüfe, wie eine Nachricht gemeint war.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "CC und BCC",
+      "definition": "Kopie an weitere Personen: bei CC sehen alle den Verteiler, bei BCC nicht.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Betreffzeile",
+      "definition": "Die Zeile über einer E-Mail; sie sagt kurz, worum es geht.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Tonfall",
+      "definition": "Wie eine Nachricht klingt, etwa ruhig oder anklagend; er soll zum Gegenüber passen.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Im Zweierbereich wähle ich einen ruhigen Tonfall, damit mein Gegenüber zuhört."
+    },
+    {
+      "begriff": "Interpretieren",
+      "definition": "Etwas deuten; im Konflikt getrennt von den Tatsachen halten.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Nachdoppeln",
+      "definition": "Noch einmal nachfragen oder schriftlich nachfassen, wenn nichts geschieht.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    }
+  ],
+  "spur": "wahl",
+  "gemeinsamer_auftrag": {
+    "titel": "Einkauf am Samstag – wer übernimmt was?",
+    "lebensbereich": "Familie und gemeinsamer Haushalt",
+    "persona": {
+      "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+      "betrieb": "eigener Lehrbetrieb",
+      "ort": "eigener Wohnort"
+    },
+    "situation_text": "Ich bin im 1. Lehrjahr und wohne bei meiner Familie. Auf unserem Wochenzettel steht: «Ich erledige den Einkauf am Samstagvormittag, meine Schwester kocht. Änderungen sprechen wir direkt ab.» Diesen Samstag muss ich bis 11 Uhr für eine Prüfung lernen. Im Familienchat haben alle zugesagt, um 12.30 Uhr zum Mittagessen zu kommen. Meine Schwester braucht die Zutaten bis 11.30 Uhr. Sage ich nichts, fehlt das Essen. Schreibe ich nur in den Chat, dass ich nicht kann, ist meine Schwester vielleicht verärgert. Ich suche eine faire Lösung.",
+    "zahlen_tabelle": [
+      {
+        "label": "Einkauf laut Wochenzettel",
+        "wert": "Samstagvormittag"
+      },
+      {
+        "label": "Ich kann einkaufen ab",
+        "wert": "11 Uhr"
+      },
+      {
+        "label": "Zutaten nötig bis",
+        "wert": "11.30 Uhr"
+      },
+      {
+        "label": "Mittagessen für alle",
+        "wert": "12.30 Uhr"
+      }
+    ],
+    "leitfrage": "Wie schlage ich eine faire Lösung vor, wenn die Abmachung diesmal nicht passt und alle schon zugesagt haben?",
+    "mehrdeutigkeit": {
+      "trade_off": "Mittagessen wie geplant vs. Aufgaben fair neu verteilen",
+      "hint": "Ein Tausch der Aufgaben und ein späterer Einkauf mit Hilfe sind beide vertretbar, wenn beide Anliegen Platz haben."
+    },
+    "aktivierte_trade_offs": [
+      "Abmachung einhalten vs. Ablauf sichern",
+      "Klarheit schaffen vs. Beziehung schützen"
+    ],
+    "sprachmodi": [
+      "Produktion schriftlich und bildlich",
+      "Produktion mündlich"
+    ],
+    "sozialform": {
+      "zulaessig": [
+        "einzel",
+        "partner"
+      ],
+      "empfehlung": "Entwerfen Sie Ihren Vorschlag allein. Tragen Sie ihn einer Person vor und prüfen Sie, welche Bitte angekommen ist."
+    },
+    "auftrag": "Prüfen Sie die Abmachung mit Heft A, wählen Sie Adressaten und Kanal mit Heft B und vertreten Sie Ihren Vorschlag schriftlich und mündlich.",
+    "schritte": [
+      {
+        "label": "01 Abmachung herausziehen",
+        "hint": "Notieren Sie wie in Heft A (S. 3), was auf dem Wochenzettel abgemacht ist und was diesen Samstag davon abweicht."
+      },
+      {
+        "label": "02 Adressaten und Kanal",
+        "hint": "Wählen Sie wie in Heft B (S. 6) begründet, wem Sie was sagen: im Familienchat oder direkt mit der Schwester?"
+      },
+      {
+        "label": "03 Lösungsskizze",
+        "hint": "Schreiben Sie auf A2 5–7 Sätze: Abmachung, zwei Anliegen, Ihr Vorschlag, eine Folge und der konkrete nächste Schritt."
+      },
+      {
+        "label": "04 Votum",
+        "hint": "Planen Sie auf A3 und tragen Sie Ihren Vorschlag in rund einer Minute vor. Die Person nennt die verstandene Bitte und fragt nach."
+      },
+      {
+        "label": "05 Selbsteinschätzung",
+        "hint": "Schätzen Sie sich auf A4 mit den vier Kriterien ein und verbessern Sie eine Stelle in Skizze oder Votum."
+      }
+    ],
+    "abgaben": [
+      "Lösungsskizze (A2): 5–7 Sätze mit Vorschlag und nächstem Schritt",
+      "Votum an die Schwester (A3), rund 1 Minute, frei gesprochen",
+      "Selbsteinschätzung auf den vier Kriterien (A4)"
+    ],
+    "produkte": [
+      {
+        "schritt": 3,
+        "form": "flaeche",
+        "modus": "Produktion schriftlich und bildlich"
+      },
+      {
+        "schritt": 4,
+        "form": "spur",
+        "modus": "Produktion mündlich",
+        "stationen": [
+          "Was ich abgemacht habe",
+          "Was meine Schwester und ich brauchen",
+          "Was ich vorschlage",
+          "Was ich zusichere"
+        ],
+        "hinweis": "Notieren Sie zu jeder Station Stichworte, keine ganzen Sätze. Sprechen Sie frei zu einer Person; sie nennt danach die Bitte, die sie verstanden hat, und fragt bei Unklarheit nach.",
+        "dauer": "rund 1 Minute"
+      }
+    ],
+    "heft_bezug": [
+      {
+        "heft": "A",
+        "titel": "Übung gestrichen – wie spreche ich es an?",
+        "inhalte": [
+          "Abmachung, Beobachtung, Deutung (S. 2)",
+          "Abmachung mit Fundstelle und Einstieg (S. 3)"
+        ]
+      },
+      {
+        "heft": "B",
+        "titel": "Kritik im Gruppenkanal – wo stelle ich es richtig?",
+        "inhalte": [
+          "Kanal und Empfängerkreis (S. 2)",
+          "Kanalwahl mit Grund und Folge (S. 6)"
+        ]
+      }
+    ],
+    "feedback_kriterien": [
+      {
+        "kn_kriterium": "Fachkorrektheit",
+        "dimension": "SuK",
+        "stufen": [
+          "Abmachung, Beobachtung und Deutung sind vermischt; eine Fundstelle fehlt.",
+          "Eine Fundstelle ist genannt; Abmachung, Beobachtung und Deutung sind nur teilweise getrennt.",
+          "Abmachung, Beobachtung und Deutung sind korrekt getrennt und mit passender Fundstelle belegt.",
+          "Die Trennung ist genau; die passende Fundstelle stützt eine Rückfrage zu dem, was noch offen ist."
+        ],
+        "indikator_produkt": "Die Skizze trennt, was auf dem Wochenzettel steht, von dem, was ich vermute."
+      },
+      {
+        "kn_kriterium": "Argumentation",
+        "dimension": "SuK",
+        "stufen": [
+          "Für die Wahl ist keine Begründung zu erkennen.",
+          "Die Wahl ist genannt; ein Grund, ein Einwand oder eine Folge fehlt.",
+          "Die Wahl ist mit dem Ziel begründet; ein Einwand ist genannt.",
+          "Die Begründung ist schlüssig; ein Einwand und eine mögliche Folge der Wahl sind berücksichtigt."
+        ],
+        "indikator_produkt": "Der Vorschlag ist begründet; Kanal, Einwand und eine Folge sind genannt."
+      },
+      {
+        "kn_kriterium": "Rechtliches Prinzip",
+        "dimension": "Ges",
+        "stufen": [
+          "Was abgemacht oder vorgegeben ist, wird nicht genannt oder falsch wiedergegeben.",
+          "Eine Vorgabe ist genannt, aber nicht auf den Fall bezogen.",
+          "Die Vorgabe ist korrekt auf den Fall angewendet, mit Fundstelle.",
+          "Die Vorgabe ist begründet angewendet; gezeigt ist auch, was sie im Fall offenlässt."
+        ],
+        "indikator_produkt": "Die Abmachung «Änderungen direkt absprechen» ist im Vorschlag angewendet."
+      },
+      {
+        "kn_kriterium": "Position / Werthaltung",
+        "dimension": "Ges",
+        "stufen": [
+          "Eine eigene Position fehlt.",
+          "Ein nächster Schritt ist angedeutet, bleibt aber unklar.",
+          "Der nächste Schritt ist klar in Ich-Form vertreten.",
+          "Der nächste Schritt ist begründet; das Anliegen der Gegenseite ist sichtbar berücksichtigt."
+        ],
+        "indikator_produkt": "Das Votum vertritt in Ich-Form einen Vorschlag und sichert der Schwester etwas zu."
+      }
+    ],
+    "kontext_ausschluss": [
+      "Materialprüfung, Lieferung (Heft A)",
+      "Schulpräsentation, Folien, Zweierbereich (Heft B)",
+      "ausgefallener ÜK-Prüfposten (KN)"
+    ],
+    "erwartungshorizont": {
+      "gut_wenn": [
+        "Die Abmachung ist genannt (Einkauf am Samstagvormittag, Änderungen direkt absprechen) und von der Abweichung getrennt (Lernen bis 11 Uhr).",
+        "Beide Anliegen sind anerkannt: Ich brauche Zeit zum Lernen, die Schwester braucht die Zutaten bis 11.30 Uhr; der Kanal ist begründet (zuerst direkt mit der Schwester, dann eine kurze Info im Familienchat, falls sich etwas ändert).",
+        "Skizze und Votum enthalten einen konkreten nächsten Schritt und ein Zugeständnis; die Zuhörperson kann die Bitte wiedergeben."
+      ],
+      "tragfaehig": "Zum Beispiel: Ich frage meine Schwester heute Abend direkt, ob wir tauschen: Sie kauft am Morgen ein, ich koche nächsten Samstag und wasche heute ab. Oder: Ich kaufe am Freitagabend die Hauptzutaten ein, den Rest um 11 Uhr, und sage es meiner Schwester vorher persönlich.",
+      "nicht_tragfaehig": "Nur im Familienchat absagen, ohne mit der Schwester zu sprechen, oder die Abmachung einfach einhalten und nicht lernen, ohne das eigene Anliegen zu nennen."
+    },
+    "bogen": [
+      "situation_auftrag",
+      "arbeitsflaeche",
+      "sprechspur",
+      "selbsteinschaetzung"
+    ]
   }
 }

@@ -5,120 +5,120 @@
   "kn_ref": "3.2.1_wahre_kosten_kn",
   "anchored_situations": [
     "3.2.1_wahre_kosten_hf_A",
-    "3.2.1_wahre_kosten_hf_B",
-    "3.2.1_wahre_kosten_hf_C"
+    "3.2.1_wahre_kosten_hf_B"
   ],
   "modul": "3.2",
-  "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+  "modul_titel": "Bewusst konsumieren und handeln — versteckte Kosten beurteilen",
   "thema": "T3",
   "lehrgang": "EFZ_3J",
   "version": "2.0.0",
-  "erstellt_am": "2026-10-08",
-  "timing": "nach Austausch & Transfer, zur Vorbereitung auf den Kompetenznachweis",
+  "erstellt_am": "2026-12-05",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
   "nrlp_anker": {
-    "thema_text": "Bewusst konsumieren und handeln: Mein Konsum hat Folgen für Umwelt und Gesellschaft.",
+    "thema_text": "Bewusst konsumieren und handeln: Ich beurteile einen Preis und frage, wer die Kosten trägt, die nicht im Preis stehen.",
     "gesellschaft_details": [
       {
-        "aspekt": "Ökologie",
-        "detail": "Energie- und Materialverbrauch, Emissionen, Klimawandel",
+        "aspekt": "Ethik",
+        "detail": "Verantwortung für Kosten, die andere Menschen oder die Umwelt tragen",
         "kompetenz_anker": "3.2.1"
       },
       {
         "aspekt": "Wirtschaft",
-        "detail": "Auswirkungen von Preisbildung, Marktmechanismen",
-        "kompetenz_anker": "3.2.2"
+        "detail": "Preisbildung durch Angebot und Nachfrage, Herstellung und Transport",
+        "kompetenz_anker": "3.2.1"
       }
     ],
     "schluesselkompetenzen_texte": [
-      "SK6 — Standpunkte begründen",
-      "SK9 — Nachhaltig handeln",
-      "SK11 — Mit Mehrdeutigkeiten umgehen"
+      "SK1 — Quellen unterscheiden",
+      "SK5 — Werthaltungen reflektieren",
+      "SK9 — Nachhaltig handeln"
     ]
   },
   "ki_leitfragen": {
-    "offen": "Was kann eine KI zu meinem Entscheid beitragen — und was nicht?",
-    "kritisch": "Woran merke ich, dass eine Angabe der KI nicht stimmt?"
+    "offen": "Wobei hilft mir die KI, wenn ich eine Möglichkeit für nachhaltigen Konsum begründe?",
+    "kritisch": "Woran merke ich, dass die KI mit einer Zahl rechnet, die nicht in meinem Heft steht?"
   },
   "assignments": [
     {
       "key": "ki_1",
-      "pattern": "ai_entscheidungscoach",
-      "titel": "Meinen Entscheid prüfen lassen",
-      "ziel": "Sie prüfen mit Fragen der KI, ob der Grund für Ihren Entscheid hält.",
-      "bezug": "In Herausforderung A, B und C geht es um Kosten, die im Preis fehlen. Ein Preis zeigt nur, was jemand bezahlt; wer die übrigen Kosten trägt, entscheiden Menschen.",
-      "auftrag": "Nehmen Sie einen Entscheid aus LF3 einer Herausforderung. Die KI (künstliche Intelligenz) stellt Ihnen dazu Fragen, und Sie antworten selbst. Ein Prompt ist Ihre Eingabe an die KI.",
+      "pattern": "ai_lernassistent",
+      "titel": "Hält meine Möglichkeit? Die KI fragt",
+      "ziel": "Sie lassen die KI Fragen stellen und prüfen so, ob die Möglichkeit auf Ihrem Preisschild hält.",
+      "bezug": "In Heft A geht es um den Preis eines Handys, in Heft B um den Preis von Schokolade. In beiden fragen Sie, wer die Kosten trägt, die nicht im Preis stehen.",
+      "auftrag": "Nehmen Sie die Möglichkeit mit Grund, die Sie auf Ihrem Preisschild in Heft A empfehlen. Die KI (künstliche Intelligenz) fragt, Sie antworten und prüfen, ob die Möglichkeit hält. Ein Prompt ist Ihre Eingabe an die KI.",
       "prompt_strategie": [
-        "Prompt 1: «Du bist mein Lerncoach. Thema: Kosten, die im Preis fehlen. Mein Entscheid: [mein Entscheid mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Frag auch, wer die fehlenden Kosten trägt. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
-        "Prompt 2, nach der dritten Frage, im selben Chat: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu noch eine Frage. Gib mir keine Lösung. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Nennt die KI ein Gesetz oder einen Begriff, schlagen Sie jede solche Angabe im Lehrmittel nach (Kap. 2.7, 9.3, 1.5). Steht sie dort nicht, übernehmen Sie sie nicht."
+        "Prompt 1: «Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Meine Möglichkeit: [meine Möglichkeit mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Bei welcher meiner drei Antworten war der Grund am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI einen Begriff, schlagen Sie ihn in Ihren Heften nach (Glossar, S. 10). Steht er dort nicht, übernehmen Sie ihn nicht."
       ],
-      "ki_frei_vorher": "Schreiben Sie Ihren Entscheid mit Grund ohne KI in ein bis zwei Sätzen auf. Schreiben Sie keine Namen in den Prompt.",
+      "ki_frei_vorher": "Schreiben Sie Ihre Möglichkeit und einen Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
       "schritte": [
-        "Schreiben Sie Ihren Entscheid mit Grund ohne KI auf.",
+        "Schreiben Sie Ihre Möglichkeit und einen Grund ohne KI auf.",
         "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
-        "Notieren Sie nach Prompt 2, ob Ihr Entscheid bleibt, und warum."
+        "Entscheiden Sie nach Prompt 2, ob Ihre Möglichkeit bleibt oder sich ändert."
       ],
       "guetekriterien": [
         {
           "kriterium": "Zuerst ohne KI",
-          "indikator": "Ihr Entscheid mit Grund stand da, bevor Sie die KI fragten."
+          "indikator": "Möglichkeit und Grund standen vor Prompt 1 auf dem Blatt."
         },
         {
           "kriterium": "Selbst entschieden",
-          "indikator": "Sie haben notiert, ob Ihr Entscheid bleibt, und warum."
+          "indikator": "Sie haben bestimmt, ob die Möglichkeit bleibt oder sich ändert."
         },
         {
           "kriterium": "Nachgeschlagen",
-          "indikator": "Jedes Gesetz und jeder Begriff der KI ist nachgeschlagen. Hat die KI nur gefragt: erfüllt."
+          "indikator": "Jeden Begriff der KI haben Sie nachgeschlagen. Fragt die KI nur, gilt das als erfüllt."
         }
       ],
       "reflexion": [
-        "Welche Frage der KI war für Ihren Entscheid am schwersten?",
-        "Im Kompetenznachweis begründen Sie Ihre Antworten selbst. Was nehmen Sie aus dieser Übung mit?"
+        "Welche Frage der KI hat Ihre Möglichkeit am stärksten geprüft?",
+        "Im Kompetenznachweis beurteilen Sie selbst einen Preis und seine Kosten. Welche Frage nehmen Sie mit?"
       ]
     },
     {
       "key": "ki_2",
       "pattern": "ai_gegenpositionen",
-      "titel": "Plus: Die KI widerspricht meinem Entscheid",
-      "ziel": "Sie prüfen Ihren Entscheid an zwei Gegenargumenten der KI und antworten selbst auf das stärkste.",
-      "bezug": "In Herausforderung A, B und C geht es um Kosten, die im Preis fehlen. Ein Preis zeigt nur, was jemand bezahlt; wer die übrigen Kosten trägt, entscheiden Menschen.",
-      "auftrag": "Nehmen Sie einen Entscheid aus LF3 einer Herausforderung. Die KI (künstliche Intelligenz) nennt zwei Gegenargumente. Ein Gegenargument ist, was gegen Ihren Entscheid spricht. Sie wählen das stärkste Gegenargument und antworten selbst darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "titel": "Plus: Zwei Einwände gegen unsere Empfehlung",
+      "ziel": "Sie prüfen Ihre Empfehlung an die Geschäftsleitung an zwei Einwänden der KI und wählen selbst den stärkeren.",
+      "bezug": "In Heft A sehen Sie Kosten, die im Preis eines Handys fehlen, in Heft B beurteilen Sie den Preis von Schokolade. Dahinter steht: Was an der Kasse steht, deckt nicht alle Kosten.",
+      "auftrag": "Nehmen Sie Ihre Empfehlung an die Geschäftsleitung aus Heft B. Die KI (künstliche Intelligenz) spricht für die Seite, die Ihre Empfehlung nicht teilt. Ein Einwand ist, was diese Seite dagegen sagt. Sie wählen den stärkeren von zwei Einwänden und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
       "prompt_strategie": [
-        "Prompt 1: «Du bist die Gegenseite. Thema: Kosten, die im Preis fehlen. Mein Entscheid: [mein Entscheid mit Grund]. Nenne zwei Gegenargumente, je in einem Satz. Nummeriere sie. Schreib meinen Entscheid nicht neu. Antworte in kurzen, einfachen Sätzen.»",
-        "Prompt 2, im selben Chat: «Ich antworte auf Gegenargument Nummer [Nummer]: [meine Antwort]. Wo ist meine Antwort schwach? Stell mir dazu eine Frage. Gib mir keine Lösung. Antworte in kurzen, einfachen Sätzen.»",
-        "Prüfen: Nennt die KI ein Gesetz oder einen Begriff, schlagen Sie jede solche Angabe im Lehrmittel nach (Kap. 2.7, 9.3, 1.5). Steht sie dort nicht, übernehmen Sie sie nicht."
+        "Prompt 1: «Du sprichst für die Seite, die meine Empfehlung nicht teilt. Thema: versteckte Kosten im Preis. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Stell mir dazu eine Frage: Wer trägt die Kosten, die nicht im Preis stehen? Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt ein Einwand eine Zahl, rechnen Sie mit den Angaben in Heft B (S. 1) nach. Lässt sie sich dort nicht nachrechnen, übernehmen Sie sie nicht.",
+        "Klingt ein Einwand gut, fragen Sie sich: Passt er zum Budget und zu den Angeboten in Heft B?"
       ],
-      "ki_frei_vorher": "Schreiben Sie Ihren Entscheid mit Grund ohne KI in ein bis zwei Sätzen auf. Schreiben Sie keine Namen in den Prompt.",
+      "ki_frei_vorher": "Schreiben Sie Ihre Empfehlung, einen Grund mit Zahl und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
       "schritte": [
-        "Schreiben Sie Ihren Entscheid mit Grund ohne KI auf.",
-        "Holen Sie mit Prompt 1 zwei Gegenargumente der KI.",
-        "Schlagen Sie jedes Gesetz und jeden Begriff der KI im Lehrmittel nach.",
-        "Antworten Sie mit Prompt 2 selbst auf das stärkste Gegenargument.",
-        "Notieren Sie, was Sie vom Gegenargument übernehmen und was nicht, je mit Grund."
+        "Schreiben Sie Empfehlung, Grund mit Zahl und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Rechnen Sie jede Zahl der KI mit den Angaben in Heft B nach.",
+        "Beantworten Sie mit Prompt 2 den Einwand, der für Sie stärker ist.",
+        "Notieren Sie, ob Ihre Empfehlung bleibt und wer die fehlenden Kosten tragen soll."
       ],
       "guetekriterien": [
         {
           "kriterium": "Zuerst ohne KI",
-          "indikator": "Ihr Entscheid mit Grund stand da, bevor Sie die KI fragten."
+          "indikator": "Empfehlung, Grund mit Zahl und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
         },
         {
-          "kriterium": "Nachgeschlagen",
-          "indikator": "Jedes Gesetz und jeden Begriff der KI haben Sie im Lehrmittel nachgeschlagen."
+          "kriterium": "Nachgerechnet",
+          "indikator": "Jede Zahl der KI haben Sie mit Heft B nachgerechnet. Nennt die KI keine, gilt das als erfüllt."
         },
         {
-          "kriterium": "Selbst geantwortet",
-          "indikator": "Ihre Antwort auf das stärkste Gegenargument haben Sie selbst geschrieben."
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst den stärkeren Einwand gewählt und darauf geantwortet."
         },
         {
-          "kriterium": "Abgewogen",
-          "indikator": "Sie haben notiert, was Sie übernehmen und was nicht, je mit Grund."
+          "kriterium": "Kosten verteilt",
+          "indikator": "Sie haben notiert, ob die Empfehlung bleibt und wer die fehlenden Kosten tragen soll."
         }
       ],
       "reflexion": [
-        "Was hat das stärkste Gegenargument an Ihrem Entscheid verändert?",
-        "Wo war die KI als Gegenseite ungenau oder falsch?",
-        "Im Kompetenznachweis begründen Sie Ihre Antworten selbst. Was hilft Ihnen dabei aus dieser Übung?"
+        "Welcher Einwand hat Ihre Empfehlung am stärksten geprüft, und warum?",
+        "Woran haben Sie gemerkt, ob ein Einwand der KI zu den Zahlen in Heft B passt?",
+        "Im Kompetenznachweis begründen Sie selbst, wer die Kosten tragen soll, die nicht im Preis stehen. Welchen Einwand denken Sie dort mit?"
       ]
     }
   ]

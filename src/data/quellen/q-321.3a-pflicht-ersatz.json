@@ -1,0 +1,21 @@
+{
+  "id": "q-321.3a-pflicht-ersatz",
+  "typ": "video",
+  "titel": "Im Smartphone steckt Kinderarbeit",
+  "herausgeber": "SRF Tagesschau",
+  "datum": "2016-01-19",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:232b462a-3686-4bf5-adb8-cfab92bcf69e&subdivisions=false",
+  "urn": "urn:srf:video:232b462a-3686-4bf5-adb8-cfab92bcf69e",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "00:00",
+    "bis": "02:18"
+  },
+  "dauer_sek": 138,
+  "kurzbeschrieb": "Nachrichtenbeitrag über den Abbau eines Rohstoffs für Akkus in Zentralafrika, mit Bildern aus einer Mine und der Einschätzung eines Korrespondenten.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.3a-pflicht-ersatz/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegen die VTT-Untertitel. Stand 2016 (Bericht einer Menschenrechtsorganisation); Zahlen nur mit Jahr verwenden.",
+  "konstruiert": false
+}

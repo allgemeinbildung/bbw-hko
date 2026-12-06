@@ -1,385 +1,1067 @@
 {
   "id": "3.2.1_wahre_kosten_hf_A",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "3.2",
-  "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+  "modul_titel": "Bewusst konsumieren und handeln — versteckte Kosten beurteilen",
   "lehrgang": "EFZ_3J",
-
   "buchstabe": "A",
   "sit_farbe": "#C0392B",
   "sit_farbe_light": "#FADBD8",
   "sit_farbe_mid": "#E74C3C",
-
-  "titel": "Warum kostet Vanille plötzlich das Vierfache?",
-
-  "wissensknoten": ["preisbildung_angebot_nachfrage"],
-
+  "titel": "Das zweite Preisschild: Was kostet mein Handy wirklich?",
+  "herausforderung": {
+    "buchstabe": "A",
+    "label": "Versteckte Kosten aufdecken und Möglichkeiten zeigen"
+  },
+  "prinzip_ref": "3.2.1_wahre_kosten_prinzip",
   "nrlp": {
     "nr": "3.2.1",
-    "nr_primary": ["3.2.1", "3.2.2"],
+    "nr_primary": [
+      "3.2.1"
+    ],
     "lebensbezug": "3.2",
-    "themen": ["T3"],
+    "themen": [
+      "T3"
+    ],
     "gesellschaft": [
-      {"aspekt": "Wirtschaft", "iteration": "R1"},
-      {"aspekt": "Ökologie", "iteration": "R1"}
+      {
+        "aspekt": "Ökologie",
+        "iteration": "R1"
+      },
+      {
+        "aspekt": "Wirtschaft",
+        "iteration": "R1"
+      }
     ],
     "sprachmodi": [
-      "Rezeption audiovisuell",
       "Produktion multimedial"
     ],
-    "sprachmodus_ids": ["SM2", "SM6"],
-    "sk": [1, 9],
+    "sprachmodus_ids": [
+      "SM6"
+    ],
+    "sk": [
+      1,
+      9,
+      5
+    ],
     "kompetenz_id": "3.2.1",
     "lebensbezug_id": "3.2",
     "kompetenz_text": "Ich kann die Konsumgewohnheiten in unserer Gesellschaft reflektieren und Möglichkeiten der nachhaltigen Konsumation beschreiben.",
     "lebensbezug_text": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat."
   },
-
   "persona": {
     "beruf": "Lernende/r EFZ, 1. Lehrjahr",
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-
-  "situation_text": "Seit Montag hängt an der Theke der Bäckerei, bei der ich mein Znüni hole, ein handgeschriebener Zettel: «Vanillegipfeli neu 2.80 statt 2.40 — Zyklon in Madagaskar». Daneben liegen für 1.60 die Gipfeli mit Aroma. Im Radio hiess es am selben Morgen: Ein Kilo Bourbon-Vanille kostet im Einkauf 1250 Franken statt bisher 320, synthetisches Vanillin dagegen 28 Franken das Kilo — auf ein Gipfeli gerechnet sind das 40 Rappen Unterschied. «Der Markt entscheidet», sagt die Verkäuferin, als ich nachfrage, und wendet sich der nächsten Kundin zu. Mich beschäftigt das: Der Preis meines Znünis ändert sich, weil auf der anderen Seite der Welt Blüten weggeweht wurden — und im billigen Aroma steckt Erdöl, das auf keinem der beiden Zettel auftaucht. Im ABU soll ich erklären, wie dieser Preis überhaupt zustande kommt.",
-
+  "situation_text": "Mein Handy ist zweieinhalb Jahre alt, und der Akku hält kaum noch bis am Mittag. In meiner Klasse wechseln die meisten alle zwei Jahre auf ein neues Gerät. Mein Abo bietet mir eines für 349 Franken an. Im Handyladen höre ich von zwei anderen Möglichkeiten: Ein neuer Akku kostet 89 Franken, dann hält mein Gerät rund zwei weitere Jahre. Ein generalüberholtes Gerät kostet 189 Franken und hält mindestens drei Jahre. Alte Geräte nimmt der Laden zurück, und in meiner Schublade liegen schon zwei. Der Jugendtreff in meinem Quartier sammelt für seinen Kanal kurze Beiträge zur Frage «Was kostet das wirklich?». Ich habe zugesagt, bis Ende Monat ein zweites Preisschild für ein Handy zu gestalten und es in einem kurzen Sprechtext zu erklären. Zuerst will ich klären, was mein Handy wirklich kostet und welche Möglichkeit ich zeige.",
   "zahlen_tabelle": [
-    {"label": "Bourbon-Vanille Einkauf, vor dem Zyklon", "wert": "CHF 320 / kg"},
-    {"label": "Bourbon-Vanille Einkauf, heute", "wert": "CHF 1250 / kg"},
-    {"label": "Synthetisches Vanillin", "wert": "CHF 28 / kg"},
-    {"label": "Mehrkosten pro Vanillegipfeli", "wert": "CHF 0.40"},
-    {"label": "Vanillegipfeli an der Theke, neu", "wert": "CHF 2.80"},
-    {"label": "Gipfeli mit Aroma an der Theke", "wert": "CHF 1.60"}
+    {
+      "label": "Abo-Angebot: neues Gerät",
+      "wert": "CHF 349"
+    },
+    {
+      "label": "Neuer Akku (rund 2 Jahre länger)",
+      "wert": "CHF 89"
+    },
+    {
+      "label": "Generalüberholtes Gerät (mind. 3 Jahre)",
+      "wert": "CHF 189"
+    },
+    {
+      "label": "Alte Handys in der Schublade",
+      "wert": "2"
+    }
   ],
-
-  "leitfrage": "Wie entsteht der Preis dieser Vanille — und welche Kosten stehen nicht darin?",
-  "leitfragen_intro": "Die vier Leitfragen bauen Ihre Bildstrecke Schritt für Schritt auf: LF1 liefert die Erklärung, warum der Preis gestiegen ist, LF2 die Kostenbestandteile je Produktionsfaktor, LF3 die Kosten, die in keinem der beiden Preise stehen, und LF4 die drei Sätze für Ihr Schlussbild. Bearbeiten Sie die vier Leitfragen schriftlich, bevor Sie aufnehmen. Nutzen Sie das Lehrmittel Kap. 2.7 und Kap. 11.2 als Grundlage.",
+  "leitfrage": "Was kostet mein Handy wirklich – und welche Möglichkeit zeige ich auf dem zweiten Preisschild?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Neu kaufen vs. länger nutzen und Kosten senken",
+    "hint": "Ein neues Gerät ist bequem und üblich. Länger nutzen spart Rohstoffe, Abfall und Geld, braucht aber Kompromisse. Prüfen Sie, was der Preis verschweigt."
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 9.3",
+      "titel": "Nachhaltigkeit",
+      "unterueberschrift": "Begriff und drei Aspekte",
+      "seiten": "Seite 231",
+      "fuer_leitfrage": [
+        1,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 1.5",
+      "titel": "Ökologie im Umfeld",
+      "unterueberschrift": "Konsum, Abfall, Verursacherprinzip",
+      "seiten": "Seite 37-41",
+      "fuer_leitfrage": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 11.2",
+      "titel": "Globalisierung",
+      "unterueberschrift": "Globalisierung der Umwelt",
+      "seiten": "Seite 279",
+      "fuer_leitfrage": [
+        3
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie gestalten ein zweites Preisschild mit Sprechtext: LF1 liefert die Fachbegriffe, LF2 den Preis pro Nutzungsjahr und die Möglichkeiten, LF3 eine Kostenzeile mit Fundstelle, LF4 die Möglichkeit, die Ihr Preisschild zeigt.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 2.7 | S. 76-77",
-      "text": "Erklären Sie mit Angebots- und Nachfragekurve, warum der Vanillepreis nach dem Ernteausfall steigt. Nutzen Sie das Erdöl-Beispiel auf Seite 77 als Vorlage.",
-      "feld_hoehe_mm": 15,
-      "liefert": "die Erklärung des Preisanstiegs",
+      "knoten_ref": "Kap. 9.3 | S. 231 · Kap. 1.5 | S. 37",
+      "text": "Erklären Sie mit dem Lehrmittel, was Nachhaltigkeit heisst und worauf nachhaltiger Konsum achtet. Ordnen Sie dem Handykauf auf S. 1 je ein Beispiel für die drei Aspekte zu: ökologisch, ökonomisch, sozial.",
+      "liefert": "Fachbegriffe und drei Aspekte",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "braucht": [
+        "LM S. 231",
+        "LM S. 37",
+        "S. 1"
+      ],
       "scaffolding": {
-        "strategien": ["Lesen Sie Kap. 2.7 S. 76-77 und trennen Sie Angebot und Nachfrage sauber.", "Prüfen Sie am Erdöl-Beispiel, welche Kurve sich verschiebt."],
-        "satzanfaenge": ["«Der Preis steigt, weil das Angebot …»", "«Je knapper ein Gut, desto …»"],
-        "produkt": "Diese Erklärung eröffnet den Preisweg in Schritt 1."
+        "strategien": [
+          "Lesen Sie Kap. 9.3 S. 231: Notieren Sie die drei Aspekte mit je einem Stichwort.",
+          "Lesen Sie Kap. 1.5 S. 37: Worauf achtet, wer nachhaltig einkauft?"
+        ],
+        "satzanfaenge": [
+          "«Nachhaltig heisst, dass …»",
+          "«Ökologisch zeigt sich das beim Handy an …»"
+        ],
+        "produkt": "Die Fachbegriffe tragen die Kostenzeilen auf dem Preisschild: Jede Zeile bekommt ihren Aspekt."
       },
+      "fertig_wenn": [
+        "Nachhaltigkeit in eigenen Worten erklärt",
+        "je Aspekt ein Beispiel vom Handy auf S. 1"
+      ],
       "loesung": {
-        "kern": "Preisanstieg durch sinkendes Angebot",
+        "kern": "Nachhaltigkeit, drei Aspekte, nachhaltiger Konsum",
         "zeilen": [
-          { "label": "Angebot", "text": "Nach dem Zyklon sinkt das Angebot an Bourbon-Vanille aus Madagaskar.", "quelle": "Kap. 2.7, S. 77" },
-          { "label": "Nachfrage", "text": "Die Nachfrage nach Vanille bleibt gleich hoch.", "quelle": "Kap. 2.7, S. 76" },
-          { "label": "Knappheit", "text": "Je knapper ein Gut, desto höher sein Preis — wie beim Erdöl-Beispiel bei sinkender Fördermenge.", "quelle": "Kap. 2.7, S. 77" },
-          { "label": "Signalfunktion", "text": "Der Preis lenkt Angebot und Nachfrage: Ein höherer Preis dämpft die nachgefragte Menge.", "quelle": "Kap. 2.7, S. 76" }
+          {
+            "label": "Nachhaltigkeit",
+            "text": "Nicht mehr verbrauchen, als langfristig wieder bereitsteht; heute die Bedürfnisse decken, ohne späteren Generationen ihre Möglichkeiten zu nehmen (Definition der UNO).",
+            "quelle": "Kap. 9.3, S. 231"
+          },
+          {
+            "label": "Ökologisch",
+            "text": "Natur und Umwelt für später erhalten. Beim Handy: Rohstoffe für ein neues Gerät; zwei alte Geräte liegen ungenutzt in der Schublade.",
+            "quelle": "Kap. 9.3, S. 231"
+          },
+          {
+            "label": "Ökonomisch",
+            "text": "Die Wirtschaft soll dauerhaft tragen und Ressourcen nicht ausbeuten. Beim Handy: 349 Franken für ein neues Gerät gegen 89 Franken für einen Akku.",
+            "quelle": "Kap. 9.3, S. 231"
+          },
+          {
+            "label": "Sozial",
+            "text": "Alle sollen an der Entwicklung teilhaben. Beim Handy: Arbeitsbedingungen bei der Herstellung; der Druck, beim Wechsel alle zwei Jahre mitzuhalten (Fallüberlegung).",
+            "quelle": "Kap. 9.3, S. 231"
+          },
+          {
+            "label": "Nachhaltiger Konsum",
+            "text": "Achtet auf umweltschonende Produktion, auf Arbeitsbedingungen im Herkunftsland (faire Löhne, keine Kinderarbeit) und auf Transportwege und -mittel.",
+            "quelle": "Kap. 1.5, S. 37"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Nachhaltig heisst nur «gut für die Umwelt» oder «das teurere Gerät kaufen»; der ökonomische und der soziale Aspekt fehlen."
+          }
         ]
       }
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 2.7 | S. 81-82",
-      "text": "Ordnen Sie die Kostenbestandteile eines Vanillegipfeli den Produktionsfaktoren zu und benennen Sie, welcher Faktor durch den Ernteausfall teurer geworden ist.",
-      "feld_hoehe_mm": 15,
-      "liefert": "die Kostenbestandteile je Produktionsfaktor",
+      "knoten_ref": "Kap. 1.5 | S. 39-41 · eigener Fall",
+      "text": "Rechnen Sie für die drei Möglichkeiten auf S. 1 den Preis pro Nutzungsjahr. Ordnen Sie die Möglichkeiten und die zwei alten Handys dem Vermeiden, Vermindern oder Verwerten zu. Wer zahlt laut S. 41 die Entsorgung?",
+      "liefert": "Preis pro Nutzungsjahr und Möglichkeiten",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "braucht": [
+        "S. 1",
+        "LM S. 39",
+        "LM S. 41"
+      ],
       "scaffolding": {
-        "strategien": ["Ordnen Sie jede Station des Preiswegs einem der drei Produktionsfaktoren zu.", "Prüfen Sie zuletzt, welcher Faktor durch den Zyklon wirklich teurer wurde."],
-        "satzanfaenge": ["«Anbau und Ernte zählen zum Faktor …»", "«Teurer geworden ist …, weil …»"],
-        "produkt": "Diese Zuordnung beschriftet die Stationen des Preiswegs in Schritt 2."
+        "strategien": [
+          "Preis : Nutzungsjahre. Beim neuen Gerät zählt der Wechsel in der Klasse: alle 2 Jahre.",
+          "Lesen Sie Kap. 1.5 S. 41: Was heisst Vermeiden, Vermindern, Verwerten?"
+        ],
+        "satzanfaenge": [
+          "«Pro Nutzungsjahr kostet … Franken.»",
+          "«… gehört zum Vermindern, weil …»"
+        ],
+        "produkt": "Der Preis pro Nutzungsjahr steht als eigene Zeile auf dem Preisschild."
       },
+      "fertig_wenn": [
+        "drei Beträge pro Jahr",
+        "jede Möglichkeit einer Stufe zugeordnet",
+        "Verursacherprinzip genannt"
+      ],
       "loesung": {
-        "kern": "Welcher Produktionsfaktor teurer wurde",
+        "kern": "Preis pro Nutzungsjahr, Stufen, Verursacherprinzip",
         "zeilen": [
-          { "label": "Boden/Umwelt", "text": "Anbaufläche und Rohstoff zählen zum Produktionsfaktor Boden/Umwelt — er ist durch den Ernteausfall teurer geworden.", "quelle": "Kap. 2.7, S. 81" },
-          { "label": "Arbeit", "text": "Handbestäubung, Ernte und Trocknung sind Produktionsfaktor Arbeit; ihr Aufwand ändert sich durch den Zyklon nicht.", "quelle": "Kap. 2.7, S. 81" },
-          { "label": "Kapital", "text": "Lager, Transport und Verarbeitung zählen zum Produktionsfaktor Kapital und bleiben ebenfalls unverändert.", "quelle": "Kap. 2.7, S. 81" },
-          { "label": "Häufiger Fehler", "text": "Den ganzen Preisanstieg der Arbeit zuschreiben — teurer wurde die Fläche und ihr Ertrag, nicht die Arbeitszeit." }
-        ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 11.2 | S. 279",
-      "text": "Die Bäckerei muss zwischen Bourbon-Vanille zu 1250 Franken und Aroma zu 28 Franken wählen. Entscheiden Sie begründet, welche Variante Sie empfehlen — und benennen Sie, welche Umweltkosten in beiden Preisen fehlen.",
-      "feld_hoehe_mm": 15,
-      "liefert": "die fehlenden Kosten samt Empfehlung",
-      "scaffolding": {
-        "strategien": ["Prüfen Sie beide Varianten getrennt: Was fehlt bei der Vanille, was beim Vanillin?", "Entscheiden Sie erst, wenn beide Listen stehen."],
-        "satzanfaenge": ["«Nicht bezahlt wird dagegen …»", "«Ich empfehle …, weil …»"],
-        "produkt": "Diese Kosten werden in Schritt 3 als Lücke markiert."
-      },
-      "loesung": {
-        "kern": "Vanille oder Aroma — beide Preise unvollständig",
-        "zeilen": [
-          { "label": "Erwartet", "text": "Bei der Bourbon-Vanille bleiben — die 40 Rappen sind sichtbar, während die Folgekosten des Vanillins nur verschoben, nicht vermieden werden." },
-          { "label": "Ebenfalls tragfähig", "text": "Das Aroma wählen, wenn die Konkurrenzfähigkeit der Bäckerei begründet höher gewichtet wird als die verschobenen Folgekosten." },
-          { "label": "Fehlt bei Vanille", "text": "Bodenerosion und -vergiftung sowie Waldvernichtung im Anbauland — Ursache oft im eigenen Konsumverhalten.", "quelle": "Kap. 11.2, S. 279" },
-          { "label": "Fehlt beim Aroma", "text": "Erdöl als Rohstoff: Förderung und Umweltbelastung stehen in keinem der beiden Preise." }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 2.7 | S. 76",
-      "text": "Formulieren Sie die Sprechspur für das Schlussbild Ihrer Bildstrecke: drei Sätze, die sagen, was der Preis anzeigt und was er verschweigt.",
-      "feld_hoehe_mm": 15,
-      "liefert": "die drei Sätze des Schlussbildes",
-      "scaffolding": {
-        "strategien": ["Sprechen Sie die drei Sätze laut, bevor Sie sie aufschreiben.", "Halten Sie Satz 3 offen — er löst die Lücke nicht auf."],
-        "satzanfaenge": ["«Der Preis zeigt, dass …»", "«Wer diese Kosten trägt, ist …»"],
-        "produkt": "Diese drei Sätze schliessen die Sprechspur in Schritt 4 ab."
-      },
-      "loesung": {
-        "kern": "Drei Sätze für das Schlussbild",
-        "zeilen": [
-          { "label": "Satz 1 — zeigt an", "text": "«Der Preis von 1250 Franken zeigt, dass die Vanille nach dem Ernteausfall knapp geworden ist.»" },
-          { "label": "Satz 2 — verschweigt", "text": "«Nicht angezeigt wird dagegen die Bodenbelastung im Anbauland und der Erdölanteil im Aroma.»" },
-          { "label": "Satz 3 — offen halten", "text": "«Wer diese Kosten am Ende trägt, ist damit noch nicht entschieden.»" },
-          { "label": "Massstab", "text": "Drei Sätze, keiner löst die Lücke auf — Satz 3 bleibt bewusst offen, nicht abschliessend.", "quelle": "Kap. 2.7, S. 76" }
+          {
+            "label": "Rechnung",
+            "text": "Neues Gerät (Annahme: Wechsel wie in der Klasse, alle 2 Jahre, S. 1): 349 : 2 = 174.50 Franken pro Jahr. Akku: 89 : 2 = 44.50 Franken pro zusätzliches Jahr. Generalüberholt: 189 : 3 = 63 Franken pro Jahr (höchstens, es hält mindestens drei Jahre).",
+            "quelle": "S. 1"
+          },
+          {
+            "label": "Stufen",
+            "text": "Akku tauschen: Vermeiden, weil kein neues Gerät nötig ist; der alte Akku wird aber Abfall (Deutung). Generalüberholtes Gerät: ein Produkt erneut verwenden = Vermindern. Zwei alte Handys zurückgeben: Verwerten; Elektroschrott wird gesammelt und recycelt.",
+            "quelle": "Kap. 1.5, S. 39, 41"
+          },
+          {
+            "label": "Entsorgung",
+            "text": "Verursacherprinzip: Wer den Abfall verursacht, trägt die Kosten der Entsorgung; das Umweltschutzgesetz hält es fest (laut Lehrmittel).",
+            "quelle": "Kap. 1.5, S. 41"
+          },
+          {
+            "label": "Gutes Zeichen",
+            "text": "Die Antwort zeigt: Der Preis an der Kasse sagt wenig, der Preis pro Jahr mehr."
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Die zwei alten Handys gelten als «kostet nichts»; sie liegen ungenutzt, bis jemand sie zurückgibt."
+          }
         ]
       }
     }
   ],
-
-  "mindmap_zentrum": "Der Preis der Vanille",
-  "mindmap_aeste": [
+  "handlungsprodukt": {
+    "format": "Meinungsorientierter Kurzbeitrag: zweites Preisschild für ein Handy mit Sprechtext von 60–90 Sekunden für den Kanal eines Jugendtreffs",
+    "titel": "Zweites Preisschild für ein Handy",
+    "format_detail": "Ein Preisschild, auf Papier skizziert oder digital: oben der sichtbare Preis, darunter drei Zeilen mit Kosten, die nicht im Preis stehen (je mit Fundstelle und wer sie trägt), eine Zeile «Preis pro Nutzungsjahr», unten die Möglichkeit, die Sie empfehlen. Dazu ein Sprechtext von 60–90 Sekunden mit Einstieg, drei Aussagen und Ihrer Position in Ich-Form, die auch die andere Seite nennt. Eine Aufnahme mit dem eigenen Gerät ist freiwillig; ohne Aufnahme tragen Sie den Sprechtext vor. Im Probevortrag zu zweit beantworten Sie eine Rückfrage.",
+    "beschreibung": "Ich zeige auf einem zweiten Preisschild, welche Kosten im Preis eines Handys fehlen und wer sie trägt, und erkläre im Sprechtext, welche Möglichkeit ich empfehle.",
+    "schritte": [
+      {
+        "label": "01 Begriffe klären",
+        "hint": "Notieren Sie die Fachbegriffe für die Kostenzeilen: Nachhaltigkeit, drei Aspekte (LF1).",
+        "fundstelle": "S. 2"
+      },
+      {
+        "label": "02 Preis pro Jahr rechnen",
+        "hint": "Setzen Sie den Preis pro Nutzungsjahr aufs Preisschild; ordnen Sie die Möglichkeiten (LF2).",
+        "fundstelle": "S. 3"
+      },
+      {
+        "label": "03 Kostenzeile belegen",
+        "hint": "Setzen Sie Ihre Kostenzeile aus LF3 c) aufs Preisschild, mit Träger und Fundstelle.",
+        "fundstelle": "S. 5"
+      },
+      {
+        "label": "04 Möglichkeit wählen",
+        "hint": "Setzen Sie die Möglichkeit aus LF4 aufs Preisschild; im Sprechtext Ihre Position und die andere Seite.",
+        "fundstelle": "S. 6"
+      },
+      {
+        "label": "05 Probevortrag halten",
+        "hint": "Zu zweit: vortragen; das Gegenüber fragt, woher eine Angabe stammt, und notiert, ob die Antwort trägt. Tauschen, Kriterien prüfen."
+      }
+    ],
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "rollen": [
+      {
+        "rolle": "Vortragende Person",
+        "wer_bin_ich": "Sie tragen Ihren Sprechtext zum zweiten Preisschild vor, 60–90 Sekunden, in Ich-Form.",
+        "was_weiss_ich": "Sie kennen Ihr Preisschild mit den drei Kostenzeilen, den Preis pro Jahr aus LF2 und Ihre Möglichkeit aus LF4. Zu jeder Zeile haben Sie Seite oder Zeitmarke.",
+        "was_will_ich": "Sie wollen zeigen, welche Kosten im Preis fehlen, wer sie trägt und welche Möglichkeit Sie empfehlen.",
+        "wann_gebe_ich_nach": "Wenn die Rückfrage eine Zeile zeigt, bei der Fundstelle oder Träger fehlt: Dann ergänzen Sie sie oder streichen die Aussage.",
+        "satzanfaenge": [
+          "Das steht auf …, weil …",
+          "Das weiss ich nicht sicher, denn …"
+        ],
+        "haltung": "Sie antworten kurz, mit Seite oder Zeitmarke.",
+        "stolpersteine": [
+          "Sie antworten nicht «Das weiss man doch».",
+          "Sie urteilen nicht über das Handy anderer."
+        ]
+      },
+      {
+        "rolle": "Zuhörende Person",
+        "wer_bin_ich": "Sie hören den Sprechtext Ihres Gegenübers und stellen genau eine Rückfrage.",
+        "was_weiss_ich": "Sie kennen den Fall auf S. 1 und die Kostenzeilen, aber nicht den Sprechtext Ihres Gegenübers.",
+        "was_will_ich": "Sie wollen wissen, woher eine Angabe auf dem Preisschild stammt, und notieren, ob die Antwort trägt.",
+        "wann_gebe_ich_nach": "Wenn die Antwort eine Seite oder Zeitmarke nennt und sagt, wer die Kosten trägt.",
+        "satzanfaenge": [
+          "Woher stammt die Angabe …?",
+          "Wer trägt bei dieser Zeile …?"
+        ],
+        "haltung": "Sie fragen sachlich und nur einmal.",
+        "stolpersteine": [
+          "Sie fragen nicht nach dem Gerät Ihres Gegenübers."
+        ]
+      }
+    ],
+    "abgaben": [
+      "Zweites Preisschild mit drei Kostenzeilen (Skizze S. 8 oder digital)",
+      "Sprechtext von 60–90 Sekunden, aufgenommen oder vorgetragen",
+      "Notiz des Gegenübers: Rückfrage und ob die Antwort trägt"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Wasserkocher für 19 Franken",
+      "bloecke": [
+        {
+          "titel": "Preisschild",
+          "eintraege": [
+            {
+              "text": "Preis: 19 Franken · pro Jahr 9.50 Fr. (Annahme: 2 Jahre)"
+            },
+            {
+              "text": "+ Rohstoffe (Fundstelle …) – Umwelt dort"
+            },
+            {
+              "text": "+ Arbeit in der Fabrik (Fundstelle …) – Arbeitende"
+            },
+            {
+              "text": "+ Abfall (Fundstelle …) – wer ihn verursacht"
+            }
+          ]
+        },
+        {
+          "titel": "Möglichkeit und Sprechtext",
+          "text": [
+            "Möglichkeit: länger nutzen statt neu kaufen.",
+            "«Ein Wasserkocher für 19 Franken? Im Preis fehlen Rohstoffe, Arbeit und Abfall. Neu ist bequem, aber ich nutze meinen länger.»"
+          ]
+        }
+      ]
+    },
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: zweites Preisschild für das Handy mit schwachem Akku",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: Ebenso gültig ist das generalüberholte Gerät für 63 Franken pro Jahr, mit den zwei alten Handys zurück zum Laden (LF4). Erst zeigen, wenn das eigene Preisschild steht. Mit dem Beitrag können die Kostenzeilen Zeitmarken tragen.",
+      "bloecke": [
+        {
+          "titel": "Preisschild",
+          "eintraege": [
+            {
+              "text": "Preis: 349 Franken (neues Gerät mit Abo) · pro Jahr 174.50 Franken"
+            },
+            {
+              "text": "+ Umweltschäden beim Rohstoffabbau in anderen Ländern (Lehrmittel 11.2, S. 279) – trägt die Umwelt dort"
+            },
+            {
+              "text": "+ Arbeit im Herkunftsland: Ob die Löhne fair sind, zeigt der Preis nicht (Lehrmittel 1.5, S. 37) – tragen die Arbeitenden"
+            },
+            {
+              "text": "+ Neue Rohstoffe, während zwei alte Handys ungenutzt liegen (Lehrmittel 9.3, S. 231) – tragen spätere Generationen"
+            },
+            {
+              "text": "Pro Jahr im Vergleich: Akku 44.50 · generalüberholt 63 Franken",
+              "notiz": "Rückfrage: «Woher die Umweltschäden?» – Lehrmittel S. 279"
+            }
+          ]
+        },
+        {
+          "titel": "Möglichkeit und Sprechtext",
+          "text": [
+            "Möglichkeit: Akku für 89 Franken tauschen, die zwei alten Handys zurückgeben.",
+            "«Wer von euch wechselt alle zwei Jahre das Handy? Ein neues kostet im Abo 349 Franken, das sind 174.50 Franken pro Jahr. Der Akku für 89 Franken hält mein Gerät rund zwei Jahre länger: 44.50 Franken pro Jahr.",
+            "Was nicht auf dem Preisschild steht: Für die Rohstoffe leiden Wald und Boden in anderen Ländern (Lehrmittel S. 279). Ob die Menschen dort fair bezahlt werden, zeigt der Preis nicht. Diese Kosten tragen andere, nicht ich an der Kasse. Und zwei alte Handys liegen schon in meiner Schublade.",
+            "Ich tausche darum den Akku für 89 Franken und gebe meine zwei alten Handys zurück. Ein neues Gerät wäre bequemer, und bei uns ist das normal. Aber 44.50 Franken pro Jahr und kein neues Gerät wiegen für mich mehr als der Komfort. Ihr dürft anders entscheiden, aber fragt zuerst, was der Preis verschweigt.»"
+          ]
+        }
+      ]
+    }
+  },
+  "feedback_kriterien": [
     {
-      "titel": "Was den Preis treibt",
-      "punkte": [
-        "Angebot sinkt nach dem Ernteausfall",
-        "Nachfrage bleibt gleich hoch",
-        "Je knapper das Gut, desto höher der Preis",
-        "Signalfunktion: der Preis lenkt Angebot und Nachfrage"
+      "kn_kriterium": "Fachkorrektheit",
+      "dimension": "SuK",
+      "stufen": [
+        "Fachbegriffe fehlen oder sind falsch verwendet.",
+        "Einige Fachbegriffe stimmen, andere sind unklar oder falsch zugeordnet.",
+        "Die Fachbegriffe sind korrekt verwendet und passen zur Situation.",
+        "Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen."
       ],
-      "optional": false
+      "indikator_produkt": "Jede Kostenzeile nennt Aspekt, Träger und Fundstelle; der Preis pro Jahr stimmt."
     },
     {
-      "titel": "Was im Preis steckt",
+      "kn_kriterium": "Position / Werthaltung",
+      "dimension": "Ges",
+      "stufen": [
+        "Es ist keine eigene Position erkennbar.",
+        "Eine Position ist angedeutet, aber nicht klar.",
+        "Die eigene Position steht klar in Ich-Form; die andere Seite ist genannt.",
+        "Position begründet; das Spannungsfeld zwischen Preis und Kosten ist anerkannt."
+      ],
+      "indikator_produkt": "Der Sprechtext empfiehlt in Ich-Form und sagt, was für ein neues Gerät spricht."
+    }
+  ],
+  "lernfortschritt": {
+    "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
+    "scaffold_100": "Gestalten Sie ein zweites Schild für die Möglichkeit, die Sie nicht empfehlen, und vergleichen Sie beide Preise pro Jahr."
+  },
+  "methoden": [
+    {
+      "ref": "hko-preisschild",
+      "fuer": "für das Preisschild: sichtbarer Preis, Kostenzeilen mit Fundstelle, Preis pro Nutzungsjahr"
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für den Preis pro Nutzungsjahr (S. 3)"
+    },
+    {
+      "ref": "lm-16-2-statement",
+      "fuer": "für den Sprechtext von 60–90 Sekunden",
+      "tun": "Beginnen Sie mit einer Frage ans Publikum, nennen Sie drei Kosten mit Fundstelle und schliessen Sie mit Ihrer Empfehlung."
+    }
+  ],
+  "mindmap_zentrum": "Tiefer Preis oder wahre Kosten",
+  "mindmap_aeste": [
+    {
+      "titel": "Was nachhaltig heisst",
       "punkte": [
-        "Produktionsfaktor Arbeit: Anbau, Ernte, Trocknung",
-        "Produktionsfaktor Boden und Umwelt: Rohstoff und Fläche",
-        "Produktionsfaktor Kapital: Lager, Maschinen, Transport",
-        "Handelsmarge und Import"
+        "Nachhaltigkeit",
+        "Drei Aspekte",
+        "Nachhaltiger Konsum"
       ],
       "optional": false
     },
     {
       "titel": "Was im Preis fehlt",
       "punkte": [
-        "Bodenerosion und Bodenvergiftung im Anbauland",
-        "Treibhausgase des Transports um die halbe Welt",
-        "Erdöl als Rohstoff im synthetischen Aroma",
-        "Arbeitsbedingungen der Pflückenden"
+        "Externe Kosten",
+        "Rohstoff",
+        "Verursacherprinzip"
       ],
       "optional": false
     },
     {
-      "titel": "Wer könnte die Lücke schliessen?",
+      "titel": "Was ich tun kann",
       "punkte": [
-        "Label wie Fairtrade oder Bio",
-        "Lenkungsabgabe des Staates",
-        "Höherer Verkaufspreis im Laden"
+        "Preis pro Nutzungsjahr",
+        "Vermeiden",
+        "Vermindern",
+        "Verwerten"
       ],
-      "optional": true
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
     }
   ],
-
-  "handlungsprodukt": {
-    "format": "Vertonte Bildstrecke",
-    "titel": "Der Preisweg der Vanille",
-    "format_detail": "Vertonte Bildstrecke von 1 bis 2 Minuten mit 6 bis 8 Bildern und gesprochener Spur, aufgenommen mit dem Smartphone oder am Schulrechner.",
-    "beschreibung": "Ich zeige in einer vertonten Bildstrecke, wie der Preis für ein Kilo Vanille zustande kommt, und mache sichtbar, welche Kosten in diesem Preis fehlen.",
-    "schritte": [
-      {"label": "Preisweg sammeln", "hint": "Übernehmen Sie aus LF1 die Erklärung, warum der Preis nach dem Ernteausfall steigt. Notieren Sie danach die Stationen von der Vanilleblüte bis zum Gipfeli: Anbau, Ernte, Trocknung, Transport, Import, Verarbeitung, Verkauf — und je ein Bild dazu (eigenes Foto, Skizze oder Bild aus dem Lehrmittel)."},
-      {"label": "Kosten den Faktoren zuordnen", "hint": "Übernehmen Sie aus LF2 die Zuordnung der Kostenbestandteile zu Arbeit, Boden und Kapital und schreiben Sie sie zu den Stationen. Setzen Sie dazu die Einkaufspreise aus der Zahlentabelle ein und rechnen Sie die Differenz aus."},
-      {"label": "Lücke markieren", "hint": "Übernehmen Sie aus LF3 die Umweltkosten, die in beiden Preisen fehlen, und markieren Sie sie bei jeder Station in einer zweiten Farbe. Das Schlussbild Ihrer Bildstrecke zeigt genau diese Lücke."},
-      {"label": "Sprechspur aufnehmen", "hint": "Übernehmen Sie aus LF4 die drei Sätze für das Schlussbild. Sprechen Sie zu jedem der 6 bis 8 Bilder zwei bis drei Sätze und nehmen Sie die Spur auf — 1 bis 2 Minuten, frei gesprochen."},
-      {"label": "Aufnahme gegen die Kriterien abhören", "hint": "Hören Sie Ihre Aufnahme gegen die vier Kriterien im Bewertungsraster ab: 1 bis 2 Minuten, 6 bis 8 Bilder, mindestens zwei fehlende Kostenposten benannt und begründet, frei gesprochen statt abgelesen. Nehmen Sie die eine Stelle neu auf, die ein Kriterium noch nicht erfüllt."}
+  "abschluss": {
+    "quercheck": [
+      "Kann ich erklären, was der Preis eines neuen Handys nicht zeigt und wer diese Kosten trägt?",
+      "Weiss ich nach LF4, wann länger nutzen wenig spart?"
     ],
-    "schreib_label": "PREISWEG HIER ERARBEITEN",
-    "schreib_note": "-> wissen/preisbildung_angebot_nachfrage",
-    "abgaben": [
-      "Vertonte Bildstrecke (1–2 Min., 6–8 Bilder)",
-      "Sprechspur als Text (150–200 Wörter)"
+    "mitnahme": [
+      "Kosten zeigen, die nicht im Preis stehen",
+      "Preis pro Nutzungsjahr rechnen",
+      "Mir noch unklar"
     ],
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Der Preis steigt, weil das Angebot …»",
-        "«In diesem Preis enthalten sind …»",
-        "«Nicht bezahlt wird dagegen …»",
-        "«Wer diese Kosten trägt, ist …»"
-      ],
-      "strategien": [
-        "Erst alle Stationen stichwortartig sammeln, dann erst Sätze bauen.",
-        "Pro Bild höchstens eine Aussage — was nicht in drei Sätze passt, gehört auf ein eigenes Bild.",
-        "Sprechspur laut lesen und die Zeit stoppen, bevor Sie aufnehmen."
-      ],
-      "struktur": [
-        "Ausgangslage – Preisanstieg (LF1) – Was im Preis steckt (LF2) – Was fehlt (LF3) – Schlussfrage (LF4)"
-      ]
-    },
-    "musterloesung": {
-      "hinweis": "Stufe 3–4. Exemplarisch ist, dass die Lücke benannt und nicht aufgelöst wird: die Musterlösung entscheidet sich, lässt die Gegenposition aber stehen.",
-      "abschnitte": [
+    "loesung": {
+      "verbindungen": [
         {
-          "titel": "Ausgangslage und Preisanstieg",
-          "zeilen": [
-            {"label": "Bild 1–2", "text": "Vor dem Zyklon kostete ein Kilo Bourbon-Vanille im Einkauf 320 Franken, heute sind es 1250 Franken — fast das Vierfache. Verändert hat sich nicht die Nachfrage, sondern das Angebot: Der Sturm hat einen Teil der Ernte in Madagaskar vernichtet. Weniger Ware bei gleicher Nachfrage bedeutet einen höheren Preis. Genau das zeigt das Erdöl-Beispiel im Lehrmittel: Wenn die Fördermenge sinkt, steigt der Preis und die verkaufte Menge geht zurück.", "quelle": "Kap. 2.7, S. 77"}
-          ]
+          "von": "Drei Aspekte",
+          "nach": "Nachhaltigkeit",
+          "text": "beschreiben"
         },
         {
-          "titel": "Was im Preis steckt",
-          "zeilen": [
-            {"label": "Bild 3–5", "text": "Im Einkaufspreis stecken alle drei Produktionsfaktoren: Arbeit für Anbau, Handbestäubung, Ernte und die monatelange Trocknung. Boden und Umwelt als Anbaufläche und Rohstoff. Kapital für Lager, Transport und Verarbeitung. Teurer geworden ist vor allem der Faktor Boden und Umwelt — die Fläche liefert weniger Ertrag, die gleiche Arbeit ergibt weniger Vanille.", "quelle": "Kap. 2.7, S. 81–82"}
-          ]
+          "von": "Rohstoff",
+          "nach": "Externe Kosten",
+          "text": "verursacht beim Abbau"
         },
         {
-          "titel": "Was im Preis fehlt",
-          "zeilen": [
-            {"label": "Bild 6–7", "text": "Nicht bezahlt sind die Treibhausgase des Transports um die halbe Welt und die Belastung der Böden im Anbauland. Beim günstigen Aroma ist die Lücke sogar grösser: Es kostet 28 Franken, wird aber aus Erdöl hergestellt. Das Lehrmittel hält fest, dass die Gründe für Bodenvergiftung und Rohstoffabbau in den Anbauländern oft in unserem Konsumverhalten liegen. Bezahlt wird das dort, nicht hier.", "quelle": "Kap. 11.2, S. 279"}
-          ]
+          "von": "Verursacherprinzip",
+          "nach": "Externe Kosten",
+          "text": "verlangt, dass Verursachende sie tragen"
         },
         {
-          "titel": "Empfehlung und offene Frage",
-          "zeilen": [
-            {"label": "Bild 8", "text": "Ich empfehle, für das Vanillegipfeli bei echter Vanille zu bleiben und die 40 Rappen auf den Verkaufspreis zu schlagen — weil die Bäckerei mit Handwerk wirbt und der Rohstoff Teil davon ist. Wirtschaftlich ist das riskant: Wer die 2.80 nicht zahlen will, kauft beim Grossverteiler. Beide Varianten haben Kosten, die niemand auf der Etikette sieht. Der Preis sagt uns, was etwas kostet — nicht, was es wirklich kostet.", "quelle": "Kap. 2.7, S. 76"}
-          ]
+          "von": "Vermeiden",
+          "nach": "Rohstoff",
+          "text": "spart (Annahme)"
+        },
+        {
+          "von": "Verwerten",
+          "nach": "Rohstoff",
+          "text": "führt zurück in den Kreislauf"
+        },
+        {
+          "von": "Preis pro Nutzungsjahr",
+          "nach": "Nachhaltiger Konsum",
+          "text": "zeigt, dass länger nutzen sich lohnt"
+        },
+        {
+          "von": "Externe Kosten",
+          "nach": "gilt auch bei …",
+          "text": "fehlen auch dort im Preis"
         }
+      ],
+      "transfer": "Kaffeemaschine mit Kapseln, Kleider aus dem Billigladen, Gratislieferung im Onlinehandel",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Umweltbelastung",
+          "Wettbewerbsnachteil"
+        ],
+        "mit_medien": [
+          "Kobalt",
+          "Arbeitsbedingungen"
+        ]
+      },
+      "quercheck": [
+        "Ja: Schäden beim Rohstoffabbau und die Arbeit im Herkunftsland tragen andere; sie stehen nicht in den 349 Franken (LF3).",
+        "Ja: Der Akku hält nur rund zwei Jahre länger und braucht selbst Rohstoffe; das neue Gerät wäre dann nur aufgeschoben (LF4)."
+      ],
+      "mitnahme": [
+        "Drei Kostenzeilen mit Fundstelle und Träger, etwa Umweltschäden beim Abbau (S. 279)",
+        "Pro Jahr: neues Gerät 174.50, Akku 44.50, generalüberholt 63 Franken",
+        "Wie ich Kosten belege, die das Lehrmittel für Handys nicht nennt."
       ]
     }
   },
-
-  "methoden": [
-      {
-        "ref": "lm-16-3-praesentation",
-        "fuer": "für die Dramaturgie der Bildstrecke",
-        "tun": "Ordnen Sie Ihre 6 bis 8 Bilder in genau diese drei Züge: ein Bild Ausgangslage, vier bis sechs Bilder Preisweg, ein Bild Fazit."
-      },
-      {
-        "ref": "lm-17-2-w-fragen",
-        "fuer": "für die Gliederung des Preiswegs",
-        "tun": "Prüfen Sie jede Station des Preiswegs mit denselben W-Fragen. Wo eine Antwort fehlt, fehlt ein Bild."
-      },
-      {
-        "ref": "hko-storyboard",
-        "fuer": "für die Planung Ihrer Bildstrecke"
-      },
-      {
-        "ref": "hko-sprechspur",
-        "fuer": "für die Sprechspur von 150 bis 200 Wörtern"
-      }
-    ],
-
-  "reflexion_fragen": [
-    {"nr": "R1", "text": "Was hat mich am Preisweg der Vanille überrascht?", "sub": null, "feld_hoehe_mm": 10},
-    {"nr": "R2", "text": "Bei welchem Material in meinem Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe — könnte ich dieselbe Rechnung aufmachen?", "sub": null, "feld_hoehe_mm": 10},
-    {"nr": "R3", "text": "Worauf achte ich beim nächsten eigenen Einkaufsentscheid — oder was frage ich nach?", "sub": null, "feld_hoehe_mm": 10}
-  ],
-
   "bewertungsraster": [
     {
       "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
       "vollstaendig_wenn": [
-        "Alle vier Leitfragen sind schriftlich beantwortet.",
-        "LF1 nennt Angebot, Nachfrage und Knappheit als Preistreiber.",
-        "LF3 enthält eine Empfehlung mit Begründung, nicht nur eine Aufzählung."
+        "LF1: Nachhaltigkeit und drei Aspekte erklärt",
+        "LF2: drei Preise pro Jahr, Stufen zugeordnet",
+        "LF4: Möglichkeit, Nachteil, Entscheid"
       ]
     },
     {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
+      "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Alle drei Pflicht-Äste sind befüllt.",
-        "Der Ast «Was im Preis fehlt» nennt mindestens drei konkrete Posten.",
-        "Mindestens eine Verbindung zwischen «Was den Preis treibt» und «Was im Preis fehlt» ist eingezeichnet."
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): Kostenzeile mit Fundstelle, ganze Sätze"
       ]
     },
     {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
+      "produkt": "Preisschild",
       "vollstaendig_wenn": [
-        "Die Bildstrecke dauert 1 bis 2 Minuten und hat 6 bis 8 Bilder.",
-        "Der Preisweg ist von der Blüte bis zum Verkauf nachvollziehbar.",
-        "Mindestens zwei fehlende Kostenposten sind benannt und begründet.",
-        "Die Sprechspur ist verständlich und frei gesprochen, nicht abgelesen."
+        "Preis, drei Kostenzeilen mit Fundstelle, Preis pro Jahr",
+        "Sprechtext von 60–90 Sekunden mit Position",
+        "Probevortrag mit Rückfrage und Notiz"
       ]
     },
     {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
+      "produkt": "Abschluss",
       "vollstaendig_wenn": [
-        "Alle drei Reflexionsfragen sind beantwortet.",
-        "R2 nennt ein konkretes Material aus dem eigenen Lehrbetrieb oder vom letzten Arbeitsort."
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
       ]
     }
   ],
-
-  "wochen": 3,
+  "wochen": 1,
   "wochen_plan": [
-    {"label": "Woche 1 - 45 min", "text": "Herausforderung lesen, LF1-LF2, Mindmap", "aktiv": true},
-    {"label": "Woche 2 - 45 min", "text": "LF3-LF4, Bildstrecke bauen, Sprechspur aufnehmen und gegen die Kriterien abhören", "aktiv": false},
-    {"label": "Woche 3 - 45 min", "text": "Austausch (Set), Reflexion, Transfer", "aktiv": false}
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel-Abschnitt, LF4, Auftrag lesen",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Preisschild und Sprechtext bauen, Probevortrag zu zweit, Kriterien, Abschluss",
+      "aktiv": false
+    }
   ],
-
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-
-  "prinzip_ref": "3.2.1_wahre_kosten_prinzip",
-  "herausforderung": {
-    "buchstabe": "A",
-    "label": "Aufdecken, welche Herstellungs- und Transportkosten im Preis eines Alltagsprodukts nicht sichtbar sind"
-  },
-
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Tiefer Preis heute vs. Folgekosten, die andere tragen",
-    "hint": "Beide Entscheide sind vertretbar. Für das billige Aroma spricht, dass die Bäckerei konkurrenzfähig bleibt und niemand die 40 Rappen bezahlen muss. Für die echte Vanille spricht, dass die Folgekosten der Erdölvariante nur verschoben und nicht vermieden werden. Bewertet wird, wie gut Sie Ihren Entscheid begründen — nicht, welchen Sie treffen."
-  },
-
   "dekontextualisierung": {
-    "frage": "Bei welchem anderen Produkt in meinem Alltag würde eine solche Rechnung ähnlich ausfallen — und woran erkenne ich das?",
-    "ziel": "Die Lernenden lösen die Einsicht vom Rohstoff Vanille ab: Ein Preis zeigt, was jemand bezahlt, nicht was etwas kostet."
+    "frage": "Wo zahle ich sonst noch einen tiefen Preis, während andere die Kosten tragen, die nicht im Preis stehen?",
+    "ziel": "Was an der Kasse steht, deckt nicht alle Kosten eines Geräts; den Rest tragen andere Menschen oder die Umwelt — bis Käuferinnen, Betriebe oder Regeln das ändern."
   },
-
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T5.3 — Globale gesellschaftliche Herausforderungen: Klima, Energie und Globalisierung als politische Gestaltungsfrage.",
-    "r3_voraussicht": "T8.4 — Finanzen heute und in Zukunft: Konsum- und Anlageentscheide mit langfristigen Folgekosten."
-  },
-
-  "quellen_anker": [
-    {"ref": "Kap. 2.7", "titel": "Preisbildung — Markt, Marktgleichgewicht, Verschiebung von Angebots- und Nachfragekurve", "seiten": "Seite 76-77", "unterueberschrift": "Markt / Veränderung des Marktgleichgewichts", "fuer_leitfrage": [1, 4]},
-    {"ref": "Kap. 2.7", "titel": "Preisbildung — Produktionsfaktoren und Wirtschaftssektoren", "seiten": "Seite 81-82", "unterueberschrift": "Produktionsfaktoren", "fuer_leitfrage": [2]},
-    {"ref": "Kap. 11.2", "titel": "Globalisierung — Ressourcenverbrauch, Umweltbelastung und Bodenbewirtschaftung in den Anbauländern", "seiten": "Seite 279", "unterueberschrift": "Globalisierung der Umwelt", "fuer_leitfrage": [3]}
-  ],
-
-  "lernfortschritt": {
-    "kriterien": [
-      {"kriterium": "Preismechanismus erklärt", "indikator": "Angebot, Nachfrage und Knappheit werden korrekt verknüpft.", "gewicht_prozent": 25},
-      {"kriterium": "Kostenbestandteile zugeordnet", "indikator": "Die drei Produktionsfaktoren sind am Beispiel benannt.", "gewicht_prozent": 25},
-      {"kriterium": "Fehlende Kosten benannt", "indikator": "Mindestens zwei externe Kostenposten sind konkret und belegt.", "gewicht_prozent": 25},
-      {"kriterium": "Entscheid begründet", "indikator": "Die Empfehlung nennt beide Seiten des Zielkonflikts.", "gewicht_prozent": 25}
-    ],
-    "scaffold_90": "Die Stationenliste des Preiswegs wird vorgegeben; die Lernenden ergänzen nur die fehlenden Kosten.",
-    "scaffold_100": "Zusätzlich wird der Verkaufspreis eines zweiten Produkts aus dem eigenen Lehrbetrieb — oder vom letzten Arbeitsort — gegengerechnet."
-  },
-
   "prinzip_handoff": {
-    "kernkonzept": "Ein Preis entsteht aus Angebot und Nachfrage — er bildet aber nur die Kosten ab, die jemand tatsächlich in Rechnung stellt.",
-    "lehrmittel_anker": "Kap. 2.7 S. 76-77 (Marktgleichgewicht und Verschiebungen), Kap. 2.7 S. 81-82 (Produktionsfaktoren), Kap. 11.2 S. 279 (Globalisierung der Umwelt)",
-    "kn_aktivierung": "Im Kompetenznachweis liefert diese Herausforderung die Fähigkeit, einen konkreten Preis in seine Bestandteile zu zerlegen und die Lücke zu benennen.",
-    "transfer_check": "Die Lernenden können den Preisweg an einem anderen Rohstoff wiederholen, ohne die Vanille zu erwähnen."
+    "kernkonzept": "Kosten sichtbar machen, die im Preis eines Geräts fehlen, und eine Möglichkeit nachhaltigen Konsums begründet zeigen",
+    "lehrmittel_anker": "Kap. 9.3 S. 231 (Nachhaltigkeit, drei Aspekte); Kap. 1.5 S. 37, 39, 41 (nachhaltiger Konsum, Elektroschrott, Verursacherprinzip, Vermeiden – Vermindern – Verwerten); Kap. 11.2 S. 279 (Globalisierung der Umwelt).",
+    "kn_aktivierung": "Im KN benennt die Lernende die Kosten, die im Preis der Klassenshirts fehlen, ordnet sie den drei Aspekten zu, rechnet den Preis pro Tragen und vertritt in Ich-Form eine Möglichkeit, weniger oder länger zu nutzen.",
+    "transfer_check": "Kann die Lernende an einem neuen Produkt drei Kosten nennen, die nicht im Preis stehen, und sagen, wer sie trägt?"
   },
-
   "sk_anker": [
-    {"sk": 1, "wo": "In LF3 und im Ast «Was im Preis fehlt» unterscheiden die Lernenden zwischen belegten Angaben aus dem Lehrmittel und Vermutungen über Anbaubedingungen."},
-    {"sk": 9, "wo": "Die Bildstrecke verlangt, ökonomische Preisbildung und ökologische Folgen in einer Darstellung zusammenzuführen statt getrennt zu behandeln."}
-  ]
+    {
+      "sk": 1,
+      "wo": "leitfragen[2] — eine Aussage aus Lehrmittel bzw. Quelle mit Fundstelle von einer Vermutung über das Handy trennen"
+    },
+    {
+      "sk": 9,
+      "wo": "leitfragen[3] — eine Möglichkeit wählen, die Rohstoffe und Abfall spart"
+    },
+    {
+      "sk": 5,
+      "wo": "Produkt (Sprechtext) + handlungsprodukt.schritte[3] — die eigene Haltung zum Gerätewechsel in Ich-Form vertreten und die andere Seite anerkennen"
+    }
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 11.2 | S. 279",
+          "text": "Kosten, die nicht im Preis stehen und die andere tragen, heissen externe Kosten. Schreiben Sie eine solche Kostenzeile fürs Preisschild, mit Seite im Lehrmittel und dem, der sie trägt.",
+          "liefert": "Kostenzeile mit Fundstelle und Träger",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "braucht": [
+            "LM S. 279",
+            "S. 1",
+            "LF2"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie die Folge aus a), die beim Handy am deutlichsten ist."
+            ],
+            "satzanfaenge": [
+              "«Darum steht auf meinem Preisschild …»"
+            ],
+            "produkt": "Die Kostenzeile steht auf dem Preisschild, mit Seite und dem, der die Kosten trägt (Schritt 03)."
+          },
+          "fertig_wenn": [
+            "Kostenzeile mit Seite",
+            "wer die Kosten trägt"
+          ],
+          "loesung": {
+            "kern": "Folgen unseres Konsums in anderen Ländern",
+            "quelle_ref": "Kap. 11.2 | S. 279",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Neben dem Ressourcenverbrauch (Input) zählt die Umweltbelastung (Output); Verschmutzung macht an keiner Grenze halt. In Schwellenländern schaden Industrie, Abholzung und Bodenbewirtschaftung Wald und Boden; die Gründe liegen oft in unserem Konsum. Schwer allein lösbar: Ein Land mit strengeren Umweltgesetzen hat einen Wettbewerbsnachteil.",
+                "quelle": "Kap. 11.2, S. 279"
+              },
+              {
+                "label": "b)",
+                "text": "Ein neues Gerät braucht neue Rohstoffe aus anderen Ländern; Schäden an Wald, Boden und Umwelt dort tragen die Menschen und die Natur vor Ort, nicht die Käuferin (Deutung). Das Lehrmittel nennt keine Handy-Rohstoffe, keine Länder und keine Arbeitsbedingungen beim Abbau.",
+                "quelle": "S. 1; Kap. 11.2, S. 279"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "«+ Umweltschäden beim Rohstoffabbau in anderen Ländern (Lehrmittel 11.2, S. 279) – trägt die Umwelt dort.» Das sind externe Kosten: Weder ich noch der Laden bezahlen sie. (Beispiel)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) eine Folge mit Seite nennt, wer sie trägt und dass sie in den 349 Franken fehlt; Vermutetes heisst so."
+              }
+            ]
+          },
+          "anlass": "«In meiner Klasse wechseln die meisten alle zwei Jahre auf ein neues Gerät.»",
+          "fragen": [
+            "Welche Folgen in anderen Ländern hängen laut Lehrmittel mit unserem Konsum zusammen, und warum löst ein Land sie schwer allein? Notieren Sie zwei Folgen und den Grund, je mit Seite.",
+            "Welche dieser Folgen kann ein neues Gerät für das Handy auf S. 1 auslösen, und wer trägt sie? Was sagt das Lehrmittel über Handys nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Überfliegen Sie zuerst die Zwischentitel auf S. 279, dann lesen Sie gezielt."
+              ],
+              "satzanfaenge": [
+                "«Laut Lehrmittel (S. 279) …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Denken Sie an die Rohstoffe, die in einem neuen Gerät stecken."
+              ],
+              "satzanfaenge": [
+                "«Nicht im Lehrmittel steht …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Folge oder Grund",
+                "Was steht dort",
+                "Seite"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "zwei Folgen mit Seite",
+              "Grund, warum ein Land es schwer allein löst, mit Seite"
+            ],
+            [
+              "eine Folge beim Handy",
+              "wer sie trägt",
+              "was das Lehrmittel nicht sagt"
+            ]
+          ],
+          "auftrag": "Lesen Sie in Kap. 11.2 auf S. 279 den Abschnitt «Globalisierung der Umwelt». Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "11.2",
+            "seiten": "S. 279",
+            "thema": "Globalisierung der Umwelt: Ressourcenverbrauch, Umweltbelastung und Schäden in Schwellenländern"
+          }
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.5 ↔ eigener Fall",
+          "pol_typ": "modell_eigener_fall",
+          "text": "Welche Möglichkeit zeigt Ihr Preisschild: Akku tauschen, generalüberholtes Gerät oder neues Gerät? Prüfen Sie mit Vermeiden, Vermindern, Verwerten (S. 41), was jede spart und wo das Modell nicht reicht.",
+          "liefert": "Möglichkeit mit Vor- und Nachteil",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "braucht": [
+            "LM S. 41",
+            "S. 1",
+            "LF2",
+            "LF3"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Nehmen Sie Ihre Preise pro Jahr aus LF2 dazu."
+            ],
+            "satzanfaenge": [
+              "«Nach S. 41 vermeidet diese Möglichkeit …»",
+              "«Das Modell sagt nicht, ob …»",
+              "«Ich zeige …, weil …»"
+            ],
+            "produkt": "Die Möglichkeit steht unten auf dem Preisschild; im Sprechtext Ihre Position und die andere Seite."
+          },
+          "fertig_wenn": [
+            "Stufe nach S. 41 und Preis pro Jahr",
+            "Nachteil und Grenze des Modells",
+            "Entscheid fürs Preisschild"
+          ],
+          "loesung": {
+            "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Jede geprüfte Möglichkeit ist einer Stufe nach Kap. 1.5 S. 41 zugeordnet und mit dem Preis pro Jahr aus LF2 verbunden.",
+                "Ein Nachteil für die Person im Fall ist genannt: Gewohnheit, Bequemlichkeit, kürzere Nutzung beim Akku.",
+                "Eine Grenze des Modells ist gezeigt: S. 41 ordnet Abfall, sagt aber nichts zu den Rohstoffen in einem neuen Akku oder zur Qualität eines gebrauchten Geräts.",
+                "Der Entscheid folgt aus der Abwägung; Akku und generalüberholtes Gerät sind beide begründbar, ein neues Gerät mit Rückgabe der alten auch."
+              ],
+              "beispiel_pol_1": "Akku tauschen: «Ich zeige den Akkutausch: 44.50 Franken pro Jahr statt 174.50, und es braucht kein neues Gerät. Nach S. 41 heisst das Abfall vermeiden. Das Modell sagt aber nicht, dass auch ein Akku Rohstoffe braucht und mein Gerät nur rund zwei Jahre länger hält. Ein neues Gerät wäre bequemer; die Kosten beim Abbau tragen aber andere. Darum zuerst der Akku.»",
+              "beispiel_pol_2": "Generalüberholtes Gerät (Annahme: es läuft wie versprochen): «Ich zeige das generalüberholte Gerät: 63 Franken pro Jahr, mindestens drei Jahre. Ein Gerät erneut verwenden heisst nach S. 41 Vermindern, und die zwei alten Handys gebe ich zum Verwerten zurück. Das Modell sagt nicht, wie gut ein gebrauchtes Gerät ist. Neu wäre üblich, aber weniger neue Rohstoffe und der tiefere Preis pro Jahr wiegen für mich mehr.»",
+              "nicht_tragfaehig": "Ein Entscheid nur nach dem Preis an der Kasse, ohne Stufe nach S. 41 und ohne Nachteil, oder ein Urteil über das Handy anderer Personen."
+            }
+          }
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Möglichkeit",
+          "Vermeidet welche Kosten",
+          "Nachteil für mich"
+        ],
+        "hinweis": "Eine Zeile je Möglichkeit genügt. Prüfen Sie mindestens zwei, bevor Sie entscheiden.",
+        "loesung_zeilen": [
+          [
+            "Akku tauschen (89 Franken)",
+            "kein neues Gerät, keine neuen Rohstoffe fürs ganze Handy (Vermeiden, S. 41)",
+            "hält nur rund zwei Jahre länger; neuer Akku braucht auch Rohstoffe"
+          ],
+          [
+            "Generalüberholtes Gerät (189 Franken)",
+            "erneut verwendet statt neu hergestellt (Vermindern, S. 41)",
+            "nicht neu; Zustand muss man dem Laden glauben"
+          ],
+          [
+            "Neues Gerät, alte zurückgeben (349 Franken)",
+            "drei alte Geräte werden verwertet (Verwerten, S. 41)",
+            "neue Rohstoffe; 174.50 Franken pro Jahr"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
+        "beispiel": [
+          "Frage: Warum ist der Bus am Morgen so voll? · Notiert: «Schulbeginn um acht» (Seite 12)"
+        ]
+      },
+      "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
+      "bruecke": [
+        "«Laut Lehrmittel (S. …) …»",
+        "«Beim Handy auf S. 1 …»",
+        "«Darum steht auf meinem Preisschild …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Warum ist der Bus am Morgen so voll? Notiert: «Schulbeginn um acht» (Seite …)."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Begründung Ihrer Möglichkeit"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Kosten, die nicht im Preis stehen und die andere tragen, heissen externe Kosten. Schreiben Sie eine solche Kostenzeile fürs Preisschild, mit Zeitmarke aus dem Beitrag und dem, der sie trägt.",
+          "liefert": "Kostenzeile mit Fundstelle und Träger",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "braucht": [
+            "Quelle 01:10–03:27",
+            "S. 1",
+            "LF2"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie die Folge aus a), die das Handy auf S. 1 am direktesten betrifft."
+            ],
+            "satzanfaenge": [
+              "«Darum zeigt mein Preisschild …»"
+            ],
+            "produkt": "Die Kostenzeile steht auf dem Preisschild, mit Zeitmarke, Jahr und dem, der die Kosten trägt (Schritt 03)."
+          },
+          "fertig_wenn": [
+            "Kostenzeile mit Zeitmarke",
+            "wer die Kosten trägt"
+          ],
+          "loesung": {
+            "kern": "Folgen des Rohstoffabbaus laut Beitrag",
+            "quelle_ref": "q-321.3a-pflicht",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Laut Beitrag (2023): Kupfer in Chile: Krater, giftige Chemikalien in Boden und Wasser (01:10–01:39). Kobalt aus dem Kongo, im Akku: Gruben können einstürzen, teils Kinderarbeit (01:40–02:06). Arbeitende ungeschützt, wenig Lohn (02:18–02:32). Fabriken in Asien (03:04–03:27).",
+                "quelle": "Quelle, 01:10–03:27"
+              },
+              {
+                "label": "b)",
+                "text": "Kosten tragen Arbeitende und Natur dort, nicht die Käuferin (Deutung). Akku oder generalüberholt: kein neues Gerät; der Akku braucht aber Kobalt (01:40–01:46). Nicht im Ausschnitt: Preise, Entsorgung.",
+                "quelle": "S. 1; Quelle, 01:40–01:46"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "«+ Kobalt für den Akku aus Gruben im Kongo, teils mit Kinderarbeit (Beitrag, 01:40–02:06, 2023) – tragen die Arbeitenden dort.» Diese Kosten fehlen in den 349 Franken. (Beispiel)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) Folge, Zeitmarke und Träger nennt, als Aussage des Beitrags."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Tagesschau (2016): Kobaltminen im Kongo, Arbeit ohne Schutz (00:30–00:45), viele Todesfälle (00:46–00:57), laut UNICEF rund 40’000 Kinder in Minen (01:03–01:10). Keine Umweltfolge."
+              }
+            ]
+          },
+          "anlass": "«In meiner Klasse wechseln die meisten alle zwei Jahre auf ein neues Gerät.»",
+          "fragen": [
+            "Welche Folgen hat der Rohstoffabbau laut Beitrag? Notieren Sie je eine für Menschen und Umwelt, mit Ort und Zeitmarke.",
+            "Wer trägt diese Kosten, und welche Möglichkeit auf S. 1 verringert sie? Was sagt der Beitrag nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Beim ersten Ansehen die Metalle notieren, beim zweiten Ort und Zeitmarke."
+              ],
+              "satzanfaenge": [
+                "«Laut Beitrag (Zeitmarke …) …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Prüfen Sie, welches Metall im Akku steckt."
+              ],
+              "satzanfaenge": [
+                "«Nicht im Beitrag steht …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Folge",
+                "Ort",
+                "Zeitmarke"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "je eine Folge mit Ort",
+              "je eine Zeitmarke"
+            ],
+            [
+              "wer die Kosten trägt",
+              "eine Möglichkeit von S. 1",
+              "was der Beitrag nicht sagt"
+            ]
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.5 ↔ Quelle",
+          "pol_typ": "lehrmittel_quelle",
+          "text": "S. 41 ordnet Abfall nach Vermeiden, Vermindern, Verwerten; der Beitrag zeigt Folgen des Abbaus. Welche Möglichkeit zeigt Ihr Preisschild: Akku tauschen, generalüberholtes Gerät oder neues Gerät?",
+          "liefert": "Möglichkeit mit Vor- und Nachteil",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "braucht": [
+            "LM S. 41",
+            "Quelle 01:40–02:06",
+            "S. 1",
+            "LF2"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie zuerst beide Seiten, dann entscheiden Sie.",
+              "Nehmen Sie Ihren Fund aus LF3 dazu, mit Zeitmarke."
+            ],
+            "satzanfaenge": [
+              "«Nach S. 41 gehört diese Möglichkeit zu …»",
+              "«Laut Beitrag (…) verringert sie …»",
+              "«Ich zeige …, weil …»"
+            ],
+            "produkt": "Die Möglichkeit steht unten auf dem Preisschild; im Sprechtext Ihre Position und die andere Seite."
+          },
+          "fertig_wenn": [
+            "Stufe nach S. 41 und Folge aus dem Beitrag",
+            "Nachteil für die Person im Fall",
+            "Entscheid fürs Preisschild"
+          ],
+          "loesung": {
+            "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Entscheid",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Beide Seiten sind benannt: die Stufe nach Kap. 1.5 S. 41 und eine Folge des Abbaus nach dem Beitrag (Zeitmarke).",
+                "Es ist gesehen, dass S. 41 beim Abfall ansetzt, der Beitrag beim Abbau: Weniger neue Geräte verringert beides.",
+                "Ein Nachteil für die Person im Fall ist genannt, etwa: Der neue Akku braucht auch Kobalt (01:40–01:46) und hält nur rund zwei Jahre länger.",
+                "Der Entscheid folgt aus der Abwägung; Akku und generalüberholtes Gerät sind beide begründbar."
+              ],
+              "beispiel_pol_1": "Generalüberholtes Gerät (Annahme: es läuft wie versprochen): «Nach S. 41 heisst ein Gerät erneut verwenden Vermindern; die zwei alten Handys gebe ich zum Verwerten zurück. Laut Beitrag werden für neue Geräte Krater gegraben und Böden vergiftet (01:23–01:39). Mit 63 Franken pro Jahr für mindestens drei Jahre braucht es kein neues Gerät. Neu wäre üblich, aber diese Kosten tragen andere. Darum zeige ich das generalüberholte Gerät.»",
+              "beispiel_pol_2": "Akku tauschen: «Laut Beitrag steckt im Akku Kobalt aus Gruben, in denen teils Kinder arbeiten (01:40–02:06). Auch ein neuer Akku braucht also Kobalt, aber viel weniger Rohstoffe als ein ganzes Gerät. Nach S. 41 vermeide ich so Abfall, für 44.50 Franken pro Jahr. Ein neues Gerät wäre bequemer, doch der tiefe Preis an der Kasse zeigt diese Kosten nicht. Ich zeige den Akkutausch.»",
+              "nicht_tragfaehig": "Ein Entscheid ohne Bezug auf S. 41 oder ohne Folge aus dem Beitrag, oder einer für den Akkutausch, der das Kobalt im Akku übergeht."
+            }
+          }
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-321.3a-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Sehen Sie den Beitrag (QR-Seite) von 00:23 bis 03:59 zweimal an: zuerst ganz, dann für Orte und Zeitmarken. Beantworten Sie danach a) und b) in Stichworten."
+        },
+        {
+          "ref": "q-321.3a-vertiefung-1",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Wer bezahlt laut Beitrag das Recycling – und wer bei Geräten ohne Recyclingbeitrag?",
+          "erwartung": "Laut Beitrag (2024): Der vorgezogene Recyclingbeitrag steckt schon im Kaufpreis (00:17–00:21), bei einem Handy 10 Rappen (01:59); er bezahlt Firmen, die den Elektroschrott zerlegen (00:23–00:26), und deckt Sammeln und Transport (01:54–01:57). Bei Geräten von Online-Plattformen ohne Beitrag trägt die Recycling-Organisation die Kosten (03:13–03:22); später dürften alle Kundinnen und Kunden mehr zahlen (04:29–04:31). Passt zum Verursacherprinzip (Kap. 1.5, S. 41). Stand 2024, laut SRF."
+        },
+        {
+          "ref": "q-321.3a-vertiefung-2",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Warum kaufen Menschen laut Beitrag gebraucht – und wann lohnt es sich für Firmen?",
+          "erwartung": "Laut Beitrag (2026): Wer gebraucht kauft, nennt die Umwelt und den tieferen Preis (00:51–01:08) und gibt Ausgedientes zurück, damit es weiterverwendet wird (01:10–01:20). Firmen investieren dort, wo es sich finanziell lohnt, etwa wenn sie Material und damit Kosten sparen (01:58–02:20); laut ETH-Erhebung haben 27 % das Thema verankert, nur 7 % investieren wesentlich (01:45–01:53). Passt zu Vermindern (Kap. 1.5, S. 41). Stand 2026, laut SRF."
+        }
+      ],
+      "kasten_s4": {
+        "typ": "vertiefung",
+        "titel": "Vertiefung (freiwillig)"
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für das Ansehen des Beitrags (S. 4)",
+        "beispiel": [
+          "Wetterbericht: Regen ab Mittag · Grund: Kaltfront · Zeitmarke 00:40"
+        ]
+      },
+      "scaffold_90": "Beispiel des Preisschilds an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
+      "woerter_quelle": [
+        {
+          "wort": "Kobalt",
+          "erklaerung": "Metall, das im Akku eines Handys steckt"
+        },
+        {
+          "wort": "Grube",
+          "erklaerung": "Loch oder Gang in der Erde, in dem Metall abgebaut wird"
+        },
+        {
+          "wort": "Krater",
+          "erklaerung": "riesiges, tiefes Loch in der Erde"
+        },
+        {
+          "wort": "Chemikalien",
+          "erklaerung": "Stoffe aus der Industrie; hier giftig für Boden und Wasser"
+        }
+      ],
+      "bruecke": [
+        "«Laut Beitrag (Zeitmarke …, 2023) …»",
+        "«Beim Handy auf S. 1 …»",
+        "«Darum zeigt mein Preisschild …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für das Ansehen des Beitrags",
+          "kurz_beispiel": "Wetterbericht: Regen ab Mittag · Grund: Kaltfront · Zeitmarke 00:40."
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für die Begründung Ihrer Möglichkeit"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Akku",
+      "erklaerung": "Batterie im Handy, die man wieder aufladen kann"
+    },
+    {
+      "wort": "generalüberholt",
+      "erklaerung": "gebraucht, aber geprüft und wieder instand gestellt"
+    },
+    {
+      "wort": "Abo",
+      "erklaerung": "Vertrag mit einem Anbieter: monatlich zahlen fürs Telefonieren und Surfen"
+    },
+    {
+      "wort": "Jugendtreff",
+      "erklaerung": "Treffpunkt für Jugendliche im Quartier"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Nachhaltigkeit und die drei Aspekte"
+    },
+    "lf2": {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für den Preis pro Nutzungsjahr",
+      "kurz_beispiel": "Velo für CHF 600, hält 5 Jahre → 600 : 5 = CHF 120 pro Jahr"
+    },
+    "produkt": {
+      "ref": "lm-16-2-statement",
+      "fuer": "für den Sprechtext zum Preisschild"
+    }
+  }
 }

@@ -86,13 +86,15 @@
       "begriff": "Integration",
       "definition": "Sich an die neue Umgebung anpassen und Teile der eigenen Kultur behalten.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Im Team ist Integration, wenn sich alle an dieselben Sicherheitsregeln halten und trotzdem jede Person Eigenes behalten darf."
     },
     {
       "begriff": "Erwartung",
       "definition": "Was Menschen voneinander verlangen oder erhoffen, zum Beispiel in einem Team.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Berufsbildnerin im Fall hat die Erwartung, dass das Porträt etwas Positives zeigt."
     },
     {
       "begriff": "offene Frage",
@@ -104,7 +106,8 @@
       "begriff": "Klärungsfrage",
       "definition": "Frage zum Nachhaken: Sie macht eine Antwort genauer.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Mit einer Klärungsfrage hakt die Person im Fall nach, damit die Antwort über die Pause genauer wird."
     },
     {
       "begriff": "Suggestivfrage",
@@ -150,19 +153,22 @@
       "begriff": "Push-Faktor",
       "definition": "Grund, der Menschen aus ihrem Gebiet wegdrückt, zum Beispiel Krieg.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Der Krieg war für den Nachbarn im Fall ein Push-Faktor, denn er drückte ihn aus seiner Heimat weg."
     },
     {
       "begriff": "Pull-Faktor",
       "definition": "Grund, der Menschen in ein anderes Gebiet zieht, zum Beispiel guter Verdienst.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Eine Stelle im Heim ist für die Pflegefachfrau im Fall ein Pull-Faktor, denn Arbeit zieht Menschen an."
     },
     {
       "begriff": "Personenfreizügigkeit",
       "definition": "Recht für EU/EFTA-Angehörige, herzukommen und zu bleiben, etwa mit einer Stelle.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Dank der Personenfreizügigkeit darf die Pflegefachfrau aus Deutschland hier arbeiten, wenn sie eine Stelle hat."
     },
     {
       "begriff": "Familiennachzug",
@@ -174,11 +180,25 @@
       "begriff": "Asylgrund",
       "definition": "Grund, der zu Asyl berechtigt: laut Lehrmittel nur Verfolgung.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer wegen seiner Religion oder politischen Anschauung verfolgt wird, hat laut Lehrmittel einen Asylgrund."
     },
     {
       "begriff": "vorläufige Aufnahme",
       "definition": "Wer gehen müsste, bleibt vorläufig, weil die Rückkehr etwa unzumutbar ist: Ausweis F.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Für den Nachbarn im Fall gilt die vorläufige Aufnahme, weil eine Rückkehr in den Krieg unzumutbar wäre."
+    },
+    {
+      "begriff": "Integration",
+      "definition": "Sich an die neue Umgebung anpassen und Teile der eigenen Kultur behalten.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Assimilation",
+      "definition": "Sich ganz an die neue Kultur anpassen und die Bindung an die frühere verlieren.",
       "herkunft": "lehrmittel",
       "heft": "B"
     },
@@ -186,18 +206,6 @@
       "begriff": "Argument",
       "definition": "Behauptung mit Begründung und einem Beispiel oder Beleg.",
       "herkunft": "lehrmittel",
-      "heft": "B"
-    },
-    {
-      "begriff": "Beleg",
-      "definition": "Zahl oder Regel mit Fundstelle, die eine Begründung stützt.",
-      "herkunft": "heft",
-      "heft": "B"
-    },
-    {
-      "begriff": "Forderung",
-      "definition": "Was ich verlange; sie steht am Schluss meines Texts in Ich-Form.",
-      "herkunft": "heft",
       "heft": "B"
     },
     {
@@ -281,15 +289,15 @@
     "schritte": [
       {
         "label": "01 Gründe",
-        "hint": "Push- und Pull-Faktoren der Cousine (Heft B, S. 3): Stichworte auf A2, Station 1."
+        "hint": "Push- und Pull-Faktoren der Cousine (Heft B, S. 2): Stichworte auf A2, Station 1."
       },
       {
         "label": "02 Folgen",
-        "hint": "Eine Folge für die Angehörigen, die bleiben (Heft B, S. 4): auf A2, Station 2."
+        "hint": "Eine Folge für die Angehörigen, die bleiben (Heft B, S. 3): auf A2, Station 2."
       },
       {
         "label": "03 Blickwechsel",
-        "hint": "Dort ist sie die Neue: anpassen oder Eigenes bewahren (Heft A, S. 4)? Zwei offene Fragen an sie: A2, Station 3."
+        "hint": "Dort ist sie die Neue: anpassen oder Eigenes bewahren (Heft A, S. 3)? Zwei offene Fragen an sie: A2, Station 3."
       },
       {
         "label": "04 Kurzrede",
@@ -337,16 +345,16 @@
         "heft": "A",
         "titel": "Unser Team im Porträt – was frage ich, was lasse ich?",
         "inhalte": [
-          "Assimilation und Integration: anpassen, Eigenes (S. 4)",
-          "Offene Fragen stellen (Leitfaden und Kartenhinweis, S. 9)"
+          "Assimilation und Integration: anpassen, Eigenes (S. 3)",
+          "Offene Fragen stellen (Leitfaden und Kartenhinweis, S. 8)"
         ]
       },
       {
         "heft": "B",
         "titel": "Wer kommt, wer bleibt? Mein Leserbrief zur Zuwanderung",
         "inhalte": [
-          "Push- und Pull-Faktoren (S. 3)",
-          "Grund und Folge je Person (S. 4)"
+          "Push- und Pull-Faktoren (S. 2)",
+          "Grund und Folge je Person (S. 3)"
         ]
       }
     ],

@@ -4,119 +4,177 @@
   "kompetenz_nr": "1.2.2",
   "topic_slug": "ki_kompetenznachweis_vorbereiten",
   "lehrgang": "EFZ_3J",
-  "version": "1.0.0",
-  "erstellt_am": "2026-06-18",
-
-  "kern_kompetenzversprechen": "Ich kann KI-Werkzeuge gezielt einsetzen, um mich auf einen Kompetenznachweis vorzubereiten, und entscheide dabei begründet, wo ich der KI vertraue und wo ich ihre Ergebnisse selbst überprüfe.",
-
+  "version": "2.1.0",
+  "erstellt_am": "2026-12-04",
+  "kern_kompetenzversprechen": "Ich kann mich gezielt vorbereiten, indem ich eine KI um passende Hilfe bitte, ihre Aussagen prüfe und mein Können selbst zeige.",
   "bloom_zielprofil": {
     "LF1": "K2",
     "LF2": "K3",
-    "LF3": "K3",
-    "LF4": "K3+ oder K4"
+    "LF3": "K4",
+    "LF4": "K4"
   },
-
   "herausforderungen": {
     "A": {
-      "herausforderung": "Gezielt prompten",
-      "konfliktart": "Schnelle Antwort nehmen vs. durch besseres Fragen wirklich verstehen",
-      "handlungsprodukt_typ": "Prompt-Protokoll (kommentierter KI-Dialog)",
+      "herausforderung": "Einen KI-Hinweis erproben",
+      "konfliktart": "Schnelle Hilfe vs. selbst zeigen, was ich kann",
+      "handlungsprodukt_typ": "Zweistufiger Hinweisdialog mit einer KI: zwei eigene Eingaben und zwei Antworten in Stichworten (die erste im Heft abgedruckt, die zweite aus zugelassenem Werkzeug oder als erwartet gekennzeichnet), eigene Erklärung mit Beispiel als Abschluss, dazu 2–3 Sätze zur Wahl des Dialogschritts",
+      "kompetenzen": [
+        "1.2.2"
+      ],
       "transferrable": true
     },
     "B": {
-      "herausforderung": "KI-Recherche prüfen",
-      "konfliktart": "Der überzeugend klingenden KI-Recherche vertrauen vs. Quellen und URLs selbst kontrollieren",
-      "handlungsprodukt_typ": "KI-Recherche-Analyse (Bewertung von Verlässlichkeit und Quellen)",
-      "transferrable": true
-    },
-    "C": {
-      "herausforderung": "KI-Lernplan gestalten",
-      "konfliktart": "Die KI für mich arbeiten lassen vs. eigene Selbstwirksamkeit aufbauen",
-      "handlungsprodukt_typ": "Persönlicher KI-Lernplan für den nächsten Kompetenznachweis",
+      "herausforderung": "Eine KI-Auskunft prüfen",
+      "konfliktart": "Schnelle Orientierung vs. Aussagen selbst prüfen",
+      "handlungsprodukt_typ": "Schriftliche Prüfnotiz von 200–250 Wörtern für eine Person aus dem Team: zwei geprüfte Aussagen mit Fundstelle und Status, die gezielte Rückfrage an die KI (Antwort im Heft abgedruckt oder aus zugelassenem Werkzeug), Entscheid und Grenze der Prüfung",
+      "kompetenzen": [
+        "1.2.2"
+      ],
       "transferrable": true
     }
   },
-
   "sk_pro_situation": {
-    "A": [3, 2, 11],
-    "B": [1, 11],
-    "C": [2, 5, 11]
+    "A": [
+      8,
+      6,
+      2
+    ],
+    "B": [
+      4,
+      6,
+      2
+    ]
   },
-
   "sk_schnittmenge_kn": {
-    "primary": [2, 11]
+    "primary": [
+      2,
+      6,
+      8
+    ]
   },
-
   "aspekte": {
     "Technologische und digitale Transformation": "R1",
     "Identität und Sozialisation": "R1"
   },
-
   "modi_units": [
-    "Interaktion und Kollaboration digital",
-    "Rezeption schriftlich und bildlich"
+    "Rezeption schriftlich und bildlich",
+    "Interaktion und Kollaboration digital"
   ],
-
   "modi_kn": [
-    "Interaktion und Kollaboration digital",
     "Rezeption schriftlich und bildlich",
     "Produktion mündlich",
     "Interaktion und Kollaboration mündlich",
     "Produktion schriftlich und bildlich"
   ],
-
   "mehrdeutigkeits_architektur": {
     "trade_off_raum": [
-      "Effizienz vs. echtes Verständnis",
-      "Der KI vertrauen vs. den Output kontrollieren",
-      "Abkürzung nehmen vs. eigene Selbstwirksamkeit aufbauen"
+      "Schnelle Hilfe vs. selbst zeigen, was ich kann",
+      "Schnelle Orientierung vs. Aussagen selbst prüfen",
+      "Breit wiederholen vs. Lernlücken gezielt üben"
     ],
-    "verbindlich": "Es gibt keine 'richtige' KI-Nutzung — jede Entscheidung, wo die KI hilft und wo nicht, muss begründbar bleiben."
+    "verbindlich": "Begründen Sie, wo Ihnen schnelle Hilfe nützt, was Sie selbst zeigen oder prüfen wollen und welchen Aufwand Sie dafür in Kauf nehmen."
   },
-
   "dekontextualisierungs_anker": {
-    "anker_statement": "KI macht mich schneller, aber nicht automatisch kompetenter. Wer KI nutzt, muss entscheiden, was er ihr überlässt und was er selbst können muss — und ihre Ergebnisse prüfen, bevor er sich darauf verlässt.",
-    "transferfeld": "Übertragbar auf jede Situation, in der ich KI für Lernen oder Arbeit einsetze — andere Fächer, Betrieb, Alltag."
+    "anker_statement": "Wer rasch Hilfe holen kann, entscheidet vom Lernziel her, was die Hilfe leisten soll und was die Person selbst erklären oder belegen will.",
+    "transferfeld": "Übertragbar auf jede Vorbereitung, bei der eine schnelle Hilfe bereitsteht und ich zeigen muss, was ich selbst kann oder was wirklich gilt (z. B. ein Musikstück einüben, eine Bedienungsanleitung verstehen, eine Wegbeschreibung ohne Vorlage wiedergeben)."
   },
-
   "zirkularitaet": {
     "r1_aktuell": "R1",
-    "r2_voraussicht": "T4 Verantwortung: KI-Einsatz im Betrieb verantworten",
-    "r3_voraussicht": "T7 Arbeiten in der Zukunft: KI als Arbeitswerkzeug einordnen"
+    "r2_voraussicht": "T2 'Meinungen bilden und mitgestalten' — digitale Auskünfte einordnen",
+    "r3_voraussicht": "T8 'Arbeiten in der Zukunft' — digitale Arbeitshilfen prüfen"
   },
-
   "quellen_anker": {
     "chapters": [
       {
-        "ref": "ohne Lehrmittel",
-        "titel": "Kein Lehrmittelkapitel — KI-Tools, eigener Kompetenznachweis und eine selbstgewählte Prüfquelle als Material",
-        "seiten": "—"
+        "ref": "Kap. 20.6",
+        "titel": "Lern- und Prüfungsstrategien — Lerntipps, aus Fehlern lernen",
+        "seiten": "Seite 444-445"
+      },
+      {
+        "ref": "Kap. 20.3",
+        "titel": "Zielformulierung — klare, konkrete Ziele",
+        "seiten": "Seite 438-439"
+      },
+      {
+        "ref": "Kap. 17.1",
+        "titel": "Lesetechnik — SQ3R-Methode",
+        "seiten": "Seite 380"
       }
     ],
     "konzepte": [
-      "Sprachmodell (LLM)",
-      "Prompt",
-      "Halluzination",
-      "Quellenkritik",
-      "Selbstwirksamkeit",
-      "Lernstrategie"
+      "Lernstrategie",
+      "Lernstoff strukturieren",
+      "Lernstoff portionieren",
+      "verteilt lernen",
+      "mit eigenen Worten erklären",
+      "Lernpartnerschaft",
+      "gegenseitiges Abfragen",
+      "aus Fehlern lernen",
+      "Ziel",
+      "Teilziel",
+      "SQ3R",
+      "Fragen an den Text"
     ]
   },
-
   "hybrid_situation_spec": {
     "max_woerter": 120,
     "perspektive": "ICH",
     "must_activate_trade_offs_min": 1,
-    "must_combine_herausforderungen": ["A", "B", "C"],
-    "persona_stufe": 2,
+    "must_combine_herausforderungen": [
+      "A",
+      "B"
+    ],
+    "persona_neutral": "Lernende/r EFZ, 1. Lehrjahr · eigener Lehrbetrieb · eigener Wohnort (Stufe 2: der Fall ist neu, nicht die Person)",
     "endet_mit_leitfrage": true,
     "lehrjahr_constraint": "match_units",
     "qualitaetskriterien": [
-      "Eine Szene — nicht drei separate Mini-Herausforderungen aneinandergereiht.",
-      "Konfliktart aller drei Herausforderungen ist sichtbar, ohne explizit benannt zu werden.",
+      "Eine Szene — nicht zwei separate Mini-Herausforderungen aneinandergereiht.",
+      "Konfliktart beider Herausforderungen ist sichtbar, ohne explizit benannt zu werden.",
       "Mindestens ein Spannungsfeld aus trade_off_raum spannt sich auf.",
-      "Der FALL ist neu — anderer Gegenstand, andere Beteiligte, andere Zahlen als in A/B/C; die Persona bleibt neutral wie in den Herausforderungen (Stufe 2: der gemeinsame Fall steht im Text).",
+      "Der Fall ist neu: anderer Gegenstand, andere Beteiligte, andere Zahlen als in A und B — die Persona bleibt neutral und identisch.",
       "Leitfrage am Ende benennt die Spannung explizit, ohne Antwort vorzugeben."
+    ],
+    "fall_ausschluss_hefte_und_auftrag": [
+      "Tauschregal",
+      "Abholzettel",
+      "Abholcode"
     ]
-  }
+  },
+  "modi_pro_heft": {
+    "A": [
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration digital"
+    ],
+    "B": [
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration digital"
+    ]
+  },
+  "kn_kriterien_verteilung": {
+    "A": [
+      "Fachkorrektheit",
+      "Technologisches Prinzip"
+    ],
+    "B": [
+      "Argumentation",
+      "Position / Werthaltung"
+    ]
+  },
+  "pol_typ_verteilung": {
+    "A": {
+      "ohne_medien": "modell_eigener_fall",
+      "mit_medien": "modell_eigener_fall"
+    },
+    "B": {
+      "ohne_medien": "position_gegenposition",
+      "mit_medien": "position_gegenposition"
+    }
+  },
+  "mindmap_zentrum_kurz": "Schnelle Hilfe oder selbst prüfen",
+  "modi_auftrag": [
+    "Produktion schriftlich und bildlich",
+    "Produktion mündlich"
+  ],
+  "modi_auftrag_herleitung": "modi_kn − (modi_pro_heft.A ∪ modi_pro_heft.B)",
+  "auftrag_lebensbereich": "Überbetrieblicher Kurs (ÜK)"
 }

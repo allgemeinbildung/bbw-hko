@@ -15,7 +15,7 @@ import {
 } from 'docx'
 import { COLOR } from './docx-primitives'
 import {
-  balkenAnsicht, balkenSaldo, balkenSkala, balkenZeilen, betragText, gewichtZeichen, netzSeiten, waageGewicht,
+  balkenAnsicht, balkenSaldo, balkenSkala, balkenZeilen, betragText, gewichtZeichen, kommRaeume, nachrichtSeite, netzSeiten, raumKopf, waageGewicht,
   type MarkeForm,
 } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
 import type { ProduktBild, ProduktBildBlock } from './types'
@@ -257,9 +257,66 @@ function ablaufDocx(b: ProduktBildBlock, g: Groesse, marke: Marke, tinte: string
   return tabelle(rows)
 }
 
+// ── Kommunikation ────────────────────────────────────────────────────────
+
+/**
+ * Chat: je Raum eine umrandete Spalte, Kopf «# Raum · 7» mit Linie darunter, Nachrichten als
+ * umrandete Absätze — andere links (Einzug rechts), eigene rechts (Einzug links, leicht grau).
+ * Mail: umrandete Zelle mit An/Cc/Betreff und Linie, darunter der Text. Forum: ein Raum,
+ * Antworten eingerückt.
+ */
+function kommunikationDocx(b: ProduktBildBlock, g: Groesse, marke: Marke, tinte: string): Table {
+  const k = b.kommunikation!
+  const m = M[g]
+  const absRand = rundum({ style: BorderStyle.SINGLE, size: 6, color: COLOR.ink, space: 2 } as Rand)
+  if (k.variante === 'mail' && k.mail) {
+    const ml = k.mail
+    const f = marke(ml.marke)
+    const kopf: [string, string][] = [['An', ml.an], ...(ml.cc ? [['Cc', ml.cc] as [string, string]] : []), ['Betreff', ml.betreff]]
+    const kinder: Paragraph[] = kopf.map(([lbl, wert], i) => absatz([hand(`${lbl}: `, m.text, { bold: true }), hand(wert || '', m.text, { bold: lbl === 'Betreff', color: tinte })], g, {
+      after: 40, border: i === kopf.length - 1 ? { bottom: { style: BorderStyle.SINGLE, size: 10, color: COLOR.ink, space: 2 } } : undefined,
+    }))
+    ;(ml.text || []).filter(Boolean).forEach((t, i) => kinder.push(absatz([...(f && i === 0 ? [symbol(`${ZEICHEN[f]} `, m.text)] : []), hand(t, m.text, { color: tinte })], g, { after: 60, line: Math.round(m.zeile * 1.05) })))
+    return tabelle([new TableRow({ children: [zelle(kinder, { breite: 100, borders: rundum(FETT), margins: { top: 80, bottom: 80, left: 120, right: 120 } })] })])
+  }
+  const raeume = kommRaeume(k)
+  const forum = k.variante === 'forum'
+  const br = (100 - 2 * (raeume.length - 1)) / Math.max(1, raeume.length)
+  const zellen = raeume.map((r) => {
+    const kinder: Paragraph[] = [absatz([hand(forum ? r.name : `# ${raumKopf(r)}`, m.text, { bold: true })], g, {
+      after: 80, border: { bottom: { style: BorderStyle.SINGLE, size: 8, color: COLOR.ink, space: 2 } },
+    })]
+    ;(r.nachrichten || []).filter((x) => x && x.text).forEach((nr, i) => {
+      const rechts = !forum && nachrichtSeite(nr) === 'rechts'
+      const f = marke(nr.marke)
+      const einzug = forum ? (i > 0 ? { left: 400 } : {}) : rechts ? { left: 900 } : { right: 900 }
+      kinder.push(new Paragraph({
+        children: [hand(nr.wer || '', m.klein, { bold: true })],
+        alignment: rechts ? AlignmentType.RIGHT : AlignmentType.LEFT,
+        indent: einzug,
+        spacing: { before: 40, after: 20, line: m.zeile, lineRule: LineRuleType.EXACT },
+        keepNext: true,
+      }))
+      kinder.push(new Paragraph({
+        children: [...(f ? [symbol(`${ZEICHEN[f]} `, m.text)] : []), hand(nr.text, m.text, { color: tinte })],
+        indent: einzug,
+        border: absRand,
+        shading: rechts ? { type: ShadingType.CLEAR, color: 'auto', fill: 'EDEDED' } : undefined,
+        spacing: { before: 0, after: 60, line: m.zeile, lineRule: LineRuleType.EXACT },
+      }))
+    })
+    return zelle(kinder, { breite: br, borders: rundum(DUENN), margins: { top: 60, bottom: 80, left: 100, right: 100 } })
+  })
+  // Lücke zwischen den Räumen: eine schmale leere Spalte.
+  const mitLuecke: TableCell[] = []
+  zellen.forEach((z, i) => { if (i) mitLuecke.push(zelle([], { breite: 2 })); mitLuecke.push(z) })
+  return tabelle([new TableRow({ children: mitLuecke })])
+}
+
 /** Ein grafischer Block als Word-Tabelle, sonst `null`. */
 export function grafikDocx(bild: ProduktBild, b: ProduktBildBlock, g: Groesse, markeForm: (bild: ProduktBild, key: string | undefined) => MarkeForm | null, tinte: string): Table | null {
   const marke: Marke = (key) => markeForm(bild, key)
+  if (b.kommunikation) return kommunikationDocx(b, g, marke, tinte)
   if (b.netz) return netzDocx(b, g, marke, tinte)
   if (b.balken) return balkenDocx(b, g, marke, tinte)
   if (b.waage) return waageDocx(b, g, marke, tinte)

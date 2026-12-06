@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import type { ProduktBild, ProduktBildBalken, ProduktBildBlock, ProduktBildNetz, ProduktBildWaage } from '../../../../lib/einheiten/types'
+import type { ProduktBild, ProduktBildBalken, ProduktBildBlock, ProduktBildKommunikation, ProduktBildNetz, ProduktBildWaage } from '../../../../lib/einheiten/types'
 
 /**
  * Heft v4.2 — grafische Blockarten des Produktbilds (Entscheid 02.12.2026): Landkarte/Netz,
@@ -104,6 +104,23 @@ export function netzSeiten(n: ProduktBildNetz): { links: ProduktBildNetz['knoten
     return { links, rechts, titelLinks: gruppen[0].text, titelRechts: gruppen[1]?.text }
   }
   return { links: knoten.filter((_, i) => i % 2 === 0), rechts: knoten.filter((_, i) => i % 2 === 1) }
+}
+
+/** Kommunikation: Seite einer Nachricht — ausdrücklich, sonst «Ich» rechts, alle anderen links. */
+export function nachrichtSeite(n: { wer?: string; seite?: 'links' | 'rechts' }): 'links' | 'rechts' {
+  if (n.seite === 'links' || n.seite === 'rechts') return n.seite
+  return /^ich\b/i.test((n.wer || '').trim()) ? 'rechts' : 'links'
+}
+
+/** Kopf eines Raums: «Gruppenkanal · 7». */
+export function raumKopf(r: { name: string; mitglieder?: number }): string {
+  return Number.isFinite(r.mitglieder) ? `${r.name} · ${r.mitglieder}` : r.name
+}
+
+/** Räume, die gezeichnet werden: chat höchstens zwei, forum genau einer. */
+export function kommRaeume(k: ProduktBildKommunikation): NonNullable<ProduktBildKommunikation['raeume']> {
+  const r = (k.raeume || []).filter((x) => x && x.name)
+  return k.variante === 'forum' ? r.slice(0, 1) : r.slice(0, 2)
 }
 
 /** Zeilenumbruch nach Zeichenzahl (Schreibschrift, geschätzt). */
@@ -407,9 +424,120 @@ export function AblaufSvg({ schritte, marke }: { schritte: NonNullable<ProduktBi
   return { h: ly + 14 + hMax + 2, el: <>{els}</> }
 }
 
+/** Symbol «Personen» vor der Mitgliederzahl: zwei Köpfe als Kontur. */
+function Personen({ x, y }: { x: number; y: number }) {
+  return (
+    <g fill="none" stroke="currentColor" strokeWidth={0.9}>
+      <circle cx={x + 3.5} cy={y - 6} r={2.4} />
+      <path d={`M${x} ${y} Q${x + 3.5} ${y - 5} ${x + 7} ${y}`} />
+      <circle cx={x + 9} cy={y - 6.5} r={2.2} />
+      <path d={`M${x + 6.5} ${y - 1.5} Q${x + 9} ${y - 5.5} ${x + 12} ${y}`} />
+    </g>
+  )
+}
+
+/**
+ * Digitale Kommunikation (05.12.2026). `chat`: Räume nebeneinander, Kopf mit Raumname und
+ * Mitgliederzahl, Sprechblasen links (andere) und rechts (ich, grau hinterlegt). `mail`: Kopf
+ * An/Cc/Betreff, darunter der Text. `forum`: erster Beitrag, Antworten eingerückt an einer Linie.
+ * Alles Kontur — eigene Blasen zusätzlich leicht grau, sie bleiben auch ohne Grau erkennbar (rechts).
+ */
+export function KommunikationSvg({ komm, marke }: { komm: ProduktBildKommunikation; marke: Marke }): { h: number; el: ReactNode } {
+  const els: ReactNode[] = []
+  const KOPF = 22
+  const PAD = 7
+  if (komm.variante === 'mail' && komm.mail) {
+    const m = komm.mail
+    const felder: [string, string][] = [['An', m.an], ...(m.cc ? [['Cc', m.cc] as [string, string]] : []), ['Betreff', m.betreff]]
+    let y = 0
+    const top = y
+    const mk = marke(m.marke)
+    felder.forEach(([lbl, wert], i) => {
+      const tz = umbrechen(wert || '', Math.floor((W - 80 - PAD) / ZB))
+      els.push(
+        <g key={`f${i}`}>
+          <text x={PAD} y={y + 4 + LH * 0.78} fontSize={F} fontWeight={700} fill="currentColor">{lbl}:</text>
+          <Zeilen x={70} y={y + 4 + LH * 0.78} zeilen={tz} bold={lbl === 'Betreff'} />
+        </g>,
+      )
+      y += tz.length * LH + 6
+      els.push(<line key={`l${i}`} x1={0} y1={y} x2={W} y2={y} stroke="currentColor" strokeWidth={i === felder.length - 1 ? 1.2 : 0.5} />)
+    })
+    y += 6
+    if (mk) els.push(<Kreis key="mk" x={W - 12} y={y + 6} r={3.8} form={mk.form} label={mk.text} />)
+    for (const [i, abs] of (m.text || []).filter(Boolean).entries()) {
+      const tz = umbrechen(abs, Math.floor((W - 2 * PAD - (mk ? 16 : 0)) / ZB))
+      els.push(<Zeilen key={`t${i}`} x={PAD} y={y + LH * 0.78} zeilen={tz} />)
+      y += tz.length * LH + 5
+    }
+    y += 3
+    els.unshift(<rect key="rahmen" x={0.5} y={top + 0.5} width={W - 1} height={y - top} rx={4} fill="var(--paper, #fff)" stroke="currentColor" strokeWidth={1.1} />)
+    return { h: y + 1, el: <>{els}</> }
+  }
+
+  const raeume = kommRaeume(komm)
+  const n = Math.max(1, raeume.length)
+  const GAP = 14
+  const RW = (W - GAP * (n - 1)) / n
+  const forum = komm.variante === 'forum'
+  // Erst messen, dann zeichnen: alle Räume gleich hoch.
+  const gemessen = raeume.map((r) => {
+    let y = KOPF + PAD
+    const bl = (r.nachrichten || []).filter((x) => x && x.text).map((nr, i) => {
+      const rechts = !forum && nachrichtSeite(nr) === 'rechts'
+      const einzug = forum && i > 0 ? 26 : 0
+      const bw = forum ? RW - 2 * PAD - einzug : Math.min(RW - 2 * PAD, Math.max(RW * 0.78, 120))
+      const m = marke(nr.marke)
+      const tz = umbrechen(nr.text, Math.floor((bw - 14 - (m ? 12 : 0)) / ZB))
+      const breite = forum ? bw : Math.min(bw, Math.max(...tz.map((z) => z.length)) * ZB + 16 + (m ? 12 : 0), bw)
+      const x = forum ? PAD + einzug : rechts ? RW - PAD - breite : PAD
+      const o = { nr, rechts, m, tz, x, y, breite, wy: y + 9, by: y + 12, bh: tz.length * LH + 8, einzug }
+      y = o.by + o.bh + 7
+      return o
+    })
+    return { r, bl, h: y + PAD - 7 }
+  })
+  const H = Math.max(KOPF + 30, ...gemessen.map((g) => g.h))
+  gemessen.forEach((g, ri) => {
+    const x0 = ri * (RW + GAP)
+    els.push(
+      <g key={`r${ri}`} transform={`translate(${x0} 0)`}>
+        <rect x={0.5} y={0.5} width={RW - 1} height={H - 1} rx={6} fill="var(--paper, #fff)" stroke="currentColor" strokeWidth={1.1} />
+        <line x1={0.5} y1={KOPF} x2={RW - 0.5} y2={KOPF} stroke="currentColor" strokeWidth={0.9} />
+        <text x={PAD} y={15} fontSize={F} fontWeight={700} fill="currentColor">{forum ? g.r.name : `# ${g.r.name}`}</text>
+        {Number.isFinite(g.r.mitglieder) && (
+          <>
+            <Personen x={RW - PAD - 34} y={16} />
+            <text x={RW - PAD} y={15} fontSize={F} fontWeight={700} textAnchor="end" fill="currentColor">{g.r.mitglieder}</text>
+          </>
+        )}
+        {forum && g.bl.length > 1 && (
+          <line x1={PAD + 10} y1={g.bl[0].by + g.bl[0].bh} x2={PAD + 10} y2={g.bl[g.bl.length - 1].by + 10} stroke="currentColor" strokeWidth={0.8} strokeDasharray="3 2" />
+        )}
+        {g.bl.map((b, i) => (
+          <g key={i}>
+            {forum && i > 0 && <line x1={PAD + 10} y1={b.by + 10} x2={b.x} y2={b.by + 10} stroke="currentColor" strokeWidth={0.8} strokeDasharray="3 2" />}
+            <text x={b.rechts ? b.x + b.breite : b.x + 2} y={b.wy} fontSize={8.5} fontWeight={700} textAnchor={b.rechts ? 'end' : 'start'} fill="currentColor">{b.nr.wer}</text>
+            <rect x={b.x + 0.5} y={b.by} width={b.breite - 1} height={b.bh} rx={7}
+              fill={b.rechts ? 'currentColor' : 'var(--paper, #fff)'} fillOpacity={b.rechts ? 0.1 : 1} stroke="currentColor" strokeWidth={b.rechts ? 1.2 : 0.9} />
+            {/* Zipfel der Blase zur Seite der sprechenden Person */}
+            {!forum && (b.rechts
+              ? <path d={`M${b.x + b.breite - 9} ${b.by + b.bh} L${b.x + b.breite - 2} ${b.by + b.bh + 5} L${b.x + b.breite - 15} ${b.by + b.bh}`} fill="var(--paper, #fff)" stroke="currentColor" strokeWidth={0.9} />
+              : <path d={`M${b.x + 9} ${b.by + b.bh} L${b.x + 2} ${b.by + b.bh + 5} L${b.x + 15} ${b.by + b.bh}`} fill="var(--paper, #fff)" stroke="currentColor" strokeWidth={0.9} />)}
+            {b.m && <Kreis x={b.x + 9} y={b.by + 4 + LH * 0.5} r={3.4} form={b.m.form} label={b.m.text} />}
+            <Zeilen x={b.x + 7 + (b.m ? 12 : 0)} y={b.by + 4 + LH * 0.78} zeilen={b.tz} />
+          </g>
+        ))}
+      </g>,
+    )
+  })
+  return { h: H, el: <>{els}</> }
+}
+
 /** Grafische Blockart eines Blocks, sonst `null`. */
-export type GrafikArt = 'netz' | 'balken' | 'waage' | 'ablauf'
+export type GrafikArt = 'netz' | 'balken' | 'waage' | 'ablauf' | 'kommunikation'
 export function grafikArt(b: ProduktBildBlock): GrafikArt | null {
+  if (b.kommunikation) return 'kommunikation'
   if (b.netz) return 'netz'
   if (b.balken) return 'balken'
   if (b.waage) return 'waage'
@@ -427,6 +555,7 @@ export function GrafikBlock({ bild, block, marke, fuellen = false }: { bild: Pro
     : block.balken ? BalkenSvg({ balken: block.balken, marke })
     : block.waage ? WaageSvg({ waage: block.waage, marke })
     : block.ablauf?.length ? AblaufSvg({ schritte: block.ablauf, marke })
+    : block.kommunikation ? KommunikationSvg({ komm: block.kommunikation, marke })
     : null
   if (!g) return null
   const w = 'w' in g ? (g as { w: number }).w : W

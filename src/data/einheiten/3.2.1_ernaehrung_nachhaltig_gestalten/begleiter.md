@@ -1,8 +1,10 @@
 ---
-titel: "Begleit-Dokument — Mein Essen in Zahlen (3.2.1)"
-kompetenz: "3.2.1 — Ich kann meine eigene Ernährung an belegten Zahlen prüfen und daraus begründet entscheiden, welche Änderung wie viel bewirkt — und wen sie etwas kostet."
+titel: "Begleit-Dokument — Ernährung nachhaltig gestalten (3.2)"
+untertitel: "Zwei Hefte in je zwei Spuren, ein gemeinsamer Auftrag, ein Kompetenznachweis"
+kompetenz: "3.2 — Ich kann Essgewohnheiten in unserer Gesellschaft reflektieren, Möglichkeiten nachhaltiger Ernährung beschreiben und den Preis eines Essens anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und dabei abwägen, was günstig ist und was Ressourcen schont."
 autor: "Kernteam 1 — BBW Winterthur"
-stand: "2026-08-21"
+stand: "2026-12-05"
+version: "2.1.0"
 lehrgang: "EFZ 4J"
 thema: "T3 — Bewusst konsumieren und handeln"
 lebensbezug: "3.2"
@@ -11,883 +13,829 @@ quellen_json:
   - "prinzip.json"
   - "herausforderung_A.json"
   - "herausforderung_B.json"
-  - "herausforderung_C.json"
   - "kn.json"
+  - "../../quellen/q-321.2*.json (7 Karten)"
 ---
 
-> Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden.
-> Die Unterlagen für die Lernenden (Herausforderungsblätter A/B/C, KN-Blatt) liegen
-> separat als gerenderte A4-Broschüren vor. Hier steht, **wie** du die Einheit
-> führst: Phasenablauf, fertige Scaffolds zum Abgeben, Coaching-Bewegungen,
-> bi-dimensionale Bewertung.
+> Dieses Dokument richtet sich an dich als **Lehrperson**, nicht an die Lernenden.
+> Die Lernenden erhalten Heft A und Heft B (je elf Inhaltsseiten, die zwölfte Druckseite bleibt leer; beide in der Spur ohne oder mit Medien),
+> den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
+> Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»** nur für dich: eine mögliche Lösung zu jedem Feld, auch zu LF3 a) bis c), zur Denkhilfe bzw. zu den Vertiefungen, zum Produkt und zum Rückblick.
+> Hier steht, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der Spuren, Hinweise zu jeder Heftseite,
+> Quellen-Stand mit Austauschweg, Durchführung von Auftrag und KN und die Bewertung.
 
-# Begleit-Dokument — Mein Essen in Zahlen (3.2.1)
+## 0. Die Einheit in einem Blick
 
-> **Gilt für EFZ 4-jährig, 2. Lehrjahr.** Thema 3 liegt im 4-jährigen Lehrgang im 2. Lehrjahr. Die Einheit ist bewusst **nicht** doppelt getaggt: Im 3-jährigen Lehrgang steht die Kompetenz zwar unter derselben Nummer und mit demselben Wortlaut, die Aspekt-Stufen weichen aber ab (Wirtschaft R1 statt R2).
+**Das Kompetenzversprechen**
 
-## 0. So funktioniert diese Einheit
+> «<!--hko:kn.kern_kompetenzversprechen-->Ich kann Essgewohnheiten in unserer Gesellschaft reflektieren, Möglichkeiten nachhaltiger Ernährung beschreiben und den Preis eines Essens anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und dabei abwägen, was günstig ist und was Ressourcen schont.<!--/hko-->»
 
-1. **Von hinten gedacht (Backward Design).** Am Anfang stand die Prüfsituation: jemand liest eine fremde Behauptung über Umweltwirkung, hat keine eigene Zahl und muss sich trotzdem begründet äussern. Erst danach wurden die drei Herausforderungen als Lernaufgaben gebaut, die genau dorthin führen.
+**Das Prinzip, das durch alles trägt**
 
-2. **Eine Kompetenz, drei Herausforderungen.** **A — Erheben** (was liegt tatsächlich auf meinem Teller), **B — Rekonstruieren** (was steckt in einem Lebensmittel, bevor es einen Preis hat), **C — Abwägen** (welche Änderung bewirkt wie viel, und wer trägt ihre Kosten). Die Reihenfolge zeigt den inhaltlichen Aufbau, nicht eine zwingende Unterrichtssequenz.
+> «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Was wir essen, verbraucht Ressourcen, die im Preis oft nicht sichtbar sind; wer Ernährung nachhaltiger gestalten will, wägt Gewohnheit, Kosten und Ressourcen gegeneinander ab.<!--/hko-->»
 
-3. **Drei Phasen-Schichten.**
+Beide Hefte vernetzen ihre Begriffe auf S. 10 um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Günstig essen oder Ressourcen schonen<!--/hko-->». Heft A kommt von der Gewohnheit her (was steckt im Essen, was trägt eine Gruppe mit), Heft B vom Preis her (was kostet ein Menü, was kostet der Abfall). Der gemeinsame Auftrag führt beides in einen neuen Lebensbereich (Wohnen), der KN in einen weiteren — das Prinzip wird übertragen, nicht wiederholt.
 
-| Modell | Reichweite | Wofür |
+**Die Bausteine**
+
+| Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
+|---|---|---|---|---|
+| Heft A «<!--hko:hf_A.titel-->Grillabend im Verein: Was steckt auf dem Rost?<!--/hko-->» | 1 | 3 (2–4) | 11 Seiten | Begriffe klären, Fallangaben nach Dimension ordnen, einen Fakt mit Fundstelle belegen, eine Möglichkeit wählen, drei Folien bauen und zu zweit vortragen |
+| Heft B «<!--hko:hf_B.titel-->Resten zum halben Preis: Lohnt sich das?<!--/hko-->» | 2 | 3 (2–4) | 11 Seiten | Preisbildung erklären, den Restenverkauf durchrechnen, eine Massnahme belegen, zu zweit abwägen und der Küchenleitung schreiben |
+| Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Vier Abende, eine Haushaltskasse<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall, Auswertung eines Wochenblatts und Wochenplan mit Einkaufsliste, Rückmeldung |
+| Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
+
+Alle Lernenden bearbeiten beide Hefte nacheinander, in der Reihenfolge A vor B: Heft B greift den Begriff Food Waste und die Ressourcen hinter einem Essen wieder auf. Der gemeinsame Auftrag führt beide Hefte vor dem KN zusammen.
+
+**Die Kompetenzen (nRLP EFZ 4J, Lebensbezug 3.2)**
+
+| Heft | Nr. | Kompetenz |
 |---|---|---|
-| BBW 4 Phasen | Ganze Einheit | Einstieg – Erarbeitung – Austausch – Nachweis |
-| IPERKA | Eine Lernaufgabe | Handlungsprodukt strukturiert erarbeiten |
-| AViVA-Bogen | Eine Herausforderung (~3 Lektionen) | Ankommen – Vorwissen – Informieren – Verarbeiten – Auswerten |
+| A | 3.2.1 | <!--hko:hf_A.nrlp.kompetenz_text-->Ich kann die Konsumgewohnheiten in unserer Gesellschaft reflektieren und Möglichkeiten der nachhaltigen Konsumation beschreiben.<!--/hko--> |
+| B | 3.2.2 | <!--hko:hf_B.nrlp.kompetenz_text-->Ich kann den Preis und die Wirtschaftlichkeit eines Produkts oder einer Dienstleistung anhand von Herstellung, Transport sowie Angebot und Nachfrage beurteilen.<!--/hko--> |
 
-4. **Bewertet wird das Produkt, bi-dimensional.** SuK und Ges ergeben zwei getrennte Noten und werden nie zu einer Zahl verrechnet. Die Bewertungsraster in den Herausforderungsblättern sind formative Selbstkontrolle, keine Benotung.
+Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat.<!--/hko-->» Der nRLP-Datensatz sieht für diesen Lebensbezug 18 Lektionen vor; die Einheit braucht davon zwölf, mit vier Lektionen je Heft vierzehn (Kap. 1).
 
-5. **Mehrdeutigkeit ist gewollt.** Der zentrale Zielkonflikt lautet: **Eine grosse Wirkung steht gegen die Frage, wer die Kosten der Änderung trägt.** Keine Ernährungsweise ist ohne Folgen, und keine Rechnung löst das auf. Bewertet wird, ob die Lernenden die Folgen beziffern und ihren Entscheid an dieser Zahl begründen — nicht, wie sie sich ernähren.
+**Sprachmodi, Schlüsselkompetenzen und Produkte — was wo geübt wird**
 
-> [!hinweis] Lektionentotal
-> Abhängig von der Durchführungs-Variante (Kapitel 2): **3 Lektionen** (Austausch & Transfer) bis **7 Lektionen** (alle drei Herausforderungen einzeln), jeweils zu 45 Minuten, plus den KN. Jede Herausforderung = 2 Erarbeitungs-Lektionen; die Set-Phase (Austausch + Reflexion + Transfer) ist eine gemeinsame Schluss-Lektion.
+| Baustein | Sprachmodi | Schlüsselkompetenzen | Produkt |
+|---|---|---|---|
+| Heft A | <!--hko:prinzip.modi_pro_heft.A[0]-->Produktion multimedial<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.A[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[1]-->9<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.A[2]-->3<!--/hko--> | <!--hko:hf_A.handlungsprodukt.titel-->Drei Folien für den Vereinsabend<!--/hko--> |
+| Heft B | <!--hko:prinzip.modi_pro_heft.B[0]-->Interaktion und Kollaboration schriftlich<!--/hko--> | SK<!--hko:prinzip.sk_pro_situation.B[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[1]-->5<!--/hko--> · SK<!--hko:prinzip.sk_pro_situation.B[2]-->9<!--/hko--> | <!--hko:hf_B.handlungsprodukt.titel-->Unsere E-Mail an die Küchenleitung<!--/hko--> |
+| Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion schriftlich und bildlich<!--/hko--> | SK1, SK9 (aus A und B), SK5 (aus B) | Auswertung des Wochenblatts (Rezeption) · Wochenplan mit Einkaufsliste und Regeln (Produktion) |
+| KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->1<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->9<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->5<!--/hko--> | Fachgespräch, Mini Case schriftlich oder Werkschau mit Transfer-Reflexion |
 
-> [!hinweis] Herausforderung A braucht Vorlauf
-> Die dreitägige Erhebung läuft **ausserhalb** der Lektionen. Geben Sie den Erhebungsbogen mindestens eine Woche vor der ersten Auswertungslektion ab, sonst steht die Klasse ohne Daten da. Die Erhebung ist bewusst analog: Papierbogen, Handauszählung, Fotos nur lokal — keine App, kein Konto, keine Datenweitergabe, vollständig durchführbar auch ohne Smartphone.
+Die schriftlichen KN-Modi (Rezeption und Produktion schriftlich und bildlich) bereitet der Auftrag vor, auf A2 und A3. Produktion mündlich und Interaktion mündlich führt kein Baustein formal; das Prinzip-Dokument weist diese Lücke aus. Geübt werden beide trotzdem: im Probevortrag zu zweit auf S. 9 von Heft A, mit einer Rückfrage zu Zahl oder Fundstelle. Alle vier SK des Themas T3 kommen vor; SK3 nur in Heft A (zwei eigene Möglichkeiten auf Folie 3).
 
----
+### Bewertung: Note nur im KN
 
-## 1. Kompetenz, Ressourcen, Architektur
+Die KN-Rubrik ist der Ausgangspunkt: Jedes Heft übt zwei der vier KN-Kriterien, der gemeinsame Auftrag alle vier, der KN weist sie nach.
 
-### Das Kompetenzversprechen
+| Baustein | Funktion | Kriterien | Note |
+|---|---|---|---|
+| Heft A | Übung | <!--hko:prinzip.kn_kriterien_verteilung.A[0]-->Fachkorrektheit<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.A[1]-->Ökologisches Prinzip<!--/hko--> | nein |
+| Heft B | Übung | <!--hko:prinzip.kn_kriterien_verteilung.B[0]-->Argumentation<!--/hko--> · <!--hko:prinzip.kn_kriterien_verteilung.B[1]-->Position / Werthaltung<!--/hko--> | nein |
+| Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
+| KN | Nachweis | alle vier KN-Kriterien | ja |
 
-> «<!--hko:kn.kern_kompetenzversprechen-->Ich kann meine eigene Ernährung an belegten Zahlen prüfen und daraus begründet entscheiden, welche Änderung wie viel bewirkt — und wen sie etwas kostet.<!--/hko-->»
+Die Indikatoren stehen in jedem Heft auf S. 7 im Kasten «Woran sehe ich das?», die Punkteskala auf S. 9:
 
-Der Satz koppelt zwei Bewegungen, die im Unterricht oft auseinanderfallen: erst messen, dann urteilen. Ohne eigene Zahl bleibt die Ernährungsdebatte Geschmacksfrage; ohne Kostenfrage bleibt sie folgenlos.
+| Heft | KN-Kriterium | Dim. | Indikator am Produkt |
+|---|---|---|---|
+| A | <!--hko:hf_A.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_A.feedback_kriterien[0].indikator_produkt-->Folie 2: Dimension, Ressource und belegter Fakt stimmen, je mit Fundstelle.<!--/hko--> |
+| A | <!--hko:hf_A.feedback_kriterien[1].kn_kriterium-->Ökologisches Prinzip<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_A.feedback_kriterien[1].indikator_produkt-->Die Folien führen von der Gewohnheit über Wasser oder Energie zu den Folgen.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Zwei Gründe mit Zahl aus dem Fall; der Einwand der wartenden Gäste ist beantwortet.<!--/hko--> |
+| B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Die Antwort auf die Rückfrage zeigt die Haltung in Ich-Form und nennt Preis und Abfall.<!--/hko--> |
 
-### Ressourcenanalyse — was die Lernenden können müssen
+Warum diese Verteilung: Folie 2 in Heft A zeigt am deutlichsten, ob Dimension, Ressource und Fakt stimmen und belegt sind (in der Spur ohne Medien mit Seite, in der Spur mit Medien mit Absatz), und die Folien als Ganzes führen von der Gewohnheit über Wasser oder Energie zu den Folgen. Die E-Mail in Heft B verlangt Gründe mit Zahl und die Antwort auf einen Einwand, und die Antwort auf die Rückfrage zeigt die eigene Haltung zwischen tiefem Preis und weniger Abfall.
 
-| GES — Gesellschaftswissen | SuK — Sprache und Kommunikation |
-|---|---|
-| Die drei Dimensionen der Nachhaltigkeit und ihr Zusammenspiel (Kap. 9.3 S. 231) | Multimediale Produktion: Bild, Zahl und kurzer Text auf einer Fläche abstimmen |
-| Existenz- und Wahlbedürfnisse als Ordnungsraster für Konsum (Kap. 2.7 S. 73–74) | Eine Aussage auf höchstens 12 Wörter verdichten, ohne sie unbelegbar zu machen |
-| Graue Energie über den Lebenszyklus und die Ökobilanz eines Produkts (Kap. 9.2 S. 230) | Zahlen sprachlich einbinden: Wert, Bezugsgrösse und Quelle in einem Satz |
-| Ressourcenverbrauch am Beispiel Wasser, Wassermengen je Lebensmittel (Kap. 9.2 S. 229) | Eine Sprechspur schreiben und rund 90 Sekunden frei sprechen statt ablesen |
-| Marktversagen und die vier umweltpolitischen Instrumente (Kap. 9.3 S. 233) | Das 3B-Schema als Bauplan eines Arguments anwenden (Kap. 17.3 S. 394) |
-| Energieziele: heute rund 6500 Watt, angestrebt 2000 Watt (Kap. 9.3 S. 234–235) | Eine schriftliche Rückmeldung als Prüffrage statt als Urteil formulieren |
+- Die Kriterien tragen in den Heften **Name und Dimension des KN** und dieselben 0 bis 3 Punkte, in beiden Spuren gleich.
+- Die Lernenden kreuzen vor der Abgabe ihre Punkte an (Spalte «Selbst»); du gibst Rückmeldung auf derselben Skala.
+- Bewertet wird nur im KN, und zwar **bi-dimensional**: SuK und Ges als zwei getrennte Noten (Kap. 7).
 
-### Verbindungsformel — so hängen GES und SuK zusammen
+> [!coaching] KN-Wortlaut im Heft lesen
+> Die Punktebeschreibungen im Heft sind wörtlich die des KN. Darum verlangen sie manchmal mehr, als das Heftprodukt zeigen kann: Beim «Ökologischen Prinzip» heisst es für 3 Punkte, der Zusammenhang werde auf einen neuen Fall übertragen. Heft A übt diese Übertragung nicht im Folienprodukt, sondern nur über den Ast «gilt auch bei …» im Begriffsnetz auf S. 10 und über die Plus-Aufgabe (vierte Folie, siehe Tafelbild in Kap. 3). Für die Rückmeldung zum Heft zählt darum die Indikator-Zeile: Führen die Folien von der Gewohnheit über Wasser oder Energie zu den Folgen, sind 2 Punkte erreicht; 3 Punkte gibt es erst, wenn jemand den Zusammenhang tatsächlich auf einen zweiten Fall überträgt.
 
-> Die Lernende macht Ressourcenverbrauch multimedial sichtbar — in Kacheln, Karten und einer gesprochenen Empfehlung —, indem sie ökologisches und ökonomisches Wissen aus dem Lehrmittel nutzt, um eigene Befunde zu belegen und eine Änderung mit ihrer Wirkung und ihrem Kostenträger zu verantworten.
+> [!hinweis] Hefte und Auftrag sind formativ
+> Weder die Hefte noch der gemeinsame Auftrag ergeben eine Note; die Note entsteht nur im KN. Eine Gewichtung des Auftrags wäre ein eigener Entscheid, für diese Einheit ist keiner getroffen.
 
-### Bloom-Zielprofil pro Leitfrage
+**Mehrdeutigkeit — ein Spannungsfeld je Baustein**
 
-| LF | Stufe | Funktion |
-|---|---|---|
-| LF1 | K2 Verstehen | Erklärproblem — den Mechanismus in eigenen Worten fassen |
-| LF2 | K3 Anwenden | Ein Modell aus dem Lehrmittel auf den eigenen Fall legen |
-| LF3 | K3 Entscheiden | Zwei vertretbare Lesarten gegeneinander abwägen |
-| LF4 | K3+/K4 Formulieren | Fokussierte Sprachform-Teilaufgabe im Output-Modus |
-
-LF4 trainiert den Output-Sprachmodus als **einen Baustein**, der ins Handlungsprodukt einfliesst — nicht das ganze Produkt. In A ist das eine einzige Befund-Kachel, in B eine einzige Dimension des Profils, in C ein einziges vollständig ausgebautes Argument nach dem 3B-Schema.
-
-### Mehrdeutigkeits-Architektur
-
-1. **<!--hko:hf_A.mehrdeutigkeit.trade_off-->Gewohnte Ernährung vs. belegte Folgen der eigenen Wahl<!--/hko-->** → Herausforderung A
-2. **<!--hko:hf_B.mehrdeutigkeit.trade_off-->Tiefer Preis im Laden vs. Ressourcenverbrauch in der Kette<!--/hko-->** → Herausforderung B
-3. **<!--hko:hf_C.mehrdeutigkeit.trade_off-->Grosse Wirkung vs. wer die Kosten der Änderung trägt<!--/hko-->** → Herausforderung C
-
-Alle drei Spannungsfelder sind in mindestens einer Herausforderung aktiviert; im Kompetenznachweis spannen sich alle drei gleichzeitig auf.
+1. Heft A: <!--hko:hf_A.mehrdeutigkeit.trade_off-->Gewohntes Essen vs. Ressourcen schonen<!--/hko-->
+2. Heft B: <!--hko:hf_B.mehrdeutigkeit.trade_off-->Günstig essen vs. Kosten decken<!--/hko-->
+3. Gemeinsamer Auftrag: <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Satt werden mit kleinem Budget vs. Ressourcen schonen<!--/hko--> — er aktiviert zugleich das Spannungsfeld von Heft A und das dritte Feld der Einheit (grosse Auswahl gegen weniger wegwerfen).
+4. KN: alle drei Spannungsfelder der Einheit in einer Szene (Kap. 7).
 
 > [!mehrdeutigkeit] Der Grundsatz
-> <!--hko:kn.mehrdeutigkeits_pflicht-->Keine Ernährungsweise ist ohne Folgen. Die Aufgabe ist nicht, die richtige zu finden, sondern die Folgen zu beziffern und den eigenen Entscheid an dieser Zahl zu begründen. Bewertet wird die Qualität der Begründung, nicht die gewählte Ernährung.<!--/hko-->
+> Es gibt kein allgemein richtiges Essen. Fleisch an jedem Abend lässt sich begründen, wenn Menge, Kosten und Resten stimmen; weniger Fleisch ebenso, wenn die Gruppe mitgeht. Ein Spannungsfeld ist aufgelöst statt gehalten, wenn eine Seite nur noch als Hindernis vorkommt: «Die anderen müssen halt verzichten» oder «Ressourcen sind egal, Hauptsache billig». Achte darauf, dass in jeder Begründung beide Seiten mit einem Grund stehen.
 
-### Zirkularität — wo das wieder auftaucht
+## 1. Zeitplan: ein Vorschlag für zwölf bis vierzehn Lektionen
 
-| Iteration | Wo | Was dazukommt |
+Der Zeitplan ist ein Vorschlag: Hefte und Auftragsbogen nennen weder Woche noch Lektion, die Zeit teilst du selbst ein. Jedes Heft braucht im Richtwert **drei Lektionen**, je nach Klasse zwei bis vier; der gemeinsame Auftrag drei Lektionen, der KN zwei plus eine Lektion Puffer. Mit drei Lektionen je Heft ergibt das vier Wochen zu drei Lektionen:
+
+| Woche | Lektionen | Inhalt |
 |---|---|---|
-| **R1 (hier)** | T3.2 — Konsum mit Folgen | Eigenen Verbrauch erheben, Ketten aufschlüsseln, eine Massnahme wählen |
-| R2 | T5 — Globale gesellschaftliche Herausforderungen | Derselbe Blick auf Ressourcen und Instrumente, aber auf gesellschaftlicher und internationaler Ebene (SK9 dort R2) |
-| R3 | T6 — Wohn- und Lebensformen | Ressourcenverbrauch im eigenen Haushalt planen, beurteilen und langfristig ausrichten (SK9 dort R3) |
+| <!--hko:set.wochenplan[0].woche-->1<!--/hko--> | <!--hko:set.wochenplan[0].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[0].inhalt-->Heft A<!--/hko--> |
+| <!--hko:set.wochenplan[1].woche-->2<!--/hko--> | <!--hko:set.wochenplan[1].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[1].inhalt-->Heft B<!--/hko--> |
+| <!--hko:set.wochenplan[2].woche-->3<!--/hko--> | <!--hko:set.wochenplan[2].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[2].inhalt-->Gemeinsamer Auftrag (2) + Rückmeldung (1)<!--/hko--> |
+| <!--hko:set.wochenplan[3].woche-->4<!--/hko--> | <!--hko:set.wochenplan[3].lektionen-->3<!--/hko--> | <!--hko:set.wochenplan[3].inhalt-->KN (2) + Puffer (1)<!--/hko--> |
 
-R1 legt den Blick, es schliesst ihn nicht ab: Hier lernen die Lernenden, eine Behauptung überprüfbar zu machen. Ob sich eine Massnahme politisch durchsetzen lässt, kommt erst in R2.
+Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um je eine Lektion (zusammen vierzehn); Auftrag und KN bleiben gleich.
 
-### Lehrmittel-Anker (alle Herausforderungen)
+### Lektion für Lektion (Vorschlag)
 
-| Kap. | Titel | Seiten |
+**Mit drei Lektionen je Heft** (Richtwert im Seitenplan):
+
+| Woche | Lektion | Was geschieht | Unterlagen |
+|---|---|---|---|
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation lesen, LF1 und LF2<!--/hko--> | Heft A, S. 1–3 |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel-Abschnitt, LF4, Auftrag lesen<!--/hko--> | Heft A, S. 4–7 |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Folien erstellen, Probevortrag zu zweit, Kriterien, Abschluss<!--/hko--> | Heft A, S. 8–11 |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation lesen, LF1 und LF2 (Preis und Rechnung)<!--/hko--> | Heft B, S. 1–3 |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 mit Quelle oder Lehrmittel-Abschnitt, LF4 zu zweit<!--/hko--> | Heft B, S. 4–6 |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->E-Mail und Antworten schreiben, Feedback-Kriterien, Abschluss<!--/hko--> | Heft B, S. 7–11 |
+| 3 | 1 | Situation lesen, Ressourcen einordnen, Wochenblatt auswerten, Kasse durchrechnen (Schritte 01–03) | Auftragsbogen A1–A2, Hefte A und B |
+| 3 | 2 | Wochenplan mit Einkaufsliste und drei Regeln, Selbsteinschätzung (Schritte 04–05) | Auftragsbogen A3–A4 |
+| 3 | 3 | Rückmeldung und Verbesserung | Auftragsbogen A4 |
+| 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
+| 4 | 3 | Puffer | — |
+
+**Mit vier Lektionen je Heft** (obere Spanne) verteilen sich die Seiten so, für Heft A und Heft B gleich:
+
+| Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 9.3 | Nachhaltigkeit — Definition, drei Dimensionen, Marktversagen, vier umweltpolitische Instrumente, Verursacherprinzip und Lenkungsabgabe, Klimaziele, 2000-Watt-Gesellschaft | 231–235 |
-| 9.2 | Energie — Ressourcenverbrauch am Beispiel Wasser, Wassermengen je Lebensmittel | 229 |
-| 9.2 | Energie — graue Energie über den Lebenszyklus, Ökobilanz | 230 |
-| 9.4 | Mobilität — Energieverbrauch und CO₂-Emissionen des Verkehrs, Bodenbeanspruchung | 236–237 |
-| 2.7 | Preisbildung — Bedürfnis, Existenz- und Wahlbedürfnisse, Individual- und Kollektivbedürfnisse | 73–74 |
-| 1.5 | Ökologie im Umfeld — Lebensmittellabels, labelinfo.ch mit vier Bewertungskriterien, Fairtrade, Bio, IP-Suisse | 37 |
-| 11.2 | Globalisierung — Globalisierung der Umwelt, Umweltschäden entlang weltweiter Warenströme | 279 |
-| 17.3 | Argumentieren — Aufbau einer schriftlichen Stellungnahme, 3B-Schema | 394 |
-| 16.3 | Präsentation — Aufbau, Visualisierungsmethoden, Grundsätze der Visualisierung | 369–370 |
-| 16.2 | Statement — Aufbau eines Statements | 368 |
+| 1 | Situation, «Meine erste Antwort», Produkt und Weg, LF1 und LF2 | S. 1–3 |
+| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 4–6 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
+| 4 | Prüfen und überarbeiten (Heft A mit Probevortrag), Begriffsnetz, Rückblick | S. 9–11 |
 
-> [!warnung] Was das Lehrmittel zu Ernährung **nicht** hergibt
-> LM-26 hat kein Kapitel zu Ernährung, Landwirtschaft oder Lebensmittelabfall. Es liefert weder eine Schweizer Foodwaste-Zahl noch den Anteil der Ernährung am CO₂-Fussabdruck eines Haushalts noch Preisanteile entlang einer Lebensmittelkette. Solche Zahlen kommen in dieser Einheit bewusst nicht vor. Wenn Lernende sie mitbringen, verlangen Sie dieselbe Prüfung wie bei jeder anderen Zahl: Quelle, Bezugsgrösse, Erhebungsjahr. Und beachten Sie: Der Lehrmittelwert für den heutigen Verbrauch ist **6500 Watt** (S. 235) — die ältere Nachbar-Einheit `3.2.1_ressourcenknappheit_nachhaltig` nennt 4500 Watt, das ist nicht der Lehrmittelwert.
+Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Rückblick (S. 11) zuerst weg, und das Begriffsnetz (S. 10) wird zur Hausaufgabe.
 
-### 1.6 KI-Einsatz — Nutzungsideen für diese Einheit
+> [!hinweis] Wozu der Puffer da ist
+> Der Puffer fängt Absenzen, Nachholarbeit und gestaffelte Fachgespräche auf. Fehlt er, fällt zuerst die Rückmeldelektion des Auftrags weg — genau die Lektion, die den Auftrag zur Generalprobe macht. Plane ihn darum nicht im Voraus mit Stoff.
 
-Dieses Dokument macht **keine** KI-Regel. Ob und wie KI eingesetzt wird, entscheiden Sie; verbindliche Regelungen liegen auf Schullehrplan-Ebene.
+> [!warnung] KN-Form Fachgespräch braucht mehr als zwei Lektionen
+> Ein Fachgespräch dauert laut KN-Blatt 30–35 Minuten pro Person, davon 15 Minuten Vorbereitung, die mehrere Lernende gleichzeitig machen können. Das Gespräch selbst (15–20 Minuten) führst du einzeln: Bei 20 Lernenden sind das gut fünf Stunden — das passt nicht in zwei Lektionen. Wählst du das Fachgespräch, staffle die Gespräche ab der Rückmeldelektion des Auftrags und in den KN-Lektionen samt Puffer, während die übrigen Lernenden am Auftrag oder an ihrer Verbesserung arbeiten. Mini Case (45–60 Minuten) und Werkschau passen in die zwei KN-Lektionen.
 
-> [!ki_einsatz] Wo KI in dieser Einheit sinnvoll wäre
-> - **Bezugsgrössen-Sparring:** eine gefundene Zahl in die KI geben und fragen, worauf sie sich beziehen könnte und was fehlt, um sie vergleichbar zu machen — die Antwort danach am Lehrmittel prüfen. Das trainiert genau die Bewegung, die diese Einheit trägt.
-> - **Gegenposition simulieren:** die KI die Rolle der Gegenseite übernehmen lassen (die Person mit kleinem Budget, die Betriebsleitung, die Befürworterin einer Abgabe), um die eigene Empfehlung zu härten.
-> - **Sprachliche Prüfung:** einen fertigen Entwurf gegenlesen lassen — trägt die Zahl die Aussage, bleibt der Zielkonflikt offen, ist die Kachel auch ohne Vorwissen verständlich?
-> - **Nicht:** Zahlen erfinden oder schätzen lassen. Alle Werte dieser Einheit stammen aus dem eigenen Erhebungsbogen oder aus dem Lehrmittel. Eine von der KI gelieferte Zahl ohne Fundstelle ist in dieser Einheit wertlos.
+> [!warnung] Probevortrag (Heft A) und Schreiben zu zweit (Heft B) brauchen Zeit im Zimmer
+> **Heft A:** Ein Durchgang dauert gut drei Minuten (zwei Minuten Vortrag, eine Rückfrage mit Antwort, kurze Notiz), mit Rollenwechsel rund sieben Minuten je Paar. Alle Paare sprechen gleichzeitig, also passt das in den Block S. 7–9. Lässt du stattdessen alle vor der Klasse vortragen, brauchen 20 Lernende rund eine Stunde — dann nur drei, vier Freiwillige im Plenum, die übrigen zu zweit. **Heft B:** Der schriftliche Rollentausch in LF4 hat vier Schreibgänge (Empfehlung, Rückfrage, Antwort, dann getauscht) und füllt den Block S. 6 (10–20 Minuten) ganz. Die E-Mail zu zweit, die zwei Antworten auf die Rückfrage und die Rückmeldung eines anderen Teams brauchen den ganzen Block S. 7–9; die Rückmeldung setzt voraus, dass zwei Teams gleichzeitig fertig sind. Lass Teams, die früh fertig sind, sich gegenseitig zurückmelden, oder verlege die Rückmeldung an den Anfang der nächsten Lektion.
 
----
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-## 2. Durchführungs-Varianten — deine Entscheidung
+Jedes Heft besteht aus drei Bogen A3 mit elf Inhaltsseiten A4; die zwölfte Druckseite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe; die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert.
 
-Sie wählen, wie die drei Herausforderungen verteilt werden. Die Variante bestimmt Lektionentotal **und** wie der KN aussieht. Es gibt **kein** Standardmodell — entscheiden Sie nach Klasse, Zeit und Niveau.
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
+|---|---|---|---|---|
+| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in zwei Sätzen, Produkt, Weg durch die Leitfragen und Lehrmittel-Kapitel ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse»; Heft B: Rechnung pro Tag | — | |
+| 4 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 6 | Beurteilen | LF4 mit «Stimmen aus der Klasse»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Schritte 01–04 mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Heft A: drei Folien skizzieren · Heft B: E-Mail zu zweit und Antworten auf die Rückfrage | — | |
+| 9 | Prüfen und überarbeiten | Schritt 05, Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit | — | |
+| 10 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Auch die **Reihenfolge** A → B → C ist frei. Eine Einschränkung gibt es allerdings: Herausforderung C setzt eigene Befunde aus A und B voraus (LF2 verlangt ausdrücklich, an ihnen anzusetzen). Wer C isoliert einsetzt, muss dort Ersatzbefunde vorgeben.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Folien und Probevortrag, in Heft B E-Mail, zwei Antworten und eine Team-Rückmeldung in denselben 45 Minuten. Im Heft stehen auf S. 1 Produkt, Weg durch die Leitfragen und Lehrmittel-Kapitel, ohne Woche und ohne Zeitangabe.
 
-### Variante A — Einzelarbeit, alle drei Herausforderungen
+> [!hinweis] Wo drei Lektionen eng werden
+> Die Einheit läuft der Reihe nach: Die Tabelle oben ist der Grundplan, die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten. Variante zur Tabelle, wenn der Schnitt nicht an den Seitenpaaren liegt (dann gehen drei Lektionen mit dem Richtwert auf, die Reihenfolge der Seiten bleibt): Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. In beiden Heften beginnt die Arbeitsfläche (Folien in Heft A, E-Mail in Heft B) erst in Lektion 3; in Heft B wird es dort eng. Läuft der Produktblock über, fällt der Abschluss weg — oder du gibst dem Heft eine vierte Lektion.
 
-**7 Lektionen + KN.** Jede Lernende durchläuft alle drei Herausforderungen einzeln (je 2 Lektionen), dazu eine gemeinsame Schluss-Lektion für Austausch, Reflexion und Transfer. Die Kompetenz wird voll erworben, der KN bleibt ungekürzt. Für die Werkschau ist das die beste Ausgangslage: Es liegen drei eigene Produkte vor, aus denen gewählt werden kann.
+## 2. Zwei Spuren: ohne Medien und mit Medien
 
-### Variante B — Einzelarbeit, Auswahl von 1–2 Herausforderungen
+Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selben Produkt und unterscheiden sich nur darin, **wie** die Lernenden in LF3 und LF4 auf die Realität schauen: über einen Lehrmittel-Abschnitt (ohne Medien) oder über eine Quelle von SRF (mit Medien). LF3 hat in beiden Spuren dieselbe Form: ein Anlass aus der Situation, die Fragen a) und b), die Frage c) mit der Brücke.
 
-**3–5 Lektionen + KN.** Sie wählen eine oder zwei Herausforderungen aus, typischerweise A + C (eigene Daten und Entscheid) oder B + C (Kette und Entscheid).
+### Was gleich ist, was abweicht
 
-> [!warnung] Der KN muss mitgekürzt werden
-> Geprüft wird nur, was geübt wurde. Ohne Herausforderung B fehlt die Bezugsgrössen-Prüfung — streichen Sie dann Fachgespräch-Frage 2 und Mini-Case-Aufgabe 2 oder ersetzen Sie sie durch eine Frage auf der Ebene, die tatsächlich gelaufen ist. Ohne A fehlt die eigene Zahl; die Werkschau ist dann keine sinnvolle Wahl mehr.
+| Gleich in beiden Spuren (Kern) | Spur-abhängig |
+|---|---|
+| Situation, Leitfrage, Spannungsfeld, Zahlen, Produkt und Weg (S. 1) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Fundzeilen, Brücke, Lösung |
+| LF1 und LF2 mit Wörtern, Karten, Stimmen und Lösungen | LF4: Pol-Typ, Text (in Heft A), Hilfen, Stimmen, Lösung |
+| Produkt, Schritte 01–04, Abgaben, Indikatoren, Beispiel auf S. 7; Schritt 05 und Feedback-Kriterien auf S. 9 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
+| Karten zu LF1, LF2 und zum Produkt | Karte zu LF3 (Heft B mit Medien: Stichwortnotizen zum Video) |
+| Begriffsnetz mit drei Ästen, Glossar-Kern, Rückblick, Checkliste | Denkhilfe auf S. 6 (ohne) bzw. Vertiefung auf S. 11 (mit) · zwei leere Knoten und Glossarbegriffe je Spur |
+| Gemeinsamer Auftrag, KN | die Stütze für die Grundanforderung (80 %): Brücke und Satzanfänge je Spur |
 
-### Variante C — Gruppenarbeit mit Austausch & Transfer
+### Die Spuren in dieser Einheit
 
-**3 Lektionen + KN.** Drei Gruppen bearbeiten je eine Herausforderung, danach folgt das Gruppenpuzzle aus dem Austausch-&-Transfer-Dokument (drei Runden, 45 Minuten).
+| Was | Heft A | Heft B |
+|---|---|---|
+| LF3, Spur ohne Medien | Kap. 9.2, S. 229–230: Wasser für die Herstellung von Lebensmitteln, graue Energie, Ökobilanz; a) zwei Angaben mit Seite, b) Wasser einer Grillsaison und was das Lehrmittel nicht sagt | Kap. 2.7, S. 76–77: Preisbildung und Verschiebung des Angebots; a) Preisbildung und das Beispiel der grossen Ernte, b) was bei den Resten ähnlich und was anders ist |
+| LF3, Spur mit Medien | Quelle: Artikel von SRF News (2022), Abs. 1–10; a) verbreitete Gewohnheit und zwei Möglichkeiten mit Absatz und Jahr, b) passt der Verein dazu, was fehlt | Quelle: Beitrag von SRF «10 vor 10» (2024), Video 00:00–03:31; a) drei Gründe oder Massnahmen mit Zeitmarke, b) welche Massnahme zum Personalrestaurant passt, was fehlt |
+| LF4, Pol-Typ ohne Medien | Modell ↔ eigener Fall (drei Dimensionen gegen den Grillabend) | Position ↔ Gegenposition (Restenpreis gegen kleinere Kochmenge) |
+| LF4, Pol-Typ mit Medien | Lehrmittel ↔ Quelle (S. 229 gegen den Artikel) | Position ↔ Gegenposition (wie ohne Medien) |
+| Kasten (Denkhilfe S. 6 · Vertiefung S. 11) | ohne: Denkhilfe · mit: Vertiefung, zwei Karten | ohne: Denkhilfe · mit: Vertiefung, zwei Karten |
+| Karte zu LF3 | ohne und mit: «Lesen in fünf Schritten (SQ3R)» — in beiden Spuren wird ein Text gelesen | ohne: «Lesen in fünf Schritten (SQ3R)» · mit: «Stichwortnotizen» — beim Video wird angehalten und notiert |
 
-> [!warnung] Zwei Drittel werden nur stellvertretend erworben
-> Wer nur A bearbeitet hat, kennt die Kette aus zweiter Hand und hat nie selbst eine Zahl auf ihre Bezugsgrösse geprüft. Gegenmittel: Runde 2 des Puzzles ernst nehmen (die gemeinsamen Schritte werden dort tatsächlich abstrahiert, nicht nur aufgezählt) und im KN eher das Fachgespräch wählen — dort merken Sie in zwei Nachfragen, ob jemand nacherzählt oder verstanden hat.
+In Heft B ist LF4 in beiden Spuren wortgleich, ebenso der Rollentausch; die Spuren unterscheiden sich dort nur in den Hilfen, im Erwartungshorizont (mit Medien darf eine Zahl aus dem Beitrag stehen) und im Kasten. In Heft A unterscheiden sich die zwei LF4: Ohne Medien stehen drei Möglichkeiten zur Wahl, mit Medien zwei.
 
-> [!coaching] Variante offen ansagen
-> Sagen Sie der Klasse zu Beginn, welche Variante läuft und was das für den KN bedeutet. Lernende, die wissen, dass sie ihre Herausforderung später erklären müssen, arbeiten anders — und die stellvertretend erworbenen Teile werden nicht heimlich zur Prüfungslücke.
+> [!hinweis] Quellen in Heft B: getauscht gegenüber dem Plan
+> Geplant war in Heft B ein Artikel als Quelle mit Ersatzquelle und das Video als Vertiefung. Umgesetzt ist der Tausch: Das Video von «10 vor 10» ist die Quelle, der Artikel von Radio SRF 1 die Vertiefung 1. Das Video hat **keine Ersatzquelle**. Fällt es aus, bleibt für Heft B nur der Rückweg in die Spur ohne Medien. Dieser Tausch ist ein Entscheid, der noch bestätigt wird; prüf vor dem Einsatz, ob die Einheit inzwischen anders steht.
 
----
+### Spur ohne Medien
 
-## 3. Herausforderung A — Erheben
+- **LF3** arbeitet mit einem Lehrmittel-Abschnitt: Der Kasten «Lehrmittel-Abschnitt» auf S. 4 nennt Kapitel, Seiten und Thema, der Auftrag darunter sagt, welche Stellen zu lesen sind (Heft A: S. 229 unten, auf S. 230 graue Energie und Ökobilanz; Heft B: S. 76 der Markt, S. 77 nur das Beispiel zum Angebot). Frage a) wird in Fundzeilen aus diesen Seiten beantwortet, b) am eigenen Fall; c) auf S. 5 verbindet beides mit der Brücke (Satzanfänge mit Seitenzahl).
+- **LF4** stellt zwei Pole ohne Medium gegenüber; auf S. 6 hilft eine **Denkhilfe** in Fundzeilen (Heft A: Möglichkeit · Was sie spart · Wer dagegen sein könnte; Heft B: Weg · Wirkung auf Kosten · Wirkung auf Abfall).
+- **Warum:** Die Spur ist kein Notbehelf, sondern Differenzierung — mehr Struktur, weniger Material, alle Zahlen aus dem Lehrmittel. Sie eignet sich für Klassen ohne Geräte und für Lernende, die mehr Gerüst brauchen. Die Rezeptionskarte ist in beiden Heften SQ3R, weil zwei zusammenhängende Lehrmittelseiten gezielt gelesen werden.
 
-### Steckbrief
+### Spur mit Medien
+
+- **LF3** arbeitet mit einer **Quelle**: Quellenkarte mit QR-Code, Auftrag, «Wörter zur Quelle» und Frage a) auf S. 4, b) und c) auf S. 5. In Heft A notieren die Lernenden zu jedem Fund Absatz und Jahr, in Heft B die Zeitmarke.
+- **LF4** bezieht die Quelle ein: In Heft A steht S. 229 gegen den Artikel, in Heft B darf die Position eine Zahl aus dem Beitrag tragen.
+- **S. 11** zeigt unter dem Rückblick den Kasten «Vertiefung» mit zwei weiteren Quellen. Jede Karte nennt, was zu lesen oder zu sehen ist, stellt eine eigene Leitfrage und hat ein Feld «Meine Antwort». Die Karten sind **freiwillig** (Plus, Hausaufgabe).
+
+### Welche Spur wann
+
+- **Du wählst pro Klasse oder pro Lernende/n.** Weil Kern, Produkt, Kriterien und Auftrag gleich sind, können beide Spuren im selben Raum laufen.
+- **Prüfregel:** Verlangt die Kompetenz eines Hefts Rezeption mündlich oder audiovisuell, gibt es für dieses Heft nur die Medien-Spur. Die Kompetenzen 3.2.1 (Produktion multimedial) und 3.2.2 (Interaktion und Kollaboration schriftlich) verlangen keine Rezeption — beide Spuren sind zulässig, die Rezeption in LF3 ist geübt, nicht geführt.
+- Die Einheit ist auf Wahl gestellt; der Export enthält beide Spuren.
+
+> [!coaching] Zwei Spuren in einem Zimmer
+> Bespreche im Plenum, was beide Spuren teilen: Situation, LF1 und LF2, Produkt, Feedback-Kriterien, Begriffsnetz. LF3 und LF4 besprichst du in zwei Gruppen nach Spur; die Lösungen in Kap. 3 und 4 sind dafür getrennt aufgeführt. Die Rückmeldung bleibt vergleichbar, weil die Kriterien gleich sind. Achte nur in Heft A darauf, dass die Fundstelle je Spur anders aussieht: Seite ohne Medien, Absatz und Jahr mit Medien.
+
+### Vorbereitung der Spur mit Medien
+
+- **QR-Seite:** Die QR-Codes führen auf `https://bbw-hko.ch/m/3.2.1_ernaehrung_nachhaltig_gestalten` — Heft A auf den Anker `#a`, Heft B auf `#b`. Öffne die Seite vor der Lektion einmal selbst.
+- **Geräte:** ein Gerät mit Internetzugang je Person oder Paar. Heft A: Artikel ohne Ton, Abs. 1–10. Heft B: Video mit Ton, 3:31 Minuten; die Lernenden sehen es zweimal (zuerst Gründe, dann Massnahmen) und halten zum Notieren an.
+- **Kopfhörer:** für die Quelle in Heft B und für Vertiefung A1 (Video). Beide Videos sind hochdeutsch; SRF bietet Untertitel an. Die übrigen Quellen sind Texte.
+- **Links:** Prüfe vor dem Einsatz die Links in Kap. 5 (Spalte «Geprüft am»). Die Zeitmarken in Heft B stammen aus den Untertiteln und sind am Player nicht gegengehört: Schau einmal, ob der Beitrag mit der Moderation zu den Schätzungen der UNO beginnt.
+
+> [!warnung] Wenn ein Link nicht geht
+> **Heft A:** Fällt die Quelle aus, tritt die **Ersatzquelle** an ihre Stelle (SRF News 2025, Abs. 1–4 und 9–11): gleicher Auftrag, gleiche Fragen, eigene Zeile «Mit Ersatzquelle» in der Lösung. Sie zeigt die Gewohnheit als zu kleinen Anteil pflanzlicher Lebensmittel (Abs. 9) und die Möglichkeiten über die Definition der UNO (Abs. 3), nennt aber keine Schweizer Fleischmenge. Das Krebsrisiko ist dort Nebenbefund, nicht Thema von Folie 2. **Heft B:** Das Video hat keine Ersatzquelle; fällt es aus, wechselt das Heft in die Spur ohne Medien. Fällt eine **Vertiefung** aus, entfällt sie, sie ist freiwillig. Halte für beide Hefte einige Exemplare der Spur ohne Medien bereit.
+
+## 3. Herausforderung A — Essgewohnheiten reflektieren
 
 | Feld | Inhalt |
 |---|---|
-| Titel | Drei Tage auf dem Teller |
-| Sub-Herausforderung | Erheben — eigene Daten, deskriptiv, Gegenwart |
-| Persona | <!--hko:hf_A.persona|persona-->Lernende/r EFZ, 2. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte | Ökologie (R1), Wirtschaft (R2) |
-| Sprachmodi | Produktion multimedial (SM6) |
-| Schlüsselkompetenzen | SK9 Nachhaltig handeln · SK5 Werthaltungen reflektieren |
-| Handlungsprodukt | Faktenorientierte Multimedia-Auswertung: Erhebungsbogen plus drei Befund-Kacheln |
-| Wissensknoten | drei_dimensionen_nachhaltigkeit |
+| Titel | <!--hko:hf_A.titel-->Grillabend im Verein: Was steckt auf dem Rost?<!--/hko--> |
+| Herausforderung | <!--hko:hf_A.herausforderung.label-->Essgewohnheiten reflektieren und Möglichkeiten beschreiben<!--/hko--> (3.2.1) |
+| Persona | <!--hko:hf_A.persona.beruf-->Lernende/r EFZ, 2. Lehrjahr<!--/hko--> — <!--hko:hf_A.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_A.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_A.nrlp.gesellschaft[0].aspekt-->Ökologie<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[0].iteration-->R1<!--/hko-->) · <!--hko:hf_A.nrlp.gesellschaft[1].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_A.nrlp.gesellschaft[1].iteration-->R2<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_A.nrlp.sprachmodi[0]-->Produktion multimedial<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_A.nrlp.sk[0]-->1<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[1]-->9<!--/hko--> · SK<!--hko:hf_A.nrlp.sk[2]-->3<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_A.mehrdeutigkeit.trade_off-->Gewohntes Essen vs. Ressourcen schonen<!--/hko--> |
+| KN-Kriterien | Fachkorrektheit (SuK), Ökologisches Prinzip (Ges) |
+| Lehrmittel | Kap. 9.3, <!--hko:hf_A.quellen_anker[0].seiten-->Seite 231<!--/hko--> · Kap. 1.5, <!--hko:hf_A.quellen_anker[1].seiten-->Seite 37, 39, 42<!--/hko--> · Kap. 9.2, <!--hko:hf_A.quellen_anker[2].seiten-->Seite 229-230<!--/hko--> |
 
-### Die Herausforderung
+**Die Situation**
 
-> «Ich bin im 2. Lehrjahr und esse an einem normalen Wochentag an drei Orten: im Lehrbetrieb, unterwegs und zu Hause. Im ABU lese ich, dass Nachhaltigkeit drei Dimensionen hat und dass unser Konsum Folgen für Umwelt und Gesellschaft hat. Über mein eigenes Essen habe ich dazu keine einzige Zahl. […] Bevor ich über nachhaltige Ernährung urteile, will ich das erst einmal wissen. Drei Tage lang halte ich es fest.»
-
-**Leitfrage:** «<!--hko:hf_A.leitfrage-->Was liegt tatsächlich auf meinem Teller — und was davon lässt sich belegen?<!--/hko-->»
-
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> **Authentizität:** jede und jeder isst, niemand braucht Berufswissen. **Verortung:** eigener Alltag über drei Orte. **Problem:** es fehlt die Zahl, nicht die Meinung. **Affektivität:** die eigene Erhebung überrascht fast immer. **Kognition:** Auszählen, Zuordnen, Auswählen. **Aktivität:** Erhebung ausserhalb der Lektion, Auswertung drinnen. **LJ-Passung:** 2. Lehrjahr, kein Vorwissen ausser den drei Dimensionen. **Relevanz:** die Grundlage für B und C.
-
-### Unterrichtsfahrplan
-
-AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung. Die Lernenden arbeiten selbstständig; Sie begleiten coachend und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| Ankommen | Bogen abgeben, Spalten erklären, Erhebungsfenster festlegen (mind. 1 Woche Vorlauf) | Plenum |
-| Vorwissen | LF1: drei Dimensionen in eigenen Worten, je ein Essbeispiel | Einzelarbeit |
-| Informieren | Kap. 9.3 S. 231, Kap. 2.7 S. 73–74, Kap. 1.5 S. 37 lesen; Bedürfnisarten klären | Einzel- oder Partnerarbeit |
-| Verarbeiten | LF2 auszählen, LF3 drei Befunde wählen, LF4 Muster-Kachel bauen, dann Kacheln 2 und 3 | Einzelarbeit |
-| Auswerten | Kacheln im Austausch zeigen, Rückmeldung einholen, eine Stelle überarbeiten, Reflexion | Partnerarbeit |
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** Erklären Sie die drei Dimensionen der Nachhaltigkeit in eigenen Worten und nennen Sie zu jeder Dimension ein Beispiel aus dem Essalltag.
-
-> [!coaching] LF1
-> Verlangen Sie das Beispiel zuerst und die Definition danach. Wer «sozial» mit «gesund» verwechselt, merkt es am eigenen Beispiel schneller als an der Definition. Drei Beispiele an der Wandtafel sammeln und gemeinsam den Dimensionen zuordnen — die Fehlzuordnungen sind der eigentliche Lernstoff.
-
-**LF2 (K3):** Tragen Sie Ihre drei Erhebungstage vollständig ein und zählen Sie von Hand aus; ordnen Sie danach zwei Einträge einer Bedürfnisart zu.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Rekonstruktion statt Erhebung: Der Bogen wird am Abend vor der Abgabe aus dem Gedächtnis gefüllt. Das Ergebnis sieht sauber aus und ist wertlos. Kündigen Sie an, dass Lücken **erlaubt** sind, wenn sie markiert werden — ein Bogen mit drei ehrlichen Lücken ist mehr wert als ein glatter Bogen aus der Erinnerung.
-
-**LF3 (K3):** Entscheiden Sie, welche drei Befunde Ihre Erhebung wirklich trägt, und begründen Sie, warum Sie die übrigen weglassen.
-
-> [!coaching] LF3 — erst streichen lassen, dann begründen
-> Lassen Sie fünf bis sechs Beobachtungen notieren und danach zwei streichen. Die Frage lautet nicht «was ist am interessantesten», sondern «wofür habe ich eine Zahl aus meinem eigenen Bogen». Das Streichen macht das Kriterium sichtbar.
-
-> [!troubleshooting] Herausforderung A — «Mein Bogen zeigt nichts Besonderes»
-> Kommt fast immer bei LF3, meist bei Lernenden mit unauffälliger Erhebung. Interventionssatz — als Rückfrage, nicht als Erklärung: «Was haben Sie erwartet, bevor Sie angefangen haben — und was steht jetzt da?» Die Differenz zwischen Vorannahme und ausgezählter Zahl **ist** der Befund, auch wenn sie klein ist. Weiterführung: den Satz «Ich dachte, ich esse …, tatsächlich waren es …» als erste Kachel formulieren lassen.
-
-**LF4 (K3+):** Gestalten Sie eine einzige Befund-Kachel vollständig aus — Aussage in höchstens 12 Wörtern, eigene Zahl, eigenes Foto, eine Zeile Einordnung.
-
-> [!coaching] LF4
-> Die 12-Wörter-Grenze ist der Trainingsteil, nicht die Schikane. Lassen Sie zuerst frei formulieren und dann kürzen; zählen lassen. Wer nicht unter 12 Wörter kommt, hat meist zwei Aussagen in einer Kachel — das ist die Diagnose, nicht die Formulierungsschwäche.
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — Was drei Tage über mein Essen zeigen
-> **Pflicht — diese drei Äste sollen alle finden:**
-> - **Was ich erhebe:** jede Mahlzeit und jedes Getränk einzeln · Herkunft laut Etikette oder Schild · Verarbeitungsgrad in drei Stufen · pflanzlich oder tierisch, Preis in Franken
-> - **Wie ich zähle:** Striche auf Papier, keine Rechenhilfe nötig · pro Tag eine Zeile Zwischensumme · Anteile als Bruch, nicht als Kommazahl · was nicht erfasst wurde, wird notiert
-> - **Die drei Dimensionen:** ökologisch = Herkunft, Saison, Verpackung · ökonomisch = Preis pro Mahlzeit, eigenes Budget · sozial = wer mitisst, wo gekocht wird · welche Dimension zeigt mein Bogen am schlechtesten?
->
-> **Vertiefung — für 100 %:**
-> - **Was drei Tage nicht zeigen:** Ausnahmen und besondere Tage · saisonale Schwankungen über das Jahr · alles, was vor dem Laden passiert ist (das ist die Brücke zu Herausforderung B)
-
-### Scaffold-Werkstatt (zum Abgeben)
-
-**Erhebungsbogen — fünf Spalten, eine Zeile pro Mahlzeit und Getränk:**
-
-| Was | Herkunft (laut Etikette) | Verarbeitungsgrad (1–3) | pflanzlich / tierisch | Preis CHF |
-|---|---|---|---|---|
-|  |  |  |  |  |
-
-**Auszählblatt (Striche, von Hand):**
-
-```
-Mahlzeiten total          ||||  ||||  ...      = ____
-davon überwiegend pflanzlich                    = ____
-davon stark verarbeitet (Stufe 3)               = ____
-Summe der Preise                                = CHF ____
-Nicht erfasst / Lücken (bitte notieren):        ____________________
-```
-
-**Kachel-Vorlage (Muster aus LF4):**
-
-```
-[ FOTO ]
-Aussage (max. 12 Wörter): ................................................
-Meine Zahl aus dem Bogen: ................................................
-Einordnung (eine Zeile):  Diese Zahl gehört zur ........ Dimension, weil ....
-```
-
-**Satzanfänge zum Abgeben:** «An drei Tagen habe ich … Mahlzeiten erfasst, davon …» · «Auffällig ist, dass …» · «Diese Zahl gehört zur … Dimension der Nachhaltigkeit, weil …» · «Nicht sagen kann ich, ob …»
-
-**Strategien:** Erst alles auszählen, dann entscheiden, welche drei Befunde tragen · pro Kachel genau eine Aussage · das Foto zeigt den Befund, es schmückt ihn nicht · Aussagen ohne Zahl aus dem eigenen Bogen streichen, auch wenn sie stimmen könnten.
-
-**Aufbau:** Erhebungsbogen – Befund 1 – Befund 2 – Befund 3 – was drei Tage nicht zeigen.
-
-**Gütekriterien (aus dem Lernfortschritt):** Dimensionen korrekt unterschieden und am Essalltag illustriert · drei Tage lückenlos erfasst, Nichterfasstes markiert statt geschätzt · jeder Befund auf einer ausgezählten Zahl aus dem eigenen Bogen · Aussagekraft der dreitägigen Stichprobe selbst eingeschätzt.
-
-> [!differenzieren] 80 vs. 100 — Herausforderung A
-> **Alle (80 %):** Der Erhebungsbogen wird vorgedruckt abgegeben; die Lernenden tragen ein und zählen aus. **Schnellere (100 %):** Zusätzlich einen vierten Erhebungstag am Wochenende erfassen und mit den drei Arbeitstagen vergleichen — das liefert die Antwort auf «Was zeigen drei Tage nicht?» aus eigener Anschauung.
-
-### Wann ist das Produkt fertig?
-
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-*Leitfragen*
-<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle vier Leitfragen sind schriftlich beantwortet.
-☐ LF1 nennt alle drei Dimensionen der Nachhaltigkeit mit je einem Essbeispiel.
-☐ LF2 enthält ausgezählte Zahlen aus dem eigenen Bogen, keine Schätzungen.
-☐ LF3 begründet, warum die drei gewählten Befunde tragen und die übrigen nicht.
+<!--hko:hf_A.situation_text|quote-->
+> Ich bin im 2. Lehrjahr und spiele in einem Unihockeyverein. Nach dem Freitagstraining grillieren wir fast immer zusammen: Würste und Steaks vom Grossverteiler, rund 4 Kilo Schweinefleisch für etwa 18 Leute, bezahlt mit 90 Franken aus der Vereinskasse. In einer Saison sind das 20 Grillabende. Niemand fragt, was hinter diesem Fleisch steckt; es war einfach immer so. Zwei im Team essen kein Schweinefleisch, und die Resten nimmt der Trainer mit nach Hause. Jetzt bittet mich der Vorstand, am Vereinsabend in zwei Wochen mit drei Folien zu zeigen, was diese Gewohnheit bewirkt und was wir anders machen könnten. Einige sagen schon: «Ohne Wurst ist es kein Grillabend.»
 <!--/hko-->
 
-*Mindmap*
-<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Alle drei Pflicht-Äste sind befüllt.
-☐ Der Ast «Die drei Dimensionen» ordnet mindestens zwei eigene Einträge einer Dimension zu.
-☐ Mindestens eine Verbindung zwischen «Was ich erhebe» und «Die drei Dimensionen» ist eingezeichnet.
+**Leitfrage:** «<!--hko:hf_A.leitfrage-->Was bewirkt unsere Grillgewohnheit, und welche Änderung würde unser Verein auch wirklich mittragen?<!--/hko-->»
+
+| Zahl | Wert |
+|---|---|
+| <!--hko:hf_A.zahlen_tabelle[0].label-->Grillabende pro Saison<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[0].wert-->20<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[1].label-->Teilnehmende pro Abend<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[1].wert-->rund 18<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[2].label-->Schweinefleisch pro Abend<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[2].wert-->4 kg<!--/hko--> |
+| <!--hko:hf_A.zahlen_tabelle[3].label-->Kosten pro Abend (Vereinskasse)<!--/hko--> | <!--hko:hf_A.zahlen_tabelle[3].wert-->CHF 90<!--/hko--> |
+
+> [!hinweis] Was die Situation trägt
+> Die Situation ist nachrechenbar: 20 Abende zu 4 kg ergeben 80 kg Schweinefleisch pro Saison, 20 × 90 Franken 1800 Franken aus der Kasse. Sie hat einen Auftrag mit Publikum (der Vorstand, die Vereinsmitglieder) und eine Gegenstimme, die ernst genommen werden muss («Ohne Wurst …»). Der Reibungspunkt liegt beim Mittragen: Eine Möglichkeit, die viel Wasser spart, aber vom Team abgelehnt wird, beantwortet die Leitfrage nicht. Der Fall spielt bewusst im Verein und nicht auf dem eigenen Teller — niemand muss sein eigenes Essen offenlegen.
+
+### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Drei Folien für den Vereinsabend<!--/hko-->
+
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Drei Folien, auf Papier skizziert oder digital, mit je höchstens acht Stichwörtern und zwei bis drei Sätzen Sprechtext: Folie 1 die Gewohnheit mit einer Fallzahl, Folie 2 zwei Folgen mit Dimension und Fundstelle, Folie 3 zwei Möglichkeiten mit Vor- und Nachteil und Ihre Empfehlung. Vortrag von zwei Minuten vor den Vereinsmitgliedern; im Probevortrag zu zweit beantworten Sie eine Rückfrage.<!--/hko-->
+
+Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
+
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Notieren Sie die Fachbegriffe für Folie 2: was nachhaltig heisst und die drei Dimensionen (LF1).<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Gewohnheit ordnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Skizzieren Sie Folie 1: die Gewohnheit mit einer Fallzahl, dazu Ihre Angaben nach Dimension (LF2).<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Folgen belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Setzen Sie Ihren Fakt mit Fundstelle und die Folge aus LF3 auf Folie 2, je mit Dimension.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Möglichkeit wählen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Bauen Sie Folie 3: zwei Möglichkeiten mit Vor- und Nachteil, dann Ihre Empfehlung aus LF4.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Probevortrag halten<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Zu zweit: vortragen; das Gegenüber fragt zu Zahl oder Fundstelle nach und notiert, ob die Antwort trägt. Tauschen, Kriterien prüfen.<!--/hko-->
+
+**Abgaben**
+
+<!--hko:hf_A.handlungsprodukt.abgaben|liste-->
+- Drei Folien mit Stichwörtern und Sprechtext (Skizze S. 8 oder digital)
+- Probevortrag von zwei Minuten mit einer beantworteten Rückfrage
+- Notiz des Gegenübers: Rückfrage und ob die Antwort trägt
 <!--/hko-->
 
-*Handlungsprodukt*
-<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Der Erhebungsbogen deckt drei Tage lückenlos ab, Lücken sind als solche markiert.
-☐ Alle drei Befund-Kacheln nennen je eine Zahl aus dem eigenen Bogen.
-☐ Jede Kachel ordnet ihren Befund einer der drei Dimensionen zu.
-☐ Die Grenze der dreitägigen Stichprobe ist ausdrücklich benannt.
-<!--/hko-->
+### Hinweise zu jeder Seite
 
-*Reflexion*
-<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle drei Reflexionsfragen sind beantwortet.
-☐ R2 nennt eine konkrete Änderung, die auf die Rückmeldung zurückgeht.
-<!--/hko-->
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in zwei Sätzen fest: Was bewirkt der Grillabend? Lass sie die Saisonmenge schon hier überschlagen (80 kg); die Rechnung braucht LF3 b). Die erste Antwort kommt auf S. 11 zurück — darum nicht überspringen.
 
-### KI-Einsatz in dieser Herausforderung
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (drei Folien) und der Weg durch die Leitfragen (LF1 Begriffe, LF2 Fallangaben, LF3 Fakt für Folie 2, LF4 Möglichkeit für Folie 3), darunter die Kapitel 9.3, 1.5 und 9.2 unter «Im Lehrmittel». Die Quelle der Medien-Spur beginnt erst auf S. 4.
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung A (Befund-Kacheln)
-> - **Verdichten üben:** einen zu langen Befundsatz in die KI geben und drei Varianten unter 12 Wörtern erzeugen lassen — danach selbst auswählen und begründen, welche die Zahl noch trägt.
-> - **Zuordnung gegenprüfen:** die eigene Einordnung in eine Dimension von der KI hinterfragen lassen («Welche andere Dimension käme auch infrage?»).
-> - **Nicht:** die Erhebung ersetzen oder Zahlen plausibilisieren lassen. Die Zahl muss aus dem eigenen Bogen stammen — sonst prüft der Befund nichts.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Nachhaltigkeit und ihre drei Dimensionen (Kap. 9.3, S. 231) und worauf nachhaltiger Konsum achtet (Kap. 1.5, S. 37); je Dimension ein Beispiel vom Grillabend. Die Box «Wörter für diese Seite» erklärt Vorstand, Saison und Gewohnheit; die Karte «Einen Begriff erklären» hilft beim Formulieren. In den «Stimmen aus der Klasse» ist die Aussage falsch, nachhaltig heisse einfach gut für die Umwelt.
 
-### Coaching & Scaffolds — auf einen Blick
+**S. 3 — Anwenden (Block S. 2–3).** LF2 verlangt, fünf Fallangaben den drei Dimensionen zuzuordnen und bei drei Angaben die Ressource dahinter zu nennen (natürliche Ressourcen nach Kap. 1.5, S. 42). Die Karte «Stichwortnotizen» hält die Zuordnung knapp. Die Stimmen prüfen zwei typische Fragen: Eine Angabe darf zwei Dimensionen tragen (stimmt), Geld sei eine natürliche Ressource (stimmt nicht).
 
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. Bei LF1 das Beispiel vor der Definition verlangen.
-> 2. Bei LF3 fünf Beobachtungen sammeln und zwei streichen lassen.
-> 3. Bei LF4 zuerst frei formulieren, dann Wörter zählen lassen.
->
-> **Zum Abgeben bereit:** Erhebungsbogen (5 Spalten) · Auszählblatt · Kachel-Vorlage · Satzanfänge.
+> [!coaching] LF1 und LF2
+> Bestehe in LF2 auf der Begründung, nicht auf der «richtigen» Spalte: «Würste vom Grossverteiler» sind ökonomisch (günstig) und ökologisch (Tierhaltung, Transport) — wer beides begründet, hat die Dimensionen verstanden. Frag bei jeder Ressource zurück: «Ist das ein Teil der Natur, den wir nutzen?» Damit fällt das Geld der Kasse von selbst heraus, und Wasser, Boden und Futter bleiben.
 
-> [!coaching] Perspektivenwechsel
-> Bevor die Klasse Befunde beurteilt: Lassen Sie zwei Minuten lang aus der Sicht einer Person schreiben, die täglich auswärts isst, weil sie keine Küche zur Verfügung hat. Das verhindert, dass die Auswertung in eine Bewertung fremder Essgewohnheiten kippt — und macht die soziale Dimension konkret, statt sie nur zu benennen.
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist der Satz aus der Situation, dass niemand fragt, was hinter dem Fleisch steckt. Frage a) steht auf S. 4 in Fundzeilen, b) und c) auf S. 5; c) liefert den Fakt mit Fundstelle für Folie 2 (Schritt 03).
 
-### Mehrdeutigkeit halten
+- *Spur ohne Medien:* Kap. 9.2, S. 229–230. a) verlangt zwei Angaben mit Seite, darunter den Wasserwert für Schweinefleisch (Fundzeilen Ressource · Seite · Angabe); dazu graue Energie und Ökobilanz auf S. 230. b) rechnet die Saison durch: 80 kg × 4800 Liter = 384’000 Liter Wasser für die Herstellung (laut Lehrmittel S. 229), und fragt, was das Lehrmittel nicht sagt: keine Werte für Gemüse oder Ersatzprodukte, keine Klimawerte für Fleisch, nichts zu Labels. Karte: «Lesen in fünf Schritten (SQ3R)». Graue Energie und Ökobilanz sind hier Lesestoff und mögliche leere Knoten im Begriffsnetz, kein Kernbegriff des Hefts.
+- *Spur mit Medien:* Artikel von SRF News (2022), Abs. 1–10, rund 415 Wörter (der Lead und die Zwischentitel zählen als Absatz mit; die QR-Seite nummeriert nicht, der Auftrag sagt es), ein Text zu einer Debatte am Grill mit Stimmen aus Tierschutz, Landwirtschaft und einem Start-up. a) fragt nach der verbreiteten Gewohnheit und zwei Möglichkeiten, je mit Absatz und Jahr (Fundzeilen Gewohnheit/Möglichkeit · Absatz · Aussage, drei Zeilen); b) nach dem Bezug zum Verein (80 kg : 18 Personen ≈ 4,4 kg pro Person und Saison, eine Deutung) und nach dem, was fehlt (Kosten, Zustimmung im Verein). Die Box «Wörter zur Quelle» erklärt pro Kopf, Treibhausgasemissionen und Ersatzprodukt. Karte: ebenfalls SQ3R.
+
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 verlangt eine Möglichkeit für Folie 3 mit Wirkung samt Fundstelle, einem Nachteil und einer Bedingung, unter der der Verein mitzieht. Alle Möglichkeiten sind begründbar; die Stimmen klären vorher, dass das Wasser für die Herstellung anfällt, nicht beim Grillieren.
+
+- *Spur ohne Medien:* Modell gegen eigenen Fall — drei Möglichkeiten (jeder zweite Abend ohne Fleisch, weniger Fleisch mit Label aus der Region, kleiner einkaufen), geprüft mit den drei Dimensionen (S. 231); gezeigt wird auch, wo das Modell nicht reicht. Die Denkhilfe (Möglichkeit · Was sie spart · Wer dagegen sein könnte) wird vor dem Schreiben ausgefüllt, eine Zeile je Möglichkeit.
+- *Spur mit Medien:* Lehrmittel gegen Quelle — S. 229 nennt das Wasser, der Artikel Hürden und Möglichkeiten beim Umstellen; zwei Möglichkeiten (jeder zweite Abend ohne Fleisch oder pflanzliche Alternativen neben der Wurst). Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig.
+
+> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Video 06:30–06:45) — Wasserwerte im Vergleich
+> Erwartet: Laut Video sind es je kg Rind 15’000 Liter, Schwein 6000 Liter, Geflügel 4000 Liter (06:40–06:45); laut Lehrmittel S. 229 sind es 15’455, 4800 und 3900 Liter. Rind und Huhn liegen nah beieinander, Schwein liegt im Video deutlich höher — die Werte sind gerundet und stammen aus anderen Quellen, darum zählt die Fundstelle. Wer mehr notiert: Die Landwirtschaft braucht laut Video 70 % des Süsswassers weltweit (06:30).
+> Grenze: Die Zahlen gelten weltweit bzw. für die USA und die EU, nicht für die Schweiz. Der Ausschnitt (05:13–09:05) wirbt deutlich für weniger Fleisch; das ist Haltung der Dokumentation, nicht Fakt. Geprüft sind die Untertitel, Bild und Ton nicht. Das Video ist bis 14.12.2027 online.
+
+> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Artikel Abs. 3–6 und 19) — Transportmittel statt Distanz
+> Erwartet: Entscheidend ist das Transportmittel; eine Mango per Flugzeug belastet die Umwelt laut Berechnung rund zehnmal so stark wie per Schiff (Abs. 3, berichtigt in Abs. 5), weil Flugzeuge je Kilometer und Kilogramm viel Energie brauchen (Abs. 6). Schiffsmangos und saisonale Schweizer Freilanderdbeeren schneiden vergleichbar ab (Abs. 19). Das passt zur Ökobilanz (Kap. 9.2, S. 230).
+> Grenze: Stand 2018, Berechnung eines Fachmanns laut Quelle; die Angaben zu den Läden (Abs. 10–17) sind veraltet und gehören nicht zur Antwort, ebenso der Verdienst der Mangobauern (Abs. 7–9). Zu Fleisch sagt der Text nichts.
+
+> [!coaching] Wirkung, Nachteil, Bedingung
+> Eine gute Antwort in LF4 hat drei Teile: was die Möglichkeit spart (mit Seite), was sie kostet oder wer dagegen ist, und unter welcher Bedingung der Verein mitzieht. Die Karte «3B-Schema» hilft, die Empfehlung als Behauptung mit Begründung und Beispiel zu schreiben. Schwach: «Wir sollten weniger Fleisch essen, das ist besser für die Umwelt» — ohne Zahl, ohne Nachteil. Gelungen: Wer jeden zweiten Abend ohne Fleisch vorschlägt, rechnet die halbe Wassermenge aus, nennt den Widerstand im Team und schlägt fünf Abende zur Probe vor.
+
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6), Schritt 05 (Probevortrag) steht auf S. 9. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel steht **an einem anderen Fall** (Orangensaft zum Sonntagszmorge einer Familie): Es zeigt die Form — drei Folien mit Titel, Stichwörtern und einem Sprechsatz, Folge mit Dimension und Seite, Möglichkeit mit Plus und Minus —, nicht die Lösung. Die mögliche Lösung zum Grillabend steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigenen Folien stehen.
+
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entstehen die drei Folien als Skizze (oder digital), je höchstens acht Stichwörter und zwei bis drei Sätze Sprechtext. Darunter steht die Karte «Aufbau eines Statements» für Aufbau und Sprechtext. Die Folien sind die Grundlage für den Probevortrag auf S. 9; wer digital arbeitet, gibt einen Ausdruck oder die Datei direkt dir ab.
+
+> [!coaching] Probevortrag zu zweit
+> Gib die Struktur vor: Person 1 trägt zwei Minuten vor, Person 2 hört mit einem Auftrag zu — sie stellt genau eine Rückfrage zu einer Zahl oder einer Fundstelle («Woher stammt die Zahl?») und notiert, ob die Antwort trägt. Dann wechseln die Rollen. Gib der vortragenden Person zwei Regeln mit: zuerst sichern, ob die Frage richtig verstanden ist, dann in der Ich-Form mit Zahl oder Seite antworten. Zuhören heisst hier: die Stelle finden, an der der Beleg fehlt. Die Notiz des Gegenübers ist Teil der Abgabe; einen eigenen Bewertungsbogen für den Vortrag gibt es nicht, die Rückmeldung läuft über die zwei Kriterien.
+
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Probevortrag zu zweit, danach schätzen sich die Lernenden auf der Punkteskala der zwei Kriterien ein (Spalte «Selbst»), überarbeiten eine Stelle und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (vierte Folie zu den Getränken am Turnier).
+
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Jeder Begriff des Hefts ist ein Knoten um das Zentrum. Die Lernenden ziehen mindestens fünf Linien, beschriften jede mit dem Zusammenhang, führen eine davon zum Ast «gilt auch bei …» und tragen in die zwei leeren Knoten je einen Begriff ihrer Spur ein. Darunter erklärt das Glossar dieselben Begriffe, dazu die Begriffe der Spur.
+
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check mit zwei Fragen (warum der Preis der Wurst die Ressourcen nicht zeigt; wann eine Möglichkeit wenig spart), «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit» — *Folgen einer Gewohnheit mit Fundstelle · Zwei Möglichkeiten mit Vor- und Nachteil · Mir noch unklar*. Der gemeinsame Auftrag greift auf S. 2–3 und S. 6 zurück (Kasten auf A1); das Heft bleibt darum bei den Lernenden.
+
+### Typische Stolpersteine
+
+> [!warnung] Wasser beim Essen statt Wasser für die Herstellung
+> Die Literwerte laut Lehrmittel S. 229 sind Mengen für die **Herstellung je Kilogramm** Fleisch, nicht Wasser, das beim Grillieren oder Essen verbraucht wird, und nicht der Wert für ein ganzes Tier. Woran du es erkennst: «Wir verbrauchen beim Grillabend 384’000 Liter» oder eine Rechnung ohne Kilo. Frag zurück: «Wann wurde dieses Wasser gebraucht — und wofür steht die Zahl genau?»
+
+> [!warnung] Geld als natürliche Ressource
+> In LF2 und auf Folie 2 wird die Vereinskasse als Ressource eingetragen. Geld gehört zur ökonomischen Dimension; natürliche Ressourcen sind Teile der Natur, die wir nutzen (Kap. 1.5, S. 42). Umgekehrt ist es kein Fehler, wenn eine Angabe zwei Dimensionen trägt — die Begründung entscheidet.
+
+> [!warnung] Meinung als Fakt, Zahl ohne Jahr (Spur mit Medien)
+> Im Artikel sprechen Personen mit eigenen Interessen (Abs. 2, 4, 8). Dass Ersatzprodukte nachhaltiger seien, sagt der Mitgründer des Herstellers selbst (Abs. 8) — eine Aussage mit Eigeninteresse. Der Satz des Schweinezüchters in Abs. 4 ist Meinung, die Zahl daneben Fakt: 52 kg pro Kopf, Stand 2021. Bestehe darauf, dass jede Zahl auf Folie 2 ihr Jahr trägt.
+
+> [!warnung] Urteil über das Essen anderer
+> Folie 3 kippt leicht in ein Urteil über einzelne Mitglieder («Die Fleischesser sind schuld») oder über das eigene Essen in der Klasse. Beides ist nicht tragfähig. Niemand muss offenlegen, was er oder sie isst; die zwei im Team ohne Schweinefleisch sind ein Fallmerkmal für die soziale Dimension, kein Anlass für Fragen an die Klasse.
+
+> [!troubleshooting] Herausforderung A — «Ohne Wurst geht es halt nicht, da kann man nichts ändern»
+> Spiegeln statt widerlegen: «Was müsste an einem Grillabend anders sein, damit du trotzdem gern hingehst?» Die Antwort liefert oft schon eine Möglichkeit mit Bedingung (Wurst bleibt, aber weniger; ein Abend zur Probe), und die Gegenstimme wird Teil der Empfehlung statt ihr Gegner.
 
 > [!mehrdeutigkeit] Herausforderung A
-> Das Spannungsfeld: gewohnte Ernährung gegen die belegten Folgen der eigenen Wahl. Beide Lesarten sind vertretbar — Essen hat Zeit, Geld und Umstände, und eine Gewohnheit wird erst beurteilbar, wenn man sie beziffert. Eingriff, wenn die Klasse in Ernährungsurteile kippt: «Wir bewerten hier keinen Teller. Zeigen Sie mir die Zahl, auf der Ihre Aussage steht.»
+> Leitsatz im Heft: «<!--hko:hf_A.mehrdeutigkeit.hint-->Die Wurst gehört für viele zum Grillabend und braucht doch Wasser, Futter und Energie. Prüfen Sie, was eine Änderung spart und wer sie mitträgt.<!--/hko-->»
+> Erklärt jemand die Wurst für falsch oder das Sparen für übertrieben, frag nach der anderen Seite: «Was spricht aus Sicht des Teams dafür, und was kostet es an Wasser?» Beide Empfehlungen im Erwartungshorizont (weniger Abende mit Fleisch, Labelfleisch aus der Region) sind gültig.
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft A
 
-| SK | Demonstration |
-|---|---|
-| SK9 Nachhaltig handeln | Die Auswertung verlangt, ökologische, ökonomische und soziale Beobachtungen am eigenen Essen zusammenzuführen statt sie getrennt zu behandeln. |
-| SK5 Werthaltungen reflektieren | In LF3 und in der Reflexion stossen die eigene Vorannahme über das eigene Essverhalten und die ausgezählten Zahlen aufeinander; die Lernenden benennen die Differenz. |
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_A.mindmap_zentrum-->Günstig essen oder Ressourcen schonen<!--/hko-->»
+>
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_A.mindmap_aeste[0].titel-->Was nachhaltig heisst<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[0].punkte[0]-->Nachhaltigkeit<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[1]-->Drei Dimensionen<!--/hko--> · <!--hko:hf_A.mindmap_aeste[0].punkte[2]-->Nachhaltiger Konsum<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[1].titel-->Was im Essen steckt<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[1].punkte[0]-->Natürliche Ressource<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[1]-->Ressourcenverbrauch<!--/hko--> · <!--hko:hf_A.mindmap_aeste[1].punkte[2]-->Food Waste<!--/hko-->
+> - «<!--hko:hf_A.mindmap_aeste[2].titel-->Was wir ändern können<!--/hko-->»: <!--hko:hf_A.mindmap_aeste[2].punkte[0]-->Konsumgewohnheit<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[1]-->Label<!--/hko--> · <!--hko:hf_A.mindmap_aeste[2].punkte[2]-->Transportweg<!--/hko-->
+> - Zwei leere Knoten: in der Spur ohne Medien etwa Graue Energie und Ökobilanz (S. 230), in der Spur mit Medien etwa Treibhausgas und Ersatzprodukt (Artikel).
+> - «gilt auch bei …» (offener Ast): eigene Beispiele, etwa Getränke am Turnier in Einweg- oder Mehrwegflaschen, der Einkauf für ein Quartierfest oder der Menüplan einer Kantine.
+>
+> **Tragfähige Verbindungen, zum Beispiel:** Konsumgewohnheit → Ressourcenverbrauch («bestimmt den») · Ressourcenverbrauch → Natürliche Ressource («beansprucht») · Food Waste → Ressourcenverbrauch («erhöht den») · Label → Nachhaltiger Konsum («macht erkennbar») · Nachhaltiger Konsum → «gilt auch bei …» («prüft auch dort, was dahintersteckt»). Es zählt, dass die Beschriftung den Zusammenhang nennt, nicht welche fünf Linien gewählt werden.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_A.lernfortschritt.scaffold_100-->Ergänzen Sie eine vierte Folie: Was zeigt dieselbe Prüfung bei den Getränken am Turnier?<!--/hko-->
 
----
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-## 4. Herausforderung B — Rekonstruieren
+**<!--hko:hf_A.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1: Nachhaltigkeit und drei Dimensionen erklärt
+☐ LF2: Angaben zugeordnet, drei Ressourcen
+☐ LF4: Möglichkeit, Nachteil, Entscheid
+<!--/hko-->
 
-### Steckbrief
+**<!--hko:hf_A.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): Fakt mit Fundstelle, ganze Sätze
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[2].produkt-->Folien<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ Drei Folien, je höchstens acht Stichwörter
+☐ Sprechtext: zwei bis drei Sätze je Folie
+☐ Probevortrag mit Rückfrage und Notiz
+<!--/hko-->
+
+**<!--hko:hf_A.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_A.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
+
+> [!differenzieren] 80 vs. 100 — Herausforderung A
+> **80 % (alle):** drei Folien mit Fallzahl, zwei Folgen mit Dimension und Fundstelle, zwei Möglichkeiten mit Vor- und Nachteil und einer Empfehlung, dazu der Probevortrag mit einer beantworteten Rückfrage. Als Stütze dienen das Beispiel auf S. 7 (drei Folien zum Orangensaft am Sonntagszmorge), die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** Die Lernenden prüfen dieselbe Frage an einem zweiten Fall, den Getränken am Turnier, und zeigen das Ergebnis auf einer vierten Folie — genau die Übertragung, die das Kriterium «Ökologisches Prinzip» für 3 Punkte verlangt.
+
+## 4. Herausforderung B — Preis eines Menüs beurteilen
 
 | Feld | Inhalt |
 |---|---|
-| Titel | Der Weg zurück |
-| Sub-Herausforderung | Rekonstruieren — fremde Daten, systemisch, Vorgeschichte der Kette |
-| Persona | <!--hko:hf_B.persona|persona-->Lernende/r EFZ, 2. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte | Ökologie (R1), Wirtschaft (R2) |
-| Sprachmodi | Rezeption audiovisuell (SM2) · Produktion multimedial (SM6) |
-| Schlüsselkompetenzen | SK1 Quellen unterscheiden · SK9 Nachhaltig handeln |
-| Handlungsprodukt | Faktenorientiertes Produktprofil: drei Karten entlang der drei Dimensionen plus Wegskizze |
-| Wissensknoten | graue_energie_oekobilanz |
+| Titel | <!--hko:hf_B.titel-->Resten zum halben Preis: Lohnt sich das?<!--/hko--> |
+| Herausforderung | <!--hko:hf_B.herausforderung.label-->Preis und Wirtschaftlichkeit eines Menüs beurteilen<!--/hko--> (3.2.2) |
+| Persona | <!--hko:hf_B.persona.beruf-->Lernende/r EFZ, 2. Lehrjahr<!--/hko--> — <!--hko:hf_B.persona.betrieb-->eigener Lehrbetrieb<!--/hko-->, <!--hko:hf_B.persona.ort-->eigener Wohnort<!--/hko--> |
+| Aspekte (Ges) | <!--hko:hf_B.nrlp.gesellschaft[0].aspekt-->Wirtschaft<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[0].iteration-->R2<!--/hko-->) · <!--hko:hf_B.nrlp.gesellschaft[1].aspekt-->Ökologie<!--/hko--> (<!--hko:hf_B.nrlp.gesellschaft[1].iteration-->R1<!--/hko-->) |
+| Sprachmodi | <!--hko:hf_B.nrlp.sprachmodi[0]-->Interaktion und Kollaboration schriftlich<!--/hko--> |
+| Schlüsselkompetenzen | SK<!--hko:hf_B.nrlp.sk[0]-->1<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[1]-->5<!--/hko--> · SK<!--hko:hf_B.nrlp.sk[2]-->9<!--/hko--> |
+| Spannungsfeld | <!--hko:hf_B.mehrdeutigkeit.trade_off-->Günstig essen vs. Kosten decken<!--/hko--> |
+| KN-Kriterien | Argumentation (SuK), Position / Werthaltung (Ges) |
+| Lehrmittel | Kap. 2.7, <!--hko:hf_B.quellen_anker[0].seiten-->Seite 74-77<!--/hko--> · Kap. 2.7, <!--hko:hf_B.quellen_anker[1].seiten-->Seite 81<!--/hko--> · Kap. 9.2, <!--hko:hf_B.quellen_anker[2].seiten-->Seite 230<!--/hko--> |
 
-### Die Herausforderung
+**Die Situation**
 
-> «Ich nehme ein einziges Lebensmittel aus meiner Erhebung und will wissen, was es gekostet hat, bevor es einen Preis hatte. […] Auf der Verpackung stehen ein Preis, ein Gewicht und vielleicht ein Land. Was zwischen Anbau und Ladenregal passiert ist — Wasser, Futter, Transport, Verpackung, wer wie viel am Preis verdient hat —, steht nirgends. Ich verfolge den Weg rückwärts und halte fest, was ich belegen kann und was ich nicht herausfinde.»
+<!--hko:hf_B.situation_text|quote-->
+> Ich bin im 2. Lehrjahr und esse jeden Mittag im Personalrestaurant unseres Lehrbetriebs. Ein Menü kostet 11 Franken. Nach dem Mittag bleiben fast jeden Tag rund 15 Portionen übrig, und am Abend landen sie im Abfall. Laut Küchenleitung kostet eine Portion 7 Franken: 3.50 für Zutaten, 3 Franken für Arbeit und Energie, 50 Rappen für die Lieferung. Nun will die Küchenleitung die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen. Eine Köchin ist dagegen: Sie würde lieber weniger kochen und die Gäste bis 10 Uhr vorbestellen lassen. Meine Kollegin und ich sagen der Küchenleitung bis Ende Woche per E-Mail, ob sich der Restenpreis lohnt; danach fragt sie nach.
+<!--/hko-->
 
-**Leitfrage:** «<!--hko:hf_B.leitfrage-->Was steckt in meinem Lebensmittel, bevor es einen Preis bekommt?<!--/hko-->»
+**Leitfrage:** «<!--hko:hf_B.leitfrage-->Ist ein tieferer Preis für Resten wirtschaftlich sinnvoll – und was empfehle ich, damit weniger im Abfall landet?<!--/hko-->»
 
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> **Authentizität:** ein Produkt aus dem eigenen Bogen. **Verortung:** Laden, Küche, Lehrmittel. **Problem:** die Kette ist unsichtbar, die Belege sind lückenhaft. **Affektivität:** die Wasserzahlen wirken. **Kognition:** rückwärts rekonstruieren, Zahlen auf Bezugsgrössen prüfen. **Aktivität:** recherchieren, skizzieren, ausweisen. **LJ-Passung:** setzt A voraus, sonst kein Produkt. **Relevanz:** liefert die Prüflogik für den KN.
-
-### Unterrichtsfahrplan
-
-AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung. Die Lernenden arbeiten selbstständig; Sie begleiten coachend und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| Ankommen | Ein Lebensmittel aus dem eigenen Bogen wählen (Packung, Gewicht, Preis bekannt) | Einzelarbeit |
-| Vorwissen | LF1: graue Energie und Ökobilanz erklären, am Beispiel Schokolade verorten | Einzelarbeit |
-| Informieren | Kap. 9.2 S. 229–230, Kap. 9.4 S. 236–237, Kap. 11.2 S. 279; Dokumentation oder Erklärvideo auswerten | Einzel- oder Partnerarbeit |
-| Verarbeiten | LF2 Stationen rekonstruieren, LF3 Bezugsgrössen prüfen, LF4 eine Dimension ausformulieren | Einzelarbeit |
-| Auswerten | Profil und Wegskizze zeigen, Rückmeldung, eine Zahl nachprüfen, Reflexion | Partnerarbeit |
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** Erklären Sie «graue Energie» und «Ökobilanz» und zeigen Sie am Beispiel Schokolade (2,5 kWh pro Kilo), in welchen Phasen des Lebenszyklus graue Energie anfällt.
-
-> [!coaching] LF1
-> Lassen Sie den Lebenszyklus als Zeitstrahl an die Wandtafel zeichnen — Rohstoff, Produktion, Transport, Gebrauch, Entsorgung — und die 2,5 kWh danach verteilen. Die Frage «wo genau steckt sie?» ist wichtiger als die Zahl selbst.
-
-**LF2 (K3):** Rekonstruieren Sie die Stationen von der Erzeugung bis ins Regal und notieren Sie zu jeder Station die verbrauchte Ressource; ziehen Sie eine Dokumentation oder ein Erklärvideo bei und weisen Sie aus, welche Angabe von dort stammt.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Das Video wird zur Hauptquelle. Kurze Erklärvideos behaupten viel und belegen wenig; die Lernenden übernehmen Zahlen ohne Bezugsgrösse und ohne Jahr. Verlangen Sie von Beginn weg Titel und Minutenangabe — allein das Notieren der Fundstelle senkt die Übernahmequote spürbar.
-
-**LF3 (K3):** Entscheiden Sie begründet, welche Station die grösste Umweltlast trägt, und prüfen Sie jede Zahl auf ihre Bezugsgrösse.
-
-> [!coaching] LF3 — die Bezugsgrösse zuerst anschreiben
-> Schreiben Sie drei Zahlen an die Wandtafel, eine davon pro Kilo, eine pro Stück, eine pro Jahr, und lassen Sie die Klasse sie ordnen. Erst wenn offensichtlich ist, dass man sie nicht vergleichen kann, funktioniert die Aufgabe. Danach gilt für alle Profile: Zahl ohne Bezugsgrösse wird nicht gewertet.
-
-> [!troubleshooting] Herausforderung B — «Ich finde zu meinem Produkt einfach nichts»
-> Kommt bei LF3, meist bei einem verarbeiteten Produkt mit vielen Zutaten. Interventionssatz — als Rückfrage: «Welche einzelne Zutat davon steht im Lehrmittel — und was wissen Sie damit schon über das ganze Produkt?» Die Lernenden dürfen ihre Kette über eine belegbare Hauptzutat führen. Weiterführung: Was sich nicht belegen lässt, wandert als offene Frage ins Profil — Lücken sind Bestandteil des Produkts, nicht dessen Mangel.
-
-**LF4 (K3+):** Formulieren Sie eine einzige Dimension des Profils vollständig aus: Aussage, Beleg mit Quelle und Bezugsgrösse, offene Frage.
-
-> [!coaching] LF4
-> Lassen Sie diese eine Dimension laut vorlesen. Wenn die Zuhörenden die Bezugsgrösse nicht mitbekommen haben, fehlt sie im Text — unabhängig davon, was die Schreibende gemeint hat.
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — Der Weg meines Lebensmittels
-> **Pflicht — diese drei Äste sollen alle finden:**
-> - **Stationen des Wegs:** Anbau oder Tierhaltung (Fläche, Futter, Wasser) · Verarbeitung (Energie, Kühlung, Abfall) · Transport (Distanz, Verkehrsmittel, Treibstoff) · Verpackung und Verkauf (Material, Kühlung, Retouren)
-> - **Was ich beziffern kann:** Wasser pro Kilo aus dem Lehrmittel · graue Energie über den ganzen Lebenszyklus · Verkehrsanteil am Energieverbrauch · Preis im Regal und Gewicht auf der Packung
-> - **Woher meine Angaben stammen:** Lehrmittel mit Kapitel und Seite · Etikette und Preisschild · <!--hko:hf_B.mindmap_aeste[2].punkte[2]-->Dokumentation oder Erklärvideo mit Titel und Minute<!--/hko--> · was ich nirgends gefunden habe
->
-> **Vertiefung — für 100 %:**
-> - **Die soziale Dimension:** wer arbeitet an welcher Station · Preisanteil des Erzeugerbetriebs · Label wie Fairtrade, Bio oder IP-Suisse (Kap. 1.5 S. 37)
-
-### Scaffold-Werkstatt (zum Abgeben)
-
-**Wegskizze — rückwärts ausfüllen, vom Regal zur Erzeugung:**
-
-```
-Regal  ←  Verkauf/Verpackung  ←  Transport  ←  Verarbeitung  ←  Anbau/Haltung
-          Ressource: ____        Ressource: ___   Ressource: ___   Ressource: ____
-```
-
-**Belegkarte pro Dimension (Muster aus LF4):**
-
-| Feld | Ihre Eintragung |
+| Zahl | Wert |
 |---|---|
-| Aussage | ................................................................ |
-| Beleg (Zahl) | ................................................................ |
-| Bezugsgrösse | pro Kilo / pro Stück / pro Jahr — zutreffendes eintragen |
-| Quelle | Kap. ___ S. ___ · Etikette · Video «____» Min. ___ |
-| Offene Frage | ................................................................ |
+| <!--hko:hf_B.zahlen_tabelle[0].label-->Menüpreis am Mittag<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[0].wert-->CHF 11<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[1].label-->Kosten je Portion (Zutaten, Küche, Lieferung)<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[1].wert-->CHF 7<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[2].label-->Übrige Portionen pro Tag<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[2].wert-->ca. 15<!--/hko--> |
+| <!--hko:hf_B.zahlen_tabelle[3].label-->Restenpreis ab 13.15 Uhr<!--/hko--> | <!--hko:hf_B.zahlen_tabelle[3].wert-->CHF 6<!--/hko--> |
 
-**Satzanfänge zum Abgeben:** «Auf dem Weg vom Anbau ins Regal durchläuft mein Produkt …» · «Belegt ist: … Liter pro Kilo, gemäss …» · «Diese Zahl gilt pro …, sie ist deshalb nicht direkt vergleichbar mit …» · «Offen bleibt für mich, …»
+> [!hinweis] Was die Situation trägt
+> Die Zahlen gehen auf: 3.50 + 3.00 + 0.50 = 7 Franken je Portion; 15 Resten zu 6 Franken bringen 90 Franken, ihre Kosten von 105 Franken sind schon angefallen. Die Situation hat zwei begründete Gegenpositionen im Betrieb (Küchenleitung: Restenpreis; Köchin: weniger kochen, Vorbestellung bis 10 Uhr) und eine Adressatin, die nachfragt. Der Reibungspunkt: Der Restenpreis deckt die Kosten nicht und rettet trotzdem Geld und Essen — und er kann Gäste zum Warten bringen.
 
-**Strategien:** Rückwärts arbeiten, vom Regal zur Erzeugung — so fällt auf, wo eine Station fehlt · zu jeder Zahl sofort die Bezugsgrösse notieren · aus dem Erklärvideo nur übernehmen, was auch benannt ist · eine Dimension darf leer bleiben, dann steht dort die offene Frage und keine Vermutung.
+### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Unsere E-Mail an die Küchenleitung<!--/hko-->
 
-**Aufbau:** Wegskizze – ökologische Dimension – ökonomische Dimension – soziale Dimension – was offen bleibt.
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Zu zweit schreiben Sie eine E-Mail von 120–150 Wörtern: Anrede, Empfehlung, zwei Gründe mit Zahl (Kosten von Herstellung oder Transport, Angebot und Nachfrage), ein Einwand mit Antwort, Gruss, beide Namen. Dazu beantwortet jede Person die Rückfrage aus LF4 schriftlich in 3–4 Sätzen.<!--/hko-->
 
-**Gütekriterien (aus dem Lernfortschritt):** graue Energie und Ökobilanz korrekt unterschieden und am Lebenszyklus verortet · mindestens vier Stationen mit Ressourcentyp · jede Zahl mit Quelle und Bezugsgrösse, keine Vermischung verschiedener Bezugssysteme · Lücken als offene Frage statt als Vermutung.
+Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
-> [!differenzieren] 80 vs. 100 — Herausforderung B
-> **Alle (80 %):** Die Stationen der Kette werden als leere Liste vorgegeben; die Lernenden ergänzen nur Ressourcen und Belege. **Schnellere (100 %):** Ein zweites, vergleichbares Lebensmittel profilieren und die beiden Profile gegenüberstellen — dort wird die Bezugsgrössen-Frage zwingend, weil sonst nichts vergleichbar ist.
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Preis und Kosten klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Restenverkauf rechnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Übernehmen Sie aus LF2 Einnahmen, Fehlbetrag und was bei wartenden Gästen fehlt.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Massnahme belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Nehmen Sie Ihre Antwort c) aus LF3: Modell oder Massnahme mit Fundstelle und Wirkung.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Empfehlung abwägen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Entscheiden Sie mit LF4 und halten Sie den stärksten Einwand samt Antwort fest.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Schreiben und prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Schreiben Sie E-Mail und Antworten (LF4). Prüfen Sie mit den Kriterien, holen Sie Rückmeldung eines anderen Teams, ändern Sie eine Stelle.<!--/hko-->
 
-### Wann ist das Produkt fertig?
+**Abgaben**
 
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-*Leitfragen*
-<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle vier Leitfragen sind schriftlich beantwortet.
-☐ LF1 unterscheidet graue Energie und Ökobilanz und verortet die graue Energie im Lebenszyklus.
-☐ LF2 nennt für jede Station die dort verbrauchte Ressource und weist die genutzte Dokumentation oder das Erklärvideo aus.
-☐ LF3 prüft mindestens zwei Zahlen ausdrücklich auf ihre Bezugsgrösse.
+<!--hko:hf_B.handlungsprodukt.abgaben|liste-->
+- E-Mail an die Küchenleitung, 120–150 Wörter, mit beiden Namen
+- Je Person eine Antwort auf die Rückfrage, 3–4 Sätze
+- Rückmeldung eines anderen Teams und eine überarbeitete Stelle
 <!--/hko-->
 
-*Mindmap*
-<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Alle drei Pflicht-Äste sind befüllt.
-☐ Der Ast «Woher meine Angaben stammen» nennt mindestens eine Lücke.
-☐ Mindestens eine Verbindung zwischen «Stationen des Wegs» und «Was ich beziffern kann» ist eingezeichnet.
-<!--/hko-->
+### Rollenkarten
 
-*Handlungsprodukt*
-<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Die Wegskizze enthält mindestens vier Stationen mit je einem Ressourcentyp.
-☐ Alle drei Dimensionen sind mit Aussage, Beleg und offener Frage besetzt.
-☐ Jede Zahl im Profil nennt Quelle und Bezugsgrösse.
-☐ Nicht Auffindbares steht als offene Frage da, nicht als Vermutung.
-<!--/hko-->
+- **Wann verteilen:** bei LF4 (S. 6), sobald Person 1 ihre Empfehlung mit einer Zahl notiert hat — nicht früher, sonst ersetzt die Karte das eigene Nachdenken. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Küchenleitung» und «Empfehlende Person». Jede Person liest nur ihre Karte. Nach der ersten Rückfrage und Antwort tauschen beide Karte und Rolle.
+- **Beobachten:** Zielt die Rückfrage der Küchenleitung auf die schwächste Stelle der Empfehlung, und nimmt die Antwort sie auf, statt auszuweichen? Die Karten nennen weder den Einwand der wartenden Gäste noch eine Bedingung für die Empfehlung; beides finden die Lernenden selbst.
 
-*Reflexion*
-<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle drei Reflexionsfragen sind beantwortet.
-☐ R3 nennt eine konkrete Zahl aus dem eigenen Arbeitsalltag.
-<!--/hko-->
+### Hinweise zu jeder Seite
 
-### KI-Einsatz in dieser Herausforderung
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in zwei Sätzen fest: Lohnt sich der Restenpreis, ja oder nein, mit einem Grund. Die meisten antworten hier mit «nein, unter den Kosten» — gut so, denn S. 3 stellt genau das auf die Probe, und S. 11 vergleicht.
 
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung B (Produktprofil)
-> - **Stationen sammeln:** die KI nach möglichen Stationen der Kette fragen und die Liste anschliessend am Lehrmittel und an der Etikette prüfen — was sich nicht belegen lässt, wandert in die offenen Fragen statt ins Profil.
-> - **Bezugsgrössen-Check:** eine gefundene Zahl vorlegen und fragen, worauf sie sich beziehen könnte und was fehlen würde, um sie mit einer zweiten Zahl zu vergleichen.
-> - **Nicht:** die KI die Belege liefern lassen. Eine Zahl ohne nachprüfbare Fundstelle ist in diesem Profil nichts wert — und SK1 (Quellen unterscheiden) ist genau das, was hier gezeigt werden soll.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (E-Mail zu zweit und Antworten auf eine Rückfrage) und der Weg durch die Leitfragen (LF1 Preis und Kosten, LF2 Rechnung, LF3 Massnahme oder Modell, LF4 Empfehlung mit Einwand), darunter die Kapitel 2.7 und 9.2 unter «Im Lehrmittel». Die Quelle der Medien-Spur beginnt erst auf S. 4.
 
-### Coaching & Scaffolds — auf einen Blick
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Preis bilden (Kap. 2.7, S. 76), ordnet Zutaten und Küche der Herstellung (Produktionsfaktoren, S. 81) und die Lieferung dem Transport zu (graue Energie, Kap. 9.2, S. 230) und fragt, wann ein Angebot wirtschaftlich ist. Diese Definition stammt aus dem Heft, nicht aus dem Lehrmittel. Die Box erklärt Personalrestaurant, Küchenleitung und Resten; die Karte «Einen Begriff erklären» hilft. Falsch ist in den Stimmen die Aussage, was billig sei, sei auch billig hergestellt.
 
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. Bei LF1 den Lebenszyklus als Zeitstrahl zeichnen und die 2,5 kWh verteilen lassen.
-> 2. Bei LF3 drei Zahlen mit verschiedenen Bezugsgrössen an die Wandtafel schreiben und ordnen lassen.
-> 3. Bei LF4 die Muster-Dimension laut vorlesen lassen und prüfen, ob die Bezugsgrösse ankommt.
->
-> **Zum Abgeben bereit:** Wegskizze-Vorlage · Belegkarte pro Dimension · Satzanfänge.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 ist die Rechnung pro Tag: Einnahmen aus 15 Resten, Fehlbetrag mit und ohne Verkauf, was fehlt, wenn 10 Gäste bis 13.15 Uhr warten, und was das über die Nachfrage am Mittag zeigt. Die Karte «Beträge schätzen und umrechnen» gibt ein Rechenbeispiel an einem anderen Fall. Im Klassenchat der Stimmen ist die Aussage falsch, Resten zum halben Preis brächten nur Verlust.
 
-> [!coaching] Perspektivenwechsel
-> Lassen Sie vor der Bewertung der Kette einmal aus der Sicht der Erzeugerseite argumentieren: Wer an einer Station arbeitet, sieht den Ressourcenverbrauch anders als wer im Regal danach greift. Das schützt vor der bequemen Schlussfolgerung «importiert = schlecht» und macht die soziale Dimension zu mehr als einem Label-Logo.
+> [!coaching] Was schon bezahlt ist
+> Der Kern von LF2 ist die Unterscheidung zwischen Kosten, die schon angefallen sind, und Einnahmen, die dazukommen. Lass die Lernenden zuerst die Lage ohne Verkauf rechnen (105 Franken fehlen), dann mit Verkauf (15 Franken fehlen). Die Rückfrage, die weiterhilft: «Was hat die Küche um 13.15 Uhr schon bezahlt — und was ändert der Verkauf daran?» Erst danach kommen die wartenden Gäste (10 × 5 = 50 Franken weniger) als Einwand dazu.
 
-### Mehrdeutigkeit halten
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** Anlass ist in der Spur ohne Medien der Plan der Küchenleitung, in der Spur mit Medien der Satz über die Resten im Abfall. Frage a) steht auf S. 4 in Fundzeilen, b) und c) auf S. 5; c) liefert den Baustein für Schritt 03.
+
+- *Spur ohne Medien:* Kap. 2.7, S. 76–77. a) fragt, wie sich laut Lehrmittel ein Preis bildet und was mit Preis und Menge geschieht, wenn das Angebot bei gleicher Nachfrage wächst — das Beispiel der grossen Ernte auf S. 77 (Fundzeilen Was ändert sich · Seite · Folge für den Preis). b) fragt, was bei den Resten nach 13.15 Uhr ähnlich ist (mehr Angebot als Nachfrage, tieferer Preis) und was anders (die Küche setzt den Preis selbst, Gäste können warten); zu weggeworfenem Essen sagen die Seiten nichts. Karte: «Lesen in fünf Schritten (SQ3R)».
+- *Spur mit Medien:* Video von SRF «10 vor 10» (2024), 3:31 Minuten, zweimal ansehen. a) verlangt drei Funde mit Zeitmarke: Gründe (Kaufkraft 00:54, volles Sortiment 01:07) und Massnahmen mit Wirkung (Coaching mit Messung 01:51–02:10, Hotel 02:15–02:28, Tellerrückläufe gewogen und Stärkebeilagen kleiner 02:35–02:45). b) fragt, welche Massnahme zum Personalrestaurant passt (messen, kleinere Portionen) und was der Beitrag nicht sagt (nichts zu Restenpreis und wartenden Gästen). Die Box erklärt Food Waste, Kaufkraft, Sortiment und Stärkebeilage. Karte: «Stichwortnotizen», weil beim Video angehalten und notiert wird.
+
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 ist in beiden Spuren gleich: Restenpreis ab 13.15 Uhr oder kleinere Kochmenge mit Vorbestellung bis 10 Uhr? Die Arbeit ist ein **schriftlicher Rollentausch zu zweit**: Person 1 notiert die Empfehlung mit einer Zahl aus LF2, Person 2 schreibt als Küchenleitung eine Rückfrage, Person 1 antwortet schriftlich; dann tauschen sie. Beide Rollen haben einen Auftrag; die Stimmen klären, dass eine gute Rückfrage auf die schwächste Stelle zielt. Die Karte «Akteurskarte bauen» hilft zu sehen, wer bei jedem Weg gewinnt und verliert (Küche, Gäste, Köchin).
+
+- *Spur ohne Medien:* Position gegen Gegenposition; die Denkhilfe (Weg · Wirkung auf Kosten · Wirkung auf Abfall) wird vor dem Schreiben ausgefüllt, eine Zeile je Weg. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Zeile allein.
+- *Spur mit Medien:* Position gegen Gegenposition; die Position darf eine Zahl aus dem Beitrag tragen (laut Beitrag im Schnitt 35 % weniger Abfall, 02:07). Der Kasten «Vertiefung» steht auf S. 11 und ist freiwillig.
+
+> [!erwartungshorizont] Vertiefung 1 (Spur mit Medien, Artikel Abs. 3–8 und 11–15) — was Food Waste einen Betrieb kostet
+> Erwartet: Laut einer Studie von 2018 kostet ein Kilogramm Food Waste in der Schweizer Gastronomie rund 24 Franken; ein Coach schätzt die Vollkosten heute auf 30 bis 40 Franken (Abs. 3–4). Ansetzen kann ein Betrieb bei der Überproduktion (Abs. 6), bei einem offener formulierten Angebot (Abs. 7) und mit einfachen Massnahmen: Abfall messen, Personal einbeziehen, Produktionsplan und Portionen anpassen, Service und Gäste fragen (Abs. 11–15); im Schnitt rund 35 % weniger (Abs. 8).
+> Grenze: Die Zahlen sind Aussagen der Quelle mit Jahr, die 30 bis 40 Franken eine Schätzung. Zum Restenpreis sagt der Text nichts; dass Gäste Resten selten mitnehmen (Abs. 18–19), passt höchstens zur Plus-Aufgabe.
+
+> [!erwartungshorizont] Vertiefung 2 (Spur mit Medien, Artikel Abs. 1–3 und 5–6) — die Bilanz 2026
+> Erwartet: Ziel des Aktionsplans waren 25 % weniger Lebensmittelverluste bis 2025; erreicht wurden 2017–2024 laut Schätzung der ZHAW nur rund 5 % (Abs. 1–3). Fortschritte gab es vor allem im Detailhandel und bei Gastrobetrieben, die ihren Food Waste systematisch messen; bei den Haushalten braucht es mehr (Abs. 5). Der Bundesrat setzt weiter auf Freiwilligkeit, nächste Überprüfung 2028 (Abs. 6).
+> Grenze: Stand 06.05.2026, Aussage der Quelle; die Mitteilung des Bundesrats selbst ist nicht abgerufen. Diese Zahlen gehören nicht in die E-Mail als Pflichtangabe.
+
+> [!coaching] Empfehlung mit Zahl, Einwand mit Antwort
+> Eine starke E-Mail nennt die Empfehlung im ersten Satz und stützt sie mit zwei Gründen mit Zahl, je aus einem anderen Bereich (Kosten der Herstellung oder des Transports; Angebot und Nachfrage). Die Karte «3B-Schema» gibt jedem Grund drei Teile: Empfehlung, Begründung mit Zahl, Beispiel aus dem Personalrestaurant. Schwach: «Wir finden den Restenpreis gut, weil weniger weggeworfen wird» — keine Zahl, kein Einwand. Gelungen: Wer den Restenpreis empfiehlt, rechnet die 90 Franken, nimmt die wartenden Gäste als Einwand auf und nennt eine Bedingung (den Preis am Mittag nicht ankündigen).
+
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6); Schritt 05 (Schreiben und Prüfen) steht auf S. 9. Der Kasten «Woran sehe ich das?» nennt die zwei Indikatoren. Das Beispiel an einem anderen Fall (Salat vom Vortag im Hofladen) zeigt die Form als Wechselrede: ein Ausschnitt der E-Mail mit Empfehlung und einer Zahl, darunter Rückfrage und Antwort in Ich-Form. Die mögliche Lösung zum Personalrestaurant steht im Dokument **«Lösungen»**; zeig sie erst, wenn die eigene E-Mail steht.
+
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die E-Mail zu zweit, 120–150 Wörter mit Anrede, Empfehlung, zwei Gründen mit Zahl, Einwand mit Antwort, Gruss und beiden Namen. Darunter beantwortet **jede Person** die Rückfrage aus LF4 schriftlich in 3–4 Sätzen, in Ich-Form. Organisation: Die Paare aus LF4 bleiben zusammen; eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, dann tauschen sie für die Überarbeitung, damit beide einen Anteil haben. Die Karte darunter ist das «3B-Schema».
+
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Das Paar prüft mit der Punkteskala der zwei Kriterien (Spalte «Selbst»), holt die Rückmeldung eines anderen Teams ein und ändert eine Stelle. Dazu die Checkliste und das Plus (ein dritter Weg mit Rechnung).
+
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Begriffsnetz mit mindestens fünf beschrifteten Linien, eine davon zum Ast «gilt auch bei …», und zwei leeren Knoten je Spur. Graue Energie ist in Heft B ein vorgegebener Knoten, weil LF1 die Lieferung über S. 230 dem Transport zuordnet. Darunter das Glossar.
+
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check mit zwei Fragen (warum ein tieferer Preis sinnvoll sein kann, der die Kosten nicht deckt; wann er nur die Nachfrage verschiebt), die erste Antwort im Vergleich und «Das nehme ich mit» — *Preis aus Kosten, Angebot und Nachfrage erklären · Eine Empfehlung schriftlich verteidigen · Mir noch unklar*. Der Auftragsbogen greift auf S. 2 und S. 3 zurück.
+
+### Typische Stolpersteine
+
+> [!warnung] Rechnung mit Verlust verwechselt
+> «Die Resten bringen 15 Franken Verlust» oder «105 Franken Verlust»: Die 105 Franken Kosten der Resten fallen ohnehin an; der Verkauf bringt 90 Franken dazu, der Fehlbetrag sinkt von 105 auf 15 Franken. Woran du es erkennst: Die Lernenden vergleichen den Restenpreis mit den Kosten (6 ist kleiner als 7) und schliessen daraus, der Verkauf schade. Frag zurück: «Was fehlt am Abend, wenn wir die Resten wegwerfen?»
+
+> [!warnung] Preis nur aus Kosten erklärt
+> In LF1 erklären viele den Menüpreis allein mit den 7 Franken Kosten. Der Preis entsteht aus Angebot und Nachfrage (Kap. 2.7, S. 76); die Kosten zeigen, ob ein Angebot wirtschaftlich ist. Ohne diese Trennung bleibt LF3 ohne Medien unverständlich, denn dort sinkt der Preis bei grossem Angebot, obwohl die Tomaten nicht billiger hergestellt wurden.
+
+> [!warnung] «Wirtschaftlich» als Lehrmittelbegriff zitiert
+> Die Definition «Einnahmen decken die Kosten» ist eine Heftdefinition; das Lehrmittel definiert Wirtschaftlichkeit nicht. Wer dafür eine Seite angibt, belegt falsch. Lass in der E-Mail «im Heft» oder gar keine Fundstelle stehen; die Seiten 76–77 und 81 belegen Preisbildung und Produktionsfaktoren, nicht die Definition.
+
+> [!warnung] Zeitmarke und Zahl ohne Vorbehalt (Spur mit Medien)
+> Die Zeitmarken stammen aus den Untertiteln und können um einige Sekunden abweichen; das ist kein Fehler der Lernenden. Die UNO-Zahl am Anfang (laut Video 170 kg pro Person und Jahr, 00:34) ist eine Schätzung mit Stand 2024, und die Fachleute im Beitrag halten den Ländervergleich selbst für unsicher (02:48–03:03). Sie gehört nicht als Hauptgrund in die E-Mail; der Beitrag sagt ohnehin nichts zum Restenpreis.
+
+> [!troubleshooting] Herausforderung B — «Unter den Kosten verkaufen ist doch immer schlecht»
+> Spiegeln statt rechnen: «Stell dir vor, du bist die Küchenleitung um 13.15 Uhr. Die Portionen stehen da. Was ist besser für die Kasse am Abend: 90 Franken oder nichts?» Danach die Gegenfrage: «Und was, wenn das alle wissen?» — so findet die Person den Einwand selbst.
 
 > [!mehrdeutigkeit] Herausforderung B
-> Das Spannungsfeld: tiefer Preis im Laden gegen Ressourcenverbrauch in der Kette. Beide Seiten bleiben stehen — günstige Lebensmittel ernähren Menschen mit kleinem Budget, und ein Preis zeigt nur die Kosten, die jemand in Rechnung gestellt hat. Eingriff, wenn das Profil zur Anklage wird: «Ihre Aufgabe ist der Beleg, nicht das Urteil. Was steht in Ihrem Profil, das jemand nachprüfen kann?»
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Ein tiefer Restenpreis freut die Gäste und rettet Essen, deckt aber die Kosten nicht. Dazu steht die Frage: volle Auswahl bis zuletzt oder weniger wegwerfen?<!--/hko-->»
+> Beide Wege sind gültig: Restenpreis mit Bedingung oder kleinere Kochmenge mit Vorbestellung. Nicht gültig ist «beides ist gut» ohne Entscheid — frag dann: «Welchen Satz würdest du der Küchenleitung als Erstes schreiben?»
 
-### Wo welche SK geübt wird
+### Tafelbild — Begriffsnetz Heft B
 
-| SK | Demonstration |
-|---|---|
-| SK1 Quellen unterscheiden | In LF2 und LF3 trennen die Lernenden belegte Angaben aus Lehrmittel und Etikette von blossen Behauptungen einer Dokumentation und weisen jede Quelle einzeln aus. |
-| SK9 Nachhaltig handeln | Das Produktprofil verlangt, ökologische, ökonomische und soziale Folgen derselben Kette gemeinsam zu betrachten statt nur den Umweltaspekt. |
-
----
-
-## 5. Herausforderung C — Abwägen
-
-### Steckbrief
-
-| Feld | Inhalt |
-|---|---|
-| Titel | Was sich ändern liesse |
-| Sub-Herausforderung | Abwägen — normativ und prospektiv, Wirkung gegen Kosten |
-| Persona | <!--hko:hf_C.persona|persona-->Lernende/r EFZ, 2. Lehrjahr — eigener Lehrbetrieb, eigener Wohnort<!--/hko--> |
-| Aspekte | Ökologie (R1), Wirtschaft (R2), Ethik (R3) |
-| Sprachmodi | Produktion multimedial (SM6) · Interaktion und Kollaboration schriftlich (SM8) |
-| Schlüsselkompetenzen | SK3 Innovation und Problemlösungen entwickeln · SK9 Nachhaltig handeln · SK5 Werthaltungen reflektieren |
-| Handlungsprodukt | Meinungsorientierte Multimedia-Kurzpräsentation mit Vergleichstabelle und schriftlicher Rückmeldung |
-| Wissensknoten | umweltpolitische_instrumente |
-
-### Die Herausforderung
-
-> «Ich weiss jetzt, was drei Tage lang auf meinem Teller lag, und ich habe einen Weg rückwärts verfolgt. Was ich nicht weiss: ob es überhaupt etwas bringt, wenn ich etwas ändere. […] Im Lehrmittel lese ich, dass wir in der Schweiz heute rund 6500 Watt pro Person verbrauchen, angestrebt sind 2000. Drei Möglichkeiten liegen für mich auf dem Tisch: eine bei mir selbst, eine im Lehrbetrieb, eine über eine allgemeine Regelung. Jede wirkt anders, und jede kostet jemanden etwas.»
-
-**Leitfrage:** «<!--hko:hf_C.leitfrage-->Welche Änderung bewirkt wie viel — und wer trägt ihre Kosten?<!--/hko-->»
-
-> [!hinweis] Qualität der Herausforderung (8 Merkmale Lernsituation)
-> **Authentizität:** beide Sätze aus dem Situationstext fallen in jeder Klasse. **Verortung:** ich, Betrieb, allgemeine Regelung. **Problem:** Wirkung und Kosten sind beide unbekannt. **Affektivität:** der Abstand 6500 zu 2000 Watt provoziert. **Kognition:** vergleichen, abschätzen, entscheiden. **Aktivität:** Tabelle, Aufnahme, Rückmeldung. **LJ-Passung:** baut auf A und B auf. **Relevanz:** genau diese Abwägung prüft der KN.
-
-### Unterrichtsfahrplan
-
-AViVA-Bogen über ~3 Lektionen — Richtwerte, keine feste Taktung. Die Lernenden arbeiten selbstständig; Sie begleiten coachend und bestimmen Tempo und Dauer der Phasen selbst.
-
-| AViVA-Phase | Was passiert | Sozialform |
-|---|---|---|
-| Ankommen | Die beiden Sätze aus dem Situationstext gegenüberstellen, Positionen im Raum verteilen | Plenum |
-| Vorwissen | LF1: vier umweltpolitische Instrumente und Marktversagen (Kap. 9.3 S. 233) | Einzelarbeit |
-| Informieren | Kap. 9.3 S. 232 und S. 234–235 lesen; 3B-Schema Kap. 17.3 S. 394, Statement-Aufbau Kap. 16.2 S. 368 | Einzel- oder Partnerarbeit |
-| Verarbeiten | LF2 Möglichkeiten sammeln und zuordnen, LF3 Vergleichstabelle füllen und entscheiden, LF4 ein Argument ausbauen, Aufnahme | Partnerarbeit |
-| Auswerten | Schriftliche Rückmeldung an ein anderes Paar, eigene Empfehlung überarbeiten, Reflexion | Partnerarbeit |
-
-### Leitfragen mit Coaching-Hinweisen
-
-**LF1 (K2):** Erklären Sie die vier umweltpolitischen Instrumente mit je einem Beispiel und halten Sie fest, warum das Lehrmittel Umweltverschmutzung als Marktversagen bezeichnet.
-
-> [!coaching] LF1
-> Sammeln Sie zuerst reale Beispiele (Abfallsackgebühr, CO₂-Abgabe, Tempolimit, Kehrichtverbrennungsanlage) und lassen Sie sie den vier Instrumenten zuordnen. Die Zuordnung ist der Lernschritt, die Definition folgt daraus.
-
-**LF2 (K3):** Sammeln Sie zwei bis drei Änderungsmöglichkeiten, die an Ihren Befunden aus A und B ansetzen, und ordnen Sie jede einer Ebene und einem Instrument zu.
-
-> [!warnung] Typischer Stolperstein bei LF2
-> Die Möglichkeiten werden zu Wünschen: «weniger Foodwaste», «bewusster einkaufen». Das lässt sich weder einem Instrument zuordnen noch beziffern. Faustregel für die Klasse: Eine Massnahme, die man keinem der vier Instrumente zuordnen kann, ist noch keine Massnahme.
-
-**LF3 (K3):** Schätzen Sie Wirkung und Kosten je Möglichkeit ab, entscheiden Sie begründet — und benennen Sie, was gegen Ihre Wahl spricht.
-
-> [!coaching] LF3 — erst die Tabelle füllen, dann entscheiden
-> Bestehen Sie darauf, dass alle Zeilen der Vergleichstabelle stehen, bevor jemand eine Empfehlung formuliert. Wer zuerst entscheidet, füllt die Tabelle rückwärts aus, und die Abwägung wird zur Kulisse.
-
-> [!troubleshooting] Herausforderung C — «Ich kann die Wirkung doch gar nicht ausrechnen»
-> Kommt bei LF3 und blockiert das Weiterarbeiten. Interventionssatz — als Rückfrage: «Sie müssen nicht rechnen. Sagen Sie mir zuerst: wirkt Ihre Möglichkeit eher wie ein Tropfen oder eher wie ein Hebel — und woran machen Sie das fest?» Damit ist die Grössenordnung gefordert, nicht die Zahl. Weiterführung: das Wort «geschätzt» ist ausdrücklich erlaubt und wird nicht abgewertet; eine ehrliche Grössenordnung ist mehr wert als eine erfundene Zahl.
-
-**LF4 (K3+):** Formulieren Sie die These in einem Satz und genau ein vollständig ausgebautes Argument nach dem 3B-Schema, so wie Sie es sprechen würden.
-
-> [!coaching] LF4
-> Lassen Sie das Argument einmal laut sprechen und stoppen Sie die Zeit — dann ist klar, wie viel von den 90 Sekunden ein einziges Argument braucht. Danach entscheidet sich von selbst, ob zwei oder drei Argumente in die Aufnahme passen.
-
-### Tafelbild — fachliche Soll-Lösung
-
-> [!tafelbild] Erwartungsbild — Was sich ändern liesse
-> **Pflicht — diese drei Äste sollen alle finden:**
-> - **Drei Ebenen:** bei mir selbst (Einkauf, Menge, Zubereitung) · im Lehrbetrieb (Pausenverpflegung, Einkauf, Abfall) · über eine allgemeine Regelung (Abgabe, Vorschrift, Deklaration) · auf welcher Ebene liegt mein grösster Hebel?
-> - **Vier Instrumente:** Appelle kosten wenig und verpflichten niemanden · Anreize über Verursacherprinzip und Lenkungsabgabe · Verbote und Beschränkungen wirken direkt und treffen alle · Nachsorge repariert im Nachhinein und verhindert nichts (Kap. 9.3 S. 233)
-> - **Wirkung und Kosten:** Wirkung als Zahl oder Grössenordnung · Kosten in Franken, Zeit oder Bequemlichkeit · wer zahlt: ich, der Betrieb, die Allgemeinheit · Wirkung sofort oder erst nach Jahren
+> [!tafelbild] Erwartungsbild — Begriffsnetz um das gemeinsame Zentrum
+> **Zentrum:** «<!--hko:hf_B.mindmap_zentrum-->Günstig essen oder Ressourcen schonen<!--/hko-->»
 >
-> **Vertiefung — für 100 %:**
-> - **Was gegen meine Wahl spricht:** wen die Massnahme härter trifft als andere · was sie nicht löst · warum die verworfene Möglichkeit trotzdem vertretbar bleibt
-
-### Scaffold-Werkstatt (zum Abgeben)
-
-**Vergleichstabelle (Kern des Handlungsprodukts):**
-
-| Möglichkeit | Ebene | Instrument | Wirkung (Zahl oder Grössenordnung) | Kosten | Wer zahlt |
-|---|---|---|---|---|---|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| 3 |  |  |  |  |  |
-
-**Drehbuch für die gesprochene Spur (~90 Sekunden):**
-
-```
-0:00–0:10  These:        «Ich empfehle …, weil …»
-0:10–0:55  Argumente:    Behauptung – Begründung mit meiner Zahl – Beispiel (3B)
-0:55–1:15  Gegenposition: «Gegen meine Wahl spricht, dass …»
-1:15–1:30  Schluss:      Was ich trotzdem tue — und was ich in Kauf nehme
-```
-
-**Rückmeldung an ein anderes Paar (80–120 Wörter, zwei Prüffragen):**
-
-```
-1. Ist die Wirkung beziffert — mit Zahl oder wenigstens Grössenordnung?  ja / nein, weil …
-2. Ist gesagt, wer die Kosten trägt?                                     ja / nein, weil …
-Ein Satz, was ich an eurer Empfehlung überzeugend fand: ……
-```
-
-**Satzanfänge zum Abgeben:** «Ich empfehle …, weil …» · «Diese Massnahme wirkt in der Grössenordnung von …, gemessen an …» · «Die Kosten trägt dabei …» · «Gegen meine Wahl spricht, dass …»
-
-**Strategien:** Erst die Tabelle vollständig füllen, dann entscheiden · eine Massnahme ohne Instrument ist ein Wunsch · die Spur einmal laut sprechen und stoppen, bevor aufgenommen wird · die Gegenposition gehört in die Empfehlung, nicht danach.
-
-**Aufbau:** Ausgangslage – Vergleichstabelle – These – Argumente – Gegenposition – Schluss.
-
-**Gütekriterien (aus dem Lernfortschritt):** vier Instrumente korrekt unterschieden und belegt · jede Möglichkeit einer Ebene und einem Instrument zugeordnet · zu jeder Möglichkeit eine Grössenordnung der Wirkung und ein benannter Kostenträger · Empfehlung nennt beide Seiten des Zielkonflikts und lässt die verworfene Möglichkeit vertretbar stehen.
-
-> [!differenzieren] 80 vs. 100 — Herausforderung C
-> **Alle (80 %):** Die drei Ebenen werden mit je einer fertig formulierten Möglichkeit vorgegeben; die Lernenden schätzen nur Wirkung und Kosten ab und entscheiden. **Schnellere (100 %):** Zusätzlich prüfen, wie sich die Empfehlung ändern würde, wenn die Kosten auf einen anderen Träger verschoben würden — das ist die Stufe-4-Bewegung des KN im Kleinen.
-
-### Wann ist das Produkt fertig?
-
-**Wann ist das Produkt fertig?** (Selbstcheck — formativ, nicht benotet)
-
-*Leitfragen*
-<!--hko:hf_C.bewertungsraster[0].vollstaendig_wenn|checkliste-->
-☐ Alle vier Leitfragen sind schriftlich beantwortet.
-☐ LF1 nennt alle vier Instrumente mit je einem Beispiel und erklärt den Begriff Marktversagen.
-☐ LF2 ordnet jede Möglichkeit einer Ebene und einem Instrument zu.
-☐ LF3 nennt zu jeder Möglichkeit Wirkung und Kostenträger und entscheidet begründet.
-<!--/hko-->
-
-*Mindmap*
-<!--hko:hf_C.bewertungsraster[1].vollstaendig_wenn|checkliste-->
-☐ Alle drei Pflicht-Äste sind befüllt.
-☐ Der Ast «Wirkung und Kosten» unterscheidet mindestens zwei verschiedene Kostenträger.
-☐ Mindestens eine Verbindung zwischen «Drei Ebenen» und «Vier Instrumente» ist eingezeichnet.
-<!--/hko-->
-
-*Handlungsprodukt*
-<!--hko:hf_C.bewertungsraster[2].vollstaendig_wenn|checkliste-->
-☐ Die Vergleichstabelle enthält zwei bis drei Möglichkeiten mit Ebene, Instrument, Wirkung, Kosten und Kostenträger.
-☐ Die gesprochene Empfehlung dauert rund 90 Sekunden und folgt dem Aufbau These – Argumente – Gegenposition – Schluss.
-☐ Mindestens ein Argument ist vollständig nach dem 3B-Schema gebaut und stützt sich auf eine eigene Zahl oder eine Zahl aus dem Lehrmittel.
-☐ Die schriftliche Rückmeldung an das andere Paar umfasst 80 bis 120 Wörter und beantwortet beide Prüffragen.
-<!--/hko-->
-
-*Reflexion*
-<!--hko:hf_C.bewertungsraster[3].vollstaendig_wenn|checkliste-->
-☐ Alle drei Reflexionsfragen sind beantwortet.
-☐ R3 nennt ein überprüfbares Anzeichen, nicht eine Absicht.
-<!--/hko-->
-
-### KI-Einsatz in dieser Herausforderung
-
-> [!ki_einsatz] KI-Nutzungsideen — Herausforderung C (Empfehlung mit Vergleichstabelle)
-> - **Gegenposition simulieren:** die KI die Rolle der Person übernehmen lassen, die die Kosten trägt, und die eigene Empfehlung dagegen verteidigen — die stärksten Einwände wandern in die Gegenposition der Aufnahme.
-> - **Sprechspur prüfen:** den Entwurf der 90 Sekunden gegenlesen lassen: Steht die These am Anfang? Trägt jedes Argument eine Zahl? Bleibt der Zielkonflikt offen?
-> - **Nicht:** die Wirkung schätzen lassen. Eine von der KI gelieferte Grössenordnung ohne Herleitung ist genau die Sorte Zahl, die diese Einheit zu prüfen lehrt.
-
-### Coaching & Scaffolds — auf einen Blick
-
-> [!coaching] Die drei Moves dieser Herausforderung
-> 1. Bei LF1 reale Beispiele sammeln und den vier Instrumenten zuordnen lassen.
-> 2. Bei LF3 die Tabelle vollständig verlangen, bevor jemand entscheidet.
-> 3. Bei LF4 das eine Argument laut sprechen und die Zeit stoppen lassen.
+> **Vorgegebene Knoten (zugleich das Glossar des Hefts):**
+> - «<!--hko:hf_B.mindmap_aeste[0].titel-->Kosten einer Portion<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[0].punkte[0]-->Herstellungskosten<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[1]-->Transportkosten<!--/hko--> · <!--hko:hf_B.mindmap_aeste[0].punkte[2]-->Graue Energie<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[1].titel-->Angebot und Nachfrage<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[1].punkte[0]-->Angebot<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[1]-->Nachfrage<!--/hko--> · <!--hko:hf_B.mindmap_aeste[1].punkte[2]-->Marktpreis<!--/hko-->
+> - «<!--hko:hf_B.mindmap_aeste[2].titel-->Wirtschaftlichkeit und Abfall<!--/hko-->»: <!--hko:hf_B.mindmap_aeste[2].punkte[0]-->Wirtschaftlichkeit<!--/hko--> · <!--hko:hf_B.mindmap_aeste[2].punkte[1]-->Food Waste<!--/hko-->
+> - Zwei leere Knoten: in der Spur ohne Medien etwa Marktgleichgewicht und Angebotskurve (S. 76–77), in der Spur mit Medien etwa Kaufkraft und Sortiment (Beitrag).
+> - «gilt auch bei …» (offener Ast): eigene Beispiele, etwa eine Bäckerei, die Brot ab 18 Uhr günstiger verkauft, ein Hofladen mit Gemüse vom Vortag oder der Kiosk am Ende eines Turniers.
 >
-> **Zum Abgeben bereit:** Vergleichstabelle · Drehbuch 90 Sekunden · Rückmeldeblatt mit zwei Prüffragen · Satzanfänge.
+> **Tragfähige Verbindungen, zum Beispiel:** Nachfrage → Marktpreis («bildet zusammen mit dem Angebot den») · Herstellungskosten → Angebot («steigen sie, verschiebt sich das») · Transportkosten → Graue Energie («zeigen einen Teil der») · Angebot → Food Waste («ist es grösser als die Nachfrage, droht») · Food Waste → «gilt auch bei …» («gibt es auch dort»). Es zählt, dass die Beschriftung den Zusammenhang nennt, nicht welche fünf Linien gewählt werden.
+>
+> **Optionale Vertiefung (für 100 %):** <!--hko:hf_B.lernfortschritt.scaffold_100-->Nennen Sie in der E-Mail einen dritten Weg, etwa Resten zum Mitnehmen am Abend, und rechnen Sie ihn mit den Zahlen von S. 1 durch.<!--/hko-->
 
-> [!coaching] Perspektivenwechsel
-> Bevor die Empfehlungen fallen: Jedes Paar formuliert zwei Sätze aus der Sicht derjenigen Person, die seine Massnahme bezahlen müsste. Das ist der wirksamste Eingriff gegen Empfehlungen, die grosszügig mit fremdem Geld sind — und es macht den Zielkonflikt zwischen Wirkung und Kostenträgerschaft erlebbar, statt ihn nur zu behaupten.
+### Wann ist das Heft fertig? (Selbstcheck — formativ, nicht benotet)
 
-### Mehrdeutigkeit halten
+**<!--hko:hf_B.bewertungsraster[0].produkt-->Leitfragen<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[0].vollstaendig_wenn|checkliste-->
+☐ LF1 erklärt Preisbildung und ordnet drei Kostenteile zu
+☐ LF2: Einnahmen, Fehlbetrag und wartende Gäste gerechnet
+☐ LF4: Position, Rückfrage und Antwort notiert
+<!--/hko-->
 
-> [!mehrdeutigkeit] Herausforderung C
-> Das Spannungsfeld: grosse Wirkung gegen die Frage, wer die Kosten der Änderung trägt. Beide Seiten bleiben begründbar — kleine Schritte ändern am Abstand zwischen 6500 und 2000 Watt wenig, und eine eigene, kleinere Massnahme bürdet niemandem sonst Kosten auf und findet tatsächlich statt. Eingriff, wenn die Klasse in «richtig/falsch» kippt: «Nennen Sie mir zuerst, wer Ihre Massnahme bezahlt. Danach reden wir über die Wirkung.»
+**<!--hko:hf_B.bewertungsraster[1].produkt-->Quelle<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[1].vollstaendig_wenn|checkliste-->
+☐ LF3: Fragen a) bis c) beantwortet
+☐ LF3 b): Bezug zur Situation auf S. 1
+☐ LF3 c): in ganzen Sätzen
+<!--/hko-->
 
-### Wo welche SK geübt wird
+**<!--hko:hf_B.bewertungsraster[2].produkt-->E-Mail und Antworten<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
+☐ E-Mail mit 120–150 Wörtern und beiden Namen
+☐ Empfehlung mit zwei Gründen mit Zahl und einem Einwand
+☐ Je Person eine Antwort auf die Rückfrage
+<!--/hko-->
 
-| SK | Demonstration |
-|---|---|
-| SK3 Innovation und Problemlösungen entwickeln | In LF2 und in der Vergleichstabelle entwickeln die Lernenden eigene Lösungsvorschläge auf drei Ebenen, statt vorgegebene Massnahmen zu beurteilen. |
-| SK9 Nachhaltig handeln | Die Empfehlung verlangt, ökologische Wirkung, ökonomische Kosten und die soziale Frage der Kostenträgerschaft in einem Entscheid zusammenzuführen. |
-| SK5 Werthaltungen reflektieren | In LF3 und im Ast «Was gegen meine Wahl spricht» prüfen die Lernenden die eigene Haltung gegen die verworfene Möglichkeit und lassen diese begründbar stehen. |
+**<!--hko:hf_B.bewertungsraster[3].produkt-->Abschluss<!--/hko-->**
+<!--hko:hf_B.bewertungsraster[3].vollstaendig_wenn|checkliste-->
+☐ Begriffsnetz mit mind. 5 beschrifteten Verbindungen
+☐ Quer-Check abgehakt
+☐ «Das nehme ich mit» ausgefüllt
+<!--/hko-->
 
----
+> [!differenzieren] 80 vs. 100 — Herausforderung B
+> **80 % (alle):** E-Mail mit Empfehlung, zwei Gründen mit Zahl, einem Einwand mit Antwort und beiden Namen; je Person eine Antwort auf die Rückfrage in Ich-Form. Als Stütze dienen das Beispiel auf S. 7 (E-Mail und Rückfrage zum Salat im Hofladen), die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** Die Lernenden schlagen in der E-Mail einen dritten Weg vor, etwa Resten zum Mitnehmen am Abend, und rechnen ihn mit den Zahlen von S. 1 durch.
 
-## 6. Austausch & Transfer — das eigenständige Abschluss-Arbeitsblatt
+## 5. Quellen-Stand
 
-Der Austausch und der Transfer bilden ein eigenes Set-Dokument, kein Kapitel im Herausforderungsheft. Es bietet drei wählbare Sozialformen; die Transfer-Hälfte ist in allen dreien identisch.
+Die Tabelle entsteht beim Laden aus der Quellenkartei und zeigt den Stand, an dem Abruf, Titel, Datum und Sachlage zuletzt geprüft wurden. Das Repository enthält nur diese Metadaten, keine Volltexte und keine Transkripte.
 
-> [!hinweis] Was auf dem Blatt steht
-> Erste Hälfte: der Austausch in der gewählten Sozialform. Zweite Hälfte: der Prüfweg (fünf Schritte) und seine Anwendung auf einen aktuellen Fall. Die Dekontextualisierungs-Fragen der drei Herausforderungen stehen als Beispiele daneben.
+<!--hko:quellen|quellenstand-->
+| Rolle | Titel | Herausgeber | Datum | Verortung | Länge | Geprüft am | Link |
+|---|---|---|---|---|---|---|---|
+| A · Quelle (q-321.2a-pflicht) | Streit am Grill – Darf man Tiere essen? | SRF News | 16.06.2022 | Abs. 1–10, Anfang bis Ende «Cervelat aus Erbsen» | 415 Wörter | 05.12.2026 | [srf.ch](https://www.srf.ch/news/schweiz/streit-am-grill-darf-man-tiere-essen) |
+| A · Ersatzquelle (q-321.2a-pflicht-ersatz) | Nachhaltige Ernährung verringert Krebsrisiko – die Übersicht | SRF News | 15.07.2025 | Abs. 1–4 und 9–11, ohne «Konkrete Ergebnisse» und «Bio…» | 312 Wörter | 05.12.2026 | [srf.ch](https://www.srf.ch/news/gesellschaft/studie-zur-gesundheit-nachhaltige-ernaehrung-verringert-krebsrisiko-die-uebersicht) |
+| A · Vertiefung 1 (q-321.2a-vertiefung-1) | Welt ohne Fleisch? – Die Ernährung der Zukunft | SRF school | 22.02.2025 | 05:13–09:05 | 3:52 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:7be6e30b-63c8-46c3-8801-e076e763b92b&subdivisions=false) |
+| A · Vertiefung 2 (q-321.2a-vertiefung-2) | Mangos: Grosse Unterschiede bei der Ökobilanz | SRF Kassensturz | 05.06.2018 | ganzer Text | 545 Wörter | 05.12.2026 | [srf.ch](https://www.srf.ch/sendungen/kassensturz-espresso/suedfruechte-transport-mangos-grosse-unterschiede-bei-der-oekobilanz) |
+| B · Quelle (q-321.2b-pflicht) | Schweiz beim Foodwaste an der Spitze Europas | SRF 10 vor 10 | 28.03.2024 | 00:00–03:31 | 3:31 Min. | 05.12.2026 | [srf.ch](https://www.srf.ch/play/embed?urn=urn:srf:video:1ec156a6-6b67-4f7c-aa33-cac296eb5910&subdivisions=false) |
+| B · Vertiefung 1 (q-321.2b-vertiefung-1) | Food Waste – tausende von Franken landen im Müll | Radio SRF 1 | 24.03.2025 | ganzer Text | 558 Wörter | 05.12.2026 | [srf.ch](https://www.srf.ch/radio-srf-1/food-waste-in-der-gastronomie-wenn-pures-geld-im-abfall-landet) |
+| B · Vertiefung 2 (q-321.2b-vertiefung-2) | Food Waste: Der Bundesrat verfehlt sein Ziel massiv | SRF News | 06.05.2026 | ganzer Text | 287 Wörter | 05.12.2026 | [srf.ch](https://www.srf.ch/news/gesellschaft/weggeworfene-lebensmittel-food-waste-der-bundesrat-verfehlt-sein-ziel-massiv) |
+<!--/hko-->
 
-### Bei Variante C (Gruppenarbeit) — volles Gruppenpuzzle, 45 Minuten
+**Was du über die Quellen wissen musst**
 
-| Runde | Auftrag | Zeit | Deine Moderation |
+- **Quelle A** (SRF News, 2022) ist ein Begleittext zu einer Debattensendung. Die Zahlen zum Fleischkonsum gelten für 2021 (52 kg pro Kopf, Abs. 4) und sind Aussagen der Quelle; der Anteil von bis zu 30 % der Treibhausgase stammt laut Artikel (Abs. 7) aus Studien, nicht aus einer geprüften Primärquelle. Der Abschnitt «Weidetötung» (Abs. 11–12) gehört nicht zum Ausschnitt.
+- **Ersatzquelle A** (SRF News, 2025) berichtet über eine Gesundheitsstudie. Für das Heft zählen die Definition der UNO (Abs. 3) und der zu kleine Anteil pflanzlicher Lebensmittel (Abs. 9); das Krebsrisiko ist Nebenbefund. Abs. 10 ist der Zwischentitel «Korrektur», Abs. 11 berichtigt eine Zahl in Abs. 9 — lies die berichtigte Fassung.
+- **Vertiefung A1** (SRF school, Video) ist **bis 14.12.2027 online**; danach entfällt diese freiwillige Vertiefung. Zahlen weltweit, USA und EU, nicht Schweiz; die Wasserwerte weichen gerundet von S. 229 ab, das ist Teil der Aufgabe.
+- **Vertiefung A2** (Kassensturz, 2018) ist eine Berechnung eines Fachmanns mit Stand 2018; die Angaben zu den Läden sind veraltet und gehören nicht zum Auftrag.
+- **Quelle B** (SRF «10 vor 10», 2024) ist ein Videosegment ohne Ablaufdatum und ohne Ersatzquelle. Die Zeitmarken sind relativ zum Segment, aus den Untertiteln gerechnet und am Player nicht gegengehört. Die UNO-Schätzung (170 kg pro Person und Jahr, laut Video 00:34) gilt mit Stand 2024; der Teil zu Frankreich und zum Aktionsplan ab 03:31 gehört nicht zum Ausschnitt.
+- **Vertiefung B1** (Radio SRF 1, 2025): Kostenangabe aus einer Studie von 2018 (rund 24 Franken pro kg), heute laut Coach geschätzt 30 bis 40 Franken — beides Aussagen der Quelle mit Jahr.
+- **Vertiefung B2** (SRF News, 06.05.2026) gibt den aktuellen Stand des Aktionsplans wieder; siehe Standkasten.
+
+> [!hinweis] Stand Dez. 2026 — aktuelle Zahlen nur hier und in Vertiefung B2
+> Laut Bilanz des Bundesrats vom 06.05.2026 sanken die Lebensmittelverluste in der Schweiz 2017–2024 um rund 5 %, statt der angestrebten 25 % bis 2025; die nächste Überprüfung ist für 2028 angekündigt (Vertiefung B2). Diese Zahl steht in keiner Pflichtantwort. Alle übrigen Quellenzahlen tragen ihr eigenes Jahr: 52 kg Fleisch pro Kopf (2021), rund 24 Franken pro kg Food Waste in der Gastronomie (laut Studie 2018, heute laut Coach geschätzt 30 bis 40 Franken), 170 kg pro Person und Jahr (laut Video: UNO, Stand 2024), Mangos (2018). Bestehe darauf, dass die Lernenden diese Jahre mitschreiben.
+
+> [!hinweis] Austauschweg für Fall und Quelle
+> Situationen, Fallzahlen, LF1, LF2, Produkt, Auftrag und KN hängen an keiner Quelle und bleiben bei einem Wechsel gleich (LF4 siehe unten). Wird eine Quelle ersetzt, wechseln: die Karte in der Quellenkartei, der Ausschnitt, die «Wörter zur Quelle», LF3 a) und b) samt Lösung und Etiketten der Fundzeilen, in der Spur mit Medien auch LF4 (Text in Heft A, Hilfen, Stimmen und Lösung), der Quellenbeleg, den Schritt 03 aus LF3 c) übernimmt (die Heftseite S. 5 bleibt), der Quellen-Stand hier. Verbindlich bleibt der Ertrag von LF3: in Heft A ein Fakt mit Fundstelle und eine Möglichkeit für Folie 2 und 3, in Heft B eine Massnahme mit Wirkung auf Kosten oder Abfall. Aktuelle Zahlen kommen nur in eine Vertiefung und in den datierten Standkasten, nie in eine Pflichtantwort.
+
+> [!hinweis] Links pflegen
+> Prüfe die Links **halbjährlich** und vor jedem Einsatz der Medien-Spur; eine automatische Prüfung gibt es nicht. Fällt eine Quelle dauerhaft aus, wird sie nach dem Austauschweg ersetzt, und die Tabelle oben zieht beim nächsten Laden von selbst nach. Bis dahin läuft das betroffene Heft in der Spur ohne Medien.
+
+## 6. Gemeinsamer Auftrag «Vier Abende, eine Haushaltskasse»
+
+### Funktion
+
+Der gemeinsame Auftrag ist die **Generalprobe mit Rückmeldung**: ein neuer Fall in einem neuen Lebensbereich (<!--hko:set.gemeinsamer_auftrag.lebensbereich-->Wohnen (Wohngemeinschaft)<!--/hko-->), der die Werkzeuge aus Heft A (Ressourcen und Dimensionen) und Heft B (Preis × Menge, Kosten, Abfall) verbindet. Er wird mit **allen vier KN-Kriterien** zurückgemeldet, im selben Wortlaut und mit denselben Punkten wie im KN — aber **ohne Note**.
+
+- **Gleiche Anforderung, anderer Fall:** Der Auftrag verbindet A und B auf dem Niveau des KN (K3–K4), mit eigenem Fall, eigenen Zahlen und eigener Produktform.
+- **In allen Spuren identisch:** Hier laufen die Spuren zusammen; alle Angaben, auch das Wochenblatt mit acht Zeilen, stehen auf dem Bogen. Ein Medium braucht es nicht.
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt je Heft, was der Auftrag braucht — Heft A S. 2–3 (Dimensionen und Ressourcen) und S. 6 (Möglichkeit mit Wirkung und Nachteil), Heft B S. 2 (Preis aus Kosten, Angebot und Nachfrage) und S. 3 (Preis × Menge).
+- **Sprachmodi:** Keiner der vier KN-Modi wird von einem Heft geführt; der Auftrag nimmt darum die zwei Modi, die mehr KN-Formen tragen: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Rezeption schriftlich und bildlich<!--/hko--> und <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion schriftlich und bildlich<!--/hko-->.
+
+### Die Situation
+
+<!--hko:set.gemeinsamer_auftrag.situation_text|quote-->
+> In unserer WG koche ich diese Woche an vier Abenden für uns drei; in der Haushaltskasse liegen 60 Franken. Im Kühlschrank sind noch Reis und ein halber Kohl. Mein Mitbewohner will jeden Abend Fleisch. Meine Mitbewohnerin sagt: «Am Wochenende werfen wir sowieso die Hälfte weg.» Wochenblatt des Quartierladens: (1) Hackfleisch Schwein, 500 g, Fr. 8.50, Schweiz · (2) Pouletbrust, 600 g, Fr. 13.50, Brasilien · (3) Rindsplätzli, 400 g, Fr. 16.–, Schweiz · (4) Linsen, 500 g, Fr. 2.80, Kanada · (5) Kartoffeln, 2 kg, Fr. 4.–, Schweiz, Saison · (6) Tomaten, 1 kg, Fr. 5.50, Spanien, ausser Saison · (7) Äpfel, 1 kg, Fr. 3.50, Schweiz, Saison · (8) Teigwaren, 1 kg, Fr. 2.50, Italien.
+<!--/hko-->
+
+**Leitfrage:** «<!--hko:set.gemeinsamer_auftrag.leitfrage-->Wie plane ich vier Abende so, dass wir satt werden, die Kasse reicht und wir Ressourcen schonen – auch wenn nicht alle dasselbe wollen?<!--/hko-->»
+
+**Spannungsfeld:** <!--hko:set.gemeinsamer_auftrag.mehrdeutigkeit.trade_off-->Satt werden mit kleinem Budget vs. Ressourcen schonen<!--/hko-->. Aktiviert werden zugleich:
+
+<!--hko:set.gemeinsamer_auftrag.aktivierte_trade_offs|liste-->
+- Gewohntes Essen vs. Ressourcen schonen
+- Grosse Auswahl vs. weniger wegwerfen
+<!--/hko-->
+
+**Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Werten Sie das Wochenblatt mit den Werkzeugen aus Heft A und B aus und schreiben Sie einen Wochenplan für die WG.<!--/hko-->
+
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Ressourcen einordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Wählen Sie drei Produkte. Welche Ressourcen stecken darin, welche Dimension ist betroffen? Werkzeug aus Heft A (S. 2–3).<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Auswertung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Notieren Sie auf A2 je Produkt die Zeilennummer, Preis, Herkunft oder Saison und eine Angabe zu den Ressourcen.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Kasse durchrechnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Rechnen Sie wie in Heft B (S. 3): Was kostet Fleisch an jedem Abend, was bleibt übrig?<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Wochenplan<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->Schreiben Sie auf A3 vier Abende mit Einkaufsliste und Summe (höchstens 60 Franken) und drei begründete Regeln für die WG.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Prüfen und einschätzen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->Prüfen Sie mit den vier Kriterien (A4) und notieren Sie Ihre wichtigste Änderung.<!--/hko-->
+
+**Abgaben**
+
+<!--hko:set.gemeinsamer_auftrag.abgaben|liste-->
+- Auswertung (A2): drei Produkte mit Zeilennummer
+- Wochenplan (A3) mit Summe und drei Regeln
+- Selbsteinschätzung auf den vier Kriterien (A4)
+<!--/hko-->
+
+> [!coaching] Mengen sind eine Annahme
+> Das Wochenblatt nennt Packungen, keine Portionen. Ob 500 g Hackfleisch einen Abend für drei reichen, wie viel vom Reis und vom halben Kohl noch da ist und ob ein Produkt zweimal gekauft wird, müssen die Lernenden selbst annehmen. Eine begründete Annahme genügt, sie muss aber auf A3 stehen («Annahme: eine Packung reicht für einen Abend zu dritt»). Auch Frühstück und Getränke nennt die Situation nicht; sie gehören nicht in die 60 Franken, wenn das so notiert ist.
+
+### Ablauf über drei Lektionen (Vorschlag)
+
+Der Ablauf ist ein Vorschlag. Der Bogen hat vier Seiten: **A1** Situation mit Wochenblatt, Zahlen, Leitfrage, Spannungsfeld, Auftrag, Schritte, Abgaben, Sozialform und der Kasten mit dem Bezug auf die Hefte · **A2** Auswertung des Wochenblatts (erstes Produkt, Schritt 02) · **A3** Wochenplan mit Einkaufsliste, Summe und drei Regeln (zweites Produkt, Schritt 04) · **A4** Selbsteinschätzung mit den vier KN-Kriterien, Spalten «Selbst» und «Fremd».
+
+| Lektion | Was geschieht | Bogen | Sozialform |
 |---|---|---|---|
-| 1 | Expertise teilen: welches Lebensmittel verfolgt, welche Zahl hat überrascht, welche Massnahme empfohlen — 90 Sek. pro Person | 15' | Zeit hart stoppen. Wer über 90 Sekunden geht, erzählt nach statt zu verdichten. |
-| 2 | Gemeinsamkeit abstrahieren: Was war in allen drei Herausforderungen nötig, damit eine Aussage über Nachhaltigkeit überprüfbar wurde? | 20' | Nicht sammeln lassen, sondern ordnen: an der Wandtafel drei Spalten — Zahl · Bezugsgrösse · Kostenträger. Jede genannte Bedingung muss in eine Spalte. |
-| 3 | Übertragung: Bei welchem Schritt war eine klare Bezugsgrösse am schwersten zu finden — und was folgt daraus, wenn jemand anders Ihnen eine Zahl präsentiert? | 10' | Auf die Umkehrung bestehen: von «ich musste belegen» zu «ich verlange Belege». Das ist die Brücke zum Transfer. |
+| 1 | Situation lesen, drei Produkte wählen, Ressourcen und Dimension einordnen, Auswertung schreiben, Kasse durchrechnen (Schritte 01–03) | A1–A2 | einzeln, Auswertung zu zweit vergleichen |
+| 2 | Wochenplan mit Einkaufsliste und drei begründeten Regeln, Selbsteinschätzung (Schritte 04–05) | A3–A4 | einzeln |
+| 3 | Rückmeldung, Verbesserung, eine Stelle neu schreiben | A4 | zu zweit, dann einzeln |
 
-> [!warnung] Die Qualität von Runde 2 entscheidet über den KN
-> Wenn Runde 2 bei «alle brauchten eine Zahl» stehen bleibt, fehlt den Lernenden im KN genau das Werkzeug, mit dem sie eine fremde Behauptung prüfen sollen. Zwingen Sie die Abstraktion: drei Spalten, jede Nennung muss zugeordnet werden.
+> [!hinweis] Sozialform
+> Der Auftrag hat keinen Interaktionsmodus; die Sozialform ist frei, die Produkte bleiben individuell. Der Vergleich zu zweit sichert die Auswertung, bevor jede Person ihren eigenen Plan schreibt. Empfehlung: <!--hko:set.gemeinsamer_auftrag.sozialform.empfehlung-->Vergleichen Sie zu zweit Ihre Auswertung des Wochenblatts. Ihren Wochenplan schreiben Sie selbst.<!--/hko-->
 
-> [!coaching] Plenum-Abschluss
-> Lassen Sie am Schluss einen einzigen Satz formulieren, der für alle drei Herausforderungen gilt, und schreiben Sie ihn an. Vergleichen Sie ihn danach mit dem Ankersatz aus Sektion 7 — die Differenz zeigt, was noch fehlt.
+### Der Wochenplan für die WG
 
-### Bei Variante A (alle drei einzeln) — verkürzter Austausch, ~15 Minuten
+Der Wochenplan richtet sich an die zwei Mitbewohnenden: vier Abende mit Gericht, eine Einkaufsliste mit Zeilennummern und Summe bis 60 Franken, dazu drei Regeln für die WG, jede mit Grund aus Wochenblatt oder Rechnung, eine davon gegen Abfall. Er ist kein Rezeptbuch und kein Ernährungsplan für die Lernenden selbst; bewertet wird die Begründung, nicht der Geschmack.
 
-Plenum statt Puzzle: Jede Lernende nennt eine Zahl, die sie überrascht hat, und einen Schritt, der in allen drei eigenen Herausforderungen nötig war. Danach direkt in den Transfer.
+- Er wird auf A3 von Hand geschrieben und mit dem Bogen abgegeben; wer am Gerät arbeitet, gibt einen Ausdruck oder die Datei direkt dir.
+- **Nichts wird auf die Plattform geladen.**
 
-### Bei Variante B (Auswahl 1–2) — gemischt
+### Kriterien und Indikatoren
 
-Austausch in Partnerarbeit über die tatsächlich bearbeiteten Herausforderungen, danach ein kurzes Plenum, in dem die fehlende Herausforderung von Ihnen in drei Sätzen ergänzt wird — ausdrücklich als Lücke deklariert, nicht als gleichwertiger Ersatz.
+Die vier Kriterien stehen auf A4 im Wortlaut des KN, mit denselben 0 bis 3 Punkten (Kap. 7). Woran du sie im Auftrag erkennst:
 
----
-
-## 7. Transfer — vom Fall zum Prinzip
-
-**Auftrag:** Die Lernenden schreiben zuerst ihren eigenen Prüfweg für Aussagen über nachhaltigen Konsum auf — fünf nummerierte Schritte, in eigenen Worten und ohne die eigenen Beispiele. Danach wenden sie ihn auf einen aktuellen Fall an, den Sie stellen, und entscheiden begründet.
-
-**Ziel — der Ankersatz:**
-
-> «<!--hko:set.dekontextualisierungs_aufgabe.ziel-->Eine Aussage über nachhaltigen Konsum ist erst dann überprüfbar, wenn benannt ist, welche Dimension sie meint, worauf ihre Zahl sich bezieht und wer die Kosten der vorgeschlagenen Änderung trägt.<!--/hko-->»
-
-> [!lernziel] So sieht guter Transfer aus
-> Ein tragfähiger Prüfweg funktioniert auch dort, wo es nicht um Essen geht. Profi-Check aus dem Arbeitsblatt: das Wort «Lebensmittel» testweise durch «Ferienreise» ersetzen. Beispielhafte Schrittfolge: 1. Behauptung genau fassen (wer sagt was, für wen, ab wann). 2. Dimension zuordnen — und benennen, welche fehlt. 3. Zahl und Bezugsgrösse prüfen. 4. Wirkungsebene und Kostenträger bestimmen. 5. Gegenposition formulieren und trotzdem entscheiden.
-
-> [!warnung] Typischer Stolperstein
-> Schwache Transfers erzählen den eigenen Fall noch einmal: «Zuerst schaue ich, was ich an drei Tagen gegessen habe.» Das ist kein Prüfweg, sondern eine Erinnerung. Wer den Weg nur an Lebensmitteln formulieren kann, hat ihn noch nicht abgelöst — lassen Sie in diesem Fall Schritt für Schritt jedes Wort streichen, das mit Essen zu tun hat, und den Schritt neu schreiben.
-
-### Der Anwendungsfall ist auswechselbar
-
-Der aktuelle Fall lebt **ausschliesslich hier**, im zweiten Schritt der Transfer-Aufgabe. Die Herausforderungen A/B/C, das Prinzip-Dokument und der Kompetenznachweis nennen ihn bewusst nirgends — dadurch bleibt die Einheit auch dann brauchbar, wenn der Fall erledigt ist.
-
-Der im Set-Dokument hinterlegte Fall ist die Volksinitiative «Für eine sichere Ernährung» (Ernährungsinitiative), über die am 27. September 2026 abgestimmt wurde: neuer Art. 104a BV mit einem Netto-Selbstversorgungsgrad von mindestens 70 Prozent innert zehn Jahren, mehr pflanzliche statt tierische Produktion, dazu neuer Art. 74a BV zum Schutz von Trinkwasser und Biodiversität. Bundesrat und Parlament empfahlen sie ohne Gegenvorschlag zur Ablehnung; getragen wurde sie vom Komitee um Franziska Herren, das Nein-Komitee führte der Schweizer Bauernverband an. Die Fundstellen (Bundesbeschluss BBl 2026 800, Botschaft BBl 2025 2506) und alle Angaben stehen vollständig in `set.json`.
-
-**Zwei Varianten — diese Einheit läuft im März und April 2027, also nach dem Abstimmungstermin:**
-
-| Variante | Wann | Auftrag |
+| Kriterium | Dim. | Indikator im Auftrag |
 |---|---|---|
-| **entschieden** *(Regelfall)* | Nach dem Abstimmungstermin | Eine Kernaussage aus dem damaligen Abstimmungskampf wählen, die fünf Prüfschritte darauf anwenden, danach zwei Schritte ergänzen: Was ist seit dem Entscheid tatsächlich geschehen, und wen trifft er? Welcher der fünf Schritte hätte das Ergebnis am ehesten vorhergesagt? |
-| **offen** | Solange eine Vorlage noch nicht entschieden ist | Eine Kernaussage der Ja- oder der Nein-Seite wählen, die fünf Prüfschritte anwenden und begründet entscheiden, ob die Aussage trägt — mit Angabe der gemeinten und der ausgelassenen Dimension, der Bezugsgrösse und des Kostenträgers. |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].kn_kriterium-->Fachkorrektheit<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[0].indikator_produkt-->Auswertung: Ressource und Dimension stimmen, je Produkt mit Zeilennummer.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].dimension-->SuK<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[1].indikator_produkt-->Wochenplan: jede Regel mit Grund aus Wochenblatt oder Rechnung, ein Einwand.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].kn_kriterium-->Ökologisches Prinzip<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[2].indikator_produkt-->Plan verbindet Einkauf, Ressourcen und Resten der WG mit einer Folge.<!--/hko--> |
+| <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].kn_kriterium-->Position / Werthaltung<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].dimension-->Ges<!--/hko--> | <!--hko:set.gemeinsamer_auftrag.feedback_kriterien[3].indikator_produkt-->Ich-Form: was ich der WG vorschlage; der Wunsch nach Fleisch ist ernst genommen.<!--/hko--> |
 
-Zur Einordnung bei der Variante «entschieden»: Bei einem Ja liegt im Frühjahr 2027 noch kein messbares Resultat vor — es läuft erst die Frist für die Ausführungsbestimmungen, sichtbar sind Vernehmlassungen und Entwürfe. Genau das ist guter Prüfstoff: Die Aufgabe fragt nach Wirkung, und die Antwort lautet hier zunächst «noch keine». Bei einem Nein wandert die Debatte in die Agrarpolitik AP30+; der Präzedenzfall Trinkwasserinitiative 2021 zeigt, dass Teilanliegen auch nach einer Ablehnung aufgegriffen werden.
+### Erwartungshorizont
 
-**Wenn Sie den Fall austauschen** — und das werden Sie früher oder später —, gelten die fünf Ersatzkriterien aus `set.json`: (a) eidgenössische oder kantonale Vorlage mit direktem Alltagsbezug zu Ernährung, Konsum oder Ressourcen · (b) mindestens eine belegbare Zahl in offiziellen Unterlagen, an der sich Schritt 3 üben lässt · (c) mindestens zwei Dimensionen der Nachhaltigkeit stehen im Konflikt, nicht im Konsens · (d) Betroffenheit auf mindestens zwei der drei Ebenen · (e) Pro- und Contra-Material öffentlich auf Deutsch verfügbar. Dieselben Kriterien erfüllen auch nicht-politische Fälle: das Nachhaltigkeitsversprechen einer Detailhändlerin, eine Zusage im eigenen Lehrbetrieb oder das Versprechen eines Labels.
+> [!erwartungshorizont] Gemeinsamer Auftrag — mehrere Pläne sind vertretbar
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[0]-->Die Auswertung nennt drei Produkte mit Zeilennummer, Preis und Herkunft oder Saison und je eine passende Ressourcenangabe: etwa Wasser und Futter für Fleisch (nach Lehrmittel Kap. 9.2, S. 229: Rind 15’455 l, Schwein 4800 l, Huhn 3900 l je kg Herstellung), Transportweg bei Poulet aus Brasilien oder Tomaten aus Spanien, graue Energie bei Ware ausser Saison (Kap. 9.2, S. 230; Kap. 1.5, S. 37). Die Dimension ist richtig zugeordnet (Kap. 9.3, S. 231).<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[1]-->Die Rechnung stimmt: Fleisch an jedem Abend, etwa (1) + (2) + (3) + (1) = 8.50 + 13.50 + 16.– + 8.50 = Fr. 46.50; mit Teigwaren, Kartoffeln und Tomaten Fr. 58.50 — es bleiben Fr. 1.50, Gemüse und Früchte fehlen fast ganz. Ein Plan mit drei Fleischabenden und einem Linsenabend (Reis und Kohl aus dem Kühlschrank) kommt mit Linsen, Kartoffeln, Teigwaren und Äpfeln auf Fr. 50.80.<!--/hko-->
+> - **Gut, wenn:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.gut_wenn[2]-->Der Wochenplan nennt vier Abende, eine Einkaufsliste mit Summe bis 60 Franken und drei Regeln mit Grund, darunter eine gegen Abfall (etwa: vor dem Einkauf in den Kühlschrank schauen, Reis und Kohl zuerst brauchen, Resten am Folgetag essen). Die Position steht in Ich-Form, der Wunsch nach Fleisch ist anerkannt.<!--/hko-->
+> - **Tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.tragfaehig-->Zum Beispiel: drei Fleischabende (Hackfleisch, Pouletbrust, Rindsplätzli), ein Linsenabend mit Reis und Kohl aus dem Kühlschrank, dazu Kartoffeln, Teigwaren und Äpfel statt Tomaten ausser Saison: Fr. 50.80; Regeln: Kühlschrank vor dem Einkauf prüfen, Resten am nächsten Tag essen, Fleisch kleiner portionieren. Ebenso tragfähig: Fleisch an jedem Abend, wenn die Rechnung aufgeht, die Mengen klein sind und eine Regel gegen Abfall und eine Folge für die Ressourcen begründet ist.<!--/hko-->
+> - **Nicht tragfähig:** <!--hko:set.gemeinsamer_auftrag.erwartungshorizont.nicht_tragfaehig-->Ein Plan über 60 Franken oder ohne Summe; Ressourcenangaben ohne Bezug zur Zeile des Wochenblatts; Regeln ohne Grund; ein Plan, der Fleisch einfach verbietet oder die Resten im Kühlschrank übergeht, ohne die anderen in der WG ernst zu nehmen.<!--/hko-->
 
----
+Nachgerechnet: Fleisch an jedem Abend mit den Zeilen (1), (2), (3) und nochmals (1) kostet 8.50 + 13.50 + 16.– + 8.50 = Fr. 46.50; mit Teigwaren (2.50), Kartoffeln (4.–) und Tomaten (5.50) Fr. 58.50, es bleiben Fr. 1.50. Der Plan mit drei Fleischabenden und einem Linsenabend kostet 8.50 + 13.50 + 16.– + 2.80 = Fr. 40.80, mit Kartoffeln, Teigwaren und Äpfeln (3.50) Fr. 50.80. Die Ressourcenangaben stützen sich auf Kap. 9.2, S. 229–230, Kap. 1.5, S. 37 und Kap. 9.3, S. 231 — dieselben Seiten wie in den Heften.
 
-## 8. Der Kompetenznachweis (KN)
+### Rückmeldung vor dem KN
 
-### Hybrid-Herausforderung — «Der Automat und die 40 Prozent»
+Zwischen der Abgabe und dem KN liegt im Vorschlag mindestens eine Lektion Rückmeldung, die dritte Lektion von Woche 3. Der Bogen lässt offen, wer die Spalte «Fremd» ausfüllt (du, eine Partnerin oder ein Partner, beide), und nennt weder Lehrperson noch Note. Im Vorschlag tauschen die Lernenden zuerst zu zweit die Wochenpläne und prüfen die Summe nach; danach gibst du Rückmeldung in der Spalte «Fremd» auf derselben Skala wie die Selbsteinschätzung, und jede Person schreibt eine Stelle neu. Wird diese Lektion gestrichen, verliert der Auftrag seinen Sinn; dafür gibt es den Puffer (Kap. 1).
 
-Persona: **Lernende/r EFZ, 2. Lehrjahr** — bewusst generisch, wie in allen drei Herausforderungen. Die Neuheit des Transfers liegt hier nicht in einer neuen Berufsrolle, sondern in der Situation: eine fremde Behauptung, ein fremder Anlass, ein Entscheid unter Zeitdruck.
+### Abgrenzung zum KN
 
-> In der Pausenzone hängt ein Aushang: Der Getränke- und Snackautomat soll umgestellt werden — weniger Importware, mehr regionale Produkte, andere Verpackung. Darunter steht gross: «40 Prozent weniger Umweltbelastung.» Woher die Zahl stammt, steht nirgends. Die Preise steigen um 30 Rappen pro Artikel. Bis Freitag sammelt die Klassensprecherin Rückmeldungen: zustimmen, ablehnen oder eine Bedingung stellen. Und die eigene Zahl fehlt: Was am Automaten tatsächlich gekauft wird, hat noch niemand erhoben.
+| | Gemeinsamer Auftrag | KN |
+|---|---|---|
+| Zweck | Übung mit Rückmeldung | Nachweis |
+| Kriterien | dieselben vier KN-Kriterien, gleicher Wortlaut, gleiche Punkte | vier KN-Kriterien |
+| Situation | neu, verbindet A und B, Lebensbereich Wohnen (WG) | neu, verbindet A und B, anderer Lebensbereich |
+| Produkt | Auswertung des Wochenblatts und Wochenplan mit Einkaufsliste und Regeln | eine der drei KN-Formen |
+| Rückmeldung | Selbsteinschätzung, Peer und Lehrperson, vor dem KN | Note |
 
-**Leitfrage:** «<!--hko:kn.hybrid_situation.leitfrage-->Welche Rückmeldung gebe ich ab — und woran mache ich fest, dass meine Begründung trägt?<!--/hko-->»
+Der Auftrag spielt in einem anderen Lebensbereich als der KN und verlangt schriftliche Produkte statt eines Gesprächs oder einer Prüfung — bei gleichen Kriterien. Keiner der Gegenstände aus Heft A, Heft B oder dem KN kommt im Auftrag vor:
 
-| Aus Herausforderung | zeigt sich im KN als |
+<!--hko:set.gemeinsamer_auftrag.kontext_ausschluss|liste-->
+- Grillabend, Unihockey, Vereinsabend (Heft A)
+- Personalrestaurant, Küchenleitung, Restenpreis (Heft B)
+- Lagerverpflegung, Lagerleitung, Rüsten (KN)
+<!--/hko-->
+
+## 7. Der Kompetenznachweis (KN)
+
+**Hybrid-Herausforderung: «<!--hko:kn.hybrid_situation.titel-->Zwei Menüpläne fürs Klassenlager<!--/hko-->»**
+
+<!--hko:kn.hybrid_situation.text|quote-->
+> Unsere Klasse fährt im Mai für fünf Tage ins Klassenlager. Die Lagerköchin schlägt zwei Menüpläne vor: Plan 1 mit Fleisch an jedem Tag kostet 15 Franken pro Person und Tag, Plan 2 mit Fleisch an zwei Tagen und Gemüse aus der Umgebung kostet 13 Franken, braucht aber jeden Morgen zwei Freiwillige zum Rüsten. Im letzten Lager wurde laut Lagerleitung jeden Abend eine volle Schüssel Beilagen weggeworfen. Einige sagen: «Im Lager will man richtig essen.» Die Lagerkasse hat für 22 Personen 1500 Franken. Welchen Plan empfehle ich der Klasse, und wie begründe ich ihn so, dass auch die anderen mitgehen?
+<!--/hko-->
+
+> [!hinweis] Warum der Fall neu sein muss
+> Die Persona ist dieselbe neutrale wie in den Datensätzen der Hefte (im gedruckten Heft steht sie nicht mehr); den Transfer trägt allein der Fall. Neu ist der Gegenstand: die Verpflegung einer ganzen Klasse während fünf Tagen, mit einer festen Lagerkasse statt eines Verkaufspreises und mit Arbeit (zwei Freiwillige zum Rüsten), die im Preis von Plan 2 nicht steckt. Nachgerechnet: Plan 1 kostet 15 × 22 × 5 = 1650 Franken und liegt 150 Franken über den 1500 Franken der Kasse; Plan 2 kostet 13 × 22 × 5 = 1430 Franken, es bleiben 70 Franken. Prüfgegenstand ist nicht die Rechnung allein, sondern ob die Lernenden Gewohnheit, Kosten und Ressourcen abwägen und eine Empfehlung so begründen, dass die anderen mitgehen.
+
+| Aus Heft | zeigt sich im KN als |
 |---|---|
-| **A** Erheben | «Ich weiss nicht einmal, was ich selbst kaufe» — die eigene Zahl fehlt und wäre mit einer Woche Strichliste und Kassenzetteln erhebbar, ohne App und ohne Konto |
-| **B** Rekonstruieren | Die Behauptung «40 Prozent weniger» steht ohne Bezugsgrösse und ohne die Kette dahinter da |
-| **C** Abwägen | Die 30 Rappen Aufschlag stellen die Wirkungs- und Kostenfrage: Was bringt die Umstellung, und wer bezahlt sie täglich mit? |
+| A (Gewohnheit und Ressourcen) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[0].scene_element-->Plan 1 mit Fleisch an jedem Tag gegen Plan 2 mit Fleisch an zwei Tagen und Gemüse aus der Umgebung, dazu der Satz «Im Lager will man richtig essen» — eine Essgewohnheit, hinter der Ressourcen stehen, und die Frage, welche Änderung die anderen mittragen.<!--/hko--> |
+| B (Preis, Kosten, Abfall) | <!--hko:kn.hybrid_situation.alignment_note.herausforderungen_mapping[1].scene_element-->Die Preise pro Person und Tag gegen die Kasse von 1500 Franken und die Schüssel Beilagen, die jeden Abend weggeworfen wurde — ein Preis, der sich aus Kosten ergibt, und Essen, das als Kosten und als Ressource verloren geht.<!--/hko--> |
 
-Keine neue Konfliktdimension: Alles, was die Szene verlangt, wurde in A, B oder C vorbereitet. Auch die Fallneutralität bleibt gewahrt — der KN nennt keine Vorlage, kein Datum und keine politische Zahl.
+**Methodenwahl**
 
-### Methodenwahl — Entscheidungshilfe
-
-| Methode | Format | Prüft primär | Sprachmodi | Wählen wenn |
+| Methode | Format | Prüft primär | Sprachmodi | Wähle, wenn |
 |---|---|---|---|---|
-| **Fachgespräch** | mündlich, 30–35 Min. | Tiefe des Verständnisses, Umgang mit Nachfragen | Rezeption schriftlich · Produktion mündlich · Interaktion mündlich | Variante C gelaufen ist — Sie merken sofort, wo das Puzzle dünn war |
-| **Mini Case schriftlich** | schriftlich, 45–60 Min. | Präzision, Beleg-Disziplin, schriftliche Argumentation | Rezeption + Produktion schriftlich und bildlich | Die Klasse gross ist und Sie vergleichbare Bedingungen brauchen |
-| **Werkschau + Transfer-Reflexion** | schriftlich (+ optional 5 Min. Präsentation) | Selbsteinschätzung, Abstraktion vom eigenen Produkt | Produktion multimedial · Produktion schriftlich und bildlich | Variante A gelaufen ist und drei eigene Produkte vorliegen |
+| Fachgespräch | <!--hko:kn.kn_typen[0].format-->mündlich, 30-35 Min. total pro Lernende/r<!--/hko--> | mündliche Begründung, Umgang mit Rückfragen, Werthaltung | Rez. schr., Prod. mündl., Interaktion mündl. | mündlich starke Klasse, genug Zeit für gestaffelte Gespräche (Kap. 1) |
+| Mini Case schriftlich | <!--hko:kn.kn_typen[1].format-->schriftlich, 45-60 Min.<!--/hko--> | Rechnung, Unterscheidung Preis und Wirtschaftlichkeit, schriftlicher Entscheid, Regeln | Rez. schr., Prod. schr. | grössere Gruppen, Vergleichbarkeit |
+| Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | Reflexion über das eigene Produkt (Folien oder E-Mail) und Übertragung auf den neuen Fall | Prod. schr. (+ mündl.) | Prozessorientierung, Differenzierung |
 
-> [!coaching] Methodenwahl an Klasse und Variante koppeln
-> Es gibt keine beste Methode, nur eine passende. Faustregel: Je weniger die Lernenden selbst durchlaufen haben, desto eher Fachgespräch — dort zeigt eine einzige Nachfrage, ob jemand die Bezugsgrössen-Logik nur nacherzählt. Bei Variante A mit drei eigenen Produkten ist die Werkschau die ehrlichere Prüfung.
+> [!coaching] Methodenwahl an die Zeit koppeln
+> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch nicht: Es braucht gestaffelte Termine ab der Rückmeldelektion des Auftrags, in den KN-Lektionen und im Puffer (Kap. 1). Die Rubrik ist in allen drei Formen dieselbe, ebenso die Hybrid-Herausforderung.
 
-> [!hinweis] Ausblick — weitere Prüfformen möglich
-> Die drei KN-Typen sind ein Startset, kein abgeschlossener Katalog. Weitere Formen — etwa ein Critical Incident oder ein Produkt mit Präsentation — tragen dieselbe Hybrid-Herausforderung und dieselbe Rubrik, sind aber noch nicht ausgearbeitet.
+**Fachgespräch — Fragen**
 
-### Fragenpool Fachgespräch
-
-| # | Typ | K | Fokus |
+| # | Typ | K | Frage |
 |---|---|---|---|
-| 1 | Erklären | K2 | Drei Dimensionen; was «40 Prozent weniger» ohne Bezugsgrösse aussagt |
-| 2 | Anwenden | K3 | Weg eines Automatenprodukts rückwärts, Ressourcen je Station, graue Energie |
-| 3 | Beurteilen | K3 | Umweltentlastung gegen 30 Rappen Aufschlag — beide Seiten gleich stark |
-| 4 | Transfer | K4 | Vergleich mit einer Herausforderung aus dem Unterricht |
-| 5 | Werthaltung | K4 | Wer handeln müsste, welches Instrument, weshalb keine reine Preisfrage |
+| 1 | Erklären | 2 | <!--hko:kn.kn_typen[0].fragestruktur[0].frage-->Erklären Sie, welche Ressourcen in den beiden Menüplänen stecken, und ordnen Sie den Unterschied den drei Dimensionen der Nachhaltigkeit zu.<!--/hko--> |
+| 2 | Anwenden | 3 | <!--hko:kn.kn_typen[0].fragestruktur[1].frage-->Rechnen Sie aus, was jeder Plan für die ganze Klasse kostet und was das für die Kasse heisst. Was ändert sich, wenn alle nachschöpfen dürfen?<!--/hko--> |
+| 3 | Beurteilen | 3 | <!--hko:kn.kn_typen[0].fragestruktur[2].frage-->Beurteilen Sie, welcher Plan wirtschaftlich und welcher ressourcenschonend ist. Wo widerspricht sich das, und wo nicht?<!--/hko--> |
+| 4 | Transfer | 4 | <!--hko:kn.kn_typen[0].fragestruktur[3].frage-->Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was hilft Ihnen von dort, und was ist hier anders?<!--/hko--> |
+| 5 | Werthaltung | 4 | <!--hko:kn.kn_typen[0].fragestruktur[4].frage-->Einige sagen, im Lager wolle man richtig essen. Welchen Plan vertreten Sie, und wie gehen Sie mit denen um, die anders denken?<!--/hko--> |
 
-> [!erwartungshorizont] Frage 1 (Erklären, K2) — Dimensionen und fehlende Bezugsgrösse
-> **Stufe 3 zeigt:** Die drei Dimensionen werden korrekt unterschieden und je an einem Beispiel illustriert (Kap. 9.3 S. 231); es wird gesagt, dass die 40 Prozent ohne Angabe der Bezugsgrösse nichts belegen — offen bleibt, worauf sie sich beziehen und welche Dimension gemeint ist.
-> **Vollständig statt lückenhaft:** Vollständig heisst, dass beides vorkommt — die Dimensionen **und** die Diagnose an der Zahl. Wer nur die Dimensionen aufzählt, hat die halbe Frage beantwortet.
-> **Nicht ausreichend:** «40 Prozent ist viel» oder «das stimmt sicher nicht» — beides bewertet die Zahl, statt zu benennen, was ihr fehlt.
+Ablauf: 15 Minuten Vorbereitung (Fall lesen, Notizen auf A4, Lehrmittel erlaubt, kein Internet), danach 15–20 Minuten Gespräch mit den fünf Fragen in steigender Komplexität.
 
-> [!erwartungshorizont] Frage 2 (Anwenden, K3) — Kette und graue Energie
-> **Stufe 3 zeigt:** Mindestens vier Stationen werden benannt (Anbau oder Haltung, Verarbeitung, Transport, Verpackung und Verkauf), jede mit einer Ressource; die graue Energie wird korrekt vor dem Gebrauch verortet (Kap. 9.2 S. 230).
-> **Stufe 4 zeigt zusätzlich:** Es wird gezeigt, an welcher Station die Umstellung überhaupt ansetzt — und dass eine Änderung am Ende der Kette wenig bewirkt, wenn die Hauptlast in der Vorkette liegt.
-> **Nicht Stufe 4:** «Der Transport ist das Schlimmste» ohne Bezugsgrösse. Klingt entschieden, aber die Aussage ist ohne Vergleichsmassstab nicht prüfbar.
+> [!erwartungshorizont] Frage 1 (Erklären, K2) — Ressourcen in den zwei Plänen
+> 2 Punkte: benennt, dass Plan 1 mit mehr Fleisch mehr Wasser und Futter für die Herstellung braucht (Kap. 9.2, S. 229) und Plan 2 mit Gemüse aus der Umgebung einen kürzeren Transportweg hat (Kap. 1.5, S. 37), und ordnet den Unterschied mindestens zwei Dimensionen zu.
+> 3 Punkte zusätzlich: ordnet alle drei Dimensionen zu — ökologisch (Wasser, Transport, weggeworfene Beilagen), ökonomisch (15 gegen 13 Franken), sozial (Freiwillige zum Rüsten, gemeinsames Essen) — und nennt die Seite.
+> Nicht 2 Punkte: «Fleisch ist schlecht für die Umwelt» ohne Ressource und ohne Dimension.
 
-> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — Entlastung gegen Aufschlag
-> **Stufe 3 zeigt:** Beide Seiten werden mit je einem tragfähigen Argument dargestellt und zuerst gleichwertig behandelt; danach fällt eine begründete Entscheidung.
-> **Stufe 4 zeigt zusätzlich:** Der Preis der eigenen Entscheidung wird mitgenannt — etwa dass 30 Rappen pro Artikel Lernende mit kleinem Budget täglich treffen, während eine Ablehnung die Umstellung ganz verhindert.
-> **Nicht Stufe 4:** Eine Antwort, die die Umstellung als «offensichtlich richtig» behandelt und den Preis als Nebensache abtut — sie löst den Zielkonflikt auf, statt ihn zu tragen.
+> [!erwartungshorizont] Frage 2 (Anwenden, K3) — die Rechnung
+> 2 Punkte: Plan 1 = 1650 Franken (150 Franken über der Kasse), Plan 2 = 1430 Franken (70 Franken Rest).
+> 3 Punkte zusätzlich: Beim Nachschöpfen steigen die Kosten nur, wenn mehr gekocht wird; wird die Beilage, die sonst im Abfall landet, nachgeschöpft, ist sie schon bezahlt — dieselbe Unterscheidung wie bei den Resten in Heft B.
 
-> [!erwartungshorizont] Frage 4 (Transfer, K4) — Vergleich mit dem Unterricht
-> **Stufe 3 zeigt:** Eine der drei Herausforderungen wird konkret benannt und mindestens eine strukturelle Gemeinsamkeit gezeigt (etwa: auch dort war die Zahl erst nach Klärung der Bezugsgrösse brauchbar).
-> **Stufe 4 zeigt zusätzlich:** Es wird auch ein Unterschied benannt — zum Beispiel, dass hier zum ersten Mal jemand anders die Zahl liefert und die Prüfung nicht am eigenen Material stattfindet.
-> **Nicht Stufe 4:** Eine Nacherzählung der eigenen Herausforderung mit dem Zusatz «das ist genau gleich» — die Gemeinsamkeit wird behauptet, nicht gezeigt.
+> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — wirtschaftlich und ressourcenschonend
+> 2 Punkte: Plan 2 passt in die Kasse und spart Ressourcen; Plan 1 überschreitet die Kasse.
+> 3 Punkte zusätzlich: zeigt, wo sich die zwei Ziele widersprechen und wo nicht — Plan 2 ist günstiger und schonender, kostet aber Arbeit (zwei Freiwillige jeden Morgen), die im Preis nicht steckt, und braucht die Zustimmung derer, die «richtig essen» wollen; die weggeworfene Schüssel kostet in beiden Plänen Geld und Ressourcen.
+> Nicht 3 Punkte: «Plan 2 ist billiger und ökologischer, also klar» — klingt souverän, übergeht aber die Arbeit und die Gegenstimme und löst das Spannungsfeld vorschnell auf.
 
-> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — Ebene, Instrument und Haltung
-> **Stufe 3 zeigt:** Eine Ebene wird gewählt (ich selbst, Betrieb oder Schule, allgemeine Regelung), einem der vier Instrumente zugeordnet (Kap. 9.3 S. 233) und begründet; die eigene Werthaltung wird erkennbar.
-> **Stufe 4 zeigt zusätzlich:** Die Begründung legt offen, was die gewählte Ebene kostet und wen — und weshalb die anderen Ebenen trotzdem vertretbar bleiben.
-> **Nicht Stufe 4:** «Der Staat soll das regeln, dann müssen alle mitmachen.» Souverän formuliert, aber ohne Kostenträger und ohne Instrument — der Zielkonflikt verschwindet in der Zuständigkeit.
+> [!erwartungshorizont] Frage 4 (Transfer, K4) — Vergleich mit einem Heft
+> 2 Punkte: nennt ein Werkzeug aus einem Heft, das hilft (Heft A: Ressourcen hinter einer Gewohnheit und eine Änderung, die die Gruppe mitträgt; Heft B: Kosten gegen Einnahmen, Abfall als Kosten).
+> 3 Punkte zusätzlich: nennt auch, was anders ist — hier gibt es keinen Verkaufspreis, sondern eine feste Kasse für eine ganze Woche, und die Entscheidung betrifft 22 Personen.
 
-### Fragenpool Mini Case schriftlich
+> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — mit Andersdenkenden umgehen
+> 2 Punkte: vertritt einen Plan oder eine Mischform klar in Ich-Form, mit einem Grund.
+> 3 Punkte zusätzlich: nimmt den Wunsch, im Lager «richtig zu essen», ernst und macht ein Angebot an die anderen (etwa zwei Tage mit Fleisch, die alle kennen; grössere Portionen Gemüse; Abstimmung nach dem ersten Tag), ohne den Konflikt zwischen Preis, Gewohnheit und Ressourcen zu verschweigen.
+> Nicht 3 Punkte: «Wer Fleisch will, soll selber zahlen» oder «Mir ist es egal, Hauptsache billig» — eine Seite wird abgewertet statt anerkannt.
 
-| # | Typ | K | Fokus |
-|---|---|---|---|
-| 1 | Erklären | K2 | Was der 40-Prozent-Satz belegen müsste: Dimension, Bezugsgrösse, graue Energie |
-| 2 | Unterscheiden | K3 | Sortimentsumstellung gegen Verpackungsumstellung — Vorkette gegen Kettenende |
-| 3 | Entscheiden | K3 | Zustimmen, ablehnen oder Bedingung — mit Wirkung, Kostenträger und Gegenargument |
-| 4 | Forderung | K4 | Forderung in Ich-Form an eine Seite, einem Instrument zugeordnet |
+**Mini Case schriftlich — Aufgaben** (Fall als Prüfungsblatt, Lehrmittel nach deinem Entscheid, kein Internet, 45–60 Minuten)
 
-> [!erwartungshorizont] Aufgabe 1 (Erklären, K2) — was der Satz belegen müsste
-> **Stufe 3 zeigt:** Drei bis fünf Sätze, die drei Dinge benennen: welche Dimension gemeint ist, worauf sich die Zahl bezieht (pro Artikel, pro Jahr, pro Automat), und dass graue Energie über den ganzen Lebenszyklus anfällt, nicht erst beim Gebrauch (Kap. 9.2 S. 230).
-> **Vollständig statt lückenhaft:** Vollständig heisst, dass die Bezugsgrösse als eigene Anforderung auftaucht und nicht in einem allgemeinen «man müsste mehr wissen» verschwindet.
-> **Nicht ausreichend:** Eine Aufzählung der drei Dimensionen ohne jeden Bezug zum Aushang.
+1. «<!--hko:kn.kn_typen[1].aufgaben[0].aufgabe-->Erklären Sie in zwei bis drei Sätzen, welche Ressourcen hinter Plan 1 und hinter Plan 2 stehen.<!--/hko-->» (Erklären, K2)
+2. «<!--hko:kn.kn_typen[1].aufgaben[1].aufgabe-->Rechnen Sie die Kosten beider Pläne für die Klasse aus. Unterscheiden Sie dann: Was sagt der Preis eines Plans, und was sagt die Rechnung über seine Wirtschaftlichkeit?<!--/hko-->» (Unterscheiden, K3)
+3. «<!--hko:kn.kn_typen[1].aufgaben[2].aufgabe-->Entscheiden Sie sich für einen Plan oder eine Mischform. Begründen Sie den Entscheid und nennen Sie die Folgen beider Möglichkeiten.<!--/hko-->» (Entscheiden, K3)
+4. «<!--hko:kn.kn_typen[1].aufgaben[3].aufgabe-->Formulieren Sie zwei begründete Regeln an die Lagerleitung, damit weniger Essen weggeworfen wird.<!--/hko-->» (Forderung, K4)
 
-> [!erwartungshorizont] Aufgabe 2 (Unterscheiden, K3) — Vorkette gegen Kettenende
-> **Stufe 3 zeigt:** Beide Änderungen werden derselben Kette zugeordnet, aber verschiedenen Stationen; es wird erklärt, dass eine Umstellung in der Vorkette (Anbau, Haltung, Transport) andere Grössenordnungen bewegt als eine am Ende (Verpackung).
-> **Stufe 4 zeigt zusätzlich:** Es wird eine Bedingung genannt, unter der die Reihenfolge kippt — etwa wenn die Verpackung besonders energieintensiv ist oder das regionale Produkt beheizt produziert wird.
-> **Nicht Stufe 4:** «Regional ist immer besser als Verpackung ändern.» Eine Rangfolge ohne Bezugsgrösse, die genau die Denkfigur wiederholt, die diese Einheit prüfen lehrt.
+Für Aufgabe 2 gilt dieselbe Rechnung wie im Fachgespräch (1650 und 1430 Franken). Der Preis eines Plans sagt, was er pro Person und Tag kostet; ob er wirtschaftlich ist, zeigt erst der Vergleich mit der Kasse. Die Regeln in Aufgabe 4 sind gut, wenn jede einen Grund aus dem Fall nennt (die volle Schüssel jeden Abend) und an der Menge ansetzt, bevor Essen übrig bleibt.
 
-> [!erwartungshorizont] Aufgabe 3 (Entscheiden, K3) — die eigene Rückmeldung
-> **Stufe 3 zeigt:** Eine der drei Rückmeldungen wird gewählt und begründet; die Wirkung wird als Zahl oder wenigstens als Grössenordnung angegeben, der Kostenträger der 30 Rappen ist benannt, ein Gegenargument steht da.
-> **Stufe 4 zeigt zusätzlich:** Die Bedingung, unter der die eigene Wahl anders ausfallen würde, wird selbst formuliert — etwa: «Wenn die Zahl sich nur auf die Verpackung bezieht, ändere ich meine Rückmeldung.»
-> **Nicht Stufe 4:** Eine Zustimmung mit dem Argument «weil Nachhaltigkeit wichtig ist» — die Entscheidung fällt, aber ihr Preis für Lernende mit kleinem Budget bleibt unbenannt.
+**Werkschau + Transfer-Reflexion**
 
-> [!erwartungshorizont] Aufgabe 4 (Forderung, K4) — Adressat und Instrument
-> **Stufe 3 zeigt:** Eine Forderung in Ich-Form an eine benannte Seite, korrekt einem der vier Instrumente zugeordnet (Appelle, Anreize, Verbote und Beschränkungen, Nachsorge) und begründet, weshalb gerade diese Seite.
-> **Stufe 4 zeigt zusätzlich:** Es wird gezeigt, was die Forderung bei der adressierten Seite auslöst und wer sie am Ende bezahlt — inklusive der Möglichkeit, dass die Kosten weitergereicht werden.
-> **Nicht Stufe 4:** «Die Schule soll die Umstellung übernehmen, dann bleibt der Preis gleich.» Die Kosten verschwinden nicht, sie wechseln die Trägerschaft — genau das muss benannt sein.
+<!--hko:kn.kn_typen[2].ablauf|liste-->
+- Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (drei Folien mit Sprechtext für den Vereinsabend, E-Mail-Austausch mit der Küchenleitung).
+- Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?
+- Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten.
+<!--/hko-->
 
-### Werkschau + Transfer-Reflexion
+Die drei Reflexionsfragen:
 
-Die Lernenden wählen eines ihrer drei Handlungsprodukte (Befund-Kacheln, Produktprofil mit Wegskizze oder Empfehlung mit Vergleichstabelle), begründen die Wahl in 2–3 Sätzen und beantworten drei Reflexionsfragen in 200–250 Wörtern. Optional 5 Min. Kurzpräsentation mit einer Anschlussfrage aus dem Fragepool von Typ 1.
+1. «<!--hko:kn.kn_typen[2].reflexionsfragen[0]-->Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.<!--/hko-->»
+2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
+3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — und was zeigen Ihnen die beiden Herausforderungen zusammen darüber, wann günstiges Essen und das Schonen von Ressourcen zusammengehen?<!--/hko-->»
 
-> [!erwartungshorizont] Transfer-Reflexion (Reflexionsfragen 1–3, K3/K4) — Prinzip, Übertragung, Grenze
-> **Stufe 3 zeigt:** Das Prinzip der gewählten Herausforderung steht in einem Satz und ohne Bezug auf das eigene Produkt; die Übertragung auf den Automaten-Fall benennt mindestens eine Gemeinsamkeit und einen Unterschied.
-> **Stufe 4 zeigt zusätzlich:** Die dritte Frage wird ernst genommen — es wird eine Situation beschrieben, in der das Prinzip an eine Grenze stösst (etwa: wenn gar keine Zahl existiert und trotzdem entschieden werden muss), ohne dass das Prinzip deswegen verworfen wird.
-> **Nicht Stufe 4:** Eine Werkbeschreibung mit Schlusssatz «so kann man alles prüfen». Das Werk wird nacherzählt, das Prinzip nicht abgelöst — und die Grenzfrage bleibt unbeantwortet.
+S. 11 bereitet die Reflexion vor (Quer-Check, Vergleich der ersten Antwort, «Das nehme ich mit»); die Werkwahl-Begründung (2–3 Sätze) und die Langform von 200–250 Wörtern übt kein Heft. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
 
-### Bi-dimensionale Bewertung — so benotest du
+**Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 
-| Kriterium | Dimension |
-|---|---|
-| Fachkorrektheit | SuK |
-| Argumentation | SuK |
-| Ökologisches Prinzip | Ges |
-| Position / Werthaltung | Ges |
+| Kriterium | 0 Punkte | 1 Punkt | 2 Punkte | 3 Punkte |
+|---|---|---|---|---|
+| **<!--hko:kn.rubrik_shared.kriterien[0].name-->Fachkorrektheit<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[0].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[0].stufen[0]-->Fachbegriffe fehlen oder sind falsch verwendet.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[1]-->Einige Fachbegriffe stimmen, andere sind unklar oder falsch zugeordnet.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[2]-->Die Fachbegriffe sind korrekt verwendet und passen zur Situation.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[0].stufen[3]-->Die Fachbegriffe sind genau unterschieden und mit einer Fundstelle auf die Situation bezogen.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[1].name-->Argumentation<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[1].dimension-->SuK<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[1].stufen[0]-->Für die Empfehlung ist keine Begründung erkennbar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[1]-->Eine Begründung ist angedeutet, bleibt aber lückenhaft.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[2]-->Die Begründung ist nachvollziehbar und stützt sich auf Angaben aus dem Fall.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[1].stufen[3]-->Die Begründung ist schlüssig; ein Einwand und die Folgen der Empfehlung sind berücksichtigt.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[2].name-->Ökologisches Prinzip<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[2].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[2].stufen[0]-->Konsum, Ressourcenverbrauch und Folgen werden nicht verbunden.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[1]-->Konsum, Ressourcenverbrauch und Folgen werden teilweise verbunden.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[2]-->Konsum, Ressourcenverbrauch und Folgen werden korrekt auf die Situation bezogen.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[2].stufen[3]-->Der Zusammenhang wird auf einen neuen Fall übertragen.<!--/hko--> |
+| **<!--hko:kn.rubrik_shared.kriterien[3].name-->Position / Werthaltung<!--/hko-->** (<!--hko:kn.rubrik_shared.kriterien[3].dimension-->Ges<!--/hko-->) | <!--hko:kn.rubrik_shared.kriterien[3].stufen[0]-->Es ist keine eigene Position erkennbar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[1]-->Eine Position ist angedeutet, aber nicht klar.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[2]-->Die eigene Position steht klar in Ich-Form.<!--/hko--> | <!--hko:kn.rubrik_shared.kriterien[3].stufen[3]-->Position begründet; der Konflikt zwischen Preis und Ressourcen ist anerkannt.<!--/hko--> |
 
-Der dominante Aspekt ist **Ökologie**. Ökologie und Wirtschaft kommen beide in allen drei Herausforderungen vor; der Gleichstand wird über den ersten Eintrag der nRLP-Kompetenz aufgelöst. Deshalb heisst Kriterium 3 «Ökologisches Prinzip» — und unterscheidet diesen KN von der Nachbar-Einheit `3.2.1_wahre_kosten`, wo dasselbe Kriterium «Wirtschaftliches Prinzip» heisst.
-
-Die Stufenskala ist **1–4, 1 = tiefste**. Das ist die rubrikinterne Kriteriumsskala, **nicht** die nRLP-Gütestufe 0–3.
-
-| Stufe | Bedeutung |
-|---|---|
-| 1 | Grundlegend fehlend oder falsch |
-| 2 | Teilweise vorhanden, ungenau oder unbelegt |
-| 3 | Korrekt, belegt und situationsangemessen |
-| 4 | Differenziert, eigenständig verknüpft, Zielkonflikt getragen |
-
-Niveaubänder: **unter 60 %** = Stufen 1–2 dominant · **80 %** = mehrheitlich Stufe 3 · **100 %** = Stufe 4 in mindestens 3 Kriterien.
+Niveaubänder: **unter 60 %** (mindestens zwei Kriterien auf 0 oder 1 Punkt) · **80 %** (mindestens drei Kriterien auf 2 Punkten) · **100 %** (3 Punkte in mindestens drei von vier Kriterien).
 
 ```
-Aggregation:
-  SuK-Note = Fachkorrektheit + Argumentation
-  Ges-Note = Ökologisches Prinzip + Position/Werthaltung
-
-  Die beiden Noten werden getrennt ausgewiesen
-  und NIE zu einer Zahl verrechnet.
+Endnote SuK = Mittel(Fachkorrektheit, Argumentation)
+Endnote Ges = Mittel(Ökologisches Prinzip, Position / Werthaltung)
+→ zwei Noten: SuK und Ges bleiben getrennt und werden nicht verrechnet.
 ```
 
-> [!coaching] Bi-dim sauber halten
-> Die häufigste Vermischung: Eine sprachlich starke Arbeit zieht die Ges-Note mit hoch. Bewerten Sie deshalb in zwei Durchgängen — erst alle Arbeiten nur auf SuK, dann alle nur auf Ges. Wer beides gleichzeitig beurteilt, mittelt unbewusst.
+> [!warnung] Zwei Noten, nicht eine
+> Trage SuK und Ges als zwei Noten ein. Wer richtig rechnet und Begriffe sauber verwendet, aber keine eigene Position zeigt, soll das ebenso sehen können wie umgekehrt — genau dafür bleiben die Dimensionen getrennt.
 
 > [!mehrdeutigkeit] Der häufigste Bewertungsfehler
-> «Die klarste Lösung bekommt die beste Note» ist hier falsch. Eine Antwort, die der Umstellung glatt zustimmt und alle Einwände wegräumt, liegt auf Stufe 2 oder 3 — nicht auf 4. Stufe 4 verlangt, dass die Entscheidung fällt **und** ihr Preis benannt wird. Wer schreibt «ich stimme zu, aber 30 Rappen pro Tag sind für mich spürbar, und ich weiss nicht, worauf sich die 40 Prozent beziehen — deshalb stelle ich eine Bedingung», hat mehr verstanden als jemand mit der erwartbaren Antwort.
+> «Klarste Lösung = höchste Punktzahl» ist falsch. «Immer Plan 2, weil billiger und ökologischer» ist rechnerisch sauber, erreicht in «Position / Werthaltung» aber nicht 3 Punkte, solange der Wunsch nach Fleisch und die Arbeit des Rüstens nicht anerkannt sind. Umgekehrt kann eine Empfehlung für Plan 1 mit kleineren Portionen und weniger weggeworfenen Beilagen 3 Punkte erreichen, wenn sie zeigt, wie die fehlenden 150 Franken eingespart werden, und den Konflikt zwischen Preis und Ressourcen offen benennt.

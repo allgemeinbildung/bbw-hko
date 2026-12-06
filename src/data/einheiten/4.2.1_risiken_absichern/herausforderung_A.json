@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Im Sommer bin ich 18 geworden. Die Offerte meiner Krankenkasse für das neue Jahr liegt vor mir: Die Kinderprämie fällt weg, ich zahle neu selbst. Ich muss ankreuzen, welche Franchise ich will – den Betrag, den ich im Jahr zuerst selbst zahle, bevor die Kasse etwas übernimmt. Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262. Aber ich verdiene CHF 1'050, trainiere im Verein und habe CHF 900 gespart. Meine Mutter rät: «Rechne drei Fälle: ohne Arzt, mit CHF 1'500 Behandlungskosten, mit CHF 5'000.» In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit. In zehn Tagen muss die Offerte zurück. Ich will klären, welche Franchise zu mir passt.",
+  "situation_text": "Im Sommer bin ich 18 geworden. Die Offerte meiner Krankenkasse für das neue Jahr liegt vor mir: Die Kinderprämie fällt weg, ich zahle neu selbst. Ich muss ankreuzen, welche Franchise ich will – den Betrag, den ich im Jahr zuerst selbst zahle, bevor die Kasse etwas übernimmt. Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262. Aber ich verdiene CHF 1'050, trainiere im Verein und habe CHF 900 gespart. Meine Mutter rät: «Rechne drei Fälle: ohne Arzt, mit CHF 1'500 Behandlungskosten, mit CHF 5'000.» In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit. In zehn Tagen muss die Offerte zurück. Offerte, Zahlen und Personen sind erfunden. Ich will klären, welche Franchise zu mir passt.",
   "zahlen_tabelle": [
     {
       "label": "Prämie im Monat mit Franchise CHF 300",
@@ -103,7 +103,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie erstellen eine Vergleichstabelle zu zwei Franchisen und entscheiden sich für eine. LF1 liefert die Begriffe, LF2 die Zahlen für beide Spalten, LF3 zwei Belege zu Ihrer Lage, LF4 Ihren begründeten Entscheid.",
+  "leitfragen_intro": "Sie erstellen eine Vergleichstabelle zu zwei Franchisen und entscheiden sich für eine. LF1 liefert die Begriffe, LF2 die Zahlen, LF3 zwei Belege zur Lage auf S. 1, LF4 den Entscheid.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -124,7 +124,7 @@
           "«Die Franchise zahle ich …; danach …»",
           "«Solidarität heisst hier, dass …»"
         ],
-        "produkt": "Prämie, Kostenbeteiligung: Zeilen der Tabelle. Police: im Entscheid (Unfalldeckung). Solidarität: Netz S. 11."
+        "produkt": "Prämie, Kostenbeteiligung: Zeilen der Tabelle. Police: im Entscheid (Unfalldeckung). Solidarität: Netz S. 10."
       },
       "loesung": {
         "kern": "Prämie, Franchise, Selbstbehalt, Police, Solidarität",
@@ -196,7 +196,7 @@
           "«Bei CHF 1'500 kosten die beiden …»",
           "«Bei CHF 5'000 ist … günstiger, weil …»"
         ],
-        "produkt": "Diese zehn Zahlen füllen Ihre Tabelle auf S. 9 (Schritt 02)."
+        "produkt": "Diese zehn Zahlen füllen Ihre Tabelle (Schritt 02)."
       },
       "loesung": {
         "kern": "Zehn Zahlen, drei Fälle, ein Gleichstand",
@@ -255,37 +255,37 @@
   "handlungsprodukt": {
     "format": "Vergleichstabelle zu zwei Franchisen mit begründetem Entscheid",
     "titel": "Zwei Franchisen im Vergleich – mein Entscheid",
-    "format_detail": "Eine Tabelle auf S. 9 (S. 9 ist Ihr Blatt, ohne Linien): zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Unter der Tabelle stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben für sich selbst und für die Person, die zu Hause mitentscheidet.",
+    "format_detail": "Eine Tabelle auf einem separaten Blatt: zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Auf S. 8 stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben in Ich-Form als die Person von S. 1, verständlich auch für die Person, die zu Hause mitentscheidet.",
     "beschreibung": "Ich rechne zwei Franchisen in drei Fällen durch und entscheide, welche ich ankreuze, ob ich die Unfalldeckung brauche und woher das Geld kommt, wenn ich krank werde.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "Zeichnen Sie auf S. 9 eine Tabelle: links fünf Zeilennamen (LF2), daneben je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt die Begriffe.",
-        "fundstelle": "S. 3"
+        "hint": "Zeichnen Sie auf einem separaten Blatt eine Tabelle: links fünf Zeilen (LF2), je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt Begriffe.",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Franchisen durchrechnen",
         "hint": "Tragen Sie die zehn Zahlen aus LF2 in die Zeilen 1–5 ein. Rechnen Sie mit CHF 352 und 262 – die Unfalldeckung ist darin enthalten.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Meine Lage belegen",
-        "hint": "Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle unter die Tabelle. Sie stützen Ihre Lage.",
-        "fundstelle": "S. 6"
+        "hint": "Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle auf S. 8. Sie stützen den Entscheid.",
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Franchise entscheiden",
         "hint": "Entscheid (LF4), zwei bis drei Sätze: Franchise mit Grund · was für die andere spricht · Unfalldeckung ja/nein und woher das Geld kommt.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Tabelle prüfen",
-        "hint": "Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 9 ab. Leitfragen und Begriffsnetz bleiben im Heft."
+        "hint": "Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 8 und die Tabelle ab. Leitfragen und Begriffsnetz bleiben im Heft."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Vergleichstabelle (S. 9): zwei Franchisen, drei Kostenfälle",
+      "Vergleichstabelle (separates Blatt): zwei Franchisen, drei Kostenfälle",
       "Entscheid in zwei bis drei Sätzen, mit zwei Belegen aus LF3"
     ],
     "beispielbild": {
@@ -430,7 +430,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge auf S. 4 helfen beim Rechnen.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge auf S. 3 helfen beim Rechnen.",
     "scaffold_100": "Plus: Ordnen Sie Ihren Entscheid mit Kap. 4.1 (S. 122) ein: Was vermeiden oder vermindern Sie selbst, was sichern Sie ab?"
   },
   "methoden": [
@@ -444,7 +444,7 @@
     },
     {
       "ref": "hko-verzichten-abwaegen",
-      "fuer": "für Schritt 04 – Ihre Posten: tiefe Franchise, Unfalldeckung. Muss, soll oder kann weg?",
+      "fuer": "für Schritt 04 – die Posten tiefe Franchise und Unfalldeckung: Muss, soll oder kann weg?",
       "beispiel": [
         "Klassenreise, Kasse 600.— für 3 Wünsche:",
         "Unterkunft 400.— → A, muss sein",
@@ -601,17 +601,17 @@
   "wochen_plan": [
     {
       "label": "Teil 1",
-      "text": "Situation, LF1, LF2: Begriffe klären, Tabelle (S. 9) anlegen und füllen",
+      "text": "Situation, LF1, LF2: Begriffe klären, zehn Zahlen für drei Fälle rechnen",
       "aktiv": true
     },
     {
       "label": "Teil 2",
-      "text": "LF3 zur Quelle, LF4 entscheiden, Belege unter die Tabelle",
+      "text": "LF3 zur Quelle (Belege in c), LF4 entscheiden",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Tabelle und Entscheid fertig, mit den Kriterien prüfen, Abschluss",
+      "text": "Auftrag (S. 7), Tabelle (Blatt), Belege und Entscheid (S. 8), prüfen, Abschluss",
       "aktiv": false
     }
   ],
@@ -636,7 +636,7 @@
     },
     {
       "sk": 5,
-      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — im Entscheid begründen, wie viel Risiko ich selbst trage"
+      "wo": "Produkt (S. 8) + handlungsprodukt.schritte[4] — im Entscheid begründen, wie viel Risiko ich selbst trage"
     }
   ],
   "spuren": {
@@ -646,8 +646,8 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 4.2 | S. 130-131",
-          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Seite (S. 130–131) und Fachbegriff: einen zu Krankheit, einen zu Unfall.",
-          "liefert": "Zwei Belege zur eigenen Lage",
+          "text": "Schreiben Sie zwei Belege für die Lage auf S. 1, je mit Seite (S. 130–131) und Fachbegriff: einen zu Krankheit, einen zu Unfall.",
+          "liefert": "Zwei Belege zur Lage im Fall",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
@@ -658,7 +658,7 @@
             "satzanfaenge": [
               "«Für meine Lage gilt: … (S. …)»"
             ],
-            "produkt": "Je ein Beleg zu Krankheit und zu Unfall kommt unter Ihre Tabelle (Schritt 03)."
+            "produkt": "Je ein Beleg zu Krankheit und zu Unfall kommt auf S. 8 (Schritt 03)."
           },
           "loesung": {
             "kern": "Krankheit, Unfall, Austritt: wer zahlt",
@@ -686,7 +686,7 @@
           "anlass": "«In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit.»",
           "fragen": [
             "Wer zahlt laut Lehrmittel bei Krankheit, wer bei Unfall? Was deckt die Grundversicherung bei Krankheit nicht?",
-            "Ihre Berufsbildnerin sagt, der Betrieb versichere Sie auch in der Freizeit. Ab wann gilt das, und was gilt nach dem Austritt aus dem Betrieb?"
+            "Laut der Berufsbildnerin auf S. 1 ist die Person über den Betrieb auch in der Freizeit versichert. Ab wann gilt das, und was gilt nach dem Austritt aus dem Betrieb?"
           ],
           "fragen_hilfen": [
             {
@@ -768,21 +768,21 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 4.2 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Berechnen Sie wie in Kap. 4.2 (S. 129) das «maximale Risiko» der hohen Franchise. Was sagt diese Zahl über Ihre Lage – und was nicht? Entscheiden Sie: Franchise CHF 300 oder CHF 2'500?",
+          "text": "Berechnen Sie wie in Kap. 4.2 (S. 129) das «maximale Risiko» der hohen Franchise. Was sagt diese Zahl über die Lage auf S. 1 – und was nicht? Entscheiden Sie: Franchise CHF 300 oder CHF 2'500?",
           "liefert": "Begründeter Entscheid für eine Franchise",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
               "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Wie S. 129, mit Ihren Zahlen: CHF 2'200 mehr Kostenbeteiligung − CHF 1'080 Prämie gespart."
+              "Wie S. 129, mit den Zahlen von S. 1: 2'200 mehr Kostenbeteiligung − 1'080 Prämie gespart."
             ],
             "satzanfaenge": [
               "«Nach der Rechnung von S. 129 ist mein Risiko …»",
               "«Die Rechnung sagt nicht, dass ich …»",
               "«Ich wähle …, obwohl …, denn … Das Geld käme von …»"
             ],
-            "produkt": "Entscheid unter die Tabelle (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
+            "produkt": "Entscheid auf S. 8 (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Rechenmodell ↔ meine Lage",
@@ -844,12 +844,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge zu LF3 (S. 5–6) helfen beim Belegen.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge zu LF3 (S. 4–5) helfen beim Belegen.",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«Bei mir heisst das: …»",
@@ -872,8 +872,8 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie zwei Belege für Ihre Lage, je mit Fundstelle und Fachbegriff: einen aus der Grafik, einen aus dem Text.",
-          "liefert": "Zwei Belege zur eigenen Lage",
+          "text": "Schreiben Sie zwei Belege für die Lage auf S. 1, je mit Fundstelle und Fachbegriff: einen aus der Grafik, einen aus dem Text.",
+          "liefert": "Zwei Belege zur Lage im Fall",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
@@ -884,7 +884,7 @@
             "satzanfaenge": [
               "«Für meine Lage gilt: … (Grafik / Abs. …)»"
             ],
-            "produkt": "Je ein Beleg aus der Grafik und aus dem Text kommt unter Ihre Tabelle (Schritt 03)."
+            "produkt": "Je ein Beleg aus der Grafik und aus dem Text kommt auf S. 8 (Schritt 03)."
           },
           "loesung": {
             "kern": "Zwei Randstufen vorn; Schwelle je nach Kosten",
@@ -922,7 +922,7 @@
           "anlass": "«Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262.»",
           "fragen": [
             "Wie verteilen sich die Erwachsenen laut Grafik auf die Franchisen? Für wen lohnt sich laut Text die höchste, für wen die tiefste Stufe? Nennen Sie drei Funde.",
-            "Ab welchen Behandlungskosten ist bei Ihnen die tiefe Franchise günstiger (LF2)? Wie weicht das von der Quelle ab, und was sagt die Quelle nicht über Sie?"
+            "Ab welchen Behandlungskosten ist im Fall die tiefe Franchise günstiger (LF2)? Wie weicht das von der Quelle ab, und was sagt die Quelle nicht über die Person im Fall?"
           ],
           "fragen_hilfen": [
             {
@@ -986,7 +986,7 @@
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "S. 130, «Sparmöglichkeiten»: Welchen Weg lässt Ihnen die Offerte offen?",
+              "S. 130, «Sparmöglichkeiten»: Welchen Weg lässt die Offerte auf S. 1 offen?",
               "Unfalldeckung: S. 131 – ab wann zahlt der Betrieb, und wie lange nach dem Austritt?"
             ],
             "satzanfaenge": [
@@ -994,7 +994,7 @@
               "«Die Quelle zeigt dazu, dass … (Grafik / Abs. …)»",
               "«Ich wähle …, obwohl …, denn … Das Geld käme von …»"
             ],
-            "produkt": "Entscheid unter die Tabelle (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
+            "produkt": "Entscheid auf S. 8 (Schritt 04). Unfalldeckung: Nein spart 18 × 12 im Jahr; die Tabelle bleibt."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Entscheid",
@@ -1026,7 +1026,7 @@
                 "text": "Wählen viele die hohe Franchise, ist sie auch für mich richtig.",
                 "loesung": {
                   "stimmt": false,
-                  "warum": "Die Quelle zeigt, wie andere wählen, nicht was zu Ihrer Lage passt; Ihre Rechnung (LF2) und Ihr Erspartes entscheiden."
+                  "warum": "Die Quelle zeigt, wie andere wählen, nicht was zur Lage auf S. 1 passt; die Rechnung (LF2) und das Ersparte entscheiden."
                 }
               }
             ]
@@ -1062,12 +1062,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Lesen der Grafik (S. 5) – Kreisdiagramm: statt Achsen die Anteile lesen",
+        "fuer": "für das Lesen der Grafik (S. 4) – Kreisdiagramm: statt Achsen die Anteile lesen",
         "beispiel": [
           "Anteil mit Vereinssport: «Jede dritte Person macht mit.» (Beispielwert)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge und die Brücke zu LF3 (S. 5–6) helfen beim Belegen.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt eine Tabelle mit Entscheid (gekürzt auf drei Zeilen); die Satzanfänge und die Brücke zu LF3 (S. 4–5) helfen beim Belegen.",
       "woerter_quelle": [
         {
           "wort": "Branchenorganisation",
@@ -1125,7 +1125,7 @@
     },
     "produkt": {
       "ref": "lm-17-3-3b-schema",
-      "fuer": "für den Entscheid in Ich-Form unter der Tabelle"
+      "fuer": "für den Entscheid in Ich-Form auf S. 8"
     }
   }
 }

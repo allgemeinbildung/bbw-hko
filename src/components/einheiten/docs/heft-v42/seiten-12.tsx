@@ -1,7 +1,8 @@
 import type { ComponentType, ReactNode } from 'react'
 import { HandlungsFlaeche } from '../chrome'
 import type { Fundzeilen as FundzeilenSpec, Leitfrage, Methode, SituationJson } from '../../../../lib/einheiten/types'
-import { FERTIG_TITEL, FUNDZEILEN_HINWEIS, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
+import { rollenVon, rollenZeile } from '../../../../lib/einheiten/rollen'
+import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
 import { Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
 import { eingabe, FeedbackKriterien, Kaestchen, schrittTeile, Zeile } from './seiten-5-8'
@@ -25,7 +26,9 @@ import { fm, fmLf } from '../../../../lib/fork/feld'
 export { S12 }
 
 /** Body-Klassen je Seite: die 8-Seiten-Klasse, deren Stil die Seite erbt, plus `v42-h12-sN`. */
-export const KLASSEN_12 = ['v42-s1', 'v42-s1 v42-s5', 'v42-s2', 'v42-s2 v42-s6', 'v42-s3 v42-s6', 'v42-s3 v42-s6', 'v42-s4 v42-s6', 'v42-s5 v42-s6', 'v42-s7', 'v42-s5 v42-s8', 'v42-s8', 'v42-s8 v42-s4']
+// Seit 05.12.2026 11 Seiten: `v42-h12-sN` behält die alte Nummer (S. 2 «Mein Ziel» entfällt), damit das CSS
+// je Seite gleich bleibt — `v42-h12-s3` ist heute die gedruckte S. 2.
+export const KLASSEN_12 = ['v42-s1 v42-h12-s1', 'v42-s2 v42-h12-s3', 'v42-s2 v42-s6 v42-h12-s4', 'v42-s3 v42-s6 v42-h12-s5', 'v42-s3 v42-s6 v42-h12-s6', 'v42-s4 v42-s6 v42-h12-s7', 'v42-s5 v42-s6 v42-h12-s8', 'v42-s7 v42-h12-s9', 'v42-s5 v42-s8 v42-h12-s10', 'v42-s8 v42-h12-s11', 'v42-s8 v42-s4 v42-h12-s12']
 
 /** Kern-Eingaben (ohne Spur-Teil), wie `kernNs` in seiten-5-8. */
 const kern = (sit: SituationJson) => `hf${sit.buchstabe || '?'}_`
@@ -308,11 +311,17 @@ function Zeilen({ label, zeilen, keyBasis, props }: { label: string; zeilen: str
   )
 }
 
-// ── Seite 1 · Situation ───────────────────────────────────────────────────
+// ── Seite 1 · Situation und Ziel ──────────────────────────────────────────
+// Seit 05.12.2026 (Entscheid Pietro) trägt S. 1 auch das frühere «Mein Ziel»: ohne Persona, ohne Übersicht
+// Teil 1–3 und ohne Quellenhinweis (der QR-Code steht auf der Quellenseite). Kompetenz und Sprachmodi unter
+// der Situation, «Ihr Weg» und «Ihr Produkt» in einem Kasten, Lehrmittel als Fliesstext. Das Heft hat 11 Seiten.
 
 function S1(props: HeftSeiteProps) {
   const { sit } = props
-  const p = sit.persona
+  const hp = sit.handlungsprodukt
+  const komp = kompetenzen(sit)
+  const modi = sit.nrlp?.sprachmodi ?? []
+  const w = worte(sit)
   const zahlen = sit.zahlen_tabelle ?? []
   const paare: (typeof zahlen)[] = []
   for (let i = 0; i < zahlen.length; i += 2) paare.push(zahlen.slice(i, i + 2))
@@ -321,14 +330,6 @@ function S1(props: HeftSeiteProps) {
       <header className="v42-s1-kopf">
         <SeitenKopf nr={S12.situation} titel="Situation" />
         <h1 className="v42-titel" {...fm(sit, 'titel')}>{sit.titel}</h1>
-        {/* Abstand zum Titel: ohne ihn klebt die Persona-Zeile an der Unterlänge des h1 (Pietro 02.12.2026). */}
-        <div className="v42-s1-meta" style={{ marginTop: '3mm' }}>
-          <Mini>Persona</Mini>
-          <p className="v42-persona" {...fm(sit, 'persona')}>
-            <strong>{p?.beruf}</strong>
-            {(p?.betrieb || p?.ort) && <> · {[p?.betrieb, p?.ort].filter(Boolean).join(', ')}</>}
-          </p>
-        </div>
       </header>
       <section className="v42-s1-situation">
         <p className="v42-situation-text" {...fm(sit, 'situation_text')}>{sit.situation_text}</p>
@@ -342,11 +343,27 @@ function S1(props: HeftSeiteProps) {
           </table>
         )}
       </section>
+      {(komp.length > 0 || modi.length > 0) && (
+        <div className="v42-s1-meta">
+          {komp.length > 0 && (
+            <>
+              <Mini>{komp.length > 1 ? 'Kompetenzen' : 'Kompetenz'}</Mini>
+              <div>{komp.map((k, i) => <p key={i} className="v42-kompetenz">{k.nr && <strong>{k.nr} </strong>}{k.text}</p>)}</div>
+            </>
+          )}
+          {modi.length > 0 && (
+            <>
+              <Mini>{modi.length > 1 ? 'Sprachmodi' : 'Sprachmodus'}</Mini>
+              <p className="v42-kompetenz">{modi.join(' · ')}</p>
+            </>
+          )}
+        </div>
+      )}
       <div className="v42-s1-fragen">
         <div className="leitfrage-callout v42-leitfrage" {...fm(sit, 'leitfrage')}>{sit.leitfrage}</div>
         {sit.mehrdeutigkeit?.trade_off && (
           <div className="v42-spannung">
-            <Mini>{worte(sit).spannungsfeld}</Mini>
+            <Mini>{w.spannungsfeld}</Mini>
             <p className="v42-spannung-titel">{sit.mehrdeutigkeit.trade_off}</p>
             {sit.mehrdeutigkeit.hint && <p className="v42-spannung-hint" {...fm(sit, 'mehrdeutigkeit.hint')}>{sit.mehrdeutigkeit.hint}</p>}
           </div>
@@ -356,78 +373,37 @@ function S1(props: HeftSeiteProps) {
         label="Meine erste Antwort"
         text={`Beantworten Sie die Leitfrage spontan in zwei Sätzen. Auf S. ${S12.rueckblick} kommen Sie darauf zurück.`}
         feldKey={`${kern(sit)}erste_antwort`}
-        mm={27}
+        mm={16}
         props={props}
       />
       <p className="v42-anweisung">
-        <strong>So starten Sie:</strong> {worte(sit).soStarten}
+        <strong>So starten Sie:</strong> {w.soStarten}
       </p>
-    </>
-  )
-}
-
-// ── Seite 2 · Mein Ziel ───────────────────────────────────────────────────
-
-function S2({ sit }: HeftSeiteProps) {
-  const hp = sit.handlungsprodukt
-  const pflicht = pflichtQuelle(sit)
-  const komp = kompetenzen(sit)
-  const modi = sit.nrlp?.sprachmodi ?? []
-  const w = worte(sit)
-  return (
-    <>
-      <SeitenKopf nr={S12.ziel} titel="Mein Ziel" />
-      <Kasten label="Ihr Produkt" className="v42-produkt">
-        {hp?.titel && <div className="v42-produkt-titel" {...fm(sit, 'handlungsprodukt.titel')}>{hp.titel}</div>}
-        {hp?.beschreibung && <p className="v42-produkt-text" {...fm(sit, 'handlungsprodukt.beschreibung')}>{hp.beschreibung}</p>}
-      </Kasten>
-      {sit.leitfragen_intro && (
-        <section className="v42-intro">
-          <Mini>Ihr Weg durch die Leitfragen</Mini>
-          <p {...fm(sit, 'leitfragen_intro')}>{sit.leitfragen_intro}</p>
-        </section>
-      )}
-      {(sit.wochen_plan?.length ?? 0) > 0 && (
-        <section className="v42-s1-woche">
-          <Mini>{w.uebersicht}</Mini>
-          <table className="v42-woche" {...fm(sit, 'wochen_plan')}>
-            <tbody>{sit.wochen_plan!.map((x, i) => <tr key={i}><td className="v42-woche-label">{x.label}</td><td>{x.text}</td></tr>)}</tbody>
-          </table>
-        </section>
-      )}
-      {(sit.quellen_anker?.length ?? 0) > 0 && (
-        <section className="v42-s1-ressourcen">
-          <Mini>{w.imLehrmittel}</Mini>
-          <ul {...fm(sit, 'quellen_anker')}>
-            {sit.quellen_anker!.map((a, i) => (
-              <li key={i}><strong>{a.titel}</strong>{[a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t, j) => <span key={j}> · {t}</span>)}</li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {pflicht && (
-        <Kasten className="v42-s1-quelle">
-          <Mini>{`Quelle für Seite ${S12.quelle} · ${typEtikett(pflicht)}`}</Mini>
-          <div className="v42-s1-quelle-zeile">
-            <p><strong>{pflicht.titel}</strong> · {herausgeberDatum(pflicht)}</p>
-            <p className="v42-s1-quelle-verweis">→ QR-Code auf Seite {S12.quelle}</p>
-          </div>
+      {(sit.leitfragen_intro || hp?.titel || hp?.beschreibung) && (
+        <Kasten className="v42-ziel">
+          {sit.leitfragen_intro && (
+            <div className="v42-intro">
+              <Mini>Ihr Weg durch die Leitfragen</Mini>
+              <p {...fm(sit, 'leitfragen_intro')}>{sit.leitfragen_intro}</p>
+            </div>
+          )}
+          {(hp?.titel || hp?.beschreibung) && (
+            <div className="v42-produkt">
+              <Mini>Ihr Produkt</Mini>
+              {hp?.titel && <div className="v42-produkt-titel" {...fm(sit, 'handlungsprodukt.titel')}>{hp.titel}</div>}
+              {hp?.beschreibung && <p className="v42-produkt-text" {...fm(sit, 'handlungsprodukt.beschreibung')}>{hp.beschreibung}</p>}
+            </div>
+          )}
         </Kasten>
       )}
-      <div className="v42-s1-meta">
-        {komp.length > 0 && (
-          <>
-            <Mini>{komp.length > 1 ? 'Kompetenzen' : 'Kompetenz'}</Mini>
-            <div>{komp.map((k, i) => <p key={i} className="v42-kompetenz">{k.nr && <strong>{k.nr} </strong>}{k.text}</p>)}</div>
-          </>
-        )}
-        {modi.length > 0 && (
-          <>
-            <Mini>{modi.length > 1 ? 'Sprachmodi' : 'Sprachmodus'}</Mini>
-            <p className="v42-kompetenz">{modi.join(' · ')}</p>
-          </>
-        )}
-      </div>
+      {(sit.quellen_anker?.length ?? 0) > 0 && (
+        <div className="v42-s1-ressourcen" {...fm(sit, 'quellen_anker')}>
+          <Mini>{w.imLehrmittel}</Mini>
+          {sit.quellen_anker!.map((a, i) => (
+            <span key={i}>{i > 0 && ' · '}<strong>{a.titel}</strong>{[a.unterueberschrift, a.ref, a.seiten].filter(Boolean).map((t, j) => <span key={j} className="v42-ressource-detail"> · {t}</span>)}</span>
+          ))}
+        </div>
+      )}
     </>
   )
 }
@@ -628,6 +604,7 @@ function S8({ sit }: HeftSeiteProps) {
       {abgaben.length > 0 && (
         <Kasten label="Das geben Sie ab" className="v42-abgaben">
           <ul {...fm(sit, 'handlungsprodukt.abgaben')}>{abgaben.map((a, i) => <li key={i}>{a}</li>)}</ul>
+          {rollenVon(sit).length > 0 && <p className="v42-h12-rollen" style={{ margin: '1mm 0 0', fontWeight: 600 }}>{rollenZeile(sit, S12.quelle)}</p>}
         </Kasten>
       )}
       {krit.length > 0 && (
@@ -648,7 +625,7 @@ function S9(props: HeftSeiteProps) {
   return (
     <>
       <SeitenKopf nr={S12.flaeche} titel="Arbeitsfläche" />
-      <p className="methoden-intro">{worte(props.sit).arbeitsflaeche}</p>
+      <p className="methoden-intro">{arbeitsflaecheSatz(props.sit.handlungsprodukt?.schritte)}</p>
       {setze ? (
         <HandlungsFlaeche label={label} value={wert} onChange={setze} />
       ) : (
@@ -742,7 +719,7 @@ function S12Rueckblick(props: HeftSeiteProps) {
       )}
       <Schreibkasten
         label="Meine erste Antwort im Vergleich"
-        text={`Lesen Sie Ihre Antwort auf S. ${S12.situation}. Was sehen Sie heute anders, und warum?`}
+        text={VERGLEICH_FRAGE(S12.situation)}
         feldKey={`${kern(sit)}erste_antwort_vergleich`}
         mm={22}
         props={props}
@@ -768,4 +745,4 @@ function S12Rueckblick(props: HeftSeiteProps) {
 }
 
 /** Feste Seitenfolge des 12-Seiten-Hefts, Index + 1 = Seitenzahl. */
-export const SEITEN_12: ComponentType<HeftSeiteProps>[] = [S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12Rueckblick]
+export const SEITEN_12: ComponentType<HeftSeiteProps>[] = [S1, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12Rueckblick]

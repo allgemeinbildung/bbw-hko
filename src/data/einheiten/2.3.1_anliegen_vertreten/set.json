@@ -68,7 +68,8 @@
       "begriff": "Stimmrecht",
       "definition": "Recht, über Sachfragen mit Ja oder Nein abzustimmen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Mit 18 und dem Bürgerrecht erhält die Person im Fall das Stimmrecht und kann über Sachfragen abstimmen."
     },
     {
       "begriff": "Wahlrecht",
@@ -80,7 +81,8 @@
       "begriff": "Petition",
       "definition": "Schriftliche Bitte an eine Behörde, offen für alle Urteilsfähigen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Person im Fall reicht eine Petition für längere Öffnungszeiten beim Gemeinderat ein."
     },
     {
       "begriff": "Referendum",
@@ -98,19 +100,22 @@
       "begriff": "Anliegen",
       "definition": "Was sich ändern soll und für wen, in einem Satz.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Das Anliegen der Person im Fall ist, dass das Freibad an Werktagen länger offen bleibt."
     },
     {
       "begriff": "Kenntnisnahme",
       "definition": "Behörde muss eine Petition beachten, nicht beantworten.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Zur Kenntnisnahme der Eingabe ist der Gemeinderat verpflichtet; eine Antwort ist freiwillig."
     },
     {
       "begriff": "Verbindlichkeit",
       "definition": "Wie stark ein Weg die Entscheidenden zum Handeln verpflichtet.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Beim Freibad hätte eine Abstimmung hohe Verbindlichkeit, weil die Gemeinde das Ergebnis umsetzen muss."
     },
     {
       "begriff": "Verband",
@@ -168,13 +173,15 @@
       "begriff": "Einwand",
       "definition": "Grund der Gegenseite gegen meine Position, der Antwort verlangt.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Ein Einwand gegen das Stimmrechtsalter 16 lautet, dass die volle Verantwortung erst mit 18 beginnt."
     },
     {
       "begriff": "Killerphrase",
       "definition": "Scheinargument, das Widerspruch abwürgt statt überzeugt.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer in der Pause ruft, es sei doch einfach so, nutzt eine Killerphrase und würgt das Gespräch ab."
     },
     {
       "begriff": "Diskussionsregel",
@@ -192,7 +199,8 @@
       "begriff": "Kompromiss",
       "definition": "Lösung, die alle annehmen können, auch wenn niemand alles bekommt.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Beide Sichtweisen am Podium vorzustellen ist ein Kompromiss: Alle vier nehmen diese Lösung an, obwohl niemand alles bekommt."
     },
     {
       "begriff": "Dissens",
@@ -286,11 +294,11 @@
       },
       {
         "label": "02 Wege prüfen",
-        "hint": "Sammeln Sie wie in Heft A (S. 7 und 9) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
+        "hint": "Sammeln Sie wie in Heft A (S. 6 und 8) zwei bis drei Wege, die das Schreiben offenlässt, je mit Voraussetzung und Wirkung."
       },
       {
         "label": "03 Position und Einwand",
-        "hint": "Notieren Sie wie in Heft B (S. 4, 7 und 9) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
+        "hint": "Notieren Sie wie in Heft B (S. 3, 6 und 8) Ihr Argument nach 3B, den stärksten Einwand und Ihre Antwort."
       },
       {
         "label": "04 Vorschlag festlegen",
@@ -331,18 +339,18 @@
         "heft": "A",
         "titel": "Mein Anliegen – auf welchem Weg bringe ich es ein?",
         "inhalte": [
-          "Wege mit Voraussetzung und Wirkung (S. 3–4, 9)",
-          "Gewählter Weg mit Begründung (S. 7, 9)",
-          "Belege mit Fundstelle (S. 5–6)"
+          "Wege mit Voraussetzung und Wirkung (S. 2–3, 8)",
+          "Gewählter Weg mit Begründung (S. 6, 8)",
+          "Belege mit Fundstelle (S. 4–5)"
         ]
       },
       {
         "heft": "B",
         "titel": "Meine Meinung in der Runde vertreten",
         "inhalte": [
-          "Argument nach dem 3B-Schema (S. 4, 9)",
-          "Einwand und Antwort (S. 7, 9)",
-          "Rückfrage statt Killerphrase (S. 3, 5–6)"
+          "Argument nach dem 3B-Schema (S. 3, 8)",
+          "Einwand und Antwort (S. 6, 8)",
+          "Rückfrage statt Killerphrase (S. 2, 4–5)"
         ]
       }
     ],

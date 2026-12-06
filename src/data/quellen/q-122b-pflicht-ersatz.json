@@ -1,0 +1,19 @@
+{
+  "id": "q-122b-pflicht-ersatz",
+  "typ": "artikel",
+  "titel": "Chancen und Risiken von KI – Künstliche Intelligenz einfach erklärt",
+  "herausgeber": "SRF school",
+  "datum": "2023-09-06",
+  "url": "https://www.srf.ch/sendungen/school/medien-und-informatik/chancen-und-risiken-von-ki-kuenstliche-intelligenz-einfach-erklaert",
+  "sprachmodus": "Rezeption schriftlich und bildlich",
+  "verortung": {
+    "absaetze": "Abschnitt «KI: Eine Hilfe im Alltag»"
+  },
+  "woerter": 80,
+  "kurzbeschrieb": "Erklärseite für Jugendliche über künstliche Intelligenz im Alltag und in der Schule, mit einem Hinweis auf ihre Tücken.",
+  "sachlage_geprueft": "2026-12-04",
+  "archiv_ref": "q-122b-pflicht-ersatz/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link. Kein Text im Repo. Ausschnitt: ein Absatz unter dem Zwischentitel «KI: Eine Hilfe im Alltag»; das eingebettete Video gehört nicht zur Aufgabe.",
+  "konstruiert": false
+}

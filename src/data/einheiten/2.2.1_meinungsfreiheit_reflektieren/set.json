@@ -58,7 +58,8 @@
       "begriff": "Vorurteil",
       "definition": "Urteil über Menschen, bevor man sie kennt: Ein Merkmal wird verallgemeinert.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Wer von einem einzelnen Kunden auf alle Schwulen schliesst, hat ein Vorurteil."
     },
     {
       "begriff": "Verallgemeinerung",
@@ -70,7 +71,8 @@
       "begriff": "Diskriminierung",
       "definition": "Jemanden wegen eines Vorurteils schlechter behandeln, ausgrenzen oder angreifen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Wird ein Kunde wegen seiner sexuellen Orientierung schlechter bedient, ist das Diskriminierung."
     },
     {
       "begriff": "Ausgrenzung",
@@ -82,7 +84,8 @@
       "begriff": "Meinungsfreiheit",
       "definition": "Garantiertes Recht, die eigene Meinung frei zu äussern.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Meinungsfreiheit schützt den Mitarbeiter, wenn er das Gesetz zum Schutz vor Hass kritisiert."
     },
     {
       "begriff": "Schranke",
@@ -106,7 +109,8 @@
       "begriff": "Herabsetzung",
       "definition": "Aussage, die einen Menschen wegen eines Merkmals kleinmacht oder verspottet.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Spott des Mitarbeiters über den Kunden ist eine Herabsetzung, weil er einen Menschen wegen eines Merkmals lächerlich macht."
     },
     {
       "begriff": "Hassrede",
@@ -126,19 +130,22 @@
       "begriff": "Integration",
       "definition": "Anpassung an das neue Umfeld; Teile der eigenen Kultur bleiben erhalten.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Der Kollege im Fall ging hier zur Schule und gehört zur Runde: Das zählt zur Integration."
     },
     {
       "begriff": "Assimilation",
       "definition": "Völlige Anpassung an die neue Kultur; die Bindung an die Herkunft geht verloren.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Müsste sich der Kollege im Fall ganz anpassen und seine Herkunft aufgeben, wäre das Assimilation."
     },
     {
       "begriff": "Einbürgerung",
       "definition": "Erwerb des Gemeindebürgerrechts; die Gemeinde vollzieht, Bund und Kanton geben Regeln vor.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Für die Einbürgerung des Kollegen im Fall vollzieht die Gemeinde das Verfahren, Bund und Kanton geben die Regeln vor."
     },
     {
       "begriff": "Wert",
@@ -162,7 +169,8 @@
       "begriff": "Dilemma",
       "definition": "Konflikt zweier Werte: Wer dem einen folgt, verletzt den anderen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Runde im Fall steckt in einem Dilemma, denn Gleichbehandlung und Einsatz lassen sich nicht beide ganz erfüllen."
     },
     {
       "begriff": "Empathie",
@@ -295,16 +303,16 @@
         "heft": "A",
         "titel": "Was am Pausentisch gesagt werden darf",
         "inhalte": [
-          "Die vier Prüffragen (S. 8 und S. 9)",
-          "Meinungsfreiheit und Schranken (S. 4 und S. 7)"
+          "Die vier Prüffragen (S. 7)",
+          "Meinungsfreiheit und Schranken (S. 3 und S. 6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Wer gehört dazu – und wer bestimmt mit?",
         "inhalte": [
-          "Sichtweisen mit Wert und Interesse (S. 4)",
-          "Standpunkt gegen den Einwand (S. 7 und S. 9)"
+          "Sichtweisen mit Wert und Interesse (S. 3)",
+          "Standpunkt gegen den Einwand (S. 6 und S. 8)"
         ]
       }
     ],

@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-421a-*.json und q-421b-*.json (7 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten (Seitenplan Fassung 4), einen Auftragsbogen mit vier Seiten und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je elf Inhaltsseiten (Seitenplan Fassung 4; die zwölfte Druckseite bleibt leer), einen Auftragsbogen mit vier Seiten und das KN-Blatt.
 > Beide Hefte gibt es ohne und mit Medien. Die Fassung mit Medien arbeitet in Heft A mit einer Grafik samt Begleittext, in Heft B mit dem Artikel einer Fachstelle; beides wird gelesen, Ton braucht es nicht.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
@@ -34,14 +34,14 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Versichern heisst, ein Risiko gemeinsam zu tragen: Wer sich absichert, entscheidet, wie viel er selbst trägt und wie viel die Gemeinschaft – und bleibt für sein Verhalten verantwortlich.<!--/hko-->»
 
-Beide Hefte führen auf S. 11 ein Begriffsnetz um dasselbe Zentrum, S. 12 ist der Rückblick: «<!--hko:prinzip.mindmap_zentrum_kurz-->Eigenverantwortung oder Solidarität<!--/hko-->». Von dort führt der Weg in einen neuen Lebensbereich, den Lehrbetrieb am ersten Tag der neuen Lernenden (gemeinsamer Auftrag), und danach in den KN mit einem Fall, den die Lernenden noch nicht kennen.
+Beide Hefte führen auf S. 10 ein Begriffsnetz um dasselbe Zentrum, S. 11 ist der Rückblick: «<!--hko:prinzip.mindmap_zentrum_kurz-->Eigenverantwortung oder Solidarität<!--/hko-->». Von dort führt der Weg in einen neuen Lebensbereich, den Lehrbetrieb am ersten Tag der neuen Lernenden (gemeinsamer Auftrag), und danach in den KN mit einem Fall, den die Lernenden noch nicht kennen.
 
 **Die Bausteine**
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Meine erste eigene Police – welche Franchise wähle ich?<!--/hko-->» | 1 | 3 | 12 Seiten | Prämie, Franchise, Selbstbehalt und Police klären, zwei Franchisen in drei Kostenfällen durchrechnen, mit Lehrmittel oder Quelle in drei Fragen zwei Belege zur eigenen Lage schreiben, sich für eine Franchise entscheiden, die Vergleichstabelle mit Entscheid schreiben und prüfen |
-| Heft B «<!--hko:hf_B.titel-->Ich bin doch versichert – wofür hafte ich trotzdem?<!--/hko-->» | 2 | 3 | 12 Seiten | Haftpflicht, Drittperson, die zwei Arten der Haftung und den Regress klären, vier Situationen aus dem eigenen Alltag einordnen, mit Lehrmittel oder Quelle in drei Fragen belegen, was die Versicherung zahlt und was sie zurückfordert, drei Massnahmen festlegen, die Haftungs-Übersicht erstellen und prüfen |
+| Heft A «<!--hko:hf_A.titel-->Meine erste eigene Police – welche Franchise wähle ich?<!--/hko-->» | 1 | 3 | 11 Seiten | Prämie, Franchise, Selbstbehalt und Police klären, zwei Franchisen in drei Kostenfällen durchrechnen, mit Lehrmittel oder Quelle in drei Fragen zwei Belege zur Lage im Fall schreiben, sich für eine Franchise entscheiden, die Vergleichstabelle mit Entscheid schreiben und prüfen |
+| Heft B «<!--hko:hf_B.titel-->Ich bin doch versichert – wofür hafte ich trotzdem?<!--/hko-->» | 2 | 3 | 11 Seiten | Haftpflicht, Drittperson, die zwei Arten der Haftung und den Regress klären, den Unfall und drei Situationen aus dem eigenen Alltag einordnen, mit Lehrmittel oder Quelle in drei Fragen belegen, was die Versicherung zahlt und was sie zurückfordert, drei Massnahmen festlegen, die Haftungs-Übersicht erstellen und prüfen |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Neu im Betrieb – was müssen die Neuen wissen?<!--/hko-->» | 3 | 3 | 4 Seiten | Für drei neue Lernende im eigenen Betrieb Risiken ordnen und Haftung prüfen, auswählen, ein Merkblatt schreiben, es in zwei Minuten frei vorstellen, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Den Nachweis an einem neuen Fall erbringen, in einer von drei Formen (Kap. 7) |
 
@@ -72,7 +72,7 @@ Lebensbezug: «<!--hko:hf_A.nrlp.lebensbezug_text-->Ich bin im Alltag gesundheit
 | Gemeinsamer Auftrag | <!--hko:prinzip.modi_auftrag[0]-->Produktion schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_auftrag[1]-->Produktion mündlich<!--/hko--> | SK7 · SK11 · SK5 | Merkblatt für die neuen Lernenden (Produktion schriftlich und bildlich) · Kurzerklärung von zwei Minuten (Produktion mündlich) |
 | KN | <!--hko:prinzip.modi_kn[0]-->Rezeption schriftlich und bildlich<!--/hko--> · <!--hko:prinzip.modi_kn[1]-->Produktion mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[2]-->Interaktion und Kollaboration mündlich<!--/hko--> · <!--hko:prinzip.modi_kn[3]-->Produktion schriftlich und bildlich<!--/hko--> | SK<!--hko:prinzip.sk_schnittmenge_kn.primary[0]-->5<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[1]-->11<!--/hko--> · SK<!--hko:prinzip.sk_schnittmenge_kn.primary[2]-->10<!--/hko--> | Fachgespräch · Mini Case schriftlich · Werkschau mit Transfer-Reflexion |
 
-Von den vier Modi des KN sind drei vorbereitet: Das Lesen führen beide Hefte auf S. 5–6 — beide Kompetenzen nennen nur diesen einen Modus —, das Schreiben übt das Merkblatt des Auftrags (A2), das freie Sprechen die Kurzerklärung (A3). **Einen Modus führt die Einheit nicht:** «Interaktion und Kollaboration mündlich» steht nur im Fachgespräch; das Prinzip-Dokument weist diese Lücke aus. Kurz geübt wird er in Heft B, Schritt 05: Zu zweit spielt das Gegenüber den Kollegen und fragt nach, die andere Person antwortet frei, dann wird getauscht. Ausführlicher übt ihn die Probe der Kurzerklärung zu zweit oder zu dritt, wenn die Zuhörenden eine Rückfrage stellen und die sprechende Person antwortet (Kap. 6). Wählst du das Fachgespräch, mach aus dieser Probe einen festen Teil. Das Detail des Lehrplans nennt zwei Tätigkeiten: Grafiken interpretieren — das trägt Heft A mit Medien — und die Absicht von Texten erkennen — das trägt Heft B mit der ersten Vertiefung und Heft A mit der Frage, woher die Zahlen stammen. Ohne Medien liest Heft A keine Grafik; dort übt die Tabelle von Kap. 4.2, S. 129 in LF2 das Lesen einer Darstellung.
+Von den vier Modi des KN sind drei vorbereitet: Das Lesen führen beide Hefte auf S. 4–5 — beide Kompetenzen nennen nur diesen einen Modus —, das Schreiben übt das Merkblatt des Auftrags (A2), das freie Sprechen die Kurzerklärung (A3). **Einen Modus führt die Einheit nicht:** «Interaktion und Kollaboration mündlich» steht nur im Fachgespräch; das Prinzip-Dokument weist diese Lücke aus. Kurz geübt wird er in Heft B, Schritt 05: Zu zweit spielt das Gegenüber den Kollegen und fragt nach, die andere Person antwortet frei, dann wird getauscht. Ausführlicher übt ihn die Probe der Kurzerklärung zu zweit oder zu dritt, wenn die Zuhörenden eine Rückfrage stellen und die sprechende Person antwortet (Kap. 6). Wählst du das Fachgespräch, mach aus dieser Probe einen festen Teil. Das Detail des Lehrplans nennt zwei Tätigkeiten: Grafiken interpretieren — das trägt Heft A mit Medien — und die Absicht von Texten erkennen — das trägt Heft B mit der ersten Vertiefung und Heft A mit der Frage, woher die Zahlen stammen. Ohne Medien liest Heft A keine Grafik; dort übt die Tabelle von Kap. 4.2, S. 129 in LF2 das Lesen einer Darstellung.
 
 ### Bewertung: Note nur im KN
 
@@ -85,7 +85,7 @@ Ausgangspunkt ist die Rubrik des KN mit vier Kriterien: Jedes Heft übt zwei dav
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-Die Indikatoren stehen im Heft auf S. 8 unter «Woran sehe ich das in meinem Produkt?».
+Die Indikatoren stehen im Heft auf S. 7 unter «Woran sehe ich das in meinem Produkt?».
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -94,14 +94,14 @@ Die Indikatoren stehen im Heft auf S. 8 unter «Woran sehe ich das in meinem Pro
 | B | <!--hko:hf_B.feedback_kriterien[0].kn_kriterium-->Argumentation<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].dimension-->SuK<!--/hko--> | <!--hko:hf_B.feedback_kriterien[0].indikator_produkt-->Jede Notiz sagt, warum ich hafte; zu jeder Aussage ein Beleg.<!--/hko--> |
 | B | <!--hko:hf_B.feedback_kriterien[1].kn_kriterium-->Ethisches Prinzip<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].dimension-->Ges<!--/hko--> | <!--hko:hf_B.feedback_kriterien[1].indikator_produkt-->Wofür ich einstehe und was ich Geschädigten und Versicherten schulde.<!--/hko--> |
 
-Heft A rechnet und entscheidet: An der Tabelle liest du ab, ob Prämie, Franchise und Selbstbehalt richtig gebraucht und die zehn Zahlen richtig gerechnet sind, und der Entscheid darunter steht in Ich-Form — darum liegen Fachkorrektheit und Position bei Heft A. Heft B leitet her und steht ein: Die Notizen zeigen, ob eine Haftung begründet und der Einwand des Kollegen beantwortet ist, und die Übersicht macht sichtbar, wofür jemand selbst einsteht und was die anderen Versicherten nicht mittragen sollen — darum liegen Argumentation und das ethische Prinzip bei Heft B. So trägt jedes Heft je ein Kriterium der Dimension SuK und eines der Dimension Ges.
+Heft A rechnet und entscheidet: An der Tabelle liest du ab, ob Prämie, Franchise und Selbstbehalt richtig gebraucht und die zehn Zahlen richtig gerechnet sind, und der Entscheid auf S. 8 steht in Ich-Form — darum liegen Fachkorrektheit und Position bei Heft A. Heft B leitet her und steht ein: Die Notizen zeigen, ob eine Haftung begründet und der Einwand des Kollegen beantwortet ist, und die Übersicht macht sichtbar, wofür jemand selbst einsteht und was die anderen Versicherten nicht mittragen sollen — darum liegen Argumentation und das ethische Prinzip bei Heft B. So trägt jedes Heft je ein Kriterium der Dimension SuK und eines der Dimension Ges.
 
-- Die Kriterien tragen Name und Dimension des KN; die vier Stufen (0 bis 3 Punkte, S. 10) formuliert das Heft mit den Begriffen, die es übt — in beiden Spuren gleich.
+- Die Kriterien tragen Name und Dimension des KN; die vier Stufen (0 bis 3 Punkte, S. 9) formuliert das Heft mit den Begriffen, die es übt — in beiden Spuren gleich.
 - Die Lernenden füllen vor der Abgabe die Spalte «Selbst» aus; deine Rückmeldung nutzt dieselbe Skala.
 - Im KN entstehen zwei getrennte Noten, eine für SuK und eine für Ges (Kap. 7).
 
 > [!coaching] Stufentexte im Heft und KN
-> Die Stufentexte auf S. 10 nennen nur Begriffe, die das jeweilige Heft übt; der KN bleibt eigenständig und trägt seinen eigenen Wortlaut. Für 3 Punkte beim Kriterium «Ethisches Prinzip» verlangt Heft B, dass die Lernenden abwägen, was sie selbst tragen und was die anderen Versicherten mittragen, und dass sich das in ihren drei Massnahmen zeigt — das übt LF4 (Satzanfang «… denn die anderen Versicherten …») und der Produktteil «Meine drei Massnahmen». Die Übertragung auf einen neuen Fall verlangt das Heft hier nicht; sie bleibt dem Begriffsnetz auf S. 11 («gilt auch bei …») und dem KN. Massgebend für deine Rückmeldung zum Heft ist die Zeile «Woran sehe ich das?» auf S. 8. Sag das den Lernenden, bevor sie die Spalte «Selbst» ausfüllen.
+> Die Stufentexte auf S. 9 nennen nur Begriffe, die das jeweilige Heft übt; der KN bleibt eigenständig und trägt seinen eigenen Wortlaut. Für 3 Punkte beim Kriterium «Ethisches Prinzip» verlangt Heft B, dass die Lernenden abwägen, was sie selbst tragen und was die anderen Versicherten mittragen, und dass sich das in ihren drei Massnahmen zeigt — das übt LF4 (Satzanfang «… denn die anderen Versicherten …») und der Produktteil «Meine drei Massnahmen». Die Übertragung auf einen neuen Fall verlangt das Heft hier nicht; sie bleibt dem Begriffsnetz auf S. 10 («gilt auch bei …») und dem KN. Massgebend für deine Rückmeldung zum Heft ist die Zeile «Woran sehe ich das?» auf S. 7. Sag das den Lernenden, bevor sie die Spalte «Selbst» ausfüllen.
 
 > [!hinweis] Hefte und Auftrag sind formativ
 > Ausserhalb des KN gibt es keine Note. Hefte und Auftrag liefern Rückmeldung in Punkten, damit die Lernenden wissen, wo sie stehen. Wenn du den Auftrag gewichten willst, ist das dein eigener Entscheid; die Unterlagen sehen es nicht vor.
@@ -131,17 +131,19 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 
 | Woche | Lektion | Was geschieht | Unterlagen |
 |---|---|---|---|
-| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1, LF2: Begriffe klären, Tabelle (S. 9) anlegen und füllen<!--/hko--> | Heft A, S. 1–4; Lehrmittel; Taschenrechner |
-| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 zur Quelle, LF4 entscheiden, Belege unter die Tabelle<!--/hko--> | Heft A, S. 5–7; Lehrmittel; mit Medien: Gerät mit Internet |
-| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Tabelle und Entscheid fertig, mit den Kriterien prüfen, Abschluss<!--/hko--> | Heft A, S. 8–12 |
-| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation, LF1 und LF2: Begriffe klären, vier Situationen einordnen<!--/hko--> | Heft B, S. 1–4; Lehrmittel |
-| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 zur Quelle, LF4, Übersicht auf S. 9 beginnen<!--/hko--> | Heft B, S. 5–7; Lehrmittel; mit Medien: Gerät mit Internet |
-| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Übersicht fertigstellen, mit den Kriterien prüfen, Abschluss<!--/hko--> | Heft B, S. 8–12 |
+| 1 | 1 | <!--hko:hf_A.wochen_plan[0].text-->Situation, LF1, LF2: Begriffe klären, zehn Zahlen für drei Fälle rechnen<!--/hko--> | Heft A, S. 1–3; Lehrmittel; Taschenrechner |
+| 1 | 2 | <!--hko:hf_A.wochen_plan[1].text-->LF3 zur Quelle (Belege in c), LF4 entscheiden<!--/hko--> | Heft A, S. 4–6; Lehrmittel; mit Medien: Gerät mit Internet |
+| 1 | 3 | <!--hko:hf_A.wochen_plan[2].text-->Auftrag (S. 7), Tabelle (Blatt), Belege und Entscheid (S. 8), prüfen, Abschluss<!--/hko--> | Heft A, S. 7–11; Blatt für die Tabelle |
+| 2 | 1 | <!--hko:hf_B.wochen_plan[0].text-->Situation, LF1 und LF2: Begriffe klären, vier Situationen einordnen<!--/hko--> | Heft B, S. 1–3; Lehrmittel |
+| 2 | 2 | <!--hko:hf_B.wochen_plan[1].text-->LF3 zur Quelle, LF4: Handy beurteilen, Entscheid treffen<!--/hko--> | Heft B, S. 4–6; Lehrmittel; mit Medien: Gerät mit Internet |
+| 2 | 3 | <!--hko:hf_B.wochen_plan[2].text-->Auftrag (S. 7), Übersicht auf S. 8, mit den Kriterien prüfen, Abschluss<!--/hko--> | Heft B, S. 7–11 |
 | 3 | 1 | Situation lesen, auf einem Notizblatt Risiken ordnen und Haftung prüfen (Schritte 01–02), auswählen (Schritt 03), Merkblatt beginnen | Auftragsbogen A1–A2, Hefte A und B, ein Notizblatt |
 | 3 | 2 | Merkblatt fertigstellen (Schritt 04), Stichworte zur Kurzerklärung notieren und in Gruppen frei sprechen (Schritt 05), Selbsteinschätzung | Auftragsbogen A2–A4; Uhr oder Handy zum Stoppen |
 | 3 | 3 | Rückmeldung auf den vier Kriterien, Verbesserung | Auftragsbogen A4 |
 | 4 | 1–2 | KN in der gewählten Form | KN-Blatt |
 | 4 | 3 | Puffer | — |
+
+Die Lektionen folgen den Seiten der Hefte in ihrer Reihenfolge; die Tabelle oben ist der Grundplan, und S. 8 beginnt erst nach S. 7. Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten. In Heft A zeichnen die Lernenden die Vergleichstabelle in Lektion 3 auf einem separaten Blatt (nicht auf S. 8) und füllen sie mit den zehn Zahlen aus LF2.
 
 > [!hinweis] Wozu der Puffer da ist
 > Ohne Puffer fällt als Erstes die Rückmeldung zum Auftrag weg, und damit die einzige Stelle, an der die Lernenden vor dem KN alle vier Kriterien an sich selbst gesehen haben. Verplane ihn nicht mit neuem Stoff. Er fängt auch auf, wenn die Rechnung in Heft A länger dauert oder ein Link ausfällt.
@@ -149,55 +151,55 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 > [!warnung] Das Fachgespräch passt nicht in zwei Lektionen
 > Das Fachgespräch dauert laut KN-Blatt 30 bis 35 Minuten pro Person, davon 15 bis 20 Minuten im Gespräch mit dir. Bei zwanzig Lernenden sind das fünf bis knapp sieben Stunden reine Gesprächszeit. Staffle es über mehrere Tage oder wähle es nur für einen Teil der Klasse; Mini Case und Werkschau passen in die zwei Lektionen. Die Kurzerklärung des Auftrags ist dagegen klein: zwei Minuten je Person vor zwei bis drei Zuhörenden, in Dreiergruppen also rund fünfzehn Minuten mit Wechsel und je einer Rückfrage. Das sind eigene Rechnungen, keine Angaben der Unterlagen.
 
-### Seitenplan eines Hefts (135 Minuten, beide Spuren)
+### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3, also zwölf Seiten A4 (Seitenplan Fassung 4). Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
+Jedes Heft besteht aus drei Bogen A3 mit elf Inhaltsseiten A4 (Seitenplan Fassung 4); beim Broschürendruck bleibt die zwölfte Druckseite leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe. Die Zeit steht nicht je Seite, sondern je Block — als Spanne.
 
-| S. | Titel | Lernende tun | Spur-abhängig | Block, Min. |
+| S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation lesen, Zahlen nachrechnen, «Meine erste Antwort» | — | S. 1–2: 15–20 |
-| 2 | Mein Ziel | Produkt, Weg durch die Leitfragen, Übersicht in drei Teilen, Lehrmittel ansehen | mit Medien: Kurzeintrag der Quelle (QR auf S. 5) | |
-| 3 | Verstehen | LF1 mit «Wörter für diese Seite», Stimmen aus der Klasse und Karte | — | S. 3–4: 30–50 |
-| 4 | Anwenden | LF2 mit Karte | — | |
-| 5 | Analysieren I | LF3: Lehrmittel-Abschnitt bzw. Quelle lesen, Frage a) | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 5–6: 30–50 |
-| 6 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 7 | Beurteilen | LF4: abwägen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 7: 15–25 |
-| 8 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 8–9: 30–50 |
-| 9 | Arbeitsfläche | Heft A: Tabelle mit zwei Spalten und fünf Zeilen, zwei Belege, Entscheid · Heft B: Übersicht mit drei Feldern und Legende | — | |
-| 10 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft B: dazu Rückfrage und Antwort zu zweit (Schritt 05) | — | S. 10: 5–10 |
-| 11 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei zusätzliche Begriffe je Spur | S. 11: 5–10 |
-| 12 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit» | mit: Kasten «Vertiefung» (freiwillig) | S. 12: 5–10 |
+| 1 | Situation | Situation lesen, Zahlen nachrechnen, «Meine erste Antwort», Produkt, Weg durch die Leitfragen und Lehrmittel ansehen | — | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite», Stimmen aus der Klasse und Karte | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte | — | |
+| 4 | Analysieren I | LF3: Lehrmittel-Abschnitt bzw. Quelle lesen, Frage a) | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
+| 6 | Beurteilen | LF4: abwägen und entscheiden | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 7 | Auftrag | Produkt, Schritte 01–04 mit Fundstelle, Abgaben, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Heft A: zwei Belege und Entscheid (die Tabelle mit zwei Spalten und fünf Zeilen zeichnen die Lernenden auf einem separaten Blatt) · Heft B: Übersicht mit drei Feldern und Legende | — | |
+| 9 | Prüfen und überarbeiten | Schritt 05: Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft B: dazu Rückfrage und Antwort zu zweit | — | |
+| 10 | Begriffe vernetzen | Begriffsnetz und Glossar | Glossar: zwei zusätzliche Begriffe je Spur | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check (gedruckte Fragen zum Produkt), «Meine erste Antwort im Vergleich» («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?»), «Das nehme ich mit» | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der untere Wert der Spannen reicht für drei Lektionen, der obere für fünf; wo gekürzt wird, entscheidest du. Am knappsten ist der Block S. 5–6: Ohne Medien sind in beiden Heften zwei dichte Lehrmittelseiten zu lesen; mit Medien liest Heft A zwei Absätze und eine Grafik (176 Wörter), Heft B einen Ausschnitt von knapp 300 Wörtern in juristischer Sprache. Im Heft steht auf S. 2 nur die Übersicht in drei Teilen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist der Block S. 4–5: Ohne Medien sind in beiden Heften zwei dichte Lehrmittelseiten zu lesen; mit Medien liest Heft A zwei Absätze und eine Grafik (176 Wörter), Heft B einen Ausschnitt von knapp 300 Wörtern in juristischer Sprache. Das Heft nennt weder Woche noch Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Nach dem unteren Wert geht jede Lektion genau auf: S. 1–4 (45), S. 5–7 (45), S. 8–12 (45). Es gibt also keinen Spielraum. In Heft A wird Lektion 1 trotzdem voll: LF2 verlangt zehn Zahlen, und wer sich verrechnet, braucht die freien Minuten. Wird LF3 länger, wandert LF4 in die dritte Lektion, und Begriffsnetz und Rückblick (S. 11–12) rücken an den Anfang der nächsten Lektion — oder du gibst dem Heft eine vierte.
+> Der Grundplan ist die Tabelle oben (Lektion 1: S. 1–3, Lektion 2: S. 4–6, Lektion 3: S. 7–11). Mit dem Richtwert gehen drei Lektionen auch auf, wenn der Schnitt nicht an den Seitenpaaren liegt; die Reihenfolge der Seiten bleibt dieselbe, nur die Schnitte wandern (Variante): Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst die Quelle ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche und dem Abschluss (S. 8–11). Es gibt also kaum Spielraum. In Heft A wird Lektion 1 voll: LF2 verlangt zehn Zahlen, und wer sich verrechnet, braucht die freien Minuten. Wird LF3 länger, fällt zuerst der Abschluss (S. 10–11) weg — oder du gibst dem Heft eine vierte Lektion.
 
-**Mit fünf Lektionen je Heft** (oberer Wert) verteilen sich die Seiten so — für Heft A und Heft B gleich:
+**Mit vier Lektionen je Heft** (obere Spanne) verteilen sich die Seiten so — für Heft A und Heft B gleich:
 
 | Lektion | Was geschieht | Seiten |
 |---|---|---|
-| 1 | Situation und «Meine erste Antwort», Mein Ziel, LF1 und LF2 beginnen | S. 1–4 |
-| 2 | LF1 und LF2 fertig, LF3 beginnen (Lehrmittel-Abschnitt bzw. Quelle, Frage a) | S. 3–5 |
-| 3 | LF3 b) und c), LF4 beginnen | S. 6–7 |
-| 4 | LF4 fertig, Auftrag mit Beispiel, Arbeitsfläche | S. 7–9 |
-| 5 | Arbeitsfläche fertig, Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–12 |
+| 1 | Situation und «Meine erste Antwort», Produkt und Weg durch die Leitfragen, LF1 und LF2 | S. 1–3 |
+| 2 | LF3 (Lehrmittel-Abschnitt bzw. Quelle, Fragen a) bis c)) und LF4 | S. 4–6 |
+| 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
+| 4 | Prüfen und überarbeiten, Begriffsnetz, Rückblick | S. 9–11 |
+
+Eine schnelle Klasse kommt mit gut zwei Lektionen aus; dann fällt der Abschluss (S. 10–11) zuerst weg.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
-Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — Situation, LF1 und LF2, Produkt, Kriterien — und unterscheiden sich nur in der Quelle auf S. 5–6 und in dem, was daran hängt. Möglich ist das, weil beide Kompetenzen das Lesen von Texten und Bildern verlangen, nicht das Hören oder Sehen eines Beitrags: Gelesen wird in beiden Spuren, einmal im Lehrmittel, einmal in einer Quelle aus dem Netz.
+Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — Situation, LF1 und LF2, Produkt, Kriterien — und unterscheiden sich nur in der Quelle auf S. 4–5 und in dem, was daran hängt. Möglich ist das, weil beide Kompetenzen das Lesen von Texten und Bildern verlangen, nicht das Hören oder Sehen eines Beitrags: Gelesen wird in beiden Spuren, einmal im Lehrmittel, einmal in einer Quelle aus dem Netz.
 
 ### Was gleich ist, was abweicht
 
 | Gleich in beiden Spuren (Kern) | Spur-abhängig |
 |---|---|
-| Situation, Leitfrage, Spannungsfeld, Zahlen (S. 1) | Kurzeintrag zur Quelle auf S. 2 (nur mit Medien) |
-| LF1 und LF2 mit Wörtern, Karten und Stimmen aus der Klasse (S. 3–4) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke (S. 5–6) |
-| Produkt, fünf Schritte mit Fundstelle, Abgaben (S. 8) | LF4: worauf sich der Entscheid stützt (S. 7) |
-| Die zwei Feedback-Kriterien mit «Woran sehe ich das?» (S. 8) und Punkteskala (S. 10) | Denkhilfe auf S. 7 (ohne) bzw. Vertiefung auf S. 12 (mit) |
-| Karten zu LF1, LF2 und zum Produkt, Beispiel an einem anderen Fall (S. 8) | Karten zu LF3 und LF4; «Wörter zur Quelle» (nur mit Medien) |
-| Arbeitsfläche (S. 9) | Fundstellen der Belege: Seite oder Absatz bzw. Grafik |
-| Begriffsnetz mit vorgegebenen Knoten (S. 11), Rückblick (S. 12) | Glossar: zwei zusätzliche Begriffe je Spur |
+| Situation, Leitfrage, Spannungsfeld, Zahlen, Produkt und Weg (S. 1) | Lehrmittel-Abschnitt (ohne) oder Quelle mit QR-Code (mit) auf S. 4 |
+| LF1 und LF2 mit Wörtern, Karten und Stimmen aus der Klasse (S. 2–3) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Brücke (S. 4–5) |
+| Produkt, Schritte 01–04 mit Fundstelle, Abgaben (S. 7); Schritt 05 (S. 9) | LF4: worauf sich der Entscheid stützt (S. 6) |
+| Die zwei Feedback-Kriterien mit «Woran sehe ich das?» (S. 7) und Punkteskala (S. 9) | Denkhilfe auf S. 6 (ohne) bzw. Vertiefung auf S. 11 (mit) |
+| Karten zu LF1, LF2 und zum Produkt (S. 2–3, 8), Beispiel an einem anderen Fall (S. 7) | Karten zu LF3 und LF4; «Wörter zur Quelle» (nur mit Medien) |
+| Arbeitsfläche (S. 8) | Fundstellen der Belege: Seite oder Absatz bzw. Grafik |
+| Begriffsnetz mit vorgegebenen Knoten (S. 10), Rückblick (S. 11) | Glossar: zwei zusätzliche Begriffe je Spur |
 
 ### Die Spuren in dieser Einheit
 
@@ -207,22 +209,22 @@ Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — 
 | LF3, Spur mit Medien | Grafik mit zwei Absätzen, SRF Kassensturz Espresso (2024, Zahlen 2023); a) Verteilung auf die Franchisen und wer wofür (Fundzeilen), b) das Ergebnis aus LF2 gegen die Schwelle der Quelle | Artikel der BFU (Rechtsfragen), Ausschnitt bis und mit dem Ablauf des Rückgriffs; a) wann zurückgefordert wird, wer alles erhält, wovon die Höhe abhängt (Fundzeilen), b) Handy an den Beispielen der Quelle |
 | LF4, Pol-Typ ohne Medien | das Rechenmodell des Lehrmittels (S. 129) gegenüber der eigenen Lage | die Regel gegenüber dem, was im Fall tatsächlich geschieht |
 | LF4, Pol-Typ mit Medien | was das Lehrmittel als Sparweg nennt (S. 130), gegenüber dem, was die Quelle über die tatsächliche Wahl zeigt | die Regel (das Gesetz erlaubt den Rückgriff) gegenüber der Praxis laut Quelle |
-| Kasten | ohne Medien: Denkhilfe auf S. 7 · mit Medien: Vertiefung (freiwillig), zwei Karten, auf S. 12 | ohne Medien: Denkhilfe auf S. 7 · mit Medien: Vertiefung (freiwillig), zwei Karten, auf S. 12 |
+| Kasten | ohne Medien: Denkhilfe auf S. 6 · mit Medien: Vertiefung (freiwillig), zwei Karten, auf S. 11 | ohne Medien: Denkhilfe auf S. 6 · mit Medien: Vertiefung (freiwillig), zwei Karten, auf S. 11 |
 | Karte zu LF3 | ohne Medien «Lesen in fünf Schritten (SQ3R)» · mit Medien «Eine Grafik lesen» | in beiden Spuren «Lesen in fünf Schritten (SQ3R)», Beispiel je Spur |
 | Karte zu LF4 | «3B-Schema» | «3B-Schema» |
 **Beide Hefte haben mit Medien zwei Vertiefungen.** Für die zweite Karte von Heft A war ein Hör- oder Fernsehbeitrag gesucht; er ist nicht gefunden worden. An seiner Stelle steht seit dem 5. Oktober 2026 eine Seite des Bundesamts zur Unfalldeckung — sie belegt, was der Entscheid in Schritt 04 braucht. In Heft B bleibt der Pol-Typ in beiden Spuren derselbe; mit Medien kommen die Absätze der Quelle als Fundstellen dazu. Die zwei Quellen sind vom Typ her verschieden — eine Grafik in Heft A, ein Artikel in Heft B —, damit beide Tätigkeiten des Lehrplans vorkommen (Kap. 0).
 
 ### Spur ohne Medien
 
-- LF3 arbeitet mit dem Lehrmittel: in Heft A mit Kap. 4.2, S. 130–131, in Heft B mit Kap. 5.2, S. 150–151. Der Kasten «Lehrmittel-Abschnitt» auf S. 5 nennt Kapitel, Seiten und Thema; a) wird aus diesen Seiten beantwortet, b) am Fall der Situation, c) auf S. 6 liefert die zwei Belege für das Produkt.
-- LF4 kommt ohne Medium aus. Die Denkhilfe auf S. 7 hat in beiden Heften drei Etiketten je Block: in Heft A, was die Rechnung zeigt, was sie über die eigene Person nicht sagt und was daraus folgt; in Heft B, was die Regel vorsieht, was im Fall geschieht und was die Lernenden daraus machen.
+- LF3 arbeitet mit dem Lehrmittel: in Heft A mit Kap. 4.2, S. 130–131, in Heft B mit Kap. 5.2, S. 150–151. Der Kasten «Lehrmittel-Abschnitt» auf S. 4 nennt Kapitel, Seiten und Thema; a) wird aus diesen Seiten beantwortet, b) am Fall der Situation, c) auf S. 5 liefert die zwei Belege für das Produkt.
+- LF4 kommt ohne Medium aus. Die Denkhilfe auf S. 6 hat in beiden Heften drei Etiketten je Block: in Heft A, was die Rechnung zeigt, was sie über die eigene Person nicht sagt und was daraus folgt; in Heft B, was die Regel vorsieht, was im Fall geschieht und was die Lernenden daraus machen.
 - Die Spur ist keine Notlösung. Sie passt, wenn eine Klasse mit dem Lehrmittel sicher arbeitet oder wenn die juristische Sprache der Quelle von Heft B zu viel verlangt.
 
 ### Spur mit Medien
 
-- LF3 arbeitet mit der Quelle. S. 2 nennt sie nur kurz; die Karte mit QR-Code, der Auftrag, «Wörter zur Quelle» und Frage a) stehen auf S. 5, b) und c) auf S. 6. Die drei Funde zu a) tragen die Lernenden in Fundzeilen ein; vorn steht in Heft A «Grafik» oder der Absatz, in Heft B der Absatz oder Zwischentitel.
+- LF3 arbeitet mit der Quelle. Die Karte mit QR-Code, der Auftrag, «Wörter zur Quelle» und Frage a) stehen auf S. 4, b) und c) auf S. 5. Die drei Funde zu a) tragen die Lernenden in Fundzeilen ein; vorn steht in Heft A «Grafik» oder der Absatz, in Heft B der Absatz oder Zwischentitel.
 - LF4 bezieht die Quelle ein: in Heft A als Gegenüber zum Lehrmittel (ein Sparweg und wie tatsächlich gewählt wird), in Heft B als Beleg für Regel und Praxis.
-- Auf S. 12 steht der Kasten «Vertiefung (freiwillig)»: in Heft A zwei Karten (zwei Seiten des Bundesamts für Gesundheit: zur Kostenbeteiligung und zur Unfalldeckung), in Heft B zwei Karten (der Ratgebertext eines Versicherers und drei Gesetzesartikel). Jede Karte trägt Titel, QR-Code und Leitfrage.
+- Auf S. 11 steht der Kasten «Vertiefung (freiwillig)»: in Heft A zwei Karten (zwei Seiten des Bundesamts für Gesundheit: zur Kostenbeteiligung und zur Unfalldeckung), in Heft B zwei Karten (der Ratgebertext eines Versicherers und drei Gesetzesartikel). Jede Karte trägt Titel, QR-Code und Leitfrage.
 - Das Lehrmittel bleibt auch in dieser Spur nötig: LF1, LF2 und ein Teil von LF4 stützen sich darauf.
 
 ### Welche Spur wann
@@ -233,7 +235,7 @@ Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — 
 - Im Export findest du je Heft beide Fassungen und zu jeder das Dokument «Lösungen».
 
 > [!coaching] Zwei Spuren in einem Zimmer
-> Besprich im Plenum, was beide Spuren teilen: die Situation, die Begriffe aus LF1 und den Bau des Produkts. Getrennt bleiben nur S. 5–7 — die einen lesen im Lehrmittel, die anderen auf dem Gerät. Die Rückmeldung ist vergleichbar, weil Indikatoren und Punkte in beiden Spuren gleich lauten; nur der Beleg ist einmal eine Seite und einmal ein Absatz oder ein Wert der Grafik.
+> Besprich im Plenum, was beide Spuren teilen: die Situation, die Begriffe aus LF1 und den Bau des Produkts. Getrennt bleiben nur S. 4–6 — die einen lesen im Lehrmittel, die anderen auf dem Gerät. Die Rückmeldung ist vergleichbar, weil Indikatoren und Punkte in beiden Spuren gleich lauten; nur der Beleg ist einmal eine Seite und einmal ein Absatz oder ein Wert der Grafik.
 
 ### Vorbereitung der Spur mit Medien
 
@@ -241,7 +243,7 @@ Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — 
 - **Geräte:** Jede Person oder jedes Paar braucht ein Gerät mit Internet. Ton braucht keine Quelle und keine Vertiefung dieser Einheit; gelesen wird am Bildschirm.
 - **Kopfhörer:** nicht nötig.
 - **Lesbarkeit auf dem Handy:** Die zwei Grafiken von Heft A sind auf dem Handy nicht geprüft. Die Ersatzquelle ist ein PDF von rund 6,5 MB — lade es vorher herunter oder zeig die Seite am Beamer. Ob die Seiten der BFU und des Bundesamts im Schulnetz ohne Cookie-Hinweis laden, ist ebenfalls nicht geprüft.
-- **Absätze zählen:** Die Lösungen von Heft B nennen Absatznummern der BFU-Seite. Gezählt ist so: Der Titel ist Absatz 1, Zwischentitel und Aufzählungspunkte zählen mit. Der Auftrag auf S. 5 (und auf der QR-Seite) sagt das so und erlaubt als Stelle ebenso den Zwischentitel. Auf dem Handy ist das Zählen mühsam — nimm in den Fundzeilen den Zwischentitel an.
+- **Absätze zählen:** Die Lösungen von Heft B nennen Absatznummern der BFU-Seite. Gezählt ist so: Der Titel ist Absatz 1, Zwischentitel und Aufzählungspunkte zählen mit. Der Auftrag auf S. 4 (und auf der QR-Seite) sagt das so und erlaubt als Stelle ebenso den Zwischentitel. Auf dem Handy ist das Zählen mühsam — nimm in den Fundzeilen den Zwischentitel an.
 - **Links:** Prüfe vor dem Einsatz jeden Link aus Kap. 5; die Spalte «Geprüft am» zeigt den letzten Stand.
 
 > [!warnung] Wenn ein Link nicht geht
@@ -266,7 +268,7 @@ Die drei Schlüsselkompetenzen sitzen so: SK10 in LF3 (die neue Lage einordnen �
 **Die Situation**
 
 <!--hko:hf_A.situation_text|quote-->
-> Im Sommer bin ich 18 geworden. Die Offerte meiner Krankenkasse für das neue Jahr liegt vor mir: Die Kinderprämie fällt weg, ich zahle neu selbst. Ich muss ankreuzen, welche Franchise ich will – den Betrag, den ich im Jahr zuerst selbst zahle, bevor die Kasse etwas übernimmt. Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262. Aber ich verdiene CHF 1'050, trainiere im Verein und habe CHF 900 gespart. Meine Mutter rät: «Rechne drei Fälle: ohne Arzt, mit CHF 1'500 Behandlungskosten, mit CHF 5'000.» In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit. In zehn Tagen muss die Offerte zurück. Ich will klären, welche Franchise zu mir passt.
+> Im Sommer bin ich 18 geworden. Die Offerte meiner Krankenkasse für das neue Jahr liegt vor mir: Die Kinderprämie fällt weg, ich zahle neu selbst. Ich muss ankreuzen, welche Franchise ich will – den Betrag, den ich im Jahr zuerst selbst zahle, bevor die Kasse etwas übernimmt. Mit CHF 300 kostet die Prämie CHF 352 im Monat, mit CHF 2'500 nur CHF 262. Aber ich verdiene CHF 1'050, trainiere im Verein und habe CHF 900 gespart. Meine Mutter rät: «Rechne drei Fälle: ohne Arzt, mit CHF 1'500 Behandlungskosten, mit CHF 5'000.» In der Prämie stecken CHF 18 im Monat für die Unfalldeckung; laut meiner Berufsbildnerin bin ich über den Betrieb gegen Unfälle versichert, auch in der Freizeit. In zehn Tagen muss die Offerte zurück. Offerte, Zahlen und Personen sind erfunden. Ich will klären, welche Franchise zu mir passt.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_A.leitfrage-->Welche Franchise wähle ich, wenn ich heute sparen will und nicht weiss, ob ich nächstes Jahr gesund bleibe?<!--/hko-->»
@@ -283,66 +285,66 @@ Die drei Schlüsselkompetenzen sitzen so: SK10 in LF3 (die neue Lage einordnen �
 
 ### Produkt: <!--hko:hf_A.handlungsprodukt.titel-->Zwei Franchisen im Vergleich – mein Entscheid<!--/hko-->
 
-**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Eine Tabelle auf S. 9 (S. 9 ist Ihr Blatt, ohne Linien): zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Unter der Tabelle stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben für sich selbst und für die Person, die zu Hause mitentscheidet.<!--/hko-->
+**Format:** <!--hko:hf_A.handlungsprodukt.format_detail-->Eine Tabelle auf einem separaten Blatt: zwei Spalten – Franchise CHF 300 und Franchise CHF 2'500 – und fünf Zeilen: Prämie im Jahr, höchste Kostenbeteiligung, Gesamtkosten ohne Behandlung, bei CHF 1'500 und bei CHF 5'000 Behandlungskosten. Auf S. 8 stehen zwei Belege aus LF3, je mit Fundstelle, und Ihr Entscheid in zwei bis drei Sätzen in Ich-Form: welche Franchise Sie wählen und was für die andere spricht, ob Sie die Unfalldeckung in der Police lassen und woher das Geld kommt, wenn Sie krank werden. Sie schreiben in Ich-Form als die Person von S. 1, verständlich auch für die Person, die zu Hause mitentscheidet.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Zeichnen Sie auf S. 9 eine Tabelle: links fünf Zeilennamen (LF2), daneben je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt die Begriffe.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[0].hint-->Zeichnen Sie auf einem separaten Blatt eine Tabelle: links fünf Zeilen (LF2), je eine Spalte für CHF 300 und CHF 2'500. LF1 klärt Begriffe.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[1].label-->02 Franchisen durchrechnen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[1].hint-->Tragen Sie die zehn Zahlen aus LF2 in die Zeilen 1–5 ein. Rechnen Sie mit CHF 352 und 262 – die Unfalldeckung ist darin enthalten.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Meine Lage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle unter die Tabelle. Sie stützen Ihre Lage.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[2].label-->03 Meine Lage belegen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[2].hint-->Schreiben Sie die zwei Belege aus LF3 (c) mit Fundstelle auf S. 8. Sie stützen den Entscheid.<!--/hko-->
 - Schritt <!--hko:hf_A.handlungsprodukt.schritte[3].label-->04 Franchise entscheiden<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[3].hint-->Entscheid (LF4), zwei bis drei Sätze: Franchise mit Grund · was für die andere spricht · Unfalldeckung ja/nein und woher das Geld kommt.<!--/hko-->
-- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Tabelle prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 9 ab. Leitfragen und Begriffsnetz bleiben im Heft.<!--/hko-->
+- Schritt <!--hko:hf_A.handlungsprodukt.schritte[4].label-->05 Tabelle prüfen<!--/hko-->: <!--hko:hf_A.handlungsprodukt.schritte[4].hint-->Prüfen Sie beides mit den zwei Feedback-Kriterien, geben Sie S. 8 und die Tabelle ab. Leitfragen und Begriffsnetz bleiben im Heft.<!--/hko-->
 
 **Abgaben**
 
 <!--hko:hf_A.handlungsprodukt.abgaben|liste-->
-- Vergleichstabelle (S. 9): zwei Franchisen, drei Kostenfälle
+- Vergleichstabelle (separates Blatt): zwei Franchisen, drei Kostenfälle
 - Entscheid in zwei bis drei Sätzen, mit zwei Belegen aus LF3
 <!--/hko-->
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** Die Lernenden lesen die Situation, rechnen die zwei Jahresprämien aus und halten «Meine erste Antwort» fest. Kläre, was das Produkt ist: eine Tabelle mit einem Entscheid für sich selbst, kein Ratgeber für andere. Der Quer-Check auf S. 12 nimmt die erste Antwort wieder auf.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation, rechnen die zwei Jahresprämien aus und halten «Meine erste Antwort» fest. Kläre, was das Produkt ist: eine Tabelle mit einem Entscheid für sich selbst, kein Ratgeber für andere. Auf S. 11 vergleichen sie die erste Antwort mit dem Stand am Ende («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?»); der Quer-Check davor prüft das fertige Produkt.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen (LF1 die Begriffe, LF2 die zehn Zahlen, LF3 zwei Belege zur eigenen Lage, LF4 der Entscheid), Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Spur mit Medien steht hier der Kurzeintrag der Quelle; der QR-Code folgt auf S. 5.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Vergleichstabelle mit Entscheid), der Weg über die vier Leitfragen (LF1 die Begriffe, LF2 die zehn Zahlen, LF3 zwei Belege zur eigenen Lage, LF4 der Entscheid) und die Lehrmittel-Kapitel. Die Quelle der Spur mit Medien steht erst auf S. 4, dort auch der QR-Code.
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** LF1 klärt Prämie, Franchise, Selbstbehalt und Police (Kap. 4.2, S. 128–129) und das Solidaritätsprinzip (Kap. 4.1, S. 126). Die Box «Wörter für diese Seite» erklärt Offerte, Kinderprämie und Unfalldeckung; die Karte «Einen Begriff erklären» hilft beim Formulieren. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse»: zwei Aussagen Gleichaltriger, genau eine davon ist eine Fehlvorstellung («Die Prämie ist bei allen Kassen gleich hoch»). Die Auflösung steht in den Lösungen.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Prämie, Franchise, Selbstbehalt und Police (Kap. 4.2, S. 128–129) und das Solidaritätsprinzip (Kap. 4.1, S. 126). Die Box «Wörter für diese Seite» erklärt Offerte, Kinderprämie und Unfalldeckung; die Karte «Einen Begriff erklären» hilft beim Formulieren. Unter den Hilfen steht der Kasten «Stimmen aus der Klasse»: zwei Aussagen Gleichaltriger, genau eine davon ist eine Fehlvorstellung («Die Prämie ist bei allen Kassen gleich hoch»). Die Auflösung steht in den Lösungen.
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 rechnet beide Franchisen nach dem Schema von S. 129 durch: Prämie im Jahr, höchste Kostenbeteiligung und die Gesamtkosten in drei Fällen — ohne Behandlung, bei CHF 1'500 und bei CHF 5'000. Das ergibt zehn Zahlen und einen Gleichstand bei CHF 1'500. Das Lehrmittel rechnet nur den schlimmsten Fall; die drei Kostenfälle sind der Rechenweg des Hefts. Die Beispielprämien der Tabelle auf S. 129 gehören nicht in die Antwort — gerechnet wird mit den Fallzahlen. Die Karte «Beträge schätzen und umrechnen» hilft bei der Jahresprämie; der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung, der Selbstbehalt gelte auf jede Arztrechnung.
+**S. 3 — Anwenden (Block S. 2–3).** LF2 rechnet beide Franchisen nach dem Schema von S. 129 durch: Prämie im Jahr, höchste Kostenbeteiligung und die Gesamtkosten in drei Fällen — ohne Behandlung, bei CHF 1'500 und bei CHF 5'000. Das ergibt zehn Zahlen und einen Gleichstand bei CHF 1'500. Das Lehrmittel rechnet nur den schlimmsten Fall; die drei Kostenfälle sind der Rechenweg des Hefts. Die Beispielprämien der Tabelle auf S. 129 gehören nicht in die Antwort — gerechnet wird mit den Fallzahlen. Die Karte «Beträge schätzen und umrechnen» hilft bei der Jahresprämie; der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung, der Selbstbehalt gelte auf jede Arztrechnung.
 
 > [!coaching] LF2: erst die Regel, dann die zehn Zahlen
 > Lass vor dem Rechnen die Regel in einem Satz sagen: Ich zahle die Kosten bis zur Franchise ganz, vom Rest zehn Prozent, höchstens CHF 700 im Jahr. Drei Fehler kommen immer wieder: bei CHF 1'500 die ganze Franchise von CHF 2'500 einsetzen, den Selbstbehalt von den ganzen Kosten rechnen statt vom Rest, Monats- und Jahresprämie mischen. Frag bei einer falschen Zahl nicht nach dem Ergebnis, sondern nach dem Weg: «Wie viel der CHF 1'500 liegt über deiner Franchise?» Die Beträge zu Franchise und Selbstbehalt tragen im Heft den Zusatz «Stand 2026» (Kap. 5).
 
-**S. 5–6 — Analysieren (Block: 30–50 Min.).** LF3 hat in jeder Spur drei Teile: Frage a) an Lehrmittel bzw. Quelle (S. 5), Frage b) am eigenen Fall und c) mit der Brücke «Von der Quelle zu mir» (S. 6). c) ist der Baustein für Schritt 03: zwei Belege mit Fundstelle unter der Tabelle. Die Hilfen stehen neben der Frage, zu der sie gehören; «Fertig, wenn» deckt a), b) und c) ab.
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** LF3 hat in jeder Spur drei Teile: Frage a) an Lehrmittel bzw. Quelle (S. 4), Frage b) am eigenen Fall und c) mit der Brücke «Von der Quelle zu mir» (S. 5). c) ist der Baustein für Schritt 03: zwei Belege mit Fundstelle für S. 8. Die Hilfen stehen neben der Frage, zu der sie gehören; «Fertig, wenn» deckt a), b) und c) ab.
 
 - *Spur ohne Medien:* Der Kasten «Lehrmittel-Abschnitt» nennt Kap. 4.2, S. 130–131, zwei Seiten zu den Leistungen der Krankenkasse und zur Unfallversicherung. Anlass ist der Satz der Situation zur Unfalldeckung. Frage a) fragt, wer bei Krankheit und wer bei Unfall zahlt und was die Grundversicherung nicht deckt; die Lernenden halten es in **Fundzeilen** fest (Fall · Wer zahlt · Nicht gedeckt · Seite, je eine Zeile für Krankheit und Unfall). Frage b) knüpft an die Aussage der Berufsbildnerin an: Ab wann gilt der Schutz über den Betrieb auch in der Freizeit (acht Stunden pro Woche, S. 131), und was gilt nach dem Austritt (die Deckung erlischt nach 30 Tagen; danach muss man selbst sorgen, etwa mit der Unfalldeckung der Kasse, S. 131)? Das ist die Stelle, an der die Einheit auf die Frage der Anschlussdeckung vorbereitet. Geübt wird nur der Weg über die Kasse (S. 131). Die Abredeversicherung (S. 132) ist nicht Teil des Abschnitts, und das Abwägen beider Wege kommt erst im KN (Fachgespräch Frage 2, Mini Case Aufgabe 3). Willst du das vorbereiten, lass die Klasse S. 132 lesen und beide Wege mit ihren Folgen gegenüberstellen: Kasse (Franchise und Selbstbehalt gelten wieder) oder Abrede (bisherige Leistungen, längstens sechs Monate, vor Ende der Nachdeckung). Das Lehrmittel sagt nicht ausdrücklich, dass die Unfalldeckung der Krankenkasse wegfallen kann, solange der Betrieb versichert; das ist ein Schluss aus der Regel von S. 131 und gilt nur, solange die Anstellung dauert (Gesetz: KVG Art. 8). Der Absatz zur Lohnfortzahlung verweist auf ein Kapitel ausserhalb der Einheit — er ist nicht verlangt. Die Karte «Lesen in fünf Schritten (SQ3R)» stützt das Lesen; a) trägt den Kasten «Stimmen aus der Klasse» (eine Zusatzversicherung müsse bei derselben Kasse sein — falsch, S. 130).
 - *Spur mit Medien:* ein Ratgebertext von SRF Kassensturz Espresso vom 11. November 2024 mit einem Kreisdiagramm, gelesen werden die ersten zwei Absätze und die Grafik. Anlass ist der Satz der Situation mit den zwei Prämien. Frage a) fragt nach der Verteilung der erwachsenen Versicherten auf die Franchisen und danach, für wen sich welche Stufe lohnt; **Fundzeilen** (Was gemessen · Wert · Aussage) nehmen drei Funde auf. Frage b) legt das Ergebnis aus LF2 (beide gleich teuer bei CHF 1'500) neben die Schwelle der Quelle (rund 2000 Franken) und fragt, was die Quelle nicht über die eigene Person sagt. Die Box «Wörter zur Quelle» erklärt Branchenorganisation, Statistik und Anteil; als Werkzeug gilt die Karte «Eine Grafik lesen». Sag an, dass nur der Anfang der Seite gilt: Weiter unten stehen eine Frist von 2024, eine damalige politische Debatte und eine Box mit einer Altersangabe — nichts davon gehört ins Heft.
 
-**S. 7 — Beurteilen (Block: 15–25 Min.).** LF4 verlangt den Entscheid im eigenen Fall — CHF 300 oder CHF 2'500 —, mit einer Zahl aus der eigenen Tabelle, mit der Angabe, woher das Geld bei Krankheit käme, und mit dem, was für die andere Franchise spricht. Die Karte «3B-Schema» hilft, den Entscheid zu begründen; der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung «Die hohe Franchise ist immer die günstigere».
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 verlangt den Entscheid im eigenen Fall — CHF 300 oder CHF 2'500 —, mit einer Zahl aus der eigenen Tabelle, mit der Angabe, woher das Geld bei Krankheit käme, und mit dem, was für die andere Franchise spricht. Die Karte «3B-Schema» hilft, den Entscheid zu begründen; der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung «Die hohe Franchise ist immer die günstigere».
 
 - *Spur ohne Medien:* Das Rechenmodell des Lehrmittels (S. 129: mehr Kostenbeteiligung minus gesparte Prämie) steht der eigenen Lage gegenüber. Mit den Fallzahlen ergibt das Modell CHF 2'200 − CHF 1'080 = CHF 1'120 im Jahr. Die Denkhilfe vor dem Schreibfeld besteht aus drei Blöcken mit den Etiketten: was die Rechnung zeigt, was sie über mich nicht sagt, was daraus folgt.
-- *Spur mit Medien:* Was Kap. 4.2, S. 130 als Sparweg nennt, steht dem gegenüber, was die Quelle über die tatsächliche Wahl zeigt. Die Lernenden vergleichen beides mit der eigenen Rechnung und entscheiden. Für die Unfalldeckung verweist eine Hilfe auf S. 131: ab wann der Betrieb zahlt und wie lange nach dem Austritt. Der Kasten «Vertiefung (freiwillig)» steht nicht hier, sondern auf S. 12.
+- *Spur mit Medien:* Was Kap. 4.2, S. 130 als Sparweg nennt, steht dem gegenüber, was die Quelle über die tatsächliche Wahl zeigt. Die Lernenden vergleichen beides mit der eigenen Rechnung und entscheiden. Für die Unfalldeckung verweist eine Hilfe auf S. 131: ab wann der Betrieb zahlt und wie lange nach dem Austritt. Der Kasten «Vertiefung (freiwillig)» steht nicht hier, sondern auf S. 11.
 
 > [!coaching] Ein Entscheid braucht eine Zahl und eine Kasse
 > Eine gute Antwort auf LF4 nennt eine Zahl aus der eigenen Tabelle, sagt in Ich-Form, welche Franchise sie wählt, und beantwortet die Frage, woher das Geld käme, wenn eine grosse Rechnung kommt. Schwach ist «die hohe ist immer besser» ebenso wie «die tiefe ist immer besser» — beides ist eine Regel für alle, kein Entscheid für diese Person. Gelungen ist «Ich wähle CHF 2'500 und lege die gesparten CHF 90 jeden Monat zurück» ebenso wie «Ich wähle CHF 300, weil ich mit CHF 900 eine grosse Rechnung nicht zahlen könnte». Hilfreich ist die Frage, die auch die Karte «3B-Schema» stellt: Behauptung, Begründung, Beispiel — und dazu: Was muss versichert sein, was soll, was kann wegfallen? Mit Medien gilt zusätzlich: «Die meisten nehmen …» ist kein Grund; die Grafik zeigt, dass beide Randstufen oft gewählt werden.
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte auf S. 10 nennen nur Begriffe, die das Heft übt. Schritt 05 heisst in diesem Heft: Tabelle und Entscheid mit den zwei Feedback-Kriterien prüfen, verbessern, was fehlt, und S. 9 abgeben.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6): Dort steht, was die Lernenden aus den Leitfragen übernehmen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte auf S. 9 nennen nur Begriffe, die das Heft übt. Schritt 05 heisst in diesem Heft: Tabelle und Entscheid mit den zwei Feedback-Kriterien prüfen, verbessern, was fehlt, und S. 8 mit dem Blatt der Tabelle abgeben.
 
 «So kann Ihr Produkt aussehen» steht darunter an einem anderen Fall: Hallenbad, Jahresabo oder Einzeleintritt, mit Beispielwerten. Es zeigt die Form — eine Tabelle mit festen Kosten, hier gekürzt auf drei Zeilen (das Produkt hat fünf), darunter «Mein Entscheid» mit zwei Einträgen —, nicht die Lösung. Gut zu sehen ist der Gleichstand in der mittleren Zeile: Dieselbe Stelle finden die Lernenden in ihrer eigenen Tabelle bei CHF 1'500. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; zeig sie erst, wenn die eigenen Tabellen stehen.
 
-**S. 9 — Arbeitsfläche (Block S. 8–9).** Hier entsteht die Vergleichstabelle: zwei Spalten — je Franchise eine —, fünf Zeilen, zehn Zahlen. S. 9 ist ein leeres Blatt ohne Linien; die Lernenden zeichnen die Tabelle selbst. Darunter stehen zwei Belege aus LF3 (S. 6) mit Fundstelle und der Entscheid in zwei bis drei Sätzen: welche Franchise, Unfalldeckung in der Police ja oder nein, woher das Geld kommt. Geschrieben wird für sich selbst und für die Person, die zu Hause mitentscheidet. Beim Punkt Unfalldeckung gilt: Wer sie streichen will, stützt sich auf S. 131 und sagt dazu, dass das nur gilt, solange die Anstellung dauert. Darunter steht die Karte «3B-Schema» für den Entscheid unter der Tabelle.
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Die Vergleichstabelle — zwei Spalten, je Franchise eine, fünf Zeilen, zehn Zahlen — zeichnen die Lernenden auf einem separaten Blatt (Name und Seite oben, Blatt ins Heft legen oder mit der Abgabe einreichen); S. 8 ist eine offene Fläche ohne Linien für den Rest. Dort stehen zwei Belege aus LF3 (S. 5) mit Fundstelle und der Entscheid in zwei bis drei Sätzen: welche Franchise, Unfalldeckung in der Police ja oder nein, woher das Geld kommt. Geschrieben wird für sich selbst und für die Person, die zu Hause mitentscheidet. Beim Punkt Unfalldeckung gilt: Wer sie streichen will, stützt sich auf S. 131 und sagt dazu, dass das nur gilt, solange die Anstellung dauert. Darunter steht die Karte «3B-Schema» für den Entscheid.
 
-**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle — fehlt eine der zehn Zahlen oder der Grund für die Franchise, ergänzen sie ihn — und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (Kap. 4.1, S. 122: vermeiden, vermindern, absichern).
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: Die Lernenden schätzen sich auf der Punkteskala der zwei Kriterien ein (0 bis 3 Punkte, Spalte «Selbst»), überarbeiten eine Stelle — fehlt eine der zehn Zahlen oder der Grund für die Franchise, ergänzen sie ihn — und holen eine Rückmeldung ein. Dazu die Checkliste und das Plus (Kap. 4.1, S. 122: vermeiden, vermindern, absichern).
 
-**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** Im Begriffsnetz ziehen die Lernenden mindestens fünf Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer (Begriffe aus LF3), einer heisst «gilt auch bei …». Darunter steht das Glossar des Hefts, dazu zwei Begriffe der gewählten Spur.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Im Begriffsnetz ziehen die Lernenden mindestens fünf Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer (Begriffe aus LF3), einer heisst «gilt auch bei …». Darunter steht das Glossar des Hefts, dazu zwei Begriffe der gewählten Spur.
 
-**S. 12 — Rückblick (Block: 5–10 Min.).** Quer-Check, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: «Meine Rechnung: zwei Franchisen im Vergleich», «Mein Massstab: was ich selbst tragen kann» und «Mir noch unklar». Mit Medien folgt der Kasten «Vertiefung (freiwillig)» mit zwei Karten. Der Auftragsbogen greift auf S. 3 und S. 4 (Kostenbeteiligung; was ich selbst trage) und auf das Begriffsnetz von S. 11 zurück (Unfalldeckung, Police, Reserve).
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: «Meine Rechnung: zwei Franchisen im Vergleich», «Mein Massstab: was ich selbst tragen kann» und «Mir noch unklar». Mit Medien folgt der Kasten «Vertiefung (freiwillig)» mit zwei Karten. Der Auftragsbogen greift auf S. 2 und S. 3 (Kostenbeteiligung; was ich selbst trage) und auf das Begriffsnetz von S. 10 zurück (Unfalldeckung, Police, Reserve).
 
-> [!erwartungshorizont] S. 12 — Vertiefung 1 (Spur mit Medien, Webseite, Abschnitt «Kostenbeteiligung» und die ersten drei Fragen) — was ich im Jahr höchstens selbst zahle
+> [!erwartungshorizont] S. 11 — Vertiefung 1 (Spur mit Medien, Webseite, Abschnitt «Kostenbeteiligung» und die ersten drei Fragen) — was ich im Jahr höchstens selbst zahle
 > Erwartet: Die Lernenden sagen, dass die Kostenbeteiligung aus Franchise und Selbstbehalt besteht (Abs. 9–10, 14), dass es mit der ordentlichen Franchise höchstens 1000 Franken im Kalenderjahr sind (Abs. 17) und dass eine Wahlfranchise mehr eigenes Risiko gegen eine tiefere Prämie tauscht (Abs. 19). Die Zahl für die höchste Franchise (2500 + 700 = 3200 Franken) ist eine eigene Rechnung, sie steht nicht auf der Seite. Auch gültig: Es zählt das Datum der Behandlung, nicht das der Abrechnung (Abs. 15).
 > Grenze: Die Seite trägt kein Datum; gelesen wurde sie zuletzt am 5. Oktober 2026, und sie deckt sich mit Kap. 4.2, S. 129 und mit der Verordnung (KVV Art. 93, 103, 104). Sie ist in Amtssprache geschrieben. Die Absatznummern folgen der Zählung des archivierten Ausschnitts; auf dem Gerät genügt der Zwischentitel als Fundstelle.
 
-> [!erwartungshorizont] S. 12 — Vertiefung 2 (Spur mit Medien, Webseite, Einstieg bis und mit «Verfahren») — wann die Unfalldeckung der Krankenkasse ruhen darf
+> [!erwartungshorizont] S. 11 — Vertiefung 2 (Spur mit Medien, Webseite, Einstieg bis und mit «Verfahren») — wann die Unfalldeckung der Krankenkasse ruhen darf
 > Erwartet: Ruhen lassen darf die Unfalldeckung, wer über einen Betrieb voll gegen Berufs- und Nichtberufsunfälle versichert ist, also mindestens acht Stunden pro Woche bei einem Arbeitgeber arbeitet (Abs. 2 und 5). Wer nicht angestellt ist oder weniger arbeitet, braucht die Unfalldeckung der Krankenkasse (Abs. 6). Es braucht einen Antrag mit Nachweis; die Deckung ruht frühestens ab dem folgenden Monat, und die Prämie sinkt (Abs. 8). Stark ist, wer den Schluss für den Fall zieht: streichen ja, aber nur, solange die Anstellung dauert.
 > Grenze: Die Seite trägt kein Datum (gelesen am 5. Oktober 2026) und sagt nicht, um wie viel die Prämie sinkt; die CHF 18 sind eine Fallzahl. Dass die Unfalldeckung der Kasse von selbst wieder gilt, wenn die Deckung über den Betrieb endet, steht im Gesetz (KVG Art. 8 Abs. 2), nicht auf der Seite. Der Titel zählt als Absatz 1; auf dem Gerät genügt der Zwischentitel «Verfahren».
 
@@ -414,7 +416,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung A
-> **80 % (alle):** eine Tabelle mit zwei Spalten, fünf Zeilen und zehn richtigen Zahlen, zwei Belege aus LF3 mit Fundstelle und ein Entscheid in zwei bis drei Sätzen in Ich-Form. Als Stütze gibt es das Beispiel auf S. 8, die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** den Entscheid mit den drei Ebenen aus Kap. 4.1, S. 122 einordnen — was vermeide oder vermindere ich selbst, was sichere ich ab?
+> **80 % (alle):** eine Tabelle mit zwei Spalten, fünf Zeilen und zehn richtigen Zahlen, zwei Belege aus LF3 mit Fundstelle und ein Entscheid in zwei bis drei Sätzen in Ich-Form. Als Stütze gibt es das Beispiel auf S. 7, die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** den Entscheid mit den drei Ebenen aus Kap. 4.1, S. 122 einordnen — was vermeide oder vermindere ich selbst, was sichere ich ab?
 
 ## 4. Herausforderung B — Haftung erkennen und Massnahmen ergreifen
 
@@ -435,7 +437,7 @@ Die drei Schlüsselkompetenzen sitzen so: SK7 in LF3 (die Lage der geschädigten
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Seit einem halben Jahr fahre ich mit dem Roller zur Arbeit. Vor drei Monaten habe ich auf dem Heimweg kurz aufs Handy geschaut und eine Velofahrerin gestreift. Sie stürzte, konnte zwei Wochen nicht arbeiten, ihr Velo ist kaputt. Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen «grober Fahrlässigkeit» fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police. Bis Ende Monat soll ich mich melden. So viel habe ich nicht auf dem Konto. Ein Kollege meint: «Du bist doch versichert, die spinnen.» Ich will klären, wofür ich selbst geradestehe, obwohl ich versichert bin, wo das in meinem Alltag sonst noch gilt und was ich ändere, damit es nicht wieder so weit kommt.
+> Seit einem halben Jahr fahre ich mit dem Roller zur Arbeit. Vor drei Monaten habe ich auf dem Heimweg kurz aufs Handy geschaut und eine Velofahrerin gestreift. Sie stürzte, konnte zwei Wochen nicht arbeiten, ihr Velo ist kaputt. Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen «grober Fahrlässigkeit» fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police. Bis Ende Monat soll ich mich melden. So viel habe ich nicht auf dem Konto. Ein Kollege meint: «Du bist doch versichert, die spinnen.» Unfall und Zahlen sind erfunden; in LF2 wählen Sie drei Situationen aus Ihrem eigenen Alltag. Ich will klären, wofür ich selbst geradestehe und was ich ändere.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Wofür stehe ich selbst gerade, obwohl ich versichert bin – und was ändere ich, damit es nicht wieder so weit kommt?<!--/hko-->»
@@ -452,15 +454,15 @@ Die drei Schlüsselkompetenzen sitzen so: SK7 in LF3 (die Lage der geschädigten
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Haftungs-Übersicht mit drei Massnahmen<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie erstellen auf S. 9 eine Übersicht für sich selbst, mit drei Feldern und einer Legende. Feld «Vier Situationen»: vier Situationen aus Ihrem eigenen Alltag, in denen Sie haften könnten, eine davon der Unfall mit dem Roller. Jede Situation trägt eine Marke aus der Legende (Versicherung zahlt · Lücke – nicht gedeckt · zahle ich selbst) und eine Notiz in Stichworten: Art der Haftung, zuständige Versicherung, was an Ihnen hängen bleibt. Feld «Meine drei Massnahmen»: je eine Massnahme, die das Risiko vermeidet, eine, die es vermindert, und eine, die die Folgen absichert – je mit einem Satz Begründung; darunter ein Satz, der auf den Einwand des Kollegen antwortet. Feld «Was bei mir bleibt»: zwei Belege aus LF3 mit Fundstelle dafür, was trotz Versicherung zu Ihnen zurückkommt.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Sie erstellen auf S. 8 eine Übersicht für sich selbst, mit drei Feldern und einer Legende. Feld «Vier Situationen»: der Unfall mit dem Roller von S. 1 und drei Situationen aus Ihrem eigenen Alltag, in denen Sie haften könnten. Jede Situation trägt eine Marke aus der Legende (Versicherung zahlt · Lücke – nicht gedeckt · zahle ich selbst) und eine Notiz in Stichworten: Art der Haftung, zuständige Versicherung, was an der haftenden Person hängen bleibt. Feld «Meine drei Massnahmen»: je eine Massnahme, die das Risiko vermeidet, eine, die es vermindert, und eine, die die Folgen absichert – je mit einem Satz Begründung; darunter ein Satz, der auf den Einwand des Kollegen antwortet. Feld «Was bei mir bleibt»: zwei Belege aus LF3 mit Fundstelle dafür, was trotz Versicherung bei der haftenden Person bleibt. Zu zweit probieren Sie den Satz an den Kollegen aus: Ihr Gegenüber spielt den Kollegen und fragt nach, Sie antworten, dann tauschen Sie die Rollen.<!--/hko-->
 
-Die fünf Schritte auf S. 8:
+Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1 klärt die Begriffe. Teilen Sie S. 9 in die drei Felder des Produkts.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Vier Situationen einordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: ins Feld «Vier Situationen» vier Situationen aus Ihrem Alltag, eine davon der Unfall. Notiz: Art der Haftung, Versicherung.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Lücken belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3: je Notiz ergänzen, was an Ihnen hängen bleibt, und Marke setzen. «Was bei mir bleibt»: zwei Belege aus LF3 (c) mit Fundstelle.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Massnahmen entscheiden<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: drei Massnahmen – je eine vermeidet, vermindert, sichert ab. Wichtigste zuoberst, je begründet. Darunter ein Satz an den Kollegen.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Übersicht prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Prüfen Sie mit den Kriterien. Zu zweit: Das Gegenüber spielt den Kollegen und fragt nach, Sie antworten frei. Tauschen. Dann S. 9 abgeben.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[0].label-->01 Begriffe klären<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[0].hint-->LF1 klärt die Begriffe. Teilen Sie S. 8 in die drei Felder des Produkts.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Situationen ordnen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Aus LF2: Unfall von S. 1 und drei Situationen aus Ihrem Alltag, je mit Notiz.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Lücken belegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Aus LF3: Notiz ergänzen, Marke setzen; zwei Belege (c) mit Fundstelle.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Drei Massnahmen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Aus LF4: drei Massnahmen – je eine vermeidet, vermindert, sichert ab. Wichtigste zuoberst, je begründet. Darunter ein Satz an den Kollegen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Übersicht prüfen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Prüfen Sie mit den Kriterien. Zu zweit: Das Gegenüber spielt den Kollegen und fragt nach, Sie antworten frei. Tauschen. Dann S. 8 abgeben.<!--/hko-->
 
 **Abgaben**
 
@@ -469,49 +471,55 @@ Die fünf Schritte auf S. 8:
 - Drei Massnahmen, je begründet, und ein Satz an den Kollegen
 <!--/hko-->
 
+### Rollenkarten
+
+- **Wann verteilen:** vor Schritt 05 (S. 9), wenn Übersicht und Satz an den Kollegen fertig sind — nicht früher, sonst übernehmen die Lernenden den Einwand statt eigener Worte. Blatt «Rollenkarten» (ZIP, `rollenkarten`) ausschneiden; in der Spur mit Medien steht die Karte auch auf der QR-Seite unter «Ihre Rolle».
+- **Zwei Karten:** «Kollege» und «Person mit dem Schreiben». Jede Person liest nur ihre Karte. Die Person mit dem Schreiben antwortet frei, ihre Übersicht liegt daneben; nach dem ersten Durchgang tauschen beide Karte und Rolle.
+- **Beobachten:** Fragt der Kollege nach, statt gleich zuzustimmen? Antwortet die andere Person mit einem Beleg und in eigenen Worten, ohne den Satz von S. 8 abzulesen? Die Karten nennen weder einen Beleg noch eine Massnahme; beides kommt aus der Übersicht.
+
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1–2: 15–20 Min.).** Die Lernenden lesen die Situation, rechnen die Forderung nach und halten «Meine erste Antwort» fest — auch, was sie zum Satz des Kollegen denken. Kläre, was das Produkt ist: eine Übersicht über den eigenen Alltag mit drei Massnahmen, keine Verteidigungsschrift gegen die Versicherung. Der Quer-Check auf S. 12 nimmt die erste Antwort wieder auf.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation, rechnen die Forderung nach und halten «Meine erste Antwort» fest — auch, was sie zum Satz des Kollegen denken. Kläre, was das Produkt ist: eine Übersicht über den eigenen Alltag mit drei Massnahmen, keine Verteidigungsschrift gegen die Versicherung. Unfall und Zahlen sind erfunden; die drei übrigen Situationen bringen die Lernenden in LF2 selbst mit. Auf S. 11 vergleichen sie die erste Antwort mit dem Stand am Ende («Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?»); der Quer-Check davor prüft das fertige Produkt.
 
-**S. 2 — Mein Ziel (Block S. 1–2).** Produkt, Weg durch die Leitfragen (LF1 die Begriffe, LF2 vier eingeordnete Situationen, LF3 Belege zu Zahlung und Rückforderung, LF4 drei begründete Massnahmen), Übersicht in drei Teilen und die Lehrmittel-Kapitel. In der Spur mit Medien steht hier der Kurzeintrag der Quelle; der QR-Code folgt auf S. 5.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Haftungs-Übersicht mit drei Massnahmen), der Weg über die vier Leitfragen (LF1 die Begriffe, LF2 vier eingeordnete Situationen, LF3 Belege zu Zahlung und Rückforderung, LF4 drei begründete Massnahmen) und die Lehrmittel-Kapitel. Die Quelle der Spur mit Medien steht erst auf S. 4, dort auch der QR-Code.
 
-**S. 3 — Verstehen (Block S. 3–4: 30–50 Min.).** LF1 klärt Haftpflicht, Drittperson, Verschuldens- und Kausalhaftung, grobe Fahrlässigkeit, Regress und Selbstbehalt (Kap. 5.2, S. 150–152; Glossar in Kap. 5.3, S. 155). Die Box «Wörter für diese Seite» erklärt Police, streifen und Forderung; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung, eine Schwester im selben Haushalt gelte als Drittperson (S. 150: Zweitperson).
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Haftpflicht, Drittperson, Verschuldens- und Kausalhaftung, grobe Fahrlässigkeit, Regress und Selbstbehalt (Kap. 5.2, S. 150–152; Glossar in Kap. 5.3, S. 155). Die Box «Wörter für diese Seite» erklärt Police, streifen und Forderung; die Karte «Einen Begriff erklären» hilft beim Formulieren. Der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung, eine Schwester im selben Haushalt gelte als Drittperson (S. 150: Zweitperson).
 
-**S. 4 — Anwenden (Block S. 3–4).** LF2 ordnet vier Situationen aus dem eigenen Alltag ein, eine davon der Unfall: Welche Art der Haftung gilt, und welche Versicherung ist zuständig — obligatorisch oder freiwillig (Übersicht in Kap. 4.1, S. 127)? Für «grob fahrlässig» gibt S. 150 nur Beispiele, keine Definition; das Handy ist nicht darunter. Die Übersichtsgrafik zur Privathaftpflicht auf S. 152 stammt laut Bildnachweis aus einer deutschen Quelle: Gib sie nicht als Schweizer Rechtslage aus, und lass insbesondere die Angabe zum Ausland weg. Die Karte «Stichwortnotizen» stützt die Notiz zu jeder Situation. Der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung «Versichert heisst: Ein Schaden kostet mich nichts».
+**S. 3 — Anwenden (Block S. 2–3).** LF2 ordnet den Unfall von S. 1 und drei Situationen aus dem eigenen Alltag ein: Welche Art der Haftung gilt, und welche Versicherung ist zuständig — obligatorisch oder freiwillig (Übersicht in Kap. 4.1, S. 127)? Für «grob fahrlässig» gibt S. 150 nur Beispiele, keine Definition; das Handy ist nicht darunter. Die Übersichtsgrafik zur Privathaftpflicht auf S. 152 stammt laut Bildnachweis aus einer deutschen Quelle: Gib sie nicht als Schweizer Rechtslage aus, und lass insbesondere die Angabe zum Ausland weg. Die Karte «Stichwortnotizen» stützt die Notiz zu jeder Situation. Der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung «Versichert heisst: Ein Schaden kostet mich nichts».
 
 > [!coaching] LF2: Wer haftet hier — ich oder jemand für mich?
-> Die vier Fälle der Kausalhaftung auf S. 151 zeigen Eltern, Arbeitgeber, Hauseigentümer und Tierhalter. Lernende beziehen sie gern auf sich, obwohl dort andere haften. Besteh bei jeder Situation auf drei Angaben: Wem entsteht der Schaden, warum hafte ich, welche Versicherung wäre zuständig? Ob jemand eine Privathaftpflicht hat, steht nur in der eigenen Police oder in der Familienpolice der Eltern (wer zu Hause wohnt, ist dort oft mitversichert; das ist Sache des Vertrags) — der Satz «Ob ich sie habe, weiss ich nicht» ist eine gute Antwort, kein Mangel. Bei Personen im selben Haushalt sagt S. 150 nur, dass sie keine Drittpersonen sind; dass dann keine Versicherung zahlt, ist eine Deutung und gehört als solche gekennzeichnet.
+> Die vier Fälle der Kausalhaftung auf S. 151 zeigen Eltern, Arbeitgeber, Hauseigentümer und Tierhalter. Lernende beziehen sie gern auf sich, obwohl dort andere haften. Besteh bei jeder Situation auf drei Angaben: Wem entsteht der Schaden, warum hafte ich, welche Versicherung wäre zuständig? Ob jemand eine Privathaftpflicht hat, steht nur in der eigenen Police oder in der Familienpolice der Eltern (wer zu Hause wohnt, ist dort oft mitversichert; das ist Sache des Vertrags) — der Satz «Ob ich sie habe, weiss ich nicht» ist eine gute Antwort, kein Mangel: Dann steht in der Notiz «Annahme: …», und die Marke folgt der Annahme. Bei Personen im selben Haushalt sagt S. 150 nur, dass sie keine Drittpersonen sind; dass dann keine Versicherung zahlt, ist eine Deutung und gehört als solche gekennzeichnet.
 
-**S. 5–6 — Analysieren (Block: 30–50 Min.).** LF3 hat in jeder Spur drei Teile: Frage a) an Lehrmittel bzw. Quelle (S. 5), b) am eigenen Fall und c) mit der Brücke «Von der Quelle zu mir» (S. 6). c) ist der Baustein für Schritt 03: zwei Belege mit Fundstelle für das Feld «Was bei mir bleibt». Anlass ist das Schreiben der Versicherung (Rückforderung und Selbstbehalt). Die Hilfen stehen neben der Frage, zu der sie gehören; «Fertig, wenn» deckt a), b) und c) ab.
+**S. 4–5 — Analysieren (Block S. 4–5: 20–30 (25) Min.).** LF3 hat in jeder Spur drei Teile: Frage a) an Lehrmittel bzw. Quelle (S. 4), b) am eigenen Fall und c) mit der Brücke «Von der Quelle zu mir» (S. 5). c) ist der Baustein für Schritt 03: zwei Belege mit Fundstelle für das Feld «Was bei mir bleibt». Anlass ist das Schreiben der Versicherung (Rückforderung und Selbstbehalt). Die Hilfen stehen neben der Frage, zu der sie gehören; «Fertig, wenn» deckt a), b) und c) ab.
 
 - *Spur ohne Medien:* Der Kasten «Lehrmittel-Abschnitt» nennt Kap. 5.2, S. 150–151, den Abschnitt zur Motorfahrzeughaftpflicht. Frage a) fragt, warum sie Pflicht ist und was trotzdem bei der verursachenden Person bleibt (Selbstbehalt, bei grober Fahrlässigkeit eine Rückforderung — beides S. 150 — und eine höhere Prämie, S. 151). Frage b) bringt die Zahlen des Schreibens damit zusammen und fragt, ob der Blick aufs Handy als grob fahrlässig zählt; S. 150 nennt andere Beispiele, das Handy nicht, und das Rechenbeispiel auf S. 151 ist ein Einzelfall. Die Karte «Lesen in fünf Schritten (SQ3R)» stützt das Lesen; a) trägt den Kasten «Stimmen aus der Klasse» (ohne Haftpflicht kein Nummernschild; die Haftpflicht deckt nicht das eigene Auto).
 - *Spur mit Medien:* ein Artikel der BFU, der Beratungsstelle für Unfallverhütung, aus ihrer Rubrik Rechtsfragen; gelesen wird vom Einstieg bis und mit dem Abschnitt zum Ablauf des Rückgriffs, knapp 300 Wörter. Frage a) fragt, wann eine Versicherung zurückfordert, wer trotzdem alles erhält und wovon die Höhe abhängt; **Fundzeilen** (Stelle (Absatz) · Aussage) nehmen drei Funde auf, der Zwischentitel genügt als Fundstelle. Frage b) prüft den Blick aufs Handy an den Beispielen der Quelle (Abs. 12–15) und fragt, was die Quelle nicht sagt: weder die 20 Prozent noch die Franchise des Schreibens. Die Sprache ist juristisch, mit Artikelnummern; die Box «Wörter zur Quelle» erklärt Rückgriff, Leistungskürzung, Absicht und Ablenkung. Lest den Kasten «in Kürze» gemeinsam. Als Werkzeug gilt die Karte «Lesen in fünf Schritten (SQ3R)». Die zwei Gerichtsfälle am Schluss der Seite liegen ausserhalb des Ausschnitts.
 
-**S. 7 — Beurteilen (Block: 15–25 Min.).** LF4 stellt die Regel dem gegenüber, was im Fall tatsächlich geschieht, verlangt ein Urteil über den Blick aufs Handy und einen Entscheid: zuerst besser absichern oder zuerst anders fahren. Aus dem Entscheid folgen die drei Massnahmen. Ein Satzanfang führt die anderen Versicherten ein («… denn die anderen Versicherten …»): Hier wägen die Lernenden eigene Verantwortung gegen die Gemeinschaft der Versicherten ab (Kap. 4.1, S. 126). Die Karte «3B-Schema» hilft beim Urteil; der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung, die 20 Prozent seien eine feste Regel.
+**S. 6 — Beurteilen (Block S. 6: 10–20 (15) Min.).** LF4 stellt die Regel dem gegenüber, was im Fall tatsächlich geschieht, verlangt ein Urteil über den Blick aufs Handy und einen Entscheid: zuerst besser absichern oder zuerst anders fahren. Aus dem Entscheid folgen die drei Massnahmen. Ein Satzanfang führt die anderen Versicherten ein («… denn die anderen Versicherten …»): Hier wägen die Lernenden eigene Verantwortung gegen die Gemeinschaft der Versicherten ab (Kap. 4.1, S. 126). Die Karte «3B-Schema» hilft beim Urteil; der Kasten «Stimmen aus der Klasse» trägt die Fehlvorstellung, die 20 Prozent seien eine feste Regel.
 
 - *Spur ohne Medien:* Regel und Praxis stammen beide aus Kap. 5.2: Die Versicherung zahlt der geschädigten Person (S. 150), und doch kommen Selbstbehalt, Rückforderung und höhere Prämie zur verursachenden Person zurück (S. 150–151). Die Denkhilfe vor dem Schreibfeld besteht aus drei Blöcken mit den Etiketten: was die Regel vorsieht, was im Fall geschieht, was ich daraus mache. Ideen zum Vermeiden liefert Kap. 5.3, S. 154.
-- *Spur mit Medien:* Die Regel steht in der Quelle (Abs. 9: Das Gesetz erlaubt den Rückgriff), die Praxis ebenfalls (Abs. 12–22: was als grob fahrlässig gilt und wovon die Höhe abhängt). Der Kasten «Vertiefung (freiwillig)» steht auf S. 12.
+- *Spur mit Medien:* Die Regel steht in der Quelle (Abs. 9: Das Gesetz erlaubt den Rückgriff), die Praxis ebenfalls (Abs. 12–22: was als grob fahrlässig gilt und wovon die Höhe abhängt). Der Kasten «Vertiefung (freiwillig)» steht auf S. 11.
 
 > [!coaching] Die Übersicht: erst die Kette, dann die Massnahme
-> Lass zum Unfall zuerst die Wirkungskette zeichnen (Plus-Aufgabe auf S. 10): Blick aufs Handy, Sturz, Zahlung der Versicherung, Schreiben, Forderung. Dann fragst du: «An welcher Stelle der Kette setzt deine Massnahme an?» Eine Massnahme zum Vermeiden setzt ganz vorn an, eine zum Absichern ganz hinten. So fällt auf, wenn alle drei Massnahmen dasselbe tun — etwa dreimal «besser aufpassen». Die Antwort an den Kollegen ist kein Zusatz, sondern der Prüfstein für das Kriterium «Argumentation»: Sie muss sagen, was an seinem Satz stimmt und was nicht.
+> Lass zum Unfall zuerst die Wirkungskette zeichnen (Plus-Aufgabe auf S. 9): Blick aufs Handy, Sturz, Zahlung der Versicherung, Schreiben, Forderung. Dann fragst du: «An welcher Stelle der Kette setzt deine Massnahme an?» Eine Massnahme zum Vermeiden setzt ganz vorn an, eine zum Absichern ganz hinten. So fällt auf, wenn alle drei Massnahmen dasselbe tun — etwa dreimal «besser aufpassen». Die Antwort an den Kollegen ist kein Zusatz, sondern der Prüfstein für das Kriterium «Argumentation»: Sie muss sagen, was an seinem Satz stimmt und was nicht.
 
-**S. 8 — Auftrag (Block S. 8–9: 30–50 Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 3, 4, 6, 7): Schritt 03 verlangt die zwei Belege aus c) für das Feld «Was bei mir bleibt», Schritt 04 die drei Massnahmen mit dem Satz an den Kollegen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte auf S. 10 nennen nur Begriffe, die das Heft übt.
+**S. 7 — Auftrag (Block S. 7–9: 30–60 (45) Min.).** Die Schritte 01–04 tragen je eine Fundstelle (S. 2, 3, 5, 6): Schritt 03 verlangt die zwei Belege aus c) für das Feld «Was bei mir bleibt», Schritt 04 die drei Massnahmen mit dem Satz an den Kollegen. Der Kasten «Woran sehe ich das in meinem Produkt?» nennt die zwei Indikatoren; die Stufentexte auf S. 9 nennen nur Begriffe, die das Heft übt.
 
-«So kann Ihr Produkt aussehen» steht darunter an einem anderen Fall: Unihockey im Verein. Es zeigt die Form — drei Felder und eine Legende mit drei Marken (Versicherung zahlt · Lücke, nicht gedeckt · zahle ich selbst), drei von vier Situationen je mit Marke und Notiz, drei Massnahmen mit dem Satz an den Trainer, zwei Belege —, nicht die Lösung. Gut zu sehen ist, dass jede der drei Marken vorkommt und dass eine Notiz aus drei Stichworten besteht. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; zeig sie erst, wenn die eigenen Übersichten stehen.
+«So kann Ihr Produkt aussehen» steht darunter an einem anderen Fall: Unihockey im Verein. Es zeigt die Form — drei Felder und eine Legende mit drei Marken (Versicherung zahlt · Lücke, nicht gedeckt · zahle ich selbst), drei von vier Situationen je mit Marke und Notiz, drei Massnahmen mit dem Satz an den Trainer, zwei Belege —, nicht die Lösung. Gut zu sehen ist, dass zwei der drei Marken vorkommen (Lücke, zahle ich selbst; «Versicherung zahlt» steht nur in der Legende) und dass eine Notiz aus drei Stichworten besteht. Eine mögliche Lösung zum Fall des Hefts liegt im Dokument «Lösungen»; zeig sie erst, wenn die eigenen Übersichten stehen.
 
-**S. 9 — Arbeitsfläche (Block S. 8–9).** Hier entsteht die Übersicht. Feld 1: vier Situationen aus dem eigenen Alltag, in denen die Person haften könnte, eine davon der Unfall, jede mit Marke und Notiz (Art der Haftung, zuständige Versicherung, was hängen bleibt). Feld 2: drei Massnahmen — eine vermeidet das Risiko, eine vermindert es, eine sichert die Folgen ab —, je mit einem Satz Begründung; einer dieser Sätze antwortet dem Kollegen. Feld 3: zwei Belege aus LF3 mit Fundstelle dafür, was trotz Versicherung zurückkommt. Darunter steht die Karte «3B-Schema» für die Begründung jeder Massnahme. Die drei Arten von Massnahmen folgen den drei Ebenen aus Kap. 4.1, S. 122. Die drei eigenen Situationen müssen aus dem wirklichen Alltag der Person stammen; wer keinen Roller fährt, nimmt Velo, Sport, Ausgang oder fremde Sachen unterwegs — nicht die Wohnung (Kap. 0).
+**S. 8 — Arbeitsfläche (Block S. 7–9).** Hier entsteht die Übersicht. Feld 1: der Unfall von S. 1 und drei Situationen aus dem eigenen Alltag, in denen die Person haften könnte, jede mit Marke und Notiz (Art der Haftung, zuständige Versicherung, was hängen bleibt). Feld 2: drei Massnahmen — eine vermeidet das Risiko, eine vermindert es, eine sichert die Folgen ab —, je mit einem Satz Begründung; einer dieser Sätze antwortet dem Kollegen. Feld 3: zwei Belege aus LF3 mit Fundstelle dafür, was trotz Versicherung zurückkommt. Darunter steht die Karte «3B-Schema» für die Begründung jeder Massnahme. Die drei Arten von Massnahmen folgen den drei Ebenen aus Kap. 4.1, S. 122. Die drei eigenen Situationen müssen aus dem wirklichen Alltag der Person stammen; wer keinen Roller fährt, nimmt Velo, Sport, Ausgang oder fremde Sachen unterwegs — nicht die Wohnung (Kap. 0).
 
-**S. 10 — Prüfen und überarbeiten (Block: 5–10 Min.).** Hier steht Schritt 05: die Punkteskala der zwei Kriterien (Spalte «Selbst»), eine Überarbeitung — etwa ein fehlender Beleg oder ein Satz an den Kollegen, der nur zustimmt —, eine Rückmeldung, Checkliste und Plus (die Wirkungskette). Neu in Schritt 05 ist das kurze Gespräch zu zweit: Das Gegenüber spielt den Kollegen («Du bist doch versichert …») und fragt einmal nach, etwa «Und wenn die Versicherung zahlt — warum änderst du etwas?»; die Person mit der Übersicht antwortet frei und ohne Ablesen. Dann wird getauscht; die Rückmeldung von S. 10 kann direkt daraus entstehen. Das Gespräch wird nicht benotet.
+**S. 9 — Prüfen und überarbeiten (Block S. 7–9).** Hier steht Schritt 05: die Punkteskala der zwei Kriterien (Spalte «Selbst»), eine Überarbeitung — etwa ein fehlender Beleg oder ein Satz an den Kollegen, der nur zustimmt —, eine Rückmeldung, Checkliste und Plus (die Wirkungskette). Neu in Schritt 05 ist das kurze Gespräch zu zweit: Das Gegenüber spielt den Kollegen («Du bist doch versichert …») und fragt einmal nach, etwa «Und wenn die Versicherung zahlt — warum änderst du etwas?»; die Person mit der Übersicht antwortet frei und ohne Ablesen. Dann wird getauscht; die Rückmeldung auf dieser Seite kann direkt daraus entstehen. Das Gespräch wird nicht benotet.
 
-**S. 11 — Begriffe vernetzen (Block: 5–10 Min.).** Im Begriffsnetz ziehen die Lernenden mindestens fünf Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer (Begriffe aus LF3), einer heisst «gilt auch bei …». Darunter steht das Glossar des Hefts, dazu zwei Begriffe der gewählten Spur.
+**S. 10 — Begriffe vernetzen (Block S. 10–11: 15–25 (20) Min.).** Im Begriffsnetz ziehen die Lernenden mindestens fünf Linien zwischen den vorgegebenen Knoten und beschriften sie; zwei Knoten sind leer (Begriffe aus LF3), einer heisst «gilt auch bei …». Darunter steht das Glossar des Hefts, dazu zwei Begriffe der gewählten Spur.
 
-**S. 12 — Rückblick (Block: 5–10 Min.).** Quer-Check, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: «Prüffragen: Hafte ich? Gedeckt? Was bleibt an mir?», «Meine drei Massnahmen mit Begründung» und «Mir noch unklar». Mit Medien folgt der Kasten «Vertiefung (freiwillig)» mit zwei Karten. Der Auftragsbogen greift auf S. 3 und S. 4 (Haftung; was an mir hängen bleibt) und auf die Prüffragen von S. 12 zurück.
+**S. 11 — Rückblick (Block S. 10–11).** Quer-Check, «Meine erste Antwort im Vergleich» und die drei Zeilen «Das nehme ich mit»: «Prüffragen: Hafte ich? Gedeckt? Was bleibt an mir?», «Meine drei Massnahmen mit Begründung» und «Mir noch unklar». Mit Medien folgt der Kasten «Vertiefung (freiwillig)» mit zwei Karten. Der Auftragsbogen greift auf S. 2 und S. 3 (Haftung; was an mir hängen bleibt) und auf die Prüffragen von S. 11 zurück.
 
-> [!erwartungshorizont] S. 12 — Vertiefung 1 (Spur mit Medien, Artikel, «Folgen» bis und mit «Für wen eignet sich …?») — was dieser Text von mir will
+> [!erwartungshorizont] S. 11 — Vertiefung 1 (Spur mit Medien, Artikel, «Folgen» bis und mit «Für wen eignet sich …?») — was dieser Text von mir will
 > Erwartet: Die Lernenden erkennen, dass der Text informiert und zugleich verkauft. Er informiert darüber, dass eine Versicherung bei grober Fahrlässigkeit kürzen oder zurückfordern kann (Abs. 18, 21). Er verkauft einen Zusatzbaustein, mit dem die Versicherung darauf verzichtet (Abs. 23), und empfiehlt ihn allen (Abs. 29); die Ausnahmen nennt er selbst (Abs. 24). Stark ist, wer die Absicht an Wertungen und am Absender festmacht.
 > Grenze: Der Text stammt von einem Versicherer mit Verkaufsabsicht — genau darum ist er gewählt. Ein Satz (Abs. 27) stellt den Rückgriff teils als Pflicht dar («kann bzw. muss»); das ist nicht die Rechtslage: Art. 65 Abs. 3 SVG kennt seit dem 1. Oktober 2023 nur ein Rückgriffsrecht, keine Pflicht. Dasselbe gilt für die «gesetzlich zwingenden Ausnahmen» in Abs. 24: Sie geben den früheren Stand wieder. Nennt jemand den Zusatzbaustein in Schritt 04 als Massnahme zum Absichern, ist das tragfähig — solange daneben eine Massnahme steht, die vermeidet. Übernimmt jemand den Satz, korrigiere ihn. Ein Absatz nennt beiläufig eine Versicherung aus dem Bereich Wohnen; sie gehört nicht hierher. Text vom 29. November 2024; die Absätze sind mit Zwischentiteln gezählt.
 
-> [!erwartungshorizont] S. 12 — Vertiefung 2 (Spur mit Medien, Rechtstext, OR Art. 41 · SVG Art. 65 · VVG Art. 14 Abs. 1, 2 und 4) — wer haftet, an wen sich Geschädigte halten, wann gekürzt wird
+> [!erwartungshorizont] S. 11 — Vertiefung 2 (Spur mit Medien, Rechtstext, OR Art. 41 · SVG Art. 65 · VVG Art. 14 Abs. 1, 2 und 4) — wer haftet, an wen sich Geschädigte halten, wann gekürzt wird
 > Erwartet: Wer einer anderen Person widerrechtlich schadet, mit Absicht oder aus Fahrlässigkeit, muss den Schaden ersetzen (OR Art. 41 Abs. 1). Geschädigte können ihr Geld direkt beim Versicherer fordern, und dieser kann ihnen nicht entgegenhalten, was er mit der versicherten Person vereinbart hat (SVG Art. 65 Abs. 1 und 2). Der Versicherer darf auf die versicherte Person zurückgreifen, soweit er kürzen oder ablehnen dürfte (SVG Art. 65 Abs. 3). Bei Absicht gibt es keine Leistung, bei grober Fahrlässigkeit eine Kürzung nach dem Grad des Verschuldens, bei leichter die volle Leistung (VVG Art. 14).
 > Grenze: Eine Zahl nennt das Gesetz nicht; die 20 Prozent des Schreibens wären ein solcher Grad, mehr nicht. Die Karte verlinkt nur das SVG; die zwei anderen Gesetze finden die Lernenden über die Suche bei Fedlex. Gelesen am 5. Oktober 2026 in den geltenden Fassungen: OR Stand 1. Oktober 2026, SVG 1. Juli 2026, VVG 1. Januar 2024; die drei Artikel sind unverändert. Die Seite lädt den Text erst im Browser.
 
@@ -536,7 +544,7 @@ Die fünf Schritte auf S. 8:
 > Nimm den Satz als Einstieg in LF2. Frag: «Wo warst du diese Woche unterwegs oder hattest etwas in der Hand, das jemand anderem gehört?» Velo, Trottinett, Sport, das Handy einer Kollegin — jede Antwort ist eine der vier Situationen. Die Frage nach der zuständigen Versicherung führt von selbst zur eigenen Police.
 
 > [!mehrdeutigkeit] Herausforderung B
-> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Die Versicherung zahlt der Velofahrerin und holt einen Teil bei Ihnen zurück. Mehr Eigenverantwortung oder mehr Absicherung? Beides hat Gründe.<!--/hko-->»
+> Leitsatz im Heft: «<!--hko:hf_B.mehrdeutigkeit.hint-->Die Versicherung zahlt der Velofahrerin und holt einen Teil bei der Person im Fall zurück. Mehr Eigenverantwortung oder mehr Absicherung? Beides hat Gründe.<!--/hko-->»
 > Erklärt jemand die Forderung für Abzocke oder die Person im Fall für selber schuld, frag nach der Gegenseite: Was spräche dafür, dass ein kurzer Blick eine Unachtsamkeit war — und was dafür, dass die anderen Versicherten nicht dafür zahlen sollen?
 
 ### Tafelbild — Begriffsnetz Heft B
@@ -571,7 +579,7 @@ Die fünf Schritte auf S. 8:
 ☐ LF3 c): zwei Belege mit Fundstelle
 <!--/hko-->
 
-**<!--hko:hf_B.bewertungsraster[2].produkt-->Abgabe: Haftungs-Übersicht (S. 9)<!--/hko-->**
+**<!--hko:hf_B.bewertungsraster[2].produkt-->Abgabe: Haftungs-Übersicht (S. 8)<!--/hko-->**
 <!--hko:hf_B.bewertungsraster[2].vollstaendig_wenn|checkliste-->
 ☐ Vier Situationen mit Marke und Notiz, eine davon der Unfall
 ☐ Dazu zwei Belege im Feld «Was bei mir bleibt»
@@ -586,7 +594,7 @@ Die fünf Schritte auf S. 8:
 <!--/hko-->
 
 > [!differenzieren] 80 vs. 100 — Herausforderung B
-> **80 % (alle):** eine Übersicht mit vier markierten Situationen samt Notiz, drei begründeten Massnahmen und zwei Belegen mit Fundstelle. Als Stütze gibt es das Beispiel auf S. 8, die Satzanfänge und die Brücke zu LF3 (S. 5–6). **100 % (Vertiefung):** zu einer zweiten Situation eine Wirkungskette zeichnen und ankreuzen, an welcher Stelle die eigene Massnahme ansetzt.
+> **80 % (alle):** eine Übersicht mit vier markierten Situationen samt Notiz, drei begründeten Massnahmen und zwei Belegen mit Fundstelle. Als Stütze gibt es das Beispiel auf S. 7, die Satzanfänge und die Brücke zu LF3 (S. 4–5). **100 % (Vertiefung):** zu einer zweiten Situation eine Wirkungskette zeichnen und ankreuzen, an welcher Stelle die eigene Massnahme ansetzt.
 
 ## 5. Quellen-Stand
 
@@ -640,7 +648,7 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem anderen Leb
 
 - **Gleiche Anforderung, anderer Fall:** Das Ordnen, wer bei Krankheit und wer bei Unfall zahlt (Heft A), und das Prüfen mit den drei Fragen – hafte ich, ist es gedeckt, was bleibt an mir – (Heft B) werden auf drei neue Lernende im eigenen Betrieb angewendet — und die Lernenden wechseln die Rolle: Sie erklären, statt für sich zu entscheiden.
 - **In allen Spuren identisch:** Der Auftrag braucht kein Medium; alles Nötige steht in der Situation und in der Zahlentabelle.
-- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt die Stellen — Heft A, S. 3 und 4 (Kostenbeteiligung; was ich selbst trage) und S. 11 (Begriffsnetz: Unfalldeckung, Police, Reserve); Heft B, S. 3 und 4 (Haftung; was an mir hängen bleibt) und S. 12 (die Prüffragen).
+- **Hefte erlaubt und erwünscht:** Der Kasten auf A1 nennt die Stellen — Heft A, S. 2 und 3 (Kostenbeteiligung; was ich selbst trage) und S. 10 (Begriffsnetz: Unfalldeckung, Police, Reserve); Schritt 01 verweist für Krankheit und Unfall zusätzlich auf das Lehrmittel (Kap. 4.2, S. 130–131); Heft B, S. 2 und 3 (Haftung; was an mir hängen bleibt) und S. 11 (die Prüffragen).
 - **Sprachmodi:** Die Hefte führen von den vier Modi des KN nur das Lesen. Der Auftrag übernimmt zwei der drei übrigen: <!--hko:set.gemeinsamer_auftrag.sprachmodi[0]-->Produktion schriftlich und bildlich<!--/hko--> · <!--hko:set.gemeinsamer_auftrag.sprachmodi[1]-->Produktion mündlich<!--/hko-->. Der dritte, «Interaktion und Kollaboration mündlich», bleibt die Lücke der Einheit; geübt wird er kurz in Heft B (Schritt 05) und in der Probe der Kurzerklärung (siehe unten und Kap. 0).
 - **Schlüsselkompetenzen:** Der Bauplan nennt für den Auftrag keine; hergeleitet aus den Schritten und aus den Schlüsselkompetenzen der zwei Hefte sind es SK7 (so erklären, dass Fünfzehnjährige am ersten Tag es verstehen, Schritte 04 und 05), SK11 (auf eine Seite passt nicht alles: mehr zum Verhindern oder mehr zum Absichern, Schritt 03) und SK5 (sagen, was einem selbst am wichtigsten ist und warum, Schritt 05). SK10 nimmt er nicht auf: Die eigene Lage ändert sich in diesem Fall nicht.
 
@@ -667,8 +675,8 @@ Der Auftrag ist die Generalprobe vor dem KN: ein neuer Fall in einem anderen Leb
 
 **Auftrag an die Lernenden:** <!--hko:set.gemeinsamer_auftrag.auftrag-->Schreiben Sie mit den Werkzeugen aus Heft A und Heft B ein Merkblatt für die Neuen und stellen Sie es in einer Kurzerklärung vor.<!--/hko-->
 
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Risiken ordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Eigenes Blatt (nicht abgeben): Wer zahlt bei Krankheit, bei Unfall, was bleibt bei den Neuen? Werkzeug: Heft A, S. 3–4, 11.<!--/hko-->
-- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Haftung prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Eigenes Blatt: Wer haftet für kaputtes Material der Kundschaft (Kap. 5.2, S. 151)? Was offen bleibt: als Frage notieren. Heft B, S. 3–4, 12.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[0].label-->01 Risiken ordnen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[0].hint-->Eigenes Blatt (nicht abgeben): Wer zahlt bei Krankheit, bei Unfall, was bleibt bei den Neuen? Heft A, S. 2–3, 10; Kap. 4.2, S. 130–131.<!--/hko-->
+- Schritt <!--hko:set.gemeinsamer_auftrag.schritte[1].label-->02 Haftung prüfen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[1].hint-->Eigenes Blatt: Wer haftet für kaputtes Material der Kundschaft (Kap. 5.2, S. 151)? Was offen bleibt: als Frage notieren. Heft B, S. 2–3, 11.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[2].label-->03 Auswahl treffen<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[2].hint-->Eigenes Blatt: Wählen Sie aus 01 und 02 je eine Aussage für Abschnitt 1 und 2. Für Abschnitt 3: etwas, das die Neuen selbst tun können.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[3].label-->04 Merkblatt<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[3].hint-->A2: Teilen Sie das Feld in drei Abschnitte, Stichworte: krank oder verunfallt · etwas kaputt gemacht · was ihr selbst tun könnt.<!--/hko-->
 - Schritt <!--hko:set.gemeinsamer_auftrag.schritte[4].label-->05 Kurzerklärung<!--/hko-->: <!--hko:set.gemeinsamer_auftrag.schritte[4].hint-->A3: Stichworte je Station (2: Abschnitte 1 und 2 · 3: Abschnitt 3). Nach Station 4 der Schluss: «Am wichtigsten ist mir …, weil …»<!--/hko-->
@@ -778,7 +786,7 @@ Auftrag und KN unterscheiden sich im Lebensbereich, in den Beteiligten und in de
 | Werkschau + Transfer | <!--hko:kn.kn_typen[2].format-->schriftlich (+ optional Kurzpräsentation 5 Min.)<!--/hko--> | das Prinzip benennen und auf den neuen Fall übertragen | Produktion schriftlich | die Produkte der Hefte sorgfältig erarbeitet und noch vorhanden sind |
 
 > [!coaching] Methodenwahl an die Zeit und an die Vorbereitung koppeln
-> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch musst du staffeln (Kap. 1), und es verlangt den Modus, den die Einheit nur kurz übt (Heft B, Schritt 05): Plane dafür die Probe mit Rückfrage ein (Kap. 6). Frage 2 und Aufgabe 3 verlangen auch die Abrede (S. 132); Heft A übt nur den Weg über die Kasse (S. 131). Die Rubrik ist in allen drei Formen dieselbe; du kannst die Form auch pro Person wählen. Für die Werkschau brauchst du die Werke: Beide liegen auf S. 9 der Hefte vor — sammle die Hefte nach der Rückmeldung nicht ein, ohne sie vor dem KN zurückzugeben.
+> Mini Case und Werkschau passen in die zwei KN-Lektionen. Das Fachgespräch musst du staffeln (Kap. 1), und es verlangt den Modus, den die Einheit nur kurz übt (Heft B, Schritt 05): Plane dafür die Probe mit Rückfrage ein (Kap. 6). Frage 2 und Aufgabe 3 verlangen auch die Abrede (S. 132); Heft A übt nur den Weg über die Kasse (S. 131). Die Rubrik ist in allen drei Formen dieselbe; du kannst die Form auch pro Person wählen. Für die Werkschau brauchst du die Werke: Beide liegen auf S. 8 der Hefte vor (in Heft A zusammen mit dem separaten Blatt der Vergleichstabelle) — sammle Hefte und Tabellenblätter nach der Rückmeldung nicht ein, ohne sie vor dem KN zurückzugeben.
 
 **Fachgespräch — Fragen**
 

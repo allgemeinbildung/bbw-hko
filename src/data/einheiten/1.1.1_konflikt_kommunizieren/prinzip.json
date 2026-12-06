@@ -4,57 +4,53 @@
   "kompetenz_nr": "1.1.1",
   "topic_slug": "konflikt_kommunizieren",
   "lehrgang": "EFZ_3J",
-  "version": "1.0.0",
-  "erstellt_am": "2026-05-22",
-  "kern_kompetenzversprechen": "Ich erkenne meine Rechte im Konflikt, wähle Kanal und Ton adressatengerecht und führe ein Konfliktgespräch so, dass die Beziehung trägt.",
+  "version": "2.1.0",
+  "erstellt_am": "2026-12-04",
+  "kern_kompetenzversprechen": "Ich kann eine passende Information zur Ausbildung finden, damit mein Anliegen begründen und es in einem Gespräch oder digital so vorbringen, dass eine Klärung möglich wird.",
   "bloom_zielprofil": {
     "LF1": "K2",
     "LF2": "K3",
-    "LF3": "K3",
-    "LF4": "K3+ oder K4"
+    "LF3": "K4",
+    "LF4": "K4"
   },
   "herausforderungen": {
     "A": {
-      "herausforderung": "Rechte und Pflichten im Lehrvertrag klären und Position formulieren",
-      "konfliktart": "Auftrag des Berufsbildner/in gegen Lehrvertrag-Recht / Pflicht-Konflikt im Lehrverhältnis",
-      "handlungsprodukt_typ": "Konflikt-Landkarte und Positionspapier (rezeptiv-schriftlich)",
+      "herausforderung": "Eine Ausbildungsabmachung klären",
+      "konfliktart": "Abmachung einhalten vs. Ablauf sichern",
+      "handlungsprodukt_typ": "Erprobtes Klärungsgespräch von rund drei Minuten zu zweit (Lernende Person und ausbildende Person) mit eigener Gesprächsnotiz: Fundstelle, Einstieg, Bitte und nächster Schritt",
+      "kompetenzen": [
+        "1.1.1"
+      ],
       "transferrable": true
     },
     "B": {
-      "herausforderung": "Kanal und Register für eine schriftliche Konfliktantwort wählen",
-      "konfliktart": "Schnelle digitale Antwort vs. verantwortungsvolle Kommunikation über den richtigen digitalen Kanal",
-      "handlungsprodukt_typ": "Schriftliche Antwort (E-Mail oder Brief) plus Kanalbegründung",
-      "transferrable": true
-    },
-    "C": {
-      "herausforderung": "Konfliktgespräch rollenbewusst und beziehungserhaltend führen",
-      "konfliktart": "Eigene Rolle als Lernende vs. Autorität des Berufsbildner/in — fair zuhören und Ich-Botschaften wagen",
-      "handlungsprodukt_typ": "Gesprächs-Drehbuch mit Ich-Botschaften plus Rollen-Probe",
+      "herausforderung": "Einen digitalen Klärungswechsel führen",
+      "konfliktart": "Klarheit schaffen vs. Beziehung schützen",
+      "handlungsprodukt_typ": "Klärungswechsel mit vier bis sechs kurzen Chat-Beiträgen zu zweit auf dem Übungsblatt, dazu ein Vermerk mit Empfängerkreis, den zwei geprüften Punkten und dem Grund für den Kanal",
+      "kompetenzen": [
+        "1.1.2",
+        "1.1.3"
+      ],
       "transferrable": true
     }
   },
   "sk_pro_situation": {
     "A": [
-      1,
+      8,
       6,
-      11
+      4
     ],
     "B": [
       6,
-      7,
-      11
-    ],
-    "C": [
-      4,
-      7,
-      11
+      2,
+      4
     ]
   },
   "sk_schnittmenge_kn": {
     "primary": [
+      4,
       6,
-      7,
-      11
+      8
     ]
   },
   "aspekte": {
@@ -65,126 +61,77 @@
   },
   "modi_units": [
     "Rezeption schriftlich und bildlich",
-    "Interaktion und Kollaboration schriftlich",
-    "Interaktion und Kollaboration mündlich"
+    "Interaktion und Kollaboration mündlich",
+    "Interaktion und Kollaboration digital"
   ],
   "modi_kn": [
     "Rezeption schriftlich und bildlich",
-    "Interaktion und Kollaboration schriftlich",
-    "Interaktion und Kollaboration mündlich",
     "Produktion mündlich",
+    "Interaktion und Kollaboration mündlich",
     "Produktion schriftlich und bildlich"
   ],
   "mehrdeutigkeits_architektur": {
     "trade_off_raum": [
-      "Eigene Rechte durchsetzen vs. Beziehung zum Berufsbildner/in erhalten",
-      "Schnelle digitale Antwort vs. überlegtes persönliches Gespräch",
-      "Klare Position vertreten vs. Lernenden-Rolle und Lernchance wahren"
+      "Abmachung einhalten vs. Ablauf sichern",
+      "Klarheit schaffen vs. Beziehung schützen",
+      "Rasch reagieren vs. zuerst nachfragen"
     ],
-    "verbindlich": "In jedem Konflikt trägt mehr als ein legitimes Interesse — die Aufgabe ist nicht, eine Seite zu eliminieren, sondern den Zielkonflikt offen zu benennen und begründet zu entscheiden."
+    "verbindlich": "Beide Seiten bleiben begründbar: Wer einen Konflikt klärt, benennt zwei berechtigte Anliegen, entscheidet sich begründet für einen nächsten Schritt und zeigt, wie das andere Anliegen berücksichtigt bleibt."
   },
   "dekontextualisierungs_anker": {
-    "anker_statement": "Wer im Konflikt handlungsfähig ist, klärt zuerst die Sachlage und die eigenen Rechte, wählt dann bewusst den Kommunikationskanal und das Register, und führt das Gespräch so, dass beide Seiten ihr Gesicht wahren.",
-    "transferfeld": "Konfliktsituationen ausserhalb des Lehrbetriebs (Familie, Verein, Schule), in denen Rechte, Kanalwahl und Beziehungspflege gleichzeitig austariert werden müssen."
+    "anker_statement": "Wer einen Konflikt klären will, prüft zuerst die Grundlage und wählt dann eine Form, in der das Anliegen verständlich ist und beide Seiten reagieren können.",
+    "transferfeld": "Übertragbar auf jede Situation, in der eine Abmachung oder Regel mit einem dringenden Bedürfnis anderer zusammenstösst und ich mein Anliegen ansprechen will (z. B. ein verschobener Termin im Sportverein, eine geteilte Aufgabe in der Wohngemeinschaft, eine Abmachung unter Freunden)."
   },
   "zirkularitaet": {
     "r1_aktuell": "R1",
-    "r2_voraussicht": "T4 — Verantwortung im sozialen und gesundheitlichen Zusammenleben übernehmen.",
-    "r3_voraussicht": "T7 — Konflikte in der Arbeitswelt nach der Lehre (Mitarbeitergespräch, Kündigung, Mobbing)."
+    "r2_voraussicht": "T3 'Bewusst konsumieren und handeln' — Abmachungen in Verträgen prüfen",
+    "r3_voraussicht": "T4 'Verantwortung für mich und andere übernehmen' — Pflichten und Folgen klären"
   },
   "quellen_anker": {
     "chapters": [
       {
         "ref": "Kap. 1.4",
-        "titel": "Der Lehrvertrag — Rechte und Pflichten, Konflikte im Lehrbetrieb, Konfliktfallregelung, Aussprache",
+        "titel": "Der Lehrvertrag — Grundlage, Pflichten, Konflikte im Lehrbetrieb",
         "seiten": "Seite 28-36"
       },
       {
-        "ref": "Kap. 17.2",
-        "titel": "Dokumentieren — Notiztechniken, Markieren mit Symbolen, Sprachspeicher, Bündelung",
-        "seiten": "Seite 381-392"
-      },
-      {
-        "ref": "Kap. 17.3",
-        "titel": "Argumentieren — Stellungnahme, 3B-Schema (Behauptung, Begründung, Beispiel)",
-        "seiten": "Seite 393-397"
+        "ref": "Kap. 19.2",
+        "titel": "Konflikte — vier Botschaften, Rückfrage, Aussprache",
+        "seiten": "Seite 426-429"
       },
       {
         "ref": "Kap. 17.4",
-        "titel": "Korrespondenz — Geschäftsbrief (Anlass-Absicht-Begründung-Schluss) und E-Mail-Verhalten",
-        "seiten": "Seite 398-406"
-      },
-      {
-        "ref": "Kap. 18.1",
-        "titel": "Identität — soziale Interaktion, Rollenübernahme, Selbstwert",
-        "seiten": "Seite 412"
-      },
-      {
-        "ref": "Kap. 18.2",
-        "titel": "Werte, Normen, Moral und Ethik — Zwickmühlen und Dilemmata in Konflikten",
-        "seiten": "Seite 416-417"
-      },
-      {
-        "ref": "Kap. 19.1",
-        "titel": "Feedback — konstruktives Feedback geben und Kritik annehmen",
-        "seiten": "Seite 424-425"
-      },
-      {
-        "ref": "Kap. 19.2",
-        "titel": "Konflikte — Win-Win, Kommunikationsquadrat Schulz von Thun (Vier Ohren), Ich-Botschaften, Aussprache",
-        "seiten": "Seite 426-428"
+        "titel": "Korrespondenz — E-Mail, Adressaten, CC und BCC",
+        "seiten": "Seite 400-401"
       },
       {
         "ref": "Kap. 20.7",
-        "titel": "Medienkompetenz — kritischer Umgang mit digitalen Kommunikationskanälen",
+        "titel": "Medienkompetenz — Chancen und Gefahren digitaler Medien",
         "seiten": "Seite 446-447"
       }
     ],
     "konzepte": [
       "Lehrvertrag",
-      "Rechte und Pflichten Lernende",
-      "Pflichten Berufsbildende",
+      "Pflichten der Lernenden",
+      "Ausbildungspflicht",
+      "Konfliktursachen",
+      "Konfliktbewältigung",
+      "Konfliktfallregelung",
       "Aussprache",
-      "Win-Win-Strategie",
-      "Kommunikationsquadrat (Vier Ohren)",
-      "Sachohr",
-      "Selbstkundgabeohr",
-      "Beziehungsohr",
-      "Appellohr",
-      "Ich-Botschaft",
-      "Du-Botschaft",
-      "3B-Schema",
-      "Behauptung Begründung Beispiel",
-      "Stellungnahme",
-      "Geschäftsbrief",
-      "Anlass Absicht Begründung Schluss",
-      "Register",
-      "Adressatengerechtheit",
-      "Rollenübernahme",
-      "Selbstwert",
-      "Konfliktfallregelung"
-    ]
-  },
-  "persona_pool_units": {
-    "berufe": [
-      "Schreiner/in EFZ",
-      "Automobilfachmann/-frau EFZ",
-      "Informatiker/in EFZ"
-    ],
-    "orte": [
-      "Winterthur",
-      "Aarau",
-      "Luzern"
-    ]
-  },
-  "persona_pool_kn_neu": {
-    "berufe": [
-      "Konstrukteur/in EFZ",
-      "Polymechaniker/in EFZ"
-    ],
-    "orte": [
-      "Olten",
-      "Bern"
+      "Ich-Botschaften",
+      "spiegeln",
+      "offene Fragen",
+      "Win-win-Situation",
+      "Kommunikationsquadrat",
+      "vier Ohren",
+      "Rückfrage",
+      "E-Mail",
+      "Adressat",
+      "CC",
+      "BCC",
+      "Medienkompetenz",
+      "Missbrauch von Daten",
+      "Schlüsselbegriffe"
     ]
   },
   "hybrid_situation_spec": {
@@ -193,18 +140,58 @@
     "must_activate_trade_offs_min": 1,
     "must_combine_herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
-    "persona_source": "persona_pool_kn_neu",
+    "persona_neutral": "Lernende/r EFZ, 1. Lehrjahr · eigener Lehrbetrieb · eigener Wohnort (Stufe 2: der Fall ist neu, nicht die Person)",
     "endet_mit_leitfrage": true,
     "lehrjahr_constraint": "match_units",
     "qualitaetskriterien": [
-      "Eine Szene — nicht drei separate Mini-Herausforderungen aneinandergereiht.",
-      "Konfliktart aller drei Herausforderungen ist sichtbar, ohne explizit benannt zu werden.",
+      "Eine Szene — nicht zwei separate Mini-Herausforderungen aneinandergereiht.",
+      "Konfliktart beider Herausforderungen ist sichtbar, ohne explizit benannt zu werden.",
       "Mindestens ein Spannungsfeld aus trade_off_raum spannt sich auf.",
-      "Persona ist neu (Beruf und Ort kommen in keiner sit_*.persona vor).",
+      "Der Fall ist neu: anderer Gegenstand, andere Beteiligte, andere Zahlen als in A und B — die Persona bleibt neutral und identisch.",
       "Leitfrage am Ende benennt die Spannung explizit, ohne Antwort vorzugeben."
+    ],
+    "fall_ausschluss_hefte_und_auftrag": [
+      "Lötparcours",
+      "Abnahmestation"
     ]
-  }
+  },
+  "modi_pro_heft": {
+    "A": [
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration mündlich"
+    ],
+    "B": [
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration digital"
+    ]
+  },
+  "kn_kriterien_verteilung": {
+    "A": [
+      "Fachkorrektheit",
+      "Rechtliches Prinzip"
+    ],
+    "B": [
+      "Argumentation",
+      "Position / Werthaltung"
+    ]
+  },
+  "pol_typ_verteilung": {
+    "A": {
+      "ohne_medien": "recht_praxis",
+      "mit_medien": "recht_praxis"
+    },
+    "B": {
+      "ohne_medien": "modell_eigener_fall",
+      "mit_medien": "position_gegenposition"
+    }
+  },
+  "mindmap_zentrum_kurz": "Klarheit oder Beziehung?",
+  "modi_auftrag": [
+    "Produktion schriftlich und bildlich",
+    "Produktion mündlich"
+  ],
+  "modi_auftrag_herleitung": "modi_kn − (modi_pro_heft.A ∪ modi_pro_heft.B)",
+  "auftrag_lebensbereich": "Familie und gemeinsamer Haushalt"
 }

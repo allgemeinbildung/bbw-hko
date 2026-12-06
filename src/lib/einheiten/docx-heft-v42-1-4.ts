@@ -12,6 +12,7 @@
 import {
   Paragraph, TextRun, Table, TableRow, ImageRun,
   AlignmentType, BorderStyle, ShadingType, WidthType, HeightRule, LineRuleType,
+  HorizontalPositionAlign, HorizontalPositionRelativeFrom, VerticalPositionRelativeFrom, TextWrappingType, TextWrappingSide,
 } from 'docx'
 import type { KastenS4, Leitfrage, Quelle, SituationJson } from './types'
 import { COLOR, MM, p, h, spacer, tcell, zweiHaelften } from './docx-primitives'
@@ -312,7 +313,11 @@ export function kasten(label: string | null, inhalt: Block[], ctx: HeftDocxKonte
 
 // ── Seite 1 · Herausforderung ──────────────────────────────────────────────
 
-export function seite1Docx(ctx: HeftDocxKontext): Block[] {
+/**
+ * `heft12`: S. 1 des 11-Seiten-Hefts (Entscheid Pietro 05.12.2026) — ohne Persona, Kompetenz und Sprachmodi
+ * stehen unter der Situation statt im Kopf.
+ */
+export function seite1Docx(ctx: HeftDocxKontext, opt: { heft12?: boolean } = {}): Block[] {
   const { sit } = ctx
   const pflicht = pflichtQuelle(sit)
   const els: Block[] = [...seitenKopfDocx(1, 'Herausforderung', ctx)]
@@ -335,7 +340,7 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
     margins: { top: 20, bottom: letzte ? 80 : 20, left: 0, right: 0 },
     borders: kopfRand(letzte),
   })
-  const kopfZeilen = [new TableRow({
+  const kopfZeilen: TableRow[] = opt.heft12 ? [] : [new TableRow({
     children: [
       labelZelle('Persona', !komp.length && !modi.length),
       textZelle([new Paragraph({
@@ -370,11 +375,12 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
       ],
     }))
   }
-  els.push(new Table({
+  const kopfTabelle = kopfZeilen.length ? new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: kopfZeilen,
-  }))
-  els.push(spacer(40))
+  }) : undefined
+  if (kopfTabelle && !opt.heft12) els.push(kopfTabelle, spacer(40))
+  else els.push(spacer(40))
 
   // EBA: «So starten Sie» steht über der Situation, umrahmt (Besprechung EBA-gold 23.10.2026); EFZ unten.
   const rahmen = { style: BorderStyle.SINGLE, size: 12, color: ctx.akzent, space: 4 }
@@ -418,6 +424,7 @@ export function seite1Docx(ctx: HeftDocxKontext): Block[] {
     }
     els.push(new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, rows: zeilen }))
   }
+  if (kopfTabelle && opt.heft12) els.push(spacer(60), kopfTabelle)
   els.push(spacer(60))
 
   // Leitfrage | Spannungsfeld
@@ -632,11 +639,15 @@ export function denkhilfeDocx(k: KastenS4, ctx: HeftDocxKontext, zeileMm = DENKH
 }
 
 /** Text einer Vertiefungskarte: Etikett, Titel, Herkunft, Hinweis, Kurzbeschrieb, Leitfrage. */
-function vertiefungKarte(q: Quelle): Paragraph[] {
+function vertiefungKarte(q: Quelle, qr?: string): Paragraph[] {
   const lang = laenge(q)
   const hinweis = vertiefungHinweis(q)
+  // Heft 12: kleiner QR (11 mm) rechts oben in der Karte, Text fliesst links daran vorbei.
+  const bild = qr ? [new ImageRun({ data: qrPng(qr), transformation: { width: Math.round((11 / 25.4) * 96), height: Math.round((11 / 25.4) * 96) }, type: 'png',
+    floating: { horizontalPosition: { relative: HorizontalPositionRelativeFrom.COLUMN, align: HorizontalPositionAlign.RIGHT }, verticalPosition: { relative: VerticalPositionRelativeFrom.PARAGRAPH, offset: 0 },
+      wrap: { type: TextWrappingType.SQUARE, side: TextWrappingSide.LEFT }, margins: { left: 114300 } } } as any)] : []
   return [
-    p(`${typEtikett(q)}${lang ? ` · ${lang}` : ''}`.toUpperCase(), { run: { bold: true, size: 14, font: 'Consolas', color: COLOR.inkSoft }, spacing: { after: 20 } }),
+    new Paragraph({ children: [...bild, new TextRun({ text: `${typEtikett(q)}${lang ? ` · ${lang}` : ''}`.toUpperCase(), bold: true, size: 14, font: 'Consolas', color: COLOR.inkSoft })], spacing: { after: 20 } }),
     p(q.titel, { run: { bold: true, size: 20 }, spacing: { after: 20 } }),
     p(herausgeberDatum(q), { run: { size: 18, color: COLOR.inkSoft }, spacing: { after: 60 } }),
     ...(hinweis ? [p(hinweis, { run: { bold: true, size: 18 }, spacing: { after: 30 } })] : []),
@@ -671,13 +682,13 @@ export function vertiefungDocx(k: KastenS4, ctx: HeftDocxKontext): Block[] {
   const karten = new Table({
     width: { size: 100, type: WidthType.PERCENTAGE },
     rows: [
-      zeile((q) => vertiefungKarte(q), true),
+      zeile((q) => vertiefungKarte(q, istHeft12(ctx.sit) ? `${qrInhalt(ctx.sit).replace(/#.*$/, '')}#vt-${(ctx.sit.buchstabe || 'a').toLowerCase()}-${quellen.indexOf(q) + 1}` : undefined), true),
       zeile(() => [mini('Meine Antwort', ctx, 20), karoFeld(quellen.length > 1 ? 73 : 155, 30, ctx.akzent), schluss()], false),
     ],
   })
   return [kasten(k.titel, [
     karten,
-    p(k.hinweis || (istHeft12(ctx.sit) && (ctx.sit.quellen ?? []).filter((q) => q.rolle === 'vertiefung').length === 1 ? `Der Link steht auf der QR-Seite (Code auf Seite ${S12.quelle}).` : null) || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(ctx.sit) ? S12.quelle : 3}).`, { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 80, after: 0 } }),
+    p((istHeft12(ctx.sit) ? (quellen.length === 1 ? 'Scannen Sie den Code bei der Quelle.' : 'Scannen Sie den Code bei der Quelle, die Sie wählen.') : null) || k.hinweis || (istHeft12(ctx.sit) && (ctx.sit.quellen ?? []).filter((q) => q.rolle === 'vertiefung').length === 1 ? `Der Link steht auf der QR-Seite (Code auf Seite ${S12.quelle}).` : null) || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(ctx.sit) ? S12.quelle : 3}).`, { run: { size: 18, color: COLOR.inkSoft }, spacing: { before: 80, after: 0 } }),
   ], ctx)]
 }
 

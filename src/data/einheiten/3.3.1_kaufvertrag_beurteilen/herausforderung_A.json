@@ -108,7 +108,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "LF1 liefert Regeln, LF2 den Tatbestand, LF3 die Rechtslage und LF4 die Rechtsfolge. Auf S. 9 entsteht Ihr Prüfbericht.",
+  "leitfragen_intro": "LF1 liefert Regeln, LF2 den Tatbestand, LF3 die Rechtslage und LF4 die Rechtsfolge. Daraus entsteht Ihr Prüfbericht.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -129,7 +129,7 @@
           "«Unter 18 darf ich kaufen, wenn …»",
           "«Ein Widerruf ist möglich, wenn …»"
         ],
-        "produkt": "Auf S. 9 in «Rechtslage»: Regel zum Vertrag und zum Alter, mit Seite. Widerruf, «anfechtbar»: für Prüffrage 3."
+        "produkt": "In der Tabelle, «Rechtslage»: Regel zu Vertrag und Alter, mit Seite. Widerruf, «anfechtbar»: für Prüffrage 3."
       },
       "loesung": {
         "kern": "Vertrag, Alter, anfechtbar, Widerruf",
@@ -169,32 +169,32 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 1.3 | S. 27 · Kap. 2.4 | S. 58 · eigener Fall",
-      "text": "Ordnen Sie Ihren Kauf mit dem ersten Arbeitsschritt aus Kap. 1.3 (S. 27), dem Tatbestand: Wer ist beteiligt, was liegt vor, wer will was? Wo steht Ihr Kauf im Ablauf von Kap. 2.4 (S. 58)?",
+      "text": "Halten Sie den Tatbestand des Kaufs auf S. 1 fest (Kap. 1.3, S. 27): Wer ist beteiligt, was liegt vor, wer will was? Was steht fest, was behauptet nur der Kollege? Wo steht der Kauf im Ablauf (Kap. 2.4, S. 58)?",
       "liefert": "Tatbestand des eigenen Kaufs",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
-          "Schreiben Sie nur auf, was geschehen ist – noch kein Urteil.",
+          "Schreiben Sie auf, was feststeht – noch kein Urteil. Trennen Sie davon die Behauptungen.",
           "Gehen Sie das Schema auf S. 58 durch: Welche Stationen sind schon vorbei?"
         ],
         "satzanfaenge": [
           "«Beteiligt sind … und …»",
-          "«Geschehen ist bisher: bestellt am …, bezahlt …»",
+          "«Fest steht: bestellt, bezahlt …; behauptet wird …»",
           "«Ich will …; der Shop will vermutlich …»"
         ],
-        "produkt": "Daraus füllen Sie auf S. 9 die Spalte «Tatbestand»: je Prüffrage ein Stichwort."
+        "produkt": "Daraus füllen Sie in der Tabelle «Tatbestand» aus: je Prüffrage ein Stichwort."
       },
       "loesung": {
         "kern": "Tatbestand: wer, was, wer will was",
         "zeilen": [
           {
-            "label": "Beteiligte",
-            "text": "Ich (17, in der Lehre, Lohn CHF 780) und ein Schweizer Onlineshop."
+            "label": "Beteiligte, Lage",
+            "text": "Ich (17, in der Lehre, Lohn CHF 780) und ein Schweizer Onlineshop. Vorgestern online ein Snowboard-Set für CHF 590 bestellt und sofort bezahlt; Bestätigung per E-Mail; Lieferung in einer Woche. Geschäftsbedingungen: Rückgabe innert 14 Tagen, ungeöffnet, gegen Gutschein. Alles Angaben des Falls."
           },
           {
-            "label": "Was vorliegt",
-            "text": "Vorgestern online ein Snowboard-Set für CHF 590 bestellt und sofort bezahlt; Bestätigung per E-Mail; Lieferung in einer Woche. Geschäftsbedingungen: Rückgabe innert 14 Tagen, ungeöffnet, gegen Gutschein. Alles Angaben des Falls."
+            "label": "Nur behauptet",
+            "text": "Der Kollege sagt: «Mit 17 gilt so ein Kauf sowieso nicht» und «14 Tage Rückgabe hast du immer». Beides ist Behauptung, noch nicht geprüft (LF1, LF3)."
           },
           {
             "label": "Wer will was",
@@ -207,7 +207,7 @@
           },
           {
             "label": "Gutes Zeichen",
-            "text": "Die drei Fragen des Tatbestands sind beantwortet; was der Kollege sagt, steht als Behauptung da, nicht als Tatsache.",
+            "text": "Die drei Fragen des Tatbestands sind beantwortet; was feststeht und was der Kollege nur behauptet, ist getrennt.",
             "quelle": "Kap. 1.3, S. 27"
           },
           {
@@ -218,6 +218,7 @@
       },
       "fertig_wenn": [
         "wer, was und wer will was notiert",
+        "Behauptungen des Kollegen getrennt",
         "Stand im Ablauf bestimmt"
       ]
     }
@@ -225,38 +226,38 @@
   "handlungsprodukt": {
     "format": "Prüfbericht zum eigenen Kauf als Tabelle mit Tatbestand, Rechtslage und Rechtsfolge und einem Entscheid",
     "titel": "Prüfbericht zu meinem Kauf",
-    "format_detail": "Tabelle auf S. 9: vier Prüffragen (S. 2), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Darunter Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und Ihren Kollegen.",
+    "format_detail": "Tabelle auf einem separaten Blatt: vier Prüffragen (S. 1), je mit Tatbestand, Rechtslage samt Fundstelle und Rechtsfolge. Auf S. 8 Ihr Entscheid in zwei Sätzen mit nächstem Schritt. Der Bericht ist für Sie und den Kollegen im Fall.",
     "beschreibung": "Vier Prüffragen zu meinem Kauf: 1) Vertrag? 2) Alter? 3) Widerruf, Rücktritt oder Anfechtung? 4) Geschäftsbedingungen? Darunter: mein Entscheid.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1: Vertrag und Alter. Auf S. 9 Tabelle zeichnen: 4 Prüffragen (S. 2) als Zeilen, 3 Spalten wie im Beispiel.",
-        "fundstelle": "S. 3"
+        "hint": "LF1: Vertrag und Alter. Tabelle auf separatem Blatt zeichnen: 4 Prüffragen (S. 1) als Zeilen, 3 Spalten wie im Beispiel.",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Tatbestand ordnen",
         "hint": "LF2: Je ein Stichwort zum Tatbestand. Bei «offen» den Grund nennen.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Rechtslage belegen",
         "hint": "Regeln mit Fundstelle: Fragen 1–2 aus LF1, Fragen 3–4 aus LF3.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Rechtsfolge beurteilen",
-        "hint": "LF4: Rechtsfolge eintragen. Darunter in zwei Sätzen: Ihr Weg und der nächste Schritt.",
-        "fundstelle": "S. 7"
+        "hint": "LF4: Rechtsfolge eintragen; auf S. 8 in zwei Sätzen Ihr Weg und der nächste Schritt.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Bericht fertigstellen",
-        "hint": "Prüfen Sie mit den zwei Kriterien: Stimmen die Regeln? Sind sie auf Ihren Kauf angewendet? Bessern Sie nach."
+        "hint": "Prüfen Sie mit den zwei Kriterien: Stimmen die Regeln? Sind sie auf den Kauf im Fall angewendet? Bessern Sie nach."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Prüfbericht (S. 9): vier Zeilen, zwei Sätze zu Entscheid und nächstem Schritt",
-      "Ganzes Heft gemäss Checkliste (S. 10)"
+      "Prüfbericht: Blatt mit vier Zeilen; S. 8: Entscheid, nächster Schritt (2 Sätze)",
+      "Ganzes Heft gemäss Checklisten (S. 9 und 11)"
     ],
     "beispielbild": {
       "titel": "Unbestelltes Buch · Auszug aus dem Prüfbericht",
@@ -386,7 +387,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 8 steht ein Auszug aus einem Prüfbericht zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Spalte.",
+    "scaffold_90": "Auf S. 7 steht ein Auszug aus einem Prüfbericht zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jede Spalte.",
     "scaffold_100": "Prüfen Sie eine fünfte Frage: Was wäre anders bei einer Bestellung an der Haustür? Ergänzen Sie eine Zeile."
   },
   "methoden": [
@@ -410,7 +411,7 @@
     },
     {
       "ref": "lm-17-1-sq3r",
-      "fuer": "für das Lesen bei LF3 (S. 5)",
+      "fuer": "für das Lesen bei LF3 (S. 4)",
       "tun": "Fragen Sie vor dem Lesen: Was gilt für meinen Kauf? Notieren Sie die passende Stelle."
     }
   ],
@@ -599,7 +600,7 @@
     },
     {
       "sk": 3,
-      "wo": "handlungsprodukt.schritte[3] + handlungsprodukt.schritte[4] + Produkt (S. 9) — im Prüfbericht einen gangbaren Weg und den nächsten Schritt festlegen"
+      "wo": "handlungsprodukt.schritte[3] + handlungsprodukt.schritte[4] + Produkt (S. 8) — im Prüfbericht einen gangbaren Weg und den nächsten Schritt festlegen"
     }
   ],
   "spuren": {
@@ -700,7 +701,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 1.3 ↔ eigener Fall",
           "pol_typ": "modell_eigener_fall",
-          "text": "Was ergibt das Prüfschema (Kap. 1.3, S. 27) für Ihren Kauf? Was bleibt offen? Wählen und begründen Sie Ihren Weg: zum Kauf stehen oder Ausweg suchen.",
+          "text": "Was ergibt das Prüfschema (Kap. 1.3, S. 27) für den Kauf auf S. 1? Was bleibt offen? Wählen und begründen Sie Ihren Weg: zum Kauf stehen oder Ausweg suchen.",
           "liefert": "Rechtsfolge und begründeter Weg",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -713,7 +714,7 @@
               "«Aus dem Schema folgt …; offen bleibt …»",
               "«Ich wähle …, weil …»"
             ],
-            "produkt": "Rechtsfolge in die Tabelle, Entscheid darunter."
+            "produkt": "Rechtsfolge in die Tabelle, Entscheid auf S. 8."
           },
           "loesung": {
             "kern": "Erwartung: Schema ↔ mein Fall, Entscheid",
@@ -759,12 +760,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für Regeln im Lehrmittel-Abschnitt (S. 5)",
+        "fuer": "für Regeln im Lehrmittel-Abschnitt (S. 4)",
         "beispiel": [
           "Frage: Wann ist die Halle offen? Notiert: werktags (S. 12)."
         ]
       },
-      "scaffold_90": "S. 8 zeigt einen Auszug aus einem Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
+      "scaffold_90": "S. 7 zeigt einen Auszug aus einem Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
@@ -835,7 +836,7 @@
           "anlass": "«Bevor es kommt, will ich klären, ob der Kauf gilt, was das Gesetz mir erlaubt, was der Shop von sich aus anbietet und was ich jetzt tue.»",
           "fragen": [
             "Was sagt der Artikel zu Rückgabe oder Umtausch, freiwilligen Rückgaberegeln und zum gesetzlichen Widerruf? Notieren Sie je eine Aussage mit Absatz.",
-            "Was gilt davon für Ihren Schweizer Onlinekauf? Was sagen die Geschäftsbedingungen Ihres Shops? Wo finden Sie die Regel zum Alter?"
+            "Was gilt davon für den Onlinekauf auf S. 1? Was sagen die Geschäftsbedingungen des Shops im Fall? Wo finden Sie die Regel zum Alter?"
           ],
           "fragen_hilfen": [
             {
@@ -881,7 +882,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 2.4 ↔ Quelle",
           "pol_typ": "lehrmittel_quelle",
-          "text": "Was folgt für Ihren Kauf aus Kap. 2.4 (S. 60, 63) und der Quelle? Wählen Sie: zum Kauf stehen oder beim Shop einen Ausweg suchen. Begründen Sie.",
+          "text": "Was folgt für den Kauf auf S. 1 aus Kap. 2.4 (S. 60, 63) und der Quelle? Wählen Sie: zum Kauf stehen oder beim Shop einen Ausweg suchen. Begründen Sie.",
           "liefert": "Rechtsfolge und begründeter Weg",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
@@ -894,7 +895,7 @@
               "«Laut Lehrmittel (S. …) …; laut Quelle (Abs. …) …»",
               "«Ich wähle …, weil …»"
             ],
-            "produkt": "Rechtsfolge in die Tabelle, Entscheid darunter."
+            "produkt": "Rechtsfolge in die Tabelle, Entscheid auf S. 8."
           },
           "loesung": {
             "kern": "Erwartung: Lehrmittel ↔ Quelle, Entscheid",
@@ -944,12 +945,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für Regeln im Artikel (S. 5)",
+        "fuer": "für Regeln im Artikel (S. 4)",
         "beispiel": [
           "Frage: Wann ist die Halle offen? Notiz: werktags (Absatz 2)."
         ]
       },
-      "scaffold_90": "S. 8 zeigt einen Auszug aus einem Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
+      "scaffold_90": "S. 7 zeigt einen Auszug aus einem Prüfbericht. Die Satzanfänge bei LF3 helfen beim Belegen.",
       "woerter_quelle": [
         {
           "wort": "Umtausch",

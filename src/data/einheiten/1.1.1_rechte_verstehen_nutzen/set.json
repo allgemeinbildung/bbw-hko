@@ -1,102 +1,387 @@
 {
   "id": "1.1.1_rechte_verstehen_nutzen_set",
-  "einheit_titel": "Rechte verstehen & nutzen",
   "modul": "1.1",
-  "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+  "modul_titel": "Ins Berufsleben einsteigen — mit Regeln umgehen",
+  "einheit_titel": "Rechte verstehen und nutzen",
   "lehrgang": "EFZ_3J",
-  "lehrgaenge": ["EFZ_3J", "EFZ_4J"],
+  "lehrgaenge": [
+    "EFZ_3J",
+    "EFZ_4J"
+  ],
   "thema": "T1",
-  "version": "1.0.0",
-  "erstellt_am": "2026-05-22",
+  "version": "2.1.0",
+  "status": "publiziert",
   "prinzip_ref": "1.1.1_rechte_verstehen_nutzen_prinzip",
   "kn_ref": "1.1.1_rechte_verstehen_nutzen_kn",
   "herausforderungen": [
     "1.1.1_rechte_verstehen_nutzen_hf_A",
-    "1.1.1_rechte_verstehen_nutzen_hf_B",
-    "1.1.1_rechte_verstehen_nutzen_hf_C"
+    "1.1.1_rechte_verstehen_nutzen_hf_B"
+  ],
+  "wochenplan": [
+    {
+      "woche": 1,
+      "lektionen": 3,
+      "inhalt": "Heft A"
+    },
+    {
+      "woche": 2,
+      "lektionen": 3,
+      "inhalt": "Heft B"
+    },
+    {
+      "woche": 3,
+      "lektionen": 3,
+      "inhalt": "Gemeinsamer Auftrag (2) + Rückmeldung (1)"
+    },
+    {
+      "woche": 4,
+      "lektionen": 3,
+      "inhalt": "KN (2) + Puffer (1)"
+    }
   ],
   "konzept_progression": [
     {
       "position": 1,
       "herausforderung": "1.1.1_rechte_verstehen_nutzen_hf_A",
-      "konzept": "Quellen identifizieren, Regeln in eigenen Worten verdichten und mit exakter Quelle absichern."
+      "konzept": "Anspruch und Wunsch trennen, die Regel mit Fundstelle belegen und im Spielraum eine Abmachung aushandeln"
     },
     {
       "position": 2,
       "herausforderung": "1.1.1_rechte_verstehen_nutzen_hf_B",
-      "konzept": "Tatbestand-Rechtslage-Rechtsfolge methodisch durchspielen und die eigene Rolle als beratende Mitlernende reflektieren."
-    },
-    {
-      "position": 3,
-      "herausforderung": "1.1.1_rechte_verstehen_nutzen_hf_C",
-      "konzept": "Adressatengerechte schriftliche Antwort im passenden Kanal mit nachvollziehbarer 3B-Begründung."
+      "konzept": "Sachverhalt, Regel und Folge trennen, die offene Frage benennen und einen belegten Rat mit Bedingung geben"
     }
   ],
-  "vorwissen_check": {
-    "titel": "Was Sie schon mitbringen sollten",
-    "hinweis": "Vor Herausforderung A, rund 10 Minuten. Der Begleiter setzt dieses Vorwissen voraus — hier wird geprüft, ob es wirklich da ist. Mündlich im Plenum oder still auf Papier; nicht benotet.",
-    "dauer_min": 10,
-    "items": [
-      {
-        "nr": 1,
-        "gate": "A",
-        "frage": "Nennen Sie zwei Pflichten, die Sie als lernende Person haben — und zwei Pflichten, die Ihr Betrieb Ihnen gegenüber hat.",
-        "erwartung": "Je zwei plausible Punkte: Lernende — Anweisungen befolgen, Sorgfalt, Treuepflicht/Geheimhaltung, Berufsfachschule besuchen (OR 321a, 345). Betrieb — fachgerecht ausbilden, Lohn zahlen, versichern, Persönlichkeit schützen (OR 345a).",
-        "wenn_unsicher": "Kap. 1.4 S. 29–33 vor Herausforderung A auffrischen — sonst fehlt für den Spickzettel die Grundlage."
-      },
-      {
-        "nr": 2,
-        "gate": "A",
-        "frage": "Darf Ihr Betrieb Geld vom Lohn abziehen, wenn im Betrieb etwas kaputtgeht? Was müsste dafür erfüllt sein?",
-        "erwartung": "Nicht automatisch. Ein Abzug setzt einen nachgewiesenen Schaden UND ein Verschulden voraus (OR 321e).",
-        "wenn_unsicher": "Häufigster Irrtum: pauschales «ja, der darf». Genau diese Frage ist der Lackmustest in LF2 — wenn sie hier schiefgeht, im Plenum klären, nicht erst in der Einzelarbeit."
-      },
-      {
-        "nr": 3,
-        "gate": "A",
-        "frage": "Darf Ihr Betrieb Ihre private Handy-Nummer ohne Ihre Zustimmung an Kundinnen und Kunden weitergeben?",
-        "erwartung": "Nein. Es braucht Ihre Zustimmung, und die Daten dürfen nur für den vereinbarten Zweck genutzt werden (Zweckbindung, Kap. 20.7).",
-        "wenn_unsicher": "Kap. 20.7 S. 446–447. Trägt zugleich LF3 und den optionalen Mindmap-Ast."
-      },
-      {
-        "nr": 4,
-        "gate": "B",
-        "frage": "Was ist der Unterschied zwischen Tatbestand und Rechtsfolge?",
-        "erwartung": "Tatbestand = was tatsächlich passiert ist, wertungsfrei beschrieben (wer, was, wann, wo). Rechtsfolge = was daraus rechtlich folgt, nach Prüfung der Rechtslage.",
-        "wenn_unsicher": "Kap. 1.3 S. 22–23. Ohne diese Trennung kippt Herausforderung B — die Klasse vermischt dann Fakten und Wertung in Spalte 1. Notfalls vorab im Plenum an einem Mini-Beispiel durchspielen."
-      },
-      {
-        "nr": 5,
-        "gate": "B",
-        "frage": "Sie wollen wissen, was rechtlich gilt. Wo schlagen Sie nach — und woran erkennen Sie, ob eine Quelle verlässlich ist?",
-        "erwartung": "Lehrvertrag, OR/ArG, Lehrmittel Kap. 1.3/1.4 — nicht das erstbeste Forum. Verlässlich sind Gesetzestext, offizielle Stellen, Lehrmittel; Kriterien aus Kap. 20.8 (Urheber, Aktualität, Zweck).",
-        "wenn_unsicher": "Kap. 20.8 S. 448–451. Betrifft SK1 (Quellen unterscheiden), die in allen drei Herausforderungen bewertet wird."
-      },
-      {
-        "nr": 6,
-        "gate": "C",
-        "frage": "Welche vier Bausteine hat ein Geschäftsbrief — in welcher Reihenfolge?",
-        "erwartung": "Anlass — Absicht — Begründung — Schluss (Kap. 17.4).",
-        "wenn_unsicher": "Kap. 17.4 S. 398–402. Kann bis vor Herausforderung C warten; für A und B nicht nötig."
-      }
-    ]
-  },
-  "austausch_phase": {
-    "format": "gruppenpuzzle_jigsaw",
-    "dauer_min": 30,
-    "gruppenarbeit_jigsaw": {
-      "runde_1": "Expertise teilen — 90 Sek. pro Person: Welche Quelle haben Sie genutzt, welche Methode haben Sie angewandt, welcher Zielkonflikt war für Sie am schwierigsten?",
-      "runde_2": "Gemeinsamkeit abstrahieren — Was haben alle drei Herausforderungen gemeinsam? Welches Grundprinzip steckt dahinter?",
-      "runde_3": "Transfer — Welche Herausforderung wäre persönlich am schwierigsten und warum?"
+  "glossar": [
+    {
+      "begriff": "Anspruch",
+      "definition": "Was einer Person nach einer Regel zusteht und was sie einfordern kann.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Mit 17 habe ich Anspruch auf fünf Wochen bezahlte Ferien pro Jahr."
     },
-    "einzelarbeit_plenum": "Lehrperson leitet Diskussion: Was haben alle drei Herausforderungen gemeinsam? Welches Prinzip lässt sich verallgemeinern?",
-    "einzelauftrag": "Fassen Sie das gemeinsame Prinzip Ihrer drei Herausforderungen (Spickzettel, Fall-Mappe, Antwortschreiben) in 5 Sätzen zusammen und nennen Sie je ein Beispiel, wo es Ihnen im Lehralltag begegnet."
-  },
-  "dekontextualisierungs_aufgabe": {
-    "auftrag": "Übertragen Sie das Kernprinzip aus Ihren drei Herausforderungen auf einen neuen, selbst gewählten Kontext.",
-    "format": "schriftlich, 5-7 Sätze, Lehrmittelbegriffe verwenden",
-    "ziel": "Wer eine rechtliche oder regelbasierte Anfrage beantworten will, klärt zuerst Tatbestand und Rechtsgrundlage aus geeigneten Quellen, prüft die eigene Rolle und Verantwortung gegenüber dem Adressaten und formuliert die Antwort im passenden Kommunikationskanal mit nachvollziehbarer Begründung.",
-    "gewicht_prozent": 15,
-    "abgabe": "Woche 3 — vor KN"
+    {
+      "begriff": "Ferienanspruch",
+      "definition": "Mindestzahl Ferienwochen, die Lernenden pro Jahr zusteht.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Mein Ferienanspruch beträgt fünf Wochen pro Jahr, solange ich unter 20 bin."
+    },
+    {
+      "begriff": "Lehrvertrag",
+      "definition": "Schriftliche Vereinbarung über die Ausbildung zwischen Betrieb und lernender Person.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Fundstelle",
+      "definition": "Genauer Ort, an dem eine Aussage steht, etwa Seite oder Absatz.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Im Gespräch nenne ich die Fundstelle, damit die Berufsbildnerin die Regel nachlesen kann."
+    },
+    {
+      "begriff": "Spielraum",
+      "definition": "Was innerhalb einer Regel noch ausgehandelt werden kann.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Beim Datum der Ferienwoche gibt es einen Spielraum, den die Berufsbildnerin und ich im Gespräch ausloten."
+    },
+    {
+      "begriff": "Rückfrage",
+      "definition": "Frage, mit der ich etwas kläre oder prüfe, ob ich richtig verstanden habe.",
+      "herkunft": "lehrmittel",
+      "heft": "A"
+    },
+    {
+      "begriff": "Abmachung",
+      "definition": "Was beide Seiten im Gespräch vereinbaren.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Nach dem Gespräch schreibt die Berufsbildnerin die Abmachung zum Ferienplan auf."
+    },
+    {
+      "begriff": "Genehmigung",
+      "definition": "Prüfung und Erlaubnis des Lehrvertrags durch das kantonale Amt.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Mindestangaben",
+      "definition": "Punkte, die in jedem Lehrvertrag stehen müssen, etwa Lohn und Ferien.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Genehmigung",
+      "definition": "Prüfung und Erlaubnis des Lehrvertrags durch das kantonale Amt.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Probezeit",
+      "definition": "Erste Zeit der Lehre, in der beide Seiten prüfen, ob es passt.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Sachverhalt",
+      "definition": "Angaben dazu, was geschah oder geplant ist; im Lehrmittel «Tatbestand».",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Zum Sachverhalt gehört, dass Noors Einsatzplan an einem Werktag zehn Stunden reine Arbeitszeit enthält."
+    },
+    {
+      "begriff": "Rechtslage",
+      "definition": "Die Regel, die zum Sachverhalt passt.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Rechtsfolge",
+      "definition": "Was die Regel für diese Angaben bedeutet.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Die Rechtsfolge zeigt, was die Höchstarbeitszeit für Noors Einsatzplan bedeutet."
+    },
+    {
+      "begriff": "Anspruch",
+      "definition": "Was einer Person nach einer Regel zusteht, etwa eine Grenze der Arbeitszeit.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Fundstelle",
+      "definition": "Genauer Ort, an dem eine Regel steht, etwa Seite oder Absatz.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Rückfrage",
+      "definition": "Frage, mit der ich etwas kläre oder prüfe, ob ich richtig verstanden habe.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Vertrauensperson",
+      "definition": "Person, der man vertraut und die bei einem Problem zuhört und hilft.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Noor kann eine Vertrauensperson an der Schule um Hilfe bitten."
+    },
+    {
+      "begriff": "Kantonale Stelle",
+      "definition": "Behörde des Kantons: Sie beaufsichtigt die Lehre und vermittelt bei fehlender Einigung.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Aussprache",
+      "definition": "Vereinbartes Gespräch, in dem beide Seiten einen Konflikt klären.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Amt für Berufsbildung",
+      "definition": "Kantonale Stelle, die bei fehlender Einigung vermittelt.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Direktes Gespräch",
+      "definition": "Erster Schritt: das Problem selbst mit der Berufsbildnerin ansprechen.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Lehraufsicht",
+      "definition": "Stelle beim Kanton, die jedes Lehrverhältnis begleitet und bei Problemen hilft.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    }
+  ],
+  "spur": "wahl",
+  "gemeinsamer_auftrag": {
+    "titel": "Einen Terminkonflikt zu Hause klären",
+    "lebensbereich": "Familie und Wohnen",
+    "persona": {
+      "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+      "betrieb": "eigener Lehrbetrieb",
+      "ort": "eigener Wohnort"
+    },
+    "situation_text": "Ich bin im 1. Lehrjahr und wohne bei meiner Familie. Ich habe zugesagt, am Mittwoch um 14 Uhr bei der Schlüsselübergabe für unsere neue Wohnung dabei zu sein. Meine Schwester fragt, ob sie den Termin bestätigen soll. Auf der Einladung der Berufsfachschule steht für dieselbe Zeit: «Das Standortgespräch ist obligatorisch und kann nach Rücksprache mit der Schule verlegt werden.» Die Verwaltung will bis Montag eine Antwort. Sage ich sofort zu, habe ich die Schule noch nicht gefragt. Warte ich, wird meine Schwester unruhig.",
+    "zahlen_tabelle": [
+      {
+        "label": "Schlüsselübergabe",
+        "wert": "Mi, 14 Uhr"
+      },
+      {
+        "label": "Standortgespräch an der Schule",
+        "wert": "Mi, 14 Uhr"
+      },
+      {
+        "label": "Antwort an die Verwaltung bis",
+        "wert": "Montag"
+      }
+    ],
+    "leitfrage": "Wie antworte ich meiner Schwester rasch und kläre trotzdem zuerst, was beim Schultermin gilt?",
+    "mehrdeutigkeit": {
+      "trade_off": "Der Familie rasch zusagen vs. den Schultermin zuerst klären",
+      "hint": "Eine rasche Antwort an die Familie und eine Rücksprache mit der Schule zuerst sind beide vertretbar, wenn die Verbindlichkeit des Termins beachtet ist."
+    },
+    "aktivierte_trade_offs": [
+      "Verbindliche Regel vs. Spielraum im Betrieb",
+      "Rasch Rat geben vs. zuerst offene Fragen klären"
+    ],
+    "sprachmodi": [
+      "Produktion schriftlich und bildlich",
+      "Produktion mündlich"
+    ],
+    "sozialform": {
+      "zulaessig": [
+        "einzel",
+        "partner",
+        "gruppe"
+      ],
+      "empfehlung": "Bereiten Sie beide Beiträge einzeln vor. Lesen Sie Ihre Mitteilung durch und sprechen Sie Ihre Bitte einmal laut."
+    },
+    "auftrag": "Prüfen Sie mit Heft A, was verbindlich ist, klären Sie mit Heft B die offene Frage und vertreten Sie Ihr Anliegen schriftlich und mündlich.",
+    "schritte": [
+      {
+        "label": "01 Regel und Spielraum",
+        "hint": "Notieren Sie wie in Heft A (S. 3), was an der Einladung verbindlich ist und wo es Spielraum gibt."
+      },
+      {
+        "label": "02 Offene Frage, zwei Wege",
+        "hint": "Halten Sie wie in Heft B (S. 3 und S. 6) fest, was noch offen ist, und skizzieren Sie zwei Wege."
+      },
+      {
+        "label": "03 Mitteilung",
+        "hint": "Schreiben Sie auf A2 Ihrer Schwester 4–5 Sätze: Anlass, was noch zu klären ist, Ihr Vorschlag, wann sie Bescheid bekommt."
+      },
+      {
+        "label": "04 Bitte an die Schule",
+        "hint": "Planen Sie auf A3 Ihr Anliegen an die zuständige Person der Schule und tragen Sie es in der Ich-Form vor."
+      },
+      {
+        "label": "05 Selbsteinschätzung",
+        "hint": "Prüfen Sie beide Produkte auf A4 mit den vier Kriterien, verbessern Sie eine Stelle und schätzen Sie sich ein."
+      }
+    ],
+    "abgaben": [
+      "Mitteilung an die Schwester (A2), 4–5 Sätze",
+      "Bitte an die Schule (A3), 45–60 Sekunden, mit Stichworten",
+      "Selbsteinschätzung auf den vier Kriterien (A4)"
+    ],
+    "produkte": [
+      {
+        "schritt": 3,
+        "form": "flaeche",
+        "modus": "Produktion schriftlich und bildlich"
+      },
+      {
+        "schritt": 4,
+        "form": "spur",
+        "modus": "Produktion mündlich",
+        "stationen": [
+          "Ich nenne mein Anliegen",
+          "Ich belege die Kollision der Termine",
+          "Ich mache einen Vorschlag und bitte um Antwort"
+        ],
+        "hinweis": "Notieren Sie zu jeder Station Stichworte, keine ganzen Sätze. Sprechen Sie Ihre Bitte in der Ich-Form einmal laut und stoppen Sie die Zeit.",
+        "dauer": "45–60 Sekunden"
+      }
+    ],
+    "heft_bezug": [
+      {
+        "heft": "A",
+        "titel": "Ferienwoche offen – wie bringe ich meinen Wunsch ein?",
+        "inhalte": [
+          "Anspruch und Wunsch trennen (S. 2)",
+          "Regel, Datum und Bitte mit Rückfrage (S. 3)"
+        ]
+      },
+      {
+        "heft": "B",
+        "titel": "Zehn Stunden im Plan – was rate ich Noor?",
+        "inhalte": [
+          "Angaben, offene Frage, Regel, Folge (S. 3)",
+          "Zwei Wege abwägen (S. 6)"
+        ]
+      }
+    ],
+    "feedback_kriterien": [
+      {
+        "kn_kriterium": "Fachkorrektheit",
+        "dimension": "SuK",
+        "stufen": [
+          "Die passende Regel fehlt oder ist falsch; Angaben und Annahmen sind vermischt.",
+          "Eine Regel ist genannt, passt aber nur teilweise; Angaben und Annahmen sind nicht klar getrennt.",
+          "Die passende Regel ist mit Fundstelle genannt; Angaben und Annahmen sind getrennt.",
+          "Die Regel ist genau belegt; bekannte Angaben, Annahmen und offene Punkte sind klar unterschieden."
+        ],
+        "indikator_produkt": "Die Mitteilung gibt die Einladung richtig wieder und trennt sie von Vermutungen."
+      },
+      {
+        "kn_kriterium": "Argumentation",
+        "dimension": "SuK",
+        "stufen": [
+          "Für den nächsten Schritt ist kein Grund zu erkennen.",
+          "Ein Grund ist angedeutet; Beleg oder Folge fehlen.",
+          "Der Grund ist mit einem Beleg nachvollziehbar begründet.",
+          "Der belegte Grund nennt eine Folge und geht auf die Gegenperspektive ein."
+        ],
+        "indikator_produkt": "Die Bitte an die Schule nennt den Grund, die Einladung als Beleg und eine Folge."
+      },
+      {
+        "kn_kriterium": "Rechtliches Prinzip",
+        "dimension": "Ges",
+        "stufen": [
+          "Regel und Spielraum werden nicht unterschieden.",
+          "Regel oder Spielraum ist genannt; der Schritt folgt nur teilweise daraus.",
+          "Regel und Spielraum sind unterschieden; der nächste Schritt ist zulässig abgeleitet.",
+          "Regel und Spielraum sind unterschieden und auf einen neuen Fall übertragen."
+        ],
+        "indikator_produkt": "Beide Produkte zeigen: obligatorisch, aber nach Rücksprache verlegbar."
+      },
+      {
+        "kn_kriterium": "Position / Werthaltung",
+        "dimension": "Ges",
+        "stufen": [
+          "Ein eigener Standpunkt fehlt.",
+          "Ein Standpunkt ist angedeutet, bleibt aber unklar.",
+          "Der Standpunkt ist klar in Ich-Form vertreten.",
+          "Der Standpunkt ist begründet und berücksichtigt die Gegenperspektive."
+        ],
+        "indikator_produkt": "Ich vertrete meinen Vorschlag in der Ich-Form und nehme die Sicht von Schule und Familie auf."
+      }
+    ],
+    "kontext_ausschluss": [
+      "Ferienwunsch, Ferienwoche, Grosseltern (Heft A)",
+      "Arbeitszeit im Laden, Einsatzplan, Noor (Heft B)",
+      "ÜK-Terminkollision, Kurstag (KN)"
+    ],
+    "erwartungshorizont": {
+      "gut_wenn": [
+        "Die Einladung ist richtig wiedergegeben: Das Standortgespräch ist obligatorisch, kann aber nach Rücksprache verlegt werden (Spielraum).",
+        "Die offene Frage ist benannt (Lässt die Schule eine Verlegung zu?) und der Weg begründet: zuerst Rücksprache, dann verbindliche Zusage, oder eine bedingte Zusage an die Familie.",
+        "Mitteilung und Bitte nennen einen konkreten nächsten Schritt mit Termin für die Rückmeldung und nehmen die Sicht der Familie und der Schule auf."
+      ],
+      "tragfaehig": "Zum Beispiel: Ich schreibe meiner Schwester, dass ich heute die Schule um Verlegung bitte und ihr bis Freitag sicher Bescheid gebe; bis dahin soll sie den Termin nur unter Vorbehalt bestätigen. Der Lehrperson sage ich: «Am Mittwoch um 14 Uhr ist bei uns die Schlüsselübergabe. Laut Einladung kann das Gespräch nach Rücksprache verlegt werden. Ginge ein anderer Termin in dieser Woche?»",
+      "nicht_tragfaehig": "Der Familie fest zusagen und das obligatorische Gespräch einfach auslassen, oder der Familie absagen, ohne die mögliche Verlegung zu prüfen."
+    },
+    "bogen": [
+      "situation_auftrag",
+      "arbeitsflaeche",
+      "sprechspur",
+      "selbsteinschaetzung"
+    ]
   }
 }

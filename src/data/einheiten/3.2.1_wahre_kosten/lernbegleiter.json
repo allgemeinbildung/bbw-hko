@@ -5,110 +5,122 @@
   "kn_ref": "3.2.1_wahre_kosten_kn",
   "lehrgang": "EFZ_3J",
   "version": "2.0.0",
-  "erstellt_am": "2026-10-08",
+  "erstellt_am": "2026-12-05",
   "lernbegleiter": {
     "version": "1.0",
     "titel": "KI-Lernbegleiter — repetieren und sich auf den Kompetenznachweis vorbereiten",
     "ziel": "Sie üben mit der KI (künstliche Intelligenz) für den Kompetenznachweis. Ein Prompt ist Ihre Eingabe an die KI.",
-    "kompetenzversprechen": "Ich kann aufdecken, welche Kosten im Preis eines Produkts fehlen, und begründet entscheiden, wer sie tragen soll.",
+    "kompetenzversprechen": "Ich kann Konsumgewohnheiten reflektieren, Möglichkeiten nachhaltigen Konsums beschreiben und einen Preis anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und begründen, wer die Kosten tragen soll, die nicht im Preis stehen.",
     "ki_frei_zuerst": {
-      "auftrag": "Schätzen Sie sich zuerst ohne KI ein, von 1 (unsicher) bis 5 (sicher). Üben Sie danach, was Sie mit 1 bis 3 bewertet haben.",
+      "auftrag": "Schätzen Sie sich zuerst ohne KI ein, von 1 (unsicher) bis 5 (sicher). Üben Sie danach zuerst, was Sie tief eingeschätzt haben.",
       "selbsteinschaetzung": [
-        "Ich kann erklären, wie ein Preis aus Angebot und Nachfrage entsteht (Kap. 2.7).",
-        "Ich kann aufdecken, welche Kosten im Preis eines Produkts fehlen.",
-        "Ich kann begründet entscheiden, wer diese Kosten tragen soll."
+        "Ich kann erklären, was Nachhaltigkeit heisst, und Beispiele den drei Aspekten zuordnen (Kap. 9.3).",
+        "Ich kann erklären, wie Angebot und Nachfrage einen Preis bilden (Kap. 2.7).",
+        "Ich kann sagen, welche externen Kosten im Preis fehlen und wer sie tragen soll (Glossar)."
       ]
     },
     "begriffe": [
+      "Nachhaltigkeit",
+      "Drei Aspekte",
+      "Nachhaltiger Konsum",
+      "Externe Kosten",
+      "Rohstoff",
       "Verursacherprinzip",
-      "Lenkungsabgabe",
-      "Marktversagen",
-      "Angebot und Nachfrage",
-      "Nachfragekurve",
-      "Angebotskurve",
+      "Preis pro Nutzungsjahr",
+      "Vermeiden",
+      "Vermindern",
+      "Verwerten",
+      "Angebot",
+      "Nachfrage",
+      "Marktpreis",
       "Produktionsfaktoren",
-      "Umweltschutzgesetz",
-      "Recyclingquote",
-      "Label"
+      "Lebenszyklus",
+      "Mindestpreis",
+      "Wirtschaftlichkeit"
     ],
     "strategie_karten": [
       {
         "key": "retrieval",
         "technik": "Abfragen lassen",
-        "wann": "Wenn Sie prüfen wollen, ob Sie die Begriffe der Einheit erklären können. Eine nicht bearbeitete Herausforderung schlagen Sie im Lehrmittel nach.",
-        "prompt_basis": "Du bist mein Lerncoach. Thema: Kosten, die im Preis fehlen. Frag mich ab zu Angebot und Nachfrage, Produktionsfaktoren, Verursacherprinzip, Lenkungsabgabe und Marktversagen. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
-        "warnung": "Weicht die Lösung der KI vom Lehrmittel ab (Kap. 2.7, 9.3, 1.5), gilt das Lehrmittel."
+        "wann": "Wenn Sie prüfen wollen, ob Sie die Begriffe aus Heft A und Heft B noch wissen.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Frag mich ab: Rohstoff, Vermeiden, Verwerten, Angebot, Nachfrage, Produktionsfaktoren. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die Lösung der KI vom Glossar in Ihren Heften ab, gilt das Glossar."
       },
       {
         "key": "feynman",
         "technik": "Selbst erklären",
-        "wann": "Wenn Sie einen Begriff in eigenen Worten erklären wollen.",
-        "prompt_basis": "Thema: Kosten, die im Preis fehlen. Mein Begriff und meine Erklärung: [Begriff und Erklärung]. Sag mir, was in meiner Erklärung fehlt oder unklar ist. Schreib meine Erklärung nicht neu. Antworte in kurzen, einfachen Sätzen.",
-        "warnung": "Prüfen Sie jede Lücke, die die KI nennt, im Lehrmittel, bevor Sie etwas ändern."
+        "wann": "Wenn Sie einen Begriff kennen, ihn aber noch nicht in eigenen Worten erklären können.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Mein Begriff und meine Erklärung: [Begriff und Erklärung]. Nenne mir höchstens zwei Lücken in meiner Erklärung. Schreib meine Erklärung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Prüfen Sie jede Lücke, die die KI nennt, im Glossar, bevor Sie Ihre Erklärung ändern."
       },
       {
         "key": "uebungs_feedback",
         "technik": "Rückmeldung holen",
-        "wann": "Wenn Sie einen Übungsfall im selben Chat gelöst haben.",
-        "prompt_basis": "Hier ist meine Lösung zum Übungsfall: [meine Lösung]. Was fehlt bei der Argumentation: Position, Begründung, Beleg, Gegenseite? Nenne Lücken nur als Fragen. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
-        "prompt_fortgeschritten": "Hier ist meine Lösung zum Übungsfall: [meine Lösung]. Prüfe zwei Dinge. Erstens die Argumentation: Position, Begründung, Beleg, Gegenseite. Zweitens das wirtschaftliche Prinzip: Preis erklärt, fehlende Kosten benannt. Stell mir zu jeder Lücke eine Frage. Gib mir keine Lösung. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
-        "warnung": "Die KI kennt die Kriterien Ihrer Lehrperson nicht genau. Schreiben Sie keine Namen in den Prompt."
+        "wann": "Wenn Sie einen Übungsfall im selben Chat gelöst haben und wissen wollen, was fehlt.",
+        "prompt_basis": "Du kennst meinen Übungsfall und meine Lösung aus diesem Chat. Prüfe ein Kriterium. Ethisches Prinzip: Sage ich, wer die fehlenden Kosten tragen soll? Nenne mir Lücken als Fragen. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Du kennst meinen Übungsfall und meine Lösung aus diesem Chat. Prüfe zwei Kriterien. Ethisches Prinzip: Sage ich, wer die fehlenden Kosten tragen soll? Argumentation: Stützt sich mein Grund auf Angaben aus dem Fall? Nenne mir je Kriterium eine Lücke als Frage. Schreib meine Lösung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die Rückmeldung der KI ist ein Hinweis, keine Punktzahl: Sie kennt die Kriterien nur aus Ihrem Prompt. Schreiben Sie keine Namen in den Prompt."
       },
       {
         "key": "mock_transfer",
         "technik": "Übungsfall lösen",
         "wann": "Wenn Sie üben wollen, Ihr Wissen auf einen neuen Fall zu übertragen.",
-        "prompt_basis": "Thema: Kosten, die im Preis fehlen. Erfinde einen neuen Fall: Ein Lehrbetrieb kauft ein Material ein. Kein Fall mit Vanille, Farbe oder Handy. Gib mir dazu eine Aufgabe. Warte auf meine Lösung. Gib mir keine Lösung. Antworte in kurzen, einfachen Sätzen.",
-        "prompt_fortgeschritten": "Thema: Kosten, die im Preis fehlen. Erfinde einen neuen Fall aus einem Lehrbetrieb, mit zwei Zahlen. Kein Fall mit Vanille, Farbe oder Handy. Gib mir dazu zwei Aufgaben, eine nach der anderen: zuerst rechnen, dann entscheiden. Warte auf meine Lösung. Frag danach, was bei meiner Argumentation fehlt: Position, Begründung, Beleg, Gegenseite. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_basis": "Thema: versteckte Kosten im Preis. Erfinde einen neuen, kurzen Fall: Jemand vergleicht zwei Preise und fragt, wer die übrigen Kosten trägt. Nicht: Handy, Schokolade, Waschmaschine. Gib mir dazu eine Aufgabe. Warte auf meine Lösung. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Thema: versteckte Kosten im Preis. Erfinde einen neuen Fall mit Pizza für einen Teamanlass im Lehrbetrieb. Nicht: Handy, Schokolade, Waschmaschine. Gib mir dazu eine Aufgabe. Warte auf meine Lösung. Nenne mir danach Lücken bei zwei Kriterien. Argumentation: Stützt sich mein Grund auf Angaben aus dem Fall? Position / Werthaltung: Sage ich in Ich-Form, was ich will? Antworte in kurzen, einfachen Sätzen.",
         "warnung": "Verlangen Sie von der KI nie eine Lösung für Ihren Kompetenznachweis. Üben Sie an neuen Fällen."
       },
       {
         "key": "repetitionsplan",
         "technik": "Lernplan machen",
-        "wann": "Wenn Sie wissen, wie viele Tage bis zum Kompetenznachweis bleiben.",
-        "prompt_basis": "Thema: Kosten, die im Preis fehlen. Meine Begriffe: Angebot und Nachfrage, Produktionsfaktoren, Verursacherprinzip, Lenkungsabgabe, Marktversagen. Ich habe [Anzahl] Tage Zeit. Mach mir einen Lernplan mit einer Aufgabe je Tag. Jede Aufgabe ist eine Frage an mich, keine Erklärung. Antworte in kurzen, einfachen Sätzen.",
-        "prompt_fortgeschritten": "Thema: Kosten, die im Preis fehlen. Meine Begriffe: [meine Begriffe]. Mach daraus Lernkarten nur mit Fragen, ohne Antworten. Ordne sie in zwei Gruppen: Preis und Markt, Umwelt und Staat. Schreib je Begriff eine Frage. Antworte in kurzen, einfachen Sätzen.",
-        "warnung": "Die Antworten schreiben Sie selbst aus dem Lehrmittel (Kap. 2.7, 9.3, 1.5). Die KI stellt nur die Fragen."
+        "wann": "Wenn in der Liste «Meine Begriffe» noch Kästchen leer sind.",
+        "prompt_basis": "Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Diese Begriffe kann ich noch nicht erklären: [meine Begriffe]. Ich habe eine Woche Zeit. Mach mir einen Lernplan mit kurzen Lernzeiten. Erkläre die Begriffe nicht. Antworte in kurzen, einfachen Sätzen.",
+        "prompt_fortgeschritten": "Du bist mein Lerncoach. Thema: versteckte Kosten im Preis. Diese Begriffe übe ich: [meine Begriffe]. Schreib mir zu jedem Begriff eine Frage für eine Lernkarte. Ordne die Fragen nach drei Themen: Nachhaltigkeit, Abfall, Preis und Kosten. Schreib keine Antworten. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die Antworten auf den Lernkarten schreiben Sie selbst, aus dem Glossar in Ihren Heften. Der Lernplan ist ein Vorschlag."
       }
     ],
     "kn_typ_tracks": [
       {
         "typ": "fachgespraech",
         "label": "Fachgespräch",
-        "uebungsfokus": "Sie beantworten Fragen zu einem neuen Fall, von leicht zu schwer.",
-        "prompt": "Thema: Kosten, die im Preis fehlen. Erfinde einen neuen Fall aus einem Lehrbetrieb. Kein Fall mit Vanille, Farbe oder Handy. Stell mir dazu drei Fragen, eine nach der anderen, von leicht zu schwer. Antworte in kurzen, einfachen Sätzen."
+        "uebungsfokus": "Sie beantworten Fragen zu einem neuen Fall und erklären, welche Kosten im Preis fehlen.",
+        "prompt": "Thema: versteckte Kosten im Preis. Erfinde einen neuen, kurzen Fall mit einem Laptop für die Lehre. Nicht: Handy, Schokolade, Waschmaschine. Stell mir zwei Fragen, eine nach der anderen: Welche Kosten fehlen im Preis? Wer trägt sie? Antworte in kurzen, einfachen Sätzen."
       },
       {
         "typ": "mini_case_schriftlich",
         "label": "Mini Case schriftlich",
-        "uebungsfokus": "Sie lösen einen neuen Fall schriftlich und begründen Ihren Entscheid.",
-        "prompt": "Thema: Kosten, die im Preis fehlen. Erfinde einen neuen Fall aus einem Lehrbetrieb. Kein Fall mit Vanille, Farbe oder Handy. Gib mir dazu eine Aufgabe: entscheiden und begründen. Warte auf meine Lösung. Antworte in kurzen, einfachen Sätzen."
+        "uebungsfokus": "Sie lösen einen neuen Fall schriftlich: Sie rechnen zwei Angebote und begründen eine Empfehlung.",
+        "prompt": "Thema: versteckte Kosten im Preis. Erfinde einen neuen Fall: Getränke für ein Fussballturnier, zwei Angebote. Nicht: Handy, Schokolade, Waschmaschine. Stell mir zwei Aufgaben, eine nach der anderen: Was kostet es? Was empfehle ich, und warum? Antworte in kurzen, einfachen Sätzen."
       },
       {
         "typ": "werkschau_transfer",
         "label": "Werkschau + Transfer-Reflexion",
         "uebungsfokus": "Sie sagen in einem Satz, was Sie gelernt haben, und prüfen ihn an einem neuen Fall.",
-        "prompt": "Thema: Kosten, die im Preis fehlen. Das habe ich gelernt: [was ich gelernt habe]. Erfinde einen neuen Fall aus einem Lehrbetrieb, ohne Vanille, Farbe oder Handy. Stell mir zwei Fragen dazu, ob mein Satz dort gilt, eine nach der anderen. Antworte in kurzen, einfachen Sätzen."
+        "prompt": "Thema: versteckte Kosten im Preis. Das habe ich gelernt: [was ich gelernt habe]. Erfinde einen neuen Fall mit Möbeln für die erste Wohnung. Nicht: Handy, Schokolade, Waschmaschine. Stell mir dazu zwei Fragen, eine nach der anderen. Antworte in kurzen, einfachen Sätzen."
       }
     ],
     "rubrik_fokus": [
       {
         "dimension": "SuK",
-        "kriterien": ["Fachkorrektheit", "Argumentation"],
-        "so_uebst_du": "Üben Sie mit «Abfragen lassen» die Begriffe und in einem Übungsfall Position, Begründung, Beleg und Gegenseite."
+        "kriterien": [
+          "Fachkorrektheit",
+          "Argumentation"
+        ],
+        "so_uebst_du": "Sie üben richtige Begriffe mit «Selbst erklären» und Gründe für eine Empfehlung mit der schriftlichen Aufgabe oben."
       },
       {
         "dimension": "Ges",
-        "kriterien": ["Wirtschaftliches Prinzip", "Position / Werthaltung"],
-        "so_uebst_du": "Üben Sie in einem Übungsfall, den Preis zu erklären, fehlende Kosten zu benennen und Ihre Position mit Ihrer Haltung zu begründen."
+        "kriterien": [
+          "Ethisches Prinzip",
+          "Position / Werthaltung"
+        ],
+        "so_uebst_du": "Sie üben mit den Übungsfällen oben zu sagen, wer die fehlenden Kosten trägt und was Sie empfehlen."
       }
     ],
     "integritaet_warnung": "Die KI stellt Fragen und zeigt Lücken. Was auf Ihrem Blatt steht, schreiben Sie selbst.",
     "selbstcheck": [
-      "Ich habe mich zuerst ohne KI eingeschätzt.",
-      "Ich habe an neuen Fällen geübt, nicht an den Fällen aus meinen Herausforderungen.",
+      "Ich habe an neuen Fällen geübt, nicht an den Fällen aus meinen Heften.",
       "Ich habe Angaben der KI nachgeschlagen.",
-      "Ich kann meinen Entscheid ohne KI begründen."
+      "Ich kann an einem neuen Fall begründen, wer die Kosten trägt, die nicht im Preis stehen."
     ]
   }
 }

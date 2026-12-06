@@ -1,0 +1,115 @@
+{
+  "id": "5.4.2_internationale_entscheide_wirken_lernprompt",
+  "set_ref": "5.4.2_internationale_entscheide_wirken_set",
+  "lehrgang": "EFZ_4J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-05",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Internationale Entscheide wirken». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Am Anfang des Prompts sagen Sie, wer die KI sein soll. So passt die Art ihrer Fragen zu Ihrer Aufgabe.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus beiden Heften ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: Entscheide im Ausland. Frag mich ab: Einfuhrzoll, Handelsschranke, Interesse, Absichtserklärung. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Weicht die KI vom Glossar in Ihren Heften ab, gilt das Glossar."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und woran Sie arbeiten. Dann passen ihre Fragen zu Ihrem Heft.",
+        "thema_bezug": "Ihre Empfehlung mit Grund steht auf der Stichwortkarte in Heft B.",
+        "beispiel_basis": "Ich bin in der Lehre und lerne, wie Entscheide im Ausland wirken. Meine Empfehlung: [meine Empfehlung mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Schreiben Sie keine Namen in den Prompt."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie lassen die KI für die Seite sprechen, die Ihre Sicht nicht teilt. Ein Einwand ist, was diese Seite dagegen sagt. Ob ein Einwand zählt, entscheiden Sie.",
+        "thema_bezug": "In Heft B hilft ein leichterer Zugang zum Markt der Kundschaft und belastet einen Betrieb in der Region. Hier hören Sie die Seite, die Ihre Empfehlung belastet.",
+        "beispiel_basis": "Thema: Entscheide im Ausland. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du sprichst für einen Verband von Betrieben in der Region. Thema: Entscheide im Ausland. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände aus Sicht deiner Mitglieder: einen zu ihren Kosten, einen zur Konkurrenz. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt den Fall in Heft B nicht. Ein Einwand, der gut klingt, passt nicht immer zu den Beteiligten dort.",
+        "baukasten": {
+          "rolle": [
+            "ein Verband von Betrieben in der Region",
+            "eine Kundin, die mehr Auswahl will",
+            "ein Betrieb, der weniger verkauft"
+          ],
+          "kontext": [
+            "meine Empfehlung aus Heft B",
+            "meine Wirkungskette aus Heft A",
+            "meine Bedingung zum unsichersten Pfeil"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zu den Kosten nennen",
+            "einen Einwand zur Konkurrenz nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "chain_of_thought",
+        "titel": "Schritt für Schritt denken",
+        "erklaerung": "Sie bitten die KI, Ihre Arbeit Schritt für Schritt durchzugehen. So sehen Sie jeden Schritt einzeln und finden schneller, wo etwas fehlt.",
+        "thema_bezug": "In Heft A verbinden Sie vier Stationen zu einer Wirkungskette. Jeder Pfeil braucht ein «weil».",
+        "beispiel_basis": "Thema: Entscheide im Ausland. Meine Wirkungskette: [meine vier Stationen]. Geh Schritt für Schritt durch jeden Pfeil. Sag bei jedem Pfeil nur «Grund da» oder «Grund fehlt». Schreib meine Kette nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist mein Lerncoach. Thema: Entscheide im Ausland. Meine Wirkungskette: [meine vier Stationen]. Geh Schritt für Schritt durch jeden Pfeil. Frag mich bei jedem Pfeil, wer dort reagiert und unter welcher Bedingung. Stell immer nur eine Frage. Warte auf meine Antwort. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Auch Schritt für Schritt kann die KI einen Grund übersehen. Prüfen Sie jeden Pfeil selbst mit «weil» und «wenn».",
+        "baukasten": {
+          "rolle": [
+            "ein Lerncoach",
+            "eine neue Lernende, die zuhört",
+            "eine Berufsbildnerin"
+          ],
+          "kontext": [
+            "meine vier Stationen aus Heft A",
+            "meine Folgen aus Heft B",
+            "mein unsicherster Pfeil"
+          ],
+          "aufgabe": [
+            "jeden Pfeil prüfen",
+            "nach der Bedingung fragen",
+            "fragen, wer reagiert"
+          ],
+          "format": [
+            "Schritt für Schritt",
+            "je Pfeil «da» oder «fehlt»",
+            "eine Frage aufs Mal"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt fragt die KI zu Ihrer Empfehlung aus Heft B. Im zweiten, im selben Chat, fragt sie dort nach, wo Ihre Antwort schwächer war.",
+      "prompt_1": "Du bist mein Lerncoach. Ich lerne, wie Entscheide im Ausland wirken. Meine Empfehlung: [meine Empfehlung mit Grund]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Schritt für Schritt denken"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihre Empfehlung. Dann antworten Sie auf einen davon, und die KI geht Ihre Antwort Schritt für Schritt durch: Grund, Folge, Bedingung.",
+      "prompt_1": "Thema: Entscheide im Ausland. Meine Empfehlung: [meine Empfehlung mit Grund]. Nenne mir zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Empfehlung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Geh meine Antwort Schritt für Schritt durch: Grund, Folge, Bedingung. Sag je Schritt nur «da» oder «fehlt». Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Thema: Entscheide im Ausland. Was ist eine Absichtserklärung? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Bei einer Absichtserklärung sagen die Beteiligten, was sie vorhaben. Sie gilt ab sofort.",
+      "pruefung": "Ich schlage im Glossar nach: Gelten muss eine Absichtserklärung noch nicht. Dass die Beteiligten sagen, was sie vorhaben, stimmt."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "q-321.3a-vertiefung-2",
+  "typ": "video",
+  "titel": "Secondhand Day 2026",
+  "herausgeber": "SRF Tagesschau",
+  "datum": "2026-11-14",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:c0e7a885-784f-43b3-bfda-19b3efe5a2eb&subdivisions=false",
+  "urn": "urn:srf:video:c0e7a885-784f-43b3-bfda-19b3efe5a2eb",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "00:00",
+    "bis": "02:31"
+  },
+  "dauer_sek": 151,
+  "kurzbeschrieb": "Nachrichtenbeitrag zum Secondhand Day: gebrauchte Geräte im Handel, Gründe der Kundschaft und eine Studie zur Kreislaufwirtschaft in Schweizer Unternehmen.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.3a-vertiefung-2/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegen die VTT-Untertitel. Anteile aus einer Studie Stand 2026 (Aussage der Quelle).",
+  "konstruiert": false
+}

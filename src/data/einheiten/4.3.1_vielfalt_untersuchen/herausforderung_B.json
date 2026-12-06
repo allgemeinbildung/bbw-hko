@@ -57,7 +57,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "In der Zeitung meiner Wohngemeinde steht ein Leserbrief. Darin heisst es: Zu uns kämen fast nur noch Menschen, die Asyl wollten. Die wenigsten seien verfolgt. Wer nur ein besseres Leben suche, solle wieder gehen. Einige in meinem Umfeld sagen: «Endlich schreibt das jemand.» Ich denke an drei Menschen, die ich kenne: an die Pflegefachfrau aus Deutschland im Heim meiner Grossmutter. An den Maurer aus Portugal, dessen Frau und Kinder nachgezogen sind. Und an unseren Nachbarn. Er ist vor einem Krieg geflohen und wurde vorläufig aufgenommen. Stimmt für sie, was im Brief steht? Die Zeitung druckt Antworten, die bis Freitag eintreffen. Ich will dem Brief antworten. Zuerst will ich klären, aus welchen Gründen Menschen herkommen, welche Regeln für sie gelten und was ich selbst fordere.",
+  "situation_text": "In der Zeitung meiner Wohngemeinde steht ein Leserbrief. Darin heisst es: Zu uns kämen fast nur noch Menschen, die Asyl wollten. Die wenigsten seien verfolgt. Wer nur ein besseres Leben suche, solle wieder gehen. Ich denke an drei Menschen, die ich kenne: an die Pflegefachfrau aus Deutschland im Heim meiner Grossmutter. An den Maurer aus Portugal, dessen Frau und Kinder nachgezogen sind. Und an unseren Nachbarn. Er ist vor einem Krieg geflohen und wurde vorläufig aufgenommen. Stimmt für sie, was im Brief steht? Die Zeitung druckt Antworten, die bis Freitag eintreffen. Ich will dem Brief antworten. Zuerst will ich klären, aus welchen Gründen Menschen herkommen, welche Regeln für sie gelten und was ich selbst fordere.",
   "zahlen_tabelle": [
     {
       "label": "Brief in der Zeitung (für dieses Heft)",
@@ -96,10 +96,11 @@
     {
       "ref": "Kap. 3.4",
       "titel": "Migration, Integration und Rassismus",
-      "unterueberschrift": "Einwanderungsland",
-      "seiten": "Seite 111",
+      "unterueberschrift": "Einwanderung, Anpassung",
+      "seiten": "Seite 111-112",
       "fuer_leitfrage": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -135,7 +136,7 @@
           "«Ein Pull-Faktor zieht Menschen an, zum Beispiel …»",
           "«Als Asylgrund gilt nur …»"
         ],
-        "produkt": "Mit diesen Begriffen sagen Sie in der Einleitung Ihres Leserbriefs (S. 9), worum es geht."
+        "produkt": "Mit diesen Begriffen sagen Sie in der Einleitung Ihres Leserbriefs (S. 8), worum es geht."
       },
       "loesung": {
         "kern": "Push, Pull – und nur Verfolgung als Asylgrund",
@@ -206,7 +207,7 @@
           "«Eine Folge ist … (S. 111 / Überlegung).»",
           "«Offenes Gesuch (N) heisst …, F heisst …»"
         ],
-        "produkt": "Ein Beispiel mit Folge stützt ein Argument im Brief (S. 9)."
+        "produkt": "Ein Beispiel mit Folge stützt ein Argument im Brief (S. 8)."
       },
       "loesung": {
         "kern": "Drei Ketten: Grund, Weg, Ausweis, Folge; N vs. F",
@@ -267,28 +268,28 @@
   "handlungsprodukt": {
     "format": "Leserbrief mit Bezug, zwei belegten Argumenten und Forderung",
     "titel": "Mein Leserbrief: Wer soll bleiben dürfen?",
-    "format_detail": "Sie schreiben auf S. 9 einen Leserbrief von 120 bis 150 Wörtern an die Zeitung Ihrer Wohngemeinde, als Antwort auf den Brief aus der Situation. Er hat vier Teile: Titel · Einleitung mit Bezug auf den Brief (ein bis zwei Sätze) · zwei Argumente, je in drei Sätzen: Behauptung, Begründung, Beleg · Schluss in drei Sätzen: was für die andere Haltung spricht (der Einwand), Ihre Antwort darauf, Ihre Forderung in Ich-Form. Einwand und Antwort gehören zum Schluss; sie sind kein drittes Argument. Ein Beleg ist eine Zahl oder eine Regel. Beleg 1 kommt aus LF3 c) (S. 6), Beleg 2 aus LF3 oder aus LF1 und LF2. Unterstreichen Sie die zwei Belege im Brief. Unter den Brief schreiben Sie die Liste «Meine Belege»: zu jedem Beleg die Fundstelle, dazu Ihre Wertung in einem Satz («Mir ist wichtig, dass …»). Beispiele nennen Sie ohne Namen und so, dass niemand erkennbar ist; niemand wird abgewertet.",
+    "format_detail": "Sie schreiben auf S. 8 einen Leserbrief von 120 bis 150 Wörtern an die Zeitung auf S. 1, als Antwort auf den dortigen Brief. Er hat vier Teile: Titel · Einleitung mit Bezug auf den Brief (ein bis zwei Sätze) · zwei Argumente, je in drei Sätzen: Behauptung, Begründung, Beleg · Schluss in drei Sätzen: was für die andere Haltung spricht (der Einwand), Ihre Antwort darauf, Ihre Forderung in Ich-Form. Einwand und Antwort gehören zum Schluss; sie sind kein drittes Argument. Ein Beleg ist eine Zahl oder eine Regel. Beleg 1 kommt aus LF3 c) (S. 5), Beleg 2 aus LF3 oder aus LF1 und LF2. Unterstreichen Sie die zwei Belege im Brief. Unter den Brief schreiben Sie die Liste «Meine Belege»: zu jedem Beleg die Fundstelle, dazu Ihre Wertung in einem Satz («Mir ist wichtig, dass …»). Beispiele nennen Sie ohne Namen und so, dass niemand erkennbar ist; niemand wird abgewertet.",
     "beschreibung": "Ich antworte auf den Brief in der Zeitung: Titel, Einleitung, zwei Argumente (Behauptung, Begründung, Beleg), Schluss mit Einwand, Antwort und meiner Forderung. 120 bis 150 Wörter.",
     "schritte": [
       {
         "label": "01 Gründe ordnen",
-        "hint": "Aus LF1: Schreiben Sie auf S. 9 Titel und Einleitung (ein bis zwei Sätze). Auf welchen Satz des Briefs antworten Sie?",
-        "fundstelle": "S. 3"
+        "hint": "Aus LF1: Schreiben Sie auf S. 8 Titel und Einleitung (ein bis zwei Sätze). Auf welchen Satz des Briefs antworten Sie?",
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Beispiele einordnen",
-        "hint": "Aus LF2 (S. 4): Kreisen Sie dort ein Beispiel mit Folge ein. In Ihrem Leserbrief stützt es eine Begründung – ohne Namen.",
-        "fundstelle": "S. 4"
+        "hint": "Aus LF2 (S. 3): Kreisen Sie dort ein Beispiel mit Folge ein. In Ihrem Leserbrief stützt es eine Begründung – ohne Namen.",
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Behauptung prüfen",
         "hint": "Aus LF3 c): Schreiben Sie zwei Argumente. Beleg 1: die Zahl aus LF3 c). Beleg 2: eine Zahl oder Regel aus LF3, LF1 oder LF2.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Position festlegen",
         "hint": "Aus LF4: Schreiben Sie den Schluss in drei Sätzen: was für die andere Haltung spricht, Ihre Antwort, Ihre Forderung in Ich-Form.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Brief fertigstellen, prüfen",
@@ -343,7 +344,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Leserbrief «Wer soll bleiben dürfen?»",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Der Brief fordert, mehr Gründe gelten zu lassen (zweites Beispiel bei LF4); ein Brief, der die enge Regel verteidigt, erreicht ebenso die volle Punktzahl, wenn er begründet und belegt ist. Nicht tragfähig ist ein Brief, der Gruppen abwertet. 147 Wörter (mit Titel 151); jedes Argument und der Schluss haben drei Sätze (3B-Schema mit Beleg). Die im Heft verlangten Unterstreichungen im Fliesstext betreffen die zwei Belege aus «Meine Belege» (im Druck ohne Unterstreichung dargestellt). Er zeigt die Fassung ohne Medien: Beleg 1 trennt Grössenordnung (Tabelle S. 109, vier Werte addiert) und Motiv Wohlstand (Text nach Tabelle, S. 109); Beleg 2 ist eine Regel aus LF2. Mit der Grafik ersetzt ein Balken das erste Argument, begrenzt auf die erfasste Gruppe: «In die ständige ausländische Wohnbevölkerung kamen 2025 am häufigsten Menschen für die Arbeit: 88 355 (95 % EU/EFTA; Balken ‹Erwerbstätigkeit›)». Vorsicht: «Etwa 2,4 Prozent» (S. 114) ist ein Bestandesanteil ohne Jahr; «die wenigsten seien verfolgt» ist nicht prüfbar. Nicht empfehlen: «mehr als die Hälfte aus wirtschaftlichen Gründen» (S. 107) und Branchenanteile (S. 111, ohne Jahr). Fallüberlegungen: Personalmangel; Unzumutbarkeit im Einzelfall. Der Zeitungsbrief ist erfunden.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Der Brief fordert, mehr Gründe gelten zu lassen (zweites Beispiel bei LF4); ein Brief, der die enge Regel verteidigt, erreicht ebenso die volle Punktzahl, wenn er begründet und belegt ist. Nicht tragfähig ist ein Brief, der Gruppen abwertet. 147 Wörter (mit Titel 151); jedes Argument und der Schluss haben drei Sätze (3B-Schema mit Beleg). Die im Heft verlangten Unterstreichungen im Fliesstext betreffen die zwei Belege aus «Meine Belege» (im Druck ohne Unterstreichung dargestellt). Er zeigt die Fassung ohne Medien: Beleg 1 trennt Grössenordnung (Tabelle S. 109, vier Werte addiert) und Motiv Wohlstand (Text nach Tabelle, S. 109); Beleg 2 ist eine Regel aus LF2. Mit der Grafik ersetzt ein Balken das erste Argument, begrenzt auf die erfasste Gruppe: «In die ständige ausländische Wohnbevölkerung kamen 2025 am häufigsten Menschen für die Arbeit: 88 355 (95 % EU/EFTA; Balken ‹Erwerbstätigkeit›)». Vorsicht: «Etwa 2,4 Prozent» (S. 114) ist ein Bestandesanteil ohne Jahr; «die wenigsten seien verfolgt» ist nicht prüfbar. Auch gültig, aber schwächer als die Tabelle: «mehr als die Hälfte aus wirtschaftlichen Gründen» (S. 107) und Branchenanteile (S. 111), je mit «laut Lehrmittel, ohne Jahr». Fallüberlegungen: Personalmangel; Unzumutbarkeit im Einzelfall. Der Zeitungsbrief ist erfunden.",
       "legende": [
         {
           "key": "beleg",
@@ -411,7 +412,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Der Leserbrief auf S. 8 zeigt die Form an einem anderen Thema; die Satzanfänge auf S. 3 und 4 helfen beim Einordnen der drei Beispiele.",
+    "scaffold_90": "Der Leserbrief auf S. 7 zeigt die Form an einem anderen Thema; die Satzanfänge auf S. 2 und 3 helfen beim Einordnen der drei Beispiele.",
     "scaffold_100": "Zeichnen Sie für eine Person die Kette Grund → Weg → Ausweis → Folge und markieren Sie, was Ihre Forderung ändert."
   },
   "methoden": [
@@ -463,8 +464,8 @@
       "titel": "Was schreibe ich dazu?",
       "punkte": [
         "Argument",
-        "Beleg",
-        "Forderung"
+        "Integration",
+        "Assimilation"
       ],
       "optional": false
     },
@@ -518,19 +519,24 @@
           "text": "fehlt bei Krieg; ist die Rückkehr unzumutbar, folgt die (S. 114)"
         },
         {
-          "von": "Beleg",
-          "nach": "Argument",
-          "text": "stützt das"
+          "von": "Argument",
+          "nach": "Personenfreizügigkeit",
+          "text": "stützt sich auf Regeln wie die"
         },
         {
           "von": "Argument",
-          "nach": "Forderung",
-          "text": "begründet die"
+          "nach": "Integration",
+          "text": "begründet, was sich anpasst und was eigen bleibt, etwa bei der (S. 112; Deutung)"
         },
         {
-          "von": "Forderung",
+          "von": "Integration",
+          "nach": "Assimilation",
+          "text": "lässt Eigenes bestehen, im Unterschied zur (S. 112)"
+        },
+        {
+          "von": "Argument",
           "nach": "gilt auch bei …",
-          "text": "klärt Gründe, Regeln und Erwartungen im Zusammenleben (anpassen/Eigenes) – das"
+          "text": "braucht auch dort Gründe, Regeln und einen Beleg – das"
         }
       ],
       "transfer": "Deutung, nicht Lehrmittelaussage: überall, wo eine Gruppe entscheidet, wer dazukommen oder bleiben darf, und danach aushandelt, was sich im Zusammenleben anpasst und was eigen bleibt – etwa beim Einzug in eine Wohngemeinschaft oder bei einem Wohnheim im Quartier. Zuerst Gründe und Regeln kennen, Rechtsstatus nicht mit kultureller Anpassung vermischen, dann fordern.",
@@ -573,7 +579,7 @@
       ]
     },
     {
-      "produkt": "Abgabe: Leserbrief (S. 9)",
+      "produkt": "Abgabe: Leserbrief (S. 8)",
       "vollstaendig_wenn": [
         "Leserbrief, 120 bis 150 Wörter, zwei Belege unterstrichen",
         "Liste «Meine Belege»: zwei Fundstellen, meine Wertung",
@@ -598,7 +604,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 bearbeiten, LF4, Leserbrief auf S. 9 beginnen",
+      "text": "LF3 bearbeiten, LF4, Auftrag lesen, Leserbrief auf S. 8 beginnen",
       "aktiv": false
     },
     {
@@ -628,7 +634,7 @@
     },
     {
       "sk": 5,
-      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[4] — die eigene Wertung in «Meine Belege» in einem Satz benennen und von den Belegen trennen"
+      "wo": "Produkt (S. 8) + handlungsprodukt.schritte[4] — die eigene Wertung in «Meine Belege» in einem Satz benennen und von den Belegen trennen"
     }
   ],
   "spuren": {
@@ -638,7 +644,7 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 3.4 | S. 107-109",
-          "text": "Wählen Sie aus Kap. 3.4 eine Zahl mit Seite als Beleg 1 für den Brief. Prüfen Sie damit den Satz zum «besseren Leben» – fürs Motiv nennen Sie den Text nach der Tabelle (S. 109).",
+          "text": "Wählen Sie aus Kap. 3.4 eine Zahl mit Seite als Beleg 1 für den Brief. Prüfen Sie damit den Satz zum «besseren Leben» – fürs Motiv nennen Sie den Text (S. 107 oder S. 109).",
           "liefert": "Belege mit Zahl und Fundstelle",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
@@ -658,25 +664,25 @@
             "zeilen": [
               {
                 "label": "a)",
-                "text": "Weltweit (S. 107): Verfolgung/Vertreibung (rund 120 Mio., Stand Mai 2024; Push-Faktor, Deutung), Staaten mit Landsleuten (über 280 Mio.); Prozent zu Wirtschaft nicht belegbar. Schweiz (S. 109): Emigration aus dem Auswanderungsland erst aus Not/Hungersnöten (Push, Deutung), später Wohlstand (Pull, Deutung). Tabelle: 50 000 + 70 000 + 90 000 + 180 000 = rund 390 000 (1850–1930)."
+                "text": "Weltweit (S. 107): über 280 Mio. fern der Heimat; mehr als die Hälfte aus wirtschaftlichen Gründen (Pull, Deutung; ohne Jahr); rund 120 Mio. vertrieben (Stand Mai 2024; Push, Deutung). Schweiz (S. 109): erst Not (Push), später Wohlstand (Pull). Tabelle: 50 000 + 70 000 + 90 000 + 180 000 = rund 390 000 (1850–1930)."
               },
               {
                 "label": "b)",
-                "text": "Deutung: S. 107 zeigt, dass viele vor Verfolgung fliehen; S. 109 zeigt, dass Menschen auch aus dem Auswanderungsland Schweiz für Wohlstand gingen. Recht zu bleiben: erst S. 113–114."
+                "text": "Deutung: S. 107: Mehr als die Hälfte ging aus wirtschaftlichen Gründen; S. 109: auch Schweizer gingen für Wohlstand. Ein besseres Leben zu suchen ist häufig. Recht zu bleiben: erst S. 113–114."
               },
               {
                 "label": "c) Beispiel",
-                "text": "Beleg 1: 1850–1930 wanderten rund 390 000 nach Übersee aus (S. 109, Tabelle, addiert); laut Text danach (S. 109) auch für Wohlstand. Besser leben zu wollen ist also kein Vorwurf. (Beispiel.)"
+                "text": "Beleg 1: 1850–1930 wanderten rund 390 000 nach Übersee aus (S. 109, Tabelle, addiert); laut Text danach (S. 109) auch für Wohlstand. Besser leben zu wollen ist also kein Vorwurf. (Beispiel.) Auch gültig: «> Hälfte» (S. 107, laut Lehrmittel, ohne Jahr)."
               },
               {
                 "label": "Gut, wenn",
-                "text": "c) Zahl/Stelle nennt, Tabelle (Menge) und Text (Motiv) trennt und a) Fachwörter zuordnet. Nicht: Karte, Diagramm, «> Hälfte» (S. 107)."
+                "text": "c) Zahl und Stelle nennt (Tabelle S. 109 oder «> Hälfte» S. 107), Motiv aus dem Text; a) Fachwörter zuordnet. Nicht: Karte, Diagramm."
               }
             ]
           },
           "anlass": "«Ich will dem Brief antworten.»",
           "fragen": [
-            "Welche Migrationsgründe nennt S. 107 weltweit und S. 109 für die Schweiz? Addieren Sie die Tabelle S. 109 (1850–1930) und ordnen Sie Fachwörter (LF1/S. 11) zu.",
+            "Welche Migrationsgründe nennt S. 107 weltweit und S. 109 für die Schweiz? Addieren Sie die Tabelle S. 109 (1850–1930) und ordnen Sie Fachwörter (LF1/S. 10) zu.",
             "Der Brief sagt, wer nur ein besseres Leben suche, solle wieder gehen. Was zeigen S. 107 und S. 109 dazu – und was klären sie nicht?"
           ],
           "fragen_hilfen": [
@@ -747,21 +753,21 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Asylgrund ist nur Verfolgung (S. 114). Praxis: Der Nachbar bleibt trotz Krieg (F, S. 114). Fordern Sie: Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld für das Zusammenleben (anpassen/Eigenes)?",
+          "text": "Regel: Asylgrund ist nur Verfolgung (S. 114). Praxis: Der Nachbar bleibt trotz Krieg (F). Fordern Sie: Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld im Zusammenleben (S. 112: anpassen/Eigenes)?",
           "liefert": "Forderung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
           "scaffolding": {
             "strategien": [
-              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
-              "Trennen Sie Bleiberecht (S. 114) und Erwartungen im Zusammenleben (anpassen/Eigenes)."
+              "Denkhilfe zuerst ausfüllen. Bleiberecht (S. 114) und Zusammenleben (S. 112) trennen.",
+              "S. 112, Glossar: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
             ],
             "satzanfaenge": [
               "«Die Regel sagt: … (S. …). Im Fall geschieht: …»",
               "«Im Zusammenleben erwarte ich von beiden Seiten: …»",
               "«Ich fordere …, obwohl …, denn mir ist wichtig: …»"
             ],
-            "produkt": "Ihre Forderung wird der letzte Satz des Leserbriefs; davor stehen Einwand und Antwort (S. 9)."
+            "produkt": "Ihre Forderung wird der letzte Satz des Leserbriefs; davor stehen Einwand und Antwort (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Regel ↔ Praxis im Fall, Forderung",
@@ -769,11 +775,11 @@
               "gut_wenn": [
                 "nennt die Regel mit Seite: Als Asylgrund gilt laut Lehrmittel nur Verfolgung; Krieg und Hunger geben kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114)",
                 "nennt die tatsächliche Lage im Fall: Der Nachbar bleibt als vorläufig Aufgenommener, weil die Rückkehr wegen des Kriegs unzumutbar ist (S. 114, Kasten; Ausweis F, S. 113)",
-                "entscheidet sich für eine Forderung in Ich-Form, begründet sie, nennt was für die andere Haltung spricht und benennt – getrennt vom Rechtsstatus – Erwartungen im Zusammenleben (anpassen und Eigenes bewahren)",
+                "entscheidet sich für eine Forderung in Ich-Form, begründet sie, nennt was für die andere Haltung spricht und benennt – getrennt vom Rechtsstatus – Erwartungen im Zusammenleben mit S. 112: Integration (anpassen, Eigenes behalten) oder Assimilation (ganz anpassen)",
                 "wertet keine Gruppe ab und behauptet nichts über den heutigen Stand der Politik; der Rechtsstand heisst «laut Lehrmittel»"
               ],
-              "beispiel_pol_1": "Ich bin dafür, dass die Regel beim Asyl eng bleibt. Laut Lehrmittel gilt nur Verfolgung als Asylgrund (Kap. 3.4, S. 114); Asyl soll gezielt Verfolgte schützen. Unser Nachbar bleibt über die vorläufige Aufnahme, weil die Rückkehr in den Krieg unzumutbar ist (S. 114). Für die andere Haltung spricht: Wer nur vorläufig hier lebt, kann schlecht planen (Fallüberlegung). Vom Rechtsstatus getrennt gilt im Zusammenleben: Wer hier lebt, lernt die Spielregeln und die Sprache, darf aber Eigenes behalten; das Umfeld begegnet ihm respektvoll (Fallüberlegung). Ich fordere: Die Asylregel bleibt eng, niemand wird in einen Krieg zurückgeschickt.",
-              "beispiel_pol_2": "Ich fordere, dass auch Krieg als Grund gilt, um bleiben zu dürfen. Die Regel sagt: Asyl erhält nur, wer verfolgt wird; Krieg gibt laut Lehrmittel kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114). Unser Nachbar bleibt trotzdem vorläufig (S. 114; Ausweis F, S. 113), lebt aber auf Zeit (Fallüberlegung). Für die enge Regel spricht: Sie ist klar. Mir ist wichtiger, dass ein Mensch, der nicht zurückkann, sich etwas aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich von beiden Seiten Offenheit – sich an gemeinsame Regeln anpassen, ohne alles Eigene aufzugeben (Fallüberlegung).",
+              "beispiel_pol_1": "Ich bin dafür, dass die Regel beim Asyl eng bleibt. Laut Lehrmittel gilt nur Verfolgung als Asylgrund (Kap. 3.4, S. 114); Asyl soll gezielt Verfolgte schützen. Unser Nachbar bleibt über die vorläufige Aufnahme, weil die Rückkehr in den Krieg unzumutbar ist (S. 114). Für die andere Haltung spricht: Wer nur vorläufig hier lebt, kann schlecht planen (Fallüberlegung). Vom Rechtsstatus getrennt gilt im Zusammenleben: Wer hier lebt, lernt die Spielregeln und die Sprache, darf aber Eigenes behalten (Integration, S. 112); das Umfeld begegnet ihm respektvoll (Fallüberlegung). Ich fordere: Die Asylregel bleibt eng, niemand wird in einen Krieg zurückgeschickt.",
+              "beispiel_pol_2": "Ich fordere, dass auch Krieg als Grund gilt, um bleiben zu dürfen. Die Regel sagt: Asyl erhält nur, wer verfolgt wird; Krieg gibt laut Lehrmittel kein Recht auf dauerhaften Aufenthalt (Kap. 3.4, S. 114). Unser Nachbar bleibt trotzdem vorläufig (S. 114; Ausweis F, S. 113), lebt aber auf Zeit (Fallüberlegung). Für die enge Regel spricht: Sie ist klar. Mir ist wichtiger, dass ein Mensch, der nicht zurückkann, sich etwas aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich von beiden Seiten Offenheit – sich an gemeinsame Regeln anpassen, ohne alles Eigene aufzugeben (Integration, S. 112; Fallüberlegung).",
               "nicht_tragfaehig": "Eine Forderung ohne Regel und ohne Seite; «Krieg ist ein Asylgrund» als Tatsache (laut S. 114 nicht); Rechtsstatus mit kultureller Assimilation vermischen; eine Antwort, die Gruppen abwertet."
             }
           },
@@ -808,7 +814,7 @@
           "Was im Fall geschieht",
           "Was ich fordere"
         ],
-        "hinweis": "Zwei Blöcke genügen, je mit Seite. Aus «Was ich fordere» entsteht Ihre Forderung im Schluss des Leserbriefs (S. 9).",
+        "hinweis": "Zwei Blöcke genügen, je mit Seite. Aus «Was ich fordere» entsteht Ihre Forderung im Schluss des Leserbriefs (S. 8).",
         "loesung_zeilen": [
           [
             "Als Asylgrund gilt laut Lehrmittel nur Verfolgung (Kap. 3.4, S. 114)",
@@ -824,12 +830,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wie lange läuft ein Abo? · Stichwort notiert: zwölf Monate, dann kündbar (Absatz 3)"
         ]
       },
-      "scaffold_90": "Der Leserbrief auf S. 8 zeigt die Form; die Satzanfänge und die Brücke auf S. 5–6 helfen beim Wählen des Belegs.",
+      "scaffold_90": "Der Leserbrief auf S. 7 zeigt die Form; die Satzanfänge und die Brücke auf S. 4–5 helfen beim Wählen des Belegs.",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«Für den Brief heisst das: …»",
@@ -890,7 +896,7 @@
               },
               {
                 "label": "Mit Ersatzquelle",
-                "text": "2024 (EU/EFTA): Erwerb 89 410 (95 %), Familie 42 433 (51 %), Bildung 17 652 (49 %), Übertritte 11 433 (0 %); Ohne Erw. 4655 (90 %), Übrige 5024 (20 %); Total 170 607 (Def. S. 15).",
+                "text": "Grafik 2024 (EU/EFTA): Erwerb 89 410 (95 %), Familie 42 433 (51 %), Bildung 17 652 (49 %), Übertritte 11 433 (0 %); Ohne Erw. 4655 (90 %), Übrige 5024 (20 %); Total 170 607 (Def. S. 15).",
                 "quelle": "Ersatzquelle, S. 11"
               },
               {
@@ -953,21 +959,21 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 3.4 und Quelle · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Asylgrund ist nur Verfolgung (S. 114). Der Nachbar bleibt trotz Krieg (F). Die Quelle zählt Übertritte. Soll die Regel eng bleiben oder sich öffnen? Was erwarten Betroffene und Umfeld im Zusammenleben (anpassen/Eigenes)?",
+          "text": "Asylgrund ist nur Verfolgung (S. 114). Der Nachbar bleibt trotz Krieg (F). Die Quelle zählt Übertritte. Regel eng lassen oder öffnen? Was erwarten Betroffene und Umfeld im Zusammenleben (S. 112: anpassen/Eigenes)?",
           "liefert": "Forderung mit Einwand und Antwort",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
               "S. 114, Kasten: Rückschaffung bei Krieg ist «unzumutbar» (Ausweis F).",
-              "Achtung: Bei «Gefährdung» weicht S. 114 von der SEM-Seite (S. 12) ab."
+              "S. 112, Glossar: Integration = anpassen, Eigenes behalten. Assimilation = ganz anpassen."
             ],
             "satzanfaenge": [
               "«Regel (S. …): … Im Fall geschieht: …»",
               "«Im Zusammenleben erwarte ich von beiden Seiten: …»",
               "«Ich fordere …, obwohl …, denn …»"
             ],
-            "produkt": "Die Forderung ist der Schlusssatz des Briefs; davor Einwand und Antwort (S. 9)."
+            "produkt": "Die Forderung ist der Schlusssatz des Briefs; davor Einwand und Antwort (S. 8)."
           },
           "loesung": {
             "kern": "Erwartungshorizont: Regel ↔ Praxis im Fall, Forderung",
@@ -975,11 +981,11 @@
               "gut_wenn": [
                 "Regel mit Seite: Asylgrund ist laut Lehrmittel nur Verfolgung (Kap. 3.4, S. 114)",
                 "Fall und Grafik: Nachbar vorläufig aufgenommen (S. 114); 2025: 8119 Übertritte (2024: 11 433)",
-                "Zahl begrenzt: Wer übertritt, bleibt offen; «2,4 %» (S. 114) ist Bestandesanteil ohne Jahr",
-                "Forderung in Ich-Form, Einwand anerkannt; Rechtsstatus getrennt von Zusammenleben (anpassen/Eigenes)"
+                "Zahl begrenzt: Wer übertritt, bleibt offen; laut Lehrmittel ist «2,4 %» (S. 114) ein Bestandesanteil ohne Jahr",
+                "Forderung in Ich-Form, Einwand anerkannt; Rechtsstatus getrennt von Zusammenleben (S. 112: Integration oder Assimilation)"
               ],
-              "beispiel_pol_1": "Ich bin für die enge Asylregel: Laut Lehrmittel gilt nur Verfolgung (S. 114), so bleiben Verfolgte gezielt geschützt. Der Nachbar ist vorläufig aufgenommen (S. 114). 2025 zählte die Grafik 8119 Übertritte (Balken; wer das ist, bleibt offen). Gegen meine Wahl spricht: Vorläufig leben erschwert Planung (Überlegung). Getrennt vom Status gilt im Zusammenleben: gemeinsame Regeln einhalten, Eigenes behalten, Respekt von beiden Seiten (Überlegung). Ich fordere: Regel bleibt, niemand zurück in den Krieg.",
-              "beispiel_pol_2": "Ich fordere, dass auch Krieg zum Bleiben berechtigt. Laut Regel gilt nur Verfolgung (S. 114); der Nachbar bleibt nur vorläufig (S. 114). Die Grafik zeigt 2025 8119 Übertritte neben 88 355 für Arbeit (Balken; Gesuche fehlen). Für die enge Regel spricht Klarheit. Mir ist wichtiger, dass man ein Leben aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich beidseitige Offenheit: gemeinsame Regeln, ohne alles Eigene aufzugeben (Überlegung).",
+              "beispiel_pol_1": "Ich bin für die enge Asylregel: Laut Lehrmittel gilt nur Verfolgung (S. 114), so bleiben Verfolgte gezielt geschützt. Der Nachbar ist vorläufig aufgenommen (S. 114). 2025 zählte die Grafik 8119 Übertritte (Balken; wer das ist, bleibt offen). Gegen meine Wahl spricht: Vorläufig leben erschwert Planung (Überlegung). Getrennt vom Status gilt im Zusammenleben: gemeinsame Regeln einhalten, Eigenes behalten (Integration, S. 112), Respekt von beiden Seiten (Überlegung). Ich fordere: Regel bleibt, niemand zurück in den Krieg.",
+              "beispiel_pol_2": "Ich fordere, dass auch Krieg zum Bleiben berechtigt. Laut Regel gilt nur Verfolgung (S. 114); der Nachbar bleibt nur vorläufig (S. 114). Die Grafik zeigt 2025 8119 Übertritte neben 88 355 für Arbeit (Balken; Gesuche fehlen). Für die enge Regel spricht Klarheit. Mir ist wichtiger, dass man ein Leben aufbauen darf (Annahme: Krieg dauert an). Im Zusammenleben erwarte ich beidseitige Offenheit: gemeinsame Regeln, ohne alles Eigene aufzugeben (Integration, S. 112; Überlegung).",
               "nicht_tragfaehig": "Ohne Regel/Fundstelle; «nur 5 % wegen Asyl» (keine Gesuche); «Krieg ist Asylgrund»; Status mit Anpassung vermischen; Abwertung."
             }
           },
@@ -1035,12 +1041,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Lesen der Grafik (S. 5)",
+        "fuer": "für das Lesen der Grafik (S. 4)",
         "beispiel": [
           "Grafik «Fahrgäste je Buslinie»: Linie 4 hat mit 900 am Tag die meisten (erfunden). Aussage: Linie 4 ist am vollsten."
         ]
       },
-      "scaffold_90": "Lesen Sie Titel und Legende der Grafik gemeinsam und beantworten Sie a) zusammen; der Leserbrief auf S. 8 zeigt die Form.",
+      "scaffold_90": "Lesen Sie Titel und Legende der Grafik gemeinsam und beantworten Sie a) zusammen; der Leserbrief auf S. 7 zeigt die Form.",
       "woerter_quelle": [
         {
           "wort": "Drittstaat",

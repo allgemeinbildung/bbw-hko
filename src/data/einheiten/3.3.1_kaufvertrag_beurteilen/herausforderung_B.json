@@ -229,39 +229,39 @@
   "handlungsprodukt": {
     "format": "Mängelrüge als Geschäftsbrief mit schriftlicher Antwort aus der Gegenrolle und Reklamationsgespräch zu zweit mit Ergebnisnotiz",
     "titel": "Mängelrüge mit Antwort, Gespräch und Notiz",
-    "format_detail": "Brief an die Geschäftsleitung: 80–100 Wörter vom Titel bis zum Schluss, plus Adressen, Datum, Anrede und Gruss. Forderung mit Frist, Regel aus LF3 und Beleg aus dem Fall. Daneben stehen Folge, Antwort auf «nur Reparatur» und Lösungsvorschlag. Briefe tauschen; als Geschäft in 2–3 Sätzen mit Einwand antworten. Je Brief ein Gespräch (rund vier Minuten): Das Geschäft bringt den Einwand und fragt nach; die kaufende Person antwortet und schlägt eine Lösung vor. Unter dem eigenen Brief stehen danach zwei Sätze: Ergebnis und berechtigter Einwand.",
-    "beschreibung": "Ich schreibe eine Mängelrüge. Meine Partnerperson antwortet als Geschäft und fragt im Gespräch (rund vier Minuten) nach. Dann tauschen wir die Rollen.",
+    "format_detail": "Brief an die Geschäftsleitung: 80–100 Wörter vom Titel bis zum Schluss, plus Adressen, Datum, Anrede und Gruss. Forderung mit Frist, Regel aus LF3 und Beleg aus dem Fall. Daneben stehen Folge, Antwort auf «nur Reparatur» und Lösungsvorschlag. Briefe tauschen; als Geschäft auf einem separaten Blatt in 2–3 Sätzen mit Einwand antworten. Je Brief ein Gespräch: Das Geschäft bringt den Einwand und fragt nach; die kaufende Person antwortet und schlägt eine Lösung vor. Unter dem eigenen Brief stehen danach zwei Sätze: Ergebnis und berechtigter Einwand.",
+    "beschreibung": "Ich schreibe eine Mängelrüge. Meine Partnerperson antwortet als Geschäft und fragt im Gespräch nach. Dann tauschen wir die Rollen.",
     "schritte": [
       {
         "label": "01 Begriffe klären",
         "hint": "LF1: Forderungen und zwei Gesprächsregeln notieren.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Meinen Fall ordnen",
-        "hint": "LF2: Adressen, Datum, Anrede, Titel, Anlass, Gruss und Quittung als Beleg (S. 9; Kap. 17.4, S. 398–399).",
-        "fundstelle": "S. 4"
+        "hint": "LF2: Adressen, Datum, Anrede, Titel, Anlass, Gruss und Quittung als Beleg (S. 8; Kap. 17.4, S. 398–399).",
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Forderung belegen",
         "hint": "Regel aus LF3 in den Brief schreiben; die Fundstelle bleibt bei LF3 (nicht im Brief).",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Forderung, Ton entscheiden",
         "hint": "LF4: Ich-Form und Frist. Daneben: Antwort auf «nur Reparatur», Folge, Vorschlag.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Brief, Antwort, Gespräch",
-        "hint": "S. 9: Brief beenden, tauschen, unter fremdem Brief als Geschäft antworten. Gespräch: Einwand/Frage, Antwort/Vorschlag. Dann eigene Notiz.",
-        "fundstelle": "S. 9"
+        "hint": "Brief beenden, tauschen. Antwort als Geschäft auf separatem Blatt, zurückgeben. Gespräch: Einwand/Frage, Antwort/Vorschlag. Dann Ihre Notiz.",
+        "fundstelle": "S. 8"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
       "Brief (80–100 Wörter, Frist, zwei Belege) und Stichworte aus Schritt 04",
-      "Unter dem Brief: Antwort des Geschäfts (2–3 Sätze, ein Einwand)",
+      "Separates Blatt zum Brief: Antwort des Geschäfts (2–3 Sätze, ein Einwand)",
       "Unter eigenem Brief: Notiz (2 Sätze) zu Ergebnis und berechtigtem Einwand"
     ],
     "beispielbild": {
@@ -295,7 +295,7 @@
     },
     "loesungsbild": {
       "titel": "Mögliche Lösung zum Fall: Smartphone lädt nach fünf Monaten nicht mehr",
-      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst zeigen, wenn die Gespräche geführt sind. Die Mängelrüge zählt vom Brieftitel bis zum Schluss 91 Wörter; Absender, Empfänger, Datum, Anrede und Gruss sind nicht gezeigt. Sie verlangt Ersatz als begründetes Begehren (erstes Beispiel bei LF4; nach OR Art. 206 bei vertretbaren Sachen, Frist Art. 210 Abs. 1); wer von Anfang an die Reparatur zu besseren Bedingungen verlangt, liegt ebenso richtig (zweites Beispiel). Der Brief stützt sich auf die Quittung und auf Kap. 2.4, S. 61–62 und passt darum zu jeder Fassung des Hefts; wer mit dem Video gearbeitet hat, nennt als zweiten Beleg das Recht auf Preisnachlass oder Rücktritt. Der Brief nennt die Regel ohne Fundstelle; die Fundstelle (Kap. 2.4, S. 61–62, bzw. die Zeitmarke) steht bei LF3, so verlangt es Schritt 03. Das Bild zeigt zwei der vier Teile. Die anderen zwei könnten so lauten. Antwort der Partnerperson als Geschäft: «Besten Dank für Ihr Schreiben. Laut Garantieschein reparieren wir defekte Geräte; ein Ersatzgerät ist nicht vorgesehen. Die Reparatur dauert vier bis sechs Wochen.» Ergebnisnotiz: «Wir haben ausgehandelt, dass das Geschäft repariert und mir für diese Zeit ein Leihgerät gibt. Zu Recht weist das Geschäft auf den Garantieschein hin, der nur Reparatur verspricht; ob er andere Rechte wirksam ausschliesst, hängt von der Abmachung ab.» Annahme: Die Geschäftsleitung gibt beim Leihgerät nach; die Situation sagt, es gebe keines. Reparatur und Leihgerät sind Fallüberlegungen, nicht aus dem Lehrmittel. Ob der Garantieschein die gesetzlichen Rechte ersetzt oder nur ergänzt, hängt von seinem Wortlaut ab und davon, ob er beim Kauf vereinbart wurde; der Fall sagt es nicht. Wer das im Gespräch einwendet, argumentiert richtig. Dass Geschäftsbedingungen die Rechte bei einem Mangel ändern dürfen, sagen Kap. 2.4, S. 62 und das SECO (Vertiefung 2); ch.ch nennt ausdrücklich den Fall, dass sie nur eine Reparatur vorsehen (beide Seiten am 5. Oktober 2026 gelesen). Neben dem Brief stehen auf S. 9 in Stichworten die Antwort auf den erwartbaren Einwand aus der Situation («nur Reparatur»), die Folge für die Lernenden (vier bis sechs Wochen ohne Gerät) und der Lösungsvorschlag (Schritt 04); der Einwand der Partnerperson folgt erst nach dem Brief. Jede Person schreibt die Antwort des Geschäfts unter den Brief der anderen und die Ergebnisnotiz unter den eigenen. Achten Sie im Gespräch darauf, dass der Einwand zuerst anerkannt und dann beantwortet wird.",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage; erst zeigen, wenn die Gespräche geführt sind. Die Mängelrüge zählt vom Brieftitel bis zum Schluss 91 Wörter; Absender, Empfänger, Datum, Anrede und Gruss sind nicht gezeigt. Sie verlangt Ersatz als begründetes Begehren (erstes Beispiel bei LF4; nach OR Art. 206 bei vertretbaren Sachen, Frist Art. 210 Abs. 1); wer von Anfang an die Reparatur zu besseren Bedingungen verlangt, liegt ebenso richtig (zweites Beispiel). Der Brief stützt sich auf die Quittung und auf Kap. 2.4, S. 61–62 und passt darum zu jeder Fassung des Hefts; wer mit dem Video gearbeitet hat, nennt als zweiten Beleg das Recht auf Preisnachlass oder Rücktritt. Der Brief nennt die Regel ohne Fundstelle; die Fundstelle (Kap. 2.4, S. 61–62, bzw. die Zeitmarke) steht bei LF3, so verlangt es Schritt 03. Das Bild zeigt zwei der vier Teile. Die anderen zwei könnten so lauten. Antwort der Partnerperson als Geschäft: «Besten Dank für Ihr Schreiben. Laut Garantieschein reparieren wir defekte Geräte; ein Ersatzgerät ist nicht vorgesehen. Die Reparatur dauert vier bis sechs Wochen.» Ergebnisnotiz: «Wir haben ausgehandelt, dass das Geschäft repariert und mir für diese Zeit ein Leihgerät gibt. Zu Recht weist das Geschäft auf den Garantieschein hin, der nur Reparatur verspricht; ob er andere Rechte wirksam ausschliesst, hängt von der Abmachung ab.» Annahme: Die Geschäftsleitung gibt beim Leihgerät nach; die Situation sagt, es gebe keines. Reparatur und Leihgerät sind Fallüberlegungen, nicht aus dem Lehrmittel. Ob der Garantieschein die gesetzlichen Rechte ersetzt oder nur ergänzt, hängt von seinem Wortlaut ab und davon, ob er beim Kauf vereinbart wurde; der Fall sagt es nicht. Wer das im Gespräch einwendet, argumentiert richtig. Dass Geschäftsbedingungen die Rechte bei einem Mangel ändern dürfen, sagen Kap. 2.4, S. 62 und das SECO (Vertiefung 2); ch.ch nennt ausdrücklich den Fall, dass sie nur eine Reparatur vorsehen (beide Seiten am 5. Oktober 2026 gelesen). Neben dem Brief stehen auf S. 8 in Stichworten die Antwort auf den erwartbaren Einwand aus der Situation («nur Reparatur»), die Folge für die Lernenden (vier bis sechs Wochen ohne Gerät) und der Lösungsvorschlag (Schritt 04); der Einwand der Partnerperson folgt erst nach dem Brief. Jede Person schreibt die Antwort des Geschäfts auf ein separates Blatt (mit beiden Namen oben) und die Ergebnisnotiz unter den eigenen Brief auf S. 8. Achten Sie im Gespräch darauf, dass der Einwand zuerst anerkannt und dann beantwortet wird.",
       "legende": [],
       "bloecke": [
         {
@@ -330,7 +330,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Kaufende Person",
+        "wer_bin_ich": "Sie haben vor fünf Monaten im Fachgeschäft ein Smartphone für CHF 420 gekauft.",
+        "was_weiss_ich": "Sie haben Quittung und Garantieschein. Seit gestern lädt das Gerät nicht mehr. Sie haben es nicht fallen gelassen und nicht nass gemacht.",
+        "was_will_ich": "Sie brauchen das Smartphone jeden Tag für Lehrbetrieb und Schule. Sie wollen eine Lösung, die Ihnen zusteht.",
+        "wann_gebe_ich_nach": "Wenn Sie nicht wochenlang ohne Gerät bleiben.",
+        "satzanfaenge": [
+          "Ich fordere …, weil …",
+          "Ich schlage vor, dass …"
+        ],
+        "haltung": "Sie sind höflich, aber bestimmt. Sie lassen sich nicht abwimmeln.",
+        "stolpersteine": [
+          "Sie drohen nicht und werden nicht laut.",
+          "Sie nehmen nicht gleich das erste Angebot an."
+        ]
+      },
+      {
+        "rolle": "Geschäftsleitung",
+        "wer_bin_ich": "Sie leiten das Fachgeschäft und antworten auf Briefe von Kundinnen und Kunden.",
+        "was_weiss_ich": "Laut Garantieschein reparieren Sie defekte Geräte. Eine Reparatur dauert vier bis sechs Wochen. Ein Leihgerät ist nicht vorgesehen.",
+        "was_will_ich": "Sie wollen keinen Verlust machen. Die Kundschaft wollen Sie aber behalten.",
+        "wann_gebe_ich_nach": "Wenn die kaufende Person ihre Forderung mit einer Regel und einem Beleg begründet.",
+        "satzanfaenge": [
+          "Laut unserem Garantieschein …",
+          "Können Sie belegen, dass …?"
+        ],
+        "haltung": "Sie sind freundlich, halten sich aber an Ihren Garantieschein.",
+        "stolpersteine": [
+          "Sie geben nicht nach, nur weil die Person drängt. Sie wollen eine Begründung.",
+          "Sie bleiben höflich: Die Kundschaft soll wiederkommen."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -357,7 +391,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Auf S. 8 stehen eine gekürzte Mängelrüge und ein Gesprächsausschnitt zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jeden Teil.",
+    "scaffold_90": "Auf S. 7 stehen eine gekürzte Mängelrüge und ein Gesprächsausschnitt zu einem anderen Fall; die Satzanfänge der Leitfragen geben den Einstieg in jeden Teil.",
     "scaffold_100": "Freiwillig: Schreiben Sie nach dem Gespräch in zwei bis drei Sätzen die Bestätigung an das Geschäft: was vereinbart ist und bis wann."
   },
   "methoden": [
@@ -741,12 +775,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für Regeln im Lehrmittel-Abschnitt (S. 5)",
+        "fuer": "für Regeln im Lehrmittel-Abschnitt (S. 4)",
         "beispiel": [
           "Frage: Wann ist die Halle offen? Notiert: werktags (S. 12)."
         ]
       },
-      "scaffold_90": "S. 8 zeigt Auszüge für Brief und Gespräch. Die Satzanfänge helfen beim Belegen.",
+      "scaffold_90": "S. 7 zeigt Auszüge für Brief und Gespräch. Die Satzanfänge helfen beim Belegen.",
       "karten": {
         "lf3": {
           "ref": "lm-17-1-sq3r",
@@ -927,13 +961,13 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-2-stichwortnotizen",
-        "fuer": "für Aussagen mit Zeitmarke (S. 5)",
+        "fuer": "für Aussagen mit Zeitmarke (S. 4)",
         "kurz_beispiel": "00:30 · Sprecherin: Halle geschlossen · Grund: Reparatur.",
         "beispiel": [
           "00:30 · Sprecherin: Halle geschlossen · Grund: Reparatur."
         ]
       },
-      "scaffold_90": "S. 8 zeigt Auszüge für Brief und Gespräch. Die Satzanfänge helfen beim Belegen.",
+      "scaffold_90": "S. 7 zeigt Auszüge für Brief und Gespräch. Die Satzanfänge helfen beim Belegen.",
       "woerter_quelle": [
         {
           "wort": "Preisnachlass",

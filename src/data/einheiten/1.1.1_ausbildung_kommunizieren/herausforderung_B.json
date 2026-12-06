@@ -58,7 +58,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen, die jemand gefunden hat – mit einem einzigen Konto für alle. Im Klassenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Dazu kommt: Wir werden nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein kurzer Satz im Chat reiche dafür. Ich will klären, welchen Weg ich für die Fotos vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.",
+  "situation_text": "An der Berufsfachschule stellen wir zu viert unsere Arbeitsplätze im Lehrbetrieb vor; in zwei Tagen ist Abgabe. Damit es schnell geht, will die Gruppe alle Fotos über eine Gratis-Seite teilen – mit einem Konto für alle. Im Gruppenchat steht schon: «Passwort ist einfach unser Klassenname, ladet eure Bilder heute noch hoch!» Wer hinter der Seite steht, weiss niemand von uns. Ich bin im 1. Lehrjahr und will es mir mit der Gruppe nicht verderben. Aber auf zwei meiner Fotos ist im Hintergrund der Einsatzplan zu lesen, mit den Namen von Kundinnen und Kunden. Ausserdem werden wir nicht rechtzeitig fertig und müssen die Lehrperson um einen Tag mehr Zeit bitten; die anderen finden, ein Satz im Chat reiche. Ich kläre, welchen Weg ich vorschlage, was ich der Gruppe schreibe und wie ich die Lehrperson frage.",
   "zahlen_tabelle": [],
   "leitfrage": "Mache ich es so schnell und bequem, wie die Gruppe es will, oder so sicher und korrekt, wie es meine Kanäle und meine Pflichten verlangen?",
   "mehrdeutigkeit": {
@@ -98,7 +98,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Am Schluss stehen zwei Nachrichten: eine an die Gruppe, eine an die Lehrperson. LF1 liefert die Regeln der E-Mail und zwei Pflichten, LF2 die Ordnung Ihrer Kanäle, LF3 zwei Belege zur Sicherheit, LF4 den Entscheid über Weg und Ton.",
+  "leitfragen_intro": "Am Schluss stehen zwei Nachrichten. LF1 liefert die Regeln der E-Mail und zwei Pflichten, LF2 die Ordnung Ihrer Kanäle, LF3 zwei Belege zur Sicherheit, LF4 den Entscheid über Weg und Ton.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -165,7 +165,7 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 17.4 | S. 400-401 · Kap. 1.4 | S. 31 · eigener Fall",
-      "text": "Ordnen Sie die Kanäle Ihres Falls – Klassenchat, E-Mail, die vorgeschlagene Seite: Wofür taugt jeder, für wen ist er gedacht, und was gehört nicht hinein? Begründen Sie mit einer Regel oder Pflicht aus LF1.",
+      "text": "Ordnen Sie die Kanäle auf S. 1 – Gruppenchat, E-Mail, die vorgeschlagene Seite: Wofür taugt jeder, für wen ist er gedacht, und was gehört nicht hinein? Begründen Sie mit einer Regel oder Pflicht aus LF1.",
       "liefert": "Ordnung der Kanäle mit Begründung",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
@@ -175,7 +175,7 @@
           "Für den Chat nennt das Lehrmittel keine Regeln: Übertragen Sie die Regeln der E-Mail."
         ],
         "satzanfaenge": [
-          "«Der Klassenchat taugt für …, aber nicht für …»",
+          "«Der Gruppenchat taugt für …, aber nicht für …»",
           "«Eine E-Mail schreibe ich, wenn …»",
           "«Nicht hinein gehört …, weil …»"
         ],
@@ -185,7 +185,7 @@
         "kern": "Drei Kanäle: wofür, für wen, was nicht hinein",
         "zeilen": [
           {
-            "label": "Klassenchat",
+            "label": "Gruppenchat",
             "text": "Für kurze Absprachen in der Gruppe (wer macht was bis wann). Nicht hinein: ein Passwort, Fotos mit Namen Dritter, die Bitte an die Lehrperson. Übertragung der E-Mail-Regeln durch die Lernenden, keine Lehrmittelaussage."
           },
           {
@@ -221,38 +221,38 @@
   "handlungsprodukt": {
     "format": "Zwei Nachrichten zum selben Anlass für zwei Adressaten mit Antwort aus der Gegenrolle",
     "titel": "Zwei Nachrichten: an die Gruppe und an die Lehrperson",
-    "format_detail": "Schreiben Sie auf S. 9 in Ich-Form: Chat an die Gruppe (höchstens 40 Wörter) mit Weg und Schutz der Fotos; E-Mail an die Lehrperson (50–70 Wörter, Betreff, Anrede, Gruss) mit Bitte um einen Tag mehr. Ihre Partnerin oder Ihr Partner antwortet je in der Rolle mit einem Satz. Überarbeiten und kennzeichnen Sie eine Stelle. Notieren Sie zwei Belege neben den Nachrichten.",
+    "format_detail": "Schreiben Sie auf S. 8 in Ich-Form: Chat an die Gruppe (höchstens 40 Wörter) mit Weg und Schutz der Fotos; E-Mail an die Lehrperson (50–70 Wörter, Betreff, Anrede, Gruss) mit Bitte um einen Tag mehr. Ihre Partnerin oder Ihr Partner antwortet je in der Rolle mit einem Satz. Überarbeiten und kennzeichnen Sie eine Stelle. Notieren Sie zwei Belege neben den Nachrichten.",
     "beschreibung": "Ich schreibe der Gruppe im Chat und der Lehrperson per E-Mail, lasse mir aus beiden Rollen antworten und überarbeite danach eine Stelle – so sehe ich, ob Kanal und Ton ankommen.",
     "schritte": [
       {
         "label": "01 Kanäle und Pflichten klären",
         "hint": "LF1: E-Mail-Regeln und zwei Pflichten festhalten.",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Meine Kanäle ordnen",
         "hint": "LF2: Zweck, Adressat und Grenze der Kanäle notieren.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Sicherheit belegen",
         "hint": "Zwei Belege mit Fundstelle aus LF3 c). Im Chat höchstens ein Grund in eigenen Worten.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Weg und Ton entscheiden",
         "hint": "LF4: Fotoweg, Schutz der Fotos und Ton für Gruppe und Lehrperson wählen.",
-        "fundstelle": "S. 7"
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Schreiben und überarbeiten",
         "hint": "In Ich-Form schreiben: Chat (Weg/Schutz) und E-Mail (Bitte um einen Tag mehr). Gegenüber antwortet je Rolle; Änderung kennzeichnen.",
-        "fundstelle": "S. 9"
+        "fundstelle": "S. 8"
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Auf S. 9: Gruppenchat (max. 40 Wörter), E-Mail (50–70 Wörter), zwei Belege.",
+      "Auf S. 8: Gruppenchat (max. 40 Wörter), E-Mail (50–70 Wörter), zwei Belege.",
       "Je ein Antwortsatz aus der Rolle, eine Stelle überarbeitet und gekennzeichnet."
     ],
     "beispielbild": {
@@ -306,7 +306,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Gruppenmitglied",
+        "wer_bin_ich": "Sie sind in der Vierergruppe, die ihre Arbeitsplätze im Lehrbetrieb vorstellt. Abgabe ist in zwei Tagen.",
+        "was_weiss_ich": "Die Gruppe will alle Fotos über eine Gratis-Seite mit einem Konto für alle teilen. Das Passwort steht schon im Gruppenchat. Wer hinter der Seite steht, wissen Sie nicht.",
+        "was_will_ich": "Die Fotos sollen heute noch hochgeladen werden. Sie wollen keinen Umweg und keinen Streit in der Gruppe.",
+        "wann_gebe_ich_nach": "Wenn der Vorschlag einfach ist und die Fotos rechtzeitig fertig werden.",
+        "satzanfaenge": [
+          "Warum nicht einfach …?",
+          "Wie lange dauert das …?"
+        ],
+        "haltung": "Sie wollen schnell fertig werden, hören sich einen Vorschlag aber an.",
+        "stolpersteine": [
+          "Sie lenken nicht gleich ein. Fragen Sie nach, wie der Vorschlag funktioniert.",
+          "Sie spotten nicht über die Person, die Bedenken hat."
+        ]
+      },
+      {
+        "rolle": "Lehrperson",
+        "wer_bin_ich": "Sie unterrichten die Klasse und lesen die E-Mail der Gruppe zur Vorstellung der Arbeitsplätze.",
+        "was_weiss_ich": "Die Abgabe ist in zwei Tagen. Sie achten auf Betreff, Anrede, Ton und darauf, wie die Bitte begründet ist.",
+        "was_will_ich": "Sie wollen wissen, warum die Gruppe mehr Zeit braucht und wie viel. Die Regeln sollen für alle Gruppen fair bleiben.",
+        "wann_gebe_ich_nach": "Wenn die E-Mail höflich ist, die Bitte begründet und sagt, wie viel Zeit die Gruppe braucht.",
+        "satzanfaenge": [
+          "Bis wann können Sie …?",
+          "Was fehlt Ihnen noch …?"
+        ],
+        "haltung": "Sie sind freundlich, wollen aber eine klare Begründung.",
+        "stolpersteine": [
+          "Sie sagen nicht gleich Ja, nur weil die Gruppe drängt.",
+          "Sie antworten kurz und höflich, auch auf eine saloppe Nachricht."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -333,7 +367,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Nutzen Sie das Beispiel auf S. 8 und die Hilfen bei den Leitfragen.",
+    "scaffold_90": "Nutzen Sie das Beispiel auf S. 7 und die Hilfen bei den Leitfragen.",
     "scaffold_100": "Senden Sie beide Nachrichten nach dem Überarbeiten über den echten Kanal an Ihre Partnerin oder Ihren Partner und lassen Sie sich dort antworten."
   },
   "methoden": [
@@ -404,7 +438,7 @@
       "E-Mail: Passen Betreff, Anrede, Gruss und Ton?"
     ],
     "mitnahme": [
-      "Blatt: Welches Werk aus A/B und warum (2–3 S.)?",
+      "Blatt: Welches Werk aus A/B und warum (2–3 Sätze)?",
       "200–250 Wörter: Welche Regel gilt, wo endet sie?",
       "Neuer Fall: gleich/anders? Was zeigen A und B?"
     ],
@@ -495,7 +529,7 @@
       "vollstaendig_wenn": [
         "Chat (höchstens 40 Wörter) und E-Mail (50–70 Wörter)",
         "Zwei Antworten (je ein Satz), Änderung gekennzeichnet",
-        "Zwei Belege mit Fundstelle neben den Nachrichten (S. 9)"
+        "Zwei Belege mit Fundstelle neben den Nachrichten (S. 8)"
       ]
     },
     {
@@ -614,7 +648,7 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 10).",
               "kopf": [
                 "Aussage",
                 "Seite",
@@ -713,12 +747,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen auf S. 5",
+        "fuer": "für das Lesen auf S. 4",
         "beispiel": [
           "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (S. 2)."
         ]
       },
-      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 8.",
+      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 7.",
       "bruecke": [
         "«Das Lehrmittel fragt (S. …): …»",
         "«In meinem Fall heisst das: …»",
@@ -805,7 +839,7 @@
           ],
           "fragen_separat": [
             {
-              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 11).",
+              "anweisung": "Zeichnen Sie diese Tabelle für vier Funde, je mit Wort aus LF1/Glossar (S. 10).",
               "kopf": [
                 "Aussage",
                 "Absatz",
@@ -859,7 +893,7 @@
                 "Entscheidet sich: nur unter Bedingungen nutzen oder anderer Weg; nennt den Ton."
               ],
               "beispiel_pol_1": "Die BACS-Empfehlungen zum Passwort (Abs. 5: mind. 12 Zeichen, gemischt, bei Bekanntheit wechseln; Ersatz: Abs. 11/3) passen. Zum Einsatzplan schweigt die Quelle; ob Kundennamen ein Geschäftsgeheimnis sind (Treuepflicht, S. 31), kläre ich im Betrieb. Ich nutze die Seite nur für Fotos ohne Namen, mit neuem Passwort ausserhalb des Chats – so bleibt es schnell, und ich sage es freundlich.",
-              "beispiel_pol_2": "Ein im Klassenchat geteiltes Passwort widerspricht der BACS-Empfehlung zum sofortigen Wechsel bei Bekanntheit (Abs. 5; Ersatzquelle: Risiko bekannter Zugangsdaten als Fallfolgerung aus Abs. 3/11). Zum Gruppenkonto und zum Ton schweigt die Quelle; bei den Fotos mit Einsatzplan ist offen, ob sie unter die Treuepflicht (S. 31) fallen – im Zweifel frage ich im Betrieb. Ich schlage die Schulablage mit eigenem Login vor, ohne Vorwurf: Schnell sein wollen wir alle. Annahme: Die Schule hat eine Ablage.",
+              "beispiel_pol_2": "Ein im Gruppenchat geteiltes Passwort widerspricht der BACS-Empfehlung zum sofortigen Wechsel bei Bekanntheit (Abs. 5; Ersatzquelle: Risiko bekannter Zugangsdaten als Fallfolgerung aus Abs. 3/11). Zum Gruppenkonto und zum Ton schweigt die Quelle; bei den Fotos mit Einsatzplan ist offen, ob sie unter die Treuepflicht (S. 31) fallen – im Zweifel frage ich im Betrieb. Ich schlage die Schulablage mit eigenem Login vor, ohne Vorwurf: Schnell sein wollen wir alle. Annahme: Die Schule hat eine Ablage.",
               "nicht_tragfaehig": "Ein Entscheid ohne Regel mit Fundstelle oder ein blosses «verboten» bzw. «egal», das die andere Seite nicht ernst nimmt."
             }
           },
@@ -898,12 +932,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen auf S. 5",
+        "fuer": "für das Lesen auf S. 4",
         "beispiel": [
           "Frage: Wann öffnet das Hallenbad? · Notiert: morgens ab sieben (Abs. 2)."
         ]
       },
-      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 8.",
+      "scaffold_90": "Nutzen Sie die Hilfen zu LF3 und das Beispiel auf S. 7.",
       "woerter_quelle": [
         {
           "wort": "Zugriff",

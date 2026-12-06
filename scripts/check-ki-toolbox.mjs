@@ -54,6 +54,7 @@ const SPERRWOERTER = ['retrieval', 'feynman', 'stacking', 'mock', 'chain of thou
 const SPERRWORT_AUSNAHMEN = {
   '1.2.2_ki_kompetenznachweis_vorbereiten': ['halluzin'],
   '3.2.1_konsumfolgen_beurteilen': ['dimension'],
+  '3.2.1_ernaehrung_nachhaltig_gestalten': ['dimension'], // E45 analog, Pietro 05.12.2026
 }
 // SKILL.md «v4.2-Regeln» Nr. 3.
 const V42_WOERTER = ['herausforderung', 'austausch & transfer', 'trade-off', 'pflichtquelle', 'stufe', 'niveau', 'lektion']
@@ -248,9 +249,10 @@ function pruefe(slug) {
     // Ein Begriff, den das Glossar auch ohne `spur` führt (Heft A: «graue Energie»), gehört zum Kern (E45).
     const ohneSpur = new Set((set?.glossar ?? []).filter((g) => !g.spur).map((g) => g.begriff))
     const nurSpur = (set?.glossar ?? []).filter((g) => g.spur && !ohneSpur.has(g.begriff)).map((g) => g.begriff)
-    for (const [datei, wo, t] of felder) {
+    for (const [datei, wo, t, art] of felder) {
       const klein = t.toLowerCase()
-      for (const w of V42_WOERTER) if (klein.includes(w)) err('ERR_V42_WORT', `${datei} › ${wo}`, `«${w}»`)
+      // Wörtlich übernommene Felder (Kompetenzversprechen aus prinzip.json) prüft L1, nicht die Wortliste.
+      if (art !== 'verbatim') for (const w of V42_WOERTER) if (klein.includes(w)) err('ERR_V42_WORT', `${datei} › ${wo}`, `«${w}»`)
       if (/\bspur(en)?\b/i.test(t)) err('ERR_V42_WORT', `${datei} › ${wo}`, '«Spur» in einem Text für Lernende')
       for (const b of nurSpur) if (new RegExp(`(^|[^\\p{L}])${b.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^\\p{L}]|$)`, 'iu').test(t)) err('ERR_V42_SPUR', `${datei} › ${wo}`, `«${b}» steht nur im Glossar einer Spur`)
     }

@@ -55,7 +55,7 @@
       "titel": "Drei Fragen zu meinen Sätzen",
       "ziel": "Sie prüfen mit drei Fragen der KI, ob Ihre drei Sätze zur Meinungsfreiheit halten.",
       "bezug": "In Heft A prüfen Sie Aussagen, in Heft B vertreten Sie einen Standpunkt. In beiden schützt die Meinungsfreiheit auch Meinungen, die Ihnen nicht passen.",
-      "auftrag": "Nehmen Sie Ihre drei Sätze aus Heft A, sie stehen unter der Tabelle. Die KI (künstliche Intelligenz) stellt dazu drei Fragen, und Sie antworten. Ein Prompt ist Ihre Eingabe an die KI.",
+      "auftrag": "Nehmen Sie Ihre drei Sätze aus Heft A, sie stehen auf S. 8. Die KI (künstliche Intelligenz) stellt dazu drei Fragen, und Sie antworten. Ein Prompt ist Ihre Eingabe an die KI.",
       "prompt_strategie": [
         "Prompt 1: «Du bist mein Lerncoach. Thema: Meinungsfreiheit und Ausgrenzung. Hier sind meine drei Sätze dazu: [meine drei Sätze]. Stell mir dazu drei Fragen, eine nach der anderen. Schreib meine Sätze nicht neu. Antworte in kurzen, einfachen Sätzen.»",
         "Prompt 2, nach der dritten Frage: «Welche meiner drei Antworten war am schwächsten? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich schreiben soll. Antworte in kurzen, einfachen Sätzen.»",

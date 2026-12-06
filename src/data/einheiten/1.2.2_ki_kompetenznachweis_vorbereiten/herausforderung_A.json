@@ -1,16 +1,20 @@
 {
   "id": "1.2.2_ki_kompetenznachweis_vorbereiten_hf_A",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.2",
-  "modul_titel": "Ich lerne effektiv und setze meine Ressourcen effizient ein",
+  "modul_titel": "Ins Berufsleben einsteigen — mit KI lernen",
   "lehrgang": "EFZ_3J",
   "buchstabe": "A",
   "sit_farbe": "#C0392B",
   "sit_farbe_light": "#FADBD8",
   "sit_farbe_mid": "#E74C3C",
-  "titel": "Die KI antwortet sofort — aber lerne ich dabei etwas?",
-  "wissensknoten": [
-    "gezieltes_prompten_lernprozess"
-  ],
+  "titel": "Die KI erklärt es sofort – kann ich es selbst?",
+  "herausforderung": {
+    "buchstabe": "A",
+    "label": "Einen KI-Hinweis erproben"
+  },
+  "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
   "nrlp": {
     "nr": "1.2.2",
     "nr_primary": [
@@ -31,15 +35,17 @@
       }
     ],
     "sprachmodi": [
+      "Rezeption schriftlich und bildlich",
       "Interaktion und Kollaboration digital"
     ],
-    "sk": [
-      3,
-      2,
-      11
-    ],
     "sprachmodus_ids": [
+      "SM3",
       "SM9"
+    ],
+    "sk": [
+      8,
+      6,
+      2
     ],
     "kompetenz_id": "1.2.2",
     "lebensbezug_id": "1.2",
@@ -51,531 +57,1008 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. In zwei Wochen ist mein nächster Kompetenznachweis — Thema und Termin stehen seit Montag fest, und ich muss den Stoff dort ohne Hilfsmittel selbst erklären können. Gestern Abend habe ich zum ersten Mal mit einem KI-Chat dafür gelernt: Ich habe mein Thema in den Chat kopiert und «erklär mir das» dahintergesetzt. Nach vier Sekunden stand eine glatte Antwort da, rund dreihundert Wörter, gut geschrieben. Ich habe sie zweimal gelesen, genickt und den Chat zugeklappt. Zwanzig Minuten später wollte ich sie mir selbst nacherzählen — es kamen drei Sätze zusammen, dann war Schluss. Ich weiss nicht, ob das an der KI liegt oder an meiner Frage. Und ich weiss nicht, ob ich die nächste Antwort einfach nehmen soll, weil sie fertig aussieht, oder ob ich weiterfragen soll, bis ich es wirklich selbst kann.",
-  "zahlen_tabelle": [
-    {
-      "label": "Zeit bis zum KN",
-      "wert": "2 Wochen"
-    },
-    {
-      "label": "Erste KI-Antwort",
-      "wert": "ca. 300 Wörter"
-    },
-    {
-      "label": "Davon selbst wiederholbar",
-      "wert": "3 Sätze"
-    }
-  ],
-  "leitfrage": "Wie muss ich fragen, damit die KI mir beim Verstehen hilft — und nicht nur eine fertige Antwort liefert?",
-  "leitfragen_intro": "Ihr Material ist der KI-Chat selbst und Ihr eigener kommender Kompetenznachweis — beides haben Sie ab der ersten Lektion. LF1 liefert die vier Bausteine, an denen Sie Ihren Ausgangs-Prompt messen; LF2 die drei aufeinander aufbauenden Prompts, LF3 die Markierungen im Dialog, LF4 den Kommentar zum stärksten Prompt. Bearbeiten Sie die vier Leitfragen schriftlich; Sie arbeiten ohne Lehrmittel.",
-  "leitfragen": [
-    {
-      "nr": 1,
-      "bloom": "Verstehen",
-      "knoten_ref": "ohne Lehrmittel | KI-Tool",
-      "text": "Was ist ein Prompt, und warum liefert ein Sprachmodell auf eine vage Frage («Erkläre mir das Thema») eine vage Antwort? Notieren Sie in drei bis vier Sätzen, was ein gutes Prompt von einem schlechten unterscheidet, und halten Sie die vier Bausteine Rolle, Ziel, Kontext und Format als Prüfliste fest.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Vier Bausteine eines guten Prompts",
-        "zeilen": [
-          {
-            "label": "Rolle",
-            "text": "Legt fest, aus welcher Perspektive die KI antwortet, z. B. «Du bist meine Lerncoach/in» statt einer neutralen Enzyklopädie-Antwort."
-          },
-          {
-            "label": "Ziel",
-            "text": "Benennt, wozu die Antwort dient — «damit ich es selbst erklären kann» steuert die KI auf Verstehen statt auf Vollständigkeit."
-          },
-          {
-            "label": "Kontext",
-            "text": "Liefert das eigene KN-Thema und den aktuellen Wissensstand, sonst antwortet die KI so allgemein wie möglich."
-          },
-          {
-            "label": "Format",
-            "text": "Fordert eine Form ein, die zum Lernen passt — Beispiel, Schritte, Rückfrage statt Fliesstext."
-          },
-          {
-            "label": "Warum vage = vage",
-            "text": "Ohne diese vier Angaben liefert die KI nur die wahrscheinlichste, breiteste Antwort — sie kennt weder Ziel noch Vorwissen."
-          }
-        ]
-      },
-      "liefert": "die vier Bausteine als Prüfliste",
-      "scaffolding": {
-        "strategien": [
-          "Stellen Sie Ihre vage Frage einmal — diese Antwort ist Ihr Vergleichsmass.",
-          "Prüfen Sie Ihren Prompt: Rolle, Ziel, Kontext, Format — was fehlt?"
-        ],
-        "satzanfaenge": [
-          "«Ein Prompt ist gut, wenn …»",
-          "«Vage bleibt die Antwort, weil …»"
-        ],
-        "produkt": "Die vier Bausteine werden zur Prüfliste über dem Ausgangs-Prompt."
-      }
-    },
-    {
-      "nr": 2,
-      "bloom": "Anwenden",
-      "knoten_ref": "eigener KN | KI-Tool",
-      "text": "Formulieren Sie zu Ihrem eigenen KN-Thema drei aufeinander aufbauende Prompts: einen breiten Einstiegs-Prompt, einen, der die Rolle und das Lernziel vorgibt, und einen, der gezielt nachhakt («Erkläre es so, dass ich es jemandem weitererklären kann»). Geben Sie alle drei nacheinander in das KI-Tool ein.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Die drei Prompts steigern sich",
-        "zeilen": [
-          {
-            "label": "Prompt 1 — vage",
-            "text": "«Erkläre mir …» ohne Rolle, Ziel oder Kontext bleibt bewusst vage — das Vergleichsmass für die spätere Steigerung."
-          },
-          {
-            "label": "Prompt 2 — geschärft",
-            "text": "Mit Rolle, Ziel und dem eigenen KN-Thema als Kontext liefert die KI eine konkretere, brauchbarere Antwort."
-          },
-          {
-            "label": "Prompt 3 — trifft Kern",
-            "text": "Verlangt ausdrücklich eine Kontrollfrage oder einen Weitererklär-Test — hier entsteht der eigentliche Lernschritt."
-          },
-          {
-            "label": "Häufiger Fehler",
-            "text": "Drei gleich vage Prompts statt einer Steigerung: der dritte Prompt muss eine Kontrollfrage enthalten, keine weitere Erklärung verlangen."
-          }
-        ]
-      },
-      "liefert": "die drei aufeinander aufbauenden Prompts",
-      "scaffolding": {
-        "strategien": [
-          "Erst breit fragen, dann mit Rolle, Ziel und Kontext schärfen.",
-          "Der dritte Prompt verlangt eine Kontrollfrage, keine neue Erklärung."
-        ],
-        "satzanfaenge": [
-          "«Du bist meine Lerncoach/in für …»",
-          "«Stell mir eine Frage dazu, statt zu erklären.»"
-        ],
-        "produkt": "Die drei Prompts bilden mit den Antworten den Hauptteil des Protokolls."
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "KI-Dialog | eigene Notizen",
-      "text": "Entscheiden Sie für jede KI-Antwort begründet, ob Sie sie übernehmen oder nochmals nachhaken, und markieren Sie im Dialog mit einem Häkchen, wo Ihr Verständnis gewachsen ist, und mit einem Fragezeichen, wo die KI Ihnen nur Arbeit abgenommen hat.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Übernehmen oder nachhaken — Massstab",
-        "zeilen": [
-          {
-            "label": "Erwartet",
-            "text": "Nachhaken, wenn die Antwort nicht in eigenen Worten wiederholbar ist — Tempo darf unbeantwortete Verständnislücken nicht übergehen."
-          },
-          {
-            "label": "Ebenfalls tragfähig",
-            "text": "Eine fertige, klar verstandene Antwort übernehmen und die gesparte Zeit für einen anderen Teil der Vorbereitung nutzen — wenn das Verständnis wirklich steht."
-          },
-          {
-            "label": "Nicht tragfähig",
-            "text": "Jede erste Antwort ungeprüft übernehmen, weil sie fertig aussieht — das ist Tempo ohne Kontrolle, kein Verständnis."
-          },
-          {
-            "label": "Markierung",
-            "text": "Häkchen markiert gewachsenes Verständnis, Fragezeichen markiert reine Arbeitsabnahme durch die KI — beide müssen im Protokoll vorkommen."
-          }
-        ]
-      },
-      "liefert": "die Markierungen im Dialog",
-      "scaffolding": {
-        "strategien": [
-          "Klappen Sie die Antwort zu und erzählen Sie sie in eigenen Worten nach.",
-          "Was Sie nicht selbst wiedergeben können, bekommt ein Fragezeichen."
-        ],
-        "satzanfaenge": [
-          "«Hier habe ich verstanden, weil …»",
-          "«Hier hat die KI nur abgenommen, dass …»"
-        ],
-        "produkt": "Häkchen und Fragezeichen machen den Lernfortschritt im Protokoll sichtbar."
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "KI-Dialog | eigene Notizen",
-      "text": "Schreiben Sie zu Ihrem stärksten Prompt einen kurzen Kommentar von zwei bis drei Sätzen: Warum hat genau diese Frage Ihr Verständnis weitergebracht? Formulieren Sie die Begründung so, dass Sie sie einer Mitlernenden/einem Mitlernenden im Chat erklären könnten.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Kommentar zum stärksten Prompt",
-        "zeilen": [
-          {
-            "label": "Bauteil",
-            "text": "Der Kommentar besteht aus zwei bis drei Sätzen: welche Frage wirkte, und warum — nicht eine Zusammenfassung des ganzen Protokolls."
-          },
-          {
-            "label": "Musterformulierung",
-            "text": "«Diese Frage hat gewirkt, weil ich selbst antworten musste — die KI hat mich abgefragt statt mir zu erklären.»"
-          },
-          {
-            "label": "Massstab",
-            "text": "Konkrete Wirkung benennen, was genau geholfen hat — kein pauschales «war gut» und kein neuer Prompt-Vorschlag."
-          }
-        ]
-      },
-      "liefert": "der Kommentar zum stärksten Prompt",
-      "scaffolding": {
-        "strategien": [
-          "Wählen Sie den Prompt, nach dem Sie selbst etwas sagen mussten."
-        ],
-        "satzanfaenge": [
-          "«Diese Frage hat gewirkt, weil …»",
-          "«Gelernt habe ich erst, als …»"
-        ],
-        "produkt": "Der Kommentar schliesst das Protokoll ab und begründet den stärksten Prompt."
-      }
-    }
-  ],
-  "mindmap_zentrum": "Gezielt prompten — fragen, um zu verstehen",
-  "mindmap_aeste": [
-    {
-      "titel": "Bausteine eines guten Prompts",
-      "punkte": [
-        "Rolle vorgeben («Du bist meine Lerncoach/in»)",
-        "Ziel nennen («Ich will es selbst erklären können»)",
-        "Kontext geben (mein KN-Thema, mein Stand)",
-        "Format wünschen (Beispiel, Schritte, Frage zurück)"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Iterativ nachfragen",
-      "punkte": [
-        "«Erkläre einfacher / mit einem Beispiel»",
-        "«Stell mir eine Kontrollfrage»",
-        "«Was habe ich noch nicht verstanden?»",
-        "Schritt für Schritt statt eine Riesenantwort"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Verstehen statt übernehmen",
-      "punkte": [
-        "Antwort zuklappen, selbst wiederholen",
-        "Mit eigenen Worten nacherzählen",
-        "Lücken erkennen und gezielt nachfragen",
-        "Lernfortschritt markieren"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Stolpersteine",
-      "punkte": [
-        "Zu vage gefragt → schwammige Antwort",
-        "Erste Antwort kopiert, nichts behalten",
-        "Keine Kontrollfrage gestellt"
-      ],
-      "optional": true
-    }
-  ],
-  "handlungsprodukt": {
-    "format": "Prompt-Protokoll (kommentierter KI-Dialog)",
-    "abgaben": [
-      "Prompt-Protokoll mit mind. 3 iterativen Prompts und den KI-Antworten",
-      "Markierungen der Stellen mit echtem Lernfortschritt",
-      "Kurzkommentar zum stärksten Prompt (2–3 Sätze)"
-    ],
-    "titel": "Mein Prompt-Protokoll — wie ich mich vom schwammigen zum scharfen Fragen vorgearbeitet habe",
-    "format_detail": "Ein kommentierter KI-Dialog auf ein bis zwei A4-Seiten: mindestens drei iterativ verbesserte Prompts mit den jeweiligen KI-Antworten (gekürzt zitiert), farbig oder mit Symbolen markiert, wo Ihr Verständnis tatsächlich gewachsen ist, plus ein Kurzkommentar zum stärksten Prompt.",
-    "beschreibung": "Ich dokumentiere meinen eigenen KI-Dialog zur Vorbereitung auf meinen nächsten Kompetenznachweis und mache sichtbar, wie ich vom vagen ersten Prompt zu einer Frage komme, die mein Verständnis wirklich weiterbringt. Das Protokoll zeigt nicht die schönste KI-Antwort, sondern meinen Lernweg: Wo habe ich nachgehakt, und wo habe ich gemerkt, dass ich etwas selbst können muss?",
-    "schritte": [
-      {
-        "label": "Ausgangs-Prompt festhalten",
-        "hint": "Schreiben Sie Ihren ersten, bewusst vagen Prompt auf und kopieren Sie die KI-Antwort gekürzt darunter. Haken Sie mit der Prüfliste aus LF1 ab, welche der vier Bausteine fehlen. Das ist Ihr «Vorher»-Bild."
-      },
-      {
-        "label": "Prompts schärfen und eingeben",
-        "hint": "Übernehmen Sie die drei Prompts aus LF2, geben Sie sie nacheinander ein und notieren Sie jede Antwort gekürzt darunter. Der dritte Prompt stellt eine Kontrollfrage."
-      },
-      {
-        "label": "Lernfortschritt markieren",
-        "hint": "Übernehmen Sie aus LF3 Ihre Entscheidungen als Markierung: Häkchen = hier habe ich verstanden, Fragezeichen = hier hat mir die KI nur Arbeit abgenommen. Beide Zeichen müssen im Protokoll vorkommen."
-      },
-      {
-        "label": "Stärksten Prompt kommentieren",
-        "hint": "Setzen Sie den Kommentar aus LF4 ans Ende des Protokolls: welche Frage gewirkt hat und warum, in zwei bis drei Sätzen."
-      },
-      {
-        "label": "Gegen die Kriterien abgleichen",
-        "hint": "Gleichen Sie Ihr Protokoll mit den Kriterien unter «vollständig, wenn» ab: Prüfliste abgehakt, drei Prompts mit Antworten, beide Markierungszeichen, Kommentar. Überarbeiten Sie die eine Stelle, die noch nicht standhält."
-      }
-    ],
-    "schreib_label": "PROMPT-PROTOKOLL HIER ERARBEITEN",
-    "schreib_note": "-> wissen/gezieltes_prompten_lernprozess",
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Du bist meine Lerncoach/in für das Thema … (Rolle)»",
-        "«Mein Ziel ist, dass ich es selbst erklären kann — bitte … (Ziel)»",
-        "«Erkläre das nochmals einfacher / mit einem Beispiel … (Nachfrage)»",
-        "«Dieser Prompt hat mir geholfen, weil … (Kommentar)»"
-      ],
-      "strategien": [
-        "Erst breit fragen, dann mit Rolle/Ziel/Kontext schärfen, dann nachhaken",
-        "Nach jeder Antwort kurz zuklappen und selbst nacherzählen",
-        "Lernfortschritt sofort markieren, solange Sie den Eindruck noch frisch haben"
-      ],
-      "struktur": [
-        "Kopf: Ausgangs-Prompt mit der Prüfliste aus LF1",
-        "Pro Prompt: Frage (LF2) – KI-Antwort gekürzt – Markierung (LF3)",
-        "Abschluss: Kommentar zum stärksten Prompt (LF4)"
-      ]
-    },
-    "musterloesung": {
-      "hinweis": "Erst zeigen, wenn ein eigenes Protokoll steht. Beispiel auf Stufe 3–4: die Schärfung vom vagen zum präzisen Prompt ist sichtbar, der Lernfortschritt ist markiert statt behauptet. Als KN-Thema steht hier «Rechte und Pflichten im Lehrvertrag» — im eigenen Protokoll setzen die Lernenden ihr eigenes Thema ein.",
-      "abschnitte": [
-        {
-          "titel": "Prompt 1 — der vage Einstieg",
-          "zeilen": [
-            {
-              "label": "Meine Frage",
-              "text": "Erkläre mir den Lehrvertrag."
-            },
-            {
-              "label": "KI-Antwort (gekürzt)",
-              "text": "Lange, glatte Übersicht über Vertragsparteien, Dauer, Probezeit, Lohn, Ferien und Auflösung — sechs Absätze, alles allgemein."
-            },
-            {
-              "label": "Meine Markierung",
-              "text": "✗ Nichts hängengeblieben. Ich könnte davon keine drei Sätze selbst wiederholen. Die Frage war zu weit — die KI konnte gar nicht wissen, was ich brauche."
-            }
-          ]
-        },
-        {
-          "titel": "Prompt 2 — Rolle, Ziel und Kontext ergänzt",
-          "zeilen": [
-            {
-              "label": "Meine Frage",
-              "text": "Du bist meine Lerncoach/in. Ich habe in zwei Wochen einen Kompetenznachweis zum Thema «Rechte und Pflichten im Lehrvertrag» und bin im 1. Lehrjahr. Mein Ziel ist, dass ich es selbst erklären kann. Erkläre mir die drei wichtigsten Pflichten des Lehrbetriebs — je in zwei Sätzen und mit einem Beispiel aus dem Arbeitsalltag."
-            },
-            {
-              "label": "KI-Antwort (gekürzt)",
-              "text": "Drei Pflichten mit Beispiel: ausbilden statt nur mitarbeiten lassen (ich werde angeleitet, nicht bloss eingesetzt), Lohn zahlen (jeden Monat, wie im Vertrag vereinbart), für Berufsfachschule und überbetriebliche Kurse freistellen (ohne Lohnabzug)."
-            },
-            {
-              "label": "Meine Markierung",
-              "text": "★ Jetzt konkret. Die Beispiele kann ich mir merken, weil ich sie aus meinem eigenen Alltag kenne. Rolle + Ziel + Kontext haben die Antwort brauchbar gemacht."
-            }
-          ]
-        },
-        {
-          "titel": "Prompt 3 — Kontrollfrage statt weiterer Erklärung",
-          "zeilen": [
-            {
-              "label": "Meine Frage",
-              "text": "Erkläre nichts mehr. Stell mir stattdessen drei Kontrollfragen zu diesen drei Pflichten und sag mir danach, was in meiner Antwort noch fehlt."
-            },
-            {
-              "label": "KI-Antwort (gekürzt)",
-              "text": "Drei Fragen; nach meiner Antwort der Hinweis, dass ich bei der Freistellung zwar die Pflicht genannt habe, aber nicht, an wen ich mich wende, wenn sie nicht eingehalten wird."
-            },
-            {
-              "label": "Meine Markierung",
-              "text": "★ Hier ist der Lernschritt passiert. Ich musste selbst formulieren, und die Lücke wurde sichtbar — nicht die KI hat sie mir erklärt, ich habe sie gemerkt."
-            }
-          ]
-        },
-        {
-          "titel": "Kommentar zum stärksten Prompt",
-          "zeilen": [
-            {
-              "text": "Prompt 3 hat mir am meisten gebracht, weil ich dort selbst antworten musste. Prompt 2 war die beste Erklärung, aber Erklärungen kann ich nachlesen. Gelernt habe ich erst, als die KI mich abgefragt hat statt umgekehrt."
-            },
-            {
-              "text": "Für den Kompetenznachweis nehme ich mit: zuerst Rolle, Ziel und Kontext angeben — und dann die KI fragen lassen, nicht antworten lassen."
-            }
-          ]
-        }
-      ]
-    }
-  },
-  "methoden": [
-    {
-      "ref": "hko-prompt-schaerfen",
-      "fuer": "für die drei Prompts des Protokolls"
-    },
-    {
-      "ref": "hko-methodennotiz",
-      "fuer": "für den Kommentar zum stärksten Prompt"
-    },
-    {
-      "ref": "lm-17-2-stichwortnotizen",
-      "fuer": "für das gekürzte Festhalten der KI-Antworten",
-      "tun": "Kürzen Sie jede KI-Antwort auf Schlüsselwörter. Das Protokoll soll Ihren Lernweg zeigen, nicht die Länge der Antworten."
-    },
-    {
-      "ref": "lm-16-2-statement",
-      "fuer": "für den Kurzkommentar von zwei bis drei Sätzen",
-      "tun": "Schreiben Sie den Kommentar in drei Zügen: welcher Prompt, was er bewirkt hat, warum er stärker war als die anderen."
-    }
-  ],
-  "reflexion_fragen": [
-    {
-      "nr": "R1",
-      "text": "Was hat mich beim Vergleich meiner Prompts am meisten überrascht — wie stark hat die Art der Frage die Antwort verändert?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R2",
-      "text": "Wo in meiner Ausbildung muss ich noch fragen können, statt nur fertige Antworten zu übernehmen?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Was ändere ich beim nächsten KI-Dialog konkret, damit ich verstehe statt nur abnicke?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle 4 Leitfragen schriftlich beantwortet",
-        "Gutes und schlechtes Prompten an eigenen Beispielen unterschieden",
-        "Übernehmen vs. Nachhaken pro Antwort begründet entschieden"
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Zentrum und vier Ast-Titel übernommen",
-        "Pro Ast eigene Detail-Punkte ergänzt",
-        "Verbindung zwischen Prompt-Bausteinen und Lernfortschritt erkennbar"
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Die vier Prompt-Bausteine am Ausgangs-Prompt abgehakt",
-        "Mindestens drei iterativ verbesserte Prompts mit KI-Antworten dokumentiert",
-        "Lernfortschritt mit Häkchen und Fragezeichen im Dialog markiert",
-        "Kurzkommentar zum stärksten Prompt vorhanden"
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle 3 Reflexionsfragen beantwortet",
-        "Konkrete Konsequenz für den nächsten KI-Dialog benannt"
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Herausforderung lesen, LF1-LF2, Mindmap, Ausgangs-Prompt und geschärfte Prompts im Chat testen",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Protokoll markieren, Kommentar schreiben und gegen die Kriterien abgleichen",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
-  "herausforderung": {
-    "buchstabe": "A",
-    "label": "Gezielt prompten"
-  },
+  "situation_text": "Ich bin im 1. Lehrjahr. In der Schule soll ich bald an einem neuen Beispiel erklären, woran ich eine Beobachtung von einer Deutung unterscheide. In meiner Kursnotiz steht: «Beobachtung: was man sehen oder hören kann. Deutung: was man daraus schliesst. Grenzfall: ‹Sie lacht› ist eine Beobachtung, ‹Sie freut sich› schon eine Deutung.» Gestern hat mir eine KI sofort eine fertige Erklärung mit Beispiel geschrieben, und beim Lesen war alles klar. Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten. Meine Kollegin zeigt mir, wie eine KI auf einen eigenen Versuch mit der Bitte um einen Hinweis antwortet: «Hinweis: Kann man das sehen oder hören?» Bis zur Prüfung habe ich zwei freie Abende. Ich will die KI weiter nutzen, aber so, dass ich am Schluss selbst erklären kann, was ich gelernt habe.",
+  "zahlen_tabelle": [],
+  "leitfrage": "Wie nutze ich die schnelle Hilfe, damit ich den Unterschied selbst erklären kann?",
   "mehrdeutigkeit": {
     "explizit": true,
-    "trade_off": "Effizienz vs. echtes Verständnis",
-    "hint": "Beide Pole sind legitim: Eine schnelle, fertige KI-Antwort spart Zeit, und Zeit ist vor einem KN knapp. Gleichzeitig nützt Ihnen die schönste Antwort nichts, wenn Sie sie im KN nicht selbst wiedergeben können. Bewertet wird nicht, ob Sie schnell oder langsam arbeiten, sondern ob Sie bewusst entscheiden, wann Tempo reicht und wann Sie auf Verständnis bestehen."
-  },
-  "dekontextualisierung": {
-    "frage": "Wie stelle ich in einem ganz anderen Fach oder im Betrieb eine Frage an die KI, damit ich am Ende selbst etwas kann — und nicht nur eine Antwort besitze?",
-    "ziel": "KI macht mich schneller, aber nicht automatisch kompetenter — wer gezielt fragt, behält die Kontrolle über den eigenen Lernprozess."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T4 Verantwortung: KI-Einsatz im Betrieb verantworten.",
-    "r3_voraussicht": "T7 Arbeiten in der Zukunft: KI als Arbeitswerkzeug einordnen."
+    "trade_off": "Schnelle Hilfe vs. selbst zeigen, was ich kann",
+    "hint": "Eine fertige Erklärung spart Zeit. Ob Sie den Stoff können, zeigt erst Ihre eigene Erklärung. Wie viel Hilfe nehmen Sie, und wie prüfen Sie sich?"
   },
   "quellen_anker": [
     {
-      "ref": "ohne Lehrmittel",
-      "titel": "KI-Tools, eigener Kompetenznachweis und eine selbstgewählte verlässliche Quelle als Material — kein Lehrmittelkapitel",
-      "seiten": "—",
+      "ref": "Kap. 20.6",
+      "titel": "Lern- und Prüfungsstrategien",
+      "unterueberschrift": "Lerntipps, eigene Worte",
+      "seiten": "Seite 444",
       "fuer_leitfrage": [
         1,
         2,
         3,
         4
       ]
+    },
+    {
+      "ref": "Kap. 20.3",
+      "titel": "Zielformulierung",
+      "unterueberschrift": "Klare, konkrete Ziele",
+      "seiten": "Seite 438",
+      "fuer_leitfrage": [
+        1
+      ]
+    }
+  ],
+  "leitfragen_intro": "Ihr Umgang mit der KI im Hinweisdialog: LF1 klärt Ihr Lernziel, LF2 liefert zwei Eingaben, LF3 eine Grenze für die Hilfe mit Eigenprobe, LF4 Ihre begründete Wahl.",
+  "auftakt_typ": "pfad",
+  "leitfragen": [
+    {
+      "nr": 1,
+      "bloom": "Verstehen",
+      "knoten_ref": "Kap. 20.3 | S. 438 · Kap. 20.6 | S. 444",
+      "text": "Erklären Sie den Unterschied zwischen einem Lernziel und einem Auftrag an die KI. Woran kann jemand beobachten, ob Sie den Stoff wirklich können?",
+      "liefert": "Lernziel und Auftrag an die KI",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Lernziel: was Sie danach selbst zeigen können, klar und konkret (S. 438).",
+          "Auftrag: Zweck der Hilfe, etwa ein Hinweis zu einer Stelle. Er dient dem Lernziel."
+        ],
+        "satzanfaenge": [
+          "«Mein Lernziel ist, dass ich …»",
+          "«Von der KI will ich nur …»",
+          "«Ob ich es kann, sieht man, wenn …»"
+        ],
+        "produkt": "Ihr Lernziel steht im Dialog vor der ersten Eingabe (Schritt 01)."
+      },
+      "loesung": {
+        "kern": "Lernziel = beobachtbares Können; Auftrag dient ihm",
+        "zeilen": [
+          {
+            "label": "Lernziel",
+            "text": "Ein Zustand, den ich nach dem Üben selbst zeige: an einem neuen Beispiel Beobachtung und Deutung unterscheiden. Gute Ziele sind klar und konkret (S. 438).",
+            "quelle": "Kap. 20.3, S. 438"
+          },
+          {
+            "label": "Auftrag an die KI",
+            "text": "Was die KI tun soll, etwa einen Hinweis zu einer unsicheren Stelle geben. Er dient dem Lernziel; ein fertiger Text ist zuerst nur Material (Fallüberlegung)."
+          },
+          {
+            "label": "Beobachtbar",
+            "text": "Ich erkläre den Unterschied ohne Vorlage mit eigenen Worten an einem neuen Beispiel. Den Stoff mit eigenen Worten erklären ist ein Lerntipp (S. 444).",
+            "quelle": "Kap. 20.6, S. 444"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "«Ich habe die Erklärung gelesen» als Lernziel nehmen. Lesen zeigt noch nicht, dass ich es selbst kann."
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "Lernziel als Können formuliert",
+        "Auftrag an die KI davon getrennt",
+        "ein beobachtbares Zeichen genannt"
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Der Auftrag sagt der KI, was sie tun soll.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ja. Der Auftrag beschreibt die Hilfe, etwa einen Hinweis zu einer Stelle. Er dient dem Lernziel."
+            }
+          },
+          {
+            "wer": "Marko",
+            "text": "War es beim Lesen klar, kann ich es.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Klar beim Lesen heisst nicht, dass ich es selbst erklären kann; das zeigt erst der Versuch ohne Vorlage (Situation)."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "bloom": "Anwenden",
+      "knoten_ref": "Kap. 20.6 | S. 444 · eigener Fall",
+      "text": "Schreiben Sie zwei Eingaben (Prompts) an eine KI: Ziel, eigener Versuch und Bitte um genau einen Hinweis, dann eine zweite, die auf die Antwort von S. 1 eingeht.",
+      "liefert": "Zwei Eingaben an die KI",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "Eingabe 1: Ziel, Ihr Versuch und die Stelle, wo Sie unsicher sind.",
+          "Antwort 2: aus einem zugelassenen KI-Werkzeug, sonst selbst schreiben («erwartet»)."
+        ],
+        "satzanfaenge": [
+          "«Mein Ziel: … Mein Versuch: …»",
+          "«Gib mir nur einen Hinweis zu …»"
+        ],
+        "produkt": "Eingaben und gekürzte Antworten kommen in Ihren Dialog (Schritt 02)."
+      },
+      "loesung": {
+        "kern": "Eingabe 1 mit Versuch, Eingabe 2 geschärft",
+        "zeilen": [
+          {
+            "label": "Eingabe 1",
+            "text": "Ziel nennen, eigenen Versuch eingeben, unsichere Stelle nennen und um genau einen Hinweis bitten, etwa: «Mein Versuch: … Ist mein zweiter Satz eine Beobachtung? Gib mir nur einen Hinweis.» (Fallüberlegung)"
+          },
+          {
+            "label": "Antwort prüfen",
+            "text": "Die Antwort auf S. 1 ist ein Hinweis, keine fertige Lösung. Ob er stimmt, zeigt die Kursnotiz: Was man sehen oder hören kann, ist eine Beobachtung."
+          },
+          {
+            "label": "Eingabe 2",
+            "text": "Geht auf die Antwort von S. 1 ein und schärft: genau eine Stelle, genau ein Hinweis, kein fertiger Text; danach folgt die eigene Probe."
+          },
+          {
+            "label": "Antwort 2",
+            "text": "Mit einem Werkzeug, das Ihre Schule zulässt: echte Antwort kürzen. Sonst in einem Satz schreiben, was die KI wohl antwortet, und mit «erwartet» kennzeichnen."
+          },
+          {
+            "label": "Lernstrategie",
+            "text": "Den Stoff mit eigenen Worten wiederholen und erklären sind Lerntipps; die Eingaben lassen dafür Raum (S. 444).",
+            "quelle": "Kap. 20.6, S. 444"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Nur das Thema eingeben («Erkläre Beobachtung und Deutung») und die Antwort abschreiben."
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "Eingabe 1 mit Ziel, Versuch, Bitte",
+        "Eingabe 2 geht auf die Antwort ein"
+      ],
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Lena",
+            "text": "Mit Versuch in der Eingabe passt es besser.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ja. Wer nur das Thema eingibt, bekommt meist eine fertige Erklärung. Der Versuch zeigt der KI, wo ich stehe (Fallüberlegung)."
+            }
+          },
+          {
+            "wer": "Jonas",
+            "text": "Eine ganze Lösung ist auch ein Hinweis.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nein. Ein Hinweis ist eine kurze Hilfe an einer Stelle, keine fertige Lösung. Kommt eine Lösung, bitte ich um genau einen Hinweis."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "handlungsprodukt": {
+    "format": "Hinweisdialog mit einer KI und eigene Erklärung mit Beispiel",
+    "titel": "Mein Hinweisdialog mit eigener Erklärung",
+    "format_detail": "Ein Dialog in vier Beiträgen: Ihre zwei Eingaben, die Antwort von S. 1 und eine zweite Antwort, in Stichworten oder kurzen Sätzen. Die zweite Antwort stammt aus einem KI-Werkzeug, das an Ihrer Schule zugelassen ist, oder Sie schreiben sie selbst und kennzeichnen sie mit «erwartet». Als Abschluss Ihre eigene Erklärung an einem neuen Beispiel mit Grenzfall und der Stelle in der Kursnotiz, darunter 2–3 Sätze, warum Sie diesen Dialogschritt gewählt haben.",
+    "beschreibung": "Ich bitte eine KI um einen gezielten Hinweis statt einer fertigen Erklärung und prüfe mein Können an einem eigenen Beispiel.",
+    "schritte": [
+      {
+        "label": "01 Lernziel festhalten",
+        "hint": "Halten Sie mit LF1 fest, was Sie danach selbst zeigen können und was die KI dafür leisten soll.",
+        "fundstelle": "S. 2"
+      },
+      {
+        "label": "02 Zwei Eingaben erproben",
+        "hint": "Übernehmen Sie aus LF2 Ihre zwei Eingaben. Notieren Sie beide Antworten in Stichworten.",
+        "fundstelle": "S. 3"
+      },
+      {
+        "label": "03 Grenze und Probe einsetzen",
+        "hint": "Setzen Sie Ihre Antwort c) aus LF3 ein: eine Grenze für die Hilfe und Ihre Eigenprobe an einem neuen Beispiel.",
+        "fundstelle": "S. 5"
+      },
+      {
+        "label": "04 Wahl begründen",
+        "hint": "Begründen Sie mit LF4 Ihre Wahl in 2–3 Sätzen. Ihr Gegenüber stellt eine Rückfrage, Sie antworten.",
+        "fundstelle": "S. 6"
+      },
+      {
+        "label": "05 Mit Kriterien prüfen",
+        "hint": "Prüfen Sie Erklärung und Dialog mit den Kriterien. Halten Sie eine Änderung mit Grund fest."
+      }
+    ],
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Hinweisdialog: zwei Eingaben, zwei Antworten in Stichworten",
+      "Eigene Erklärung, neues Beispiel mit Grenzfall, Stelle in der Kursnotiz",
+      "2–3 Sätze zur Wahl, eine Rückfrage mit Ihrer Antwort"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Bruttolohn und Nettolohn",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Dialog mit der KI",
+          "wechsel": [
+            {
+              "wer": "Ich",
+              "text": "Ziel: Brutto und Netto selbst erklären. Versuch: Netto ist mehr. Nur einen Hinweis, bitte."
+            },
+            {
+              "wer": "KI",
+              "text": "Hinweis: Was wird vom Lohn abgezogen?"
+            },
+            {
+              "wer": "Ich",
+              "text": "Netto bleibt nach den Abzügen. Stimmt mein Satz jetzt?"
+            },
+            {
+              "wer": "KI",
+              "text": "Ja. Prüfen Sie es an Ihrer eigenen Lohnabrechnung."
+            }
+          ]
+        },
+        {
+          "titel": "Meine Erklärung und Probe",
+          "eintraege": [
+            {
+              "text": "Erklärt ohne Vorlage: Brutto vor, Netto nach den Abzügen. Grenzfall: «Lohn» ohne Zusatz"
+            },
+            {
+              "text": "Probe: eigene Abrechnung, Zeile «Nettolohn»"
+            },
+            {
+              "text": "Wahl: Der Hinweis liess mich selbst denken."
+            }
+          ]
+        }
+      ]
+    },
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Beobachtung und Deutung erklären",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Dialoge geschrieben sind. Antwort 1 steht auf S. 1, Antwort 2 ist erwartet; ein zugelassenes Werkzeug antwortet anders. Achten Sie auf Lernziel, Bitte um einen Hinweis, Abgleich mit der Kursnotiz und eigene Probe.",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Dialog mit der KI",
+          "wechsel": [
+            {
+              "wer": "Ich",
+              "text": "Ziel: Beobachtung und Deutung selbst trennen. Versuch: «Er rennt zum Bus» ist eine Deutung. Gib mir nur einen Hinweis zu diesem Satz."
+            },
+            {
+              "wer": "KI (S. 1)",
+              "text": "Hinweis: Kann man das sehen oder hören?"
+            },
+            {
+              "wer": "Ich",
+              "text": "Rennen kann man sehen, also eine Beobachtung. Ist «Er hat Angst, den Bus zu verpassen» eine Deutung? Nur ja oder nein mit Grund."
+            },
+            {
+              "wer": "KI erwartet",
+              "text": "Ja: Das schliesst man daraus, sehen kann man es nicht."
+            }
+          ]
+        },
+        {
+          "titel": "Meine Erklärung und Probe",
+          "eintraege": [
+            {
+              "text": "Beobachtung: was ich sehe oder höre. Deutung: was ich daraus schliesse."
+            },
+            {
+              "text": "Neues Beispiel mit Grenzfall: «Sie schaut auf die Uhr» (Beobachtung), «Sie hat es eilig» (Deutung)"
+            },
+            {
+              "text": "Stelle: Kursnotiz, Grenzfall «Sie lacht» / «Sie freut sich»"
+            },
+            {
+              "text": "Wahl: Der Hinweis zu meinem Satz half, weil ich danach selbst weiterkam."
+            },
+            {
+              "text": "Grenze: Ob die KI recht hat, prüfe ich an der Kursnotiz, nicht an der KI."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "feedback_kriterien": [
+    {
+      "kn_kriterium": "Fachkorrektheit",
+      "dimension": "SuK",
+      "stufen": [
+        "Die Erklärung fehlt oder ist falsch.",
+        "Die Erklärung ist teilweise richtig.",
+        "Die Erklärung ist richtig und passt zum Beispiel.",
+        "Die Erklärung ist richtig und zeigt am Beispiel, wo die Grenze liegt."
+      ],
+      "indikator_produkt": "Die eigene Erklärung stimmt mit der Kursnotiz und zeigt den Grenzfall."
+    },
+    {
+      "kn_kriterium": "Technologisches Prinzip",
+      "dimension": "Ges",
+      "stufen": [
+        "Der Umgang mit der Hilfe bleibt offen.",
+        "Das Lernziel oder der Zweck der Hilfe ist genannt.",
+        "Lernziel, Hilfe und eigene Probe passen zusammen.",
+        "Lernziel, Hilfe, Grenze der Hilfe und eigene Probe passen zusammen; die Wahl ist begründet."
+      ],
+      "indikator_produkt": "Lernziel, Bitte um einen Hinweis und Probe passen zusammen."
     }
   ],
   "lernfortschritt": {
-    "kriterien": [
-      {
-        "kriterium": "Prompt-Qualität",
-        "indikator": "Baut Rolle, Ziel, Kontext und Format bewusst in mindestens einen Prompt ein.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Iteration",
-        "indikator": "Zeigt mindestens drei aufeinander aufbauende Prompts und hakt gezielt nach.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Lernfortschritt sichtbar machen",
-        "indikator": "Markiert im Dialog, wo Verständnis gewachsen ist und wo die KI nur Arbeit abgenommen hat.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Mehrdeutigkeit anerkennen",
-        "indikator": "Benennt im Kommentar den Zielkonflikt zwischen Tempo und echtem Verständnis.",
-        "gewicht_prozent": 25
-      }
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_100": "Machen Sie eine zweite Probe mit einem schwierigeren Beispiel. Notieren Sie, ob Sie dafür noch einen Hinweis brauchten."
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Lernziel und Auftrag an die KI (LF1)"
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-16-1-diskussion",
+      "fuer": "für Rückfragen an die KI und an Ihr Gegenüber",
+      "tun": "Fragen Sie zurück, bevor Sie etwas übernehmen: «Habe ich richtig verstanden, dass …?» Antworten Sie in der Ich-Form."
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für die Begründung Ihrer Wahl",
+      "tun": "Nennen Sie Ihre Wahl, den Grund und ein Beispiel aus Ihrem Dialog."
+    }
+  ],
+  "mindmap_zentrum": "Schnelle Hilfe oder selbst prüfen",
+  "mindmap_aeste": [
+    {
+      "titel": "Ziel klären",
+      "punkte": [
+        "Lernziel",
+        "Lernstrategie"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Hilfe wählen",
+      "punkte": [
+        "Prompt",
+        "Hinweis"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Eigenes Können prüfen",
+      "punkte": [
+        "Eigenprobe",
+        "Rückfrage"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Ist mein Lernziel beobachtbar, und half mir die KI nur dafür?",
+      "Kann ich den Unterschied an einem neuen Beispiel ohne Vorlage erklären?"
     ],
-    "scaffold_90": "Vorgegebene Prompt-Bausteine-Liste (Rolle/Ziel/Kontext/Format) und ein Protokoll-Raster als Lückentext.",
-    "scaffold_100": "Zusätzlich: denselben Ausgangs-Prompt zweimal stellen — einmal vage, einmal scharf — und die beiden Antworten direkt gegenüberstellen."
+    "mitnahme": [
+      "Eine Hilfe passend zum Lernziel wählen",
+      "Mein Können mit einem Beispiel prüfen",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Lernziel",
+          "nach": "Hinweis",
+          "text": "bestimmt, wozu ich bitte um einen"
+        },
+        {
+          "von": "Prompt",
+          "nach": "Hinweis",
+          "text": "verlangt genau einen"
+        },
+        {
+          "von": "Hinweis",
+          "nach": "Eigenprobe",
+          "text": "wird geprüft mit einer"
+        },
+        {
+          "von": "Lernstrategie",
+          "nach": "Eigenprobe",
+          "text": "zeigt sich beim Erklären in der"
+        },
+        {
+          "von": "Rückfrage",
+          "nach": "Eigenprobe",
+          "text": "macht eine unklare Stelle sichtbar in der"
+        },
+        {
+          "von": "Eigenprobe",
+          "nach": "gilt auch bei …",
+          "text": "hilft auch bei"
+        }
+      ],
+      "transfer": "Eine Spielanleitung selbst erklären oder eine kurze Wegbeschreibung ohne Vorlage wiedergeben: Hilfe holen, dann selbst zeigen.",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Lernstoff portionieren",
+          "Verteilt lernen"
+        ],
+        "mit_medien": [
+          "Denkleistung",
+          "Abgeben"
+        ]
+      },
+      "quercheck": [
+        "Ja, wenn das Ziel ein Können nennt (neues Beispiel erklären) und die KI nur einen Hinweis zu einer Stelle gab.",
+        "Ja, wenn ich ohne Bildschirm ein eigenes Beispiel trenne und es mit dem Grenzfall der Kursnotiz übereinstimmt."
+      ],
+      "mitnahme": [
+        "Zuerst das Ziel klären, dann um genau einen Hinweis bitten.",
+        "Ein neues Beispiel zeigt, ob ich es selbst kann.",
+        "Wann eine fertige Erklärung doch sinnvoll ist."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1: Lernziel und Auftrag getrennt",
+        "LF2: zwei Eingaben, Antworten gekürzt",
+        "LF4: Wahl mit Nachweis"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): in ganzen Sätzen"
+      ]
+    },
+    {
+      "produkt": "Hinweisdialog mit eigener Erklärung",
+      "vollstaendig_wenn": [
+        "Zwei Eingaben, zwei gekürzte Antworten",
+        "Eigene Erklärung mit neuem Beispiel und Grenzfall",
+        "Wahl begründet, Rückfrage beantwortet"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation, LF1 und LF2 (Lernziel, zwei Eingaben)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel, LF4 mit Rückfrage",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Dialog prüfen und überarbeiten, Begriffsnetz, Rückblick",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo sonst steht eine schnelle Hilfe bereit, obwohl ich am Schluss selbst zeigen muss, was ich kann?",
+    "ziel": "Wer vom Lernziel her entscheidet, bittet um eine begrenzte Hilfe und prüft sein Können mit einer eigenen Probe, statt eine fertige Lösung für das eigene Können zu halten."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Gezieltes, iteratives Prompten als Werkzeug für echtes Verständnis statt fertiger Antworten.",
-    "lehrmittel_anker": "Ohne Lehrmittel — Material sind die KI-Tools selbst, der eigene kommende KN und eine selbstgewählte verlässliche Quelle.",
-    "kn_aktivierung": "Im KN erscheint diese Herausforderung als das Element Prompt-Qualität — kann die Lernende zeigen, dass sie die KI gezielt zum Verstehen einsetzt, statt die erste Antwort zu übernehmen?",
-    "transfer_check": "Vor jedem KI-Einsatz fragen: Hilft mir diese Frage, selbst etwas zu können — oder nimmt sie mir nur Arbeit ab?"
+    "kernkonzept": "Vom Lernziel her um einen gezielten Hinweis bitten und das eigene Können mit einer Probe an einem neuen Beispiel zeigen",
+    "lehrmittel_anker": "Kap. 20.3 S. 438 (klare, konkrete Ziele), Kap. 20.6 S. 444 (Lerntipps: mit eigenen Worten erklären, portionieren und verteilt lernen, Lernpartnerschaft).",
+    "kn_aktivierung": "Im KN entscheidet die Lernende, ob sie den fertigen Sprechtext der KI nutzt oder zuerst selbst erklärt, und zeigt mit einer eigenen Probe, dass sie die Einweisung am Tauschregal selbst erklären kann.",
+    "transfer_check": "Kann die Lernende in einem neuen Fall ein Lernziel nennen, die Hilfe darauf begrenzen und mit einer eigenen Probe zeigen, was sie selbst kann?"
   },
   "sk_anker": [
     {
-      "sk": 3,
-      "wo": "In LF2 und im Protokoll entwickelt die Lernende eigenständig bessere Prompts und probiert neue Frageweisen aus, statt bei der vagen Standardfrage zu bleiben."
+      "sk": 8,
+      "wo": "spuren.*.leitfragen[0] — LF3 b) plant zwei Gelegenheiten für einen neuen eigenen Versuch bis zur Prüfung"
+    },
+    {
+      "sk": 6,
+      "wo": "spuren.*.leitfragen[1] — LF4 begründet die Wahl des Dialogschritts und beantwortet eine Rückfrage"
     },
     {
       "sk": 2,
-      "wo": "In LF3 setzt die Lernende sich pro Antwort das Ziel «verstehen statt übernehmen» und passt ihr Vorgehen an, wenn ein Prompt nicht wirkt."
-    },
-    {
-      "sk": 11,
-      "wo": "Im Kommentar (LF4) und in Reflexion R3 benennt die Lernende den Zielkonflikt zwischen Tempo und echtem Verständnis, statt eine Seite zu streichen."
+      "wo": "leitfragen[0] + Produkt — Lernziel setzen und die zweite Eingabe nach der Antwort anpassen"
     }
   ],
-  "auftakt_typ": "pfad",
-  "bereitet_vor": {
-    "fuer": [
-      "B",
-      "C"
-    ],
-    "material": "Das Prompt-Protokoll mit den geschärften Prompts",
-    "verbindlich": false
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 20.6 | S. 444",
+          "text": "Formulieren Sie für Schritt 03 eine Grenze für die Hilfe der KI und eine Eigenprobe an einem neuen Beispiel. Stützen Sie sich auf a) und b).",
+          "liefert": "Grenze der Hilfe und eigene Probe",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Grenze: Was soll die KI nicht tun? Eigenprobe: Woran zeigen Sie, dass Sie es können?"
+            ],
+            "satzanfaenge": [
+              "«Die KI gibt mir nur …; danach erkläre ich …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als Grenze und Probe in den Dialog (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Eigene Worte, verteiltes Üben, Probe am Beispiel",
+            "quelle_ref": "Kap. 20.6 | S. 444",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Den Lernstoff mit eigenen Worten wiederholen oder jemandem erklären (verschiedene Eingangskanäle). Auch gültig: portionieren und verteilt lernen, gegenseitig erklären und abfragen, nur Verstandenes lernen.",
+                "quelle": "Kap. 20.6, S. 444"
+              },
+              {
+                "label": "b)",
+                "text": "Eigene Beobachtung: Definition und Beispiel stimmen mit der Kursnotiz, beim Grenzfall bin ich unsicher. Fallüberlegung: am ersten Abend ein neues Beispiel aufschreiben, am zweiten es jemandem ohne Vorlage erklären (verteilt lernen, S. 444).",
+                "quelle": "Fall; Kap. 20.6, S. 444"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Die KI gibt mir nur einen Hinweis zu meinem zweiten Satz, keine fertige Erklärung. Danach erkläre ich ein neues Beispiel ohne Bildschirm und vergleiche es mit dem Grenzfall der Kursnotiz."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "die Probe das Lernziel aus LF1 beobachtbar macht und die Hilfe auf eine Stelle begrenzt; das ist eigene Übertragung von S. 444."
+              }
+            ]
+          },
+          "anlass": "«Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten.»",
+          "fragen": [
+            "Welche zwei Lerntipps helfen, einen Stoff selbst erklären zu können? Notieren Sie je den Tipp, die Seite und was er für Sie bedeutet.",
+            "Prüfen Sie Ihren Versuch aus LF2 an der Kursnotiz: Was stimmt schon? Planen Sie Ihre Lernstrategie: zwei Gelegenheiten für einen neuen Versuch, je mit Tätigkeit."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Gehen Sie die Lerntipps auf S. 444 Zeile für Zeile durch: Hilft das beim Erklären?"
+              ],
+              "satzanfaenge": [
+                "«Der Tipp … heisst für mich …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Vergleichen Sie Satz für Satz mit Definition und Grenzfall der Kursnotiz."
+              ],
+              "satzanfaenge": [
+                "«Am … versuche ich …, indem ich …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Stelle (Seite)",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Lerntipps sind notiert",
+              "Zu jedem Tipp steht die Seite"
+            ],
+            [
+              "Versuch an der Kursnotiz geprüft",
+              "Zwei Gelegenheiten mit Tätigkeit geplant"
+            ]
+          ],
+          "auftrag": "Lesen Sie in Kap. 20.6 die Lerntipps auf S. 444. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "20.6",
+            "seiten": "S. 444",
+            "thema": "Lerntipps für eine erfolgreiche Informationsaufnahme"
+          },
+          "fertig_wenn": [
+            "Grenze für die KI-Hilfe genannt",
+            "Die Probe passt zum Lernziel"
+          ],
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Mira",
+                  "text": "Auch Pausen sind ein Lerntipp.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Ja. Das Gehirn braucht Pausen, um Gelerntes zu speichern (Kap. 20.6, S. 444)."
+                  }
+                },
+                {
+                  "wer": "Ben",
+                  "text": "Einmal lange lernen reicht am besten.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Nein. Mehrmaliges, verteiltes Lernen erhöht die Behaltensquote (Kap. 20.6, S. 444)."
+                  }
+                }
+              ]
+            },
+            null
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 20.6 · Modell ↔ eigener Fall",
+          "pol_typ": "modell_eigener_fall",
+          "text": "Kap. 20.6 (S. 444) nennt Lernstrategien. Erst die fertige Erklärung lesen, dann selbst erklären, oder erst selbst versuchen, dann einen Hinweis holen? Entscheiden Sie. Wo passt die Strategie bei Ihnen nicht?",
+          "liefert": "Begründete Wahl des Dialogschritts",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Zu zweit: Person 1 erklärt, Person 2 fragt zurück, Person 1 antwortet. Dann tauschen Sie."
+            ],
+            "satzanfaenge": [
+              "«Zuerst lesen hilft, wenn …»",
+              "«Zuerst selbst versuchen zeigt …»",
+              "«Ich wähle …, weil …; mein Nachweis ist …»"
+            ],
+            "produkt": "Wahl und Antwort auf die Rückfrage kommen in 2–3 Sätzen unter den Dialog (Schritt 04)."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Lehrmittel-Modell ↔ eigener Dialog",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Das Modell ist genannt: Den Stoff mit eigenen Worten wiederholen oder erklären festigt ihn (Kap. 20.6, S. 444).",
+                "Beide Wege sind mit Nutzen und Eigenprobe verglichen; eine Grenze im eigenen Fall ist genannt.",
+                "Die Wahl ist begründet und nennt einen Nachweis: ein neues Beispiel ohne Vorlage erklären.",
+                "Die Rückfrage von Person 2 ist beantwortet; die Antwort präzisiert die Wahl. Rollen danach getauscht."
+              ],
+              "beispiel_pol_1": "Zuerst lesen: «Ich lese die fertige Erklärung einmal zur Orientierung, weil mir der Grenzfall noch unklar ist. Die Lernstrategie, mit eigenen Worten zu erklären, passt bei mir nur zum Teil: Ohne Vorlage kenne ich den Grenzfall noch nicht. Danach lege ich die Erklärung weg und erkläre ein neues Beispiel. Mein Nachweis: Ich trenne ‹Sie schaut auf die Uhr› und ‹Sie hat es eilig› ohne Vorlage.»",
+              "beispiel_pol_2": "Zuerst selbst versuchen: «Ich schreibe zuerst meinen eigenen Versuch und hole nur zum unsicheren Satz einen Hinweis. So sehe ich, was ich schon kann. Die Lernstrategie, mit eigenen Worten zu erklären, passt nur zum Teil: Beim Grenzfall weiss ich zu wenig, dort hole ich Hilfe. Mein Nachweis ist ein neues Beispiel, das ich meiner Kollegin erkläre.»",
+              "nicht_tragfaehig": "Nur «Die KI weiss es besser, ich lese einfach» oder «Ich nutze keine KI» – ohne Bezug zum Lernziel und ohne eigenen Nachweis."
+            }
+          },
+          "fertig_wenn": [
+            "beide Wege mit Nutzen verglichen",
+            "Wahl mit Nachweis und Grenze begründet",
+            "Rückfrage beantwortet"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Elif",
+                "text": "Ein Hinweis ersetzt das Erklären nicht.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ja. Ein Hinweis hilft an einer Stelle; erklären und zeigen, was ich kann, muss ich selbst (Fallüberlegung)."
+                }
+              },
+              {
+                "wer": "Tim",
+                "text": "Die KI erklärt besser, ich muss nicht.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Ohne Bildschirm hilft die KI nicht; das Können muss ich selbst zeigen (Situation)."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Weg",
+          "Nutzen",
+          "Eigenprobe"
+        ],
+        "hinweis": "Eine Zeile je Weg genügt. Bei «Eigenprobe»: Woran zeigt sich danach, dass Sie es selbst können?",
+        "loesung_zeilen": [
+          [
+            "Zuerst fertige Erklärung lesen",
+            "rasche Orientierung beim Grenzfall",
+            "neues Beispiel ohne Vorlage"
+          ],
+          [
+            "Zuerst selbst versuchen, dann Hinweis",
+            "zeigt, was ich schon kann",
+            "Beispiel jemandem erklären"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
+        "beispiel": [
+          "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "bruecke": [
+        "«Das Lehrmittel (S. 444) zeigt mir …»",
+        "«Für meine Erklärung übernehme ich …»",
+        "«Selbst probiere ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Rückfrage und Antwort zu Ihrer Wahl"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Formulieren Sie für Schritt 03 eine Grenze für die Hilfe der KI und eine Eigenprobe an einem neuen Beispiel. Stützen Sie sich auf a) und b).",
+          "liefert": "Grenze der Hilfe und eigene Probe",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Grenze: Was soll die KI nicht tun? Eigenprobe: Woran zeigen Sie, dass Sie es können?"
+            ],
+            "satzanfaenge": [
+              "«Die KI gibt mir nur …; danach erkläre ich …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als Grenze und Probe in den Dialog (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Selbst erarbeiten bleibt hängen; Probe am Beispiel",
+            "quelle_ref": "q-122a-pflicht",
+            "quelle_stand": "2026-12-04",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Abgeben: Monotones, was man nicht gerne tut (34:48–34:50). Behalten: Kritisches, Kreatives und Anstrengendes (34:53). Dazu der Versuch: Vom KI-Text weiss Tobias keinen Satz mehr (32:12–32:15), den eigenen Text hat die zweite Person im Kopf (31:57–32:38).",
+                "quelle": "Quelle, 31:57–34:57"
+              },
+              {
+                "label": "b)",
+                "text": "Wie ohne Medien: Definition und Beispiel stimmen, beim Grenzfall unsicher; zwei Abende mit neuem Beispiel und Erklären ohne Vorlage. Bezug zu a): Hängen bleibt, was ich selbst erarbeite (eigene Übertragung).",
+                "quelle": "Fall; Quelle, 32:38"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Die KI gibt mir nur einen Hinweis zu meinem zweiten Satz, keine fertige Erklärung. Danach erkläre ich ein neues Beispiel ohne Bildschirm und vergleiche es mit dem Grenzfall der Kursnotiz."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "der eigene Versuch über die Angabe des Werkzeugs hinausgeht und mit einer Zeitmarke begründet ist."
+              },
+              {
+                "label": "Hinweis",
+                "text": "Der Versuch der Sendung ist ein Experiment mit zwei Personen, keine Studie. Hirnaktivität gehört nicht in den Erwartungshorizont."
+              }
+            ]
+          },
+          "anlass": "«Dann sollte ich das Beispiel meiner Kollegin ohne Bildschirm erklären, und ich bin ins Stocken geraten.»",
+          "fragen": [
+            "Was gibt man laut Sendung an die KI ab, und was behält man selbst? Notieren Sie zwei Aussagen mit Zeitmarke und was sie bedeuten.",
+            "Prüfen Sie Ihren Versuch aus LF2 an der Kursnotiz und planen Sie als Lernstrategie zwei Gelegenheiten für einen neuen Versuch. Verweisen Sie dabei auf eine Stelle aus a)."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Schauen Sie den Ausschnitt zweimal: zuerst ganz, dann mit Pausen für die Zeitmarken."
+              ],
+              "satzanfaenge": [
+                "«Bei … sagt …, dass …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Vergleichen Sie Satz für Satz mit Definition und Grenzfall der Kursnotiz."
+              ],
+              "satzanfaenge": [
+                "«Am … versuche ich …, indem ich …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Zeitmarke",
+                "Bedeutung"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Aussagen sind notiert",
+              "Zu jeder Aussage steht die Zeitmarke"
+            ],
+            [
+              "Versuch an der Kursnotiz geprüft",
+              "Zwei Gelegenheiten mit Bezug zu a)"
+            ]
+          ],
+          "fertig_wenn": [
+            "Grenze für die KI-Hilfe genannt",
+            "Die Probe passt zum Lernziel"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Quelle (Fazit) · Modell ↔ eigener Fall",
+          "pol_typ": "modell_eigener_fall",
+          "text": "Das Video (34:48–34:57) handelt vom Abgeben an die KI. Erst die fertige Erklärung lesen, dann selbst erklären, oder erst selbst versuchen, dann einen Hinweis holen? Entscheiden Sie. Wo passt das Fazit bei Ihnen nicht?",
+          "liefert": "Begründete Wahl des Dialogschritts",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Nutzen Sie Ihre Stelle aus a): Was behalten Sie bei welchem Weg selbst?",
+              "Zu zweit: Person 1 erklärt, Person 2 fragt zurück, Person 1 antwortet. Dann tauschen Sie."
+            ],
+            "satzanfaenge": [
+              "«Zuerst lesen hilft, wenn …»",
+              "«Zuerst selbst versuchen zeigt …»",
+              "«Ich wähle …, weil …; mein Nachweis ist …»"
+            ],
+            "produkt": "Wahl und Antwort auf die Rückfrage kommen in 2–3 Sätzen unter den Dialog (Schritt 04)."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Fazit im Video ↔ eigener Dialog",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Das Fazit der Sendung ist genannt: Kritisches und Anstrengendes selbst behalten, Monotones abgeben (34:48–34:57).",
+                "Beide Wege sind mit Nutzen und Eigenprobe verglichen; eine Grenze im eigenen Fall ist genannt.",
+                "Die Wahl ist begründet und nennt einen Nachweis: ein neues Beispiel ohne Vorlage erklären.",
+                "Die Rückfrage von Person 2 ist beantwortet; die Antwort präzisiert die Wahl. Rollen danach getauscht."
+              ],
+              "beispiel_pol_1": "Zuerst lesen: «Ich lese die fertige Erklärung einmal, weil mir der Grenzfall unklar ist. Das Anstrengende, hier das Erklären, behalte ich aber selbst, wie es im Video heisst (34:53). Das Fazit sagt nicht, wie viel Hilfe beim Üben erlaubt ist; ich lese nur einmal. Mein Nachweis: Ich trenne ein neues Beispiel ohne Vorlage.»",
+              "beispiel_pol_2": "Zuerst selbst versuchen: «Ich schreibe zuerst meinen Versuch und hole nur zum unsicheren Satz einen Hinweis. Im Video blieb nur der selbst geschriebene Text im Kopf (31:57–32:38). Das Fazit sagt nicht, wie viel Hilfe beim Üben erlaubt ist; darum begrenze ich sie auf einen Hinweis. Mein Nachweis ist ein neues Beispiel, das ich meiner Kollegin erkläre.»",
+              "nicht_tragfaehig": "Nur «Laut Video macht KI dumm, also nutze ich keine» oder «Die KI weiss es besser» – ohne Bezug zum Lernziel und ohne eigenen Nachweis."
+            }
+          },
+          "fertig_wenn": [
+            "beide Wege mit Nutzen verglichen",
+            "Stelle aus LF3 und Grenze genannt",
+            "Rückfrage beantwortet"
+          ],
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Aylin",
+                "text": "Laut Video darf man Monotones abgeben.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ja. Abgeben darf man, was man nicht gern tut und nicht anstrengend ist, monotone Arbeit (34:48–34:50)."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Laut Video gibt man Kreatives ab.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nein. Das Kritische, Kreative und Anstrengende behält man selbst (34:53)."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-122a-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Schauen Sie das Video (QR-Seite) von 31:49 bis 35:45. Beantworten Sie a) und b) in Stichworten."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "hko-woertlich-zitieren",
+        "fuer": "für Aussagen aus dem Video (S. 4)",
+        "beispiel": [
+          "Notiert bei 12:05: «Das übe ich jeden Tag.» Nicht: «Er übt viel.» (Beispielwert)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "woerter_quelle": [
+        {
+          "wort": "Merkfähigkeit",
+          "erklaerung": "wie gut man sich etwas merken kann"
+        },
+        {
+          "wort": "prompten",
+          "erklaerung": "einer KI eine Eingabe schreiben"
+        },
+        {
+          "wort": "Denkleistung",
+          "erklaerung": "was der Kopf beim Denken leistet"
+        }
+      ],
+      "bruecke": [
+        "«Die Stelle zeigt mir …»",
+        "«Für meine Erklärung übernehme ich …»",
+        "«Selbst probiere ich …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "hko-woertlich-zitieren",
+          "fuer": "für Aussagen aus dem Video",
+          "kurz_beispiel": "Notiert bei 12:05: «Das übe ich jeden Tag.» Nicht: «Er übt viel.»"
+        },
+        "lf4": {
+          "ref": "lm-16-1-diskussion",
+          "fuer": "für Rückfrage und Antwort zu Ihrer Wahl"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "ins Stocken geraten",
+      "erklaerung": "nicht mehr weiterwissen, mitten im Satz stehen bleiben"
+    },
+    {
+      "wort": "ohne Bildschirm",
+      "erklaerung": "ohne Handy oder Computer vor sich"
+    },
+    {
+      "wort": "Grenzfall",
+      "erklaerung": "Beispiel, bei dem man genau hinschauen muss"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Lernziel und Auftrag an die KI",
+      "kurz_beispiel": "Lernziel: Was ich danach selbst zeige. Nicht: was ich gelesen habe."
+    },
+    "lf2": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für die gekürzten Antworten der KI",
+      "kurz_beispiel": "KI: «Denk an den Schluss deines Textes.» Notiert: Hinweis · Schluss."
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für die 2–3 Sätze zu Ihrer Wahl",
+      "kurz_beispiel": "Ich wählte den Hinweis. So dachte ich selbst. Danach erklärte ich ein neues Beispiel."
+    }
   }
 }

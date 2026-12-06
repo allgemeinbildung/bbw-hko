@@ -52,13 +52,15 @@
       "begriff": "Haltung",
       "definition": "Wie jemand zu etwas steht und was er davon denkt; auch ein Werk kann das zeigen.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Auf meinem Plakat zeige ich meine Haltung zum Handy in der Pause."
     },
     {
       "begriff": "Wert",
       "definition": "Was einem Menschen wichtig ist, zum Beispiel Treue oder Vertrauen.",
-      "herkunft": "lehrmittel",
-      "heft": "A"
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Mir ist Gemeinschaft als Wert wichtig, darum zeige ich auf dem Plakat Menschen im Gespräch."
     },
     {
       "begriff": "Auswahl",
@@ -82,13 +84,15 @@
       "begriff": "Bildaufbau",
       "definition": "Wie die Teile im Bild angeordnet sind: was gross, klein, vorn oder hinten steht.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Beim Bildaufbau meines Plakats steht das Handy gross vorn und die Klasse klein dahinter."
     },
     {
       "begriff": "Symbol",
       "definition": "Zeichen oder Gegenstand im Bild, der für etwas anderes steht.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Auf meinem Plakat steht ein leerer Stuhl als Symbol für das Gespräch in der Pause."
     },
     {
       "begriff": "Wirkung",
@@ -158,7 +162,8 @@
       "begriff": "Wertung",
       "definition": "Mein eigenes Urteil über ein Werk: wie ich es finde, nicht was es zeigt.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Meine Wertung zum Kurzfilm: Die Musik gibt zu stark vor, was ich fühlen soll."
     },
     {
       "begriff": "Stellungnahme",
@@ -170,7 +175,8 @@
       "begriff": "Argument",
       "definition": "Besteht nach dem 3B-Schema aus drei Teilen: Behauptung, Begründung, Beispiel.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Ein gutes Argument zum Kurzfilm zeigt auf eine Stelle, zum Beispiel auf die Regenszene."
     },
     {
       "begriff": "Behauptung",
@@ -188,13 +194,15 @@
       "begriff": "Vorurteil",
       "definition": "Vorschnelles Urteil: Ein Merkmal wird verallgemeinert und nicht geprüft.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer alle Filme einer Jugendfilmgruppe schlecht findet, bevor er einen gesehen hat, hat ein Vorurteil."
     },
     {
       "begriff": "Empathie",
       "definition": "Sich in andere hineinversetzen: sich vorstellen, wie sie denken und fühlen.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Mit Empathie überlege ich, wie sich die Filmgruppe beim Lesen meines Urteils fühlt."
     },
     {
       "begriff": "Inhaltsangabe",
@@ -281,11 +289,11 @@
       },
       {
         "label": "02 Haltung und Mittel prüfen",
-        "hint": "Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 3, 7 und 9)? Haltung unklar? Dann «offen»."
+        "hint": "Je Entwurf: Was sagt er über das Arbeiten bei uns, wie deutlich, mit welchem Mittel (Heft A, S. 2, 6 und 8)? Haltung unklar? Dann «offen»."
       },
       {
         "label": "03 Urteil und andere Sicht",
-        "hint": "Vorarbeit fürs Urteil, fair wie in Heft B (S. 7 und 9): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt."
+        "hint": "Vorarbeit fürs Urteil, fair wie in Heft B (S. 6 und 8): «wie er auf wen wirken kann» für zwei Gruppen; «offene Frage»: was er offen lässt."
       },
       {
         "label": "04 Eigene Empfehlung",
@@ -326,16 +334,16 @@
         "heft": "A",
         "titel": "Mein Plakat – wie deutlich zeige ich meine Haltung?",
         "inhalte": [
-          "Werkkommentar: Haltung, Mittel, Wirkung (S. 9)",
-          "Mittel und wie deutlich: LF1, LF4 (S. 3 und 7)"
+          "Werkkommentar: Haltung, Mittel, Wirkung (S. 8)",
+          "Mittel und wie deutlich: LF1, LF4 (S. 2 und 6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Meine Rezension – klar urteilen und fair bleiben",
         "inhalte": [
-          "Rezension: beschreiben, andere Sicht (S. 9)",
-          "Argument nach 3B, fairer Ton (S. 4 und 7)"
+          "Rezension: beschreiben, andere Sicht (S. 8)",
+          "Argument nach 3B, fairer Ton (S. 3 und 6)"
         ]
       }
     ],

@@ -1,9 +1,9 @@
 ---
-titel: "KI-Toolbox — Lies mich! (3.2.1 Mein Essen in Zahlen)"
+titel: "KI-Toolbox — Lies mich! (3.2.1 Ernährung nachhaltig gestalten)"
 untertitel: "Didaktischer Kompass zu den vier KI-Dokumenten — für Lehrpersonen"
-kompetenz: "3.2.1 — Ich kann die Konsumgewohnheiten in unserer Gesellschaft reflektieren und Möglichkeiten der nachhaltigen Konsumation beschreiben"
+kompetenz: "3.2.1 — Ich kann Essgewohnheiten in unserer Gesellschaft reflektieren, Möglichkeiten nachhaltiger Ernährung beschreiben und den Preis eines Essens anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und dabei abwägen, was günstig ist und was Ressourcen schont."
 autor: "Kernteam 1 — BBW Winterthur"
-stand: "2026-08-20"
+stand: "2026-12-05"
 lehrgang: "EFZ 4J"
 thema: "T3 — Bewusst konsumieren und handeln"
 lebensbezug: "3.2"
@@ -15,72 +15,80 @@ quellen_json:
 
 # KI-Toolbox — Lies mich!
 
-> Dieses Blatt richtet sich an die **Lehrperson**, nicht an die Lernenden. Es erklärt in Kürze, **was** die vier KI-Dokumente dieser Einheit leisten und **wie** Sie sie einsetzen, ohne die Klasse zu überfrachten. Die KI-Toolbox ist ein **optionales Zusatzangebot** — kein Pflichtteil. Verbindlich bleiben die drei Herausforderungen, der Kompetenznachweis und der Lehrpersonen-/Bewertungsteil.
+> Dieses Blatt richtet sich an die **Lehrperson**, nicht an die Lernenden. Es erklärt in Kürze, **was** die vier KI-Dokumente dieser Einheit leisten und **wie** Sie sie einsetzen, ohne die Klasse zu überfrachten. Die KI-Toolbox ist ein **optionales Zusatzangebot** — kein Pflichtteil.
 
 ---
 
 ## 1. Was in der Toolbox steckt — vier Dokumente, drei Funktionen
 
-Alle vier liegen als **Word-Datei** im ZIP und sind frei anpassbar (siehe §3).
+Alle vier liegen als **Word-Datei** im ZIP und sind frei anpassbar (siehe §3). Die Toolbox gilt für beide Spuren (ohne Medien, mit Medien): Sie stützt sich nur auf den Kern der zwei Hefte (Begriffe ohne Spur, die drei Folien aus Heft A, die E-Mail an die Küchenleitung aus Heft B, die Kriterien) und setzt keine Quelle und kein Medium voraus. Kein Prompt nennt eine Zahl aus einem Artikel; die Lernenden setzen ihre eigene Empfehlung oder Folge in die Lücke.
 
 | # | Dokument | Funktion | Wann |
 |---|---|---|---|
-| **1** | KI-Auftrag «Die KI als Gegenseite zu meiner Empfehlung» | **Üben mit KI** — die KI vertritt die Sicht der Zahlenden, die Lernende prüft ihre eigene Empfehlung | mitten in der Einheit, nach Herausforderung C |
-| **2** | KI-Auftrag «Wirkung und Kosten mit dem KI-Entscheidungscoach durchgehen» | **Üben mit KI** — die KI schlüsselt Wirkung und Kosten auf, die Lernende prüft jede Zahl auf Bezugsgrösse und Quelle | mitten in der Einheit, nach B/C |
-| **P** | KI-Lernprompt | **Prompten lernen** — vier Techniken + Baukasten, um überhaupt brauchbar zu fragen | als eigener Input, vor den KI-Aufträgen |
-| **L** | KI-Lernbegleiter | **KN-Vorbereitung** — Selbsteinschätzung, Lernstrategien mit KI, Üben an neuen Fällen | am Schluss, vor dem Kompetenznachweis |
+| **1** | KI-Auftrag «Trägt meine Empfehlung? Die KI fragt» (Basis) | **Üben mit KI** — die KI stellt drei Fragen zur Empfehlung auf Folie 3 aus Heft A; die Lernenden antworten und bestimmen, ob die Empfehlung bleibt | sobald Heft A und Heft B fertig sind |
+| **2** | KI-Auftrag «Plus: Zwei Einwände gegen meine Empfehlung» (Plus) | **Üben mit KI** — die KI nennt zwei nummerierte Einwände gegen die Empfehlung aus der E-Mail in Heft B; die Lernenden rechnen jede Zahl der KI mit Heft B nach, wählen den stärkeren Einwand, antworten und notieren, was die Empfehlung für Kosten und Abfall heisst | nach dem gemeinsamen Auftrag |
+| **P** | KI-Lernprompt | **Prompten lernen** — zwei Techniken mit fertigen Prompts; zwei weitere als Plus | vor den KI-Aufträgen |
+| **L** | KI-Lernbegleiter | **KN-Vorbereitung** — Selbsteinschätzung, Begriffe zum Abhaken, Lernstrategien, Üben an neuen Fällen | am Schluss, vor dem KN |
 
 > [!hinweis] Die vier Prompt-Techniken (Dokument P)
-> In dieser Einheit: **Rollen-Prompting**, **Kontext geben**, **Quellen und Belege anfordern**, **Gegenposition fordern**. Dazu zwei fertige Zwei-Schritt-Sequenzen («Stacking») und die Bauformel `[Rolle] + [Kontext] + [Aufgabe] + [Format]`.
+> Basis: **Der KI eine Rolle geben** und **Kontext geben**, dazu eine fertige Folge aus zwei Prompts (nachfragen) zur Empfehlung von Folie 3. Plus: **Gegenseite verlangen** und **Quellen verlangen** mit Baukasten, um eigene Prompts zu bauen. Bei «Quellen verlangen» zeigt die KI nur, welcher Teil einer Folge einen Beleg braucht — den Beleg suchen die Lernenden im Lehrmittel.
+
+> [!hinweis] Der Fehler im Beispiel ist Absicht
+> Auf Seite 1 des Lernprompts steht ein kurzer Beispiel-Verlauf. Die Antwort der KI enthält dort **absichtlich einen Fehler**: Ein Angebot sei wirtschaftlich, wenn es für die Gäste günstig ist. Das Glossar sagt: wenn die Einnahmen die Kosten decken. Kein Druckfehler — genau diese Verwechslung von Preis und Kosten greift Heft B auf. Im Lernbegleiter stehen kleine Notizfelder: unter den Prompts der zwei Basis-Karten «Das hat die KI gesagt · Das stimmt · Das stimmt nicht», am Schluss der KN-Seite «Mein Übungsfall · Das konnte ich · Das übe ich noch».
 
 ---
 
 ## 2. Die eine Grundregel: KI prüft, sie ersetzt nicht
 
-Alle vier Dokumente folgen demselben Prinzip — die KI **challengt, spiegelt und prüft** das eigene Produkt der Lernenden, sie liefert es nie fertig. Konkret heisst das: Jeder KI-Auftrag startet mit einem Schritt **«ohne KI»** — die eigene Empfehlung mit Wirkung und Kostenträger steht schriftlich da, bevor der erste Prompt abgesetzt wird. Der Lernbegleiter beginnt mit einer ehrlichen Selbsteinschätzung entlang der drei Teile des Kompetenzversprechens.
+Alle vier Dokumente folgen demselben Prinzip — die KI **fragt, wendet ein und zeigt Lücken**, sie liefert das Produkt der Lernenden nie fertig. Jeder KI-Auftrag startet mit einem Schritt **«ohne KI»**: Im Basis-Auftrag stehen Empfehlung und Grund auf dem Blatt, im Plus-Auftrag Empfehlung, Grund mit Zahl und ein eigener Einwand, bevor der erste Prompt abgeschickt wird. Der Lernbegleiter beginnt mit einer ehrlichen Selbsteinschätzung, bevor die KI ins Spiel kommt.
 
 > [!warnung] Das ist die Leitplanke, nicht die Deko
-> Auch in der kürzesten Variante (§3) bleibt der **«ohne KI zuerst»-Schritt drin**. Fällt er weg, üben die Lernenden, sich eine Meinung vorschreiben zu lassen — genau das Gegenteil des Lernziels. Und: Im Kompetenznachweis sitzen sie allein da. Die KI darf hier üben helfen, nie die KN-Lösung schreiben — geübt wird an *anderen* Fällen.
+> Auch in der kleinsten Fassung (§3) bleibt der **«ohne KI zuerst»-Schritt drin**. Und: Im Kompetenznachweis zählt, was die Lernenden selbst können. Die KI darf hier üben helfen, nie die KN-Lösung schreiben — geübt wird an *neuen* Fällen. Bei der KN-Form «Werkschau + Transfer-Reflexion» (auf dem Blatt der Lernenden: «Eigene Arbeiten zeigen und erklären») zeigen die Lernenden die Folien oder die E-Mail aus den Heften — also genau das, woran die KI-Aufträge Fragen stellen. Sagen Sie der Klasse an, welche KI-Regel für die gezeigten Arbeiten gilt.
 
-> [!warnung] Zahlen und Bezugsgrössen: immer gegenprüfen
-> KI-Systeme erfinden bei Verbrauchs-, Wasser- und Emissionszahlen regelmässig plausibel klingende Werte — und liefern sie häufig ohne oder mit falscher Bezugsgrösse. In dieser zahlenlastigen Einheit gilt: **jede** Zahl der KI wird im Lehrmittel (Kap. 9.2, 9.3) oder im eigenen Erhebungsbogen nachgeschlagen, samt Bezugsgrösse. Das ist in den Gütekriterien beider KI-Aufträge bereits als Pflicht verankert.
+> [!warnung] Begriffe und Zahlen: immer nachprüfen
+> KI-Systeme rechnen gern mit Zahlen, die plausibel klingen, aber in keinem Heft stehen, und verwechseln Preis und Kosten. In dieser Einheit gilt: Im Basis-Auftrag schlagen die Lernenden jeden Begriff der KI in ihren Heften nach (Glossar, S. 10); steht er dort nicht, übernehmen sie ihn nicht. Im Plus-Auftrag rechnen sie jede Zahl der KI mit den Angaben in Heft B nach. Beides steht als Kriterium («Nachgeschlagen» bzw. «Nachgerechnet») und gilt als erfüllt, wenn die KI nur fragt bzw. keine Zahl nennt. Auf den zwei Basis-Karten des Lernbegleiters gilt bei einem Unterschied das Glossar, nicht die KI.
+
+> [!warnung] Keine Namen in den Prompt
+> Der Satz «Schreiben Sie keine Namen in den Prompt.» steht im Basis- und im Plus-Auftrag beim Schritt «ohne KI», im Lernprompt in der Warnung zu **Kontext geben** und im Lernbegleiter in der Warnung der Karte **Rückmeldung holen** (Plus-Seite).
 
 ---
 
-## 3. Zu dicht? — vier Reduktions-Rezepte (Word anpassen)
+## 3. Basis und Plus — was Sie drucken
 
-Die Dokumente sind bewusst dicht (sie sollen ohne Nachschlagen tragen) — aber Sie müssen **nicht alles** einsetzen. Laden Sie die Word-Datei herunter und kürzen Sie gezielt:
+Die Toolbox ist so gebaut, dass die **kleine Fassung die Vorgabe** ist. In der Basis schreiben die Lernenden keinen Prompt selbst: Sie bekommen fertige Prompts mit höchstens einer Lücke für ihren eigenen Text. Jeder Prompt bestellt bei der KI kurze, einfache Antworten. Was darüber hinausgeht, ist Plus — Sie legen es dazu, statt etwas wegzuschneiden.
 
-> [!differenzieren] Rezept 1 — Eine Technik statt vier
-> Im **KI-Lernprompt** behalten Sie **einen** Technik-Block (z. B. nur *Quellen und Belege anfordern*) und löschen die anderen drei plus die beiden «Stacking»-Sequenzen. Die Lernenden üben eine Technik sauber, statt vier oberflächlich. Empfehlung als Einstieg in dieser Einheit: *Quellen und Belege anfordern* — sie trifft den Kern, dass eine Zahl ohne Bezugsgrösse nichts aussagt. Alternativ *Rollen-Prompting* als niederschwelliger Start.
+| Dokument | Basis | Plus |
+|---|---|---|
+| KI-Auftrag | «Trägt meine Empfehlung? Die KI fragt» — zwei Seiten: drei Schritte, zwei fertige Prompts | «Plus: Zwei Einwände gegen meine Empfehlung» — drei Seiten |
+| KI-Lernprompt | Seite 1: Der KI eine Rolle geben, Kontext geben, nachfragen | Seiten 2–3: Gegenseite verlangen, Quellen verlangen, Baukasten |
+| KI-Lernbegleiter | Seite 1: Abfragen lassen, Selbst erklären · Seite 2: Üben für den KN | Seite 3: Rückmeldung holen, Übungsfall lösen, Lernplan machen |
 
-> [!differenzieren] Rezept 2 — Nur ein KI-Auftrag
-> Setzen Sie **entweder** «Die KI als Gegenseite zu meiner Empfehlung» **oder** «Wirkung und Kosten mit dem KI-Entscheidungscoach durchgehen» ein, nicht beide. Auftrag 1 schärft die Begründung und die Kostenträgerfrage, Auftrag 2 das Prüfen von Zahlen und Bezugsgrössen in der Vergleichstabelle — wählen Sie nach Ihrem Schwerpunkt.
+Die KN-Seite des Lernbegleiters (Seite 2) hat je einen fertigen Prompt für die drei KN-Formen. Auf dem Blatt der Lernenden heissen sie «Fachgespräch», «Schriftliche Aufgabe zu einem neuen Fall» (Mini Case schriftlich) und «Eigene Arbeiten zeigen und erklären» (Werkschau + Transfer-Reflexion). Jeder Prompt bestellt einen neuen Fall in einem anderen Lebensbereich (Kiosk im Schwimmbad, Stand am Dorffest, Znüni im Lehrbetrieb) und schliesst die Fälle der Hefte und des gemeinsamen Auftrags ausdrücklich aus (Grillabend im Verein, Resten im Personalrestaurant, Kochen in der WG). Den Fall des Kompetenznachweises nennt die Toolbox nirgends.
 
-> [!differenzieren] Rezept 3 — Lernbegleiter auf eine Karte
-> Der **KI-Lernbegleiter** hat fünf Strategie-Karten. Für ein kurzes Repetitions-Setting reicht **eine** — z. B. *Abfragen lassen (Retrieval)* als Exit-Ticket vor dem KN. Selbsteinschätzung und Integritäts-Hinweis bleiben drin, der Rest wird gelöscht.
+> [!differenzieren] Noch kleiner
+> Ein Dokument genügt. Für den Einstieg: der Basis-Auftrag allein. Vor dem KN: Seite 1 des Lernbegleiters mit **einer** Karte, z. B. *Abfragen lassen*. Der Schritt «ohne KI zuerst» bleibt immer drin.
 
-> [!differenzieren] Rezept 4 — Nur der Baukasten
-> Lassen Sie die Technik-Erklärungen weg und geben Sie nur die **Bauformel** `[Rolle] + [Kontext] + [Aufgabe] + [Format]` mit den Baukasten-Listen ab. Die Lernenden bauen ihren Prompt aus Bausteinen zusammen — schnell, konkret, ohne Theorie.
+> [!differenzieren] Grösser
+> Das Plus ist für Lernende gedacht, die mit der Basis sicher arbeiten: Im Plus-Auftrag spricht die KI für die Seite, die die eigene Empfehlung nicht teilt, und nennt zwei Einwände; welcher stärker ist, ob die Empfehlung bleibt und was sie für Kosten und Abfall heisst, entscheiden die Lernenden. Die zwei Plus-Techniken verlangen von der KI die Gegenseite und den Hinweis, wo ein Beleg fehlt. Im Plus-Auftrag beurteilen die Lernenden die Antworten der KI selbst; eigene Prompts bauen sie nur im Plus des Lernprompts (Baukasten). Beides ist deutlich anspruchsvoller als die Basis.
 
 ---
 
 ## 4. Didaktische Einsatz-Ideen
 
 > [!coaching] Staffeln statt stapeln
-> Nicht alles in einer Lektion. Verteilen Sie über die Einheit: **Lernprompt** als kurzer Input, sobald die Klasse zum ersten Mal mit KI arbeitet · **KI-Auftrag** als formative Vertiefung mitten drin, am besten während der Massnahmenwahl in Herausforderung C · **Lernbegleiter** ganz am Schluss zur KN-Vorbereitung.
+> Nicht alles auf einmal. Verteilen Sie: **Lernprompt** als kurzer Input beim ersten KI-Einsatz · **Basis-Auftrag** sobald Heft A und Heft B fertig sind · **Plus-Auftrag** nach dem gemeinsamen Auftrag · **Lernbegleiter** ganz am Schluss zur KN-Vorbereitung.
 
 > [!coaching] Plenum-Demo am Beamer (Modeling)
-> Führen Sie **einen** Prompt live vor: Prompt eintippen, Antwort gemeinsam lesen, dann gemeinsam eine genannte Verbrauchszahl im Lehrmittel nachschlagen und prüfen, ob ihre Bezugsgrösse stimmt. Die Lernenden sehen das kritische Prüfen einmal, bevor sie es selbst tun — das senkt die kognitive Last enorm und ist oft wirksamer als jedes Merkblatt.
+> Führen Sie **einen** Prompt live vor: eintippen, Antwort gemeinsam lesen, einen Begriff gemeinsam im Glossar nachschlagen. Der Beispiel-Verlauf auf Seite 1 des Lernprompts eignet sich als Einstieg: Wer findet, was an der Antwort zur Wirtschaftlichkeit falsch ist?
 
 > [!coaching] Gruppenpuzzle über die Techniken
-> Vier Gruppen, je eine Prompt-Technik. Jede Gruppe probiert ihre Technik am eigenen Produktprofil oder an der eigenen Massnahme aus und erklärt sie den anderen. So wird die Dichte zur Stärke: niemand muss alle vier allein durcharbeiten. Das passt auch gut in das Gruppenpuzzle der Austauschphase.
+> Zwei bis vier Gruppen, je eine Prompt-Technik (zwei aus der Basis, bei Bedarf zwei aus dem Plus). Jede Gruppe probiert ihre Technik an der eigenen Empfehlung oder Folge aus und erklärt sie den anderen.
 
 > [!coaching] Lernzirkel / Stationen
-> Vier Stationen = vier Dokumente. Die Klasse rotiert; an jeder Station ein klar abgegrenzter Mini-Auftrag (10–15 Min.). Gut, wenn Geräte knapp sind — nicht alle brauchen gleichzeitig KI-Zugang.
+> Vier Stationen = vier Dokumente. Die Klasse rotiert; an jeder Station ein klar abgegrenzter Mini-Auftrag (Vorschlag: 10–15 Min.). Gut, wenn Geräte knapp sind.
 
 > [!differenzieren] Als Vertiefung für Schnelle
-> Wer mit den Pflichtteilen früher fertig ist, bekommt einen KI-Auftrag als Zusatz. So bleibt die Toolbox optional und schafft trotzdem eine echte Differenzierungsstufe nach oben.
+> Wer den Basis-Auftrag sicher gelöst hat und nach dem gemeinsamen Auftrag Zeit hat, bekommt den Plus-Auftrag als Zusatz. So bleibt die Toolbox optional und schafft trotzdem eine Differenzierungsstufe nach oben.
 
 ---
 
@@ -88,16 +96,13 @@ Die Dokumente sind bewusst dicht (sie sollen ohne Nachschlagen tragen) — aber 
 
 > [!lernziel] In drei Minuten startklar
 > 1. **Brauche ich die Toolbox überhaupt?** Sie ist optional — kein schlechtes Gewissen, wenn nein.
-> 2. **Welches Reduktions-Rezept (§3)** passt zu meiner Zeit und Klasse? Word entsprechend kürzen.
+> 2. **Basis oder Basis mit Plus (§3)?** Die passenden Seiten drucken.
 > 3. **Geräte/KI-Zugang** geklärt? Wenn knapp → Plenum-Demo oder Stationen (§4).
-> 4. **«Ohne KI zuerst» und die Zahlen-Gegenprüfung** bleiben drin — immer.
-> 5. **Kein KN-Stoff in die KI.** Geübt wird an *anderen* Fällen aus einem anderen Konsumfeld, nie an der konkreten KN-Aufgabe.
+> 4. **«Ohne KI zuerst», das Nachschlagen im Glossar und das Nachrechnen mit Heft B** bleiben drin — immer.
+> 5. **Kein KN-Stoff in die KI.** Geübt wird an *anderen* Fällen, nie an der konkreten KN-Aufgabe.
 
 ---
 
 ## Anhang — Quellen dieses Dokuments
 
-Erzeugt aus der KI-Toolbox der Einheit 3.2.1 «Mein Essen in Zahlen» (`ki.json`, `lernprompt.json`, `lernbegleiter.json`). Die KI-Schicht wird komplementär zur fertigen Einheit erzeugt (Skill `hko-ki-komplement`) und ändert die verbindlichen Unit-Dateien nie.
-
-> [!hinweis] Stand des Kompetenznachweises
-> Diese Einheit hat zum Zeitpunkt der Erzeugung **kein `kn.json`** (siehe `prinzip.json`, Entscheide vom 16.08.2026). Die KI-Schicht ist deshalb aus dem Prinzip-Dokument, den drei Herausforderungen und der Transfer-Aufgabe in `set.json` abgeleitet. Die im Lernbegleiter genannten KN-Typen (Fachgespräch · Mini Case schriftlich · Werkschau + Transfer-Reflexion) und die Rubrik-Kriterien (Fachkorrektheit, Argumentation, Nachhaltigkeits-Prinzip, Position/Werthaltung) sind die Standard-Annahme dieses Lebensbezugs. Sobald ein `kn.json` ergänzt wird, sind sie dagegen abzugleichen.
+Erzeugt aus der KI-Toolbox der Einheit 3.2.1 «Ernährung nachhaltig gestalten» (`ki.json`, `lernprompt.json`, `lernbegleiter.json`). Die KI-Schicht wird komplementär zur fertigen Einheit erzeugt (Skill `hko-ki-komplement`) und ändert die verbindlichen Unit-Dateien nie.

@@ -56,75 +56,87 @@
       "begriff": "Kaufvertrag",
       "definition": "Abmachung: Eine Seite liefert die Ware, die andere zahlt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Beim Kaufvertrag über das Snowboard-Set liefert der Shop die Ware, und die kaufende Person zahlt CHF 590."
     },
     {
       "begriff": "Bestellung",
       "definition": "Verbindliche Erklärung, eine Ware zum genannten Preis zu kaufen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Bestellung des Snowboard-Sets im Onlineshop ist eine Erklärung, die Ware zum genannten Preis zu kaufen."
     },
     {
       "begriff": "Handlungsfähigkeit",
       "definition": "Volljährige und urteilsfähige Personen können selbst Verträge schliessen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Für die Handlungsfähigkeit zählt beim Snowboard-Kauf, dass die kaufende Person erst 17 Jahre alt ist."
     },
     {
       "begriff": "Internetkauf",
       "definition": "Kauf im Onlineshop: formfrei, meist ohne Recht auf Rücktritt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Internetkauf des Snowboard-Sets ist formfrei: Die Bestellung per Klick im Onlineshop reicht."
     },
     {
       "begriff": "Widerrufsrecht",
       "definition": "Recht, etwa bestimmte Haustür- oder Telefonkäufe innert 14 Tagen zu widerrufen.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Grossmutter kann den Telefonkauf mit dem Widerrufsrecht innert 14 Tagen rückgängig machen."
     },
     {
       "begriff": "anfechtbarer Vertrag",
       "definition": "Vertrag, den man etwa bei Täuschung innert eines Jahres anfechten kann.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Ein anfechtbarer Vertrag gilt zuerst und lässt sich bei Täuschung innert eines Jahres anfechten, zum Beispiel bei falscher Beschreibung des Snowboard-Sets."
     },
     {
       "begriff": "Geschäftsbedingungen",
       "definition": "Vereinbarte Regeln des Geschäfts (AGB). Zwingendes Recht geht vor.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "In den Geschäftsbedingungen des Shops steht, dass man das Snowboard-Set nur ungeöffnet und innert 14 Tagen gegen einen Gutschein zurückgeben kann."
     },
     {
       "begriff": "Tatbestand",
       "definition": "Wer beteiligt ist, was geschehen ist, wer was will.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Tatbestand beschreibt, wer beteiligt ist und was beim Kauf des Snowboard-Sets geschehen ist."
     },
     {
       "begriff": "Rechtslage",
       "definition": "Welche Regel aus Gesetz oder Vertrag gilt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Bei der Rechtslage prüft man, welche Regel aus Gesetz oder Vertrag für den Fall gilt."
     },
     {
       "begriff": "Rechtsfolge",
       "definition": "Was aus der Regel für den Fall folgt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Rechtsfolge zeigt, was aus der Regel für den Fall folgt, zum Beispiel ein Gutschein statt des Geldes für das zurückgegebene Snowboard-Set."
     },
     {
       "begriff": "Annahme",
       "definition": "Zustimmung zur Bestellung, etwa durch Versand.",
       "herkunft": "lehrmittel",
       "heft": "A",
-      "spur": "ohne_medien"
+      "spur": "ohne_medien",
+      "beispielsatz": "Die Annahme der Bestellung kann zum Beispiel durch den Versand des Snowboard-Sets erfolgen."
     },
     {
       "begriff": "Bestellbestätigung",
       "definition": "Pflichtmeldung des Shops: Die Bestellung ist eingegangen.",
       "herkunft": "lehrmittel",
       "heft": "A",
-      "spur": "ohne_medien"
+      "spur": "ohne_medien",
+      "beispielsatz": "Die Bestellbestätigung per E-Mail zeigt, dass die Bestellung des Snowboard-Sets im Shop eingegangen ist."
     },
     {
       "begriff": "Haustürgeschäft",
@@ -156,7 +168,8 @@
       "begriff": "Mängelrüge",
       "definition": "Meldung eines Mangels samt Forderung an das Geschäft.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Mit einer Mängelrüge meldet man dem Fachgeschäft schriftlich, dass das Smartphone nicht mehr lädt."
     },
     {
       "begriff": "Ersatzlieferung",
@@ -168,19 +181,22 @@
       "begriff": "Minderung",
       "definition": "Forderung bei Mangel: Preis wird angemessen gesenkt.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Bei einer Minderung behält man das Smartphone, und das Geschäft senkt den Preis von CHF 420 angemessen."
     },
     {
       "begriff": "Wandelung",
       "definition": "Forderung bei Mangel: Kauf wird rückgängig gemacht.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Mit der Wandelung gibt man das defekte Smartphone zurück und bekommt die CHF 420 zurück."
     },
     {
       "begriff": "Gewährleistung",
       "definition": "Das Geschäft haftet für Mängel, auch für versteckte.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Dank der Gewährleistung haftet das Geschäft auch fünf Monate nach dem Kauf noch für den Defekt am Smartphone."
     },
     {
       "begriff": "vertragliche Garantie",
@@ -278,11 +294,11 @@
     "schritte": [
       {
         "label": "01 Fall prüfen",
-        "hint": "Prüfen Sie mit Heft A (S. 9): Tatbestand, Rechtslage, Rechtsfolge. Das wird Station 1 und 2 (A3)."
+        "hint": "Prüfen Sie mit Heft A (Blatt zu S. 8): Tatbestand, Rechtslage, Rechtsfolge. Das wird Station 1 und 2 (A3)."
       },
       {
         "label": "02 Forderung und Ton klären",
-        "hint": "Wie in Heft B (S. 9): Was verlangen Sie von der Firma, mit welchem Beleg? Das kommt in den Plan (A2), der Ton in die Erklärung (A3)."
+        "hint": "Wie in Heft B (S. 8): Was verlangen Sie von der Firma, mit welchem Beleg? Das kommt in den Plan (A2), der Ton in die Erklärung (A3)."
       },
       {
         "label": "03 Weg entscheiden",
@@ -327,17 +343,17 @@
         "heft": "A",
         "titel": "Geklickt und bereut – bin ich an den Kauf gebunden?",
         "inhalte": [
-          "Prüfschema: Tatbestand, Rechtslage, Rechtsfolge (S. 9)",
-          "Widerruf: wann er gilt (S. 3; Kap. 2.4, S. 60)"
+          "Prüfschema (Blatt S. 8): Tatbestand, Rechtslage, Rechtsfolge",
+          "Widerruf: wann er gilt (S. 2; Kap. 2.4, S. 60)"
         ]
       },
       {
         "heft": "B",
         "titel": "Nach fünf Monaten defekt – was fordere ich, und wie?",
         "inhalte": [
-          "Forderung mit Frist und Beleg (S. 9)",
-          "Forderung und Ton entscheiden (S. 7)",
-          "Regeln für eine Aussprache (S. 3)"
+          "Forderung mit Frist und Beleg (S. 8)",
+          "Forderung und Ton entscheiden (S. 6)",
+          "Regeln für eine Aussprache (S. 2)"
         ]
       }
     ],

@@ -1,0 +1,370 @@
+{
+  "id": "5.4.2_internationale_entscheide_wirken_set",
+  "modul": "5.4",
+  "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",
+  "einheit_titel": "Internationale Entscheide wirken",
+  "lehrgang": "EFZ_4J",
+  "thema": "T5",
+  "version": "2.1.0",
+  "status": "entwurf",
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_prinzip",
+  "kn_ref": "5.4.2_internationale_entscheide_wirken_kn",
+  "herausforderungen": [
+    "5.4.2_internationale_entscheide_wirken_hf_A",
+    "5.4.2_internationale_entscheide_wirken_hf_B"
+  ],
+  "wochenplan": [
+    {
+      "woche": 1,
+      "lektionen": 3,
+      "inhalt": "Heft A"
+    },
+    {
+      "woche": 2,
+      "lektionen": 3,
+      "inhalt": "Heft B"
+    },
+    {
+      "woche": 3,
+      "lektionen": 3,
+      "inhalt": "Gemeinsamer Auftrag (2) + Rückmeldung (1)"
+    },
+    {
+      "woche": 4,
+      "lektionen": 3,
+      "inhalt": "KN (2) + Puffer (1)"
+    }
+  ],
+  "konzept_progression": [
+    {
+      "position": 1,
+      "herausforderung": "5.4.2_internationale_entscheide_wirken_hf_A",
+      "konzept": "Einen Entscheid im Ausland in einer Wirkungskette bis zur eigenen Arbeit verfolgen und den unsichersten Pfeil mit einer Bedingung prüfen"
+    },
+    {
+      "position": 2,
+      "herausforderung": "5.4.2_internationale_entscheide_wirken_hf_B",
+      "konzept": "Die Interessen der Beteiligten an einem Handelsentscheid vergleichen, Absicht und geltende Regel trennen und eine Empfehlung mit Einwand begründen"
+    }
+  ],
+  "glossar": [
+    {
+      "begriff": "Politischer Entscheid",
+      "definition": "Eine zuständige Stelle legt fest, was gelten soll, etwa ein Land bei Zöllen.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Einfuhrzoll",
+      "definition": "Abgabe, die anfällt, wenn eine Ware in ein Land eingeführt wird.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Der Händler bezahlt für die Gehäuse einen Einfuhrzoll, sobald er sie in sein Land einführt."
+    },
+    {
+      "begriff": "Handelsschranke",
+      "definition": "Etwas, das den Handel zwischen Ländern erschwert, zum Beispiel ein Zoll.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "beispielsatz": "Der Zusatzzoll ist eine Handelsschranke, weil er die Gehäuse für den Händler teurer macht."
+    },
+    {
+      "begriff": "Einfuhr",
+      "definition": "Eine Ware kommt aus dem Ausland in ein Land (Import).",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Ausfuhr",
+      "definition": "Eine Ware verlässt das Land und geht ins Ausland (Export).",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Zugang zum Markt",
+      "definition": "Möglichkeit, eine Ware auf einem Markt anzubieten; Regeln und Kosten verändern sie.",
+      "herkunft": "heft",
+      "heft": "A"
+    },
+    {
+      "begriff": "Wirkungskette",
+      "definition": "Verbundene Schritte vom Entscheid bis zur Folge; jeder Pfeil braucht einen Grund.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "In der Wirkungskette folgt auf den Zusatzzoll zuerst die teurere Einfuhr und dann die kleinere Bestellung des Händlers."
+    },
+    {
+      "begriff": "Reaktion",
+      "definition": "Was eine beteiligte Person oder ein Betrieb auf einen Entscheid hin tut.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Die Reaktion des Händlers auf den Zusatzzoll ist eine kleinere Bestellung."
+    },
+    {
+      "begriff": "Bedingung",
+      "definition": "Was zutreffen muss, damit eine Folge eintritt; oft mit «wenn» gesagt.",
+      "herkunft": "heft",
+      "heft": "A",
+      "beispielsatz": "Als Bedingung für weniger Produktion gilt: Der Händler bestellt weniger, und der Betrieb hält den Lieferpreis."
+    },
+    {
+      "begriff": "Arbeitsteilung",
+      "definition": "Länder und Betriebe übernehmen je einen Teil der Herstellung.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Spezialisierung",
+      "definition": "Ein Land oder Betrieb konzentriert sich auf das, was es gut oder günstig kann.",
+      "herkunft": "lehrmittel",
+      "heft": "A",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Abklärung",
+      "definition": "Prüfung, ob ein Weg möglich ist; noch kein Entscheid.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Lieferweg",
+      "definition": "Über welche Länder eine Ware zur Kundschaft kommt.",
+      "herkunft": "quelle",
+      "heft": "A",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Beteiligte",
+      "definition": "Wer entscheidet, handelt oder von einem Entscheid betroffen ist.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Verband",
+      "definition": "Vereinigung, die die Interessen ihrer Mitglieder vertritt.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Interesse",
+      "definition": "Was einer Person oder Gruppe wichtig ist und was sie erreichen will.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "beispielsatz": "Die Mosterei hat ein Interesse an sicheren Bestellungen, die Kundschaft an mehr Auswahl."
+    },
+    {
+      "begriff": "Zielkonflikt",
+      "definition": "Zwei Anliegen lassen sich nur teilweise zugleich erfüllen.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "Im Quartierladen entsteht ein Zielkonflikt: Mehr Auswahl für die Kundschaft heisst weniger Bestellungen für die Mosterei."
+    },
+    {
+      "begriff": "Konkurrenz",
+      "definition": "Andere Anbieter, die dieselbe Kundschaft gewinnen wollen.",
+      "herkunft": "lehrmittel",
+      "heft": "B"
+    },
+    {
+      "begriff": "Absichtserklärung",
+      "definition": "Die Beteiligten sagen, was sie vorhaben; gelten muss es noch nicht.",
+      "herkunft": "heft",
+      "heft": "B",
+      "beispielsatz": "Meldung 1 am Eingang ist eine Absichtserklärung: Die zwei Regierungen sagen, was sie vorhaben."
+    },
+    {
+      "begriff": "Geltende Regel",
+      "definition": "Eine Vorgabe, die für bestimmte Fälle ab einem Zeitpunkt gilt.",
+      "herkunft": "heft",
+      "heft": "B"
+    },
+    {
+      "begriff": "Bauernverband",
+      "definition": "Verband, der die Interessen der Landwirtschaft vertritt.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Vernehmlassung",
+      "definition": "Verfahren, in dem Verbände zu einem Gesetzesentwurf Stellung nehmen.",
+      "herkunft": "lehrmittel",
+      "heft": "B",
+      "spur": "ohne_medien"
+    },
+    {
+      "begriff": "Zugeständnis",
+      "definition": "Eine Seite kommt einer Forderung der anderen Seite entgegen.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    },
+    {
+      "begriff": "Kontingent",
+      "definition": "Festgelegte Menge, für die eine besondere Regel gilt.",
+      "herkunft": "quelle",
+      "heft": "B",
+      "spur": "mit_medien"
+    }
+  ],
+  "spur": "wahl",
+  "gemeinsamer_auftrag": {
+    "titel": "Ein Jugendfilmfestival plant neu",
+    "lebensbereich": "Freiwilliges Engagement in der Freizeit",
+    "persona": {
+      "beruf": "Lernende/r EFZ, 3. Lehrjahr",
+      "betrieb": "eigener Lehrbetrieb",
+      "ort": "eigener Wohnort"
+    },
+    "situation_text": "Ich helfe im Team eines Jugendfilmfestivals mit. Leinwand und Lautsprecher mieten wir jeweils beim örtlichen Verleih. Mitteilung 1, von der Nachbarstadt jenseits der Grenze: «Ab nächstem Monat entfällt unsere Gebühr für die Ausleihe städtischer Veranstaltungstechnik an Gruppen aus dem Ausland.» Mitteilung 2, von unserer Projektleitung: «Ein Angebot von dort könnte dadurch günstiger werden. Der örtliche Verleih zählt aber auf uns. Bitte bring bis zur nächsten Sitzung einen Vorschlag.»",
+    "zahlen_tabelle": [],
+    "leitfrage": "Wo buchen wir die Technik, wenn der Anlass bezahlbar bleiben und der örtliche Verleih nicht übergangen werden soll?",
+    "mehrdeutigkeit": {
+      "trade_off": "Anlass bezahlbar halten vs. örtlichen Verleih berücksichtigen",
+      "hint": "Beide Wege sind vertretbar: auswärts nach einem Kostenvergleich oder örtlich bei kleinem Unterschied."
+    },
+    "aktivierte_trade_offs": [
+      "Zugang zum Markt vs. Kosten auffangen",
+      "Zugang zum Markt vs. Schutz vor Konkurrenz"
+    ],
+    "sprachmodi": [
+      "Rezeption schriftlich und bildlich",
+      "Produktion schriftlich und bildlich"
+    ],
+    "sozialform": {
+      "zulaessig": [
+        "einzel",
+        "partner"
+      ],
+      "empfehlung": "Vergleichen Sie zu zweit Ihre Folgen: Wer vorstellt, zeigt eine Fundstelle, wer zuhört, schlägt eine andere Deutung vor. Das Memo schreiben Sie selbst."
+    },
+    "auftrag": "Werten Sie mit Heft A und Heft B die zwei Mitteilungen aus und empfehlen Sie der Projektleitung schriftlich eine Buchung.",
+    "schritte": [
+      {
+        "label": "01 Wirkungskette anwenden",
+        "hint": "Verfolgen Sie wie in Heft A (S. 3 und 5), wie die neue Regel bis zu Ihrem Festival wirkt."
+      },
+      {
+        "label": "02 Interessen prüfen",
+        "hint": "Bestimmen Sie wie in Heft B (S. 2 und 3), wer was will und was schon gilt."
+      },
+      {
+        "label": "03 Mitteilungen auswerten",
+        "hint": "Notieren Sie auf A2 zwei Angaben aus den Mitteilungen mit Fundstelle und je eine mögliche Folge."
+      },
+      {
+        "label": "04 Memo schreiben",
+        "hint": "Empfehlen Sie der Projektleitung auf A3 in 5–7 Sätzen eine Buchung mit Grund, Einwand und einer Bedingung."
+      },
+      {
+        "label": "05 Selbsteinschätzung",
+        "hint": "Prüfen Sie auf A4 beide Produkte mit den vier Kriterien. Halten Sie Ihre wichtigste Änderung fest."
+      }
+    ],
+    "abgaben": [
+      "Auswertungsnotiz (A2): zwei Fundstellen, je eine mögliche Folge",
+      "Entscheidungsmemo (A3): 5–7 Sätze mit Vorschlag, Einwand, Bedingung",
+      "Selbsteinschätzung auf den vier Kriterien mit einer Änderung (A4)"
+    ],
+    "produkte": [
+      {
+        "schritt": 3,
+        "form": "flaeche",
+        "modus": "Rezeption schriftlich und bildlich"
+      },
+      {
+        "schritt": 4,
+        "form": "flaeche",
+        "modus": "Produktion schriftlich und bildlich"
+      }
+    ],
+    "heft_bezug": [
+      {
+        "heft": "A",
+        "titel": "Warum unser Betrieb anders plant",
+        "inhalte": [
+          "Wirkungskette mit vier Stationen (S. 3)",
+          "Folgen für zwei Personen mit Beleg (S. 5)",
+          "Unsicherster Pfeil mit Bedingung (S. 6)"
+        ]
+      },
+      {
+        "heft": "B",
+        "titel": "Wem hilft ein Handelsentscheid?",
+        "inhalte": [
+          "Beteiligte und Interessen (S. 2)",
+          "Absicht oder geltende Regel (S. 3)",
+          "Empfehlung mit Vorrang und Einwand (S. 6)"
+        ]
+      }
+    ],
+    "feedback_kriterien": [
+      {
+        "kn_kriterium": "Fachkorrektheit",
+        "dimension": "SuK",
+        "stufen": [
+          "Rollen und Begriffe fehlen oder sind falsch.",
+          "Rollen und Begriffe sind teilweise richtig.",
+          "Rollen und Begriffe sind richtig und mit einer Fundstelle belegt.",
+          "Rollen und Begriffe sind sicher unterschieden und mit einer Fundstelle belegt."
+        ],
+        "indikator_produkt": "Die Notiz trennt, was die Nachbarstadt regelt und was die Projektleitung vermutet."
+      },
+      {
+        "kn_kriterium": "Argumentation",
+        "dimension": "SuK",
+        "stufen": [
+          "Ein Grund für die Empfehlung fehlt.",
+          "Ein Grund ist angedeutet.",
+          "Die Empfehlung hat einen nachvollziehbaren Grund.",
+          "Der Grund trägt; ein Einwand ist mit seiner möglichen Folge aufgenommen."
+        ],
+        "indikator_produkt": "Das Memo nennt einen Grund und beantwortet den Einwand der anderen Seite."
+      },
+      {
+        "kn_kriterium": "Wirtschaftliches Prinzip",
+        "dimension": "Ges",
+        "stufen": [
+          "Ein Zusammenhang zwischen Entscheid und Folge fehlt.",
+          "Einzelne Wirkungen sind genannt, aber nicht verbunden.",
+          "Entscheid, Reaktion und Folge sind zu einer Kette verbunden.",
+          "Die Kette ist mit einer Bedingung auf einen anderen Fall übertragen."
+        ],
+        "indikator_produkt": "Die Folgen für Team und Verleih sind von der neuen Regel her erklärt, mit Bedingung."
+      },
+      {
+        "kn_kriterium": "Position / Werthaltung",
+        "dimension": "Ges",
+        "stufen": [
+          "Eine eigene Position fehlt.",
+          "Eine Position ist angedeutet.",
+          "Die Position ist klar und nennt in Ich-Form einen eigenen Vorrang.",
+          "Die Position ist begründet und nimmt das andere Interesse ernst."
+        ],
+        "indikator_produkt": "Das Memo sagt in Ich-Form, was wichtiger ist, und anerkennt das Anliegen des Verleihs."
+      }
+    ],
+    "kontext_ausschluss": [
+      "Export von Leuchtengehäusen (Heft A)",
+      "Saftsortiment beim Einkauf (Heft B)",
+      "Nächtlicher öffentlicher Verkehr (KN)"
+    ],
+    "erwartungshorizont": {
+      "gut_wenn": [
+        "Die Notiz trennt die geltende Regel der Nachbarstadt (Gebühr entfällt) von der Vermutung der Projektleitung (könnte günstiger werden).",
+        "Die Folgen sind als Kette erklärt: tiefere Leihkosten → mehr Spielraum im Budget fürs Team; weniger Buchungen → weniger Umsatz für den örtlichen Verleih, je mit Bedingung.",
+        "Das Memo empfiehlt eine Buchung in 5–7 Sätzen, nennt in Ich-Form den Vorrang, einen Einwand mit Folge und eine Bedingung."
+      ],
+      "tragfaehig": "Zum Beispiel: «Ich schlage vor, beide Angebote mit allen Kosten zu vergleichen, auch Transport und Aufbau. Ist das Angebot aus der Nachbarstadt dann klar günstiger, buchen wir dort, weil der Anlass bezahlbar bleiben soll. Der örtliche Verleih verliert dadurch eine Buchung; darum informieren wir ihn früh. Ist der Unterschied klein, bleiben wir beim örtlichen Verleih.» Ebenso tragfähig: örtlich buchen, weil Nähe und Verlässlichkeit zählen, mit Bedingung zum Preisunterschied.",
+      "nicht_tragfaehig": "«Gratis ist immer besser» oder «Wir bleiben, weil es immer so war», ohne Fundstelle aus den Mitteilungen, ohne Einwand und ohne Bedingung."
+    },
+    "bogen": [
+      "situation_auftrag",
+      "arbeitsflaeche",
+      "sprechspur",
+      "selbsteinschaetzung"
+    ]
+  }
+}

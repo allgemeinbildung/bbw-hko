@@ -1,0 +1,130 @@
+{
+  "id": "4.3.1_vielfalt_untersuchen_ki",
+  "set_ref": "4.3.1_vielfalt_untersuchen_set",
+  "prinzip_ref": "4.3.1_vielfalt_untersuchen_prinzip",
+  "kn_ref": "4.3.1_vielfalt_untersuchen_kn",
+  "anchored_situations": [
+    "4.3.1_vielfalt_untersuchen_hf_A",
+    "4.3.1_vielfalt_untersuchen_hf_B"
+  ],
+  "modul": "4.3",
+  "modul_titel": "Verantwortung für mich und andere übernehmen — Vielfalt und Migration untersuchen",
+  "thema": "T4",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-04",
+  "timing": "nach dem gemeinsamen Auftrag, zur Vorbereitung auf den Kompetenznachweis",
+  "nrlp_anker": {
+    "thema_text": "Verantwortung für mich und andere übernehmen: Ich lerne Menschen mit unterschiedlichen Hintergründen kennen, spreche mit ihnen und setze mich für ein respektvolles Miteinander ein.",
+    "gesellschaft_details": [
+      {
+        "aspekt": "Identität und Sozialisation",
+        "detail": "Gesellschaftliche Rolle, kulturelle Vielfalt",
+        "kompetenz_anker": "4.3.1"
+      },
+      {
+        "aspekt": "Recht",
+        "detail": "Migrationsrecht",
+        "kompetenz_anker": "4.3.2"
+      },
+      {
+        "aspekt": "Ethik",
+        "detail": "Migrationsgründe (Demografie, Klimawandel, politische Konflikte, wirtschaftliche Abhängigkeit)",
+        "kompetenz_anker": "4.3.2"
+      }
+    ],
+    "schluesselkompetenzen_texte": [
+      "SK7 — Verständnis fördern",
+      "SK11 — Mit Mehrdeutigkeiten umgehen",
+      "SK5 — Werthaltungen reflektieren"
+    ]
+  },
+  "ki_leitfragen": {
+    "offen": "Wobei hilft mir die KI, wenn ich über Vielfalt und Migration urteile?",
+    "kritisch": "Woran merke ich, dass die KI eine Regel oder eine Gruppe falsch beschreibt?"
+  },
+  "assignments": [
+    {
+      "key": "ki_1",
+      "pattern": "ai_lernassistent",
+      "titel": "Meine Aussage, drei Fragen der KI",
+      "ziel": "Sie lassen sich von der KI befragen und prüfen so, ob Ihre Aussage hält.",
+      "bezug": "In Heft A fragen Sie nach Gewinn und Reibung im Team, in Heft B nach Gründen und Regeln für das Bleiben. Wer urteilt, kennt zuerst Gründe und Regeln und hört die Betroffenen.",
+      "auftrag": "Nehmen Sie Satz 3 aus dem Fazit (Heft A) oder die Forderung aus Ihrem Leserbrief (Heft B): Das ist Ihre Aussage. Die KI (künstliche Intelligenz) fragt, Sie antworten und entscheiden. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du bist mein Lerncoach. Thema: Vielfalt im Team und Migration. Meine Aussage: [meine Aussage mit Grund]. Stell mir dazu drei Fragen, eine nach der anderen. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach der dritten Frage, im selben Chat: «Zeig auf meine schwächste Antwort. Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Braucht die KI einen Begriff, suchen Sie ihn im Glossar Ihrer Hefte (S. 10). Fehlt er dort, übernehmen Sie ihn nicht."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihre Aussage und Ihren Grund zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Ihre Aussage und Ihren Grund ohne KI auf.",
+        "Beantworten Sie mit Prompt 1 die drei Fragen der KI.",
+        "Entscheiden Sie nach Prompt 2, ob Ihre Aussage bleibt oder sich ändert."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Aussage und Grund standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben entschieden, ob Ihre Aussage bleibt oder sich ändert."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jeden Begriff der KI haben Sie im Glossar gesucht. Fragt die KI nur, gilt das als erfüllt."
+        }
+      ],
+      "reflexion": [
+        "Welche Frage der KI hat Ihre Aussage am stärksten geprüft?",
+        "Im Kompetenznachweis begründen Sie Ihre Haltung selbst. Welche Frage der KI stellen Sie sich dort?"
+      ]
+    },
+    {
+      "key": "ki_2",
+      "pattern": "ai_gegenpositionen",
+      "titel": "Plus: Die andere Seite meldet sich",
+      "ziel": "Sie lassen die KI Einwände nennen und entscheiden selbst, welcher Einwand zählt.",
+      "bezug": "In Heft A wägen Sie Gewinn und Reibung im Team ab, in Heft B Gründe zu gehen und das Recht zu bleiben. Dahinter steht: Wer urteilt, hört zuerst die Betroffenen.",
+      "auftrag": "Nehmen Sie die Forderung aus Ihrem Leserbrief (Heft B) oder Satz 3 aus dem Fazit (Heft A): Das ist Ihre Aussage. Die KI (künstliche Intelligenz) nennt zwei Einwände. Ein Einwand ist, was die andere Seite dagegen sagt. Sie wählen den stärkeren Einwand und antworten darauf. Ein Prompt ist Ihre Eingabe an die KI.",
+      "prompt_strategie": [
+        "Prompt 1: «Du vertrittst die andere Seite. Thema: Vielfalt und Migration in der Schweiz. Meine Aussage: [meine Aussage mit Grund]. Nenne zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Aussage nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prompt 2, nach Ihrer Wahl, im selben Chat: «Ich antworte auf Einwand Nummer [Nummer]: [meine Antwort]. Stell mir eine Frage zur schwächsten Stelle meiner Antwort. Schreib meine Antwort nicht neu. Antworte in kurzen, einfachen Sätzen.»",
+        "Prüfen: Nennt die KI eine Regel oder einen Begriff, schlagen Sie im Lehrmittel nach (Kap. 3.4). Steht die Angabe dort nicht, übernehmen Sie sie nicht.",
+        "Bleiben Sie im selben Chat: Nur so kennt die KI Ihre Aussage noch."
+      ],
+      "ki_frei_vorher": "Schreiben Sie Ihre Aussage, Ihren Grund und einen eigenen Einwand zuerst ohne KI auf. Schreiben Sie keine Namen in den Prompt.",
+      "schritte": [
+        "Schreiben Sie Aussage, Grund und einen eigenen Einwand ohne KI auf.",
+        "Holen Sie mit Prompt 1 zwei nummerierte Einwände der KI.",
+        "Schlagen Sie jede Regel und jeden Begriff der KI im Lehrmittel nach.",
+        "Beantworten Sie mit Prompt 2 den Einwand, der für Sie stärker ist.",
+        "Notieren Sie, ob Ihre Aussage bleibt oder sich ändert, und warum."
+      ],
+      "guetekriterien": [
+        {
+          "kriterium": "Zuerst ohne KI",
+          "indikator": "Aussage, Grund und ein eigener Einwand standen vor Prompt 1 auf dem Blatt."
+        },
+        {
+          "kriterium": "Nachgeschlagen",
+          "indikator": "Jede Regel und jeden Begriff der KI haben Sie im Lehrmittel nachgeschlagen. Nennt die KI keine, gilt das als erfüllt."
+        },
+        {
+          "kriterium": "Einwand gewählt",
+          "indikator": "Sie haben selbst gewählt, welcher Einwand stärker ist, und darauf geantwortet."
+        },
+        {
+          "kriterium": "Selbst entschieden",
+          "indikator": "Sie haben notiert, ob Ihre Aussage bleibt oder sich ändert, und warum."
+        }
+      ],
+      "reflexion": [
+        "Welcher Einwand hat Sie am meisten zum Nachdenken gebracht, und warum?",
+        "Wo hat die KI eine Regel oder eine Gruppe von Menschen ungenau beschrieben?",
+        "Im Kompetenznachweis begründen Sie selbst eine Haltung, obwohl auch eine andere begründbar ist. Was nehmen Sie aus dieser Übung mit?"
+      ]
+    }
+  ]
+}

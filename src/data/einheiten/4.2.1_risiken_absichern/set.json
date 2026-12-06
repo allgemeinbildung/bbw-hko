@@ -56,13 +56,15 @@
       "begriff": "Prämie",
       "definition": "Betrag, den ich der Versicherung regelmässig für meinen Schutz zahle.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Weil ich jetzt 18 bin, muss ich die Prämie für das neue Jahr selbst bezahlen."
     },
     {
       "begriff": "Franchise",
       "definition": "Betrag im Jahr, den ich zuerst selbst zahle, bevor die Krankenkasse zahlt.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Auf der Offerte kreuze ich an, welche Franchise ich für das neue Jahr will."
     },
     {
       "begriff": "Selbstbehalt",
@@ -86,7 +88,8 @@
       "begriff": "Unfalldeckung",
       "definition": "Schutz bei Unfall: Betrieb (ab 8 Std./Woche auch Freizeit) oder Krankenkasse.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Für die Unfalldeckung zahle ich in der Offerte CHF 18 im Monat."
     },
     {
       "begriff": "Police",
@@ -98,7 +101,8 @@
       "begriff": "Reserve",
       "definition": "Geld, das ich zurücklege, damit ich meine Kostenbeteiligung zahlen kann.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Wenn ich jeden Monat etwas zurücklege, wächst meine Reserve für eine grosse Arztrechnung."
     },
     {
       "begriff": "Grundversicherung",
@@ -138,7 +142,8 @@
       "begriff": "Drittperson",
       "definition": "Jede Person ausser mir, meinen Angehörigen und den Leuten in meinem Haushalt.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Für die Person auf dem Roller ist die Velofahrerin eine Drittperson."
     },
     {
       "begriff": "Verschuldenshaftung",
@@ -162,19 +167,22 @@
       "begriff": "Privathaftpflicht",
       "definition": "Freiwillige Versicherung für Schäden, die ich anderen im Alltag zufüge.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Wer ein fremdes Velo beschädigt, kann den Schaden über die Privathaftpflicht melden."
     },
     {
       "begriff": "grobe Fahrlässigkeit",
       "definition": "Die nötige Sorgfalt klar ausser Acht lassen, etwa betrunken oder bei Rot fahren.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Bei Rotlicht über die Kreuzung zu fahren, ist grobe Fahrlässigkeit."
     },
     {
       "begriff": "Regress",
       "definition": "Rückgriff: Die Versicherung fordert einen Teil des bezahlten Schadens von mir zurück.",
       "herkunft": "lehrmittel",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Beim Regress fordert die Versicherung einen Teil ihrer Zahlung von der verursachenden Person zurück."
     },
     {
       "begriff": "Selbstbehalt",
@@ -266,11 +274,11 @@
     "schritte": [
       {
         "label": "01 Risiken ordnen",
-        "hint": "Eigenes Blatt (nicht abgeben): Wer zahlt bei Krankheit, bei Unfall, was bleibt bei den Neuen? Werkzeug: Heft A, S. 3–4, 11."
+        "hint": "Eigenes Blatt (nicht abgeben): Wer zahlt bei Krankheit, bei Unfall, was bleibt bei den Neuen? Heft A, S. 2–3, 10; Kap. 4.2, S. 130–131."
       },
       {
         "label": "02 Haftung prüfen",
-        "hint": "Eigenes Blatt: Wer haftet für kaputtes Material der Kundschaft (Kap. 5.2, S. 151)? Was offen bleibt: als Frage notieren. Heft B, S. 3–4, 12."
+        "hint": "Eigenes Blatt: Wer haftet für kaputtes Material der Kundschaft (Kap. 5.2, S. 151)? Was offen bleibt: als Frage notieren. Heft B, S. 2–3, 11."
       },
       {
         "label": "03 Auswahl treffen",
@@ -315,16 +323,16 @@
         "heft": "A",
         "titel": "Meine erste eigene Police – welche Franchise wähle ich?",
         "inhalte": [
-          "Kostenbeteiligung; was ich selbst trage (S. 3, 4)",
-          "Begriffsnetz: Unfalldeckung, Police, Reserve (S. 11)"
+          "Kostenbeteiligung; was ich selbst trage (S. 2, 3)",
+          "Begriffsnetz: Unfalldeckung, Police, Reserve (S. 10)"
         ]
       },
       {
         "heft": "B",
         "titel": "Ich bin doch versichert – wofür hafte ich trotzdem?",
         "inhalte": [
-          "Haftung; was an mir hängen bleibt (S. 3, 4)",
-          "Prüffragen zu Haftung und Deckung (S. 12)"
+          "Haftung; was an mir hängen bleibt (S. 2, 3)",
+          "Prüffragen zu Haftung und Deckung (S. 11)"
         ]
       }
     ],

@@ -1,17 +1,20 @@
 {
   "id": "1.1.1_rechte_verstehen_nutzen_hf_A",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "1.1",
-  "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+  "modul_titel": "Ins Berufsleben einsteigen — mit Regeln umgehen",
   "lehrgang": "EFZ_3J",
   "buchstabe": "A",
   "sit_farbe": "#C0392B",
   "sit_farbe_light": "#FADBD8",
   "sit_farbe_mid": "#E74C3C",
-  "titel": "Darf der Betrieb das verlangen? — mein Regel-Spickzettel zum Lehrvertrag",
-  "emotion_tag": "Verunsicherung",
-  "wissensknoten": [
-    "lehrvertrag_rechte_pflichten"
-  ],
+  "titel": "Ferienwoche offen – wie bringe ich meinen Wunsch ein?",
+  "herausforderung": {
+    "buchstabe": "A",
+    "label": "Ferienregel klären"
+  },
+  "prinzip_ref": "1.1.1_rechte_verstehen_nutzen_prinzip",
   "nrlp": {
     "nr": "1.1.1",
     "nr_primary": [
@@ -27,22 +30,26 @@
         "iteration": "R1"
       },
       {
-        "aspekt": "Technologische und digitale Transformation",
+        "aspekt": "Ethik",
+        "iteration": "R1"
+      },
+      {
+        "aspekt": "Identität und Sozialisation",
         "iteration": "R1"
       }
     ],
     "sprachmodi": [
       "Rezeption schriftlich und bildlich",
-      "Produktion schriftlich und bildlich"
-    ],
-    "sk": [
-      1,
-      6,
-      11
+      "Interaktion und Kollaboration mündlich"
     ],
     "sprachmodus_ids": [
       "SM3",
-      "SM5"
+      "SM7"
+    ],
+    "sk": [
+      2,
+      6,
+      4
     ],
     "kompetenz_id": "1.1.1",
     "lebensbezug_id": "1.1",
@@ -50,402 +57,988 @@
     "lebensbezug_text": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere auf konstruktive Art und Weise."
   },
   "persona": {
-    "beruf": "Polymechaniker/in EFZ",
-    "betrieb": "Mechanikwerkstatt Roth AG Basel",
-    "ort": "Basel"
+    "beruf": "Lernende/r EFZ, 1. Lehrjahr",
+    "betrieb": "eigener Lehrbetrieb",
+    "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin Polymechaniker-Lernende/r im 1. Lehrjahr bei der Roth AG in Basel. Ich verdiene CHF 850 und arbeite 41 Stunden pro Woche. In der Werkstatt-Chatgruppe stellt mir ein Mitlernende/r aus einem anderen Betrieb mehrere Fragen: Darf sein Betrieb von ihm Überstunden ohne Zuschlag verlangen? Darf der Berufsbildner/in CHF 80 für eine kaputte Bohrmaschine vom Lehrlingslohn abziehen? Und darf die Firma seine private Handy-Nummer in eine WhatsApp-Kundengruppe eintragen? Ich möchte ihm fundiert antworten — aber zuerst muss ich mir selbst klar werden, was im Lehrvertrag, im Obligationenrecht und in den Datenschutzregeln tatsächlich steht. Ich baue mir einen A4-Regel-Spickzettel, den ich als Grundlage für alle drei Fragen nutzen kann.",
+  "situation_text": "Ich bin 17 und im 1. Lehrjahr. Im Ferienplan für das nächste Jahr stehen fünf Ferienwochen, doch meine gewünschte Woche ist wegen der Stellvertretung noch offen. Vier Wochen haben schon einen Eintrag. Die fünfte möchte ich im Juli nehmen, weil meine Familie dann zu meinen Grosseltern fährt. Genau in dieser Woche gibt es im Lager einen Engpass, weil zwei Kolleginnen frei haben. Ein Kollege meint: «Ferien stehen im Lehrvertrag, die kannst du einfach verlangen.» Ich bin nicht sicher, ob das auch für das Datum gilt. Meine Berufsbildnerin will den Plan bis Freitag abschliessen; am Donnerstag haben wir zehn Minuten für ein Gespräch. Bis dahin kläre ich, was mir zusteht und was ich aushandeln kann, damit wir eine Abmachung finden, die für beide passt.",
   "zahlen_tabelle": [
     {
-      "label": "Lehrlingslohn LJ1 Polymechaniker",
-      "wert": "CHF 850"
+      "label": "Ferienwochen im Plan",
+      "wert": "5"
     },
     {
-      "label": "Arbeitszeit pro Woche",
-      "wert": "41 h"
+      "label": "Davon mit Eintrag",
+      "wert": "4"
     },
     {
-      "label": "Höchstarbeitszeit Jugendliche",
-      "wert": "9 h pro Tag (ArG 31)"
+      "label": "Wunschwoche",
+      "wert": "Juli, offen"
     },
     {
-      "label": "Lohnabzug ohne Verschulden",
-      "wert": "nicht zulässig (OR 321e)"
+      "label": "Gespräch mit der Berufsbildnerin",
+      "wert": "Do, 10 Min."
     }
   ],
-  "leitfrage": "Welche Regeln aus Lehrvertrag, OR und Datenschutz brauche ich als Spickzettel, um die drei Anfragen meines Mitlernenden fundiert beantworten zu können?",
-  "leitfragen_intro": "Bearbeiten Sie die vier Leitfragen schriftlich. Nutzen Sie das Lehrmittel Kap. 1.4 (Der Lehrvertrag), Kap. 17.2 (Dokumentieren) und Kap. 20.7 (Medienkompetenz / Datenschutz) als Grundlage.",
+  "leitfrage": "Wie bringe ich meinen Ferienwunsch ein, wenn der Betrieb die Einsätze planen muss?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Verbindliche Regel vs. Spielraum im Betrieb",
+    "hint": "Die Regel legt fest, was Ihnen zusteht; beim Datum bleibt Spielraum für Ihren Wunsch und für den Betrieb. Wo hört die Regel auf?"
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 1.4",
+      "titel": "Der Lehrvertrag",
+      "unterueberschrift": "Inhalt, Ferien, Freigabe",
+      "seiten": "Seite 28-34",
+      "fuer_leitfrage": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 1.3",
+      "titel": "Rechtsgrundlagen",
+      "unterueberschrift": "Rechte und Pflichten",
+      "seiten": "Seite 21",
+      "fuer_leitfrage": [
+        1
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie bereiten ein Klärungsgespräch zu Ihrem Ferienwunsch vor: LF1 trennt Anspruch und Wunsch, LF2 prüft Umfang und Datum und liefert eine Bitte, LF3 einen belegten Regelsatz, LF4 Ihren Vorschlag für das Gespräch.",
+  "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 1.4 | S. 31-34",
-      "text": "Welche Hauptpflichten haben Lernende (OR 321a, OR 345) und welche Pflichten haben Berufsbildende (OR 345a)? Notieren Sie mindestens fünf Punkte mit Markier-Symbolen aus Kap. 17.2 (Wichtiges = Stern, Strittiges = Fragezeichen, Definition = Unterstreichen).",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 1.4 | S. 32-33 · Kap. 1.3 | S. 21",
+      "text": "Erklären Sie, was ein Anspruch und was ein Wunsch ist. Ordnen Sie je ein Beispiel aus dem Ferienplan auf S. 1 zu.",
+      "liefert": "Anspruch und Wunsch getrennt",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Anspruch: Was steht Ihnen nach einer Regel zu? Lesen Sie S. 33 «Ferien».",
+          "Wunsch: Was möchten Sie, ohne dass eine Regel es Ihnen zusichert?"
+        ],
+        "satzanfaenge": [
+          "«Ein Anspruch ist …, zum Beispiel …»",
+          "«Ein Wunsch ist …, zum Beispiel …»"
+        ],
+        "produkt": "Anspruch und Wunsch stehen getrennt auf Ihrem Merkzettel (Schritt 01)."
+      },
       "loesung": {
-        "kern": "Fünf Pflichten — meine und die des Betriebs",
+        "kern": "Anspruch und Wunsch am Ferienplan",
         "zeilen": [
-          { "label": "Hauptpflicht", "text": "Ich befolge die Anordnungen und besuche Pflichtunterricht und überbetriebliche Kurse.", "quelle": "OR 345" },
-          { "label": "Sorgfaltspflicht", "text": "Ich trage Sorge zu Arbeitsgeräten, Material und technischen Einrichtungen.", "quelle": "OR 321a" },
-          { "label": "Treuepflicht", "text": "Ich wahre Geschäftsgeheimnisse und unterlasse Schwarzarbeit.", "quelle": "OR 321a" },
-          { "label": "Haftung", "text": "Für fahrlässig oder absichtlich verursachte Schäden hafte ich — abgestuft nach Verschulden, Bildungsgrad, Berufsrisiko und Erfahrung.", "quelle": "OR 321e" },
-          { "label": "Pflichten Betrieb", "text": "Fachgerecht ausbilden, Lohn zahlen, versichern, Ferien gewähren und nur berufsbezogene Arbeiten übertragen.", "quelle": "OR 345a" },
-          { "label": "Form", "text": "Markiert, nicht abgeschrieben: Stern = wichtig, Fragezeichen = strittig, Unterstreichen = Definition.", "quelle": "Kap. 17.2" }
+          {
+            "label": "Anspruch",
+            "text": "Was einer Person nach einer Regel zusteht; Rechtsnormen verleihen Rechte (Kap. 1.3, S. 21). Beispiel: Bis 20 Jahre stehen mindestens fünf Wochen bezahlte Ferien zu (S. 33).",
+            "quelle": "Kap. 1.3, S. 21; 1.4, S. 33"
+          },
+          {
+            "label": "Wunsch",
+            "text": "Was ich gerne hätte, ohne dass eine Regel es zusichert. Der Betrieb nimmt darauf Rücksicht, soweit es mit seinen Interessen vereinbar ist (S. 33).",
+            "quelle": "Kap. 1.4, S. 33"
+          },
+          {
+            "label": "Zuordnung im Fall",
+            "text": "Anspruch: die fünf Ferienwochen (Ferienanspruch). Wunsch: genau die Woche im Juli.",
+            "quelle": "Fall; Kap. 1.4, S. 33"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "«Ferien stehen im Vertrag, also auch meine Wunschwoche»: Umfang und Zeitpunkt werden vermischt."
+          }
         ]
-      }
+      },
+      "fertig_wenn": [
+        "Anspruch und Wunsch in eigenen Worten erklärt",
+        "je ein Beispiel aus dem Ferienplan"
+      ]
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 1.4 | S. 32-34",
-      "text": "Wenden Sie die Regeln zu Überstunden (OR 321c, ArG 31), Lohnabzug (OR 321e) und Geschäftsgeheimnis/Treuepflicht (OR 321a) auf die drei Fragen Ihres Mitlernenden an. Welche Punkte sind zulässig, welche nicht?",
-      "feld_hoehe_mm": 15,
+      "knoten_ref": "Kap. 1.4 | S. 33-34 · eigener Fall",
+      "text": "Prüfen Sie den Ferienplan auf S. 1 getrennt: Stimmt der Umfang, und wer entscheidet über das Datum? Schreiben Sie dann eine Bitte an die Berufsbildnerin mit Grund und Rückfrage.",
+      "liefert": "Umfang, Datum und Bitte",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "Umfang: Wie viele Wochen Ferienanspruch haben Sie (S. 33)? Datum: Wer bestimmt es?",
+          "Bitte: was Sie möchten, warum, und am Schluss eine offene Frage."
+        ],
+        "satzanfaenge": [
+          "«Fünf Wochen sind …; über die Woche entscheidet …»",
+          "«Ich wünsche mir …, weil …»",
+          "«Wie könnten wir …?»"
+        ],
+        "produkt": "Umfang, Datum und Ihre Bitte kommen auf den Merkzettel (Schritt 02)."
+      },
       "loesung": {
-        "kern": "Die drei Fragen — zulässig oder nicht?",
+        "kern": "Umfang erfüllt, Datum offen, Bitte",
         "zeilen": [
-          { "label": "Überstunden", "text": "Ohne Ausgleich unzulässig: Überstunden dürfen verlangt werden, wenn sie betrieblich notwendig und zumutbar sind, sind aber mit Freizeit gleicher Dauer oder 25 Prozent Zuschlag abzugelten.", "quelle": "OR 321c" },
-          { "label": "Arbeitszeit", "text": "Zusätzliche Schranke: Unter 18 Jahren höchstens 9 Stunden pro Tag inklusive Überstunden, höchstens 45 Stunden pro Woche.", "quelle": "ArG 31" },
-          { "label": "Lohnabzug", "text": "Die CHF 80 für die Bohrmaschine nur, wenn ein Verschulden nachgewiesen ist; die Höhe richtet sich nach Fahrlässigkeitsgrad, Bildungsgrad, Berufsrisiko und Erfahrung. Ein pauschaler Abzug ist unzulässig.", "quelle": "OR 321e" },
-          { "label": "Handy-Nummer", "text": "Nicht ohne Zustimmung in die Kundengruppe — die Begründung folgt in Leitfrage 3.", "quelle": "Kap. 20.7" }
+          {
+            "label": "Umfang",
+            "text": "Fünf Wochen im Plan: Der Ferienanspruch bis 20 Jahre ist erfüllt (S. 33).",
+            "quelle": "Kap. 1.4, S. 33"
+          },
+          {
+            "label": "Datum",
+            "text": "Den Zeitpunkt bestimmt die Berufsbildnerin; sie nimmt Rücksicht auf den Wunsch, soweit er mit den Interessen des Betriebs vereinbar ist (S. 33). Zwei Wochen sind zusammenhängend zu beziehen (S. 34).",
+            "quelle": "Kap. 1.4, S. 33-34"
+          },
+          {
+            "label": "Bitte",
+            "text": "Etwa: «Ich wünsche mir die Woche im Juli, weil meine Familie dann verreist. Wie könnten wir den Engpass im Lager lösen?» Adressiert, mit Grund und offener Frage."
+          },
+          {
+            "label": "Gutes Zeichen",
+            "text": "Die Antwort sagt, dass der Umfang feststeht und das Datum ausgehandelt wird."
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Die Juliwoche als Recht fordern oder ohne Grund und Rückfrage bitten."
+          }
         ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 20.7 | S. 446-447",
-      "text": "Entscheiden Sie begründet: Ist es im Sinne des Datenschutzes (Kap. 20.7) zulässig, dass der Betrieb die private Handy-Nummer ohne Zustimmung in eine WhatsApp-Kundengruppe einträgt? Welche zwei Datenschutz-Regeln stehen dem entgegen?",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Handy-Nummer in der Kundengruppe — zwei Regeln dagegen",
-        "zeilen": [
-          { "label": "Erwartet", "text": "Ohne Einwilligung unzulässig." },
-          { "label": "Regel 1 — Zustimmung", "text": "Persönliche Daten dürfen nicht ohne Wissen und Einverständnis der betroffenen Person weitergegeben werden.", "quelle": "Kap. 20.7" },
-          { "label": "Regel 2 — Zweckbindung", "text": "Die private Nummer wurde für Privates erhoben. Sie in einen Kundenkanal zu geben, ändert den Zweck und macht sie für Dritte sichtbar.", "quelle": "Kap. 20.7" },
-          { "label": "Tragfähige Alternative", "text": "Geschäftliche Nummer oder Diensthandy, Kundenkontakt über einen betrieblichen Kanal." },
-          { "label": "Nicht tragfähig", "text": "«Machen doch alle so» — verantwortungsvoller Umgang mit Medien heisst, den Kanal zu prüfen, statt ihn zu übernehmen.", "quelle": "Kap. 20.7" }
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "titel": "Stimmen zu Terminen",
+        "aussagen": [
+          {
+            "wer": "Ayla",
+            "text": "Für ein freiwilliges Turnier im Verein frage ich, ob ich frei bekomme.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Für einen freiwilligen Anlass nennt das Lehrmittel keine Freigabe; es braucht eine Abmachung oder einen Ferientag (Fallüberlegung)."
+            }
+          },
+          {
+            "wer": "Sven",
+            "text": "Einen Ausbildungstermin wie den Schultag zieht der Betrieb von den Ferien ab.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Ein obligatorischer Ausbildungstermin wie der Pflichtunterricht ist ohne Lohnabzug freizugeben, kein Ferientag (Kap. 1.4, S. 34)."
+            }
+          }
         ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 17.2 | S. 381-382",
-      "text": "Schreiben Sie einen Block Ihres Spickzettels als Muster (z. B. «Lohn und Abzüge»): 3–4 Punkte in eigenen Worten, je mit exakter Quelle — knapp, im Nominalstil, nichts abschreiben.",
-      "feld_hoehe_mm": 15,
-      "loesung": {
-        "kern": "Musterblock «Lohn und Abzüge»",
-        "zeilen": [
-          { "text": "Der Lohn wird so bezahlt, wie er im Lehrvertrag steht.", "quelle": "OR 322" },
-          { "text": "Überstunden werden mit Freizeit gleicher Dauer oder 25 Prozent Zuschlag ausgeglichen.", "quelle": "OR 321c" },
-          { "text": "Ein Lohnabzug für einen Schaden ist nur bei nachgewiesenem Verschulden zulässig.", "quelle": "OR 321e" },
-          { "text": "Unter 18 Jahren: höchstens 9 Stunden pro Tag; der Schulunterricht zählt als Arbeitszeit.", "quelle": "ArG 31" },
-          { "label": "Massstab", "text": "Eigene Worte, knapp im Nominalstil, je eine exakte Quelle — abgeschriebene Gesetzessätze zählen nicht.", "quelle": "Kap. 17.2" }
-        ]
-      }
-    }
-  ],
-  "mindmap_zentrum": "Regel-Spickzettel — Rechte, Lohn, Datenschutz",
-  "mindmap_aeste": [
-    {
-      "titel": "Pflichten Lernende (OR 321a, 345)",
-      "punkte": [
-        "Hauptpflicht: Anordnungen befolgen",
-        "Sorgfaltspflicht",
-        "Treuepflicht / Geschäftsgeheimnis",
-        "Berufsfachschule besuchen"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Rechte Lernende und Lohn (OR 322ff., 321c, 321e, ArG 31)",
-      "punkte": [
-        "Lohn laut Vertrag",
-        "Überstunden mit Zuschlag oder Freizeit",
-        "Kein Lohnabzug ohne nachgewiesenes Verschulden",
-        "Max. 9 h pro Tag unter 18 J."
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Pflichten Berufsbildende (OR 345a)",
-      "punkte": [
-        "Fachgerechte Ausbildung",
-        "Lohnzahlung",
-        "Versicherungspflicht (BU/NBU)",
-        "Schutz Persönlichkeit"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Datenschutz / digitale Kanäle (Kap. 20.7)",
-      "punkte": [
-        "Zustimmung vor Datenweitergabe",
-        "Zweckbindung der Daten",
-        "Recht auf Auskunft",
-        "Private vs. geschäftliche Kanäle trennen"
-      ],
-      "optional": true
+      },
+      "fertig_wenn": [
+        "Umfang und Datum getrennt geprüft",
+        "Bitte mit Grund und Rückfrage"
+      ]
     }
   ],
   "handlungsprodukt": {
-    "format": "Regel-Spickzettel",
-    "abgaben": ["A4-Regel-Spickzettel (3 Blöcke mit exakten Quellenangaben)"],
-    "titel": "Mein A4-Regel-Spickzettel — Lehrvertrag, Lohn und Datenschutz",
-    "format_detail": "Einseitiges A4-Dokument mit drei thematischen Blöcken (Rechte und Pflichten Arbeit / Lohn und Abzüge / Datenschutz), jeweils 3-4 Stichworte in eigenen Worten plus exakte Quellenangabe (OR-Artikel oder Kap.-Verweis). Markier-Symbole aus Kap. 17.2 verwenden.",
-    "beschreibung": "Ich erarbeite einen kompakten A4-Spickzettel, der mir und meinem Mitlernenden als Nachschlagwerk dient. Er ist die rezeptive Vorstufe für die Fall-Mappe in Sit B und das Antwortschreiben in Sit C — sauber zitierte Quellen sparen mir später doppelte Arbeit.",
+    "format": "Klärungsgespräch mit Verhandlung zu zweit, mit Merkzettel",
+    "titel": "Mein Merkzettel und unser Ferien-Gespräch",
+    "format_detail": "Ein Gespräch zu zweit von rund vier Minuten. Sie sprechen als lernende Person, Ihr Gegenüber als Berufsbildnerin oder Berufsbildner; danach tauschen Sie die Rollen. Vorher notieren Sie auf S. 8 Anliegen, Beleg, Rückfrage und Abmachung, nachher die Abmachung in einem Satz.",
+    "beschreibung": "Ich trenne meinen Anspruch von meinem Wunsch, belege die Regel und handle im Gespräch mit der Berufsbildnerin eine Abmachung für meine Ferienwoche aus.",
     "schritte": [
       {
-        "label": "Quellen sichten und markieren",
-        "hint": "Kap. 1.4 und Kap. 20.7 mit den Symbol-Markierungen aus Kap. 17.2 lesen: Wichtiges = Stern, Strittiges = Fragezeichen, Definitionen = Unterstreichen."
+        "label": "01 Anspruch und Wunsch",
+        "hint": "Halten Sie mit LF1 fest, was Ihnen zusteht und was Sie sich wünschen.",
+        "fundstelle": "S. 2"
       },
       {
-        "label": "Spickzettel-Raster vorbereiten",
-        "hint": "Drei Blöcke A4 quer: (1) Rechte und Pflichten Arbeit, (2) Lohn und Abzüge, (3) Datenschutz / digitale Kanäle. Pro Block 3-4 Zeilen."
+        "label": "02 Umfang, Datum, Bitte",
+        "hint": "Übernehmen Sie aus LF2 die Prüfung von Umfang und Datum und Ihre Bitte auf den Merkzettel.",
+        "fundstelle": "S. 3"
       },
       {
-        "label": "Inhalte in eigenen Worten verdichten",
-        "hint": "Pro Punkt ein kurzer Stichsatz in eigenen Worten — nicht abschreiben. Kap. 17.2 zeigt die Bündelungs-Technik."
+        "label": "03 Regelsatz übernehmen",
+        "hint": "Übernehmen Sie Ihre Antwort c) aus LF3: Regel mit Fundstelle und offener Frage.",
+        "fundstelle": "S. 5"
       },
       {
-        "label": "Quellenangaben präzisieren",
-        "hint": "Hinter jedem Punkt exakte Quelle: OR-Artikel-Nummer oder 'Kap. 20.7 S. 446'. Suchstrategien aus Kap. 20.8 anwenden."
+        "label": "04 Gespräch erproben",
+        "hint": "Zu zweit mit Ihrem Vorschlag aus LF4: Sie bitten mit Beleg, Ihr Gegenüber fragt zurück. Dann tauschen.",
+        "fundstelle": "S. 6"
       },
       {
-        "label": "Quer-Check und Layout-Finish",
-        "hint": "Prüfen Sie: Sind alle drei Fragen des Mitlernenden mit mindestens einer Spickzettel-Zeile abgedeckt? Layout sauber, lesbar, eine Seite."
+        "label": "05 Mit Kriterien prüfen",
+        "hint": "Nehmen Sie die Rückmeldung Ihres Gegenübers auf und überarbeiten Sie eine Stelle des Merkzettels."
       }
     ],
-    "schreib_label": "REGEL-SPICKZETTEL HIER ERARBEITEN",
-    "schreib_note": "-> wissen/lehrvertrag_rechte_pflichten",
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Gemäss OR Art. … gilt: …»",
-        "«Laut Kap. 20.7 muss …»",
-        "«Wichtig (★): …»"
-      ],
-      "strategien": [
-        "Erst Quellen markieren (★ wichtig / ? strittig / _ Definition), dann pro Block verdichten",
-        "In eigenen Worten notieren statt abschreiben",
-        "Hinter jeden Punkt sofort die exakte Quelle setzen"
-      ],
-      "struktur": [
-        "Block 1: Rechte und Pflichten Arbeit",
-        "Block 2: Lohn und Abzüge",
-        "Block 3: Datenschutz und digitale Kanäle"
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Merkzettel auf S. 8: Anliegen, Beleg, Rückfrage, Abmachung",
+      "Gespräch zu zweit mit Rollenwechsel, Abmachung in einem Satz",
+      "Rückmeldung des Gegenübers zu einer Stelle, in einem Satz"
+    ],
+    "rollen": [
+      {
+        "rolle": "Lernende Person",
+        "wer_bin_ich": "Sie sind im 1. Lehrjahr und sprechen mit Ihrer Berufsbildnerin über den Ferienplan.",
+        "was_weiss_ich": "Im Plan stehen fünf Ferienwochen, vier haben einen Eintrag. Für die fünfte wünschen Sie sich den Juli, weil Ihre Familie dann zu den Grosseltern fährt.",
+        "was_will_ich": "Sie wollen die Woche im Juli. Mit Ihrer Berufsbildnerin wollen Sie im Gespräch bleiben.",
+        "wann_gebe_ich_nach": "Wenn Sie den Grund des Betriebs verstanden haben und eine Lösung finden, die für beide passt.",
+        "satzanfaenge": [
+          "Ich wünsche mir …, weil …",
+          "Wie könnten wir …?"
+        ],
+        "haltung": "Sie sind freundlich und klar: Sie sagen, was Sie sich wünschen, und hören dann zu.",
+        "stolpersteine": [
+          "Sie fordern den Juli nicht als Recht.",
+          "Sie verzichten nicht gleich, wenn der Betrieb zögert."
+        ]
+      },
+      {
+        "rolle": "Berufsbildende Person",
+        "wer_bin_ich": "Sie bilden die lernende Person aus und planen die Einsätze. Den Ferienplan schliessen Sie bis Freitag ab.",
+        "was_weiss_ich": "Vier Ferienwochen der lernenden Person sind eingetragen. Im Juli fehlen im Lager schon zwei Kolleginnen, weil sie frei haben.",
+        "was_will_ich": "Das Lager soll im Juli besetzt sein. Sie wollen zuerst hören, warum der Juli für die lernende Person wichtig ist.",
+        "wann_gebe_ich_nach": "Wenn die lernende Person den Engpass ernst nimmt und einen Weg zeigt.",
+        "satzanfaenge": [
+          "Im Juli fehlen im Lager schon …",
+          "Was schlagen Sie vor, damit …?"
+        ],
+        "haltung": "Sie hören zu und sind sachlich, aber Sie müssen den Plan bis Freitag abschliessen.",
+        "stolpersteine": [
+          "Sie sagen nicht gleich Ja oder Nein. Zuerst fragen Sie nach dem Grund.",
+          "Sie bleiben ruhig und werden nicht laut."
+        ]
+      }
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Turnier am Familienfest",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Ausschnitt aus dem Gespräch",
+          "wechsel": [
+            {
+              "wer": "Ich",
+              "text": "Laut Clubregel melde ich mich bis Mittwoch ab. Samstag ist unser Familienfest."
+            },
+            {
+              "wer": "Trainer",
+              "text": "Dann fehlt mir jemand."
+            },
+            {
+              "wer": "Ich",
+              "text": "Ich frage Mika. Geht es, wenn er spielt?"
+            },
+            {
+              "wer": "Trainer",
+              "text": "Ja, wenn er bis Freitag zusagt."
+            }
+          ]
+        },
+        {
+          "titel": "Merkzettel",
+          "eintraege": [
+            {
+              "text": "Anliegen: Samstag frei"
+            },
+            {
+              "text": "Beleg: Clubregel «bis Mittwoch»"
+            },
+            {
+              "text": "Rückfrage: Wer spielt für mich?"
+            },
+            {
+              "text": "Abmachung: frei, wenn Mika zusagt"
+            }
+          ]
+        }
       ]
     },
-    "musterloesung": {
-      "hinweis": "Erst zeigen, wenn ein eigener Entwurf steht. Es ist ein Beispiel auf Stufe 3, keine Musterlösung zum Abschreiben — die Formulierungen der Lernenden dürfen abweichen, solange Quelle und eigene Verdichtung erkennbar sind.",
-      "abschnitte": [
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Ferienwoche im Juli",
+      "hinweis": "Eine mögliche Lösung; erst zeigen, wenn die Gespräche geführt sind. Annahme: Eine Übergabe an eine Kollegin entlastet das Lager; das nennt die Situation nicht. Achten Sie darauf, dass Anspruch und Wunsch getrennt sind und der Vorschlag im Spielraum bleibt.",
+      "legende": [],
+      "bloecke": [
         {
-          "titel": "Block 1 — Rechte und Pflichten Arbeit",
-          "zeilen": [
-            { "text": "Ich muss Anweisungen befolgen — aber nur solche, die zur Arbeit und zur Ausbildung gehören.", "quelle": "OR 321d" },
-            { "text": "Ich arbeite sorgfältig und schweige über Betriebsinternes (Treuepflicht).", "quelle": "OR 321a" },
-            { "text": "Ich muss die Berufsfachschule besuchen; diese Zeit zählt als Arbeitszeit.", "quelle": "OR 345" },
-            { "text": "Der Betrieb muss mich fachgerecht ausbilden und versichern (BU/NBU).", "quelle": "OR 345a" }
+          "titel": "Ausschnitt aus dem Gespräch",
+          "wechsel": [
+            {
+              "wer": "Ich",
+              "text": "Fünf Ferienwochen stehen im Plan, das passt. Offen ist meine fünfte Woche."
+            },
+            {
+              "wer": "Ausbildung",
+              "text": "Im Juli fehlen im Lager schon zwei Personen."
+            },
+            {
+              "wer": "Ich",
+              "text": "Das verstehe ich. Ich wünsche mir die Juliwoche, weil meine Familie dann verreist. Was bräuchte das Lager?"
+            },
+            {
+              "wer": "Ausbildung",
+              "text": "Jemand müsste die Bestellungen übernehmen."
+            },
+            {
+              "wer": "Ich",
+              "text": "Ich bereite die Übergabe vor. Geht es so, sonst nehme ich die Woche danach?"
+            },
+            {
+              "wer": "Ausbildung",
+              "text": "So geht es. Ich trage die Juliwoche ein."
+            }
           ]
         },
         {
-          "titel": "Block 2 — Lohn und Abzüge",
-          "zeilen": [
-            { "text": "Der Lohn wird so bezahlt, wie er im Lehrvertrag steht.", "quelle": "OR 322" },
-            { "text": "Überstunden sind die Ausnahme und werden mit Freizeit oder Zuschlag ausgeglichen.", "quelle": "OR 321c" },
-            { "text": "Ein Lohnabzug für einen Schaden ist nur zulässig, wenn mein Verschulden nachgewiesen ist.", "quelle": "OR 321e" },
-            { "text": "Unter 18 Jahren gilt: höchstens 9 Stunden Arbeit pro Tag.", "quelle": "ArG 31" }
-          ]
-        },
-        {
-          "titel": "Block 3 — Datenschutz und digitale Kanäle",
-          "zeilen": [
-            { "text": "Meine private Handy-Nummer darf nur mit meiner Zustimmung weitergegeben werden.", "quelle": "Kap. 20.7, S. 446" },
-            { "text": "Daten dürfen nur für den Zweck genutzt werden, für den ich sie gegeben habe (Zweckbindung).", "quelle": "Kap. 20.7" },
-            { "text": "Ich darf erfahren, welche Daten der Betrieb über mich gespeichert hat.", "quelle": "Kap. 20.7" },
-            { "text": "Private und geschäftliche Kanäle trennen — Kundenkontakte gehören nicht in meinen privaten Chat.", "quelle": "Kap. 20.7, S. 450" }
+          "titel": "Merkzettel",
+          "eintraege": [
+            {
+              "text": "Anliegen: Juliwoche für die Reise mit der Familie"
+            },
+            {
+              "text": "Beleg: fünf Wochen bis 20 (Kap. 1.4, S. 33); Zeitpunkt bestimmt der Betrieb"
+            },
+            {
+              "text": "Rückfrage: Was bräuchte das Lager?"
+            },
+            {
+              "text": "Abmachung: Juliwoche, ich bereite die Übergabe der Bestellungen vor"
+            }
           ]
         }
       ]
     }
   },
-  "reflexion_fragen": [
+  "feedback_kriterien": [
     {
-      "nr": "R1",
-      "text": "Welche Regel aus Kap. 1.4 oder Kap. 20.7 hat mich beim Lesen am meisten überrascht — und warum?",
-      "sub": null,
-      "feld_hoehe_mm": 10
+      "kn_kriterium": "Fachkorrektheit",
+      "dimension": "SuK",
+      "stufen": [
+        "Anspruch und Wunsch sind vermischt; eine Fundstelle fehlt.",
+        "Eine Regel ist genannt; Anspruch und Wunsch sind kaum getrennt.",
+        "Anspruch und Wunsch sind getrennt und mit Fundstelle belegt.",
+        "Anspruch, Wunsch und offener Punkt sind getrennt und belegt."
+      ],
+      "indikator_produkt": "Der Merkzettel trennt die fünf Wochen von der Juliwoche und nennt die Seite."
     },
     {
-      "nr": "R2",
-      "text": "Wo in meinem Lehralltag werde ich diesen Spickzettel oder eine eigene Version davon konkret brauchen?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    },
-    {
-      "nr": "R3",
-      "text": "Was ändere ich konkret, wenn die nächste unklare Anweisung kommt — schaue ich zuerst im Vertrag nach oder im Internet?",
-      "sub": null,
-      "feld_hoehe_mm": 10
-    }
-  ],
-  "bewertungsraster": [
-    {
-      "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
-      "vollstaendig_wenn": [
-        "Alle 4 Leitfragen schriftlich beantwortet",
-        "Pro Antwort mindestens eine exakte Quelle (OR-Artikel oder Kapitel) genannt",
-        "Markier-Symbole aus Kap. 17.2 verwendet"
-      ]
-    },
-    {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
-      "vollstaendig_wenn": [
-        "Zentrum und vier Ast-Titel übernommen",
-        "Pro Ast eigene Detail-Punkte ergänzt",
-        "Quellenbezug pro Ast erkennbar"
-      ]
-    },
-    {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
-      "vollstaendig_wenn": [
-        "Drei Blöcke (Rechte/Pflichten, Lohn, Datenschutz) auf einer A4-Seite",
-        "Pro Punkt eine exakte Quellenangabe",
-        "In eigenen Worten formuliert, keine reinen Zitate"
-      ]
-    },
-    {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
-      "vollstaendig_wenn": [
-        "Alle 3 Reflexionsfragen beantwortet",
-        "Mindestens ein konkreter Transfer in den eigenen Lehralltag benannt"
-      ]
-    }
-  ],
-  "wochen": 3,
-  "wochen_plan": [
-    {
-      "label": "Woche 1 - 45 min",
-      "text": "Situation lesen, LF1-LF2, Quellen markieren, Mindmap",
-      "aktiv": true
-    },
-    {
-      "label": "Woche 2 - 45 min",
-      "text": "LF3-LF4, Regel-Spickzettel auf A4 verfassen",
-      "aktiv": false
-    },
-    {
-      "label": "Woche 3 - 45 min",
-      "text": "Austausch (Set), Reflexion, Transfer",
-      "aktiv": false
-    }
-  ],
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-  "prinzip_ref": "1.1.1_rechte_verstehen_nutzen_prinzip",
-  "herausforderung": {
-    "buchstabe": "A",
-    "label": "Rechte, Pflichten und Datenschutz-Regeln aus Quellen extrahieren und als Regel-Spickzettel verdichten"
-  },
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Quellen direkt zitieren vs. in eigenen Worten verständlich umformulieren",
-    "hint": "Beide Pole sind legitim: Direkte Zitate sind rechtlich präzise, eigene Worte sind verständlich. Bewertet wird nicht die Wahl, sondern wie sauber Sie Quelle und eigene Formulierung im Spickzettel kennzeichnen."
-  },
-  "dekontextualisierung": {
-    "frage": "Wie baue ich mir einen Spickzettel zu einer anderen Rechtsfrage (Mietrecht, Konsumentenrecht, AHV), bei der ich mehrere Quellen abgleichen muss?",
-    "ziel": "Tatbestand und Rechtsgrundlage aus geeigneten Quellen klären — die rezeptive Vorstufe jeder begründeten rechtlichen Auskunft."
-  },
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T4 — Verantwortung im sozialen Zusammenleben (Datenschutz und Persönlichkeitsrechte).",
-    "r3_voraussicht": "T7 — Arbeitsrecht im Anstellungsverhältnis nach der Lehre."
-  },
-  "quellen_anker": [
-    {
-      "ref": "Kap. 1.4",
-      "titel": "Der Lehrvertrag — Pflichten Lernende, Rechte Lernende, Lohnabzüge, Geschäftsgeheimnis",
-      "seiten": "Seite 28-36",
-      "fuer_leitfrage": [
-        1,
-        2
-      ]
-    },
-    {
-      "ref": "Kap. 17.2",
-      "titel": "Dokumentieren — Notiztechniken und Markieren mit Symbolen",
-      "seiten": "Seite 381-392",
-      "fuer_leitfrage": [
-        1,
-        4
-      ]
-    },
-    {
-      "ref": "Kap. 20.7",
-      "titel": "Medienkompetenz — Datenschutz, Datenmissbrauch, digitale Kanäle",
-      "seiten": "Seite 446-447",
-      "fuer_leitfrage": [
-        3
-      ]
-    },
-    {
-      "ref": "Kap. 20.8",
-      "titel": "Recherchieren — Suchstrategien und kritische Quellenbeurteilung",
-      "seiten": "Seite 448-451",
-      "fuer_leitfrage": [
-        4
-      ]
+      "kn_kriterium": "Rechtliches Prinzip",
+      "dimension": "Ges",
+      "stufen": [
+        "Regel und Spielraum werden nicht unterschieden.",
+        "Regel oder Spielraum ist genannt; der Vorschlag folgt kaum daraus.",
+        "Regel und Spielraum sind getrennt; der Vorschlag bleibt im Spielraum.",
+        "Der Vorschlag bleibt im Spielraum und bietet dem Betrieb etwas an."
+      ],
+      "indikator_produkt": "Im Gespräch wird die Woche ausgehandelt, ohne den Umfang in Frage zu stellen."
     }
   ],
   "lernfortschritt": {
-    "kriterien": [
-      {
-        "kriterium": "Rechtskenntnis Lehrvertrag",
-        "indikator": "Kann mindestens drei Pflichten und drei Rechte aus Kap. 1.4 benennen und einer OR-Quelle zuordnen.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Datenschutzkenntnis",
-        "indikator": "Nennt mindestens zwei Datenschutz-Regeln aus Kap. 20.7 und wendet sie auf den Handy-Nummer-Fall an.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Quellenarbeit und Dokumentation",
-        "indikator": "Markiert systematisch nach Symbolen aus Kap. 17.2 und führt im Spickzettel pro Punkt eine exakte Quellenangabe.",
-        "gewicht_prozent": 25
-      },
-      {
-        "kriterium": "Eigene Worte und Verdichtung",
-        "indikator": "Spickzettel ist in eigenen Worten formuliert (keine reinen Zitate) und passt auf eine A4-Seite.",
-        "gewicht_prozent": 25
-      }
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_100": "Führen Sie das Gespräch ein zweites Mal mit einer schwierigeren Rückfrage. Notieren Sie, welche Antwort getragen hat."
+  },
+  "methoden": [
+    {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Anspruch und Wunsch (LF1)",
+      "tun": "Notieren Sie nur Stichworte: links, was Ihnen zusteht, rechts, was Sie sich wünschen."
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für Ihre Bitte mit Grund (LF2)",
+      "tun": "Bauen Sie die Bitte als Behauptung, Begründung und Beispiel aus dem Ferienplan auf S. 1."
+    },
+    {
+      "ref": "lm-16-1-diskussion",
+      "fuer": "für Rückfrage und Antwort im Gespräch",
+      "tun": "Fragen Sie zurück, bevor Sie antworten: «Habe ich richtig verstanden, dass …?» Antworten Sie dann in der Ich-Form."
+    }
+  ],
+  "mindmap_zentrum": "Regel klären und handeln",
+  "mindmap_aeste": [
+    {
+      "titel": "Was mir zusteht",
+      "punkte": [
+        "Anspruch",
+        "Ferienanspruch"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Was die Regel sagt",
+      "punkte": [
+        "Lehrvertrag",
+        "Fundstelle"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Was wir aushandeln",
+      "punkte": [
+        "Spielraum",
+        "Rückfrage",
+        "Abmachung"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Steht auf meinem Merkzettel getrennt, was mir zusteht und was ich mir wünsche – mit Fundstelle?",
+      "Habe ich einen Vorschlag, der meinen Wunsch und den Engpass im Lager berücksichtigt?"
     ],
-    "scaffold_90": "Vorgegebenes A4-Raster mit drei Blöcken als Lückentext, Quellenangaben bereits eingetragen.",
-    "scaffold_100": "Zusätzlich: Vergleich der drei Fragen mit der Mustervorlage des kantonalen Amts für Berufsbildung."
+    "mitnahme": [
+      "Regel und Wunsch auseinanderhalten",
+      "Eine Regel mit Fundstelle einbringen",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Lehrvertrag",
+          "nach": "Ferienanspruch",
+          "text": "legt fest den"
+        },
+        {
+          "von": "Ferienanspruch",
+          "nach": "Anspruch",
+          "text": "ist ein"
+        },
+        {
+          "von": "Anspruch",
+          "nach": "Fundstelle",
+          "text": "wird belegt mit einer"
+        },
+        {
+          "von": "Spielraum",
+          "nach": "Rückfrage",
+          "text": "wird ausgelotet mit einer"
+        },
+        {
+          "von": "Rückfrage",
+          "nach": "Abmachung",
+          "text": "führt zu einer"
+        },
+        {
+          "von": "Spielraum",
+          "nach": "Abmachung",
+          "text": "wird genutzt in einer"
+        },
+        {
+          "von": "Abmachung",
+          "nach": "gilt auch bei …",
+          "text": "hilft auch bei"
+        }
+      ],
+      "transfer": "Ein obligatorischer Ausbildungstermin, der mit einem eigenen Wunsch zusammenfällt; eine Abmeldefrist im Sportverein; die Hausordnung im Lehrlingsheim",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Genehmigung",
+          "Mindestangaben"
+        ],
+        "mit_medien": [
+          "Genehmigung",
+          "Probezeit"
+        ]
+      },
+      "quercheck": [
+        "Ja: Fünf Wochen sind mein Ferienanspruch (S. 33); die Juliwoche ist ein Wunsch, über den der Betrieb entscheidet.",
+        "Ja: Ich bitte um die Juliwoche und biete an, die Übergabe vorzubereiten; sonst nehme ich die Woche danach."
+      ],
+      "mitnahme": [
+        "Zuerst trennen, was eine Regel festlegt und was offen ist.",
+        "Eine Bitte trägt, wenn sie eine Fundstelle und eine Rückfrage enthält.",
+        "Was gilt, wenn der Betrieb gar nicht auf den Wunsch eingeht."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1: Anspruch und Wunsch mit je einem Beispiel",
+        "LF2: Umfang, Datum, Bitte mit Rückfrage",
+        "LF4: zwei Wege verglichen, Vorschlag aus beiden Sichten"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): Regel mit Fundstelle und offener Frage"
+      ]
+    },
+    {
+      "produkt": "Merkzettel und Gespräch",
+      "vollstaendig_wenn": [
+        "Merkzettel: Anliegen, Beleg, Rückfrage, Abmachung",
+        "Gespräch geführt, Rollen getauscht",
+        "Abmachung und Rückmeldung je in einem Satz"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2 (Anspruch und Wunsch, Umfang und Datum, Bitte)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel, LF4 mit Vorschlag, Gespräch erproben",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Merkzettel überarbeiten, Feedback-Kriterien, Abschluss mit Begriffsnetz",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wo sonst trifft eine feste Regel auf meinen Wunsch – und wie finde ich heraus, was ich aushandeln kann?",
+    "ziel": "Wer einen Ausbildungskonflikt klärt, prüft Sachverhalt und Regel, hört die andere Sicht an und begründet den nächsten Schritt; so wird aus einer Forderung eine Abmachung im Spielraum der Regel."
   },
   "prinzip_handoff": {
-    "kernkonzept": "Quellen identifizieren, Regeln in eigenen Worten verdichten und mit exakter Quelle absichern.",
-    "lehrmittel_anker": "Kap. 1.4 S. 28-36 (Lehrvertrag) plus Kap. 17.2 S. 381-392 (Dokumentieren) plus Kap. 20.7 S. 446-447 (Datenschutz) plus Kap. 20.8 S. 448-451 (Recherchieren).",
-    "kn_aktivierung": "Im KN erscheint diese Herausforderung als Element Quellenklärung — kann die Lernende benennen, aus welcher Quelle ein im Hybrid-Fall genannter Anspruch stammt?",
-    "transfer_check": "Bei jeder neuen Rechtsfrage zuerst prüfen, welche zwei oder drei Quellen den Tatbestand abdecken — und ob diese Quellen aktuell und vertrauenswürdig sind."
+    "kernkonzept": "Anspruch und Wunsch trennen, die Regel mit Fundstelle belegen und im Spielraum eine Abmachung aushandeln",
+    "lehrmittel_anker": "Kap. 1.4 S. 28-29 (Abschluss, Genehmigung, Inhalt), S. 32-34 (Ferien, Zeitpunkt, Freigabe für Ausbildungstermine), Kap. 1.3 S. 21 (Rechte und Pflichten).",
+    "kn_aktivierung": "Im KN trennt die lernende Person den obligatorischen Kurstag (Regel, Freigabe) von der Einteilung für die Eilsendung und schlägt im Spielraum einen Weg vor, der auch den Betrieb berücksichtigt.",
+    "transfer_check": "Kann die lernende Person in einem neuen Fall belegen, was eine Regel festlegt, und davon trennen, was mit dem Gegenüber ausgehandelt werden kann?"
   },
   "sk_anker": [
     {
-      "sk": 1,
-      "wo": "Lernende unterscheidet zwischen relevanten Quellen (OR-Artikel im Kap. 1.4, Datenschutz-Regeln im Kap. 20.7) und irrelevanten Internet-Treffern (Kap. 20.8 Quellenkritik) beim Befüllen des Spickzettels (LF1, LF3, LF4)."
+      "sk": 2,
+      "wo": "spuren.*.leitfragen[0] — LF3 prüft die erste Antwort von S. 1 an der Regel und passt das Ziel fürs Gespräch an"
     },
     {
       "sk": 6,
-      "wo": "Im Spickzettel (LF4) begründet die Lernende jeden eingetragenen Punkt mit einer exakten Quellenangabe — Standpunkt = Spickzettel-Eintrag, Begründung = Quelle."
+      "wo": "spuren.*.leitfragen[1] — LF4 begründet den Vorschlag aus der eigenen Sicht und aus Sicht des Betriebs"
     },
     {
-      "sk": 11,
-      "wo": "Reflexion R3 und mehrdeutigkeit.hint verlangen, dass die Lernende den Zielkonflikt zwischen direktem Zitat und eigenen Worten explizit ausweist statt zu vereinheitlichen."
+      "sk": 4,
+      "wo": "handlungsprodukt.schritte[3] — Gespräch zu zweit, beide Rollen tragen zur Abmachung bei, Rollenwechsel"
     }
-  ]
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 1.4 | S. 28-29",
+          "text": "Schreiben Sie mit einem Fund aus a) und dem offenen Punkt aus b) einen Satz für Ihren Merkzettel: Regel, Fundstelle und offene Frage.",
+          "liefert": "Regelsatz mit Fundstelle und Frage",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie den Fund aus a), der zum offenen Punkt aus b) passt."
+            ],
+            "satzanfaenge": [
+              "«Laut Lehrmittel (S. …) …; offen ist noch …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als Regelsatz auf den Merkzettel (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Ferien im Vertrag, Datum offen",
+            "quelle_ref": "Kap. 1.4 | S. 28-29",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Ferien gehören zu den obligatorischen Bestandteilen des Lehrvertrags (S. 29). Der Vertrag ist schriftlich und braucht bestimmte Mindestangaben; vor Lehrbeginn kontrolliert und genehmigt ihn das kantonale Amt für Berufsbildung (S. 28).",
+                "quelle": "Kap. 1.4, S. 28-29"
+              },
+              {
+                "label": "b)",
+                "text": "Bekannt: fünf Wochen im Plan, vier mit Eintrag. Offen: die Woche im Juli. Die Seiten nennen Ferien als Vertragspunkt, aber kein Datum; wer es bestimmt, steht auf S. 33 (Heft S. 3).",
+                "quelle": "Fall; Kap. 1.4, S. 29, 33"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Laut Lehrmittel gehören die Ferien in den genehmigten Lehrvertrag (S. 28–29). Der Kollege hat recht, dass sie im Vertrag stehen; ein Datum nennen die Seiten nicht. Offen ist die Woche im Juli – das frage ich am Donnerstag."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) eine Regel mit Seite nennt, den Vertragspunkt Ferien vom Datum trennt und mit einer offenen Frage endet."
+              }
+            ]
+          },
+          "anlass": "«Ferien stehen im Lehrvertrag, die kannst du einfach verlangen.»",
+          "fragen": [
+            "Was muss der Lehrvertrag zu den Ferien enthalten, und wer prüft und genehmigt ihn? Notieren Sie je eine Aussage mit Seite.",
+            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagen die Seiten nicht zum Datum? Für die Wahl der Woche hilft S. 3."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie S. 28 «Kontrolle und Genehmigung», dann S. 29 die Liste."
+              ],
+              "satzanfaenge": [
+                "«Im Lehrvertrag muss stehen … (S. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Trennen Sie: Was steht im Plan? Was wissen Sie noch nicht?"
+              ],
+              "satzanfaenge": [
+                "«Bekannt ist …; offen bleibt …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Stelle (Seite)",
+                "Wer"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "zwei Aussagen mit Seite",
+              "Ferien und Genehmigung genannt"
+            ],
+            [
+              "Bekanntes und Offenes getrennt",
+              "Grenze der Seiten genannt"
+            ]
+          ],
+          "auftrag": "Lesen Sie in Kap. 1.4 die Seiten 28–29 zu Abschluss und Inhalt des Lehrvertrags. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "1.4",
+            "seiten": "S. 28–29",
+            "thema": "Abschluss, Genehmigung und Inhalt des Lehrvertrags"
+          },
+          "fertig_wenn": [
+            "Regel mit Seite genannt",
+            "offene Frage zur Woche gestellt"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall",
+          "pol_typ": "recht_praxis",
+          "text": "Die Berufsbildnerin bestimmt den Zeitpunkt und nimmt Rücksicht auf Wünsche, soweit der Betrieb es zulässt (S. 3). Juliwoche halten oder eine andere Woche vorschlagen? Entscheiden Sie und begründen Sie aus beiden Sichten.",
+          "liefert": "Vorschlag aus beiden Sichten begründet",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus: Wunsch, Betriebsgrund, Spielraum.",
+              "Prüfen Sie beide Wege: Löst er den Engpass? Hören Sie den Betrieb mit den vier Ohren."
+            ],
+            "satzanfaenge": [
+              "«Die Juliwoche halten geht, wenn …»",
+              "«Eine andere Woche passt, weil …»",
+              "«Ich schlage vor …; dafür biete ich …»"
+            ],
+            "produkt": "Zu zweit: Sie bringen Vorschlag und Beleg, Ihr Gegenüber nennt den Betriebsgrund und fragt zurück."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Regel ↔ Ferienplan, Vorschlag",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Regel ist genannt: Fünf Wochen stehen zu; den Zeitpunkt bestimmt der Betrieb mit Rücksicht auf Wünsche (Kap. 1.4, S. 33).",
+                "Beide Wege sind aus Sicht der lernenden Person und des Betriebs (Engpass im Lager) geprüft.",
+                "Der Vorschlag bleibt im Spielraum: kein Verzicht auf den Ferienanspruch, kein Bestehen auf einem Datum als Recht.",
+                "Ein Angebot an den Betrieb ist genannt (z. B. Übergabe vorbereiten, Ersatzwoche)."
+              ],
+              "beispiel_pol_1": "Juliwoche halten: «Ich bitte um die Juliwoche, weil meine Familie nur dann verreist. Den Zeitpunkt bestimmt der Betrieb, und der Engpass im Lager ist echt. Darum biete ich an, die Übergabe meiner Bestellungen vorzubereiten.»",
+              "beispiel_pol_2": "Andere Woche vorschlagen: «Fünf Wochen stehen mir zu, die Woche bestimmt der Betrieb. Weil im Juli zwei Kolleginnen fehlen, schlage ich die Woche danach vor und frage, ob die Familie die Reise verschieben kann. Annahme: Die Grosseltern sind auch später da.»",
+              "nicht_tragfaehig": "«Ferien stehen im Vertrag, also bekomme ich die Juliwoche» oder «Der Betrieb entscheidet, also sage ich nichts» – ohne Regel und ohne Spielraum."
+            }
+          },
+          "fertig_wenn": [
+            "beide Wege aus zwei Sichten geprüft",
+            "Vorschlag mit Angebot an den Betrieb"
+          ]
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Wunsch",
+          "Betriebsgrund",
+          "Spielraum"
+        ],
+        "hinweis": "Eine Zeile je Weg genügt. Bei «Spielraum»: Was können Sie anbieten, ohne auf Ihren Anspruch zu verzichten?",
+        "loesung_zeilen": [
+          [
+            "Juliwoche halten",
+            "Engpass im Lager",
+            "Übergabe vorbereiten"
+          ],
+          [
+            "Woche danach nehmen",
+            "Lager im Juli besetzt",
+            "Reise verschieben, fünf Wochen bleiben"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
+        "beispiel": [
+          "Frage: Wann öffnet die Badi im Mai? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "bruecke": [
+        "«Im Lehrmittel (S. …) steht …»",
+        "«In meinem Ferienplan …»",
+        "«Für mein Gespräch bedeutet das …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-19-2-vier-ohren",
+          "fuer": "für die Antwort Ihres Gegenübers im Gespräch"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie mit einem Fund aus a) und dem offenen Punkt aus b) einen Satz für Ihren Merkzettel: Regel, Fundstelle und offene Frage.",
+          "liefert": "Regelsatz mit Fundstelle und Frage",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie den Fund aus a), der zum offenen Punkt aus b) passt."
+            ],
+            "satzanfaenge": [
+              "«Laut Quelle (Abs. …) …; offen ist …»"
+            ],
+            "produkt": "Ihre Antwort c) kommt als Regelsatz auf den Merkzettel (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Ferien im Vertrag, Datum offen",
+            "quelle_ref": "q-111.4a-pflicht",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Ferien stehen in der Liste der Punkte, die der Lehrvertrag aufführt (Abs. 6). Der Vertrag ist schriftlich und befristet; vor Lehrbeginn unterschreiben ihn beide, und das kantonale Amt genehmigt ihn (Abs. 5).",
+                "quelle": "Quelle, Abs. 5-6"
+              },
+              {
+                "label": "b)",
+                "text": "Bekannt: fünf Wochen im Plan, vier mit Eintrag. Offen: die Woche im Juli. Die Seite nennt kein Datum; wer es bestimmt, steht auf Heft-S. 3 (Kap. 1.4, S. 33).",
+                "quelle": "Fall; Quelle, Abs. 6"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Laut Kanton Zürich stehen die Ferien im genehmigten Lehrvertrag (Abs. 5–6). Der Kollege hat recht, dass sie im Vertrag stehen; ein Datum fehlt dort. Offen ist die Woche im Juli – das frage ich am Donnerstag."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) eine Regel mit Absatz nennt, den Vertragspunkt Ferien vom Datum trennt und mit einer offenen Frage endet."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Den Zeitpunkt bestimmt grundsätzlich der Lehrbetrieb (Abs. 12); er soll nach Möglichkeit auf Wünsche eingehen (Abs. 13).",
+                "quelle": "Ersatzquelle, Abs. 12-13"
+              },
+              {
+                "label": "Hinweis",
+                "text": "Die Seite belegt den Vertrag, nicht die Terminregel (Heft S. 3). Amtliche Seite ohne Datum."
+              }
+            ]
+          },
+          "anlass": "«Ferien stehen im Lehrvertrag, die kannst du einfach verlangen.»",
+          "fragen": [
+            "Was sagt die Quelle zum Lehrvertrag, und wo kommen die Ferien darin vor? Notieren Sie zwei Aussagen mit Absatz.",
+            "Was ist in Ihrem Fall bekannt, und was bleibt offen? Was sagt die Quelle nicht zur Wunschwoche auf S. 1? Für die Wahl der Woche hilft S. 3."
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie den Ausschnitt einmal ganz und notieren Sie zu jeder Aussage den Absatz."
+              ],
+              "satzanfaenge": [
+                "«Die Quelle sagt, dass … (Abs. …)»"
+              ]
+            },
+            {
+              "strategien": [
+                "Trennen Sie: Was steht im Plan? Was wissen Sie noch nicht?"
+              ],
+              "satzanfaenge": [
+                "«Bekannt ist …; offen bleibt …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Aussage",
+                "Stelle (Absatz)",
+                "Wer"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "zwei Aussagen mit Absatz",
+              "Ferien als Vertragspunkt genannt"
+            ],
+            [
+              "Bekanntes und Offenes getrennt",
+              "Grenze der Quelle genannt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Regel mit Absatz genannt",
+            "offene Frage zur Woche gestellt"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 1.4 · Regel ↔ Praxis im Fall",
+          "pol_typ": "recht_praxis",
+          "text": "Die Berufsbildnerin bestimmt den Zeitpunkt und nimmt Rücksicht auf Wünsche, soweit der Betrieb es zulässt (S. 3). Juliwoche halten oder eine andere Woche vorschlagen? Entscheiden Sie und begründen Sie aus beiden Sichten.",
+          "liefert": "Vorschlag aus beiden Sichten begründet",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Nutzen Sie den Fund aus LF3: Was legt die Quelle fest, was lässt sie offen?",
+              "Prüfen Sie beide Wege: Löst er den Engpass? Hören Sie den Betrieb mit den vier Ohren."
+            ],
+            "satzanfaenge": [
+              "«Die Juliwoche halten geht, wenn …»",
+              "«Eine andere Woche passt, weil …»",
+              "«Ich schlage vor …; dafür biete ich …»"
+            ],
+            "produkt": "Zu zweit: Sie bringen Vorschlag und Beleg, Ihr Gegenüber nennt den Betriebsgrund und fragt zurück."
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Regel ↔ Ferienplan, Vorschlag",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Die Regel ist genannt: Die Ferien stehen im Vertrag (Quelle, Abs. 5–6), den Zeitpunkt bestimmt der Betrieb mit Rücksicht auf Wünsche (Kap. 1.4, S. 33).",
+                "Beide Wege sind aus Sicht der lernenden Person und des Betriebs (Engpass im Lager) geprüft.",
+                "Der Vorschlag bleibt im Spielraum: kein Verzicht auf den Ferienanspruch, kein Bestehen auf einem Datum als Recht.",
+                "Ein Angebot an den Betrieb ist genannt (z. B. Übergabe vorbereiten, Ersatzwoche)."
+              ],
+              "beispiel_pol_1": "Juliwoche halten: «Fünf Wochen stehen in meinem Vertrag, das Datum nicht. Ich bitte um die Juliwoche, weil meine Familie nur dann verreist, und biete an, die Übergabe meiner Bestellungen vorzubereiten. So nehme ich den Engpass im Lager ernst.»",
+              "beispiel_pol_2": "Andere Woche vorschlagen: «Der Vertrag sichert mir fünf Wochen, die Woche bestimmt der Betrieb. Weil im Juli zwei Kolleginnen fehlen, schlage ich die Woche danach vor und frage, ob die Familie die Reise verschieben kann. Annahme: Die Grosseltern sind auch später da.»",
+              "nicht_tragfaehig": "«Ferien stehen im Vertrag, also bekomme ich die Juliwoche» oder «Der Betrieb entscheidet, also sage ich nichts» – ohne Regel und ohne Spielraum."
+            }
+          },
+          "fertig_wenn": [
+            "Fund aus LF3 einbezogen",
+            "Vorschlag mit Angebot an den Betrieb"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-111.4a-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Lesen Sie den Ausschnitt auf der QR-Seite einmal ganz. Beantworten Sie danach a) und b) in Stichworten."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen der Quelle (S. 4)",
+        "beispiel": [
+          "Frage: Wann öffnet die Badi im Mai? · Stichwort notiert: 9 Uhr (Beispielwert, Abschnitt 1)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "woerter_quelle": [
+        {
+          "wort": "befristet",
+          "erklaerung": "gilt nur für eine bestimmte Zeit"
+        },
+        {
+          "wort": "genehmigt",
+          "erklaerung": "von einer Behörde geprüft und erlaubt"
+        },
+        {
+          "wort": "Probezeit",
+          "erklaerung": "erste Zeit der Lehre, in der beide prüfen, ob es passt"
+        }
+      ],
+      "bruecke": [
+        "«In der Quelle (Abs. …) steht …»",
+        "«In meinem Ferienplan …»",
+        "«Für mein Gespräch bedeutet das …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Text der Quelle"
+        },
+        "lf4": {
+          "ref": "lm-19-2-vier-ohren",
+          "fuer": "für die Antwort Ihres Gegenübers im Gespräch"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Stellvertretung",
+      "erklaerung": "Person, die meine Arbeit übernimmt, wenn ich fehle"
+    },
+    {
+      "wort": "Eintrag",
+      "erklaerung": "was im Plan schon fest steht"
+    },
+    {
+      "wort": "Engpass",
+      "erklaerung": "es sind zu wenig Leute für die Arbeit da"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "lm-17-2-stichwortnotizen",
+      "fuer": "für Anspruch und Wunsch"
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für Ihre Bitte mit Grund"
+    },
+    "produkt": {
+      "ref": "lm-16-1-diskussion",
+      "fuer": "für Rückfrage und Antwort im Gespräch"
+    }
+  }
 }

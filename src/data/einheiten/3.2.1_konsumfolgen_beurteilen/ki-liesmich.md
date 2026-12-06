@@ -48,7 +48,7 @@ Alle vier Dokumente folgen demselben Prinzip — die KI **fragt, spiegelt und pr
 > Auch in der kleinsten Fassung (§3) bleibt der **«ohne KI zuerst»-Schritt drin**. Und: Im Kompetenznachweis zählt, was die Lernenden selbst können. Eine der drei KN-Formen ist die «Werkschau + Transfer-Reflexion» (auf dem Blatt der Lernenden: «Eigene Arbeiten zeigen und erklären») — dort zeigen die Lernenden genau die Produkte, an denen der Basis-Auftrag mit der KI arbeitet. Sagen Sie darum Ihre KI-Regel für die gezeigten Arbeiten an. Die KI darf hier üben helfen, nie die KN-Lösung schreiben — geübt wird an *neuen* Fällen.
 
 > [!warnung] Begriffe und Zahlen: immer gegenprüfen
-> KI-Systeme erfinden bei Begriffen und Zahlen regelmässig plausibel klingende Angaben. In dieser Einheit gilt: Nennt die KI einen Begriff oder eine Zahl, schlagen die Lernenden in ihren Heften nach (Glossar, S. 11; Tabelle zum Fall) — in beiden Aufträgen jeden Begriff und jede Zahl. Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat.
+> KI-Systeme erfinden bei Begriffen und Zahlen regelmässig plausibel klingende Angaben. In dieser Einheit gilt: Nennt die KI einen Begriff oder eine Zahl, schlagen die Lernenden in ihren Heften nach (Glossar, S. 10; Tabelle zum Fall) — in beiden Aufträgen jeden Begriff und jede Zahl. Steht die Angabe dort nicht, übernehmen sie sie nicht. Das steht in beiden KI-Aufträgen als Kriterium «Nachgeschlagen»; im Basis-Auftrag gilt es als erfüllt, wenn die KI nur gefragt hat.
 
 > [!hinweis] Keine Namen in den Prompt
 > Die Preisbeurteilung aus Heft B trägt zwei Namen. Der Satz «Schreiben Sie keine Namen in den Prompt.» steht im Basis- und im Plus-Auftrag (Schritt ohne KI), im Lernprompt in der Warnung zu «Kontext geben» und im Lernbegleiter in der Warnung der Karte «Rückmeldung holen».
@@ -81,7 +81,7 @@ Auf der KN-Seite des Lernbegleiters steht je KN-Form ein fertiger Prompt für ei
 > Nicht alles in einer Lektion. Verteilen Sie: **Lernprompt** als kurzer Input beim ersten KI-Einsatz · **Basis-Auftrag** sobald Heft A und Heft B fertig sind · **Lernbegleiter** ganz am Schluss zur KN-Vorbereitung.
 
 > [!coaching] Plenum-Demo am Beamer (Modeling)
-> Führen Sie **einen** Prompt live vor: eintippen, Antwort gemeinsam lesen, gemeinsam einen Begriff der KI im Glossar (S. 11) nachschlagen. Die Lernenden sehen das kritische Prüfen einmal, bevor sie es selbst tun — das senkt die kognitive Last enorm. Der Beispiel-Verlauf auf Seite 1 des Lernprompts eignet sich als Einstieg: Wer findet den Fehler der KI?
+> Führen Sie **einen** Prompt live vor: eintippen, Antwort gemeinsam lesen, gemeinsam einen Begriff der KI im Glossar (S. 10) nachschlagen. Die Lernenden sehen das kritische Prüfen einmal, bevor sie es selbst tun — das senkt die kognitive Last enorm. Der Beispiel-Verlauf auf Seite 1 des Lernprompts eignet sich als Einstieg: Wer findet den Fehler der KI?
 
 > [!coaching] Gruppenpuzzle über die Techniken
 > Zwei bis vier Gruppen, je eine Prompt-Technik (zwei aus der Basis, bei Bedarf zwei aus dem Plus). Jede Gruppe probiert ihre Technik aus und erklärt sie den anderen.

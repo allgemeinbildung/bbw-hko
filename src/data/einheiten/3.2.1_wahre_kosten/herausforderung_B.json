@@ -1,385 +1,1106 @@
 {
   "id": "3.2.1_wahre_kosten_hf_B",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
   "modul": "3.2",
-  "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+  "modul_titel": "Bewusst konsumieren und handeln — versteckte Kosten beurteilen",
   "lehrgang": "EFZ_3J",
-
   "buchstabe": "B",
-  "sit_farbe": "#1A5276",
+  "sit_farbe": "#2471A3",
   "sit_farbe_light": "#D6EAF8",
-  "sit_farbe_mid": "#2E86C1",
-
-  "titel": "Soll der Staat den Preis steuern?",
-
-  "wissensknoten": ["verursacherprinzip_lenkungsabgabe"],
-
+  "sit_farbe_mid": "#3498DB",
+  "titel": "Warum die Schokolade teurer wird",
+  "herausforderung": {
+    "buchstabe": "B",
+    "label": "Einen Preis anhand seiner Kosten beurteilen"
+  },
+  "prinzip_ref": "3.2.1_wahre_kosten_prinzip",
   "nrlp": {
-    "nr": "3.2.1",
-    "nr_primary": ["3.2.1", "3.2.2"],
+    "nr": "3.2.2",
+    "nr_primary": [
+      "3.2.2"
+    ],
     "lebensbezug": "3.2",
-    "themen": ["T3"],
+    "themen": [
+      "T3"
+    ],
     "gesellschaft": [
-      {"aspekt": "Wirtschaft", "iteration": "R1"},
-      {"aspekt": "Ethik", "iteration": "R1"}
+      {
+        "aspekt": "Wirtschaft",
+        "iteration": "R1"
+      },
+      {
+        "aspekt": "Ethik",
+        "iteration": "R3"
+      }
     ],
     "sprachmodi": [
       "Interaktion und Kollaboration schriftlich"
     ],
-    "sprachmodus_ids": ["SM8"],
-    "sk": [5, 6, 11],
-    "kompetenz_id": "3.2.1",
+    "sprachmodus_ids": [
+      "SM8"
+    ],
+    "sk": [
+      1,
+      5,
+      3
+    ],
+    "kompetenz_id": "3.2.2",
     "lebensbezug_id": "3.2",
-    "kompetenz_text": "Ich kann die Konsumgewohnheiten in unserer Gesellschaft reflektieren und Möglichkeiten der nachhaltigen Konsumation beschreiben.",
+    "kompetenz_text": "Ich kann den Preis und die Wirtschaftlichkeit eines Produkts oder einer Dienstleistung anhand von Herstellung, Transport sowie Angebot und Nachfrage beurteilen.",
     "lebensbezug_text": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat."
   },
-
   "persona": {
     "beruf": "Lernende/r EFZ, 1. Lehrjahr",
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-
-  "situation_text": "Im Schulzimmer liegt seit heute Morgen die Kopie einer Jahresrechnung auf dem Tisch: 4200 Franken für Sonderabfall — Farbreste, Lösungsmittel, leere Gebinde. Der Betrieb, der sie bezahlen muss, hat an den Rand geschrieben: «Das müsste der Farbhersteller zahlen, nicht wir — wir haben das Zeug ja bloss verstrichen.» Ein Mitlernender aus meiner Klasse sieht es umgekehrt und findet, der Staat solle gar nichts vorschreiben: Wäre lösungsmittelfreie Farbe wirklich besser, würde die Kundschaft sie von selbst verlangen. Im Lehrmittel lese ich, dass der Staat Umweltverschmutzung als Marktversagen behandelt und unter anderem mit Lenkungsabgaben gegensteuert. Unsere Klasse soll dazu paarweise eine begründete Stellungnahme verfassen und sie gegenseitig kommentieren.",
-
+  "situation_text": "Jedes Jahr im Dezember schenkt unser Lehrbetrieb 150 Kundinnen und Kunden eine Tafel Schokolade mit Firmenlogo. Dieses Jahr bestellen meine Kollegin und ich die Tafeln, das Budget beträgt 450 Franken. Der bisherige Lieferant verlangt neu 3.20 statt 2.50 Franken pro Tafel. Er schreibt, Kakao sei knapp und teuer geworden. Ein Onlineanbieter liefert für 2.40 Franken, sagt aber nichts darüber, woher der Kakao kommt und wer ihn anbaut. Ein dritter Anbieter verlangt 3.60 Franken und verspricht, den Kakaobauern einen festen Mindestpreis zu zahlen. Die Geschäftsleitung will bis Ende Monat unsere gemeinsame Empfehlung, schriftlich. Ich will klären, ob der höhere Preis gerechtfertigt ist und wer draufzahlt, wenn wir die billigste Tafel nehmen.",
   "zahlen_tabelle": [
-    {"label": "Sonderabfall-Entsorgung laut Rechnung, pro Jahr", "wert": "CHF 4200"},
-    {"label": "Gesamtabfall-Entsorgung pro Person in der Schweiz, pro Tag", "wert": "CHF 1.—"},
-    {"label": "Littering-Kosten für Gemeinden und öffentlichen Verkehr, pro Jahr", "wert": "CHF 200 Mio."},
-    {"label": "Ordnungsbusse Zigarettenstummel, Kanton Zürich", "wert": "CHF 80"}
+    {
+      "label": "Tafeln für Kundinnen und Kunden",
+      "wert": "150"
+    },
+    {
+      "label": "Budget",
+      "wert": "CHF 450"
+    },
+    {
+      "label": "Bisheriger Lieferant, neu (Vorjahr)",
+      "wert": "CHF 3.20 (2.50)"
+    },
+    {
+      "label": "Onlineanbieter / mit Mindestpreis",
+      "wert": "CHF 2.40 / 3.60"
+    }
   ],
-
-  "leitfrage": "Wer soll die Kosten tragen, die unser Konsum verursacht — und mit welcher Begründung?",
-  "leitfragen_intro": "Die vier Leitfragen liefern die Bausteine Ihrer Stellungnahme: LF1 die Rechtsgrundlage, LF2 das Instrument, das Sie vorschlagen, LF3 Ihre Position dazu, wer die 4200 Franken tragen soll, und LF4 den Gegenargument-Abschnitt. LF1 und LF2 lösen Sie allein, LF3 und LF4 zu zweit — alles schriftlich. Nutzen Sie das Lehrmittel Kap. 1.5 und Kap. 9.3 als Grundlage.",
+  "leitfrage": "Ist der höhere Preis gerechtfertigt – und welche Tafel empfehle ich, wenn ich auch an die Menschen denke, die den Kakao anbauen?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Tiefer Preis heute vs. Kosten, die andere tragen",
+    "hint": "Die günstigste Tafel schont das Budget und reicht für alle. Ob beim Anbau andere Menschen Kosten tragen, die nicht im Preis stehen, zeigt ihr Preis nicht."
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 2.7",
+      "titel": "Preisbildung",
+      "unterueberschrift": "Markt, Angebot und Nachfrage, Produktionsfaktoren",
+      "seiten": "Seite 76-81",
+      "fuer_leitfrage": [
+        1,
+        2
+      ]
+    },
+    {
+      "ref": "Kap. 9.2",
+      "titel": "Energie",
+      "unterueberschrift": "Lebenszyklus eines Produkts",
+      "seiten": "Seite 230",
+      "fuer_leitfrage": [
+        1
+      ]
+    },
+    {
+      "ref": "Kap. 9.3",
+      "titel": "Nachhaltigkeit",
+      "unterueberschrift": "Politische Instrumente, Verursacherprinzip",
+      "seiten": "Seite 233",
+      "fuer_leitfrage": [
+        3,
+        4
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie schreiben zu zweit eine Empfehlung: LF1 klärt Preisbildung und Kosten, LF2 rechnet die Angebote, LF3 prüft den Preisgrund und wer die Kosten trägt, LF4 bringt Einwand und Antwort.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
       "nr": 1,
       "bloom": "Verstehen",
-      "knoten_ref": "Kap. 1.5 | S. 41",
-      "text": "Erklären Sie in eigenen Worten, was das Verursacherprinzip verlangt und in welchem Gesetz es festgehalten ist.",
-      "feld_hoehe_mm": 15,
-      "liefert": "die Rechtsgrundlage der Begründung",
+      "knoten_ref": "Kap. 2.7 | S. 76-81 · Kap. 9.2 | S. 230",
+      "text": "Erklären Sie mit dem Lehrmittel, wie ein Marktpreis entsteht und was geschieht, wenn ein Rohstoff knapp wird. Ordnen Sie die Kosten einer Tafel den Produktionsfaktoren und dem Transport zu.",
+      "liefert": "Preisbildung und Kosten einer Tafel",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "braucht": [
+        "LM S. 76–77",
+        "LM S. 81",
+        "LM S. 230"
+      ],
       "scaffolding": {
-        "strategien": ["Lesen Sie Kap. 1.5 S. 41 und notieren Sie Gesetz, Jahr und Vollzugsebene.", "Prüfen Sie an der Rechnung, wer den Abfall verursacht."],
-        "satzanfaenge": ["«Das Verursacherprinzip verlangt, dass …»", "«Festgehalten ist es im … von …»"],
-        "produkt": "Diese Rechtsgrundlage belegt die Begründung in Schritt 1."
+        "strategien": [
+          "Lesen Sie S. 76 (Markt) und auf S. 77 das Beispiel Erdöl.",
+          "Produktionsfaktoren: S. 81 (Boden/Umwelt, Arbeit, Kapital); Transport: S. 230."
+        ],
+        "satzanfaenge": [
+          "«Ein Marktpreis entsteht, wenn …»",
+          "«Wird ein Rohstoff knapp, …»",
+          "«Zum Boden/zur Umwelt gehört …, zur Arbeit …»"
+        ],
+        "produkt": "Preisbildung und Kosten sind Gründe in der Empfehlung: Herstellung, Transport, Angebot und Nachfrage."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nora",
+            "text": "Die Schweiz muss Rohstoffe wie Kakao aus dem Ausland einführen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Die Schweiz ist rohstoffarm und importiert Rohstoffe (Kap. 2.7, S. 80); Kakao kommt also mit dem Transport dazu."
+            }
+          },
+          {
+            "wer": "Luca",
+            "text": "Der Preis im Laden zeigt, was die Herstellung wirklich kostet.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Der Preis bildet sich aus Angebot und Nachfrage (S. 76); S. 80 fragt zudem, wer die externen Kosten übernimmt. Der Preis zeigt also nicht alle Kosten."
+            }
+          }
+        ]
       },
       "loesung": {
-        "kern": "Verursacherprinzip und USG 1983",
+        "kern": "Preis aus Angebot und Nachfrage, Kosten zugeordnet",
         "zeilen": [
-          { "label": "Gesetzesgrundlage", "text": "Das Umweltschutz-Gesetz USG von 1983 ist die wichtigste nationale Grundlage zur Abfallentsorgung.", "quelle": "Kap. 1.5, S. 41" },
-          { "label": "Verursacherprinzip", "text": "Wer den Abfall verursacht, muss für dessen Entsorgungskosten aufkommen.", "quelle": "Kap. 1.5, S. 41" },
-          { "label": "Vollzug", "text": "Die Umsetzung liegt bei den Kantonen.", "quelle": "Kap. 1.5, S. 41" },
-          { "label": "Reihenfolge", "text": "Das Bundesamt für Umwelt verlangt zuerst Vermeiden, dann Vermindern, erst dann Verwerten.", "quelle": "Kap. 1.5, S. 41" }
+          {
+            "label": "Marktpreis",
+            "text": "Auf dem Markt treffen Angebot und Nachfrage zusammen und bilden den Preis; im Gleichgewicht sind angebotene und nachgefragte Menge gleich. Je knapper ein Gut, desto höher der Preis.",
+            "quelle": "Kap. 2.7, S. 76"
+          },
+          {
+            "label": "Knapper Rohstoff",
+            "text": "Ein teurerer Rohstoff verschiebt die Angebotskurve, es entsteht ein neues Gleichgewicht. Beispiel Erdöl: weniger Fördermenge, der Preis steigt, die verkaufte Menge sinkt.",
+            "quelle": "Kap. 2.7, S. 76-77"
+          },
+          {
+            "label": "Produktionsfaktoren",
+            "text": "Boden/Umwelt: Kakao wächst auf Feldern; Arbeit: Ernte und Verarbeitung; Kapital: Maschinen, Fahrzeuge. Die Zuordnung zur Tafel ist Fallüberlegung.",
+            "quelle": "Kap. 2.7, S. 81"
+          },
+          {
+            "label": "Transport",
+            "text": "Teil des Lebenszyklus: vom Rohstoff über Produktion und Transport zu Gebrauch und Entsorgung.",
+            "quelle": "Kap. 9.2, S. 230"
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Den Preis nur aus den Kosten erklären. Er entsteht aus Angebot und Nachfrage; S. 80 fragt zudem, wer die externen Kosten übernimmt.",
+            "quelle": "Kap. 2.7, S. 76, 80"
+          }
         ]
       }
     },
     {
       "nr": 2,
       "bloom": "Anwenden",
-      "knoten_ref": "Kap. 9.3 | S. 233",
-      "text": "Ordnen Sie den vier umweltpolitischen Instrumenten je ein Beispiel zu, das im Fall dieser Rechnung denkbar wäre.",
-      "feld_hoehe_mm": 15,
-      "liefert": "das vorgeschlagene umweltpolitische Instrument",
+      "knoten_ref": "Kap. 2.7 | S. 76-77 · eigener Fall",
+      "text": "Rechnen Sie mit den Angaben von S. 1: Was kosten 150 Tafeln bei jedem Angebot, und wie viele Tafeln liegen zu 3.20 und zu 3.60 im Budget? Welchen Grund aus LF1 nennt der Lieferant, welche Kosten nicht?",
+      "liefert": "Rechnung zu den drei Angeboten",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "braucht": [
+        "S. 1",
+        "LF1"
+      ],
       "scaffolding": {
-        "strategien": ["Ordnen Sie jedem der vier Instrumente ein Beispiel aus dem Fall der Farbe zu.", "Prüfen Sie: Ein Verbot lässt keine Wahl, ein Anreiz ändert nur den Preis."],
-        "satzanfaenge": ["«Als Anreiz käme … in Frage, weil …»", "«Ein Verbot würde bedeuten, dass …»"],
-        "produkt": "Das gewählte Instrument steht in Schritt 2 im Vorschlag."
+        "strategien": [
+          "Summe = Menge × Preis. Stückzahl = Budget : Preis, auf ganze Tafeln abrunden.",
+          "Wirtschaftlichkeit: passt ins Budget. Vergleichen Sie jede Summe mit 450 Franken."
+        ],
+        "satzanfaenge": [
+          "«150 Tafeln zu … kosten …, also … über/unter dem Budget.»",
+          "«Der Lieferant nennt …; er sagt nichts zu …»"
+        ],
+        "produkt": "Summen und Stückzahlen sind die Zahlen in der Empfehlung; der Preisgrund ist ein Grund."
       },
-      "loesung": {
-        "kern": "Vier Instrumente am Beispiel der Farbe",
-        "zeilen": [
-          { "label": "Appell", "text": "Ein Merkblatt zum sparsamen Umgang mit Lösungsmitteln — unverbindlich, ohne garantierte Wirkung.", "quelle": "Kap. 9.3, S. 233" },
-          { "label": "Anreiz", "text": "Eine Lenkungsabgabe auf lösungsmittelhaltige Farbe würde die umweltfreundliche Variante relativ günstiger machen.", "quelle": "Kap. 9.3, S. 233" },
-          { "label": "Verbot", "text": "Bestimmte Lösungsmittel verbieten — trifft aber auch Anwendungen ohne Alternative.", "quelle": "Kap. 9.3, S. 233" },
-          { "label": "Nachsorge", "text": "Der Kanton entsorgt Sonderabfall über eine Anlage, finanziert über Steuergelder statt über den Betrieb.", "quelle": "Kap. 9.3, S. 233" },
-          { "label": "Häufiger Fehler", "text": "Anreiz und Verbot verwechseln — ein Verbot lässt keine Wahl, ein Anreiz verändert nur den Preis." }
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Ayla",
+            "text": "Wer weniger Tafeln kauft, kann pro Tafel mehr ausgeben.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Stückzahl = Budget : Preis; bei gleichem Budget sinkt die Menge, wenn der Preis steigt (Fallrechnung)."
+            }
+          },
+          {
+            "wer": "Jonas",
+            "text": "Teurer heisst einfach: Der Lieferant will mehr verdienen.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nicht als Regel: Wird ein Rohstoff knapp oder teurer, verschiebt sich das Angebot und der Preis steigt (Kap. 2.7, S. 76). Ob auch der Gewinn steigt, sagt S. 1 nicht."
+            }
+          }
         ]
-      }
-    },
-    {
-      "nr": 3,
-      "bloom": "Entscheiden",
-      "knoten_ref": "Kap. 1.5 | S. 40-41",
-      "text": "Entscheiden Sie begründet, wer die 4200 Franken tragen soll: der Betrieb, der die Farbe verarbeitet hat, der Farbhersteller, die Kundschaft oder die Allgemeinheit über Steuern.",
-      "feld_hoehe_mm": 15,
-      "liefert": "die begründete Position des Paars",
-      "scaffolding": {
-        "strategien": ["Sammeln Sie zu allen vier Kostenträgern je ein Argument dafür und dagegen.", "Entscheiden Sie erst danach — sonst fehlt Ihnen das Gegenargument."],
-        "satzanfaenge": ["«Wir vertreten die Position, dass …»", "«Nicht einig waren wir uns bei …»"],
-        "produkt": "Diese Position eröffnet die Stellungnahme in Schritt 3."
       },
       "loesung": {
-        "kern": "Wer die 4200 Franken trägt",
+        "kern": "360 / 480 / 540 Fr.; 140 bzw. 125 Tafeln",
         "zeilen": [
-          { "label": "Erwartet", "text": "Der Farbhersteller — er entscheidet über die Zusammensetzung und damit über die Entsorgungskosten, nicht der Betrieb, der nur streicht." },
-          { "label": "Ebenfalls tragfähig", "text": "Der Betrieb, der die Farbe verarbeitet hat, weil er den Abfall physisch erzeugt und das Verursacherprinzip an der Entstehung ansetzt." },
-          { "label": "Auch denkbar", "text": "Die Allgemeinheit über Steuern, weil alle vom günstigen Bauen und Renovieren profitieren." },
-          { "label": "Kostenhöhe", "text": "4200 Franken pro Jahr stehen den rund 1 Franken pro Person und Tag für die gesamte Schweizer Abfallentsorgung gegenüber.", "quelle": "Kap. 1.5, S. 40" }
-        ]
-      }
-    },
-    {
-      "nr": 4,
-      "bloom": "Formulieren",
-      "knoten_ref": "Kap. 9.3 | S. 233",
-      "text": "Formulieren Sie zu zweit den Gegenargument-Abschnitt Ihrer Stellungnahme: Nennen Sie das stärkste Argument der Gegenseite und entkräften Sie es in drei Sätzen.",
-      "feld_hoehe_mm": 15,
-      "liefert": "der Gegenargument-Abschnitt der Stellungnahme",
-      "scaffolding": {
-        "strategien": ["Wählen Sie das stärkste Gegenargument, nicht das am leichtesten widerlegbare.", "Entkräften Sie es, ohne es abzuwerten."],
-        "satzanfaenge": ["«Dagegen wird eingewendet, dass …»", "«Dieser Einwand greift zu kurz, weil …»"],
-        "produkt": "Dieser Abschnitt wird in Schritt 4 in die Stellungnahme eingesetzt."
-      },
-      "loesung": {
-        "kern": "Gegenargument ernst nehmen und entkräften",
-        "zeilen": [
-          { "label": "Stärkstes Argument", "text": "«Der Hersteller wälzt die Abgabe auf den Preis ab — am Ende zahlt die Kundschaft, und kleine Betriebe verlieren Aufträge an billigere Konkurrenz.»" },
-          { "label": "Entkräftung", "text": "«Dieser Einwand ist berechtigt, spricht aber nicht gegen die Abgabe, sondern für ihre Ausgestaltung: Werden die Erträge zurückerstattet, trifft sie vor allem, wer viel verursacht.»", "quelle": "Kap. 9.3, S. 233" },
-          { "label": "Massstab", "text": "Das stärkste Gegenargument nennen, nicht das einfachste — und ernst nehmen statt abwerten." }
+          {
+            "label": "Summen",
+            "text": "Fallrechnung: 150 × 2.40 = 360 Fr. (90 Fr. unter Budget); 150 × 3.20 = 480 Fr. (30 Fr. über Budget; Vorjahr 150 × 2.50 = 375 Fr.); 150 × 3.60 = 540 Fr. (90 Fr. über Budget)."
+          },
+          {
+            "label": "Stückzahlen",
+            "text": "450 : 3.20 = 140.6, also 140 Tafeln (448 Fr.); 450 : 3.60 = 125 Tafeln (450 Fr.)."
+          },
+          {
+            "label": "Wirtschaftlichkeit",
+            "text": "Heftdefinition: Ein Angebot lohnt sich, wenn es ins Budget passt und den Preis wert ist. Alle 150 Tafeln gehen nur zu 2.40 ins Budget; zu 3.20 oder 3.60 reichen 450 Fr. für 140 bzw. 125 Tafeln."
+          },
+          {
+            "label": "Preisgrund",
+            "text": "Der Lieferant nennt ein knapperes Angebot beim Rohstoff: knapp heisst teurer.",
+            "quelle": "Kap. 2.7, S. 76"
+          },
+          {
+            "label": "Nicht genannt",
+            "text": "Wie viel Kakao, Arbeit, Transport und Gewinn am Preis ausmachen, sagt der Lieferant nicht (Fallüberlegung)."
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "450 : 3.20 auf 141 Tafeln runden: 141 Tafeln kosten 451.20 Fr. und sprengen das Budget."
+          }
         ]
       }
     }
   ],
-
-  "mindmap_zentrum": "Wer trägt die Folgekosten?",
-  "mindmap_aeste": [
-    {
-      "titel": "Das Verursacherprinzip",
-      "punkte": [
-        "Umweltschutz-Gesetz USG von 1983",
-        "Wer den Abfall verursacht, zahlt die Entsorgung",
-        "Vollzug liegt bei den Kantonen",
-        "Vermeiden – Vermindern – Verwerten"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Die vier Instrumente des Staates",
-      "punkte": [
-        "Appelle: Aufruf ohne Verpflichtung",
-        "Anreize: Lenkungsabgaben wie CO₂-Abgabe, LSVA, Abfallgebühr",
-        "Verbote und Beschränkungen",
-        "Nachsorge: Schäden im Nachhinein beheben"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Argumente der Gegenseite",
-      "punkte": [
-        "Der Markt regelt die Nachfrage von selbst",
-        "Abgaben verteuern das Angebot und treffen kleine Betriebe",
-        "Wettbewerbsnachteil gegenüber dem Ausland",
-        "Wer wenig verdient, zahlt anteilig mehr"
-      ],
-      "optional": false
-    },
-    {
-      "titel": "Was es kostet, wenn niemand zahlt",
-      "punkte": [
-        "Littering: 200 Millionen Franken pro Jahr",
-        "Verunreinigung von Böden, Pflanzen und Gewässern",
-        "Material fällt aus dem Stoffkreislauf"
-      ],
-      "optional": true
-    }
-  ],
-
   "handlungsprodukt": {
-    "format": "Kollaborative Stellungnahme",
-    "titel": "Lenkungsabgabe oder Markt? Unsere Stellungnahme",
-    "format_detail": "Gemeinsame schriftliche Stellungnahme von 300 bis 400 Wörtern in einem geteilten Dokument, dazu eine schriftliche Rückmeldung von 80 bis 120 Wörtern an ein anderes Paar.",
-    "beschreibung": "Ich verfasse zusammen mit meiner Partnerin oder meinem Partner eine begründete Stellungnahme dazu, wer die Folgekosten unseres Konsums tragen soll, und gebe einem anderen Paar eine schriftliche Rückmeldung.",
+    "format": "Gemeinsam verfasste Empfehlung an die Geschäftsleitung (zu zweit, 120–160 Wörter) mit schriftlicher Rückmeldung an ein anderes Tandem (3–4 Sätze) und Überarbeitung",
+    "titel": "Unsere Empfehlung an die Geschäftsleitung",
+    "format_detail": "Zu zweit schreiben Sie eine Empfehlung von 120–160 Wörtern: Anrede, Empfehlung, Beurteilung des Preises mit zwei Grössen (Herstellung, Transport, Angebot und Nachfrage) und einer Zahl aus LF2, wer die Kosten trägt, die nicht im Preis stehen, ein Einwand mit Antwort, eine eigene Lösung, beide Namen. Dann schreiben Sie einem anderen Tandem auf einem separaten Blatt eine Rückmeldung in 3–4 Sätzen und überarbeiten eine Stelle Ihrer Empfehlung.",
+    "beschreibung": "Ich beurteile mit meiner Kollegin den Preis der Tafeln, wir schreiben der Geschäftsleitung eine Empfehlung, melden einem anderen Tandem zurück und überarbeiten den Text.",
     "schritte": [
-      {"label": "Rechtsgrundlage festhalten", "hint": "Übernehmen Sie aus LF1 die Definition des Verursacherprinzips samt Gesetz und Jahr. Das ist der Beleg, auf dem Ihre Begründung steht."},
-      {"label": "Ein Instrument vorschlagen", "hint": "Übernehmen Sie aus LF2 die vier Instrumente mit Ihren Beispielen und einigen Sie sich zu zweit auf das eine, das Sie in der Stellungnahme vorschlagen."},
-      {"label": "Position festlegen und Stellungnahme schreiben", "hint": "Übernehmen Sie aus LF3 Ihren Entscheid, wer die 4200 Franken tragen soll, und bauen Sie den Text nach der vorgegebenen Struktur: 300 bis 400 Wörter, mindestens zwei Aussagen mit Kapitel und Seite belegt. Halten Sie fest, worin Sie sich zu zweit nicht einig waren."},
-      {"label": "Gegenargument einarbeiten und zurückmelden", "hint": "Setzen Sie den Abschnitt aus LF4 ein: stärkstes Gegenargument nennen, dann entkräften. Lesen Sie danach die Stellungnahme eines anderen Paars und schreiben Sie Ihre 80 bis 120 Wörter — eine Stärke, eine Nachfrage, ein Verbesserungsvorschlag."},
-      {"label": "Text gegen die Kriterien gegenlesen", "hint": "Prüfen Sie Ihre Stellungnahme gegen die vier Kriterien im Bewertungsraster: 300 bis 400 Wörter nach der Struktur, zwei Aussagen mit Kapitel und Seite belegt, das stärkste Gegenargument ernsthaft entkräftet, die Rückmeldung mit Stärke, Nachfrage und Vorschlag. Überarbeiten Sie die eine Stelle, die ein Kriterium noch nicht erfüllt."}
+      {
+        "label": "01 Preis und Kosten klären",
+        "hint": "Notieren Sie aus LF1, wie der Preis entsteht und was zu Herstellung und Transport gehört.",
+        "fundstelle": "S. 2"
+      },
+      {
+        "label": "02 Angebote durchrechnen",
+        "hint": "Übernehmen Sie aus LF2 Summen, Stückzahlen und den Preisgrund des Lieferanten.",
+        "fundstelle": "S. 3"
+      },
+      {
+        "label": "03 Fehlende Kosten belegen",
+        "hint": "Nehmen Sie Ihre Antwort c) aus LF3: Preisgrund mit Fundstelle, wer die Kosten trägt.",
+        "fundstelle": "S. 5"
+      },
+      {
+        "label": "04 Empfehlung abwägen",
+        "hint": "Entscheiden Sie mit LF4 und halten Sie den stärksten Einwand und Ihre Antwort fest.",
+        "fundstelle": "S. 6"
+      },
+      {
+        "label": "05 Schreiben und prüfen",
+        "hint": "Empfehlung zu zweit schreiben, Rückmeldung an ein anderes Tandem auf ein separates Blatt, mit den Kriterien prüfen, eine Stelle ändern."
+      }
     ],
-    "schreib_label": "STELLUNGNAHME HIER ERARBEITEN",
-    "schreib_note": "-> wissen/verursacherprinzip_lenkungsabgabe",
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Gemeinsame Stellungnahme (300–400 Wörter)",
-      "Schriftliche Rückmeldung an ein anderes Paar (80–120 Wörter)"
+      "Empfehlung an die Geschäftsleitung, 120–160 Wörter, mit beiden Namen",
+      "Rückmeldung an ein anderes Tandem, 3–4 Sätze, auf separatem Blatt",
+      "Eine überarbeitete Stelle der Empfehlung"
     ],
-    "scaffolding": {
-      "satzanfaenge": [
-        "«Wir vertreten die Position, dass …»",
-        "«Das Verursacherprinzip verlangt, dass …»",
-        "«Dagegen wird eingewendet, dass …»",
-        "«Dieser Einwand greift zu kurz, weil …»",
-        "«An eurer Stellungnahme überzeugt uns …, offen bleibt für uns …»"
-      ],
-      "strategien": [
-        "Zuerst beide Positionen aufschreiben, erst dann entscheiden — sonst fehlt das Gegenargument.",
-        "Jede Behauptung mit Kapitel und Seite belegen, bevor Sie weiterschreiben.",
-        "In der Rückmeldung Fragen statt Urteile formulieren: «Wie meint ihr das mit …?»"
-      ],
-      "struktur": [
-        "Position (LF3) – Begründung mit Beleg (LF1) – vorgeschlagenes Instrument (LF2) – Gegenargument und Entkräftung (LF4) – Schlussfolgerung"
-      ]
-    },
-    "musterloesung": {
-      "hinweis": "Stufe 3–4. Exemplarisch ist der Gegenargument-Abschnitt: Er nimmt den Einwand ernst, statt ihn abzuwerten, und hält den Zielkonflikt offen.",
-      "abschnitte": [
+    "beispielbild": {
+      "titel": "Bananen für den Trainingstag im Sportverein",
+      "bloecke": [
         {
-          "titel": "Position und Begründung",
-          "zeilen": [
-            {"label": "Absatz 1", "text": "Wir vertreten die Position, dass der Farbhersteller einen Teil der 4200 Franken tragen soll — nicht der verarbeitende Betrieb allein. Das Umweltschutz-Gesetz von 1983 hält das Verursacherprinzip fest: Wer den Abfall verursacht, kommt für die Entsorgung auf. Verursacht wird der Sonderabfall aber nicht erst beim Streichen, sondern schon bei der Zusammensetzung der Farbe. Wer entscheidet, welche Lösungsmittel in die Dose kommen, entscheidet damit auch über die Entsorgungskosten.", "quelle": "Kap. 1.5, S. 41"}
+          "titel": "Empfehlung",
+          "text": [
+            "Guten Tag",
+            "Wir empfehlen 15 kg faire Bananen zu 1.60 Fr./kg (24 Fr.). 20 kg zu 1.20 Fr. kosten gleich viel, doch wer erntet sie, und zu welchem Lohn?",
+            "Einwand: weniger Bananen. Antwort: Jedes Kind erhält eine.",
+            "Sina und Joel"
           ]
         },
         {
-          "titel": "Warum eine Lenkungsabgabe passt",
-          "zeilen": [
-            {"label": "Absatz 2", "text": "Das Lehrmittel beschreibt Umweltverschmutzung als Marktversagen: Der Markt bildet die Umweltkosten nicht ab, deshalb korrigiert der Staat. Von den vier Instrumenten passt hier der Anreiz am besten. Ein Appell an die Hersteller bleibt unverbindlich, ein Verbot bestimmter Farben träfe auch Anwendungen ohne Alternative. Eine Abgabe auf lösungsmittelhaltige Produkte würde die umweltfreundliche Variante relativ günstiger machen, ohne jemandem etwas zu verbieten.", "quelle": "Kap. 9.3, S. 233"}
-          ]
-        },
-        {
-          "titel": "Gegenargument und Entkräftung",
-          "zeilen": [
-            {"label": "Absatz 3", "text": "Das stärkste Gegenargument lautet: Der Hersteller wälzt die Abgabe auf den Preis ab, am Ende zahlt die Kundschaft — und kleine Betriebe verlieren Aufträge an Konkurrenten, die billiger offerieren. Dieser Einwand ist berechtigt und lässt sich nicht wegdiskutieren. Er spricht aber nicht gegen die Abgabe, sondern für ihre Ausgestaltung: Wenn die Erträge zurückerstattet werden, wie es das Lehrmittel für die CO₂-Abgabe beschreibt, trifft die Abgabe vor allem jene, die viel verursachen.", "quelle": "Kap. 9.3, S. 233"}
-          ]
-        },
-        {
-          "titel": "Schlussfolgerung",
-          "zeilen": [
-            {"label": "Absatz 4", "text": "Uns ist bewusst, dass wir damit nicht alle Kosten fair verteilen. Die 4200 Franken verschwinden nicht — sie werden nur an eine andere Stelle gerechnet. Wir halten es trotzdem für richtiger, sie dort anzusiedeln, wo über die Zusammensetzung entschieden wird, als bei jenen, die das Produkt nur anwenden. Wer die Kosten trägt, ist am Ende eine politische Entscheidung und keine Rechenaufgabe.", "quelle": "Kap. 1.5, S. 41"}
+          "titel": "Rückmeldung eines Tandems",
+          "text": [
+            "Stark: Gleicher Betrag, zwei Preise – das ist klar.",
+            "Frage: Wie sicher ist, dass die Erntehelfer bei 1.20 zu wenig verdienen? Bitte mit Quelle belegen."
           ]
         }
       ]
+    },
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Schokolade als Kundengeschenk",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: 140 Tafeln zu 3.20 mit der Begründung Rohstoffknappheit sind ebenso gültig (siehe LF4). Erst zeigen, wenn die eigene Empfehlung steht. Annahme: Die Dankeskarte und die Namen nennt die Situation nicht.",
+      "bloecke": [
+        {
+          "titel": "Empfehlung",
+          "text": [
+            "Guten Tag",
+            "Wir empfehlen 125 Tafeln zu 3.60 Franken vom Anbieter mit Mindestpreis, total 450 Franken. Der bisherige Lieferant begründet 3.20 mit knappem Kakao. Das passt zur Preisbildung: Wird ein Rohstoff knapp, steigt sein Preis. Zum Preis gehören aber auch die Arbeit beim Anbau, die Maschinen und der Transport bis zu uns.",
+            "Die Tafel zu 2.40 spart 90 Franken. Woher ihr Kakao kommt, wissen wir nicht. Erhalten die Bauern zu wenig, tragen sie Kosten, die nicht im Preis stehen. Wir finden: Diese Kosten soll tragen, wer die Schokolade kauft, nicht die Menschen beim Anbau.",
+            "Einwand: 25 Kundinnen und Kunden erhalten keine Tafel. Unsere Lösung: Sie erhalten eine Dankeskarte. Dieselbe Frage stellen wir auch beim Kaffee für die Pausenecke.",
+            "Freundliche Grüsse, Lea und Amir"
+          ]
+        },
+        {
+          "titel": "Rückmeldung eines Tandems",
+          "text": [
+            "Stark: Die Zahl 450 Franken und der Grund Mindestpreis tragen die Empfehlung.",
+            "Nachfrage: Woher wissen Sie, dass die Bauern bei 2.40 zu wenig erhalten? Schreiben Sie «vielleicht» oder nennen Sie eine Fundstelle.",
+            "Überarbeitet: «Erhalten die Bauern vielleicht zu wenig, …»"
+          ]
+        }
+      ]
+    },
+    "rollen": [
+      {
+        "rolle": "Empfehlende Person",
+        "wer_bin_ich": "Sie bestellen mit Ihrer Kollegin die Tafeln für die Kundschaft und schreiben die Empfehlung an die Geschäftsleitung.",
+        "was_weiss_ich": "Sie kennen die drei Angebote von S. 1, Ihre Rechnung aus LF2 und Ihre Antwort c) aus LF3. Sie haben eine Tafel gewählt.",
+        "was_will_ich": "Sie wollen eine Tafel empfehlen, die das Budget einhält und die Kosten beim Anbau nicht übergeht.",
+        "wann_gebe_ich_nach": "Wenn der Einwand eine Lücke zeigt: Dann ergänzen Sie die Empfehlung mit einer Bedingung oder wählen neu.",
+        "satzanfaenge": [
+          "Wir empfehlen …, weil …",
+          "Das gilt, solange …"
+        ],
+        "haltung": "Sie antworten ruhig und mit einer Zahl aus LF2.",
+        "stolpersteine": [
+          "Sie übergehen den Einwand nicht.",
+          "Sie schreiben nicht «beides ist gut»."
+        ]
+      },
+      {
+        "rolle": "Person mit dem Einwand",
+        "wer_bin_ich": "Sie lesen die Empfehlung Ihrer Kollegin so kritisch wie die Geschäftsleitung.",
+        "was_weiss_ich": "Sie kennen dieselben Zahlen von S. 1 und LF2. Sie wissen, dass der Preis nicht alle Kosten der Herstellung zeigt.",
+        "was_will_ich": "Sie wollen die schwächste Stelle finden: beim Budget oder bei der Frage, wer die Kosten trägt.",
+        "wann_gebe_ich_nach": "Wenn die Antwort Ihren Einwand aufnimmt und eine Zahl oder eine Bedingung nennt.",
+        "satzanfaenge": [
+          "Und wer trägt bei dieser Tafel …?",
+          "Was ist mit den Kundinnen, die …?"
+        ],
+        "haltung": "Sie schreiben einen Einwand, nicht mehrere, sachlich und genau.",
+        "stolpersteine": [
+          "Sie verraten nicht, welche Tafel Sie selbst wählen würden."
+        ]
+      },
+      {
+        "rolle": "Rückmeldendes Tandem",
+        "wer_bin_ich": "Sie sind ein anderes Tandem der Klasse und lesen die Empfehlung, bevor sie an die Geschäftsleitung geht.",
+        "was_weiss_ich": "Sie kennen den Fall von S. 1 und die zwei Kriterien auf S. 9.",
+        "was_will_ich": "Sie wollen dem Tandem helfen, den Text zu verbessern, ohne ihn selbst umzuschreiben.",
+        "wann_gebe_ich_nach": "Wenn das Tandem Ihre Nachfrage mit einer Fundstelle oder Zahl beantwortet.",
+        "satzanfaenge": [
+          "Stark ist …, weil …",
+          "Wir fragen nach: …"
+        ],
+        "haltung": "Sie schreiben 3–4 Sätze: eine Stelle, die trägt, und eine, bei der Sie nachfragen."
+      }
+    ]
+  },
+  "feedback_kriterien": [
+    {
+      "kn_kriterium": "Argumentation",
+      "dimension": "SuK",
+      "stufen": [
+        "Für die Empfehlung ist keine Begründung erkennbar.",
+        "Eine Begründung ist angedeutet, bleibt aber lückenhaft.",
+        "Die Begründung ist nachvollziehbar und stützt sich auf Angaben aus dem Fall.",
+        "Die Begründung ist schlüssig; ein Einwand und die Folgen der Empfehlung sind berücksichtigt."
+      ],
+      "indikator_produkt": "Zwei Gründe mit einer Zahl aus LF2; ein Einwand ist genannt und beantwortet."
+    },
+    {
+      "kn_kriterium": "Ethisches Prinzip",
+      "dimension": "Ges",
+      "stufen": [
+        "Es ist nicht erkennbar, wer die Kosten trägt, die nicht im Preis stehen.",
+        "Betroffene Menschen oder die Umwelt sind genannt, aber nicht mit dem Preis verbunden.",
+        "Es ist begründet, wer die Kosten trägt, die nicht im Preis stehen, und wer sie tragen soll.",
+        "Die Frage, wer die Kosten tragen soll, wird auf einen neuen Fall übertragen."
+      ],
+      "indikator_produkt": "Der Text sagt, wer bei der gewählten Tafel draufzahlt und wer das tragen soll."
+    }
+  ],
+  "lernfortschritt": {
+    "scaffold_90": "Beispiel der Empfehlung an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
+    "scaffold_100": "Schlagen Sie der Geschäftsleitung eine Regel für künftige Einkäufe vor, etwa für den Kaffee, und sagen Sie, wer die Kosten tragen soll."
+  },
+  "methoden": [
+    {
+      "ref": "hko-akteurskarte",
+      "fuer": "für Lieferant, Anbauende, Geschäftsleitung und Kundschaft: wer zahlt, wer trägt Folgen (LF4)"
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für die Gründe in der Empfehlung",
+      "tun": "Jeder Grund hat drei Teile: Behauptung, Begründung mit einer Zahl aus LF2, Beispiel aus dem Fall."
+    },
+    {
+      "ref": "lm-19-1-feedback",
+      "fuer": "für die Rückmeldung an ein anderes Tandem",
+      "tun": "Nennen Sie eine Stelle, die trägt, und eine, bei der Sie nachfragen; sachlich und mit Bezug auf den Text."
+    }
+  ],
+  "mindmap_zentrum": "Tiefer Preis oder wahre Kosten",
+  "mindmap_aeste": [
+    {
+      "titel": "Wie ein Preis entsteht",
+      "punkte": [
+        "Angebot",
+        "Nachfrage",
+        "Marktpreis"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Was eine Tafel kostet",
+      "punkte": [
+        "Produktionsfaktoren",
+        "Lebenszyklus",
+        "Wirtschaftlichkeit"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Wer die Kosten trägt",
+      "punkte": [
+        "Externe Kosten",
+        "Mindestpreis"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Kann ich erklären, warum ein höherer Preis trotz knappem Budget gerechtfertigt sein kann?",
+      "Weiss ich, wann ein tiefer Preis verschweigt, wer die Kosten der Herstellung trägt?"
+    ],
+    "mitnahme": [
+      "Einen Preis aus Angebot und Kosten erklären",
+      "Sagen, wer Kosten ausserhalb des Preises trägt",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Angebot",
+          "nach": "Marktpreis",
+          "text": "bildet mit der Nachfrage den"
+        },
+        {
+          "von": "Produktionsfaktoren",
+          "nach": "Angebot",
+          "text": "werden sie teurer, verschiebt sich das"
+        },
+        {
+          "von": "Produktionsfaktoren",
+          "nach": "Wirtschaftlichkeit",
+          "text": "bestimmen die Kosten und damit die"
+        },
+        {
+          "von": "Lebenszyklus",
+          "nach": "Externe Kosten",
+          "text": "zeigt, wo entstehen"
+        },
+        {
+          "von": "Mindestpreis",
+          "nach": "Externe Kosten",
+          "text": "senkt (Annahme) beim Anbau die"
+        },
+        {
+          "von": "Mindestpreis",
+          "nach": "Marktpreis",
+          "text": "sichert einen stabilen Preis statt nur den"
+        },
+        {
+          "von": "Externe Kosten",
+          "nach": "gilt auch bei …",
+          "text": "fehlen auch dort im Preis"
+        }
+      ],
+      "transfer": "Kaffee für die Pausenecke, Fast Fashion, Gratislieferung im Onlinehandel",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Verursacherprinzip",
+          "Lenkungsabgabe"
+        ],
+        "mit_medien": [
+          "Ernteausfall",
+          "Weltmarkt"
+        ]
+      },
+      "quercheck": [
+        "Ja: Wird ein Rohstoff knapp, steigt sein Preis; ein Mindestpreis deckt zudem Kosten beim Anbau. Die Lösung: weniger Tafeln, z. B. 125 zu 3.60.",
+        "Ja: Bei 2.40 ist die Herkunft unbekannt. Der Preis zeigt nicht, ob die Bauern genug erhalten; diese Kosten tragen dann andere."
+      ],
+      "mitnahme": [
+        "Der Preis entsteht aus Angebot und Nachfrage; Herstellung und Transport sind Teil der Kosten.",
+        "Wer billig kauft, kann Kosten auf Menschen im Anbau oder die Umwelt abwälzen; die Empfehlung sagt, wer sie tragen soll.",
+        "Wie wir prüfen können, ob ein Anbieter die Bauern fair bezahlt."
+      ]
     }
   },
-
-  "methoden": [
-      {
-        "ref": "lm-17-3-stellungnahme",
-        "fuer": "für die gemeinsame Stellungnahme",
-        "tun": "Gliedern Sie Ihre 300 bis 400 Wörter in genau diese vier Teile und stellen Sie das stärkste Argument nach hinten."
-      },
-      {
-        "ref": "lm-17-3-3b-schema",
-        "fuer": "für jedes einzelne Argument",
-        "tun": "Bauen Sie jeden Absatz des Hauptteils nach diesem Dreischritt. Fehlt das Beispiel, ist es noch kein Argument."
-      },
-      {
-        "ref": "lm-19-1-feedback",
-        "fuer": "für die Rückmeldung an das andere Paar",
-        "tun": "Schreiben Sie Ihre 80 bis 120 Wörter nach denselben Regeln. Das Lehrmittel meint das mündliche Gespräch — schriftlich gilt es genauso, nur ist es unwiderruflich."
-      },
-      {
-        "ref": "hko-gemeinsam-schreiben",
-        "fuer": "für die Arbeit zu zweit am geteilten Text"
-      }
-    ],
-
-  "reflexion_fragen": [
-    {"nr": "R1", "text": "Welches Argument der Gegenseite hat mich am meisten ins Wanken gebracht?", "sub": null, "feld_hoehe_mm": 10},
-    {"nr": "R2", "text": "Wo in meinem Lehrbetrieb — oder dort, wo ich zuletzt gearbeitet habe — zahlt jemand Kosten, die woanders entstanden sind?", "sub": null, "feld_hoehe_mm": 10},
-    {"nr": "R3", "text": "Was ändere ich an meiner Art zu argumentieren — oder was prüfe ich beim nächsten Mal zuerst?", "sub": null, "feld_hoehe_mm": 10}
-  ],
-
   "bewertungsraster": [
     {
       "produkt": "Leitfragen",
-      "kriterium": "Inhaltliche Korrektheit",
       "vollstaendig_wenn": [
-        "Alle vier Leitfragen sind schriftlich beantwortet.",
-        "LF1 nennt das Umweltschutz-Gesetz als Rechtsgrundlage.",
-        "LF2 ordnet allen vier Instrumenten ein betriebsnahes Beispiel zu."
+        "LF1 erklärt Preisbildung und ordnet die Kosten einer Tafel zu",
+        "LF2: drei Summen und zwei Stückzahlen gerechnet",
+        "LF4: Empfehlung, Einwand und Antwort notiert"
       ]
     },
     {
-      "produkt": "Mindmap",
-      "kriterium": "Struktur · Tiefe · Verbindungen",
+      "produkt": "Quelle",
       "vollstaendig_wenn": [
-        "Alle drei Pflicht-Äste sind befüllt.",
-        "Der Ast «Argumente der Gegenseite» enthält mindestens drei ernstzunehmende Einwände.",
-        "Mindestens eine Verbindung zwischen Instrument und Gegenargument ist eingezeichnet."
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): in ganzen Sätzen"
       ]
     },
     {
-      "produkt": "Handlungsprodukt",
-      "kriterium": "Rubrik 4 Stufen (SuK + Ges)",
+      "produkt": "Empfehlung und Rückmeldung",
       "vollstaendig_wenn": [
-        "Die Stellungnahme umfasst 300 bis 400 Wörter und folgt der vorgegebenen Struktur.",
-        "Mindestens zwei Aussagen sind mit Kapitel und Seite belegt.",
-        "Das stärkste Gegenargument ist genannt und ernsthaft entkräftet, nicht abgewertet.",
-        "Die Rückmeldung enthält Stärke, Nachfrage und Verbesserungsvorschlag."
+        "Empfehlung mit 120–160 Wörtern und beiden Namen",
+        "Rückmeldung an ein anderes Tandem in 3–4 Sätzen",
+        "Eine Stelle der eigenen Empfehlung überarbeitet"
       ]
     },
     {
-      "produkt": "Reflexion",
-      "kriterium": "Tiefe + Transfer",
+      "produkt": "Abschluss",
       "vollstaendig_wenn": [
-        "Alle drei Reflexionsfragen sind beantwortet.",
-        "R1 benennt ein konkretes Argument, nicht nur ein Gefühl."
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
       ]
     }
   ],
-
-  "wochen": 3,
+  "wochen": 1,
   "wochen_plan": [
-    {"label": "Woche 1 - 45 min", "text": "Herausforderung lesen, LF1-LF2, Mindmap", "aktiv": true},
-    {"label": "Woche 2 - 45 min", "text": "LF3-LF4, Stellungnahme schreiben, zurückmelden und gegen die Kriterien gegenlesen", "aktiv": false},
-    {"label": "Woche 3 - 45 min", "text": "Austausch (Set), Reflexion, Transfer", "aktiv": false}
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2 (Preis und Rechnung)",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit Quelle oder Lehrmittel-Abschnitt, LF4 zu zweit, Auftrag lesen",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Empfehlung schreiben, Rückmeldung, Feedback-Kriterien, Abschluss",
+      "aktiv": false
+    }
   ],
-
-  "template": "default_4page_v2",
-  "legacy": {},
-  "source_refs": {},
-  "registry_tags": {},
-
-  "prinzip_ref": "3.2.1_wahre_kosten_prinzip",
-  "herausforderung": {
-    "buchstabe": "B",
-    "label": "Begründet Stellung nehmen, wer die Folgekosten des Konsums tragen soll — Konsument/in, Unternehmen oder Staat"
-  },
-
-  "mehrdeutigkeit": {
-    "explizit": true,
-    "trade_off": "Verantwortung bei der Konsumentin vs. beim Unternehmen vs. beim Staat",
-    "hint": "Alle drei Zuordnungen sind begründbar. Für den Betrieb spricht, dass er den Abfall physisch erzeugt. Für den Hersteller spricht, dass er über die Zusammensetzung entscheidet. Für die Allgemeinheit spricht, dass alle vom günstigen Bauen profitieren. Bewertet wird die Qualität Ihrer Begründung und wie ernst Sie die Gegenseite nehmen — nicht, welche Seite Sie wählen."
-  },
-
   "dekontextualisierung": {
-    "frage": "Bei welcher anderen Rechnung in meinem Umfeld liesse sich genauso fragen, wer sie eigentlich verursacht hat?",
-    "ziel": "Die Lernenden lösen das Verursacherprinzip vom Sonderabfall ab und erkennen es als allgemeine Zurechnungsfrage."
+    "frage": "Wo sonst zeigt mir ein tiefer Preis nicht, wer die Kosten von Anbau, Herstellung oder Transport trägt?",
+    "ziel": "Der Preis einer Tafel deckt nicht alle Kosten ihrer Herstellung; den Rest tragen Menschen beim Anbau oder die Umwelt — bis Käuferinnen, Betriebe oder Regeln das ändern."
   },
-
-  "zirkularitaet_anker": {
-    "iteration": "R1",
-    "r2_voraussicht": "T5.2 — Gesetze und politische Entscheidungen verändern: Lenkungsabgaben als politisch umstrittenes Instrument.",
-    "r3_voraussicht": "T8.4 — Finanzen heute und in Zukunft: wer trägt langfristige Kosten von Konsum- und Vorsorgeentscheiden."
-  },
-
-  "quellen_anker": [
-    {"ref": "Kap. 1.5", "titel": "Ökologie im Umfeld — Umweltschutz-Gesetz, Verursacherprinzip, Vermeiden-Vermindern-Verwerten", "seiten": "Seite 41", "unterueberschrift": "Zukunft", "fuer_leitfrage": [1, 3]},
-    {"ref": "Kap. 1.5", "titel": "Ökologie im Umfeld — Kosten der Abfallentsorgung und des Litterings", "seiten": "Seite 40", "unterueberschrift": "Littering", "fuer_leitfrage": [3]},
-    {"ref": "Kap. 9.3", "titel": "Nachhaltigkeit — Marktversagen und die vier umweltpolitischen Instrumente, Lenkungsabgaben", "seiten": "Seite 233", "unterueberschrift": "Politische Instrumente", "fuer_leitfrage": [2, 4]}
-  ],
-
-  "lernfortschritt": {
-    "kriterien": [
-      {"kriterium": "Verursacherprinzip verstanden", "indikator": "Das Prinzip wird korrekt und mit Rechtsgrundlage wiedergegeben.", "gewicht_prozent": 25},
-      {"kriterium": "Instrumente angewendet", "indikator": "Alle vier Instrumente sind mit betriebsnahen Beispielen belegt.", "gewicht_prozent": 25},
-      {"kriterium": "Position begründet", "indikator": "Die Stellungnahme stützt sich auf mindestens zwei belegte Aussagen.", "gewicht_prozent": 25},
-      {"kriterium": "Gegenseite ernst genommen", "indikator": "Das Gegenargument ist stark formuliert und sachlich entkräftet.", "gewicht_prozent": 25}
-    ],
-    "scaffold_90": "Die vier Kostenträger und je ein Pro-Argument werden vorgegeben; die Lernenden ergänzen die Contra-Seite.",
-    "scaffold_100": "Zusätzlich wird eine zweite Lenkungsabgabe aus dem Lehrmittel auf ihre Wirkung im eigenen Berufsfeld geprüft."
-  },
-
   "prinzip_handoff": {
-    "kernkonzept": "Fehlende Kosten verschwinden nicht — sie werden jemandem zugerechnet, und diese Zurechnung ist eine begründbare Entscheidung.",
-    "lehrmittel_anker": "Kap. 1.5 S. 40-41 (Littering-Kosten, Umweltschutz-Gesetz, Verursacherprinzip), Kap. 9.3 S. 233 (Marktversagen und vier umweltpolitische Instrumente)",
-    "kn_aktivierung": "Im Kompetenznachweis liefert diese Herausforderung die Fähigkeit, eine Kostenzurechnung zu begründen und die Gegenposition auszuhalten.",
-    "transfer_check": "Die Lernenden können die Zurechnungsfrage an einem Beispiel ausserhalb der Abfallentsorgung durchspielen."
+    "kernkonzept": "Einen Preis aus Angebot, Nachfrage, Herstellung und Transport beurteilen und begründen, wer die Kosten tragen soll, die nicht im Preis stehen",
+    "lehrmittel_anker": "Kap. 2.7 S. 76-77 (Markt, Preisbildung, Verschiebung des Angebots), S. 80-81 (externe Kosten als Frage, Produktionsfaktoren); Kap. 9.2 S. 230 (Lebenszyklus); Kap. 9.3 S. 233 (Instrumente des Staates, Verursacherprinzip; nur ohne Medien).",
+    "kn_aktivierung": "Im KN erklärt die Lernende den Preisanstieg der Shirts mit knapper Baumwolle, rechnet beide Angebote gegen die Klassenkasse und begründet, wer die Kosten trägt, die auf keinem Preisschild stehen.",
+    "transfer_check": "Kann die Lernende bei einem neuen Einkauf einen Preis mit Angebot und Kosten beurteilen und schriftlich begründen, wer die fehlenden Kosten tragen soll?"
   },
-
   "sk_anker": [
-    {"sk": 5, "wo": "In LF3 müssen die Lernenden offenlegen, welche Werthaltung hinter ihrer Zuordnung steht — Eigenverantwortung, Herstellerpflicht oder Solidarität."},
-    {"sk": 6, "wo": "Die Stellungnahme verlangt eine belegte Position und im Gegenargument-Abschnitt die Auseinandersetzung mit dem stärksten Einwand."},
-    {"sk": 11, "wo": "Die Schlussfolgerung muss stehen lassen, dass die Kosten nur verschoben und nicht beseitigt werden — eine saubere Auflösung gibt es nicht."}
-  ]
+    {
+      "sk": 1,
+      "wo": "leitfragen[2] — in LF3 eine Aussage des Lehrmittels bzw. des Beitrags mit Fundstelle von der Begründung des Lieferanten auf S. 1 unterscheiden"
+    },
+    {
+      "sk": 5,
+      "wo": "leitfragen[3] — Budget gegen Kosten, die andere tragen, abwägen und die eigene Haltung schriftlich gegen einen Einwand vertreten"
+    },
+    {
+      "sk": 3,
+      "wo": "Produkt — eine eigene Lösung für die Geschäftsleitung entwickeln, etwa weniger Tafeln zum höheren Preis"
+    }
+  ],
+  "woerter_lf1": [
+    {
+      "wort": "Kundengeschenk",
+      "erklaerung": "Geschenk eines Betriebs an seine Kundschaft, als Dank"
+    },
+    {
+      "wort": "Lieferant",
+      "erklaerung": "Firma, die einem Betrieb Waren verkauft und bringt"
+    },
+    {
+      "wort": "Mindestpreis",
+      "erklaerung": "Preis, der nie unterschritten wird"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Marktpreis, Produktionsfaktoren und Lebenszyklus"
+    },
+    "lf2": {
+      "ref": "hko-betraege-schaetzen",
+      "fuer": "für Summen und Stückzahlen im Budget",
+      "kurz_beispiel": "Vereinsfest: 40 Becher × CHF 1.50 = CHF 60. Kasse CHF 50 → 50 : 1.50 = 33.3 → 33 Becher (CHF 49.50)."
+    },
+    "produkt": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für jeden Grund in der Empfehlung"
+    }
+  },
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 9.3 | S. 233",
+          "text": "Kosten, die nicht im Preis stehen und andere tragen, heissen externe Kosten. Verbinden Sie S. 233 mit Ihrer Rechnung aus LF2: Wer trägt sie bei der Tafel zu 2.40, und wer soll sie tragen? Zwei bis drei Sätze mit Seite.",
+          "liefert": "Preisgrund und wer die Kosten trägt",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "braucht": [
+            "LM S. 233",
+            "S. 1",
+            "LF1",
+            "LF2"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Nehmen Sie eine Zahl aus LF2 dazu: Was spart die billigste Tafel, und wer zahlt dafür?"
+            ],
+            "satzanfaenge": [
+              "«Nach S. 233 sollen …; bei der Tafel zu 2.40 …»"
+            ],
+            "produkt": "Ihr Satz zu den Kosten, die nicht im Preis stehen, kommt mit Seite in die Empfehlung (Schritt 03)."
+          },
+          "fertig_wenn": [
+            "Verursacherprinzip mit Seite genannt",
+            "gesagt, wer die Kosten trägt und tragen soll",
+            "eine Zahl aus LF2 einbezogen"
+          ],
+          "loesung": {
+            "kern": "Verursacherprinzip – wer trägt die Kosten der Tafel?",
+            "quelle_ref": "Kap. 9.3 | S. 233",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Vier Instrumente: Appelle ohne Pflicht; Anreize, u. a. Lenkungsabgaben nach dem Verursacherprinzip (Abfallgebühr, CO₂-Abgabe, LSVA); Verbote (FCKW, Glühlampen); Nachsorge mit Steuergeld (ARA, KVA; laut Lehrmittel S. 233). Rückerstattung nennt S. 233 nur bei der CO₂-Abgabe.",
+                "quelle": "Kap. 9.3, S. 233"
+              },
+              {
+                "label": "b)",
+                "text": "Kosten beim Anbau (Boden/Umwelt, Arbeit, LF1) und beim Transport: Ob 2.40 sie deckt, ist offen; sonst tragen Bauern und Umwelt den Rest (Deutung). Nach S. 233 soll zahlen, wer verursacht. Zu Kakao und Lieferketten im Ausland sagt S. 233 nichts.",
+                "quelle": "Kap. 9.3, S. 233; LF1"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Nach S. 233 sollen Verursachende die Kosten tragen. Bei 2.40 sparen wir 90 Franken, wissen aber nicht, ob die Bauern genug erhalten. Sonst tragen sie externe Kosten, die wir zahlen sollten. (Beispiel.)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) nennt das Verursacherprinzip mit Seite, wer die Kosten trägt und tragen soll, und eine Zahl aus LF2. Auch gültig: offen lassen, weil die Herkunft unbekannt ist."
+              }
+            ]
+          },
+          "anlass": "«Ein Onlineanbieter liefert für 2.40 Franken, sagt aber nichts darüber, woher der Kakao kommt und wer ihn anbaut.»",
+          "fragen": [
+            "Mit welchen Instrumenten greift der Staat laut S. 233 gegen Umweltverschmutzung ein? Notieren Sie zwei, je mit Beispiel und Seite; eines davon setzt das Verursacherprinzip um.",
+            "Welche Kosten der Tafel zu 2.40 auf S. 1 zahlen die Käufer vielleicht nicht? Wer trägt sie, wer sollte sie tragen? Was sagt das Lehrmittel zu Kakao nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie zuerst den Satz über dem Kasten, dann im Kasten die Zeile «Anreize»."
+              ],
+              "satzanfaenge": [
+                "«Laut S. 233 setzt … das Verursacherprinzip um.»"
+              ]
+            },
+            {
+              "strategien": [
+                "Denken Sie an LF1: Boden/Umwelt, Arbeit, Transport. Wer ist betroffen, wer zahlt?"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Instrument",
+                "Beispiel",
+                "Seite"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "zwei Instrumente, je mit Beispiel und Seite",
+              "eines setzt das Verursacherprinzip um"
+            ],
+            [
+              "Kosten und wer sie trägt genannt",
+              "notiert, was das Lehrmittel nicht sagt"
+            ]
+          ],
+          "auftrag": "Lesen Sie in Kap. 9.3 S. 233 den Abschnitt «Politische Instrumente». Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "9.3",
+            "seiten": "S. 233",
+            "thema": "Politische Instrumente gegen Umweltverschmutzung"
+          }
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 9.3 · höherer Preis, weniger Tafeln ↔ günstigste Tafel für alle",
+          "pol_typ": "position_gegenposition",
+          "text": "Höherer Preis mit weniger Tafeln oder die günstigste Tafel für alle 150? Notieren Sie Ihre Empfehlung mit einer Zahl aus LF2. Person 2 antwortet schriftlich mit dem stärksten Einwand, Person 1 antwortet.",
+          "liefert": "Empfehlung mit Einwand und Antwort",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "braucht": [
+            "S. 1",
+            "LF2",
+            "LF3"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Person 1 schreibt die Empfehlung, Person 2 den Einwand, Person 1 antwortet. Dann tauschen.",
+              "Erst die Denkhilfe: Wer zahlt je Tafel mehr, wer trägt Kosten ausserhalb des Preises?"
+            ],
+            "satzanfaenge": [
+              "«Mit 3.20 oder 3.60 zahlen wir …, dafür …»",
+              "«Die Tafel zu 2.40 spart …, aber …»",
+              "«Unsere Empfehlung: …, weil …»"
+            ],
+            "produkt": "Empfehlung, Einwand und Antwort übernehmen Sie in die Empfehlung auf S. 8."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Mira",
+                "text": "Ein Einwand hilft, die Empfehlung genauer zu machen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Antwort auf den Einwand zeigt, ob die Begründung trägt, und führt oft zu einer Bedingung."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Wenn die Tafel mehr kostet, erhalten die Bauern sicher mehr.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "S. 1 sagt nur beim Anbieter zu 3.60 etwas über die Bauern (Mindestpreis); beim Lieferanten zu 3.20 bleibt offen, wer mehr erhält."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: höherer Preis ↔ günstigste Tafel",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Empfehlung in Wir- oder Ich-Form mit einer Zahl aus LF2 (125 zu 3.60, 140 zu 3.20, 360 Fr. für 150 zu 2.40).",
+                "Der Einwand trifft eine schwache Stelle; die Antwort nimmt ihn auf und nennt eine Bedingung.",
+                "Gesagt ist, wer bei der gewählten Tafel Kosten ausserhalb des Preises trägt und wer sie tragen soll.",
+                "Beide Personen haben geschrieben, die Rollen wurden getauscht."
+              ],
+              "beispiel_pol_1": "Höherer Preis: «Wir empfehlen 125 Tafeln zu 3.60 mit Mindestpreis, genau 450 Franken. Einwand: 25 Kundinnen erhalten nichts. Antwort: Sie erhalten eine Karte (Annahme). Bei 2.40 tragen vielleicht die Bauern Kosten, die nicht im Preis stehen; tragen soll sie, wer kauft. Das gilt auch beim Kaffee für die Pausenecke.»",
+              "beispiel_pol_2": "Günstigste Tafel (Annahme: Der Onlineanbieter kann die Herkunft belegen): «Wir empfehlen 150 Tafeln zu 2.40, total 360 Franken, alle erhalten ein Geschenk. Einwand: Wer trägt die Kosten beim Anbau? Antwort: Fehlt der Beleg, nehmen wir 140 zu 3.20; die Bauern sollen nicht für unser Geschenk zahlen. Dieselbe Frage stellen wir beim Kaffee für die Pausenecke.»",
+              "nicht_tragfaehig": "Eine Empfehlung ohne Zahl, eine Antwort, die den Einwand übergeht, oder kein Wort dazu, wer die Kosten trägt."
+            }
+          }
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Tafel",
+          "Wer zahlt mehr",
+          "Wer trägt Kosten"
+        ],
+        "hinweis": "Eine Zeile je Tafel, mindestens zwei. Die Empfehlung folgt aus dem Vergleich, nicht aus einer Zeile allein.",
+        "loesung_zeilen": [
+          [
+            "3.60 mit Mindestpreis (125 Tafeln)",
+            "Lehrbetrieb; 25 Kundinnen ohne Tafel",
+            "Kosten beim Anbau eher im Preis (Mindestpreis)"
+          ],
+          [
+            "3.20 bisheriger Lieferant (140 Tafeln)",
+            "Lehrbetrieb; 10 Kundinnen ohne Tafel",
+            "offen, Preisgrund knapper Kakao (S. 1)"
+          ],
+          [
+            "2.40 Onlineanbieter (150 Tafeln)",
+            "niemand, 90 Fr. bleiben übrig",
+            "Herkunft unbekannt; vielleicht die Bauern"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
+        "beispiel": [
+          "Frage: Warum ist die Badi im Juli voll? Notiert: «Hitze, Ferien» (Seite 12)"
+        ]
+      },
+      "scaffold_90": "Beispiel der Empfehlung an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
+      "bruecke": [
+        "«Laut Lehrmittel (S. …) …»",
+        "«Bei unserem Kundengeschenk …»",
+        "«Darum empfehlen wir …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt",
+          "kurz_beispiel": "Frage: Warum ist die Badi im Juli voll? Notiert: «Hitze, Ferien» (Seite …)."
+        },
+        "lf4": {
+          "ref": "hko-akteurskarte",
+          "fuer": "für Lieferant, Anbauende, Geschäftsleitung, Kundschaft: wer zahlt, wer trägt Kosten"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Kosten, die nicht im Preis stehen und andere tragen, heissen externe Kosten. Ist der höhere Preis gerechtfertigt? Wer trägt sie bei 2.40, wer soll sie tragen? Nutzen Sie LF2. Zwei bis drei Sätze mit Zeitmarke.",
+          "liefert": "Preisgrund und wer die Kosten trägt",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "braucht": [
+            "Quelle 00:35–02:58",
+            "S. 1",
+            "LF2"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie den Preisgrund des Lieferanten an einer Stelle im Beitrag."
+            ],
+            "satzanfaenge": [
+              "«Laut Beitrag (…, Stand 2026) …; bei uns …»"
+            ],
+            "produkt": "Ihr Satz zu Preisgrund und Kosten kommt mit Zeitmarke in die Empfehlung (Schritt 03)."
+          },
+          "fertig_wenn": [
+            "Preisgrund mit Zeitmarke geprüft",
+            "gesagt, wer die Kosten trägt und tragen soll",
+            "eine Zahl aus LF2 einbezogen"
+          ],
+          "loesung": {
+            "kern": "Preis bleibt hoch trotz billigerem Kakao",
+            "quelle_ref": "q-321.3b-pflicht",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Laut Beitrag (2026): Gewinn +10 %, Osterhase +20 % trotz tieferem Kakaopreis (00:35–00:57); Chef: Kakao vervielfacht (01:22–01:34); Ernteausfall, seit Mai billiger, Preis ein Jahr fest (01:35–02:03); Handel uneinheitlich (02:09–02:25); Bauern: hoher Preis sichert Einkommen (02:33–02:58).",
+                "quelle": "Quelle, 00:35–02:58"
+              },
+              {
+                "label": "b)",
+                "text": "Passt halb: knapper Kakao, höherer Preis (01:35; LM 2.7 S. 76); doch er bleibt trotz billigerem Kakao hoch (01:41–02:03). Bei 2.40 tragen eher Anbauende Kosten (Deutung). Nicht genannt: Kakaoanteil, Transport.",
+                "quelle": "Quelle, 01:35–02:03"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Laut Beitrag (01:41, 2026) bleibt der Preis trotz billigerem Kakao hoch. Bei 2.40 sparen wir 90 Franken; vielleicht tragen Bauern externe Kosten. Zahlen soll, wer kauft. (Beispiel.)"
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) prüft den Preisgrund mit Zeitmarke, sagt, wer die Kosten trägt und tragen soll, und nutzt LF2."
+              },
+              {
+                "label": "Mit Ersatzquelle",
+                "text": "Dez. 2023: Ernte ein Drittel tiefer (01:12), Kakao laut Beitrag fast +70 % (01:38); Manufaktur +7–8 %, Gewinn sinkt (02:11)."
+              }
+            ]
+          },
+          "anlass": "«Er schreibt, Kakao sei knapp und teuer geworden.»",
+          "fragen": [
+            "Welche Gründe nennt der Beitrag für den höheren Schokoladepreis, und wer hat davon mehr oder weniger? Notieren Sie drei Beteiligte mit Zeitmarke.",
+            "Der Lieferant auf S. 1 begründet 3.20 mit knappem, teurem Kakao. Passt das zum Beitrag? Wer trägt bei der Tafel zu 2.40 die Kosten, die im Preis fehlen? Was sagt der Beitrag nicht?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Halten Sie bei jeder Firma oder Person an und notieren Sie die Zeitmarke."
+              ],
+              "satzanfaenge": [
+                "«Ab … sagt der Beitrag, dass …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Vergleichen Sie mit S. 1: Wer verkauft, wer kauft, wer baut an? Wer ist betroffen?"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Wer",
+                "Was er vom Preis hat",
+                "Zeitmarke"
+              ],
+              "zeilen": 3
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "drei Beteiligte, je mit Zeitmarke",
+              "bei jedem: mehr oder weniger davon"
+            ],
+            [
+              "Preisgrund des Lieferanten geprüft",
+              "notiert, was nicht im Beitrag steht"
+            ]
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Quelle · höherer Preis, weniger Tafeln ↔ günstigste Tafel für alle",
+          "pol_typ": "position_gegenposition",
+          "text": "Höherer Preis mit weniger Tafeln oder die günstigste Tafel für alle 150? Notieren Sie Ihre Empfehlung mit einer Zahl aus LF2. Person 2 antwortet schriftlich mit dem stärksten Einwand, Person 1 antwortet.",
+          "liefert": "Empfehlung mit Einwand und Antwort",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "braucht": [
+            "S. 1",
+            "LF2",
+            "LF3",
+            "Quelle 01:41–02:03"
+          ],
+          "scaffolding": {
+            "strategien": [
+              "Person 1 schreibt die Empfehlung, Person 2 den Einwand, Person 1 antwortet. Dann tauschen.",
+              "Nehmen Sie den Beitrag dazu: Wer hat laut Beitrag etwas vom Preis, wer nicht?"
+            ],
+            "satzanfaenge": [
+              "«Mit 3.20 oder 3.60 zahlen wir …, dafür …»",
+              "«Die Tafel zu 2.40 spart …, aber …»",
+              "«Unsere Empfehlung: …, weil …»"
+            ],
+            "produkt": "Empfehlung, Einwand und Antwort übernehmen Sie in die Empfehlung auf S. 8."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Mira",
+                "text": "Ein Einwand hilft, die Empfehlung genauer zu machen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Antwort auf den Einwand zeigt, ob die Begründung trägt, und führt oft zu einer Bedingung."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Wenn die Tafel mehr kostet, erhalten die Bauern sicher mehr.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Laut Beitrag bleibt ein Preis hoch, obwohl Kakao billiger wird; der Hersteller macht mehr Gewinn (00:35–02:03, Stand 2026, laut SRF)."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: höherer Preis ↔ günstigste Tafel",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Empfehlung in Wir- oder Ich-Form mit einer Zahl aus LF2 (125 zu 3.60, 140 zu 3.20, 360 Fr. für 150 zu 2.40).",
+                "Der Einwand trifft eine schwache Stelle; die Antwort nimmt ihn auf und nennt eine Bedingung.",
+                "Gesagt ist, wer bei der gewählten Tafel Kosten ausserhalb des Preises trägt und wer sie tragen soll; eine Stelle des Beitrags stützt das.",
+                "Beide Personen haben geschrieben, die Rollen wurden getauscht."
+              ],
+              "beispiel_pol_1": "Höherer Preis: «Wir empfehlen 125 Tafeln zu 3.60 mit Mindestpreis, genau 450 Franken. Laut Beitrag hängt das Einkommen der Bauern am Kakaopreis (02:33–02:43, Stand 2026, laut SRF). Einwand: 25 Kundinnen erhalten nichts. Antwort: Sie erhalten eine Karte (Annahme). Tragen soll die Kosten beim Anbau, wer kauft. Das gilt auch beim Kaffee für die Pausenecke.»",
+              "beispiel_pol_2": "Günstigste Tafel (Annahme: Der Onlineanbieter kann die Herkunft belegen): «Wir empfehlen 150 Tafeln zu 2.40, total 360 Franken. Laut Beitrag bleibt ein Preis hoch, auch wenn Kakao billiger wird (01:41–02:03); teuer heisst nicht fair. Einwand: Wer trägt die Kosten beim Anbau? Antwort: Fehlt der Beleg, nehmen wir 140 zu 3.20. Dieselbe Frage stellen wir beim Kaffee für die Pausenecke.»",
+              "nicht_tragfaehig": "Eine Empfehlung ohne Zahl, eine Antwort, die den Einwand übergeht, oder kein Wort dazu, wer die Kosten trägt."
+            }
+          }
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-321.3b-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Sehen Sie den Beitrag (QR-Seite, ab 00:27) zweimal an: zuerst die Preisgründe, dann wer davon etwas hat. Beantworten Sie a) mit Zeitmarken, b) in Stichworten."
+        },
+        {
+          "ref": "q-321.3b-vertiefung-1",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Wer profitierte laut Artikel 2023/24 vom teuren Kakao, und warum kaum die Bauern?",
+          "erwartung": "Hersteller: Lager gefüllt, gegen steigende Preise abgesichert, Preise weltweit um 10.1 % erhöht, höherer Gewinn (Abs. 2–5). Detailhandel: Regalpreise im Schnitt +5.3 % laut Branchenverband (Abs. 6). Bauern in Ghana und der Elfenbeinküste: staatlich festgelegter Preis vom Herbst, laut Fachperson ein Drittel unter dem Weltmarktpreis (Abs. 7); der Staat sichert sich so Einnahmen (Abs. 8). Zahlen Stand 2023/24 laut SRF, Aussagen der Quelle."
+        },
+        {
+          "ref": "q-321.3b-vertiefung-2",
+          "rolle": "vertiefung",
+          "leitfrage_vertiefung": "Was bringt ein Label laut Beitrag den Kakaobauern (2019), und wo hat es Grenzen?",
+          "erwartung": "Das Label garantiert einen Mindestpreis und eine Prämie (00:59); die Prämie geht an die Kooperative, Bauern wissen oft nicht, wofür (01:03–01:13); laut Beitrag erhielt ein Bauer 35 Fr. Prämie (01:16). Auch bei einem zweiten Label hilft die Prämie nicht aus der Armut (01:26–01:40). Laut Fachleuten verbessern Zertifikate vor allem das Image der Industrie (01:51–01:58). Stand 2019, laut SRF."
+        }
+      ],
+      "kasten_s4": {
+        "typ": "vertiefung",
+        "titel": "Vertiefung (freiwillig)"
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für das Ansehen des Beitrags (S. 4)",
+        "beispiel": [
+          "Velowerkstatt (Beispiel) · Wer: Chefin · hat davon: mehr Aufträge · 01:20"
+        ]
+      },
+      "scaffold_90": "Beispiel der Empfehlung an einem anderen Fall (S. 7), die Satzanfänge und die Brücke zu LF3 (S. 4–5).",
+      "woerter_quelle": [
+        {
+          "wort": "Ernteausfall",
+          "erklaerung": "ein Teil der Ernte fällt aus, etwa wegen Wetter"
+        },
+        {
+          "wort": "Betriebsgewinn",
+          "erklaerung": "was einer Firma nach Abzug der Kosten bleibt"
+        },
+        {
+          "wort": "Weltmarkt",
+          "erklaerung": "Handel über alle Länder hinweg, auf dem sich ein Preis bildet"
+        }
+      ],
+      "bruecke": [
+        "«Laut Beitrag (Zeitmarke …, Stand 2026) …»",
+        "«Bei unserem Kundengeschenk …»",
+        "«Darum empfehlen wir …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für das Ansehen des Beitrags",
+          "kurz_beispiel": "Velowerkstatt: Wer: Chefin · hat davon: mehr Aufträge · Zeitmarke 01:20."
+        },
+        "lf4": {
+          "ref": "hko-akteurskarte",
+          "fuer": "für Lieferant, Anbauende, Geschäftsleitung, Kundschaft: wer zahlt, wer trägt Kosten"
+        }
+      }
+    }
+  }
 }

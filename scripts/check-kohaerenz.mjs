@@ -44,6 +44,8 @@
  *   ERR_KOH_BEZEICHNER       Das Produkt der Checkliste kommt in Abgaben und Format nicht unter diesem Namen vor.
  *   WARN_KOH_KURZBESCHRIEB   Der Kurzbeschrieb der Karte überlappt die Lösung über der Schwelle — verrät er sie?
  *   ERR_KOH_STUFE_PUNKTE     «Stufe 0–3» statt «Punkte» beim Raster.
+ *   ERR_KOH_KN3              Heft 12, R-KN3: Ein Stufenbegriff der Feedback-Kriterien kommt im Heft nicht vor (kein «Vorgriff auf den KN»: das Heft misst sein Produkt mit Heft-Begriffen).
+ *   ERR_KOH_SPF              Heft 12, R-SPF: Das Spannungsfeld nennt kein Wort aus prinzip.mindmap_zentrum_kurz.
  *   HINWEIS_EXPORT_UNPASSEND --export enthält keine heft-*.html dieser Einheit.
  *   HINWEIS_KEIN_V42         Die Einheit ist nicht im Format v4.2 — nichts zu prüfen.
  *
@@ -55,7 +57,7 @@
  */
 import { readFileSync, existsSync, readdirSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import { aufruf, ladeEinheit, Bericht, schluss, textfelder, woerter, umfeld, ERFUNDEN, SPUREN } from './lib/pruefung.mjs'
+import { aufruf, ladeEinheit, Bericht, schluss, textfelder, woerter, umfeld, ERFUNDEN, SPUREN, istZwoelf } from './lib/pruefung.mjs'
 import { loesungsfelder } from './lib/loesungsfelder.mjs'
 import { seitenAusHtml } from './lib/seitentext.mjs'
 
@@ -131,6 +133,55 @@ function vergleicheAnzahlen(B, stellen) {
 
 // --------------------------------------------------------------------- Lauf
 
+// ------------------------------------------------------------- Heft 12: R-KN3, R-SPF
+
+/**
+ * Wörter, mit denen jede Rubrik ihre Stufen beschreibt — sie nennen keinen Inhalt, den ein Heft
+ * üben müsste. Was hier nicht steht und gross geschrieben ist, gilt als Stufenbegriff.
+ */
+const RUBRIK_WOERTER = new Set('begriffe begriff begründung begründungen position positionen ich-form zusammenhang zusammenhänge gegenargumente gegenargument folgen folge transfer situation situationen entscheidung entscheid prinzip prinzipien spannungsfeld argumente argument beispiel beispiele aussage aussagen sprache text texte form inhalt inhalte struktur fehler punkte stufe'.split(' '))
+const begriffStamm = (w) => w.toLowerCase().replace(/(?:en|e|n|s)$/, '')
+
+/**
+ * R-KN3: Ein Stufenbegriff (gross geschriebenes Inhaltswort der Stufen, nicht am Satzanfang, kein Rubrik-Wort)
+ * kommt im Text der Lernenden dieses Hefts vor. Die Feedback-Kriterien des Hefts messen das Heft-Produkt mit
+ * Heft-Begriffen; was der KN darüber hinaus verlangt, bleibt dem KN — es gibt keinen «Vorgriff auf den KN»
+ * (Pietro 03.12.2026: Lehrpersonen sollen eigene KN machen können, ohne dass das Heft sie festlegt).
+ */
+function regelKn3(B, h, lernende) {
+  const heftText = lernende.filter((f) => f.traeger === h.heft && !/^feedback_kriterien\[\d+\]\.stufen/.test(f.pfad)).map((f) => f.text).join(' ').toLowerCase()
+  ;(h.json.feedback_kriterien ?? []).forEach((k, i) => {
+    const fehlt = new Set()
+    for (const stufe of k?.stufen ?? []) {
+      for (const m of String(stufe).matchAll(/\p{Lu}[\p{L}-]{3,}/gu)) {
+        const w = m[0]
+        // Am Satzanfang ist jedes Wort gross — dort kein Stufenbegriff.
+        if (m.index === 0 || /[.!?:]\s*$/.test(String(stufe).slice(0, m.index))) continue
+        if (RUBRIK_WOERTER.has(w.toLowerCase())) continue
+        const st = begriffStamm(w)
+        if (!heftText.includes(st)) fehlt.add(w)
+      }
+    }
+    if (fehlt.size) B.fehler('ERR_KOH_KN3', `${h.datei} › feedback_kriterien[${i}].stufen`, `«${k.kn_kriterium}»: ${[...fehlt].join(', ')} — kommt im Heft ${h.heft} nicht vor; das Heft übt den Begriff, oder die Stufe nennt ihn nicht`)
+  })
+}
+
+/**
+ * R-SPF: Das Spannungsfeld (`mehrdeutigkeit.trade_off` und `hint`) teilt mindestens ein Inhaltswort mit
+ * `prinzip.mindmap_zentrum_kurz` — sonst ist es im Heft nicht sichtbar mit dem Prinzip verbunden.
+ */
+function regelSpf(B, h, prinzip) {
+  const zentrum = prinzip.mindmap_zentrum_kurz
+  if (!zentrum) return
+  const md = h.json.mehrdeutigkeit ?? {}
+  const sp = `${md.trade_off ?? ''} ${md.hint ?? ''}`
+  const z = woerter(zentrum).filter((w) => w.length >= 4 && !STOPP.has(w)).map(begriffStamm)
+  const t = woerter(sp).map(begriffStamm)
+  if (!z.some((w) => t.some((x) => x.startsWith(w) || w.startsWith(x) && x.length >= 4))) {
+    B.fehler('ERR_KOH_SPF', `${h.datei} › mehrdeutigkeit`, `Spannungsfeld «${md.trade_off ?? 'fehlt'}» nennt kein Wort aus dem Zentrum «${zentrum}» (prinzip.mindmap_zentrum_kurz)`)
+  }
+}
+
 const berichte = []
 for (const ordner of A.ordner) {
   const E = ladeEinheit(A.wurzel, ordner)
@@ -142,6 +193,9 @@ for (const ordner of A.ordner) {
   const ga = set.gemeinsamer_auftrag ?? {}
   const felder = textfelder(E, { karten: false, kn: false })
   const lernende = felder.filter((f) => (f.traeger === 'A' || f.traeger === 'B' || (f.datei === 'set.json' && (f.pfad.startsWith('gemeinsamer_auftrag') || f.pfad.startsWith('glossar')))) && !f.loesung && !/kontext_ausschluss|aktivierte_trade_offs|dekontextualisierung|\.wo$|sozialform\.zulaessig/.test(f.pfad))
+
+  // Heft 12 (docs/heft-12/PROJEKT.md §7): R-KN3 und R-SPF — zählbar, nur für `heft_form: "12"`.
+  for (const h of E.hefte) if (istZwoelf(h.json)) { regelKn3(B, h, lernende); regelSpf(B, h, prinzip) }
 
   // WERTE
   for (const h of E.hefte) {
@@ -308,7 +362,7 @@ for (const ordner of A.ordner) {
     if (/feedback_kriterien\[\d+\]\.stufen|rubrik/.test(f.pfad)) continue
     for (const m of f.text.matchAll(RE_STUFE)) {
       // R-Stufen des Lehrplans («R4») und Niveaustufen sind etwas anderes.
-      if (/Niveau|Bloom|R\d|Iteration|Lehrplan/.test(f.text.slice(Math.max(0, m.index - 40), m.index + 30))) continue
+      if (/Niveau|Maslow|Bloom|R\d|Iteration|Lehrplan/.test(f.text.slice(Math.max(0, m.index - 40), m.index + 30))) continue
       B.fehler('ERR_KOH_STUFE_PUNKTE', f.feld, `«${m[0]}» — das Raster führt Punkte`)
     }
   }

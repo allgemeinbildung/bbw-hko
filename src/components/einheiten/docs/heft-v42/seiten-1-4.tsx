@@ -366,14 +366,19 @@ export function Quellenkarte({ q, sit }: { q: Quelle; sit: SituationJson }) {
  * Die sieben Teile stehen immer (leer, wenn ein Wert fehlt): die Karten teilen sich über
  * `grid-template-rows: subgrid` dieselben Zeilen — gleich hoch, Felder auf gleicher Höhe.
  */
-function VertiefungKarte({ q, feldKey, props }: { q: Quelle; feldKey: string; props: HeftSeiteProps }) {
+function VertiefungKarte({ q, nr, feldKey, props }: { q: Quelle; nr: number; feldKey: string; props: HeftSeiteProps }) {
   const lang = laenge(q)
+  // Heft 12 (Pietro 06.12.): kleiner QR je Vertiefungsquelle, auf den Anker der Landing-Seite (E5: nie direkt auf die Quelle).
+  const qr = istHeft12(props.sit) ? `${qrInhalt(props.sit).replace(/#.*$/, '')}#vt-${(props.sit.buchstabe || 'a').toLowerCase()}-${nr}` : null
   return (
     <div className="v42-vertiefung-karte">
       <div className="v42-etikett">{typEtikett(q)}{lang && ` · ${lang}`}</div>
-      <div>
-        <p className="v42-q-titel">{q.titel}</p>
-        <p className="v42-q-herkunft">{herausgeberDatum(q)}</p>
+      <div className={qr ? 'v42-vt-kopf' : undefined}>
+        <div>
+          <p className="v42-q-titel">{q.titel}</p>
+          <p className="v42-q-herkunft">{herausgeberDatum(q)}</p>
+        </div>
+        {qr && <QrCode text={qr} groesseMm={11} titel={`QR-Code zur Vertiefung: ${qr}`} />}
       </div>
       <p className="v42-vertiefung-hinweis">{vertiefungHinweis(q)}</p>
       <p className="v42-vertiefung-kurz">{q.kurzbeschrieb}</p>
@@ -650,10 +655,10 @@ export function Vertiefung({ k, props }: { k: KastenS4; props: HeftSeiteProps })
   return (
     <Kasten label={k.titel} className="v42-vertiefung">
       <div className="v42-vertiefung-raster">
-        {quellen.map((q, i) => <VertiefungKarte key={q.id} q={q} feldKey={`${props.ns}vertiefung_${i}`} props={props} />)}
+        {quellen.map((q, i) => <VertiefungKarte key={q.id} q={q} nr={i + 1} feldKey={`${props.ns}vertiefung_${i}`} props={props} />)}
       </div>
       <p className="v42-hinweis">
-        {k.hinweis || (istHeft12(props.sit) && quellen.length === 1 ? `Der Link steht auf der QR-Seite (Code auf Seite ${S12.quelle}).` : null) || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(props.sit) ? S12.quelle : 3}).`}
+        {(istHeft12(props.sit) ? (quellen.length === 1 ? 'Scannen Sie den Code bei der Quelle.' : 'Scannen Sie den Code bei der Quelle, die Sie wählen.') : null) || k.hinweis || (istHeft12(props.sit) && quellen.length === 1 ? `Der Link steht auf der QR-Seite (Code auf Seite ${S12.quelle}).` : null) || `Die Links zu beiden Quellen stehen auf der QR-Seite (Code auf Seite ${istHeft12(props.sit) ? S12.quelle : 3}).`}
       </p>
     </Kasten>
   )

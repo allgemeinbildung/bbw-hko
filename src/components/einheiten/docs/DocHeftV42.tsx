@@ -57,7 +57,7 @@ export function DocHeftV42({ sit, set, abteilung, mode, edits, onEdit, kompetenz
   // Heft 12 (`heft_form: "12"`, docs/heft-12/PROJEKT.md §1) — EBA bleibt immer bei acht Seiten.
   const zwoelf = sit.heft_form === '12' && !istEba(sit)
   const seiten = zwoelf ? SEITEN_12 : SEITEN
-  const klasse = (i: number) => (zwoelf ? `${KLASSEN_12[i]} v42-h12-s${i + 1}` : `v42-s${i + 1}`)
+  const klasse = (i: number) => (zwoelf ? KLASSEN_12[i] : `v42-s${i + 1}`)
   return (
     <div className={istEba(sit) ? 'v42-heft v42-eba' : zwoelf ? 'v42-heft v42-h12' : 'v42-heft'} style={sitColors(sit)}>
       {seiten.map((Seite, i) => (

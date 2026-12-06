@@ -31,7 +31,8 @@ import { landingUrl, qrSvg } from './qr'
 import { quelleEmbedSrc } from './quelle-embed'
 import { RUBRIK_PUNKTE_MAX, RUBRIK_ZIELPUNKTZAHL, punkteLabel } from './rubrik-skala'
 import { SPUR_KEYS } from './spuren'
-import { balkenSaldo, betragText } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
+import { balkenSaldo, betragText, raumKopf } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
+import { rollenVon } from './rollen'
 import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istHeft12, kernLeitfragen, kernTitel, rasterLeitfrage, worte } from './v42-profil'
 import type {
   EinheitFullSet,
@@ -285,6 +286,11 @@ function grafikAlsListe(b: ProduktBildBlock): { text: string; marke?: string }[]
     return [...seite(b.waage.links), ...seite(b.waage.rechts), { text: `Entscheid: ${b.waage.entscheid}` }]
   }
   if (b.ablauf?.length) return b.ablauf.map((s, i) => ({ text: `${s.zeit || i + 1 + '.'} ${s.text}`, marke: s.marke }))
+  if (b.kommunikation) {
+    const k = b.kommunikation
+    if (k.variante === 'mail' && k.mail) return [{ text: `An: ${k.mail.an}${k.mail.cc ? ` · Cc: ${k.mail.cc}` : ''}` }, { text: `Betreff: ${k.mail.betreff}` }, ...(k.mail.text || []).map((t) => ({ text: t, marke: k.mail!.marke }))]
+    return (k.raeume || []).flatMap((r) => (r.nachrichten || []).map((n) => ({ text: `${raumKopf(r)} · ${n.wer}: ${n.text}`, marke: n.marke })))
+  }
   return []
 }
 
@@ -803,6 +809,22 @@ export function buildDeckV42(src: EinheitSourceV42, spurLinks: SpurLinks = {}): 
           ]),
         })
       }
+    }
+
+    /* Rollen verteilen (05.12.2026) — vor der Produktphase, nur mit Rollenkarten. Zeigt nur, wer
+       wer ist; was auf den Karten steht, bleibt bei den Lernenden. */
+    const rollen = rollenVon(hf)
+    if (rollen.length) {
+      sub('rollen', 'Rollen verteilen', {
+        src: `Dokument «Rollenkarten»${hf.spur === 'mit_medien' ? ' · QR-Seite «Ihre Rolle»' : ''}`,
+        headline: 'Rollen verteilen — jede Person liest nur ihre eigene Karte.',
+        small: true,
+        body: [{ t: 'cards', grid: rollen.length > 2 ? 2 : rollen.length, items: rollen.map((r, i) => ({ k: `Karte ${i + 1} · ${r.rolle}`, text: r.wer_bin_ich })) } as Block],
+        notes: notesFrom(`Heft ${L} — Rollen verteilen, bevor das Produkt entsteht.`, [
+          'Karten ausschneiden und verteilen (oder QR-Seite, Abschnitt «Ihre Rolle»). Jede Person liest nur die eigene Karte und verrät sie nicht.',
+          'Nach dem ersten Durchgang Rollen tauschen. Beobachten: Hält die Gegenrolle ihre Grenze («Wann gebe ich nach?») ein, oder gibt sie zu früh nach?',
+        ]),
+      })
     }
 
     /* Produkt */

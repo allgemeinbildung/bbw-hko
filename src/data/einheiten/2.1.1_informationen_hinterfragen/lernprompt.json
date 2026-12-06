@@ -28,9 +28,9 @@
         "key": "gegenposition_fordern",
         "titel": "Gegenseite verlangen",
         "erklaerung": "Sie nennen der KI Ihre Meinung und verlangen Argumente dagegen. So sehen Sie, was die Gegenseite sagen würde. Welches Argument zählt, entscheiden Sie selbst.",
-        "thema_bezug": "Zu Ihrem Standort aus Heft A (Ihre Meinung zur Streitfrage) und Ihrer Regel aus Heft B gibt es eine Gegenseite. Deren stärkstes Argument heisst Einwand.",
+        "thema_bezug": "Zu Ihrem Standpunkt aus Heft A (Ihre Meinung zur Streitfrage) und Ihrer Regel aus Heft B gibt es eine Gegenseite. Deren stärkstes Argument heisst Einwand.",
         "beispiel_basis": "Thema: Informationen hinterfragen. Meine Regel für zweifelhafte Inhalte: [meine Regel mit Grund]. Nenne zwei Argumente dagegen, je in einem Satz. Sag nicht, welches Argument stärker ist. Antworte in kurzen, einfachen Sätzen.",
-        "beispiel_fortgeschritten": "Du vertrittst die Gegenseite. Thema: Informationen hinterfragen. Mein Standort zu einer Streitfrage: [mein Standort mit Grund]. Nenne drei Argumente dagegen aus drei Sichtweisen, je in einem Satz. Sag nicht, wer so reden würde. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du vertrittst die Gegenseite. Thema: Informationen hinterfragen. Mein Standpunkt zu einer Streitfrage: [mein Standpunkt mit Grund]. Nenne drei Argumente dagegen aus drei Sichtweisen, je in einem Satz. Sag nicht, wer so reden würde. Antworte in kurzen, einfachen Sätzen.",
         "warnung": "Der Prompt verlangt nur Argumente, kein Abwägen. Wer so reden würde und welches Interesse dahinter steht, klären Sie selbst.",
         "baukasten": {
           "rolle": [
@@ -40,7 +40,7 @@
           "kontext": [
             "Thema: Informationen hinterfragen.",
             "Meine Regel für zweifelhafte Inhalte: [meine Regel mit Grund].",
-            "Mein Standort: [mein Standort mit Grund]."
+            "Mein Standpunkt: [mein Standpunkt mit Grund]."
           ],
           "aufgabe": [
             "Nenne zwei Argumente dagegen.",
@@ -61,7 +61,7 @@
         "thema_bezug": "In Ihrem Protokoll aus Heft B stehen Behauptungen aus Feed und Chat. Die KI nennt Quellen dazu, und Sie prüfen jede Quelle selbst nach.",
         "beispiel_basis": "Thema: Informationen hinterfragen. In meinem Protokoll steht diese Behauptung: [die Behauptung]. Nenne zwei Quellen, bei denen ich sie nachprüfen kann. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
         "beispiel_fortgeschritten": "Du bist Bibliothekar/in. Thema: Informationen hinterfragen. In meinem Protokoll steht diese Behauptung: [die Behauptung]. Nenne zwei Quellen dazu, je mit Namen und Jahr. Schreib das Wort unsicher dazu, wenn du eine Quelle nicht sicher kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
-        "warnung": "Die KI erfindet manchmal Quellen, die es nicht gibt. Prüfen Sie jede genannte Quelle mit dem Quellen-Check und dem Google-Check, bevor Sie ihr glauben.",
+        "warnung": "Die KI erfindet manchmal Quellen, die es nicht gibt. Prüfen Sie jede genannte Quelle mit den Drei Checks aus Heft B, bevor Sie ihr glauben.",
         "baukasten": {
           "rolle": [
             "Du bist Bibliothekar/in.",
@@ -104,9 +104,9 @@
       "prompt_2": "Ich wähle dieses Argument: [mein gewähltes Argument]. Nenne dazu eine Quelle, mit Namen und Jahr. Schreib das Wort unsicher dazu, wenn du die Quelle nicht sicher kennst. Ich prüfe die Quelle nach. Antworte in kurzen, einfachen Sätzen."
     },
     "beispiel_dialog": {
-      "frage": "Thema: Informationen hinterfragen. Mein Satz: Fakten-Check heisst, eine Behauptung bei der betroffenen Stelle nachprüfen. Stimmt das? Schreib ihn nicht neu. Antworte in kurzen, einfachen Sätzen.",
-      "antwort": "Ja, das stimmt. Beim Quellen-Check prüfst du dann mit einer Suchmaschine, ob seriöse Portale es melden.",
-      "pruefung": "Ich schlage im Glossar nach. Fakten-Check stimmt. Aber mit der Suchmaschine prüfe ich beim Google-Check, nicht beim Quellen-Check."
+      "frage": "Thema: Informationen hinterfragen. Mein Satz: Ein Algorithmus wählt im Feed aus, was ich zu sehen bekomme. Stimmt das? Schreib ihn nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Ja, das stimmt. Der Algorithmus ist eine Person, die jeden Beitrag von Hand für dich auswählt.",
+      "pruefung": "Ich schlage im Glossar nach. Das Auswählen stimmt. Aber ein Algorithmus ist ein Programm mit festen Regeln, keine Person."
     },
     "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
   }

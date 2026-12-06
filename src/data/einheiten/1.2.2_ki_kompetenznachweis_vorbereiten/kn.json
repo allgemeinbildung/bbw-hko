@@ -5,47 +5,42 @@
   "topic_slug": "ki_kompetenznachweis_vorbereiten",
   "lehrgang": "EFZ_3J",
   "version": "1.0.0",
-  "erstellt_am": "2026-06-18",
+  "erstellt_am": "2026-12-04",
   "set_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_set",
   "prinzip_ref": "1.2.2_ki_kompetenznachweis_vorbereiten_prinzip",
   "anchored_situations": [
     "1.2.2_ki_kompetenznachweis_vorbereiten_hf_A",
-    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_B",
-    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_C"
+    "1.2.2_ki_kompetenznachweis_vorbereiten_hf_B"
   ],
   "dominanter_aspekt": "Technologische und digitale Transformation",
-  "kern_kompetenzversprechen": "Ich kann KI-Werkzeuge gezielt einsetzen, um mich auf einen Kompetenznachweis vorzubereiten, und entscheide dabei begründet, wo ich der KI vertraue und wo ich ihre Ergebnisse selbst überprüfe.",
-  "mehrdeutigkeits_pflicht": "Es gibt keine «richtige» KI-Nutzung — jede Entscheidung, wo die KI hilft und wo nicht, muss begründbar bleiben. Bewertet wird nicht, wie viel KI eingesetzt wird, sondern wie bewusst zwischen Vertrauen und Kontrolle abgewogen wird.",
+  "kern_kompetenzversprechen": "Ich kann mich gezielt vorbereiten, indem ich eine KI um passende Hilfe bitte, ihre Aussagen prüfe und mein Können selbst zeige.",
+  "mehrdeutigkeits_pflicht": "Begründen Sie, wo Ihnen schnelle Hilfe nützt, was Sie selbst zeigen oder prüfen wollen und welchen Aufwand Sie dafür in Kauf nehmen.",
   "hybrid_situation": {
-    "titel": "Drei Tage vor dem KN — die fertige Zusammenfassung im Klassenchat",
+    "titel": "Die Einweisung am Tauschregal",
     "persona": {
       "beruf": "Lernende/r EFZ, 1. Lehrjahr",
       "betrieb": "eigener Lehrbetrieb",
       "ort": "eigener Wohnort"
     },
-    "emotion_tag": "Entscheidungsdruck",
-    "definition_kurz": "Eine Hybrid-Herausforderung ist eine neue Situation, in der Sie alles, was Sie in den drei Herausforderungen gelernt haben, zusammen anwenden müssen.",
-    "definition_lang": "Die Hybrid-Herausforderung ist eine einzige neue Szene für den KN. Sie wiederholt keine der drei Lernaufgaben, sondern bringt deren Prinzipien — gezielt prompten, KI-Recherche prüfen, KI-Lernplan gestalten — in einer einzigen Entscheidungssituation zusammen. Die Lernenden zeigen, dass sie das Gelernte übertragen können.",
-    "text": "Ich bin im 1. Lehrjahr, in drei Tagen ist der Kompetenznachweis. Heute Morgen hat jemand aus der Klasse im Gruppenchat eine Datei geteilt: eine KI-Zusammenfassung des ganzen Stoffs, drei Quellenlinks darunter, dazu zwölf «wahrscheinliche Prüfungsfragen» — mit fertigen Antworten. Sechzehn Leute haben sie schon heruntergeladen. Ich öffne den ersten Link: Fehlermeldung. Beim zweiten steht der zitierte Satz nirgends. Der Rest klingt richtig, und ich habe noch drei Abende. Im Kompetenznachweis sitze ich ohne Hilfsmittel und muss selbst erklären. Was übernehme ich aus diesem Dokument, was kontrolliere ich nach, und was muss ich in den drei Abenden selbst können?",
-    "leitfrage": "Wie gehe ich mit dem fertigen Dokument aus dem Klassenchat um — was übernehme ich, was kontrolliere ich nach, und was muss ich selbst können?",
+    "emotion_tag": "",
+    "text": "Ich helfe im Quartiertreff mit. Morgen zeige ich neuen Helfenden in einer kurzen Einweisung, wie wir Dinge am Tauschregal entgegennehmen. Vorher habe ich nur ein kurzes Übungsfenster. Auf dem gültigen Abholzettel steht: «Satz 1: Reservierte Dinge mit Abholcode kommen ins Nebenfach. Satz 2: Freie Dinge kommen ins offene Fach.» Eine KI hat mir eine Merkhilfe gemacht: «(1) Freie Dinge kommen ins offene Fach. (2) Alles kommt ins offene Fach, auch Dinge mit Abholcode.» Dazu bietet sie mir einen fertigen Sprechtext an. Wie entscheide ich, welche schnelle Hilfe ich verwende, was ich selbst prüfe und woran ich erkenne, dass ich die Einweisung selbst erklären kann?",
+    "leitfrage": "Wie entscheide ich, welche schnelle Hilfe ich verwende, was ich selbst prüfe und woran ich erkenne, dass ich die Einweisung selbst erklären kann?",
     "aktivierte_trade_offs": [
-      "Effizienz vs. echtes Verständnis",
-      "Der KI vertrauen vs. den Output kontrollieren",
-      "Abkürzung nehmen vs. eigene Selbstwirksamkeit aufbauen"
+      "Schnelle Hilfe vs. selbst zeigen, was ich kann",
+      "Schnelle Orientierung vs. Aussagen selbst prüfen",
+      "Breit wiederholen vs. Lernlücken gezielt üben"
     ],
+    "definition_kurz": "Eine Hybrid-Herausforderung ist eine einzige Situation, die beide Lernaufgaben gleichzeitig verlangt.",
+    "definition_lang": "Die Hybrid-Herausforderung verbindet in einer einzigen Vorbereitung einen fertigen Sprechtext der KI und eine KI-Merkhilfe, die dem gültigen Zettel widerspricht. Neu ist nicht die Person, sondern der Fall: eine Einweisung im Quartiertreff, die in keiner der beiden Herausforderungen vorkam. In A wählen die Lernenden eine passende Hilfe für ihr Lernziel und prüfen ihr Können an einem eigenen Beispiel, in B prüfen sie eine KI-Auskunft an der gültigen Unterlage; hier müssen sie beides zugleich tun und in knapper Zeit entscheiden, was sie üben und was sie nachlesen. Gezeigt wird, dass sie das gemeinsame Prinzip übertragen — vom Ziel her entscheiden, was die Hilfe leisten soll und was man selbst zeigt oder belegt —, nicht eine der beiden Aufgaben wiederholen.",
     "alignment_note": {
       "herausforderungen_mapping": [
         {
           "hf_letter": "A",
-          "scene_element": "Das Dokument ist aus einem einzigen vagen Sammel-Prompt entstanden («fass den ganzen Stoff zusammen»). Wer es brauchbar machen will, muss selbst gezielt weiterfragen statt es zu übernehmen — das ist das Prinzip aus Herausforderung A: gezielt prompten."
+          "scene_element": "Der fertige Sprechtext lädt dazu ein, die Einweisung abzulesen; wer sie selbst erklären will, braucht ein Ziel, eine begrenzte Hilfe und eine eigene Probe im kurzen Übungsfenster."
         },
         {
           "hf_letter": "B",
-          "scene_element": "Die drei Quellenlinks, von denen einer ins Leere führt und einer den zitierten Satz nicht enthält, zwingen zur Quellenprüfung wie in Herausforderung B — an fremdem Material, das bereits sechzehn Leute für richtig halten."
-        },
-        {
-          "hf_letter": "C",
-          "scene_element": "Zwölf fertige Antworten gegen drei Abende Lernzeit und einen Kompetenznachweis ohne Hilfsmittel: Es muss entschieden werden, was das Dokument abnehmen darf und was selbst geübt werden muss — die Lernplan-Entscheidung aus Herausforderung C, hier unter Zeitdruck und an fremdem Material."
+          "scene_element": "Die Merkhilfe der KI weist auch Reserviertes dem offenen Fach zu; der gültige Zettel trennt reservierte und freie Dinge. Jede Aussage muss an der Stelle im Zettel geprüft werden, bevor sie weitergegeben wird."
         }
       ],
       "new_dimensions": []
@@ -57,45 +52,45 @@
       "label": "Fachgespräch",
       "format": "mündlich, 30-35 Min. total pro Lernende/r",
       "ablauf": [
-        "15 Min. Vorbereitungszeit: Hybrid-Herausforderung lesen, Notizen auf A4 (eigene Lernunterlagen erlaubt, kein KI-Tool, kein Internet).",
+        "15 Min. Vorbereitungszeit: Hybrid-Herausforderung lesen, Notizen auf A4 (Lehrmittel erlaubt, kein Internet).",
         "15-20 Min. Gespräch mit Lehrperson: 5 Fragen steigender Komplexität."
       ],
       "fragestruktur": [
         {
           "nr": 1,
           "typ": "Erklären",
-          "frage": "Erklären Sie mit eigenen Worten, was ein Prompt ist und warum ein einziger vager Sammel-Prompt («Fass mir den ganzen Stoff zusammen») eher zu einer oberflächlichen Zusammenfassung führt als eine Folge gezielter Fragen.",
+          "frage": "Erklären Sie, warum ein fertiger Sprechtext und Ihr eigenes Erklären-Können zwei verschiedene Dinge sind.",
           "k_stufe": 2
         },
         {
           "nr": 2,
           "typ": "Anwenden",
-          "frage": "Wenden Sie Ihre Quellenprüfung auf die drei Links im geteilten Dokument an: Nach welchen Kriterien prüfen Sie, ob eine Quelle echt und verlässlich ist — und wie gehen Sie mit dem Link um, der ins Leere führt?",
+          "frage": "Prüfen Sie die beiden Aussagen der KI-Merkhilfe am gültigen Zettel: Welche Stelle stützt eine Aussage, welche widerspricht einer?",
           "k_stufe": 3
         },
         {
           "nr": 3,
           "typ": "Beurteilen",
-          "frage": "Sie müssen in drei Abenden fertig werden und gleichzeitig im Kompetenznachweis ohne Hilfsmittel bestehen. Bewerten Sie beide Anliegen gleich — oder hat eines Vorrang? Begründen Sie.",
+          "frage": "Im kurzen Übungsfenster können Sie zuerst den Sprechtext lesen und dann selbst erklären oder zuerst selbst erklären und dann um einen Hinweis bitten. Was spricht für welchen Weg?",
           "k_stufe": 3
         },
         {
           "nr": 4,
           "typ": "Transfer",
-          "frage": "Vergleichen Sie diese Lage mit Ihrem eigenen KI-Lernplan aus Herausforderung C: Welche Entscheidung «mit KI oder bewusst ohne» treffen Sie hier gleich, und wo müssen Sie wegen des Zeitdrucks und wegen des fremden Dokuments anders vorgehen?",
+          "frage": "Vergleichen Sie den Fall mit einer Ihrer beiden Herausforderungen: Was übernehmen Sie von dort, und was ist hier anders?",
           "k_stufe": 4
         },
         {
           "nr": 5,
           "typ": "Werthaltung",
-          "frage": "Welche Haltung leitet Sie, wenn ein fertiges KI-Dokument im Klassenchat kursiert und Ihnen die ganze Vorbereitung abnehmen will? Begründen Sie, weshalb verantwortungsvolle KI-Nutzung mehr ist als eine Frage von Zeitersparnis — auch gegenüber der Klasse.",
+          "frage": "Wie bereiten Sie sich vor, und was sagen Sie den neuen Helfenden? Begründen Sie in Ich-Form, nennen Sie einen Einwand und eine Folge.",
           "k_stufe": 4
         }
       ],
       "sk": [
-        11,
-        1,
-        2
+        2,
+        6,
+        8
       ],
       "aspekte": [
         "Technologische und digitale Transformation",
@@ -113,39 +108,39 @@
       "label": "Mini Case schriftlich",
       "format": "schriftlich, 45-60 Min.",
       "ablauf": [
-        "Hybrid-Herausforderung als Prüfungsblatt; eigene Lernunterlagen erlaubt nach LP-Entscheid; kein KI-Tool, kein Internet.",
+        "Hybrid-Herausforderung als Prüfungsblatt; Lehrmittel erlaubt nach LP-Entscheid; kein Internet.",
         "Vier strukturierte Aufgaben steigender Komplexität."
       ],
       "aufgaben": [
         {
           "nr": 1,
           "typ": "Erklären",
-          "aufgabe": "Erklären Sie kurz (3-5 Sätze), warum eine KI Quellen oder Links erfinden kann, die echt aussehen, und woran Sie das an den drei Links im geteilten Dokument erkennen.",
+          "aufgabe": "Erklären Sie in eigenen Worten, was Ihr Ziel für die Einweisung ist, welche Hilfe dazu passt und wie Sie Ihr Können selbst prüfen.",
           "k_stufe": 2
         },
         {
           "nr": 2,
           "typ": "Unterscheiden",
-          "aufgabe": "Zwei Wege führen scheinbar zum gleichen Ziel: die Zusammenfassung aus dem Klassenchat einfach übernehmen oder sie gezielt prüfen und selbst nacharbeiten. Warum ist der zweite Weg im Hinblick auf den Kompetenznachweis anders zu beurteilen als der erste? Nennen Sie mindestens drei Argumente.",
+          "aufgabe": "Unterscheiden Sie: Welche Aussage wird vom gültigen Zettel getragen, und welche nicht? Nennen Sie je die Stelle.",
           "k_stufe": 3
         },
         {
           "nr": 3,
           "typ": "Entscheiden",
-          "aufgabe": "Entscheiden Sie begründet, wie Sie Ihre verbleibenden drei Abende einteilen: Welche Teile des Dokuments übernehmen Sie, welche prüfen Sie nach, welche Inhalte üben Sie bewusst ohne KI? Formulieren Sie für einen Teil einen gezielten Übe-Prompt (2-3 Sätze).",
+          "aufgabe": "Entscheiden Sie, wie Sie im kurzen Übungsfenster üben und was Sie weitergeben. Begründen Sie und nennen Sie einen Einwand und eine Folge.",
           "k_stufe": 3
         },
         {
           "nr": 4,
           "typ": "Forderung",
-          "aufgabe": "Formulieren Sie in Ich-Form (4-6 Sätze) einen persönlichen Grundsatz, wie Sie KI künftig für Ihre KN-Vorbereitung einsetzen — wo Sie ihr vertrauen, wo Sie kontrollieren, und was Sie auf jeden Fall selbst können wollen.",
+          "aufgabe": "Formulieren Sie eine gezielte Anfrage an die KI, die nur einen Hinweis verlangt, und eine eigene Probe, die Sie danach machen.",
           "k_stufe": 4
         }
       ],
       "sk": [
-        11,
-        1,
-        2
+        2,
+        6,
+        8
       ],
       "aspekte": [
         "Technologische und digitale Transformation",
@@ -162,19 +157,20 @@
       "label": "Werkschau + Transfer-Reflexion",
       "format": "schriftlich (+ optional Kurzpräsentation 5 Min.)",
       "ablauf": [
-        "Lernende wählen eines ihrer drei Handlungsprodukte aus den Lernaufgaben (Prompt-Protokoll, KI-Recherche-Analyse oder KI-Lernplan).",
+        "Lernende wählen eines ihrer beiden Handlungsprodukte aus den Lernaufgaben (Hinweisdialog mit eigener Erklärung, Prüfnotiz zu einer KI-Auskunft).",
         "Werkwahl-Begründung (2-3 Sätze): Warum genau dieses Handlungsprodukt?",
         "Transfer-Reflexion (200-250 Wörter): drei Fragen schriftlich beantworten."
       ],
       "reflexionsfragen": [
         "Welches Grundprinzip haben Sie in Ihrer Herausforderung gelernt — formulieren Sie es in einem Satz.",
-        "Erklären Sie, wie dieses Prinzip in der Hybrid-Herausforderung des KN sichtbar wird. Was ist gleich, was ist anders?",
-        "Wann versagt das Prinzip — und was haben Sie durch die drei Herausforderungen (gezielt prompten, KI-Recherche prüfen, KI-Lernplan) insgesamt über den Umgang mit KI gelernt?"
+        "Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?",
+        "Wo stösst das Prinzip an Grenzen — wann reicht eine schnelle Hilfe, und was wäre Ihr nächster Schritt?"
       ],
       "optional_praesentation": "Kurzpräsentation 5 Min., LP stellt eine Anschlussfrage aus dem Fragepool von Typ 1.",
       "sk": [
-        5,
-        11
+        6,
+        2,
+        8
       ],
       "aspekte": [
         "Technologische und digitale Transformation",
@@ -196,55 +192,55 @@
         "name": "Fachkorrektheit",
         "dimension": "SuK",
         "stufen": [
-          "Begriffe (Prompt, Halluzination, Quellenkritik, Selbstwirksamkeit) fehlen oder werden falsch verwendet.",
-          "Begriffe teilweise korrekt; KI-Verhalten ungenau beschrieben.",
-          "Begriffe korrekt und situationsangemessen auf den KI-Einsatz angewendet.",
-          "Differenziert, kontextualisiert, eigenständig formuliert; KI-Mechanismen präzise benannt."
+          "Die Erklärung fehlt oder ist falsch.",
+          "Die Erklärung ist teilweise richtig.",
+          "Die Erklärung ist richtig und passt zum Beispiel.",
+          "Die Erklärung ist richtig und zeigt am Beispiel, wo die Grenze liegt."
         ]
       },
       {
         "name": "Argumentation",
         "dimension": "SuK",
         "stufen": [
-          "Keine Begründung erkennbar.",
-          "Begründung ansatzweise vorhanden (z. B. nur Behauptung).",
-          "Begründung nachvollziehbar und strukturiert; Vor- und Nachteile abgewogen.",
-          "Schlüssig, differenziert; Zielkonflikte zwischen Vertrauen und Kontrolle explizit berücksichtigt."
+          "Die Begründung fehlt.",
+          "Ein Grund ist genannt.",
+          "Begründung und Beleg passen zur Entscheidung.",
+          "Begründung und Beleg tragen die Entscheidung; Einwand und Folge sind erklärt."
         ]
       },
       {
         "name": "Technologisches Prinzip",
         "dimension": "Ges",
         "stufen": [
-          "Prinzip nicht angewendet — KI-Output wird unkritisch übernommen oder pauschal abgelehnt.",
-          "Prinzip teilweise erkennbar — eine Dimension (Prompten / Prüfen / Steuern) wird gestreift.",
-          "Prinzip korrekt angewendet — gezieltes Prompten, Quellenprüfung und bewusster Einsatz greifen ineinander.",
-          "Prinzip auf neue Zusammenhänge übertragen — Lernende erkennt, wann KI Verständnis fördert und wann sie es ersetzt."
+          "Der Umgang mit der Hilfe bleibt offen.",
+          "Das Lernziel oder der Zweck der Hilfe ist genannt.",
+          "Lernziel, Hilfe und eigene Probe passen zusammen.",
+          "Die Wahl der Hilfe und der eigenen Probe ist auf einen neuen Fall übertragen."
         ]
       },
       {
         "name": "Position / Werthaltung",
         "dimension": "Ges",
         "stufen": [
-          "Keine erkennbare Position.",
-          "Position angedeutet, aber unbegründet.",
-          "Position klar in Ich-Form formuliert, Zielkonflikt zwischen Effizienz und eigenem Können benannt.",
-          "Position begründet, Mehrdeutigkeit anerkannt, verantwortungsvolle KI-Nutzung explizit reflektiert."
+          "Eine eigene Position fehlt.",
+          "Eine Position ist angedeutet.",
+          "Die eigene Position ist in Ich-Form klar.",
+          "Die Position ist begründet und berücksichtigt beide Seiten des Spannungsfelds."
         ]
       }
     ],
     "niveaubaender": [
       {
         "label": "unter 60 %",
-        "definition": "0–1 Punkte dominant"
+        "definition": "0–1 Punkte dominant (mind. 2 Kriterien auf 0 oder 1 Punkt)"
       },
       {
         "label": "80 %",
-        "definition": "mehrheitlich 2 Punkte"
+        "definition": "mehrheitlich 2 Punkte (mind. 3 Kriterien auf 2 Punkte)"
       },
       {
         "label": "100 %",
-        "definition": "3 Punkte in mind. 3 Kriterien"
+        "definition": "3 Punkte in mind. 3 von 4 Kriterien"
       }
     ]
   },

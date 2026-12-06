@@ -1,0 +1,1035 @@
+{
+  "id": "5.4.2_internationale_entscheide_wirken_hf_A",
+  "template": "heft_8page_v42",
+  "heft_form": "12",
+  "modul": "5.4",
+  "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",
+  "lehrgang": "EFZ_4J",
+  "buchstabe": "A",
+  "sit_farbe": "#C0392B",
+  "sit_farbe_light": "#FADBD8",
+  "sit_farbe_mid": "#E74C3C",
+  "titel": "Warum unser Betrieb anders plant",
+  "herausforderung": {
+    "buchstabe": "A",
+    "label": "Folgen eines Entscheids erklären"
+  },
+  "prinzip_ref": "5.4.2_internationale_entscheide_wirken_prinzip",
+  "nrlp": {
+    "nr": "5.4.2",
+    "nr_primary": [
+      "5.4.2"
+    ],
+    "lebensbezug": "5.4",
+    "themen": [
+      "T5"
+    ],
+    "gesellschaft": [
+      {
+        "aspekt": "Wirtschaft",
+        "iteration": "R4"
+      },
+      {
+        "aspekt": "Politik",
+        "iteration": "R2"
+      }
+    ],
+    "sprachmodi": [
+      "Produktion mündlich"
+    ],
+    "sprachmodus_ids": [
+      "SM4"
+    ],
+    "sk": [
+      9,
+      2,
+      6
+    ],
+    "kompetenz_id": "5.4.2",
+    "lebensbezug_id": "5.4",
+    "kompetenz_text": "Ich kann anhand eines Beispiels erklären, wie internationale politische Entscheidungen Auswirkungen auf mein Leben und das Leben von anderen haben können.",
+    "lebensbezug_text": "Ich werde mit Nachrichten über Krisen und Konflikte konfrontiert, die auch die Schweiz und mich betreffen."
+  },
+  "persona": {
+    "beruf": "Lernende/r EFZ, 3. Lehrjahr",
+    "betrieb": "eigener Lehrbetrieb",
+    "ort": "eigener Wohnort"
+  },
+  "situation_text": "Ich bin im 3. Lehrjahr als Lernende/r. In meinem Lehrbetrieb stellen wir Gehäuse für Leuchten her, die ein Händler im Ausland verkauft. Er führt sie in sein Land ein. Sein Land, das Einfuhrland, erhebt neu einen Zusatzzoll auf solche Waren; bezahlen muss ihn, wer sie einführt, also der Händler. Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis. Meine Berufsbildnerin sagt, wir müssten jetzt vielleicht anders planen. Was das für meine Arbeit heisst, weiss noch niemand genau. Nächste Woche beginnt eine neue Lernende bei uns. Ich soll ihr in gut einer Minute erklären, was ein Entscheid im Ausland mit unserer Werkstatt zu tun hat, wer dazwischen reagiert und warum andere Leute die Folgen anders spüren als wir.",
+  "zahlen_tabelle": [],
+  "leitfrage": "Wie kann der Entscheid im Ausland meine Arbeit und den Alltag anderer verändern, wenn der Betrieb den Preis senkt oder weniger verkauft?",
+  "mehrdeutigkeit": {
+    "explizit": true,
+    "trade_off": "Zugang zum Markt vs. Kosten auffangen",
+    "hint": "Senkt der Betrieb den Preis, bleibt der Zugang zum Markt offen, aber er verdient weniger. Verkauft er weniger, bleibt der Preis, aber die Arbeit ändert sich."
+  },
+  "quellen_anker": [
+    {
+      "ref": "Kap. 11.2",
+      "titel": "Globalisierung",
+      "unterueberschrift": "Handelsschranken und Folgen",
+      "seiten": "Seite 272-275",
+      "fuer_leitfrage": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "ref": "Kap. 16.2",
+      "titel": "Statement",
+      "unterueberschrift": "Aufbau",
+      "seiten": "Seite 368",
+      "fuer_leitfrage": [
+        4
+      ]
+    }
+  ],
+  "leitfragen_intro": "Sie bauen Ihre Erklärung Schritt für Schritt auf: LF1 klärt die Rollen, LF2 ordnet die Kette, LF3 liefert einen Beleg, LF4 prüft den unsichersten Pfeil. So zeigen Sie den Zusammenhang vom Entscheid bis zur Arbeit im Betrieb.",
+  "auftakt_typ": "pfad",
+  "leitfragen": [
+    {
+      "nr": 1,
+      "bloom": "Verstehen",
+      "knoten_ref": "Kap. 11.2 | S. 272-273, 275",
+      "text": "Erklären Sie mit Kap. 11.2, was eine Handelsschranke ist. Wer führt im Fall die Gehäuse aus, wer führt sie ein, und was verändert der Zusatzzoll bei der Einfuhr?",
+      "liefert": "Rollen und Begriffe für die Erklärung",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 35,
+      "scaffolding": {
+        "strategien": [
+          "Lesen Sie Kap. 11.2 S. 273 und S. 275 und notieren Sie die Seite zu jedem Begriff.",
+          "Zeichnen Sie zwei Länder und einen Pfeil für den Weg der Gehäuse."
+        ],
+        "satzanfaenge": [
+          "«Eine Handelsschranke ist …, zum Beispiel …»",
+          "«Unser Betrieb führt aus, der Händler …»"
+        ],
+        "produkt": "Die Rollen stehen oben auf Ihrem Stichwortzettel."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Noemi",
+            "text": "Ohne Handelsschranken wird mehr über Grenzen gehandelt.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Der Warenhandel ist gewachsen, weil Handelsschranken abgebaut und Zölle gesenkt wurden (Kap. 11.2, S. 273)."
+            }
+          },
+          {
+            "wer": "Marco",
+            "text": "Den neuen Zoll überweist unser Betrieb direkt an das Einfuhrland.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Im Fall fällt der Zoll bei der Einfuhr an, also beim Händler. Unser Betrieb spürt ihn über Bestellung und Lieferpreis (Fallangabe S. 1)."
+            }
+          }
+        ]
+      },
+      "loesung": {
+        "kern": "Handelsschranke, Ausfuhr und Einfuhr, Rollen im Fall",
+        "zeilen": [
+          {
+            "label": "Handelsschranke",
+            "text": "Etwas, das den Handel zwischen Ländern erschwert, etwa ein Zoll. Ihr Abbau hat den Warenhandel wachsen lassen.",
+            "quelle": "Kap. 11.2, S. 273"
+          },
+          {
+            "label": "Ausfuhr / Einfuhr",
+            "text": "Unser Betrieb führt die Gehäuse aus der Schweiz aus (Export); der Händler führt sie ins Einfuhrland ein (Import).",
+            "quelle": "Kap. 11.2, S. 275; Fall S. 1"
+          },
+          {
+            "label": "Zusatzzoll",
+            "text": "Eine Abgabe bei der Einfuhr: Die Gehäuse werden für den Händler teurer, der Zugang zum Markt wird schwerer.",
+            "quelle": "Kap. 11.2, S. 273; Fall S. 1"
+          },
+          {
+            "label": "Wer entscheidet",
+            "text": "Das Einfuhrland beschliesst den Zoll (politischer Entscheid). Händler und Betrieb entscheiden nur über ihre Reaktion.",
+            "quelle": "Kap. 11.2, S. 272; Fall S. 1"
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "Handelsschranke mit Beispiel erklärt",
+        "Ausfuhr und Einfuhr zugeordnet",
+        "Wirkung des Zolls genannt"
+      ]
+    },
+    {
+      "nr": 2,
+      "bloom": "Anwenden",
+      "knoten_ref": "Kap. 11.2 | S. 273-274 · eigener Fall",
+      "text": "Ordnen Sie die Stationen: Händler bestellt weniger · Zusatzzoll wird beschlossen · Betrieb plant weniger Produktion. Ergänzen Sie die fehlende Station. Jeder Pfeil bekommt ein «weil», der erste mit der Handelsschranke.",
+      "liefert": "die Wirkungskette mit vier Stationen",
+      "antwortform": "schreibfeld",
+      "feld_hoehe_mm": 45,
+      "scaffolding": {
+        "strategien": [
+          "Beginnen Sie beim Beschluss: Was ändert er für den Händler? Das ist die fehlende Station.",
+          "Fragen Sie bei jedem Pfeil: Wer reagiert hier, und warum?"
+        ],
+        "satzanfaenge": [
+          "«… führt zu …, weil …»",
+          "«Im Betrieb heisst das …»"
+        ],
+        "produkt": "Die vier Stationen sind das Gerüst Ihres Stichwortzettels."
+      },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Jana",
+            "text": "Zwischen dem Beschluss und meiner Arbeit reagieren noch andere.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Der Händler entscheidet über seine Bestellung, der Betrieb über seine Planung. Erst über sie kommt der Zoll bei der Arbeit an (Fallangabe S. 1)."
+            }
+          },
+          {
+            "wer": "Luan",
+            "text": "Ein Zoll im Ausland kostet automatisch Stellen in der Schweiz.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Kap. 11.2 S. 273 nennt Verlust von Arbeitsplätzen als mögliche Folge der Arbeitsteilung, nicht als sichere Folge eines Zolls. Es hängt von den Reaktionen ab."
+            }
+          }
+        ]
+      },
+      "loesung": {
+        "kern": "Wirkungskette mit Begründung je Pfeil",
+        "zeilen": [
+          {
+            "label": "Erwartet",
+            "text": "Zusatzzoll wird beschlossen → Einfuhr wird teurer (die fehlende Station) → Händler bestellt weniger → Betrieb plant weniger Produktion. Erstes «weil»: Der Zoll ist eine Handelsschranke und verteuert die Einfuhr (S. 273); weiter z. B. «weil der Händler mehr für die Einfuhr bezahlt»."
+          },
+          {
+            "label": "Gutes Zeichen",
+            "text": "Eine Folge für Personen ist ergänzt: Ich wechsle vielleicht zu einem anderen Lernauftrag; beim Händler gibt es weniger Leuchten im Angebot (Fallüberlegung)."
+          },
+          {
+            "label": "Andere Reaktion",
+            "text": "Senkt der Betrieb den Lieferpreis, bleibt die Bestellung eher, aber der Betrieb verdient je Stück weniger (Fallüberlegung, Fall S. 1)."
+          },
+          {
+            "label": "Häufiger Fehler",
+            "text": "Die Kette springt vom Beschluss direkt zur Arbeit im Betrieb, ohne Händler und Betrieb, oder der Zoll wird beim Betrieb verbucht."
+          }
+        ]
+      },
+      "fertig_wenn": [
+        "Fehlende Station ergänzt, Kette geordnet",
+        "Jeder Pfeil mit «weil» erklärt"
+      ]
+    }
+  ],
+  "handlungsprodukt": {
+    "format": "Mündliche Wirkungserklärung von etwa 75 Sekunden für eine neue Lernende mit Stichwortzettel (vier Stationen, Fundstelle, Bedingung)",
+    "titel": "Meine Wirkungserklärung: Stichwortzettel",
+    "format_detail": "Sie erklären einer neu eintretenden Lernenden in etwa 75 Sekunden frei, wie der Zusatzzoll im Ausland bis zur Arbeit im Betrieb auf S. 1 wirkt. Auf S. 8 steht Ihr Stichwortzettel: oben die Rollen, darunter vier Stationen mit «weil», neben einer Station eine Fundstelle aus LF3, unten der unsicherste Pfeil mit einer Bedingung und dem anderen Weg des Betriebs. Eine zweite Person hört zu, stellt eine Rückfrage und sagt, welcher Pfeil ihr unklar blieb. Danach ändern Sie einen Satz.",
+    "beschreibung": "Ich erkläre in vier Stationen, wie ein Zoll im Ausland bis zu meiner Arbeit wirkt, belege eine Station und nenne die Bedingung für den unsichersten Pfeil.",
+    "schritte": [
+      {
+        "label": "01 Rollen klären",
+        "hint": "Aus LF1: Schreiben Sie oben auf S. 8, wer den Zoll beschliesst, wer ausführt und wer einführt.",
+        "fundstelle": "S. 2"
+      },
+      {
+        "label": "02 Kette ordnen",
+        "hint": "Aus LF2: Notieren Sie die vier Stationen untereinander, je mit einem «weil».",
+        "fundstelle": "S. 3"
+      },
+      {
+        "label": "03 Beleg einbauen",
+        "hint": "Aus LF3: Setzen Sie Ihre Antworten a) bis c) mit Fundstelle neben eine Station.",
+        "fundstelle": "S. 4–5"
+      },
+      {
+        "label": "04 Bedingung nennen",
+        "hint": "Aus LF4: Schreiben Sie zum unsichersten Pfeil die Bedingung und den anderen Weg.",
+        "fundstelle": "S. 6"
+      },
+      {
+        "label": "05 Erklären und verbessern",
+        "hint": "Erklären Sie frei, etwa 75 Sekunden. Die zuhörende Person fragt zurück; Sie antworten und ändern auf S. 9 einen Satz."
+      }
+    ],
+    "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
+    "abgaben": [
+      "Stichwortzettel (S. 8): Rollen, vier Stationen, Fundstelle, Bedingung",
+      "Mündliche Erklärung, etwa 75 Sekunden, frei gesprochen",
+      "Rückfrage, Ihre Antwort und der geänderte Satz (S. 9)"
+    ],
+    "beispielbild": {
+      "titel": "Beispiel an einem anderen Fall: Velolampen und eine neue Abgabe",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Stichwortzettel",
+          "eintraege": [
+            {
+              "text": "1 Nachbarland beschliesst eine Abgabe auf Velolampen"
+            },
+            {
+              "text": "2 Händler bestellt weniger, weil die Einfuhr teurer wird"
+            },
+            {
+              "text": "3 Betrieb montiert weniger; ich arbeite mehr im Lager"
+            },
+            {
+              "text": "4 Kundschaft dort: weniger Modelle · Bedingung: Preis bleibt (S. 273)"
+            }
+          ]
+        },
+        {
+          "titel": "So beginne ich",
+          "text": [
+            "«Was hat eine Abgabe im Ausland mit unserer Montage zu tun? Ich zeige es dir in vier Schritten.»"
+          ]
+        }
+      ]
+    },
+    "loesungsbild": {
+      "titel": "Mögliche Lösung zum Fall: Gehäuse für Leuchten und ein Zusatzzoll",
+      "hinweis": "Eine mögliche Lösung, keine Vorlage: erst nach Schritt 05 zeigen. Die Folgen für mich und andere sind Fallüberlegungen; der Fall sagt nur, dass der Händler weniger bestellen will, ausser der Preis sinkt. Gültig ist auch eine Kette über die Preissenkung (Bestellung bleibt, Ertrag je Stück sinkt). Mit Medien steht als Beleg eine Zeitmarke aus dem Video statt der Seite.",
+      "legende": [],
+      "bloecke": [
+        {
+          "titel": "Stichwortzettel",
+          "eintraege": [
+            {
+              "text": "Rollen: Einfuhrland beschliesst den Zoll · wir führen aus · der Händler führt ein"
+            },
+            {
+              "text": "1 Zusatzzoll wird beschlossen → 2 Einfuhr wird teurer, weil beim Einführen eine Abgabe anfällt"
+            },
+            {
+              "text": "3 Händler bestellt weniger, weil er die teureren Gehäuse schlechter verkauft"
+            },
+            {
+              "text": "4 Betrieb plant weniger Produktion; ich wechsle vielleicht zu einem anderen Lernauftrag"
+            },
+            {
+              "text": "Andere: Kundschaft des Händlers findet ein kleineres Angebot"
+            },
+            {
+              "text": "Beleg: weniger Handelsschranken, mehr Handel (Kap. 11.2, S. 273) – hier umgekehrt"
+            },
+            {
+              "text": "Unsicherster Pfeil 3→4: nur wenn der Betrieb den Lieferpreis nicht senkt"
+            }
+          ]
+        },
+        {
+          "titel": "Anfang und Schluss",
+          "text": [
+            "«Du fragst dich vielleicht, warum wir weniger Gehäuse planen. Der Grund liegt im Ausland: Dort wurde ein Zusatzzoll beschlossen.»",
+            "«Ob es so kommt, hängt vom Betrieb ab. Senkt er den Lieferpreis, bleibt die Bestellung vielleicht, aber er verdient pro Stück weniger.»"
+          ]
+        }
+      ]
+    }
+  },
+  "feedback_kriterien": [
+    {
+      "kn_kriterium": "Fachkorrektheit",
+      "dimension": "SuK",
+      "stufen": [
+        "Rollen und Begriffe fehlen oder sind falsch.",
+        "Rollen und Begriffe sind teilweise richtig.",
+        "Rollen und Begriffe sind richtig und mit einer Fundstelle belegt.",
+        "Rollen und Begriffe sind sicher unterschieden und mit einer Fundstelle belegt."
+      ],
+      "indikator_produkt": "Wer beschliesst, wer ausführt und wer einführt, stimmt; eine Station hat eine Fundstelle."
+    },
+    {
+      "kn_kriterium": "Wirtschaftliches Prinzip",
+      "dimension": "Ges",
+      "stufen": [
+        "Ein Zusammenhang zwischen Entscheid und Folge fehlt.",
+        "Einzelne Wirkungen sind genannt, aber nicht verbunden.",
+        "Entscheid, Reaktion und Folge sind zu einer Kette verbunden.",
+        "Für den unsichersten Pfeil nennt die Kette eine Bedingung mit «wenn»."
+      ],
+      "indikator_produkt": "Jeder Pfeil hat ein «weil»; der unsicherste Pfeil hat eine Bedingung mit «wenn»."
+    }
+  ],
+  "lernfortschritt": {
+    "scaffold_90": "Beispiel an einem anderen Fall (S. 7), die Satzanfänge zu LF2 und LF3 und die Karte unter der Arbeitsfläche.",
+    "scaffold_100": "Bearbeiten Sie auf einem separaten Blatt den Kurzfall Ihrer Lehrperson: Kette erklären, Angaben unterscheiden, Lösung begründen, Forderung stellen."
+  },
+  "methoden": [
+    {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Handelsschranke, Ausfuhr und Einfuhr",
+      "tun": "Nennen Sie zu jedem Begriff den Oberbegriff, ein Merkmal und ein Beispiel aus dem Fall."
+    },
+    {
+      "ref": "__spur__",
+      "fuer": "Rezeptionswerkzeug der gewählten Spur"
+    },
+    {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für das «weil» an jedem Pfeil",
+      "tun": "Schreiben Sie zu jedem Pfeil eine Behauptung, einen Grund und ein Beispiel aus dem Fall."
+    },
+    {
+      "ref": "lm-16-2-statement",
+      "fuer": "für den Aufbau Ihrer Erklärung",
+      "tun": "Einstieg mit einer Frage, Hauptteil mit den vier Stationen, Schluss mit der Bedingung."
+    }
+  ],
+  "mindmap_zentrum": "Entscheid und Zugang zum Markt",
+  "mindmap_aeste": [
+    {
+      "titel": "Entscheid und Zoll",
+      "punkte": [
+        "Politischer Entscheid",
+        "Einfuhrzoll",
+        "Handelsschranke"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Einfuhr und Ausfuhr",
+      "punkte": [
+        "Einfuhr",
+        "Ausfuhr",
+        "Zugang zum Markt"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "Wirkungskette",
+      "punkte": [
+        "Wirkungskette",
+        "Reaktion",
+        "Bedingung"
+      ],
+      "optional": false
+    },
+    {
+      "titel": "gilt auch bei …",
+      "punkte": [],
+      "optional": false,
+      "transfer": true
+    }
+  ],
+  "abschluss": {
+    "quercheck": [
+      "Kann ich sagen, wer zwischen dem Beschluss im Ausland und meiner Arbeit reagiert?",
+      "Weiss ich, unter welcher Bedingung ein Pfeil meiner Kette reisst (LF4)?"
+    ],
+    "mitnahme": [
+      "Eine Wirkung in vier Stationen",
+      "Eine Folge mit Bedingung erklären",
+      "Mir noch unklar"
+    ],
+    "loesung": {
+      "verbindungen": [
+        {
+          "von": "Politischer Entscheid",
+          "nach": "Einfuhrzoll",
+          "text": "legt fest"
+        },
+        {
+          "von": "Einfuhrzoll",
+          "nach": "Handelsschranke",
+          "text": "ist eine"
+        },
+        {
+          "von": "Handelsschranke",
+          "nach": "Zugang zum Markt",
+          "text": "erschwert"
+        },
+        {
+          "von": "Einfuhrzoll",
+          "nach": "Einfuhr",
+          "text": "verteuert"
+        },
+        {
+          "von": "Reaktion",
+          "nach": "Ausfuhr",
+          "text": "verändert"
+        },
+        {
+          "von": "Wirkungskette",
+          "nach": "Bedingung",
+          "text": "hängt ab von"
+        },
+        {
+          "von": "Bedingung",
+          "nach": "gilt auch bei …",
+          "text": "prüft man auch dort"
+        }
+      ],
+      "transfer": "Neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen",
+      "eigene_knoten": {
+        "ohne_medien": [
+          "Arbeitsteilung",
+          "Spezialisierung"
+        ],
+        "mit_medien": [
+          "Abklärung",
+          "Lieferweg"
+        ]
+      },
+      "quercheck": [
+        "Ja: der Händler (Bestellung) und mein Betrieb (Planung, Preis).",
+        "Ja: Pfeil 3→4 hält nur, wenn der Betrieb den Lieferpreis nicht senkt."
+      ],
+      "mitnahme": [
+        "Zoll → teurere Einfuhr → weniger Bestellung → andere Planung.",
+        "Die Folge tritt ein, wenn der Betrieb beim Preis nicht nachgibt.",
+        "Wie stark eine Preissenkung die Bestellung hält."
+      ]
+    }
+  },
+  "bewertungsraster": [
+    {
+      "produkt": "Leitfragen",
+      "vollstaendig_wenn": [
+        "LF1 ordnet Ausfuhr, Einfuhr und Beschluss zu",
+        "LF2 verbindet vier Stationen mit «weil»",
+        "LF4 nennt den unsichersten Pfeil mit Bedingung"
+      ]
+    },
+    {
+      "produkt": "Quelle",
+      "vollstaendig_wenn": [
+        "LF3: Fragen a) bis c) beantwortet",
+        "LF3 b): Bezug zur Situation auf S. 1",
+        "LF3 c): Folge für zwei Personen mit Fundstelle"
+      ]
+    },
+    {
+      "produkt": "Stichwortzettel",
+      "vollstaendig_wenn": [
+        "Rollen, vier Stationen und eine Fundstelle",
+        "Unsicherster Pfeil mit Bedingung und anderem Weg",
+        "Rückfrage beantwortet, ein Satz geändert"
+      ]
+    },
+    {
+      "produkt": "Abschluss",
+      "vollstaendig_wenn": [
+        "Begriffsnetz mit mind. 5 beschrifteten Verbindungen",
+        "Quer-Check abgehakt",
+        "«Das nehme ich mit» ausgefüllt"
+      ]
+    }
+  ],
+  "wochen": 1,
+  "wochen_plan": [
+    {
+      "label": "Teil 1",
+      "text": "Situation lesen, LF1 und LF2",
+      "aktiv": true
+    },
+    {
+      "label": "Teil 2",
+      "text": "LF3 mit der Quelle, LF4 zu zweit",
+      "aktiv": false
+    },
+    {
+      "label": "Teil 3",
+      "text": "Stichwortzettel, Erklärung, Prüfen, Abschluss mit Begriffsnetz",
+      "aktiv": false
+    }
+  ],
+  "dekontextualisierung": {
+    "frage": "Wie erkenne ich bei der nächsten Nachricht über einen Entscheid im Ausland, ob und wie er bis zu mir wirkt?",
+    "ziel": "Ein Entscheid im Ausland verändert den Zugang zum Markt. Ob er bei mir ankommt, hängt davon ab, wie Händler und Betriebe dazwischen reagieren."
+  },
+  "prinzip_handoff": {
+    "kernkonzept": "Eine Wirkungskette vom internationalen Entscheid bis zum eigenen Alltag erklären und den unsichersten Pfeil mit einer Bedingung prüfen",
+    "lehrmittel_anker": "Kap. 11.2 S. 272-275 (Handelsschranken, Arbeitsteilung, Folgen der Globalisierung, Import und Export der Schweiz).",
+    "kn_aktivierung": "Im KN erklärt die Lernende die Kette von der Einfuhrregel (Batteriepass) über Lieferant und Verkehrsbetrieb bis zu den Fahrgästen der Nachtbuslinie und nennt die Bedingung, unter der weniger Fahrten folgen.",
+    "transfer_check": "Kann die Lernende einen Entscheid im Ausland in Stationen bis zum eigenen Alltag verfolgen und sagen, unter welcher Bedingung eine Folge eintritt?"
+  },
+  "sk_anker": [
+    {
+      "sk": 9,
+      "wo": "leitfragen[2] und Schritt 03 — eine wirtschaftliche Reaktion mit zwei Folgen verbinden"
+    },
+    {
+      "sk": 2,
+      "wo": "leitfragen[3] und S. 9 — eine Annahme prüfen und die Erklärung anpassen"
+    },
+    {
+      "sk": 6,
+      "wo": "Produkt — die Kette in der Erklärung schlüssig begründen"
+    }
+  ],
+  "spuren": {
+    "ohne_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Kap. 11.2 | S. 273-274",
+          "text": "Schreiben Sie für Schritt 03 je einen «wenn»-Satz zu einer Folge für die Person im Fall und zu einer Folge für eine andere Person. Nennen Sie die Seite, die Ihre Kette stützt.",
+          "liefert": "Belegte Folgen für zwei Personen",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie: Steht die Folge im Lehrmittel oder nur im Fall auf S. 1?"
+            ],
+            "satzanfaenge": [
+              "«Wenn …, dann kann … (S. …)»"
+            ],
+            "produkt": "Ihre Antwort c) kommt mit Fundstelle neben eine Station des Stichwortzettels (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Handelsschranken und Folgen, am eigenen Fall",
+            "quelle_ref": "Kap. 11.2 | S. 273-274",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Wachstum: Abbau von Handelsschranken, gesenkte Zölle, günstigerer Transport (S. 273). Folgen: Arbeitsteilung kann Arbeitsplätze kosten (Auslagerung, S. 273); kleinere Unternehmen und Löhne schlecht ausgebildeter Arbeitskräfte unter Druck (S. 274)."
+              },
+              {
+                "label": "b)",
+                "text": "Pfeil «Einfuhr teurer → Händler bestellt weniger»: Weniger Schranken bringen mehr Handel (S. 273), also kann eine neue Schranke Handel bremsen (Deutung). Nur im Fall: Der Händler will den Lieferpreis drücken."
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Wenn die Einfuhr teurer wird, kann der Händler weniger bestellen; dann teilt mein Betrieb die Arbeit neu ein, und ich wechsle vielleicht den Auftrag (S. 273). Wenn der Händler weniger Leuchten hat, findet seine Kundschaft weniger Auswahl (Fallüberlegung)."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) zwei «wenn»-Sätze für zwei Personen nennt, eine Seite angibt und den Zoll nicht als sichere Ursache für Stellenverlust darstellt."
+              }
+            ]
+          },
+          "anlass": "«Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis.»",
+          "fragen": [
+            "Was hat laut Lehrmittel den Handel über Grenzen wachsen lassen? Welche Folgen für Beschäftigte und Betriebe nennt es? Notieren Sie zwei Stichworte mit Seite.",
+            "Welcher Pfeil Ihrer Kette aus LF2 wird durch diese Stellen gestützt? Was steht dazu nur im Fall auf S. 1, nicht im Lehrmittel?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Lesen Sie zuerst S. 273, dann S. 274. Notieren Sie je ein Stichwort."
+              ],
+              "satzanfaenge": [
+                "«Laut S. … führt … zu …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Legen Sie Ihre Kette aus LF2 neben die Stichworte aus a)."
+              ],
+              "satzanfaenge": [
+                "«Das stützt den Pfeil …, weil …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Begriff",
+                "Seite",
+                "Aussage"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Stichworte notiert",
+              "Zu jedem Stichwort die Seite"
+            ],
+            [
+              "Ein Pfeil aus LF2 genannt",
+              "Gesagt, was nur im Fall steht"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei «wenn»-Sätze für zwei Personen",
+            "Eine Seite als Fundstelle"
+          ],
+          "auftrag": "Lesen Sie im Lehrmittel Kap. 11.2 S. 273–274. Beantworten Sie a) und b) in Stichworten.",
+          "abschnitt": {
+            "kap": "11.2",
+            "seiten": "S. 273–274",
+            "thema": "Handelsschranken und Folgen der Globalisierung"
+          },
+          "fragen_stimmen": [
+            {
+              "form": "sprechblasen",
+              "aussagen": [
+                {
+                  "wer": "Tim",
+                  "text": "Waren entstehen oft dort, wo es günstig ist.",
+                  "loesung": {
+                    "stimmt": true,
+                    "warum": "Produziert wird dort, wo die Faktoren günstig sind, die Infrastruktur gut ist oder Know-how vorhanden ist (Kap. 11.2, S. 273)."
+                  }
+                },
+                {
+                  "wer": "Rahel",
+                  "text": "Globalisierung betrifft nur Waren.",
+                  "loesung": {
+                    "stimmt": false,
+                    "warum": "Auch Kredite, Devisen und Aktien werden weltweit gehandelt (Kap. 11.2, S. 273)."
+                  }
+                }
+              ]
+            },
+            null
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 11.2 ↔ eigener Fall",
+          "pol_typ": "modell_eigener_fall",
+          "text": "Welcher Pfeil Ihrer Kette ist am wenigsten sicher? Vergleichen Sie die zwei Wege des Betriebs: Lieferpreis senken oder weniger verkaufen. Nennen Sie je eine Folge und die Bedingung, unter der sie eintritt.",
+          "liefert": "Unsicherster Pfeil mit Bedingung",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 45,
+          "scaffolding": {
+            "strategien": [
+              "Füllen Sie zuerst die Denkhilfe aus, dann schreiben Sie.",
+              "Zu zweit: Person 1 nennt Pfeil und Beleg, Person 2 fragt nach der Bedingung. Tauschen."
+            ],
+            "satzanfaenge": [
+              "«Am wenigsten sicher ist der Pfeil …, weil …»",
+              "«Senkt der Betrieb den Preis, dann …»",
+              "«Das gilt nur, wenn …»"
+            ],
+            "produkt": "Pfeil und Bedingung stehen unten auf dem Stichwortzettel (Schritt 04)."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Selin",
+                "text": "Beide Wege des Betriebs haben eine Folge.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Preis senken: Bestellung bleibt eher, Ertrag je Stück sinkt. Weniger verkaufen: Preis bleibt, Planung ändert sich (Fallüberlegung)."
+                }
+              },
+              {
+                "wer": "David",
+                "text": "Was im Lehrmittel steht, gilt in jedem Betrieb gleich.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Kap. 11.2 beschreibt Folgen allgemein. Ob sie im eigenen Betrieb eintreten, hängt von seiner Reaktion ab; das prüft die Bedingung."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Bedingung",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Ein Pfeil ist als unsicherster benannt, mit Grund.",
+                "Beide Wege des Betriebs haben eine Folge; die Bedingung ist mit «wenn» formuliert.",
+                "Die Rückfrage von Person 2 ist beantwortet; danach Rollen getauscht."
+              ],
+              "beispiel_pol_1": "Pfeil 3→4: «Am wenigsten sicher ist, dass wir weniger produzieren. Senkt der Betrieb den Lieferpreis, bestellt der Händler vielleicht gleich viel, aber wir verdienen je Gehäuse weniger. Weniger Produktion folgt nur, wenn der Betrieb beim Preis nicht nachgibt.»",
+              "beispiel_pol_2": "Pfeil zu meiner Arbeit: «Auch wenn weniger bestellt wird, heisst das nicht sicher, dass ich etwas anderes mache. Das Lehrmittel nennt Folgen für Arbeitsplätze nur allgemein (S. 273). Ich wechsle nur den Auftrag, wenn der Betrieb die Arbeit neu einteilt.»",
+              "nicht_tragfaehig": "Nur «Der Zoll ist schlecht» oder eine sichere Folge ohne Bedingung und ohne Bezug zur Kette."
+            }
+          },
+          "fertig_wenn": [
+            "Unsicherster Pfeil mit Grund genannt",
+            "Je eine Folge für beide Wege",
+            "Rückfrage beantwortet, Rollen getauscht"
+          ]
+        }
+      ],
+      "kasten_s4": {
+        "typ": "denkhilfe",
+        "titel": "Denkhilfe zu LF4",
+        "spalten": [
+          "Reaktion",
+          "Folge",
+          "Bedingung"
+        ],
+        "hinweis": "Je ein Stichwort pro Feld genügt. Füllen Sie eine Zeile für «Preis senken» und eine für «weniger verkaufen».",
+        "loesung_zeilen": [
+          [
+            "Lieferpreis senken",
+            "Bestellung bleibt eher, Ertrag je Stück sinkt",
+            "wenn der Händler beim tieferen Preis bleibt"
+          ],
+          [
+            "Weniger verkaufen",
+            "weniger Produktion, Arbeit neu eingeteilt",
+            "wenn der Betrieb keine anderen Kunden findet"
+          ]
+        ]
+      },
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-1-sq3r",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
+        "beispiel": [
+          "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Beispielwert, Seite 40)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "bruecke": [
+        "«Das Lehrmittel sagt (S. …): …»",
+        "«In unserem Betrieb heisst das: …»",
+        "«Das gilt nur, wenn …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-1-sq3r",
+          "fuer": "für den Lehrmittel-Abschnitt"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Pfeil, Grund und Bedingung"
+        }
+      }
+    },
+    "mit_medien": {
+      "leitfragen": [
+        {
+          "nr": 3,
+          "bloom": "Analysieren",
+          "knoten_ref": "Quelle",
+          "text": "Schreiben Sie für Schritt 03 je einen «wenn»-Satz zu einer Folge für die Person im Fall und zu einer Folge für eine andere Person. Nennen Sie die Zeitmarke, die Ihre Kette stützt.",
+          "liefert": "Belegte Folgen für zwei Personen",
+          "antwortform": "fragen",
+          "feld_hoehe_mm": 25,
+          "scaffolding": {
+            "strategien": [
+              "Prüfen Sie: Zeigt der Beitrag die Folge, oder ist sie Ihre Überlegung?"
+            ],
+            "satzanfaenge": [
+              "«Wenn …, dann kann … (Zeitmarke …)»"
+            ],
+            "produkt": "Ihre Antwort c) kommt mit Zeitmarke neben eine Station des Stichwortzettels (Schritt 03)."
+          },
+          "loesung": {
+            "kern": "Reaktion eines Betriebs auf einen Zoll, am eigenen Fall",
+            "quelle_ref": "q-542a-pflicht",
+            "quelle_stand": "2026-12-05",
+            "zeilen": [
+              {
+                "label": "a)",
+                "text": "Vorhaben: Verkauf über eine grosse US-Warenhauskette nach langer Vorarbeit (03:42–03:56). Reaktion: Zoll nicht auf die Kundschaft abwälzbar; der Betrieb prüft eine Lieferung über ein EU-Land, ohne Ergebnis (05:21–05:56).",
+                "quelle": "Quelle, 03:42–05:56"
+              },
+              {
+                "label": "b)",
+                "text": "Ähnlich: Der Zoll verteuert die Ware im Ausland. Anders: Im Beitrag sucht der Betrieb einen anderen Lieferweg, im Heftfall will der Händler einen tieferen Preis (Fallangabe). Über Stellen sagt der Ausschnitt nichts; der Chef sorgt sich (05:05–05:17).",
+                "quelle": "Quelle, 05:05–05:56; Fall S. 1"
+              },
+              {
+                "label": "c) Beispiel",
+                "text": "Wenn sich der Zoll nicht abwälzen lässt, sucht ein Betrieb andere Wege (05:21–05:56). Bei uns: Wenn der Händler weniger bestellt, plant mein Betrieb weniger, und ich wechsle vielleicht den Auftrag; seine Kundschaft findet weniger Leuchten (Fallüberlegung)."
+              },
+              {
+                "label": "Gut, wenn",
+                "text": "c) zwei «wenn»-Sätze mit Zeitmarke nennt; die Abklärung ist kein Ergebnis."
+              },
+              {
+                "label": "Hinweis",
+                "text": "Zollzahlen gehören nicht in die Antwort; der Satz von 2025 gilt nicht mehr (Annahme laut Begleiter)."
+              }
+            ]
+          },
+          "anlass": "«Der Händler schreibt uns, er bestelle künftig weniger, ausser unser Betrieb senke den Lieferpreis.»",
+          "fragen": [
+            "Welches Vorhaben des Betriebs gerät im Beitrag unter Druck, und welche Reaktion prüft er? Notieren Sie zwei Aussagen mit Zeitmarke.",
+            "Vergleichen Sie mit dem Betrieb auf S. 1: Was ist ähnlich, was anders? Was sagt der Beitrag nicht über die Folgen für die Beschäftigten?"
+          ],
+          "fragen_hilfen": [
+            {
+              "strategien": [
+                "Schauen Sie den Ausschnitt zweimal: zuerst ganz, dann mit Pausen für die Zeitmarken."
+              ],
+              "satzanfaenge": [
+                "«Bei … heisst es im Beitrag, dass …»"
+              ]
+            },
+            {
+              "strategien": [
+                "Legen Sie Ihre Kette aus LF2 neben die zwei Aussagen aus a)."
+              ],
+              "satzanfaenge": [
+                "«Anders als im Beitrag …»"
+              ]
+            }
+          ],
+          "fragen_fundzeilen": [
+            {
+              "etiketten": [
+                "Wer spricht",
+                "Zeitmarke",
+                "Aussage"
+              ],
+              "zeilen": 2
+            },
+            null
+          ],
+          "fragen_fertig_wenn": [
+            [
+              "Zwei Aussagen notiert",
+              "Zu jeder Aussage die Zeitmarke"
+            ],
+            [
+              "Ähnliches und Anderes genannt",
+              "Gesagt, was der Beitrag offen lässt"
+            ]
+          ],
+          "fertig_wenn": [
+            "Zwei «wenn»-Sätze für zwei Personen",
+            "Eine Zeitmarke als Fundstelle"
+          ]
+        },
+        {
+          "nr": 4,
+          "bloom": "Beurteilen",
+          "knoten_ref": "Kap. 11.2 ↔ Quelle",
+          "pol_typ": "lehrmittel_quelle",
+          "text": "Das Lehrmittel sagt: Weniger Handelsschranken bringen mehr Handel. Der Beitrag zeigt einen Betrieb, der nach einem Zoll neue Wege prüft. Welcher Pfeil Ihrer Kette ist am unsichersten? Nennen Sie die Bedingung.",
+          "liefert": "Unsicherster Pfeil mit Bedingung",
+          "antwortform": "schreibfeld",
+          "feld_hoehe_mm": 60,
+          "scaffolding": {
+            "strategien": [
+              "Vergleichen Sie: Preis senken, weniger verkaufen oder einen anderen Weg suchen.",
+              "Zu zweit: Person 1 nennt Pfeil und Beleg, Person 2 fragt nach der Bedingung. Tauschen."
+            ],
+            "satzanfaenge": [
+              "«Das Lehrmittel sagt …; der Beitrag zeigt …»",
+              "«Am wenigsten sicher ist der Pfeil …»",
+              "«Das gilt nur, wenn …»"
+            ],
+            "produkt": "Pfeil und Bedingung stehen unten auf dem Stichwortzettel (Schritt 04)."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Timo",
+                "text": "Im Beitrag ist noch nicht entschieden, was der Betrieb macht.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Der Betrieb ist noch in den Abklärungen und hat kein verbindliches Ergebnis (05:50–05:56)."
+                }
+              },
+              {
+                "wer": "Aylin",
+                "text": "Der Betrieb im Beitrag hat seine Produktion schon verlegt.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Er prüft nur, ob er über ein EU-Land liefern könnte; entschieden ist nichts (05:21–05:56)."
+                }
+              }
+            ]
+          },
+          "loesung": {
+            "kern": "Erwartungshorizont: Lehrmittel ↔ Quelle, Bedingung",
+            "erwartungshorizont": {
+              "gut_wenn": [
+                "Das Modell aus Kap. 11.2 und die Reaktion aus dem Beitrag sind verbunden, mit Zeitmarke.",
+                "Ein Pfeil ist als unsicherster benannt; die Bedingung ist mit «wenn» formuliert.",
+                "Die Rückfrage von Person 2 ist beantwortet; danach Rollen getauscht."
+              ],
+              "beispiel_pol_1": "Pfeil 3→4: «Laut Lehrmittel bremst eine Schranke den Handel. Im Beitrag sucht der Betrieb aber einen anderen Weg (05:21–05:56). Dass wir weniger produzieren, gilt nur, wenn der Betrieb den Preis nicht senkt und keinen anderen Weg findet.»",
+              "beispiel_pol_2": "Pfeil 2→3: «Im Beitrag lässt sich der Zoll nicht abwälzen (05:21). Ob unser Händler weniger bestellt, hängt davon ab, ob seine Kundschaft die teureren Leuchten noch kauft. Der Pfeil hält nur, wenn die Kundschaft auf den Preis achtet.»",
+              "nicht_tragfaehig": "Die Abklärung im Beitrag als Ergebnis darstellen oder eine sichere Folge ohne Bedingung nennen."
+            }
+          },
+          "fertig_wenn": [
+            "Unsicherster Pfeil mit Zeitmarke genannt",
+            "Bedingung mit «wenn» formuliert",
+            "Rückfrage beantwortet, Rollen getauscht"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "ref": "q-542a-pflicht",
+          "rolle": "pflicht",
+          "fuer_leitfrage": [
+            3,
+            4
+          ],
+          "auftrag": "Schauen Sie das Video (QR-Seite) von 03:10 bis 06:10 zweimal. Beantworten Sie a) mit Zeitmarke und b) in Stichworten."
+        }
+      ],
+      "methoden_ref_rezeption": {
+        "ref": "lm-17-2-stichwortnotizen",
+        "fuer": "für Aussagen aus dem Video (S. 4)",
+        "beispiel": [
+          "Notiert bei 12:30: Trainer · Training neu 18 Uhr · Grund: Halle besetzt (Beispielwert)"
+        ]
+      },
+      "scaffold_90": "Beispiel an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 4–5).",
+      "woerter_quelle": [
+        {
+          "wort": "abwälzen",
+          "erklaerung": "Kosten an andere weitergeben, etwa über einen höheren Preis"
+        },
+        {
+          "wort": "Abklärung",
+          "erklaerung": "Prüfung, ob etwas möglich ist; noch kein Entscheid"
+        },
+        {
+          "wort": "Detailhändler",
+          "erklaerung": "Firma, die Waren an die Kundschaft verkauft"
+        }
+      ],
+      "bruecke": [
+        "«Der Beitrag zeigt (Zeitmarke …): …»",
+        "«In unserem Betrieb heisst das: …»",
+        "«Das gilt nur, wenn …»"
+      ],
+      "karten": {
+        "lf3": {
+          "ref": "lm-17-2-stichwortnotizen",
+          "fuer": "für Aussagen aus dem Video"
+        },
+        "lf4": {
+          "ref": "lm-17-3-3b-schema",
+          "fuer": "für Pfeil, Grund und Bedingung"
+        }
+      }
+    }
+  },
+  "woerter_lf1": [
+    {
+      "wort": "Lieferpreis",
+      "erklaerung": "Preis, den der Händler unserem Betrieb für die Ware zahlt"
+    },
+    {
+      "wort": "Einfuhrland",
+      "erklaerung": "Land, in das die Ware geliefert wird"
+    },
+    {
+      "wort": "Berufsbildnerin",
+      "erklaerung": "Person, die mich im Lehrbetrieb ausbildet"
+    }
+  ],
+  "karten": {
+    "lf1": {
+      "ref": "hko-begriff-erklaeren",
+      "fuer": "für Handelsschranke, Ausfuhr und Einfuhr"
+    },
+    "lf2": {
+      "ref": "lm-17-3-3b-schema",
+      "fuer": "für das «weil» an jedem Pfeil"
+    },
+    "produkt": {
+      "ref": "lm-16-2-statement",
+      "fuer": "für den Aufbau Ihrer Erklärung",
+      "tun": "Einstieg mit einer Frage, Hauptteil mit den vier Stationen, Schluss mit der Bedingung."
+    }
+  }
+}

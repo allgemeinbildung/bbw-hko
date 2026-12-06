@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Seit einem halben Jahr fahre ich mit dem Roller zur Arbeit. Vor drei Monaten habe ich auf dem Heimweg kurz aufs Handy geschaut und eine Velofahrerin gestreift. Sie stürzte, konnte zwei Wochen nicht arbeiten, ihr Velo ist kaputt. Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen «grober Fahrlässigkeit» fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police. Bis Ende Monat soll ich mich melden. So viel habe ich nicht auf dem Konto. Ein Kollege meint: «Du bist doch versichert, die spinnen.» Ich will klären, wofür ich selbst geradestehe, obwohl ich versichert bin, wo das in meinem Alltag sonst noch gilt und was ich ändere, damit es nicht wieder so weit kommt.",
+  "situation_text": "Seit einem halben Jahr fahre ich mit dem Roller zur Arbeit. Vor drei Monaten habe ich auf dem Heimweg kurz aufs Handy geschaut und eine Velofahrerin gestreift. Sie stürzte, konnte zwei Wochen nicht arbeiten, ihr Velo ist kaputt. Meine Versicherung hat ihr CHF 14'000 bezahlt und schreibt mir jetzt: Wegen «grober Fahrlässigkeit» fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police. Bis Ende Monat soll ich mich melden. So viel habe ich nicht auf dem Konto. Ein Kollege meint: «Du bist doch versichert, die spinnen.» Unfall und Zahlen sind erfunden; in LF2 wählen Sie drei Situationen aus Ihrem eigenen Alltag. Ich will klären, wofür ich selbst geradestehe und was ich ändere.",
   "zahlen_tabelle": [
     {
       "label": "Von der Versicherung bezahlter Schaden",
@@ -78,7 +78,7 @@
   "mehrdeutigkeit": {
     "explizit": true,
     "trade_off": "Schutz durch die Versicherung vs. Verantwortung für mein Verhalten",
-    "hint": "Die Versicherung zahlt der Velofahrerin und holt einen Teil bei Ihnen zurück. Mehr Eigenverantwortung oder mehr Absicherung? Beides hat Gründe."
+    "hint": "Die Versicherung zahlt der Velofahrerin und holt einen Teil bei der Person im Fall zurück. Mehr Eigenverantwortung oder mehr Absicherung? Beides hat Gründe."
   },
   "quellen_anker": [
     {
@@ -114,7 +114,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie erstellen eine Haftungs-Übersicht für Ihren Alltag. LF1 liefert die Begriffe, LF2 vier eingeordnete Situationen, LF3 Belege dafür, was die Versicherung zahlt und was sie zurückfordert, LF4 Ihre drei begründeten Massnahmen.",
+  "leitfragen_intro": "Sie erstellen eine Haftungs-Übersicht zum Unfall auf S. 1 und zu drei Situationen aus Ihrem Alltag. LF1 liefert die Begriffe, LF2 die Einordnung, LF3 Belege, LF4 drei Massnahmen.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -128,14 +128,14 @@
       "scaffolding": {
         "strategien": [
           "S. 150: Drittperson, Selbstbehalt, «grob» (nur Beispiele). S. 151: Haftungsarten.",
-          "Regress heisst auch Rückgriff: Die Versicherung holt Geld bei Ihnen zurück."
+          "Regress heisst auch Rückgriff: Die Versicherung holt Geld bei der Person zurück."
         ],
         "satzanfaenge": [
           "«Haftpflicht heisst, dass ich …»",
           "«Eine Drittperson ist …, nicht aber …»",
           "«Grob fahrlässig ist zum Beispiel …»"
         ],
-        "produkt": "Mit diesen Begriffen schreiben Sie auf S. 9 zu jeder Situation die Notiz."
+        "produkt": "Mit diesen Begriffen schreiben Sie auf S. 8 zu jeder Situation die Notiz."
       },
       "loesung": {
         "kern": "Haftung, Drittperson, zwei Haftungsarten, Regress",
@@ -198,28 +198,28 @@
       "nr": 2,
       "bloom": "Anwenden",
       "knoten_ref": "Kap. 5.2 | S. 150-151 · Kap. 4.1 | S. 127 · eigener Fall",
-      "text": "Ordnen Sie vier Situationen aus Ihrem Alltag ein (etwa Velo, Sport, Geliehenes), eine davon der Unfall: Welche Haftung gilt (Kap. 5.2, S. 150–151), welche Versicherung ist zuständig (Kap. 4.1, S. 127)?",
+      "text": "Ordnen Sie den Unfall von S. 1 und drei Situationen aus Ihrem Alltag ein (etwa Velo, Sport, Geliehenes): Welche Haftung gilt (Kap. 5.2, S. 150–151), welche Versicherung ist zuständig (Kap. 4.1, S. 127)?",
       "liefert": "Vier eingeordnete Situationen",
       "antwortform": "schreibfeld",
       "feld_hoehe_mm": 45,
       "scaffolding": {
         "strategien": [
           "Motorfahrzeug: Haftung auch ohne Schuld (S. 150). Sonst meist nur bei Schuld (S. 151).",
-          "S. 127: Welche Versicherung, Pflicht oder freiwillig? Police: Ihre eigene, die der Eltern?"
+          "S. 127: Pflicht oder freiwillig? Police unbekannt: «Annahme: …» in die Notiz schreiben."
         ],
         "satzanfaenge": [
           "«Wenn ich …, hafte ich, weil …»",
           "«Zuständig wäre die …; sie ist …»",
           "«Ohne eigene Schuld hafte ich, wenn …»"
         ],
-        "produkt": "Die vier Situationen kommen auf S. 9, je mit Notiz: Art der Haftung, Versicherung."
+        "produkt": "Die vier Situationen kommen auf S. 8, je mit Notiz: Art der Haftung, Versicherung."
       },
       "loesung": {
         "kern": "Vier Situationen: Haftung und zuständige Versicherung",
         "zeilen": [
           {
             "label": "Vollständig",
-            "text": "Vier Situationen, eine davon der Unfall; je: wem der Schaden entsteht, Art der Haftung, zuständige Versicherung."
+            "text": "Der Unfall von S. 1 und drei Situationen aus dem eigenen Alltag; je: wem der Schaden entsteht, Art der Haftung, zuständige Versicherung."
           },
           {
             "label": "Zum Fall",
@@ -233,7 +233,7 @@
           },
           {
             "label": "Grenze",
-            "text": "Ob eine Privathaftpflicht besteht, steht in der eigenen Police oder der der Eltern (zu Hause oft mitversichert; Vertragssache, nicht belegt). Selber Haushalt: keine Drittperson (S. 150); dass dann keine Versicherung zahlt, ist Deutung."
+            "text": "Ob eine Privathaftpflicht besteht, steht in der eigenen Police oder der der Eltern (oft mitversichert; Vertragssache, nicht belegt). Wer es nicht weiss, schreibt «Annahme: …»; die Marke folgt der Annahme. Selber Haushalt: keine Drittperson (S. 150); dass dann keine Versicherung zahlt, ist Deutung."
           },
           {
             "label": "Häufiger Fehler",
@@ -267,32 +267,32 @@
   "handlungsprodukt": {
     "format": "Kommentierte Haftungs-Übersicht für meinen Alltag mit drei Massnahmen",
     "titel": "Meine Haftungs-Übersicht mit drei Massnahmen",
-    "format_detail": "Sie erstellen auf S. 9 eine Übersicht für sich selbst, mit drei Feldern und einer Legende. Feld «Vier Situationen»: vier Situationen aus Ihrem eigenen Alltag, in denen Sie haften könnten, eine davon der Unfall mit dem Roller. Jede Situation trägt eine Marke aus der Legende (Versicherung zahlt · Lücke – nicht gedeckt · zahle ich selbst) und eine Notiz in Stichworten: Art der Haftung, zuständige Versicherung, was an Ihnen hängen bleibt. Feld «Meine drei Massnahmen»: je eine Massnahme, die das Risiko vermeidet, eine, die es vermindert, und eine, die die Folgen absichert – je mit einem Satz Begründung; darunter ein Satz, der auf den Einwand des Kollegen antwortet. Feld «Was bei mir bleibt»: zwei Belege aus LF3 mit Fundstelle dafür, was trotz Versicherung zu Ihnen zurückkommt.",
+    "format_detail": "Sie erstellen auf S. 8 eine Übersicht für sich selbst, mit drei Feldern und einer Legende. Feld «Vier Situationen»: der Unfall mit dem Roller von S. 1 und drei Situationen aus Ihrem eigenen Alltag, in denen Sie haften könnten. Jede Situation trägt eine Marke aus der Legende (Versicherung zahlt · Lücke – nicht gedeckt · zahle ich selbst) und eine Notiz in Stichworten: Art der Haftung, zuständige Versicherung, was an der haftenden Person hängen bleibt. Feld «Meine drei Massnahmen»: je eine Massnahme, die das Risiko vermeidet, eine, die es vermindert, und eine, die die Folgen absichert – je mit einem Satz Begründung; darunter ein Satz, der auf den Einwand des Kollegen antwortet. Feld «Was bei mir bleibt»: zwei Belege aus LF3 mit Fundstelle dafür, was trotz Versicherung bei der haftenden Person bleibt. Zu zweit probieren Sie den Satz an den Kollegen aus: Ihr Gegenüber spielt den Kollegen und fragt nach, Sie antworten, dann tauschen Sie die Rollen.",
     "beschreibung": "Vor jede Situation schreibe ich eine Marke. «Versicherung zahlt»: Sie fordert nichts zurück. «Lücke»: Keine zahlt. «Zahle ich selbst»: Sie zahlt zuerst, ich einen Teil (Selbstbehalt, Regress).",
     "schritte": [
       {
         "label": "01 Begriffe klären",
-        "hint": "LF1 klärt die Begriffe. Teilen Sie S. 9 in die drei Felder des Produkts.",
+        "hint": "LF1 klärt die Begriffe. Teilen Sie S. 8 in die drei Felder des Produkts.",
+        "fundstelle": "S. 2"
+      },
+      {
+        "label": "02 Situationen ordnen",
+        "hint": "Aus LF2: Unfall von S. 1 und drei Situationen aus Ihrem Alltag, je mit Notiz.",
         "fundstelle": "S. 3"
       },
       {
-        "label": "02 Vier Situationen einordnen",
-        "hint": "Aus LF2: ins Feld «Vier Situationen» vier Situationen aus Ihrem Alltag, eine davon der Unfall. Notiz: Art der Haftung, Versicherung.",
-        "fundstelle": "S. 4"
+        "label": "03 Lücken belegen",
+        "hint": "Aus LF3: Notiz ergänzen, Marke setzen; zwei Belege (c) mit Fundstelle.",
+        "fundstelle": "S. 5"
       },
       {
-        "label": "03 Lücken belegen",
-        "hint": "Aus LF3: je Notiz ergänzen, was an Ihnen hängen bleibt, und Marke setzen. «Was bei mir bleibt»: zwei Belege aus LF3 (c) mit Fundstelle.",
+        "label": "04 Drei Massnahmen",
+        "hint": "Aus LF4: drei Massnahmen – je eine vermeidet, vermindert, sichert ab. Wichtigste zuoberst, je begründet. Darunter ein Satz an den Kollegen.",
         "fundstelle": "S. 6"
       },
       {
-        "label": "04 Massnahmen entscheiden",
-        "hint": "Aus LF4: drei Massnahmen – je eine vermeidet, vermindert, sichert ab. Wichtigste zuoberst, je begründet. Darunter ein Satz an den Kollegen.",
-        "fundstelle": "S. 7"
-      },
-      {
         "label": "05 Übersicht prüfen",
-        "hint": "Prüfen Sie mit den Kriterien. Zu zweit: Das Gegenüber spielt den Kollegen und fragt nach, Sie antworten frei. Tauschen. Dann S. 9 abgeben."
+        "hint": "Prüfen Sie mit den Kriterien. Zu zweit: Das Gegenüber spielt den Kollegen und fragt nach, Sie antworten frei. Tauschen. Dann S. 8 abgeben."
       }
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
@@ -442,7 +442,41 @@
           ]
         }
       ]
-    }
+    },
+    "rollen": [
+      {
+        "rolle": "Kollege",
+        "wer_bin_ich": "Sie sind ein Kollege der Person, die mit dem Roller eine Velofahrerin gestreift hat. Sie haben vom Unfall und vom Schreiben gehört.",
+        "was_weiss_ich": "Die Person ist versichert, und die Velofahrerin hat von der Versicherung CHF 14'000 erhalten. Jetzt schickt diese der Person ein Schreiben mit Forderungen. Sie finden das übertrieben.",
+        "was_will_ich": "Sie wollen die Person beruhigen. Für Sie ist klar: Wer versichert ist, muss nichts mehr zahlen.",
+        "wann_gebe_ich_nach": "Wenn die Person mit einem Beleg zeigt, wo Ihr «Du bist doch versichert» nicht ausreicht, und es in eigenen Worten sagt.",
+        "satzanfaenge": [
+          "Du bist doch versichert, also …",
+          "Warum sollst du etwas zahlen, wenn …?"
+        ],
+        "haltung": "Sie sind locker und meinen es gut. Sie haken nach, wenn etwas unklar bleibt.",
+        "stolpersteine": [
+          "Sie geben nicht schon beim ersten Beleg nach, sondern fragen nach.",
+          "Sie machen sich nicht über die Person oder die Versicherung lustig."
+        ]
+      },
+      {
+        "rolle": "Person mit dem Schreiben",
+        "wer_bin_ich": "Sie fahren mit dem Roller zur Arbeit. Vor drei Monaten haben Sie beim Blick aufs Handy eine Velofahrerin gestreift.",
+        "was_weiss_ich": "Die Velofahrerin hat von der Versicherung CHF 14'000 erhalten. Diese fordert nun CHF 2'800 von Ihnen zurück und den Selbstbehalt von CHF 1'000. Ein Kollege sagt: «Du bist doch versichert.»",
+        "was_will_ich": "Sie wollen dem Kollegen erklären, wofür Sie trotz Versicherung selbst geradestehen und was Sie ändern.",
+        "wann_gebe_ich_nach": "Sie bleiben bei Ihrer Antwort, bis der Kollege sie in eigenen Worten wiederholen kann.",
+        "satzanfaenge": [
+          "Versichert heisst, dass …",
+          "Bei mir bleibt …, weil …"
+        ],
+        "haltung": "Sie bleiben ruhig und freundlich. Der Kollege meint es nicht böse.",
+        "stolpersteine": [
+          "Sie geben dem Kollegen nicht einfach recht, nur um Ruhe zu haben.",
+          "Sie begründen mit einem Beleg und nicht nur mit «Ich finde»."
+        ]
+      }
+    ]
   },
   "feedback_kriterien": [
     {
@@ -469,13 +503,13 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Übersicht an einem anderen Fall; die Satzanfänge auf S. 4 helfen bei den ersten Notizen.",
+    "scaffold_90": "Das Beispiel auf S. 7 zeigt eine fertige Übersicht an einem anderen Fall; die Satzanfänge auf S. 3 helfen bei den ersten Notizen.",
     "scaffold_100": "Zeichnen Sie die Wirkungskette vom Blick aufs Handy bis zur Forderung und kreuzen Sie an, wo Ihre erste Massnahme ansetzt."
   },
   "methoden": [
     {
       "ref": "lm-17-1-sq3r",
-      "fuer": "für S. 5: mit einer Frage lesen, Belege finden",
+      "fuer": "für S. 4: mit einer Frage lesen, Belege finden",
       "tun": "Vor dem Lesen eine Frage notieren. Am Schluss: Wer schreibt, wozu?"
     },
     {
@@ -484,7 +518,7 @@
     },
     {
       "ref": "hko-wirkungskette",
-      "fuer": "für das Plus (S. 10): Kette vom Blick aufs Handy bis zur Forderung",
+      "fuer": "für das Plus (S. 9): Kette vom Blick aufs Handy bis zur Forderung",
       "beispiel": [
         "Trockenheit → Ernte fällt aus → Brot wird teurer",
         "→ wer wenig Geld hat, spart beim Essen"
@@ -620,7 +654,7 @@
       ]
     },
     {
-      "produkt": "Abgabe: Haftungs-Übersicht (S. 9)",
+      "produkt": "Abgabe: Haftungs-Übersicht (S. 8)",
       "vollstaendig_wenn": [
         "Vier Situationen mit Marke und Notiz, eine davon der Unfall",
         "Dazu zwei Belege im Feld «Was bei mir bleibt»",
@@ -645,12 +679,12 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 zur Quelle, LF4, Übersicht auf S. 9 beginnen",
+      "text": "LF3 zur Quelle, LF4: Handy beurteilen, Entscheid treffen",
       "aktiv": false
     },
     {
       "label": "Teil 3",
-      "text": "Übersicht fertigstellen, mit den Kriterien prüfen, Abschluss",
+      "text": "Auftrag (S. 7), Übersicht auf S. 8, mit den Kriterien prüfen, Abschluss",
       "aktiv": false
     }
   ],
@@ -675,7 +709,7 @@
     },
     {
       "sk": 5,
-      "wo": "Produkt (S. 9) + handlungsprodukt.schritte[3] — Massnahmen wählen und begründen, die zeigen, wofür ich selbst einstehe"
+      "wo": "Produkt (S. 8) + handlungsprodukt.schritte[3] — Massnahmen wählen und begründen, die zeigen, wofür ich selbst einstehe"
     }
   ],
   "spuren": {
@@ -685,19 +719,19 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Kap. 5.2 | S. 150-151",
-          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei Ihnen bleibt, je mit Seite (S. 150–151) und Fachbegriff.",
+          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei der versicherten Person bleibt, je mit Seite (S. 150–151) und Fachbegriff.",
           "liefert": "Belege zu Zahlung und Rückforderung",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
               "Ein Beleg ist eine Aussage mit Seite, nicht der ganze Absatz.",
-              "Wählen Sie die zwei Belege, die am besten zu Ihrem Unfall passen."
+              "Wählen Sie die zwei Belege, die am besten zum Unfall im Fall passen."
             ],
             "satzanfaenge": [
               "«Für meinen Unfall leite ich ab: …»"
             ],
-            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Seite. Die drei Marken sind auf S. 8 erklärt."
+            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Seite. Die drei Marken sind auf S. 1 erklärt."
           },
           "loesung": {
             "kern": "Versicherung zahlt – drei Dinge bleiben bei mir",
@@ -725,7 +759,7 @@
           "anlass": "«Wegen ‹grober Fahrlässigkeit› fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police.»",
           "fragen": [
             "Warum ist die Motorfahrzeughaftpflicht laut Lehrmittel Pflicht? Was bleibt trotzdem bei der Person, die den Schaden verursacht? Nennen Sie drei Dinge mit Seite.",
-            "Was davon ist bei Ihrem Unfall schon eingetreten? Zählt Ihr Blick aufs Handy als grob fahrlässig, und was sagt das Lehrmittel dazu nicht?"
+            "Was davon ist beim Unfall im Fall schon eingetreten? Zählt der Blick aufs Handy als grob fahrlässig, und was sagt das Lehrmittel dazu nicht?"
           ],
           "fragen_hilfen": [
             {
@@ -795,7 +829,7 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 5.2 · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Regel: Die Versicherung zahlt (S. 150). Praxis: Ein Teil kommt zu Ihnen zurück (S. 150–151). War Ihr Blick aufs Handy grob fahrlässig (Beispiele S. 150, «Fahrlässigkeit» S. 155)? Was zuerst: absichern oder anders fahren?",
+          "text": "Regel: Die Versicherung zahlt (S. 150). Praxis: Ein Teil kommt zurück (S. 150–151). War der Blick aufs Handy im Fall grob fahrlässig (Beispiele S. 150, «Fahrlässigkeit» S. 155)? Was zuerst: absichern oder anders fahren?",
           "liefert": "Entscheid für drei begründete Massnahmen",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 45,
@@ -855,7 +889,7 @@
           "Was im Fall geschieht",
           "Was ich daraus mache"
         ],
-        "hinweis": "Stichworte mit Seite genügen. Aus der letzten Zeile folgt, worauf Sie zuerst setzen: Das wird Ihre erste Massnahme (S. 9).",
+        "hinweis": "Stichworte mit Seite genügen. Aus der letzten Zeile folgt, worauf Sie zuerst setzen: Das wird Ihre erste Massnahme (S. 8).",
         "loesung_zeilen": [
           [
             "Die Motorfahrzeughaftpflicht ist Pflicht, damit Geschädigte berechtigte Forderungen in jedem Fall geltend machen können; sie übernimmt die Folgen (Kap. 5.2, S. 150)",
@@ -871,12 +905,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Das Beispiel auf S. 8 zeigt eine fertige Übersicht; die Satzanfänge zu LF3 (S. 5–6) helfen beim Belegen.",
+      "scaffold_90": "Das Beispiel auf S. 7 zeigt eine fertige Übersicht; die Satzanfänge zu LF3 (S. 4–5) helfen beim Belegen.",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«Bei meinem Unfall heisst das: …»",
@@ -899,19 +933,19 @@
           "nr": 3,
           "bloom": "Analysieren",
           "knoten_ref": "Quelle",
-          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei Ihnen bleibt, je mit Stelle und Fachbegriff.",
+          "text": "Schreiben Sie zwei Belege für Ihre Notiz: was bei der versicherten Person bleibt, je mit Stelle und Fachbegriff.",
           "liefert": "Belege zu Zahlung und Rückforderung",
           "antwortform": "fragen",
           "feld_hoehe_mm": 25,
           "scaffolding": {
             "strategien": [
               "Ein Beleg ist eine Aussage mit Stelle, nicht der ganze Absatz.",
-              "Wählen Sie die zwei Belege, die am besten zu Ihrem Unfall passen."
+              "Wählen Sie die zwei Belege, die am besten zum Unfall im Fall passen."
             ],
             "satzanfaenge": [
               "«Für meinen Unfall leite ich ab: …»"
             ],
-            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Stelle. Die drei Marken sind auf S. 8 erklärt."
+            "produkt": "Feld «Was bei mir bleibt»: zwei Belege mit Stelle. Die drei Marken sind auf S. 1 erklärt."
           },
           "loesung": {
             "kern": "Regress meist bei grobem Fehler; Opfer erhält alles",
@@ -949,7 +983,7 @@
           "anlass": "«Wegen ‹grober Fahrlässigkeit› fordere sie 20 Prozent zurück, also CHF 2'800; dazu schulde ich der Versicherung den Selbstbehalt von CHF 1'000 aus meiner Police.»",
           "fragen": [
             "Wann darf die Versicherung laut Quelle Geld zurückfordern? Wer erhält trotzdem alles? Wovon hängt die Höhe ab? Nennen Sie je eine Stelle.",
-            "Zählt Ihr Blick aufs Handy als grob fahrlässig? Was nennt die Quelle als Beispiele, und was sagt sie nicht zu Ihrem Fall?"
+            "Zählt der Blick aufs Handy im Fall als grob fahrlässig? Was nennt die Quelle als Beispiele, und was sagt sie nicht zum Fall?"
           ],
           "fragen_hilfen": [
             {
@@ -959,8 +993,8 @@
             },
             {
               "strategien": [
-                "Prüfen Sie Ihren Blick aufs Handy an den Beispielen der Quelle.",
-                "Achten Sie darauf, was die Quelle nicht sagt: Zahl, Höhe, Ihr Handy."
+                "Prüfen Sie den Blick aufs Handy im Fall an den Beispielen der Quelle.",
+                "Achten Sie darauf, was die Quelle nicht sagt: Zahl, Höhe, das Handy im Fall."
               ],
               "satzanfaenge": [
                 "«Bei mir kommt zurück: …, weil … (Abs. …)»",
@@ -996,13 +1030,13 @@
           "bloom": "Beurteilen",
           "knoten_ref": "Kap. 5.2 und Quelle · Regel ↔ Praxis im Fall",
           "pol_typ": "recht_praxis",
-          "text": "Das Gesetz erlaubt den Regress (Abs. 9). Beispiele für grobe Fahrlässigkeit: Abs. 12–15; Höhe je nach Fall: Abs. 20–22. War Ihr Blick aufs Handy grob fahrlässig? Was zuerst: absichern oder anders fahren?",
+          "text": "Das Gesetz erlaubt den Regress (Abs. 9). Beispiele für grobe Fahrlässigkeit: Abs. 12–15; Höhe je nach Fall: Abs. 20–22. War der Blick aufs Handy im Fall grob fahrlässig? Was zuerst: absichern oder anders fahren?",
           "liefert": "Entscheid für drei begründete Massnahmen",
           "antwortform": "schreibfeld",
           "feld_hoehe_mm": 60,
           "scaffolding": {
             "strategien": [
-              "Je ein Satz zu Regel und Praxis, dann Ihr Urteil: Es wird die erste Massnahme auf S. 9.",
+              "Je ein Satz zu Regel und Praxis, dann Ihr Urteil: Es wird die erste Massnahme auf S. 8.",
               "Wo «grob fahrlässig» beginnt, hängt vom Einzelfall ab. Abs. 12–15: Definition, Beispiele."
             ],
             "satzanfaenge": [
@@ -1078,12 +1112,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen der Quelle (S. 5)",
+        "fuer": "für das Lesen der Quelle (S. 4)",
         "beispiel": [
           "Frage: Warum ist Vereinssport beliebt? · Stichwort notiert: Freunde treffen (Absatz 2)"
         ]
       },
-      "scaffold_90": "Lesen Sie den Kasten «in Kürze» der Quelle gemeinsam und beantworten Sie a) zu zweit; das Beispiel auf S. 8 zeigt eine fertige Übersicht.",
+      "scaffold_90": "Lesen Sie den Kasten «in Kürze» der Quelle gemeinsam und beantworten Sie a) zu zweit; das Beispiel auf S. 7 zeigt eine fertige Übersicht.",
       "woerter_quelle": [
         {
           "wort": "Rückgriff",

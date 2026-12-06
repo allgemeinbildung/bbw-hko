@@ -1,0 +1,115 @@
+{
+  "id": "4.3.1_vielfalt_untersuchen_lernprompt",
+  "set_ref": "4.3.1_vielfalt_untersuchen_set",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-04",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Vielfalt untersuchen». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Sie sagen der KI zuerst, wer sie sein soll. So passt die Antwort besser zu Ihrer Aufgabe.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus Heft A ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: Vielfalt und Zusammenleben. Frag mich diese Begriffe ab: Integration, Assimilation, Lebensform. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Auch ein Lerncoach irrt sich: Bei einem Unterschied gilt Ihr Glossar."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und wer Sie sind. Dann passen ihre Fragen zu Ihrer Lage.",
+        "thema_bezug": "Ihre Forderung steht am Schluss Ihres Leserbriefs in Heft B.",
+        "beispiel_basis": "Ich bin in der Lehre und antworte auf einen Leserbrief zur Zuwanderung. Meine Forderung: [meine Forderung]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meine Forderung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Kontext ja, Namen nein: Schreiben Sie keine Namen in den Prompt."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie verlangen von der KI die andere Seite. Die KI nennt Einwände gegen Ihre Sicht. Welcher Einwand zählt, entscheiden Sie selbst.",
+        "thema_bezug": "Im Leserbrief beantworten Sie einen Einwand. Hier üben Sie das mit Satz 3 Ihres Fazits aus Heft A.",
+        "beispiel_basis": "Thema: Zusammenarbeit in einem gemischten Team. Mein Satz aus dem Fazit: [Satz 3 meines Fazits]. Nenne zwei Einwände dagegen, je in einem Satz. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Kollegin, die schon lange im Team arbeitet. Thema: Zusammenarbeit in einem gemischten Team. Mein Satz aus dem Fazit: [Satz 3 meines Fazits]. Nenne einen Einwand aus deiner Sicht und einen aus der Sicht einer Person, die neu im Team ist. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt Ihr Team nicht. Ein Einwand, der gut klingt, muss für Ihr Team nicht stimmen.",
+        "baukasten": {
+          "rolle": [
+            "eine Kollegin, die lange im Team ist",
+            "eine Person, die neu im Team ist",
+            "eine Leserin, die anders denkt"
+          ],
+          "kontext": [
+            "Satz 3 meines Fazits aus Heft A",
+            "meine Forderung aus Heft B",
+            "ein Argument aus meinem Leserbrief"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand aus der Sicht der Neuen nennen",
+            "einen Einwand zu den Regeln nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "quellen_anfordern",
+        "titel": "Quellen verlangen",
+        "erklaerung": "Sie verlangen von der KI zu einer Angabe eine Quelle. Eine Quelle ist die Stelle, an der man die Angabe nachlesen kann. So prüfen Sie, ob die Angabe stimmt.",
+        "thema_bezug": "Im Leserbrief stützen Sie zwei Argumente mit einem Beleg. Dafür brauchen Sie Angaben, die man nachlesen kann.",
+        "beispiel_basis": "Thema: Zuwanderung in die Schweiz. Mein Argument: [mein Argument]. Nenne mir zwei Quellen, in denen ich das nachlesen kann. Sag zu jeder, wie sie heisst und wer sie herausgibt. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Fachperson für Migration in der Schweiz. Mein Argument: [mein Argument]. Nenne mir zwei Quellen, in denen ich das nachlesen kann. Sag zu jeder, wie sie heisst und wer sie herausgibt. Sag auch, wenn du keine sichere Quelle kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI erfindet manchmal Quellen. Finden Sie eine Quelle nicht, ist sie kein Beleg für Ihren Leserbrief.",
+        "baukasten": {
+          "rolle": [
+            "eine Fachperson für Migration",
+            "ein Lerncoach",
+            "eine Lehrperson für Recht"
+          ],
+          "kontext": [
+            "mein Argument zu Push-Faktoren",
+            "mein Argument zur Personenfreizügigkeit",
+            "mein Argument zur vorläufigen Aufnahme"
+          ],
+          "aufgabe": [
+            "zwei Quellen nennen",
+            "sagen, wo ich nachlesen kann",
+            "sagen, wenn die Quelle unsicher ist"
+          ],
+          "format": [
+            "Name und Herausgeber",
+            "eine Zeile pro Quelle",
+            "kurze, einfache Sätze"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt fragt die KI zu Satz 3 Ihres Fazits aus Heft A. Im zweiten, im selben Chat, fragt sie zu Ihrer schwächeren Antwort.",
+      "prompt_1": "Du bist mein Lerncoach. Ich habe ein Interview zur Zusammenarbeit im Team geführt. Mein Satz aus dem Fazit: [Satz 3 meines Fazits]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib meinen Satz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Quellen verlangen"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihre Forderung aus Heft B. Dann verlangen Sie zu einem Einwand eine Quelle und prüfen sie nach.",
+      "prompt_1": "Thema: Zuwanderung in die Schweiz. Meine Forderung: [meine Forderung]. Nenne zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib meine Forderung nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Nimm Einwand Nummer [Nummer]. Nenne mir eine Quelle, in der ich die Angabe dazu nachlesen kann. Sag, wie sie heisst und wer sie herausgibt. Sag auch, wenn du keine sichere Quelle kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Ist Krieg ein Push-Faktor oder ein Pull-Faktor? Und guter Verdienst? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Krieg ist ein Push-Faktor: Er drückt Menschen weg. Guter Verdienst ist auch ein Push-Faktor.",
+      "pruefung": "Ich prüfe im Glossar: Krieg ist ein Push-Faktor, das stimmt. Guter Verdienst ist ein Pull-Faktor, er zieht Menschen an."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}

@@ -57,7 +57,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. Am Morgen taucht in meinem Feed ein kurzer Clip auf: Ein Mann im Anzug sagt in die Kamera, Lernende hätten ab dem nächsten Sommer fünf Ferientage weniger, beschlossen sei das schon. Unten läuft ein Logo, das amtlich aussieht, dazu wütende Musik. Am Mittag sehe ich denselben Clip wieder, am Abend ein drittes Mal, diesmal von einem anderen Konto geteilt. Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet. Einer schreibt «Frechheit, schickt das allen!», eine Kollegin fragt, wer das eigentlich sagt. Niemand antwortet ihr. Ich will den Clip meiner Freundin schicken, die auch in der Lehre ist. Dann stutze ich: Ich weiss nicht, wer der Mann ist, woher das Logo kommt und warum gerade ich den Clip so oft sehe. Bevor ich weiterleite, will ich klären, ob ich ihm glauben kann – und was ich künftig mit solchen Inhalten tue.",
+  "situation_text": "Ich bin im 1. Lehrjahr. Am Morgen taucht in meinem Feed ein kurzer Clip auf: Ein Mann im Anzug sagt in die Kamera, Lernende hätten ab dem nächsten Sommer fünf Ferientage weniger, beschlossen sei das schon. Unten läuft ein Logo, das amtlich aussieht, dazu wütende Musik. Am Mittag sehe ich denselben Clip wieder, am Abend ein drittes Mal, diesmal von einem anderen Konto geteilt. Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet, eine Kollegin fragt, wer das eigentlich sagt. Niemand antwortet ihr. Ich will den Clip meiner Freundin schicken. Dann stutze ich: Ich weiss nicht, wer der Mann ist, woher das Logo kommt und warum gerade ich den Clip so oft sehe. Bevor ich weiterleite, will ich klären, ob ich ihm glauben kann – und was ich künftig mit solchen Inhalten tue.",
   "zahlen_tabelle": [
     {
       "label": "Clip in meinem Feed gesehen",
@@ -104,7 +104,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie halten Ihre Mediennutzung in einem Protokoll mit Reflexion fest: LF1 liefert Merkmale von Manipulation und den Algorithmus, LF2 Herkunft, Check und Anzeige-Grund für fünf Inhalte, LF3 einen Befund zum Vergleich mit dem Protokoll, LF4 die Grenze der Checks und Ihre eigene Regel mit Begründung.",
+  "leitfragen_intro": "Sie halten Ihre Mediennutzung in einem Protokoll mit Reflexion fest: LF1 liefert Merkmale von Manipulation und den Algorithmus, LF2 Herkunft, Check und Anzeige-Grund für fünf Inhalte, LF3 einen Befund zum Vergleich, LF4 die Grenze der Checks und Ihre Regel.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -117,8 +117,8 @@
       "feld_hoehe_mm": 35,
       "scaffolding": {
         "strategien": [
-          "Tabelle S. 188: «Selektion» heisst Auswahl, «Sprache» Wortwahl. Wer wählt im Feed aus?",
-          "Fake News: S. 189, S. 447. Selbst tun: S. 189, «Selbstschutz», «Vertrauliche Quellen»."
+          "S. 188: «Selektion» = Auswahl, «Sprache» = Wortwahl. Algorithmus = Auswahl per Programm.",
+          "Filterblase: Man sieht fast nur, was zu den Ansichten passt. Fake News, Schutz: S. 189."
         ],
         "satzanfaenge": [
           "«Medien lenken meine Wahrnehmung, indem sie …»",
@@ -260,30 +260,30 @@
     }
   ],
   "handlungsprodukt": {
-    "format": "Mediennutzungs-Protokoll mit Reflexion: Tabelle mit fünf Inhalten aus Feed und Chat, darunter eine Reflexion mit eigener Regel",
+    "format": "Mediennutzungs-Protokoll mit Reflexion: Tabelle mit fünf Inhalten aus Feed und Chat, dazu eine Reflexion mit eigener Regel",
     "titel": "Mein Mediennutzungs-Protokoll mit Reflexion",
-    "format_detail": "Eine Seite: eine Tabelle mit fünf Inhalten, die Ihnen zuletzt angezeigt oder geschickt wurden, darunter der Clip aus der Situation, in den Spalten Inhalt · Woher · Fakt/Meinung · Merkmal · Warum? · Was ich tue. In «Merkmal» steht eines der vier Mittel aus LF1 oder was ein Check zeigt, etwa «kein Absender»; in «Warum?» ein möglicher Grund, warum Ihnen der Inhalt angezeigt wurde, etwa «ich folge dem Konto». Chat-Inhalte tragen Sie ohne Namen von Personen ein. Darunter eine Reflexion in drei bis vier Sätzen, die eine eigene Regel für zweifelhafte Inhalte begründet. Adressat: Sie selbst und eine Person aus dem Gruppenchat.",
-    "beschreibung": "Ich trage den Clip und vier weitere Inhalte in sechs Spalten ein (Inhalt, Woher, Fakt/Meinung, Merkmal, Warum?, Was ich tue). Darunter lege ich meine Regel fest.",
+    "format_detail": "Eine Tabelle auf einem separaten Blatt mit fünf Inhalten, die Ihnen zuletzt angezeigt oder geschickt wurden, darunter der Clip aus der Situation, in den Spalten Inhalt · Woher · Fakt/Meinung · Merkmal · Warum? · Was ich tue. In «Merkmal» steht eines der vier Mittel aus LF1 oder was ein Check zeigt, etwa «kein Absender»; in «Warum?» ein möglicher Grund, warum Ihnen der Inhalt angezeigt wurde, etwa «ich folge dem Konto». Chat-Inhalte tragen Sie ohne Namen von Personen ein. Dazu auf S. 8 eine Reflexion in drei bis vier Sätzen, die eine eigene Regel für zweifelhafte Inhalte begründet. Adressat: Sie selbst und eine Person aus dem Gruppenchat.",
+    "beschreibung": "Ich trage den Clip und vier weitere Inhalte in sechs Spalten ein (Inhalt, Woher, Fakt/Meinung, Merkmal, Warum?, Was ich tue). Dazu lege ich meine Regel fest.",
     "schritte": [
       {
         "label": "01 Merkmale klären",
         "hint": "Halten Sie mit LF1 die vier Mittel fest. In «Merkmal» steht eines davon oder was ein Check zeigt, etwa «kein Absender».",
-        "fundstelle": "S. 3"
+        "fundstelle": "S. 2"
       },
       {
         "label": "02 Fünf Inhalte eintragen",
         "hint": "Tragen Sie den Clip und die vier Inhalte aus LF2 ein, mit «Woher», «Fakt/Meinung» und «Warum?» (Anzeige). Chat ohne Namen.",
-        "fundstelle": "S. 4"
+        "fundstelle": "S. 3"
       },
       {
         "label": "03 Mit der Quelle vergleichen",
         "hint": "Vergleichen Sie Ihre Antwort c) aus LF3 mit Ihrem Protokoll: Was zeigt sich auch bei Ihnen? Ergänzen Sie «Was ich tue» – auch beim Clip.",
-        "fundstelle": "S. 6"
+        "fundstelle": "S. 5"
       },
       {
         "label": "04 Regel entscheiden",
-        "hint": "Schreiben Sie Ihre Regel aus LF4 unter die Tabelle: 3–4 Sätze, Ich-Form, mit Begründung, Gegenargument und dem, was sie kostet.",
-        "fundstelle": "S. 7"
+        "hint": "Schreiben Sie Ihre Regel aus LF4 auf S. 8: 3–4 Sätze, Ich-Form, mit Begründung, Gegenargument und dem, was sie kostet.",
+        "fundstelle": "S. 6"
       },
       {
         "label": "05 Mit Kriterien prüfen",
@@ -292,7 +292,7 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Protokoll (1 Seite): Tabelle mit 5 Inhalten aus Feed und Chat",
+      "Protokoll (1 Blatt): Tabelle mit 5 Inhalten aus Feed und Chat",
       "Reflexion in 3–4 Sätzen mit 1 eigenen Regel"
     ],
     "beispielbild": {
@@ -438,7 +438,7 @@
     }
   ],
   "lernfortschritt": {
-    "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu jeder Leitfrage.",
+    "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 7) und die Satzanfänge zu jeder Leitfrage.",
     "scaffold_100": "Prüfen Sie einen Inhalt aus Ihrem Protokoll ganz mit allen drei Checks und notieren Sie, ob Ihre Regel danach noch passt."
   },
   "methoden": [
@@ -621,7 +621,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4 mit eigener Regel",
+      "text": "LF3 mit Quelle bzw. Lehrmittel-Abschnitt, LF4 mit eigener Regel",
       "aktiv": false
     },
     {
@@ -797,7 +797,7 @@
               "«In meinem Alltag geht das nicht immer, weil …»",
               "«Meine Regel: Wenn …, dann … Dagegen spricht …»"
             ],
-            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion unter der Tabelle."
+            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion auf S. 8."
           },
           "loesung": {
             "kern": "Erwartungshorizont: drei Checks ↔ Alltag, Regel",
@@ -870,12 +870,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "lm-17-1-sq3r",
-        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 5)",
+        "fuer": "für das Lesen des Lehrmittel-Abschnitts (S. 4)",
         "beispiel": [
           "Frage: Wann öffnet die Bibliothek? · Stichwort notiert: bis 20 Uhr (Beispielwert, Absatz 2)"
         ]
       },
-      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 5).",
       "bruecke": [
         "«Das Lehrmittel sagt (S. …): …»",
         "«Bei meinen Inhalten zeigt sich das bei …»",
@@ -923,8 +923,8 @@
               },
               {
                 "label": "b)",
-                "text": "Geholfen hätten Absender prüfen (37 %, R. 6) oder seriöse Medien (51 %); der Chat fehlt in der Grafik. Seit 2018 (Studie 2026, Abb. 37/38): KI 66 % (2024: 22 %), Suchmaschinen 86 %, Messenger 76 %; Wikipedia 31 → 20 %. KI-Antworten klingen überzeugend, können aber falsch sein (S. 79).",
-                "quelle": "Quelle; Studie 2026, S. 44–45"
+                "text": "Geholfen hätten Absender prüfen (37 %, R. 6) oder seriöse Medien (51 %); der Chat fehlt in der Grafik. Studie 2026 (Abb. 37): Messenger 76 %, KI-Anwendungen 66 %; viele erreicht ein weitergeleiteter Clip also im Chat.",
+                "quelle": "Quelle; Studie 2026, Abb. 37"
               },
               {
                 "label": "c) Beispiel",
@@ -948,7 +948,7 @@
           "anlass": "«Im Gruppenchat unserer Klasse haben ihn zwei schon weitergeleitet.»",
           "fragen": [
             "Wie prüfen die Befragten laut Grafik (Stand 2018), ob eine Nachricht stimmt? Nennen Sie zwei häufige und zwei seltene Prüfwege, je mit Wert.",
-            "Im Chat haben zwei den Clip weitergeleitet: Welcher Prüfweg hätte geholfen? Was hat sich seit 2018 verändert (Studie 2026, QR-Seite): Wo informieren sich Jugendliche heute, und warum muss man KI-Antworten prüfen?"
+            "Im Chat haben zwei den Clip weitergeleitet: Welcher Prüfweg hätte geholfen? Wie viele Jugendliche informieren sich laut Studie 2026 (QR-Seite) über Messenger, wie viele über KI-Anwendungen?"
           ],
           "fragen_hilfen": [
             {
@@ -963,10 +963,10 @@
             },
             {
               "strategien": [
-                "Vergleichen Sie die Werte 2018 und 2026: Welche Wege sind neu oder wichtiger?"
+                "Suchen Sie in der Studie 2026 die Zeilen «Messenger» und «KI-Anwendungen»."
               ],
               "satzanfaenge": [
-                "«2026 nutzen … %; neu ist …»"
+                "«2026: … % Messenger, … % KI-Anwendungen.»"
               ]
             }
           ],
@@ -977,10 +977,10 @@
               "aussagen": [
                 {
                   "wer": "Aylin",
-                  "text": "Wenn eine KI-Antwort überzeugend klingt, stimmt sie auch.",
+                  "text": "KI-Anwendungen nutzt kaum jemand, um sich zu informieren.",
                   "loesung": {
                     "stimmt": false,
-                    "warum": "Nein. Sie kann überzeugend klingen und trotzdem falsch sein (JAMES 2026, S. 79)."
+                    "warum": "Nein. 66 % nutzen sie täglich oder mehrmals pro Woche (Abb. 37)."
                   }
                 },
                 {
@@ -1019,7 +1019,7 @@
               "«In meinem Alltag geht das nicht immer, weil …»",
               "«Meine Regel: Wenn …, dann … Dagegen spricht …»"
             ],
-            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion unter der Tabelle."
+            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion auf S. 8."
           },
           "loesung": {
             "kern": "Erwartungshorizont: drei Checks ↔ Alltag, Regel",
@@ -1089,12 +1089,12 @@
       },
       "methoden_ref_rezeption": {
         "ref": "hko-grafik-lesen",
-        "fuer": "für das Lesen der Grafik (S. 5)",
+        "fuer": "für das Lesen der Grafik (S. 4)",
         "beispiel": [
           "Was gemessen: Anteil, der täglich ein Buch liest · Wert: «jede vierte Person» (Beispielwert) · Aussage: Lesen ist eher selten"
         ]
       },
-      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 8) und die Satzanfänge zu LF3 (S. 5–6).",
+      "scaffold_90": "Beispiel des Protokolls an einem anderen Fall (S. 7) und die Satzanfänge zu LF3 (S. 5).",
       "woerter_quelle": [
         {
           "wort": "Mehrfachnennung",

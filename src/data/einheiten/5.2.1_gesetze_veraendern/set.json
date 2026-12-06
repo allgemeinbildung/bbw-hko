@@ -56,25 +56,29 @@
       "begriff": "Gewaltenteilung",
       "definition": "Die Macht im Staat ist auf drei Gewalten verteilt, die einander kontrollieren.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Gewaltenteilung verteilt die Macht auf drei Gewalten, die einander kontrollieren – auch den Gemeinderat mit seiner Regel für den Bahnhofplatz."
     },
     {
       "begriff": "Legislative",
       "definition": "Gesetzgebende Gewalt: Sie erlässt die Gesetze. Im Bund ist das das Parlament.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Legislative der Gemeinde erlässt Gesetze und kontrolliert, wie der Gemeinderat sie ausführt."
     },
     {
       "begriff": "Exekutive",
       "definition": "Ausführende Gewalt: Sie setzt die Gesetze um und regiert. Im Bund ist das der Bundesrat.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Der Gemeinderat hat die Regel für den Bahnhofplatz beschlossen und handelt damit als Exekutive der Gemeinde."
     },
     {
       "begriff": "Judikative",
       "definition": "Richterliche Gewalt: Die Gerichte urteilen, unabhängig von Parlament und Regierung.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Judikative besteht aus den Gerichten; sie urteilen unabhängig vom Gemeinderat, der die Regel für den Bahnhofplatz beschlossen hat."
     },
     {
       "begriff": "Verfassung",
@@ -86,19 +90,22 @@
       "begriff": "Verordnung",
       "definition": "Führt ein Gesetz genauer aus; braucht in der Regel ein Gesetz als Grundlage.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Eine Verordnung braucht ein Gesetz als Grundlage; darum fragt die Person im Fall, worauf sich die Regel für den Bahnhofplatz stützt."
     },
     {
       "begriff": "Rechtsgleichheit",
       "definition": "Vor dem Gesetz sind alle gleich; niemand darf diskriminiert werden, etwa wegen des Alters.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Regel gilt nur für Personen unter 18; das berührt die Rechtsgleichheit, denn vor dem Gesetz sind alle gleich."
     },
     {
       "begriff": "Rechtsstaat",
       "definition": "Staat, in dem die Macht geteilt und an Verfassung und Gesetz gebunden ist.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "In einem Rechtsstaat ist die Macht geteilt und an Verfassung und Gesetz gebunden, auch die des Gemeinderats."
     },
     {
       "begriff": "Unrechtsstaat",
@@ -110,7 +117,8 @@
       "begriff": "Verwaltungsgericht",
       "definition": "Gericht, das urteilt, wenn eine Privatperson mit dem Staat streitet.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Streitet eine Privatperson mit dem Staat, etwa um die Regel auf dem Bahnhofplatz, urteilt ein Verwaltungsgericht."
     },
     {
       "begriff": "Menschenrechte",
@@ -286,11 +294,11 @@
       },
       {
         "label": "02 Prüfpunkte",
-        "hint": "A2, Spalte 3 und 4: betroffener Prüfpunkt · mein Urteil. Werkzeug: Prüfpunkte aus Heft A (S. 4, 9)."
+        "hint": "A2, Spalte 3 und 4: betroffener Prüfpunkt · mein Urteil. Werkzeug: Prüfpunkte aus Heft A (S. 3, 8)."
       },
       {
         "label": "03 Weg und Mehrheit",
-        "hint": "Eigenes Blatt (nicht abgeben): Wer entscheidet wann? Wo bleibe ich fest, wo gebe ich nach? Heft B (S. 7, 9)."
+        "hint": "Eigenes Blatt (nicht abgeben): Wer entscheidet wann? Wo bleibe ich fest, wo gebe ich nach? Heft B (S. 6, 8)."
       },
       {
         "label": "04 Änderungsantrag",
@@ -323,16 +331,16 @@
         "heft": "A",
         "titel": "Durchgreifen – und wer kontrolliert das?",
         "inhalte": [
-          "Drei Prüfpunkte für jede Regel (S. 4, 9)",
-          "3B-Schema für die zwei Argumente (S. 7)"
+          "Drei Prüfpunkte für jede Regel (S. 3, 8)",
+          "3B-Schema für die zwei Argumente (S. 6)"
         ]
       },
       {
         "heft": "B",
         "titel": "Vom Ärger zum Anliegen – und wie es Gesetz wird",
         "inhalte": [
-          "Wegskizze: Station, wer entscheidet, was sich ändert (S. 9)",
-          "Fest bleiben oder nachgeben: mein Entscheid (S. 7, 9)"
+          "Wegskizze: Station, wer entscheidet, was sich ändert",
+          "Fest bleiben oder nachgeben: mein Entscheid (S. 6, 8)"
         ]
       }
     ],

@@ -1,0 +1,115 @@
+{
+  "id": "5.2.1_gesetze_veraendern_lernprompt",
+  "set_ref": "5.2.1_gesetze_veraendern_set",
+  "lehrgang": "EFZ_3J",
+  "version": "2.0.0",
+  "erstellt_am": "2026-12-04",
+  "lernprompt": {
+    "version": "1.2",
+    "thema_kontext": "Dieses Blatt gehört zur Einheit «Gesetze verändern». Ein Prompt ist Ihre Eingabe an die KI (künstliche Intelligenz).",
+    "techniken": [
+      {
+        "key": "rollen_prompting",
+        "titel": "Der KI eine Rolle geben",
+        "erklaerung": "Sie sagen der KI zuerst, wer sie sein soll. So passt die Antwort besser zu Ihrer Aufgabe.",
+        "thema_bezug": "Als Lerncoach fragt die KI Begriffe aus Heft A ab.",
+        "beispiel_basis": "Du bist mein Lerncoach. Thema: Rechtsstaat in der Schweiz. Frag mich diese Begriffe ab: Gewaltenteilung, Legislative, Exekutive. Sag mir die Lösung erst nach meiner Antwort. Antworte in kurzen, einfachen Sätzen. Stell immer nur eine Frage. Warte auf meine Antwort.",
+        "warnung": "Auch ein Lerncoach irrt sich: Bei einem Unterschied gilt Ihr Glossar."
+      },
+      {
+        "key": "kontextualisieren",
+        "titel": "Kontext geben",
+        "erklaerung": "Sie sagen der KI, worum es geht und wer Sie sind. Dann passen ihre Fragen zu Ihrer Lage.",
+        "thema_bezug": "Ihr Anliegen in einem Satz steht in Heft B bei Leitfrage 2.",
+        "beispiel_basis": "Ich bin in der Lehre und will, dass eine Regel geändert wird. Mein Anliegen: [mein Anliegen]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib mein Anliegen nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Kontext ja, Namen nein: Schreiben Sie keine Namen in den Prompt."
+      },
+      {
+        "key": "gegenposition_fordern",
+        "titel": "Gegenseite verlangen",
+        "erklaerung": "Sie verlangen von der KI die andere Seite. Die KI nennt Einwände gegen Ihre Sicht. Welcher Einwand zählt, entscheiden Sie selbst.",
+        "thema_bezug": "Im Vortrag aus Heft B antworten Sie auf einen Einwand. Hier üben Sie das mit Ihrem Anliegen.",
+        "beispiel_basis": "Thema: ein Anliegen, das eine neue Regel werden soll. Mein Anliegen: [mein Anliegen]. Nenne zwei Einwände dagegen, je in einem Satz. Schreib mein Anliegen nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Stimmbürgerin, die zuerst dagegen ist. Thema: ein Anliegen, das eine neue Regel werden soll. Mein Anliegen: [mein Anliegen]. Nenne einen Einwand aus deiner Sicht und einen aus der Sicht der Behörde, die zuständig wäre. Schreib mein Anliegen nicht neu. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI kennt Ihr Anliegen nur aus dem Prompt. Ein Einwand, der gut klingt, hat nicht schon eine Mehrheit hinter sich.",
+        "baukasten": {
+          "rolle": [
+            "eine Stimmbürgerin, die zuerst dagegen ist",
+            "ein Betrieb, den die Regel etwas kostet",
+            "eine Kollegin, die lieber weniger fordert"
+          ],
+          "kontext": [
+            "mein Anliegen aus Heft B",
+            "der erste Satz unseres Urteils aus Heft A",
+            "mein «Fest» und mein «Offen» aus Heft B"
+          ],
+          "aufgabe": [
+            "zwei Einwände nennen",
+            "einen Einwand zur Mehrheit nennen",
+            "einen Einwand zur Zuständigkeit nennen"
+          ],
+          "format": [
+            "ein Satz pro Einwand",
+            "nummeriert",
+            "kurze, einfache Sätze"
+          ]
+        }
+      },
+      {
+        "key": "quellen_anfordern",
+        "titel": "Quellen verlangen",
+        "erklaerung": "Sie verlangen von der KI zu einer Angabe eine Quelle. Eine Quelle ist die Stelle, an der man die Angabe nachlesen kann. So prüfen Sie, ob die Angabe stimmt.",
+        "thema_bezug": "Im Rechtsstaat-Check aus Heft A fragen Sie, wer eine Regel beschliessen darf. Das sollten Sie nachlesen können.",
+        "beispiel_basis": "Thema: Gesetze und Volksrechte in der Schweiz. Meine Aussage: [meine Aussage zur Regel]. Nenne mir zwei Quellen, in denen ich das nachlesen kann. Sag zu jeder, wie sie heisst und wer sie herausgibt. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "beispiel_fortgeschritten": "Du bist eine Fachperson für Staatskunde in der Schweiz. Meine Aussage: [meine Aussage zur Regel]. Nenne mir zwei Quellen, in denen ich das nachlesen kann. Sag zu jeder, wie sie heisst und wer sie herausgibt. Sag auch, wenn du keine sichere Quelle kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen.",
+        "warnung": "Die KI erfindet manchmal Quellen und Gesetzesartikel. Was Sie in der Quelle nicht finden, übernehmen Sie nicht.",
+        "baukasten": {
+          "rolle": [
+            "eine Fachperson für Staatskunde",
+            "ein Lerncoach",
+            "eine Lehrperson für Politik"
+          ],
+          "kontext": [
+            "meine Aussage zur Gewaltenteilung",
+            "meine Aussage zum Referendum",
+            "meine Aussage zur Volksinitiative"
+          ],
+          "aufgabe": [
+            "zwei Quellen nennen",
+            "sagen, wo ich nachlesen kann",
+            "sagen, wenn die Quelle unsicher ist"
+          ],
+          "format": [
+            "Name und Herausgeber",
+            "eine Zeile pro Quelle",
+            "kurze, einfache Sätze"
+          ]
+        }
+      }
+    ],
+    "stacking_seite_1": {
+      "technik_keys": [
+        "Der KI eine Rolle geben",
+        "Kontext geben"
+      ],
+      "logik_und_ziel": "Im ersten Prompt fragt die KI zum ersten Satz Ihres Urteils aus Heft A. Im zweiten, im selben Chat, fragt sie zu Ihrer schwächeren Antwort.",
+      "prompt_1": "Du bist mein Lerncoach. Wir haben geprüft, ob bei einer Regel die Macht geteilt ist. Unser Urteil: [erster Satz unseres Urteils]. Stell mir dazu zwei Fragen, eine nach der anderen. Schreib den Satz nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Welche meiner zwei Antworten war schwächer? Stell mir dazu eine letzte Frage. Sag mir nicht, was ich tun soll. Antworte in kurzen, einfachen Sätzen."
+    },
+    "stacking_seite_2": {
+      "technik_keys": [
+        "Gegenseite verlangen",
+        "Quellen verlangen"
+      ],
+      "logik_und_ziel": "Zuerst nennt die KI zwei nummerierte Einwände gegen Ihr Anliegen aus Heft B. Dann verlangen Sie zu einem Einwand eine Quelle und prüfen sie nach.",
+      "prompt_1": "Thema: ein Anliegen, das eine neue Regel werden soll. Mein Anliegen: [mein Anliegen]. Nenne zwei Einwände dagegen, je in einem Satz. Nummeriere sie. Schreib mein Anliegen nicht neu. Antworte in kurzen, einfachen Sätzen.",
+      "prompt_2": "Nimm Einwand Nummer [Nummer]. Nenne mir eine Quelle, in der ich die Angabe dazu nachlesen kann. Sag, wie sie heisst und wer sie herausgibt. Sag auch, wenn du keine sichere Quelle kennst. Ich prüfe jede Quelle nach. Antworte in kurzen, einfachen Sätzen."
+    },
+    "beispiel_dialog": {
+      "frage": "Du bist mein Lerncoach. Wer ist im Bund die Legislative, wer die Exekutive? Antworte in kurzen, einfachen Sätzen.",
+      "antwort": "Die Legislative ist das Parlament: Es erlässt die Gesetze. Die Exekutive ist das Bundesgericht.",
+      "pruefung": "Ich prüfe im Glossar: Das Parlament stimmt. Die Exekutive im Bund ist der Bundesrat, nicht das Bundesgericht."
+    },
+    "prompt_vorlage": "Ein guter Prompt nennt vier Dinge: Rolle, Kontext, Aufgabe, Form der Antwort."
+  }
+}

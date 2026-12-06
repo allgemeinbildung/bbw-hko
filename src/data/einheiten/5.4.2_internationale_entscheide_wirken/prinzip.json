@@ -1,0 +1,184 @@
+{
+  "id": "5.4.2_internationale_entscheide_wirken_prinzip",
+  "modul": "5.4",
+  "kompetenz_nr": "5.4.2",
+  "topic_slug": "internationale_entscheide_wirken",
+  "lehrgang": "EFZ_4J",
+  "version": "2.1.0",
+  "erstellt_am": "2026-12-05",
+  "kern_kompetenzversprechen": "Ich kann an einem Beispiel erklären, wie ein Entscheid im Ausland meinen Alltag und den Alltag anderer verändert, und eine mögliche Reaktion begründen.",
+  "bloom_zielprofil": {
+    "LF1": "K2",
+    "LF2": "K3",
+    "LF3": "K4",
+    "LF4": "K4"
+  },
+  "herausforderungen": {
+    "A": {
+      "herausforderung": "Folgen eines Entscheids erklären",
+      "konfliktart": "Zugang zum Markt vs. Kosten auffangen",
+      "handlungsprodukt_typ": "Mündliche Wirkungserklärung von etwa 75 Sekunden für eine neue Lernende, gestützt auf einen Stichwortzettel mit vier Stationen, einer Fundstelle und einer Bedingung",
+      "kompetenzen": [
+        "5.4.2"
+      ],
+      "transferrable": true
+    },
+    "B": {
+      "herausforderung": "Interessen abwägen und Empfehlung begründen",
+      "konfliktart": "Zugang zum Markt vs. Schutz vor Konkurrenz",
+      "handlungsprodukt_typ": "Mündliches Empfehlungsstatement von etwa 90 Sekunden an die Filialleitung, gestützt auf eine Stichwortkarte mit zwei Interessen, je einer Folge, Empfehlung und Bedingung",
+      "kompetenzen": [
+        "5.4.2"
+      ],
+      "transferrable": true
+    }
+  },
+  "sk_pro_situation": {
+    "A": [
+      9,
+      2,
+      6
+    ],
+    "B": [
+      11,
+      5,
+      6
+    ]
+  },
+  "sk_schnittmenge_kn": {
+    "primary": [
+      6,
+      9,
+      11
+    ]
+  },
+  "aspekte": {
+    "Wirtschaft": "R4",
+    "Politik": "R2"
+  },
+  "modi_units": [
+    "Produktion mündlich"
+  ],
+  "modi_kn": [
+    "Rezeption schriftlich und bildlich",
+    "Produktion mündlich",
+    "Interaktion und Kollaboration mündlich",
+    "Produktion schriftlich und bildlich"
+  ],
+  "mehrdeutigkeits_architektur": {
+    "trade_off_raum": [
+      "Zugang zum Markt vs. Kosten auffangen",
+      "Zugang zum Markt vs. Schutz vor Konkurrenz",
+      "Handlungsspielraum vs. Verlässlichkeit gemeinsamer Regeln"
+    ],
+    "verbindlich": "Ein leichterer Zugang zum Markt kann einer Gruppe helfen und eine andere belasten. Beide Interessen sind zu prüfen, bevor eine Reaktion begründet wird."
+  },
+  "dekontextualisierungs_anker": {
+    "anker_statement": "Internationale Entscheide verändern den Zugang zum Markt. Wer die Folgen erklären will, zeigt, wie Beteiligte reagieren und welchen Spielraum Regeln lassen.",
+    "transferfeld": "Übertragbar auf jede Änderung von Regeln für den Handel über die Grenze, die Betriebe, Kundschaft und Beschäftigte unterschiedlich trifft (z. B. neue Einfuhrbedingungen für Schutzausrüstung, gegenseitige Anerkennung von Berufsabschlüssen, neue Vorgaben für Lebensmittelverpackungen)."
+  },
+  "zirkularitaet": {
+    "r1_aktuell": "T5 — Wirtschaft R4 (Wirtschaftsakteure, staatliches Handeln, globale Abhängigkeiten), Politik R2 (Interessen verschiedener Akteure); Sprachmodus Produktion mündlich R2.",
+    "r2_voraussicht": "T6 'Mein eigenes Zuhause' — Wirtschaft R5, Wohnungsmarkt",
+    "r3_voraussicht": "T8 'Arbeiten in der Zukunft' — Wirtschaft R6, Arbeitsmarkt"
+  },
+  "quellen_anker": {
+    "chapters": [
+      {
+        "ref": "Kap. 11.2",
+        "titel": "Globalisierung — Handelsschranken, Spezialisierung, Folgen",
+        "seiten": "Seite 272-275"
+      },
+      {
+        "ref": "Kap. 6.6",
+        "titel": "Interessengruppen — Interessen und Verbände",
+        "seiten": "Seite 172, 177-179"
+      },
+      {
+        "ref": "Kap. 11.1",
+        "titel": "Schweiz – EU — bilaterale Verträge, WTO",
+        "seiten": "Seite 267-268, 271"
+      },
+      {
+        "ref": "Kap. 16.2",
+        "titel": "Statement — Aufbau",
+        "seiten": "Seite 368"
+      }
+    ],
+    "konzepte": [
+      "Globalisierung",
+      "Handelsschranke",
+      "Zoll",
+      "Spezialisierung",
+      "Arbeitsteilung",
+      "Import und Export",
+      "Interessenkonflikt",
+      "Verband",
+      "Arbeitgeberverband",
+      "Gewerkschaft",
+      "Vernehmlassung",
+      "bilaterales Abkommen",
+      "Marktzugang",
+      "WTO",
+      "Statement"
+    ]
+  },
+  "hybrid_situation_spec": {
+    "max_woerter": 120,
+    "perspektive": "ICH",
+    "must_activate_trade_offs_min": 1,
+    "must_combine_herausforderungen": [
+      "A",
+      "B"
+    ],
+    "persona_neutral": "Lernende/r EFZ, 3. Lehrjahr · eigener Lehrbetrieb · eigener Wohnort (Stufe 2: der Fall ist neu, nicht die Person)",
+    "endet_mit_leitfrage": true,
+    "lehrjahr_constraint": "match_units",
+    "qualitaetskriterien": [
+      "Eine Szene — nicht zwei separate Mini-Herausforderungen aneinandergereiht.",
+      "Konfliktart beider Herausforderungen ist sichtbar, ohne explizit benannt zu werden.",
+      "Mindestens ein Spannungsfeld aus trade_off_raum spannt sich auf.",
+      "Der Fall ist neu: anderer Gegenstand, andere Beteiligte, andere Regel als in A und B — die Persona bleibt neutral und identisch.",
+      "Leitfrage am Ende benennt die Spannung explizit, ohne Antwort vorzugeben."
+    ],
+    "fall_ausschluss_hefte_und_auftrag": [
+      "Nachtbuslinie",
+      "Batteriepass"
+    ]
+  },
+  "modi_pro_heft": {
+    "A": [
+      "Produktion mündlich"
+    ],
+    "B": [
+      "Produktion mündlich"
+    ]
+  },
+  "kn_kriterien_verteilung": {
+    "A": [
+      "Fachkorrektheit",
+      "Wirtschaftliches Prinzip"
+    ],
+    "B": [
+      "Argumentation",
+      "Position / Werthaltung"
+    ]
+  },
+  "pol_typ_verteilung": {
+    "A": {
+      "ohne_medien": "modell_eigener_fall",
+      "mit_medien": "lehrmittel_quelle"
+    },
+    "B": {
+      "ohne_medien": "position_gegenposition",
+      "mit_medien": "position_gegenposition"
+    }
+  },
+  "mindmap_zentrum_kurz": "Entscheid und Zugang zum Markt",
+  "modi_auftrag": [
+    "Rezeption schriftlich und bildlich",
+    "Produktion schriftlich und bildlich"
+  ],
+  "modi_auftrag_herleitung": "modi_kn − (modi_pro_heft.A ∪ modi_pro_heft.B) = drei Modi; Sonderfall drei: Rezeption und Produktion schriftlich und bildlich kommen je in zwei KN-Formen vor, Interaktion mündlich nur im Fachgespräch — sie wird in beiden Heften bei LF4 geübt",
+  "auftrag_lebensbereich": "Freiwilliges Engagement in der Freizeit"
+}

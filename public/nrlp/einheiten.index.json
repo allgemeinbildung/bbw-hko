@@ -230,61 +230,60 @@
     "kompetenz_nr": "1.1.1",
     "abgedeckte_kompetenzen": [
       "1.1.1",
+      "1.1.2",
       "1.1.3"
     ],
     "slug": "konflikt_kommunizieren",
-    "titel": "Ich erkenne meine Rechte im Konflikt, wähle Kanal und Ton adressatengerecht und führe ein Konfliktgespräch so, dass die Beziehung trägt.",
-    "einheit_titel": "Im Konflikt kommunizieren",
+    "titel": "Ich kann eine passende Information zur Ausbildung finden, damit mein Anliegen begründen und es in einem Gespräch oder digital so vorbringen, dass eine Klärung möglich wird.",
+    "einheit_titel": "Konflikte in der Ausbildung klären",
     "lehrgang": "EFZ_3J",
     "lehrgaenge": [
       "EFZ_3J",
       "EFZ_4J"
     ],
     "modul": "1.1",
-    "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+    "modul_titel": "Ins Berufsleben einsteigen — Konflikte klären",
     "thema_nr": 1,
     "themen": [
       "T1"
     ],
     "aspekte": [
       "Recht",
+      "Ethik",
       "Identität und Sozialisation",
-      "Technologische und digitale Transformation",
-      "Ethik"
+      "Technologische und digitale Transformation"
     ],
-    "dominanter_aspekt": "Ethik",
+    "dominanter_aspekt": "Recht",
     "sk": [
-      1,
+      2,
       4,
       6,
-      7,
-      11
+      8
     ],
     "sprachmodi": [
       "Rezeption schriftlich und bildlich",
-      "Interaktion und Kollaboration schriftlich",
-      "Interaktion und Kollaboration mündlich"
+      "Interaktion und Kollaboration mündlich",
+      "Interaktion und Kollaboration digital"
     ],
     "herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
     "hf_titel": {
-      "A": "Aufgabe gegen die Abmachung — was steht eigentlich im Lehrvertrag?",
-      "B": "Kritik per Chat — welcher Kanal trägt diese Antwort?",
-      "C": "Aussprache vorbereiten — vier Ohren statt vier Vorwürfe"
+      "A": "Übung gestrichen – wie spreche ich es an?",
+      "B": "Kritik im Gruppenkanal – wo stelle ich es richtig?",
+      "C": null
     },
     "hat_kn": true,
     "hat_begleiter": true,
     "hat_ki": true,
     "hat_lernprompt": true,
     "hat_lernbegleiter": true,
-    "hat_methoden": false,
+    "hat_methoden": true,
     "hat_dossier": false,
-    "hat_spuren": false,
-    "hat_medien": false,
-    "hybrid_situation_titel": "Critical Incident — der Brief vom Lehrlingsverantwortlichen",
+    "hat_spuren": true,
+    "hat_medien": true,
+    "hybrid_situation_titel": "Ein falscher Eintrag im Kurs",
     "kn_typen": [
       {
         "typ": "fachgespraech",
@@ -299,7 +298,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 30
+    "bundle_dateien": 26
   },
   {
     "id": "1.1.1_lehrvertrag_orientieren",
@@ -449,61 +448,57 @@
     "entwurf_komponenten": [],
     "kompetenz_nr": "1.1.1",
     "abgedeckte_kompetenzen": [
-      "1.1.1",
-      "1.1.3"
+      "1.1.1"
     ],
     "slug": "rechte_verstehen_nutzen",
-    "titel": "Ich kläre Tatbestand und Rechtsgrundlage aus geeigneten Quellen, beurteile meine Rolle und Verantwortung gegenüber dem Adressaten und beantworte eine rechtliche Anfrage schriftlich, begründet und adressatengerecht.",
-    "einheit_titel": "Rechte verstehen & nutzen",
+    "titel": "Ich kann Informationen zu meiner Ausbildung gezielt nutzen, um eine Regel zu prüfen und in einem Konflikt einen begründeten nächsten Schritt zu vereinbaren.",
+    "einheit_titel": "Rechte verstehen und nutzen",
     "lehrgang": "EFZ_3J",
     "lehrgaenge": [
       "EFZ_3J",
       "EFZ_4J"
     ],
     "modul": "1.1",
-    "modul_titel": "Ich finde mich in meiner Ausbildung zurecht und kommuniziere konstruktiv",
+    "modul_titel": "Ins Berufsleben einsteigen — mit Regeln umgehen",
     "thema_nr": 1,
     "themen": [
       "T1"
     ],
     "aspekte": [
       "Recht",
-      "Technologische und digitale Transformation",
       "Ethik",
       "Identität und Sozialisation"
     ],
     "dominanter_aspekt": "Recht",
     "sk": [
-      1,
-      3,
+      2,
+      4,
       6,
-      7,
-      11
+      8
     ],
     "sprachmodi": [
       "Rezeption schriftlich und bildlich",
-      "Produktion schriftlich und bildlich"
+      "Interaktion und Kollaboration mündlich"
     ],
     "herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
     "hf_titel": {
-      "A": "Darf der Betrieb das verlangen? — mein Regel-Spickzettel zum Lehrvertrag",
-      "B": "Tatbestand, Rechtslage, Rechtsfolge — ich löse zwei Fälle wie eine Juristin",
-      "C": "Antwort an meinen Mitlernenden — E-Mail oder WhatsApp?"
+      "A": "Ferienwoche offen – wie bringe ich meinen Wunsch ein?",
+      "B": "Zehn Stunden im Plan – was rate ich Noor?",
+      "C": null
     },
     "hat_kn": true,
     "hat_begleiter": true,
     "hat_ki": true,
     "hat_lernprompt": true,
     "hat_lernbegleiter": true,
-    "hat_methoden": false,
+    "hat_methoden": true,
     "hat_dossier": false,
-    "hat_spuren": false,
-    "hat_medien": false,
-    "hybrid_situation_titel": "Mini Case — die Lohnabzug-Anfrage um 21 Uhr",
+    "hat_spuren": true,
+    "hat_medien": true,
+    "hybrid_situation_titel": "Am Kurstag im Betrieb einspringen",
     "kn_typen": [
       {
         "typ": "fachgespraech",
@@ -518,7 +513,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 30
+    "bundle_dateien": 26
   },
   {
     "id": "1.1.2_unterlagen_ordnen",
@@ -741,14 +736,15 @@
       "1.2.2"
     ],
     "slug": "ki_kompetenznachweis_vorbereiten",
-    "titel": "Ich kann KI-Werkzeuge gezielt einsetzen, um mich auf einen Kompetenznachweis vorzubereiten, und entscheide dabei begründet, wo ich der KI vertraue und wo ich ihre Ergebnisse selbst überprüfe.",
-    "einheit_titel": "Mit KI auf den Kompetenznachweis vorbereiten",
+    "titel": "Ich kann mich gezielt vorbereiten, indem ich eine KI um passende Hilfe bitte, ihre Aussagen prüfe und mein Können selbst zeige.",
+    "einheit_titel": "Mit KI üben und Antworten prüfen",
     "lehrgang": "EFZ_3J",
     "lehrgaenge": [
-      "EFZ_3J"
+      "EFZ_3J",
+      "EFZ_4J"
     ],
     "modul": "1.2",
-    "modul_titel": "Ich lerne effektiv und setze meine Ressourcen effizient ein",
+    "modul_titel": "Ins Berufsleben einsteigen — mit KI lernen",
     "thema_nr": 1,
     "themen": [
       "T1"
@@ -759,25 +755,23 @@
     ],
     "dominanter_aspekt": "Technologische und digitale Transformation",
     "sk": [
-      1,
       2,
-      3,
-      5,
-      11
+      4,
+      6,
+      8
     ],
     "sprachmodi": [
-      "Interaktion und Kollaboration digital",
-      "Rezeption schriftlich und bildlich"
+      "Rezeption schriftlich und bildlich",
+      "Interaktion und Kollaboration digital"
     ],
     "herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
     "hf_titel": {
-      "A": "Die KI antwortet sofort — aber lerne ich dabei etwas?",
-      "B": "Die KI nennt Quellen — aber gibt es sie wirklich?",
-      "C": "Soll die KI für mich lernen — oder ich mit ihr?"
+      "A": "Die KI erklärt es sofort – kann ich es selbst?",
+      "B": "Die KI fasst zusammen – darf ich das weitergeben?",
+      "C": null
     },
     "hat_kn": true,
     "hat_begleiter": true,
@@ -786,9 +780,9 @@
     "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
-    "hat_spuren": false,
-    "hat_medien": false,
-    "hybrid_situation_titel": "Drei Tage vor dem KN — die fertige Zusammenfassung im Klassenchat",
+    "hat_spuren": true,
+    "hat_medien": true,
+    "hybrid_situation_titel": "Die Einweisung am Tauschregal",
     "kn_typen": [
       {
         "typ": "fachgespraech",
@@ -803,7 +797,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 30
+    "bundle_dateien": 26
   },
   {
     "id": "1.3.1_konsum_verantworten",
@@ -1552,25 +1546,25 @@
     "entwurf_komponenten": [],
     "kompetenz_nr": "3.2.1",
     "abgedeckte_kompetenzen": [
-      "3.2.1"
+      "3.2.1",
+      "3.2.2"
     ],
     "slug": "ernaehrung_nachhaltig_gestalten",
-    "titel": "Ich kann meine eigene Ernährung an belegten Zahlen prüfen und daraus begründet entscheiden, welche Änderung wie viel bewirkt — und wen sie etwas kostet.",
-    "einheit_titel": "Mein Essen in Zahlen",
+    "titel": "Ich kann Essgewohnheiten in unserer Gesellschaft reflektieren, Möglichkeiten nachhaltiger Ernährung beschreiben und den Preis eines Essens anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und dabei abwägen, was günstig ist und was Ressourcen schont.",
+    "einheit_titel": "Ernährung nachhaltig gestalten",
     "lehrgang": "EFZ_4J",
     "lehrgaenge": [
       "EFZ_4J"
     ],
     "modul": "3.2",
-    "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+    "modul_titel": "Bewusst konsumieren und handeln — Ernährung nachhaltig gestalten",
     "thema_nr": 3,
     "themen": [
       "T3"
     ],
     "aspekte": [
       "Ökologie",
-      "Wirtschaft",
-      "Ethik"
+      "Wirtschaft"
     ],
     "dominanter_aspekt": "Ökologie",
     "sk": [
@@ -1581,18 +1575,16 @@
     ],
     "sprachmodi": [
       "Produktion multimedial",
-      "Rezeption audiovisuell",
       "Interaktion und Kollaboration schriftlich"
     ],
     "herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
     "hf_titel": {
-      "A": "Drei Tage auf dem Teller",
-      "B": "Der Weg zurück",
-      "C": "Was sich ändern liesse"
+      "A": "Grillabend im Verein: Was steckt auf dem Rost?",
+      "B": "Resten zum halben Preis: Lohnt sich das?",
+      "C": null
     },
     "hat_kn": true,
     "hat_begleiter": true,
@@ -1601,9 +1593,9 @@
     "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
-    "hat_spuren": false,
-    "hat_medien": false,
-    "hybrid_situation_titel": "Der Automat und die 40 Prozent",
+    "hat_spuren": true,
+    "hat_medien": true,
+    "hybrid_situation_titel": "Zwei Menüpläne fürs Klassenlager",
     "kn_typen": [
       {
         "typ": "fachgespraech",
@@ -1618,7 +1610,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 30
+    "bundle_dateien": 26
   },
   {
     "id": "3.2.1_konsumfolgen_beurteilen",
@@ -1703,7 +1695,7 @@
       "3.2.2"
     ],
     "slug": "wahre_kosten",
-    "titel": "Ich kann aufdecken, welche Kosten im Preis eines Produkts fehlen, und begründet entscheiden, wer sie tragen soll.",
+    "titel": "Ich kann Konsumgewohnheiten reflektieren, Möglichkeiten nachhaltigen Konsums beschreiben und einen Preis anhand von Herstellung, Transport, Angebot und Nachfrage beurteilen — und begründen, wer die Kosten tragen soll, die nicht im Preis stehen.",
     "einheit_titel": "Der Preis sagt nicht die Wahrheit",
     "lehrgang": "EFZ_3J",
     "lehrgaenge": [
@@ -1711,38 +1703,35 @@
       "EFZ_4J"
     ],
     "modul": "3.2",
-    "modul_titel": "Ich konsumiere täglich, was Folgen für Umwelt und Gesellschaft hat",
+    "modul_titel": "Bewusst konsumieren und handeln — versteckte Kosten beurteilen",
     "thema_nr": 3,
     "themen": [
       "T3"
     ],
     "aspekte": [
-      "Wirtschaft",
       "Ökologie",
+      "Wirtschaft",
       "Ethik"
     ],
-    "dominanter_aspekt": "Wirtschaft",
+    "dominanter_aspekt": "Ethik",
     "sk": [
       1,
+      3,
       5,
-      6,
-      9,
-      11
+      9
     ],
     "sprachmodi": [
-      "Rezeption audiovisuell",
       "Produktion multimedial",
       "Interaktion und Kollaboration schriftlich"
     ],
     "herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
     "hf_titel": {
-      "A": "Warum kostet Vanille plötzlich das Vierfache?",
-      "B": "Soll der Staat den Preis steuern?",
-      "C": "Das 199-Franken-Handy"
+      "A": "Das zweite Preisschild: Was kostet mein Handy wirklich?",
+      "B": "Warum die Schokolade teurer wird",
+      "C": null
     },
     "hat_kn": true,
     "hat_begleiter": true,
@@ -1751,9 +1740,9 @@
     "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
-    "hat_spuren": false,
-    "hat_medien": false,
-    "hybrid_situation_titel": "Zwei Jacken und eine Gemeinderechnung",
+    "hat_spuren": true,
+    "hat_medien": true,
+    "hybrid_situation_titel": "Shirts für die Abschlussfeier",
     "kn_typen": [
       {
         "typ": "fachgespraech",
@@ -1768,7 +1757,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 30
+    "bundle_dateien": 26
   },
   {
     "id": "3.3.1_kaufvertrag_beurteilen",
@@ -1892,9 +1881,9 @@
     },
     "hat_kn": true,
     "hat_begleiter": true,
-    "hat_ki": false,
-    "hat_lernprompt": false,
-    "hat_lernbegleiter": false,
+    "hat_ki": true,
+    "hat_lernprompt": true,
+    "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
     "hat_spuren": true,
@@ -1914,7 +1903,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 18
+    "bundle_dateien": 26
   },
   {
     "id": "4.2.1_risiken_absichern",
@@ -1964,9 +1953,9 @@
     },
     "hat_kn": true,
     "hat_begleiter": true,
-    "hat_ki": false,
-    "hat_lernprompt": false,
-    "hat_lernbegleiter": false,
+    "hat_ki": true,
+    "hat_lernprompt": true,
+    "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
     "hat_spuren": true,
@@ -1986,7 +1975,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 18
+    "bundle_dateien": 26
   },
   {
     "id": "4.3.1_vielfalt_untersuchen",
@@ -2039,9 +2028,9 @@
     },
     "hat_kn": true,
     "hat_begleiter": true,
-    "hat_ki": false,
-    "hat_lernprompt": false,
-    "hat_lernbegleiter": false,
+    "hat_ki": true,
+    "hat_lernprompt": true,
+    "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
     "hat_spuren": true,
@@ -2061,7 +2050,7 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 18
+    "bundle_dateien": 26
   },
   {
     "id": "5.2.1_gesetze_veraendern",
@@ -2111,9 +2100,9 @@
     },
     "hat_kn": true,
     "hat_begleiter": true,
-    "hat_ki": false,
-    "hat_lernprompt": false,
-    "hat_lernbegleiter": false,
+    "hat_ki": true,
+    "hat_lernprompt": true,
+    "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
     "hat_spuren": true,
@@ -2133,54 +2122,52 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 18
+    "bundle_dateien": 26
   },
   {
-    "id": "5.4.2_internationale_entscheide_wirken_4j",
+    "id": "5.4.2_internationale_entscheide_wirken",
     "status": "entwurf",
     "entwurf_komponenten": [],
     "kompetenz_nr": "5.4.2",
     "abgedeckte_kompetenzen": [
       "5.4.2"
     ],
-    "slug": "internationale_entscheide_wirken_4j",
-    "titel": "Ich verfolge einen internationalen Entscheid Schritt für Schritt bis in meinen Lehrbetrieb, ordne die Interessen der beteiligten Akteure ein und begründe mündlich, was dabei rechtlich gebunden und was politisch entschieden ist.",
-    "einheit_titel": "Bis zu mir hinunter",
+    "slug": "internationale_entscheide_wirken",
+    "titel": "Ich kann an einem Beispiel erklären, wie ein Entscheid im Ausland meinen Alltag und den Alltag anderer verändert, und eine mögliche Reaktion begründen.",
+    "einheit_titel": "Internationale Entscheide wirken",
     "lehrgang": "EFZ_4J",
     "lehrgaenge": [
       "EFZ_4J"
     ],
     "modul": "5.4",
-    "modul_titel": "Ich werde mit Nachrichten über Krisen und Konflikte konfrontiert, die auch die Schweiz und mich betreffen.",
+    "modul_titel": "Mich im Staat orientieren — internationale Entscheide erklären",
     "thema_nr": 5,
     "themen": [
       "T5"
     ],
     "aspekte": [
       "Wirtschaft",
-      "Politik",
-      "Recht"
+      "Politik"
     ],
     "dominanter_aspekt": "Wirtschaft",
     "sk": [
+      2,
       5,
       6,
       9,
-      11,
-      12
+      11
     ],
     "sprachmodi": [
       "Produktion mündlich"
     ],
     "herausforderungen": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
     "hf_titel": {
-      "A": "«Gestorben wegen einem Entscheid im Ausland»",
-      "B": "Zwei Mitarbeitende, zwei Rechnungen",
-      "C": "«Muss gar nicht» oder «darf gar nicht anders»?"
+      "A": "Warum unser Betrieb anders plant",
+      "B": "Wem hilft ein Handelsentscheid?",
+      "C": null
     },
     "hat_kn": true,
     "hat_begleiter": true,
@@ -2189,9 +2176,9 @@
     "hat_lernbegleiter": true,
     "hat_methoden": true,
     "hat_dossier": false,
-    "hat_spuren": false,
-    "hat_medien": false,
-    "hybrid_situation_titel": "Ein Nachweis, den niemand hier beschlossen hat",
+    "hat_spuren": true,
+    "hat_medien": true,
+    "hybrid_situation_titel": "Eine Nachtbuslinie mit weniger Fahrten",
     "kn_typen": [
       {
         "typ": "fachgespraech",
@@ -2206,6 +2193,6 @@
         "label": "Werkschau + Transfer-Reflexion"
       }
     ],
-    "bundle_dateien": 30
+    "bundle_dateien": 26
   }
 ]

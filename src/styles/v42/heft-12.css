@@ -15,21 +15,29 @@
 .v42-h12 .v42-mini { font-size: 8pt; }
 .v42-h12 .v42-auftrag p, .v42-h12 .v42-intro p { font-size: 11pt; line-height: 1.45; }
 
-/* S. 1 Situation */
-.v42-h12 .v42-h12-s1 { gap: 7mm; }
-.v42-h12 .v42-h12-s1 .v42-titel { font-size: 22pt; margin: 1mm 0 -2mm; }
-.v42-h12 .v42-h12-s1 .v42-situation-text { font-size: 12.5pt; line-height: 1.6; }
+/* S. 1 Situation und Ziel (seit 05.12.2026 eine Seite, Entscheid Pietro; Simulation sim12):
+   enge Abstände, kleinerer Titel, die Situation bleibt grösser als der übrige Text. */
+.v42-h12 .v42-h12-s1 { gap: 3mm; }
+.v42-h12 .v42-h12-s1 .section-title { font-size: 13pt; }
+.v42-h12 .v42-h12-s1 .v42-s1-kopf .v42-seitenkopf { margin-bottom: 1mm; }
+.v42-h12 .v42-h12-s1 .v42-titel { font-size: 16pt; margin: 0.5mm 0 0; }
+.v42-h12 .v42-h12-s1 .v42-situation-text { font-size: 11.5pt; line-height: 1.42; }
+.v42-h12 .v42-h12-s1 .v42-zahlen { margin-top: 1.5mm; }
 .v42-h12 .v42-h12-s1 .v42-leitfrage { font-size: 13pt; }
-.v42-h12 .v42-h12-s1 .v42-anweisung { margin-top: auto; font-size: 10.5pt; }
-
-/* S. 2 Mein Ziel */
-.v42-h12 .v42-h12-s2 { gap: 8mm; }
-.v42-h12 .v42-h12-s2 .v42-produkt-titel { font-size: 17pt; }
-.v42-h12 .v42-h12-s2 .v42-produkt-text { font-size: 12pt; line-height: 1.5; }
-.v42-h12 .v42-h12-s2 .v42-woche td { font-size: 11pt; padding-top: 1.5mm; padding-bottom: 1.5mm; }
-.v42-h12 .v42-h12-s2 .v42-s1-ressourcen ul { font-size: 11pt; }
-.v42-h12 .v42-h12-s2 .v42-s1-meta { border: 0; }
-.v42-h12 .v42-h12-s2 .v42-kompetenz { font-size: 11pt; }
+.v42-h12 .v42-h12-s1 .v42-anweisung { margin-top: 0; font-size: 10.5pt; }
+.v42-h12 .v42-h12-s1 .v42-ziel { display: flex; flex-direction: column; gap: 1.5mm; padding-top: 2mm; padding-bottom: 2mm; }
+.v42-h12 .v42-h12-s1 .v42-ziel .v42-mini { margin-bottom: 0.5mm; }
+.v42-h12 .v42-h12-s1 .v42-produkt-titel { font-size: 11pt; font-weight: 600; }
+.v42-h12 .v42-h12-s1 .v42-produkt-text { font-size: 9.5pt; line-height: 1.3; }
+.v42-h12 .v42-h12-s1 .v42-s1-ressourcen { font-size: 9pt; line-height: 1.4; }
+.v42-h12 .v42-h12-s1 .v42-s1-meta { padding-bottom: 0; }
+.v42-h12 .v42-h12-s1 .v42-leitfrage { padding-top: 2.5mm; padding-bottom: 2.5mm; }
+.v42-h12 .v42-h12-s1 .v42-spannung { padding-top: 2.1mm; padding-bottom: 2.1mm; }
+.v42-h12 .v42-h12-s1 .v42-h12-kasten { padding-top: 2.1mm; padding-bottom: 2.1mm; }
+.v42-h12 .v42-h12-s1 .v42-h12-kasten .v42-feld { margin-top: 1.7mm; }
+.v42-h12 .v42-h12-s1 p.v42-anweisung { padding-top: 1.7mm; }
+.v42-h12 .v42-h12-s1 .v42-s1-ressourcen .v42-mini { display: inline; margin-right: 2mm; white-space: nowrap; }
+.v42-h12 .v42-h12-s1 .v42-ressource-detail { color: var(--ink-soft); }
 
 /* S. 3, 4, 6, 7: die Leitfrage füllt die Seite, die Karte steht unten. */
 .v42-h12 :is(.v42-h12-s3, .v42-h12-s4, .v42-h12-s6, .v42-h12-s7) > .v42-lf { margin: 0; flex-grow: 1; }
@@ -172,7 +180,7 @@
 .v42-h12 .v42-h12-s11 .v42-bn { height: 146mm; }
 .v42-h12 .v42-h12-s12:has(.v42-vertiefung) { gap: 3mm; }
 .v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-vertiefung .feld.v42-feld { min-height: 16mm; }
-.v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-h12-kasten > .feld { height: 18mm !important; }
+.v42-h12 .v42-h12-s12:has(.v42-vertiefung) .v42-h12-kasten > .feld { height: 16mm !important; }
 .v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-h12-kasten > .feld { height: 100mm !important; }
 .v42-h12 .v42-h12-s12:not(:has(.v42-vertiefung)) .v42-mitnahme-zeile .feld.v42-zeile { min-height: 16mm; }
 
@@ -207,3 +215,7 @@
 .v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-bloecke { column-gap: 8mm; }
 .v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-titel { font-size: 13pt; }
 .v42-h12 .v42-h12-s8 .v42-pb-gross .v42-pb-blocktitel { font-size: 12pt; margin-bottom: 3mm; }
+
+/* Kleiner QR je Vertiefungsquelle (Pietro 06.12.): rechts neben Titel und Herkunft. */
+.v42-h12 .v42-vt-kopf { display: flex; gap: 2mm; align-items: flex-start; justify-content: space-between; }
+.v42-h12 .v42-vt-kopf > .qr-code { flex: none; }

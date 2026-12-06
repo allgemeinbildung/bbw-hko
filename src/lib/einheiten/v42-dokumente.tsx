@@ -3,9 +3,12 @@ import type { Document } from 'docx'
 import { DocS } from '../../components/einheiten/docs/DocS'
 import { DocAuftragsbogen } from '../../components/einheiten/docs/DocAuftragsbogen'
 import { DocLoesungenV42 } from '../../components/einheiten/docs/DocLoesungenV42'
+import { DocRollenkarten } from '../../components/einheiten/docs/DocRollenkarten'
 import { buildDocS } from './docx-builder'
 import { buildAuftragsbogen } from './docx-auftragsbogen-v42'
 import { buildLoesungen } from './docx-loesungen-v42'
+import { buildRollenkarten } from './docx-rollenkarten-v42'
+import { rollenVon } from './rollen'
 import { loesungenModell, loesungenTitel } from './loesungen-v42'
 import { SPUR_KEYS, isV42 } from './spuren'
 import type { EinheitFullSet, SpurKey } from './types'
@@ -53,7 +56,8 @@ export function loesungenDatei(buchstabe: string, spur: SpurKey): string {
 /**
  * Je Heft (A, dann B) und je verfügbarer Spur ein Eintrag, in der Folge
  * `heft-a-ohne-medien`, `heft-a-mit-medien`, `heft-b-ohne-medien`, `heft-b-mit-medien`,
- * danach `auftragsbogen`, sofern `set.gemeinsamer_auftrag` vorhanden ist, danach je Heft und
+ * danach `auftragsbogen`, sofern `set.gemeinsamer_auftrag` vorhanden ist, danach `rollenkarten`, sofern
+ * ein Heft `handlungsprodukt.rollen` trägt, danach je Heft und
  * Spur die Lösungen der Lehrperson (E19) in derselben Folge (`loesungen-a-ohne-medien`,
  * `loesungen-a-mit-medien`, `loesungen-b-…`) — nur, wo das Heft Lösungen trägt.
  * Einheiten ohne `spur_varianten` (alle Bestandseinheiten): leere Liste.
@@ -90,6 +94,22 @@ export function v42Dokumente(d: EinheitFullSet, opts: V42DokumenteOpts = {}): V4
       markup: () =>
         renderToStaticMarkup(<DocAuftragsbogen set={d.set} abteilung={abteilung} edits={{}} onEdit={() => {}} />),
       docx: () => buildAuftragsbogen({ set: d.set, abteilung, logoPng }),
+      protokoll: false,
+      lehrperson: false,
+    })
+  }
+  // Rollenkarten (05.12.2026) — nach dem Auftragsbogen, nur wenn ein Heft `handlungsprodukt.rollen`
+  // trägt. Die Karten gelten in beiden Spuren: gelesen wird die erste vorhandene Spur je Heft.
+  const rollenHefte = (['A', 'B'] as const).map((L) => ({
+    buchstabe: L,
+    sit: SPUR_KEYS.map((k) => varianten[k]?.[`hf_${L}`]).find((s) => s && isV42(s) && rollenVon(s).length) ?? null,
+  }))
+  if (rollenHefte.some((h) => h.sit)) {
+    out.push({
+      datei: 'rollenkarten',
+      titel: 'Rollenkarten',
+      markup: () => renderToStaticMarkup(<DocRollenkarten hefte={rollenHefte} abteilung={abteilung} />),
+      docx: () => buildRollenkarten({ hefte: rollenHefte, abteilung, logoPng }),
       protokoll: false,
       lehrperson: false,
     })

@@ -1,0 +1,21 @@
+{
+  "id": "q-542b-pflicht",
+  "typ": "video",
+  "titel": "US-Zölle: Einigung auf 15 Prozent",
+  "herausgeber": "SRF Tagesschau",
+  "datum": "2025-11-14",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:0615d7d0-e896-445f-90b5-b96bac892794&subdivisions=false",
+  "urn": "urn:srf:video:0615d7d0-e896-445f-90b5-b96bac892794",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "00:00",
+    "bis": "03:30"
+  },
+  "dauer_sek": 210,
+  "kurzbeschrieb": "Nachrichtenbeitrag zur Einigung der Schweiz mit den USA vom 14.11.2025: was beide Seiten wollten, was die Schweiz zugesteht und was noch offen ist.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-542b-pflicht/gewaehlt",
+  "ersatz_ref": null,
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegt das Untertitel-Transkript (Swissdox). Zeitmarken relativ zum Beitrag (Segment beginnt bei Sendungszeit 00:52); Ausschnitt = Sendungszeit 00:52–04:22, am Player nicht gegengehört. Stand vom 14.11.2025 (Absichtserklärung), Stand Dez. 2026 im Begleiter.",
+  "konstruiert": false
+}

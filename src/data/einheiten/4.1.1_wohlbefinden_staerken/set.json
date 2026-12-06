@@ -62,13 +62,15 @@
       "begriff": "Selbstbild",
       "definition": "Im Lehrmittel: die Person, für die ich mich selbst halte.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Person im Fall ist stolz auf ihre Arbeit im Betrieb; das gehört zu ihrem Selbstbild."
     },
     {
       "begriff": "Fremdbild",
       "definition": "Im Lehrmittel: die Person, für die mich die anderen halten.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Weil die Gruppe nur bearbeitete Bilder sieht, ist das Fremdbild der Person im Fall das eines Menschen, der ständig etwas erlebt."
     },
     {
       "begriff": "Selbstwert",
@@ -86,13 +88,15 @@
       "begriff": "Norm",
       "definition": "Verhaltensregel: Sie sagt, was man tun soll, damit ein Wert gelebt wird.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "In der Gruppe gilt die ungeschriebene Norm, dass alle Bilder von ihren Erlebnissen teilen."
     },
     {
       "begriff": "Sanktion",
       "definition": "Strafe für eine verletzte Norm, durch Mitmenschen oder Personen mit Macht.",
       "herkunft": "lehrmittel",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Wenn kaum jemand auf das Bild reagiert, kann die Person im Fall das als Sanktion der Gruppe deuten."
     },
     {
       "begriff": "Rolle",
@@ -104,13 +108,15 @@
       "begriff": "Erwartung",
       "definition": "Was andere oder ich selbst von mir verlangen, oft ohne es auszusprechen.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Die Gruppe teilt ständig Bilder aus dem Alltag, und die Person im Fall spürt die Erwartung, selbst auch etwas zu zeigen."
     },
     {
       "begriff": "Eigener Massstab",
       "definition": "Woran ich selbst messe, was für mich gut und wichtig ist.",
       "herkunft": "heft",
-      "heft": "A"
+      "heft": "A",
+      "beispielsatz": "Als eigener Massstab dient der Person im Fall, was sie im Betrieb schon allein machen darf."
     },
     {
       "begriff": "Verinnerlichung",
@@ -186,13 +192,15 @@
       "begriff": "Befund",
       "definition": "Ein Satz, der sagt, was eine Zahl zeigt und wie sie einzuordnen ist.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Der Befund zur ersten Zeile lautet: 13 von 20 schlafen an Arbeitstagen unter 7 Stunden, das sind 65 Prozent."
     },
     {
       "begriff": "Massnahme",
       "definition": "Was ich ab wann genau tue, damit sich etwas ändert; überprüfbar.",
       "herkunft": "heft",
-      "heft": "B"
+      "heft": "B",
+      "beispielsatz": "Die Person im Fall wählt als Massnahme, an zwei Mittagen pro Woche in der Pause zu essen."
     },
     {
       "begriff": "Eigenverantwortung",
@@ -282,11 +290,11 @@
     "schritte": [
       {
         "label": "01 Erwartungen benennen",
-        "hint": "Heft A (S. 3–4), nur Vorarbeit: Welche Erwartung steckt in jeder Regel, welche Sanktion droht?"
+        "hint": "Heft A (S. 2–3), nur Vorarbeit: Welche Erwartung steckt in jeder Regel, welche Sanktion droht?"
       },
       {
         "label": "02 Gesundheit prüfen",
-        "hint": "Heft B (S. 3–4), nur Vorarbeit: Was stärkt, was belastet im Fall Körper, Kopf, Kontakte?"
+        "hint": "Heft B (S. 2–3), nur Vorarbeit: Was stärkt, was belastet im Fall Körper, Kopf, Kontakte?"
       },
       {
         "label": "03 Kommentierter Aushang",
@@ -331,16 +339,16 @@
         "heft": "A",
         "titel": "Alle zeigen sich perfekt – und wer bin ich?",
         "inhalte": [
-          "Wert, Norm und Sanktion (S. 3–4)",
-          "LF3: wie Erwartungen wirken (S. 5–6)"
+          "Wert, Norm und Sanktion (S. 2–3)",
+          "LF3: wie Erwartungen wirken (S. 4–5)"
         ]
       },
       {
         "heft": "B",
         "titel": "Was die Umfrage zeigt – und was ich daraus mache",
         "inhalte": [
-          "Drei Bereiche der Gesundheit (S. 3)",
-          "Belastungen und Reaktionen aus LF2 (S. 4)"
+          "Drei Bereiche der Gesundheit (S. 2)",
+          "Belastungen und Reaktionen aus LF2 (S. 3)"
         ]
       }
     ],

@@ -1,0 +1,21 @@
+{
+  "id": "q-321.3a-pflicht",
+  "typ": "video",
+  "titel": "Warum die Handyproduktion so problematisch ist",
+  "herausgeber": "SRF Kids – Clip und klar!",
+  "datum": "2023-11-16",
+  "url": "https://www.srf.ch/play/embed?urn=urn:srf:video:542f5246-a32f-4376-a117-aaf8aa7e2b12&subdivisions=false",
+  "urn": "urn:srf:video:542f5246-a32f-4376-a117-aaf8aa7e2b12",
+  "sprachmodus": "Rezeption audiovisuell",
+  "verortung": {
+    "von": "00:23",
+    "bis": "03:59"
+  },
+  "dauer_sek": 216,
+  "kurzbeschrieb": "Erklärclip über den Weg eines Smartphones: woher seine Rohstoffe kommen, wo die Teile entstehen und wie das Gerät in die Schweiz gelangt.",
+  "sachlage_geprueft": "2026-12-05",
+  "archiv_ref": "q-321.3a-pflicht/gewaehlt",
+  "ersatz_ref": "q-321.3a-pflicht-ersatz",
+  "lizenz_hinweis": "Nur Link auf SRF Play. Kein Transkript im Repo; im Archiv liegen die VTT-Untertitel. Kindersendung mit «du»-Ansprache. Vorspann und Schluss mit Tipps (ab 04:00) gehören nicht zum Ausschnitt.",
+  "konstruiert": false
+}

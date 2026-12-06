@@ -30,13 +30,13 @@ Alle vier liegen als **Word-Datei** im ZIP und sind frei anpassbar (siehe §3). 
 | **P** | KI-Lernprompt | **Prompten lernen** — zwei Techniken mit fertigen Prompts; zwei weitere als Plus | vor den KI-Aufträgen |
 | **L** | KI-Lernbegleiter | **KN-Vorbereitung** — Selbsteinschätzung, Begriffe zum Abhaken, Lernstrategien, Üben an neuen Fällen | am Schluss, vor dem KN |
 
-Beide KI-Aufträge arbeiten mit der Regel aus Heft B. Heft A steht im Basis-Auftrag nur im Bezug; im Plus-Auftrag kommt aus Heft A die Frage nach dem Interesse hinter dem Einwand. Im Lernprompt fragt die erste Basis-Karte drei Begriffe aus Heft A ab (Interesse, Wert, Zielkonflikt); der Standort aus Heft A ist nur im Plus des Lernprompts Gegenstand (Technik «Gegenseite verlangen»).
+Beide KI-Aufträge arbeiten mit der Regel aus Heft B. Heft A steht im Basis-Auftrag nur im Bezug; im Plus-Auftrag kommt aus Heft A die Frage nach dem Interesse hinter dem Einwand. Im Lernprompt fragt die erste Basis-Karte drei Begriffe aus Heft A ab (Interesse, Wert, Zielkonflikt); der Standpunkt aus Heft A ist nur im Plus des Lernprompts Gegenstand (Technik «Gegenseite verlangen»).
 
 > [!hinweis] Die vier Prompt-Techniken (Dokument P)
 > Basis: **Der KI eine Rolle geben** und **Kontext geben**, dazu eine fertige Folge aus zwei Prompts (nachfragen). Plus: **Gegenseite verlangen** und **Quellen verlangen** mit Baukasten, um eigene Prompts zu bauen. Dass keine Namen in den Prompt gehören, steht auf jedem Blatt: in beiden KI-Aufträgen beim Schritt ohne KI, im Lernprompt in der Warnung zu «Kontext geben», im Lernbegleiter in der Warnung der Karte «Rückmeldung holen».
 
 > [!hinweis] Der Fehler im Beispiel ist Absicht
-> Auf Seite 1 des Lernprompts steht ein kurzer Beispiel-Verlauf. Die Antwort der KI enthält dort **absichtlich einen Fehler** (sie beschreibt unter «Quellen-Check» den Google-Check) — die Lernenden sehen einmal, wie Prüfen aussieht. Kein Druckfehler. Im Lernbegleiter stehen kleine Notizfelder: unter den Prompts der zwei Basis-Karten «Das hat die KI gesagt · Das stimmt · Das stimmt nicht», am Schluss der KN-Seite «Mein Übungsfall · Das konnte ich · Das übe ich noch».
+> Auf Seite 1 des Lernprompts steht ein kurzer Beispiel-Verlauf. Die Antwort der KI enthält dort **absichtlich einen Fehler** (sie nennt den Algorithmus eine Person, die von Hand auswählt; im Glossar ist er ein Programm mit festen Regeln) — die Lernenden sehen einmal, wie Prüfen aussieht. Kein Druckfehler. Im Lernbegleiter stehen kleine Notizfelder: unter den Prompts der zwei Basis-Karten «Das hat die KI gesagt · Das stimmt · Das stimmt nicht», am Schluss der KN-Seite «Mein Übungsfall · Das konnte ich · Das übe ich noch».
 
 ---
 
@@ -48,7 +48,7 @@ Alle vier Dokumente folgen demselben Prinzip — die KI **fragt nach, widerspric
 > Auch in der kleinsten Fassung (§3) bleibt der **«ohne KI zuerst»-Schritt drin**. Und: Im Kompetenznachweis sitzen die Lernenden allein da. Die KI darf hier üben helfen, nie die KN-Lösung schreiben — keine Aufgabe aus dem Kompetenznachweis geht in die KI, geübt wird an *anderen* Fällen.
 
 > [!warnung] Angaben der KI: immer gegenprüfen
-> KI-Systeme erklären Begriffe anders als das Heft und erfinden bei Zahlen und Quellen regelmässig plausibel klingende Angaben. In dieser Einheit gilt: Im Basis-Auftrag schlagen die Lernenden **jeden Begriff und jede Zahl**, die die KI nennt, im Heft nach; steht es dort nicht, übernehmen sie es nicht (fragt die KI nur, gilt das Kriterium als erfüllt). Im Plus-Auftrag verlangen sie zum stärksten Argument **einen Fakt** und prüfen ihn mit einem der drei Checks aus Heft B (Quellen-Check, Fakten-Check, Google-Check); ohne Beleg übernehmen sie ihn nicht. Das steht in beiden KI-Aufträgen als Kriterium. Im Lernbegleiter gilt bei einem Unterschied das Glossar im Heft, nicht die KI.
+> KI-Systeme erklären Begriffe anders als das Heft und erfinden bei Zahlen und Quellen regelmässig plausibel klingende Angaben. In dieser Einheit gilt: Im Basis-Auftrag schlagen die Lernenden **jeden Begriff und jede Zahl**, die die KI nennt, im Heft nach; steht es dort nicht, übernehmen sie es nicht (fragt die KI nur, gilt das Kriterium als erfüllt). Im Plus-Auftrag verlangen sie zum stärksten Argument **einen Fakt** und prüfen ihn mit einem der drei Checks aus Heft B (Drei Checks); ohne Beleg übernehmen sie ihn nicht. Das steht in beiden KI-Aufträgen als Kriterium. Im Lernbegleiter gilt bei einem Unterschied das Glossar im Heft, nicht die KI.
 
 ---
 
