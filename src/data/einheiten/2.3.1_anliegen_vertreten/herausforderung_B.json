@@ -209,7 +209,7 @@
   "handlungsprodukt": {
     "format": "Gruppendiskussion mit Diskussionskarte und Ergebnisnotiz",
     "titel": "Meine Diskussionskarte und Ergebnisnotiz",
-    "format_detail": "Auf S. 8 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.",
+    "format_detail": "Erstellen Sie Ihre Diskussionskarte und Ergebnisnotiz auf der Arbeitsfläche (S. 8). Diskutieren Sie zu viert: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.",
     "beschreibung": "Ich bereite Position, zwei Argumente und eine Antwort auf den stärksten Einwand vor, vertrete sie in der Gruppe und halte das Ergebnis fest.",
     "schritte": [
       {
@@ -234,7 +234,7 @@
       },
       {
         "label": "05 Diskussion führen",
-        "hint": "Zu viert, zehn Minuten: Alle eröffnen und antworten. Zuhörende notieren einen Punkt, fragen nach, geben Rückmeldung; jemand fasst zusammen.",
+        "hint": "Zu viert: Alle eröffnen und antworten. Zuhörende notieren einen Punkt, fragen nach, geben Rückmeldung; jemand fasst zusammen.",
         "fundstelle": "S. 8"
       }
     ],

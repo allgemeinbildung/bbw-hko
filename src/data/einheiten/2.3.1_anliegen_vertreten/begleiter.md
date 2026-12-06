@@ -156,13 +156,13 @@ Weder die Hefte noch der Auftragsbogen nennen eine Woche oder eine Lektion; wie 
 | 8 | Arbeitsfläche | Factsheet schreiben oder Diskussion vorbereiten, führen und auswerten | |
 | 9 | Prüfen und überarbeiten | Sich einschätzen, Feedback nutzen, eine Stelle verbessern | |
 | 10 | Begriffe vernetzen | Netz und Glossar ergänzen | S. 10–11: 15–25 (20) |
-| 11 | Rückblick | Erste Antwort prüfen, Mitnahme notieren, freiwillige Vertiefung | |
+| 11 | Rückblick | Quer-Check beantworten, erste Antwort vergleichen, Mitnahme notieren, freiwillige Vertiefung | |
 
-Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer.
+Für den Broschürendruck auf drei A3-Bogen bleiben elf A4-Seiten mit Inhalt und eine leere Druckseite (S. 12).
 
 Halte für LF3 a) in beiden Spuren Leerblätter bereit. Name und Heftseite stehen oben; das Blatt kommt ins Heft oder mit zur Abgabe. Die Lernenden halten das Wichtigste im Heft fest, damit sie auf S. 5 weiterarbeiten können.
 
-Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Beginne S. 4 in Lektion 1 und S. 8 noch in Lektion 2. In Heft B kann Lektion 3 mit der Diskussion beginnen, wenn die Karten schon stehen.
+Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Die Einheit läuft der Reihe nach, die Tabelle «Lektion für Lektion» ist der Grundplan: S. 4 beginnt am Ende von Lektion 1, S. 8 erst nach S. 7 in Lektion 2. Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten. In Heft B kann Lektion 3 mit der Diskussion beginnen, wenn die Karten schon stehen.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -263,7 +263,7 @@ Schritte auf S. 7; der Prüfschritt steht auf S. 9:
 - *Ohne Medien:* Belege liefern auf S. 178 Brief- und Unterschriftenaktionen, auf S. 179 etwa Initiativen, Abstimmungsparolen, Stellungnahmen und Lobbyarbeit. Viele Mitglieder und Geld erklären das Gewicht (S. 179). Was im Freibadfall wirkt, leiten die Lernenden daraus ab.
 - *Mit Medien:* 00:44 Kenntnisnahme der Petition; 01:19 und 01:29 Forderung nach stärkerer Mitsprache; 01:40 und 02:41 Vorbehalte; 02:59 Entscheid des Kantonsrats. Rollen genügen. Lass die Lernenden klar sagen, was der Bericht über Luzern belegt und was sie für ihre Gemeinde vermuten.
 
-**S. 6 — Beurteilen.** Reicht die Petition, oder lohnt es sich, weitere Personen zu gewinnen? Im Lehrmittel steht die Pflicht zur Kenntnisnahme (S. 170). Eine Antwort vor dem Entscheid ist offen. Die Denkhilfe der Spur ohne Medien verbindet Regel, Fall und gewählten Weg. In der Medien-Spur hilft der Bericht beim Vergleich; die freiwillige Vertiefung steht auf S. 11. LF4 fragt dort nach einem Mitglied des Gemeinderats, das Vorstossrecht im Bericht gilt aber im Luzerner Kantonsrat: Die Übertragung auf den Gemeinderat ist eine Annahme, und der Hinweis dazu steht in der Hilfe zu LF4.
+**S. 6 — Beurteilen.** Reicht die Petition, oder lohnt es sich, weitere Personen zu gewinnen? Im Lehrmittel steht die Pflicht zur Kenntnisnahme (S. 170). Eine Antwort vor dem Entscheid ist offen. Die Denkhilfe der Spur ohne Medien verbindet Regel, Fall und gewählten Weg. In der Medien-Spur hilft der Bericht beim Vergleich; die freiwillige Vertiefung steht auf S. 11. In LF4 (S. 6) fragen die Lernenden nach einem Mitglied des Gemeinderats; das Vorstossrecht im Bericht gilt aber im Luzerner Kantonsrat: Die Übertragung auf den Gemeinderat ist eine Annahme, und der Hinweis dazu steht in der Hilfe zu LF4.
 
 > [!erwartungshorizont] S. 11, Vertiefung 1 (Spur mit Medien, Webseite, Abs. 2–11) — Petition: wer darf, was muss die Behörde?
 > Erwartet: Jede Person darf eine Petition starten und unterschreiben, unabhängig von Alter und Staatsangehörigkeit (Abs. 2); sie geht an Gemeinde, Kanton oder Bund (Abs. 6); es gibt weder Frist noch Mindestzahl an Unterschriften (Abs. 9). Die Behörde muss sie zur Kenntnis nehmen, aber weder behandeln noch beantworten; in der Praxis tut sie es fast immer (Abs. 11).
@@ -284,7 +284,7 @@ Schritte auf S. 7; der Prüfschritt steht auf S. 9:
 
 **S. 10 — Begriffe vernetzen.** Mindestens fünf beschriftete Linien, eine davon zum Feld «gilt auch bei …». Zwei Begriffe kommen aus LF3: etwa Verband und Abstimmungsparole (ohne Medien) oder Vorstoss und Interessengruppe (mit Medien).
 
-**S. 11 — Rückblick.** Den Quer-Check und die erste Antwort vergleichen. Für den Auftragsbogen bleiben Anliegen, Weg und nächster Schritt sowie die offene Frage im Heft.
+**S. 11 — Rückblick.** Die Lernenden beantworten die gedruckten Quer-Check-Fragen und vergleichen ihre erste Antwort von S. 1 mit der heutigen Sicht: «Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?» Für den Auftragsbogen bleiben Anliegen, Weg und nächster Schritt sowie die offene Frage im Heft.
 
 ### Typische Stolpersteine
 
@@ -386,7 +386,7 @@ Schritte auf S. 7; der Prüfschritt steht auf S. 9:
 
 ### Produkt: <!--hko:hf_B.handlungsprodukt.titel-->Meine Diskussionskarte und Ergebnisnotiz<!--/hko-->
 
-**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Auf S. 8 steht die Diskussionskarte. Diskutieren Sie zu viert rund zehn Minuten: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.<!--/hko-->
+**Format:** <!--hko:hf_B.handlungsprodukt.format_detail-->Erstellen Sie Ihre Diskussionskarte und Ergebnisnotiz auf der Arbeitsfläche (S. 8). Diskutieren Sie zu viert: Alle eröffnen, fragen nach, antworten, geben Rückmeldung und halten Ergebnis sowie einen Punkt der Gegenseite fest.<!--/hko-->
 
 Die fünf Schritte auf S. 7:
 
@@ -394,7 +394,7 @@ Die fünf Schritte auf S. 7:
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[1].label-->02 Meine Meinung begründen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[1].hint-->Ergänzen Sie LF2 um ein zweites Argument (Alltag/Quelle).<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[2].label-->03 Auf Gegenseite eingehen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[2].hint-->Zeigen Sie mit LF3, wie Sie auf die Gegenseite eingehen.<!--/hko-->
 - Schritt <!--hko:hf_B.handlungsprodukt.schritte[3].label-->04 Position festlegen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[3].hint-->Nutzen Sie LF4: Position, stärkster Einwand, 3B-Antwort.<!--/hko-->
-- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Diskussion führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu viert, zehn Minuten: Alle eröffnen und antworten. Zuhörende notieren einen Punkt, fragen nach, geben Rückmeldung; jemand fasst zusammen.<!--/hko-->
+- Schritt <!--hko:hf_B.handlungsprodukt.schritte[4].label-->05 Diskussion führen<!--/hko-->: <!--hko:hf_B.handlungsprodukt.schritte[4].hint-->Zu viert: Alle eröffnen und antworten. Zuhörende notieren einen Punkt, fragen nach, geben Rückmeldung; jemand fasst zusammen.<!--/hko-->
 
 **Abgaben**
 
@@ -405,7 +405,7 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation und Ziel.** Die Lernenden halten ihre erste Meinung fest und schauen sich Diskussionskarte und Ergebnisnotiz an. Der Ausruf aus der Pause führt in LF1 zur Killerphrase.
+**S. 1 — Situation und Ziel.** Die Lernenden halten ihre erste Meinung fest und lesen den Produktüberblick (Diskussionskarte und Ergebnisnotiz). Der Ausruf aus der Pause führt in LF1 zur Killerphrase.
 
 **S. 2–3 — Verstehen und anwenden.** LF1 klärt die 3B (Kap. 17.3, S. 394), das Ziel der Diskussion und die Killerphrasen (Kap. 16.1, S. 366–367). LF2 verlangt eine eigene Position mit Beispiel. Prüf, ob dieses Beispiel den Grund stützt. Kap. 3.2, S. 95, nennt Voraussetzungen, aber keine Gründe für oder gegen das Stimmrechtsalter 16.
 
@@ -438,7 +438,7 @@ Die fünf Schritte auf S. 7:
 
 **S. 10 — Begriffe vernetzen.** Mindestens fünf beschriftete Verbindungen, eine davon zum Feld «gilt auch bei …». In zwei leere Knoten kommen Begriffe aus LF3, etwa Ich-Form und Rückfrage (ohne Medien) oder Volljährigkeit und passives Wahlrecht (mit Medien).
 
-**S. 11 — Rückblick.** Erste Antwort und heutige Position vergleichen. Für den Auftragsbogen bleiben das stärkste Argument, die Antwort auf den Einwand und die offene Frage im Heft.
+**S. 11 — Rückblick.** Die Lernenden beantworten die gedruckten Quer-Check-Fragen und vergleichen ihre erste Antwort von S. 1 mit ihrer heutigen Position: «Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?» Für den Auftragsbogen bleiben das stärkste Argument, die Antwort auf den Einwand und die offene Frage im Heft.
 
 ### Typische Stolpersteine
 
@@ -452,7 +452,7 @@ Die fünf Schritte auf S. 7:
 > Manche nehmen als Einwand einen, den sie leicht widerlegen können, oder wischen ihn mit «Das ist doch Unsinn» weg — genau das, was in der Pause schiefging. Für 3 Punkte in Argumentation muss die Antwort den Einwand begründet aufgreifen.
 
 > [!warnung] Aussagen aus dem Gespräch als geprüfte Tatsachen (Spur mit Medien)
-> Die Studie (09:46), die Abgaben (07:53) und die tiefe Beteiligung in Glarus (10:40) sind Aussagen der Sprechenden, nicht geprüft. Zudem ist die Abstimmung, um die es geht, vorbei: Graubünden hat am 27.09.2026 mit 67,4 % Nein gesagt, in allen 100 Gemeinden (amtliches Ergebnis). Wer so tut, als stehe sie noch aus, hat den Auftrag auf S. 4 überlesen.
+> Die Studie (09:46), die Abgaben (07:53) und die tiefe Beteiligung in Glarus (10:40) sind Aussagen der Sprechenden, nicht geprüft. Zudem ist die Abstimmung, um die es geht, vorbei: Graubünden hat am 27.09.2026 mit 67,4 % Nein gesagt, in allen 100 Gemeinden (amtliches Ergebnis). Nenne das Ergebnis bei der Einordnung der Quelle kurz, sonst gehen die Lernenden davon aus, die Abstimmung stehe noch aus.
 
 > [!troubleshooting] Herausforderung B — «Er hört ja eh nicht zu»
 > Spiegeln statt schlichten: «Was müsste er sagen, damit du ihm in einem Punkt recht gibst?» Die Antwort zeigt meist, welchen Einwand die Person schon kennt — und damit den Anfang ihrer Antwort.
