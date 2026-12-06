@@ -260,10 +260,10 @@
     }
   ],
   "handlungsprodukt": {
-    "format": "Mediennutzungs-Protokoll mit Reflexion: Tabelle mit fünf Inhalten aus Feed und Chat, darunter eine Reflexion mit eigener Regel",
+    "format": "Mediennutzungs-Protokoll mit Reflexion: Tabelle mit fünf Inhalten aus Feed und Chat, dazu eine Reflexion mit eigener Regel",
     "titel": "Mein Mediennutzungs-Protokoll mit Reflexion",
-    "format_detail": "Eine Seite: eine Tabelle mit fünf Inhalten, die Ihnen zuletzt angezeigt oder geschickt wurden, darunter der Clip aus der Situation, in den Spalten Inhalt · Woher · Fakt/Meinung · Merkmal · Warum? · Was ich tue. In «Merkmal» steht eines der vier Mittel aus LF1 oder was ein Check zeigt, etwa «kein Absender»; in «Warum?» ein möglicher Grund, warum Ihnen der Inhalt angezeigt wurde, etwa «ich folge dem Konto». Chat-Inhalte tragen Sie ohne Namen von Personen ein. Darunter eine Reflexion in drei bis vier Sätzen, die eine eigene Regel für zweifelhafte Inhalte begründet. Adressat: Sie selbst und eine Person aus dem Gruppenchat.",
-    "beschreibung": "Ich trage den Clip und vier weitere Inhalte in sechs Spalten ein (Inhalt, Woher, Fakt/Meinung, Merkmal, Warum?, Was ich tue). Darunter lege ich meine Regel fest.",
+    "format_detail": "Eine Tabelle auf einem separaten Blatt mit fünf Inhalten, die Ihnen zuletzt angezeigt oder geschickt wurden, darunter der Clip aus der Situation, in den Spalten Inhalt · Woher · Fakt/Meinung · Merkmal · Warum? · Was ich tue. In «Merkmal» steht eines der vier Mittel aus LF1 oder was ein Check zeigt, etwa «kein Absender»; in «Warum?» ein möglicher Grund, warum Ihnen der Inhalt angezeigt wurde, etwa «ich folge dem Konto». Chat-Inhalte tragen Sie ohne Namen von Personen ein. Dazu auf S. 8 eine Reflexion in drei bis vier Sätzen, die eine eigene Regel für zweifelhafte Inhalte begründet. Adressat: Sie selbst und eine Person aus dem Gruppenchat.",
+    "beschreibung": "Ich trage den Clip und vier weitere Inhalte in sechs Spalten ein (Inhalt, Woher, Fakt/Meinung, Merkmal, Warum?, Was ich tue). Dazu lege ich meine Regel fest.",
     "schritte": [
       {
         "label": "01 Merkmale klären",
@@ -282,7 +282,7 @@
       },
       {
         "label": "04 Regel entscheiden",
-        "hint": "Schreiben Sie Ihre Regel aus LF4 unter die Tabelle: 3–4 Sätze, Ich-Form, mit Begründung, Gegenargument und dem, was sie kostet.",
+        "hint": "Schreiben Sie Ihre Regel aus LF4 auf S. 8: 3–4 Sätze, Ich-Form, mit Begründung, Gegenargument und dem, was sie kostet.",
         "fundstelle": "S. 6"
       },
       {
@@ -292,7 +292,7 @@
     ],
     "hilfe_verweis": "Hilfe: Methoden auf der nächsten Seite",
     "abgaben": [
-      "Protokoll (1 Seite): Tabelle mit 5 Inhalten aus Feed und Chat",
+      "Protokoll (1 Blatt): Tabelle mit 5 Inhalten aus Feed und Chat",
       "Reflexion in 3–4 Sätzen mit 1 eigenen Regel"
     ],
     "beispielbild": {
@@ -621,7 +621,7 @@
     },
     {
       "label": "Teil 2",
-      "text": "LF3 mit der Quelle, LF4 mit eigener Regel",
+      "text": "LF3 mit Quelle bzw. Lehrmittel-Abschnitt, LF4 mit eigener Regel",
       "aktiv": false
     },
     {
@@ -797,7 +797,7 @@
               "«In meinem Alltag geht das nicht immer, weil …»",
               "«Meine Regel: Wenn …, dann … Dagegen spricht …»"
             ],
-            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion unter der Tabelle."
+            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion auf S. 8."
           },
           "loesung": {
             "kern": "Erwartungshorizont: drei Checks ↔ Alltag, Regel",
@@ -1019,7 +1019,7 @@
               "«In meinem Alltag geht das nicht immer, weil …»",
               "«Meine Regel: Wenn …, dann … Dagegen spricht …»"
             ],
-            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion unter der Tabelle."
+            "produkt": "Ihre Regel und ihre Begründung bilden den Kern der Reflexion auf S. 8."
           },
           "loesung": {
             "kern": "Erwartungshorizont: drei Checks ↔ Alltag, Regel",
