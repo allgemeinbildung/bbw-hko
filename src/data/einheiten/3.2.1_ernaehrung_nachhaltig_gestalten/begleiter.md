@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument richtet sich an dich als **Lehrperson**, nicht an die Lernenden.
-> Die Lernenden erhalten Heft A und Heft B (je elf Seiten, die letzte Seite bleibt leer; beide in der Spur ohne oder mit Medien),
+> Die Lernenden erhalten Heft A und Heft B (je elf Inhaltsseiten, die zwölfte Druckseite bleibt leer; beide in der Spur ohne oder mit Medien),
 > den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es je Spur ein Dokument **«Lösungen»** nur für dich: eine mögliche Lösung zu jedem Feld, auch zu LF3 a) bis c), zur Denkhilfe bzw. zu den Vertiefungen, zum Produkt und zum Rückblick.
 > Hier steht, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der Spuren, Hinweise zu jeder Heftseite,
@@ -34,7 +34,7 @@ quellen_json:
 
 > «<!--hko:prinzip.dekontextualisierungs_anker.anker_statement-->Was wir essen, verbraucht Ressourcen, die im Preis oft nicht sichtbar sind; wer Ernährung nachhaltiger gestalten will, wägt Gewohnheit, Kosten und Ressourcen gegeneinander ab.<!--/hko-->»
 
-Beide Hefte enden mit einem Begriffsnetz um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Günstig essen oder Ressourcen schonen<!--/hko-->». Heft A kommt von der Gewohnheit her (was steckt im Essen, was trägt eine Gruppe mit), Heft B vom Preis her (was kostet ein Menü, was kostet der Abfall). Der gemeinsame Auftrag führt beides in einen neuen Lebensbereich (Wohnen), der KN in einen weiteren — das Prinzip wird übertragen, nicht wiederholt.
+Beide Hefte vernetzen ihre Begriffe auf S. 10 um dasselbe Zentrum: «<!--hko:prinzip.mindmap_zentrum_kurz-->Günstig essen oder Ressourcen schonen<!--/hko-->». Heft A kommt von der Gewohnheit her (was steckt im Essen, was trägt eine Gruppe mit), Heft B vom Preis her (was kostet ein Menü, was kostet der Abfall). Der gemeinsame Auftrag führt beides in einen neuen Lebensbereich (Wohnen), der KN in einen weiteren — das Prinzip wird übertragen, nicht wiederholt.
 
 **Die Bausteine**
 
@@ -149,7 +149,7 @@ Gibst du jedem Heft vier Lektionen, verlängern sich die ersten zwei Wochen um j
 | 3 | Auftrag mit Beispiel, Arbeitsfläche | S. 7–8 |
 | 4 | Prüfen und überarbeiten (Heft A mit Probevortrag), Begriffsnetz, Rückblick | S. 9–11 |
 
-Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Abschluss (S. 10–11) zuerst weg, und das Begriffsnetz wird zur Hausaufgabe.
+Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der Rückblick (S. 11) zuerst weg, und das Begriffsnetz (S. 10) wird zur Hausaufgabe.
 
 > [!hinweis] Wozu der Puffer da ist
 > Der Puffer fängt Absenzen, Nachholarbeit und gestaffelte Fachgespräche auf. Fehlt er, fällt zuerst die Rückmeldelektion des Auftrags weg — genau die Lektion, die den Auftrag zur Generalprobe macht. Plane ihn darum nicht im Voraus mit Stoff.
@@ -162,26 +162,26 @@ Eine schnelle Klasse kommt mit gut zwei Lektionen je Heft aus; dann fällt der A
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe; die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert.
+Jedes Heft besteht aus drei Bogen A3 mit elf Inhaltsseiten A4; die zwölfte Druckseite bleibt leer. Die Seitenfolge ist in beiden Heften und in beiden Spuren dieselbe; die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert.
 
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
-| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in einem Satz, Produkt und Weg durch die Leitfragen ansehen | — | S. 1: 5–15 (10) |
+| 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in zwei Sätzen, Produkt, Weg durch die Leitfragen und Lehrmittel-Kapitel ansehen | — | S. 1: 5–15 (10) |
 | 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
 | 3 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse»; Heft B: Rechnung pro Tag | — | |
 | 4 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
 | 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
 | 6 | Beurteilen | LF4 mit «Stimmen aus der Klasse»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
-| 7 | Auftrag | Schritte mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
+| 7 | Auftrag | Schritte 01–04 mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Heft A: drei Folien skizzieren · Heft B: E-Mail zu zweit und Antworten auf die Rückfrage | — | |
-| 9 | Prüfen und überarbeiten | Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit | — | |
+| 9 | Prüfen und überarbeiten | Schritt 05, Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit | — | |
 | 10 | Begriffe vernetzen | Begriffsnetz mit beschrifteten Linien und Glossar | zwei leere Knoten und Glossarbegriffe je Spur | S. 10–11: 15–25 (20) |
 | 11 | Rückblick | Quer-Check, erste Antwort im Vergleich, «Das nehme ich mit», Checkliste | mit: Kasten «Vertiefung» (freiwillig) | |
 
-Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Folien und Probevortrag, in Heft B E-Mail, zwei Antworten und eine Team-Rückmeldung in denselben 45 Minuten. Im Heft steht auf S. 1 nur der Weg durch die Leitfragen, ohne Woche und ohne Zeitangabe.
+Der Richtwert füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg. Am knappsten ist in dieser Einheit der Produktblock: In Heft A stehen Folien und Probevortrag, in Heft B E-Mail, zwei Antworten und eine Team-Rückmeldung in denselben 45 Minuten. Im Heft stehen auf S. 1 Produkt, Weg durch die Leitfragen und Lehrmittel-Kapitel, ohne Woche und ohne Zeitangabe.
 
 > [!hinweis] Wo drei Lektionen eng werden
-> Mit dem Richtwert gehen drei Lektionen auf, wenn der Schnitt nicht an den Seitenpaaren liegt: Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. In Heft A beginnen die Folien darum schon in Lektion 2 (so steht es im Heft); in Heft B beginnt die E-Mail erst in Lektion 3 und wird dort eng. Läuft der Produktblock über, fällt der Abschluss weg — oder du gibst dem Heft eine vierte Lektion.
+> Die Einheit läuft der Reihe nach: Die Tabelle oben ist der Grundplan, die Arbeitsfläche (S. 8) beginnt erst nach dem Auftrag (S. 7). Den Schlussauftrag (S. 7) dürfen die Lernenden vorher lesen, um sich vorzubereiten. Variante zur Tabelle, wenn der Schnitt nicht an den Seitenpaaren liegt (dann gehen drei Lektionen mit dem Richtwert auf, die Reihenfolge der Seiten bleibt): Lektion 1 reicht bis zur Frage a) auf S. 4 (10 + 20 + gut 15 Minuten), Lektion 2 schliesst LF3 ab und führt über LF4 bis zum Auftrag auf S. 7, Lektion 3 gehört der Arbeitsfläche, dem Prüfen und dem Abschluss. In Heft A beginnen die Folien wie in der Tabelle schon in Lektion 2, sobald die Klasse S. 7 gelesen hat; in Heft B beginnt die E-Mail erst in Lektion 3 und wird dort eng. Läuft der Produktblock über, fällt der Abschluss weg — oder du gibst dem Heft eine vierte Lektion.
 
 ## 2. Zwei Spuren: ohne Medien und mit Medien
 
@@ -193,7 +193,7 @@ Beide Hefte gibt es in beiden Spuren. Sie führen über denselben Kern zum selbe
 |---|---|
 | Situation, Leitfrage, Spannungsfeld, Zahlen, Produkt und Weg (S. 1) | LF3: Lehrmittel-Abschnitt oder Quelle, Fragen a) bis c), Fundzeilen, Brücke, Lösung |
 | LF1 und LF2 mit Wörtern, Karten, Stimmen und Lösungen | LF4: Pol-Typ, Text (in Heft A), Hilfen, Stimmen, Lösung |
-| Produkt, Schritte, Abgaben, Feedback-Kriterien, Beispiel auf S. 7 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
+| Produkt, Schritte 01–04, Abgaben, Indikatoren, Beispiel auf S. 7; Schritt 05 und Feedback-Kriterien auf S. 9 | Quellen und «Wörter zur Quelle» (nur Spur mit Medien) |
 | Karten zu LF1, LF2 und zum Produkt | Karte zu LF3 (Heft B mit Medien: Stichwortnotizen zum Video) |
 | Begriffsnetz mit drei Ästen, Glossar-Kern, Rückblick, Checkliste | Denkhilfe auf S. 6 (ohne) bzw. Vertiefung auf S. 11 (mit) · zwei leere Knoten und Glossarbegriffe je Spur |
 | Gemeinsamer Auftrag, KN | die Stütze für die Grundanforderung (80 %): Brücke und Satzanfänge je Spur |
@@ -299,7 +299,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in einem Satz fest: Was bewirkt der Grillabend? Lass sie die Saisonmenge schon hier überschlagen (80 kg); die Rechnung braucht LF3 b). Die erste Antwort kommt auf S. 11 zurück — darum nicht überspringen.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in zwei Sätzen fest: Was bewirkt der Grillabend? Lass sie die Saisonmenge schon hier überschlagen (80 kg); die Rechnung braucht LF3 b). Die erste Antwort kommt auf S. 11 zurück — darum nicht überspringen.
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (drei Folien) und der Weg durch die Leitfragen (LF1 Begriffe, LF2 Fallangaben, LF3 Fakt für Folie 2, LF4 Möglichkeit für Folie 3), darunter die Kapitel 9.3, 1.5 und 9.2 unter «Im Lehrmittel». Die Quelle der Medien-Spur beginnt erst auf S. 4.
 
@@ -474,7 +474,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» fest: Lohnt sich der Restenpreis, ja oder nein, mit einem Grund. Die meisten antworten hier mit «nein, unter den Kosten» — gut so, denn S. 3 stellt genau das auf die Probe, und S. 11 vergleicht.
+**S. 1 — Situation (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen Situation und Zahlen und halten «Meine erste Antwort» in zwei Sätzen fest: Lohnt sich der Restenpreis, ja oder nein, mit einem Grund. Die meisten antworten hier mit «nein, unter den Kosten» — gut so, denn S. 3 stellt genau das auf die Probe, und S. 11 vergleicht.
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (E-Mail zu zweit und Antworten auf eine Rückfrage) und der Weg durch die Leitfragen (LF1 Preis und Kosten, LF2 Rechnung, LF3 Massnahme oder Modell, LF4 Empfehlung mit Einwand), darunter die Kapitel 2.7 und 9.2 unter «Im Lehrmittel». Die Quelle der Medien-Spur beginnt erst auf S. 4.
 
@@ -815,7 +815,7 @@ Die drei Reflexionsfragen:
 2. «<!--hko:kn.kn_typen[2].reflexionsfragen[1]-->Zeigen Sie, wo dieses Prinzip im Fall der Hybrid-Herausforderung wirkt: Was ist dort gleich wie in Ihrem Produkt, was ist anders?<!--/hko-->»
 3. «<!--hko:kn.kn_typen[2].reflexionsfragen[2]-->Wo stösst das Prinzip an Grenzen — und was zeigen Ihnen die beiden Herausforderungen zusammen darüber, wann günstiges Essen und das Schonen von Ressourcen zusammengehen?<!--/hko-->»
 
-Die Werkwahl in Kurzform üben die Hefte auf S. 11 («Das nehme ich mit», Quer-Check); die Langform von 200–250 Wörtern übt kein Heft vollständig. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
+S. 11 bereitet die Reflexion vor (Quer-Check, Vergleich der ersten Antwort, «Das nehme ich mit»); die Werkwahl-Begründung (2–3 Sätze) und die Langform von 200–250 Wörtern übt kein Heft. Plane darum für die Werkschau etwas mehr Schreibzeit ein oder lass die erste Frage vorab im Heft formulieren.
 
 **Bi-dimensionale Bewertung** (0 bis 3 Punkte je Kriterium — dieselbe Skala wie in den Heften und im Auftragsbogen)
 
