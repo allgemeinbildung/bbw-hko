@@ -55,7 +55,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 2. Lehrjahr und esse jeden Mittag im Personalrestaurant unseres Lehrbetriebs. Ein Menü kostet 11 Franken. Nach dem Mittag bleiben fast jeden Tag rund 15 Portionen übrig, und am Abend landen sie im Abfall. Laut Küchenleitung kostet eine Portion 7 Franken: 3.50 für Zutaten, 3 Franken für Arbeit und Energie in der Küche und 50 Rappen für die Lieferung. Nun will die Küchenleitung die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen. Eine Köchin ist dagegen: Sie würde lieber weniger kochen und die Gäste bis 10 Uhr vorbestellen lassen. Die Küchenleitung bittet uns Lernende, ihr zu zweit per E-Mail zu sagen, ob sich der Restenpreis lohnt; danach will sie nachfragen. Bis Ende Woche schreiben meine Kollegin und ich eine Empfehlung, die rechnet und auch an den Abfall denkt.",
+  "situation_text": "Ich bin im 2. Lehrjahr und esse jeden Mittag im Personalrestaurant unseres Lehrbetriebs. Ein Menü kostet 11 Franken. Nach dem Mittag bleiben fast jeden Tag rund 15 Portionen übrig, und am Abend landen sie im Abfall. Laut Küchenleitung kostet eine Portion 7 Franken: 3.50 für Zutaten, 3 Franken für Arbeit und Energie, 50 Rappen für die Lieferung. Nun will die Küchenleitung die Resten ab 13.15 Uhr für 6 statt 11 Franken verkaufen. Eine Köchin ist dagegen: Sie würde lieber weniger kochen und die Gäste bis 10 Uhr vorbestellen lassen. Meine Kollegin und ich sagen der Küchenleitung bis Ende Woche per E-Mail, ob sich der Restenpreis lohnt; danach fragt sie nach.",
   "zahlen_tabelle": [
     {
       "label": "Menüpreis am Mittag",
@@ -111,7 +111,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie schreiben zu zweit eine E-Mail an die Küchenleitung: LF1 liefert Preisbildung und Kostenteile, LF2 die Rechnung zum Restenverkauf, LF3 eine Massnahme oder ein Modell mit Fundstelle, LF4 Ihre Empfehlung mit Einwand und Antwort.",
+  "leitfragen_intro": "Sie schreiben zu zweit eine E-Mail an die Küchenleitung: LF1 Preis und Kostenteile, LF2 die Rechnung, LF3 Massnahme oder Modell mit Fundstelle, LF4 Ihre Empfehlung mit Einwand.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
