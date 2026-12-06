@@ -82,6 +82,10 @@ export const SEPARAT_LINIEN = 3
 export const FUNDZEILE_MM = 22
 
 /** Satz im Hilfen-Panel, wenn die Antwort in Fundzeilen steht (Entscheid Pietro 03.12.2026). */
+/** Heft 12, S. 8: Tabellen haben auf der Arbeitsfläche selten genug Platz (Entscheid Pietro 06.12.2026). */
+export const TABELLE_HINWEIS = 'Eine Tabelle zeichnen Sie auf ein separates Blatt: Name und Seite oben aufs Blatt, Blatt ins Heft legen oder mit der Abgabe einreichen.'
+/** Heft 12, S. 11: Vergleich mit der ersten Antwort (Entscheid Pietro 06.12.2026). */
+export const VERGLEICH_FRAGE = (s: number) => `Lesen Sie Ihre Antwort auf S. ${s}. Was sehen Sie jetzt anders, was hat sich bestätigt – und warum?`
 export const FUNDZEILEN_HINWEIS = 'Wenn Sie lieber tabellarisch arbeiten: Zeichnen Sie die Tabelle auf ein separates Blatt.'
 
 /** Panel-Baustein «Fertig, wenn …»: Titel und die Punkte (2–3) einer Frage, nur brauchbare. */
@@ -452,8 +456,8 @@ export function heftSeite(alt: number, sit: MitHeftForm): string {
 /** EFZ im Heft 12: dieselben Worte, nur die Seitenverweise nach dem Seitenplan Fassung 4. */
 const EFZ_12: V42Worte = {
   ...EFZ,
-  soStarten: `Lesen Sie die Situation genau. Halten Sie fest, was Sie noch nicht wissen oder können — am Ende des Hefts prüfen Sie es im Quer-Check (S. ${S12.rueckblick}).`,
-  arbeitsflaeche: `Schritte, Abgabe und Beispiel stehen auf S. ${S12.auftrag}.`,
+  soStarten: 'Lesen Sie die Situation genau.',
+  arbeitsflaeche: `Schritte 01–04, Abgabe und Beispiel stehen auf S. ${S12.auftrag}, Schritt 05 auf S. ${S12.pruefen}. ${TABELLE_HINWEIS}`,
   netzAnweisung: (t) =>
     `Verbinden Sie Begriffe mit Linien und schreiben Sie an jede Linie, wie die zwei Begriffe zusammenhängen — mindestens fünf Verbindungen, eine davon zum Feld «${t}»: eine andere Lage, in der dasselbe gilt. Schreiben Sie in die zwei leeren Knoten je einen Begriff aus LF3 (S. ${S12.quelle}–${S12.lf3b}).`,
   auftrag: { ...EFZ.auftrag, woerterVerweis: (hefte) => `Begriffe nachschlagen: Glossar in ${hefte}, je Seite ${S12.netz}.` },
