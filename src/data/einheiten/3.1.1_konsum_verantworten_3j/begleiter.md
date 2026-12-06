@@ -18,7 +18,7 @@ quellen_json:
 ---
 
 > Dieses Dokument richtet sich an die **Lehrperson**, nicht an die Lernenden.
-> Die Lernenden erhalten Heft A und Heft B (je zwölf Seiten, beide nur mit
+> Die Lernenden erhalten Heft A und Heft B (je elf Seiten, beide nur mit
 > Medien), den Auftragsbogen zum gemeinsamen Auftrag (vier Seiten) und das KN-Blatt.
 > Zu jedem Heft gibt es ein Dokument **«Lösungen»** (nur für dich): eine mögliche Lösung zu jedem Feld des Hefts, in Grün — Leitfragen, Antworten a)–c) mit Belegen, Vertiefungen, Produkt und Abschluss.
 > Hier steht, **wie** du die Einheit führst: Zeitplan als Vorschlag, Einsatz der Medien-Spur,
@@ -41,8 +41,8 @@ Beide Hefte haben auf S. 10 ein Begriffsnetz um dasselbe Zentrum: «<!--hko:prin
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3 | 12 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
-| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3 | 12 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
+| Heft A «<!--hko:hf_A.titel-->Marke oder echtes Bedürfnis?<!--/hko-->» | 1 | 3 | 11 Seiten | Bedürfnisse ordnen, einen Massstab begründen und danach entscheiden |
+| Heft B «<!--hko:hf_B.titel-->Am 20. ist das Konto leer<!--/hko-->» | 2 | 3 | 11 Seiten | Budget planen, Schuldenwege erkennen, Anpassungen im Gespräch vertreten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Alle kommen ans Openair<!--/hko-->» | 3 | 3 | 4 Seiten | neuer Fall, Entscheidungsblatt und Sprachnachricht, Rückmeldung |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Nachweis in einer von drei Formen (Kap. 7) |
 
@@ -69,7 +69,7 @@ Jedes Heft verwendet zwei Kriterien für das eigene Produkt. Im gemeinsamen Auft
 | Gemeinsamer Auftrag | Generalprobe mit Rückmeldung | alle vier KN-Kriterien | nein |
 | KN | Nachweis | alle vier KN-Kriterien | ja |
 
-**Woran man es am Heftprodukt sieht** — die Indikatoren stehen auf Seite 8 jedes Hefts:
+**Woran man es am Heftprodukt sieht** — die Indikatoren stehen auf S. 7 jedes Hefts:
 
 | Heft | KN-Kriterium | Dim. | Indikator am Produkt |
 |---|---|---|---|
@@ -135,20 +135,21 @@ Die Hefte und der Auftragsbogen nennen weder Woche noch Lektion — die Zeit tei
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
+Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge ist in beiden Heften gleich.
+
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen und erste Antwort notieren | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Produkt und Weg durch das Heft überblicken | |
-| 3 | Verstehen | LF1 mit Lehrmittel und Methodenkarte bearbeiten | S. 2–3: 15–25 (20) |
-| 4 | Anwenden | LF2 am eigenen Fall bearbeiten | |
-| 5 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | S. 4–5: 20–30 (25) |
-| 6 | Analysieren II | Funde auf den Fall übertragen und den Baustein für Schritt 03 schreiben | |
-| 7 | Beurteilen | LF4 begründen | S. 6: 10–20 (15) |
-| 8 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel ansehen | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Landkarte bzw. Budget fertigstellen | |
-| 10 | Prüfen und überarbeiten | Gespräch in B, eigene Arbeit anhand der Kriterien prüfen | |
-| 11 | Begriffsnetz und Glossar | Begriffe verbinden und zwei eigene Knoten ergänzen | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Erste Antwort überdenken, Erkenntnis festhalten; Vertiefung freiwillig (ausserhalb des Richtwerts von 135 Min.) | |
+| 1 | Situation | Fall lesen, erste Antwort notieren, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 2 | Verstehen | LF1 mit Lehrmittel und Methodenkarte bearbeiten | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 am eigenen Fall bearbeiten | |
+| 4 | Analysieren I | Video zweimal ansehen und vier Funde für a) auf einem separaten Blatt notieren | S. 4–5: 20–30 (25) |
+| 5 | Analysieren II | Funde auf den Fall übertragen und den Baustein für Schritt 03 schreiben | |
+| 6 | Beurteilen | LF4 begründen | S. 6: 10–20 (15) |
+| 7 | Auftrag mit Beispiel | Schritte, Abgaben und Beispiel ansehen | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Landkarte bzw. Budget fertigstellen | |
+| 9 | Prüfen und überarbeiten | Gespräch in B, eigene Arbeit anhand der Kriterien prüfen | |
+| 10 | Begriffsnetz und Glossar | Begriffe verbinden und zwei eigene Knoten ergänzen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Erste Antwort überdenken, Erkenntnis festhalten; Vertiefung freiwillig (ausserhalb des Richtwerts von 135 Min.) | |
 
 Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
@@ -358,7 +359,7 @@ Heft A hat in dieser Einheit nur die Spur mit Medien. Wo die folgenden Lösungen
 **Die Situation**
 
 <!--hko:hf_B.situation_text|quote-->
-> Ich bin im 1. Lehrjahr. Mein Lohn kommt einmal im Monat, und rund um den 20. ist das Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und das Fitness, das ich im Januar für ein Jahr unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt. Heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau; ich schreibe nichts auf. Eine Kollegin aus dem Betrieb kommt mit weniger Lohn über die Runden und bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.
+> Ich bin im 1. Lehrjahr. Rund um den 20. ist mein Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und ein Fitness-Jahresabo, das ich unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt. Heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau; ich schreibe nichts auf. Eine Kollegin aus dem Betrieb kommt mit weniger Lohn über die Runden und bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.
 <!--/hko-->
 
 **Leitfrage:** «<!--hko:hf_B.leitfrage-->Wie plane ich mein Geld so, dass es bis Monatsende reicht und ich nicht in Schulden rutsche — und wie begründe ich meine Anpassungen?<!--/hko-->»
@@ -408,7 +409,7 @@ Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9.
 > [!coaching] LF1 und LF2
 > Bestehe in LF2 auf realistischen Zahlen. Runde Fantasiezahlen zurückweisen: «Was zahlst du wirklich fürs Handy?» Wer einen Betrag nicht genau weiss oder nicht zeigen will, schätzt realistisch — die Hilfe zu LF2 und die Karte «Beträge schätzen und umrechnen» unterstützen dabei. Die Zahlen der Situation abzuschreiben, ist nicht gemeint. Für das saubere Budget auf S. 8 verlangt die Methodenkarte, Schätzungen wo möglich durch echte Beträge zu ersetzen. Für die Einnahmenzeile hilft eine echte, anonymisierte Lohnabrechnung als Anschauung (Kap. 2.1).
 
-**S. 5–6 – LF3.** Den SRF-DOK-Ausschnitt zweimal ansehen und bei 05:03 stoppen. Vier Funde mit Details und Zeitmarken auf dem Leerblatt festhalten. Lohnpfändung und Kündigung kommen als Folgen vor. In b) vergleichen die Lernenden einen Fund mit einem Budgetposten. Wer keinen Engpass hat, denkt eine verspätete Zahlung durch. In c) begründen die Lernenden ein Schuldenrisiko für Schritt 03.
+**S. 4–5 – LF3.** Den SRF-DOK-Ausschnitt zweimal ansehen und bei 05:03 stoppen. Vier Funde mit Details und Zeitmarken auf dem Leerblatt festhalten. Lohnpfändung und Kündigung kommen als Folgen vor. In b) vergleichen die Lernenden einen Fund mit einem Budgetposten. Wer keinen Engpass hat, denkt eine verspätete Zahlung durch. In c) begründen die Lernenden ein Schuldenrisiko für Schritt 03.
 
 **S. 6 – LF4.** Zwei bis drei Anpassungen und zwei Schutzregeln beurteilen. Die Lernenden prüfen die Folgen der wichtigsten Anpassung und beantworten den stärksten Einwand.
 

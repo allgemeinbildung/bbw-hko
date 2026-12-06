@@ -66,7 +66,7 @@
     "betrieb": "eigener Lehrbetrieb",
     "ort": "eigener Wohnort"
   },
-  "situation_text": "Ich bin im 1. Lehrjahr. Mein Lohn kommt einmal im Monat, und rund um den 20. ist das Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und das Fitness, das ich im Januar für ein Jahr unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt. Heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau; ich schreibe nichts auf. Eine Kollegin aus dem Betrieb kommt mit weniger Lohn über die Runden und bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.",
+  "situation_text": "Ich bin im 1. Lehrjahr. Rund um den 20. ist mein Konto leer. Jeden Monat gehen 130 Franken für Abos weg: Handy, Streaming und ein Fitness-Jahresabo, das ich unterschrieben habe und kaum nutze. Letzten Monat habe ich Sneakers für 180 Franken auf Rechnung bestellt. Heute kam die erste Mahnung, mit 20 Franken Gebühr. Wohin der Rest meines Geldes geht, weiss ich nicht genau; ich schreibe nichts auf. Eine Kollegin aus dem Betrieb kommt mit weniger Lohn über die Runden und bietet an, am Freitag mein Budget mit mir durchzugehen. Bis dahin will ich ein realistisches Budget haben, wissen, wie ich aus der Rechnung herauskomme, und meine Anpassungen begründen können.",
   "zahlen_tabelle": [
     {
       "label": "Nettolohn pro Monat (ca.)",
@@ -122,7 +122,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie bereiten Schritt für Schritt Ihr Budget und das Budgetgespräch zu zweit vor: LF1 liefert Gliederung und Risikobegriffe, LF2 die Zahlen und den Saldo Ihres Budgets, LF3 die Schuldenwege mit Beleg, LF4 Ihre Anpassungen, Schutzregeln und Ihre Antwort auf den stärksten Einwand.",
+  "leitfragen_intro": "LF1 Gliederung, LF2 Zahlen und Saldo, LF3 Schuldenwege, LF4 Anpassungen und Schutzregeln.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
@@ -228,7 +228,7 @@
     "format": "Realistisches Monatsbudget mit Schutzregeln + Budgetgespräch",
     "titel": "Mein Budget, meine Regeln, mein Budgetgespräch",
     "format_detail": "Ein Monatsbudget mit Saldo vor und nach den Anpassungen, zwei Schutzregeln und ein Budgetgespräch von 3–4 Minuten je Rolle. Tauschen Sie danach die Rollen.",
-    "beschreibung": "Ich plane mein Geld mit eigenen Zahlen, erkenne, wo es knapp wird und wo Schulden drohen, und vertrete meine Anpassungen im Gespräch mit Argumenten.",
+    "beschreibung": "Ich plane mein Geld, erkenne Schuldenrisiken und vertrete meine Anpassungen.",
     "schritte": [
       {
         "label": "01 Budget aufstellen",
