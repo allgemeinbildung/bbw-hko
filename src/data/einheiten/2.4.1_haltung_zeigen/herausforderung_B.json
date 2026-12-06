@@ -66,7 +66,7 @@
       "wert": "frei gewählt"
     },
     {
-      "label": "Rückmeldung unter der Rezension",
+      "label": "Rückmeldung zur Rezension",
       "wert": "1 Satz"
     }
   ],
@@ -246,13 +246,13 @@
       },
       {
         "label": "05 Rezension prüfen",
-        "hint": "Schreiben Sie den Schlusssatz, prüfen Sie Wortzahl und Kriterien. Ihr Gegenüber nennt in Ich-Form eine Stelle: was klar ist oder fehlt."
+        "hint": "Schreiben Sie den Schlusssatz, prüfen Sie Wortzahl und Kriterien. Ihr Gegenüber schreibt auf ein separates Blatt: Was ist klar, was fehlt?"
       }
     ],
     "hilfe_verweis": "Hilfe: Karten auf S. 2–4, 6 und 8",
     "abgaben": [
-      "Rezension: 150 bis 200 Wörter in vier Abschnitten",
-      "Darunter ein Satz Rückmeldung zu einer Textstelle"
+      "Rezension: 150–200 Wörter, davon die Beschreibung in zwei bis drei Sätzen",
+      "Ein Satz Rückmeldung zu einer Textstelle auf einem separaten Blatt"
     ],
     "beispielbild": {
       "titel": "Hörspiel «Stellwerk» (gekürzt, ein Argument)",
@@ -489,7 +489,7 @@
       "vollstaendig_wenn": [
         "150–200 Wörter, vier Abschnitte (S. 8)",
         "Zwei Argumente und eine faire Antwort",
-        "Ein Satz Rückmeldung darunter"
+        "Ein Satz Rückmeldung auf separatem Blatt"
       ]
     },
     {
