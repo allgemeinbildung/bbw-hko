@@ -17,7 +17,7 @@ quellen_json:
   - "../../quellen/q-321a-*.json und q-321b-*.json (8 Quellenkarten)"
 ---
 
-> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je zwölf Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
+> Dieses Dokument ist für dich als Lehrperson. Die Lernenden erhalten zwei Hefte mit je elf Seiten, einen Auftragsbogen mit vier Seiten und das KN-Blatt.
 > Beide Hefte gibt es ohne und mit Medien. Die Fassung mit Medien arbeitet in beiden Heften mit einem Fernsehbeitrag und braucht Abspielgerät und Kopfhörer.
 > Zu jedem Heft und jeder Spur gibt es ein Dokument «Lösungen», das nur für dich bestimmt ist.
 > Hier findest du den Zeitvorschlag, Hinweise zu jeder Heftseite, die Stolpersteine, den Stand der Quellen und alles zur Durchführung des KN.
@@ -40,8 +40,8 @@ Beide Hefte arbeiten auf S. 10 mit einem Begriffsnetz um dasselbe Zentrum: «<!-
 
 | Baustein | Woche | Lektionen | Umfang | Was die Lernenden tun |
 |---|---|---|---|---|
-| Heft A «<!--hko:hf_A.titel-->Billig bestellt – was hängt an meinem Kauf?<!--/hko-->» | 1 | 3 | 12 Seiten | Nachhaltigkeit und graue Energie klären, den Weg des eigenen Kaufs nachzeichnen und zwei Möglichkeiten finden, anders zu handeln, Gewohnheit und Folgen mit Fundstelle belegen, eine Haltung festlegen, eine Bildfolge aus sechs Bildern mit Sprechtext planen und aufnehmen oder zeigen |
-| Heft B «<!--hko:hf_B.titel-->Rosen für die Klassenkasse – welcher Preis ist richtig?<!--/hko-->» | 2 | 3 | 12 Seiten | Nachfrage, Angebot und Preisbildung klären, den doppelten Einkaufspreis mit der Nachfrage erklären, Herstellung und Transport belegen, vom Preisanstieg trennen und Kosten je Jahr vergleichen, einen Preis mit Rose und Gewinn festlegen, zu zweit eine Preisbeurteilung schreiben, eine Rückmeldung geben und eine beantworten |
+| Heft A «<!--hko:hf_A.titel-->Billig bestellt – was hängt an meinem Kauf?<!--/hko-->» | 1 | 3 | 11 Seiten | Nachhaltigkeit und graue Energie klären, den Weg des eigenen Kaufs nachzeichnen und zwei Möglichkeiten finden, anders zu handeln, Gewohnheit und Folgen mit Fundstelle belegen, eine Haltung festlegen, eine Bildfolge aus sechs Bildern mit Sprechtext planen und aufnehmen oder zeigen |
+| Heft B «<!--hko:hf_B.titel-->Rosen für die Klassenkasse – welcher Preis ist richtig?<!--/hko-->» | 2 | 3 | 11 Seiten | Nachfrage, Angebot und Preisbildung klären, den doppelten Einkaufspreis mit der Nachfrage erklären, Herstellung und Transport belegen, vom Preisanstieg trennen und Kosten je Jahr vergleichen, einen Preis mit Rose und Gewinn festlegen, zu zweit eine Preisbeurteilung schreiben, eine Rückmeldung geben und eine beantworten |
 | Gemeinsamer Auftrag «<!--hko:set.gemeinsamer_auftrag.titel-->Herbstferien – fliegen oder Zug fahren?<!--/hko-->» | 3 | 3 | 4 Seiten | Eine Angebotsübersicht in einer Tabelle auswerten, den Preisanstieg erklären, der Familie eine Empfehlung schreiben, sich selbst einschätzen |
 | Kompetenznachweis (KN) | 4 | 2 + 1 Puffer | KN-Blatt | Den Nachweis an einem neuen Fall erbringen, in einer von drei Formen (Kap. 7) |
 
@@ -150,22 +150,21 @@ Hefte und Auftragsbogen nennen weder Woche noch Lektion. Der folgende Plan ist e
 
 ### Seitenplan eines Hefts (95–175 Minuten, Richtwert 135, beide Spuren)
 
-Die Seitenfolge gilt für beide Hefte und beide Spuren. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
+Jedes Heft hat drei Bogen A3 mit elf bedruckten Seiten A4; die letzte Seite bleibt leer. Die Seitenfolge gilt für beide Hefte und beide Spuren. Die Zeit steht nicht je Seite, sondern je Block, als Spanne mit Richtwert: Der Richtwert (135 Minuten) füllt drei Lektionen, die Spanne reicht von gut zwei bis vier; wo gekürzt wird, entscheidest du. Der Abschluss (S. 10–11) ist Puffer und fällt zuerst weg.
 
 | S. | Titel | Lernende tun | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|
-| 1 | Situation | Fall lesen, Zahlen und Spannungsfeld klären | S. 1: 5–15 (10) |
-| 2 | Mein Ziel | Ziel und Arbeitsschritte klären | |
-| 3 | LF1 Verstehen | Begriffe am Lehrmittel klären | S. 2–3: 15–25 (20) |
-| 4 | LF2 Anwenden | A: Lebensweg zeichnen · B: Marktmodell und Kosten je Jahr | |
-| 5 | LF3 Analysieren, a) | Abschnitt lesen oder Beitrag zweimal ansehen, Belege notieren | S. 4–5: 20–30 (25) |
-| 6 | LF3 Analysieren, b) und c) | Belege am Fall prüfen und Sätze für Schritt 03 schreiben | |
-| 7 | LF4 Beurteilen | Abwägen und entscheiden, ohne Medien mit Denkhilfe | S. 6: 10–20 (15) |
-| 8 | Auftrag mit Beispiel | Schritte und Beispiel an einem anderen Fall lesen | S. 7–9: 30–60 (45) |
-| 9 | Arbeitsfläche | Storyboard und kurze Rückfrage in A, Text und schriftlicher Austausch in B | |
-| 10 | Prüfen und überarbeiten | Kriterien anwenden und eine Stelle verbessern | |
-| 11 | Begriffsnetz und Glossar | Begriffe verknüpfen | S. 10–11: 15–25 (20) |
-| 12 | Rückblick | Quer-Check, Mitnahme und freiwillige Medien-Vertiefung | |
+| 1 | Situation | Fall lesen, Zahlen und Spannungsfeld klären, erste Antwort notieren, Produkt und Weg durch die Leitfragen ansehen | S. 1: 5–15 (10) |
+| 2 | LF1 Verstehen | Begriffe am Lehrmittel klären | S. 2–3: 15–25 (20) |
+| 3 | LF2 Anwenden | A: Lebensweg zeichnen · B: Marktmodell und Kosten je Jahr | |
+| 4 | LF3 Analysieren, a) | Abschnitt lesen oder Beitrag zweimal ansehen, Belege notieren | S. 4–5: 20–30 (25) |
+| 5 | LF3 Analysieren, b) und c) | Belege am Fall prüfen und Sätze für Schritt 03 schreiben | |
+| 6 | LF4 Beurteilen | Abwägen und entscheiden, ohne Medien mit Denkhilfe | S. 6: 10–20 (15) |
+| 7 | Auftrag mit Beispiel | Schritte und Beispiel an einem anderen Fall lesen | S. 7–9: 30–60 (45) |
+| 8 | Arbeitsfläche | Storyboard und kurze Rückfrage in A, Text und schriftlicher Austausch in B | |
+| 9 | Prüfen und überarbeiten | Kriterien anwenden und eine Stelle verbessern | |
+| 10 | Begriffsnetz und Glossar | Begriffe verknüpfen | S. 10–11: 15–25 (20) |
+| 11 | Rückblick | Quer-Check, Mitnahme und freiwillige Medien-Vertiefung | |
 
 Beginne S. 4 möglichst am Ende der ersten Lektion. So bleibt in Lektion 2 Zeit, auf S. 8 anzufangen.
 
@@ -177,7 +176,7 @@ Beide Hefte haben beide Spuren. Die zwei Spuren eines Hefts teilen den Kern — 
 
 | Gemeinsam | Je Spur |
 |---|---|
-| Situation und Ziel (S. 1), LF1 und LF2 (S. 2–3) | LF3 mit Lehrmittel-Seiten oder QR und Zeitmarken (S. 4–5) |
+| Situation, erste Antwort, Produkt und Weg (S. 1), LF1 und LF2 (S. 2–3) | LF3 mit Lehrmittel-Seiten oder QR und Zeitmarken (S. 4–5) |
 | Produkt, Beispiel und Arbeitsfläche (S. 7–8) | LF4 ohne Medien mit Denkhilfe (S. 6) |
 | Kriterien, Begriffsnetz und Rückblick (S. 9–11) | Zwei zusätzliche Begriffe im Glossar (S. 10) |
 
@@ -283,9 +282,11 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation, rechnen den Warenkorb nach und notieren die zwei gegensätzlichen Gründe. Kläre, was das Produkt ist: eine Bildfolge mit Fakten und einer Schlussaussage, kein Werbefilm und keine Anklage. In der Medien-Spur steht der Quellenhinweis auf S. 1, der QR-Code auf S. 4.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation, rechnen den Warenkorb nach und notieren die zwei gegensätzlichen Gründe. Kläre, was das Produkt ist: eine Bildfolge mit Fakten und einer Schlussaussage, kein Werbefilm und keine Anklage. In der Medien-Spur steht der QR-Code auf S. 4.
 
-**S. 1–3 — Ziel, LF1 und LF2.** LF1 klärt, was Nachhaltigkeit heisst und welche drei Dimensionen sie hat (Kap. 9.3, S. 231), und was graue Energie ist (Kap. 9.2, S. 230). LF2 wendet den Lebensweg eines Produkts in fünf Stationen (S. 230: Rohstoff, Produktion, Transport, Gebrauch, Entsorgung oder Recycling) auf einen Gegenstand aus dem Warenkorb an und fragt, auf welche zwei Stationen der eigene Kaufentscheid wirkt und was sich anders machen liesse. Daraus werden die zwei Möglichkeiten in Bild 5.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Storyboard zur Bildfolge) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
+
+**S. 2–3 — LF1 und LF2.** LF1 klärt, was Nachhaltigkeit heisst und welche drei Dimensionen sie hat (Kap. 9.3, S. 231), und was graue Energie ist (Kap. 9.2, S. 230). LF2 wendet den Lebensweg eines Produkts in fünf Stationen (S. 230: Rohstoff, Produktion, Transport, Gebrauch, Entsorgung oder Recycling) auf einen Gegenstand aus dem Warenkorb an und fragt, auf welche zwei Stationen der eigene Kaufentscheid wirkt und was sich anders machen liesse. Daraus werden die zwei Möglichkeiten in Bild 5.
 
 > [!coaching] LF1 und LF2: Wörter und Weg
 > Das Lehrmittel sagt «Aspekte», das Heft und der Lehrplan sagen «Dimensionen» — lass beides gelten und sag es einmal laut. Besteh in LF2 auf allen fünf Stationen: Wer nur Gebrauch und Abfall nennt, hat die graue Energie verpasst, die vor dem Gebrauch anfällt. Frag: «Was ist mit dem Gegenstand passiert, bevor er im Paket lag?» Was die Lernenden zu Herstellung und Weg ihres Gegenstands schreiben, ist eine Überlegung zum Fall; das Lehrmittel nennt dazu keine Zahlen, und erfundene gehören nicht in die Antwort. Auch «länger nutzen» steht so in keinem der Kapitel: Belegt sind vermeiden und vermindern (Kap. 1.5, S. 41) und das richtige Trennen (S. 39); wer «länger nutzen» schreibt, deutet — das ist erlaubt, braucht aber keine Seite.
@@ -448,9 +449,11 @@ Die fünf Schritte auf S. 7:
 
 ### Hinweise zu jeder Seite
 
-**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 4 je im eigenen Heft bearbeitet werden. In der Medien-Spur steht der Quellenhinweis auf S. 1, der QR-Code auf S. 4.
+**S. 1 — Herausforderung (Block S. 1: 5–15 (10) Min.).** Die Lernenden lesen die Situation und rechnen, was der Kasse bei jedem Vorschlag bleibt, wenn alle 120 Rosen verkauft werden. Kläre zwei Wörter, bevor es weitergeht: Einkaufspreis (zahlt die Klasse) und Verkaufspreis (legt die Klasse fest). Bilde die Tandems spätestens jetzt, auch wenn S. 1 bis 3 je im eigenen Heft bearbeitet werden. In der Medien-Spur steht der QR-Code auf S. 4.
 
-**S. 1–3 — Ziel, LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Preise der zwei Eimer-Sets aus der Situation (S. 1) durch ein bzw. drei Jahre: CHF 18 und CHF 10 pro Jahr. Das übt die Rechnung «je Zeiteinheit bei unterschiedlicher Haltbarkeit», die der KN am Sportmaterial verlangt.
+**S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Preisbeurteilung zu zweit) und der Weg über die vier Leitfragen, darunter die Lehrmittel-Kapitel.
+
+**S. 2–3 — LF1 und LF2.** LF1 klärt Nachfrage, Angebot, Preisbildung und Marktgleichgewicht (Kap. 2.7, S. 74–76). LF2 verlangt, unter den vier Fällen auf S. 77 den zu finden, der zum Valentinstag passt, und damit den doppelten Einkaufspreis zu erklären. Anschliessend teilen die Lernenden die Preise der zwei Eimer-Sets aus der Situation (S. 1) durch ein bzw. drei Jahre: CHF 18 und CHF 10 pro Jahr. Das übt die Rechnung «je Zeiteinheit bei unterschiedlicher Haltbarkeit», die der KN am Sportmaterial verlangt.
 
 > [!coaching] LF2: erst das Modell, dann der Tag
 > Besteh darauf, dass die Antwort zwei Dinge nennt: was sich verschiebt (die Nachfrage) und was fast gleich bleibt (das Angebot). «Weil Valentinstag ist» genügt nicht. Wer den Fall mit dem kleineren Angebot wählt, dem hilft die Frage: «Werden an diesem Tag weniger Rosen verkauft als sonst — oder mehr?» Verweise auf die Texte unter den vier Grafiken, nicht auf die Kurven. Dass der Grosshändler selbst das Doppelte zahlt, steht in der Situation, nicht im Lehrmittel: Zu Rosen sagt das Kapitel nichts.

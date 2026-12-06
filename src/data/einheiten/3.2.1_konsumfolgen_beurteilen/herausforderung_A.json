@@ -110,7 +110,7 @@
       ]
     }
   ],
-  "leitfragen_intro": "Sie planen eine Bildfolge aus sechs Bildern mit Sprechtext. LF1 liefert die Begriffe, mit denen Sie Folgen benennen, LF2 den Weg des Kaufs auf S. 1 und zwei Möglichkeiten, anders zu handeln, LF3 Belege zu Gewohnheit und Folgen, LF4 Ihre begründete Haltung für das Schlussbild.",
+  "leitfragen_intro": "Sie planen eine Bildfolge aus sechs Bildern mit Sprechtext. LF1 liefert die Begriffe, mit denen Sie Folgen benennen, LF2 den Weg dieses Kaufs und zwei Möglichkeiten, anders zu handeln, LF3 Belege zu Gewohnheit und Folgen, LF4 Ihre begründete Haltung für das Schlussbild.",
   "auftakt_typ": "pfad",
   "leitfragen": [
     {
