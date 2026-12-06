@@ -268,12 +268,12 @@ function denkhilfeFundDocx(k: NonNullable<SituationJson['kasten_s4']>, ctx: Heft
  * Zeile «Feld | Panel». `feld` baut das linke Feld für die gegebene Höhe und Breite in mm;
  * ohne Panel (`panel` leer) steht das Feld allein in voller Breite.
  */
-function feldMitPanel(opts: { mm: number; panel: Block[]; panelMm: number; vorMm?: number; vor?: Block[]; feld: (mm: number, breiteMm: number) => Block[] }): Block[] {
+function feldMitPanel(opts: { mm: number; panel: Block[]; panelMm: number; maxMm?: number; vorMm?: number; vor?: Block[]; feld: (mm: number, breiteMm: number) => Block[] }): Block[] {
   const { panel, panelMm, vor = [], vorMm = 0 } = opts
   const mitPanel = panel.length > 0
   const breite = mitPanel ? SATZ_MM * (100 - PANEL_PCT) / 100 - 3 : SATZ_MM
   // Zeilenhöhe: Panel bestimmt sie, das Feld hat mindestens `mm`. Das Karofeld rastet auf Kästchen ein.
-  const zeile = Math.max(mitPanel ? panelMm : 0, opts.mm + vorMm + 2)
+  const zeile = Math.min(opts.maxMm ?? Infinity, Math.max(mitPanel ? panelMm : 0, opts.mm + vorMm + 2))
   // Aufgerundet auf ganze Kästchen plus 3 mm Reserve für die Schätzung: das Feld ist eher höher als das Panel
   // (die Panelzelle füllt die Zeile) als niedriger (dann bliebe unter dem Feld ein weisser Streifen).
   const feldMm = Math.max(KAESTCHEN_MM * 4, Math.ceil((zeile - vorMm - 2 + 3) / KAESTCHEN_MM) * KAESTCHEN_MM)
@@ -472,7 +472,7 @@ const seite4: HeftSeiteDocx = (ctx) => {
  * Frage oben, darunter Feld links und Panel rechts. Mit Fundzeilen: nummerierte Blöcke statt Karofeld (keine
  * Tabelle als Antwortfeld), das Panel nennt den Ausweg «Tabelle auf einem separaten Blatt».
  */
-function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, woerter?: SituationJson['woerter_quelle']): Block[] {
+function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, woerter?: SituationJson['woerter_quelle'], maxMm?: number): Block[] {
   const hilfe = frageHilfe(lf, i)
   const separat = frageSeparat(lf, i)
   const fund = separat ? undefined : frageFundzeilen(lf, i)
@@ -490,6 +490,7 @@ function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, w
     ...(sepKasten?.els ?? []),
     ...feldMitPanel({
       mm: separat ? 28 : mm,
+      maxMm,
       panel: mitPanel ? hilfenDocx(abs, st, ctx, fertig) : [],
       panelMm: hilfenMm(abs, st, fertig),
       feld: (h, b) => separat ? wichtigstesDocx(separat.wichtigstes, h - 3, b, ctx) : fund ? fundzeilenDocx(fund, h, b, ctx) : [karoFeld(b, h, ctx.akzent)],
@@ -497,6 +498,13 @@ function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, w
     spacer(100),
   ]
 }
+
+/**
+ * S. 4 mit Pflichtquelle: Obergrenze der Zeile «Fundzeilen | Hilfen». Die Panel-Schätzung (`hilfenMm`) liegt mit
+ * «Wörter zur Quelle» rund 35 mm über dem gedruckten Panel; ohne Deckel schob das Feld in 1.1.1 Rechte B die
+ * Methodenkarte auf eine zwölfte Seite (06.12.2026). Wächst das echte Panel darüber, wächst die Zeile in Word trotzdem.
+ */
+const FRAGE_A_MAX_MM = 85
 
 const seite5: HeftSeiteDocx = (ctx) => {
   const { sit } = ctx
@@ -514,7 +522,7 @@ const seite5: HeftSeiteDocx = (ctx) => {
   }
   if (lf?.anlass) els.push(p([new TextRun({ text: `LF${lf.nr}  `, bold: true, color: ctx.akzent, size: 20, font: 'Consolas' }), new TextRun({ text: lf.anlass, italics: true, size: 21 })], { spacing: { after: 120 } }))
   // «Wörter zur Quelle» stehen im Hilfen-Panel von Frage a) (wie im HTML).
-  if (lf?.fragen?.[0]) els.push(...frageDocx(lf, 0, pflicht ? 55 : 105, ctx, pflicht ? sit.woerter_quelle : undefined))
+  if (lf?.fragen?.[0]) els.push(...frageDocx(lf, 0, pflicht ? 55 : 105, ctx, pflicht ? sit.woerter_quelle : undefined, pflicht ? FRAGE_A_MAX_MM : undefined))
   els.push(...karteDocx(sit.karten?.lf3, ctx, 5))
   return els
 }
