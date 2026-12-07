@@ -1,92 +1,177 @@
 <!doctype html><html lang="de-CH"><head><meta charset="utf-8"><title>Meine Fassung – Kurzanleitung</title><style>
-section { break-inside: avoid; }
-@page { size: A4; margin: 16mm 16mm 18mm; }
-body { font: 10.5pt/1.45 'Segoe UI', system-ui, sans-serif; color: #1f2937; }
+@page { size: A4; margin: 15mm 16mm 16mm; }
+body { font: 10.5pt/1.45 'Segoe UI', system-ui, sans-serif; color: #1f2937; margin: 0; }
 h1 { color: #0E6E3A; font-size: 20pt; margin: 0 0 6pt; border-bottom: 3px solid #0E6E3A; padding-bottom: 4pt; }
-h2 { color: #094d28; font-size: 13.5pt; margin: 14pt 0 4pt; break-after: avoid; }
-p, li { margin: 3pt 0; } ul { margin: 3pt 0 3pt 16pt; padding: 0; }
-hr { border: 0; border-top: 1px solid #d1d5db; margin: 10pt 0; }
-figure { margin: 6pt 0 10pt; break-inside: avoid; text-align: center; }
-figure img { max-width: 100%; max-height: 92mm; border: 1px solid #d1d5db; border-radius: 4px; }
-figcaption { font-size: 8.5pt; color: #6b7280; margin-top: 2pt; }
-blockquote { margin: 10pt 0; padding: 8pt 12pt; background: #e8f3ec; border-left: 4px solid #0E6E3A; border-radius: 4px; break-inside: avoid; }
-blockquote figure img { max-height: 12mm; border: 0; }
+h2 { color: #094d28; font-size: 13.5pt; margin: 0 0 4pt; break-after: avoid; }
+section { break-inside: avoid; margin-top: 13pt; }
+section.erste { margin-top: 0; }
+p, li { margin: 3pt 0; } ul, ol { margin: 3pt 0; padding-left: 17pt; }
 strong { color: #111827; }
-</style></head><body><section><h1>«Meine Fassung» – Kurzanleitung</h1>
-<p>Mit «Meine Fassung» passen Sie eine fertige Einheit auf bbw-hko.ch an Ihre Klasse an. Das Original bleibt unverändert. Ihre Fassung sehen nur Sie und KT1.</p>
-<p><strong>Wo es geht:</strong> nur bei Einheiten im neuen Format (v4.2), zum Beispiel «Konsum verantworten (v4.2)» oder «Sich im Lehrvertrag orientieren (v4.2)».</p>
-<p>Die Bilder zeigen meist die EFZ-Einheit «Konsum verantworten». Einige Bilder ab Schritt 4 stammen aus der EBA-Einheit «Sich im Lehrvertrag orientieren»; der Ablauf ist derselbe. Was bei EBA anders ist, steht am Schluss.</p>
+blockquote { margin: 8pt 0; padding: 6pt 12pt; background: #e8f3ec; border-left: 4px solid #0E6E3A; border-radius: 4px; break-inside: avoid; }
+blockquote:first-of-type { font-size: 12pt; border-left-width: 6px; }
+table { border-collapse: collapse; width: 100%; margin: 6pt 0; font-size: 9.5pt; }
+th, td { border: 1px solid #d1d5db; padding: 3pt 6pt; text-align: left; vertical-align: top; }
+th { background: #e8f3ec; } td:first-child { width: 27%; } td:last-child { width: 28%; }
+figure { margin: 6pt 0; break-inside: avoid; text-align: center; }
+figure img { max-width: 100%; border: 1px solid #d1d5db; border-radius: 4px; display: block; margin: 0 auto; }
+figcaption { font-size: 8.5pt; color: #6b7280; margin-top: 2pt; }
+.spalten { display: grid; grid-template-columns: 1fr 70mm; column-gap: 7mm; align-items: start; }
+.spalten h2 { grid-column: 1 / -1; }
+.spalten figure { margin-top: 3pt; }
+</style></head><body><section class="erste"><h1>«Meine Fassung» – Kurzanleitung</h1>
+<p>Mit «Meine Fassung» passen Sie eine fertige Einheit auf bbw-hko.ch an Ihre Klasse an.</p>
+<blockquote>
+<p><strong>Das Wichtigste zuerst</strong></p>
+<ul>
+<li><strong>Ihre Änderungen gelten nur für Ihre Fassung.</strong> Andere Lehrpersonen sehen weiter das Original.</li>
+<li><strong>Ihre Fassung sehen nur Sie und KT1.</strong></li>
+<li>KT1 kann gute Anpassungen in die Einheit übernehmen. Erst dann sehen sie auch andere.</li>
+<li>Das Original bleibt erhalten. Sie können jederzeit zurück.</li>
+</ul>
+</blockquote>
+<blockquote>
+<p><strong>Datenschutz</strong></p>
+<ul>
+<li><strong>Selbst bearbeiten:</strong> Es geht nichts an ein Sprachmodell.</li>
+<li><strong>Mit Modell:</strong> Kommentare und eigener Text gehen zur Bearbeitung an <strong>OpenAI (USA)</strong>. OpenAI nutzt sie <strong>nicht für das Training</strong>, kann sie aber <strong>bis zu 30 Tage</strong> zur Missbrauchskontrolle aufbewahren.</li>
+<li><strong>Bitte keine Namen und keine Texte von Lernenden eingeben.</strong></li>
+</ul>
+</blockquote>
+<p><strong>Wo es geht:</strong> bei Einheiten im neuen Format. Das Heft hat dort <strong>11 Seiten</strong>, und über der Vorschau steht die Leiste <strong>Meine Fassung</strong>. Neue EBA-Einheiten sind noch nicht freigegeben. Diese Anleitung zeigt darum EFZ.</p>
 <p><strong>Zwei Wege:</strong></p>
 <ul>
-<li><strong>Mit Modell:</strong> Sie schreiben, was anders werden soll. Ein Sprachmodell macht einen Vorschlag. Sie entscheiden Stück für Stück.</li>
-<li><strong>Selbst bearbeiten:</strong> Sie ändern einen Text direkt. Es geht nichts an ein Sprachmodell.</li>
+<li><strong>Selbst bearbeiten:</strong> Sie schreiben den Text selbst um. Das ist vorausgewählt.</li>
+<li><strong>Mit Modell:</strong> Sie schreiben, was anders werden soll. Ein Sprachmodell macht einen Vorschlag. Sie entscheiden.</li>
 </ul>
-</section><section><hr />
-</section><section><h2>1  Die Leiste finden</h2>
-<p>Öffnen Sie die Einheit. Über der Vorschau des Hefts steht die Leiste <strong>Meine Fassung</strong>. Der grüne Kasten erklärt, was mit Ihren Eingaben geschieht.</p>
-<figure><img src="bilder/01-leiste-finden.png" alt="Die Leiste «Meine Fassung» über der Vorschau"><figcaption>Die Leiste «Meine Fassung» über der Vorschau</figcaption></figure>
-</section><section><h2>2  Teile markieren</h2>
-<p>Klicken Sie auf <strong>Markieren</strong>. Alle Teile, die Sie ändern können, sind jetzt gestrichelt umrandet. Klicken Sie auf einen solchen Block.</p>
-<figure><img src="bilder/02-markieren.png" alt="Gestrichelte Blöcke im Markiermodus"><figcaption>Gestrichelte Blöcke im Markiermodus</figcaption></figure>
-</section><section><h2>3  Auftrag wählen und Wunsch beschreiben</h2>
-<p>Es öffnet sich ein kleines Fenster. Unter <strong>Was möchten Sie tun?</strong> wählen Sie, was zum Block passt:</p>
+</section>
+<section><h2>1  Die Leiste finden</h2>
+<p>Öffnen Sie eine Einheit und blättern Sie hinunter zur Vorschau. Darüber steht die Leiste <strong>Meine Fassung</strong>. Die Bilder zeigen die Einheit «Konflikte in der Ausbildung klären».</p>
+<figure><img src="bilder/01-leiste-finden.png" alt="Die Leiste «Meine Fassung» über Heft A" style="width:150mm"><figcaption>Die Leiste «Meine Fassung» über Heft A</figcaption></figure>
+</section>
+<section><h2>2  Markieren</h2>
+<p>Klicken Sie auf <strong>Markieren</strong>. Was Sie ändern können, ist jetzt gestrichelt umrandet. Klicken Sie auf einen solchen Block. Ein kleines Fenster öffnet sich.</p>
+<p>Beim Blättern bleibt die Leiste oben stehen. Mit <strong>Markieren beenden</strong> hören Sie auf.</p>
+<p>Ändern können Sie <strong>Heft A</strong>, <strong>Heft B</strong> und den <strong>Auftragsbogen</strong> (links unter «Austausch &amp; Transfer»). Kompetenznachweis, Begleitdokument, KI-Toolbox und Präsentation lassen sich hier nicht bearbeiten.</p>
+<figure><img src="bilder/02-markieren.png" alt="Im Markiermodus: wählbare Blöcke sind gestrichelt umrandet" style="width:150mm"><figcaption>Im Markiermodus: wählbare Blöcke sind gestrichelt umrandet</figcaption></figure>
+</section>
+<section class="spalten"><h2>3  Selbst bearbeiten (ohne Modell)</h2><div>
+<p>Im Fenster ist <strong>Selbst bearbeiten (ohne Modell)</strong> schon gewählt. Das geht bei jedem gestrichelten Block.</p>
+<ol>
+<li>Ändern Sie den Text. Hat ein Block mehrere Texte, hat jeder ein eigenes Feld.</li>
+<li>Beachten Sie den Zeichenzähler. Mehr hat im Heft keinen Platz.</li>
+<li>Klicken Sie auf <strong>Speichern</strong>. Die Seite zeigt dann Ihre Fassung.</li>
+</ol>
+<p>Bleiben Sie bei der Anrede «Sie».</p>
+<p>Andere Stellen ändern sich <strong>nicht</strong> mit. Passt zum Beispiel die Lösung nicht mehr, ändern Sie diese auch.</p>
+<p><strong>Zurück zum Original:</strong> Öffnen Sie denselben Block nochmals. Klicken Sie auf <strong>Original einsetzen</strong> und dann auf <strong>Speichern</strong>.</p>
+
+</div><figure><img src="bilder/03-selbst-bearbeiten.png" alt="Selbst bearbeiten: Textfeld und Zeichenzähler" style="width:70mm"><figcaption>Selbst bearbeiten: Textfeld und Zeichenzähler</figcaption></figure></section>
+<section><h2>4  Methodenkarten ändern oder wechseln</h2>
+<p>Auch die Methodenkarten unten auf den Heftseiten können Sie anklicken. Sie haben zwei Möglichkeiten:</p>
 <ul>
-<li><strong>Selbst bearbeiten (ohne Modell)</strong></li>
-<li><strong>Leitfrage umformulieren</strong> – die gespeicherte Lösung bleibt und muss weiter passen</li>
-<li><strong>Situation umformulieren</strong> – Person, Betrieb und Fall; Lösungen und Beispiel ziehen mit</li>
-<li><strong>Handlungsprodukt ändern</strong> – Schritte, Kriterien und Beispiel ziehen mit</li>
-<li><strong>Eigenen Text verwenden</strong> – siehe Schritt 7</li>
+<li><strong>Texte ändern:</strong> Überschreiben Sie die Felder, zum Beispiel «Schritt» oder «Merksatz». Dann <strong>Speichern</strong>.</li>
+<li><strong>Karte wechseln:</strong> Wählen Sie unter <strong>Andere Methodenkarte wählen</strong> eine neue Karte.</li>
 </ul>
-<p>Welche Aufträge erscheinen, hängt vom Block ab. Schreiben Sie unter <strong>Was soll anders werden?</strong> kurz Ihren Wunsch. Lesen Sie den Hinweis zu OpenAI. Dann <strong>Hinzufügen</strong>.</p>
-<figure><img src="bilder/03-auftrag-waehlen.png" alt="Dialog mit Auftrag, Kommentar und Hinweis zu OpenAI"><figcaption>Dialog mit Auftrag, Kommentar und Hinweis zu OpenAI</figcaption></figure>
-</section><section><h2>4  Wünsche sammeln und abschicken</h2>
-<p>Sie können mehrere Blöcke markieren. Die Wünsche sammeln sich in der Leiste unter <strong>Änderungswünsche Heft A</strong> (bzw. Heft B). Mit <strong>entfernen</strong> streichen Sie einen Wunsch. Sind alle beisammen: <strong>Änderungswünsche Heft A abschicken</strong>.</p>
-<p>Danach steht «Vorschlag wird erstellt …». Das dauert meist 1–3 Minuten. Lassen Sie die Seite offen.</p>
-<figure><img src="bilder/04-wunschliste.png" alt="Liste der Änderungswünsche mit Knopf zum Abschicken"><figcaption>Liste der Änderungswünsche mit Knopf zum Abschicken</figcaption></figure>
-</section><section><h2>5  Vorschlag prüfen und speichern</h2>
-<p>Die Seite zeigt jetzt die <strong>Vorschau eines Vorschlags</strong>. Für jeden geänderten Teil steht eine kurze Begründung. Entscheiden Sie Stück für Stück: <strong>Übernehmen</strong> oder <strong>Verwerfen</strong>. Ein Klick auf den unterstrichenen Namen springt zur Stelle im Heft.</p>
-<p><strong>Wichtig:</strong> Übernommen ist erst, was Sie mit <strong>Entscheid speichern</strong> sichern.</p>
-<figure><img src="bilder/05-vorschlag-pruefen.png" alt="Vorschlag mit Übernehmen, Verwerfen und Entscheid speichern"><figcaption>Vorschlag mit Übernehmen, Verwerfen und Entscheid speichern</figcaption></figure>
-<p>Im Heft sind die vorgeschlagenen Stellen grün hinterlegt.</p>
-<figure><img src="bilder/06-vorschlag-im-heft.png" alt="Vorgeschlagener neuer Text, grün hinterlegt im Heft"><figcaption>Vorgeschlagener neuer Text, grün hinterlegt im Heft</figcaption></figure>
-</section><section><h2>6  Selbst bearbeiten (ohne Modell)</h2>
-<p>Für kleine Änderungen brauchen Sie kein Modell. Markieren Sie den Block und wählen Sie <strong>Selbst bearbeiten (ohne Modell)</strong>. Ändern Sie den Text direkt im Feld. Unten zählt der Zähler die Zeichen (z. B. «174 / 184 Zeichen»): mehr hat im Heft keinen Platz. Dann <strong>Speichern</strong>.</p>
-<p>Passen Sie zusammenhängende Stellen (Lösungen, anderes Heft) bei Bedarf selbst an.</p>
-<p><strong>Zurück zum Original:</strong> Öffnen Sie denselben Block wieder mit «Selbst bearbeiten» und klicken Sie auf <strong>Original einsetzen</strong>. Nach <strong>Speichern</strong> gilt wieder das Original.</p>
-<figure><img src="bilder/07-selbst-bearbeiten.png" alt="Selbst bearbeiten mit Zeichenzähler"><figcaption>Selbst bearbeiten mit Zeichenzähler</figcaption></figure>
-</section><section><h2>7  Eigener Text als Grundlage</h2>
-<p>Sie möchten die Leitfragen auf einen eigenen Text stützen, z. B. einen Zeitungsartikel? Wählen Sie bei einer Leitfrage <strong>Eigenen Text verwenden</strong>. Im selben Fenster laden Sie eine Datei hoch (.docx, .pdf oder .txt, höchstens 5 MB) <strong>oder</strong> fügen den Text ein. Schreiben Sie darunter, was mit dem Text passieren soll. Dann <strong>Hinzufügen</strong> und abschicken wie in Schritt 4.</p>
-<p>Das gilt nur für das Heft <strong>ohne Medien</strong>.</p>
-<figure><img src="bilder/08-eigener-text.png" alt="Eigenen Text verwenden: Datei oder Text und Auftrag"><figcaption>Eigenen Text verwenden: Datei oder Text und Auftrag</figcaption></figure>
-</section><section><h2>8  Die eigene Fassung ansehen</h2>
-<p>Oben beim Titel wechseln Sie zwischen <strong>Original</strong> und <strong>Meine Fassung</strong>. In Ihrer Fassung steht der Vermerk «angepasst, nicht von KT1 geprüft». Er erscheint auch in den Dokumenten.</p>
-<figure><img src="bilder/09-meine-fassung.png" alt="Umschalter Original / Meine Fassung mit Vermerk"><figcaption>Umschalter Original / Meine Fassung mit Vermerk</figcaption></figure>
-</section><section><h2>9  Herunterladen</h2>
-<p>In Ihrer Fassung heisst der Knopf links unten <strong>Meine Fassung · ZIP</strong>. Er lädt die ganze Einheit mit Ihren Änderungen herunter.</p>
-<figure><img src="bilder/10-zip-knopf.png" alt="Knopf «Meine Fassung · ZIP»"><figcaption>Knopf «Meine Fassung · ZIP»</figcaption></figure>
-</section><section><h2>10  Verlauf und Fassung löschen</h2>
-<p>Unter <strong>Frühere Änderungswünsche</strong> sehen Sie alle Runden. Ein Vorschlag, den Sie noch nicht entschieden haben, öffnen Sie dort mit <strong>Vorschau</strong>.</p>
-<p><strong>Fassung löschen</strong> entfernt Ihre ganze Fassung mit allen Runden. Der Browser fragt nach. Das lässt sich nicht rückgängig machen. Danach sehen Sie wieder das Original.</p>
-<figure><img src="bilder/11-verlauf-und-loeschen.png" alt="Frühere Änderungswünsche und «Fassung löschen»"><figcaption>Frühere Änderungswünsche und «Fassung löschen»</figcaption></figure>
-</section><section><h2>EBA-Einheiten</h2>
-<p>Die Leiste steht an derselben Stelle über der Vorschau. Markieren, Abschicken, Prüfen und Speichern gehen gleich. Anders ist:</p>
+<p><strong>Achtung:</strong> Die neue Karte wird <strong>sofort gespeichert</strong>, ohne Rückfrage.</p>
+<p><strong>Zurück:</strong> Wählen Sie im selben Menü wieder die alte Karte. Stimmen die Texte nicht ganz, klicken Sie auf <strong>Original einsetzen</strong> und <strong>Speichern</strong>.</p>
+<figure><img src="bilder/04-methodenkarte.png" alt="Methodenkarte: Texte ändern oder eine andere Karte wählen" style="width:98mm"><figcaption>Methodenkarte: Texte ändern oder eine andere Karte wählen</figcaption></figure>
+</section>
+<section><h2>5  Mit Modell: Auftrag wählen</h2>
+<p>Wählen Sie im Fenster unter <strong>Was möchten Sie tun?</strong> einen Auftrag «(mit Modell)». Welche erscheinen, hängt vom Block ab.</p>
+<table>
+<thead>
+<tr>
+<th>Auftrag</th>
+<th>Was passiert</th>
+<th>Diesen Block anklicken</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Nur diesen Block umformulieren</strong></td>
+<td>Nur dieser Block ändert, zum Beispiel einfacher oder kürzer.</td>
+<td>jeden gestrichelten Block</td>
+</tr>
+<tr>
+<td><strong>Leitfrage umformulieren</strong></td>
+<td>Hilfen, Lösung und weitere Stellen werden mitgeprüft.</td>
+<td>eine Leitfrage oder Teilfrage</td>
+</tr>
+<tr>
+<td><strong>Situation umformulieren</strong></td>
+<td>Person, Betrieb und Fall ändern. Lösungen und Beispiel ziehen mit.</td>
+<td>Titel, Situationstext, Zahlen oder Frage zur Situation</td>
+</tr>
+<tr>
+<td><strong>Handlungsprodukt ändern</strong></td>
+<td>Schritte, Kriterien, Methoden und Beispiel ziehen mit.</td>
+<td>Titel, Beschreibung oder Schritte des Produkts</td>
+</tr>
+<tr>
+<td><strong>Eigenen Text verwenden</strong></td>
+<td>Die Leitfrage stützt sich auf Ihren Text (siehe Schritt 8).</td>
+<td>eine Leitfrage</td>
+</tr>
+</tbody></table>
+<p>Schreiben Sie unter <strong>Was soll anders werden?</strong> kurz Ihren Wunsch. Dann <strong>Hinzufügen</strong>.</p>
+<figure><img src="bilder/05-auftrag-mit-modell.png" alt="Auftrag mit Modell: Wunsch beschreiben" style="width:68mm"><figcaption>Auftrag mit Modell: Wunsch beschreiben</figcaption></figure>
+</section>
+<section><h2>6  Wünsche abschicken</h2>
+<p>Sie können mehrere Blöcke markieren. Die Wünsche sammeln sich in der Leiste, getrennt nach Heft. Mit <strong>entfernen</strong> streichen Sie einen Wunsch. Dann klicken Sie auf <strong>Änderungswünsche Heft A abschicken</strong>.</p>
+<p>Danach steht «Vorschlag wird erstellt …». Das kann einige Minuten dauern. Lassen Sie die Seite offen.</p>
+<p>Sie haben <strong>höchstens 20 Vorschläge pro Tag</strong>. «Selbst bearbeiten» zählt nicht.</p>
+<figure><img src="bilder/06-wunschliste.png" alt="Die gesammelten Änderungswünsche" style="width:140mm"><figcaption>Die gesammelten Änderungswünsche</figcaption></figure>
+</section>
+<section><h2>7  Vorschlag prüfen und speichern</h2>
+<p>Sie sehen jetzt eine <strong>Vorschau</strong>. Neue Stellen sind im Heft grün hinterlegt. Ein Klick auf den unterstrichenen Namen springt zur Stelle.</p>
+<ol>
+<li>Wählen Sie bei jedem Teil <strong>Übernehmen</strong> oder <strong>Verwerfen</strong> (oder <strong>Alle übernehmen</strong>).</li>
+<li>Klicken Sie auf <strong>Entscheid speichern</strong>.</li>
+</ol>
+<p><strong>Wichtig:</strong> Ohne «Entscheid speichern» ist nichts übernommen.</p>
+<figure><img src="bilder/07-vorschlag-pruefen.png" alt="Vorschlag prüfen und den Entscheid speichern" style="width:140mm"><figcaption>Vorschlag prüfen und den Entscheid speichern</figcaption></figure>
+<p>Manchmal nennt die Leiste Teile, die <strong>im Vorschlag fehlen</strong>. Den Rest können Sie trotzdem übernehmen. Prüfen Sie die fehlenden Teile selbst. Steht «nicht übernehmbar», schicken Sie den Wunsch nochmals ab.</p>
+<p>Lesen Sie auch die <strong>Warnungen</strong> in der Leiste, zum Beispiel zu Zahlen oder zum Kompetenznachweis. Gefällt Ihnen eine übernommene Stelle später nicht: Block öffnen, <strong>Original einsetzen</strong>, <strong>Speichern</strong>.</p>
+</section>
+<section class="spalten"><h2>8  Eigenen Text verwenden</h2><div>
+<p>Sie möchten eine Leitfrage auf einen eigenen Text stützen, zum Beispiel auf einen Zeitungsartikel?</p>
+<ol>
+<li>Klicken Sie auf die Leitfrage und wählen Sie <strong>Eigenen Text verwenden</strong>.</li>
+<li>Laden Sie eine Datei hoch (.docx, .pdf oder .txt, höchstens 5 MB) <strong>oder</strong> fügen Sie den Text ein.</li>
+<li>Schreiben Sie, was mit dem Text passieren soll. Dann <strong>Hinzufügen</strong> und abschicken.</li>
+</ol>
+<p><strong>Gut zu wissen:</strong></p>
 <ul>
-<li><strong>Eine Spur:</strong> Die EBA-Hefte haben keinen Umschalter «Ohne Medien / Mit Medien».</li>
-<li><strong>Sprache:</strong> Das Modell schreibt für EBA auf Niveau A2, mit kurzen Sätzen.</li>
-<li><strong>Dossier nicht markierbar:</strong> Dossier und Lese-Arbeitsblatt haben keine gestrichelten Blöcke. Ein Klick dort meldet «Diesen Teil kann man nicht anpassen». Auch «Selbst bearbeiten» geht nur in Heft A, Heft B und im Auftragsbogen.</li>
-<li><strong>Dossier zieht mit:</strong> Wählen Sie im Heft <strong>Situation umformulieren</strong>, <strong>Handlungsprodukt ändern</strong> oder <strong>Eigenen Text verwenden</strong>, passt das Modell das Dossier in einem eigenen Schritt an. Sie bekommen dann zwei Vorschläge: zuerst für das Heft, danach für das Dossier. Nach «Entscheid speichern» springt die Leiste zum nächsten offenen Vorschlag. Der Schritt für das Dossier zählt als eigener Aufruf zur Tagesgrenze.</li>
-<li><strong>Leitfrage umformulieren</strong> und <strong>Selbst bearbeiten</strong> ändern das Dossier nicht.</li>
+<li>Das geht nur <strong>ohne Medien</strong>. Ihre Fassung gibt es dann nicht mehr «Mit Medien».</li>
+<li>Einheiten, die es nur mit Medien gibt, eignen sich dafür nicht.</li>
+<li>Auf der Plattform bleibt nur der reine Text. Er wird nach etwa 30 Tagen gelöscht.</li>
 </ul>
-<figure><img src="bilder/13-eba-leiste.png" alt="EBA: Leiste über Heft A im Markiermodus"><figcaption>EBA: Leiste über Heft A im Markiermodus</figcaption></figure>
-<figure><img src="bilder/14-eba-dossier.png" alt="EBA: Lese-Arbeitsblatt im Markiermodus – keine wählbaren Blöcke"><figcaption>EBA: Lese-Arbeitsblatt im Markiermodus – keine wählbaren Blöcke</figcaption></figure>
-</section><section><hr />
-<blockquote>
-<p><strong>Gut zu wissen</strong></p>
+
+</div><figure><img src="bilder/08-eigener-text.png" alt="Eigenen Text verwenden" style="width:66mm"><figcaption>Eigenen Text verwenden</figcaption></figure></section>
+<section><h2>9  Ihre Fassung ansehen</h2>
+<p><strong>Beim Öffnen einer Einheit sehen Sie immer zuerst das Original.</strong> Ihre Fassung ist nicht verloren: Klicken Sie oben beim Titel auf <strong>Meine Fassung</strong>.</p>
+<figure><img src="bilder/09-umschalter.png" alt="Umschalter «Original / Meine Fassung»" style="width:96mm"><figcaption>Umschalter «Original / Meine Fassung»</figcaption></figure>
+<p>Im Heft sind Ihre Änderungen am Bildschirm grün hinterlegt. In der Fusszeile steht «Angepasst, nicht von KT1 geprüft».</p>
+<figure><img src="bilder/10-im-heft.png" alt="Geänderte Leitfrage in der eigenen Fassung; oben die Fusszeile mit Vermerk" style="width:140mm"><figcaption>Geänderte Leitfrage in der eigenen Fassung; oben die Fusszeile mit Vermerk</figcaption></figure>
+</section>
+<section><h2>10  Herunterladen</h2>
+<p>Wechseln Sie zuerst auf <strong>Meine Fassung</strong>. Links unten heisst der Knopf dann <strong>Meine Fassung · ZIP</strong>. Er lädt die Einheit mit Ihren Änderungen herunter. Mit <strong>HTML</strong> oder <strong>Word</strong> holen Sie nur das offene Dokument.</p>
+<figure><img src="bilder/11-zip-knopf.png" alt="Der Knopf zum Herunterladen" style="width:55mm"><figcaption>Der Knopf zum Herunterladen</figcaption></figure>
 <ul>
-<li><strong>Datenschutz:</strong> Kommentare und eigener Text gehen zur Bearbeitung an <strong>OpenAI (USA)</strong>. OpenAI nutzt sie <strong>nicht für das Training</strong>, kann sie aber <strong>bis zu 30 Tage</strong> zur Missbrauchskontrolle aufbewahren. <strong>Keine Namen und keine Texte von Lernenden eingeben.</strong> «Selbst bearbeiten» schickt nichts an OpenAI.</li>
-<li><strong>KT1 liest mit:</strong> KT1 sieht Ihre Anpassungen und kann gute davon in die Einheit übernehmen.</li>
-<li><strong>Grenze:</strong> höchstens <strong>20 Aufrufe</strong> des Modells pro Tag und Person.</li>
-<li><strong>Rückmeldung:</strong> Etwas klemmt oder ist unklar? Unten rechts auf jeder Seite: <strong>Problem melden</strong>.</li>
+<li>Hefte und Arbeitsblätter tragen den Vermerk «Angepasst, nicht von KT1 geprüft». Die Präsentation trägt ihn nicht.</li>
+<li>Das Begleitdokument bleibt das Original.</li>
+<li>Ändert das Modell die <strong>Situation</strong> (auch mit «Nur diesen Block») oder verwenden Sie einen <strong>eigenen Text</strong>, fehlen Begleitdokument und KI-Toolbox in Ihrer Fassung. Sie finden sie unter <strong>Original</strong>.</li>
 </ul>
-<figure><img src="bilder/12-problem-melden.png" alt="Knopf «Problem melden»"><figcaption>Knopf «Problem melden»</figcaption></figure>
-</blockquote></section></body></html>
+</section>
+<section><h2>11  Verlauf und Fassung löschen</h2>
+<p>Unter <strong>Frühere Änderungswünsche</strong> sehen Sie, was Sie gemacht haben. Einen offenen Vorschlag öffnen Sie dort mit <strong>Vorschau</strong>.</p>
+<p><strong>Fassung löschen</strong> entfernt Ihre ganze Fassung dieser Einheit. Der Browser fragt nach. Das lässt sich nicht rückgängig machen.</p>
+<figure><img src="bilder/12-verlauf-und-loeschen.png" alt="Verlauf und «Fassung löschen»" style="width:140mm"><figcaption>Verlauf und «Fassung löschen»</figcaption></figure>
+</section>
+<section><h2>Wenn etwas nicht klappt</h2>
+<ul>
+<li><strong>«Original hat sich geändert»:</strong> Die Einheit wurde überarbeitet. Einzelne Anpassungen gelten nicht mehr. Machen Sie diese neu.</li>
+<li><strong>«Seite … läuft über»:</strong> Kürzen Sie den Text auf dieser Seite.</li>
+<li><strong>Unklar oder kaputt?</strong> Klicken Sie unten rechts auf <strong>Problem melden</strong>.</li>
+</ul>
+<figure><img src="bilder/13-problem-melden.png" alt="Der Knopf «Problem melden»" style="width:36mm"><figcaption>Der Knopf «Problem melden»</figcaption></figure>
+</section></body></html>
