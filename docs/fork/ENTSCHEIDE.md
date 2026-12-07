@@ -141,3 +141,10 @@ Vorschau, kein Verwerfen. Geprüft wird pro Datei — zwischen Heft und Dossier 
 Offen: Begleiter, Präsentation, KI-Toolbox und KN werden nie angepasst (Warnungen §5). Im 8-Seiten-Heft
 (EBA) lassen sich bei den Methoden nur `fuer`, `tun` und Beispiel ändern.
 
+**F20 · Teilvorschläge und weitere Felder (Entscheid Pietro, 07.12.2026, nach dem Livetest).**
+Ersetzt F7 «alles oder nichts»: Fehlen nur Folgeteile, ist der Rest übernehmbar und die Oberfläche
+nennt, was fehlt. Fehlt der markierte Block selbst, bleibt der Vorschlag unübernehmbar.
+«Darf» erweitert: Handlungsprodukt + Lösungen und Anlass; Eigener Text + Plus-Aufgaben,
+Schritt-Hinweise, Methoden; Leitfrage + Methoden und Schritte/Produkte des Auftragsbogens;
+Situation + Schrittlisten und Methoden.
+

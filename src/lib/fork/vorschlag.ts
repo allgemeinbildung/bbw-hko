@@ -43,6 +43,28 @@ const kuerze = (s: string, max: number): string => {
   return z.length > max ? z.slice(0, max).join('') : s
 }
 
+function karteBereinigt(w: Record<string, unknown>, jetzt: Record<string, unknown> | undefined): Record<string, unknown> {
+  const text = (v: unknown) => (typeof v === 'string' ? v.trim() : Array.isArray(v) ? v.filter((x) => typeof x === 'string').join(' ').trim() : '')
+  const ref = text(w.ref) || String(jetzt?.ref ?? '')
+  const out: Record<string, unknown> = { ref }
+  for (const k of ['fuer', 'tun', 'fehler', 'merk'] as const) if (text(w[k])) out[k] = text(w[k])
+  const bsp = text(w.kurz_beispiel) || text(w.beispiel)
+  if (bsp) out.kurz_beispiel = bsp
+  if (Array.isArray(w.schritte)) out.schritte = w.schritte.filter((x) => typeof x === 'string' && x.trim())
+  return out
+}
+
+/**
+ * Übernehmbar ist ein Vorschlag, sobald die markierten Blöcke selbst erledigt sind und es etwas zu
+ * übernehmen gibt. Fehlende Folgeteile nennt die Oberfläche (Entscheid Pietro 07.12.2026, statt F7
+ * «alles oder nichts»).
+ */
+export function buendelStatus(v: Pick<Vorschlag, 'ersetzungen' | 'fehlend' | 'vollstaendig'>, kommentare: { pfad: string }[]): 'vorschlag' | 'unvollstaendig' {
+  if (v.vollstaendig) return 'vorschlag'
+  const zielFehlt = kommentare.some((k) => v.fehlend.includes(k.pfad))
+  return v.ersetzungen.length && !zielFehlt ? 'vorschlag' : 'unvollstaendig'
+}
+
 /** Prüft die Antwort des Modells für genau eine Datei eines Bündels. */
 export function pruefeVorschlag(args: {
   datei: FassungsDatei
@@ -103,6 +125,11 @@ export function pruefeVorschlag(args: {
     if (datei === 'dossier' && /^sprachmodi_scaffolds\[tag=[^\]]+\]$/.test(e.pfad) && wert && typeof wert === 'object' && !Array.isArray(wert)) {
       const alt = lesePfad(rohAktuell, e.pfad) as Record<string, unknown> | undefined
       if (alt) wert = { ...(wert as Record<string, unknown>), tag: alt.tag, sm_id: alt.sm_id, modus_label: alt.modus_label, strategien: alt.strategien }
+    }
+    // Methodenkarte: Das Modell übernimmt gern Felder aus der gedruckten Ansicht (name, beispiel).
+    // Nur die überschreibbaren Texte zählen, statt die Karte zu verwerfen (Livetest 07.12.2026).
+    if (/(^|\.)karten\.(lf\d|produkt)$/.test(e.pfad) && wert && typeof wert === 'object' && !Array.isArray(wert)) {
+      wert = karteBereinigt(wert as Record<string, unknown>, lesePfad(rohAktuell, e.pfad) as Record<string, unknown>)
     }
     kandidaten.push({ pfad: e.pfad, wert, begruendung: e.begruendung })
   }

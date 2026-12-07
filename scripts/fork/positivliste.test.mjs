@@ -103,8 +103,8 @@ test('Aufträge: Labels, Ziel, erlaubt', () => {
   // F14: die ganze Schrittliste nur beim Produktwechsel.
   assert.equal(erlaubtFuerAuftrag('handlungsprodukt_aendern', 'herausforderung_A', 'handlungsprodukt.schritte', e), null)
   assert.equal(erlaubtFuerAuftrag('handlungsprodukt_aendern', 'set', 'gemeinsamer_auftrag.schritte', e), null)
-  assert.match(erlaubtFuerAuftrag('situation_umformulieren', 'herausforderung_A', 'handlungsprodukt.schritte', e), /H24L/)
-  assert.match(erlaubtFuerAuftrag('situation_umformulieren', 'set', 'gemeinsamer_auftrag.schritte', e), /G6L/)
+  assert.equal(erlaubtFuerAuftrag('situation_umformulieren', 'herausforderung_A', 'handlungsprodukt.schritte', e), null, 'F20')
+  assert.equal(erlaubtFuerAuftrag('situation_umformulieren', 'set', 'gemeinsamer_auftrag.schritte', e), null, 'F20')
   assert.match(erlaubtFuerAuftrag('situation_umformulieren', 'herausforderung_A', 'handlungsprodukt.titel', e), /H22/)
   assert.match(erlaubtFuerAuftrag('handlungsprodukt_aendern', 'herausforderung_A', 'feedback_kriterien[kn_kriterium=x].name_lernende', e), /EBA/)
   assert.equal(erlaubtFuerAuftrag('handlungsprodukt_aendern', 'herausforderung_A', 'feedback_kriterien[kn_kriterium=x].name_lernende', { eba: true }), null)

@@ -249,17 +249,22 @@ export function istV42Einheit(hefte: { A?: unknown; B?: unknown } | null | undef
 
 // --- Aufträge (§4) --------------------------------------------------------------------
 const bereich = (p: string, von: number, bis: number) => Array.from({ length: bis - von + 1 }, (_, i) => `${p}${von + i}`)
-/** «darf»: was ein Auftrag überhaupt ändern kann. «muss prüfen»: `pflichtPfade`. */
+/**
+ * «darf»: was ein Auftrag überhaupt ändern kann. «muss prüfen»: `pflichtPfade`.
+ * Livetest 07.12.2026 erweitert um Teile, die die Modelle zu Recht mitziehen wollten. Fest bleiben
+ * die Situation (ausser beim Situationsauftrag), der Produkttitel bei der Leitfrage und die Stufen
+ * der Kriterien (KN).
+ */
 const ERLAUBT: Record<AuftragKey, string[]> = {
   // Gilt nur für die markierten Pfade selbst (`zielPfade`).
   block_umformulieren: [...bereich('H', 1, 48), 'H24L', ...bereich('G', 1, 13), 'G6L'],
   // Echter Probelauf 07.12.2026: Eine andere Leitfrage zieht oft Schritte, Abgabe und Beispiel des
   // Handlungsprodukts nach. Fest bleiben Titel des Produkts (H22) und die Stufen der Kriterien (H31, KN).
-  leitfrage_umformulieren: ['H9', ...bereich('H', 23, 24), 'H24L', 'H26', 'H28', 'H29', 'H30', ...bereich('H', 10, 19), 'H36', 'H37', ...bereich('H', 38, 44), 'H47', 'H48', 'G5', 'G11'],
-  eigener_text: [...bereich('H', 8, 19), ...bereich('H', 34, 44), 'H47', 'H48', ...bereich('D', 1, 8)],
-  situation_umformulieren: [...bereich('H', 1, 7), ...bereich('H', 9, 14), ...bereich('H', 17, 21), 'H24', 'H26', 'H28', 'H29', 'H30', ...bereich('H', 34, 40), 'H42', ...bereich('H', 43, 48), ...bereich('G', 1, 13), ...bereich('D', 1, 8)],
+  leitfrage_umformulieren: ['H9', ...bereich('H', 23, 24), 'H24L', 'H26', 'H28', 'H29', 'H30', 'H33', 'G6', 'G6L', 'G9', ...bereich('H', 10, 19), 'H36', 'H37', ...bereich('H', 38, 44), 'H47', 'H48', 'G5', 'G11'],
+  eigener_text: [...bereich('H', 8, 19), 'H20', 'H21', 'H24', 'H33', ...bereich('H', 34, 44), 'H47', 'H48', ...bereich('D', 1, 8)],
+  situation_umformulieren: [...bereich('H', 1, 7), ...bereich('H', 9, 14), ...bereich('H', 17, 21), 'H24', 'H24L', 'H26', 'H28', 'H29', 'H30', 'H33', ...bereich('H', 34, 40), 'H42', ...bereich('H', 43, 48), 'G6L', ...bereich('G', 1, 13), ...bereich('D', 1, 8)],
   // F14: H24L/G6L ganze Schrittliste (Labels nach der Nummer); F15: Dossier bei EBA.
-  handlungsprodukt_aendern: ['H7', 'H9', 'H10', 'H11', 'H13', 'H20', ...bereich('H', 21, 33), 'H24L', 'H36', 'H37', 'H39', 'H42', 'H45', 'H47', ...bereich('G', 5, 11), 'G6L', ...bereich('D', 1, 8)],
+  handlungsprodukt_aendern: ['H7', 'H9', 'H10', 'H11', 'H13', 'H14', 'H38', 'H20', ...bereich('H', 21, 33), 'H24L', 'H36', 'H37', 'H39', 'H42', 'H45', 'H47', ...bereich('G', 5, 11), 'G6L', ...bereich('D', 1, 8)],
 }
 const ZIEL: Record<AuftragKey, (f: Feld) => boolean> = {
   block_umformulieren: (f) => f.datei !== 'dossier',

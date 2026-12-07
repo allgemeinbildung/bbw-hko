@@ -28,6 +28,16 @@ export function manuellBearbeitbar(datei: string, pfad: string): boolean {
 const verdraengt = (e: Ersetzung, datei: string, pfad: string) =>
   e.datei === datei && (e.pfad === pfad || e.pfad.startsWith(`${pfad}.`) || e.pfad.startsWith(`${pfad}[`))
 
+/** Postgres (jsonb) sortiert Objektschlüssel um. Reihenfolge wieder wie im Original, sonst verrutschen die Textfelder. */
+function wieOriginal(v: unknown, o: unknown): unknown {
+  if (Array.isArray(v)) return v.map((x, i) => wieOriginal(x, Array.isArray(o) ? o[i] : undefined))
+  if (!v || typeof v !== 'object') return v
+  const alt = o && typeof o === 'object' && !Array.isArray(o) ? (o as Record<string, unknown>) : {}
+  const rec = v as Record<string, unknown>
+  const namen = [...Object.keys(alt).filter((k) => k in rec), ...Object.keys(rec).filter((k) => !(k in alt)).sort()]
+  return Object.fromEntries(namen.map((k) => [k, wieOriginal(rec[k], alt[k])]))
+}
+
 export interface ManuellStelle { teile: (string | number)[]; wert: string; original: string }
 /** Was die Karte auf ihrer Seite druckt (Server: `karten.ts`). */
 export type Ansicht = (ref: any, platz: string) => { schritte: string[]; [k: string]: unknown } | null
@@ -58,7 +68,7 @@ export function jetzigerWert(roh: FassungsDateien, ersetzungen: Ersetzung[], dat
   const original = lesePfad(roh[datei], pfad)
   if (original === undefined || original === null) return null
   const { dateien } = wendeAn(roh, ersetzungen)
-  const jetzt = lesePfad(dateien[datei], pfad) ?? original
+  const jetzt = wieOriginal(lesePfad(dateien[datei], pfad) ?? original, original)
   if (feld.form.schema === 'T') {
     if (typeof original !== 'string') return null
     return { wert: typeof jetzt === 'string' ? jetzt : original, max: textMax([...original].length), original }
@@ -112,7 +122,7 @@ export function wendeManuellAn(a: {
   const istText = feld.form.schema === 'T'
   if (original === undefined || original === null || (istText && typeof original !== 'string')) return fehler('Dieses Feld gibt es in der Einheit nicht.')
   const bisher = a.ersetzungen ?? []
-  const jetzt = lesePfad(wendeAn(roh, bisher).dateien[d], pfad) ?? original
+  const jetzt = wieOriginal(lesePfad(wendeAn(roh, bisher).dateien[d], pfad) ?? original, original)
 
   const istKarte = feld.nr === 'H47'
   // Andere Karte: eigene Texte der bisherigen Karte fallen weg, `fuer` bleibt.

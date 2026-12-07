@@ -1,3 +1,4 @@
+import { buendelStatus } from '../../src/lib/fork/vorschlag.ts'
 // Test der Prüfung einer Modellantwort (VERTRAG §4, §6, §7). Aufruf: node --test scripts/fork/vorschlag.test.mjs
 // Alle Ersatztexte sind für diesen Test selbst geschrieben (Invariante 7).
 import { test } from 'node:test'
@@ -203,9 +204,9 @@ test('Vorrang: ganze Schrittliste (H24L) vor Einzel-Hints (H24) derselben Datei 
   // Pflicht beim Produktwechsel ist die Liste: mit ihr erfüllt.
   const mitPflicht = pruefe({ kommentare, pflicht: ['handlungsprodukt.schritte'], antwort: antwort([ers('handlungsprodukt.schritte', neu)]) })
   assert.equal(mitPflicht.vollstaendig, true)
-  // Situationswechsel darf die Liste nicht ersetzen.
+  // Seit F20 darf auch der Situationswechsel die Liste ersetzen.
   const sit = pruefe({ kommentare: [komm('situation_umformulieren', 'situation_text')], antwort: antwort([ers('handlungsprodukt.schritte', neu)]) })
-  assert.match(grundVon(sit, 'handlungsprodukt.schritte'), /H24L/)
+  assert.deepEqual(sit.ersetzungen.map((e) => e.pfad), ['handlungsprodukt.schritte'])
 })
 
 test('Einzel-Hint auf ein umbenanntes Label: verworfen mit Hinweis auf die Schrittliste (F14)', () => {
@@ -239,4 +240,12 @@ test('Pfad dieser Datei mit abweichender `datei`-Angabe des Modells zählt zur D
   const v = pruefe({ antwort: antwort([ers(LF1, NEU_LF1, 'herausforderung_A.json')]) })
   assert.deepEqual(v.verworfen, [])
   assert.equal(v.ersetzungen[0].datei, 'herausforderung_A')
+})
+
+test('buendelStatus: fehlende Folgeteile sind übernehmbar, ein fehlender markierter Block nicht', () => {
+  const k = [{ pfad: 'a' }]
+  assert.equal(buendelStatus({ vollstaendig: true, fehlend: [], ersetzungen: [] }, k), 'vorschlag')
+  assert.equal(buendelStatus({ vollstaendig: false, fehlend: ['b'], ersetzungen: [{}] }, k), 'vorschlag')
+  assert.equal(buendelStatus({ vollstaendig: false, fehlend: ['a'], ersetzungen: [{}] }, k), 'unvollstaendig')
+  assert.equal(buendelStatus({ vollstaendig: false, fehlend: ['b'], ersetzungen: [] }, k), 'unvollstaendig')
 })

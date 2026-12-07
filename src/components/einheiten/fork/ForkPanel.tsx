@@ -75,6 +75,19 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
   const [notiz, setNotiz] = useState<string | null>(null)
   const [ueberlauf, setUeberlauf] = useState<number[]>([])
   const abbruch = useRef<AbortController | null>(null)
+  // Beim Markieren klebt die Leiste unter der Dokumentzeile (07.12.2026). Gescrollt wird die
+  // Seite; die Dokumentzeile ist selbst sticky und bricht je nach Breite um — darum gemessen.
+  const leisteRef = useRef<HTMLElement>(null)
+  const [dochead, setDochead] = useState(0)
+  useEffect(() => {
+    const el = leisteRef.current?.parentElement?.querySelector<HTMLElement>('.wb-dochead')
+    if (!markieren || !el) return
+    const messe = () => setDochead(Math.floor(el.getBoundingClientRect().height))
+    messe()
+    const ro = new ResizeObserver(messe)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [markieren])
 
   const vorschauB = useMemo(
     () => (modus === 'vorschau' ? fork.fassung?.buendel.find((b) => b.id === fork.vorschauBuendelId) ?? null : null),
@@ -255,7 +268,13 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
     const felder = alleFelder(pagesRef.current)
     const el = felder.find((x) => x.getAttribute('data-feld') === ziel)
       ?? felder.find((x) => { const f = x.getAttribute('data-feld') ?? ''; return f.startsWith(`${ziel}.`) || ziel.startsWith(`${f}.`) })
-    if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); return }
+    if (el) {
+      // Der Block soll unter der klebenden Leiste landen, nicht dahinter.
+      const leiste = leisteRef.current
+      el.style.scrollMarginTop = markieren && leiste ? `${(parseFloat(getComputedStyle(leiste).top) || 0) + leiste.offsetHeight}px` : ''
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      return
+    }
     const heft = heftVon(datei)
     if (versuch === 0 && heft) zeige(heft)
     if (versuch < 3) setTimeout(() => zeigeBlock(datei, pfad, versuch + 1), 250)
@@ -326,7 +345,7 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
   }
 
   const v = vorschauB?.vorschlag ?? null
-  const anbieten = vorschauB?.status === 'vorschlag' && !!v?.vollstaendig
+  const anbieten = vorschauB?.status === 'vorschlag' && !!v
   const offeneZahl = v ? v.ersetzungen.filter((e) => !entscheide[`${e.datei}:${e.pfad}`]).length : 0
   const verlauf = [...(fork.fassung?.buendel ?? [])].sort((a, b) => b.created_at.localeCompare(a.created_at))
   const hatBuendel = HEFTE.some((h) => buendel[h]?.length)
@@ -345,7 +364,9 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
   const breit = auftrag === 'manuell' && !!eigen?.block
 
   return (
-    <section className="fk-leiste" aria-label="Meine Fassung" data-modus={modus}>
+    <>
+    <section ref={leisteRef} className={`fk-leiste${markieren ? ' fest' : ''}`} aria-label="Meine Fassung" data-modus={modus}
+      style={markieren ? { top: `calc(var(--wb-top, 80px) + ${dochead}px)` } : undefined}>
       <style>{FK_CSS + (modus === 'original' ? '' : VERMERK_CSS)}</style>
       <div className="fk-kopf">
         <strong>Meine Fassung</strong>
@@ -435,8 +456,11 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
               {v?.zahlen_warnungen?.map((w) => (
                 <p key={w.zahl} className="fk-warn">Die Zahl {w.zahl} stand bisher {w.vorher}-mal in diesem Heft, nach dem Vorschlag nur noch {w.nachher}-mal. Bitte prüfen Sie, ob die Zahlen zusammenpassen.</p>
               ))}
+              {anbieten && !v!.vollstaendig && (
+                <p className="fk-warn">Diese Teile fehlen im Vorschlag und bleiben, wie sie sind: {v!.fehlend.map((p) => lesbar(null, p)).join('; ')}. Sie können den Rest übernehmen. Prüfen Sie die fehlenden Teile und passen Sie sie bei Bedarf selbst an.</p>
+              )}
               {vorschauB.status === 'unvollstaendig' && (
-                <p className="fk-warn">Der Vorschlag ist unvollständig und kann nicht übernommen werden, weil zugehörige Teile fehlen: {v?.fehlend.map((p) => lesbar(null, p)).join('; ') || '–'}. Bitte schicken Sie die Änderungswünsche noch einmal ab, am besten mit kürzerem Kommentar.</p>
+                <p className="fk-warn">Der Vorschlag ist unvollständig und kann nicht übernommen werden, weil der markierte Teil oder alles Zugehörige fehlt: {v?.fehlend.map((p) => lesbar(null, p)).join('; ') || '–'}. Bitte schicken Sie die Änderungswünsche noch einmal ab, am besten mit kürzerem Kommentar.</p>
               )}
               {v && v.ersetzungen.length > 0 && (
                 <ul>
@@ -492,7 +516,9 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
           {fork.fassung && <button type="button" className="fk-link fk-loeschen" onClick={loescheFassung}>Fassung löschen</button>}
         </div>
       )}
+    </section>
 
+      {/* Ausserhalb der Leiste: sticky mit z-index würde den Dialog sonst unter die Kopfzeilen sperren. */}
       {auswahl && (
         <div className={`fk-pop${breit ? ' breit' : ''}`} role="dialog" aria-label="Block bearbeiten"
           style={{ left: Math.max(8, Math.min(auswahl.x, window.innerWidth - (breit ? 500 : 340))), top: breit ? 8 : Math.max(8, Math.min(auswahl.y + 12, window.innerHeight - (auftrag === 'eigener_text' ? 560 : auftrag === 'manuell' ? 360 : 400))) }}>
@@ -565,7 +591,7 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
           )}
         </div>
       )}
-    </section>
+    </>
   )
 }
 
@@ -575,6 +601,13 @@ const FK_CSS = `
 .fk-kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 12px; }
 .fk-modus { color: #6b7280; flex: 1; }
 .fk-inhalt { padding: 0 12px 10px; display: grid; gap: 8px; max-height: 45vh; overflow: auto; }
+/* Nur beim Markieren: unter der Dokumentzeile (z 20) kleben, dafür flacher. */
+.fk-leiste.fest { position: sticky; z-index: 19; box-shadow: 0 6px 16px rgba(0,0,0,.14); }
+.fk-leiste.fest .fk-inhalt { max-height: 25vh; overscroll-behavior: contain; }
+@media (max-width: 880px) {
+  .fk-leiste.fest .fk-kopf { gap: 4px 10px; padding: 6px 10px; }
+  .fk-leiste.fest .fk-inhalt { max-height: 20vh; }
+}
 .fk-hinweis { margin: 0; padding: 6px 10px; background: var(--brand-tint); border-radius: 6px; color: var(--brand-dark); }
 .fk-klein { font-size: 12px; color: #4b5563; }
 .fk-fehler { margin: 0; padding: 6px 10px; border: 1px solid #9ca3af; border-left: 4px solid #374151; border-radius: 6px; background: #f3f4f6; }

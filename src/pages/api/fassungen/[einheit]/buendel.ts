@@ -22,7 +22,7 @@ import { baueAnfrage, feldauszug, type Feldauszug } from '../../../../lib/fork/a
 const BEZUG = /^(titel|persona|situation_text|zahlen_tabelle|leitfrage|quellen_anker|leitfragen_intro|(spuren\.[a-z_]+\.)?leitfragen\[nr=\d+\]\.(text|knoten_ref|liefert)|handlungsprodukt\.(titel|format|beschreibung|schritte|abgaben)|spuren\.[a-z_]+\.leitfragen\[nr=\d+\]\.raster\.(auftrag|knoten_ref))$/
 import { kartenAnsicht, kartenRefs, kartenWahl } from '../../../../lib/fork/karten'
 import { frageModell, type Nutzung } from '../../../../lib/fork/openai'
-import { pruefeVorschlag } from '../../../../lib/fork/vorschlag'
+import { buendelStatus, pruefeVorschlag } from '../../../../lib/fork/vorschlag'
 import { MAX_BYTES, textAusDatei, textAusEingabe } from '../../../../lib/fork/text'
 import { HEFT_DATEI, type BuendelHeft, type KommentarEingabe } from '../../../../lib/fork/typen'
 import {
@@ -61,6 +61,11 @@ export const POST: APIRoute = async ({ locals, params, request }) => {
   if ('fehler' in k) return fehler(k.fehler, 400)
   const kommentare = k.kommentare
   const eigener = kommentare.some((c) => c.auftrag === 'eigener_text')
+  // Eigener Text legt die Fassung auf «ohne Medien» fest — beide Hefte müssen diese Spur haben.
+  const ohneMedien = (h: unknown) => !!(h as { spuren?: { ohne_medien?: unknown } } | null)?.spuren?.ohne_medien
+  if (eigener && !(ohneMedien(z.roh.herausforderung_A) && ohneMedien(z.roh.herausforderung_B))) {
+    return fehler('Diese Einheit gibt es nur mit Medien. «Eigenen Text verwenden» geht hier nicht.', 400)
+  }
 
   // Eigener Text: eingefügt oder als Datei, nie beides (F2).
   const feld = form.get('text')
@@ -235,7 +240,7 @@ async function verarbeite(
           break
         }
       }
-      patch = { status: vorschlag.vollstaendig ? 'vorschlag' : 'unvollstaendig', vorschlag, modell: erg.modell }
+      patch = { status: buendelStatus(vorschlag, l.kommentare), vorschlag, modell: erg.modell }
     }
   } catch (e) {
     console.warn(`[fassungen] Prüfung ${row.id}: ${e instanceof Error ? e.name : 'Fehler'}`)

@@ -139,3 +139,10 @@ test('Methodenkarte: Texte überschreiben, andere Karte wählen, zurück zum Ori
   assert.deepEqual(k(e.ersetzungen, { karte: 'k-zwei' }).ersetzungen[0].wert, { ref: 'k-zwei', fuer: 'für LF1' })
   assert.equal(k([], { karte: 'fremd' }).ok, false)
 })
+
+test('Von der Datenbank umsortierte Schlüssel verschieben keine Texte', () => {
+  const r = roh()
+  const umsortiert = [{ datei: 'herausforderung_A', pfad: 'persona', wert: { ort: 'Uster', beruf: 'Schreiner EFZ', betrieb: 'Schreinerei' }, original_hash: wertHash(r.herausforderung_A.persona), auftrag: 'manuell', buendel_id: 'x' }]
+  assert.deepEqual(jetzigerWert(r, umsortiert, 'herausforderung_A', 'persona').stellen.map((s) => s.wert), ['Schreiner EFZ', 'Schreinerei', 'Uster'])
+  assert.equal(an(r, umsortiert, 'persona', ['Schreiner EFZ', 'Schreinerei', 'Winterthur']).ersetzungen.length, 0)
+})
