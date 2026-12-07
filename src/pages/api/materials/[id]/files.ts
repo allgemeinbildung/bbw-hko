@@ -6,7 +6,7 @@ const MAX_BYTES = 15 * 1024 * 1024 // 15 MB pro Datei
 const ALLOWED_EXT = [
   'pdf', 'doc', 'docx', 'odt', 'rtf', 'txt', 'md', 'html', 'htm',
   'ppt', 'pptx', 'xls', 'xlsx', 'csv',
-  'png', 'jpg', 'jpeg', 'gif', 'webp', 'svg', 'zip',
+  'png', 'jpg', 'jpeg', 'gif', 'webp', 'svg', 'zip', 'mp3', 'm4a', 'wav',
 ]
 
 interface FileMeta {

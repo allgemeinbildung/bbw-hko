@@ -6,7 +6,7 @@ const ALLOWED_EXT = [
   'pdf', 'doc', 'docx', 'odt', 'rtf', 'txt', 'md',
   'html', 'htm',
   'ppt', 'pptx', 'xls', 'xlsx', 'csv',
-  'png', 'jpg', 'jpeg', 'gif', 'webp', 'svg', 'zip',
+  'png', 'jpg', 'jpeg', 'gif', 'webp', 'svg', 'zip', 'mp3', 'm4a', 'wav',
 ]
 
 export interface FileMeta {
