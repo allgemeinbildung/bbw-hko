@@ -8,7 +8,7 @@ import { Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle,
 import { eingabe, FeedbackKriterien, Kaestchen, schrittTeile, Zeile } from './seiten-5-8'
 import { Begriffsnetz, ChecklisteZweispaltig, GlossarStreifen } from './begriffsnetz'
 import { BeispielBand } from './produkt-bild'
-import { fm, fmLf } from '../../../../lib/fork/feld'
+import { fm, fmLf, fmSpur } from '../../../../lib/fork/feld'
 
 /**
  * Heft 12 (`heft_form: "12"`) — Seitenplan Fassung 4, docs/heft-12/PROJEKT.md §1.
@@ -54,11 +54,11 @@ const istAbschluss = (produkt: string) => /abschluss/i.test(produkt || '')
  * (Auswahl in `karteInhalt`, v42-profil): Schritte mit Erklärung, Beispiel, typischer Fehler,
  * Merksatz und die Übertragung auf diese Abgabe (`fuer` im Kopf, `tun` darunter).
  */
-export function KarteKurz({ m, seite }: { m?: Methode; seite: keyof typeof KARTE_UMFANG }) {
+export function KarteKurz({ m, seite, marke }: { m?: Methode; seite: keyof typeof KARTE_UMFANG; marke?: { 'data-feld'?: string } }) {
   const k = karteInhalt(m, KARTE_UMFANG[seite])
   if (!k) return null
   return (
-    <section className="v42-k12">
+    <section className="v42-k12" {...marke}>
       <div className="v42-k12-kopf">
         <b>{k.name}</b>
         {k.fuer && <i>{k.fuer}</i>}
@@ -425,7 +425,7 @@ function S3(props: HeftSeiteProps) {
           hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><Woerter titel="Wörter für diese Seite" liste={sit.woerter_lf1} /><Stimmen st={stimmenVon(lf)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /><FertigWenn punkte={fertigWennVon(lf.fertig_wenn)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /></>}
         />
       )}
-      <KarteKurz m={sit.karten?.lf1} seite={3} />
+      <KarteKurz m={sit.karten?.lf1} seite={3} marke={fm(sit, 'karten.lf1')} />
     </>
   )
 }
@@ -446,7 +446,7 @@ function S4(props: HeftSeiteProps) {
           hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={w.insProdukt} /><Stimmen st={stimmenVon(lf)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /><FertigWenn punkte={fertigWennVon(lf.fertig_wenn)} feldKey={`${kern(sit)}lf_${lf.nr}`} props={props} /></>}
         />
       )}
-      <KarteKurz m={sit.karten?.lf2} seite={4} />
+      <KarteKurz m={sit.karten?.lf2} seite={4} marke={fm(sit, 'karten.lf2')} />
     </>
   )
 }
@@ -525,7 +525,7 @@ function S5(props: HeftSeiteProps) {
       )}
       {/* «Wörter zur Quelle» stehen im Hilfen-Panel von Frage a): spart eine Kastenhöhe auf der Seite und füllt das Panel. */}
       {lf?.fragen?.[0] && <Frage lf={lf} i={0} props={props} woerter={pflicht && (sit.woerter_quelle?.length ?? 0) > 0 ? { titel: 'Wörter zur Quelle', liste: sit.woerter_quelle } : undefined} />}
-      <KarteKurz m={sit.karten?.lf3} seite={5} />
+      <KarteKurz m={sit.karten?.lf3} seite={5} marke={fmSpur(sit, 'karten.lf3')} />
     </>
   )
 }
@@ -572,7 +572,7 @@ function S7(props: HeftSeiteProps) {
           hilfen={<><Strategien lf={lf} /><Saetze titel="Satzanfänge" saetze={lf.scaffolding?.satzanfaenge} /><InsProdukt lf={lf} titel={w.insProdukt} />{k?.typ === 'denkhilfe' && <p className="v42-fz-hinweis">{FUNDZEILEN_HINWEIS}</p>}<Stimmen st={stimmenVon(lf)} feldKey={`${ns}lf_${lf.nr}`} props={props} /><FertigWenn punkte={fertigWennVon(lf.fertig_wenn)} feldKey={`${ns}lf_${lf.nr}`} props={props} /></>}
         />
       )}
-      <KarteKurz m={sit.karten?.lf4} seite={7} />
+      <KarteKurz m={sit.karten?.lf4} seite={7} marke={fmSpur(sit, 'karten.lf4')} />
     </>
   )
 }
@@ -634,7 +634,7 @@ function S9(props: HeftSeiteProps) {
           <div className="hp-flaeche-label">{label}</div>
         </div>
       )}
-      <KarteKurz m={props.sit.karten?.produkt} seite={9} />
+      <KarteKurz m={props.sit.karten?.produkt} seite={9} marke={fm(props.sit, 'karten.produkt')} />
     </>
   )
 }

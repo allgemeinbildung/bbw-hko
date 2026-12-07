@@ -14,11 +14,13 @@ import { createAdminClient } from '../../../../lib/supabase'
 import { einheitById, loadEinheit } from '../../../../lib/einheiten/index'
 import { werkstattKontext } from '../../../../lib/werkstatt/kontext'
 import { wendeAn } from '../../../../lib/fork/anwenden'
+import { lesePfad } from '../../../../lib/fork/adresse'
 import { pflichtPfade, DOSSIER_AUFTRAEGE, type AuftragKey } from '../../../../lib/fork/positivliste'
 import { baueAnfrage, feldauszug, type Feldauszug } from '../../../../lib/fork/anfrage'
 
 /** Felder des Hefts, die das Dossier als Lesekontext braucht (keine Lösungen). */
 const BEZUG = /^(titel|persona|situation_text|zahlen_tabelle|leitfrage|quellen_anker|leitfragen_intro|(spuren\.[a-z_]+\.)?leitfragen\[nr=\d+\]\.(text|knoten_ref|liefert)|handlungsprodukt\.(titel|format|beschreibung|schritte|abgaben)|spuren\.[a-z_]+\.leitfragen\[nr=\d+\]\.raster\.(auftrag|knoten_ref))$/
+import { kartenAnsicht, kartenRefs, kartenWahl } from '../../../../lib/fork/karten'
 import { frageModell, type Nutzung } from '../../../../lib/fork/openai'
 import { pruefeVorschlag } from '../../../../lib/fork/vorschlag'
 import { MAX_BYTES, textAusDatei, textAusEingabe } from '../../../../lib/fork/text'
@@ -102,7 +104,7 @@ export const POST: APIRoute = async ({ locals, params, request }) => {
     const d = HEFT_DATEI[heft as BuendelHeft]
     const lfs = eigener ? leitfragenAus(kommentare.filter((c) => c.auftrag === 'eigener_text')) : undefined
     const pflicht = [...new Set([...new Set(kommentare.map((c) => c.auftrag))].flatMap((a) =>
-      pflichtPfade(a, d, rohAktuell[d], { eba: z.eba, ...(a === 'eigener_text' ? { geaenderteLeitfragen: lfs } : {}) })))]
+      pflichtPfade(a, d, rohAktuell[d], { eba: z.eba, zielPfade: kommentare.filter((c) => c.auftrag === a).map((c) => c.pfad), ...(a === 'eigener_text' ? { geaenderteLeitfragen: lfs } : {}) })))]
     const laeufe: Lauf[] = [{ heft: heft as BuendelHeft, kommentare, pflicht, ...(heft === 'auftrag' ? {} : { glossarBegriffe: glossarBegriffe(rohAktuell.set, heft) }) }]
     if (mitDossier) {
       const dossier = rohAktuell.dossier as { glossar?: { id?: unknown }[] } | null
@@ -137,7 +139,9 @@ export const POST: APIRoute = async ({ locals, params, request }) => {
     // Echter Durchgang 14.11.2026: Das Dossier muss zum NEUEN Heft passen (Situation, Produkt,
     // Verweise auf Info-Karten, Zahlen). Darum erst das Heft, dann das Dossier mit dem
     // angepassten Heft als Lesekontext — nicht mehr parallel.
-    const c = { kontext, eba: z.eba, text, rohOriginal, rohAktuell }
+    // Kleines Modell nur, wenn nichts ausser den markierten Blöcken geändert werden darf.
+    const stufe = kommentare.every((k) => k.auftrag === 'block_umformulieren') ? 'klein' as const : 'gross' as const
+    const c = { kontext, eba: z.eba, text, rohOriginal, rohAktuell, stufe }
     const ergebnisse: Awaited<ReturnType<typeof verarbeite>>[] = []
     ergebnisse.push(await verarbeite(admin, rows[0], laeufe[0], c))
     for (let i = 1; i < laeufe.length; i++) {
@@ -157,7 +161,7 @@ export const POST: APIRoute = async ({ locals, params, request }) => {
 
 async function verarbeite(
   admin: Admin, row: BuendelRow, l: Lauf,
-  c: { kontext: ReturnType<typeof werkstattKontext>; eba: boolean; text: string | null; rohOriginal: RohDateien; rohAktuell: RohDateien; bezug?: Feldauszug[] },
+  c: { kontext: ReturnType<typeof werkstattKontext>; eba: boolean; text: string | null; rohOriginal: RohDateien; rohAktuell: RohDateien; stufe: 'klein' | 'gross'; bezug?: Feldauszug[] },
 ) {
   const datei = HEFT_DATEI[l.heft]
   let art: string | undefined
@@ -175,11 +179,18 @@ async function verarbeite(
     summe.tokens_denken += n.denken ?? 0
   }
   try {
+    // Methodenkarten, die mitgeprüft werden: was heute gedruckt ist und welche Karten es sonst gibt.
+    const karten = l.pflicht.filter((p) => /(^|\.)karten\.(lf\d|produkt)$/.test(p))
+    const kartenKontext = karten.length ? {
+      gedruckt: karten.map((p) => ({ pfad: p, karte: kartenAnsicht(lesePfad(c.rohAktuell[datei], p) as never, p.split('.').pop()!) })),
+      wahl: kartenWahl(),
+    } : undefined
     const { system, nutzer } = baueAnfrage({
+      kartenKontext,
       kontext: c.kontext, datei, roh: c.rohAktuell[datei], rohOriginal: c.rohOriginal[datei], kommentare: l.kommentare,
       eigenerText: c.text, eba: c.eba, pflicht: l.pflicht, glossarBegriffe: l.glossarBegriffe, bezug: c.bezug,
     })
-    const erg = await frageModell({ system, nutzer })
+    const erg = await frageModell({ system, nutzer, stufe: c.stufe })
     zaehle(erg.nutzung, erg.modell)
     if (!erg.ok) {
       // Nur die Art loggen — `meldung` kann den Ablehnungstext des Modells tragen (F11).
@@ -189,7 +200,7 @@ async function verarbeite(
     } else {
       const pruefe = (antwort: typeof erg.antwort) => pruefeVorschlag({
         datei, rohOriginal: c.rohOriginal[datei], rohAktuell: c.rohAktuell[datei], antwort,
-        kommentare: l.kommentare, eba: c.eba, buendelId: row.id, pflicht: l.pflicht, methodenRefs: methodenRefs(),
+        kommentare: l.kommentare, eba: c.eba, buendelId: row.id, pflicht: l.pflicht, methodenRefs: methodenRefs(), kartenRefs: kartenRefs(),
         glossarBegriffe: l.glossarBegriffe, glossarIds: l.glossarIds,
       })
       let antwort = erg.antwort
@@ -207,6 +218,7 @@ async function verarbeite(
         })
         const nachfrage = await frageModell({
           system,
+          stufe: c.stufe,
           nutzer: `${nutzer}\n\nKORREKTUR: Diese Pflicht-Pfade sind noch nicht gültig. Senden Sie NUR diese Pfade neu — ersetzt (deutlich unter der Grenze) oder bestätigt:\n${gruende.join('\n')}`,
         })
         zaehle(nachfrage.nutzung, nachfrage.modell)

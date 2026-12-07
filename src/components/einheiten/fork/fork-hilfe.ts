@@ -62,7 +62,26 @@ const NAMEN: Record<string, string> = {
   heft_bezug: 'Bezug zum Heft', inhalte: 'Inhalte', produkte: 'Produkte', erwartungshorizont: 'Erwartungshorizont',
   woerter: 'Wörter', kontext_ausschluss: 'Ausschlüsse', nuggets: 'Wissensteil', glossar: 'Glossar', leseblatt: 'Leseblatt',
   einleitung: 'Einleitung', was_ist_das: 'Was ist das', sprachmodi_scaffolds: 'Sprachhilfe', transfer_wissensblatt: 'Transfer',
+  anlass: 'Anlass', fragen: 'Teilfrage', fragen_hilfen: 'Hilfen zu den Teilfragen', fragen_separat: 'Separates Blatt',
+  fragen_fundzeilen: 'Fundzeilen', fertig_wenn: 'Fertig wenn', fragen_fertig_wenn: 'Fertig wenn', stimmen: 'Stimmen',
+  fragen_stimmen: 'Stimmen', abschnitt: 'Abschnitt', rollen: 'Rollenkarten', woerter_lf1: 'Wörter', karten: 'Karten', bruecke: 'Brücke',
+  lf1: 'Leitfrage 1', lf2: 'Leitfrage 2', lf3: 'Leitfrage 3', lf4: 'Leitfrage 4', produkt: 'Handlungsprodukt',
   richtig_falsch: 'Richtig/Falsch', w_fragen: 'W-Fragen', vokabeln: 'Vokabeln', spuren: '',
+}
+
+const STELLEN: Record<string, string> = {
+  wer_bin_ich: 'Wer bin ich', was_weiss_ich: 'Was weiss ich', was_will_ich: 'Was will ich', wann_gebe_ich_nach: 'Wann gebe ich nach',
+  fehler: 'Typischer Fehler', merk: 'Merksatz', schritte: 'Schritt', satzanfaenge: 'Satzanfang', strategien: 'Strategie', aussagen: 'Aussage', kurz_beispiel: 'Kurzbeispiel', fuer: 'Wofür', tun: 'Ihr Schritt',
+  zeilen: 'Zeile', etiketten: 'Etikett', kopf: 'Spalte', lf1: 'Leitfrage 1', lf2: 'Leitfrage 2', lf3: 'Leitfrage 3', lf4: 'Leitfrage 4',
+  produkt: 'Produkt', loesung: 'Lösung', warum: 'Begründung', wer: 'Wer', wort: 'Wort', erklaerung: 'Erklärung', anweisung: 'Anweisung',
+}
+/** Name einer Textstelle im Block: `[1, 'wer_bin_ich']` → «2 · Wer bin ich». */
+export function stellenName(teile: (string | number)[]): string {
+  return teile.map((t) => {
+    if (typeof t === 'number') return String(t + 1)
+    const n = STELLEN[t] ?? NAMEN[t] ?? t.replace(/_/g, ' ')
+    return n.charAt(0).toUpperCase() + n.slice(1)
+  }).join(' · ')
 }
 
 /** `herausforderung_A:spuren.ohne_medien.leitfragen[nr=3].text` → «Heft A · ohne Medien · Leitfrage 3 · Frage». */

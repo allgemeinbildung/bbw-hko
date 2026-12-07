@@ -16,6 +16,7 @@ import type { FassungsDatei, Segment } from './adresse.ts'
 import type { SpurKey } from '../einheiten/types'
 
 export type AuftragKey =
+  | 'block_umformulieren'
   | 'leitfrage_umformulieren'
   | 'eigener_text'
   | 'situation_umformulieren'

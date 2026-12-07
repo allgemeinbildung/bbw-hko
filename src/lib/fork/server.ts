@@ -38,10 +38,11 @@ export async function zugang(locals: App.Locals, slug: string | undefined): Prom
   if (!locals.user) return { ok: false, res: fehler('Nicht angemeldet.', 401) }
   const { data } = await locals.supabase.from('profiles').select('role').eq('id', locals.user.id).maybeSingle()
   if (!darfForken(data?.role)) return { ok: false, res: fehler('Keine Berechtigung.', 403) }
-  const { einheitById, ladeRohdateien, isEbaLehrgang } = await import('../einheiten/index')
+  const { einheitById, ladeRohdateien, isEbaLehrgang, istNurKt1 } = await import('../einheiten/index')
   const entry = slug ? einheitById(slug) : undefined
   const roh = slug && entry ? ladeRohdateien(slug) : null
-  if (!slug || !entry || !roh) return { ok: false, res: fehler('Einheit nicht gefunden.', 404) }
+  // Entwürfe und Archiv bleiben KT1 — auch für die API, nicht nur für die Seite.
+  if (!slug || !entry || !roh || (data?.role !== 'kt1' && istNurKt1(entry))) return { ok: false, res: fehler('Einheit nicht gefunden.', 404) }
   if (!istV42Einheit({ A: roh.herausforderung_A, B: roh.herausforderung_B })) {
     return { ok: false, res: fehler('Diese Einheit lässt sich nicht anpassen (nur Einheiten im Format v4.2).', 403) }
   }

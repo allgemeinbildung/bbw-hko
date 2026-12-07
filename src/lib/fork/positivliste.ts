@@ -8,9 +8,10 @@
  */
 import { parsePfad, lesePfad, formatPfad, kanonisch, type FassungsDatei, type Schluessel, type Segment } from './adresse.ts'
 import type { SpurKey } from '../einheiten/types.ts'
-export type AuftragKey = 'leitfrage_umformulieren' | 'eigener_text' | 'situation_umformulieren' | 'handlungsprodukt_aendern'
+export type AuftragKey = 'block_umformulieren' | 'leitfrage_umformulieren' | 'eigener_text' | 'situation_umformulieren' | 'handlungsprodukt_aendern'
 export const AUFTRAEGE: Record<AuftragKey, { label: string; beschreibung: string }> = {
-  leitfrage_umformulieren: { label: 'Leitfrage umformulieren', beschreibung: 'Eine Leitfrage anders stellen. Die gespeicherte Lösung bleibt und muss weiter passen.' },
+  block_umformulieren: { label: 'Nur diesen Block umformulieren', beschreibung: 'Das Modell ändert nur den markierten Block, z. B. einfacher oder kürzer. Alles andere bleibt.' },
+  leitfrage_umformulieren: { label: 'Leitfrage umformulieren', beschreibung: 'Eine Leitfrage anders stellen. Hilfen, Teilfragen, Lösung, Methodenkarte, Checkliste und die Schritte zum Produkt werden mitgeprüft.' },
   eigener_text: { label: 'Eigenen Text verwenden', beschreibung: 'Leitfragen auf einen eigenen Text stützen statt auf das Lehrmittel. Gilt nur für die Spur ohne Medien.' },
   situation_umformulieren: { label: 'Situation umformulieren', beschreibung: 'Person, Betrieb und Fall anpassen. Lösungen, Beispiel und Begriffsnetz ziehen mit.' },
   handlungsprodukt_aendern: { label: 'Handlungsprodukt ändern', beschreibung: 'Ein anderes Produkt herstellen lassen. Schritte, Kriterien, Methoden und Beispiel ziehen mit.' },
@@ -22,7 +23,7 @@ const SPUREN: SpurKey[] = ['ohne_medien', 'mit_medien']
 /** 'T' Text · 'B' Wahrheitswert · 'Z' Zahl · [S] Liste · { k: S, 'k?': S } Objekt · { '|null': S } S oder null (Heft 12: Listen je Teilfrage). */
 export type Schema = 'T' | 'B' | 'Z' | Schema[] | { [k: string]: Schema }
 export type Budget = 'text' | 'liste' | 'objekt' | 'elemente' | 'keins'
-export type Spezial = 'blockart' | 'methode' | 'mindmap' | 'nugget' | 'glossar_ids' | 'vokabeln' | 'schrittnummern'
+export type Spezial = 'blockart' | 'methode' | 'karte' | 'mindmap' | 'nugget' | 'glossar_ids' | 'vokabeln' | 'schrittnummern'
 export interface Form {
   schema: Schema; budget: Budget
   /** Relative Pfade, deren Wert gleich bleiben muss: `[]` je Element, `#` Anzahl, `-1` letztes Element. */
@@ -62,7 +63,9 @@ const T: Form = { schema: 'T', budget: 'text' }
 const SCHRITTE: Form = { schema: [{ label: 'T', hint: 'T', 'fundstelle?': 'T' }], budget: 'objekt', fix: ['#'], spezial: ['schrittnummern'] }
 /** Heft 12: Liste je Teilfrage a)/b), ein Eintrag darf `null` sein. */
 const oderNull = (x: Schema): Schema => ({ '|null': x })
-const KARTE: Schema = { ref: 'T', 'fuer?': 'T', 'kurz_beispiel?': 'T', 'tun?': 'T' }
+const KARTE: Form = { schema: { ref: 'T', 'fuer?': 'T', 'kurz_beispiel?': 'T', 'tun?': 'T', 'schritte?': ['T'], 'fehler?': 'T', 'merk?': 'T' }, budget: 'keins', spezial: ['karte'] }
+/** Längen je Text einer Methodenkarte — gemessen an den längsten Texten der Kartei. */
+export const KARTE_MAX = { fuer: 90, tun: 140, kurz_beispiel: 130, fehler: 220, merk: 110, schritt: 100 } as const
 const STIMMEN: Schema = { form: 'T', 'titel?': 'T', aussagen: [{ wer: 'T', text: 'T', loesung: { stimmt: 'B', warum: 'T' } }] }
 const tl = (anzahl?: [number, number], fix?: string[]): Form => ({ schema: ['T'], budget: 'liste', anzahl, fix })
 const ob = (schema: Schema, fix?: string[], spezial?: Spezial[]): Form => ({ schema, budget: 'objekt', fix, spezial })
@@ -131,8 +134,12 @@ const HEFT: Roh[] = [
   ...lfSpur('H44', 'fragen_stimmen', ob([oderNull(STIMMEN)], ['#', '[].form', '[].aussagen.#']), 'LF n Stimmen'),
   ['H45', 'handlungsprodukt.rollen', ob([{ rolle: 'T', wer_bin_ich: 'T', was_weiss_ich: 'T', was_will_ich: 'T', wann_gebe_ich_nach: 'T', satzanfaenge: ['T'], haltung: 'T', 'stolpersteine?': ['T'] }], ['#']), 'Rollenkarten'],
   ['H46', 'woerter_lf1', ob([{ wort: 'T', erklaerung: 'T' }], ['#']), 'LF 1 Wörter'],
-  ['H47', 'karten', ob({ 'lf1?': KARTE, 'lf2?': KARTE, 'produkt?': KARTE }, ['lf1.ref', 'lf2.ref', 'produkt.ref']), 'Karten'],
-  ['H47', 'spuren.<s>.karten', ob({ 'lf3?': KARTE, 'lf4?': KARTE }, ['lf3.ref', 'lf4.ref']), 'Karten'],
+  // Je Karte ein eigenes Feld (07.12.2026): Text überschreiben oder eine andere Karte wählen.
+  ['H47', 'karten.lf1', KARTE, 'Karte LF 1'],
+  ['H47', 'karten.lf2', KARTE, 'Karte LF 2'],
+  ['H47', 'karten.produkt', KARTE, 'Karte Produkt'],
+  ['H47', 'spuren.<s>.karten.lf3', KARTE, 'Karte LF 3'],
+  ['H47', 'spuren.<s>.karten.lf4', KARTE, 'Karte LF 4'],
   ['H48', 'spuren.<s>.bruecke', tl(undefined, ['#']), 'LF n Brücke'],
 ]
 const GA = 'gemeinsamer_auftrag'
@@ -232,7 +239,8 @@ export function konkretePfade(muster: string, roh: unknown): string[] {
 }
 
 // --- Zugang (Invarianten 11, 12) ------------------------------------------------------
-export const darfForken = (role: string | null | undefined): boolean => role === 'kt1'
+/** Seit 07.12.2026 alle Lehrpersonen; das Gastkonto nie. Entwürfe bleiben KT1 (`zugang`). */
+export const darfForken = (role: string | null | undefined): boolean => role === 'lp' || role === 'kt1' || role === 'reviewer'
 /** true nur, wenn beide Hefte `template: "heft_8page_v42"` tragen. */
 export function istV42Einheit(hefte: { A?: unknown; B?: unknown } | null | undefined): boolean {
   const t = (h: unknown) => (h && typeof h === 'object' ? (h as { template?: unknown }).template : undefined)
@@ -241,16 +249,20 @@ export function istV42Einheit(hefte: { A?: unknown; B?: unknown } | null | undef
 
 // --- Aufträge (§4) --------------------------------------------------------------------
 const bereich = (p: string, von: number, bis: number) => Array.from({ length: bis - von + 1 }, (_, i) => `${p}${von + i}`)
+/** «darf»: was ein Auftrag überhaupt ändern kann. «muss prüfen»: `pflichtPfade`. */
 const ERLAUBT: Record<AuftragKey, string[]> = {
-  // Für den Auftragsbogen nennt §4 nur das Ziel G5 `leitfrage`; erlaubt ist darum nur dieses.
-  leitfrage_umformulieren: ['H10', 'H11', 'H13', 'H15', 'G5', ...bereich('H', 38, 42), 'H44'],
-  // Heft 12 (06.12.2026): H38–H48 je nach Auftrag, siehe VERTRAG §4.
-  eigener_text: [...bereich('H', 8, 19), ...bereich('H', 34, 36), ...bereich('H', 38, 44), 'H48', ...bereich('D', 1, 8)],
-  situation_umformulieren: [...bereich('H', 1, 7), ...bereich('H', 9, 14), ...bereich('H', 17, 21), 'H24', 'H26', 'H28', 'H29', 'H30', ...bereich('H', 34, 37), 'H38', 'H39', 'H40', 'H42', 'H44', 'H45', 'H46', ...bereich('G', 1, 13), ...bereich('D', 1, 8)],
+  // Gilt nur für die markierten Pfade selbst (`zielPfade`).
+  block_umformulieren: [...bereich('H', 1, 48), 'H24L', ...bereich('G', 1, 13), 'G6L'],
+  // Echter Probelauf 07.12.2026: Eine andere Leitfrage zieht oft Schritte, Abgabe und Beispiel des
+  // Handlungsprodukts nach. Fest bleiben Titel des Produkts (H22) und die Stufen der Kriterien (H31, KN).
+  leitfrage_umformulieren: ['H9', ...bereich('H', 23, 24), 'H24L', 'H26', 'H28', 'H29', 'H30', ...bereich('H', 10, 19), 'H36', 'H37', ...bereich('H', 38, 44), 'H47', 'H48', 'G5', 'G11'],
+  eigener_text: [...bereich('H', 8, 19), ...bereich('H', 34, 44), 'H47', 'H48', ...bereich('D', 1, 8)],
+  situation_umformulieren: [...bereich('H', 1, 7), ...bereich('H', 9, 14), ...bereich('H', 17, 21), 'H24', 'H26', 'H28', 'H29', 'H30', ...bereich('H', 34, 40), 'H42', ...bereich('H', 43, 48), ...bereich('G', 1, 13), ...bereich('D', 1, 8)],
   // F14: H24L/G6L ganze Schrittliste (Labels nach der Nummer); F15: Dossier bei EBA.
-  handlungsprodukt_aendern: ['H7', 'H9', 'H10', 'H11', 'H13', 'H20', ...bereich('H', 21, 33), 'H24L', 'H36', 'H37', 'H39', 'H42', 'H45', 'H47', ...bereich('G', 5, 10), 'G6L', ...bereich('D', 1, 8)],
+  handlungsprodukt_aendern: ['H7', 'H9', 'H10', 'H11', 'H13', 'H20', ...bereich('H', 21, 33), 'H24L', 'H36', 'H37', 'H39', 'H42', 'H45', 'H47', ...bereich('G', 5, 11), 'G6L', ...bereich('D', 1, 8)],
 }
 const ZIEL: Record<AuftragKey, (f: Feld) => boolean> = {
+  block_umformulieren: (f) => f.datei !== 'dossier',
   leitfrage_umformulieren: (f) => f.nr === 'H10' || f.nr === 'H39' || f.muster === `${GA}.leitfrage`,
   eigener_text: (f) => f.nr === 'H10',
   situation_umformulieren: (f) => ['H1', 'H2', 'H3', 'H4', 'H5', 'G1', 'G2', 'G3', 'G4'].includes(f.nr),
@@ -261,26 +273,41 @@ export const zielFelder = (auftrag: AuftragKey): Feld[] => FELDER.filter(ZIEL[au
 /** Aufträge, bei denen das EBA-Dossier mitzieht (eigener Aufruf, F15). */
 export const DOSSIER_AUFTRAEGE: readonly AuftragKey[] = ['eigener_text', 'situation_umformulieren', 'handlungsprodukt_aendern']
 const lfNr = (pfad: string): number | null => { const m = /leitfragen\[nr=(\d+)\]/.exec(pfad); return m ? Number(m[1]) : null }
-/** Grund, warum der Auftrag das Feld nicht ersetzen darf, oder `null`. `zielLeitfragen`: «derselben Leitfrage» (§4). */
-export function erlaubtFuerAuftrag(auftrag: AuftragKey, datei: FassungsDatei, pfad: string, ctx: { eba: boolean; zielLeitfragen?: number[] }): string | null {
+const spurVon = (pfad: string): string | null => /^spuren\.([a-z_]+)\./.exec(pfad)?.[1] ?? null
+/** Leitfrage, zu der ein Pfad gehört — auch Karte, Kasten (LF4) und Brücke (LF3/LF4). */
+function lfBezug(pfad: string): number[] | null {
+  const n = lfNr(pfad)
+  if (n !== null) return [n]
+  const karte = /karten\.lf(\d)$/.exec(pfad)
+  if (karte) return [Number(karte[1])]
+  if (/\.kasten_s4$/.test(pfad)) return [4]
+  if (/\.bruecke$/.test(pfad)) return [3, 4]
+  return null
+}
+/** Grund, warum der Auftrag das Feld nicht ersetzen darf, oder `null`. `zielLeitfragen`/`zielPfade`: was markiert wurde. */
+export function erlaubtFuerAuftrag(auftrag: AuftragKey, datei: FassungsDatei, pfad: string, ctx: { eba: boolean; zielLeitfragen?: number[]; zielPfade?: string[] }): string | null {
   const feld = feldFuer(datei, pfad)
   if (!feld) return 'Feld steht nicht auf der Positivliste'
   if (datei === 'dossier' && !(DOSSIER_AUFTRAEGE.includes(auftrag) && ctx.eba)) return 'Das Dossier ist nur bei EBA mit eigenem Text, neuer Situation oder neuem Handlungsprodukt ersetzbar'
   if (auftrag === 'eigener_text' && pfad.startsWith('spuren.mit_medien.')) return 'Eigener Text gilt nur für die Spur ohne Medien'
-  if (auftrag === 'leitfrage_umformulieren' && feld.nr === 'H14') return 'Die Lösung darf beim Umformulieren nicht geändert werden'
   if (feld.nurEba && !ctx.eba) return 'Feld gibt es nur bei EBA'
   if (!ERLAUBT[auftrag].includes(feld.nr)) return `${feld.nr} ist für «${AUFTRAEGE[auftrag].label}» nicht erlaubt`
-  if (auftrag === 'leitfrage_umformulieren' && feld.datei === 'set' && feld.muster !== `${GA}.leitfrage`) return 'Im Auftragsbogen nur die Leitfrage'
-  if (auftrag === 'leitfrage_umformulieren' && ctx.zielLeitfragen && feld.datei === 'heft') {
-    const n = lfNr(pfad)
-    if (n === null || !ctx.zielLeitfragen.includes(n)) return 'Nur Felder derselben Leitfrage'
+  if (auftrag === 'block_umformulieren' && ctx.zielPfade && !ctx.zielPfade.includes(pfad)) return 'Nur der markierte Block ist erlaubt'
+  if (auftrag === 'leitfrage_umformulieren' && feld.datei === 'heft') {
+    const bezug = lfBezug(pfad)
+    if (bezug && ctx.zielLeitfragen?.length && !bezug.some((n) => ctx.zielLeitfragen!.includes(n))) return 'Nur Felder derselben Leitfrage'
+    const spuren = (ctx.zielPfade ?? []).map(spurVon).filter(Boolean)
+    const s = spurVon(pfad)
+    if (s && spuren.length && !spuren.includes(s)) return 'Nur Felder derselben Spur'
   }
   return null
 }
+/** «muss prüfen»: jeden dieser Pfade ersetzt das Modell oder bestätigt ihn mit Begründung. */
 const PFLICHT: Record<AuftragKey, { heft: string[]; set: string[] }> = {
-  leitfrage_umformulieren: { heft: [], set: [] },
+  block_umformulieren: { heft: [], set: [] },
+  leitfrage_umformulieren: { heft: [], set: ['G5', 'G11'] },
   eigener_text: { heft: ['H8', 'H36'], set: [] },
-  situation_umformulieren: { heft: ['H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H9', 'H14', 'H19', 'H28', 'H29', 'H36', 'H38', 'H39', 'H44', 'H45', 'H46'], set: ['G2', 'G3', 'G4', 'G5', 'G11', 'G13'] },
+  situation_umformulieren: { heft: ['H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H9', 'H11', 'H13', 'H14', 'H37', 'H47', 'H48', 'H19', 'H28', 'H29', 'H36', 'H38', 'H39', 'H44', 'H45', 'H46'], set: ['G2', 'G3', 'G4', 'G5', 'G11', 'G13'] },
   handlungsprodukt_aendern: { heft: ['H22', 'H23', 'H24L', 'H26', 'H27', 'H28', 'H29', 'H30', 'H31', 'H32', 'H33', 'H37', 'H11', 'H13', 'H20', 'H21', 'H7', 'H9', 'H45', 'H47'], set: ['G6L', 'G7', 'G9', 'G10'] },
 }
 function pfadeZu(nrs: string[], art: Feld['datei'], roh: unknown, eba: boolean): string[] {
@@ -300,9 +327,22 @@ function leitfrageRoh(roh: unknown, n: number): Record<string, unknown> | undefi
  * `heft` (optional, nur Dossier): nur Nuggets mit diesem `tag`. Bei Situations- und
  * Produktwechsel (F15) sind Info-Karten und Sprachkarte des Hefts Pflicht.
  */
-export function pflichtPfade(auftrag: AuftragKey, datei: FassungsDatei, roh: unknown, ctx: { eba: boolean; geaenderteLeitfragen?: number[]; heft?: string }): string[] {
+export function pflichtPfade(auftrag: AuftragKey, datei: FassungsDatei, roh: unknown, ctx: { eba: boolean; geaenderteLeitfragen?: number[]; heft?: string; zielPfade?: string[] }): string[] {
   const art = dateiArt(datei)
   let pfade: string[]
+  const ziele = ctx.zielPfade ?? []
+  if (auftrag === 'block_umformulieren') return [...new Set(ziele)].filter((p) => feldFuer(datei, p) !== null)
+  if (auftrag === 'leitfrage_umformulieren') {
+    if (art === 'dossier') return []
+    if (art === 'set') return ziele.length ? pfadeZu(PFLICHT[auftrag].set, art, roh, ctx.eba) : []
+    // Alles, was an der markierten Leitfrage hängt, in derselben Spur; dazu die Checkliste.
+    const lfs = ziele.map(lfNr).filter((n): n is number => n !== null)
+    if (!lfs.length) return []
+    const spuren = ziele.map(spurVon).filter(Boolean)
+    const dazu = pfadeZu(['H10', 'H11', 'H13', 'H14', 'H15', 'H18', 'H19', 'H38', 'H39', 'H40', 'H42', 'H43', 'H44', 'H47', 'H48'], art, roh, ctx.eba)
+      .filter((p) => lfBezug(p)?.some((n) => lfs.includes(n)) && (!spurVon(p) || !spuren.length || spuren.includes(spurVon(p))))
+    return [...new Set([...dazu, ...pfadeZu(['H24L', 'H26', 'H37'], art, roh, ctx.eba)])]
+  }
   if (art === 'dossier') {
     if (!ctx.eba || !DOSSIER_AUFTRAEGE.includes(auftrag)) return []
     if (auftrag !== 'eigener_text') {
@@ -324,11 +364,12 @@ export function pflichtPfade(auftrag: AuftragKey, datei: FassungsDatei, roh: unk
     if (auftrag === 'eigener_text') {
       const alle = pfadeZu(['H10'], art, roh, ctx.eba).map(lfNr).filter((n): n is number => n !== null)
       const lfs = ctx.geaenderteLeitfragen ?? [...new Set(alle)]
-      const proLf = pfadeZu(['H10', 'H12', 'H14', 'H15', 'H16', 'H18', 'H19', 'H39', 'H40', 'H42', 'H43'], art, roh, ctx.eba)
+      const proLf = pfadeZu(['H10', 'H11', 'H12', 'H13', 'H14', 'H15', 'H16', 'H18', 'H19', 'H39', 'H40', 'H42', 'H43'], art, roh, ctx.eba)
+      pfade.push(...pfadeZu(['H47'], art, roh, ctx.eba).filter((p) => lfBezug(p)?.some((n) => lfs.includes(n))))
       for (const n of lfs) {
         const lfRoh = leitfrageRoh(roh, n)
         // Heft 12: Teilfragen, Hilfen, «fertig wenn» und Leseauftrag/Abschnitt hängen am Text.
-        const nrs = ['H10', 'H12', 'H14', 'H39', 'H40', 'H42', 'H43']
+        const nrs = ['H10', 'H11', 'H12', 'H13', 'H14', 'H39', 'H40', 'H42', 'H43']
         if (lfRoh?.antwortform === 'raster') nrs.push('H15', 'H16', 'H18')
         pfade.push(...proLf.filter((p) => lfNr(p) === n && nrs.includes(feldFuer(datei, p)!.nr)))
         if (lfRoh?.pol_typ) pfade.push(...proLf.filter((p) => feldFuer(datei, p)!.nr === 'H19'))
@@ -366,7 +407,7 @@ const zeichen = (s: string) => [...s].length
 /** Textregel §6: Original × 1.15 aufgerundet, bei Originalen unter 40 Zeichen höchstens 60. */
 export const textMax = (original: number) => (original < 40 ? 60 : Math.ceil((original * 115) / 100))
 /** Zeichensumme aller Texte; `ref` ist ein Schlüssel, kein Text. */
-function summe(v: unknown): number {
+export function summe(v: unknown): number {
   if (typeof v === 'string') return zeichen(v)
   if (Array.isArray(v)) return v.reduce((a, x) => a + summe(x), 0)
   if (v && typeof v === 'object') return Object.entries(v).reduce((a, [k, x]) => a + (k === 'ref' ? 0 : summe(x)), 0)
@@ -398,6 +439,8 @@ function leck(lernende: string[], lpTexte: string[], original: string[]): boolea
 export interface PruefKontext {
   /** Dateinamen in `src/data/methoden/` ohne `.json`, ohne `_aenderungen`. */
   methodenRefs: Set<string>
+  /** Karten mit Kurzform (`kurz`) — nur sie kann eine Seite im Heft 12 drucken. */
+  kartenRefs?: Set<string>
   /** Begriffe aus `set.glossar` für dieses Heft (F9). Pflicht für H35. */
   glossarBegriffe?: string[]
   /** Texte der LP-Felder desselben Hefts, Original und Vorschlag (siehe `lpTexte`). */
@@ -444,6 +487,15 @@ function spezial(s: Spezial, o: unknown, n: unknown, ctx: PruefKontext): string 
     if (ref === '__spur__') return 'Der Platzhalter __spur__ ist nicht ersetzbar'
     return ctx.methodenRefs.has(ref) ? null : `Methodenkarte «${ref}» gibt es nicht`
   }
+  if (s === 'karte') {
+    const k = n as Record<string, unknown> & { ref: string; schritte?: string[] }
+    if (k.ref !== (o as { ref: string }).ref && !ctx.kartenRefs?.has(k.ref)) return `Methodenkarte «${k.ref}» gibt es nicht`
+    if (k.schritte && (k.schritte.length < 2 || k.schritte.length > 5)) return `Anzahl ${k.schritte.length} ausserhalb 2–5`
+    const texte2: [number, string][] = [...(k.schritte ?? []).map((t): [number, string] => [KARTE_MAX.schritt, t]),
+      ...(['fuer', 'tun', 'kurz_beispiel', 'fehler', 'merk'] as const).flatMap((key): [number, string][] => (typeof k[key] === 'string' ? [[KARTE_MAX[key], k[key] as string]] : []))]
+    const lang = texte2.find(([max, t]) => zeichen(t) > max)
+    return lang ? `zu lang: ${zeichen(lang[1])} Zeichen, erlaubt ${lang[0]}` : null
+  }
   if (s === 'mindmap') {
     if (!ctx.glossarBegriffe) return 'Glossar der Einheit fehlt für die Prüfung'
     const erlaubt = new Set(ctx.glossarBegriffe)
@@ -483,6 +535,43 @@ export function lpTexte(datei: FassungsDatei, roh: unknown): string[] {
       if (f.lp) return texte(v)
       return (f.lpTeile ?? []).flatMap((t) => texte((v as Record<string, unknown>)[t]))
     }))
+}
+
+// --- Selbst bearbeiten: Textstellen eines Blocks ---------------------------------------
+/** Steuerwerte (Schlüssel, Darstellungsart), die kein gedruckter Text sind. */
+const TECHNISCH = new Set(['id', 'tag', 'sm_id', 'form', 'typ', 'variante', 'key', 'gruppe', 'marke', 'seite', 'ansicht', 'modus'])
+export interface Textstelle { teile: (string | number)[]; text: string }
+/**
+ * Alle Texte eines Blocks, die man von Hand ändern darf. Anzahl, Reihenfolge, Zahlen,
+ * Häkchen, Steuerwerte und die festen Teile (`fix`) bleiben, wie sie sind.
+ */
+export function textStellen(feld: Feld, wert: unknown): Textstelle[] {
+  const refTechnisch = feld.nr === 'H33' || feld.nr === 'H47'
+  const alle: Textstelle[] = []
+  const lauf = (v: unknown, teile: (string | number)[]) => {
+    if (typeof v === 'string') { if (v) alle.push({ teile, text: v }); return }
+    if (Array.isArray(v)) { v.forEach((x, i) => lauf(x, [...teile, i])); return }
+    if (!v || typeof v !== 'object') return
+    for (const [k, x] of Object.entries(v)) {
+      if (TECHNISCH.has(k) || (k === 'ref' && refTechnisch)) continue
+      lauf(x, [...teile, k])
+    }
+  }
+  lauf(wert, [])
+  const fest = (wert2: unknown) => (feld.form.fix ?? []).map((f) => kanonisch(proj(wert2, f.split('.')))).join('|')
+  const vorher = fest(wert)
+  return alle.filter((s) => !s.teile.length || fest(mitTexten(wert, [s], [`${s.text}\u0000`])) === vorher)
+}
+/** Kopie von `wert`, in der die Texte an `stellen` durch `neu` ersetzt sind. */
+export function mitTexten(wert: unknown, stellen: Textstelle[], neu: string[]): unknown {
+  let kopie: any = structuredClone(wert)
+  stellen.forEach((s, i) => {
+    if (!s.teile.length) { kopie = neu[i]; return }
+    let o = kopie
+    for (const t of s.teile.slice(0, -1)) o = o[t]
+    o[s.teile[s.teile.length - 1]] = neu[i]
+  })
+  return kopie
 }
 
 // --- Warnungen (§5) -------------------------------------------------------------------

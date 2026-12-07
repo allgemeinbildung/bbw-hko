@@ -73,9 +73,9 @@ test('nie ersetzbar → feldFuer null', () => {
   assert.equal(feldFuer('kn', 'titel'), null)
 })
 
-test('darfForken nur kt1, istV42Einheit nur mit zwei v4.2-Heften', () => {
-  assert.equal(darfForken('kt1'), true)
-  for (const r of ['lp', 'gast', 'reviewer', '', null, undefined, 'KT1']) assert.equal(darfForken(r), false)
+test('darfForken ohne Gast, istV42Einheit nur mit zwei v4.2-Heften', () => {
+  for (const r of ['kt1', 'lp', 'reviewer']) assert.equal(darfForken(r), true)
+  for (const r of ['gast', '', null, undefined, 'KT1']) assert.equal(darfForken(r), false)
   assert.equal(istV42Einheit({ A: gold.efz.A, B: gold.efz.B }), true)
   assert.equal(istV42Einheit({ A: gold.efz.A, B: { template: 'default_4page_v2' } }), false)
   assert.equal(istV42Einheit({ A: gold.efz.A }), false)
@@ -83,16 +83,16 @@ test('darfForken nur kt1, istV42Einheit nur mit zwei v4.2-Heften', () => {
 })
 
 test('Aufträge: Labels, Ziel, erlaubt', () => {
-  assert.deepEqual(Object.keys(AUFTRAEGE).sort(), ['eigener_text', 'handlungsprodukt_aendern', 'leitfrage_umformulieren', 'situation_umformulieren'])
+  assert.deepEqual(Object.keys(AUFTRAEGE).sort(), ['block_umformulieren', 'eigener_text', 'handlungsprodukt_aendern', 'leitfrage_umformulieren', 'situation_umformulieren'])
   assert.ok(zielFelder('leitfrage_umformulieren').some((f) => f.muster === 'gemeinsamer_auftrag.leitfrage'))
   assert.deepEqual([...new Set(zielFelder('handlungsprodukt_aendern').map((f) => f.nr))].sort(), ['G5', 'G6L', 'G9', 'H22', 'H23', 'H24L'])
   const e = { eba: false }
   assert.equal(erlaubtFuerAuftrag('eigener_text', 'herausforderung_A', 'spuren.ohne_medien.leitfragen[nr=3].text', e), null)
   assert.match(erlaubtFuerAuftrag('eigener_text', 'herausforderung_A', 'spuren.mit_medien.leitfragen[nr=3].text', e), /ohne Medien/)
-  assert.match(erlaubtFuerAuftrag('leitfrage_umformulieren', 'herausforderung_A', 'leitfragen[nr=1].loesung', e), /Lösung/)
+  assert.equal(erlaubtFuerAuftrag('leitfrage_umformulieren', 'herausforderung_A', 'leitfragen[nr=1].loesung', e), null, 'Lösung zieht mit (07.12.2026)')
   assert.equal(erlaubtFuerAuftrag('leitfrage_umformulieren', 'herausforderung_A', 'leitfragen[nr=1].text', e), null)
   assert.match(erlaubtFuerAuftrag('leitfrage_umformulieren', 'herausforderung_A', 'leitfragen[nr=2].text', { eba: false, zielLeitfragen: [1] }), /derselben/)
-  assert.match(erlaubtFuerAuftrag('leitfrage_umformulieren', 'set', 'gemeinsamer_auftrag.auftrag', e), /Leitfrage/)
+  assert.match(erlaubtFuerAuftrag('leitfrage_umformulieren', 'set', 'gemeinsamer_auftrag.situation_text', e), /nicht erlaubt/)
   assert.equal(erlaubtFuerAuftrag('eigener_text', 'dossier', 'glossar', { eba: true }), null)
   assert.match(erlaubtFuerAuftrag('eigener_text', 'dossier', 'glossar', { eba: false }), /Dossier/)
   // F15: Situations- und Produktwechsel ziehen das EBA-Dossier mit.
@@ -330,4 +330,21 @@ test('Originale aller v4.2-Einheiten bestehen ihre Formprüfung', async () => {
     }
   }
   assert.deepEqual(fehler, [])
+})
+
+test('Abhängigkeiten: eine Leitfrage zieht Hilfen, Lösung, Checkliste und ihre Methodenkarte mit; «nur dieser Block» nichts', () => {
+  const roh = JSON.parse(readFileSync(new URL('../../src/data/einheiten/1.3.1_konsum_verantworten_v42/herausforderung_A.json', import.meta.url), 'utf8'))
+  const ziel = 'spuren.ohne_medien.leitfragen[nr=4].text'
+  const p = pflichtPfade('leitfrage_umformulieren', 'herausforderung_A', roh, { eba: false, zielPfade: [ziel] })
+  for (const x of [ziel, 'spuren.ohne_medien.leitfragen[nr=4].loesung', 'spuren.ohne_medien.leitfragen[nr=4].scaffolding', 'spuren.ohne_medien.karten.lf4', 'bewertungsraster']) assert.ok(p.includes(x), x)
+  assert.ok(!p.some((x) => x.startsWith('spuren.mit_medien.') || /nr=[123]\]|karten\.lf[123]/.test(x)), p.join())
+  assert.deepEqual(pflichtPfade('block_umformulieren', 'herausforderung_A', roh, { eba: false, zielPfade: [ziel] }), [ziel])
+  const e = { eba: false, zielPfade: [ziel], zielLeitfragen: [4] }
+  assert.match(erlaubtFuerAuftrag('block_umformulieren', 'herausforderung_A', 'situation_text', e), /markierte Block/)
+  assert.match(erlaubtFuerAuftrag('leitfrage_umformulieren', 'herausforderung_A', 'spuren.mit_medien.karten.lf4', e), /Spur/)
+  const alt = lesePfad(roh, 'spuren.ohne_medien.karten.lf4')
+  const ctx = { methodenRefs: new Set(), kartenRefs: new Set(['hko-begriff-erklaeren']) }
+  assert.equal(pruefeWert('herausforderung_A', 'spuren.ohne_medien.karten.lf4', alt, { ref: 'hko-begriff-erklaeren' }, ctx), null)
+  assert.match(pruefeWert('herausforderung_A', 'spuren.ohne_medien.karten.lf4', alt, { ref: 'gibt-es-nicht' }, ctx), /gibt es nicht/)
+  assert.match(pruefeWert('herausforderung_A', 'spuren.ohne_medien.karten.lf4', alt, { ...alt, merk: 'x'.repeat(200) }, ctx), /zu lang/)
 })

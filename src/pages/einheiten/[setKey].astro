@@ -50,7 +50,7 @@ const cssRenderer = cssFuerEinheit(cssRendererBasis, fullSet)
 if (istNurKt1(meta) && role !== 'kt1') {
   return Astro.redirect('/einheiten')
 }
-// Fork-Pilot «Meine Fassung» (Invarianten 3, 11, 12): nur kt1 und nur v4.2. Sonst bleibt
+// «Meine Fassung» (Invarianten 3, 11, 12): alle Lehrpersonen (nicht Gast), nur v4.2. Sonst bleibt
 // `forkProp` null und alles Folgende läuft wie ohne Pilot — dasselbe Set, keine Prop.
 let forkProp: ForkProp | null = null
 let anzeigeSet: EinheitFullSet = fullSet

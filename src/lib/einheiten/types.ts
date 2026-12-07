@@ -88,6 +88,10 @@ export interface MethodeRef {
   beispiel?: string[]
   /** Heft 12: eigener Beispielsatz der Kurzform statt `kurz.beispiel` der Karte. */
   kurz_beispiel?: string
+  /** Nur «Meine Fassung»: Texte der Karte für diese Fassung überschrieben. */
+  schritte?: string[]
+  fehler?: string
+  merk?: string
 }
 
 /** Karte + Übertragung, wie sie die Renderer sehen (Ergebnis von resolveMethoden). */

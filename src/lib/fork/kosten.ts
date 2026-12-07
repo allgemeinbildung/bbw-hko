@@ -21,6 +21,8 @@ export const PREISE: Record<string, Preis> = {
   'gpt-6.1-terra': { eingabe: 1.00, gecacht: 0.05, ausgabe: 5.00 },
   'gpt-6.1-sol': { eingabe: 2.00, gecacht: 0.10, ausgabe: 10.00 },
   'gpt-6-sol': { eingabe: 2.00, gecacht: 0.20, ausgabe: 10.00 },
+  // Stand 07.12.2026 aus Preisvergleichsseiten, nicht von OpenAI selbst bestätigt.
+  'gpt-6.2-sol': { eingabe: 2.00, gecacht: 0.10, ausgabe: 10.00 },
 }
 
 /** Kurs USD→CHF (Mittelkurs Anfang November 2026, gerundet; Quelle docs/fork/KOSTEN.md). */

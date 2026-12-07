@@ -22,11 +22,12 @@ function leitfrageNr(pfad: string): number | null {
 }
 
 /** Aufträge der Kommentare in der Reihenfolge ihres ersten Auftretens, je mit den Ziel-Leitfragen (§4 «derselben Leitfrage»). */
-function auftraegeAus(kommentare: KommentarEingabe[]): { auftrag: AuftragKey; zielLeitfragen: number[] }[] {
-  const liste: { auftrag: AuftragKey; zielLeitfragen: number[] }[] = []
+function auftraegeAus(kommentare: KommentarEingabe[]): { auftrag: AuftragKey; zielLeitfragen: number[]; zielPfade: string[] }[] {
+  const liste: { auftrag: AuftragKey; zielLeitfragen: number[]; zielPfade: string[] }[] = []
   for (const k of kommentare) {
     let eintrag = liste.find((x) => x.auftrag === k.auftrag)
-    if (!eintrag) { eintrag = { auftrag: k.auftrag, zielLeitfragen: [] }; liste.push(eintrag) }
+    if (!eintrag) { eintrag = { auftrag: k.auftrag, zielLeitfragen: [], zielPfade: [] }; liste.push(eintrag) }
+    eintrag.zielPfade.push(k.pfad)
     const n = leitfrageNr(k.pfad)
     if (n !== null && !eintrag.zielLeitfragen.includes(n)) eintrag.zielLeitfragen.push(n)
   }
@@ -56,6 +57,7 @@ export function pruefeVorschlag(args: {
   /** positivliste.pflichtPfade(...) für dieses Bündel. */
   pflicht: string[]
   methodenRefs: Set<string>
+  kartenRefs?: Set<string>
   glossarBegriffe?: string[]
   glossarIds?: string[]
 }): Vorschlag {
@@ -133,6 +135,7 @@ export function pruefeVorschlag(args: {
   }
   const ctx: PruefKontext = {
     methodenRefs: args.methodenRefs,
+    kartenRefs: args.kartenRefs,
     glossarBegriffe: args.glossarBegriffe,
     // D8 prüft gegen das Glossar NACH der Ersetzung (Vertrag) — also das dieser Antwort, falls vorhanden.
     glossarIds: Array.isArray(neuesGlossar) ? neuesGlossar.map((g) => g?.id).filter((x): x is string => typeof x === 'string') : args.glossarIds,
@@ -150,7 +153,7 @@ export function pruefeVorschlag(args: {
     let auftrag: AuftragKey | null = null
     let ersterGrund = 'Kein Auftrag im Bündel'
     for (const [i, a] of auftraege.entries()) {
-      const grund = erlaubtFuerAuftrag(a.auftrag, datei, k.pfad, { eba: args.eba, zielLeitfragen: a.zielLeitfragen })
+      const grund = erlaubtFuerAuftrag(a.auftrag, datei, k.pfad, { eba: args.eba, zielLeitfragen: a.zielLeitfragen, zielPfade: a.zielPfade })
       if (grund === null) { auftrag = a.auftrag; break }
       if (i === 0) ersterGrund = grund
     }

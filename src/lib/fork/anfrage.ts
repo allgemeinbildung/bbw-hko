@@ -11,7 +11,7 @@
  */
 import type { WerkstattKontext } from '../werkstatt/kontext'
 import type { FassungsDatei } from './adresse.ts'
-import { feldFuer, textMax, AUFTRAEGE, type AuftragKey } from './positivliste.ts'
+import { feldFuer, textMax, AUFTRAEGE, KARTE_MAX, type AuftragKey } from './positivliste.ts'
 import { lesePfad } from './adresse.ts'
 
 const zeichen = (s: string) => [...s].length
@@ -61,6 +61,8 @@ export interface AnfrageArgs {
   glossarBegriffe?: string[]
   /** Nur Dossier-Aufruf: die angepassten Heft-Felder als Lesekontext (nicht änderbar). */
   bezug?: Feldauszug[]
+  /** Methodenkarten unter den Pflichtpfaden: gedruckter Inhalt und wählbare Karten. */
+  kartenKontext?: { gedruckt: { pfad: string; karte: unknown }[]; wahl: { id: string; name: string; fuer?: string }[] }
 }
 
 /** Listen und ihr Schlüssel (VERTRAG §1). */
@@ -148,6 +150,10 @@ export function baueAnfrage(a: AnfrageArgs): { system: string; nutzer: string } 
     '- Felder, die nur die Lehrperson sieht (Lösungen, Erwartungshorizont, Lösungsbild, abschluss.loesung, loesung_zeilen), bleiben dort. Kein Lösungstext in ein Feld für Lernende.',
     '- Die fünf Schritte des Handlungsprodukts behalten Nummer, Anzahl und Reihenfolge. Bei einem neuen Handlungsprodukt ersetzen Sie die ganze Schrittliste (handlungsprodukt.schritte bzw. gemeinsamer_auftrag.schritte): Text nach der Nummer im Label und Hinweis passen Sie dem neuen Produkt an, die Nummer am Anfang («01», «02» …) bleibt. Sonst ändert sich nur der Hinweis («hint»).',
     '- Methoden: ein Eintrag `methoden[ref=…]` wird ganz ersetzt; `ref` darf nur auf eine bestehende Karte zeigen, wenn Sie die Karte wechseln.',
+    `- Methodenkarten (Pfade \`karten.…\`): Prüfen Sie, ob die Karte noch zur neuen Aufgabe passt. Passt sie, bestätigen Sie den Pfad. Sonst ändern Sie zuerst eigene Texte (fuer, tun, kurz_beispiel, schritte mit 2–5 Einträgen, fehler, merk); nur wenn die Methode selbst nicht mehr passt, wählen Sie ein anderes \`ref\` aus «Wählbare Karten». Höchstlängen in Zeichen: ${Object.entries(KARTE_MAX).map(([k, n]) => `${k} ${n}`).join(', ')}.`,
+    '- Die Aufgabe muss in sich stimmen: Frage, Teilfragen, Hilfen, Satzanfänge, Lösung, Checkliste und Methodenkarte verlangen und liefern dasselbe. Ändert sich, was gefragt ist, ändert sich auch die Lösung.',
+    auftraege.includes('leitfrage_umformulieren') ? '- Am Handlungsprodukt (Schritte, Abgaben, Beispiel, Lösungsbild) ändern Sie nur, was wegen der neuen Leitfrage nicht mehr stimmt. Kompetenz, Titel des Produkts und Bewertungskriterien bleiben.' : '',
+    auftraege.includes('block_umformulieren') ? '- Bei «block_umformulieren» ändern Sie nur den markierten Pfad, ohne Inhalt oder Anforderung zu verschieben.' : '',
     a.glossarBegriffe?.length ? `- Punkte im Begriffsnetz (mindmap_aeste.punkte) nur aus diesen Begriffen: ${a.glossarBegriffe.join(', ')}.` : '',
     '- Jeder Pfad in Ihrer Antwort muss exakt einer der Pfade aus der Feldliste sein.',
     '- `wert_json` ist der neue Wert als JSON-Text (Zeichenkette in Anführungszeichen, Liste oder Objekt — wie das Original).',
@@ -193,9 +199,13 @@ export function baueAnfrage(a: AnfrageArgs): { system: string; nutzer: string } 
     'Feldliste (Pfad und aktueller Wert; nur diese Pfade sind ersetzbar):',
     ...felder.map((f) => {
       const orig = a.rohOriginal === undefined ? f.wert : lesePfad(a.rohOriginal, f.pfad) ?? f.wert
-      return `### ${f.pfad} (${grenze(orig)})\n${JSON.stringify(f.wert)}`
+      return `### ${f.pfad} (${/(^|\.)karten\./.test(f.pfad) ? 'Methodenkarte, Höchstlängen siehe Regeln' : grenze(orig)})\n${JSON.stringify(f.wert)}`
     }),
     '',
+    ...(a.kartenKontext ? [
+      'Methodenkarten, wie sie heute gedruckt sind:', ...a.kartenKontext.gedruckt.map((k) => `- ${k.pfad}: ${JSON.stringify(k.karte)}`),
+      'Wählbare Karten (ref — Name — wofür):', ...a.kartenKontext.wahl.map((k) => `- ${k.id} — ${k.name}${k.fuer ? ` — ${k.fuer}` : ''}`), '',
+    ] : []),
     'Kommentare der Lehrperson:',
     ...a.kommentare.map((c) => `- [${c.auftrag}] ${c.datei}:${c.pfad} — ${c.kommentar.trim()}`),
     '',

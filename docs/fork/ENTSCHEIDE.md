@@ -121,3 +121,23 @@ diesem Grund nach. Zahlen (ab drei Ziffern, mit Trennzeichen oder Dezimalstelle;
 Daten und Nummern wie 1.3.1 nicht), die im Heft mehrmals stehen und vom Vorschlag
 nur an einem Teil der Stellen geändert werden, ergeben eine Warnung in der
 Vorschau, kein Verwerfen. Geprüft wird pro Datei — zwischen Heft und Dossier nicht.
+
+**F19 · Alle Lehrpersonen, zwei Modelle, Abhängigkeiten (Entscheid Pietro, 07.12.2026).**
+- Zugang: `lp`, `kt1`, `reviewer`; nie Gast. Entwürfe und Archiv auch in der API nur `kt1`.
+- Selbst bearbeiten gilt für jedes Feld der Positivliste (Heft A/B, Auftragsbogen) und ist vorausgewählt.
+- Modelle: «Nur diesen Block umformulieren» → `OPENAI_MODEL` (effort high). Alles, was andere Stellen
+  mitziehen darf → `OPENAI_MODEL_GROSS` (effort low).
+- Methodenkarten: je Karte ein Feld; Texte überschreiben oder andere Karte wählen. `karten` als
+  Gruppenpfad entfällt (in der Datenbank war keine solche Ersetzung gespeichert).
+
+| Auftrag | muss prüfen (ersetzen oder begründet bestätigen) | darf zusätzlich | bleibt fest |
+|---|---|---|---|
+| Nur diesen Block | den markierten Block | nichts | alles andere |
+| Leitfrage | Frage, liefert, Hilfen, Teilfragen, Anlass, Stimmen, Lösung, Karte, Raster/Kasten/Brücke dieser LF, Schritte, Abgaben, Checkliste | Einleitung, Beispiel, Lösungsbild, Produktbeschrieb, Indikator, Abschluss | Titel des Produkts, Kriterienstufen, Situation, andere LF |
+| Situation | Person, Zahlen, Leitfrage, Übersicht, Hilfen, Lösungen, Karten, Beispiel, Auftragsbogen | Produktschritte, Begriffsnetz | Aufbau, Kompetenz, KN |
+| Handlungsprodukt | Titel, Format, Schritte, Abgaben, Beispiel, Kriterien, Methoden, Karten, Auftragsbogen | Leitfragentexte, Abschluss | Situation, KN |
+| Eigener Text | Quellen, Leitfragen samt Lösungen, Hilfen, Karten, Abschluss | Wörter, Begriffsnetz | Spur mit Medien |
+
+Offen: Begleiter, Präsentation, KI-Toolbox und KN werden nie angepasst (Warnungen §5). Im 8-Seiten-Heft
+(EBA) lassen sich bei den Methoden nur `fuer`, `tun` und Beispiel ändern.
+

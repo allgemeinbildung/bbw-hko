@@ -8,7 +8,9 @@
  *
  * Konfiguration (nur Server, nie mit PUBLIC_-Praefix):
  *   OPENAI_API_KEY   geheimer Key
- *   OPENAI_MODEL     Modell-ID (kein Modellname im Code, F4)
+ *   OPENAI_MODEL     Modell-ID für kleine Änderungen (kein Modellname im Code, F4)
+ *   OPENAI_MODEL_GROSS   Modell-ID für Aufträge, die mehrere Stellen mitziehen (fehlt = OPENAI_MODEL)
+ *   OPENAI_EFFORT / OPENAI_EFFORT_GROSS   Denkaufwand, Vorgabe high / low
  *
  * Der Key wird nie geloggt und erscheint in keiner Rueckgabe, auch nicht
  * teilweise. Fehler von OpenAI werden nur mit Status, `error.type` und
@@ -109,9 +111,19 @@ export function leseNutzung(json: unknown): Nutzung | undefined {
   return n
 }
 
-export async function frageModell(args: { system: string; nutzer: string; signal?: AbortSignal }): Promise<ModellErgebnis> {
+/** `klein`: nur der markierte Block. `gross`: Änderungen mit Folgen für andere Stellen. */
+export type Stufe = 'klein' | 'gross'
+export function modellFuer(stufe: Stufe): { modell: string | undefined; effort: string } {
+  const gross = stufe === 'gross'
+  return {
+    modell: (gross && leseEnv('OPENAI_MODEL_GROSS')) || leseEnv('OPENAI_MODEL'),
+    effort: leseEnv(gross ? 'OPENAI_EFFORT_GROSS' : 'OPENAI_EFFORT') || (gross ? 'low' : 'high'),
+  }
+}
+
+export async function frageModell(args: { system: string; nutzer: string; stufe?: Stufe; signal?: AbortSignal }): Promise<ModellErgebnis> {
   const key = leseEnv('OPENAI_API_KEY')
-  const modell = leseEnv('OPENAI_MODEL')
+  const { modell, effort } = modellFuer(args.stufe ?? 'gross')
   if (!key || !modell) return fehler('nicht_konfiguriert', 'OPENAI_API_KEY oder OPENAI_MODEL ist nicht gesetzt.')
 
   const ctrl = new AbortController()
@@ -131,6 +143,7 @@ export async function frageModell(args: { system: string; nutzer: string; signal
         instructions: args.system,
         input: args.nutzer,
         store: false,
+        reasoning: { effort },
         max_output_tokens: MAX_AUSGABE_TOKENS,
         text: { format: { type: 'json_schema', name: 'fassung_vorschlag', strict: true, schema: ANTWORT_SCHEMA } },
       }),

@@ -54,6 +54,11 @@ export function resolveMethoden(refs: MethodeRef[] | null | undefined): Methode[
       ...(r.fuer ? { fuer: r.fuer } : {}),
       ...(r.beispiel?.length ? { beispiel: r.beispiel } : {}),
       ...(r.tun ? { tun: r.tun } : {}),
+      // «Meine Fassung»: eigene Schritte, Fehler und Merksatz — in der Voll- und der Kurzform.
+      ...(r.schritte?.length ? { schritte: r.schritte } : {}),
+      ...(r.fehler ? { fehler: r.fehler } : {}),
+      ...(r.merk ? { merk: r.merk } : {}),
+      ...(karte.kurz && (r.schritte?.length || r.merk) ? { kurz: { ...karte.kurz, ...(r.schritte?.length ? { schritte: r.schritte } : {}), ...(r.merk ? { merk: r.merk } : {}) } } : {}),
     })
   }
   return out

@@ -12,8 +12,8 @@ import type { RefObject } from 'react'
 import { AUFTRAEGE } from '../../../lib/fork/positivliste'
 import { HINWEIS_START, HINWEIS_UPLOAD, VERMERK } from '../../../lib/fork/typen'
 import type { AuftragKey, BuendelHeft, BuendelSicht, Entscheid, FassungsDatei, ForkProp, KommentarEingabe } from '../../../lib/fork/typen'
-import { HEFT_LABEL, HINWEIS_OPENAI, VERMERK_CSS, auftraegeFuer, grundKlartext, heftVon, lesbar, pruefeDatei } from './fork-hilfe'
-import { manuellBearbeitbar } from '../../../lib/fork/manuell'
+import { HEFT_LABEL, HINWEIS_OPENAI, VERMERK_CSS, auftraegeFuer, grundKlartext, heftVon, lesbar, pruefeDatei, stellenName } from './fork-hilfe'
+import { manuellBearbeitbar, type ManuellStelle } from '../../../lib/fork/manuell'
 
 interface Props {
   fork: ForkProp
@@ -62,7 +62,8 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
   const [auswahl, setAuswahl] = useState<Auswahl | null>(null)
   const [auftrag, setAuftrag] = useState<Wahl | ''>('')
   // Selbst bearbeiten: geladener Text, Entwurf, erlaubte Länge.
-  const [eigen, setEigen] = useState<{ wert: string; entwurf: string; max: number; original: string } | null>(null)
+  // Ein Textfeld ist ein Block mit genau einer Stelle ohne Namen (`block: false`).
+  const [eigen, setEigen] = useState<{ stellen: ManuellStelle[]; entwurf: string[]; block: boolean; max?: number; maxJe?: number; fest: number; wahl?: { id: string; name: string }[] } | null>(null)
   const [speichert, setSpeichert] = useState(false)
   const [kommentar, setKommentar] = useState('')
   const [buendel, setBuendel] = useState<Buendel>(() => ladeBuendel(einheitId))
@@ -173,8 +174,8 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
       e.preventDefault()
       e.stopPropagation()
       setAuswahl({ datei: z.datei, pfad: z.pfad, x: e.clientX, y: e.clientY, auftraege: z.auftraege, manuell: z.manuell })
-      const wahlen: Wahl[] = [...(z.manuell ? ['manuell' as const] : []), ...z.auftraege]
-      setAuftrag(wahlen.length === 1 ? wahlen[0] : '')
+      // Vorgabe ist «Selbst bearbeiten»: an OpenAI geht nur, was jemand ausdrücklich so wählt.
+      setAuftrag(z.manuell ? 'manuell' : z.auftraege.length === 1 ? z.auftraege[0] : '')
       setKommentar('')
       setEigen(null)
     }
@@ -205,21 +206,23 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
       .then(async (res) => {
         if (aus) return
         if (!res.ok) { setFehler(await fehlerAus(res)); setAuswahl(null); return }
-        const b = (await res.json()) as { wert: string; max: number; original?: string }
-        if (!aus) setEigen({ wert: b.wert, entwurf: b.wert, max: b.max, original: b.original ?? b.wert })
+        const b = (await res.json()) as { wert?: string; original?: string; stellen?: ManuellStelle[]; max?: number; maxJe?: number; fest?: number; wahl?: { id: string; name: string }[] }
+        const block = !!b.stellen
+        const stellen = b.stellen ?? [{ teile: [], wert: b.wert ?? '', original: b.original ?? b.wert ?? '' }]
+        if (!aus) setEigen({ stellen, entwurf: stellen.map((s) => s.wert), block, max: b.max, maxJe: b.maxJe, fest: b.fest ?? 0, wahl: b.wahl })
       })
       .catch(() => { if (!aus) setFehler('Netzwerkfehler — bitte nochmals versuchen.') })
     return () => { aus = true }
   }, [auftrag, auswahl, api])
 
-  const speichereManuell = async () => {
+  const speichereManuell = async (karte?: string) => {
     if (!auswahl || !eigen || speichert) return
     setSpeichert(true)
     setFehler(null)
     try {
       const res = await fetch(`${api}/manuell`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ datei: auswahl.datei, pfad: auswahl.pfad, wert: eigen.entwurf }),
+        body: JSON.stringify({ datei: auswahl.datei, pfad: auswahl.pfad, wert: eigen.block ? eigen.entwurf : eigen.entwurf[0], ...(karte ? { karte } : {}) }),
       })
       if (!res.ok) { setFehler(await fehlerAus(res)); return }
       try { sessionStorage.setItem(SPRUNG_KEY, `${auswahl.datei}:${auswahl.pfad}`) } catch { /* ohne Sprung */ }
@@ -336,6 +339,10 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
   const popHeft = auswahl ? heftVon(auswahl.datei) : null
   const popText = popHeft ? texte[popHeft] : undefined
   const popEigenFehlt = auftrag === 'eigener_text' && !popText?.datei && !popText?.text.trim()
+  const laenge = eigen ? eigen.fest + eigen.entwurf.reduce((n, t) => n + [...t].length, 0) : 0
+  const zuViel = !!eigen && ((eigen.max !== undefined && laenge > eigen.max) || (eigen.maxJe !== undefined && eigen.entwurf.some((t) => [...t].length > eigen.maxJe!)))
+  const setzeStelle = (i: number, t: string) => setEigen((e) => e && { ...e, entwurf: e.entwurf.map((x, j) => (j === i ? t : x)) })
+  const breit = auftrag === 'manuell' && !!eigen?.block
 
   return (
     <section className="fk-leiste" aria-label="Meine Fassung" data-modus={modus}>
@@ -363,7 +370,7 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
 
       {offen && (
         <div className="fk-inhalt">
-          {kannMarkieren && <p className="fk-hinweis">{HINWEIS_START} {HINWEIS_OPENAI}</p>}
+          {kannMarkieren && <p className="fk-hinweis">{HINWEIS_START} «Selbst bearbeiten» geht an kein Sprachmodell. Nur bei «mit Modell»: {HINWEIS_OPENAI}</p>}
           {markieren && <p className="fk-klein">Klicken Sie in der Vorschau auf einen gestrichelt umrandeten Block, den Sie anpassen möchten.</p>}
           {notiz && <p className="fk-notiz" role="status">{notiz}</p>}
           {fehler && <p className="fk-fehler" role="alert">{fehler}</p>}
@@ -487,8 +494,8 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
       )}
 
       {auswahl && (
-        <div className="fk-pop" role="dialog" aria-label="Kommentar zum Block"
-          style={{ left: Math.max(8, Math.min(auswahl.x, window.innerWidth - 340)), top: Math.max(8, Math.min(auswahl.y + 12, window.innerHeight - (auftrag === 'eigener_text' ? 560 : auftrag === 'manuell' ? 360 : 400))) }}>
+        <div className={`fk-pop${breit ? ' breit' : ''}`} role="dialog" aria-label="Block bearbeiten"
+          style={{ left: Math.max(8, Math.min(auswahl.x, window.innerWidth - (breit ? 500 : 340))), top: breit ? 8 : Math.max(8, Math.min(auswahl.y + 12, window.innerHeight - (auftrag === 'eigener_text' ? 560 : auftrag === 'manuell' ? 360 : 400))) }}>
           <div className="fk-buendel-kopf"><strong>{lesbar(auswahl.datei, auswahl.pfad)}</strong></div>
           <label className="fk-klein">Was möchten Sie tun?
             <select value={auftrag} onChange={(e) => { setAuftrag(e.target.value as Wahl); setFehler(null) }}>
@@ -502,18 +509,32 @@ export default function ForkPanel({ fork, pagesRef, renderKey, zeige }: Props) {
           {auftrag === 'manuell' && (
             eigen ? (
               <>
-                <textarea className="fk-manuell" rows={6} value={eigen.entwurf} autoFocus
-                  onChange={(e) => setEigen({ ...eigen, entwurf: e.target.value })} />
+                {eigen.wahl && (
+                  <label className="fk-klein"><strong>Andere Methodenkarte wählen</strong>
+                    <select value="" disabled={speichert} onChange={(e) => { if (e.target.value) speichereManuell(e.target.value) }}>
+                      <option value="">Karte behalten und Texte unten ändern</option>
+                      {eigen.wahl.map((k) => <option key={k.id} value={k.id}>{k.name}</option>)}
+                    </select>
+                  </label>
+                )}
+                {eigen.stellen.map((s, i) => (
+                  <label key={s.teile.join('.')} className="fk-klein">
+                    {eigen.block && <strong>{stellenName(s.teile)}</strong>}
+                    <textarea className="fk-manuell" rows={eigen.block ? Math.min(6, Math.ceil(s.wert.length / 60) || 1) : 6}
+                      value={eigen.entwurf[i]} autoFocus={i === 0} onChange={(e) => setzeStelle(i, e.target.value)} />
+                    {eigen.maxJe !== undefined && [...eigen.entwurf[i]].length > eigen.maxJe && <span className="fk-zuviel">{[...eigen.entwurf[i]].length} / {eigen.maxJe} Zeichen</span>}
+                  </label>
+                ))}
                 {fehler && <p className="fk-fehler" role="alert">{fehler}</p>}
-                <div className="fk-zeile">
-                  <span className={`fk-klein${[...eigen.entwurf].length > eigen.max ? ' fk-zuviel' : ''}`}>{[...eigen.entwurf].length} / {eigen.max} Zeichen</span>
-                  {eigen.entwurf !== eigen.original && (
-                    <button type="button" className="fk-link" onClick={() => setEigen({ ...eigen, entwurf: eigen.original })}>Original einsetzen</button>
+                <div className="fk-zeile fk-speichern">
+                  {eigen.max !== undefined && <span className={`fk-klein${laenge > eigen.max ? ' fk-zuviel' : ''}`}>{laenge} / {eigen.max} Zeichen</span>}
+                  {eigen.stellen.some((s, i) => eigen.entwurf[i] !== s.original) && (
+                    <button type="button" className="fk-link" onClick={() => setEigen({ ...eigen, entwurf: eigen.stellen.map((s) => s.original) })}>Original einsetzen</button>
                   )}
                   <button type="button" className="fk-link" onClick={() => setAuswahl(null)}>Abbrechen</button>
                   <button type="button" className="fk-knopf haupt"
-                    disabled={speichert || !eigen.entwurf.trim() || eigen.entwurf === eigen.wert || [...eigen.entwurf].length > eigen.max}
-                    onClick={speichereManuell}>{speichert ? 'Speichert …' : 'Speichern'}</button>
+                    disabled={speichert || zuViel || eigen.entwurf.some((t) => !t.trim()) || eigen.stellen.every((s, i) => eigen.entwurf[i] === s.wert)}
+                    onClick={() => speichereManuell()}>{speichert ? 'Speichert …' : 'Speichern'}</button>
                 </div>
               </>
             ) : <p className="fk-klein" role="status">Text wird geladen …</p>
@@ -581,6 +602,8 @@ p.fk-warn { padding-left: 10px; }
 .fk-pop textarea { margin-top: 2px; }
 .fk-pop textarea.fk-manuell { width: 100%; box-sizing: border-box; border: 1px solid var(--brand); border-radius: 6px; padding: 6px; font: inherit; resize: vertical; }
 .fk-zuviel { color: #b91c1c; font-weight: 600; }
+.fk-pop.breit { width: min(480px, calc(100vw - 16px)); }
+.fk-pop label { display: grid; gap: 2px; }
 /* «Problem melden» schwebt unten rechts und deckte «Entscheid speichern» ab (UX-Test 15.11.2026). */
 body:has(.fk-leiste[data-modus="vorschau"]) .qf-fab { right: auto; left: 1.25rem; }
 .fk-pop { position: fixed; z-index: 60; width: 320px; background: #fff; border: 1px solid #d1d5db; border-top: 3px solid var(--brand); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); padding: 10px; display: grid; gap: 6px; max-height: calc(100vh - 16px); overflow: auto; font: 13px/1.45 system-ui, sans-serif; color: #1f2937; }

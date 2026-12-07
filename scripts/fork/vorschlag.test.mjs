@@ -55,12 +55,11 @@ test('ausserhalb der Positivliste: verworfen «nicht ersetzbar»', () => {
   assert.equal(grundVon(v, 'leitfragen[nr=1].bloom'), 'nicht ersetzbar')
 })
 
-test('falscher Auftrag: leitfrage_umformulieren darf die Lösung nicht ändern', () => {
+test('leitfrage_umformulieren darf die Lösung derselben Leitfrage mitändern', () => {
   const pfad = 'leitfragen[nr=1].loesung'
   const neu = { ...kopie(lesePfad(A, pfad)), kern: 'Bedürfnisarten kurz' }
   const v = pruefe({ antwort: antwort([ers(pfad, neu)]) })
-  assert.equal(v.ersetzungen.length, 0)
-  assert.equal(grundVon(v, pfad), 'Die Lösung darf beim Umformulieren nicht geändert werden')
+  assert.equal(v.ersetzungen.length, 1)
 })
 
 test('leitfrage_umformulieren: nur Felder derselben Leitfrage', () => {
