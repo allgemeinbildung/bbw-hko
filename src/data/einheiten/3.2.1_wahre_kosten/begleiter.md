@@ -171,11 +171,11 @@ Jedes Heft besteht aus drei Bogen A3 mit elf bedruckten Seiten A4; beim Broschü
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
 | 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in zwei Sätzen, Produkt und Weg durch die Leitfragen ansehen | — | S. 1: 5–15 (10) |
-| 2 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte; Heft B mit «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
-| 3 | Anwenden | LF2 mit Karte; Heft A: Preis pro Nutzungsjahr · Heft B: Summen, Stückzahlen, «Stimmen aus der Klasse» | — | |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite» und Karte; Heft B mit «Klassenchat» | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte; Heft A: Preis pro Nutzungsjahr · Heft B: Summen, Stückzahlen, «Klassenchat» | — | |
 | 4 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
 | 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 6 | Beurteilen | LF4; Heft B: schriftlicher Rollentausch zu zweit mit «Stimmen aus der Klasse» | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 6 | Beurteilen | LF4; Heft B: schriftlicher Rollentausch zu zweit mit «Klassenchat» | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
 | 7 | Auftrag | Schritte 01–04 mit Fundstelle, Abgaben, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Heft A: Preisschild und Sprechtext skizzieren · Heft B: Empfehlung zu zweit (die Rückmeldung an ein anderes Tandem steht auf einem separaten Blatt) | — | |
 | 9 | Prüfen und überarbeiten | Schritt 05, Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit · Heft B: Rückmeldung an ein anderes Tandem | — | |
@@ -310,7 +310,7 @@ Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (zweites Preisschild mit Sprechtext) und der Weg durch die Leitfragen (LF1 Fachbegriffe, LF2 Preis pro Nutzungsjahr und Möglichkeiten, LF3 Kostenzeile mit Fundstelle, LF4 Möglichkeit fürs Preisschild), darunter die Kapitel 9.3, 1.5 und 11.2.
 
-**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, was Nachhaltigkeit heisst und welche drei Aspekte sie hat (Kap. 9.3, S. 231), und worauf nachhaltiger Konsum achtet: Produktion, Arbeitsbedingungen im Herkunftsland, Transportwege (Kap. 1.5, S. 37); je Aspekt ein Beispiel vom Handy auf S. 1. Die Box «Wörter für diese Seite» erklärt Akku, generalüberholt, Abo und Jugendtreff; die Karte «Einen Begriff erklären» hilft beim Formulieren. Statt «Stimmen aus der Klasse» steht hier «Fertig, wenn …».
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, was Nachhaltigkeit heisst und welche drei Aspekte sie hat (Kap. 9.3, S. 231), und worauf nachhaltiger Konsum achtet: Produktion, Arbeitsbedingungen im Herkunftsland, Transportwege (Kap. 1.5, S. 37); je Aspekt ein Beispiel vom Handy auf S. 1. Die Box «Wörter für diese Seite» erklärt Akku, generalüberholt, Abo und Jugendtreff; die Karte «Einen Begriff erklären» hilft beim Formulieren. Statt «Klassenchat» steht hier «Fertig, wenn …».
 
 **S. 3 — Anwenden (Block S. 2–3).** LF2 verlangt drei Rechnungen (Preis pro Nutzungsjahr), die Zuordnung der drei Möglichkeiten und der zwei alten Handys zu Vermeiden, Vermindern und Verwerten und die Frage, wer nach S. 41 die Entsorgung zahlt (Verursacherprinzip, Kap. 1.5, S. 41; Elektroschrott wird gesammelt und recycelt, S. 39). Die Karte «Beträge schätzen und umrechnen» zeigt die Teilung an einem anderen Fall.
 
@@ -488,7 +488,7 @@ Die Schritte 01–04 stehen auf S. 7, Schritt 05 auf S. 9:
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (Empfehlung zu zweit mit Rückmeldung an ein anderes Tandem) und der Weg durch die Leitfragen (LF1 Preisbildung und Kosten, LF2 Rechnung, LF3 Preisgrund und wer die Kosten trägt, LF4 Empfehlung mit Einwand), darunter die Kapitel 2.7, 9.2 und 9.3.
 
-**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Marktpreis bilden und was geschieht, wenn ein Rohstoff knapp wird (Kap. 2.7, S. 76, Beispiel Erdöl auf S. 77), ordnet die Kosten einer Tafel den Produktionsfaktoren zu (S. 81) und den Transport dem Lebenszyklus (Kap. 9.2, S. 230). Die Box erklärt Kundengeschenk, Lieferant und Mindestpreis; die Karte «Einen Begriff erklären» hilft. In den «Stimmen aus der Klasse» stimmt, dass die Schweiz Rohstoffe wie Kakao einführt (S. 80); falsch ist, dass der Ladenpreis zeige, was die Herstellung wirklich kostet.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt, wie Angebot und Nachfrage einen Marktpreis bilden und was geschieht, wenn ein Rohstoff knapp wird (Kap. 2.7, S. 76, Beispiel Erdöl auf S. 77), ordnet die Kosten einer Tafel den Produktionsfaktoren zu (S. 81) und den Transport dem Lebenszyklus (Kap. 9.2, S. 230). Die Box erklärt Kundengeschenk, Lieferant und Mindestpreis; die Karte «Einen Begriff erklären» hilft. Im «Klassenchat» stimmt, dass die Schweiz Rohstoffe wie Kakao einführt (S. 80); falsch ist, dass der Ladenpreis zeige, was die Herstellung wirklich kostet.
 
 **S. 3 — Anwenden (Block S. 2–3).** LF2 ist die Rechnung: drei Summen für 150 Tafeln, zwei Stückzahlen im Budget, dazu die Frage, welchen Grund aus LF1 der Lieferant nennt und welche Kosten nicht. «Wirtschaftlichkeit» ist eine Heftdefinition (ein Angebot lohnt sich, wenn es ins Budget passt und den Preis wert ist; das Lehrmittel führt keine Definition): Der Hinweis steht in der zweiten Strategie, der Begriff auf S. 10. Die Karte «Beträge schätzen und umrechnen» gibt ein Rechenbeispiel an einem anderen Fall. In den Stimmen stimmt, dass weniger Tafeln einen höheren Preis je Tafel erlauben; falsch ist «teurer heisst einfach mehr Gewinn» als allgemeine Regel.
 

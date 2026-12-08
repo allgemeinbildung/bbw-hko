@@ -107,16 +107,14 @@ export function fertigWennVon(liste: (string | undefined)[] | null | undefined):
 }
 export const frageFertigWenn = (lf: Leitfrage | undefined, i: number): string[] => fertigWennVon(lf?.fragen_fertig_wenn?.[i])
 
-/** Beschriftung des Kastens und feste Anweisung (Sie-Form) — HTML und Word teilen sie. */
-export const STIMMEN_TITEL = 'Stimmen aus der Klasse'
+/** Titel und feste Texte des Klassenchats — HTML und Word teilen sie. */
 export const STIMMEN_CHAT_NAME = 'Klassenchat'
-export const STIMMEN_ANWEISUNG = 'Stimmt das? Kreuzen Sie an und begründen Sie.'
 export const STIMMEN_JA = 'stimmt'
 export const STIMMEN_NEIN = 'stimmt nicht'
 export const STIMMEN_WEIL = 'weil …'
 
 /**
- * Heft 12: der Kasten «Stimmen aus der Klasse» einer Leitfrage (`stimmen`), nur wenn er brauchbar
+ * Heft 12: der Kasten «Klassenchat» einer Leitfrage (`stimmen`), nur wenn er brauchbar
  * ist: bekannte Form und zwei bis drei Aussagen mit Name und Text. Sonst `undefined` — dann
  * rendert die Hilfespalte wie bisher. Die Lösung (`loesung`) wird hier bewusst weggelassen:
  * sie gehört nie ins Heft.

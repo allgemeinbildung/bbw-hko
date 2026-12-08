@@ -174,9 +174,9 @@ export interface Separat {
 }
 
 /**
- * Kasten «Stimmen aus der Klasse» (Heft 12, `Leitfrage.stimmen`): zwei bis drei kurze Aussagen
+ * Kasten «Klassenchat» (Heft 12, `Leitfrage.stimmen`): zwei bis drei kurze Aussagen
  * von Gleichaltrigen zum Inhalt der Seite, eine davon eine typische Fehlvorstellung. Die
- * Lernenden kreuzen «stimmt» oder «stimmt nicht» an und schreiben ein «weil …».
+ * Lernenden wählen Daumen hoch oder runter und schreiben ein «weil …».
  * `loesung` je Aussage steht NUR in den Lösungen der Lehrperson, nie im Heft.
  */
 export interface StimmeAussage {
@@ -189,9 +189,9 @@ export interface StimmeAussage {
 }
 
 export interface Stimmen {
-  /** `chat`: Gruppenchat mit Bubbles links und rechts · `sprechblasen`: neutrale Sprechblasen. */
+  /** Beide Werte rendern seit 08.12.2026 gleich (Handy-Chat); nur `chat` darf mit `titel` den Gruppennamen setzen. */
   form: 'chat' | 'sprechblasen'
-  /** `chat`: Gruppenname in der Kopfzeile (Vorgabe «Klassenchat») · `sprechblasen`: Beschriftung des Kastens. */
+  /** `chat`: Gruppenname in der Kopfzeile (Vorgabe «Klassenchat») · bei `sprechblasen` ohne Wirkung. */
   titel?: string
   aussagen: StimmeAussage[]
 }
@@ -275,7 +275,7 @@ export interface Leitfrage {
    */
   fragen_hilfen?: (FrageHilfe | null)[]
   /**
-   * Nur Heft 12, an jeder Leitfrage der Seiten 3–7 (bei LF3 = Frage c): Kasten «Stimmen aus der Klasse»
+   * Nur Heft 12, an jeder Leitfrage der Seiten 3–7 (bei LF3 = Frage c): Kasten «Klassenchat»
    * unter den Hilfen der Hilfespalte. Rein additiv — ohne das Feld rendert alles wie bisher.
    * Die Lösung (`aussagen[].loesung`) erscheint nur im Lösungsdokument.
    */
@@ -300,7 +300,7 @@ export interface Leitfrage {
   /** Nur `antwortform: 'fragen'`, Heft 12: «Fertig, wenn …» je Frage a), b) — parallel zu `fragen`; `null` = keiner. */
   fragen_fertig_wenn?: (string[] | null)[]
   /**
-   * Nur `antwortform: 'fragen'`, Heft 12: Kasten «Stimmen aus der Klasse» je Frage a), b) — parallel zu `fragen`;
+   * Nur `antwortform: 'fragen'`, Heft 12: Kasten «Klassenchat» je Frage a), b) — parallel zu `fragen`;
    * `null` = keiner. Für c) gilt `stimmen`. Dieselbe Form und Regeln wie `stimmen` (eine Fehlvorstellung je Kasten).
    */
   fragen_stimmen?: (Stimmen | null)[]

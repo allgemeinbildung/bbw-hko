@@ -179,7 +179,7 @@ export function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext
     els.push(mini(worte(ctx.sit).insProdukt, ctx))
     els.push(p(produkt, { run: lauf, spacing: { after: 0 } }))
   }
-  // Heft 12: Kasten «Stimmen aus der Klasse» unter den Hilfen; endet auf einem Absatz (Word verlangt das).
+  // Heft 12: Kasten «Klassenchat» unter den Hilfen; endet auf einem Absatz (Word verlangt das).
   if (extra.length) els.push(...(els.length ? [new Paragraph({ children: [], spacing: { after: 60 } })] : []), ...extra, schluss())
   return tcell(els, {
     width: { size: breite, type: WidthType.PERCENTAGE },

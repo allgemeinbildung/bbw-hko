@@ -12,7 +12,7 @@
 // abschluss.loesung, loesungsbild) liest sonst kein Dokument der Lernenden.
 
 import type { Erwartungshorizont, Leitfrage, ProduktBild, SituationJson, SpurKey, Stimmen } from './types'
-import { STIMMEN_TITEL, ankerZu, beurteilenLeitfrage, istEba, istHeft12, kernLeitfragen, kernTitel, rasterLeitfrage, stimmenRoh, worte } from './v42-profil'
+import { STIMMEN_CHAT_NAME, ankerZu, beurteilenLeitfrage, istEba, istHeft12, kernLeitfragen, kernTitel, rasterLeitfrage, stimmenRoh, worte } from './v42-profil'
 
 export const SPUR_NAME_LS: Record<SpurKey, string> = { ohne_medien: 'ohne Medien', mit_medien: 'mit Medien' }
 
@@ -21,7 +21,7 @@ export const LOESUNG_ERKLAERUNG = 'Grün = mögliche Lösung. Wo Lernende mit ei
 
 export type LsZeile = { label?: string; text: string; quelle?: string }
 
-/** Heft 12, «Stimmen aus der Klasse»: je Aussage, ob sie stimmt, und warum (nur Aussagen mit Lösung). */
+/** Heft 12, «Klassenchat»: je Aussage, ob sie stimmt, und warum (nur Aussagen mit Lösung). */
 export interface LsStimmen {
   titel: string
   aussagen: { wer: string; text: string; stimmt: boolean; warum: string }[]
@@ -33,7 +33,7 @@ export interface LsLeitfrage {
   zeilen: LsZeile[]
 }
 
-/** Heft 12: ein Kasten «Stimmen aus der Klasse» mit seiner Stelle im Heft («Leitfrage 3 · Frage a)»). Alle stehen auf einer eigenen Seite, damit die Seiten der Leitfragen nicht überlaufen. */
+/** Heft 12: ein Kasten «Klassenchat» mit seiner Stelle im Heft («Leitfrage 3 · Frage a)»). Alle stehen auf einer eigenen Seite, damit die Seiten der Leitfragen nicht überlaufen. */
 export interface LsStimmenGruppe {
   titel: string
   s: LsStimmen
@@ -105,7 +105,7 @@ export interface LoesungenModell {
   s2: LsLeitfrage[]
   s3: LsRaster | null
   s4: LsBeurteilen | null
-  /** Heft 12: alle Kästen «Stimmen aus der Klasse» mit Lösung, in der Folge der Leitfragen (leer ohne Heft 12). */
+  /** Heft 12: alle Kästen «Klassenchat» mit Lösung, in der Folge der Leitfragen (leer ohne Heft 12). */
   stimmen: LsStimmenGruppe[]
   produkt: LsProdukt | null
   abschluss: LsAbschluss | null
@@ -122,7 +122,7 @@ function zeilenVon(lf?: Leitfrage): LsZeile[] {
   return (lf?.loesung?.zeilen ?? []).filter((z) => z && voll(z.text))
 }
 
-/** Die Lösung zum Kasten «Stimmen aus der Klasse» — nur, wenn der Kasten im Heft steht (`stimmenVon`). */
+/** Die Lösung zum Kasten «Klassenchat» — nur, wenn der Kasten im Heft steht (`stimmenVon`). */
 function stimmenModell(sit: SituationJson, lf?: Leitfrage): LsStimmen | undefined {
   return stimmenModellVon(sit, lf?.stimmen)
 }
@@ -132,7 +132,7 @@ function stimmenModellVon(sit: SituationJson, st?: Stimmen | null): LsStimmen | 
   const aussagen = (st!.aussagen ?? [])
     .filter((a) => a && voll(a.wer) && voll(a.text) && typeof a.loesung?.stimmt === 'boolean' && voll(a.loesung.warum))
     .map((a) => ({ wer: a.wer.trim(), text: a.text.trim(), stimmt: a.loesung!.stimmt, warum: a.loesung!.warum.trim() }))
-  return aussagen.length ? { titel: STIMMEN_TITEL, aussagen } : undefined
+  return aussagen.length ? { titel: STIMMEN_CHAT_NAME, aussagen } : undefined
 }
 
 /** Stimmen zu Frage a), b) und c) der Fragenform (Heft 12): `fragen_stimmen[i]`, c) = `stimmen` der Leitfrage. */
@@ -142,7 +142,7 @@ function stimmenFragen(sit: SituationJson, lf: Leitfrage): { frage: string; s: L
   return alle.filter((x): x is { frage: string; s: LsStimmen } => !!x.s)
 }
 
-/** Alle Kästen «Stimmen aus der Klasse» des Hefts 12 mit Lösung: LF1, LF2, LF3 (Fragen a), b), c)), LF4. */
+/** Alle Kästen «Klassenchat» des Hefts 12 mit Lösung: LF1, LF2, LF3 (Fragen a), b), c)), LF4. */
 function stimmenGruppen(sit: SituationJson): LsStimmenGruppe[] {
   if (!istHeft12(sit)) return []
   const out: LsStimmenGruppe[] = []

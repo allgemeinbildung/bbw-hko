@@ -670,7 +670,7 @@ function fragenFelder(datei, pfad, lf) {
 }
 
 /**
- * Heft 12: Kasten «Stimmen aus der Klasse» (`Leitfrage.stimmen`, `fragen_stimmen`). Erlaubt nur im EFZ-Heft-12,
+ * Heft 12: Kasten «Klassenchat» (`Leitfrage.stimmen`, `fragen_stimmen`). Erlaubt nur im EFZ-Heft-12,
  * an jeder Leitfrage und Teilfrage der Seiten 3–7 (Entscheid Pietro 03.12.2026). Die Felder `fertig_wenn`,
  * `fragen_fertig_wenn` und `fragen_fundzeilen` gibt es ebenfalls nur dort.
  */
@@ -694,12 +694,12 @@ function stimmenPruefen(datei, sit) {
   const spuren = SPUR_KEYS.filter((key) => sit.spuren?.[key])
   const ohne = spuren.length ? spuren.filter((key) => !hatKasten(sit.spuren[key].leitfragen)) : ['']
   for (const key of ohne) {
-    add('regel', 'ERR_V42_STIMMEN_PFLICHT', datei, key ? `spuren.${key}.leitfragen` : 'leitfragen', H12, 'kein Kasten «Stimmen aus der Klasse»', 'mindestens einer je Heft (stimmen oder fragen_stimmen)')
+    add('regel', 'ERR_V42_STIMMEN_PFLICHT', datei, key ? `spuren.${key}.leitfragen` : 'leitfragen', H12, 'kein Kasten «Klassenchat»', 'mindestens einer je Heft (stimmen oder fragen_stimmen)')
   }
 }
 
 /**
- * Ein Kasten «Stimmen aus der Klasse» (`stimmen` an LF1, LF2, LF4 und als Frage c) an LF3, `fragen_stimmen[i]`
+ * Ein Kasten «Klassenchat» (`stimmen` an LF1, LF2, LF4 und als Frage c) an LF3, `fragen_stimmen[i]`
  * als Frage a), b)): Form, 2–3 Aussagen und das Längenbudget sind Befund; fehlende `loesung` und die Zahl der
  * Fehlvorstellungen (genau eine je Kasten) sind Warnungen (Datenvertrag §13.8).
  */
@@ -1674,7 +1674,7 @@ Warnungen (Zuordnung der Hilfen, Heft 12 — kein Befund, Exit unveraendert) —
 
 if (stimmenWarnungen.length) {
   console.log(`
-Warnungen («Stimmen aus der Klasse», Heft 12 — kein Befund, Exit unveraendert) — ${stimmenWarnungen.length}`)
+Warnungen («Klassenchat», Heft 12 — kein Befund, Exit unveraendert) — ${stimmenWarnungen.length}`)
   for (const w of stimmenWarnungen) console.log(`  ${w.code}  ${w.datei} › ${w.pfad}  — ${w.text}`)
 }
 

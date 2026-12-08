@@ -761,10 +761,10 @@
             "aussagen": [
               {
                 "wer": "Noel",
-                "text": "Eine CO₂-Abgabe macht Benzin und Heizöl teurer.",
+                "text": "Eine CO₂-Abgabe macht Heizöl und Erdgas teurer.",
                 "loesung": {
                   "stimmt": true,
-                  "warum": "Die CO₂-Abgabe verteuert fossile Brenn- und Treibstoffe; sie ist eine Lenkungsabgabe (Kap. 9.3, S. 233)."
+                  "warum": "Die CO₂-Abgabe trifft Brennstoffe wie Heizöl und Erdgas, nicht Benzin und Diesel (BAFU). Sie ist eine Lenkungsabgabe (Kap. 9.3, S. 233)."
                 }
               },
               {

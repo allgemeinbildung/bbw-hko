@@ -136,7 +136,7 @@ function liste(items: TextRun[][]): Paragraph[] {
   return items.map((runs) => absatz([run('–\t'), ...runs], { after: 40, indent: { left: 280, hanging: 280 } }))
 }
 
-/** Heft 12: Lösung zu «Stimmen aus der Klasse» — Name, Aussage in Guillemets, darunter Urteil und Grund (grün). */
+/** Heft 12: Lösung zu «Klassenchat» — Name, Aussage in Guillemets, darunter Urteil und Grund (grün). */
 function stimmenDocx(s: LsStimmen): Block[] {
   const rand = { top: 20, bottom: 50, left: 0, right: 120 }
   return [label(s.titel), new Table({
@@ -198,9 +198,9 @@ function s3Docx(r: LsRaster, akzent: string, neueSeite: boolean): Block[] {
   return out
 }
 
-/** Heft 12: alle Kästen «Stimmen aus der Klasse» auf eigener Seite — Gegenstück zu `SeiteStimmen` der HTML-Lösungen. */
+/** Heft 12: alle Kästen «Klassenchat» auf eigener Seite — Gegenstück zu `SeiteStimmen` der HTML-Lösungen. */
 function stimmenSeiteDocx(gruppen: LsStimmenGruppe[], akzent: string, neueSeite: boolean): Block[] {
-  const out: Block[] = abschnittKopf('05', 'Stimmen aus der Klasse', akzent, neueSeite)
+  const out: Block[] = abschnittKopf('05', 'Klassenchat', akzent, neueSeite)
   for (const g of gruppen) out.push(...stimmenDocx({ ...g.s, titel: g.titel }), new Paragraph({ children: [], spacing: { after: 80 } }))
   return out
 }

@@ -167,11 +167,11 @@ Jedes Heft besteht aus drei Bogen A3 mit elf Inhaltsseiten A4; die zwölfte Druc
 | S. | Titel | Lernende tun | Spur-abhängig | Block: Spanne (Richtwert), Min. |
 |---|---|---|---|---|
 | 1 | Situation | Situation und Zahlen lesen, «Meine erste Antwort» in zwei Sätzen, Produkt, Weg durch die Leitfragen und Lehrmittel-Kapitel ansehen | — | S. 1: 5–15 (10) |
-| 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Stimmen aus der Klasse» | — | S. 2–3: 15–25 (20) |
-| 3 | Anwenden | LF2 mit Karte und «Stimmen aus der Klasse»; Heft B: Rechnung pro Tag | — | |
+| 2 | Verstehen | LF1 mit «Wörter für diese Seite», Karte und «Klassenchat» | — | S. 2–3: 15–25 (20) |
+| 3 | Anwenden | LF2 mit Karte und «Klassenchat»; Heft B: Rechnung pro Tag | — | |
 | 4 | Analysieren I | LF3: lesen bzw. ansehen, Frage a) in Fundzeilen | ohne: Kasten «Lehrmittel-Abschnitt» · mit: Quelle mit QR und «Wörter zur Quelle» | S. 4–5: 20–30 (25) |
 | 5 | Analysieren II | LF3 b) am eigenen Fall, c) mit der Brücke «Von der Quelle zu mir» | Satzanfänge der Brücke je Spur | |
-| 6 | Beurteilen | LF4 mit «Stimmen aus der Klasse»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
+| 6 | Beurteilen | LF4 mit «Klassenchat»; Heft B: schriftlicher Rollentausch zu zweit | ohne: Denkhilfe vor dem Schreibfeld | S. 6: 10–20 (15) |
 | 7 | Auftrag | Schritte 01–04 mit Fundstelle, «Woran sehe ich das?», Beispiel an einem anderen Fall | — | S. 7–9: 30–60 (45) |
 | 8 | Arbeitsfläche | Heft A: drei Folien skizzieren · Heft B: E-Mail zu zweit und Antworten auf die Rückfrage | — | |
 | 9 | Prüfen und überarbeiten | Schritt 05, Punkteskala, eine Überarbeitung, Rückmeldung, Checkliste, Plus; Heft A: Probevortrag zu zweit | — | |
@@ -303,7 +303,7 @@ Die fünf Schritte: 01–04 auf S. 7, Schritt 05 auf S. 9:
 
 **S. 1 — Produkt und Weg (Block S. 1).** Unten auf S. 1 stehen das Produkt (drei Folien) und der Weg durch die Leitfragen (LF1 Begriffe, LF2 Fallangaben, LF3 Fakt für Folie 2, LF4 Möglichkeit für Folie 3), darunter die Kapitel 9.3, 1.5 und 9.2 unter «Im Lehrmittel». Die Quelle der Medien-Spur beginnt erst auf S. 4.
 
-**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Nachhaltigkeit und ihre drei Dimensionen (Kap. 9.3, S. 231) und worauf nachhaltiger Konsum achtet (Kap. 1.5, S. 37); je Dimension ein Beispiel vom Grillabend. Die Box «Wörter für diese Seite» erklärt Vorstand, Saison und Gewohnheit; die Karte «Einen Begriff erklären» hilft beim Formulieren. In den «Stimmen aus der Klasse» ist die Aussage falsch, nachhaltig heisse einfach gut für die Umwelt.
+**S. 2 — Verstehen (Block S. 2–3: 15–25 (20) Min.).** LF1 klärt Nachhaltigkeit und ihre drei Dimensionen (Kap. 9.3, S. 231) und worauf nachhaltiger Konsum achtet (Kap. 1.5, S. 37); je Dimension ein Beispiel vom Grillabend. Die Box «Wörter für diese Seite» erklärt Vorstand, Saison und Gewohnheit; die Karte «Einen Begriff erklären» hilft beim Formulieren. Im «Klassenchat» ist die Aussage falsch, nachhaltig heisse einfach gut für die Umwelt.
 
 **S. 3 — Anwenden (Block S. 2–3).** LF2 verlangt, fünf Fallangaben den drei Dimensionen zuzuordnen und bei drei Angaben die Ressource dahinter zu nennen (natürliche Ressourcen nach Kap. 1.5, S. 42). Die Karte «Stichwortnotizen» hält die Zuordnung knapp. Die Stimmen prüfen zwei typische Fragen: Eine Angabe darf zwei Dimensionen tragen (stimmt), Geld sei eine natürliche Ressource (stimmt nicht).
 

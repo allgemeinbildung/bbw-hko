@@ -56,7 +56,7 @@ function Zeilen({ zeilen, hinweis, marke }: { zeilen: LsZeile[]; hinweis?: boole
   )
 }
 
-/** Heft 12: Lösung zu «Stimmen aus der Klasse» — je Aussage das Urteil und der Grund. */
+/** Heft 12: Lösung zu «Klassenchat» — je Aussage das Urteil und der Grund. */
 function Stimmen({ s }: { s: LsStimmen }) {
   return (
     <section className="v42-ls-block">
@@ -171,11 +171,11 @@ function Seite3({ r, sit }: { r: LsRaster; sit: SituationJson }) {
   )
 }
 
-/** Heft 12: alle Kästen «Stimmen aus der Klasse» auf eigener Seite (nicht bei den Leitfragen), damit deren Seiten nicht überlaufen. */
+/** Heft 12: alle Kästen «Klassenchat» auf eigener Seite (nicht bei den Leitfragen), damit deren Seiten nicht überlaufen. */
 function SeiteStimmen({ gruppen, fortsetzung }: { gruppen: LsStimmenGruppe[]; fortsetzung: boolean }) {
   return (
     <>
-      <div className="v42-seitenkopf"><SectionHead num="05">Stimmen aus der Klasse{fortsetzung ? ' (Fortsetzung)' : ''}</SectionHead></div>
+      <div className="v42-seitenkopf"><SectionHead num="05">Klassenchat{fortsetzung ? ' (Fortsetzung)' : ''}</SectionHead></div>
       {gruppen.map((g) => <Stimmen key={g.titel} s={{ ...g.s, titel: g.titel }} />)}
     </>
   )

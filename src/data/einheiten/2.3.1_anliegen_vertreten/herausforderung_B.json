@@ -223,10 +223,10 @@
         "aussagen": [
           {
             "wer": "Robin",
-            "text": "Fürs Stimmrecht braucht es auch das Schweizer Bürgerrecht.",
+            "text": "Auf Bundesebene darf nur abstimmen, wer das Schweizer Bürgerrecht hat.",
             "loesung": {
               "stimmt": true,
-              "warum": "Voraussetzungen: Schweizer Bürgerrecht, mindestens 18 Jahre, nicht verbeiständet (Kap. 3.2, S. 95)."
+              "warum": "Auf Bundesebene: Schweizer Bürgerrecht, ab 18, nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft (Art. 136 BV; Kap. 3.2, S. 95)."
             }
           },
           {
@@ -234,7 +234,7 @@
             "text": "Ab 16 darf man in der ganzen Schweiz abstimmen.",
             "loesung": {
               "stimmt": false,
-              "warum": "Laut S. 95 gilt 18 Jahre. Als Ausnahme nennt das Lehrmittel nur Glarus: aktives Wahlrecht ab 16 auf Kantons- und Gemeindeebene (Kap. 3.2, S. 95)."
+              "warum": "Auf Bundesebene gilt 18. Einzig im Kanton Glarus darf man ab 16 auf Kantons- und Gemeindeebene abstimmen und wählen (ch.ch; Kap. 3.2, S. 95)."
             }
           }
         ]
