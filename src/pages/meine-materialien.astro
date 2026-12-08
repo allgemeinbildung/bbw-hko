@@ -2,6 +2,7 @@
 import LP from '../layouts/LP.astro'
 import MaterialCard from '../components/MaterialCard.astro'
 import { getAccess, bounceKt1 } from '../lib/auth'
+import { alsMitautor } from '../lib/mitautoren'
 
 const access = await getAccess(Astro)
 if (!access) return Astro.redirect('/login')
@@ -22,11 +23,12 @@ const { data: materials } = await Astro.locals.supabase
 // in `materials`. Beides gehört der Lehrperson, beides steht hier.
 const { data: eigeneRaw } = await Astro.locals.supabase
   .from('einheit_feedbacks')
-  .select('id, eigen_titel, status, created_at, updated_at, eigen_thema_nr, eigen_kompetenz_nrs, idee_dateien, eigen_links')
+  .select('id, eigen_titel, status, created_at, updated_at, eigen_thema_nr, eigen_kompetenz_nrs, idee_dateien, eigen_links, eigen_mitautoren')
   .eq('lp_id', user.id)
   .eq('feedback_art', 'eigenes')
   .order('created_at', { ascending: false })
 const eigene = eigeneRaw ?? []
+const mitautor = await alsMitautor(user.id)
 
 const STATUS_LABEL: Record<string, { text: string; cls: string }> = {
   entwurf:           { text: 'Entwurf',            cls: 'bg-slate-100 text-slate-700' },
@@ -36,7 +38,7 @@ const STATUS_LABEL: Record<string, { text: string; cls: string }> = {
 }
 const dateFmt = new Intl.DateTimeFormat('de-CH', { day: '2-digit', month: '2-digit', year: 'numeric' })
 
-const count = (materials?.length ?? 0) + eigene.length
+const count = (materials?.length ?? 0) + eigene.length + mitautor.length
 ---
 <LP title="Meine Materialien">
   <div class="mb-5 flex items-end justify-between gap-4 flex-wrap">
@@ -78,6 +80,9 @@ const count = (materials?.length ?? 0) + eigene.length
               {dateFmt.format(new Date(m.updated_at ?? m.created_at))}
               {anzahl > 0 && <span> · 📎 {anzahl}</span>}
             </div>
+            {(m.eigen_mitautoren ?? []).length > 0 && (
+              <div class="text-xs text-slate-500">Mit {m.eigen_mitautoren.map((a: any) => a.name).join(', ')}</div>
+            )}
             {offen ? (
               <a href={`/eigenes-material?id=${m.id}`} class="mt-auto text-center py-1.5 text-sm border border-slate-300 rounded-md hover:bg-slate-50 text-slate-600 transition">
                 {m.status === 'entwurf' ? 'Weiter bearbeiten' : 'Ergänzen'}
@@ -91,7 +96,29 @@ const count = (materials?.length ?? 0) + eigene.length
     </div>
   )}
 
-  {(materials?.length ?? 0) > 0 && eigene.length > 0 && (
+  {mitautor.length > 0 && (
+    <h2 class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3">Als Mitautor:in</h2>
+  )}
+  {mitautor.length > 0 && (
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 mb-8">
+      {mitautor.map((m: any) => {
+        const st = STATUS_LABEL[m.status] ?? { text: m.status, cls: 'bg-slate-100 text-slate-700' }
+        return (
+          <div class="bg-white border border-slate-200 rounded-lg p-4 flex flex-col gap-2">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class={`text-xs font-medium px-2 py-0.5 rounded-full ${st.cls}`}>{st.text}</span>
+              {m.eigen_thema_nr && <span class="thema-chip" data-thema={m.eigen_thema_nr}>T{m.eigen_thema_nr}</span>}
+            </div>
+            <div class="font-medium text-slate-900">{m.eigen_titel || 'Ohne Titel'}</div>
+            <div class="text-xs text-slate-500">Von {m.urheber} · {dateFmt.format(new Date(m.updated_at ?? m.created_at))}</div>
+            <a href={`/meine-materialien/mitautor/${m.id}`} class="mt-auto text-center py-1.5 text-sm border border-slate-300 rounded-md hover:bg-slate-50 text-slate-600 transition">Ansehen</a>
+          </div>
+        )
+      })}
+    </div>
+  )}
+
+  {(materials?.length ?? 0) > 0 && (eigene.length > 0 || mitautor.length > 0) && (
     <h2 class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3">Frühere Einreichungen (altes Formular)</h2>
   )}
   {(materials?.length ?? 0) > 0 && (

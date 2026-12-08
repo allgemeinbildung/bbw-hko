@@ -84,6 +84,7 @@ const angepasstCount = fb.filter((f: any) => f.feedback_art === 'angepasst').len
                 <div class="font-medium text-slate-900 truncate">{title}</div>
                 <div class="text-xs text-slate-500">
                   {lpName}
+                  {(row.eigen_mitautoren ?? []).map((m: any) => <span>, <span title={m.email}>{m.name}</span></span>)}
                   {row.klasse && <span> · {row.klasse}</span>}
                   {row.abteilung && <span> · {row.abteilung}</span>}
                   {row.lehrjahr && <span> · {row.lehrjahr}. LJ</span>}

@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro'
 import { sanitizeEigenesPayload } from '../../../lib/eigenes-material'
 import { sanitizeBewertungKommentare } from '../../../lib/feedback-kommentare'
+import { setzeMitautoren } from '../../../lib/mitautoren'
 
 const ALLOWED_FIELDS = [
   'einheit_id',
@@ -18,6 +19,7 @@ const ALLOWED_FIELDS = [
   'eigen_sprachmodus_primaer',
   'eigen_links',
   'eigen_erweitert',
+  'eigen_mitautoren',
   'klasse',
   'lehrjahr',
   'abteilung',
@@ -91,6 +93,7 @@ export const POST: APIRoute = async ({ locals, request }) => {
   const payload: Record<string, unknown> = { ...pick(body), lp_id: locals.user.id, status }
   sanitizeEigenesPayload(payload)
   sanitizeBewertungKommentare(payload)
+  await setzeMitautoren(payload, locals.user.id)
   const { data, error } = await locals.supabase
     .from('einheit_feedbacks')
     .insert(payload)

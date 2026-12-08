@@ -1,4 +1,5 @@
 import { createAdminClient } from './supabase'
+import { alsMitautor } from './mitautoren'
 
 export const FEEDBACK_BUCKET = 'feedback-uploads'
 const MAX_BYTES = 15 * 1024 * 1024
@@ -64,11 +65,17 @@ export async function authoriseFeedback(
     .from('profiles').select('role').eq('id', locals.user.id).single()
   const role = profile?.role ?? 'lp'
 
-  const { data: row } = await locals.supabase
+  let { data: row } = await locals.supabase
     .from(opts.table)
     .select('id, lp_id, status, idee_dateien')
     .eq('id', rowId)
     .single()
+
+  // Mitautor:innen dürfen lesen (nie schreiben); RLS zeigt ihnen die Zeile nicht.
+  if (!row && !opts.needOwner && opts.table === 'einheit_feedbacks') {
+    const [fremd] = await alsMitautor(locals.user.id, rowId)
+    if (fremd) return { ok: true, row: fremd, role }
+  }
 
   if (!row) return { ok: false, res: json({ error: 'Eintrag nicht gefunden.' }, 404) }
 

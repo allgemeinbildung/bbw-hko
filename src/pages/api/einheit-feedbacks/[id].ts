@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro'
 import { sanitizeEigenesPayload } from '../../../lib/eigenes-material'
 import { sanitizeBewertungKommentare } from '../../../lib/feedback-kommentare'
+import { setzeMitautoren } from '../../../lib/mitautoren'
 
 const LP_FIELDS = [
   'feedback_art',
@@ -17,6 +18,7 @@ const LP_FIELDS = [
   'eigen_sprachmodus_primaer',
   'eigen_links',
   'eigen_erweitert',
+  'eigen_mitautoren',
   'klasse',
   'lehrjahr',
   'abteilung',
@@ -107,6 +109,7 @@ export const PATCH: APIRoute = async ({ locals, params, request }) => {
     : pick(body, LP_FIELDS)
   sanitizeEigenesPayload(update)
   sanitizeBewertungKommentare(update)
+  await setzeMitautoren(update, locals.user.id)
   if (Object.keys(update).length === 0) {
     return new Response(JSON.stringify({ error: 'Keine änderbaren Felder.' }), { status: 400 })
   }

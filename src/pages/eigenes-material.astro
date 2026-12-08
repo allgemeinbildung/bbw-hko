@@ -219,6 +219,34 @@ const start = { row, abteilung: access.abteilung ?? '' }
         </div>
       </section>
 
+      <!-- ── Mitautor:innen ───────────────────────────────────────────────── -->
+      <section>
+        <h2 class="text-base font-semibold text-slate-900 mb-1">Mitautor:innen <span class="font-normal text-sm text-slate-400">— optional</span></h2>
+        <p class="text-xs text-slate-500 mb-2">Bis zu drei weitere Personen mit Konto auf dieser Plattform. Suche nach E-Mail-Adresse oder Name.</p>
+        <div class="space-y-1 mb-2">
+          <template x-for="m in f.mitautoren" :key="m.id">
+            <div class="flex items-center justify-between gap-3 text-sm bg-slate-50 border border-slate-200 rounded px-3 py-1.5">
+              <span class="truncate"><span x-text="m.name"></span> <span class="text-slate-500" x-text="'· ' + m.email"></span></span>
+              <button type="button" class="text-red-500 hover:text-red-700 text-xs shrink-0" @click="f.mitautoren = f.mitautoren.filter((x) => x.id !== m.id)">Entfernen</button>
+            </div>
+          </template>
+        </div>
+        <div x-show="f.mitautoren.length < 3">
+          <input class="input" type="text" inputmode="email" autocomplete="off" aria-label="Mitautor:in suchen" placeholder="E-Mail oder Name (mind. 3 Zeichen)"
+            x-model="autorSuche" @input.debounce.300ms="autorSuchen()" @keydown.enter.prevent="autorTreffer.length === 1 && autorDazu(autorTreffer[0])" />
+          <ul class="mt-1 border border-slate-200 rounded divide-y divide-slate-100" x-show="autorTreffer.length">
+            <template x-for="t in autorTreffer" :key="t.id">
+              <li>
+                <button type="button" class="w-full text-left px-3 py-1.5 text-sm hover:bg-slate-50" @click="autorDazu(t)">
+                  <span x-text="t.name"></span> <span class="text-slate-500" x-text="'· ' + t.email"></span>
+                </button>
+              </li>
+            </template>
+          </ul>
+          <p class="mt-1 text-xs text-slate-500" x-show="autorHinweis" x-text="autorHinweis"></p>
+        </div>
+      </section>
+
       <!-- ── Herausforderung + Handlungsprodukt ───────────────────────────── -->
       <section>
         <h2 class="text-base font-semibold text-slate-900 mb-3">Herausforderung &amp; Handlungsprodukt</h2>
@@ -437,6 +465,9 @@ const start = { row, abteilung: access.abteilung ?? '' }
         rowStatus: row ? row.status : null,
         dateien: row && Array.isArray(row.idee_dateien) ? row.idee_dateien : [],
         dateienGewaehlt: 0,
+        autorSuche: '',
+        autorTreffer: [],
+        autorHinweis: '',
         erweitertOffen: !!(e.kompetenzversprechen || e.lehrmittel_anker || e.scaffolds || e.didaktischer_kniff),
         // Bewertungspositionen als Text je Dimension, eine pro Zeile (siehe `kriterien`).
         kriterienText: {
@@ -449,6 +480,7 @@ const start = { row, abteilung: access.abteilung ?? '' }
         msgClass: '',
         f: {
           titel: row?.eigen_titel || '',
+          mitautoren: Array.isArray(row?.eigen_mitautoren) ? [...row.eigen_mitautoren] : [],
           klasse: row?.klasse || '',
           abteilung: row ? (row.abteilung || '') : (start.abteilung || ''),
           dauer_lektionen: row?.dauer_lektionen ?? '',
@@ -557,6 +589,25 @@ const start = { row, abteilung: access.abteilung ?? '' }
           if (i === -1) list.push(v); else list.splice(i, 1)
         },
 
+        // ── Mitautor:innen ──────────────────────────────────────────────
+        async autorSuchen() {
+          const q = this.autorSuche.trim()
+          this.autorHinweis = ''
+          if (q.length < 3) { this.autorTreffer = []; return }
+          const res = await fetch('/api/mitautoren?q=' + encodeURIComponent(q)).catch(() => null)
+          if (q !== this.autorSuche.trim()) return // überholte Antwort
+          if (!res || !res.ok) { this.autorTreffer = []; this.autorHinweis = 'Die Suche ist gerade nicht verfügbar.'; return }
+          const { data } = await res.json()
+          this.autorTreffer = data.filter((t) => !this.f.mitautoren.some((m) => m.id === t.id))
+          if (!data.length) this.autorHinweis = 'Kein Konto gefunden. Die Person muss auf der Plattform registriert sein.'
+        },
+        autorDazu(t) {
+          if (this.f.mitautoren.length >= 3) return
+          this.f.mitautoren.push(t)
+          this.autorSuche = ''
+          this.autorTreffer = []
+        },
+
         // ── Dateien ─────────────────────────────────────────────────────
         dateiUrl(d) { return `/api/einheit-feedbacks/${this.savedId}/files?path=${encodeURIComponent(d.path)}` },
         async dateiEntfernen(d) {
@@ -615,6 +666,7 @@ const start = { row, abteilung: access.abteilung ?? '' }
             feedback_art: 'eigenes',
             status,
             eigen_titel: f.titel.trim(),
+            eigen_mitautoren: f.mitautoren.map((m) => m.id),
             klasse: f.klasse,
             abteilung: f.abteilung,
             dauer_lektionen: num(f.dauer_lektionen),
