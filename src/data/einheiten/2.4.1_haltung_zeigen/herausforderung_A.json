@@ -145,10 +145,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "drei Gestaltungsmittel erklärt",
-        "Bildaufbau, Symbol mit Glossar S. 10 geprüft"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nora",
+            "text": "Was weggelassen wird, lenkt auch: Auswahl ist ein Mittel.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Bei der Selektion entscheiden Medienschaffende, welche Themen vorkommen und welche nicht (Kap. 7.1, S. 188)."
+            }
+          },
+          {
+            "wer": "Luca",
+            "text": "Retusche heisst: Man fotografiert alles einfach nochmals.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Bei der Retusche werden Details oder ganze Ausschnitte aus einem Bild entfernt oder hinzugefügt (Kap. 7.1, S. 188)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -192,10 +209,28 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Haltung und Wert im Ich-Satz verknüpft",
-        "Bildidee in einer klaren Reihenfolge beschrieben"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "titel": "Klassenchat",
+        "aussagen": [
+          {
+            "wer": "Amir",
+            "text": "Eine Beschreibung schreibe ich in der Gegenwart.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Für die Beschreibung gilt: Zeitform Gegenwart (Präsens), kurze Sätze, genaue Wortwahl (Kap. 17.2, S. 389)."
+            }
+          },
+          {
+            "wer": "Jael",
+            "text": "Bei einer Beschreibung zählt vor allem meine Meinung.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Wichtig sind exakte Beobachtung und Anschaulichkeit (Kap. 17.2, S. 389). Die Meinung steht im Ich-Satz zur Haltung, nicht in der Bildbeschreibung."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -725,10 +760,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Bezug auf ein Mittel aus Kap. 7.1, ohne Grenze des Modells oder ohne einen Satz dazu, was für die andere Möglichkeit spricht."
             }
           },
-          "fertig_wenn": [
-            "beide Möglichkeiten mit je einer Wirkung verglichen",
-            "Schlagzeile gewählt und Entscheid begründet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Nora",
+                "text": "Auch die Gewichtung lenkt: Was viel Platz bekommt, wirkt wichtig.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Medienschaffende entscheiden über die Gewichtung, also wie ausführlich und wichtig etwas erscheint (Kap. 7.1, S. 188)."
+                }
+              },
+              {
+                "wer": "Luca",
+                "text": "Bildmanipulation heisst nur: ein Foto später bearbeiten.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Es gibt drei Arten: Bildaufbau, Symbolisierung, Retusche; manipuliert wird vor, während oder nach der Aufnahme (Kap. 7.1, S. 188)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -914,10 +966,28 @@
               "nicht_tragfaehig": "Ein Entscheid, der nur eine Seite nennt, ohne Fundstelle (Seite oder Zeitmarke) auskommt oder nicht sagt, was für die andere Möglichkeit spricht."
             }
           },
-          "fertig_wenn": [
-            "beide Möglichkeiten mit je einer Wirkung verglichen",
-            "Schlagzeile gewählt und Entscheid begründet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "titel": "Klassenchat",
+            "aussagen": [
+              {
+                "wer": "Amir",
+                "text": "Ein besonders negatives Wort für etwas nennt man Pejoration.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Mit einer Pejoration, einem verstärkt negativen Begriff, ergreift man Partei (Kap. 7.1, S. 188)."
+                }
+              },
+              {
+                "wer": "Jael",
+                "text": "Ein beschönigendes Wort ist neutral, es ergreift keine Partei.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Auch mit einem Euphemismus, einer Beschönigung, ergreift man Partei (Kap. 7.1, S. 188)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

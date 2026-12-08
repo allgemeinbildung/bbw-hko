@@ -148,10 +148,28 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Drei Seiten der Nachhaltigkeit",
-        "Zwei Klimaziele mit Seite"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "titel": "Klassenchat",
+        "aussagen": [
+          {
+            "wer": "Noel",
+            "text": "Ein neues Handy hat schon Energie gebraucht, bevor ich es einschalte.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Graue Energie steckt in Herstellung und Transport; beim Smartphone ist sie viel grösser als die Betriebsenergie (Kap. 9.2, S. 230)."
+            }
+          },
+          {
+            "wer": "Alina",
+            "text": "Die 2000 Watt sind ein Ziel nur für ärmere Länder.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Entwicklungsländer dürften ihren Verbrauch noch steigern; die Schweiz muss ihren drastisch senken (Kap. 9.3, S. 235)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -200,10 +218,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Position in Ich-Form",
-        "Grund und Beispiel"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Matteo",
+            "text": "Das Beispiel soll die Begründung stützen, nicht wiederholen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Das Beispiel ist ein Beleg für die Begründung (3B-Schema, Kap. 17.3, S. 394)."
+            }
+          },
+          {
+            "wer": "Ronja",
+            "text": "«Kaufpause bringt eh nichts» ist schon ein Argument.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das ist eine Behauptung ohne Begründung und Beispiel (Kap. 17.3, S. 394), ähnlich der Killerphrase «Das geht sowieso nicht!» (Kap. 16.1, S. 367)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -720,10 +755,28 @@
               "nicht_tragfaehig": "Eine Position ohne Begründung; ein Einwand, der nur als Killerphrase abgetan wird; oder eine Antwort, die die Gegenseite abwertet, statt auf sie einzugehen."
             }
           },
-          "fertig_wenn": [
-            "Stärkster Einwand mit Fundstelle",
-            "Eigener Entscheid begründet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "titel": "Klassenchat",
+            "aussagen": [
+              {
+                "wer": "Noel",
+                "text": "Eine CO₂-Abgabe macht Benzin und Heizöl teurer.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die CO₂-Abgabe verteuert fossile Brenn- und Treibstoffe; sie ist eine Lenkungsabgabe (Kap. 9.3, S. 233)."
+                }
+              },
+              {
+                "wer": "Alina",
+                "text": "Lenkungsabgaben behält der Staat ganz für sich.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Der grösste Teil der Erträge aus der CO₂-Abgabe wird der Bevölkerung zurückerstattet (Kap. 9.3, S. 233)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -899,10 +952,27 @@
               "nicht_tragfaehig": "Position ohne Grund, Einwand ohne Zeitmarke oder eine ungeprüfte Zahl als Tatsache."
             }
           },
-          "fertig_wenn": [
-            "Stärkster Einwand mit Fundstelle",
-            "Eigener Entscheid begründet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Matteo",
+                "text": "Der Bundesrat sagt in der Sendung Ja zum Ziel netto null bis 2050.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Er sagt, man sei sich einig, dass die Schweiz bis 2050 auf netto null kommen soll (17:06–17:11); zum Ziel: Kap. 9.3, S. 232."
+                }
+              },
+              {
+                "wer": "Ronja",
+                "text": "Eine Zahl aus der Arena ist automatisch eine Tatsache.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Zahlen im Ausschnitt sind Aussagen der Sprechenden, etwa die 30 % bei den Lebensmittelpreisen (16:09); vor dem Übernehmen prüfen."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

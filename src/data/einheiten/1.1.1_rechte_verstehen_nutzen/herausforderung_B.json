@@ -242,6 +242,27 @@
           }
         ]
       },
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Timo",
+            "text": "Der Pflichtunterricht an der Berufsfachschule zählt als Arbeitszeit.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Der obligatorische Unterricht an der Berufsfachschule gilt als Arbeitszeit (Kap. 1.4, S. 32, ArG 31)."
+            }
+          },
+          {
+            "wer": "Lea",
+            "text": "Überstunden gibt es nur als Geld zurück, nie als Freizeit.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Überstunden werden durch Freizeit von gleicher Dauer oder durch einen Lohnzuschlag von 25 Prozent abgegolten (Kap. 1.4, S. 32, OR 321c)."
+            }
+          }
+        ]
+      },
       "fertig_wenn": [
         "Angaben und offene Frage getrennt",
         "Regel mit Fundstelle, Bitte mit Rückfrage"
@@ -795,6 +816,27 @@
               "nicht_tragfaehig": "«Geh sofort zum Amt» oder «Mach einfach mit» – ohne Regel, ohne offene Frage und ohne Noors Sicht."
             }
           },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Dario",
+                "text": "Vor einem Konfliktgespräch prüfe ich zuerst mein eigenes Verhalten.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Bevor Lernende im Konfliktfall das Gespräch suchen, sollten sie Selbstkritik üben (Kap. 1.4, S. 35)."
+                }
+              },
+              {
+                "wer": "Fatima",
+                "text": "Gibt es Streit mit dem Betrieb, ist das ein Grund für den Lehrabbruch.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Schwierigkeiten zwischen Berufsbildenden und Lernenden sind kein Grund für einen Lehrabbruch; zuerst wird gesprochen und vermittelt (Kap. 1.4, S. 35)."
+                }
+              }
+            ]
+          },
           "fertig_wenn": [
             "Position in Ich-Form",
             "stärkster Einwand beantwortet"
@@ -984,11 +1026,27 @@
               "nicht_tragfaehig": "«Geh sofort zur Lehraufsicht» oder «Mach einfach mit» – ohne Regel, ohne offene Frage und ohne Noors Sicht."
             }
           },
-          "fertig_wenn": [
-            "Position in Ich-Form",
-            "Fund aus LF3 einbezogen",
-            "stärkster Einwand beantwortet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Sara",
+                "text": "Einigen sich Betrieb und Lernende nicht, vermittelt das Amt für Berufsbildung.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Können sich die Vertragsparteien nicht einigen, wird das Amt für Berufsbildung kontaktiert; es muss vermitteln (Kap. 1.4, S. 35)."
+                }
+              },
+              {
+                "wer": "Yannick",
+                "text": "Mit dem Gespräch warte ich, bis sich der Ärger von selbst legt.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Aktiv werden, je früher, desto besser: Die Zeit löst keine Probleme, sie verschärft sie eher (Kap. 1.4, S. 36)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

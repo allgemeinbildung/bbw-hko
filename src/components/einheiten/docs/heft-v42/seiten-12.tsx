@@ -1,8 +1,8 @@
-import type { ComponentType, ReactNode } from 'react'
+import { useEffect, useRef, type ComponentType, type ReactNode } from 'react'
 import { HandlungsFlaeche } from '../chrome'
 import type { Fundzeilen as FundzeilenSpec, Leitfrage, Methode, SituationJson } from '../../../../lib/einheiten/types'
 import { rollenVon, rollenZeile } from '../../../../lib/einheiten/rollen'
-import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
+import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
 import { Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
 import { eingabe, FeedbackKriterien, Kaestchen, schrittTeile, Zeile } from './seiten-5-8'
@@ -146,39 +146,84 @@ function Strategien({ lf, liste }: { lf?: Leitfrage; liste?: string[] }) {
 }
 
 /**
- * Kasten «Stimmen aus der Klasse» (`Leitfrage.stimmen`): unter den Hilfen der Hilfespalte.
- * Zwei bis drei Aussagen von Gleichaltrigen, je «stimmt» / «stimmt nicht» zum Ankreuzen und
- * eine Linie «weil …». Kontur statt Farbe, keine Personenbilder. Die Lösung steht nie hier.
+ * Kasten «Klassenchat» (`Leitfrage.stimmen`): unter den Hilfen der Hilfespalte, als Smartphone-Chat.
+ * Je Aussage eine Nachricht (links) und mit Daumen hoch und runter darin,
+ * darunter die eigene Antwort (rechts): «weil …» auf zwei Linien, auf drei, wenn im Panel Platz bleibt
+ * ({@link DRITTE_LINIE}). Der Kasten wird nie auf die Höhe des Panels gestreckt. Beide Formen (`chat`, `sprechblasen`) sehen gleich aus. Die Lösung steht nie hier.
  * `feldKey` ist der Eingabename der Leitfrage; die Antworten hängen sich mit `_stimme_n_…` an.
+ * Prototyp 08.12.2026: nur HTML, Word zeigt noch die Fassung mit Ankreuzkästchen.
  */
+function Daumen({ runter, an, onToggle, label }: { runter?: boolean; an: boolean; onToggle?: () => void; label: string }) {
+  const bild = (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={runter ? 'runter' : undefined}>
+      <path d="M2 10h4v11H2zM8 21V10l4.5-8c1.7 0 2.7 1.3 2.4 3L14 9h6c1.4 0 2.3 1.2 2 2.5l-1.8 8c-.2.9-1 1.5-2 1.5z" />
+    </svg>
+  )
+  if (!onToggle) return <span className="v42-st-daumen">{bild}</span>
+  return (
+    <button type="button" className={an ? 'v42-st-daumen an' : 'v42-st-daumen'} role="checkbox" aria-checked={an} aria-label={label} onClick={onToggle}>
+      {bild}
+    </button>
+  )
+}
+
+/**
+ * Dritte Schreiblinie, nur wenn sie für alle Antworten des Kastens ins Panel passt. Als Text, weil
+ * dasselbe in der Vorschau (React) und im exportierten, statischen HTML laufen muss.
+ */
+const DRITTE_LINIE = `function (handy) {
+  var panel = handy && handy.parentElement
+  if (!panel) return
+  handy.classList.remove('drei')
+  var letztes = panel.lastElementChild
+  while (letztes && letztes.tagName === 'SCRIPT') letztes = letztes.previousElementSibling
+  var p = panel.getBoundingClientRect()
+  if (!letztes || !panel.offsetHeight || !p.height) return
+  var massstab = p.height / panel.offsetHeight
+  var stil = getComputedStyle(panel)
+  var frei = (p.bottom - letztes.getBoundingClientRect().bottom) / massstab - parseFloat(stil.paddingBottom) - parseFloat(stil.borderBottomWidth)
+  var noetig = handy.querySelectorAll('.v42-st-antwort').length * 4.5 * 96 / 25.4
+  if (frei >= noetig + 1) handy.classList.add('drei')
+}`
+
 function Stimmen({ st, feldKey, props }: { st: ReturnType<typeof stimmenVon>; feldKey: string; props: HeftSeiteProps }) {
+  const handy = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const messen = new Function(`return ${DRITTE_LINIE}`)() as (el: HTMLElement | null) => void
+    void document.fonts.ready.then(() => messen(handy.current))
+  })
   if (!st) return null
-  const chat = st.form === 'chat'
   const fill = props.mode === 'fill'
   return (
-    <section className={`v42-kasten v42-stimmen ${chat ? 'v42-stimmen-chat' : 'v42-stimmen-blasen'}`}>
-      <div className="v42-kasten-label">{chat ? STIMMEN_TITEL : st.titel ?? STIMMEN_TITEL}</div>
-      <p className="v42-st-anweisung">{STIMMEN_ANWEISUNG}</p>
-      {chat && <div className="v42-st-kopf">{st.titel ?? STIMMEN_CHAT_NAME}</div>}
+    <section className="v42-stimmen v42-handy" ref={handy}>
+      <div className="v42-st-kopf">{(st.form === 'chat' && st.titel) || STIMMEN_CHAT_NAME}</div>
+      <p className="v42-st-anweisung">Stimmt das? Daumen wählen und begründen.</p>
       {st.aussagen.map((a, i) => {
         const k = `${feldKey}_stimme_${i + 1}`
         const wahl = props.edits[`${k}_wahl`] || ''
         const setzeWahl = (w: string) => props.onEdit(`${k}_wahl`, wahl === w ? '' : w)
         return (
-          <div className={`v42-st-eintrag ${chat && i % 2 === 1 ? 'rechts' : 'links'}`} key={i}>
-            {chat && <span className="v42-st-wer">{a.wer}</span>}
-            <p className="v42-st-blase">{!chat && <b>{a.wer}: </b>}{a.text}</p>
-            <div className="v42-st-wahl">
-              <span><Kaestchen an={wahl === 'ja'} onToggle={fill ? () => setzeWahl('ja') : undefined} label={`${a.wer}: ${STIMMEN_JA}`} /> {STIMMEN_JA}</span>
-              <span><Kaestchen an={wahl === 'nein'} onToggle={fill ? () => setzeWahl('nein') : undefined} label={`${a.wer}: ${STIMMEN_NEIN}`} /> {STIMMEN_NEIN}</span>
+          <div className="v42-st-eintrag" key={i}>
+            <div className="v42-st-blase">
+              <div className="v42-st-oben">
+                <span className="v42-st-wer">{a.wer}</span>
+                <span className="v42-st-wahl">
+                  <Daumen an={wahl === 'ja'} onToggle={fill ? () => setzeWahl('ja') : undefined} label={`${a.wer}: ${STIMMEN_JA}`} />
+                  <Daumen runter an={wahl === 'nein'} onToggle={fill ? () => setzeWahl('nein') : undefined} label={`${a.wer}: ${STIMMEN_NEIN}`} />
+                </span>
+              </div>
+              {a.text}
             </div>
-            <div className="v42-h12-zeile v42-st-weil">
-              <span className="v42-h12-zeile-label">{STIMMEN_WEIL}</span>
-              <Zeile value={props.edits[`${k}_weil`] || ''} onChange={fill ? (v) => props.onEdit(`${k}_weil`, v) : undefined} />
+            <div className="v42-st-antwort">
+              <div className="v42-h12-zeile v42-st-weil">
+                <span className="v42-h12-zeile-label">{STIMMEN_WEIL}</span>
+                <Zeile value={props.edits[`${k}_weil`] || ''} onChange={fill ? (v) => props.onEdit(`${k}_weil`, v) : undefined} />
+              </div>
             </div>
           </div>
         )
       })}
+      <script dangerouslySetInnerHTML={{ __html: `(function (s) { addEventListener('load', function () { document.fonts.ready.then(function () { (${DRITTE_LINIE})(s) }) }) })(document.currentScript.parentElement)` }} />
     </section>
   )
 }

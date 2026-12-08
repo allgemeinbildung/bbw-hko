@@ -152,10 +152,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "vier Strategien erklärt",
-        "zu jeder Strategie eine Wirkung"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Amira",
+            "text": "Nach einer Pause lerne ich oft besser als vorher.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Das Gehirn braucht Pausen, um Gelerntes zu speichern; die Lerneinheit danach wird effizienter (Kap. 20.6, S. 444)."
+            }
+          },
+          {
+            "wer": "Nico",
+            "text": "Was ich schon weiss, lenkt beim Lernen von Neuem nur ab.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Neues mit Bekanntem verknüpfen: Über das Bekannte findet man auch das Neue wieder (Kap. 20.6, S. 444)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -208,10 +225,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Lernziel nach SMART",
-        "alle fünf Schritte eingeplant"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Jana",
+            "text": "Ein Ziel hilft mehr, wenn ich es aufschreibe.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Gute Ziele sind klar, konkret und werden schriftlich festgehalten (Kap. 20.3, S. 438)."
+            }
+          },
+          {
+            "wer": "Emir",
+            "text": "Beim Lesen fange ich am besten gleich beim ersten Satz an.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "SQ3R beginnt mit dem Überblick (Überschriften, Bilder, Tabellen) und mit Fragen an den Text (Kap. 17.1, S. 380)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -745,10 +779,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Einwand («Selbst lernen ist immer besser», «Die Zusammenfassung reicht») oder einer, der Aussagen über das KI-Werkzeug als Wissen aus dem Lehrmittel ausgibt."
             }
           },
-          "fertig_wenn": [
-            "schnell und gründlich abgewogen",
-            "Aufgabe des Werkzeugs und Einwand genannt"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Lina",
+                "text": "SQ3R braucht Zeit, aber der Aufwand lohnt sich.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Methode ist zeitaufwendig, aber sehr effektiv (Kap. 17.1, S. 380)."
+                }
+              },
+              {
+                "wer": "Samuel",
+                "text": "Was ich auswendig kann, habe ich auch verstanden.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nur Verstandenes lernen: Unverstandenes, auswendig gelernt, ist schwer wiederzufinden (Kap. 20.6, S. 444)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -938,10 +989,27 @@
               "nicht_tragfaehig": "Ein Entscheid, der nur einen Pol nennt («KI ist verboten», «Die Zusammenfassung reicht») oder weder das Lehrmittel noch einen Absatz der Quelle anführt."
             }
           },
-          "fertig_wenn": [
-            "schnell und gründlich abgewogen",
-            "Werkzeug-Aufgabe und Kosten des Entscheids genannt"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Lina",
+                "text": "Wer den Stoff auf mehrere Tage verteilt, behält mehr.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Portionieren und verteilt lernen: Mehrmaliges Lernen erhöht die Behaltensquote (Kap. 20.6, S. 444)."
+                }
+              },
+              {
+                "wer": "Samuel",
+                "text": "Was ich auswendig kann, habe ich auch verstanden.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Nur Verstandenes lernen: Unverstandenes, auswendig gelernt, ist schwer wiederzufinden (Kap. 20.6, S. 444)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

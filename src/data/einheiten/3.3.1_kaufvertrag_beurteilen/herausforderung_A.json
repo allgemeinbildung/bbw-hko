@@ -160,10 +160,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Vertrag, Alter, Anfechtung erklärt",
-        "Bedingungen für Widerruf genannt"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Sven",
+            "text": "Ein Preis im Schaufenster gilt, ein Prospekt verspricht noch nichts.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Warenauslagen mit Preis sind verbindlich, Kataloge, Inserate und Prospekte unverbindlich (Kap. 2.4, S. 59)."
+            }
+          },
+          {
+            "wer": "Alina",
+            "text": "Am Marktstand kann ich innert 14 Tagen widerrufen.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Käufe an Markt- oder Messeständen sind vom Rücktrittsrecht ausgenommen (Kap. 2.4, S. 60)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -216,11 +233,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "wer, was und wer will was notiert",
-        "Behauptungen des Kollegen getrennt",
-        "Stand im Ablauf bestimmt"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Tamara",
+            "text": "Im Prüfschema kommt das Gesetz erst im zweiten Schritt.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Erst Tatbestand, dann Rechtslage (Gesetz), dann Rechtsfolge (Kap. 1.3, S. 27)."
+            }
+          },
+          {
+            "wer": "Kenan",
+            "text": "Wer bezahlt hat, ist im Ablaufschema schon ganz am Ende.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Nach der Bezahlung folgen noch Quittung und Aufbewahren (Ablaufschema, Kap. 2.4, S. 58)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -730,10 +763,27 @@
               "nicht_tragfaehig": "«Mit 17 ungültig» oder «immer 14 Tage» ohne Beleg. Gesetz und Shopregel vermischt."
             }
           },
-          "fertig_wenn": [
-            "Rechtsfolge mit Fundstelle genannt",
-            "Weg gewählt und begründet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Laura",
+                "text": "Was das Gesetz sagt und was ich dann tue, sind zwei Fragen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Im Beispiel auf S. 27 folgt nach der Rechtsfolge noch ein Rat: ein Gespräch mit den Eltern (Kap. 1.3, S. 27)."
+                }
+              },
+              {
+                "wer": "Damian",
+                "text": "Eine Regel des Onlineshops ist dasselbe wie ein Gesetz.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Geschäftsbedingungen sind Abmachungen im Vertrag (Kap. 2.4, S. 62), keine Gesetze wie das OR."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -910,10 +960,27 @@
               "nicht_tragfaehig": "«Immer 14 Tage Rückgabe» ohne Beleg. Die Shopregel gilt hier als Gesetz."
             }
           },
-          "fertig_wenn": [
-            "Rechtsfolge mit Fundstelle genannt",
-            "Weg gewählt und begründet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Giulia",
+                "text": "Ein Schweizer Shop muss die Bestellung sofort elektronisch bestätigen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das schreibt das UWG vor (Kap. 2.4, S. 64)."
+                }
+              },
+              {
+                "wer": "Arben",
+                "text": "Geschäftsbedingungen gelten nie, es zählt nur das Gesetz.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die AGB sind Teil des Vertrages und gehen dem OR vor, soweit erlaubt (Kap. 2.4, S. 62); missbräuchliche Klauseln sind verboten (S. 64)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

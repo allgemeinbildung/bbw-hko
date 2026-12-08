@@ -167,10 +167,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Drei Dimensionen erklärt",
-        "Graue Energie erklärt"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Ravi",
+            "text": "Nachhaltig heisst auch: an die Leute denken, die nach uns leben.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Natur und Umwelt sollen für die nachkommenden Generationen erhalten bleiben (Kap. 9.3, S. 231)."
+            }
+          },
+          {
+            "wer": "Chiara",
+            "text": "Nachhaltig ist, was der Umwelt hilft. Löhne haben damit nichts zu tun.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das Lehrmittel nennt drei Aspekte: ökologisch, ökonomisch und sozial (Kap. 9.3, S. 231). Arbeit und Teilhabe gehören also dazu."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -220,10 +237,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Fünf Stationen eingezeichnet",
-        "Zwei Änderungen mit Wirkung benannt"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Mehmet",
+            "text": "In einem Smartphone steckt mehr Energie als im Betrieb pro Jahr.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Rund 220 kWh graue Energie, für den Betrieb ca. 1 kWh pro Jahr (Kap. 9.2, S. 230)."
+            }
+          },
+          {
+            "wer": "Jana",
+            "text": "Wenn ich etwas recycle, ist die graue Energie wieder weg.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Graue Energie wurde für Herstellung und Transport schon eingesetzt (Kap. 9.2, S. 230). Recycling ist die letzte Station, zuerst kommt Vermeiden (Kap. 1.5, S. 41)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -766,10 +800,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Fundstelle; eine Antwort, die nur eine Seite kennt; oder ein Urteil über andere («wer dort bestellt, ist selber schuld») statt einer eigenen Haltung."
             }
           },
-          "fertig_wenn": [
-            "Entscheid mit Grund genannt",
-            "Stärksten Einwand beantwortet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Noemi",
+                "text": "Abfall vermeiden ist gut für die Umwelt und für das Budget.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "So steht es beim BAFU-Grundsatz «Vermeiden» (Kap. 1.5, S. 41)."
+                }
+              },
+              {
+                "wer": "Elias",
+                "text": "Recyceln ist immer die beste Lösung für die Umwelt.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die Reihenfolge lautet vermeiden, vermindern, verwerten. Verwerten kommt erst, wenn sich Abfall nicht vermeiden lässt (Kap. 1.5, S. 41)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -954,10 +1005,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Seite oder Zeitmarke; Zahlen der Quelle ohne Stand (Oktober 2025); oder ein Urteil über die Kundschaft der Plattformen statt einer eigenen Haltung."
             }
           },
-          "fertig_wenn": [
-            "Entscheid mit Grund genannt",
-            "Stärksten Einwand beantwortet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Valeria",
+                "text": "Nachhaltig einkaufen heisst auch: auf faire Löhne im Herkunftsland achten.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Auch Produktions- und Arbeitsbedingungen im Herkunftsland gehören zum nachhaltigen Konsum (Kap. 1.5, S. 37)."
+                }
+              },
+              {
+                "wer": "Luca",
+                "text": "Hat ein Produkt ein Label, ist es sicher nachhaltig.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Unter die Labels mischen sich auch inhaltslose; labelinfo.ch hilft beim Prüfen (Kap. 1.5, S. 37)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

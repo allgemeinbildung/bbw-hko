@@ -686,6 +686,16 @@ function stimmenPruefen(datei, sit) {
     if (lf?.stimmen === undefined || !istZwoelf(sit)) continue
     stimmenKasten(datei, `${pfad}.stimmen`, lf.stimmen)
   }
+  // Pflicht (Entscheid Pietro 07.12.2026): jedes gedruckte Heft 12 trägt mindestens einen Kasten —
+  // je Spur gezählt, ein Kasten im Kern (LF1, LF2) gilt für alle Spuren.
+  if (!istZwoelf(sit)) return
+  const hatKasten = (liste) => (liste ?? []).some((lf) => lf?.stimmen || (lf?.fragen_stimmen ?? []).some(Boolean))
+  if (hatKasten(sit.leitfragen)) return
+  const spuren = SPUR_KEYS.filter((key) => sit.spuren?.[key])
+  const ohne = spuren.length ? spuren.filter((key) => !hatKasten(sit.spuren[key].leitfragen)) : ['']
+  for (const key of ohne) {
+    add('regel', 'ERR_V42_STIMMEN_PFLICHT', datei, key ? `spuren.${key}.leitfragen` : 'leitfragen', H12, 'kein Kasten «Stimmen aus der Klasse»', 'mindestens einer je Heft (stimmen oder fragen_stimmen)')
+  }
 }
 
 /**

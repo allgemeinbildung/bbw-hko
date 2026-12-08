@@ -158,10 +158,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "drei Regeln und A–C erklärt",
-        "ein Vorteil der digitalen Planung"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Ida",
+            "text": "Pausen sind keine verlorene Zeit. Danach kann ich mich besser konzentrieren.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Pausen bewusst einplanen: Entspannungsphasen führen zu besserer Konzentration (Kap. 20.5, S. 442)."
+            }
+          },
+          {
+            "wer": "Ben",
+            "text": "Ein Plan lohnt sich nicht. Ich habe sowieso alles im Kopf.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Mit einer Lernplanung lernt man erfolgreicher, entlastet das Gedächtnis und vergisst seltener etwas (Kap. 20.5, S. 442)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -214,10 +231,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "beide Rechnungen verglichen",
-        "je ein Berufskunde-Thema für A, B und C"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Yara",
+            "text": "Mit 20 Prozent der Zeit schafft man oft schon 80 Prozent.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Pareto-Prinzip: Die ersten 20 Prozent des Zeitaufwands bringen 80 Prozent der Ergebnisse (Kap. 20.5, S. 443)."
+            }
+          },
+          {
+            "wer": "Luis",
+            "text": "Reserve braucht nur, wer schlecht plant.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Pufferzeiten sind für Unvorhergesehenes: Arbeiten, die länger dauern, Störungen, Unterbrechungen (Kap. 20.5, S. 443)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -782,10 +816,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Zahl («ich lasse etwas Luft») oder ohne Aussage, was zuerst weicht, genügt nicht; ebenso wenig ein Plan, der wieder 14 von 15 Stunden vergibt."
             }
           },
-          "fertig_wenn": [
-            "zwei Varianten gerechnet",
-            "Reserve und erste Kürzung begründet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Elin",
+                "text": "Der Richtwert von S. 443 ist eigentlich für einen Tag gedacht.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die ALPEN-Methode steht unter «Tagesplanung»: rund 60 Prozent der täglichen Arbeitszeit verplanen (Kap. 20.5, S. 443)."
+                }
+              },
+              {
+                "wer": "Fabio",
+                "text": "Was ich nicht geschafft habe, streiche ich einfach. Dann ist der Plan sauber.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Gestrichen wird nur Erledigtes; Unerledigtes wird neu angesetzt bzw. übertragen (Kap. 20.5, S. 442 und 443)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -968,10 +1019,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Zahl, ohne Reihenfolge, was weicht, oder ohne Beleg aus LF3; ebenso ein Plan, der wieder 14 von 15 Stunden vergibt."
             }
           },
-          "fertig_wenn": [
-            "zwei Varianten gerechnet",
-            "Reserve und erste Kürzung begründet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Elin",
+                "text": "Der Richtwert von S. 443 ist eigentlich für einen Tag gedacht.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die ALPEN-Methode steht unter «Tagesplanung»: rund 60 Prozent der täglichen Arbeitszeit verplanen (Kap. 20.5, S. 443)."
+                }
+              },
+              {
+                "wer": "Fabio",
+                "text": "Was ich nicht geschafft habe, streiche ich einfach. Dann ist der Plan sauber.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Gestrichen wird nur Erledigtes; Unerledigtes wird neu angesetzt bzw. übertragen (Kap. 20.5, S. 442 und 443)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

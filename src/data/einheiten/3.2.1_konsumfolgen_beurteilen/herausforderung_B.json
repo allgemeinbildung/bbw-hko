@@ -163,10 +163,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Angebot und Nachfrage erklärt",
-        "Preisbildung und Marktgleichgewicht erklärt"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Nora",
+            "text": "Damit der Markt spielt, braucht es Konkurrenz.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Der freie Markt braucht vollständigen Wettbewerb, ohne Absprachen oder Monopole (Kap. 2.7, S. 76)."
+            }
+          },
+          {
+            "wer": "Samir",
+            "text": "Den Preis legt der Verkäufer fest, wie er will. Fertig.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Preise bilden sich aus Angebot und Nachfrage. Wer zu teuer anbietet, kann sich auf dem Markt nicht behaupten (Kap. 2.7, S. 76)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -219,10 +236,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Preissprung mit dem Modell erklärt",
-        "Beide Kosten je Jahr berechnet"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Pascal",
+            "text": "Bei einer Rekordernte sinkt der Preis, und es wird mehr gekauft.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "So beschreibt es das Beispiel der Tomatenernte: Angebot dehnt sich aus, Preis sinkt, Menge steigt (Kap. 2.7, S. 77)."
+            }
+          },
+          {
+            "wer": "Mira",
+            "text": "In einer Wirtschaftskrise steigen die Preise, weil alle sparen.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Mit weniger Einkommen sinkt die Nachfrage; die Produzenten müssen die Preise senken, und die verkaufte Menge sinkt (Kap. 2.7, S. 77)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -727,10 +761,27 @@
               "nicht_tragfaehig": "Ein Preis ohne Modell und ohne Rechnung («CHF 5 ist Abzocke»); ein Entscheid, der nur eine Gruppe sieht; oder eine Aussage über Rosen als Lehrmittelwissen – zu Rosen sagt das Lehrmittel nichts."
             }
           },
-          "fertig_wenn": [
-            "Preis, Rose und Gewinn genannt",
-            "Einwand berücksichtigt"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Fabio",
+                "text": "Zwei Ziele können sich auch vertragen, nicht nur stören.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das Lehrmittel nennt neben dem Zielkonflikt auch Zielharmonie, z. B. gute Werbung und Gewinn (Kap. 1.2, S. 17)."
+                }
+              },
+              {
+                "wer": "Lina",
+                "text": "Ein Betrieb muss nur auf seine Kundschaft schauen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ein Unternehmen steht in einem Netz von Anspruchsgruppen, z. B. auch Mitarbeitende (Kap. 1.2, S. 16)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -914,10 +965,27 @@
               "nicht_tragfaehig": "Ein Preis ohne Seite, Zeitmarke und Rechnung; Mengen oder Namen von 2014 als heutige Tatsache; ein Entscheid, der nur eine Gruppe sieht."
             }
           },
-          "fertig_wenn": [
-            "Preis, Rose und Gewinn genannt",
-            "Einwand berücksichtigt"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Aurelia",
+                "text": "Haben die Leute mehr Geld, kann sich die Nachfrage ausdehnen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Steht den Nachfragern mehr Geld zur Verfügung, verschiebt sich die Nachfragekurve (Kap. 2.7, S. 76)."
+                }
+              },
+              {
+                "wer": "Dominik",
+                "text": "Ein Beitrag von 2014 zeigt sicher den Rosenhandel von heute.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die Aussagen im Beitrag stammen von 2014. Mengen und Preise von damals gelten nicht ohne Prüfung als heutiger Stand."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

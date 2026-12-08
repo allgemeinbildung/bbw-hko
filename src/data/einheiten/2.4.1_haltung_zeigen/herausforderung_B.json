@@ -164,10 +164,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Aufbau und 3B erklärt",
-        "fairen Ton, Vorurteil und Empathie erklärt"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Fabio",
+            "text": "Auch ein Kommentar ist ein Text mit Meinung.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Der Kommentar gehört wie die Stellungnahme zu den meinungsbetonten Textsorten (Kap. 17.3, S. 396)."
+            }
+          },
+          {
+            "wer": "Leonie",
+            "text": "Ein Kommentar darf beleidigen, Hauptsache klar.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Ein Kommentar hat einen klaren Standpunkt, aber keine überheblichen oder beleidigenden Formulierungen (Kap. 17.3, S. 396)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -212,10 +229,28 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "eigenes Werk gewählt und Urteil formuliert",
-        "zwei Argumente mit je einem Beispiel aus dem Werk"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "titel": "Klassenchat",
+        "aussagen": [
+          {
+            "wer": "Kian",
+            "text": "«Langweilig» allein ist noch kein Argument.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Es fehlen Begründung und Beispiel; ein Argument hat drei Teile (3B-Schema, Kap. 17.3, S. 394)."
+            }
+          },
+          {
+            "wer": "Malin",
+            "text": "«Alle Rapsongs sind oberflächlich» ist ein gutes Urteil.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das verallgemeinert: Ein Merkmal wird auf alle übertragen, wie bei einem Vorurteil (Kap. 18.3, S. 418). Ein Kommentar vermeidet Verallgemeinerungen (Kap. 17.3, S. 396)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -676,11 +711,27 @@
               "nicht_tragfaehig": "Ein Urteil ohne andere Sicht; eine andere Sicht, die niemand vertritt («die finden halt alles gut»); «Geschmackssache» ohne Festlegung; ein Satz über die Menschen statt über das Werk."
             }
           },
-          "fertig_wenn": [
-            "Rückfrage und Einwand beantwortet, Rollen gewechselt",
-            "andere Sicht fair aufgenommen",
-            "Urteil beibehalten oder eingeschränkt"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Fabio",
+                "text": "Ich kann eine Sicht verstehen, ohne sie zu teilen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Empathie heisst, sich in Gedanken, Gefühle und Weltbild anderer hineinzuversetzen (Kap. 18.3, S. 419); zustimmen muss man dafür nicht."
+                }
+              },
+              {
+                "wer": "Leonie",
+                "text": "Als Gegenmeinung nehme ich die, die ich leicht widerlege.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Gefragt ist die stärkste Sicht, die jemand wirklich vertreten kann, kein Zerrbild. Andere Standpunkte versucht man zu verstehen (Kap. 16.1, S. 366)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -866,11 +917,28 @@
               "nicht_tragfaehig": "Urteil ohne andere Sicht, eine Sicht, die niemand vertritt, «Geschmackssache» ohne Festlegung oder ein Satz über die Menschen statt über das Werk."
             }
           },
-          "fertig_wenn": [
-            "Rückfrage und Einwand beantwortet, Rollen gewechselt",
-            "andere Sicht fair aufgenommen",
-            "Urteil beibehalten oder eingeschränkt"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "titel": "Klassenchat",
+            "aussagen": [
+              {
+                "wer": "Kian",
+                "text": "Im Beitrag lobt die Redaktorin vieles und kritisiert trotzdem.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Sie lobt Orchester und Ensemble (09:00, 09:16) und kritisiert, dass die Musik mitreisst, nicht der Inhalt (08:09)."
+                }
+              },
+              {
+                "wer": "Malin",
+                "text": "Wer ein Werk kritisiert, greift die Macher persönlich an.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Kritik gilt dem Werk: Greifen Sie die Sache an, nicht die Person (Kap. 16.1, S. 367); keine beleidigenden Formulierungen (Kap. 17.3, S. 396)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

@@ -149,10 +149,28 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "alle drei Teile und Ergebnisse genannt",
-        "Killerphrase vom Argument unterschieden"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "titel": "Klassenchat",
+        "aussagen": [
+          {
+            "wer": "Tim",
+            "text": "Ein Beispiel allein ist noch kein ganzes Argument.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ein gutes Argument hat drei Teile: Behauptung, Begründung, Beispiel (3B-Schema, Kap. 17.3, S. 394)."
+            }
+          },
+          {
+            "wer": "Ayla",
+            "text": "Endet eine Diskussion ohne Einigung, war sie umsonst.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Auch beim Dissens lernt man den Standpunkt anderer kennen und sieht die Sache aus neuer Perspektive (Kap. 16.1, S. 366)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -200,10 +218,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Behauptung und Grund passen zusammen",
-        "ein Beispiel aus Ihrem Alltag stützt den Grund"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Robin",
+            "text": "Fürs Stimmrecht braucht es auch das Schweizer Bürgerrecht.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Voraussetzungen: Schweizer Bürgerrecht, mindestens 18 Jahre, nicht verbeiständet (Kap. 3.2, S. 95)."
+            }
+          },
+          {
+            "wer": "Mira",
+            "text": "Ab 16 darf man in der ganzen Schweiz abstimmen.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Laut S. 95 gilt 18 Jahre. Als Ausnahme nennt das Lehrmittel nur Glarus: aktives Wahlrecht ab 16 auf Kantons- und Gemeindeebene (Kap. 3.2, S. 95)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -721,10 +756,28 @@
               "nicht_tragfaehig": "Eine Position ohne Einwand, oder ein Einwand, der nur abgewertet wird («Das ist doch Unsinn»), genügt nicht."
             }
           },
-          "fertig_wenn": [
-            "Einwand und 3B-Antwort genannt",
-            "Entscheid: bleiben oder anpassen"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "titel": "Klassenchat",
+            "aussagen": [
+              {
+                "wer": "Enes",
+                "text": "Verstehe ich einen Einwand nicht, frage ich zuerst zurück.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Eine Diskussionsregel: Fragen Sie zurück, wenn Sie etwas nicht verstehen (Kap. 16.1, S. 367)."
+                }
+              },
+              {
+                "wer": "Zoe",
+                "text": "Wer seine Position anpasst, hat die Diskussion verloren.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ein Kompromiss, den alle annehmen können, ist ein mögliches Ergebnis einer Diskussion (Kap. 16.1, S. 366)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -911,10 +964,27 @@
               "nicht_tragfaehig": "Eine Position ohne Einwand aus der Quelle, oder ein Einwand, der nur abgewertet wird, genügt nicht."
             }
           },
-          "fertig_wenn": [
-            "Einwand und 3B-Antwort genannt",
-            "Entscheid: bleiben oder anpassen"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Enes",
+                "text": "Verstehe ich einen Einwand nicht, frage ich zuerst zurück.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Eine Diskussionsregel: Fragen Sie zurück, wenn Sie etwas nicht verstehen (Kap. 16.1, S. 367)."
+                }
+              },
+              {
+                "wer": "Zoe",
+                "text": "Gegen einen starken Einwand hilft es, die Person anzugreifen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Regel: Greifen Sie die Sache (Inhalt) an, nicht die Person (Kap. 16.1, S. 367)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

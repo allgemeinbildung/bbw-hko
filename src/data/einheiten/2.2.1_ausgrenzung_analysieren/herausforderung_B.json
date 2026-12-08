@@ -171,10 +171,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Wert und Norm erklärt",
-        "Wandel und Konflikt unterschieden"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Leonie",
+            "text": "Viele Werte haben wir von zu Hause, ohne es zu merken.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Viele Werte kommen aus Tradition und Erziehung und sind so verinnerlicht, dass man sie kaum bewusst wahrnimmt (Kap. 18.2, S. 413)."
+            }
+          },
+          {
+            "wer": "Dominik",
+            "text": "In der Schweiz haben heute alle dieselben Werte.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Wertepluralismus: Heute bestehen zeitgleich unterschiedliche Wertvorstellungen (Kap. 18.2, S. 413)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -228,10 +245,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Plakat beschrieben",
-        "Absicht und Wirkung getrennt"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Ilaria",
+            "text": "Ein Vorurteil steht oft fest, bevor man genau hinschaut.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Vorurteile sind vorab wertende, wenig reflektierte Urteile (Kap. 18.3, S. 418)."
+            }
+          },
+          {
+            "wer": "Mehmet",
+            "text": "Ausgrenzung bringt am Ende niemandem etwas.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Ausgrenzungen nützen meistens der Mehrheit oder der dominierenden Gruppe (Kap. 18.3, S. 418)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -725,10 +759,27 @@
               "nicht_tragfaehig": "Ein Standpunkt ohne Einwand, ein Einwand, den in der Situation niemand vertritt, oder «beide haben recht» ohne eigenen Entscheid."
             }
           },
-          "fertig_wenn": [
-            "Standpunkt und stärkster Einwand",
-            "Antwort und zwei mögliche Folgen"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Valentina",
+                "text": "Bei einem Dilemma verletzt jede Wahl einen Wert.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Im Dilemma muss mindestens ein Wert verletzt werden, um einem anderen nachzuleben (Kap. 18.2, S. 415)."
+                }
+              },
+              {
+                "wer": "Rafael",
+                "text": "Bei so einem Entscheid zählen nur Fakten, keine Gefühle.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Emotionen, Empathie, die Situation und das Denken beeinflussen das moralische Urteilen (Kap. 18.2, S. 415)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -913,10 +964,27 @@
               "nicht_tragfaehig": "Ein Standpunkt ohne Einwand, ein Einwand, den niemand vertritt, oder «beide haben recht» ohne eigenen Entscheid."
             }
           },
-          "fertig_wenn": [
-            "Standpunkt und stärkster Einwand",
-            "Antwort und zwei mögliche Folgen"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Valentina",
+                "text": "Bei einem Dilemma verletzt jede Wahl einen Wert.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Im Dilemma muss mindestens ein Wert verletzt werden, um einem anderen nachzuleben (Kap. 18.2, S. 415)."
+                }
+              },
+              {
+                "wer": "Rafael",
+                "text": "Bei so einem Entscheid zählen nur Fakten, keine Gefühle.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Emotionen, Empathie, die Situation und das Denken beeinflussen das moralische Urteilen (Kap. 18.2, S. 415)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

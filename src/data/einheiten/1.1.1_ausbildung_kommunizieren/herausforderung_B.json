@@ -156,10 +156,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Aufbau, Stil, CC und BCC erklärt",
-        "Beide Pflichten in eigenen Worten erklärt"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Elif",
+            "text": "Wer im CC steht, bekommt die Mail nur zur Kenntnis.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "CC heisst Kopie zur Kenntnisnahme; die Mail ist nicht direkt an diese Person gerichtet (Kap. 17.4, S. 401)."
+            }
+          },
+          {
+            "wer": "Kevin",
+            "text": "Im BCC sehen alle, wer die Mail sonst noch bekommt.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "BCC ist eine Blindkopie: Wer sie erhält, sehen die anderen Empfänger nicht (Kap. 17.4, S. 401)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -212,10 +229,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Drei Kanäle geordnet",
-        "Wahl mit einer Regel oder Pflicht begründet"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Luca",
+            "text": "Eine Mail an die Lehrperson braucht einen kurzen, klaren Betreff.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Die Betreffzeile ist kurz, aussagekräftig und nimmt Bezug auf den Inhalt (Kap. 17.4, S. 400)."
+            }
+          },
+          {
+            "wer": "Mira",
+            "text": "Für Geheimes ist eine Mail der sichere Weg.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Eine E-Mail eignet sich nicht für vertrauliche Kommunikation (Kap. 17.4, S. 400)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -712,10 +746,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Regel mit Seite oder ein blosses «verboten» bzw. «egal», das die andere Seite nicht ernst nimmt."
             }
           },
-          "fertig_wenn": [
-            "Weg und Ton gewählt",
-            "Schutz der Fotos begründet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Sara",
+                "text": "Ob ich einer Webseite traue, zeigt auch, ob sie aktuell ist.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "«Ist die Webseite aktuell?» ist eine der Prüffragen (Kap. 20.8, S. 449)."
+                }
+              },
+              {
+                "wer": "Jan",
+                "text": "Was im Internet steht, hat sicher jemand geprüft.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Jeder kann im Internet publizieren; darum braucht es die Prüffragen (Kap. 20.8, S. 450)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -897,10 +948,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Regel mit Fundstelle oder ein blosses «verboten» bzw. «egal», das die andere Seite nicht ernst nimmt."
             }
           },
-          "fertig_wenn": [
-            "Weg und Ton gewählt",
-            "Schutz der Fotos begründet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Sara",
+                "text": "Alles in Grossbuchstaben wirkt in einer Mail wie Schreien.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Reine Grossschreibung vermeiden, sie wirkt wie Schreien (Kap. 17.4, S. 400)."
+                }
+              },
+              {
+                "wer": "Jan",
+                "text": "Der Lehrperson kann ich so locker schreiben wie im Gruppenchat.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ton und Inhalt sind dem Adressaten angemessen; die Sprache ist adressatenorientiert (Kap. 17.4, S. 400)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

@@ -162,10 +162,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Ursache erklärt",
-        "Folgen und Betroffene benannt"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Gian",
+            "text": "Ohne Treibhauseffekt wäre es auf der Erde viel zu kalt.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Ohne den natürlichen Treibhauseffekt läge die Temperatur an der Erdoberfläche bei –18 °C statt +15 °C (Kap. 9.1, S. 220)."
+            }
+          },
+          {
+            "wer": "Sina",
+            "text": "Das Ozonloch ist der Grund für die Erwärmung.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Der Abbau der Ozonschicht ist ein anderes Thema: Er kommt von Schadstoffen wie FCKW und lässt mehr UV-Strahlung durch (Kap. 9.1, S. 221)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -214,10 +231,28 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Erlebtes mit Beispiel",
-        "Messung mit Seitenangabe"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "titel": "Klassenchat",
+        "aussagen": [
+          {
+            "wer": "Yara",
+            "text": "In den Alpen sieht man die Erwärmung an den Gletschern.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Die Alpengletscher haben seit 1850 viel Eis verloren; die meisten dürften in diesem Jahrhundert verschwinden (Kap. 9.1, S. 223)."
+            }
+          },
+          {
+            "wer": "Jonas",
+            "text": "Reiche Länder wie die Schweiz trifft der Klimawandel kaum.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Die Schweiz ist stark betroffen (Kap. 9.1, S. 222). Reiche Länder können mit den Folgen nur besser umgehen (S. 222)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -741,10 +776,27 @@
               "nicht_tragfaehig": "Eine Aussage zur Zukunft ohne Fundstelle; ein Schluss direkt von den neun Tagen auf die Entwicklung; oder ein Text, der Erwartetes und Vermutetes nicht unterscheidet."
             }
           },
-          "fertig_wenn": [
-            "Entscheid mit Grund",
-            "Fundstelle angegeben"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Gian",
+                "text": "«Könnte» heisst: Das ist eine Erwartung, kein Messwert.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Gemessen: seit 1864 zwei Grad. Erwartet: Bis 2060 könnte es um weitere ein bis drei Grad wärmer werden (Kap. 9.1, S. 222)."
+                }
+              },
+              {
+                "wer": "Sina",
+                "text": "Bis 2060 wird es in der Schweiz sicher drei Grad wärmer.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Das Lehrmittel sagt, die Temperatur könnte um weitere ein bis drei Grad zunehmen: eine Spanne, keine sichere Zahl (Kap. 9.1, S. 222)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -925,10 +977,28 @@
               "nicht_tragfaehig": "Der Vergleich setzt verschiedene Orte, Zeiträume oder Bedingungen gleich oder nennt keine Fundstelle."
             }
           },
-          "fertig_wenn": [
-            "Entscheid mit Grund",
-            "Fundstelle angegeben"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "titel": "Klassenchat",
+            "aussagen": [
+              {
+                "wer": "Yara",
+                "text": "In Städten sind die Höchstwerte laut Beitrag schon gestiegen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Laut Beitrag hat die Maximaltemperatur in Städten schon heute um über 3 °C zugenommen (00:42–00:49)."
+                }
+              },
+              {
+                "wer": "Jonas",
+                "text": "Die Schweiz ist erst seit dem Jahr 2000 wärmer geworden.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Seit 1864 ist die Temperatur in der Schweiz um zwei Grad gestiegen (Kap. 9.1, S. 222)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

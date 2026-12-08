@@ -167,10 +167,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Drei Stufen in eigenen Worten",
-        "Rassismus und Ausgrenzung zugeordnet"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Mila",
+            "text": "Fast alle haben Stereotype im Kopf. Das ist im Alltag normal.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Stereotype im Alltag zu verwenden, scheint völlig normal; heikel wird es, wenn daraus Urteile und Handlungen werden (Kap. 3.4, S. 116)."
+            }
+          },
+          {
+            "wer": "Arben",
+            "text": "Wer Schweizer ist, wird hier nicht wegen der Herkunft diskriminiert.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das Bürgerrecht schützt nicht: 2019 hatte mehr als ein Viertel der Diskriminierungsopfer das Schweizer Bürgerrecht (Kap. 3.4, S. 118)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -225,10 +242,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Privat und öffentlich geprüft",
-        "Grenze des Schemas benannt"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Lorena",
+            "text": "Das Strafrecht sagt nicht, was moralisch richtig ist.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Es ist nicht Aufgabe des Strafrechts, vorzuschreiben, was moralisch richtig ist; es bestraft, was das Zusammenleben auf Dauer gefährdet (Kap. 3.4, S. 117)."
+            }
+          },
+          {
+            "wer": "Tim",
+            "text": "Wenn eine Bar jemanden nicht reinlässt, ist das immer strafbar.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Mit sachlichem Grund, etwa Gewalt oder aggressivem Verhalten dieser Person, ist die Verweigerung zulässig (Kap. 3.4, S. 118)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -724,10 +758,27 @@
               "nicht_tragfaehig": "Nur «ist erlaubt» oder nur «ist verletzend» ohne die andere Seite; eine Grenze ohne Beleg; ein rechtliches Urteil über den Kollegen."
             }
           },
-          "fertig_wenn": [
-            "Regel und Wirkung belegt",
-            "Eigene Grenze und Handlung genannt"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Zoe",
+                "text": "Rassismus läuft oft versteckt ab, nicht nur mit groben Sprüchen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Im Alltag läuft Rassismus oft subtil (unterschwellig) ab, etwa bei Wohnungssuche und Anstellung (Kap. 3.4, S. 118)."
+                }
+              },
+              {
+                "wer": "Kian",
+                "text": "Bei Bewerbungen spielt die Herkunft heute keine Rolle mehr.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Mit ausländischer Herkunft braucht es 30 Prozent mehr Bewerbungen bis zum Vorstellungsgespräch (Uni Neuenburg 2019, Kap. 3.4, S. 118)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

@@ -155,10 +155,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Anspruch und Wunsch in eigenen Worten erklärt",
-        "je ein Beispiel aus dem Ferienplan"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Jonas",
+            "text": "Bis 20 habe ich jedes Jahr fünf Wochen bezahlte Ferien zugut.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Lernende haben bis zum vollendeten 20. Altersjahr Anspruch auf mindestens fünf Wochen bezahlte Ferien pro Jahr (Kap. 1.4, S. 33, OR 345a)."
+            }
+          },
+          {
+            "wer": "Elif",
+            "text": "Eine Ferienwoche kann ich mir auch als Lohn auszahlen lassen.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Ferien dürfen nicht durch Geldleistungen abgegolten werden; sie sind zur Erholung da und werden bezogen (Kap. 1.4, S. 33)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -768,6 +785,27 @@
               "nicht_tragfaehig": "«Ferien stehen im Vertrag, also bekomme ich die Juliwoche» oder «Der Betrieb entscheidet, also sage ich nichts» – ohne Regel und ohne Spielraum."
             }
           },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Marco",
+                "text": "Zwei meiner Ferienwochen muss ich am Stück beziehen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Zwei Ferienwochen müssen zusammenhängend bezogen werden, damit genügend Erholung gewährleistet ist (Kap. 1.4, S. 34)."
+                }
+              },
+              {
+                "wer": "Nora",
+                "text": "Sagt der Betrieb Nein zur Wunschwoche, ist diese Ferienwoche weg.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Der Betrieb muss die gesetzlichen Ferien gewähren (S. 34); er bestimmt nur den Zeitpunkt (S. 33). Die Woche fällt nicht weg, sie liegt dann anders."
+                }
+              }
+            ]
+          },
           "fertig_wenn": [
             "beide Wege aus zwei Sichten geprüft",
             "Vorschlag mit Angebot an den Betrieb"
@@ -957,10 +995,27 @@
               "nicht_tragfaehig": "«Ferien stehen im Vertrag, also bekomme ich die Juliwoche» oder «Der Betrieb entscheidet, also sage ich nichts» – ohne Regel und ohne Spielraum."
             }
           },
-          "fertig_wenn": [
-            "Fund aus LF3 einbezogen",
-            "Vorschlag mit Angebot an den Betrieb"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Selin",
+                "text": "Ferien soll man in der schulfreien Zeit nehmen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ferien sollen während der schulfreien Zeit bezogen werden (Kap. 1.4, S. 33, OR 345a)."
+                }
+              },
+              {
+                "wer": "Luca",
+                "text": "Ob ich überhaupt Ferien bekomme, entscheidet der Betrieb allein.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die gesetzlichen Ferien muss der Betrieb gewähren (Kap. 1.4, S. 34). Er bestimmt nur den Zeitpunkt, mit Rücksicht auf Wünsche (S. 33)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

@@ -202,6 +202,27 @@
         ],
         "produkt": "Der Preis pro Nutzungsjahr steht als eigene Zeile auf dem Preisschild."
       },
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Elektroschrott wird in der Schweiz gesammelt und recycelt.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Elektroschrott gehört zu den gesammelten, recycelbaren Produkten und wird in der Schweiz recycelt (Kap. 1.5, S. 39)."
+            }
+          },
+          {
+            "wer": "Ben",
+            "text": "Recycling ist bei jedem Material gleich einfach und günstig.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Aufwand und Kosten des Recyclings sind je nach Material und Produkt sehr verschieden; gemischte Kunststoffe lassen sich nicht zusammen recyceln (Kap. 1.5, S. 39)."
+            }
+          }
+        ]
+      },
       "fertig_wenn": [
         "drei Beträge pro Jahr",
         "jede Möglichkeit einer Stufe zugeordnet",
@@ -736,11 +757,27 @@
             ],
             "produkt": "Die Möglichkeit steht unten auf dem Preisschild; im Sprechtext Ihre Position und die andere Seite."
           },
-          "fertig_wenn": [
-            "Stufe nach S. 41 und Preis pro Jahr",
-            "Nachteil und Grenze des Modells",
-            "Entscheid fürs Preisschild"
-          ],
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Jana",
+                "text": "Der beste Abfall ist der, der gar nicht erst entsteht.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "So beschreibt das BAFU das Vermeiden: Der beste Abfall fällt gar nicht erst an, für die Umwelt und das Budget (Kap. 1.5, S. 41)."
+                }
+              },
+              {
+                "wer": "Nico",
+                "text": "Pro Kopf fällt in der Schweiz eher wenig Abfall an.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Bei der Abfallproduktion pro Kopf ist die Schweiz weltweit Spitzenreiter (Kap. 1.5, S. 39)."
+                }
+              }
+            ]
+          },
           "loesung": {
             "kern": "Erwartungshorizont: Modell ↔ eigener Fall, Entscheid",
             "erwartungshorizont": {
@@ -938,6 +975,27 @@
               "«Ich zeige …, weil …»"
             ],
             "produkt": "Die Möglichkeit steht unten auf dem Preisschild; im Sprechtext Ihre Position und die andere Seite."
+          },
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Leonie",
+                "text": "Auch wenn Abfall verbrannt wird, entsteht CO₂.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das CO₂ aus der Verbrennung lässt sich trotz Rauchgasreinigung nicht verhindern (Kap. 1.5, S. 40)."
+                }
+              },
+              {
+                "wer": "Arian",
+                "text": "Abfall trennen bringt kaum etwas, der Sack wird nicht leerer.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Durch sorgfältiges Trennen liesse sich der Abfall in den Abfallsäcken um rund einen Fünftel reduzieren (Kap. 1.5, S. 39)."
+                }
+              }
+            ]
           },
           "fertig_wenn": [
             "Stufe nach S. 41 und Folge aus dem Beitrag",

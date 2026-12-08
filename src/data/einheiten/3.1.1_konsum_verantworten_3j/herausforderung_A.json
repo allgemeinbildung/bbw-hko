@@ -150,11 +150,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Existenz- und Wahlbedürfnisse erklärt",
-        "fünf Maslow-Stufen eingeordnet",
-        "Gut und Bedürfnis an einem Beispiel unterschieden"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Nina",
+            "text": "Bei Maslow gilt: Je weiter oben, desto weniger wichtig fürs Überleben.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "So ordnet Maslow seine fünf Stufen (Kap. 2.7, S. 73)."
+            }
+          },
+          {
+            "wer": "Dario",
+            "text": "Kleidung ist ein Wahlbedürfnis. Ich wähle ja selbst, was ich anziehe.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Kleidung zählt zu den Existenzbedürfnissen (Kap. 2.7, S. 74). Wählen kann man das Gut, etwa die Marke; das Bedürfnis dahinter bleibt lebensnotwendig."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -193,10 +209,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "fünf eigene Anschaffungen oder Wünsche erfasst",
-        "pro Eintrag Gut, Bedürfnis und Art notiert"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Wohnung und Essen braucht man zum Leben, das sind Existenzbedürfnisse.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Nahrung und Wohnung nennt das Lehrmittel als Beispiele für Existenzbedürfnisse (Kap. 2.7, S. 74)."
+            }
+          },
+          {
+            "wer": "Marco",
+            "text": "Anerkennung kann ich kaufen, mit den richtigen Sneakers.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Anerkennung ist ein immaterielles Bedürfnis, und das lässt sich nicht kaufen (Kap. 2.7, S. 74). Die Sneakers sind ein Gut."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -722,11 +755,27 @@
               "nicht_tragfaehig": "Entscheid ohne Massstab («Ich will es halt») oder Massstab ohne Bezug zur Quelle."
             }
           },
-          "fertig_wenn": [
-            "Bedürfnis und Einfluss geprüft",
-            "Massstab als Regel in Ich-Form formuliert",
-            "Zu- oder Absage mit ihren Folgen begründet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Luana",
+                "text": "Werbung kann neue Bedürfnisse wecken. Das steht sogar im Lehrmittel.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Werbung nutzt aus, dass Bedürfnisse fast unbeschränkt sind, und weckt neue (Kap. 2.7, S. 73)."
+                }
+              },
+              {
+                "wer": "Kevin",
+                "text": "Wenn viele Leute anstehen, ist das Produkt sicher gut.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die Schlange im Beitrag (00:43–00:48) wirkt als Kaufimpuls, sie sagt nichts über die Qualität. Welchen Nutzen ein Gut bringt, beurteilt man selbst (Kap. 2.7, S. 74)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

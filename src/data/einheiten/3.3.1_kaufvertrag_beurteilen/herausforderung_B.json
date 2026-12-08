@@ -167,10 +167,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Pflichten, Forderungen und Frist erklärt",
-        "zwei Gesprächsregeln notiert"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Yara",
+            "text": "Der Laden haftet auch, wenn er den Fehler nicht selbst verschuldet hat.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Die Verkäuferin haftet für Mängel, auch versteckte und ohne eigenes Verschulden (Kap. 2.4, S. 61)."
+            }
+          },
+          {
+            "wer": "Florian",
+            "text": "Ein Garantieschein gibt mir immer mehr Rechte als das Gesetz.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Die vertragliche Garantie weicht häufig vom Gesetz ab; die Garantie darf sogar ganz ausgeschlossen werden (Kap. 2.4, S. 62)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -220,10 +237,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Mangel, Zeitpunkt und Pflichten notiert",
-        "vier Teile des Briefs geplant"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Ben",
+            "text": "Im Teil «Absicht» steht, was ich mit dem Brief erreichen will.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "So erklärt das Lehrmittel die Absicht im Aufbau eines Geschäftsbriefs (Kap. 17.4, S. 398)."
+            }
+          },
+          {
+            "wer": "Ella",
+            "text": "Prüfen muss ich die Ware erst, wenn etwas kaputtgeht.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Die Ware ist nach Erhalt sofort zu prüfen (Prüfungspflicht, Kap. 2.4, S. 61)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -735,10 +769,27 @@
               "nicht_tragfaehig": "Forderung ohne Beleg oder Blick auf den Schein. Nachgeben ohne Bedingung."
             }
           },
-          "fertig_wenn": [
-            "Forderung und Antwort auf Einwand notiert",
-            "beide Wege verglichen und Wahl begründet"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Ronja",
+                "text": "Im Gespräch sucht man besser Lösungen als Schuldige.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Eine Regel der Aussprache: gemeinsame Problemlösung, nicht Schuldige suchen (Kap. 19.2, S. 429)."
+                }
+              },
+              {
+                "wer": "Milan",
+                "text": "«Sie haben mir Schrott verkauft» bringt mehr als ein Ich-Satz.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Das Lehrmittel rät zu Ich-Botschaften statt Du-Botschaften (Kap. 19.2, S. 429). Ein Vorwurf verhärtet eher die Fronten."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -926,10 +977,27 @@
               "nicht_tragfaehig": "Forderung ohne Beleg oder Blick auf den Schein. Nachgeben ohne Bedingung."
             }
           },
-          "fertig_wenn": [
-            "Forderung und Antwort auf Einwand notiert",
-            "beide Wege verglichen und Wahl begründet"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Selma",
+                "text": "Kommt mir der Laden nicht entgegen, kann ich an die Geschäftsleitung.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das ist ein Tipp im Kasten zur Garantie (Kap. 2.4, S. 62)."
+                }
+              },
+              {
+                "wer": "Adrian",
+                "text": "Ist das Gerät kaputt, bekomme ich automatisch ein neues.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Mit der Mängelrüge fordert man: Ersatz, Minderung oder Wandelung (Kap. 2.4, S. 61). Ersatz ist eine Möglichkeit, nicht automatisch."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

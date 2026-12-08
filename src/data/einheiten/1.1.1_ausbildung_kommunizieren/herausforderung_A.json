@@ -172,10 +172,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Vier Botschaften und vier Reaktionen erklärt",
-        "Drei Punkte für die Aussprache genannt"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Konflikte gehören dazu. Wie man sie löst, kann man lernen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Konflikte sind unvermeidbar, ihre Bewältigung ist lernbar (Kap. 1.4, S. 35)."
+            }
+          },
+          {
+            "wer": "Jonas",
+            "text": "Nachgeben ist immer falsch. Das macht nur, wer schwach ist.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Keine der vier Arten ist für sich allein gut oder schlecht; auch Nachgeben kann ein gangbarer Weg sein (Kap. 1.4, S. 35)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -221,10 +238,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Streitpunkt und beide Ziele notiert",
-        "Vier Botschaften als Deutungen geprüft"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Aylin",
+            "text": "Vor dem Gespräch will ich wissen, was die andere Seite will.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "«Ziele offenlegen» gehört zu den Grundfragen: Was möchten die Konfliktparteien erreichen? (Kap. 1.4, S. 36)."
+            }
+          },
+          {
+            "wer": "Marco",
+            "text": "Ein Satz sagt nur das, was wörtlich drinsteht.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Jede Äusserung hat vier Seiten: Sachinhalt, Selbstkundgabe, Beziehung, Appell (Kap. 19.2, S. 427)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -750,10 +784,27 @@
               "nicht_tragfaehig": "Nur «Ich habe ein Recht auf meine Woche» oder nur «Der Betrieb bestimmt» – ohne Seite, ohne die andere Seite des Konflikts, ohne Mindestziel."
             }
           },
-          "fertig_wenn": [
-            "Entscheid mit Grund notiert",
-            "Ziel und Mindestziel genannt"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lea",
+                "text": "Bis 20 habe ich mindestens fünf Wochen Ferien im Jahr.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Lernende haben bis zum vollendeten 20. Altersjahr Anspruch auf mindestens fünf Wochen bezahlte Ferien (Kap. 1.4, S. 33)."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Ferien, die ich nicht nehme, zahlt mir der Betrieb einfach aus.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ferien dürfen nicht durch Geld abgegolten werden (Kap. 1.4, S. 33)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -935,10 +986,27 @@
               "nicht_tragfaehig": "Nur «Ich habe ein Recht auf meine Woche» oder nur «Der Betrieb bestimmt» – ohne Fundstelle, ohne die andere Seite, ohne Mindestziel."
             }
           },
-          "fertig_wenn": [
-            "Entscheid mit Grund notiert",
-            "Ziel und Mindestziel genannt"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lea",
+                "text": "Bis 20 habe ich mindestens fünf Wochen Ferien im Jahr.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Lernende haben bis zum vollendeten 20. Altersjahr Anspruch auf mindestens fünf Wochen bezahlte Ferien (Kap. 1.4, S. 33)."
+                }
+              },
+              {
+                "wer": "Dario",
+                "text": "Ferien, die ich nicht nehme, zahlt mir der Betrieb einfach aus.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Ferien dürfen nicht durch Geld abgegolten werden (Kap. 1.4, S. 33)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

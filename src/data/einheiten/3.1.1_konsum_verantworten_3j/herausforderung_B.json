@@ -169,10 +169,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "drei Kostenarten mit Beispielen erklärt",
-        "Schuldenspirale an der offenen Rechnung gezeigt"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "aussagen": [
+          {
+            "wer": "Amar",
+            "text": "Krankenkasse und Handy-Abo gehören zu den fixen Kosten.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Beide stehen im Lehrmittel bei den festen Kosten, die gleich bleiben (Kap. 2.2, S. 48)."
+            }
+          },
+          {
+            "wer": "Jil",
+            "text": "Rückstellungen sind das Geld, das Ende Monat zufällig übrig bleibt.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Rückstellungen sind eine geplante Ausgabengruppe im Budget, z. B. Zahnarzt, Ferien, Steuern (Kap. 2.2, S. 48). Was übrig bleibt, zeigt der Saldo."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -217,11 +234,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Budget mit Saldo und Engpass",
-        "Angebot mit Gesamtkosten und erstem Monat",
-        "Vertragsform und Eigentum mit Kap. 8.1 geklärt"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Tim",
+            "text": "Zuerst schreibe ich alle Einnahmen auf, erst dann die Ausgaben.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Beim Budget werden zunächst sämtliche Einnahmen notiert, dann die Kosten (Kap. 2.2, S. 48)."
+            }
+          },
+          {
+            "wer": "Lea",
+            "text": "Ich nehme einfach die Zahlen aus einem Beispiel. Das geht schneller.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Ein Budget braucht eigene, realistische Zahlen (Merkpunkte, Kap. 2.2, S. 48). Fehlende Beträge darf man schätzen."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -847,11 +880,27 @@
               "nicht_tragfaehig": "Nur Rückstellungen streichen; Regeln ohne Überprüfbarkeit («Ich will sparsamer sein»); den Einwand übergehen."
             }
           },
-          "fertig_wenn": [
-            "zwei bis drei Anpassungen mit Grund",
-            "zwei überprüfbare Wenn-dann-Regeln",
-            "Einwand beantwortet und Folge genannt"
-          ]
+          "stimmen": {
+            "form": "chat",
+            "aussagen": [
+              {
+                "wer": "Ilir",
+                "text": "Ein Budget bringt nur etwas, wenn ich Ende Monat nachschaue.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Ohne Kontrolle ist ein Budget nutzlos; die Ausgaben werden Ende Monat mit dem Budget verglichen (Kap. 2.2, S. 48)."
+                }
+              },
+              {
+                "wer": "Sophie",
+                "text": "Wer eine Rechnung nicht zahlen kann, kann nichts mehr abmachen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Das Lehrmittel rät, mit den Gläubigern Kontakt aufzunehmen und andere Rückzahlungsvarianten festzulegen (Kap. 8.2, S. 199)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

@@ -158,10 +158,27 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "bei jedem Weg steht, wer ihn nutzen darf",
-        "Bund und Kanton bei der Initiative unterschieden"
-      ]
+      "stimmen": {
+        "form": "sprechblasen",
+        "aussagen": [
+          {
+            "wer": "Elias",
+            "text": "Meinungsfreiheit habe ich, auch wenn ich noch nicht abstimmen darf.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Meinungsfreiheit ist ein Menschenrecht und gilt für alle Menschen; Wahl- und Stimmrecht sind politische Rechte (Kap. 3.2, S. 94)."
+            }
+          },
+          {
+            "wer": "Jana",
+            "text": "Stimmrecht und Wahlrecht sind eigentlich dasselbe.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Mit dem Stimmrecht sagt man Ja oder Nein zu einer Sachvorlage, mit dem Wahlrecht wählt man Personen oder wird gewählt (Kap. 3.2, S. 95)."
+            }
+          }
+        ]
+      }
     },
     {
       "nr": 2,
@@ -210,10 +227,28 @@
           }
         ]
       },
-      "fertig_wenn": [
-        "Anliegen in einem Satz",
-        "offene und verschlossene Wege begründet"
-      ]
+      "stimmen": {
+        "form": "chat",
+        "titel": "Klassenchat",
+        "aussagen": [
+          {
+            "wer": "Selin",
+            "text": "Eine Petition kann jede staatliche Tätigkeit betreffen.",
+            "loesung": {
+              "stimmt": true,
+              "warum": "Gegenstand der Eingabe kann jede staatliche Tätigkeit sein (Kap. 6.4, S. 170)."
+            }
+          },
+          {
+            "wer": "Dario",
+            "text": "Stimm- und Wahlrecht gibt es nur auf Bundesebene.",
+            "loesung": {
+              "stimmt": false,
+              "warum": "Das Stimm- und Wahlrecht gilt für jede Ebene: Bund, Kanton und Gemeinde (Kap. 3.2, S. 95)."
+            }
+          }
+        ]
+      }
     }
   ],
   "handlungsprodukt": {
@@ -763,10 +798,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Regel und Fundstelle oder eine Antwort, die nur «Petition ist gut» sagt, ohne zu klären, ob sie vor dem Entscheid wirkt."
             }
           },
-          "fertig_wenn": [
-            "Weg begründet und Grenze genannt",
-            "entscheidende Stelle genannt"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lina",
+                "text": "Eine Petition muss ich schriftlich einreichen.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Die Petition richtet schriftlich Bitten, Anregungen oder Beschwerden an Behörden (Kap. 6.4, S. 170)."
+                }
+              },
+              {
+                "wer": "Marco",
+                "text": "Mit genug Unterschriften muss die Behörde die Petition umsetzen.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die Behörde muss die Petition nur zur Kenntnis nehmen; eine Antwort ist nicht vorgeschrieben, eine Umsetzung schon gar nicht (Kap. 6.4, S. 170)."
+                }
+              }
+            ]
+          }
         }
       ],
       "kasten_s4": {
@@ -953,10 +1005,27 @@
               "nicht_tragfaehig": "Ein Entscheid ohne Fundstelle, mit nur einer Seite oder mit dem Vorstoss als eigenem Weg, obwohl er im Beitrag (01:40) Gewählten vorbehalten ist."
             }
           },
-          "fertig_wenn": [
-            "Weg begründet und Grenze genannt",
-            "entscheidende Stelle genannt"
-          ]
+          "stimmen": {
+            "form": "sprechblasen",
+            "aussagen": [
+              {
+                "wer": "Lina",
+                "text": "Im Beitrag reicht das Jugendparlament weiter nur Petitionen ein.",
+                "loesung": {
+                  "stimmt": true,
+                  "warum": "Das Jugendparlament kann weiterhin nur Petitionen einreichen; der Vorstoss für mehr Rechte kam nicht durch (Beitrag, 00:13)."
+                }
+              },
+              {
+                "wer": "Marco",
+                "text": "Eine Petition muss die Behörde schriftlich beantworten.",
+                "loesung": {
+                  "stimmt": false,
+                  "warum": "Die Behörde muss sie nur zur Kenntnis nehmen, eine Antwort ist nicht vorgeschrieben; in der Praxis wird geantwortet (Kap. 6.4, S. 170)."
+                }
+              }
+            ]
+          }
         }
       ],
       "quellen": [

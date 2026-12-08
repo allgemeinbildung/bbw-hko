@@ -4,7 +4,7 @@
 // unverändert. Wo ein Baustein mehr zeigt als die 12-Seiten-Form will, bekommt er eine
 // reduzierte Kopie von `sit` (z. B. Kriterien ohne Indikator), nie einen neuen Schalter.
 
-import { AlignmentType, LeaderType, Tab, TabStopType, Paragraph, TextRun, Table, TableRow, BorderStyle, LineRuleType, ShadingType, WidthType, HeightRule, VerticalAlign } from 'docx'
+import { AlignmentType, LeaderType, Tab, TabStopType, Paragraph, TextRun, Table, TableRow, TableCell, BorderStyle, LineRuleType, ShadingType, WidthType, HeightRule, VerticalAlign } from 'docx'
 import type { Fundzeilen, Leitfrage, Methode, SituationJson } from './types'
 import { COLOR, kaestchen, kaestchenStil, p, spacer, tcell } from './docx-primitives'
 import { KAESTCHEN_MM, karoFeld } from './docx-raster'
@@ -15,7 +15,7 @@ import { begriffsnetzTabelle, checklisteZweispaltigDocx, glossarBlock } from './
 import { beispielBandDocx } from './docx-produkt-bild-v42'
 import { grafikArt } from '../../components/einheiten/docs/heft-v42/produkt-grafik'
 import { rollenVon, rollenZeile } from './rollen'
-import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, TABELLE_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_ANWEISUNG, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_TITEL, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from './v42-profil'
+import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, TABELLE_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_CHAT_NAME, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from './v42-profil'
 
 type Block = Paragraph | Table
 const S = S12
@@ -31,49 +31,59 @@ function schritteTeilen(sit: SituationJson) {
   return istPruefSchritt(letzter) ? { auftrag: alle.slice(0, -1), pruefen: letzter, nrPruefen: alle.length - 1 } : { auftrag: alle, pruefen: undefined, nrPruefen: -1 }
 }
 
+/** Höhe einer Schreiblinie im Klassenchat in mm. */
+const CHAT_LINIE_MM = 4.2
+
 /**
- * Kasten «Stimmen aus der Klasse» (`Leitfrage.stimmen`) in der Hilfespalte — Gegenstück zu `Stimmen`
- * in seiten-12.tsx. Ein Kasten wie die übrigen (Akzentlinie links), darin Tabellen mit Zellrand als
- * Sprechblasen (keine schwebenden Formen). Kontur statt Farbe. Die Lösung steht nie hier.
- * Zwischen zwei Tabellen steht immer ein Absatz, sonst verschmilzt sie Word zu einer.
+ * Kasten «Klassenchat» (`Leitfrage.stimmen`) in der Hilfespalte — Gegenstück zu `Stimmen` in
+ * seiten-12.tsx, als Handy vereinfacht: eine Zelle mit kräftigem Rand (Word kennt keine runden Ecken),
+ * darin je Aussage eine Nachricht (links, Daumen mit Ankreuzkästchen) und die eigene Antwort (rechts,
+ * «weil …» auf zwei Linien, mit `drei` auf drei). Tabellen statt schwebender Formen; zwischen zwei
+ * Tabellen steht immer ein Absatz, sonst verschmilzt sie Word zu einer. Die Lösung steht nie hier.
  */
-function stimmenDocx(st: ReturnType<typeof stimmenVon>, ctx: HeftDocxKontext): Block[] {
+function stimmenDocx(st: ReturnType<typeof stimmenVon>, drei = false): Block[] {
   if (!st) return []
-  const chat = st.form === 'chat'
-  const kontur = (size: number) => ({ style: BorderStyle.SINGLE, size, color: COLOR.inkSoft })
-  const T = 18
-  const inhalt: Block[] = [p(STIMMEN_ANWEISUNG, { run: { bold: true, size: T }, spacing: { after: 80, line: 260, lineRule: LineRuleType.AUTO }, keepNext: true })]
-  if (chat) {
-    inhalt.push(new Table({
-      width: pct(100),
-      rows: [new TableRow({ cantSplit: true, children: [tcell(p(st.titel ?? STIMMEN_CHAT_NAME, { run: { bold: true, size: 16, font: 'Consolas' }, spacing: { after: 0 } }), { shading: { type: ShadingType.CLEAR, fill: 'FFFFFF', color: 'auto' }, borders: { top: kontur(6), bottom: kontur(6), left: kontur(6), right: kontur(6) }, margins: { top: 40, bottom: 40, left: 100, right: 100 } })] })],
-    }))
-  }
+  const kontur = (size: number, color: string = COLOR.inkSoft) => { const k = { style: BorderStyle.SINGLE, size, color }; return { top: k, bottom: k, left: k, right: k } }
+  const weiss = { type: ShadingType.CLEAR, fill: 'FFFFFF', color: 'auto' }
+  const ohne = { top: KEIN, bottom: KEIN, left: KEIN, right: KEIN }
+  const T = 17
+  // Eine Tabelle für alle Nachrichten (Spalten Einzug · Mitte · Einzug): so braucht es zwischen den
+  // Blasen keine Trennabsätze, und die Höhe bleibt nahe bei der früheren Form mit Ankreuzkästchen.
+  const BREITE = 3900
+  const EINZUG = 260
+  const BLASE_TWIPS = BREITE - EINZUG - 180
+  const zelle = (inhalt: Paragraph[], breite: number, span: number, borders: any, rand = 20) => new TableCell({ children: inhalt, columnSpan: span, width: { size: breite, type: WidthType.DXA }, borders, shading: weiss, margins: { top: rand, bottom: rand, left: 80, right: 80 } })
+  const leer = () => zelle([p('', { spacing: { after: 0, line: 20, lineRule: LineRuleType.EXACT } })], EINZUG, 1, ohne, 0)
+  const rows: TableRow[] = []
   st.aussagen.forEach((a, i) => {
-    const rechts = chat && i % 2 === 1
-    if (chat) inhalt.push(p(a.wer, { run: { size: 15, font: 'Consolas', bold: true, color: COLOR.inkSoft }, alignment: rechts ? AlignmentType.RIGHT : AlignmentType.LEFT, spacing: { before: 60, after: 10 }, keepNext: true }))
-    inhalt.push(new Table({
-      width: pct(chat ? 88 : 100),
-      alignment: rechts ? AlignmentType.RIGHT : AlignmentType.LEFT,
-      rows: [new TableRow({
-        cantSplit: true,
-        children: [tcell(p([...(chat ? [] : [new TextRun({ text: `${a.wer}: `, bold: true, size: T })]), new TextRun({ text: a.text, size: T })], { spacing: { after: 0, line: 252, lineRule: LineRuleType.AUTO } }), {
-          shading: { type: ShadingType.CLEAR, fill: 'FFFFFF', color: 'auto' },
-          borders: { top: kontur(rechts ? 12 : 6), bottom: kontur(rechts ? 12 : 6), left: kontur(rechts ? 12 : 6), right: kontur(rechts ? 12 : 6) },
-          margins: { top: 50, bottom: 50, left: 90, right: 90 },
-        })],
-      })],
-    }))
-    // Ankreuzen und «weil …» auf einer Schreiblinie (03.12.2026): zwei Zeilen kosteten in Word je Stimme ~6 mm,
-    // das schob S. 6 (LF3 c) in 1.3.1 ohne Medien auf eine eigene Seite.
-    inhalt.push(new Paragraph({
-      children: [kaestchen(), new TextRun({ text: ` ${STIMMEN_JA}   `, size: T }), kaestchen(), new TextRun({ text: ` ${STIMMEN_NEIN}   ${STIMMEN_WEIL}`, size: T })],
-      style: kaestchenStil(20),
-      border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: COLOR.inkSoft, space: 1 } },
-      spacing: { before: 60, after: i < st.aussagen.length - 1 ? 80 : 0, line: 400, lineRule: LineRuleType.EXACT },
-    }))
+    if (i > 0) rows.push(new TableRow({ height: { value: Math.round(0.8 * MM_TWIPS), rule: HeightRule.EXACT }, children: [zelle([p('', { spacing: { after: 0, line: 20, lineRule: LineRuleType.EXACT } })], BREITE, 3, ohne, 0)] }))
+    rows.push(new TableRow({ cantSplit: true, children: [zelle([
+      new Paragraph({
+        children: [
+          new TextRun({ text: a.wer, bold: true, size: 14, font: 'Consolas', color: COLOR.inkSoft }),
+          new TextRun({ children: [new Tab()] }),
+          new TextRun({ text: '👍', size: 18, font: 'Segoe UI Symbol' }), kaestchen(),
+          new TextRun({ text: '    👎', size: 18, font: 'Segoe UI Symbol' }), kaestchen(),
+        ],
+        style: kaestchenStil(20),
+        tabStops: [{ type: TabStopType.RIGHT, position: BLASE_TWIPS }],
+        spacing: { before: 0, after: 0, line: Math.round(4.4 * MM_TWIPS), lineRule: LineRuleType.EXACT },
+      }),
+      p(a.text, { run: { size: T }, spacing: { after: 0, line: 228, lineRule: LineRuleType.AUTO } }),
+    ], BREITE - EINZUG, 2, kontur(6)), leer()] }))
+    const linie = (n: number) => new Paragraph({
+      children: [...(n === 0 ? [new TextRun({ text: `${STIMMEN_WEIL} `, size: T })] : []), new TextRun({ children: [new Tab()], color: '999999' })],
+      tabStops: [{ type: TabStopType.RIGHT, position: BLASE_TWIPS, leader: LeaderType.UNDERSCORE }],
+      spacing: { before: 0, after: 0, line: Math.round(CHAT_LINIE_MM * MM_TWIPS), lineRule: LineRuleType.EXACT },
+    })
+    rows.push(new TableRow({ cantSplit: true, children: [leer(), zelle(Array.from({ length: drei ? 3 : 2 }, (_, n) => linie(n)), BREITE - EINZUG, 2, kontur(12))] }))
   })
-  return [kastenDocx(chat ? STIMMEN_TITEL : st.titel ?? STIMMEN_TITEL, inhalt, ctx, undefined, 'FFFFFF')]
+  const inhalt: Block[] = [
+    new Paragraph({ children: [new TextRun({ text: (st.form === 'chat' && st.titel) || STIMMEN_CHAT_NAME, bold: true, size: 15, font: 'Consolas' }), new TextRun({ text: '  · Stimmt das?', size: 14, color: COLOR.inkSoft })], alignment: AlignmentType.CENTER, border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: COLOR.inkSoft, space: 1 } }, spacing: { before: 0, after: 30 }, keepNext: true }),
+    new Table({ width: { size: BREITE, type: WidthType.DXA }, columnWidths: [EINZUG, BREITE - 2 * EINZUG, EINZUG], rows }),
+    new Paragraph({ children: [], spacing: { before: 0, after: 0, line: 40, lineRule: LineRuleType.EXACT } }),
+  ]
+  return [new Table({ width: pct(100), rows: [new TableRow({ children: [tcell(inhalt, { shading: weiss, borders: kontur(18, COLOR.ink), margins: { top: 20, bottom: 20, left: 60, right: 60 } })] })] })]
 }
 
 /**
@@ -204,7 +214,7 @@ const abschnitt = (titel: string, teil: Omit<HilfeAbschnitt, 'titel'>): HilfeAbs
 const nurText = (liste?: string[]) => (liste ?? []).filter(Boolean)
 
 /** Inhalt des Panels, in der Reihenfolge des HTML (So gehen Sie vor · Sätze · Wörter · Ins Produkt · Stimmen). */
-function hilfenDocx(abs: HilfeAbschnitt[], st: ReturnType<typeof stimmenVon>, ctx: HeftDocxKontext, fertig: string[] = []): Block[] {
+function hilfenDocx(abs: HilfeAbschnitt[], st: ReturnType<typeof stimmenVon>, ctx: HeftDocxKontext, fertig: string[] = [], drei = false): Block[] {
   const lauf = { size: 18, color: COLOR.inkSoft }
   const els: Block[] = []
   abs.forEach((a, i) => {
@@ -215,7 +225,7 @@ function hilfenDocx(abs: HilfeAbschnitt[], st: ReturnType<typeof stimmenVon>, ct
     if (a.text) els.push(p(a.text, { run: a.kursiv ? { ...lauf, italics: true, size: 16 } : lauf, spacing: { after: 0 } }))
     a.woerter?.filter((w) => w?.wort).forEach((w) => els.push(p([new TextRun({ text: `${w.wort}: `, bold: true, size: 18, color: COLOR.ink }), new TextRun({ text: w.erklaerung, ...lauf })], { spacing: { after: 30 } })))
   })
-  const stDocx = stimmenDocx(st, ctx)
+  const stDocx = stimmenDocx(st, drei)
   if (stDocx.length) els.push(...(els.length ? [new Paragraph({ children: [], spacing: { before: 0, after: 0, line: 100, lineRule: LineRuleType.EXACT } })] : []), ...stDocx)
   const fw = fertigDocx(fertig, ctx)
   if (fw.length) els.push(...(els.length ? [new Paragraph({ children: [], spacing: { before: 0, after: 0, line: 100, lineRule: LineRuleType.EXACT } })] : []), ...fw)
@@ -239,12 +249,19 @@ function hilfenMm(abs: HilfeAbschnitt[], st: ReturnType<typeof stimmenVon>, fert
     a.woerter?.filter((w) => w?.wort).forEach((w) => { mm += zeilenZahl(`${w.wort}: ${w.erklaerung}`, ZEICHEN_PANEL) * ZEILE_MM + 0.6 })
   })
   if (st) {
-    const chat = st.form === 'chat'
-    mm += (abs.length ? 3.2 : 0) + 4.5 + 2 * ZEILE_MM + 1.5 + (chat ? 7 : 0)
-    st.aussagen.forEach((a) => { mm += zeilenZahl(chat ? a.text : `${a.wer}: ${a.text}`, ZEICHEN_PANEL - 6) * ZEILE_MM + 2.4 + 8 + (chat ? 4.2 : 0) }) // Ankreuzen + «weil …» auf einer Linie
+    mm += (abs.length ? 3.2 : 0) + 6 // Rahmen und Kopfzeile
+    st.aussagen.forEach((a) => { mm += zeilenZahl(a.text, ZEICHEN_PANEL - 4) * 3.7 + 5.5 + 2 * CHAT_LINIE_MM + 1.5 }) // Nachricht mit Daumen, zwei Schreiblinien
   }
   if (fertig.length) mm += (abs.length || st ? 3.2 : 0) + fertigMm(fertig)
   return mm
+}
+
+/**
+ * Dritte Schreiblinie im Klassenchat: nur wenn das Feld daneben die Zeile deutlich höher macht als
+ * das Panel mit zwei Linien (Word kennt kein «wächst mit», darum aus der Schätzung; sie ist rund 15 % zu hoch).
+ */
+function dritteLinie(st: ReturnType<typeof stimmenVon>, panelMm: number, feldMm: number, maxMm = Infinity): boolean {
+  return !!st && Math.min(maxMm, feldMm) - panelMm * 0.85 >= st.aussagen.length * CHAT_LINIE_MM + 6
 }
 
 /** Denkhilfe (S. 7, Spur ohne Medien): drei Fundzeilen à {@link FUNDZEILE_MM} mm statt Tabelle; die Spaltenköpfe werden zu Etiketten. */
@@ -317,7 +334,7 @@ function lf12(lf: Leitfrage, ctx: HeftDocxKontext, mm: number, abs: HilfeAbschni
   const mitPanel = abs.length > 0 || !!st || fertig.length > 0
   return [
     ...frageKopf(opts.nrLabel ?? `LF${lf.nr}`, lf.text, ctx, lf),
-    ...feldMitPanel({ mm, panel: mitPanel ? hilfenDocx(abs, st, ctx, fertig) : [], panelMm: hilfenMm(abs, st, fertig), vor: opts.vor, vorMm: opts.vorMm, feld: (h, b) => [karoFeld(b, h, ctx.akzent)] }),
+    ...feldMitPanel({ mm, panel: mitPanel ? hilfenDocx(abs, st, ctx, fertig, dritteLinie(st, hilfenMm(abs, st, fertig), mm + (opts.vorMm ?? 0) + 2)) : [], panelMm: hilfenMm(abs, st, fertig), vor: opts.vor, vorMm: opts.vorMm, feld: (h, b) => [karoFeld(b, h, ctx.akzent)] }),
     spacer(60),
   ]
 }
@@ -491,7 +508,7 @@ function frageDocx(lf: Leitfrage, i: number, mm: number, ctx: HeftDocxKontext, w
     ...feldMitPanel({
       mm: separat ? 28 : mm,
       maxMm,
-      panel: mitPanel ? hilfenDocx(abs, st, ctx, fertig) : [],
+      panel: mitPanel ? hilfenDocx(abs, st, ctx, fertig, dritteLinie(st, hilfenMm(abs, st, fertig), (separat ? 28 : mm) + 2, maxMm)) : [],
       panelMm: hilfenMm(abs, st, fertig),
       feld: (h, b) => separat ? wichtigstesDocx(separat.wichtigstes, h - 3, b, ctx) : fund ? fundzeilenDocx(fund, h, b, ctx) : [karoFeld(b, h, ctx.akzent)],
     }),
