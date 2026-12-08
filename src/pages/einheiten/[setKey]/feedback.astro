@@ -201,6 +201,16 @@ const offenDateien = Array.isArray(offen?.idee_dateien) ? offen!.idee_dateien : 
           <p id="idee-upload-hint" class="text-xs text-amber-600 hidden">Speichere zuerst als Entwurf, um Dateien hochzuladen.</p>
           <input type="file" multiple data-sammeln id="idee-files" accept=".pdf,.html,.htm,.doc,.docx" class="text-sm text-slate-600" />
         </div>
+        <div class="mt-4">
+          <span class="field-label block mb-1">Mitautor:innen <span class="font-normal normal-case text-slate-400">— optional</span></span>
+          <p class="text-xs text-slate-500 mb-2">Bis zu drei Personen mit Konto, die mit dir angepasst haben. Sie sehen deine Anpassung und die Dateien, nicht deine Bewertung.</p>
+          <div id="autor-liste" class="space-y-1 mb-2"></div>
+          <div id="autor-eingabe">
+            <input type="text" inputmode="email" autocomplete="off" id="autor-suche" class="input" aria-label="Mitautor:in suchen" placeholder="E-Mail oder Name (mind. 3 Zeichen)" />
+            <div id="autor-treffer" class="mt-1 space-y-1"></div>
+            <p id="autor-hinweis" class="mt-1 text-xs text-slate-500"></p>
+          </div>
+        </div>
       </section>
 
       <!-- Bewertung (unverändert beibehalten) -->
@@ -444,6 +454,61 @@ const offenDateien = Array.isArray(offen?.idee_dateien) ? offen!.idee_dateien : 
       b.querySelectorAll('.radio-pill').forEach((p) => p.addEventListener('click', () => zeigeKommentar(b.dataset.feld)))
     })
 
+    // ── Mitautor:innen (nur bei «angepasst») ─────────────────────────────
+    // Namen kommen aus Konten: immer textContent, nie innerHTML.
+    let mitautoren = Array.isArray(existingRow?.eigen_mitautoren) ? [...existingRow.eigen_mitautoren] : []
+    const autorSuche = document.getElementById('autor-suche')
+    const autorTreffer = document.getElementById('autor-treffer')
+    const autorHinweis = document.getElementById('autor-hinweis')
+    let autorTimer = null
+
+    function autorKnopf(text, klasse, onClick) {
+      const b = document.createElement('button')
+      b.type = 'button'
+      b.className = klasse
+      b.textContent = text
+      b.addEventListener('click', onClick)
+      return b
+    }
+    function renderAutoren() {
+      const liste = document.getElementById('autor-liste')
+      liste.replaceChildren(...mitautoren.map((m) => {
+        const zeile = document.createElement('div')
+        zeile.className = 'flex items-center justify-between gap-3 text-sm bg-white border border-slate-200 rounded px-3 py-1.5'
+        const name = document.createElement('span')
+        name.className = 'truncate'
+        name.textContent = `${m.name} · ${m.email}`
+        zeile.append(name, autorKnopf('Entfernen', 'text-red-500 hover:text-red-700 text-xs shrink-0', () => {
+          mitautoren = mitautoren.filter((x) => x.id !== m.id)
+          renderAutoren()
+        }))
+        return zeile
+      }))
+      document.getElementById('autor-eingabe').classList.toggle('hidden', mitautoren.length >= 3)
+    }
+    async function autorenSuchen() {
+      const q = autorSuche.value.trim()
+      autorHinweis.textContent = ''
+      if (q.length < 3) { autorTreffer.replaceChildren(); return }
+      const res = await fetch('/api/mitautoren?q=' + encodeURIComponent(q)).catch(() => null)
+      if (q !== autorSuche.value.trim()) return // überholte Antwort
+      if (!res || !res.ok) { autorTreffer.replaceChildren(); autorHinweis.textContent = 'Die Suche ist gerade nicht verfügbar.'; return }
+      const { data } = await res.json()
+      if (!data.length) autorHinweis.textContent = 'Kein Konto gefunden. Die Person muss auf der Plattform registriert sein.'
+      autorTreffer.replaceChildren(...data
+        .filter((t) => !mitautoren.some((m) => m.id === t.id))
+        .map((t) => autorKnopf(`${t.name} · ${t.email}`, 'block w-full text-left px-3 py-1.5 text-sm bg-white border border-slate-200 rounded hover:bg-slate-50', () => {
+          if (mitautoren.length >= 3) return
+          mitautoren.push(t)
+          autorSuche.value = ''
+          autorTreffer.replaceChildren()
+          renderAutoren()
+        })))
+    }
+    autorSuche.addEventListener('input', () => { clearTimeout(autorTimer); autorTimer = setTimeout(autorenSuchen, 300) })
+    autorSuche.addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault() })
+    renderAutoren()
+
     // State: feedback row id returned after first save — bzw. die bestehende,
     // noch änderbare Rückmeldung aus dem Frontmatter (Wiederaufnahme).
     let savedFeedbackId = existingRow?.id ?? null
@@ -520,6 +585,7 @@ const offenDateien = Array.isArray(offen?.idee_dateien) ? offen!.idee_dateien : 
         if (t) kommentare[el.dataset.kommentar] = t
       })
       obj.bewertung_kommentare = Object.keys(kommentare).length ? kommentare : null
+      obj.eigen_mitautoren = obj.feedback_art === 'angepasst' ? mitautoren.map((m) => m.id) : []
       return obj
     }
 

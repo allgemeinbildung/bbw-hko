@@ -5,6 +5,7 @@ import LP from '../../../layouts/LP.astro'
 import TextMitLinks from '../../../components/TextMitLinks.astro'
 import { getAccess, bounceKt1 } from '../../../lib/auth'
 import { alsMitautor } from '../../../lib/mitautoren'
+import { einheitById } from '../../../lib/einheiten'
 
 const access = await getAccess(Astro)
 if (!access) return Astro.redirect('/login')
@@ -22,6 +23,10 @@ const knFormat: Record<string, string> = {
   andere: 'Andere',
 }
 const lehrgang: Record<string, string> = { 'EBA': 'EBA 2-jährig', 'EFZ-3J': 'EFZ 3-jährig', 'EFZ-4J': 'EFZ 4-jährig' }
+const angepasst = row.feedback_art === 'angepasst'
+const titelSeite = angepasst
+  ? `Angepasste Einheit: ${einheitById(row.einheit_id)?.einheit_titel ?? row.einheit_id}`
+  : (row.eigen_titel || 'Ohne Titel')
 const e = row.eigen_erweitert ?? {}
 const liste = (v: unknown) => (Array.isArray(v) ? v : [])
 const kopf = [
@@ -33,6 +38,7 @@ const kopf = [
   row.dauer_lektionen && `${row.dauer_lektionen} Lektionen`,
 ].filter(Boolean).join(' · ')
 const abschnitte: [string, string][] = ([
+  ['Was wurde angepasst', angepasst ? row.eigene_anpassungen : ''],
   ['Herausforderung', row.eigen_handlungssituation],
   ['Handlungsprodukt', row.eigen_handlungsprodukt],
   ['Kompetenznachweis', [knFormat[row.eigen_kn_format], row.eigen_kn_aufgabe].filter(Boolean).join('\n')],
@@ -48,10 +54,10 @@ const abschnitte: [string, string][] = ([
 const dateien = liste(row.idee_dateien)
 const links = liste(row.eigen_links)
 ---
-<LP title={row.eigen_titel || 'Eigenes Material'}>
+<LP title={titelSeite}>
   <div class="max-w-3xl mx-auto">
     <a href="/meine-materialien" class="text-sm text-slate-500 hover:text-slate-700">← Meine Materialien</a>
-    <h1 class="text-2xl font-semibold mt-2 mb-1">{row.eigen_titel || 'Ohne Titel'}</h1>
+    <h1 class="text-2xl font-semibold mt-2 mb-1">{titelSeite}</h1>
     <p class="text-sm text-slate-500 mb-1">
       Von {row.urheber}, mit {liste(row.eigen_mitautoren).map((m: any) => m.name).join(', ')}
     </p>

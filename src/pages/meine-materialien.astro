@@ -3,6 +3,7 @@ import LP from '../layouts/LP.astro'
 import MaterialCard from '../components/MaterialCard.astro'
 import { getAccess, bounceKt1 } from '../lib/auth'
 import { alsMitautor } from '../lib/mitautoren'
+import { einheitById } from '../lib/einheiten'
 
 const access = await getAccess(Astro)
 if (!access) return Astro.redirect('/login')
@@ -109,7 +110,7 @@ const count = (materials?.length ?? 0) + eigene.length + mitautor.length
               <span class={`text-xs font-medium px-2 py-0.5 rounded-full ${st.cls}`}>{st.text}</span>
               {m.eigen_thema_nr && <span class="thema-chip" data-thema={m.eigen_thema_nr}>T{m.eigen_thema_nr}</span>}
             </div>
-            <div class="font-medium text-slate-900">{m.eigen_titel || 'Ohne Titel'}</div>
+            <div class="font-medium text-slate-900">{m.feedback_art === 'angepasst' ? `Angepasste Einheit: ${einheitById(m.einheit_id)?.einheit_titel ?? m.einheit_id}` : (m.eigen_titel || 'Ohne Titel')}</div>
             <div class="text-xs text-slate-500">Von {m.urheber} · {dateFmt.format(new Date(m.updated_at ?? m.created_at))}</div>
             <a href={`/meine-materialien/mitautor/${m.id}`} class="mt-auto text-center py-1.5 text-sm border border-slate-300 rounded-md hover:bg-slate-50 text-slate-600 transition">Ansehen</a>
           </div>

@@ -1,5 +1,6 @@
 // mitautoren.ts — Verzeichnis der registrierten Lehrpersonen für das Feld
-// «Mitautor:innen» in /eigenes-material (einheit_feedbacks.eigen_mitautoren).
+// «Mitautor:innen» in /eigenes-material und beim Bogen zu angepassten Einheiten
+// (einheit_feedbacks.eigen_mitautoren).
 //
 // Nur serverseitig: E-Mail-Adressen stehen in auth.users, dafür braucht es den
 // Service-Role-Client. Der Client schickt ausschliesslich Konto-IDs; Name und
@@ -52,7 +53,7 @@ export async function setzeMitautoren(update: Record<string, unknown>, eigeneId:
 // Schreibwege bleiben unverändert beim Urheber. KT1-Felder (Kommentar,
 // Stellungnahme) gehören nicht in diese Spaltenliste.
 const LESE_SPALTEN =
-  'id, lp_id, status, created_at, updated_at, klasse, abteilung, dauer_lektionen, eigen_titel, ' +
+  'id, lp_id, feedback_art, einheit_id, eigene_anpassungen, status, created_at, updated_at, klasse, abteilung, dauer_lektionen, eigen_titel, ' +
   'eigen_lehrgang, eigen_thema_nr, eigen_lebensbezug_nr, eigen_kompetenz_nrs, eigen_sprachmodus_primaer, ' +
   'eigen_handlungssituation, eigen_handlungsprodukt, eigen_kn_format, eigen_kn_aufgabe, ' +
   'eigen_erweitert, eigen_links, eigen_mitautoren, idee_dateien'
@@ -63,7 +64,7 @@ export async function alsMitautor(userId: string, rowId?: string): Promise<any[]
   let query = admin
     .from('einheit_feedbacks')
     .select(LESE_SPALTEN)
-    .eq('feedback_art', 'eigenes')
+    .in('feedback_art', ['eigenes', 'angepasst'])
     .neq('lp_id', userId)
     .contains('eigen_mitautoren', JSON.stringify([{ id: userId }]))
   if (rowId) query = query.eq('id', rowId)
