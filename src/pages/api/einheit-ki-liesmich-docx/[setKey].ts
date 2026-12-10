@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro'
-import { loadEinheit, einheitById } from '../../../lib/einheiten'
+import { loadEinheit, einheitById, istNurKt1, stripDraftComponents } from '../../../lib/einheiten'
 import { buildBegleiterBuffer } from '../../../lib/einheiten/begleiter-builder'
 
 export const GET: APIRoute = async ({ params, request, locals }) => {
@@ -13,7 +13,10 @@ export const GET: APIRoute = async ({ params, request, locals }) => {
   const meta = einheitById(setKey)
   const fullSet = loadEinheit(setKey)
 
-  if (!meta || !fullSet || !fullSet.kiLiesmich?.raw) {
+  // Entwürfe, Archiviertes und Entwurf-Bausteine nur für KT1 — auch über die direkte Adresse.
+  const role = gp?.role === 'kt1' ? 'kt1' : 'lp'
+  const text = meta && fullSet ? stripDraftComponents(fullSet, meta, role).kiLiesmich?.raw : undefined
+  if (!meta || !text || (istNurKt1(meta) && role !== 'kt1')) {
     return new Response('KI-Toolbox-Liesmich nicht gefunden', { status: 404 })
   }
 
@@ -22,7 +25,7 @@ export const GET: APIRoute = async ({ params, request, locals }) => {
   const logoRes = await fetch(`${origin}/logo-bbw-doc.png`)
   const logoPng = logoRes.ok ? await logoRes.arrayBuffer() : new ArrayBuffer(0)
 
-  const buffer = await buildBegleiterBuffer(fullSet.kiLiesmich.raw, logoPng)
+  const buffer = await buildBegleiterBuffer(text, logoPng)
 
   const filename = `${meta.kompetenz_nr}_${meta.slug}_ki-liesmich.docx`
 

@@ -1,6 +1,6 @@
 ---
 import { Marked } from 'marked'
-import { loadEinheit, einheitById } from '../../../lib/einheiten'
+import { loadEinheit, einheitById, istNurKt1, stripDraftComponents } from '../../../lib/einheiten'
 import { guestGateHtml } from '../../../lib/einheiten/guest-gate'
 import cssRaw from '../../../styles/einheiten-begleiter.css?raw'
 
@@ -26,6 +26,12 @@ if (gateProfile?.role === 'gast') {
     status: 403,
     headers: { 'Content-Type': 'text/html; charset=utf-8' },
   })
+}
+
+// Entwürfe, Archiviertes und Entwurf-Bausteine nur für KT1 (wie beim Begleiter).
+const role = gateProfile?.role === 'kt1' ? 'kt1' : 'lp'
+if (role !== 'kt1' && (istNurKt1(meta) || !stripDraftComponents(fullSet, meta, role).kiLiesmich)) {
+  return Astro.redirect('/einheiten')
 }
 
 const CALLOUT_LABELS: Record<string, string> = {

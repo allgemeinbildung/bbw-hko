@@ -39,6 +39,17 @@ export const KOMPONENTEN_GRUPPEN: Record<string, (keyof EinheitFullSet)[]> = {
   'ki-fluency': ['ki', 'lernprompt', 'lernbegleiter', 'kiLiesmich'],
 }
 
+/**
+ * Texte für Lehrpersonen gehen nie ins Gast-Set: sie tragen Lösungen und KN-Angaben und
+ * stünden sonst im Seitenquelltext. Der Platzhalter hält die gesperrten Knöpfe der Workbench.
+ */
+export function ohneLehrpersonenTexte(set: EinheitFullSet, role: Role): EinheitFullSet {
+  if (role !== 'gast') return set
+  const leer = (x: EinheitFullSet['begleiter']): EinheitFullSet['begleiter'] =>
+    x ? { raw: '-', meta: {} as NonNullable<EinheitFullSet['begleiter']>['meta'] } : null
+  return { ...set, begleiter: leer(set.begleiter), kiLiesmich: leer(set.kiLiesmich) }
+}
+
 /** Menschlich lesbares Label für die KT1-Entwürfe-Übersicht. */
 export const KOMPONENTEN_LABEL: Record<string, string> = {
   'ki-fluency': 'KI-Toolbox',
