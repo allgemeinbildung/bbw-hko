@@ -121,6 +121,8 @@ interface Props {
   readOnly?: boolean
   /** Fork-Pilot (nur kt1 + v4.2, von der Seite gesetzt). Fehlt sie, ist alles wie vorher (Invariante 3). */
   fork?: ForkProp
+  /** Die Einheit hat den neuen, kurzen Begleiter: «Lies mich!» trägt «Neu», bis er geöffnet wurde. */
+  begleiterNeu?: boolean
 }
 
 type DocSel = 'doc-s' | 'doc-austausch' | 'doc-kn-s' | 'doc-kn-lp' | 'doc-ki-1' | 'doc-ki-2' | 'doc-lernprompt' | 'doc-lernbegleiter' | 'doc-dossier' | 'doc-leseblatt' | 'doc-auftragsbogen' | 'doc-loesungen'
@@ -193,7 +195,16 @@ function GatePanel({ kind }: { kind: 'kn' | 'begleiter' | 'ki' | 'loesung' }) {
   )
 }
 
-export default function EinheitWorkbench({ set: dRoh, cssRenderer: cssRendererRoh, logoUrl, feedbackUrl, abgedeckteKompetenzen, defaultAbteilung = '', readOnly = false, fork }: Props) {
+export default function EinheitWorkbench({ set: dRoh, cssRenderer: cssRendererRoh, logoUrl, feedbackUrl, abgedeckteKompetenzen, defaultAbteilung = '', readOnly = false, fork, begleiterNeu = false }: Props) {
+  // Gemerkt wird je Einheit und Gerät; ohne Speicher bleibt «Neu» einfach stehen.
+  const gesehenKey = `hko.begleiter.gesehen.${dRoh.id}`
+  const [begleiterGesehen, setBegleiterGesehen] = useState(() => {
+    try { return localStorage.getItem(gesehenKey) === '1' } catch { return false }
+  })
+  const merkeBegleiter = () => {
+    setBegleiterGesehen(true)
+    try { localStorage.setItem(gesehenKey, '1') } catch {}
+  }
   // Fork-Pilot: Vermerk «Angepasst, nicht von KT1 geprüft» nur in der eigenen Fassung und ihrer Vorschau.
   // Ohne `fork` ist `cssRenderer` derselbe String wie bisher und `abtWord` gleich `abteilung`.
   const vermerk = !!fork && fork.modus !== 'original'
@@ -1041,10 +1052,13 @@ export default function EinheitWorkbench({ set: dRoh, cssRenderer: cssRendererRo
               href={`/einheiten/${d.id}/begleiter`}
               target="_blank"
               rel="noopener noreferrer"
-              title="Lies mich!"
+              title={begleiterNeu && !begleiterGesehen ? 'Lies mich! — neu: kurz, mit Überblick in 5 Minuten' : 'Lies mich!'}
+              onClick={merkeBegleiter}
+              onAuxClick={merkeBegleiter}
             >
               <span className="wb-action-icon" aria-hidden="true">📖</span>
               <span className="wb-action-label">Lies mich!</span>
+              {begleiterNeu && !begleiterGesehen && <span className="wb-neu">Neu</span>}
             </a>
           )
         )}

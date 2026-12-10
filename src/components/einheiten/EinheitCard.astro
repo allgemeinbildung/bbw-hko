@@ -6,6 +6,7 @@
 import type { EinheitIndexEntry } from '../../lib/einheiten/types'
 import { isEntwurf, isArchiviert, einheitById, draftKomponenten, KOMPONENTEN_LABEL, lehrgangLabel, lehrgangShort, isEbaLehrgang } from '../../lib/einheiten'
 import type { Role } from '../../lib/einheiten'
+import { hatNeuenBegleiter } from '../../lib/einheiten/begleiter-neu'
 
 interface Props {
   einheit: EinheitIndexEntry
@@ -20,6 +21,8 @@ const kompetenzen = e.abgedeckte_kompetenzen?.length ? e.abgedeckte_kompetenzen 
 const komponenten = draftKomponenten(e)
 // EBA-Karten tragen die Lehrgang-Farbe (Indigo), EFZ-Karten das BBW-Grün.
 const eba = isEbaLehrgang(e.lehrgang)
+// «Neu» an «Lies mich!», bis die Lehrperson es auf diesem Gerät geöffnet hat.
+const begleiterNeu = role !== 'gast' && hatNeuenBegleiter(e.id)
 const zeigeEntwurf = role === 'kt1' && (isEntwurf(e) || komponenten.length > 0)
 const zeigeArchiv = role === 'kt1' && isArchiviert(e)
 const nachfolgerin = zeigeArchiv && e.ersetzt_durch ? einheitById(e.ersetzt_durch) : undefined
@@ -101,9 +104,28 @@ const bausteine = zeigeEntwurf && isEntwurf(e)
         rel="noopener noreferrer"
         class="text-xs font-medium px-3 py-1.5 rounded-md border transition whitespace-nowrap"
         style="color: var(--lg-dark); border-color: var(--lg); background: var(--lg-tint);"
+        data-begleiter-neu={begleiterNeu ? e.id : undefined}
       >
         Lies mich!
+        {begleiterNeu && <span data-neu class="ml-1 px-1.5 py-px rounded-full text-[10px] font-extrabold uppercase tracking-wide text-white" style="background: var(--lg)">Neu</span>}
       </a>
     )}
   </div>
 </div>
+
+<script>
+  // Derselbe Merker wie im Renderer (EinheitWorkbench): geöffnet heisst nicht mehr neu.
+  document.querySelectorAll<HTMLAnchorElement>('a[data-begleiter-neu]').forEach((a) => {
+    const id = a.dataset.begleiterNeu
+    const key = `hko.begleiter.gesehen.${id}`
+    // Dieselbe Einheit steht in mehreren Lehrgang-Abschnitten: überall entfernen.
+    const weg = () => document.querySelectorAll(`a[data-begleiter-neu="${id}"] [data-neu]`).forEach((n) => n.remove())
+    try { if (localStorage.getItem(key) === '1') weg() } catch {}
+    const merke = () => {
+      weg()
+      try { localStorage.setItem(key, '1') } catch {}
+    }
+    a.addEventListener('click', merke)
+    a.addEventListener('auxclick', merke)
+  })
+</script>
