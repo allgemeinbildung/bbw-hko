@@ -1,0 +1,149 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Die erste eigene Franchise wählen und merken, dass eine Versicherung nicht jede Rechnung übernimmt. Die Lernenden entscheiden an zwei Fällen, welches Risiko sie selbst tragen, was sie absichern und wofür sie trotzdem einstehen.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Kap. 4.1, 4.2, Rechner, Blatt; mit Medien QR S. {quelle}.",
+      "Situation lesen, die zwei Jahresprämien ausrechnen, erste Antwort.",
+      "LF1: Begriffe klären. LF2: erst die Regel in einem Satz, dann zehn Zahlen."
+    ],
+    "B": [
+      "**Heft B** und Rollenkarten drucken, Spur wählen. Kap. 4.1, 5.2, 5.3; mit Medien QR S. {quelle}.",
+      "Situation lesen, Forderung nachrechnen, erste Antwort zum Satz des Kollegen.",
+      "LF1: Haftung und Regress. LF2: Wer ist geschädigt, warum hafte ich, wer versichert?"
+    ]
+  },
+  "vorbereitung": [
+    "Franchise und Selbstbehalt (Stand 2026) vor dem Druck prüfen.",
+    "Mit Medien: QR-Seite am Handy testen, Vertiefung 1 von Heft B selbst lesen.",
+    "Dokumente «Lösungen» bereitlegen."
+  ],
+  "achtung": [
+    {
+      "art": "lehrmittel",
+      "text": "«Selbstbehalt» meint in Heft A und Heft B Verschiedenes. Laut klären."
+    },
+    {
+      "art": "lehrmittel",
+      "text": "Privathaftpflicht bei grober Fahrlässigkeit: Sie darf kürzen, anders als S. 151 klingt."
+    },
+    {
+      "art": "zeit",
+      "text": "Plan braucht 12 statt 9 Lektionen. Fachgespräch staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Heft A rechnet und entscheidet: An Tabelle und Entscheid sieht man, ob Begriffe und Zahlen stimmen und eine begründete Position in Ich-Form steht. Heft B leitet her und steht ein: Die Notizen zeigen, ob eine Haftung begründet ist, die Massnahmen, wofür jemand selbst einsteht und was die anderen Versicherten nicht mittragen sollen.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Krankheit und Unfall verwechselt",
+          "text": "Der Entscheid für die tiefe Franchise wird mit dem Sport begründet. Die Franchise trifft aber bei Krankheit; Unfälle laufen über den Betrieb.",
+          "frage": "Wer zahlt, wenn du dir im Training das Knie verdrehst, und wer bei einer Lungenentzündung?"
+        },
+        {
+          "titel": "Die Rechnung ersetzt den Entscheid",
+          "text": "Aus dem «maximalen Risiko» folgt direkt «also die hohe», die CHF 900 auf dem Konto bleiben unbeachtet.",
+          "frage": "Was sagt deine Zahl über dich, und was nicht?"
+        },
+        {
+          "titel": "Eine Regel für alle",
+          "text": "«Die hohe ist immer besser» oder «die tiefe ist immer besser» ist kein Entscheid für diese Person.",
+          "frage": "Was spricht bei diesem Lohn und Ersparten für die andere Franchise?"
+        },
+        {
+          "titel": "«Ich weiss doch nicht, ob ich krank werde»",
+          "text": "Die Ungewissheit gilt als Grund, nicht zu entscheiden; sie ist aber genau die Aufgabe.",
+          "frage": "Im März kommt eine Rechnung über CHF 1'500: Woher nimmst du das Geld bei der einen und der anderen Franchise?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Häufig: bei CHF 1'500 die ganze Franchise von CHF 2'500 einsetzen, den Selbstbehalt von den ganzen Kosten rechnen, Monats- und Jahresprämie mischen. Frag nach dem Weg, nicht nach dem Ergebnis."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Nur die ersten zwei Absätze und die Grafik gelten. «Die meisten nehmen …» ist kein Grund."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Beide Franchisen sind tragfähig, mit einer Zahl aus der Tabelle und der Antwort, woher das Geld käme. Wenig Erspartes ist ein Grund, kein Makel."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Wer die Unfalldeckung streicht, stützt sich auf S. 131 und sagt dazu, dass das nur während der Anstellung gilt."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "«Versichert» heisst «kostet nichts»",
+          "text": "In der Übersicht steht überall «Versicherung zahlt».",
+          "frage": "Wer hat die CHF 14'000 erhalten, und wer bekommt jetzt eine Rechnung?"
+        },
+        {
+          "titel": "20 Prozent als Regel",
+          "text": "Die Zahl aus dem Schreiben gilt als feste Höhe des Rückgriffs. Sie hängt aber vom Einzelfall ab.",
+          "frage": "Wo steht, dass es immer so viel ist?"
+        },
+        {
+          "titel": "Dreimal «besser aufpassen»",
+          "text": "Die drei Massnahmen tun dasselbe, statt zu vermeiden, zu vermindern und abzusichern.",
+          "frage": "An welcher Stelle vom Blick aufs Handy bis zur Forderung setzt deine Massnahme an?"
+        },
+        {
+          "titel": "«Mir passiert so etwas nicht»",
+          "text": "Ohne Roller scheint die Haftung niemanden anzugehen.",
+          "frage": "Wo hattest du diese Woche etwas in der Hand, das jemand anderem gehört?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Bei den Beispielen zur Kausalhaftung (S. 151) haften oft andere, etwa Eltern. «Annahme: …» zur eigenen Privathaftpflicht ist eine gute Antwort. Die Grafik auf S. 152 stammt aus Deutschland: Angabe zum Ausland weglassen."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Absätze zählen ist am Handy mühsam; den Zwischentitel als Fundstelle annehmen."
+        },
+        {
+          "stelle": "lf4",
+          "text": "S. 150 nennt das Handy nicht als Beispiel für grobe Fahrlässigkeit. Es bleibt ein Urteil; es zählt die Begründung."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Rollenkarten erst jetzt verteilen, wenn Übersicht und Satz an den Kollegen stehen; früher übernehmen die Lernenden den Einwand statt eigener Worte."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Merkblatt und Kurzerklärung für die Neuen",
+    "organisation": "Das Merkblatt schreibt jede Person allein (Notizblatt für die Vorarbeit); die Kurzerklärung (zwei Minuten) spricht sie frei vor zwei bis drei Personen, die eine Rückfrage stellen. Kläre vorher «Selbstbehalt»; wo das Lehrmittel nichts sagt, heisst es «nachfragen» statt behaupten.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Risiken ordnen, Haftung prüfen, auswählen, Merkblatt beginnen",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Merkblatt fertigstellen, Kurzerklärung sprechen, Selbsteinschätzung",
+        "bogen": "A2–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Die Ersatzquellen zeigen weniger: Bei Ausfall braucht es einen geänderten Auftrag; die Lösung zu LF3 hat dafür die Zeile «Mit Ersatzquelle».",
+    "Heft B, Vertiefung 1 stammt von einem Versicherer mit Verkaufsabsicht; «kann bzw. muss» zum Rückgriff ist nicht die Rechtslage.",
+    "Heft A, Quelle: Zahlen von 2023 vom Branchenverband, für alle Erwachsenen; Lesbarkeit der Grafik am Handy nicht geprüft."
+  ]
+}

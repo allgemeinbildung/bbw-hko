@@ -1,0 +1,146 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Der Betrieb stellt den Einsatzplan um und die verplante Woche kippt; vor dem Kompetenznachweis hat zweimal Lesen nicht gereicht. Die Lernenden planen mit Reserve, verarbeiten den Stoff selbst und entscheiden, wofür ein KI-Werkzeug hilft.",
+  "start": {
+    "A": [
+      "**Heft A** pro Person drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 19.1, 20.3, 20.5 (ohne Medien auch 20.4). Mit Medien: Gerät, QR S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen, nachrechnen: 15 Stunden, 14 verplant, 4 fallen weg. Erste Antwort.",
+      "LF1 Planung und ABC, LF2 Rechnung. Reserve ist nicht Freizeit."
+    ],
+    "B": [
+      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Kap. 17.1, 20.3, 20.6 (ohne Medien auch 18.4), Gerät mit KI-Werkzeug; mit Medien QR S. {quelle}.",
+      "Situation lesen, «Meine erste Antwort», die zwei Wege benennen.",
+      "LF1 Lernstrategien, LF2 Lernziel. «Woran merkst du, dass es erreicht ist?»"
+    ]
+  },
+  "vorbereitung": [
+    "Heft B: zugelassenes KI-Werkzeug und Zugang klären.",
+    "Auftragsbogen, Leerblätter, «Lösungen»; Links prüfen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Ins KI-Werkzeug nur Stoff eingeben, nichts Persönliches."
+    },
+    {
+      "art": "lehrmittel",
+      "text": "Heft B ohne Medien: Zu KI sagt das Lehrmittel hier nichts."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräch (30–35 Min. je Person): staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Im Planungsgespräch von Heft A zeigt sich, ob jemand einen Entscheid begründet, eine Rückfrage beantwortet und sagt, worauf er dafür verzichtet. Das Abfrageprotokoll von Heft B zeigt, ob Rückmeldungen an der Unterlage geprüft sind und das Werkzeug fragt, statt die Arbeit zu übernehmen.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Reserve heisst nicht Freizeit",
+          "text": "Der Abend mit den Freunden wird als Reserve eingetragen. Er ist eine Aufgabe im Plan.",
+          "frage": "Was machst du mit dieser Stunde, wenn der Betrieb wieder umstellt?"
+        },
+        {
+          "titel": "Der neue Plan ist wieder voll",
+          "text": "Der Sonntagsplan wird nur umgestellt, und wieder sind 14 Stunden vergeben. Verlange die Probe schriftlich.",
+          "frage": "Was geschieht in diesem Plan, wenn vier Stunden wegfallen?"
+        },
+        {
+          "titel": "Rückmeldung als Urteil",
+          "text": "«Dein Plan ist gut» oder «Das ist zu viel» zeigt auf keine Zeile.",
+          "frage": "Welche Zeile meinst du, und was fragst du dazu?"
+        },
+        {
+          "titel": "«Alles ist wichtig»",
+          "text": "Nicht widersprechen, sondern die ABC-Frage zurückgeben. Danach nach Verschiebbarem fragen.",
+          "frage": "Was davon muss diese Woche sein, was soll, was kann?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Der Richtwert von rund 60 Prozent steht im Lehrmittel bei der Tagesplanung; das Heft überträgt ihn auf die Woche."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur ohne Medien: Der Abschnitt handelt von Projektarbeiten. Gebraucht wird nur, wie ein Plan mit Änderungen umgeht und wie man zurückblickt."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Geplant wird die Woche des Falls, nicht die eigene. Der Plan muss vor dem Gespräch fertig sein."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Rollenkarten erst jetzt verteilen. Rund fünf Minuten je Plan, dann Rollentausch; bei ungerader Zahl eine Dreiergruppe."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Zusammenfassen statt abfragen",
+          "text": "Das Werkzeug liefert eine Zusammenfassung oder Musterantworten, und «Meine Antwort» ist leer oder abgeschrieben.",
+          "frage": "Steht in deinem Prompt: eine Frage, dann warten?"
+        },
+        {
+          "titel": "«Geprüft» ohne Fundstelle",
+          "text": "In der Spalte steht nur «stimmt». Dann ist die Rückmeldung geglaubt, nicht geprüft.",
+          "frage": "An welcher Seite oder welchem Absatz prüfst du das?"
+        },
+        {
+          "titel": "«Ich habe es schon zweimal gelesen»",
+          "text": "Nicht erklären, warum das nicht reicht, sondern die Probe machen lassen.",
+          "frage": "Leg das Blatt weg: Wie lautet die erste Kernaussage in einem Satz?"
+        },
+        {
+          "titel": "Pauschalurteil über KI",
+          "text": "«KI macht immer Fehler» oder «KI weiss alles» steht nicht im Lehrmittel.",
+          "frage": "Woher weisst du das, aus einer Quelle oder aus eigener Überlegung?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "Von Kap. 20.6 ist nur S. 444 verwendet; Tipps für die Prüfung selbst sind nicht Stoff des Hefts."
+        },
+        {
+          "stelle": "lf2",
+          "text": "Das «A» in SMART steht im Lehrmittel für «anspruchsvoll»; die Kriterien werden dort bei Projektarbeiten eingeführt."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Schau zuerst auf den Prompt: Stellt das Werkzeug eine Frage und wartet? Ohne Zugang führt eine Lernpartnerin oder ein Lernpartner die Runde, der digitale Modus entfällt dann."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Ablaufplan und kurze Erklärung",
+    "organisation": "Welche Themen praktisch oder schriftlich geprüft werden, steht nicht im Fall: Eine begründete Annahme genügt, und der Plan nennt das abgedeckte Gewicht. Der Ablaufplan bleibt Einzelarbeit; die Erklärung wird vor zwei Personen frei gehalten, in Dreiergruppen rund zehn Minuten.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Themen gewichten, Lernweg wählen, Ablaufplan beginnen",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Plan prüfen, Erklärung planen und halten, Selbsteinschätzung",
+        "bogen": "A2–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Heft A: Quelle und Ersatzquelle stammen von derselben Website (feel-ok.ch); fällt sie aus, fallen beide aus.",
+    "Ersatzquelle: Leseauftrag anpassen (Heft A: Abs. 8–26, Heft B: Abs. 9–14). In Heft B gelten dann Abs. 11–12 statt der gedruckten Abs. 6 und 8.",
+    "Die Videos der Vertiefung sind nur über die Untertitel geprüft, nicht gesichtet; ob der Player der QR-Seite sie abspielt, ist offen.",
+    "Quelle zu Heft B ist von 2024 und richtet sich an Lehrpersonen: vor jedem Durchgang neu lesen.",
+    "Vertiefung 1 in Heft A ist ein PDF (Seite 14), auf dem Handy mühsam zu lesen."
+  ]
+}

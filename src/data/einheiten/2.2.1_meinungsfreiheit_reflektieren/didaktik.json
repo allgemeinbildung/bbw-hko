@@ -1,0 +1,144 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Ein Spott in der Znünipause, ein Streit um den Schweizer Pass. Die Lernenden trennen Meinung von Herabsetzung und vertreten einen Standpunkt, auch wenn Betroffene mit am Tisch sitzen.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), nur mit Medien. Lehrmittel Kap. 3.4, 7.1, 18.3; Gerät, Kopfhörer, Video per QR auf S. {quelle}, Leerblätter.",
+      "Zuerst rahmen, dann Situation lesen, beide Aussagen herausschreiben, «Meine erste Antwort».",
+      "LF1: Stereotyp bis Ausgrenzung. LF2: jede Aussage für sich prüfen, Sache oder Mensch."
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 3.4, 18.2, 18.3; für LF3 S. 115 oder Video per QR auf S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen, beide Stimmen festhalten, «Meine erste Antwort».",
+      "LF1: Assimilation, Integration, Voraussetzungen. LF2: beide Sichtweisen fair beschreiben."
+    ]
+  },
+  "vorbereitung": [
+    "Videos vorab ansehen: Zeitmarken und Stimmen prüfen.",
+    "QR-Seite im Schulnetz und auf dem Handy testen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Niemand muss über Orientierung oder Pass Auskunft geben oder als Beispiel dienen."
+    },
+    {
+      "art": "quelle",
+      "text": "Heft A: Das Gesetz ist seit 2020 angenommen. Heft B: Die Volksabstimmung steht aus (Stand 05.10.2026)."
+    },
+    {
+      "art": "zeit",
+      "text": "Das Fachgespräch passt nicht in die zwei KN-Lektionen: staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Die Tabelle und die drei Sätze in Heft A zeigen, ob Aussagen richtig eingeordnet sind und ob das Grundrecht samt Schranke angewendet ist. Die Stellungnahme in Heft B trägt zwei Sichtweisen, antwortet auf einen Einwand und legt den eigenen Standpunkt fest.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Alles verboten oder alles erlaubt",
+          "text": "Was unangenehm ist, gilt als verboten, oder was gesagt wurde, als in Ordnung. Beide Aussagen bekommen dasselbe Urteil.",
+          "frage": "Welcher Satz spricht über ein Gesetz, welcher über einen Menschen?"
+        },
+        {
+          "titel": "Deutung statt Wortlaut",
+          "text": "In der obersten Tabellenzeile steht, was jemand «gemeint hat», statt was gesagt wurde.",
+          "frage": "Was wurde genau gesagt?"
+        },
+        {
+          "titel": "«Ich sage sowieso nichts»",
+          "text": "Im ersten Lehrjahr zu schweigen ist ein zulässiger Entscheid. Nimm ihn ernst.",
+          "frage": "Gibt es etwas zwischen Schweigen und Widersprechen vor allen?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Das Heft fällt kein rechtliches Urteil. Ob ein Pausenraum als öffentlich gilt, lassen die Lehrmittelseiten offen."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Ausschnitt ab 01:05, davor stehen überholte Umfragewerte. Zweimal ansehen: zuerst, wer spricht, dann die Zeitmarken. Erste Zeile zu a) bei Bedarf gemeinsam."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Die Zeile «Gedeckt?» wird erst nach LF4 gefüllt. Wer die Aussage zum Gesetz wählt, urteilt über den Spott in LF4 und in den drei Sätzen."
+        },
+        {
+          "stelle": "rueckblick",
+          "text": "Vertiefung 2 vor der Freigabe ansehen, das Beispiel bei 00:17 ist derb. Vertiefung 1 im Plenum hören, wenn alle das Hören ohne Bild üben sollen."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Die Gegenseite als Zerrbild",
+          "text": "Die abgelehnte Sicht erscheint als Vorwurf, erkennbar an wertenden Wörtern in der Beschreibung.",
+          "frage": "Würde die Person aus der Runde deinen Satz unterschreiben?"
+        },
+        {
+          "titel": "«Beide haben recht»",
+          "text": "Wer beide Seiten versteht, weicht gern aus. Verlangt ist ein Entscheid in Ich-Form, danach der Satz zur anderen Seite.",
+          "frage": "Wofür entscheidest du dich, und was sieht die andere Seite richtig?"
+        },
+        {
+          "titel": "«Zehn Jahre genügen»",
+          "text": "Als Voraussetzung für den Pass wird nur die Aufenthaltsdauer genannt.",
+          "frage": "Was verlangt der Kasten im Lehrmittel auf S. 115 sonst noch?"
+        },
+        {
+          "titel": "«Ich habe dazu keine Meinung»",
+          "text": "Nicht nach der Meinung fragen, sondern nach dem Zweifel. Daraus wird der stärkste Einwand.",
+          "frage": "Welcher Satz aus der Runde lässt dich eher zögern, und warum?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "«Interesse» erklärt das Lehrmittel nicht: gemeint ist, was jemand von einer Regelung hat oder durch sie verliert."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur ohne Medien: Lehrmittel S. 115 beschreibt nur das geltende Recht. Der Beleg für «leichter» entsteht als Deutung am Kollegen und wird so gekennzeichnet."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Die mögliche Lösung erst nach den Voten zeigen."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Runden zu viert gleichzeitig, rund zehn Minuten. Rollenkarten erst verteilen, wenn Text und Stichwortzettel stehen; Rückfragen zur Sache, nie zur Person."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Befundblatt und Gesprächsnotiz",
+    "organisation": "Zu dritt: Befundblatt je für sich, im Gespräch (6–8 Minuten) jede Person mit eigener Position. Was das Protokoll offen lässt, gehört zum Befund. Die Rückmeldung in der dritten Lektion nicht streichen.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Aussagen einordnen, Sichtweisen beschreiben, Befundblatt ausfüllen",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Schlichtungsgespräch, Gesprächsnotiz, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung von Befundblatt oder Notiz",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Bild und Zuordnung der Stimmen in den Videos sind aus den Untertiteln erschlossen, nicht gesehen.",
+    "Vertiefung A1 (Radio) ist nicht gegengehört und hat kein Transkript.",
+    "Ersatzquelle A: Die Gegenseite spricht nicht selbst, ihr Einwand wird um 02:30–02:35 wiedergegeben.",
+    "Quelle B: Nach der Volksabstimmung der Klasse den Ausgang in einem Satz nennen."
+  ]
+}

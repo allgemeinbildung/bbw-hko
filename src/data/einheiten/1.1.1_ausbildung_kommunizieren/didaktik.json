@@ -1,0 +1,139 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Eine gebuchte Reise stösst auf eine Feriensperre, und eine Gruppe will heikle Fotos rasch über eine Gratis-Seite teilen. Die Lernenden klären, was gilt, wählen Weg und Ton und schützen, was nicht allen gehört.",
+  "start": {
+    "A": [
+      "**Heft A** pro Person drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 1.4, 19.2 (beide Spuren). Mit Medien: Gerät, QR-Code S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen, «Meine erste Antwort». Klären: Die Novemberwoche hat einen Schultag.",
+      "LF1 Botschaften und Reaktionen, LF2 am Fall. Strittig ist der Zeitpunkt, nicht der Anspruch."
+    ],
+    "B": [
+      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 1.4, 17.4, ohne Medien auch 20.8. Mit Medien: Gerät, QR-Code S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen, «Meine erste Antwort». Zwei Adressaten benennen: Gruppe, Lehrperson.",
+      "LF1 E-Mail und Pflichten, LF2 Kanäle. Zu jedem «nicht hinein» eine Regel verlangen."
+    ]
+  },
+  "vorbereitung": [
+    "Auftragsbogen drucken, «Lösungen» und Leerblätter für LF3 bereitlegen.",
+    "Spur mit Medien: Links auf einem Handy prüfen."
+  ],
+  "achtung": [
+    {
+      "art": "lehrmittel",
+      "text": "Heft B: Zu Passwort und Konto sagt das Lehrmittel nichts."
+    },
+    {
+      "art": "quelle",
+      "text": "Heft A mit Medien: Bei Ferien in der Schulzeit weicht die Quelle ab."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräch (30–35 Min. je Person): ab Woche 3 staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Das Gespräch in Heft A zeigt, ob ein Einwand des Betriebs eine Antwort bekommt und die Ferienregel richtig auf den Fall bezogen ist. An den zwei Nachrichten von Heft B sieht man, ob Kanal, Aufbau, Ton und Schutz stimmen und eine Haltung erkennbar wird, die auch den bequemen Weg ernst nimmt.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Anspruch heisst nicht Wunschwoche",
+          "text": "«Mir stehen fünf Wochen zu, also bekomme ich meine Woche.» Der Anspruch ist unbestritten, den Zeitpunkt legt der Betrieb fest.",
+          "frage": "Was genau steht dir zu, und wer entscheidet, wann?"
+        },
+        {
+          "titel": "«Erwähnt» wird zu «abgemacht»",
+          "text": "Im Gesprächsplan steht, die Woche sei zugesagt gewesen, obwohl nur genickt wurde. Ob das gilt, bleibt im Fall offen; du musst es nicht entscheiden.",
+          "frage": "Was ist tatsächlich geschehen, und wie sagst du es im ersten Satz?"
+        },
+        {
+          "titel": "Fordern ohne Angebot",
+          "text": "Ohne Mindestziel fehlt meist auch ein Angebot an den Betrieb; nach dem ersten Nein ist nichts mehr in der Hand.",
+          "frage": "Was gibst du, damit der Betrieb dir entgegenkommen kann?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Dass die ausbildende Person den Ferienplan selbst gemacht hat, erfahren die Lernenden erst auf der Rollenkarte."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Beide Richtungen tragen, bestehen mit Angebot oder eine andere Woche aushandeln, solange die andere Seite vorkommt."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Rollenkarten erst verteilen, wenn der Gesprächsplan steht, sonst ersetzt die Karte das eigene Nachdenken."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Gespräch rund fünf Minuten, dann Rollen tauschen; bei ungerader Zahl eine Dreiergruppe. Was gesagt wird, steht nachher nirgends: reihum bei jedem Paar zuhören."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Die Lehrperson bekommt den Ton der Gruppe",
+          "text": "Die E-Mail beginnt mit «Hallo» und endet ohne Gruss, oder die Bitte steht als ein Satz im Chat.",
+          "frage": "Wie würde die Antwort aussehen, wenn du die Lehrperson wärst?"
+        },
+        {
+          "titel": "Haltung ohne Blick auf die Gruppe",
+          "text": "«Das ist verboten, ich mache nicht mit» ist eine Position, erkennt aber nicht an, warum der schnelle Weg lockt.",
+          "frage": "Was will die Gruppe eigentlich, und wie kommt sie mit deinem Weg auch dazu?"
+        },
+        {
+          "titel": "Überlegung als Lehrmittelwissen",
+          "text": "«Im Lehrmittel steht, dass man Passwörter nicht teilt»: Das steht dort nicht. Ohne Fundstelle heisst es «meine Überlegung».",
+          "frage": "Auf welcher Seite oder in welchem Absatz steht das?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Für den Chat hat das Lehrmittel keine Regeln. Die Lernenden übertragen die E-Mail-Regeln und dürfen das so benennen."
+        },
+        {
+          "stelle": "lf3b",
+          "text": "Ob die Kundennamen auf den Fotos ein Geschäftsgeheimnis sind, bleibt offen; das ist im Betrieb zu klären."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Rollenkarten erst verteilen, wenn beide Nachrichten geschrieben sind: Die Karte der Lehrperson würde sonst die E-Mail vorwegnehmen."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Antworten sollen aus der Rolle kommen, auch mit Einwand; «Gut geschrieben» ist keine. Über einen echten Kanal gesendet wird nur als Zusatzaufgabe."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Merkblatt und kurze Erklärung",
+    "organisation": "Beide Hefte liegen auf dem Tisch, dazu ein Notizblatt für die Schritte 01 bis 03. Merkblatt und Stichworte bleiben Einzelarbeit; die Erklärung wird vor zwei bis drei Personen frei gehalten, in Dreiergruppen rund zehn Minuten.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Notizen aus beiden Heften übertragen, Regeln festlegen, Merkblatt beginnen",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Merkblatt fertigstellen, Erklärung planen und halten, Selbsteinschätzung",
+        "bogen": "A2–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Wie die Seiten auf dem Handy aussehen und ob ein Cookie-Hinweis den Text verdeckt, ist nicht geprüft.",
+    "Ersatzquelle zu Heft A hat keine Regel zu Ferien in der Schulzeit: Der Beleg mit dem Schultag trägt mit ihr nicht; an seine Stelle tritt Abs. 8.",
+    "Ersatzquelle zu Heft B deckt nur die Konten ab, nicht Nachrichten und Geräte.",
+    "Sicherheitsempfehlungen ändern sich: Quelle zu Heft B vor jedem Durchgang neu lesen."
+  ]
+}

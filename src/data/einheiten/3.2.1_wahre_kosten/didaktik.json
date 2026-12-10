@@ -1,0 +1,141 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Neues Handy, Schokolade als Kundengeschenk: Der Preis an der Kasse deckt nicht alle Kosten. Die Lernenden zeigen, was fehlt, und begründen, wer es tragen soll.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 1.5, 9.3 (ohne Medien auch 11.2). Mit Medien: Gerät, Kopfhörer, QR auf S. {quelle}. Rollenkarten ausschneiden.",
+      "Situation lesen, «Meine erste Antwort»: Welche Möglichkeit nehme ich? Auf S. {rueckblick} wird verglichen.",
+      "LF1: Nachhaltigkeit, drei Aspekte. LF2: Preis pro Nutzungsjahr rechnen."
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 2.7, 9.2 (ohne Medien auch 9.3). Mit Medien: Gerät, Kopfhörer, QR auf S. {quelle}. Rollenkarten ausschneiden.",
+      "Situation lesen, «Meine erste Antwort»: Ist der höhere Preis gerechtfertigt? Auf S. {rueckblick} wird verglichen.",
+      "LF1: Preisbildung, Kosten einer Tafel. LF2: Summen und Stückzahlen."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» bereitlegen (oder unten drucken).",
+    "Mit Medien: Startpunkte am Player prüfen.",
+    "KN-Form früh wählen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Niemand muss eigenes Gerät, Abo oder Lohn offenlegen."
+    },
+    {
+      "art": "quelle",
+      "text": "Die Videos erst ab Ausschnitt: A ab 00:23, B ab 00:27."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräche passen nicht in zwei KN-Lektionen: früher staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Die Kostenzeilen in Heft A zeigen, ob Aspekt, Träger und Fundstelle stimmen, und der Sprechtext verlangt eine Position in Ich-Form. Die Empfehlung in Heft B verlangt Gründe mit Zahl, die Antwort auf einen Einwand und ein Urteil, wer die fehlenden Kosten tragen soll.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Neuer Akku ohne versteckte Kosten",
+          "text": "Weil der Akkutausch klar billig ist, scheint nichts zu fehlen. Auch ein neuer Akku braucht Rohstoffe und hält nicht ewig.",
+          "frage": "Woraus besteht der neue Akku, und hält das Gerät danach ewig?"
+        },
+        {
+          "titel": "Fundstelle passt nicht zur Aussage",
+          "text": "Ohne Medien etwa «Kinderarbeit beim Kobalt (S. 279)»: Das steht dort nicht. Eine Übertragung aufs Handy muss als Deutung dastehen.",
+          "frage": "Steht das so auf dieser Seite, oder vermutest du es?"
+        },
+        {
+          "titel": "Preise pro Jahr direkt verglichen",
+          "text": "Die drei Beträge sind nicht ganz vergleichbar: Der Akku verlängert ein schon bezahltes Gerät, beim generalüberholten ist der Betrag eine Obergrenze.",
+          "frage": "Auf welche Jahre bezieht sich deine Zahl?"
+        },
+        {
+          "titel": "«Alle haben ein neues Handy»",
+          "text": "Die Gewohnheit wirkt unveränderlich. Spiegeln statt widerlegen; die Antwort liefert oft eine Möglichkeit mit Bedingung.",
+          "frage": "Was müsste ein altes Gerät können, damit du es noch zwei Jahre gern brauchst?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "Auf allen drei Aspekten bestehen. Rückfrage: «Wer verdient an deinem Handy, und wer arbeitet dafür?»"
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Der Clip ist eine Kindersendung mit «du». Vorher sagen, dass die einfache Sprache Absicht ist."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Rollenkarten erst verteilen, wenn Preisschild und Sprechtext stehen. Alle Paare sprechen gleichzeitig, rund sechs Minuten je Paar."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "«Wer trägt» ist nicht «wer soll tragen»",
+          "text": "Die Antwort beschreibt, wer draufzahlt, und hört dort auf. Für 2 Punkte braucht es ein begründetes Urteil.",
+          "frage": "Findest du das richtig so? Wer sollte es bezahlen?"
+        },
+        {
+          "titel": "Teurer heisst fairer",
+          "text": "Aus dem höheren Preis wird geschlossen, dass die Bauern mehr erhalten. Aussagen über unbekannte Herkunft sind Vermutungen.",
+          "frage": "Woher wisst ihr, was beim Anbau ankommt?"
+        },
+        {
+          "titel": "«Der Lieferant lügt»",
+          "text": "Mit Medien: Der Kakaopreis ist laut Beitrag gefallen, also scheint der Fall überholt. Der Preisgrund ist nur die Begründung des Lieferanten und gehört geprüft.",
+          "frage": "Was müsste der Lieferant dir zeigen, damit du ihm glaubst?"
+        },
+        {
+          "titel": "Rückerstattung bei allen Abgaben",
+          "text": "Ohne Medien: Die Rückerstattung nennt das Lehrmittel nur für die CO₂-Abgabe, nicht für die LSVA.",
+          "frage": "Bei welcher Abgabe nennt die Seite eine Rückerstattung?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Bei den Stückzahlen abrunden lassen: Eine Tafel mehr sprengt das Budget."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Rollenkarten erst verteilen, wenn Person 1 ihre Empfehlung mit einer Zahl notiert hat. Die Karte «Rückmeldendes Tandem» erst bei Schritt 05."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Die Rückmeldung braucht zwei fertige Tandems und ein separates Blatt. Sonst an den Anfang der nächsten Lektion verlegen."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Auswertung und Nachricht an die Eltern",
+    "organisation": "Die Rechnung pro Jahr vergleichen die Lernenden zu zweit, die Nachricht schreibt jede Person selbst. Vermutungen müssen als solche dastehen. Die Rückmeldung in der dritten Lektion nicht streichen; dabei prüfen, ob dasteht, wer welche Kosten tragen soll.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Preis pro Jahr mit Strom rechnen, Offertenblatt auswerten, Preisunterschied erklären",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Nachricht an die Eltern, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung, Verbesserung, eine Stelle neu schreiben",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Geprüft sind bei den Videos die Untertitel, nicht Bild und Ton.",
+    "Quelle B: Live-Untertitel, die Zeitmarken können bis 5 Sekunden nachlaufen.",
+    "Vertiefung B2 (2019): Die Labelregeln wurden seither revidiert; die Antworten der Labels stehen nur im Bild."
+  ]
+}

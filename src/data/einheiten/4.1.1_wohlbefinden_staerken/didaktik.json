@@ -1,0 +1,151 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Alle zeigen sich von der besten Seite, im Lehrbetrieb wird wenig geschlafen und viel durchgehalten. Die Lernenden prüfen am Fall, wie Erwartungen ihr Bild von sich und ihren Lebensstil prägen und was sie davon übernehmen.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Kap. 18.1 und 18.2; mit Medien Handy, QR-Code S. {quelle}.",
+      "Ansagen: Es geht um den Fall. Situation lesen (wer erwartet was?), erste Antwort.",
+      "LF1: Wert, Norm, Sanktion trennen. LF2: die stille Regel der Gruppe formulieren."
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Kap. 4.3 und 18.4, Lineal; mit Medien Gerät, QR-Code S. {quelle}.",
+      "Ansagen: Die Umfrage ist erfunden. Situation lesen, erste Antwort.",
+      "LF1: drei Bereiche der Gesundheit. LF2: Anteile berechnen."
+    ]
+  },
+  "vorbereitung": [
+    "Anlaufstellen der Schule bereithalten (auch Kap. 4.3, S. 142).",
+    "Mit Medien, Heft A: Quelle und Vertiefungen selbst prüfen, Freigabe entscheiden.",
+    "Mit Medien, Heft B: PDF am Handy testen oder S. 16–17 ausdrucken.",
+    "Dokumente «Lösungen» bereitlegen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Niemand muss von sich erzählen; nichts Eigenes einsammeln, keine Lebensweise bewerten."
+    },
+    {
+      "art": "quelle",
+      "text": "Heft A mit Medien handelt vom Aussehen. Ist das zu nah: ohne Medien."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräch staffeln. Wird es knapp, fällt der Heftabschluss weg."
+    }
+  ],
+  "kriterien_begruendung": "Die Notiz in Heft A ordnet Wert, Norm und Sanktion den Stellen des Falls zu und zeigt, ob erkannt ist, dass ein Bild von sich im Austausch mit anderen entsteht. In Heft B braucht jede Massnahme einen Beleg und der Entscheid eine Antwort auf den Einwand, und der Satz zum Verzicht verlangt eine Position in Ich-Form.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Die Gruppe wird beurteilt",
+          "text": "In LF2 oder in der Notiz steht «Die Gruppe ist oberflächlich», statt dass sie beschrieben wird.",
+          "frage": "Was gibt die Regel den Leuten in der Gruppe, und was nimmt sie der Person?"
+        },
+        {
+          "titel": "Wert gleich Norm",
+          "text": "«Die Norm ist Zugehörigkeit» verwechselt das Ziel mit der Regel. Eine Norm lässt sich als Satz mit «man soll» sagen, ein Wert nicht.",
+          "frage": "Kannst du das als Satz mit «man soll» sagen?"
+        },
+        {
+          "titel": "Aus dem Fall wird ein Bekenntnis",
+          "text": "Die Notiz handelt von der schreibenden Person, oder im Paar wird jemand zum Erzählen gedrängt. Dann eingreifen.",
+          "frage": "Was gilt für die Person im Fall?"
+        },
+        {
+          "titel": "«Es zwingt sie ja niemand»",
+          "text": "Weil niemand etwas verlangt hat, scheint es keine Erwartung zu geben.",
+          "frage": "Stimmt. Und warum löscht sie das Bild dann nach einer Stunde?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Der Wert hinter der Regel bleibt eine Vermutung und soll so dastehen; mehrere sind tragfähig."
+        },
+        {
+          "stelle": "lf3b",
+          "text": "Spur mit Medien: Den Vergleich zwischen Mädchen und Jungen nur als «laut Befragung» stehen lassen, nie als Aussage über jemanden im Zimmer."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Der Regel zu folgen ist so zulässig wie nach eigenem Massstab zu teilen, wenn gesagt ist, was es kostet."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Das Gespräch braucht pro Paar rund zehn Minuten, ohne Aufnahme. Die Paare selbst wählen lassen und nicht zum Mithören dazugehen."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Befund wiederholt die Zahl",
+          "text": "«65 % schlafen unter 7 Stunden» ist die Zahl noch einmal. Ein Befund vergleicht, mindestens einer mit einem Beleg aus LF3.",
+          "frage": "Verglichen womit ist das viel oder wenig?"
+        },
+        {
+          "titel": "Urteil über die zwanzig",
+          "text": "«Die Lernenden leben ungesund» urteilt über Menschen. Die Umfrage zeigt Anteile, keine Gründe.",
+          "frage": "Was zeigt die Zahl, und was weisst du nicht?"
+        },
+        {
+          "titel": "Wunsch statt Massnahme",
+          "text": "«Mehr schlafen» lässt sich nicht prüfen. Es braucht: was genau, ab wann, woran man die Wirkung merkt.",
+          "frage": "Was tut die Person ab wann, und woran merkt sie, dass es wirkt?"
+        },
+        {
+          "titel": "«Die Arbeit muss ja fertig werden»",
+          "text": "Das ist die eine Haltung aus LF4. Wer dabei bleibt, wählt zwei Massnahmen ausserhalb der Arbeitszeit; auch das trägt.",
+          "frage": "Was sagt jemand, der das anders sieht, und was antwortest du?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "S. 134 und 135 enthalten auch wertende und medizinisch grobe Aussagen zu Gewicht und Kuren; sie gehören nicht zum Auftrag."
+        },
+        {
+          "stelle": "lf2",
+          "text": "Die Zeile zur Bewegung zählt, wer sich bewegt, die anderen drei, wem etwas fehlt oder wer belastet ist."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Die Quelle trägt nur Bewegung und Sitzen. Die 150 Minuten gelten für Erwachsene, nicht für Jugendliche bis 17."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Bei jeder Massnahme nach dem Preis fragen. Bewertet wird die Begründung, nicht ob dir die Massnahme vernünftig vorkommt."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Kommentierter Aushang und Statement",
+    "organisation": "Den Aushang kommentiert jede Person allein; das Statement (1–2 Minuten) wird in Dreiergruppen frei gehalten, alle gleichzeitig. Mitmachen, eigene Regel oder absagen: Alle drei Wege sind zulässig, wenn der Preis genannt ist.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Erwartungen und Gesundheit prüfen, Aushang kommentieren, Entscheid",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Statement planen und vor zwei Personen sprechen, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Die Ersatzquellen brauchen einen geänderten Auftrag (A: Absatz statt Antwortnummer; B: Artikel zum Schlaf statt Grafik).",
+    "Die Videos (Vertiefung 2 in beiden Heften) sind nur über die Untertitel geprüft, nicht gesichtet: vorher selbst ansehen.",
+    "Heft A, Vertiefung 2: Ob der Player auf jedem Gerät bei 05:05 einsetzt, ist nicht geprüft; Zeitmarke ansagen.",
+    "Heft B, Quelle: Das PDF öffnet auf dem Handy nicht überall auf der richtigen Seite: S. 16 ansagen."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Am Kulturtag hängen Plakate im Schulgang, und das Jugendmagazin sucht Rezensionen. Die Lernenden zeigen selbst eine Haltung, beurteilen ein Werk fair und rechnen damit, dass andere es anders sehen.",
+  "start": {
+    "A": [
+      "**Heft A** drucken, Spur wählen. Kap. 7.1, 12.1, 17.2; mit Medien Gerät mit Bild und Ton, QR S. {quelle}.",
+      "Situation lesen lassen, «Meine erste Antwort». Klären, wer beim Handy-Thema bleibt und wer ein eigenes nimmt.",
+      "LF1: Wortwahl, Bildaufbau, Symbol. LF2: Ich-Satz mit «weil» und eine Bildidee."
+    ],
+    "B": [
+      "**Heft B** drucken, Spur wählen. Kap. 17.3, 18.3 (ohne Medien auch 17.2); mit Medien Gerät mit Ton, QR S. {quelle}.",
+      "Situation lesen lassen, «Meine erste Antwort». Der Kurzfilm ist erfunden: Alle rezensieren ein eigenes Werk.",
+      "LF1: Bausteine eines fairen Urteils. LF2: zwei Argumente, je mit einer Stelle aus dem Werk."
+    ]
+  },
+  "vorbereitung": [
+    "«Lösungen» bereitlegen; festlegen, welche Werke für Heft B nicht gehen.",
+    "Mit Medien: Video und Ausschnitte vor dem Druck prüfen.",
+    "Dreiergruppen fürs Jury-Gespräch und KN-Form früh festlegen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Mit Medien zeigt Quelle A Wandbilder im Kriegsgebiet: vorher ansehen, Ausweichen ist möglich."
+    },
+    {
+      "art": "lehrmittel",
+      "text": "Zu Kunst hat das Lehrmittel nichts: Die Mittel aufs Plakat zu übertragen, ist Setzung der Einheit."
+    },
+    {
+      "art": "zeit",
+      "text": "Das Fachgespräch passt nicht in die zwei KN-Lektionen: Gespräche staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Am Plakat-Entwurf sieht man, ob die Begriffe für die Mittel stimmen und ob eine eigene Haltung mit Grund dasteht: darum Fachkorrektheit und Position / Werthaltung in Heft A. An der Rezension zeigt sich, ob ein Urteil begründet ist und ob Beschreibung und Wirkung getrennt bleiben: darum Argumentation und Kulturelles Prinzip in Heft B.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Thema statt Haltung",
+          "text": "Satz 1 des Werkkommentars nennt, worum es geht, aber nicht, wie die Person dazu steht: kein «Ich finde», kein «weil».",
+          "frage": "Was soll anders werden, und warum ist dir das wichtig?"
+        },
+        {
+          "titel": "Mittel benannt, Wirkung fehlt",
+          "text": "Die Mittel werden nur aufgezählt oder die Kreise nicht unterschieden. Für 3 Punkte muss gesagt sein, was jedes Mittel bewirkt.",
+          "frage": "Welches Mittel ist das, und was bewirkt es hier?"
+        },
+        {
+          "titel": "«Zuspitzen ist Manipulation»",
+          "text": "Das Lehrmittel führt die Mittel als Beeinflussung in Nachrichten. Auf einem Plakat ist Zuspitzen gewollt und für alle sichtbar; die Grenze des Modells in LF4 benennen lassen.",
+          "frage": "Was darf ein Plakat, was ein Nachrichtenbeitrag nicht darf?"
+        },
+        {
+          "titel": "«Ich kann nicht zeichnen»",
+          "text": "Wer sagen kann, was wo steht, hat den Bildaufbau schon entschieden.",
+          "frage": "Was soll gross und vorn stehen, und was klein am Rand?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "quelle",
+          "text": "Ohne Medien müssen alle die zwei Plakate im Lehrmittel sehen können; mit Medien zweimaliges Sehen einplanen."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Gelungen ist eine Antwort, die den Preis der Wahl nennt (jemand fühlt sich angegriffen oder versteht es nicht) und sich trotzdem festlegt."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Kästchen und Strichfiguren genügen; Stifte zum Zeichnen bereithalten."
+        },
+        {
+          "stelle": "netz",
+          "text": "Der Abschluss ist Puffer und fällt bei Zeitnot zuerst weg."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Geschmack statt Grund",
+          "text": "«Langweilig» oder «nicht mein Ding» ist eine Behauptung ohne Begründung. Im Urteil kommt keine Stelle des Werks vor.",
+          "frage": "Was genau geschieht an der Stelle, an der du abgehängt hast?"
+        },
+        {
+          "titel": "Wertung in der Beschreibung",
+          "text": "Wörter wie «stark», «kitschig» oder «leider» heben die Trennung auf. Wertende Wörter unterstreichen und ins Urteil verschieben lassen.",
+          "frage": "Kann man das sehen oder hören, oder ist das dein Urteil?"
+        },
+        {
+          "titel": "Andere Sicht als Zerrbild",
+          "text": "«Die finden halt alles gut» wertet Menschen ab. Verlangt ist der stärkste Grund, den jemand wirklich vertreten kann.",
+          "frage": "Würde jemand, der das Werk liebt, diesen Satz unterschreiben?"
+        },
+        {
+          "titel": "«Es gibt nichts zu kritisieren»",
+          "text": "Verlangt ist ein klares, kein negatives Urteil. Sieht niemand das Werk anders, ist ein anderes Werk die bessere Wahl.",
+          "frage": "Wer aus deinem Umfeld sieht es anders, und was würde diese Person sagen?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Das Werk muss so gut bekannt sein, dass eine Stelle als Beispiel dient. Kein Werk wird abgedruckt oder beigelegt."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Der Link öffnet die ganze Sendung; die Lernenden hören von 06:19 bis 09:59."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Zu zweit: Urteil vertreten, Rückfrage und Einwand beantworten, dann tauschen. Die andere Sicht für Schritt 04 festhalten."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Die Rückmeldung kommt auf ein separates Blatt; Titel und Rückmeldung zählen nicht zur Wortzahl."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Jury-Übersicht und Ergebnisnotiz",
+    "organisation": "Hefte erlaubt, kein Medium nötig. Jury-Gespräch 6–8 Minuten zu dritt (notfalls zu zweit), alle gleichzeitig, Empfehlungen gemischt. Jede Person gibt ihre Seite A3 ab. Sag an, dass bei Schritt 03 noch nicht geurteilt wird. Die erste Runde ist die einzige Übung für «Produktion mündlich».",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Drei Entwürfe in der Jury-Übersicht auswerten, noch ohne Urteil",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Eigene Empfehlung allein festlegen, Jury-Gespräch zu dritt, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Die Medienprüfung beruht auf Transkripten und Untertiteln: Ton, Bild und Player-Zeiten vor dem Druck prüfen.",
+    "Quelle B: Die Zeitmarken können um etwa zehn Sekunden abweichen, und der Sendungstitel im Player nennt ein anderes Stück.",
+    "Vertiefung A2 ist nicht gegengehört, das Transkript stammt aus einer anderen Ausgabe.",
+    "Vertiefung B2 ist nicht angesehen; bei 06:56–07:02 fallen zwei heikle Wörter.",
+    "Die zwei Plakate in Heft A am Original prüfen: Die Lösung folgt der maschinellen Bildbeschreibung."
+  ]
+}

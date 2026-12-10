@@ -1,0 +1,155 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Verschiedene Herkunft und Lebensweisen bringen im Alltag Gewinn und Reibung zugleich. Die Lernenden befragen jemanden zur Zusammenarbeit im Team, antworten auf einen Leserbrief und begründen eine eigene Haltung.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 3.4 und 12; mit Medien Gerät mit Internet, QR-Code S. {quelle}.",
+      "Situation lesen, «Meine erste Antwort». Nicht nach Erstsprachen in der Klasse fragen.",
+      "LF1 Begriffe, niemanden zuordnen. LF2: Was gilt für alle, was darf jede Person behalten?"
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 3.4; mit Medien Gerät mit Internet (QR-Code S. {quelle}) und Leerblätter.",
+      "Situation lesen, die drei Aussagen des erfundenen Briefs unterscheiden, «Meine erste Antwort».",
+      "LF1: Push, Pull, Asylgrund. LF2: je Mensch zuerst Grund, dann Regel."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» je Spur bereitlegen.",
+    "Mit Medien: Links und Video (Heft A) prüfen, Reservehefte ohne Medien drucken.",
+    "Interviewpaare planen, KN-Form früh wählen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Nie nach Herkunft, Aufenthalt, Religion oder Familie fragen. Weisst du von Ausweis N, F oder S: vor dem KN unter vier Augen klären, ob der Fall passt."
+    },
+    {
+      "art": "zeit",
+      "text": "Heft A: Den Leitfaden schon in Lektion 2 schreiben lassen. Fachgespräche staffeln."
+    },
+    {
+      "art": "quelle",
+      "text": "Mit Medien, Heft B: Die Grafik zählt keine Asylgesuche. «Nur 5 Prozent wegen Asyl» ist ein Fehlschluss."
+    }
+  ],
+  "kriterien_begruendung": "Im Interview von Heft A zeigt sich an den Fragearten und am Begriff im Fazit, ob die Fachwörter sitzen, und am dritten Satz, ob Zugehörigkeit als etwas gesehen wird, das ein Team aushandelt. Der Leserbrief in Heft B steht und fällt mit begründeten, belegten Argumenten und einer Forderung in Ich-Form.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Suggestivfrage statt offener Frage",
+          "text": "Die Frage gibt die Antwort vor («Bei euch läuft es doch sicher gut, oder?») oder lässt sich mit Ja oder Nein erledigen.",
+          "frage": "Wie viele verschiedene Antworten sind auf diese Frage möglich?"
+        },
+        {
+          "titel": "Nach einer Person statt nach einer Lage fragen",
+          "text": "Die Frage nach dem Schwierigen zeigt auf jemanden («Wer versteht bei euch schlecht Deutsch?»). Tragfähig ist die Frage nach einer Lage, etwa nach den Pausen.",
+          "frage": "Wie kannst du das fragen, ohne auf jemanden zu zeigen?"
+        },
+        {
+          "titel": "«Bei uns sind alle gleich»",
+          "text": "Verschieden wird nur als Herkunft verstanden. Auch Alter, Erfahrung und Lebensform gehören dazu.",
+          "frage": "Was kann jemand in einer Gruppe, das sonst niemand kann, und wann habt ihr einander einmal nicht verstanden?"
+        },
+        {
+          "titel": "Von sieben Personen auf ein Land schliessen",
+          "text": "Spur mit Medien: Die Quelle berichtet über sieben Personen in einem Projekt. Laut Artikel hatten alle ein Sprachzertifikat, schwierig war die Mundart.",
+          "frage": "Was sagt der Absatz über das Projekt, und was über die Menschen?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "«Migrationshintergrund» gilt «laut Lehrmittel», das Bundesamt für Statistik grenzt anders ab. Die Anteile auf Lehrmittel S. 111 stehen ohne Jahr und sind überholt."
+        },
+        {
+          "stelle": "lf2",
+          "text": "«Gleich für alle» meint wirklich alle elf, auch Lernende und Langjährige. Aus LF2 wird Frage 1; im Fazit zählt ein Begriff von hier."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Beim Besprechen darauf achten, wer etwas sagt (Spital, Pflegefachmann, Berufsverband). Die Absätze vorher einmal nachzählen."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Beide Entscheide sind tragfähig und ändern nur Satz 2 des Fazits. Verlang den stärksten Einwand, nicht einen schwachen."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Leitfäden vor dem ersten Durchgang lesen. Die befragte Person prüft das Fazit vor der Abgabe. Wer nicht befragt werden will, braucht keinen Grund: Dann springst du ein."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Grund zu gehen ist nicht Recht zu bleiben",
+          "text": "Alle drei Menschen landen unter «Asyl», weil die Frage nach der Regel übersprungen wird.",
+          "frage": "Aus welchem Grund ist die Person gekommen, und nach welcher Regel darf sie bleiben?"
+        },
+        {
+          "titel": "«Krieg ist ein Asylgrund»",
+          "text": "Laut Lehrmittel gilt nur Verfolgung. Zu fordern, dass auch Krieg gelten soll, ist tragfähig; es als Regel zu behaupten, ist ein Fachfehler.",
+          "frage": "Ist das die Regel oder deine Forderung?"
+        },
+        {
+          "titel": "Die Grafik als Asylstatistik lesen",
+          "text": "Spur mit Medien: Asylsuchende (Ausweis N) und vorläufig Aufgenommene (F) zählt die Grafik nicht.",
+          "frage": "Wer ist in diesen Zahlen mitgezählt, und wer fehlt?"
+        },
+        {
+          "titel": "«Das ist Politik, dazu sage ich nichts»",
+          "text": "Niemand muss eine Partei ergreifen. Verlangt sind eine begründete Forderung und ein Satz, was für die andere Haltung spricht.",
+          "frage": "Welcher der drei Menschen soll nach deiner Meinung bleiben dürfen, und welche Regel gilt heute für ihn?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "situation",
+          "text": "«Die wenigsten seien verfolgt» lässt sich mit dem Material in keiner Spur prüfen. Das im Brief zu sagen, ist tragfähig."
+        },
+        {
+          "stelle": "lf2",
+          "text": "Niemand ordnet sich oder andere aus der Klasse ein. Beim Ausweis darf offenbleiben, was Fall und Lehrmittel nicht bestimmen. «EU» statt «EU/EFTA» ergänzen, nicht als Fehler werten."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Am Balken steht 8119, im Begleittext 8199; verlangt ist der Balkenwert. Ohne Medien: «etwa 2,4 Prozent» (Lehrmittel S. 114) ist ein Bestandesanteil, kein Beleg zum Zuzug."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Die enge und die weite Forderung können volle Punktzahl erreichen. Beispiele ohne Namen, niemand wird abgewertet."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Kurzrede und Antwort auf Einwand",
+    "organisation": "Paare mit Rollentausch, alle gleichzeitig (rund 12 Minuten); nicht alle einzeln vor der Klasse. Das Gegenüber sagt einen Satz der Familie so stark wie möglich und hört dann zu. Der Auftrag braucht kein Medium, nichts wird aufgenommen. Wer die Spalte «Fremd» ausfüllt, legst du fest, zum Beispiel das Gegenüber gleich nach der Paarrunde.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen; Gründe, Folgen und zwei offene Fragen an die Cousine in Stichworten",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Kurzrede ergänzen und proben; Rede und Antwort im Paar, Rollentausch; Selbsteinschätzung",
+        "bogen": "A2–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Vertiefung A1 (Video, 22:49–26:52) vor dem Einsatz selbst ansehen: rund 20 Sekunden ab 26:08 sind in einer anderen Sprache, bei 26:47 fällt eine Nationalitätsbezeichnung. Der Player stoppt nicht, bei 26:52 anhalten.",
+    "Die Artikelseite der Quelle A bietet zusätzlich einen Audiobeitrag an; er ist nicht geprüft und gehört nicht zum Auftrag.",
+    "Quelle B gilt nur mit S. 11 eines PDF; ob der Sprung dorthin auf Handys klappt, ist nicht geprüft: Seitenzahl ansagen.",
+    "Vertiefung B1 (Stand September 2025) nennt eine Person in offenem Verfahren mit Namen: im Unterricht «die junge Frau».",
+    "Bei den drei Gründen der vorläufigen Aufnahme ordnet das Lehrmittel (S. 114) anders zu als das Gesetz: nicht als Fehler werten."
+  ]
+}

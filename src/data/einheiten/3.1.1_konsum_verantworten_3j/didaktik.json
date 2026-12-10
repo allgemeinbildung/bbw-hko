@@ -1,0 +1,146 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Erster eigener Lohn: Ein Handy-Angebot läuft bis Freitag, und um den 20. ist das Konto leer. Die Lernenden prüfen, was sie wirklich brauchen, planen ihr Budget und vertreten ihren Entscheid.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (nur mit Medien). Kap. 2.7; Gerät mit Internet und Kopfhörer, QR S. {quelle}.",
+      "Situation lesen lassen, «Meine erste Antwort» in zwei Sätzen. Auf S. {rueckblick} wird verglichen.",
+      "LF1: Maslow, Existenz- und Wahlbedürfnis. LF2: fünf eigene Wünsche als Gut → Bedürfnis → Art."
+    ],
+    "B": [
+      "**Heft B** und Rollenkarten drucken. Kap. 2.1, 2.2, 8.1, 8.2; Gerät mit Kopfhörer, QR S. {quelle}.",
+      "Situation lesen lassen, «Meine erste Antwort». Die Zahlen sind nachrechenbar (Abos 130, Rechnung mit Mahnung 200 Franken).",
+      "LF1 an der offenen Rechnung. LF2: eigene Zahlen, schätzen genügt; das Tablet ist eine Annahme."
+    ]
+  },
+  "vorbereitung": [
+    "«Lösungen» bereitlegen, dazu Leerblätter für die Funde zu LF3.",
+    "Quellen und Ersatzquellen ansehen, QR-Seite einmal öffnen.",
+    "KN-Form früh wählen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Eigenes Geld ist heikel: Niemand muss echte Beträge zeigen, realistisch schätzen genügt."
+    },
+    {
+      "art": "quelle",
+      "text": "Keine Spur ohne Medien. Video B bei 05:03 stoppen, danach geht es um Kleinkredite."
+    },
+    {
+      "art": "zeit",
+      "text": "Das Fachgespräch passt nicht in die zwei KN-Lektionen: über Woche 3 und 4 staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Die Landkarte in Heft A steht und fällt mit korrekten Begriffen, und Massstab-Satz und Entscheid zum Handy sind eine Ich-Position. Das Budgetgespräch in Heft B verlangt begründete Anpassungen gegen einen Einwand, und Budget, Engpass und Schuldenrisiko werden im eigenen Budget verbunden.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Gut statt Bedürfnis",
+          "text": "Das Gut wird als Bedürfnis eingetragen («Bedürfnis: Handy»). Hinter einem Gut stehen oft mehrere Bedürfnisse, das ist kein Fehler.",
+          "frage": "Was fehlt dir, wenn du das Handy nicht hast?"
+        },
+        {
+          "titel": "Gesehen oder geschlossen",
+          "text": "Was das Video zeigt und was die Lernenden selbst beobachten oder folgern, vermischt sich. Beides ist erlaubt, muss aber erkennbar sein.",
+          "frage": "Hast du das im Video gesehen, oder schliesst du es daraus?"
+        },
+        {
+          "titel": "Werbung erkannt, Umfeld übersehen",
+          "text": "Der Druck aus dem eigenen Umfeld ist in dieser Situation mindestens so wichtig wie die Werbung.",
+          "frage": "Woher kam der Wunsch nach den Kopfhörern noch, ausser aus dem Feed?"
+        },
+        {
+          "titel": "«Ich brauche das doch wirklich»",
+          "text": "Jeder Wunsch wird als echtes Bedürfnis verteidigt. Spiegeln statt erklären.",
+          "frage": "Was würde konkret passieren, wenn du den Kauf drei Wochen aufschiebst?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Auf echten, eigenen Beispielen bestehen. Wer nur «Essen, Wohnen» nennt, soll auch die Wahlbedürfnisse benennen."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Das Video zweimal ansehen. Es geht um eine Plüschfigur: Übertragbar sind die Wege, auf denen der Wunsch entsteht."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Ein Massstab taugt, wenn man in einem Monat mit Ja oder Nein sagen kann, ob man ihn eingehalten hat."
+        },
+        {
+          "stelle": "netz",
+          "text": "Der Abschluss ist Puffer und fällt bei Zeitnot zuerst weg."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Das Budget geht nur auf dem Papier auf",
+          "text": "Wunschzahlen, fehlende Rückstellungen oder pauschal überall sparen statt zwei bis drei begründete Anpassungen.",
+          "frage": "Was zahlst du wirklich fürs Handy?"
+        },
+        {
+          "titel": "Fitness-Abo",
+          "text": "Das Lehrmittel führt Sport bei den variablen Kosten, das Jahresabo ist aber vertraglich gebunden und darum fix. Einordnung begründen lassen.",
+          "frage": "Kannst du diesen Betrag nächsten Monat einfach weglassen?"
+        },
+        {
+          "titel": "Regel ohne Prüfung",
+          "text": "«Ich will sparsamer sein» lässt sich nicht überprüfen und trägt in LF4 nicht.",
+          "frage": "Woran merkst du in einem Monat, ob du die Regel eingehalten hast?"
+        },
+        {
+          "titel": "«Ich kann nirgends sparen»",
+          "text": "Alles scheint nötig. Priorisieren lassen, ohne die Lösung vorzugeben.",
+          "frage": "Was streichst du als Erstes, wenn du müsstest, und was fehlt dir dann?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Ab hier gelten die eigenen Zahlen. Beim Tablet belastet die Gebühr schon den ersten Monat."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Zweimal ansehen, bei 05:03 stoppen. Wer keinen Engpass hat, denkt eine verspätete Zahlung durch."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Rollenkarten erst verteilen, wenn Budget, Anpassungen und Regeln stehen. Je Rolle 3–4 Minuten, dann tauschen."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Entscheidungsblatt und Sprachnachricht",
+    "organisation": "Hefte erlaubt, kein Medium nötig. Ganz hinzugehen kostet 440 Franken, mehr als die 300 Franken Rückstellung; Zug und Essen beim Tagespass schätzen die Lernenden. Die Rückmeldung in der dritten Lektion nicht streichen.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Bedürfnis klären, drei Varianten durchrechnen, Entscheidungsblatt",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Sprachnachricht planen, vortragen oder aufnehmen; Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung von dir und von der Lernpartnerin oder dem Lernpartner, Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Die vier Videos der Quellen und Ersatzquellen sind nur an den Untertiteln geprüft, Bild und Ton nicht gegengesehen.",
+    "Untertitel im Player einschalten lassen; Ersatzquelle B hat keine.",
+    "Vertiefung A1 (Audio) ist nicht gegengehört: vor dem Einsatz selbst anhören.",
+    "Vertiefung A2 (Video) und B1 (Audio) sind in Mundart; die Zahl in B1 stammt von 2021."
+  ]
+}

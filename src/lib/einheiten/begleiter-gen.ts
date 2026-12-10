@@ -18,8 +18,10 @@ export interface Didaktik {
     stolpersteine: { titel: string; text: string; frage: string }[]
     seiten: { stelle: keyof typeof S12; text: string }[]
   }>
-  auftrag: { organisation: string; ablauf: { lektion: number; was: string; bogen: string }[] }
-  kn: { erwartung_md: string }
+  /** `produkt`: Kurzname der Abgaben für die 5-Minuten-Tabelle. */
+  auftrag: { produkt: string; organisation: string; ablauf: { lektion: number; was: string; bogen: string }[] }
+  /** Nur als Ersatz; sonst kommt der Erwartungshorizont aus Kapitel «Kompetenznachweis» von begleiter.md. */
+  kn?: { erwartung_md?: string }
 }
 
 export interface Abschnitt {
@@ -41,7 +43,28 @@ const SEITENPLAN: [string, string, string][] = [
   [`${S12.auftrag}–${S12.pruefen}`, 'Auftrag, Arbeitsfläche, prüfen', '30–60 (45)'],
   [`${S12.netz}–${S12.rueckblick}`, 'Begriffsnetz, Rückblick (Puffer)', '15–25 (20)'],
 ]
-const SPUREN_TEXT = 'Gleich in beiden Spuren: Situation, LF1, LF2, Produkt, Kriterien, Begriffsnetz, Auftrag, KN. Verschieden: LF3 (Lehrmittel-Abschnitt oder Quelle) und LF4. Beide Spuren können im selben Zimmer laufen; LF3 und LF4 dann in zwei Gruppen besprechen. Fällt eine Quelle aus, tritt die Ersatzquelle an ihre Stelle (gleicher Auftrag, gleiche Fragen); eine Vertiefung ist freiwillig und entfällt.'
+const SPUREN_TEXT = 'Gleich in beiden Spuren: Situation, LF1, LF2, Produkt, Kriterien, Begriffsnetz, Auftrag, KN. Verschieden: LF3 (Lehrmittel-Abschnitt oder Quelle) und LF4. Beide Spuren können im selben Zimmer laufen; LF3 und LF4 dann in zwei Gruppen besprechen.'
+
+/** Welche Spuren die Einheit wirklich führt. */
+const spurenDer = (sets: Sets) => Object.keys(sets.ohne_medien.spur_varianten ?? {}) as SpurKey[]
+
+/** Erklärung der Spuren und was beim Ausfall einer Quelle gilt; nicht jedes Heft hat eine Ersatzquelle. */
+function spurenText(sets: Sets): string {
+  const spuren = spurenDer(sets)
+  const ohneErsatz = (['A', 'B'] as const).filter((L) => {
+    const h: any = L === 'A' ? sets.mit_medien.hf_A : sets.mit_medien.hf_B
+    return (h.quellen ?? []).some((q: any) => q.rolle === 'pflicht' && !q.ersatz)
+  })
+  const ersatz = 'Fällt eine Quelle aus, tritt die Ersatzquelle an ihre Stelle; vorher prüfen, ob Auftrag oder Fragen anzupassen sind.'
+  const frei = 'Eine Vertiefung ist freiwillig und entfällt.'
+  if (spuren.length < 2) {
+    return `Diese Einheit hat nur die Spur ${SPUR_NAME_LS[spuren[0] ?? 'mit_medien']}. ${ohneErsatz.length ? 'Nicht jede Quelle hat eine Ersatzquelle: vorher prüfen, ob sie erreichbar ist.' : ersatz} ${frei}`
+  }
+  const regel = ohneErsatz.length === 2
+    ? 'Fällt eine Quelle aus, wechselt das Heft in die Spur ohne Medien.'
+    : ersatz + (ohneErsatz.length ? ` Heft ${ohneErsatz[0]} hat keine Ersatzquelle und wechselt dann in die Spur ohne Medien.` : '')
+  return `${SPUREN_TEXT} ${regel} ${frei}`
+}
 
 // ── Kleine Markdown-Helfer ───────────────────────────────────────────────────
 const zelle = (s: unknown) => String(s ?? '').replace(/\|/g, '\\|').replace(/\s*\n\s*/g, ' ')
@@ -53,6 +76,20 @@ const bloecke = (...b: (string | false | undefined | null)[]) => b.filter(Boolea
 /** `{quelle}` → Seitenzahl aus dem Seitenplan. */
 const seiten = (s: string) => s.replace(/\{(\w+)\}/g, (alles, k) => String(S12[k as keyof typeof S12] ?? alles))
 const datum = (iso?: string) => (iso && /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso.split('-').reverse().join('.') : iso ?? '')
+
+/** Erwartungshorizont-Blöcke aus dem Kapitel «Kompetenznachweis» des ausführlichen Begleiters. */
+export function knErwartung(begleiterMd: string): string {
+  const gefunden: string[][] = []
+  let imKn = false
+  let block: string[] | null = null
+  for (const z of begleiterMd.replace(/<!--[\s\S]*?-->/g, '').split(/\r?\n/)) {
+    if (z.startsWith('## ')) imKn = z.includes('Kompetenznachweis')
+    if (imKn && /^>\s*\[!erwartungshorizont\]/.test(z)) gefunden.push((block = [z]))
+    else if (block && z.startsWith('>') && !/^>\s*\[!/.test(z)) block.push(z)
+    else block = null
+  }
+  return gefunden.map((b) => b.join('\n')).join('\n\n')
+}
 
 type Sets = Record<SpurKey, EinheitFullSet>
 
@@ -130,6 +167,8 @@ function loesungAbschnitt(sets: Sets, L: 'A' | 'B'): Abschnitt {
   const modelle = (['ohne_medien', 'mit_medien'] as const)
     .map((s) => loesungenModell((L === 'A' ? sets[s].hf_A : sets[s].hf_B)!))
     .filter((m): m is LoesungenModell => !!m)
+    // Bei nur einer Spur liefern beide Abrufe dasselbe Heft.
+    .filter((m, i, alle) => alle.findIndex((n) => n.spur === m.spur) === i)
   const kern = modelle[0]
   return {
     id: `loesungen-${L.toLowerCase()}`,
@@ -160,11 +199,14 @@ export function baueBegleiter(sets: Sets, d: Didaktik): Abschnitt[] {
       tabelle(['Baustein', 'Lektionen', 'Produkt'], [
         [`Heft A «${a.titel}»`, L(1), a.handlungsprodukt.titel],
         [`Heft B «${b.titel}»`, L(2), b.handlungsprodukt.titel],
-        [`Gemeinsamer Auftrag «${ga.titel}»`, L(3), 'Entscheidungsblatt und Sprachnachricht'],
+        [`Gemeinsamer Auftrag «${ga.titel}»`, L(3), d.auftrag.produkt],
         ['Kompetenznachweis', L(4), `«${kn.hybrid_situation.titel}»: Fachgespräch, Mini Case oder Werkschau`],
       ]),
       '### Vorher',
-      liste(d.vorbereitung),
+      liste([
+        ...d.vorbereitung,
+        ga.bogen?.length && !/Auftragsbogen/.test(d.vorbereitung.join(' ')) && `Für den gemeinsamen Auftrag: Auftragsbogen (${ga.bogen.length} Seiten) pro Person drucken.`,
+      ].map((p) => p || null)),
       '### So startest du',
       tabelle(['', `Heft A «${a.titel}»`, `Heft B «${b.titel}»`], [
         'Vorbereiten',
@@ -215,7 +257,7 @@ export function baueBegleiter(sets: Sets, d: Didaktik): Abschnitt[] {
     id: 'spuren',
     titel: 'Spuren und Quellen',
     md: bloecke(
-      SPUREN_TEXT,
+      spurenText(sets),
       `QR-Seite der Einheit: https://bbw-hko.ch/m/${set.id}`,
       tabelle(['Heft · Rolle', 'Titel', 'Herausgeber', 'Datum', 'Geprüft'], quellen),
       liste(d.quellen_hinweise ?? []),
@@ -260,7 +302,7 @@ export function baueBegleiter(sets: Sets, d: Didaktik): Abschnitt[] {
       liste(ws.ablauf ?? []),
       (ws.reflexionsfragen ?? []).map((x: string, i: number) => `${i + 1}. ${x}`).join('\n'),
       '### Erwartungshorizont',
-      d.kn.erwartung_md,
+      d.kn?.erwartung_md ?? knErwartung(set.begleiter?.raw ?? ''),
       '### Raster (0–3 Punkte)',
       tabelle(['Kriterium', '0', '1', '2', '3'], kn.rubrik_shared.kriterien.map((k: any) => [`${k.name} (${k.dimension})`, ...k.stufen])),
       'SuK und Ges als zwei getrennte Noten ausweisen, nie zu einer Zahl verrechnen.',

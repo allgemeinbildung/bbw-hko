@@ -1,0 +1,151 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Ein Entscheid im Ausland kommt in der Werkstatt und im Quartierladen an. Die Lernenden erklären, wer dazwischen reagiert, und begründen, wessen Interesse sie vorziehen.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 11.2; mit Medien Gerät, Kopfhörer, QR-Code S. {quelle}.",
+      "Situation lesen, spontan «Meine erste Antwort». Fragen: Wer beschliesst den Zoll, wer spürt ihn zuerst?",
+      "LF1: Handelsschranke und Rollen. LF2: Stationen ordnen, jeder Pfeil mit «weil»."
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 6.6, 11.1; mit Medien Gerät, Kopfhörer, QR-Code S. {quelle}.",
+      "Situation und die zwei Meldungen laut lesen, Unterschied noch offenlassen. «Meine erste Antwort».",
+      "LF1: Interesse, wer entscheidet, wer ist betroffen. LF2: Absicht oder geltende Regel?"
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» je Spur bereitlegen.",
+    "Mit Medien: QR-Seite öffnen, Startmarken der Videos prüfen.",
+    "Rollenkarten für Heft B ausschneiden.",
+    "KN-Form früh wählen; bei Mini Case oder Werkschau ist das Zusatzblatt Pflicht."
+  ],
+  "achtung": [
+    {
+      "art": "zeit",
+      "text": "Alle sollen sprechen: in Vierergruppen vortragen lassen. Fachgespräche über mehrere Wochen staffeln."
+    },
+    {
+      "art": "quelle",
+      "text": "Die Videos zeigen 2025; Zollsätze gehören nicht in die Antworten. Fällt eines aus: Spur ohne Medien."
+    },
+    {
+      "art": "lehrmittel",
+      "text": "Das Lehrmittel beschreibt den Abbau von Schranken. Dass eine neue Schranke den Handel bremst, ist eine Deutung."
+    }
+  ],
+  "kriterien_begruendung": "Heft A übt die Fachkorrektheit an den Rollen und an der Fundstelle, das wirtschaftliche Prinzip an der Kette mit Bedingung. Das Statement in Heft B zeigt die Argumentation am Grund und am Einwand und die Position am ausgesprochenen Vorrang.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Der Zoll als Rechnung des Betriebs",
+          "text": "«Unser Betrieb muss den Zoll bezahlen.» Im Fall bezahlt ihn der Händler bei der Einfuhr; der Betrieb spürt ihn über Bestellung und Preis.",
+          "frage": "Wo überquert die Ware die Grenze, und wer führt sie dort ein?"
+        },
+        {
+          "titel": "Sichere Folge statt Bedingung",
+          "text": "«Wegen dem Zoll verliere ich meine Lehrstelle.» Das sagt weder der Fall noch das Lehrmittel.",
+          "frage": "Was müsste der Betrieb tun, damit das passiert, und was könnte er stattdessen tun?"
+        },
+        {
+          "titel": "Die Abklärung als Ergebnis",
+          "text": "Spur mit Medien: Der Betrieb liefert angeblich schon über Deutschland. Der Chef sagt nur, man prüfe Möglichkeiten.",
+          "frage": "Ist das im Beitrag schon entschieden?"
+        },
+        {
+          "titel": "«Das betrifft doch nur die Chefs»",
+          "text": "Die eigene Arbeit und andere Betroffene werden nicht gesehen.",
+          "frage": "Wer plant, woran du nächste Woche arbeitest, und wovon hängt das ab?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Frag bei jedem Pfeil: Wer entscheidet hier etwas? Der Zoll bewirkt nichts von selbst."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Beide Wege des Betriebs haben eine Folge. Person 2 fragt nach einer fehlenden Bedingung, statt nur zuzustimmen."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Die Erklärung dauert etwa 75 Sekunden; einmal halblaut proben lassen."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Zusatzblatt zum Plus (Kurzfall, freiwillig; bei Mini Case als KN-Form verbindlich). Fall: «Im Zielland gilt neu für Einfuhren von Arbeitskleidung eine zusätzliche Sichtprüfung an der Grenze. Der Händler, der die Arbeitskleidung unseres Betriebs verkauft, will deshalb seltener bestellen. Eine kürzere Prüfung für bekannte Lieferanten wird erst diskutiert.» Aufgaben: 1. Wirkung bis zum Betrieb als Kette erklären. 2. Was gilt schon, was wird erst diskutiert? 3. Eine Zwischenlösung begründen. 4. Eine Forderung an Betrieb oder Händler mit Grund."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Die Ankündigung gilt schon",
+          "text": "Meldung 1 wird als geltende Regel gelesen: Apfelsaft werde jetzt billiger.",
+          "frage": "Welche Ware nennt Meldung 1, und ab wann gilt sie?"
+        },
+        {
+          "titel": "Betroffen heisst mitentscheiden",
+          "text": "«Die Mosterei entscheidet mit.» Sie kann Einfluss nehmen, etwa über einen Verband, entscheidet aber weder über Sortiment noch über Abgaben.",
+          "frage": "Wer entscheidet, und wer kann nur Einfluss nehmen?"
+        },
+        {
+          "titel": "Nur die eigene Seite",
+          "text": "Wer nur Auswahl oder nur regional will, lässt das andere Interesse weg.",
+          "frage": "Wen belastet deine Empfehlung?"
+        },
+        {
+          "titel": "«Ich kaufe einfach, was billiger ist»",
+          "text": "Der Preis ist ein Grund; die Gegenseite muss trotzdem ernst genommen werden.",
+          "frage": "Wenn die Mosterei deshalb schliesst, gibt es den Saft aus der Region noch?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Die zwei Meldungen reichen für die Lösung. Meldung 2 gilt nur für Orangensaft; für Apfelsaft gilt noch nichts Neues."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Beide Wege sind begründbar, solange die Senkung für Apfelsaft nur angekündigt ist. Verlangt sind Vorrang, Einwand und Bedingung."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Rollenkarten erst verteilen, wenn die Stichwortkarte steht. Person 2 nimmt die Gegenseite, die dem Vorrang von Person 1 widerspricht; danach tauschen."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Zusatzblatt zum Plus (freiwillig; bei Werkschau als KN-Form verbindlich): In 2–3 Sätzen begründen, welches der zwei Heftprodukte das Können besser zeigt. Dann 200–250 Wörter: «Tiefere Einfuhrabgaben für Reis ermöglichen dem Lädeli im Quartier ein breiteres Sortiment. Ob es die Ersparnis an die Kundschaft weitergibt, entscheidet es selbst.» Prinzip in einem Satz, Übertragung auf den Reis (mindestens zwei Betroffene), wann die Wirkung ausbleibt."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Auswertungsnotiz und Entscheidungsmemo",
+    "organisation": "Beide Produkte entstehen einzeln; die Folgen vorher zu zweit vergleichen lassen. Ein Medium braucht es nicht. Transport, Aufbau und Versicherung nennt keine Mitteilung: Wer damit rechnet, kennzeichnet es als Annahme. Wer die Spalte «Fremd» ausfüllt, legst du fest.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Wirkungskette und Interessencheck anwenden, Auswertungsnotiz",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Entscheidungsmemo schreiben, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung, Notiz oder Memo verbessern",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Die Zeitmarken stammen aus dem Untertitel-Transkript und sind am Player nicht gegengehört; weicht er ab, die neue Startzeit ansagen.",
+    "Die Videos mischen Hochdeutsch und Mundart; Untertitel lassen sich zuschalten.",
+    "Video Heft B: nur 00:00–03:30, das folgende Korrespondentengespräch gehört nicht dazu.",
+    "Den Stand des Zollfalls vor dem Einsatz auf der Seite des SECO prüfen."
+  ]
+}

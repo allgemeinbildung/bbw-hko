@@ -1,0 +1,148 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Die gewünschte Ferienwoche ist noch offen, und eine Kollegin fragt, was sie bei zehn Stunden Arbeit am Tag tun soll. Die Lernenden prüfen Sachverhalt und Regel und begründen einen nächsten Schritt, der die andere Sicht aufnimmt.",
+  "start": {
+    "A": [
+      "**Heft A** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel Kap. 1.3 und 1.4. Mit Medien zusätzlich: Gerät, QR-Code S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen: Was ist abgemacht, was gewünscht? «Meine erste Antwort».",
+      "LF1 Anspruch, Wunsch, LF2 Umfang, Datum. «Was musst du aushandeln?»"
+    ],
+    "B": [
+      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel Kap. 1.3, 1.4, 18.1. Mit Medien zusätzlich: Gerät, QR-Code S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen: Was ist sicher, was ist offen? «Meine erste Antwort».",
+      "LF1 Fallprüfung, LF2 Noors Plan. Reihenfolge: Angaben, Regel, Folge."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» je Heft und Spur bereitlegen.",
+    "KN-Form wählst du; spätestens beim Auftrag mitteilen.",
+    "Auftragsbogen (4 Seiten) pro Person drucken."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Fälle sind erfunden: Niemand muss Eigenes offenlegen."
+    },
+    {
+      "art": "lehrmittel",
+      "text": "KN: Die üK-Freigabe steht nicht ausdrücklich im Lehrmittel."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräch (30–35 Min. je Person): staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Merkzettel und Gespräch in Heft A zeigen, ob der Ferienanspruch vom Wunsch getrennt und belegt ist und der Vorschlag im Spielraum bleibt. Der Rat an Noor in Heft B muss mit Grenze, Seite und Folge begründet sein und einen Schritt in Ich-Form vertreten, ohne Noor die Entscheidung abzunehmen.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Umfang und Datum vermischt",
+          "text": "Der Satz des Kollegen wird übernommen: Ferien stehen im Vertrag, also gilt auch die Wunschwoche.",
+          "frage": "Was genau steht im Vertrag: die Zahl der Wochen oder das Datum?"
+        },
+        {
+          "titel": "Verzicht statt Verhandlung",
+          "text": "«Der Betrieb entscheidet, also sage ich nichts.» Er soll Wünsche aber berücksichtigen, soweit es der Betrieb zulässt.",
+          "frage": "Welchen Grund und welches Angebot kannst du einbringen?"
+        },
+        {
+          "titel": "Forderung ohne Rückfrage",
+          "text": "«Ich will den Juli» schliesst das Gespräch, bevor es beginnt.",
+          "frage": "Was braucht das Lager in dieser Woche?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Den Kasten «Stimmen zu Terminen» kurz im Plenum besprechen: Er bereitet die Übertragung im Auftrag und im KN vor."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Die Quelle belegt, dass Ferien in den Vertrag gehören, nicht wer die Woche festlegt. Sie nennt das Zürcher Amt."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Beide Wege sind vertretbar, wenn der Anspruch unberührt bleibt und der Vorschlag dem Betrieb etwas anbietet."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Rollenkarten erst verteilen, wenn LF4 entschieden ist, sonst ersetzt die Karte das eigene Nachdenken."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Rund vier Minuten je Durchgang, dann Rollentausch. Die berufsbildende Person sagt nicht nur Nein, sondern nennt Grund und Bedingung."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Pausen falsch verrechnet",
+          "text": "Pausen werden mitgezählt oder abgezogen. Die zehn Stunden sind reine Arbeitszeit.",
+          "frage": "Welche Zahl vergleichst du mit der Grenze?"
+        },
+        {
+          "titel": "Urteil vor Sachverhalt",
+          "text": "«Der Plan ist illegal» übergeht, dass er als vorläufig markiert ist.",
+          "frage": "Was müsste Noor noch wissen, bevor dein Rat sicher ist?"
+        },
+        {
+          "titel": "Gleich zur obersten Stelle",
+          "text": "Wer sofort zum Amt oder zur Lehraufsicht rät, überspringt Gespräch und Vertrauensperson. Das ist nicht falsch, braucht aber einen Grund.",
+          "frage": "Was würde ein direktes Gespräch verhindern?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "Das Lehrmittel nennt den ersten Schritt «Tatbestand», das Heft sagt «Sachverhalt»."
+        },
+        {
+          "stelle": "lf2",
+          "text": "Die Lösung nimmt an, dass der Laden dem Arbeitsgesetz untersteht. Wer das hinterfragt, stellt eine gute Rückfrage."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Rollenkarten erst nach LF4 verteilen; sie nennen weder die Grenze noch den Rat."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Die beratende Person fragt und spiegelt, bevor sie rät. Die ratsuchende stellt eine Rückfrage und entscheidet am Schluss selbst."
+        },
+        {
+          "stelle": "rueckblick",
+          "text": "Wer im KN die Werkschau wählt, kann danach auf einem separaten Blatt eine Schreibprobe üben (ohne Note)."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Mitteilung und mündliche Bitte",
+    "organisation": "Ob die Schule das Gespräch verlegt, steht nicht im Fall: Das ist die offene Frage, darum weder fest zusagen noch fest absagen. Beide Beiträge bleiben Einzelarbeit; die Bitte wird einmal laut gesprochen, wer will vor einer Person aus der Klasse.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Regel, Spielraum und offene Frage klären, Mitteilung schreiben",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Bitte an die Schule planen und laut sprechen, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung, eine Stelle verbessern",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Quelle zu Heft A (Kanton Zürich) hat kein Datum; Quelle zu Heft B ist die Auskunft einer Fachperson eines Arbeitnehmerverbands, kein Gesetzestext.",
+    "Ersatz in Heft A (Interview, Ferienfrage): belegt weder Vertragsinhalt noch Genehmigung, dafür Kap. 1.4, S. 28–29. Wörter ansagen: einseitig, Zeitpunkt, Rücksicht.",
+    "Ersatz in Heft B (Bericht zur Unia-Umfrage, 2024): Zahlen nicht repräsentativ, kein persönlicher Klärungsweg; dafür Kap. 1.4, S. 35. Wörter ansagen: Vorschriften, Lehrbetriebe, Aufsichtsbehörden.",
+    "Der Ersatz in Heft B erwähnt Belästigung, Mobbing und Rassismus: bei Bedarf kurz ansprechen, ohne nach eigenen Erfahrungen zu fragen."
+  ]
+}

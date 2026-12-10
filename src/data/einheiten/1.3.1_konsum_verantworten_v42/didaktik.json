@@ -4,12 +4,12 @@
   "anlass": "Erster eigener Lohn: Wünsche, Gruppendruck und ein Konto, das vor dem 20. leer ist. Die Lernenden entscheiden, was sie wirklich brauchen, planen ein Budget und vertreten ihren Entscheid.",
   "start": {
     "A": [
-      "**Heft A** pro Person drucken (11 Seiten), Spur wählen. Ohne Medien reicht das Lehrmittel (Kap. 2.7); mit Medien braucht es ein Gerät mit Internet, Quelle per QR-Code auf S. {quelle}.",
+      "**Heft A** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel Kap. 2.7. Mit Medien zusätzlich: Gerät mit Internet, Quelle per QR-Code auf S. {quelle}.",
       "Situation lesen lassen, «Meine erste Antwort» in zwei Sätzen. Nicht überspringen, auf S. {rueckblick} wird verglichen.",
       "LF1 und LF2 mit eigenen Beispielen. Den «Klassenchat» erst auflösen, wenn alle entschieden haben."
     ],
     "B": [
-      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Ohne Medien reicht das Lehrmittel (Kap. 2.2 und 8.2); mit Medien Gerät mit Internet, Quelle per QR-Code auf S. {quelle}. Rollenkarten fürs Budgetgespräch drucken.",
+      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel Kap. 2.1 und 2.2. Ohne Medien auch 8.2; mit Medien Gerät mit Internet, Quelle per QR-Code auf S. {quelle}. Rollenkarten fürs Budgetgespräch drucken.",
       "Situation lesen lassen, «Meine erste Antwort» in zwei Sätzen. Die Zahlen des Falls sind nachrechenbar (Abos 130, Rechnung mit Mahnung 200 Franken).",
       "LF1 am Fall, ab LF2 mit eigenen Zahlen; realistisch schätzen genügt."
     ]
@@ -111,6 +111,7 @@
     }
   },
   "auftrag": {
+    "produkt": "Entscheidungsblatt und Sprachnachricht",
     "organisation": "Ganz hinzugehen kostet 440 Franken, mehr als die 300 Franken Rückstellung; Zug und Essen beim Tagespass schätzen die Lernenden. Die Rückmeldung in der dritten Lektion nicht streichen, sonst verliert der Auftrag seinen Sinn.",
     "ablauf": [
       {
@@ -134,8 +135,5 @@
     "Vertiefung A1 (Audio) ist nicht gegengehört: vor dem Einsatz selbst anhören.",
     "Vertiefung A2 (Video) und B1 (Audio) sind in Mundart.",
     "Der Link zur Quelle B zeigt auf S. 7 eines PDF; manche Handys öffnen S. 1: Seitenzahl ansagen."
-  ],
-  "kn": {
-    "erwartung_md": "> [!erwartungshorizont] Frage 1 (Erklären, K2) — Bedürfnisarten und Kosten\n> Vollständig zeigt: benennt, welches Bedürfnis hinter dem E-Bike steht und zu welcher Bedürfnisart es gehört — das E-Bike selbst ist ein Gut —, und dass beim Leasing mehr anfällt als die Monatsrate (Gebühr, Laufzeit).\n> Lückenhaft: nennt nur «ich will es» oder «89 Franken» ohne Bedürfnis- oder Kostenbegriff.\n\n> [!erwartungshorizont] Frage 3 (Beurteilen, K3) — echt oder geweckt\n> 2 Punkte: unterscheidet begründet, welcher Anteil des Wunsches echt und welcher durch Team und Umfeld geweckt ist.\n> 3 Punkte zusätzlich: hält den Zielkonflikt offen (das E-Bike kann sinnvoll und zugleich sozial getrieben sein) und leitet daraus den Entscheid ab.\n> Nicht 3 Punkte: «Es ist reiner Gruppendruck, also nein» — klingt souverän, löst den Zielkonflikt aber vorschnell auf.\n\n> [!erwartungshorizont] Frage 5 (Werthaltung, K4) — Verantwortung\n> 2 Punkte: benennt, dass die Lernende selbst die Rate tragen muss.\n> 3 Punkte zusätzlich: erkennt die Eigenverantwortung und die Rolle des Verkäuferdrucks, ohne die Verantwortung abzuschieben.\n> Nicht 3 Punkte: schiebt die Schuld allein auf den Verkäufer oder die Bank."
-  }
+  ]
 }

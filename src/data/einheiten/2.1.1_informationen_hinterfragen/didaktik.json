@@ -1,0 +1,150 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Am Familientisch sagen zwei Politikerinnen das Gegenteil, im Feed taucht derselbe Clip dreimal auf. Die Lernenden hören heraus, wer was will, und prüfen Inhalte, bevor sie ihnen trauen oder sie weiterleiten.",
+  "start": {
+    "A": [
+      "**Heft A** pro Person drucken (11 Seiten); keine Spurwahl, nur mit Medien: Lehrmittel Kap. 6.6, Gerät mit Kopfhörern für alle, Radiobeitrag per QR auf S. {quelle}. Rollenkarten und Leerblätter bereitlegen.",
+      "Situation genau lesen, «Meine erste Antwort» in zwei Sätzen. Wer die Politikerinnen sind, klärt erst LF3.",
+      "LF1: Partei, Verband, NGO, Lobby. LF2: Grundhaltung vermuten und aus der Forderung begründen."
+    ],
+    "B": [
+      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Lehrmittel (Kap. 7.1, 20.7) für beide Spuren. Mit Medien: Gerät, Grafik per QR auf S. {quelle}. Leerblätter fürs Protokoll.",
+      "Situation genau lesen, «Meine erste Antwort» in zwei Sätzen. Ob die Behauptung im Clip stimmt, bleibt offen.",
+      "LF1: Mittel der Lenkung, Algorithmus, Filterblase. LF2: drei Checks am Clip, vier eigene Inhalte ohne Namen."
+    ]
+  },
+  "vorbereitung": [
+    "Radiobeitrag selbst gegenhören (Zeitmarken, Namen, Funktionen).",
+    "Links prüfen; Dokumente «Lösungen» bereitlegen.",
+    "Auftragsbogen drucken; KN-Form früh wählen."
+  ],
+  "achtung": [
+    {
+      "art": "quelle",
+      "text": "Fällt der Radiobeitrag aus: Ersatzquelle nur mit Befürworterinnen, Einwand dann aus Vertiefung 2."
+    },
+    {
+      "art": "sensibel",
+      "text": "Chat-Inhalte im Protokoll ohne Namen von Personen und ohne Bildschirmfotos."
+    },
+    {
+      "art": "zeit",
+      "text": "Heft A wird mit drei Lektionen eng. Das Fachgespräch passt nicht in die KN-Lektionen: staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Die Interessen-Übersicht in Heft A steht und fällt damit, ob jede Person richtig eingeordnet ist und ob Interesse und Wert sichtbar werden. Die eigene Regel in Heft B braucht eine Begründung, die auch ihre Kosten nennt, und eine klare Ich-Aussage, was ich künftig tue.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Betroffene als Interessengruppe",
+          "text": "Aus den zwei Gruppen von Ehepaaren wird ein Verband oder eine Partei. Wer nur betroffen ist, vertritt keine Organisation.",
+          "frage": "Wer spricht im Beitrag für diese Paare, und wer nur über sie?"
+        },
+        {
+          "titel": "Aussage statt Interesse",
+          "text": "Als Interesse steht dasselbe wie die Aussage, nur anders gesagt. Gemeint ist, was die Person erreichen will.",
+          "frage": "Die Person will erreichen, dass was passiert?"
+        },
+        {
+          "titel": "Grundhaltung aus dem Parteinamen",
+          "text": "Die Zuordnung folgt dem Etikett, dabei berufen sich im Beitrag beide Politikerinnen auf «liberal». Das Schema fasst nicht jede Person.",
+          "frage": "Woran in ihrer Forderung erkennst du das?"
+        },
+        {
+          "titel": "«Die klingen beide richtig»",
+          "text": "Die Lernenden wissen nicht, wem sie glauben sollen. Spiegeln statt erklären: Der Weg führt vom Glauben zum Interesse.",
+          "frage": "Was würde jede der beiden verlieren, wenn die andere sich durchsetzt?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "Verbände und NGO kommen im Beitrag nicht vor. LF1 braucht sie trotzdem, damit sichtbar wird, wer fehlt."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Zweimal hören: zuerst, wer spricht, dann die Zeitmarken. Frage a) kommt auf ein separates Blatt; die erste Zeile bei Bedarf gemeinsam ausfüllen."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Tragfähig ist ein Entscheid mit Einwand und Zeitmarke. «Beide haben ein bisschen recht» entscheidet nichts; Wechseln ist erlaubt."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Rollenkarten erst verteilen, wenn Übersicht und «Mein Standpunkt» stehen. Alle Paare sprechen gleichzeitig, mit Rollentausch rund sechs Minuten."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Fakt heisst nicht wahr",
+          "text": "Was die Lernenden glauben, wird zum Fakt. Gemeint ist eine überprüfbare Aussage, auch wenn sie falsch sein kann.",
+          "frage": "Könnte man das nachprüfen, und bei wem?"
+        },
+        {
+          "titel": "Urteil ohne Check",
+          "text": "Der Clip wird sofort als Fake abgestempelt, oder alles gilt als geprüft, ohne dass ein Check gemacht wurde.",
+          "frage": "Was klärt der Quellen-Check, und was lässt er offen?"
+        },
+        {
+          "titel": "Regel ohne Grenze",
+          "text": "«Ich prüfe ab jetzt alles» hält niemand durch und kostet scheinbar nichts.",
+          "frage": "Wann prüfst du, und worauf verzichtest du dafür?"
+        },
+        {
+          "titel": "«Ich habe nichts einzutragen»",
+          "text": "Das Protokoll braucht keine Politik; jeder Inhalt mit einer Behauptung lässt sich einordnen.",
+          "frage": "Was hast du heute als Letztes geschickt bekommen?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "Algorithmus und Filterblase stehen nicht im Lehrmittel; die Kurzdefinitionen in der Hilfe genügen. Zu jedem der vier Mittel ein Beispiel aus dem Feed suchen lassen."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Die Grafik zeigt Selbstauskünfte von 2018 mit Mehrfachnennungen, also nicht zusammenzählen. Spur ohne Medien: Das Balkendiagramm im Lehrmittel zählt nicht als Beleg."
+        },
+        {
+          "stelle": "lf3b",
+          "text": "Spur mit Medien: Die JAMES-Studie 2026 auf der QR-Seite gehört zu b) und ist nicht freiwillig."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Die mögliche Lösung zum Clip erst zeigen, wenn das eigene Protokoll steht."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Statement und Diskussion mit Notiz",
+    "organisation": "Gruppen zu dritt, nie allein; jede Person hält ihr eigenes Statement (60–90 Sekunden). Ob die Zahl im Flugblatt stimmt, lässt sich nicht klären. Die Rückmeldung in der dritten Lektion nicht streichen.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Stimmen ordnen, Flugblatt prüfen, Stichwortkarte schreiben, Statement in der Gruppe halten",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Diskussion, Ergebnis festhalten, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung von Stichwortkarte oder Notiz",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Zeitmarken in Heft A sind aus dem Transkript berechnet, nicht gehört; keiner der Audio- und Videobeiträge ist gegengehört oder gegengeschaut.",
+    "Vertiefung A2 (PDF): Der automatische Abruf wurde abgewiesen, vor dem Einsatz im Browser öffnen.",
+    "PDF-Links: Manche Handys öffnen Seite 1, Seitenzahl ansagen.",
+    "Vertiefung B stammt von einer österreichischen Fachstelle, ohne Datum."
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Das Freibad soll früher schliessen, an der Schule steht ein Podium zum Stimmrechtsalter 16 an. Die Lernenden wählen einen Weg der Mitwirkung, der zu ihren Rechten passt, und vertreten ihre Meinung, ohne zu streiten.",
+  "start": {
+    "A": [
+      "**Heft A** drucken, Spur wählen. Kap. 3.2, 6.4 (ohne Medien auch 6.6); mit Medien Gerät mit Ton, QR S. {quelle}.",
+      "Situation lesen lassen, «Meine erste Antwort» in zwei Sätzen. Auf S. {rueckblick} wird verglichen.",
+      "LF1: Rechte und Wege. LF2 am Freibad: je Weg fragen, wer ihn nutzen darf und was danach geschieht."
+    ],
+    "B": [
+      "**Heft B** drucken, Spur wählen. Kap. 3.2, 16.1, 17.3; mit Medien Gerät mit Ton, QR S. {quelle}.",
+      "Situation lesen lassen, «Meine erste Antwort». Per Handzeichen Für und Wider erfragen, Gruppen mischen.",
+      "LF1: Argument, Killerphrase, Ergebnisse. LF2: eigene Meinung; stützt das Beispiel den Grund?"
+    ]
+  },
+  "vorbereitung": [
+    "«Lösungen» bereitlegen, dazu Leerblätter für die Funde zu LF3.",
+    "Mit Medien: Ausschnitte gegenhören, Reservehefte ohne Medien drucken.",
+    "KN-Form früh wählen."
+  ],
+  "achtung": [
+    {
+      "art": "zeit",
+      "text": "Das Fachgespräch passt nicht in die zwei KN-Lektionen: über Woche 3 und 4 staffeln."
+    },
+    {
+      "art": "quelle",
+      "text": "Keine Ersatzquelle, bei Ausfall ohne Medien. Quelle B: Die Abstimmung ist vorbei, sag das."
+    },
+    {
+      "art": "lehrmittel",
+      "text": "Das Lehrmittel nennt Bundeszahlen zu Initiative und Referendum, der Fall spielt in der Gemeinde."
+    }
+  ],
+  "kriterien_begruendung": "Ein Factsheet über Wege der Mitwirkung ist nur brauchbar, wenn Voraussetzungen und Wirkung stimmen und klar ist, wer entscheidet: darum Fachkorrektheit und Politisches Prinzip in Heft A. In der Diskussion von Heft B zeigt sich am deutlichsten, ob ein Einwand beantwortet wird und ob jemand eine eigene Haltung vertritt, ohne die Gegenseite abzuwerten.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Petition und Initiative verwechseln",
+          "text": "Jede Unterschriftensammlung heisst «Initiative». Der Unterschied: wer unterschreiben darf und was danach geschehen muss.",
+          "frage": "Kommt es danach zu einer Abstimmung?"
+        },
+        {
+          "titel": "Verschlossener Weg als eigener Weg",
+          "text": "Initiative oder Referendum stehen als gewählter Weg, obwohl Alter oder Bürgerrecht fehlen. Gültig ist, andere zu gewinnen, die den Weg gehen dürfen.",
+          "frage": "Darfst du das selbst, und wenn nicht, wer in deinem Umfeld?"
+        },
+        {
+          "titel": "«Ich kann eh nichts machen»",
+          "text": "Nicht widersprechen, sondern den Fall zurückgeben. Aus der Antwort entstehen meist schon zwei Wege.",
+          "frage": "Wer darf in deinem Fall unterschreiben, und wer in deinem Umfeld darf abstimmen?"
+        },
+        {
+          "titel": "Macht der Verbände auf sich übertragen",
+          "text": "Spur ohne Medien: Was organisierte Gruppen können, steht einer einzelnen Person nicht einfach offen.",
+          "frage": "Wer hat in deinem Fall Zugang zu diesem Weg, und welche Unterstützung fehlt noch?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Lernende sollen klar sagen, was der Bericht über Luzern belegt und was sie für ihre Gemeinde nur vermuten."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Spur mit Medien: Das Vorstossrecht im Bericht gilt im Luzerner Kantonsrat. Es auf ein Mitglied des Gemeinderats zu übertragen, ist eine Annahme."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Die Wege dürfen in Stichworten stehen. Eine Petition allein ist tragfähig, wenn ihre Grenze begründet ist."
+        },
+        {
+          "stelle": "netz",
+          "text": "Der Abschluss ist Puffer und fällt bei Zeitnot zuerst weg."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Fallüberlegung als Lehrmittelwissen",
+          "text": "«Laut Lehrmittel sind 16-Jährige zu jung» steht dort nicht. Eigene Gründe als eigene kennzeichnen lassen.",
+          "frage": "Steht das im Lehrmittel, oder ist das dein eigener Grund?"
+        },
+        {
+          "titel": "Beispiel, das nichts stützt",
+          "text": "Statt eines Beispiels steht eine zweite Behauptung. Ein Erlebnis aus Lehre, Familie oder Freizeit macht den Grund prüfbar.",
+          "frage": "Wo hast du das selbst erlebt?"
+        },
+        {
+          "titel": "Der bequeme Einwand",
+          "text": "Ein leicht widerlegbarer Einwand wird gewählt oder als Unsinn abgetan. Gefragt ist der, der die eigene Position wirklich trifft.",
+          "frage": "Was müsste dein Gegenüber sagen, damit du ihm in einem Punkt recht gibst?"
+        },
+        {
+          "titel": "Gesagtes gilt als geprüft",
+          "text": "Spur mit Medien: Studie, Abgaben und Beteiligung in Glarus sind Aussagen der Sprechenden, nicht geprüft.",
+          "frage": "Wer sagt das, und woher weisst du, ob es stimmt?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Der Ausschnitt (07:42–11:18) liegt mitten in der Sendung. Das Springen zur Zeitmarke einmal vorzeigen."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Rund zehn Minuten Diskussion zu viert, die Karte muss vorher stehen. Bewusst ohne Rollenkarten; denken alle gleich, übernimmt eine Person den stärksten Einwand."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Den Satz Rückmeldung aus der Gruppe als Beleg für die Überarbeitung mitnehmen lassen."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Auswertung des Schreibens und Statement",
+    "organisation": "Hefte erlaubt, kein Medium nötig. Das Statement (zwei Minuten) wird live vor zwei bis drei Personen gehalten. Wer «Fremd» ausfüllt, legst du fest, etwa die Zuhörenden und du. Die Rückmeldung nicht streichen.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Schreiben des Berufsverbands auswerten, Wege und Position prüfen, Vorschlag festlegen",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Statement in Stichworten planen, halten, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung, Verbesserung, ein Satz unter «Das verbessere ich …»",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Die zwei Quellen (Audio) sind in Mundart, die Transkripte maschinell ohne Sprecherkennung: Zeitmarken und Rollen vor dem Einsatz gegenhören. Das Ende bei Heft A (ca. 03:25) ist geschätzt.",
+    "Quelle B: Die Abstimmung in Graubünden vom 27.09.2026 ging mit Nein aus. Quelle A zeigt den Stand vom Juni 2023; was die Regierung aus dem Prüfauftrag gemacht hat, liess sich nicht belegen.",
+    "Vertiefung A1 hat kein Datum und lädt nur im Browser vollständig.",
+    "Vertiefung B2 stammt von 2020; der damalige Vorstoss ist erledigt."
+  ]
+}

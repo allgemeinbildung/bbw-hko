@@ -1,0 +1,139 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Grillabend im Verein, Resten im Personalrestaurant: Beim Essen entscheiden Gewohnheit und Preis. Die Lernenden prüfen, was ein Essen verbraucht und kostet, und empfehlen eine Änderung.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 9.3, 1.5, 9.2 (S. 229 braucht LF4 auch mit Medien). Mit Medien: Gerät, Artikel per QR auf S. {quelle}.",
+      "Situation lesen lassen, «Meine erste Antwort» in zwei Sätzen. Auf S. {rueckblick} wird verglichen.",
+      "LF1: je Dimension ein Beispiel vom Grillabend. LF2: Angaben zuordnen, Ressourcen benennen."
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 2.7, 9.2. Mit Medien: Gerät, Kopfhörer, Video per QR auf S. {quelle}. Rollenkarten ausschneiden.",
+      "Situation lesen lassen, «Meine erste Antwort»: Lohnt sich der Restenpreis? Auf S. {rueckblick} wird verglichen.",
+      "LF1: Preisbildung und Kosten einer Portion. LF2: Rechnung ohne, dann mit Restenverkauf."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» bereitlegen (oder unten drucken).",
+    "Mit Medien: Links prüfen, Hefte ohne Medien als Reserve.",
+    "KN-Form früh wählen."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Niemand muss offenlegen, was er oder sie isst."
+    },
+    {
+      "art": "quelle",
+      "text": "Das Video in Heft B hat keine Ersatzquelle: Fällt es aus, Spur ohne Medien."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräche passen nicht in zwei KN-Lektionen: früher staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Die Folien in Heft A zeigen, ob Dimension, Ressource und Fakt stimmen, und führen von der Gewohnheit zu den Folgen. Die E-Mail in Heft B verlangt Gründe mit Zahl und die Antwort auf einen Einwand, die Antwort auf die Rückfrage zeigt die eigene Haltung.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Wasser beim Essen statt für die Herstellung",
+          "text": "Die Literwerte gelten für die Herstellung von einem Kilogramm Fleisch, nicht für das Grillieren und nicht für ein ganzes Tier.",
+          "frage": "Wann wurde dieses Wasser gebraucht, und wofür steht die Zahl genau?"
+        },
+        {
+          "titel": "Geld als natürliche Ressource",
+          "text": "Die Vereinskasse wird als Ressource eingetragen. Geld gehört zur ökonomischen Dimension.",
+          "frage": "Ist das ein Teil der Natur, den wir nutzen?"
+        },
+        {
+          "titel": "«Ohne Wurst geht es nicht»",
+          "text": "Es scheint sich nichts ändern zu lassen. Spiegeln statt widerlegen; die Antwort liefert oft schon eine Bedingung.",
+          "frage": "Was müsste an einem Grillabend anders sein, damit du trotzdem gern hingehst?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Auf der Begründung bestehen, nicht auf der «richtigen» Spalte: Eine Angabe darf zwei Dimensionen tragen."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Die QR-Seite nummeriert die Absätze nicht; Lead und Zwischentitel zählen mit."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Eine gute Antwort hat drei Teile: was die Möglichkeit spart, was dagegen spricht und unter welcher Bedingung der Verein mitzieht."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Probevortrag: alle Paare gleichzeitig, mit Rollenwechsel rund sieben Minuten. Vor der Klasse höchstens drei, vier Freiwillige."
+        },
+        {
+          "stelle": "netz",
+          "text": "Der Abschluss ist Puffer und fällt bei Zeitnot zuerst weg."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Rechnung mit Verlust verwechselt",
+          "text": "Weil 6 Franken unter den Kosten von 7 Franken liegen, scheint der Restenverkauf zu schaden. Die Kosten sind aber schon angefallen.",
+          "frage": "Was fehlt am Abend, wenn wir die Resten wegwerfen?"
+        },
+        {
+          "titel": "Preis nur aus Kosten erklärt",
+          "text": "Der Menüpreis wird allein mit den Kosten begründet. Er entsteht aus Angebot und Nachfrage, die Kosten zeigen die Wirtschaftlichkeit.",
+          "frage": "Warum sinkt ein Preis, wenn die Herstellung gleich viel kostet?"
+        },
+        {
+          "titel": "«Wirtschaftlich» mit Seite belegt",
+          "text": "«Einnahmen decken die Kosten» ist eine Definition des Hefts. Das Lehrmittel definiert Wirtschaftlichkeit nicht.",
+          "frage": "Wo im Lehrmittel steht das genau?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf4",
+          "text": "Rollenkarten erst verteilen, wenn Person 1 ihre Empfehlung mit einer Zahl notiert hat. Nach der ersten Runde tauschen beide die Rolle."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Die Paare aus LF4 bleiben: Eine Person schreibt den Entwurf, die andere prüft Zahlen und Wortzahl, für die Überarbeitung tauschen. Hier wird die Zeit knapp."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Die Rückmeldung braucht zwei fertige Teams. Reicht die Zeit nicht, an den Anfang der nächsten Lektion verlegen."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Auswertung und Wochenplan mit Einkaufsliste",
+    "organisation": "Das Wochenblatt nennt Packungen, keine Portionen: Eine begründete Annahme auf A3 genügt. Die Auswertung vergleichen die Lernenden zu zweit, den Wochenplan schreibt jede Person selbst. Die Rückmeldung in der dritten Lektion nicht streichen, sonst verliert der Auftrag seinen Sinn.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Ressourcen einordnen, Wochenblatt auswerten, Kasse durchrechnen",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Wochenplan mit Einkaufsliste und drei Regeln, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung, Verbesserung, eine Stelle neu schreiben",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Quelle A (2022): Die Zahlen zum Fleischkonsum gelten für 2021 und sind Aussagen der Quelle.",
+    "Quelle B: Die Zeitmarken stammen aus den Untertiteln und sind am Player nicht gegengehört.",
+    "Vertiefung A1 (Video) ist bis 14.12.2027 online."
+  ]
+}

@@ -1,6 +1,6 @@
 // begleiter-ansicht.ts — die HTML-Seite des kurzen Begleiters: «In 5 Minuten» offen, alles
 // andere eingeklappt, je Abschnitt ein Häkchen für den Druck. Eine Quelle für die Webseite
-// (/einheiten/<id>/begleiter) und die lokale Vorschau (scripts/begleiter-vorschau.mjs).
+// (/einheiten/<id>/begleiter) und die lokale Vorschau (scripts/check-begleiter.mjs).
 import { Marked } from 'marked'
 import type { Abschnitt } from './begleiter-gen'
 
@@ -20,8 +20,8 @@ section>label{padding:11px 4px 0 12px}details{flex:1;min-width:0;padding:0 12px}
 .leiste{position:sticky;top:0;background:#fff;padding:8px 0;border-bottom:1px solid #cbd5d0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;z-index:1}
 button,.knopf{font:inherit;padding:6px 12px;border:1px solid #0E6E3A;border-radius:6px;background:#fff;color:#094d28;cursor:pointer;text-decoration:none}button.haupt{background:#0E6E3A;color:#fff}
 @media (max-width:600px){table{display:block;overflow-x:auto}}
-@page{margin:14mm}
-@media print{body{max-width:none;padding:0;font-size:10pt}h3{margin:10px 0 4px}p,ul,ol{margin:6px 0}table{display:table;font-size:8.5pt}.leiste,section>label,.hinweis,.zurueck{display:none}section{border:0;display:block;margin:0 0 6mm}section.aus{display:none}details{padding:0}tr,blockquote{break-inside:avoid}h3,summary{break-after:avoid}}
+@page{margin:11mm}
+@media print{body{max-width:none;padding:0;font-size:10pt}h1{font-size:15pt;margin:0 0 4px}h3{margin:8px 0 3px}p,ul,ol{margin:4px 0}table{display:table;font-size:8.5pt}.leiste,section>label,.hinweis,.zurueck{display:none}section{border:0;display:block;margin:0 0 6mm}section.aus{display:none}details{padding:0}tr,blockquote{break-inside:avoid}h3,summary{break-after:avoid}}
 `
 
 const SKRIPT = `

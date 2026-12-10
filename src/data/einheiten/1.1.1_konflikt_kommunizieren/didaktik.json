@@ -1,0 +1,153 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Die geplante Übung im Betrieb soll einer dringenden Lieferung weichen, und im Gruppenkanal steht eine Kritik, die alle lesen. Die Lernenden prüfen, was gilt, und klären ihr Anliegen so, dass beide Seiten reagieren können.",
+  "start": {
+    "A": [
+      "**Heft A** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel Kap. 1.4 und 19.2. Mit Medien zusätzlich: Gerät, QR-Code S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen: Übung und Lieferung am selben Nachmittag. «Meine erste Antwort».",
+      "LF1 Abmachung, Beobachtung, Deutung, LF2 am Fall. «Woran hast du das gesehen?»"
+    ],
+    "B": [
+      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel Kap. 17.4 und 20.7. Ohne Medien auch Kap. 19.2; mit Medien Gerät, QR-Code S. {quelle}. Rollenkarten drucken.",
+      "Situation lesen, Schulvorgabe wiederholen lassen. «Meine erste Antwort».",
+      "LF1 Kanal und Zugriff, LF2 am Fall. «Wer liest mit?» Auch die Lehrperson."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» je Heft und Spur bereitlegen.",
+    "Spur mit Medien: Ausschnitt zu Heft A selbst lesen.",
+    "Auftragsbogen (4 Seiten) pro Person drucken."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Heft A mit Medien: Artikel schildert Belastung, Lesegrenze ansagen."
+    },
+    {
+      "art": "quelle",
+      "text": "Ausfall einer Quelle: Ersatzauftrag ansagen («Spuren und Quellen»)."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräch (30–35 Min. je Person): staffeln."
+    }
+  ],
+  "kriterien_begruendung": "Die Gesprächsnotiz in Heft A zeigt, ob Abmachung, Beobachtung und Deutung getrennt sind und der nächste Schritt an der Abmachung im Plan geprüft ist. In Heft B begründet der Vermerk die Wahl des Kanals, und der Wechsel vertritt in Ich-Form einen nächsten Schritt.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Nur eine Seite zählt",
+          "text": "«Die Lieferung geht vor» oder «Es steht im Plan»: Beides übergeht das andere Anliegen.",
+          "frage": "Was sicherst du dem Betrieb zu, damit er deine Bitte annehmen kann?"
+        },
+        {
+          "titel": "Deutung als Tatsache",
+          "text": "In der Notiz steht etwa «Sie hält meine Ausbildung für unwichtig».",
+          "frage": "Was hast du gesehen oder gehört?"
+        },
+        {
+          "titel": "Einstieg mit Vorwurf",
+          "text": "«Sie halten sich nicht an den Plan» schliesst das Gespräch, bevor es beginnt.",
+          "frage": "Wie klingt dein Satz in der Ich-Form mit einer offenen Frage?"
+        },
+        {
+          "titel": "«Ich trau mich nicht»",
+          "text": "Oft reicht die Beobachtung mit einer offenen Frage. Lass den Satz zuerst jemandem vorsprechen.",
+          "frage": "Was wäre der kleinste Satz, den du sagen könntest?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Der Artikel zeigt, warum das Ansprechen schwer sein kann. Was im Betrieb gilt, steht im Plan, nicht im Artikel."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Sofort ansprechen oder nach der Lieferung nachfragen: Beides trägt, wenn die Abmachung vorkommt und der Betrieb etwas zugesichert bekommt."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Rollenkarten erst verteilen, wenn LF4 entschieden ist, sonst ersetzt die Karte das eigene Nachdenken."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Alle Paare sprechen gleichzeitig, rund drei Minuten, dann Rollentausch. Die Rolle «Ausbildung» nennt den Grund des Betriebs, fragt zurück und wiederholt die Vereinbarung."
+        },
+        {
+          "stelle": "netz",
+          "text": "Der Abschluss ist Puffer und fällt bei Zeitnot zuerst weg."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Rechtfertigung an alle",
+          "text": "Wer verletzt ist, schreibt eine lange Antwort mit Vorwurf in den Gruppenkanal.",
+          "frage": "Was davon braucht die ganze Gruppe zu wissen?"
+        },
+        {
+          "titel": "Privat, weil es so heisst",
+          "text": "Der Zweierbereich wird für privat gehalten, ohne ihn zu prüfen.",
+          "frage": "Wer ist Mitglied, und kann sonst jemand den Bereich öffnen?"
+        },
+        {
+          "titel": "Lesart als Tatsache",
+          "text": "«Die findet mich unzuverlässig» ist eine Lesart auf dem Beziehungsohr.",
+          "frage": "Mit welcher Rückfrage prüfst du das?"
+        },
+        {
+          "titel": "Gar nichts schreiben",
+          "text": "Schweigen lässt den falschen Stand stehen.",
+          "frage": "Was glaubt die Gruppe jetzt über deinen Stand?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "«Zugriffsrecht» ist kein Begriff des Lehrmittels; Empfängerkreis und Datenschutz finden sich in Kap. 17.4 und 20.7."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Das Interview handelt vom Arbeitsplatz von Erwachsenen und nennt keinen digitalen Kanal. Den Kanal bestimmt die Schulvorgabe."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Rollenkarten erst nach der Kanalwahl in LF4 verteilen."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Der Rückfrage-Rolle den Satzanfang «Du meinst, …?» geben, so wird Spiegeln sichtbar. Den Zweierbereich wirklich einrichten ist nur Zusatz, wenn ein Klassenwerkzeug schon läuft."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Lösungsskizze und Votum",
+    "organisation": "Ob die Schwester tauscht, steht nicht im Fall: Eine als solche gekennzeichnete Annahme mit Rückfrage an sie genügt. Skizze und Votum bleiben Einzelarbeit; die Person, die zuhört, nennt danach die verstandene Bitte.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Abmachung und Kanal klären, Lösungsskizze schreiben",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Votum planen und einer Person vortragen, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung, eine Stelle verbessern",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Ersatz in Heft A (Interview): Auftrag ansagen: «Lesen Sie das Interview (QR-Seite) ab der Frage zum Vorgehen im Konflikt bis zur Antwort auf die Frage nach dem nächsten Schritt. Beantworten Sie a) und b) in Stichworten.» Wörter: interpretieren (deuten, wie etwas gemeint ist), anklagend (mit einem Vorwurf), nachdoppeln (noch einmal nachfragen).",
+    "Ersatz in Heft B (Artikel): Auftrag ansagen: «Lesen Sie den Artikel (QR-Seite) vom Anfang bis vor den Zwischentitel ‹Berufsbildner ohne Zeit›. Beantworten Sie a) und b) in Stichworten.» Wörter: Diplomübergabe (Feier zum Abschluss), zurechtweisen (streng sagen, was falsch war), asymmetrisch (ungleich). Der Hinweis zur Belastung gilt dann auch hier.",
+    "Beide Hefte nutzen dieselben zwei Texte in umgekehrter Rolle: Wer einen Text zweimal liest, auf die andere Frage hinweisen."
+  ]
+}

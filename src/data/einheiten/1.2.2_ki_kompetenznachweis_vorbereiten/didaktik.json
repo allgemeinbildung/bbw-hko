@@ -1,0 +1,140 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Die KI erklärt sofort, beim Lesen ist alles klar, ohne Bildschirm kommen die Lernenden ins Stocken. Sie üben, gezielt um Hilfe zu bitten, KI-Aussagen an der gültigen Unterlage zu prüfen und ihr Können selbst zu zeigen.",
+  "start": {
+    "A": [
+      "**Heft A** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel (Kap. 20.3, 20.6). Mit Medien zusätzlich: Gerät mit Ton, Video per QR auf S. {quelle}.",
+      "Situation lesen, Kursnotiz laut vorlesen lassen (der Massstab), dann «Meine erste Antwort».",
+      "LF1: Lernziel und Auftrag an die KI trennen. LF2: zwei Eingaben, die erste mit eigenem Versuch und Bitte um genau einen Hinweis."
+    ],
+    "B": [
+      "**Heft B** pro Person drucken (11 Seiten), Spur wählen. Beide Spuren: Lehrmittel (Kap. 17.1, 20.6). Mit Medien zusätzlich: Gerät, Artikel per QR auf S. {quelle}.",
+      "Situation mit Notizen und KI-Merkhilfe lesen, klären, welche Notiz «gilt jetzt» heisst, dann «Meine erste Antwort».",
+      "LF1: Aussage, Quelle, Beleg. LF2: beide Aussagen mit den Notizen vergleichen, Rückfrage an die KI schreiben (geht ohne KI-Zugang)."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» bereitlegen; KN-Form früh wählen.",
+    "Zugelassenes KI-Werkzeug klären und Anmeldung testen; die Hefte gehen auch ohne.",
+    "Spur mit Medien: QR-Seite und Links prüfen.",
+    "Auftragsbogen (4 Seiten) pro Person drucken."
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Keine persönlichen Daten in die KI-Eingaben; das Material dafür steht im Heft."
+    },
+    {
+      "art": "quelle",
+      "text": "Video in Heft A: Versuch mit zwei Personen, keine Studie; fällt es aus, ohne Medien arbeiten."
+    },
+    {
+      "art": "zeit",
+      "text": "Fachgespräch: 30–35 Minuten je Person; staffeln oder Mini Case wählen."
+    }
+  ],
+  "kriterien_begruendung": "Heft A übt die Fachkorrektheit an der eigenen Erklärung, die an der Kursnotiz geprüft wird, und das technologische Prinzip am Zusammenspiel von Lernziel, Hinweis und eigener Probe. Heft B übt die Argumentation an der Entscheidung in der Prüfnotiz und die Position an dem, was die Lernenden bei der Übergabe vertreten.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Lesen gilt als Können",
+          "text": "Als Lernziel steht «Ich habe die Erklärung verstanden», ohne beobachtbares Zeichen.",
+          "frage": "Was zeigst du jemandem ohne Bildschirm?"
+        },
+        {
+          "titel": "Nur das Thema eingegeben",
+          "text": "Die erste Eingabe lautet «Erkläre Beobachtung und Deutung», und die Antwort wird abgeschrieben.",
+          "frage": "Wo ist dein eigener Versuch, und zu welchem Satz willst du einen Hinweis?"
+        },
+        {
+          "titel": "Die KI als Massstab",
+          "text": "Die Antwort der KI wird an einer zweiten KI-Antwort geprüft statt an der Kursnotiz. Die KI kann sich irren.",
+          "frage": "Was sagt deine Kursnotiz dazu?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Antwort 2 kommt aus einem zugelassenen KI-Werkzeug oder wird selbst geschrieben («erwartet»); beides gleich an der Kursnotiz prüfen. Liefert die KI eine ganze Erklärung, ist das der Anlass für die zweite Eingabe."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Das Video beginnt sonst am Anfang, Einstieg bei 31:49. Hochdeutsch und Mundart gemischt, Untertitel lassen sich zuschalten."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Zu zweit: Person 1 erklärt Wahl und Probe, Person 2 stellt eine echte Rückfrage statt nur zuzustimmen, dann tauschen. Hier wird fürs Fachgespräch geübt."
+        },
+        {
+          "stelle": "rueckblick",
+          "text": "Im Plenum zusätzlich fragen: «Wo reicht eine schnelle Hilfe aus, und wo nicht?» Der Quer-Check fragt das nicht."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Es steht ja in einer Notiz",
+          "text": "Aussage (2) gilt als belegt, weil die frühere Notiz sie stützt.",
+          "frage": "Welche Notiz gilt jetzt?"
+        },
+        {
+          "titel": "Die KI bestätigt sich selbst",
+          "text": "Die Rückfrage lautet nur «Stimmt das?», und das Ja der KI wird übernommen.",
+          "frage": "Wo hast du es selbst nachgelesen?"
+        },
+        {
+          "titel": "Alles oder nichts",
+          "text": "In LF4 steht «Die KI ist unzuverlässig, ich gebe nichts weiter». Das umgeht das Abwägen.",
+          "frage": "Welcher Teil der Merkhilfe ist gestützt?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Die Karte «Fake News im Netz erkennen» nennt auch einen Google-Check; im Betriebsfall entfällt er, geprüft wird an der gültigen Notiz. Für Aussage (1) reicht diese eine Stelle."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Fällt der Artikel aus, gilt die Ersatzquelle mit demselben Auftrag. Erkläre dann «Chatbot», «Innovation» und «Tücken»."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Zuerst je Aussage drei Wörter notieren lassen (Aussage, Stelle, Status), dann schreiben. Wer mehr Platz braucht, nimmt ein Zusatzblatt mit Seite und Name."
+        },
+        {
+          "stelle": "rueckblick",
+          "text": "Im Plenum zusätzlich fragen: «Was klärt meine Prüfung nicht?»"
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Lernhinweiskarte und kurze mündliche Erklärung",
+    "organisation": "Der Auftrag braucht weder Medium noch KI-Werkzeug; die Hefte sind erlaubt. Die Rückmeldung in der dritten Lektion nicht streichen, sie bereitet auf den KN vor. Aufnahmen werden nicht hochgeladen.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Ziel und Probe bestimmen, Beispielsatz prüfen, Lernhinweiskarte schreiben",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Erklärung planen und einer Person vortragen; Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung und Verbesserung von Karte oder Erklärung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Video A: Verwendet wird nur 31:49–35:45; Angaben zur Hirnaktivität gehören nicht in die Antworten.",
+    "Artikel B: Test von 2023 mit einem damaligen KI-Chat; er sagt nichts über heutige Werkzeuge.",
+    "Ersatzquelle B (SRF school): ein Absatz, zeigt keinen veralteten Stand."
+  ]
+}

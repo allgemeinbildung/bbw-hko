@@ -1,0 +1,154 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Eine neue Regel und der Lehrlingslohn: Die Lernenden prüfen, wer entscheiden darf und wer das kontrolliert, und bringen ein Anliegen auf den Weg zu einer Mehrheit.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 1.3, 3.1 (ohne Medien auch 6.2). Je Paar Gerät mit geteiltem Dokument, auch ohne Medien; mit Medien Kopfhörer, QR-Code S. {quelle}.",
+      "Situation lesen: Was steht fest? Dann «Meine erste Antwort».",
+      "LF1: drei Gewalten. LF2: Fall zuordnen, «offen» zählt."
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 1.3, 6.2, 6.4, 6.5. Blatt für die Wegskizze; mit Medien Gerät, Kopfhörer, QR-Code S. {quelle}.",
+      "Situation und Zahlen lesen, dann «Meine erste Antwort».",
+      "LF1: Stationen, Mitsprache. LF2: Anliegen in einem Satz."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» je Spur bereitlegen.",
+    "Heft A: Schreiben und Kommentieren testen.",
+    "Mit Medien: Links prüfen. KN-Form wählen."
+  ],
+  "achtung": [
+    {
+      "art": "zeit",
+      "text": "Drei Lektionen je Heft sind knapp: Abschluss notfalls als Hausaufgabe. Fachgespräche staffeln."
+    },
+    {
+      "art": "sensibel",
+      "text": "Kein Rechtsurteil zum erfundenen Verbot, nichts über geltende Löhne behaupten."
+    },
+    {
+      "art": "lehrmittel",
+      "text": "«Unrechtsstaat» kommt darin nicht vor; die Gewaltenteilung erklärt Kap. 3.1, nicht 6.3."
+    }
+  ],
+  "kriterien_begruendung": "Der Rechtsstaat-Check in Heft A lebt davon, dass Gewalt, Ebene und Prüfpunkte stimmen und Fall und Gegenbild am selben Massstab stehen. Der Kurzvortrag in Heft B lebt vom Grund mit Beispiel, von der Antwort auf einen Einwand und davon, was die sprechende Person preisgibt oder in Kauf nimmt.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "«Erlaubt» oder «verboten» statt offener Punkte",
+          "text": "Der Fall wird rasch entschieden, ohne Seite und ohne «offen».",
+          "frage": "Welcher Prüfpunkt ist das, und was davon steht in der Situation?"
+        },
+        {
+          "titel": "Ebenen und Behörden verwechselt",
+          "text": "Gemeinde, Kanton und Bund geraten durcheinander; nach Lehrmittel ist der Gemeinderat die Exekutive der Gemeinde, in manchen Städten heisst so das Parlament.",
+          "frage": "Wer hat laut Situation beschlossen, und auf welcher Ebene?"
+        },
+        {
+          "titel": "Kommentieren als Korrigieren",
+          "text": "Fremder Text wird überschrieben, oder die Antwort fehlt. Ein Kommentar fragt nach, die andere Person antwortet.",
+          "frage": "Welche Frage stellst du, statt den Satz zu ändern?"
+        },
+        {
+          "titel": "«Wie beim Notrecht»",
+          "text": "Spur mit Medien: Die Quelle zeigt eine landesweite Krise, der Fall eine Gemeinde nach Sachschäden. Übertragbar ist die Frage, nicht die Antwort.",
+          "frage": "Was ist bei euch gleich, was ist anders?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf1",
+          "text": "Dass eine Verordnung ein Gesetz braucht, hat in ausserordentlichen Lagen eine Ausnahme. Das Lehrmittel nennt sie nicht, die Quelle der Spur mit Medien handelt davon."
+        },
+        {
+          "stelle": "lf2",
+          "text": "Für Prüfpunkt 3 Kap. 6.3, S. 167 und für die Plus-Aufgabe Kap. 6.4 ansagen; beide fehlen in der Liste «Im Lehrmittel»."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur ohne Medien: Belegt werden Merkmale, nicht Staaten. Die Länderbeispiele auf Lehrmittel S. 162 gehören nicht ins Dokument."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Beide Urteile sind möglich; zu jedem gehört die verlangte Kontrolle und ein Grund für die Gegenseite."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Person 1 schreibt Teil 1, Person 2 Teil 2, Teil 3 beide. Die Antwort auf einen Kommentar steht im Dokument, bevor der Text geändert wird."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "«Das regelt der Kanton»",
+          "text": "Begründet wird mit der kantonalen Schule; das Lehrmittel (Kap. 6.2) führt die Berufsbildung aber beim Bund.",
+          "frage": "Wer müsste das beschliessen, damit es für alle gilt?"
+        },
+        {
+          "titel": "Wunsch statt Anliegen",
+          "text": "«Die Löhne sollen fairer werden» nennt weder, wer handeln soll, noch was gelten soll.",
+          "frage": "Wer soll was für wen festlegen?"
+        },
+        {
+          "titel": "Volksinitiative und Gesetz verwechselt",
+          "text": "Die Volksinitiative ändert die Verfassung, nicht ein Gesetz. Wer diesen Weg wählt, nennt das als Teil des Preises.",
+          "frage": "Was änderst du auf diesem Weg, und was kostet dich das?"
+        },
+        {
+          "titel": "«Bringt eh nichts»",
+          "text": "Nicht widersprechen, sondern an den Stationen nachrechnen lassen.",
+          "frage": "An welcher Station können andere deine Forderung ändern, und wo kannst du selbst etwas tun?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Der Beitrag von 2019 endet vor dem Ausgang. Seine Wochenzahlen und Kostenangaben gehören nicht in die Antwort."
+        },
+        {
+          "stelle": "lf4",
+          "text": "Festbleiben und Nachgeben sind beide begründbar. Verlangt ist jeweils der Preis."
+        },
+        {
+          "stelle": "auftrag",
+          "text": "Der Vortrag hat sechs Punkte, die Karte fünf Zeilen: Der Weg ist die Wegskizze."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Gruppen zu vier oder fünf, eine Person stoppt die Zeit. Zuhörende notieren «Fest» und «Offen» und stellen eine Rückfrage."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Auswertungstabelle und Stellungnahme",
+    "organisation": "Kein Gerät nötig. Die Auswertung zu zweit vergleichen, die Stellungnahme allein schreiben und einer Person vorlesen, die es anders sieht. Das eigene Blatt wird nicht abgegeben. Behauptungen dazu, was ein Verein rechtlich darf, sind nicht verlangt und nicht tragfähig. Wer die Spalte «Fremd» ausfüllt, legst du fest.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, vier Punkte auswerten und Prüfpunkten zuordnen, Weg und Mehrheit klären",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Einen Punkt neu fassen, Stellungnahme schreiben und vorlesen, Selbsteinschätzung",
+        "bogen": "A3–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung auf den vier Kriterien und Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Bild und Ton der Fernsehbeiträge sind nicht geprüft, nur die Untertitel gelesen; Sprecherrollen in den Lösungen sind erschlossen. Vor dem Einsatz selbst ansehen.",
+    "Mit Ersatzquelle nur bis 03:46 (Heft A) bzw. 02:32 (Heft B) ansehen und Frage b) anpassen, in Heft A auch LF4.",
+    "Die Beiträge sind von 2019 und 2020: ein Ereignis des laufenden Jahres mündlich danebenstellen.",
+    "Lehrmittel S. 168 zählt die Referendumsfrist ab Beschluss; S. 171 und die Bundesverfassung zählen ab Veröffentlichung."
+  ]
+}

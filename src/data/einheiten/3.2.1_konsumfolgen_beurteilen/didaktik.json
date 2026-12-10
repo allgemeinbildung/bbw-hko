@@ -1,0 +1,140 @@
+{
+  "version": "0.1.0",
+  "geprueft_am": null,
+  "anlass": "Sammelbestellung auf der Billigplattform, Rosenverkauf der Klasse: Günstig hat Folgen, die oft andere tragen. Die Lernenden klären, wie ein Preis entsteht, und entscheiden begründet.",
+  "start": {
+    "A": [
+      "**Heft A** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 1.5, 9.2, 9.3 (ohne Medien auch 2.7). Mit Medien: Gerät, Kopfhörer, QR auf S. {quelle}.",
+      "Warenkorb nachrechnen, «Meine erste Antwort» in zwei Sätzen. Auf S. {rueckblick} wird verglichen.",
+      "LF1: Dimensionen, graue Energie. LF2: Lebensweg in fünf Stationen."
+    ],
+    "B": [
+      "**Heft B** drucken (11 Seiten), Spur wählen. Lehrmittel Kap. 1.2, 1.5, 2.7 (ohne Medien auch 11.2). Mit Medien: Gerät, Kopfhörer, QR auf S. {quelle}.",
+      "Einkaufs- und Verkaufspreis klären, Tandems bilden, «Meine erste Antwort» in zwei Sätzen.",
+      "LF1: Angebot und Nachfrage. LF2: doppelten Einkaufspreis erklären."
+    ]
+  },
+  "vorbereitung": [
+    "Dokument «Lösungen» bereitlegen (oder unten drucken).",
+    "Mit Medien: Zeitmarken am Player prüfen.",
+    "Bildfolge: als Datei abgeben oder live zeigen?"
+  ],
+  "achtung": [
+    {
+      "art": "sensibel",
+      "text": "Knapper Lohn ist ein Grund, kein Makel."
+    },
+    {
+      "art": "quelle",
+      "text": "Kein Video ist gegengesehen; Quelle B ist von 2014."
+    },
+    {
+      "art": "zeit",
+      "text": "Bildfolgen vor der ganzen Klasse sprengen die Lektion."
+    }
+  ],
+  "kriterien_begruendung": "In Heft A zeigen Bild 3 und 4, ob Begriff und Beleg stimmen, und das Schlussbild trägt den Entscheid in Ich-Form. Der gemeinsame Text in Heft B zeigt, ob jeder Grund belegt ist und ob die Nachfrage den Preissprung erklärt.",
+  "hefte": {
+    "A": {
+      "stolpersteine": [
+        {
+          "titel": "Erfundene Zahlen",
+          "text": "Kilometer, Löhne oder CO₂-Mengen ohne Seite oder Zeitmarke tauchen auf. Die Aussage darf als Überlegung zum Fall stehen, ohne Zahl.",
+          "frage": "Wo hast du das gelesen?"
+        },
+        {
+          "titel": "Bild 4 mit zwei oder unbelegten Folgen",
+          "text": "Bild 3 und 4 tragen je genau eine Folge. Eine soziale Folge wird behauptet, für die das Material nichts hergibt; ohne Medien wird Bild 4 meist ökonomisch.",
+          "frage": "Welche Seite oder Zeitmarke belegt diese Folge?"
+        },
+        {
+          "titel": "Schuld statt Haltung",
+          "text": "Das Schlussbild klagt alle an, die bestellen, oder entschuldigt ohne Entscheid. Verlangt ist: was ich tue, warum, und was für die andere Seite spricht.",
+          "frage": "Was würde dein Kollege aus dem Chat darauf antworten, und was daran stimmt?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Wer nur Gebrauch und Abfall nennt, hat die graue Energie davor verpasst. Zahlen zur Herstellung nennt das Lehrmittel dazu nicht."
+        },
+        {
+          "stelle": "quelle",
+          "text": "Spur mit Medien: Was Befragte befürchten oder erwarten, ist kein Nachweis einer Folge. So im Sprechsatz kennzeichnen."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Erst die sechs Sprechsätze laut lesen lassen, dann die Bilder. Rückfrage und Antwort finden auch statt, wenn die Bildfolge als Datei abgegeben wird."
+        },
+        {
+          "stelle": "netz",
+          "text": "Der Abschluss ist Puffer und fällt bei Zeitnot zuerst weg."
+        }
+      ]
+    },
+    "B": {
+      "stolpersteine": [
+        {
+          "titel": "Gewinn falsch gerechnet",
+          "text": "Nur der Verkaufspreis zählt, oder die teurere Fairtrade-Rose fehlt im Einkauf. Eingekauft sind alle 120 Rosen, auch die unverkauften.",
+          "frage": "Wie viele Rosen zahlt ihr, und wie viele verkauft ihr?"
+        },
+        {
+          "titel": "Luftfracht erklärt den Preissprung",
+          "text": "Zwischen Transport und doppeltem Preis steht ein «weil». Der Fall deutet auf die Nachfrage; Herstellung und Transport begründen das Urteil.",
+          "frage": "Was sagt der Grosshändler, und was passt dazu im Modell?"
+        },
+        {
+          "titel": "Rosen «laut Lehrmittel»",
+          "text": "Das Lehrmittel sagt nichts zu Schnittblumen oder Marge. Angaben zu den Rosen sind Fallangabe, Rechnung oder Aussage der Quelle.",
+          "frage": "Auf welcher Seite steht das über Rosen?"
+        },
+        {
+          "titel": "Fair nur zur Kundschaft",
+          "text": "CHF 3 gilt als fair, CHF 5 als Abzocke. Klassenkasse, Lieferant und Produzierende kommen nicht vor.",
+          "frage": "Wer bekommt bei eurem Preis weniger, als er möchte?"
+        }
+      ],
+      "seiten": [
+        {
+          "stelle": "lf2",
+          "text": "Die Antwort nennt, was sich verschiebt (Nachfrage) und was fast gleich bleibt (Angebot). «Weil Valentinstag ist» genügt nicht."
+        },
+        {
+          "stelle": "flaeche",
+          "text": "Ein Text je Tandem in einem Heft, beide Namen. Im zweiten Heft bleibt der Platz für Entwurf und Rechnung."
+        },
+        {
+          "stelle": "pruefen",
+          "text": "Feedbackregeln mündlich geben: Stelle zeigen, beschreiben statt bewerten, echte Frage stellen, nichts im fremden Text ändern."
+        }
+      ]
+    }
+  },
+  "auftrag": {
+    "produkt": "Auswertungstabelle und Familien-Empfehlung",
+    "organisation": "Die Auswertung vergleichen die Lernenden zu zweit, die Empfehlung schreibt jede Person allein und tauscht sie mit jemandem, der anders entschieden hat. Was die Angebotsübersicht nicht belegt, steht als Annahme da; Emissionszahlen je Flug sind nicht verlangt.",
+    "ablauf": [
+      {
+        "lektion": 1,
+        "was": "Situation lesen, Tabelle zu Angaben, Folgen und Preisanstieg füllen (Schritte 01–03)",
+        "bogen": "A1–A2"
+      },
+      {
+        "lektion": 2,
+        "was": "Vorschlag festlegen, Empfehlung an die Familie schreiben, tauschen, Selbsteinschätzung",
+        "bogen": "A2–A4"
+      },
+      {
+        "lektion": 3,
+        "was": "Rückmeldung auf den vier Kriterien, Verbesserung",
+        "bogen": "A4"
+      }
+    ]
+  },
+  "quellen_hinweise": [
+    "Quelle Heft A: Die Zahlen aus der Umfrage haben den Stand Oktober 2025 und sind keine Messung.",
+    "Quelle Heft B: Ausschnitt 03:24–07:22 am Player ansagen; Mengen, Anteile und Namen von 2014 gehören nicht in den Text.",
+    "Die QR-Seite zeigt die Titel der Beiträge und damit Firmennamen, die im Heft bewusst fehlen."
+  ]
+}
