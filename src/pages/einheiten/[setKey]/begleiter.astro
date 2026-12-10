@@ -2,6 +2,8 @@
 import { Marked } from 'marked'
 import { loadEinheit, einheitById, istNurKt1 } from '../../../lib/einheiten'
 import { guestGateHtml } from '../../../lib/einheiten/guest-gate'
+import { baueBegleiter, type Didaktik } from '../../../lib/einheiten/begleiter-gen'
+import { begleiterSeite } from '../../../lib/einheiten/begleiter-ansicht'
 import cssRaw from '../../../styles/einheiten-begleiter.css?raw'
 
 const user = Astro.locals.user
@@ -32,6 +34,26 @@ if (gateProfile?.role === 'gast') {
 // Die Detailseite leitet lp/gast um, diese Unterroute wird aber direkt per URL erreicht.
 if (istNurKt1(meta) && gateProfile?.role !== 'kt1') {
   return Astro.redirect('/einheiten')
+}
+
+// Einheiten mit Handschicht `didaktik.json` zeigen den kurzen, erzeugten Begleiter
+// (docs/begleiter-umbau-konzept.md); alle anderen weiterhin `begleiter.md`.
+const DIDAKTIK = import.meta.glob<Didaktik>('../../../data/einheiten/*/didaktik.json', { eager: true, import: 'default' })
+const didaktik = DIDAKTIK[`../../../data/einheiten/${setKey}/didaktik.json`]
+if (didaktik) {
+  const sets = {
+    ohne_medien: loadEinheit(setKey, { spur: 'ohne_medien' })!,
+    mit_medien: loadEinheit(setKey, { spur: 'mit_medien' })!,
+  }
+  return new Response(
+    begleiterSeite({
+      titel: meta.einheit_titel.replace(/\s*\(v4\.2\)/, ''),
+      abschnitte: baueBegleiter(sets, didaktik),
+      zurueck: `/einheiten/${setKey}`,
+      word: `/api/einheit-begleiter-docx/${setKey}`,
+    }),
+    { headers: { 'Content-Type': 'text/html; charset=utf-8' } },
+  )
 }
 
 const CALLOUT_LABELS: Record<string, string> = {
