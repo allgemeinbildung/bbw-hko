@@ -4,7 +4,7 @@ import type { Fundzeilen as FundzeilenSpec, Leitfrage, Methode, SituationJson } 
 import { rollenVon, rollenZeile } from '../../../../lib/einheiten/rollen'
 import { arbeitsflaecheSatz, FERTIG_TITEL, FUNDZEILEN_HINWEIS, VERGLEICH_FRAGE, FUNDZEILE_MM, S12, SEPARAT_HINWEIS, SEPARAT_KOPF_LABEL, SEPARAT_LINIEN, SEPARAT_TITEL, STIMMEN_CHAT_NAME, STIMMEN_JA, STIMMEN_NEIN, STIMMEN_WEIL, ankerZu, beurteilenLeitfrage, fertigWennVon, frageFertigWenn, frageFundzeilen, frageHilfe, frageSeparat, frageStimmen, fundzeilenVon, karteInhalt, KARTE_UMFANG, kernLeitfragen, rasterLeitfrage, stimmenVon, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
-import { Feld, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
+import { Feld, Fundstelle, herausgeberDatum, inGuillemets, kompetenzen, Mini, pflichtQuelle, Quellenkarte, typEtikett, Vertiefung } from './seiten-1-4'
 import { eingabe, FeedbackKriterien, Kaestchen, schrittTeile, Zeile } from './seiten-5-8'
 import { Begriffsnetz, ChecklisteZweispaltig, GlossarStreifen } from './begriffsnetz'
 import { BeispielBand } from './produkt-bild'
@@ -123,8 +123,8 @@ function Lf12({ lf, nrLabel, feldKey, minMm, props, vorFeld, hilfen, ohneMeta }:
       </div>
       {!ohneMeta && (
         <div className="v42-lf-meta">
-          {lf.knoten_ref && <span className="v42-ref">{w.fundstelle(lf.knoten_ref)}</span>}
-          {lf.liefert && <span className="v42-liefert">{w.liefert} {lf.liefert}</span>}
+          {lf.knoten_ref && <span className="v42-ref"><Fundstelle text={w.fundstelle(lf.knoten_ref)} /></span>}
+          {lf.liefert && <span className="v42-liefert"><span className="v42-tag">➜ {w.liefert}</span> {lf.liefert}</span>}
         </div>
       )}
       <div className="v42-lf12-reihe">

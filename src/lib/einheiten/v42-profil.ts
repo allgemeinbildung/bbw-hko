@@ -230,7 +230,7 @@ export interface V42Worte {
   uebersicht: string
   /** S. 2–4 — dritter Abschnitt der Hilfe-Spalte. */
   insProdukt: string
-  /** S. 2–4 — Vorsatz vor `liefert`. */
+  /** S. 2–4 — Etikett vor `liefert`: sagt, dass die Angabe ins Handlungsprodukt geht. */
   liefert: string
   /** S. 2–4 — Bloom-Stufe als Abzeichen zeigen. */
   bloomZeigen: boolean
@@ -280,6 +280,15 @@ export interface V42Worte {
   }
 }
 
+/**
+ * Fundstelle am ersten «Kap. N» geteilt, damit die Renderer das Etikett «Lehrmittel» davorsetzen.
+ * Ohne Kapitel (Quelle, EBA-Info-Karte) bleibt `kap` leer — dann steht kein Etikett.
+ */
+export function teileFundstelle(text: string): { vor: string; kap: string } {
+  const i = text.search(/Kap\.\s*\d/)
+  return i < 0 ? { vor: text, kap: '' } : { vor: text.slice(0, i), kap: text.slice(i) }
+}
+
 const EFZ: V42Worte = {
   imLehrmittel: 'Im Lehrmittel',
   soStarten:
@@ -299,7 +308,7 @@ const EFZ: V42Worte = {
   spannungsfeld: 'Spannungsfeld',
   uebersicht: 'Übersicht',
   insProdukt: 'Ins Produkt',
-  liefert: '→ liefert:',
+  liefert: 'Für Ihr Produkt',
   bloomZeigen: true,
   fundstelle: (ref) => ref,
   schreibfeld: () => '',
@@ -343,7 +352,7 @@ const EBA: V42Worte = {
   spannungsfeld: 'Zwei Wege – beide können richtig sein',
   uebersicht: 'So ist dieses Heft aufgebaut',
   insProdukt: 'Das kommt in Ihr Produkt',
-  liefert: '→ Das brauchen Sie später:',
+  liefert: 'Für Ihr Produkt',
   bloomZeigen: false,
   // «Dossier | Info-Karte A-01» → «Lesen Sie: Info-Karte A-01»; Zusätze nach ↔ oder · fallen weg.
   fundstelle: (ref) => `Lesen Sie: ${ref.replace(/^Dossier\s*\|\s*/, '').split(/\s+(?:↔|·)\s+/)[0]}`,

@@ -19,7 +19,7 @@ import { COLOR, MM, p, h, spacer, tcell, zweiHaelften } from './docx-primitives'
 import { karoFeld } from './docx-raster'
 import { seitenKopfDocx, kastenDocx, gross, type HeftDocxKontext } from './docx-heft-v42-gemeinsam'
 import { landingUrl, qrPng } from './qr'
-import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istEba, istHeft12, kernLeitfragen, rasterLeitfrage, worte } from './v42-profil'
+import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istEba, istHeft12, kernLeitfragen, rasterLeitfrage, teileFundstelle, worte } from './v42-profil'
 
 type Block = Paragraph | Table
 
@@ -189,13 +189,40 @@ export function scaffoldZelle(sc: Leitfrage['scaffolding'], ctx: HeftDocxKontext
   })
 }
 
+/** Etikett im Fliesstext: gefüllt (weiss auf Akzent) oder nur umrandet — Gegenstück zu `.v42-tag`. */
+function tagRun(text: string, ctx: HeftDocxKontext, size: number, gefuellt: boolean): TextRun {
+  return new TextRun({
+    text: ` ${text.toUpperCase()} `, bold: true, size: size - 2, font: 'Consolas',
+    color: gefuellt ? 'FFFFFF' : ctx.akzent,
+    ...(gefuellt ? { shading: { type: ShadingType.CLEAR, fill: ctx.akzent, color: 'auto' } } : {}),
+    border: { style: BorderStyle.SINGLE, size: 8, color: ctx.akzent, space: 0 },
+  })
+}
+
+/** Fundstelle fett; vor dem ersten Kapitel das Etikett «Lehrmittel». */
+export function fundstelleRuns(text: string, ctx: HeftDocxKontext, size: number, abstand = ''): TextRun[] {
+  const { vor, kap } = teileFundstelle(text)
+  const lauf = (t: string) => new TextRun({ text: t, bold: true, size, font: 'Consolas' })
+  if (!kap) return [lauf(`${abstand}${vor}`)]
+  return [lauf(`${abstand}${vor}`), tagRun('Lehrmittel', ctx, size, false), lauf(` ${kap}`)]
+}
+
+/** «➜ FÜR IHR PRODUKT» als gefülltes Etikett, dahinter der Baustein fett. */
+export function liefertRuns(text: string, ctx: HeftDocxKontext, size: number, abstand = ''): TextRun[] {
+  return [
+    new TextRun({ text: abstand, size }),
+    tagRun(`➜ ${worte(ctx.sit).liefert}`, ctx, size, true),
+    new TextRun({ text: ` ${text}`, bold: true, size }),
+  ]
+}
+
 /** Leitfrage: Frage, Meta-Zeile, optional Blöcke vor dem Feld, Schreibfeld; rechts die Scaffold-Spalte. */
 export function lfBlock(lf: Leitfrage, ctx: HeftDocxKontext, hoeheMm: number, vorFeld: Block[] = [], scaffoldBreite = istEba(ctx.sit) ? 34 : 28, hilfeExtra: Block[] = []): Block[] {
   const w = worte(ctx.sit)
   const meta: TextRun[] = []
   if (lf.bloom && w.bloomZeigen) meta.push(new TextRun({ text: `[${lf.bloom}]`, color: ctx.akzent, bold: true, size: 14 }))
-  if (lf.knoten_ref) meta.push(new TextRun({ text: `${w.bloomZeigen ? '  ' : ''}${w.fundstelle(lf.knoten_ref)}`, color: COLOR.inkMute, size: gross(ctx, 15, 19), font: 'Consolas' }))
-  if (lf.liefert) meta.push(new TextRun({ text: `   ${w.liefert} ${lf.liefert}`, color: COLOR.inkSoft, size: gross(ctx, 18, 21), italics: true }))
+  if (lf.knoten_ref) meta.push(...fundstelleRuns(w.fundstelle(lf.knoten_ref), ctx, gross(ctx, 17, 19), w.bloomZeigen ? '  ' : ''))
+  if (lf.liefert) meta.push(...liefertRuns(lf.liefert, ctx, gross(ctx, 18, 21), meta.length ? '   ' : ''))
   const feldLabel = w.schreibfeld(lf.nr)
   const haupt: Block[] = [
     new Paragraph({

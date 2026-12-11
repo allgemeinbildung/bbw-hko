@@ -3,7 +3,7 @@ import { Badge } from '../chrome'
 import { QrCode } from '../QrCode'
 import { landingUrl } from '../../../../lib/einheiten/qr'
 import type { KastenS4, Leitfrage, Quelle, SituationJson } from '../../../../lib/einheiten/types'
-import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istEba, istHeft12, kernLeitfragen, rasterLeitfrage, worte } from '../../../../lib/einheiten/v42-profil'
+import { S12, ankerZu, beurteilenLeitfrage, heftSeite, istEba, istHeft12, kernLeitfragen, rasterLeitfrage, teileFundstelle, worte } from '../../../../lib/einheiten/v42-profil'
 import { Kasten, SeitenKopf, type HeftSeiteProps } from './gemeinsam'
 import { fm, fmLf, fmSpur } from '../../../../lib/fork/feld'
 
@@ -187,6 +187,13 @@ export function Feld({ hoeheMm, minMm, wert, onChange, editierbar, className }: 
   )
 }
 
+/** Fundstelle der Leitfrage; vor dem ersten Kapitel steht das Etikett «Lehrmittel». */
+export function Fundstelle({ text }: { text: string }) {
+  const { vor, kap } = teileFundstelle(text)
+  if (!kap) return <>{vor}</>
+  return <>{vor}<span className="v42-tag">Lehrmittel</span> {kap}</>
+}
+
 /** Scaffold-Spalte rechts neben der Leitfrage: So gehen Sie vor · Satzanfänge · Ins Produkt. */
 export function ScaffoldSpalte({ sc, insProdukt, marke }: { sc?: Leitfrage['scaffolding']; insProdukt: string; marke?: { 'data-feld'?: string } }) {
   const strategien = sc?.strategien?.filter(Boolean) ?? []
@@ -243,8 +250,8 @@ function LfBlock({ lf, feldKey, hoeheMm, props, vorFeld, wachsen }: {
         </div>
         <div className="v42-lf-meta">
           {lf.bloom && w.bloomZeigen && <Badge variant="outline">{lf.bloom}</Badge>}
-          {lf.knoten_ref && <span className="v42-ref" {...fmLf(props.sit, lf, 'knoten_ref')}>{w.fundstelle(lf.knoten_ref)}</span>}
-          {lf.liefert && <span className="v42-liefert" {...fmLf(props.sit, lf, 'liefert')}>{w.liefert} {lf.liefert}</span>}
+          {lf.knoten_ref && <span className="v42-ref" {...fmLf(props.sit, lf, 'knoten_ref')}><Fundstelle text={w.fundstelle(lf.knoten_ref)} /></span>}
+          {lf.liefert && <span className="v42-liefert" {...fmLf(props.sit, lf, 'liefert')}><span className="v42-tag">➜ {w.liefert}</span> {lf.liefert}</span>}
         </div>
         {vorFeld}
         {feldLabel && <Mini>{feldLabel}</Mini>}

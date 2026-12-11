@@ -55,8 +55,28 @@ p.v42-hinweis { font-size: 9pt; line-height: 1.35; color: var(--ink-soft); margi
   display: flex; flex-wrap: wrap; align-items: center; gap: 1mm 3mm;
   margin: 1mm 0 0 11mm;
 }
-.v42-ref { font-family: 'IBM Plex Mono', 'HKO Symbole', monospace; font-size: 7.5pt; color: var(--ink-mute); }
-.v42-liefert { font-size: 9pt; font-style: italic; color: var(--ink-soft); }
+.v42-ref { font-family: 'IBM Plex Mono', 'HKO Symbole', monospace; font-size: 8.5pt; font-weight: 700; color: var(--ink); }
+/* «Für Ihr Produkt»: Rahmen + gefülltes Etikett — bleibt auch schwarz-weiss kopiert erkennbar. */
+.v42-liefert {
+  font-size: 9pt; font-weight: 700; line-height: 1.45; color: var(--ink);
+  display: inline-flex; align-items: stretch; gap: 1.8mm;
+  padding-right: 2mm;
+  border: 1pt solid var(--sit-akzent);
+}
+.v42-tag {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', 'HKO Symbole', monospace;
+  font-size: 7.5pt; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  line-height: 1.35;
+  padding: 0 1.4mm;
+  border: 1pt solid var(--sit-akzent);
+  color: var(--sit-akzent);
+}
+.v42-liefert .v42-tag {
+  display: flex; flex-shrink: 0; align-items: center;
+  border: 0;
+  background: var(--sit-akzent); color: #fff;
+}
 
 /* Scaffold-Spalte: Trennlinie statt Fläche, im Graudruck eindeutig. */
 .v42-scaffold {

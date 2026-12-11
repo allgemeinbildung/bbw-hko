@@ -9,7 +9,7 @@ import type { Fundzeilen, Leitfrage, Methode, SituationJson } from './types'
 import { COLOR, kaestchen, kaestchenStil, p, spacer, tcell } from './docx-primitives'
 import { KAESTCHEN_MM, karoFeld } from './docx-raster'
 import { gross, kastenDocx, seitenKopfDocx, type HeftDocxKontext, type HeftSeiteDocx } from './docx-heft-v42-gemeinsam'
-import { kasten, kompetenzen, mini, pflichtQuelle, schluss, seite1Docx, seite3Docx, typEtikett, herausgeberDatum, vertiefungDocx } from './docx-heft-v42-1-4'
+import { fundstelleRuns, kasten, kompetenzen, liefertRuns, mini, pflichtQuelle, schluss, seite1Docx, seite3Docx, typEtikett, herausgeberDatum, vertiefungDocx } from './docx-heft-v42-1-4'
 import { abstand, anweisung, kriterienBlock, label, plusKasten, schrittTeile } from './docx-heft-v42-5-8'
 import { begriffsnetzTabelle, checklisteZweispaltigDocx, glossarBlock } from './docx-begriffsnetz-v42'
 import { beispielBandDocx } from './docx-produkt-bild-v42'
@@ -315,8 +315,8 @@ function feldMitPanel(opts: { mm: number; panel: Block[]; panelMm: number; maxMm
 function frageKopf(nr: string, text: string, ctx: HeftDocxKontext, lf?: Leitfrage): Block[] {
   const w = worte(ctx.sit)
   const meta: TextRun[] = []
-  if (lf?.knoten_ref) meta.push(new TextRun({ text: w.fundstelle(lf.knoten_ref), color: COLOR.inkMute, size: 15, font: 'Consolas' }))
-  if (lf?.liefert) meta.push(new TextRun({ text: `${meta.length ? '   ' : ''}${w.liefert} ${lf.liefert}`, color: COLOR.inkSoft, size: 18, italics: true }))
+  if (lf?.knoten_ref) meta.push(...fundstelleRuns(w.fundstelle(lf.knoten_ref), ctx, 17))
+  if (lf?.liefert) meta.push(...liefertRuns(lf.liefert, ctx, 18, meta.length ? '   ' : ''))
   return [
     new Paragraph({
       children: [new TextRun({ text: `${nr}  `, bold: true, color: ctx.akzent, size: 20, font: 'Consolas' }), new TextRun({ text, size: 21, bold: true })],
